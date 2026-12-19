@@ -1,0 +1,6 @@
+order,exam_slug,year,cycle_name,official_url,pdf_filename
+1,national-ibps-specialist-officer-so,2026,IBPS SO 2026,https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf,ibps-so-2026.pdf
+2,national-ssc-junior-engineer-je,2026,SSC JE 2026,https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_je_2026.pdf,ssc-je-2026.pdf
+4,sbi-po,2026,SBI PO 2026,https://sbi.bank.in/csfile/18062026_1_Detailed_Adv.2026.pdf,sbi-po-2026.pdf
+5,ibps-po,2026,IBPS PO 2026,https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf,ibps-po-2026.pdf
+3,national-ssc-stenographer-grade-c-d,2026,SSC Stenographer 2026,https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_steno_2026.pdf,ssc-steno-2026.pdf

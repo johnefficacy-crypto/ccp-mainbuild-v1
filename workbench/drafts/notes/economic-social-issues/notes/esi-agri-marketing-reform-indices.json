@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-marketing-reform-indices",
+  "title": "Agricultural marketing: APMC reform and the indices that track it",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "59d569cb-cb6d-4402-899d-c984effc6b5b",
+    "microtopic_name": "Agricultural marketing reform and indices"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Model APMC Act, 2003; Model Agricultural Produce and Livestock Marketing (Promotion and Facilitation) Act, 2017",
+    "NITI Aayog, Agricultural Marketing and Farmer Friendly Reforms Index (2016)",
+    "Farm Laws Repeal Act, 2021",
+    "Report of the Committee on Doubling Farmers' Income, Volume IV (2017)"
+  ],
+  "one_line": "Agricultural marketing is a State subject run through APMC mandis; reform has moved through the 2003 and 2017 model Acts, the repealed 2020 farm laws and NITI Aayog's reform index, which Maharashtra topped.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "subject",
+      "prompt": "Under which legislative list does agricultural marketing fall?",
+      "answer": "The State List: 'markets and fairs' is Entry 28 of List II, so each State has its own APMC Act.",
+      "section_key": "context"
+    },
+    {
+      "key": "model-2003",
+      "prompt": "What did the Model APMC Act, 2003 allow for the first time?",
+      "answer": "Private markets, direct purchase from farmers, contract farming and a single point levy of market fee.",
+      "section_key": "model-acts"
+    },
+    {
+      "key": "aplm",
+      "prompt": "What is the APLM Act, 2017?",
+      "answer": "The Model Agricultural Produce and Livestock Marketing (Promotion and Facilitation) Act, 2017: a single State-wide market, single licence and warehouses declared as market sub-yards.",
+      "section_key": "model-acts"
+    },
+    {
+      "key": "repeal",
+      "prompt": "When were the three 2020 farm laws repealed?",
+      "answer": "By the Farm Laws Repeal Act, 2021, which received assent on 1 December 2021.",
+      "section_key": "farm-laws"
+    },
+    {
+      "key": "amffri",
+      "prompt": "Which State topped NITI Aayog's Agricultural Marketing and Farmer Friendly Reforms Index, 2016?",
+      "answer": "Maharashtra (81.7 out of 100), followed by Gujarat and Rajasthan.",
+      "section_key": "indices"
+    },
+    {
+      "key": "grams",
+      "prompt": "What are GrAMs?",
+      "answer": "Gramin Agricultural Markets: 22,000 rural haats to be upgraded, announced in Budget 2018-19, backed by a ₹2,000 crore Agri-Market Infrastructure Fund at NABARD.",
+      "section_key": "infrastructure"
+    },
+    {
+      "key": "itt",
+      "prompt": "How is the Index of Terms of Trade for farmers computed?",
+      "answer": "Index of prices received by farmers divided by index of prices paid, multiplied by 100; above 100 is favourable to farmers.",
+      "section_key": "indices"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why marketing reform matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agricultural marketing covers everything between the farm gate and the consumer: assembling, grading, storage, transport and price discovery. It is a **State subject** (Entry 28, List II), so wholesale trade is governed by State **Agricultural Produce Market Committee (APMC) Acts**, most enacted in the 1960s and 1970s. The Acts created regulated markets (mandis) with open auctions and licensed traders to protect farmers from exploitative private trade. Over time the same rules produced fragmented markets, licensing barriers, high commission charges and too few yards. The National Commission on Farmers wanted a regulated market within a **5 km radius** (about 80 sq km per market); the actual average area served is several times larger."
+        },
+        {
+          "type": "paragraph",
+          "text": "A Reserve Bank study of 2024 estimated that farmers receive only about **33%** of the consumer rupee for tomato, **36%** for onion and **37%** for potato, with traders and retailers taking the rest. Raising the farmer's share is the test of every marketing reform."
+        }
+      ]
+    },
+    {
+      "key": "model-acts",
+      "title": "Model Acts sent to States",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model law",
+            "Year",
+            "Main features"
+          ],
+          "rows": [
+            [
+              "Model APMC Act",
+              "2003",
+              "Private and farmer-consumer markets, direct purchase, contract farming, single point levy of market fee"
+            ],
+            [
+              "Model APMC Rules",
+              "2007",
+              "Operating rules for the 2003 Act"
+            ],
+            [
+              "Model APLM Act",
+              "2017",
+              "Whole State as one unified market, single trading licence, warehouses and cold stores as market sub-yards, market fee capped, e-trading, livestock included"
+            ],
+            [
+              "Model Contract Farming Act",
+              "2018",
+              "Contract farming taken out of the APMC framework; sponsor cannot acquire the farmer's land"
+            ]
+          ],
+          "caption": "Model Acts are templates; they bind no State until it legislates."
+        },
+        {
+          "type": "paragraph",
+          "text": "Adoption has been uneven. **Bihar repealed its APMC Act in 2006**; Kerala never had one. Many States delisted fruit and vegetables from the Act after 2014."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Model APMC Act, 2003",
+            "definition": "Opened APMC trade to private markets and direct purchase but kept each notified market area separate."
+          },
+          "b": {
+            "term": "Model APLM Act, 2017",
+            "definition": "Treats the whole State as one market with a single licence and adds livestock."
+          },
+          "difference": "The 2003 Act liberalises within market areas; the 2017 Act removes the market-area concept.",
+          "test": "'Single State-wide licence' or 'livestock' points to the 2017 Act.",
+          "common_error": "Calling either model Act a binding central law."
+        }
+      ]
+    },
+    {
+      "key": "farm-laws",
+      "title": "The 2020 farm laws and after",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "The three Acts",
+              "text": "The Farmers' Produce Trade and Commerce (Promotion and Facilitation) Act, the Farmers (Empowerment and Protection) Agreement on Price Assurance and Farm Services Act, and the Essential Commodities (Amendment) Act, all of September 2020."
+            },
+            {
+              "label": "What they did",
+              "text": "Allowed trade outside APMC yards without market fee, gave a national framework for contract farming, and limited stockholding controls to extraordinary situations."
+            },
+            {
+              "label": "Outcome",
+              "text": "The Supreme Court stayed implementation in **January 2021**; Parliament repealed all three through the **Farm Laws Repeal Act, 2021** (assent 1 December 2021)."
+            },
+            {
+              "label": "Since then",
+              "text": "The Department of Agriculture circulated a **draft National Policy Framework on Agricultural Marketing** in November 2024, proposing a unified national market through State action: single licence, single fee and private wholesale markets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "infrastructure",
+      "title": "Market infrastructure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "GrAMs",
+              "text": "Budget 2018-19 announced upgrading **22,000 rural haats** into Gramin Agricultural Markets, where farmers can sell directly to consumers and bulk buyers outside APMC regulation."
+            },
+            {
+              "label": "AMIF",
+              "text": "An **Agri-Market Infrastructure Fund of ₹2,000 crore** at NABARD lends to States for GrAMs and APMC yards."
+            },
+            {
+              "label": "e-NAM",
+              "text": "The electronic National Agriculture Market links mandis on one trading portal; see the e-NAM note for its numbers."
+            },
+            {
+              "label": "AGMARK",
+              "text": "Grade standards under the Agricultural Produce (Grading and Marking) Act, 1937, administered by the Directorate of Marketing and Inspection, which also runs the Agmarknet price portal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "Indices used to track marketing",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Agricultural Marketing and Farmer Friendly Reforms Index",
+              "definition": "NITI Aayog, 2016. Scores States from 0 to 100 on three areas: marketing reforms, land lease reforms, and freedom to fell and transport trees grown on private land."
+            },
+            {
+              "term": "Index of Terms of Trade (ITT)",
+              "definition": "Compiled by the Directorate of Economics and Statistics with base triennium ending 2011-12 = 100. It compares prices farmers receive for output with prices they pay for inputs, consumption and capital goods."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Index of Terms of Trade",
+          "latex": "ITT = \\frac{\\text{Index of prices received}}{\\text{Index of prices paid}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year the index of prices received by farmers is 180 and the index of prices paid is 165. Are the terms of trade favourable to farmers?",
+          "steps": [
+            "ITT = 180 / 165 × 100.",
+            "ITT = 109.1.",
+            "A value above 100 means output prices have risen faster than the prices farmers pay."
+          ],
+          "answer": "ITT is 109.1, favourable to farmers."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "amffri-top",
+              "claim": "NITI Aayog Agricultural Marketing and Farmer Friendly Reforms Index, 2016: top three States",
+              "value": "Maharashtra 81.7, Gujarat 71.5, Rajasthan 70.0; no later edition published",
+              "as_of": "2016-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "farmer-share",
+              "claim": "Farmer's share in the consumer rupee, RBI working papers (October 2024)",
+              "value": "Tomato about 33%, onion about 36%, potato about 37%",
+              "as_of": "2024-10-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Constitutional entry for markets and fairs: Entry 28, State List (distractors: Concurrent List, Union List)."
+            },
+            {
+              "angle": "Top State in NITI Aayog's marketing reforms index 2016: Maharashtra (distractors: Gujarat, Punjab, Madhya Pradesh)."
+            },
+            {
+              "angle": "Which model Act treats the whole State as a single market: APLM Act, 2017 (distractor: Model APMC Act, 2003)."
+            },
+            {
+              "angle": "Number of rural haats to be upgraded as GrAMs: 22,000; fund: ₹2,000 crore AMIF with NABARD."
+            },
+            {
+              "angle": "State that repealed its APMC Act in 2006: Bihar (distractors: Kerala, Punjab)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

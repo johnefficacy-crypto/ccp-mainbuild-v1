@@ -1,0 +1,278 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-cooperative-banks-and-rrbs",
+  "title": "Cooperative banks and regional rural banks",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "071d0c52-3db8-42eb-8f00-b9bc98183c54",
+    "microtopic_name": "Cooperative banks and regional rural banks"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Regional Rural Banks Act, 1976",
+    "Banking Regulation Act, 1949, section 56 (as applicable to cooperative societies); Banking Regulation (Amendment) Act, 2020",
+    "Constitution of India, Part IXB, Articles 19(1)(c) and 43B",
+    "NABARD Act, 1981"
+  ],
+  "one_line": "Cooperative banks are under dual control of the RBI and the Registrar of Cooperative Societies; regional rural banks, created in 1975, are owned 50:15:35 by the Centre, the State and a sponsor bank.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rrb-own",
+      "prompt": "What is the shareholding of an RRB?",
+      "answer": "Central Government 50%, State Government 15%, sponsor bank 35%.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "rrb-first",
+      "prompt": "When and how did RRBs start?",
+      "answer": "On 2 October 1975 by ordinance, on the Narasimham Working Group's advice; Prathama Bank, Moradabad was the first.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "rrb-psl",
+      "prompt": "What is the priority sector target for RRBs?",
+      "answer": "75% of adjusted net bank credit.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "dual",
+      "prompt": "What is 'dual control' of cooperative banks?",
+      "answer": "The RBI regulates banking functions; the State Registrar (or Central Registrar for multi-State societies) controls incorporation, management and audit.",
+      "section_key": "coop"
+    },
+    {
+      "key": "tiers",
+      "prompt": "What is the short-term rural cooperative credit structure?",
+      "answer": "Three tiers: State cooperative banks, district central cooperative banks, and primary agricultural credit societies.",
+      "section_key": "coop"
+    },
+    {
+      "key": "a97",
+      "prompt": "What did the 97th Amendment add?",
+      "answer": "The right to form cooperative societies in Article 19(1)(c), Article 43B and Part IXB (2011).",
+      "section_key": "law"
+    },
+    {
+      "key": "pacs",
+      "prompt": "Are PACS regulated by the RBI?",
+      "answer": "No. Primary agricultural credit societies are outside the Banking Regulation Act and are not covered by deposit insurance.",
+      "section_key": "coop"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two rural-credit institutions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cooperative credit began with the **Cooperative Credit Societies Act, 1904**; cooperatives became a provincial subject in 1919 and are a **State List** subject (entry 32), while multi-State cooperatives fall under the Union. Regional rural banks were added in 1975 to combine the local feel of cooperatives with the resources of commercial banks. **NABARD** (12 July 1982, on the Sivaraman Committee's report) refinances both and supervises rural cooperative banks and RRBs."
+        }
+      ]
+    },
+    {
+      "key": "coop",
+      "title": "Cooperative banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "Institutions",
+            "Regulated by"
+          ],
+          "rows": [
+            [
+              "Urban",
+              "Primary (urban) cooperative banks",
+              "RBI; Registrar for society matters"
+            ],
+            [
+              "Rural short-term",
+              "State cooperative banks → district central cooperative banks → **PACS**",
+              "RBI for the top two tiers, with NABARD inspection; PACS by State Registrars"
+            ],
+            [
+              "Rural long-term",
+              "State and primary cooperative agriculture and rural development banks",
+              "State Registrars; NABARD refinance"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dual control",
+              "text": "The Banking Regulation Act was applied to cooperative banks from **1 March 1966**. The **2020 amendment** let the RBI supersede boards, approve chief executives and plan amalgamations, and let cooperative banks issue shares and bonds with RBI approval."
+            },
+            {
+              "label": "UCB tiers",
+              "text": "Four tiers by deposits: Tier 1 up to ₹100 crore; Tier 2 up to ₹1,000 crore; Tier 3 up to ₹10,000 crore; Tier 4 above that (N.S. Vishwanathan Committee, 2021)."
+            },
+            {
+              "label": "Umbrella organisation",
+              "text": "National Urban Cooperative Finance and Development Corporation, 2024."
+            },
+            {
+              "label": "Deposit insurance",
+              "text": "DICGC covers cooperative banks up to ₹5 lakh a depositor; it does not cover PACS."
+            },
+            {
+              "label": "Directors",
+              "text": "The 2025 banking amendment raised the maximum tenure of cooperative bank directors (other than chairperson and whole-time directors) from 8 to 10 years."
+            },
+            {
+              "label": "PACS reform",
+              "text": "Model bye-laws and computerisation to make PACS multi-purpose; the Ministry of Cooperation was created in July 2021."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rrb",
+      "title": "Regional rural banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "Narasimham Working Group; ordinance of 26 September 1975; five RRBs opened on **2 October 1975**; RRB Act, 1976"
+            ],
+            [
+              "First RRB",
+              "Prathama Bank, Moradabad, sponsored by Syndicate Bank"
+            ],
+            [
+              "Ownership",
+              "Centre **50%**, State **15%**, sponsor bank **35%**"
+            ],
+            [
+              "2015 amendment",
+              "May raise capital from the market; Centre and sponsor bank together must keep at least 51%; authorised capital ₹2,000 crore"
+            ],
+            [
+              "Area",
+              "Notified districts in one State (a few cover more)"
+            ],
+            [
+              "Regulation",
+              "Regulated by the RBI; supervised by NABARD; scheduled banks"
+            ],
+            [
+              "Priority sector",
+              "**75%** of ANBC"
+            ],
+            [
+              "Not present in",
+              "Sikkim and Goa"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rrb-count",
+              "claim": "Number of RRBs after 'One State, One RRB'",
+              "value": "28 (from 43), covering 26 States and 2 UTs, effective 1 May 2025",
+              "as_of": "2025-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Constitutional position",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**97th Amendment, 2011**: added 'cooperative societies' to Article 19(1)(c), inserted Article **43B** (Directive Principle) and **Part IXB** (Articles 243ZH to 243ZT)."
+            },
+            {
+              "text": "**Union of India v. Rajendra N. Shah (2021)**: the Supreme Court struck down Part IXB so far as it applies to State cooperative societies, for want of ratification by half the States; it survives for multi-State cooperatives."
+            },
+            {
+              "text": "Multi-State cooperatives are governed by the **Multi-State Cooperative Societies Act, 2002** (amended 2023) under a Central Registrar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) In an RRB the sponsor bank holds the largest share. (2) Primary agricultural credit societies are regulated by the RBI under the Banking Regulation Act. (3) Urban cooperative banks are covered by deposit insurance. How many are correct?",
+          "steps": [
+            "Statement 1: the Centre holds 50%; the sponsor bank 35%. Incorrect.",
+            "Statement 2: PACS are expressly outside the Act; State Registrars oversee them. Incorrect.",
+            "Statement 3: DICGC insures deposits in cooperative banks. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "District central cooperative bank",
+            "definition": "Middle tier of rural cooperative credit; a cooperative society owned by member societies."
+          },
+          "b": {
+            "term": "Regional rural bank",
+            "definition": "Statutory bank under the 1976 Act, owned by the Centre, State and a sponsor bank."
+          },
+          "difference": "One is member-owned cooperative; the other government-and-bank owned.",
+          "test": "Ask who owns it and under which Act it was created.",
+          "common_error": "Calling RRBs cooperative banks."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on RRB ownership: 50:15:35 in that order. Trap: giving the State 35% and the sponsor bank 15%."
+            },
+            {
+              "angle": "Pair-matching body to role: NABARD with supervision of RRBs and rural cooperative banks, RBI with regulation, Registrar with incorporation and elections."
+            },
+            {
+              "angle": "Statement set on the 97th Amendment: fundamental right, Directive Principle and Part IXB. Trap: 'Part IXB was struck down entirely'."
+            },
+            {
+              "angle": "'Which of the following are covered by DICGC?' RRBs, urban cooperative banks and local area banks are; PACS and NBFCs are not."
+            },
+            {
+              "angle": "Chronological ordering: Cooperative Credit Societies Act (1904), RRBs (1975), NABARD (1982), 97th Amendment (2011), Ministry of Cooperation (2021)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

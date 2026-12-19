@@ -490,6 +490,117 @@
             "Orphan topics without a locked cycle-phase score snapshot need the snapshot compute-and-lock step first; the derivation copies its numbers verbatim from a locked snapshot and snapshots are not inherited across phases."
           ],
           "depends_on": []
+        },
+        {
+          "id": "cov-csat-1-csat-shared-topic-coverage",
+          "title": "UPSC CSAT coverage on the shared QRE topics, scoped to the CSAT section",
+          "status": "operator_pending",
+          "summary": "315 of 1,209 UPSC CSE bank questions (all CSAT) are tagged to 22 shared QRE topics with no UPSC CSE coverage, while the roadmap's 6 flat 'UPSC CSAT' topics hold locked coverage and no questions, so CSAT practice credits nothing. scripts/cov_csat_1.py derives the Prelims cycle phase, the CSAT section and both topic sets from live data and drives decision C1 through the CMS create and the coverage review endpoint; it has not been run.",
+          "updated_at": "2026-12-12",
+          "review_by": "2026-12-18T18:00:00Z",
+          "next_action": "Deploy the backend with the COV-CSAT-1-FIX2 list ORDER BY id tie-breakers, then run docs/runbooks/cov-csat-1-csat-shared-topic-coverage.md: dry run, check the printed phase, section, the 22-topic list and that no flat row is marked '(NOT the target phase)', then --apply; attach one evidence record with the script's final census and the three read-only SQL checks it prints.",
+          "implementation_refs": [
+            "scripts/cov_csat_1.py",
+            "app/backend/tests/ops/test_cov_csat_1.py",
+            "app/backend/app/api/admin_exam_intel_cms.py",
+            "app/backend/app/admin/mock_questions.py",
+            "app/backend/tests/admin/test_cms_list_stable_paging.py"
+          ],
+          "runbook": "docs/runbooks/cov-csat-1-csat-shared-topic-coverage.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "cov-csat-1-csat-practice-credits-nothing",
+              "summary": "UPSC CSAT bank questions are tagged to 22 shared QRE topics with no UPSC CSE coverage; the 6 flat CSAT topics that hold coverage have no tagged questions."
+            },
+            {
+              "id": "cov-csat-1-optional-paper-label-match",
+              "summary": "Live dry run stopped as ambiguous: Mains 'Optional: <subject> Paper-1/2' labels matched the GS Paper I / CSAT patterns. Code fix COV-CSAT-1-FIX1 (#1344); awaiting a live dry run."
+            },
+            {
+              "id": "cov-csat-1-cms-list-paging-drift",
+              "summary": "Live dry run stopped: exam-topic-coverage read 2972 distinct rows against total 3007 because CMS lists order on non-unique columns. Code fix COV-CSAT-1-FIX2 (id tie-breaker + split re-read); awaiting deploy and a live dry run."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Requires an admin JWT with exam_intelligence.cms, exam_intelligence.review and mock_questions review access against the live environment."
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "cov-resect-1-coverage-placement",
+          "title": "Locked coverage placed on its paper (phase + section) for the Wave 1 exams",
+          "status": "operator_pending",
+          "summary": "1,645 locked exam_topic_coverage rows across SEBI, NABARD, IFSCA, RBI Grade B, PFRDA and SSC CGL carry no phase, section or cycle, so the roadmap cannot group them by paper. The edit endpoint now places a row in place (phase_id + section_id, named 422s, audit row) and a read-only placement-structure endpoint exposes sections with answer mode and mapped subjects; scripts/cov_resect_1.py applies W1/R1 through those endpoints and the CMS create. Planner (R2), exam-wide canonical row (R3) and exam-wide derivation (R5) changes ship with it. Nothing has been run against live data.",
+          "updated_at": "2026-12-12",
+          "review_by": "2026-12-19T18:00:00Z",
+          "next_action": "Deploy, re-import the SEBI 2025, PFRDA 2026 and IFSCA 2025 Phase I packs (W2, every section [update]), then run docs/runbooks/cov-resect-1-coverage-placement.md: dry run, review plan.txt against the expected shape, --live, recompute and lock per-phase score snapshots for the six exams, and attach one evidence record with the five read-only SQL checks.",
+          "implementation_refs": [
+            "scripts/cov_resect_1.py",
+            "app/backend/tests/ops/test_cov_resect_1.py",
+            "app/backend/app/api/admin_exam_intelligence.py",
+            "app/backend/app/exam_intelligence/coverage_placement.py",
+            "app/backend/tests/test_cov_resect_1_placement_edit.py",
+            "app/backend/app/study_os/planner.py",
+            "app/backend/app/study_os/roadmap.py",
+            "app/backend/tests/study_os/test_cov_resect_1_phase_rules.py",
+            "app/backend/app/exam_intelligence/coverage_derivation.py",
+            "app/backend/tests/exam_intelligence/test_cov_resect_1_derivation_r5.py"
+          ],
+          "runbook": "docs/runbooks/cov-resect-1-coverage-placement.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "cov-resect-1-locked-coverage-without-paper",
+              "summary": "Live census 2026-12-12: 1,645 locked coverage rows of six exams have phase, section and cycle NULL, so the roadmap shows them under no paper."
+            },
+            {
+              "id": "cov-resect-1-financial-sector-acts-unmapped",
+              "summary": "financial-sector-acts (126 locked rows each for SEBI, PFRDA, IFSCA) is in no section's subject list, so it cannot be placed until the three Phase I packs are re-imported."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Requires an admin JWT with exam_intelligence.cms and exam_intelligence.review against the live environment, and the three pattern packs re-imported first."
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "cov-ssc-1-ssc-coverage",
+          "title": "SSC family syllabus coverage on their papers (CGL, CHSL, CPO, MTS, GD)",
+          "status": "operator_pending",
+          "summary": "The five SSC exams have pattern packs loaded but no locked topic coverage on their sections, so their roadmaps show no papers and generated mocks are blocked by no_locked_coverage. scripts/cov_ssc_1.py creates topic-level rows on the shared QRE / GK / CK parents per phase of each exam's current cycle (R1, W1 section choice; expected about 270 rows) through the CMS create and the coverage review endpoint, then rejects SSC CGL's 69 COV-RESECT-1 microtopic rows that the topic rows supersede or whose parent is off the CGL syllabus. The operator reports a live run on 2026-12-13 (270 created, 69 rejected; no evidence record attached yet). That run rejected CGL's Spelling microtopic row because its parent, english-language Grammar, was in no list; COV-SSC-1-FIX1 adds Grammar to the CGL / CHSL / CPO English list, so a re-run creates 6 Grammar rows (one per English section) and rejects nothing.",
+          "updated_at": "2026-12-13",
+          "review_by": "2026-12-20T18:00:00Z",
+          "next_action": "After COV-SSC-1-FIX1 deploys to main, re-run docs/runbooks/cov-ssc-1-ssc-coverage.md (dry run: expect 6 creates, 0 rejects; --live; snapshot recompute for those 6 phases). For the first run, as recorded: dry run, review plan.txt against the expected shape (current cycle per exam, about 270 rows, only CPO Computer Knowledge UNPLACED, every CGL microtopic row rejected), --live, recompute and lock per-phase score snapshots for the eight phases, then attach one evidence record with the four read-only SQL checks and a CHSL roadmap check.",
+          "implementation_refs": [
+            "scripts/cov_ssc_1.py",
+            "workbench/catalogs/cov_ssc_1_topics.json",
+            "app/backend/tests/ops/test_cov_ssc_1.py",
+            "scripts/cov_resect_1.py"
+          ],
+          "runbook": "docs/runbooks/cov-ssc-1-ssc-coverage.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "cov-ssc-1-ssc-sections-without-coverage",
+              "summary": "Operator check 2026-12-13: the SSC CHSL, CPO, MTS and GD pack sections, and SSC CGL Tier II, hold no locked topic coverage; SSC CGL Tier I holds only 69 microtopic rows."
+            },
+            {
+              "id": "cov-ssc-1-pack-status-pool-snapshot",
+              "summary": "Pattern-pack status shows a generated-mock pool of 0 for every section of the first pack checked per exam (CHSL Tier I, CPO Paper I, MTS CBT, GD CBT): the check reads body-agnostic authored rows through the exam's existing sections, which did not exist yet, and the report is not recomputed after commit. Report only; not fixed by COV-SSC-1."
+            },
+            {
+              "id": "cov-ssc-1-grammar-missing-from-english-lists",
+              "summary": "Live run 2026-12-13 rejected CGL's microtopic row Spelling as excluded: its parent english-language Grammar (c4b8ebe3-3173-4864-9e04-16ab99470c6e) was in no SSC list, though Spelling is on the SSC English syllabus. Data fix COV-SSC-1-FIX1 (Grammar in the CGL / CHSL / CPO English list); awaiting a live re-run."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Requires an admin JWT with exam_intelligence.cms and exam_intelligence.review against the live environment, CAT-WAVE1-1 (Non-verbal Reasoning) live and CYC-SEL-1 deployed."
+          ],
+          "depends_on": []
         }
       ]
     },
@@ -565,6 +676,33 @@
           "depends_on": []
         },
         {
+          "id": "reg-add-1-national-exam-identities",
+          "title": "REG-ADD-1 national exam identities (migration 329) and CYC-DATA-4 cycles",
+          "status": "operator_pending",
+          "summary": "Migration 329 adds IBPS SO, SSC JE and SSC Stenographer exam rows with phase templates; CYC-DATA-4 adds 12 cycles. Code and data landed; neither has been applied or imported on production.",
+          "updated_at": "2026-12-07",
+          "review_by": "2026-12-21T18:00:00Z",
+          "next_action": "Run REG-ADD-1_verify.sql Query 0, apply 329, run Queries 1-4, then dry-run, commit and verify CYC-DATA-4_cycles.csv per workbench/cycles/CYC-DATA-4_report.md and record one evidence file.",
+          "implementation_refs": [
+            "app/supabase/migrations/329_reg_add_1_national_exam_identities.sql",
+            "workbench/sql/REG-ADD-1_verify.sql",
+            "workbench/cycles/CYC-DATA-4_cycles.csv",
+            "workbench/cycles/CYC-DATA-4_held_existing_exam_phases.csv",
+            "workbench/cycles/CYC-DATA-4_report.md"
+          ],
+          "runbook": "workbench/cycles/CYC-DATA-4_report.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Production apply of migration 329 and the CYC-DATA-4 import are operator-only.",
+            "sbi-po / ibps-po production phase names are not recorded in the repo; the held phase file needs Query 6 before import."
+          ],
+          "depends_on": [
+            "reg-fix-1-registry-data"
+          ]
+        },
+        {
           "id": "sec-fix-1-client-lockdown",
           "title": "SEC-FIX-1 client lockdown (migration 311)",
           "status": "partial_pass",
@@ -616,6 +754,293 @@
             "Migration 316 not yet merged/applied."
           ],
           "depends_on": []
+        },
+        {
+          "id": "sec-fix-1c",
+          "title": "SEC-FIX-1c revision-table client write lockdown (migration 337)",
+          "status": "passed",
+          "summary": "SEC-FIX-1c (migration 337, decision N4-j) replaces the FOR ALL owner policies on revision_items, flashcards and mistake_entries with owner SELECT for authenticated, and drops the 035 user_topic_mastery owner INSERT/UPDATE policies that the OPS-NOTES-0 census (2026-12-08) found already absent on production. All writers use the service role; grants are untouched. Passed on production 2026-12-12: A1-A4 PASS and the three HTTP smoke checks pass.",
+          "updated_at": "2026-12-12",
+          "review_by": null,
+          "next_action": "No remaining SEC-FIX-1c action.",
+          "implementation_refs": [
+            "app/supabase/migrations/337_sec_fix_1c_revision_owner_lockdown.sql",
+            "app/supabase/validation/validate_sec_fix_1c.sql"
+          ],
+          "runbook": "docs/runbooks/sec-fix-1c.md",
+          "evidence": [
+            {
+              "path": "docs/operator-validation/evidence/2026-12-12-sec-fix-1c-revision-owner-lockdown-validation.md",
+              "recorded_at": "2026-12-12",
+              "result": "passed"
+            }
+          ],
+          "defects_found": [
+            {
+              "id": "sec-fix-1c-revision-owner-write",
+              "summary": "ri_owner_all, fc_owner_all and me_owner_all (FOR ALL, role PUBLIC) let any client with the anon key and a user JWT insert, update or delete its own revision_items, flashcards and mistake_entries rows directly through PostgREST, bypassing FastAPI."
+            },
+            {
+              "id": "sec-fix-1c-mastery-policy-drift",
+              "summary": "user_topic_mastery_owner_insert/_owner_update (035) exist on every fresh/CI/local database but are absent on production."
+            }
+          ],
+          "defects_fixed": [
+            {
+              "id": "sec-fix-1c-revision-owner-write",
+              "summary": "Migration 337 replaces the FOR ALL owner policies with owner SELECT for authenticated; revalidated on production 2026-12-12 (A1, A2, S2 PASS)."
+            },
+            {
+              "id": "sec-fix-1c-mastery-policy-drift",
+              "summary": "Migration 337 drops the 035 owner INSERT/UPDATE policies; revalidated on production 2026-12-12 (A1 PASS)."
+            }
+          ],
+          "blockers": [],
+          "depends_on": []
+        },
+        {
+          "id": "sec-fix-1d",
+          "title": "SEC-FIX-1d mock attempt client write lockdown (migration 344)",
+          "status": "operator_pending",
+          "summary": "SEC-FIX-1d (migration 344) replaces migration 135's FOR ALL owner policies mock_attempts_user_own and mock_attempt_responses_user_own with the owner SELECT policies production already carries (LPC-1 census, 2026-12-01). Fresh, CI and local databases could let a client rewrite its own attempts and responses through PostgREST; production could not. Prerequisite for IPL-2's server-owned checked_at/assisted columns. All writers use the service role; grants are untouched. Code landed; not yet applied on production.",
+          "updated_at": "2026-12-16",
+          "review_by": "2026-12-30T18:00:00Z",
+          "next_action": "Apply migration 344 with db push --remote, run validate_sec_fix_1d.sql (A1-A4) and the three HTTP smoke checks per docs/runbooks/sec-fix-1d.md, and record one evidence file.",
+          "implementation_refs": [
+            "app/supabase/migrations/344_sec_fix_1d_mock_attempt_owner_lockdown.sql",
+            "app/supabase/validation/validate_sec_fix_1d.sql"
+          ],
+          "runbook": "docs/runbooks/sec-fix-1d.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "sec-fix-1d-mock-attempt-owner-write",
+              "summary": "mock_attempts_user_own and mock_attempt_responses_user_own (135, FOR ALL, role PUBLIC, no WITH CHECK) let a client with the anon key and a user JWT update, insert or delete its own attempt and response rows directly through PostgREST on any database built from the migrations."
+            },
+            {
+              "id": "sec-fix-1d-mock-attempt-policy-drift",
+              "summary": "Production carries mock_attempts_owner_select and mock_attempt_responses_owner_select (SELECT, authenticated), which no migration creates; the repo's 135 FOR ALL policies are absent there."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Production apply of migration 344 is operator-only."
+          ],
+          "depends_on": [
+            "sec-fix-1c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "generated-mock-marking",
+      "name": "Generated-mock pattern-driven marking",
+      "owner": "Study OS / mock engine",
+      "gates": [
+        {
+          "id": "mock-fix-1-live-phase-readiness",
+          "title": "MOCK-FIX-1 generated-mock readiness and marking on the 8 live phases",
+          "status": "validation_pending",
+          "summary": "MOCK-FIX-1 (PR #1318) takes negative marking from the live pattern, refuses unresolved marking, excludes descriptive sections and freezes section names into snapshots. The per-phase outcomes were derived from the committed pattern packs, not live data. The live readiness, the 409 reasons and the frozen marks for the 8 live phases are unproven until revalidated after deploy.",
+          "updated_at": "2026-12-07",
+          "review_by": "2026-12-21T18:00:00Z",
+          "next_action": "After PR #1318 is deployed, run docs/runbooks/mock-fix-1-generated-mock-readiness.md for SSC CGL tier-i, UPSC mains, PFRDA, IFSCA and NABARD phase 1 and 2, and attach one evidence record.",
+          "implementation_refs": [
+            "app/backend/app/study_os/marking.py",
+            "app/backend/app/study_os/generated_mock_attempt.py",
+            "app/backend/app/exam_intelligence/diagnostics.py"
+          ],
+          "runbook": "docs/runbooks/mock-fix-1-generated-mock-readiness.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "mock-fix-1-default-penalty",
+              "summary": "Generated and template mocks fell back to a 0.25 wrong-answer penalty when marking was missing, and an authored 0 became 0.25 through `or 0.25`."
+            },
+            {
+              "id": "mock-fix-1-descriptive-as-mcq",
+              "summary": "Descriptive sections were treated as MCQ sections in generated-mock readiness."
+            },
+            {
+              "id": "mock-fix-1-general-section-breakdown",
+              "summary": "Every attempt's section breakdown read 'General' because no start path froze section fields into the snapshot."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Needs the deployed backend and a test learner plus admin credentials against the live environment."
+          ],
+          "depends_on": []
+        },
+        {
+          "id": "mock-fix-2-live-modes",
+          "title": "MOCK-FIX-2 full, short and topic generated mocks, pattern timing and the learner launcher on the 8 live phases",
+          "status": "validation_pending",
+          "summary": "MOCK-FIX-2 (PR #1322) adds short (25%, D2-M2, timed per section and rounded up) and topic (one section, 10/20/30) generated mocks beside the full mock, times every generated attempt from the pattern instead of 24h, adds GET /api/study/mocks/generated/options, hides retired exams and replaces the IBPS PO button on /app/study/mocks with a launcher by tracked exam. The per-phase modes were derived from the committed pattern packs, not live data. Known data gap PAPER-TIME-1: PFRDA phase 2 Paper 2 has no stored duration, so that phase stays duration_missing.",
+          "updated_at": "2026-12-07",
+          "review_by": "2026-12-21T18:00:00Z",
+          "next_action": "After PR #1322 is deployed, run docs/runbooks/mock-fix-2-generated-mock-modes.md for SSC CGL tier-i, UPSC mains, PFRDA, IFSCA and NABARD phase 1 and 2, and attach one evidence record.",
+          "implementation_refs": [
+            "app/backend/app/study_os/mock_modes.py",
+            "app/backend/app/study_os/generated_mock_attempt.py",
+            "app/backend/app/study_os/mock_blueprint_selection.py",
+            "app/backend/app/api/generated_mock.py",
+            "app/frontend/src/pages/study/mocks/GeneratedMockLauncher.jsx"
+          ],
+          "runbook": "docs/runbooks/mock-fix-2-generated-mock-modes.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "mock-fix-2-24h-generated-ttl",
+              "summary": "Generated attempts expired 24 hours after start instead of at the exam pattern's time limit."
+            },
+            {
+              "id": "mock-fix-2-retired-exam-mocks",
+              "summary": "Generated mocks could be offered and started for a tracked exam with is_active=false."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Needs the deployed backend and a test learner against the live environment."
+          ],
+          "depends_on": [
+            "mock-fix-1-live-phase-readiness"
+          ]
+        },
+        {
+          "id": "mock-fix-3",
+          "title": "MOCK-FIX-3 locked timing blocks for generated mocks (paper / sectional / composite)",
+          "status": "validation_pending",
+          "summary": "MOCK-FIX-3 freezes a timing-block plan into each generated attempt at start: a paper always locks at its boundary, a section locks only when its phase is flagged sectional (migration 342 adds exam_phases.section_timing, default composite), and topic mocks never lock. The server owns the runtime: blocks expire lazily on every state read and save, advance and expiry are compare-and-set on mock_attempts.current_block_index, a save for a closed block returns 409 block_closed after a 5 s grace, and the last block auto-submits. The per-phase plans were derived from the committed pattern packs, not live data.",
+          "updated_at": "2026-12-12",
+          "review_by": "2026-12-19T12:00:00Z",
+          "next_action": "After the MOCK-FIX-3 PR and migration 342 are deployed, run docs/runbooks/mock-fix-3.md (validation SQL, SEBI Grade A 2025 Phase I paper-locking smoke, SSC CGL Tier I unlocked smoke) and attach one evidence record.",
+          "implementation_refs": [
+            "app/backend/app/study_os/mock_modes.py",
+            "app/backend/app/study_os/timing_blocks.py",
+            "app/backend/app/study_os/mock_engine.py",
+            "app/backend/app/study_os/generated_mock_attempt.py",
+            "app/backend/app/api/mock_engine.py",
+            "app/backend/app/study_os/attempt_analytics/service.py",
+            "app/frontend/src/pages/study/mocks/MockAttemptShell.jsx",
+            "app/frontend/src/pages/study/mocks/TcsIonAttemptShell.jsx",
+            "app/supabase/migrations/342_mock_fix_3_timing_blocks.sql",
+            "app/supabase/validation/validate_mock_fix_3.sql"
+          ],
+          "runbook": "docs/runbooks/mock-fix-3.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "mock-fix-3-no-paper-lock",
+              "summary": "Generated mocks for papered phases (SEBI, PFRDA, IFSCA Phase I) ran as one composite clock: an aspirant could spend Paper 2's time on Paper 1, which the exam does not allow."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Needs migration 342 applied, the deployed backend and frontend, and a test learner against the live environment."
+          ],
+          "depends_on": [
+            "mock-fix-2-live-modes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revision-notes",
+      "name": "Revision notes (topic notes)",
+      "owner": "Study OS / Content Studio",
+      "gates": [
+        {
+          "id": "notes-1",
+          "title": "NOTES-1 topic-note body on content_cards (migration 340)",
+          "status": "passed",
+          "summary": "NOTES-1 (migration 340, decision N4-b) adds content_cards.body jsonb and body_schema text, the content_cards_body_envelope_chk CHECK tying content_type='topic_note' to body_schema='ccp.topic_note/v1' with a non-null object body, and the topic_note -> note subtype branch. The schema and validator live in app/backend/app/content (Q1); scripts/load_topic_notes.py loads notes inactive and pending (D7). Passed on production 2026-12-12: N1-N4 PASS, the loader dry run ended in an allowed blocked outcome with nothing written, and the topic_note count is 0.",
+          "updated_at": "2026-12-12",
+          "review_by": null,
+          "next_action": "No remaining NOTES-1 action.",
+          "implementation_refs": [
+            "app/supabase/migrations/340_notes_1_topic_note_body.sql",
+            "app/supabase/validation/validate_notes_1.sql",
+            "app/backend/app/content/topic_note_validator.py",
+            "scripts/load_topic_notes.py",
+            "docs/content/topic-note-schema.md"
+          ],
+          "runbook": "docs/runbooks/notes-1.md",
+          "evidence": [
+            {
+              "path": "docs/operator-validation/evidence/2026-12-12-notes-1-topic-note-body-validation.md",
+              "recorded_at": "2026-12-12",
+              "result": "passed"
+            }
+          ],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [],
+          "depends_on": []
+        },
+        {
+          "id": "notes-2",
+          "title": "NOTES-2 question to note-section links and link review (migration 341)",
+          "status": "passed",
+          "summary": "NOTES-2 (migration 341, decisions N1 and N4-c) adds content_card_links.section_key with the N1 format CHECK, the content_card_links_section_key_guard and content_cards_section_key_integrity triggers, the service_role-only cms_rekey_topic_note (loader rename path) and cms_review_content_card_link (link review lifecycle with CAS, reason-to-reject, section re-validation and admin_audit_logs row) RPCs, the Content Studio content-card-links list and review endpoints, scripts/link_topic_note_questions.py and the notes_for_questions reader. Passed on production 2026-12-12: V1-V7 PASS, the link-script dry run planned 0 rows, and the content-card-links list endpoint returned 200 on the deployed backend.",
+          "updated_at": "2026-12-12",
+          "review_by": null,
+          "next_action": "No remaining NOTES-2 action.",
+          "implementation_refs": [
+            "app/supabase/migrations/341_notes_2_card_link_section_key.sql",
+            "app/supabase/validation/validate_notes_2.sql",
+            "app/backend/app/study_os/note_fixes.py",
+            "app/backend/app/api/content_studio.py",
+            "scripts/link_topic_note_questions.py",
+            "scripts/load_topic_notes.py",
+            "docs/content/topic-note-schema.md"
+          ],
+          "runbook": "docs/runbooks/notes-2.md",
+          "evidence": [
+            {
+              "path": "docs/operator-validation/evidence/2026-12-12-notes-2-card-link-section-key-validation.md",
+              "recorded_at": "2026-12-12",
+              "result": "passed"
+            }
+          ],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [],
+          "depends_on": [
+            "notes-1"
+          ]
+        },
+        {
+          "id": "notes-3",
+          "title": "NOTES-3 topic page and Learn view",
+          "status": "validation_pending",
+          "summary": "NOTES-3 (decisions N4-a, N4-i, N4-g; no migration) adds the topic page route /app/study/topics/:topicId under StudyShell (not in the sidebar), GET /api/study/topics/{topic_id}/note (coverage-gated, learner-allowlisted note DTO, roadmap state from a single-topic loader, N4-g section order by verified primary PYQ count, views_available, topic-mock practice params), the Learn-view block renderer with a separate svg_figure sanitiser profile, and entry links from the subject hub tree and the syllabus roadmap. Code-side only until the deployed path is smoke-tested.",
+          "updated_at": "2026-12-12",
+          "review_by": "2026-12-19T12:00:00Z",
+          "next_action": "After deploy, run docs/runbooks/notes-3.md with 0 published notes: open a Finance topic page from the hub tree and from the roadmap, confirm the empty state, state chip and Practice button, and the API guards; run step 2a (NOTES-3-FIX): record practice.kind for the PFRDA RBI Act 1934 topic (pyq_topic or none) and check the grouped index and unique anchors on a multi-note page; attach one evidence record. Full Learn-view check is deferred to SUBJ-OPS-1.",
+          "implementation_refs": [
+            "app/backend/app/api/study_os.py",
+            "app/backend/app/study_os/topic_page.py",
+            "app/backend/app/study_os/topic_notes.py",
+            "app/backend/app/study_os/roadmap.py",
+            "app/frontend/src/pages/study/TopicPage.jsx",
+            "app/frontend/src/features/study/topic-note/NoteBlocks.jsx",
+            "app/frontend/src/features/study/topic-note/svgSanitize.js",
+            "app/frontend/src/routes/appRoutes.jsx",
+            "app/frontend/src/features/study/topic-note/LearnView.jsx",
+            "app/frontend/src/features/study/topic-note/paths.js",
+            "app/frontend/src/features/study/topic-note/useTopicPracticeStart.js"
+          ],
+          "runbook": "docs/runbooks/notes-3.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Not yet merged and deployed."
+          ],
+          "depends_on": [
+            "notes-1"
+          ]
         }
       ]
     }

@@ -1,0 +1,297 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-meth-batch-costing-economic-batch-quantity",
+  "title": "Batch costing and economic batch quantity",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Methods of Costing",
+    "topic_id": "dfaf7614-f789-4647-9f30-d633091984f8",
+    "microtopic_id": "9bfc64dc-3820-49a5-894d-0512bfde4bbd",
+    "microtopic_name": "Batch costing and economic batch quantity"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Batch costing treats a lot of identical units as one job and divides its cost by the units in it; the economic batch quantity, √(2DS/C), balances set-up cost against carrying cost.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define batch costing.",
+      "answer": "A form of specific order costing where a group of identical units is the cost unit.",
+      "section_key": "batch"
+    },
+    {
+      "key": "unit",
+      "prompt": "How is cost per unit found?",
+      "answer": "Total cost of the batch ÷ number of good units in the batch.",
+      "section_key": "batch"
+    },
+    {
+      "key": "where",
+      "prompt": "Where is batch costing used?",
+      "answer": "Pharmaceuticals, readymade garments, toys, components, footwear, bakery items, nuts and bolts.",
+      "section_key": "batch"
+    },
+    {
+      "key": "ebq",
+      "prompt": "Give the EBQ formula.",
+      "answer": "√(2 × annual demand × set-up cost per batch ÷ carrying cost per unit per year).",
+      "section_key": "ebq"
+    },
+    {
+      "key": "balance",
+      "prompt": "Which two costs does EBQ balance?",
+      "answer": "Set-up cost and inventory carrying cost; at EBQ the two are equal.",
+      "section_key": "ebq"
+    },
+    {
+      "key": "larger",
+      "prompt": "What happens to the costs as batch size increases?",
+      "answer": "Set-up cost per unit falls; carrying cost rises.",
+      "section_key": "ebq"
+    },
+    {
+      "key": "eoq",
+      "prompt": "How does EBQ relate to EOQ?",
+      "answer": "Same formula; ordering cost is replaced by set-up cost.",
+      "section_key": "ebq"
+    }
+  ],
+  "sections": [
+    {
+      "key": "batch",
+      "title": "Batch costing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where identical articles are made in **lots**, either for stock or to meet orders from several customers, it is cheaper to cost the **batch** as a whole. Each batch gets a number and is costed like a job."
+        },
+        {
+          "type": "formula",
+          "label": "Cost per unit",
+          "latex": "\\frac{\\text{Total cost of the batch}}{\\text{Number of good units in the batch}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A batch of 2,000 components uses materials of ₹60,000 and 400 labour hours at ₹100. Overheads are absorbed at ₹75 per labour hour. Set-up cost is ₹6,000. 50 units are rejected as normal loss with no value. Find the cost per unit.",
+          "steps": [
+            "Labour = ₹40,000; overheads = 400 × 75 = ₹30,000.",
+            "Total = 60,000 + 40,000 + 30,000 + 6,000 = ₹1,36,000.",
+            "Good units = 1,950."
+          ],
+          "answer": "Cost per unit = 1,36,000 ÷ 1,950 = ₹69.74."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Job costing",
+            "Batch costing"
+          ],
+          "rows": [
+            [
+              "Cost unit",
+              "A single job",
+              "A batch of identical units"
+            ],
+            [
+              "Production",
+              "To the customer's order",
+              "For stock or for several orders together"
+            ],
+            [
+              "Unit cost",
+              "Cost of the job",
+              "Batch cost ÷ units"
+            ],
+            [
+              "Set-up cost",
+              "Borne by the job",
+              "Spread over the batch"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ebq",
+      "title": "Economic batch quantity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each batch needs a **set-up**: resetting machines, tooling, trial runs. **Large batches** spread set-up cost over more units but leave more stock to **carry**. The **economic batch quantity (EBQ)** is the batch size at which the total of the two is lowest."
+        },
+        {
+          "type": "formula",
+          "label": "Economic batch quantity",
+          "latex": "\\text{EBQ} = \\sqrt{\\frac{2DS}{C}}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "D",
+              "definition": "Annual demand in units."
+            },
+            {
+              "term": "S",
+              "definition": "Set-up cost per batch."
+            },
+            {
+              "term": "C",
+              "definition": "Carrying (holding) cost per unit per year: storage, interest, insurance, obsolescence."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Annual demand is 24,000 units; set-up cost ₹1,500 a batch; carrying cost ₹2 per unit per year. Find the EBQ, the number of batches and the annual cost. Compare with batches of 3,000.",
+          "steps": [
+            "EBQ = √(2 × 24,000 × 1,500 ÷ 2) = √3,60,00,000 = 6,000 units.",
+            "Batches = 24,000 ÷ 6,000 = 4 a year.",
+            "Set-up cost = 4 × 1,500 = ₹6,000; carrying cost = 6,000 ÷ 2 × 2 = ₹6,000; total ₹12,000.",
+            "At 3,000 units: 8 set-ups = ₹12,000; carrying = 1,500 × 2 = ₹3,000; total ₹15,000."
+          ],
+          "answer": "EBQ 6,000 units, 4 batches, total cost ₹12,000; batches of 3,000 would cost ₹3,000 more."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Batch size",
+            "Set-up cost per year",
+            "Carrying cost per year"
+          ],
+          "rows": [
+            [
+              "Smaller",
+              "Higher: more set-ups",
+              "Lower: less average stock"
+            ],
+            [
+              "Larger",
+              "Lower",
+              "Higher"
+            ],
+            [
+              "EBQ",
+              "Equal to carrying cost",
+              "Equal to set-up cost"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "extensions",
+      "title": "Extensions and assumptions",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "With gradual replenishment",
+          "latex": "\\text{EBQ} = \\sqrt{\\frac{2DS}{C\\left(1 - \\frac{d}{p}\\right)}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "When units are produced at rate p while being consumed at rate d, stock builds up more slowly, so the carrying term is reduced and the batch is larger."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assumptions",
+              "text": "Demand is known and even; set-up and carrying costs are constant; the batch is received at once (basic model)."
+            },
+            {
+              "label": "Other factors",
+              "text": "Storage space, shelf life, machine capacity and funds may force a smaller batch."
+            },
+            {
+              "label": "Lean view",
+              "text": "Just-in-time attacks set-up cost itself (SMED: single-minute exchange of die), making small batches economic."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Economic order quantity",
+            "definition": "Best quantity to buy; balances ordering cost and carrying cost."
+          },
+          "b": {
+            "term": "Economic batch quantity",
+            "definition": "Best quantity to make; balances set-up cost and carrying cost."
+          },
+          "difference": "Buying versus making; ordering cost versus set-up cost.",
+          "test": "Same square-root formula.",
+          "common_error": "Using cost per unit of production as the carrying cost."
+        }
+      ]
+    },
+    {
+      "key": "points",
+      "title": "Points to remember",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Batch costing is a variant of job costing; the batch is the job."
+            },
+            {
+              "text": "Rejected units with scrap value: deduct the scrap value from batch cost."
+            },
+            {
+              "text": "Total annual cost at EBQ = √(2DSC); here √(2 × 24,000 × 1,500 × 2) = ₹12,000."
+            },
+            {
+              "text": "Time between batches = EBQ ÷ daily demand."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why not simply make the whole year's need in one batch?",
+              "a": "Set-up cost would be lowest, but average stock would be half the year's output, tying up money and space and risking obsolescence. EBQ finds the cheapest compromise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EBQ = √(2DS ÷ C)."
+            },
+            {
+              "angle": "At EBQ, set-up cost equals carrying cost."
+            },
+            {
+              "angle": "Batch costing is used in the pharmaceutical industry."
+            },
+            {
+              "angle": "Cost per unit = batch cost ÷ number of units in the batch."
+            },
+            {
+              "angle": "Batch costing is a form of specific order costing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

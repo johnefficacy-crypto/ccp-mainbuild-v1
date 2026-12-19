@@ -11,10 +11,15 @@ Checks, each with a stable ``code``:
   duplicate_stream_key       ``streams[].stream_key`` repeats
   unknown_stream_key         a metric names a stream the pack's streams[] does not list
   duplicate_metric_scope     two metrics share (kind, phase_slug, stream_key)
-  invalid_metric             value shape, category codes, score_basis or field
-                             ownership — the CMS create contract
-                             (``_prepare_competition_create``), imported, not copied
+  invalid_metric             value shape, category codes, score_basis, field
+                             ownership or the EI-VC-5 status keys (kind, values,
+                             note, phase slugs of the cycle) — the CMS create
+                             contract (``_prepare_competition_create``), imported,
+                             not copied
   metric_kind_mismatch       ``kind`` differs from the kind that contract derives
+  cutoffs_status_conflict    a cycle_summary says cutoffs were not published (for
+                             the cycle, or for named phases) while the pack
+                             carries a phase_cutoff for that stream and phase
   evidence_missing           a populated value has no evidence entry
   evidence_duplicate         a populated value has more than one evidence entry
   evidence_value_mismatch    the entry's claim_value is not the row's value
@@ -30,8 +35,14 @@ Checks, each with a stable ``code``:
 The category label in a quote ("OBC", "Gen") is NOT machine-checked: only the
 number is. The reviewer reads the quote.
 
-One warning: ``category_unverified`` — offline (no database), category codes
-are checked for shape only, not against the active ``reservation_categories``.
+Two warnings, both for an offline run (no database): ``category_unverified`` —
+category codes are checked for shape only, not against the active
+``reservation_categories``; ``phase_unverified`` — ``cutoffs_not_published_phases``
+slugs are not checked against the cycle's phases (the importer passes them).
+
+EI-VC-5 status keys (``vacancy_basis``, ``cutoffs_status``, ...) are claims
+about the document, not values: ``claimed_values`` never lists them, so they
+need no evidence entry.
 """
 from __future__ import annotations
 
@@ -46,10 +57,13 @@ from pydantic import ValidationError
 from app.exam_eligibility.packs.linter import REPO_ROOT, SourceFiles, pack_sha256, read_sources
 from app.exam_eligibility.packs.models import Manifest
 from app.exam_eligibility.packs.text import normalise, quote_on_pages, split_pages, word_count
-from app.exam_intelligence.competition_packs.models import Pack, PackMetric
+from app.exam_intelligence.competition_packs.models import STATUS_KEYS, Pack, PackMetric
 
 __all__ = ["REPO_ROOT", "SourceFiles", "lint_pack", "pack_sha256", "read_sources",
-           "claimed_values", "number_in_quote", "metric_create_payload"]
+           "claimed_values", "number_in_quote", "metric_create_payload", "status_metadata"]
+
+#: The placeholder cycle id of ``metric_create_payload``.
+_PACK_CYCLE = "pack-cycle"
 
 MIN_QUOTE_WORDS = 2
 MAX_QUOTE_WORDS = 40
@@ -102,9 +116,15 @@ def claimed_values(metric: PackMetric) -> dict[tuple[str, str | None], Any]:
     return out
 
 
+def status_metadata(metric: PackMetric) -> dict[str, Any]:
+    """The EI-VC-5 status keys the metric carries — what commit copies into
+    the row's ``metadata`` (absent keys are not written)."""
+    return {k: getattr(metric, k) for k in STATUS_KEYS if getattr(metric, k) is not None}
+
+
 def metric_create_payload(metric: PackMetric) -> dict[str, Any]:
     """The metric's values as a CMS create payload (scope ids are placeholders)."""
-    payload: dict[str, Any] = {"exam_id": "pack-exam", "exam_cycle_id": "pack-cycle",
+    payload: dict[str, Any] = {"exam_id": "pack-exam", "exam_cycle_id": _PACK_CYCLE,
                                "score_basis": metric.score_basis}
     if metric.kind == "phase_cutoff":
         payload["exam_phase_id"] = "pack-phase"
@@ -112,17 +132,25 @@ def metric_create_payload(metric: PackMetric) -> dict[str, Any]:
         value = getattr(metric, field)
         if value is not None:
             payload[field] = value
+    meta = status_metadata(metric)
+    if meta:
+        payload["metadata"] = meta
     return payload
 
 
-def metric_value_errors(metric: PackMetric, category_codes: Iterable[str]) -> list[dict[str, str]]:
+def metric_value_errors(
+    metric: PackMetric, category_codes: Iterable[str], phase_slugs: Iterable[str] | None = None,
+) -> list[dict[str, str]]:
     """The CMS create contract on the metric's values (VC-D5 shape, category
-    codes, score_basis, field ownership, derived metric_kind)."""
+    codes, score_basis, field ownership, status keys, derived metric_kind).
+    ``phase_slugs`` (the cycle's phases) checks ``cutoffs_not_published_phases``;
+    None leaves them unchecked."""
     from fastapi import HTTPException
 
     from app.api.admin_exam_intel_cms import _prepare_competition_create
 
-    cache = {"_reservation_category_codes": set(category_codes)}
+    cache = {"_reservation_category_codes": set(category_codes),
+             f"_cycle_phase_slugs:{_PACK_CYCLE}": set(phase_slugs) if phase_slugs is not None else None}
     try:
         prepared = _prepare_competition_create(None, metric_create_payload(metric), cache,
                                                source_kind="bulk_import")
@@ -147,16 +175,36 @@ def _metric_scope(metric: PackMetric) -> tuple:
     return (metric.kind, metric.phase_slug, metric.stream_key)
 
 
+def _cutoffs_status_conflicts(pack: Pack, i: int, metric: PackMetric) -> list[dict[str, str]]:
+    """A "cutoffs not published" claim and a cutoff for the same stream and
+    phase cannot both be true of one document."""
+    if metric.cutoffs_status is None:
+        return []
+    limited = set(metric.cutoffs_not_published_phases or ())
+    out = []
+    for j, other in enumerate(pack.metrics):
+        if other.kind != "phase_cutoff" or other.stream_key != metric.stream_key:
+            continue
+        if not limited or other.phase_slug in limited:
+            out.append(_issue("cutoffs_status_conflict", f"metrics.{i}.cutoffs_status",
+                              f"metrics.{j} carries the {other.phase_slug} cutoff this metric says "
+                              "was not published"))
+    return out
+
+
 def lint_pack(
     raw: Any,
     *,
     repo_root: Path | None = None,
     sources: SourceFiles | None = None,
     category_codes: Iterable[str] | None = None,
+    phase_slugs: Iterable[str] | None = None,
 ) -> dict[str, Any]:
     """Lint one decoded pack. ``sources`` overrides reading the manifest, the
     layout text and the server text from ``repo_root``; ``category_codes`` (the
-    active ``reservation_categories`` codes) turns the category check on."""
+    active ``reservation_categories`` codes) turns the category check on;
+    ``phase_slugs`` (the phase slugs of the pack's cycle) turns the
+    ``cutoffs_not_published_phases`` check on."""
     errors: list[dict[str, str]] = []
     warnings: list[dict[str, str]] = []
     report: dict[str, Any] = {"ok": False, "pack_version": None, "exam_slug": None,
@@ -180,6 +228,11 @@ def lint_pack(
     if category_codes is None:
         warnings.append(_issue("category_unverified", "metrics",
                                "category codes were not checked against the database"))
+    if phase_slugs is not None:
+        phase_slugs = set(phase_slugs)
+    elif any(m.cutoffs_not_published_phases for m in pack.metrics):
+        warnings.append(_issue("phase_unverified", "metrics",
+                               "cutoffs_not_published_phases were not checked against the cycle's phases"))
     scopes: dict[tuple, int] = {}
     for i, metric in enumerate(pack.metrics):
         base = f"metrics.{i}"
@@ -195,9 +248,10 @@ def lint_pack(
             scopes[scope] = i
         codes = category_codes if category_codes is not None else {
             *(metric.vacancy_by_category or {}), *(metric.cutoff_by_category or {})}
-        for err in metric_value_errors(metric, codes):
+        for err in metric_value_errors(metric, codes, phase_slugs):
             path = f"{base}.{err['path']}" if err["path"] else base
             errors.append(_issue(err["code"], path, err["message"]))
+        errors.extend(_cutoffs_status_conflicts(pack, i, metric))
 
         # ── evidence coverage: one entry per populated value, same value ────
         claims = claimed_values(metric)

@@ -1,0 +1,285 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-deriv-hedging-arbitrage-speculation",
+  "title": "Hedging versus arbitrage versus speculation",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Derivatives",
+    "topic_id": "65def375-15b3-4a02-93d1-c01ee2852237",
+    "microtopic_id": "4b0f91f3-b058-4977-92ba-470bb7e6a44c",
+    "microtopic_name": "Hedging vs arbitrage vs speculation"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NISM Series VIII: Equity Derivatives workbook (participants in the derivatives market)",
+    "Hull, Options, Futures and Other Derivatives (hedging strategies using futures)",
+    "SEBI study, Analysis of Profits and Losses in the Equity Derivatives Segment (FY22 to FY24), 23 September 2024"
+  ],
+  "one_line": "Hedgers use derivatives to reduce a risk they already carry, speculators take on risk for profit, and arbitrageurs lock in a riskless gain from a price difference between markets.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "hedger",
+      "prompt": "What marks out a hedger?",
+      "answer": "An existing exposure in the underlying; the derivative position offsets it.",
+      "section_key": "three"
+    },
+    {
+      "key": "speculator",
+      "prompt": "What does a speculator do?",
+      "answer": "Takes a position on the expected direction of prices without an underlying exposure, accepting risk for profit.",
+      "section_key": "three"
+    },
+    {
+      "key": "arbitrageur",
+      "prompt": "What does an arbitrageur do?",
+      "answer": "Buys and sells the same or equivalent asset in two markets at once to lock in a riskless price difference.",
+      "section_key": "three"
+    },
+    {
+      "key": "short-hedge",
+      "prompt": "Who uses a short hedge?",
+      "answer": "Someone who owns the asset or will sell it later, and fears a price fall; they sell futures.",
+      "section_key": "hedge"
+    },
+    {
+      "key": "contracts",
+      "prompt": "How many index futures hedge an equity portfolio?",
+      "answer": "Portfolio beta × portfolio value ÷ value of one futures contract.",
+      "section_key": "hedge"
+    },
+    {
+      "key": "basis-risk",
+      "prompt": "What risk remains after hedging with futures?",
+      "answer": "Basis risk: spot and futures prices may not move exactly together.",
+      "section_key": "hedge"
+    },
+    {
+      "key": "sebi-study",
+      "prompt": "What did SEBI's 2024 study find about individual F&O traders?",
+      "answer": "About 93% of individual traders made losses over FY22 to FY24.",
+      "section_key": "spec"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three",
+      "title": "Three motives, one market",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Hedger",
+            "Speculator",
+            "Arbitrageur"
+          ],
+          "rows": [
+            [
+              "Existing exposure",
+              "Yes",
+              "No",
+              "No"
+            ],
+            [
+              "Aim",
+              "Reduce risk",
+              "Profit from a price view",
+              "Profit from mispricing"
+            ],
+            [
+              "Risk after the trade",
+              "Lower",
+              "Higher",
+              "Close to nil"
+            ],
+            [
+              "Positions",
+              "Opposite to the exposure",
+              "One-sided",
+              "Two offsetting legs at once"
+            ],
+            [
+              "Example",
+              "Exporter sells dollars forward",
+              "Trader buys index calls before a budget",
+              "Buy a share in cash, sell its future at a premium"
+            ],
+            [
+              "Role in the market",
+              "Brings the natural risk",
+              "Supplies liquidity and takes the risk hedgers shed",
+              "Keeps prices in line across markets"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The same contract serves all three. A wheat future sold by a farmer (hedger) may be bought by a trader betting on prices (speculator); an arbitrageur trades both the future and the grain if they drift apart. A market with only hedgers would be illiquid."
+        }
+      ]
+    },
+    {
+      "key": "hedge",
+      "title": "Hedging in practice",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Short hedge",
+              "definition": "Sell futures against an asset held or to be sold. Used by producers, exporters with receivables and portfolio holders."
+            },
+            {
+              "term": "Long hedge",
+              "definition": "Buy futures against an asset to be bought. Used by importers and manufacturers buying inputs."
+            },
+            {
+              "term": "Cross hedge",
+              "definition": "Use a future on a related asset when none exists on the exposure itself."
+            },
+            {
+              "term": "Basis risk",
+              "definition": "The hedge is imperfect because spot and futures do not move one for one."
+            },
+            {
+              "term": "Natural hedge",
+              "definition": "Offsetting exposures inside the business, such as export revenue and import cost in the same currency."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Minimum-variance hedge ratio",
+          "latex": "h^{*} = \\rho \\, \\frac{\\sigma_S}{\\sigma_F}"
+        },
+        {
+          "type": "formula",
+          "label": "Index futures needed to hedge a portfolio",
+          "latex": "N = \\beta_P \\times \\frac{V_P}{V_F}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A fund holds an equity portfolio of ₹6 crore with a beta of 1.2 and fears a fall over the next month. Index futures trade at 24,000 with a lot of 50 units. How many contracts should it sell? If the index falls 5%, show the result.",
+          "steps": [
+            "Value of one contract = 24,000 × 50 = ₹12,00,000.",
+            "Contracts = 1.2 × 6,00,00,000 ÷ 12,00,000 = 60. Sell 60 contracts.",
+            "Index falls 5%: the portfolio, with beta 1.2, falls about 6% = ₹36 lakh loss.",
+            "Futures fall 5% of 24,000 = 1,200 points. Gain on the short = 1,200 × 50 × 60 = ₹36 lakh.",
+            "Net change is about zero; the fund has given up gains as well as losses for the month."
+          ],
+          "answer": "Sell 60 contracts; the ₹36 lakh portfolio loss is offset by a ₹36 lakh futures gain."
+        }
+      ]
+    },
+    {
+      "key": "spec",
+      "title": "Speculation and arbitrage",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Leverage",
+              "text": "A margin of 10-20% controls the full contract value, so gains and losses are magnified. This attracts speculators and is why margins exist."
+            },
+            {
+              "label": "Option buying",
+              "text": "Buying options limits the loss to the premium but most options expire worthless."
+            },
+            {
+              "label": "Cash-futures arbitrage",
+              "text": "Buy shares and sell the future when the future's premium exceeds the cost of carry; reverse when it is too low. Arbitrage mutual funds do this."
+            },
+            {
+              "label": "Other arbitrage",
+              "text": "Calendar spreads between two expiries, inter-exchange price gaps, and put-call parity violations."
+            },
+            {
+              "label": "Limits",
+              "text": "Transaction costs, taxes, margins and execution risk mean small gaps persist."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fno-losses",
+              "claim": "Share of individual traders who lost money in equity F&O, FY22 to FY24",
+              "value": "About 93%, with aggregate losses above ₹1.8 lakh crore",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "SEBI's response from November 2024 included larger contract sizes, fewer weekly expiries and upfront collection of option premium."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Telling them apart",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hedging",
+            "definition": "Taking a derivative position opposite to an existing exposure to reduce risk; may forgo gains."
+          },
+          "b": {
+            "term": "Speculation",
+            "definition": "Taking a derivative position with no underlying exposure to profit from an expected price move."
+          },
+          "difference": "Hedging reduces risk already held; speculation creates new risk.",
+          "test": "Ask: does the party already own or owe the underlying? If yes, it is a hedge.",
+          "common_error": "Calling arbitrage 'low-risk speculation'. Arbitrage has two simultaneous legs and no price view."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a hedge lose money?",
+              "a": "The futures leg often does, when the feared price move does not happen. The hedge has still worked, because the underlying gained by a similar amount."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Participant with an existing exposure in the underlying: hedger."
+            },
+            {
+              "angle": "Participant who profits from price differences between two markets: arbitrageur."
+            },
+            {
+              "angle": "An exporter expecting dollars in three months should: sell dollars forward (short hedge)."
+            },
+            {
+              "angle": "Number of contracts to hedge a portfolio: beta × portfolio value ÷ contract value."
+            },
+            {
+              "angle": "Risk remaining in a futures hedge: basis risk."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

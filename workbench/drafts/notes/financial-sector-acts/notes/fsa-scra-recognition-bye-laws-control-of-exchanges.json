@@ -1,0 +1,273 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-scra-recognition-bye-laws-control-of-exchanges",
+  "title": "SCRA: recognition, bye-laws and control of stock exchanges",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securities Contracts (Regulation) Act, 1956",
+    "topic_id": "19b8fca1-fcb7-4814-8753-16aad5e13aba",
+    "microtopic_id": "bb0b9f9c-c100-48c6-8037-926b34609ed6",
+    "microtopic_name": "SCRA — recognition, bye-laws and control of stock exchanges"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities Contracts (Regulation) Act, 1956, Sections 3 to 12A",
+    "Securities Laws (Amendment) Act, 2004 (Sections 4A, 4B, 8A)",
+    "Securities Contracts (Regulation) (Stock Exchanges and Clearing Corporations) Regulations, 2018"
+  ],
+  "one_line": "A stock exchange operates only if recognised under Section 4; its bye-laws need SEBI's prior approval; its governing body can be superseded and its business suspended for up to seven days at a time.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s4",
+      "prompt": "Under which section is a stock exchange recognised?",
+      "answer": "Section 4, on an application under Section 3; the Central Government's power is also exercised by SEBI.",
+      "section_key": "recognition"
+    },
+    {
+      "key": "s5",
+      "prompt": "When can recognition be withdrawn under Section 5?",
+      "answer": "In the interest of the trade or the public interest, after written notice and a hearing; earlier contracts stay valid.",
+      "section_key": "recognition"
+    },
+    {
+      "key": "s4b",
+      "prompt": "What public holding must a demutualised exchange reach under Section 4B?",
+      "answer": "At least 51% of equity held by the public other than shareholders with trading rights, within 12 months of the approved scheme being published.",
+      "section_key": "recognition"
+    },
+    {
+      "key": "s9",
+      "prompt": "Whose approval is needed for bye-laws under Section 9?",
+      "answer": "The previous approval of SEBI.",
+      "section_key": "rules"
+    },
+    {
+      "key": "s8",
+      "prompt": "How long does an exchange have to make or amend rules when directed under Section 8?",
+      "answer": "Two months from the order; after that SEBI may make or amend the rules itself.",
+      "section_key": "rules"
+    },
+    {
+      "key": "s11",
+      "prompt": "What can be done to a governing body under Section 11?",
+      "answer": "It can be superseded after a hearing, for a period not exceeding six months, which may be extended.",
+      "section_key": "control"
+    },
+    {
+      "key": "s12",
+      "prompt": "For how long can business be suspended under Section 12?",
+      "answer": "Up to seven days in an emergency; extendable by notification, after hearing the governing body.",
+      "section_key": "control"
+    }
+  ],
+  "sections": [
+    {
+      "key": "recognition",
+      "title": "Recognition (Sections 3 to 5)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Only a **recognised stock exchange** can lawfully host trading; Section 19 bars any other exchange. The Act vests the powers in the Central Government, and **Section 29A** lets it delegate them, so in practice **SEBI** exercises them."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "3",
+              "Application for recognition, with a copy of the **rules** and **bye-laws**"
+            ],
+            [
+              "4",
+              "Recognition is granted if the rules and bye-laws ensure **fair dealing and investor protection**, the exchange accepts the conditions imposed, and recognition is in the **interest of the trade and the public interest**. It is notified in the Official Gazette. Refusal needs a hearing and written reasons"
+            ],
+            [
+              "4A, 4B",
+              "All recognised exchanges must be **corporatised and demutualised** under a scheme approved by SEBI. Within **12 months** of the scheme's publication, at least **51%** of equity must be held by the public other than shareholders with trading rights"
+            ],
+            [
+              "5",
+              "Recognition may be **withdrawn** in the interest of the trade or the public interest, after written notice and a hearing. Contracts made before withdrawal remain valid"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Conditions under Section 4 may cover members' qualifications, how contracts are made and enforced, and nomination of **not more than three** Government representatives. Demutualisation separates **ownership and management** from **trading rights**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An exchange has 10 crore equity shares after its scheme is approved; shareholders with trading rights hold 6 crore. How much must move to other public shareholders, and by when?",
+          "steps": [
+            "Section 4B needs at least 51% with the public other than shareholders with trading rights: 5.1 crore shares.",
+            "The non-trading public now holds 4 crore shares.",
+            "Shortfall: 5.1 crore less 4 crore = 1.1 crore shares, if no fresh shares are issued.",
+            "Time limit: 12 months from publication of SEBI's order approving the scheme."
+          ],
+          "answer": "At least 1.1 crore shares within 12 months, leaving trading-right holders with no more than 49%."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules and bye-laws (Sections 7A to 10)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 7A",
+              "text": "An exchange may make rules restricting **voting rights** to members, giving each member **one vote**, and limiting proxies; the rules need approval."
+            },
+            {
+              "label": "Section 8",
+              "text": "SEBI may direct an exchange to make or amend rules within **two months**; on default it may make or amend them itself."
+            },
+            {
+              "label": "Section 9",
+              "text": "An exchange makes **bye-laws** for the regulation and control of contracts with the **previous approval of SEBI**. They cover trading hours, the clearing house, margins, settlement, listing, arbitration, and fines, suspension or expulsion of members."
+            },
+            {
+              "label": "Publication",
+              "text": "Bye-laws are subject to **previous publication** and, once approved, are published in the Gazette of India and the State Gazette."
+            },
+            {
+              "label": "Section 10",
+              "text": "SEBI may itself make or amend bye-laws, on the governing body's request or on its own after consulting it."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rules",
+            "definition": "Deal with the exchange's constitution: governing body, office-bearers, admission and expulsion of members (Section 3(2))."
+          },
+          "b": {
+            "term": "Bye-laws",
+            "definition": "Deal with regulation and control of contracts: trading, clearing, margins, settlement (Section 9)."
+          },
+          "difference": "Rules govern the institution; bye-laws govern the trades.",
+          "test": "Is the matter about who runs the exchange or about how contracts are done?",
+          "common_error": "Saying margin requirements are fixed by the rules."
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Supervision and control (Sections 6, 7, 8A, 11, 12, 12A)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Power"
+          ],
+          "rows": [
+            [
+              "6",
+              "Exchanges furnish **periodical returns** to SEBI and keep books for up to **five years**; SEBI may call for information or order an **inquiry** into the exchange or its members"
+            ],
+            [
+              "7",
+              "Every recognised exchange furnishes an **annual report**"
+            ],
+            [
+              "8A",
+              "With SEBI's prior approval, an exchange may transfer its clearing house functions to a **clearing corporation**, a company whose bye-laws SEBI approves"
+            ],
+            [
+              "11",
+              "The governing body may be **superseded** after a hearing, for not more than **six months**, extendable; other persons are appointed to exercise its powers"
+            ],
+            [
+              "12",
+              "In an **emergency**, business may be **suspended** for up to **seven days**; extension needs a further notification and a hearing"
+            ],
+            [
+              "12A",
+              "SEBI may issue **directions** to exchanges, clearing corporations, market participants and listed companies in the interest of investors or the market, including **disgorgement** (Explanation added in 2014)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ownership and governance are detailed in the **Stock Exchanges and Clearing Corporations Regulations, 2018**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "secc-norms",
+              "claim": "Net worth and shareholding norms for a recognised stock exchange",
+              "value": "Net worth ₹100 crore; 51% public holding; 5% cap per person, 15% for specified institutions",
+              "as_of": "2018-10-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending change: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in Parliament on **18 December 2025**; the Standing Committee reported on it on **23 July 2026**. It would replace the **SEBI Act, 1992**, the **Securities Contracts (Regulation) Act, 1956** and the **Depositories Act, 1996** with one law. It is **not enacted** as of December 2026, so the section numbers in this note are still the law. If it is enacted, the rules will be renumbered; check which law is in force on your exam date."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum period of suspension of business under Section 12: seven days (distractors: three, fifteen, thirty)."
+            },
+            {
+              "angle": "Supersession of the governing body under Section 11: not more than six months at a time."
+            },
+            {
+              "angle": "Bye-laws under Section 9 need the previous approval of SEBI (distractors: Central Government only, the exchange's members)."
+            },
+            {
+              "angle": "Minimum public holding after demutualisation: 51% (distractors: 26%, 49%, 75%)."
+            },
+            {
+              "angle": "Section under which recognition is withdrawn: 5 (distractors: 4, 11, 12)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-llp-act-small-llp-filings-decriminalisation",
+  "title": "LLP Act: small LLP, annual filings and decriminalisation",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Limited Liability Partnership Act, 2008",
+    "topic_id": "e3c82b7c-220b-411f-8859-e6e5888df717",
+    "microtopic_id": "42801cb3-2788-4b3f-a7c8-8a90175eccef",
+    "microtopic_name": "LLP Act — small LLP, filings and decriminalisation"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Limited Liability Partnership (Amendment) Act, 2021 (No. 31 of 2021; in force 1 April 2022)",
+    "Limited Liability Partnership Act, 2008, Sections 2(1)(ta), 34, 34A, 35, 39 and 76A",
+    "Limited Liability Partnership Rules, 2009, Rule 24 (Forms 8 and 11)"
+  ],
+  "one_line": "A small LLP has contribution up to ₹25 lakh and turnover up to ₹40 lakh; the 2021 amendment turned most defaults into penalties adjudicated under Section 76A, halved for small and start-up LLPs.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "small",
+      "prompt": "What is a small LLP under Section 2(1)(ta)?",
+      "answer": "An LLP with contribution not above ₹25 lakh and turnover for the preceding financial year not above ₹40 lakh, or higher prescribed limits.",
+      "section_key": "small-llp"
+    },
+    {
+      "key": "ceiling",
+      "prompt": "Up to what levels can the Central Government raise the small LLP limits?",
+      "answer": "Contribution up to ₹5 crore and turnover up to ₹50 crore.",
+      "section_key": "small-llp"
+    },
+    {
+      "key": "form8",
+      "prompt": "What is the Statement of Account and Solvency, and when is it filed?",
+      "answer": "Prepared within six months of the financial year end and filed in Form 8 within 30 days after that: by 30 October (Section 34).",
+      "section_key": "filings"
+    },
+    {
+      "key": "form11",
+      "prompt": "When is the annual return due?",
+      "answer": "In Form 11 within 60 days of the close of the financial year: by 30 May (Section 35).",
+      "section_key": "filings"
+    },
+    {
+      "key": "late",
+      "prompt": "What is the penalty for late filing of Form 8 or Form 11?",
+      "answer": "₹100 a day for the LLP and each designated partner, capped at ₹1 lakh for the LLP and ₹50,000 for a designated partner.",
+      "section_key": "decrim"
+    },
+    {
+      "key": "s76a",
+      "prompt": "Who adjudicates penalties, and where does an appeal lie?",
+      "answer": "An adjudicating officer appointed by the Central Government (Section 76A); appeal to the Regional Director within 60 days.",
+      "section_key": "decrim"
+    },
+    {
+      "key": "half",
+      "prompt": "What relief do small and start-up LLPs get on penalties?",
+      "answer": "Half the specified penalty, subject to a maximum of ₹1 lakh for the LLP and ₹50,000 for a partner or other person.",
+      "section_key": "decrim"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The 2021 reset",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Limited Liability Partnership (Amendment) Act, 2021** (assent **13 August 2021**, in force **1 April 2022**) is the first amendment to the 2008 Act. It does for LLPs what the 2019 and 2020 amendments did for companies: it creates a lighter class (**small LLP** and **start-up LLP**), moves routine defaults from criminal courts to an **in-house adjudication** system, and lets the Central Government prescribe accounting and auditing standards for classes of LLPs (**Section 34A**)."
+        }
+      ]
+    },
+    {
+      "key": "small-llp",
+      "title": "Small LLP and start-up LLP",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Test",
+            "Limit in the Act",
+            "Maximum the Central Government may prescribe"
+          ],
+          "rows": [
+            [
+              "Contribution",
+              "Does not exceed **₹25 lakh**",
+              "₹5 crore"
+            ],
+            [
+              "Turnover, as per the Statement of Account and Solvency for the immediately preceding financial year",
+              "Does not exceed **₹40 lakh**",
+              "₹50 crore"
+            ]
+          ],
+          "caption": "Section 2(1)(ta): both tests must be met"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Start-up LLP",
+              "text": "An LLP incorporated under the Act and recognised as a start-up under the Central Government's notification."
+            },
+            {
+              "label": "Benefits",
+              "text": "Half penalties under Section 76A, and lower additional fees for delayed filing than other LLPs."
+            },
+            {
+              "label": "Audit",
+              "text": "Under **Rule 24**, accounts must be audited once turnover exceeds **₹40 lakh** in a financial year or contribution exceeds **₹25 lakh**. The figures match the small LLP limits, so a small LLP is normally outside compulsory audit."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "small-llp-limits",
+              "claim": "Small LLP thresholds in force",
+              "value": "Contribution up to ₹25 lakh and turnover up to ₹40 lakh (no higher limits prescribed)",
+              "as_of": "2022-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Corporate Affairs"
+            },
+            {
+              "key": "audit-limits",
+              "claim": "LLP audit threshold under Rule 24",
+              "value": "Turnover above ₹40 lakh or contribution above ₹25 lakh",
+              "as_of": "2009-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "filings",
+      "title": "Books and annual filings (Sections 34 and 35)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Requirement",
+            "Rule",
+            "Due date for a financial year ending 31 March"
+          ],
+          "rows": [
+            [
+              "Books of account",
+              "Kept at the registered office on cash or accrual basis, by double entry (Section 34(1))",
+              "Continuous"
+            ],
+            [
+              "Statement of Account and Solvency",
+              "Prepared within **six months** from the end of the financial year and signed by the designated partners; filed in **Form 8** within **30 days** after those six months (Section 34(2), (3))",
+              "**30 October**"
+            ],
+            [
+              "Annual return",
+              "Filed in **Form 11** within **60 days** of the close of the financial year (Section 35)",
+              "**30 May**"
+            ],
+            [
+              "LLP agreement and changes",
+              "Filed in Form 3 within 30 days",
+              "Event-based"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Form 8",
+            "definition": "Statement of Account and Solvency: financial position and solvency declaration; due 30 October."
+          },
+          "b": {
+            "term": "Form 11",
+            "definition": "Annual return: partners, contribution and summary particulars; due 30 May."
+          },
+          "difference": "Form 11 comes first, at 60 days; Form 8 follows after six months plus 30 days.",
+          "test": "Solvency and accounts point to Form 8; list of partners points to Form 11.",
+          "common_error": "Giving 30 September, the date the statement is prepared, as the Form 8 filing date."
+        }
+      ]
+    },
+    {
+      "key": "decrim",
+      "title": "Decriminalisation and adjudication",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scale",
+              "text": "Before 2021 the Act had 24 penal provisions. After it, **12 defaults** are handled by in-house adjudication with monetary penalties; serious matters such as fraud stay criminal, and **Special Courts** try them."
+            },
+            {
+              "label": "Late Form 8 or Form 11",
+              "text": "A **penalty of ₹100 a day**, on the LLP and on each designated partner, capped at **₹1 lakh** for the LLP and **₹50,000** for a designated partner (Sections 34(5) and 35(2))."
+            },
+            {
+              "label": "Section 76A",
+              "text": "The Central Government appoints **adjudicating officers**, not below the rank of Registrar. An appeal lies to the **Regional Director within 60 days** of receiving the order."
+            },
+            {
+              "label": "Small and start-up LLPs",
+              "text": "Liable to **one-half** of the specified penalty, subject to a maximum of **₹1 lakh** for the LLP and **₹50,000** for each partner, designated partner or other person."
+            },
+            {
+              "label": "Unpaid penalty",
+              "text": "If the penalty is not paid within **90 days** of the order, the LLP faces a fine of ₹25,000 to ₹5 lakh, and the person in default imprisonment up to six months or a fine of ₹25,000 to ₹1 lakh, or both."
+            },
+            {
+              "label": "Section 39",
+              "text": "Offences punishable with fine only are **compounded by the Regional Director** or an authorised officer, not by a court."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "M LLP, a small LLP with two designated partners, files Form 11 for 2025-26 on 16 December 2026. What penalty can be imposed?",
+          "steps": [
+            "Due date: 60 days from 31 March 2026, that is 30 May 2026.",
+            "Delay from 31 May to 16 December 2026: 200 days.",
+            "Normal penalty: ₹100 x 200 = ₹20,000 for the LLP and ₹20,000 for each designated partner, within the caps of ₹1 lakh and ₹50,000.",
+            "Small LLP: one-half under Section 76A, that is ₹10,000 each."
+          ],
+          "answer": "₹10,000 on the LLP and ₹10,000 on each designated partner: ₹30,000 in all, plus additional filing fees."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Small LLP limits: contribution ₹25 lakh and turnover ₹40 lakh (distractors: ₹2 crore and ₹20 crore, the small company figures at the time)."
+            },
+            {
+              "angle": "Due date of Form 11: 30 May; of Form 8: 30 October (dates are often swapped)."
+            },
+            {
+              "angle": "Appeal against an adjudicating officer's order: Regional Director, within 60 days (distractors: NCLT; 30 days)."
+            },
+            {
+              "angle": "The 2021 Amendment Act came into force on: 1 April 2022 (distractor: 13 August 2021, the date of assent)."
+            },
+            {
+              "angle": "Penalty for a small or start-up LLP: one-half, with caps of ₹1 lakh and ₹50,000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

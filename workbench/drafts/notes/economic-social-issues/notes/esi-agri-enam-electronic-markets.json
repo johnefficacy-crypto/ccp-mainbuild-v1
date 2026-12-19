@@ -1,0 +1,256 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-enam-electronic-markets",
+  "title": "e-NAM: the electronic National Agriculture Market",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "31fac32f-3fe7-4f1b-ac8f-1f2ce452a046",
+    "microtopic_name": "e-NAM and electronic agricultural markets"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "e-NAM Operational Guidelines (DA&FW)",
+    "PIB backgrounder on e-NAM (April 2026)",
+    "Small Farmers' Agribusiness Consortium Annual Report"
+  ],
+  "one_line": "e-NAM, launched on 14 April 2016 and run by the Small Farmers' Agribusiness Consortium, links 1,656 mandis in 23 States and 4 UTs on one online trading portal.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was e-NAM launched?",
+      "answer": "14 April 2016, with 21 mandis in eight States in the pilot.",
+      "section_key": "design"
+    },
+    {
+      "key": "agency",
+      "prompt": "Which is the lead implementing agency of e-NAM?",
+      "answer": "The Small Farmers' Agribusiness Consortium (SFAC), under the Department of Agriculture and Farmers Welfare.",
+      "section_key": "design"
+    },
+    {
+      "key": "reforms",
+      "prompt": "Which three APMC reforms must a State carry out to join e-NAM?",
+      "answer": "A single trading licence valid across the State, single point levy of market fee, and provision for e-auction as a mode of price discovery.",
+      "section_key": "design"
+    },
+    {
+      "key": "count",
+      "prompt": "How many mandis are on e-NAM?",
+      "answer": "1,656 mandis in 23 States and 4 Union Territories as of March 2026.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "pop",
+      "prompt": "What is the Platform of Platforms?",
+      "answer": "A module launched in July 2022 that brings service providers for assaying, logistics, warehousing, finance and trading onto e-NAM.",
+      "section_key": "modules"
+    },
+    {
+      "key": "enwr",
+      "prompt": "What does the e-NWR module allow?",
+      "answer": "Farmers can sell produce stored in WDRA-registered warehouses on e-NAM using electronic negotiable warehouse receipts, without carrying it to the mandi.",
+      "section_key": "modules"
+    },
+    {
+      "key": "aid",
+      "prompt": "What one-time assistance does a mandi get for e-NAM integration?",
+      "answer": "Up to ₹75 lakh per mandi (earlier ₹30 lakh) for hardware, assaying and cleaning-grading facilities; the software is free.",
+      "section_key": "design"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The problem e-NAM addresses",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Under State APMC Acts each mandi is a separate market: a trader needs a licence in each market, fee is levied each time produce moves, and price is discovered among the few traders present in the yard. A farmer cannot reach a buyer in the next district, let alone the next State. The **electronic National Agriculture Market (e-NAM)** does not replace mandis; it places a common electronic trading layer over them so that any licensed trader anywhere can bid for a lot lying in any connected mandi. It is 'one nation, one market' built on existing physical yards."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**14 April 2016**; Central Sector Scheme funded from the Agri-Tech Infrastructure Fund (₹200 crore at the start)."
+            },
+            {
+              "label": "Agency",
+              "text": "**SFAC** is the lead implementing agency; a strategic partner runs the software."
+            },
+            {
+              "label": "Pre-conditions",
+              "text": "The State must amend its APMC Act for (i) a **single licence** valid across the State, (ii) **single point levy** of market fee, and (iii) **e-auction** as a mode of price discovery."
+            },
+            {
+              "label": "Assistance",
+              "text": "Free software and one-time grant up to **₹75 lakh** per mandi."
+            },
+            {
+              "label": "Process",
+              "text": "Gate entry and lot number, assaying of quality, online bidding, sale agreement, weighing, online payment to the farmer's bank account, exit."
+            },
+            {
+              "label": "Trade levels",
+              "text": "Within a mandi, between mandis of a State, and between States; the last requires States to recognise each other's licences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "enam-mandis",
+              "claim": "Mandis integrated with e-NAM",
+              "value": "1,656 in 23 States and 4 UTs (1,389 in 2024)",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "enam-users",
+              "claim": "Registered users on e-NAM",
+              "value": "Over 1.80 crore farmers, about 2.73 lakh traders and 4,724 FPOs",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "enam-trade",
+              "claim": "Cumulative trade on e-NAM, 2016 to March 2026",
+              "value": "13.25 crore tonnes worth ₹4.84 lakh crore",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Tradable parameters have been notified for more than 230 commodities. Most trade is still within the mandi; inter-State trade remains a small share of value, which is the main gap between the idea and practice."
+        }
+      ]
+    },
+    {
+      "key": "modules",
+      "title": "Modules added since 2020",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "FPO trading module",
+              "definition": "FPOs upload produce from their collection centres with a picture and quality parameters and bid without bringing it to the mandi."
+            },
+            {
+              "term": "Warehouse-based (e-NWR) trading",
+              "definition": "Warehouses registered with the Warehousing Development and Regulatory Authority are declared deemed markets; stock is sold on electronic negotiable warehouse receipts."
+            },
+            {
+              "term": "Logistics module",
+              "definition": "Links transport aggregators so that distant buyers can arrange movement."
+            },
+            {
+              "term": "Platform of Platforms (POP)",
+              "definition": "Launched **14 July 2022** at Bengaluru: an open network of service-provider platforms on the e-NAM app."
+            },
+            {
+              "term": "e-NAM 2.0",
+              "definition": "A next version with stronger inter-State trade, logistics and bank integration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "What a farmer gains",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A farmer has 50 quintals of soyabean. The best bid from traders in the home mandi is ₹4,400 a quintal. On e-NAM a trader from another mandi of the State bids ₹4,650 and bears a transport cost of ₹90 a quintal himself. Market fee of 1% is payable by the buyer in both cases. What is the farmer's gain?",
+          "steps": [
+            "Local sale: 50 × 4,400 = ₹2,20,000.",
+            "e-NAM sale: 50 × 4,650 = ₹2,32,500; transport and market fee are the buyer's cost.",
+            "Gain = 2,32,500 − 2,20,000 = ₹12,500, that is ₹250 a quintal or 5.7%."
+          ],
+          "answer": "₹12,500 more, credited online to the farmer's bank account."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "Wider competition, transparent auction, quality-based pricing, online payment, real-time price information."
+            },
+            {
+              "label": "Constraints",
+              "text": "Limited assaying capacity and speed, traders' reluctance to buy unseen produce, weak dispute resolution across States, dependence on commission agents for credit, and incomplete State reforms."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "e-NAM",
+            "definition": "Electronic spot market over physical mandis; delivery and payment follow each auction."
+          },
+          "b": {
+            "term": "Commodity exchange",
+            "definition": "Platform such as NCDEX for standardised futures contracts regulated by SEBI."
+          },
+          "difference": "e-NAM trades the physical lot now; an exchange trades contracts for future delivery.",
+          "test": "'Lot', 'assaying' and 'mandi' indicate e-NAM; 'margin' and 'expiry' indicate an exchange.",
+          "common_error": "Saying e-NAM is regulated by SEBI or replaces APMCs."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of e-NAM: 14 April 2016 (distractors: 1 July 2015, 2 October 2014)."
+            },
+            {
+              "angle": "Lead implementing agency: SFAC (distractors: NABARD, NAFED, FCI)."
+            },
+            {
+              "angle": "Number of mandis on e-NAM (March 2026): 1,656 in 23 States and 4 UTs."
+            },
+            {
+              "angle": "Not a pre-condition for joining e-NAM: abolition of the APMC Act (the three are single licence, single point fee, e-auction)."
+            },
+            {
+              "angle": "Platform of Platforms launched in: July 2022 at Bengaluru."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

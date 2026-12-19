@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-day-nrlm-shg-livelihoods",
+  "title": "DAY-NRLM, self-help groups and rural livelihoods",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "6f182884-0443-48e2-ad72-601b4ad101ab",
+    "microtopic_name": "DAY-NRLM, self-help groups and rural livelihoods"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission Framework for Implementation (Ministry of Rural Development)",
+    "RBI Master Circular on DAY-NRLM",
+    "NABARD, Status of Microfinance in India",
+    "Lakhpati Didi guidelines (2023)"
+  ],
+  "one_line": "DAY-NRLM (2011) organises one woman from each poor rural household into self-help groups, about 10 crore households so far, and gives bank loans up to ₹3 lakh at 7% with further interest subvention.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "origin",
+      "prompt": "Which scheme did NRLM replace and when?",
+      "answer": "The Swarnjayanti Gram Swarozgar Yojana (1999), restructured as NRLM in June 2011 and renamed DAY-NRLM in 2015.",
+      "section_key": "context"
+    },
+    {
+      "key": "coverage",
+      "prompt": "How many households has DAY-NRLM mobilised?",
+      "answer": "About 10 crore rural households in about 90 lakh self-help groups.",
+      "section_key": "credit"
+    },
+    {
+      "key": "rate",
+      "prompt": "At what interest do women's SHGs borrow under DAY-NRLM?",
+      "answer": "7% a year on loans up to ₹3 lakh, with interest subvention to banks; an extra subvention applies on loans from ₹3 lakh to ₹5 lakh.",
+      "section_key": "credit"
+    },
+    {
+      "key": "rf",
+      "prompt": "What funds does the Mission give SHGs and their federations?",
+      "answer": "Revolving Fund of ₹20,000 to ₹30,000 per SHG and Community Investment Fund of up to ₹2.5 lakh per SHG through federations.",
+      "section_key": "credit"
+    },
+    {
+      "key": "tiers",
+      "prompt": "What are the three tiers of the SHG structure?",
+      "answer": "Self-help group, Village Organisation and Cluster Level Federation.",
+      "section_key": "structure"
+    },
+    {
+      "key": "lakhpati",
+      "prompt": "What is a Lakhpati Didi?",
+      "answer": "An SHG member whose household earns ₹1 lakh or more a year; the target is three crore.",
+      "section_key": "sub"
+    },
+    {
+      "key": "panch",
+      "prompt": "What are the Panchasutra of a good SHG?",
+      "answer": "Regular meetings, regular savings, regular inter-loaning, timely repayment and up-to-date books of account.",
+      "section_key": "structure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From SGSY to NRLM",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Swarnjayanti Gram Swarozgar Yojana (1999)** gave subsidised loans to groups of the rural poor but suffered from one-time asset grants, weak institutions and uneven coverage. On the recommendation of the Radhakrishna Committee it was restructured in **June 2011** as the **National Rural Livelihoods Mission**, renamed **Deendayal Antyodaya Yojana - NRLM** in 2015. The approach changed from subsidy to **institution building**: organise the poor, build their own federations, then link them to bank credit and livelihoods. It is a Centrally Sponsored Scheme of the Ministry of Rural Development, shared 60:40 (90:10 in north-eastern and Himalayan States), implemented by State Rural Livelihoods Missions."
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Institutions of the poor",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tier",
+            "Members",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Self-help group (SHG)",
+              "10 to 20 women, one from each household",
+              "Weekly savings, internal lending, bank linkage"
+            ],
+            [
+              "Village Organisation (VO)",
+              "All SHGs of a village",
+              "Manages Community Investment Fund, vulnerability reduction fund, convergence with schemes"
+            ],
+            [
+              "Cluster Level Federation (CLF)",
+              "VOs of a cluster of villages",
+              "Larger loans, livelihood services, monitoring; registered body"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Universal mobilisation",
+              "text": "At least one woman from every poor household, identified by participatory methods and deprivation data, with priority to SCs, STs, minorities, persons with disabilities and the elderly."
+            },
+            {
+              "label": "Panchasutra",
+              "text": "Five rules: regular meetings, savings, inter-loaning, repayment and bookkeeping."
+            },
+            {
+              "label": "Community cadres",
+              "text": "Community Resource Persons, Bank Sakhis and Business Correspondent Sakhis, Krishi Sakhis and Pashu Sakhis drawn from members."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Funds and credit",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Revolving Fund",
+              "text": "**₹20,000 to ₹30,000** per SHG after three months of sound functioning."
+            },
+            {
+              "label": "Community Investment Fund",
+              "text": "Seed capital of up to **₹2.5 lakh** per SHG routed through the federations as loans."
+            },
+            {
+              "label": "Bank linkage",
+              "text": "Collateral-free loans in repeat doses; RBI permits collateral-free lending to SHGs up to ₹20 lakh."
+            },
+            {
+              "label": "Interest subvention",
+              "text": "Loans up to **₹3 lakh** at **7%**; for loans above ₹3 lakh and up to ₹5 lakh banks receive subvention so that the rate is the lower of their lending benchmark and 10%."
+            },
+            {
+              "label": "Repayment",
+              "text": "Non-performing assets on SHG loans are under 2%, among the lowest of any borrower class."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An SHG takes a bank loan of ₹3 lakh for one year under DAY-NRLM. The bank's normal rate for such loans is 11.5%. What interest does the SHG pay, and what does the Government bear?",
+          "steps": [
+            "Interest at the bank's rate = 11.5% of 3,00,000 = ₹34,500.",
+            "SHG pays 7% = ₹21,000.",
+            "Subvention to the bank = 4.5% = ₹13,500."
+          ],
+          "answer": "The SHG pays ₹21,000; the Government pays ₹13,500 as interest subvention (taking the subvention as the gap between 11.5% and 7%, within the scheme's cap)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nrlm-coverage",
+              "claim": "DAY-NRLM coverage",
+              "value": "About 10 crore households in about 90 lakh self-help groups",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "lakhpati-target",
+              "claim": "Lakhpati Didi target",
+              "value": "Three crore (raised from two crore in the Interim Budget 2024)",
+              "as_of": "2024-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sub",
+      "title": "Sub-schemes and livelihoods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Mahila Kisan Sashaktikaran Pariyojana",
+              "2011",
+              "Women farmers: sustainable agriculture, livestock, non-timber forest produce"
+            ],
+            [
+              "Deen Dayal Upadhyaya Grameen Kaushalya Yojana",
+              "2014",
+              "Placement-linked skilling of rural youth"
+            ],
+            [
+              "Rural Self Employment Training Institutes",
+              "2009",
+              "Bank-run self-employment training in each district"
+            ],
+            [
+              "Start-up Village Entrepreneurship Programme",
+              "2016",
+              "Support to SHG households to start non-farm enterprises"
+            ],
+            [
+              "Aajeevika Grameen Express Yojana",
+              "2017",
+              "SHG-run rural transport"
+            ],
+            [
+              "Lakhpati Didi",
+              "2023",
+              "Household income of ₹1 lakh a year through multiple livelihoods"
+            ],
+            [
+              "Namo Drone Didi",
+              "2023",
+              "Drones to 15,000 SHGs for farm services"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Marketing support comes through SARAS fairs, an e-commerce portal and tie-ups with the Government e-Marketplace. Producer groups and producer companies of women farmers aggregate output."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achievements",
+              "text": "Scale without parallel; high repayment; women's control over savings and credit; a ready delivery channel for nutrition, sanitation, pandemic relief and banking services."
+            },
+            {
+              "label": "Limits",
+              "text": "Loans are still small and used largely for consumption and farm needs; moving from credit to viable enterprises is slow; quality of groups varies across States, strongest in the south and Bihar."
+            },
+            {
+              "label": "Urban counterpart",
+              "text": "DAY-National Urban Livelihoods Mission of the housing and urban affairs ministry."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NABARD's SHG-Bank Linkage Programme",
+            "definition": "Bank-led programme since 1992 that links any sound SHG to a bank for savings and credit."
+          },
+          "b": {
+            "term": "DAY-NRLM",
+            "definition": "Government mission since 2011 that forms and federates SHGs of the poor and adds funds, subvention and livelihoods."
+          },
+          "difference": "The first is a banking channel; the second is a mission that uses that channel.",
+          "test": "Revolving Fund and Community Investment Fund are NRLM features.",
+          "common_error": "Placing DAY-NRLM under the finance ministry; it is under Rural Development."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year NRLM replaced SGSY: 2011."
+            },
+            {
+              "angle": "Nodal ministry of DAY-NRLM: Rural Development."
+            },
+            {
+              "angle": "Interest rate for SHG loans up to ₹3 lakh: 7%."
+            },
+            {
+              "angle": "Lakhpati Didi target: three crore."
+            },
+            {
+              "angle": "Tiers of the SHG structure: SHG, Village Organisation, Cluster Level Federation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

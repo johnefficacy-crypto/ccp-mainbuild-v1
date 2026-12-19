@@ -193,6 +193,182 @@ Responsibilities:
 Compatibility: English and PYQ behaviour must be preserved by policy entries + regression tests;
 this PR ships no behavioural change for existing subjects.
 
+**Wired runtime mode `interactive_practice` (IPL-1).** Wired for the english, quant and reasoning
+families (not GA, not the generic fallback). It launches through the same server-owned topic
+assembly as `topic_pyq`, so selection, tier rules and exposure are unchanged. The launch takes
+an optional `presentation_mode` ∈ {`learn`, `practise`, `timed`}, default `practise`, and returns
+422 for any other value. The value is frozen into the attempt's `template_snapshot`
+(`runtime_mode: "interactive_practice"`, `presentation_mode`), per IPL-a. `timed` only records
+the value; it adds no countdown. Each question snapshot also freezes a `stimulus_set_key`
+where one can be derived: `pyq_stimulus:<pyq_stimulus_id>` for a projected PYQ, or
+`stimulus_group:<metadata.stimulus_group>` for an authored case set. No table is added for
+this (IPL-c), and grouped rendering is IPL-3. Runtime reads resolve an item's leaf topic as
+`coalesce(microtopic_id, topic_id)` through `study_os/topic_leaf.resolve_leaf_topic_id`, per
+IPL-p. Mastery writes still key on the snapshot `topic_id`; moving them is IPL-6. The hub
+emitter for this mode returns nothing yet, so the hub is unchanged. Only the English drills
+page launches it, and it falls back to `topic_pyq` on a 4xx.
+
+**Check route and answer lock (IPL-2).** `POST /api/study/mocks/attempts/{attempt_id}/questions/{question_id}/check`
+checks one saved answer, per IPL-b. It is allowed only on an in-progress, unexpired attempt whose
+`template_snapshot` has `runtime_mode: "interactive_practice"` and `presentation_mode` ∈
+{`learn`, `practise`} (IPL-a). Every other attempt gets 403 `check_not_available`: timed
+presentation, `topic_pyq`, `timed_practice` and mocks. The route also returns 404 for a foreign
+attempt or a question that is not in it, 409 `not_in_progress`, and 422 `no_answer`, so a check
+never reveals a key for free. The first check sets `mock_attempt_responses.checked_at`
+(migration 345), conditional on it being unset. The response returns this question's verdict
+and review fields only: the key, the numeric spec, `correct_order`, the explanation, the trap and
+the strategies. These come from the same block builder as `get_review`. A repeat check returns
+the same payload. The check writes no score: submit re-grades the locked answer from the frozen
+snapshot as before. Once `checked_at` is set, `save_answer` refuses the question with 409
+`answer_locked`. Its update is conditional on `checked_at IS NULL`, so a check that races a save
+cannot be overwritten; an idempotent replay still answers `already_recorded`. `get_attempt`
+adds only a per-question `checked` flag. The same migration adds `assisted boolean not null
+default false` (IPL-g); nothing writes it yet. Both columns are server-written only:
+SEC-FIX-1d (migration 344) leaves clients owner-SELECT on the table. Mastery reads and writes
+are unchanged (IPL-f).
+
+**Shared practice shell (IPL-3).** `features/study/practice/PracticeShell` plays any objective
+practice attempt from `GET /api/study/mocks/attempts/{id}`. That read now also returns the
+frozen `presentation_mode` and each question's `stimulus_set_key` and `checked`; it still
+withholds every key. Adjacent questions sharing a `stimulus_set_key` form one set (IPL-c), and
+its passage or table shows once in a `StimulusPanel`: beside the questions, and sticky, on a wide
+container; above them on a narrow one. Topic ordering keeps a PYQ set contiguous
+(`pyq_practice._pyq_set_anchors`): the set sorts at its newest year and lowest row id, and a pool
+with no shared stimulus orders exactly as before. Check follows the frozen presentation mode
+(IPL-a). In `learn` and `practise` an answered question shows a Check button; the verdict,
+correct answer, explanation and strategies then show under it, and its controls lock (IPL-b). A
+late answer save refused 409 `answer_locked` is treated as saved. `timed`, a `topic_pyq`
+fallback and mocks have no Check: answer, submit, then review. Submit ends every set, and the
+review marks questions checked during it. Reordering uses one shared primitive, `ReorderList`
+(IPL-h): native HTML5 drag, tap-swap, Space plus the arrow keys, and an `aria-live`
+announcement, with no dependency. A sequence question whose frozen record does not validate
+still renders as a plain MCQ. English drills is the first tenant, with a Learn | Practise choice
+remembered per device. Stimulus media (images and charts) is not yet carried on the snapshot.
+
+**Interaction metadata (IPL-4).** An item may carry `metadata.interaction`, a
+`{"kind": ...}` record on `mock_question_bank` (or, for a projected PYQ without one,
+`pyq_questions.metadata.interaction`) (IPL-d). `study_os/interaction_meta.py` holds the kind
+registry: `token_select`, `text_entry`, `reasoned_elimination` and `evidence_pin`. Each kind
+has a validator that also cross-checks the record against the item's MCQ key and stimuli.
+The authored import and CRUD create refuse a record that fails, and CRUD update checks its
+shape. Topic, section and roll-up practice freeze a valid record into the snapshot as
+`interaction`; an invalid one leaves the item a plain MCQ. Paper replay and every mock freeze
+none. `get_attempt` serves only `public(...)`, which never holds a key. `check_answer` and
+`get_review` add `interaction_reveal`, and never send the private block inside
+`question_snapshot`. Grading still uses the MCQ key. `metadata.stretch` is a strict boolean
+that is never serialised (IPL-e). The topic cap never splits a PYQ or authored set: a set that
+would cross it is left out whole, and a first set larger than the cap is served whole.
+
+**Practice primitives (IPL-5).** `PracticeShell` resolves `question.interaction`
+(`features/study/practice/primitives/interaction.js`). If the record is usable, the shell builds the
+answer control and passes it to the tenant as `primitive`; anything else gives the plain MCQ.
+- `token_select`: the sentence renders as tokens, and each token maps one-to-one to an option.
+  The mapping goes by normalised text first, then by display position; a single leftover option
+  is "No error". If no 1:1 mapping exists, the item is an MCQ. The control saves
+  `selected_option_id`.
+- `text_entry`: one input. It saves `text_answer`, a column on `mock_attempt_responses` added by
+  migration 346 (server-written, at most 200 characters, trimmed). `_grade_response` compares
+  the typed text against the frozen accepted forms, using the same normalisation as the
+  validator. Check and submit share that grading, the IPL-b lock covers it, and with no
+  `text_answer` the grading is unchanged.
+- `reasoned_elimination`: a "Rule out" control with a reason picker from the record's
+  vocabulary. A ruled-out option stays selectable.
+- `evidence_pin`: keeps the MCQ. The StimulusPanel renders the named stimulus as plain text, and
+  the learner can pin up to three selections. Pin offsets are UTF-16 offsets into
+  `content_text`.
+
+Rule-outs and pins are telemetry only. They go to `mock_attempt_events` as
+`elimination_reason` `{question_id, option_id, reason_code}` and `evidence_pinned`
+`{question_id, start, end}`, both validated on ingest (IPL-g), and grading and mastery never read
+them. After a check, `interaction_reveal` shows:
+- the wrong token;
+- the accepted form;
+- the reviewed reason per wrong option, next to the learner's;
+- the reviewed spans, alongside the learner's pins (overlap shown, not scored).
+The readiness preview caps topics with the same set anchors as launch, so a set that straddles
+the cap is counted the way launch serves it.
+
+**Hint ladders and assisted items (IPL-6).** A hint ladder is a `content_cards` row with
+`content_type='hint_ladder'`, `card_subtype='ladder'`, `body_schema='ccp.hint_ladder/v1'` and
+`body={"hints":[{text,cost}]}` (1–4 hints, text ≤ 280 characters, cost 1–3; migration 347 widens
+the body envelope check, `app/content/hint_ladder_validator.py` validates the body). It reaches a
+learner only when the card is verified and active and its `content_card_links` row to the question
+is verified (`study_os/hint_ladders.py`).
+- `get_attempt` adds `hints_available` (a bool) and `hints_shown` per question on interactive
+  practice attempts; the ladder text is never sent until it is requested. Hints already revealed
+  come back as `hints` with `hints_remaining`, so a reload resumes.
+- `POST /api/study/mocks/attempts/{id}/questions/{qid}/hint` returns the next hint, in learn and
+  practise only (timed and mocks: 403). It writes a server `hint_shown` event `{question_id, index}`;
+  the next index comes from those events. Before the question is checked it also sets
+  `mock_attempt_responses.assisted` (IPL-g); after a check it leaves the flag alone.
+- Mastery (IPL-f): `attempt_evidence.mastery_counted_responses` is the one rule both evidence
+  builders (`load_mock_attempt_evidence`, `attempt_derivation.load_attempt_inputs`) apply. A learn
+  attempt yields no evidence; an assisted row is left out; every other row is unchanged. Floors
+  then apply to what remains, and rows already written are not revisited.
+
+**Trap drill on the practice runtime (TRAP-1).** `POST /api/exam-intelligence/exams/{slug}/trap-drill/start`
+runs the drill's own selection (annotated-first, adaptive history, fallback;
+`exam_intelligence/trap_drill.py`) over PYQs that have an active projected bank row, then starts
+it through `pyq_practice.start_practice_from_rows` as an `interactive_practice` attempt in
+`practise`, in the drill's order. The template freezes `trap_drill: true` plus the drill's seed
+and topic scope. The source tag is `pyq_practice_topic`, because the migration-231 CHECK
+allows no other practice tag; `practice_mode` is `trap_drill`. Each question snapshot freezes its
+`trap_insights`, re-keyed to bank option ids. `get_attempt` never returns them;
+`_review_question_block` strips them from `question_snapshot` and returns them as a sibling, so a
+check (and, after submit, review) is the only place they appear. Checking a trap-drill question
+writes one `user_trap_drill_attempts` row with the server's verdict and `drill_seed` = the
+attempt id, so no migration was needed. It then calls `record_trap_drill_shadow` behind
+`FF_TRAP_DRILL_MASTERY_SHADOW`. A repeat check finds the row and writes nothing. Hints (IPL-6)
+are offered in a trap drill as in any `practise` attempt; an answer checked after a hint
+(`assisted`) writes no drill row and runs no shadow, by the same
+`attempt_evidence.mastery_counted_responses` rule that drops it from mock evidence (IPL-f).
+`GET /trap-drill` is now a keyless summary, and the client-graded `POST /trap-drill/attempts`
+answers 410.
+
+**Media stimuli (MEDIA-1).** Image, chart and diagram stimuli render in mocks, paper replay,
+practice and review through one path (`study_os/stimulus_media.py`). Media is served only for a
+`pyq_stimuli` row that is `reviewer_status='verified'`, has `alt_text`, and whose
+`document_asset_id` names a live `admin_exam_intelligence` image asset, the scope rule of
+migration 233; today that means a whole raster file (PNG, JPEG, WebP) with an empty
+`asset_locator`, and anything else renders as it did before (MD-a). At attempt start each such
+stimulus freezes a reference, `stimulus_media: {asset_id, locator, alt_text, kind}`, read from
+`pyq_stimuli` through `mock_question_stimuli.pyq_stimulus_id` in one batched, fail-soft read; a
+URL is never frozen (MD-b). Learner payloads carry `media: {ref, alt_text, kind}` per stimulus
+and never the asset id or storage path. `GET
+/api/study/mocks/attempts/{attempt_id}/stimuli/{stimulus_ref}/media` resolves the ref only inside
+the caller's own attempt, re-checks the source row live, and returns a signed URL that lives at
+most 600 seconds; it accepts no asset id (MD-c). The alt text is always the `<img alt>` and is
+shown as text when the image cannot load (MD-d). A stimulus is the question, not a hint, so
+mocks and practice both show it (MD-e). Region locators, authored-question media and media in
+options are not served yet. An IPL-5 `evidence_pin` record never targets an image,
+chart or diagram stimulus: `interaction_meta` refuses it, the item stays a plain MCQ, and the media
+renders normally.
+
+**Reasoning boards (IPL-8).** Seven more `metadata.interaction` kinds
+(`study_os/interaction_boards.py`, registered in `interaction_meta.KINDS`), each with a validator,
+a `public` view and a `reveal`. An invalid record leaves the item a plain MCQ, and every item still
+grades on its MCQ key.
+- `board_seating` (row, two facing rows, circle, square; optional facing) and `board_grid` (≤ 6
+  persons × ≤ 3 attributes of ≤ 6 values) carry a private `solution`. Machine-form clues
+  (`rule`) must hold on it, and `asks` ties it to the MCQ key. A board belongs to its set: launch
+  freezes it once, on the first question of the set that carries one
+  (`pyq_practice._freeze_interactive`); a copy on a later question of the set is dropped.
+- `POST /api/study/mocks/attempts/{id}/questions/{qid}/board-check` with `{"board": …}` answers
+  only `{"complete_and_correct": bool}` (learn / practise; timed and mocks 403; malformed 422). It
+  reads only that question's snapshot. Before a check it sets `assisted` on every unchecked
+  question of the set, through `mock_engine.mark_assisted_before_check` (the helper IPL-6's hint
+  route also uses). A check reveals the set's solution only once every question of the set is
+  checked; review always shows it.
+- `syllogism` and `inequality_chain`: the validator recomputes each verdict from the statements
+  (every Venn world with non-empty terms; the transitive closure of the relations) and refuses a
+  record that disagrees. The case viewer computes its cases on the client from the public
+  statements.
+- `family_tree` (private tree), `direction_plot` (private final point, recomputed from the public
+  moves) and `code_map` (private map, consistent with every public pair): `asks` checks the fact
+  the question asks against its MCQ key.
+- Frontend: `features/study/practice/boards/`, lazy-loaded only when a question carries a usable
+  record, and shown in learn and practise only.
+
 ---
 
 ## 3. Quant
@@ -281,6 +457,20 @@ account for **both** writers.
 Planner mapping (after shadow validation): `concept_gap → concept learning`, `application_gap →
 guided topic practice`, `speed_gap → heuristic drill`, `calculation_gap → calculation gym`,
 `stable → normal revision`.
+
+**IPL-9 (Reasoning speed signal, practice time, practice exposure).** Under the locked IPL-i
+decision, `study_os/quant_signals.py` takes a `family` (`quant` | `reasoning`). Reasoning has its
+own shadow policy (`REASONING_SIGNAL_POLICY`, version `rsp_v1`, no `calculation_gap` band) and
+writes to the same `quant_performance_signals` table, kept apart by `policy_version` in the unique
+key, so no migration is needed. Quant output is byte-identical (`qsp_v1`, same fingerprint). It
+stays shadow and is never mastery; the per-response `error_type` CHECK is untouched, and nothing
+calls `derive_signals` / `persist_signals` yet. Practice attempts now carry real active time: the
+mock shell's TIME-1 measurement is the shared hook `useActiveQuestionTime`, used by
+`PracticeShell`, so drill saves send cumulative visible seconds instead of `0`. Under IPL-l, the
+EXPO-1 cooldown (same 7/30-day windows and oldest-first refill as mocks) applies only to
+recommended practice sets: today that is the planner-task launch
+(`POST /api/study/tasks/{id}/launch-pyq-practice`, `start_pyq_practice(exposure_cooldown=True)`).
+Learner-picked topic, rollup, interactive, paper and section launches never read the seen-set.
 
 ---
 

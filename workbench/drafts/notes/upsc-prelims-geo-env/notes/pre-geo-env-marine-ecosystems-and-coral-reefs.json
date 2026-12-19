@@ -1,0 +1,358 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-marine-ecosystems-and-coral-reefs",
+  "title": "Marine ecosystems and coral reefs",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "e9f28928-5171-442f-b919-74f878d15888",
+    "microtopic_name": "Marine ecosystems and coral reefs"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 13 (coral reefs and ocean relief)",
+    "NOAA Coral Reef Watch and International Coral Reef Initiative statements",
+    "Wild Life (Protection) Act, 1972, Schedule I (corals)",
+    "IPCC Sixth Assessment Report (AR6), 2021-2023 (ocean warming and acidification)"
+  ],
+  "one_line": "Reef-building corals need warm, shallow, clear, saline water and live in symbiosis with zooxanthellae; heat stress expels the algae and bleaches the coral.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "zoox",
+      "prompt": "What are zooxanthellae?",
+      "answer": "Single-celled algae living in coral tissue; they supply food by photosynthesis and give coral its colour.",
+      "section_key": "corals"
+    },
+    {
+      "key": "conditions",
+      "prompt": "What conditions do reef-building corals need?",
+      "answer": "Water of about 20 to 30 degrees Celsius, depth under about 50 m, clear and silt-free water, and salinity of roughly 30 to 38 parts per thousand.",
+      "section_key": "corals"
+    },
+    {
+      "key": "types",
+      "prompt": "Name the three types of coral reef.",
+      "answer": "Fringing reef (attached to the shore), barrier reef (separated by a lagoon) and atoll (ring enclosing a lagoon).",
+      "section_key": "types"
+    },
+    {
+      "key": "india-reefs",
+      "prompt": "Where are India's main coral reefs?",
+      "answer": "Gulf of Kachchh, Gulf of Mannar and Palk Bay, Andaman and Nicobar Islands, and Lakshadweep (atolls).",
+      "section_key": "types"
+    },
+    {
+      "key": "bleach",
+      "prompt": "What is coral bleaching?",
+      "answer": "Corals under stress, mainly from high sea temperature, expel their zooxanthellae and turn white; prolonged bleaching kills them.",
+      "section_key": "threats"
+    },
+    {
+      "key": "acid",
+      "prompt": "How does ocean acidification harm corals?",
+      "answer": "Absorbed carbon dioxide lowers pH and carbonate ion concentration, making it harder to build calcium carbonate skeletons.",
+      "section_key": "threats"
+    },
+    {
+      "key": "blue",
+      "prompt": "Which ecosystems store blue carbon?",
+      "answer": "Mangroves, seagrass meadows and tidal salt marshes.",
+      "section_key": "zones"
+    }
+  ],
+  "sections": [
+    {
+      "key": "zones",
+      "title": "Marine zones and coastal ecosystems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Zone",
+            "Where",
+            "Life"
+          ],
+          "rows": [
+            [
+              "**Intertidal (littoral)**",
+              "Between high and low tide marks",
+              "Organisms tolerate exposure and wave action"
+            ],
+            [
+              "**Neritic**",
+              "Over the continental shelf, to 200 m",
+              "Sunlit, nutrient-rich; most fisheries"
+            ],
+            [
+              "**Oceanic (pelagic)**",
+              "Open sea beyond the shelf",
+              "Low productivity per unit area"
+            ],
+            [
+              "**Benthic**",
+              "Sea floor at any depth",
+              "Bottom dwellers; chemosynthetic life at hydrothermal vents"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Mangroves",
+              "definition": "Salt-tolerant trees of tropical tidal coasts; breakwater against storms and nursery for fish."
+            },
+            {
+              "term": "Seagrass meadows",
+              "definition": "Flowering plants in shallow sea; food of the **dugong**; Palk Bay and Gulf of Mannar."
+            },
+            {
+              "term": "Kelp forests",
+              "definition": "Large brown algae in cold, nutrient-rich water."
+            },
+            {
+              "term": "Upwelling zones",
+              "definition": "Cold, nutrient-rich deep water rising to the surface; support the richest fisheries, as off Peru."
+            },
+            {
+              "term": "Blue carbon",
+              "definition": "Carbon captured and stored by coastal ecosystems: mangroves, seagrass, salt marsh."
+            },
+            {
+              "term": "Dead zone",
+              "definition": "Oxygen-starved coastal water caused by nutrient run-off and algal decay; the Gulf of Mexico has a large one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "corals",
+      "title": "Coral biology",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A coral is a colony of tiny animals, **polyps** (phylum Cnidaria), that secrete calcium carbonate. Reef-building (hermatypic) corals house **zooxanthellae**; the relationship is mutualistic. Reefs cover well under 1% of the ocean floor yet shelter about a quarter of marine species, so they are called the rainforests of the sea."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Temperature",
+              "text": "Warm water; growth is best between about 23 and 29 degrees Celsius, and reefs lie mainly between 30 degrees North and South."
+            },
+            {
+              "label": "Depth and light",
+              "text": "Shallow water, because the algae need sunlight."
+            },
+            {
+              "label": "Clarity",
+              "text": "Clear water free of silt, so reefs are absent near the mouths of large rivers."
+            },
+            {
+              "label": "Salinity",
+              "text": "Normal sea salinity; fresh water kills polyps."
+            },
+            {
+              "label": "East and west coasts",
+              "text": "Reefs are better developed on the eastern sides of continents in the tropics, where currents are warm."
+            },
+            {
+              "label": "Cold-water corals",
+              "text": "Live in deep, dark water without zooxanthellae; they grow slowly and do not build tropical-type reefs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of reef and where they are",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Form",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**Fringing reef**",
+              "Grows from the shore; no true lagoon; commonest type",
+              "Andaman and Nicobar, Gulf of Mannar, Palk Bay, Gulf of Kachchh"
+            ],
+            [
+              "**Barrier reef**",
+              "Parallel to the coast, separated by a wide, deep lagoon",
+              "Great Barrier Reef off Queensland, about 2,300 km"
+            ],
+            [
+              "**Atoll**",
+              "Ring of reef round a lagoon, with no central island",
+              "Lakshadweep, Maldives"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Darwin's **subsidence theory** links the three: a fringing reef round a sinking volcanic island grows upward into a barrier reef and finally an atoll. The **Coral Triangle** of Indonesia, Malaysia, the Philippines, Papua New Guinea, Timor-Leste and the Solomon Islands has the highest coral diversity."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Marine protected area",
+            "State or UT"
+          ],
+          "rows": [
+            [
+              "Gulf of Kachchh Marine National Park",
+              "Gujarat; India's first, 1982"
+            ],
+            [
+              "Gulf of Mannar Marine National Park",
+              "Tamil Nadu"
+            ],
+            [
+              "Mahatma Gandhi Marine National Park, Wandoor",
+              "Andaman and Nicobar Islands"
+            ],
+            [
+              "Malvan Marine Sanctuary",
+              "Maharashtra"
+            ],
+            [
+              "Gahirmatha Marine Sanctuary",
+              "Odisha; olive ridley nesting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "threats",
+      "title": "Threats and protection",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bleaching",
+              "text": "A rise of about 1 degree Celsius above the usual summer maximum for some weeks is enough to trigger it; recovery is possible if the stress ends soon."
+            },
+            {
+              "label": "Acidification",
+              "text": "Surface ocean pH has fallen by about 0.1 unit since pre-industrial times, roughly a 30% rise in acidity."
+            },
+            {
+              "label": "Local pressures",
+              "text": "Sedimentation, sewage, destructive fishing, coral mining, crown-of-thorns starfish outbreaks."
+            },
+            {
+              "label": "Law",
+              "text": "All reef-building corals, sea fans and sea cucumbers are protected under Schedule I of the Wild Life (Protection) Act, 1972."
+            },
+            {
+              "label": "Restoration",
+              "text": "Biorock (mineral accretion) technology has been tried in the Gulf of Kachchh."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bleach4",
+              "claim": "Fourth global coral bleaching event",
+              "value": "Confirmed by NOAA in April 2024 (began 2023); earlier events in 1998, 2010 and 2014-17; the most extensive on record",
+              "as_of": "2024-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NOAA Coral Reef Watch; International Coral Reef Initiative"
+            },
+            {
+              "key": "bbnj",
+              "claim": "High Seas Treaty (BBNJ Agreement) under UNCLOS",
+              "value": "Adopted June 2023; reached 60 ratifications in September 2025 and entered into force in January 2026",
+              "as_of": "2026-01-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "United Nations"
+            },
+            {
+              "key": "dugong",
+              "claim": "India's first dugong conservation reserve",
+              "value": "Notified by Tamil Nadu in Palk Bay, September 2022",
+              "as_of": "2022-09-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Government of Tamil Nadu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Coral reefs are generally absent near the mouths of large rivers. (2) Lakshadweep islands are atolls. (3) Coral bleaching occurs when corals absorb excess zooxanthellae. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: fresh water and silt both harm polyps. Correct.",
+            "Statement 2: Lakshadweep is a group of coral atolls. Correct.",
+            "Statement 3: bleaching is the expulsion, not absorption, of the algae. Wrong.",
+            "Count: two. Bleached coral is also not dead coral; it can recover, and a statement equating the two is false."
+          ],
+          "answer": "Only two (statements 1 and 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fringing reef",
+            "definition": "Reef attached to the coast with at most a shallow channel behind it."
+          },
+          "b": {
+            "term": "Barrier reef",
+            "definition": "Reef lying offshore, separated from land by a deep lagoon."
+          },
+          "difference": "Presence of a wide, deep lagoon between reef and shore.",
+          "test": "Most Indian mainland and Andaman reefs are fringing; Lakshadweep reefs are atolls.",
+          "common_error": "Calling the Gulf of Mannar reefs atolls."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on conditions for coral growth; the trap says corals thrive in cold, deep or turbid water."
+            },
+            {
+              "angle": "Map-based: Indian reef regions and reef type; the trap lists the Sundarbans or the Gulf of Khambhat."
+            },
+            {
+              "angle": "Assertion-reason: bleached corals turn white because loss of zooxanthellae exposes the calcium carbonate skeleton."
+            },
+            {
+              "angle": "Pair-matching: marine protected area with State (Gulf of Kachchh-Gujarat, Gahirmatha-Odisha, Malvan-Maharashtra)."
+            },
+            {
+              "angle": "Statement set on blue carbon and which ecosystems count; coral reefs are wrongly included among blue-carbon stores."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

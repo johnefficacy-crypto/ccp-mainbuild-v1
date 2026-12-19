@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-fish-aquaculture-systems-water-quality",
+  "title": "Aquaculture systems and pond water quality",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Fisheries and Aquaculture",
+    "topic_id": "6c0fe741-4bca-4d70-8fa0-9d631e768f4e",
+    "microtopic_id": "9f59031f-f098-4823-b077-2d65119af3b0",
+    "microtopic_name": "Aquaculture systems and water quality"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR-CIFA, Bhubaneswar: package of practices for composite carp culture",
+    "Coastal Aquaculture Authority Act, 2005 (as amended in 2023)",
+    "Department of Fisheries, Handbook on Fisheries Statistics",
+    "NABARD model bankable projects: fisheries"
+  ],
+  "one_line": "Aquaculture is classed by water (fresh, brackish, marine) and by intensity; composite carp culture stocks six species by feeding zone, and pond water needs dissolved oxygen above 5 mg/L at pH 7.5–8.5.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "six-species",
+      "prompt": "Which six species are stocked in composite fish culture?",
+      "answer": "Catla, rohu and mrigal (Indian major carps) with silver carp, grass carp and common carp (exotic carps).",
+      "section_key": "composite"
+    },
+    {
+      "key": "zones",
+      "prompt": "Which carps feed at the surface, in the column and at the bottom?",
+      "answer": "Surface: catla and silver carp. Column: rohu (grass carp eats aquatic weeds). Bottom: mrigal and common carp.",
+      "section_key": "composite"
+    },
+    {
+      "key": "do",
+      "prompt": "What dissolved oxygen level should a carp pond hold?",
+      "answer": "Above 5 mg/L; fish are stressed below about 3 mg/L, and levels are lowest just before dawn.",
+      "section_key": "water"
+    },
+    {
+      "key": "ph",
+      "prompt": "What is the best pH range for pond water?",
+      "answer": "7.5 to 8.5, slightly alkaline; lime is applied to correct acidic soil and water.",
+      "section_key": "water"
+    },
+    {
+      "key": "ponds",
+      "prompt": "What are the three pond types on a carp farm and what does each hold?",
+      "answer": "Nursery pond: spawn to fry. Rearing pond: fry to fingerlings. Stocking (grow-out) pond: fingerlings to table size.",
+      "section_key": "systems"
+    },
+    {
+      "key": "induced",
+      "prompt": "Who developed induced breeding of carps in India, and when?",
+      "answer": "Hiralal Chaudhuri and K. H. Alikunhi, on 10 July 1957 at Cuttack; 10 July is National Fish Farmers' Day.",
+      "section_key": "context"
+    },
+    {
+      "key": "caa",
+      "prompt": "Which body regulates coastal aquaculture, and under which law?",
+      "answer": "The Coastal Aquaculture Authority, Chennai, under the Coastal Aquaculture Authority Act, 2005 (amended in 2023).",
+      "section_key": "systems"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where aquaculture sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Aquaculture** is the farming of fish, crustaceans, molluscs and aquatic plants under controlled conditions; **capture fisheries** harvest wild stocks. Inland fisheries, mostly aquaculture, now give more than three-quarters of India's fish. The base was laid on **10 July 1957**, when **Hiralal Chaudhuri and K. H. Alikunhi** induced carps to breed with pituitary extract (**hypophysation**) at Cuttack, ending dependence on riverine seed. NABARD refinances bank loans for ponds, hatcheries and cages and publishes unit costs and model bankable projects for them."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "inland-share",
+              "claim": "Inland share of India's fish production, 2024-25 (provisional)",
+              "value": "151.60 lakh tonnes of 197.75 lakh tonnes, about 77%",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Fisheries, Government of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "systems",
+      "title": "Classification of systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Classes",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Water",
+              "Freshwater; brackishwater (0.5–30 ppt salinity); mariculture",
+              "Carps and pangasius; shrimp, seabass, milkfish; seaweed, mussels, sea cages"
+            ],
+            [
+              "Intensity",
+              "Extensive; semi-intensive; intensive",
+              "Natural food only; fertiliser plus supplementary feed; complete feed with aeration"
+            ],
+            [
+              "Species mix",
+              "Monoculture; polyculture (composite culture)",
+              "Shrimp or pangasius alone; six-species carp culture"
+            ],
+            [
+              "Enclosure",
+              "Ponds; cages; pens; raceways; tanks",
+              "Cages in reservoirs; pens in beels; raceways for trout in the hills"
+            ],
+            [
+              "Integration",
+              "Fish with crops or livestock",
+              "Paddy-cum-fish, fish-cum-duck"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Nursery, rearing and stocking ponds",
+              "definition": "Nursery ponds grow **spawn to fry** in 15–20 days; rearing ponds grow **fry to fingerlings** in two to three months; stocking ponds grow fingerlings to marketable size in 10–12 months."
+            },
+            {
+              "term": "Recirculatory aquaculture system (RAS)",
+              "definition": "Indoor tanks in which water is filtered mechanically and biologically and reused; very high stocking density with little water and land."
+            },
+            {
+              "term": "Biofloc technology",
+              "definition": "Zero or minimal water exchange system in which added carbon lets microbes convert nitrogenous waste into protein-rich flocs that the fish or shrimp eat."
+            },
+            {
+              "term": "Cage and pen culture",
+              "definition": "Cages are floating enclosures closed on all sides; pens are fixed enclosures whose bottom is the bed of the water body."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Coastal (brackishwater) farming is regulated by the **Coastal Aquaculture Authority (CAA)**, Chennai, under the **Coastal Aquaculture Authority Act, 2005**; farms and hatcheries must register with it. The 2023 amendment brought hatcheries, brood stock and nucleus breeding centres under the Act and decriminalised its offences. The exotic whiteleg shrimp (***Litopenaeus vannamei***), permitted in **2009**, now dominates Indian shrimp farming, with **Andhra Pradesh** the leading state."
+        }
+      ]
+    },
+    {
+      "key": "composite",
+      "title": "Composite fish culture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Composite fish culture** (polyculture of carps) stocks compatible species that feed in different zones, so the whole water column and all natural food are used without competition."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Type",
+            "Feeding zone",
+            "Main food"
+          ],
+          "rows": [
+            [
+              "Catla",
+              "Indian major carp",
+              "Surface",
+              "Zooplankton"
+            ],
+            [
+              "Silver carp",
+              "Exotic",
+              "Surface",
+              "Phytoplankton"
+            ],
+            [
+              "Rohu",
+              "Indian major carp",
+              "Column",
+              "Plankton and decaying vegetation"
+            ],
+            [
+              "Grass carp",
+              "Exotic",
+              "Column and margins",
+              "Aquatic weeds and grass"
+            ],
+            [
+              "Mrigal",
+              "Indian major carp",
+              "Bottom",
+              "Detritus"
+            ],
+            [
+              "Common carp",
+              "Exotic",
+              "Bottom",
+              "Detritus and benthic organisms"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pond preparation",
+              "text": "Remove weeds and predatory fish (for example with **mahua oil cake**), then lime, then manure and fertilise to raise plankton."
+            },
+            {
+              "label": "Stocking",
+              "text": "About **5,000–10,000 fingerlings per hectare**; a common three-species ratio is catla : rohu : mrigal = **4 : 3 : 3**; in six-species culture roughly 30–40% surface, 30–35% column and 30–40% bottom feeders."
+            },
+            {
+              "label": "Yield",
+              "text": "**3–5 tonnes per hectare a year** under standard management, against well under 1 tonne in unmanaged ponds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "water",
+      "title": "Water quality parameters",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Parameter",
+            "Desirable range for carp ponds",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "Dissolved oxygen",
+              "Above 5 mg/L",
+              "Below 3 mg/L fish gasp at the surface; lowest before dawn"
+            ],
+            [
+              "pH",
+              "7.5–8.5",
+              "Acid water lowers productivity; above 9.5 is harmful"
+            ],
+            [
+              "Temperature",
+              "25–32°C",
+              "Carps are warm-water fish; trout need below 20°C"
+            ],
+            [
+              "Transparency (Secchi disc)",
+              "30–40 cm",
+              "Lower means plankton bloom or turbidity; higher means poor plankton"
+            ],
+            [
+              "Total alkalinity",
+              "75–150 mg/L as calcium carbonate",
+              "Buffers pH swings"
+            ],
+            [
+              "Un-ionised ammonia",
+              "Below 0.05 mg/L",
+              "Toxic; rises with overfeeding and high pH"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Lime** raises pH and alkalinity, disinfects the pond bottom and speeds the breakdown of organic matter; near-neutral soils take about **200–250 kg per hectare**, strongly acidic soils far more."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Extensive culture",
+            "definition": "Low stocking; fish live on natural pond food; no feed or aeration; low yield."
+          },
+          "b": {
+            "term": "Intensive culture",
+            "definition": "Very high stocking; complete formulated feed, aeration and water treatment; high yield and cost."
+          },
+          "difference": "Extensive depends on natural productivity; intensive depends on external feed and energy.",
+          "test": "Aerators, pelleted feed, RAS or biofloc in the stem point to intensive.",
+          "common_error": "Calling composite carp culture intensive; with fertiliser and supplementary feed it is semi-intensive."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: stocking a pond",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A farmer has a 0.4 ha stocking pond and plans three-species composite culture at 7,500 fingerlings per hectare in the ratio catla : rohu : mrigal = 4 : 3 : 3. How many of each should be stocked?",
+          "steps": [
+            "Total fingerlings = 7,500 × 0.4 = 3,000.",
+            "Catla = 3,000 × 4/10 = 1,200.",
+            "Rohu = 3,000 × 3/10 = 900.",
+            "Mrigal = 3,000 × 3/10 = 900."
+          ],
+          "answer": "1,200 catla, 900 rohu and 900 mrigal; 3,000 fingerlings in all."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Bottom feeder among Indian major carps: mrigal (distractors: catla, rohu, silver carp)."
+            },
+            {
+              "angle": "Species that controls aquatic weeds in a pond: grass carp."
+            },
+            {
+              "angle": "Desirable dissolved oxygen for a fish pond: above 5 mg/L (distractors: 1, 2, 15 mg/L)."
+            },
+            {
+              "angle": "Fish grown from fry to fingerling stage in: rearing pond (distractors: nursery, stocking, breeding pond)."
+            },
+            {
+              "angle": "Regulator of coastal shrimp farms: Coastal Aquaculture Authority, Chennai (distractors: MPEDA, NFDB)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

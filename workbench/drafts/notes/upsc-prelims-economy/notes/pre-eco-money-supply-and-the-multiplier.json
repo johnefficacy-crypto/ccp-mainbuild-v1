@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-money-supply-and-the-multiplier",
+  "title": "Money supply: M0 to M4 and the money multiplier",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "5767d76c-0a59-49ea-98f1-1aac9634f311",
+    "microtopic_name": "Money supply and the multiplier"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Introductory Macroeconomics, chapter 3 (Money and Banking)",
+    "Reserve Bank of India Act, 1934, sections 22, 24, 26 and 33",
+    "Coinage Act, 2011",
+    "RBI, Report of the Working Group on Money Supply (Y.V. Reddy, 1998)"
+  ],
+  "one_line": "Reserve money (M0) is the RBI's liability; broad money (M3) is M1 plus time deposits; the money multiplier is M3 divided by M0 and falls when the cash or reserve ratio rises.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "m0",
+      "prompt": "What is reserve money (M0)?",
+      "answer": "Currency in circulation + bankers' deposits with the RBI + other deposits with the RBI.",
+      "section_key": "measures"
+    },
+    {
+      "key": "m1",
+      "prompt": "What is M1?",
+      "answer": "Currency with the public + demand deposits with banks + other deposits with the RBI.",
+      "section_key": "measures"
+    },
+    {
+      "key": "m3",
+      "prompt": "What is M3?",
+      "answer": "M1 + time deposits with banks; called broad money.",
+      "section_key": "measures"
+    },
+    {
+      "key": "mm",
+      "prompt": "Define the money multiplier.",
+      "answer": "Broad money (M3) divided by reserve money (M0).",
+      "section_key": "multiplier"
+    },
+    {
+      "key": "cdr",
+      "prompt": "What happens to the multiplier if people hold more cash?",
+      "answer": "It falls: a higher currency-deposit ratio leaves banks with fewer deposits to lend.",
+      "section_key": "multiplier"
+    },
+    {
+      "key": "rupee-one",
+      "prompt": "Who issues the one-rupee note and coins?",
+      "answer": "The Government of India; the one-rupee note is signed by the Finance Secretary. Other notes are issued by the RBI.",
+      "section_key": "currency"
+    },
+    {
+      "key": "mrs",
+      "prompt": "What reserve backs note issue?",
+      "answer": "Minimum Reserve System (1957): at least ₹200 crore, of which ₹115 crore in gold and the rest in foreign securities.",
+      "section_key": "currency"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What money is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Money is whatever is generally accepted as a **medium of exchange**; it is also a unit of account, a store of value and a standard of deferred payment. Modern money is **fiat money**: it has no intrinsic value and circulates on the State's order. **Legal tender** cannot be refused in settlement of a debt. Bank deposits are money but not legal tender; a cheque can be refused."
+        }
+      ]
+    },
+    {
+      "key": "measures",
+      "title": "Measures of money supply",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Components",
+            "Called"
+          ],
+          "rows": [
+            [
+              "**M0**",
+              "Currency in circulation + bankers' deposits with RBI + other deposits with RBI",
+              "Reserve money; high-powered money; monetary base"
+            ],
+            [
+              "**M1**",
+              "Currency with the public + demand deposits with banks + other deposits with RBI",
+              "Narrow money"
+            ],
+            [
+              "**M2**",
+              "M1 + savings deposits with post office savings banks",
+              "Narrow money"
+            ],
+            [
+              "**M3**",
+              "M1 + time deposits with banks",
+              "Broad money; aggregate monetary resources"
+            ],
+            [
+              "**M4**",
+              "M3 + total post office deposits (excluding National Savings Certificates)",
+              "Broad money"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Liquidity **falls** from M1 to M4: **M1 is the most liquid, M4 the least**."
+            },
+            {
+              "text": "**Currency in circulation** = currency with the public + cash held by banks."
+            },
+            {
+              "text": "Money supply is a **stock** measured at a point in time; it counts money held by the **public**, not by the Government or the banking system itself."
+            },
+            {
+              "text": "The Y.V. Reddy Working Group (1998) proposed new aggregates NM1, NM2, NM3 and liquidity aggregates L1, L2, L3; the RBI publishes both sets, and **M3** remains the most used."
+            },
+            {
+              "text": "Sources of M3: net bank credit to government + bank credit to the commercial sector + net foreign exchange assets of the banking sector + government's currency liabilities − net non-monetary liabilities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "multiplier",
+      "title": "Money multiplier and credit creation",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Money multiplier",
+          "latex": "m = \\frac{M_3}{M_0} = \\frac{1 + c}{c + r}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "c",
+              "text": "Currency-deposit ratio: cash the public holds per rupee of deposits."
+            },
+            {
+              "label": "r",
+              "text": "Reserve-deposit ratio: reserves banks keep (CRR plus excess reserves) per rupee of deposits."
+            },
+            {
+              "label": "Direction",
+              "text": "A rise in c or r **lowers** the multiplier; wider banking habit and digital payments lower c and raise it."
+            },
+            {
+              "label": "Simple credit multiplier",
+              "text": "1 ÷ reserve ratio. With a 10% ratio, a fresh deposit of ₹100 supports up to ₹1,000 of deposits."
+            },
+            {
+              "label": "Quantity theory",
+              "text": "Fisher's equation **MV = PT**: with velocity and output steady, prices move with money."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "multiplier-level",
+              "claim": "Money multiplier (M3 ÷ M0) in India",
+              "value": "Between 5 and 6 in recent years; see the latest RBI Weekly Statistical Supplement for the current ratio",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "crr-now",
+              "claim": "Cash reserve ratio",
+              "value": "3.00% of net demand and time liabilities, after four 25-basis-point cuts between September and November 2025",
+              "as_of": "2025-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "currency",
+      "title": "Currency issue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Issuer",
+            "Law"
+          ],
+          "rows": [
+            [
+              "Bank notes of ₹2 and above",
+              "Reserve Bank of India (sole right)",
+              "RBI Act, section 22; signed by the Governor"
+            ],
+            [
+              "One-rupee note",
+              "Government of India, Ministry of Finance",
+              "Coinage Act, 2011; signed by the Finance Secretary"
+            ],
+            [
+              "Coins",
+              "Government of India; put into circulation through the RBI",
+              "Coinage Act, 2011"
+            ],
+            [
+              "Highest denomination allowed",
+              "₹10,000",
+              "RBI Act, section 24"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Notes are legal tender under **section 26**; the Central Government can withdraw that status, as it did for old ₹500 and ₹1,000 notes on 8 November 2016."
+            },
+            {
+              "text": "**Minimum Reserve System** since 1957: the RBI holds at least **₹200 crore** in gold and foreign securities, of which gold at least **₹115 crore**."
+            },
+            {
+              "text": "Coins of one rupee and above are legal tender up to ₹1,000; fifty-paise coins up to ₹10."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Time deposits with banks are part of M1. (2) A rise in the cash reserve ratio lowers the money multiplier. (3) The money multiplier is the ratio of M0 to M3. How many are correct?",
+          "steps": [
+            "Statement 1: M1 has only demand deposits; time deposits enter at M3. Incorrect.",
+            "Statement 2: a higher reserve ratio raises r in (1+c)/(c+r), so the multiplier falls. Correct.",
+            "Statement 3: inverted. The multiplier is M3 ÷ M0, a number above one. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Currency in circulation",
+            "definition": "All notes and coins outside the RBI, including cash in bank vaults."
+          },
+          "b": {
+            "term": "Currency with the public",
+            "definition": "Currency in circulation minus cash held by banks."
+          },
+          "difference": "Bank vault cash is in circulation but not with the public.",
+          "test": "M0 uses currency in circulation; M1 uses currency with the public.",
+          "common_error": "Using the two terms interchangeably when defining M0 and M1."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on components: 'M1 includes time deposits' or 'M3 includes post office deposits' are the usual false statements."
+            },
+            {
+              "angle": "Ordering by liquidity: M1 > M2 > M3 > M4. Trap: reversing the order because M4 is 'largest'."
+            },
+            {
+              "angle": "'Which of the following would increase the money multiplier?' A cut in CRR and greater use of bank deposits do; a rise in cash holding does not."
+            },
+            {
+              "angle": "Pair-matching issuer to currency: one-rupee note with the Finance Secretary, other notes with the RBI Governor. Trap: 'all notes are issued by the RBI'."
+            },
+            {
+              "angle": "Assertion-reason: demand deposits are money, because they are accepted in payment through cheques and transfers; yet they are not legal tender."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-nutrient-cycles-and-decomposition",
+  "title": "Nutrient cycles and decomposition",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "01d8cbbc-7b45-453e-973c-4b4d487e88e0",
+    "microtopic_name": "Nutrient cycles and decomposition"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology, Unit X (Ecology), Chapter on Ecosystem (decomposition; nutrient cycling)",
+    "NCERT Class IX Science, Chapter 14 (Natural Resources: biogeochemical cycles)",
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 15 (Life on the Earth)"
+  ],
+  "one_line": "Carbon and nitrogen cycle through the atmosphere (gaseous cycles); phosphorus cycles through rock (sedimentary); decomposition is fastest when detritus is nitrogen-rich and conditions are warm and moist.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "What are the two types of nutrient cycle?",
+      "answer": "Gaseous (reservoir in the atmosphere: carbon, nitrogen) and sedimentary (reservoir in the earth's crust: phosphorus, sulphur).",
+      "section_key": "types"
+    },
+    {
+      "key": "rhizobium",
+      "prompt": "Which bacterium fixes nitrogen in the root nodules of legumes?",
+      "answer": "Rhizobium, in a symbiotic association.",
+      "section_key": "nitrogen"
+    },
+    {
+      "key": "nitrify",
+      "prompt": "Which bacteria carry out nitrification?",
+      "answer": "Nitrosomonas converts ammonia to nitrite; Nitrobacter converts nitrite to nitrate.",
+      "section_key": "nitrogen"
+    },
+    {
+      "key": "denitrify",
+      "prompt": "What is denitrification?",
+      "answer": "Conversion of nitrates back to gaseous nitrogen by bacteria such as Pseudomonas, in oxygen-poor conditions.",
+      "section_key": "nitrogen"
+    },
+    {
+      "key": "ocean-c",
+      "prompt": "Where is most of the global carbon held?",
+      "answer": "Dissolved in the oceans, about 71%; the atmosphere holds only about 1%.",
+      "section_key": "carbon"
+    },
+    {
+      "key": "phos",
+      "prompt": "How does the phosphorus cycle differ from the carbon cycle?",
+      "answer": "It has no significant gaseous phase or respiratory release; its reservoir is rock, and atmospheric inputs are negligible.",
+      "section_key": "phosphorus"
+    },
+    {
+      "key": "humus",
+      "prompt": "What is humus?",
+      "answer": "Dark, amorphous, colloidal organic matter formed by humification; it resists microbial action and stores nutrients.",
+      "section_key": "decomp"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Biogeochemical cycles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Nutrients are never lost from an ecosystem; they are recycled indefinitely. The amount of a nutrient present in the soil at a given time is the **standing state**. The movement of nutrient elements through the components of an ecosystem is **nutrient cycling** or a biogeochemical cycle."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Reservoir",
+            "Elements",
+            "Character"
+          ],
+          "rows": [
+            [
+              "**Gaseous**",
+              "Atmosphere (and oceans)",
+              "Carbon, nitrogen, oxygen; water cycle",
+              "Fast; self-adjusting"
+            ],
+            [
+              "**Sedimentary**",
+              "Earth's crust",
+              "Phosphorus, sulphur, calcium",
+              "Slow; easily disrupted locally"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sulphur is mainly sedimentary but has a gaseous component (hydrogen sulphide and sulphur dioxide), which is why it returns to earth as acid rain."
+        }
+      ]
+    },
+    {
+      "key": "carbon",
+      "title": "Carbon cycle",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Share of life",
+              "text": "Carbon is about 49% of the dry weight of organisms."
+            },
+            {
+              "label": "Stores",
+              "text": "Oceans hold about **71%** of global carbon in dissolved form and regulate atmospheric carbon dioxide; fossil fuels and carbonate rocks are long-term stores."
+            },
+            {
+              "label": "Fixation",
+              "text": "About 4 x 10^13 kg of carbon is fixed by photosynthesis each year."
+            },
+            {
+              "label": "Return",
+              "text": "Respiration of producers and consumers; decomposers acting on waste and dead matter; burning of wood and fossil fuel; forest fire; volcanic activity."
+            },
+            {
+              "label": "Human influence",
+              "text": "Rapid deforestation and massive burning of fossil fuel for energy and transport have raised the rate of release."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nitrogen",
+      "title": "Nitrogen cycle",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Change",
+            "Agents"
+          ],
+          "rows": [
+            [
+              "**Nitrogen fixation**",
+              "Atmospheric nitrogen to ammonia or nitrates",
+              "Symbiotic: **Rhizobium** (legumes), Frankia; free-living: **Azotobacter** (aerobic), **Clostridium** (anaerobic); cyanobacteria: Anabaena, Nostoc; lightning; the industrial Haber process"
+            ],
+            [
+              "**Ammonification**",
+              "Organic nitrogen of dead matter to ammonia",
+              "Decomposer bacteria and fungi"
+            ],
+            [
+              "**Nitrification**",
+              "Ammonia to nitrite, then nitrate",
+              "**Nitrosomonas**, then **Nitrobacter**"
+            ],
+            [
+              "**Assimilation**",
+              "Plants absorb nitrate or ammonium and build proteins",
+              "Plants"
+            ],
+            [
+              "**Denitrification**",
+              "Nitrate to nitrogen gas",
+              "**Pseudomonas**, Thiobacillus; in waterlogged soil"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nitrogen is 78% of air but plants cannot use the gas directly. Azolla, a water fern carrying the cyanobacterium Anabaena, is used as a biofertiliser in rice fields. Excess synthetic fertiliser adds nitrate to groundwater and nitrous oxide, a greenhouse gas, to the air."
+        }
+      ]
+    },
+    {
+      "key": "phosphorus",
+      "title": "Phosphorus cycle",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Role",
+              "text": "Constituent of biological membranes, nucleic acids and energy-transfer systems; needed for shells, bones and teeth."
+            },
+            {
+              "label": "Reservoir",
+              "text": "Rock, which holds phosphorus as phosphates. Weathering releases small amounts into soil solution, absorbed by roots."
+            },
+            {
+              "label": "Return",
+              "text": "Waste products and dead organisms are decomposed by **phosphate-solubilising bacteria**."
+            },
+            {
+              "label": "Two differences from carbon",
+              "text": "Atmospheric inputs of phosphorus through rain are much smaller, and gaseous exchange between organisms and the environment is negligible."
+            },
+            {
+              "label": "Mycorrhiza",
+              "text": "Fungi associated with roots help plants absorb phosphorus."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "decomp",
+      "title": "Decomposition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "**Fragmentation**",
+              "Detritivores such as earthworms break detritus into smaller particles"
+            ],
+            [
+              "**Leaching**",
+              "Water-soluble inorganic nutrients go down into the soil horizon and precipitate as unavailable salts"
+            ],
+            [
+              "**Catabolism**",
+              "Bacterial and fungal enzymes degrade detritus into simpler inorganic substances"
+            ],
+            [
+              "**Humification**",
+              "Accumulation of humus"
+            ],
+            [
+              "**Mineralisation**",
+              "Microbes degrade humus further, releasing inorganic nutrients"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Oxygen",
+              "text": "Decomposition is largely an oxygen-requiring process."
+            },
+            {
+              "label": "Chemistry of detritus",
+              "text": "Slower when detritus is rich in **lignin and chitin**; quicker when rich in **nitrogen and water-soluble substances like sugars**."
+            },
+            {
+              "label": "Climate",
+              "text": "Warm, moist conditions favour it; low temperature and anaerobic conditions inhibit it, so organic matter builds up, as in peat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Nitrobacter converts ammonia into nitrite. (2) The phosphorus cycle has no major atmospheric component. (3) Decomposition is slower when detritus is rich in lignin. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Nitrosomonas makes nitrite from ammonia; Nitrobacter turns nitrite into nitrate. Wrong.",
+            "Statement 2: phosphorus moves through rock, soil, water and organisms. Correct.",
+            "Statement 3: lignin and chitin resist enzymes. Correct.",
+            "Count: two. The two nitrifying bacteria are exchanged; remember that 'bacter' finishes the job by making nitrate."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nitrification",
+            "definition": "Oxidation of ammonia to nitrite and nitrate by soil bacteria."
+          },
+          "b": {
+            "term": "Denitrification",
+            "definition": "Reduction of nitrate to nitrogen gas, returning it to the air."
+          },
+          "difference": "One makes nitrogen available to plants; the other removes it from the soil.",
+          "test": "Waterlogged, oxygen-poor soil points to denitrification.",
+          "common_error": "Confusing nitrification with nitrogen fixation, which starts from nitrogen gas."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: organism with step of the nitrogen cycle (Rhizobium-fixation, Nitrosomonas and Nitrobacter-nitrification, Pseudomonas-denitrification)."
+            },
+            {
+              "angle": "Statement set separating gaseous from sedimentary cycles; the trap gives phosphorus a large atmospheric reservoir."
+            },
+            {
+              "angle": "Ordering the steps of decomposition: fragmentation, leaching, catabolism, humification, mineralisation."
+            },
+            {
+              "angle": "Assertion-reason: peat accumulates in cold, waterlogged places because low temperature and lack of oxygen inhibit decomposers."
+            },
+            {
+              "angle": "Statement set on carbon stores: oceans against atmosphere. The trap says the atmosphere is the largest reservoir."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

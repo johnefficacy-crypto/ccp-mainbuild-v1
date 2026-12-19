@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-scra-definitions-securities-derivatives-spot-options",
+  "title": "SCRA: definitions of securities, derivative, spot delivery and option",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securities Contracts (Regulation) Act, 1956",
+    "topic_id": "19b8fca1-fcb7-4814-8753-16aad5e13aba",
+    "microtopic_id": "447a73e8-c9a0-4191-b4a3-6e9983cd8e50",
+    "microtopic_name": "SCRA — definitions of securities, derivatives, spot delivery and options"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities Contracts (Regulation) Act, 1956, Sections 2 and 2A",
+    "Securities Laws (Amendment) Act, 1999; Finance Act, 2015; Finance Act, 2021",
+    "Sahara India Real Estate Corporation Ltd v. SEBI (Supreme Court, 2012)",
+    "Ministry of Finance notifications of 24 December 2021 and 15 July 2022 under Section 2(h)(iia)"
+  ],
+  "one_line": "Section 2(h) defines securities inclusively, from shares to derivatives and government securities; a spot delivery contract settles the same or next day; an option is a right to buy or sell in future.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "sec-h",
+      "prompt": "Is the definition of securities in Section 2(h) exhaustive?",
+      "answer": "No. It says \"include\", so it is inclusive, and the Central Government can declare further instruments to be securities under sub-clause (iia).",
+      "section_key": "securities"
+    },
+    {
+      "key": "deriv",
+      "prompt": "What does \"derivative\" include under Section 2(ac)?",
+      "answer": "A security derived from a debt instrument, share, loan, risk instrument or contract for differences; a contract deriving value from prices of underlying securities; commodity derivatives; other notified instruments.",
+      "section_key": "derivative"
+    },
+    {
+      "key": "spot",
+      "prompt": "What is a spot delivery contract?",
+      "answer": "A contract for actual delivery of securities and payment on the same day or the next day, or transfer between beneficial owners' accounts through a depository.",
+      "section_key": "terms"
+    },
+    {
+      "key": "option",
+      "prompt": "How does Section 2(d) define an option in securities?",
+      "answer": "A contract for the purchase or sale of a right to buy or sell, or to buy and sell, securities in future; includes teji, mandi, teji mandi, galli, put and call.",
+      "section_key": "terms"
+    },
+    {
+      "key": "ulip",
+      "prompt": "Is a unit linked insurance policy a security?",
+      "answer": "No. The Explanation to Section 2(h) excludes instruments giving a combined benefit of life risk cover and investment.",
+      "section_key": "securities"
+    },
+    {
+      "key": "gsec",
+      "prompt": "What is a government security under Section 2(b)?",
+      "answer": "A security created and issued by the Central or a State Government to raise a public loan, in a form specified in the Public Debt Act, 1944.",
+      "section_key": "securities"
+    },
+    {
+      "key": "declared",
+      "prompt": "Which instruments has the Central Government declared to be securities?",
+      "answer": "Electronic gold receipts (2021) and zero coupon zero principal instruments (2022), among others.",
+      "section_key": "securities"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the definitions matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 2 decides the reach of securities law. The SEBI Act and the Depositories Act borrow the meaning of \"securities\" from **Section 2(h)** of the SCRA,. An instrument that falls within Section 2(h) is under SEBI's jurisdiction; one that falls outside is not."
+        }
+      ]
+    },
+    {
+      "key": "securities",
+      "title": "Securities (Section 2(h))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-clause",
+            "Covers"
+          ],
+          "rows": [
+            [
+              "(i)",
+              "Shares, scrips, stocks, bonds, debentures, debenture stock or **other marketable securities of a like nature** in or of any incorporated company, pooled investment vehicle or other body corporate"
+            ],
+            [
+              "(ia)",
+              "**Derivative**"
+            ],
+            [
+              "(ib)",
+              "Units or other instruments issued by a **collective investment scheme**"
+            ],
+            [
+              "(ic)",
+              "**Security receipts** under the SARFAESI Act, 2002"
+            ],
+            [
+              "(id)",
+              "Units issued under a **mutual fund** scheme"
+            ],
+            [
+              "(ida)",
+              "Units issued by a **pooled investment vehicle** (2021)"
+            ],
+            [
+              "(ie)",
+              "Certificates issued by a special purpose entity holding assigned debt or receivables (**securitised instruments**)"
+            ],
+            [
+              "(ii)",
+              "**Government securities**"
+            ],
+            [
+              "(iia)",
+              "Instruments the Central Government **declares** to be securities"
+            ],
+            [
+              "(iii)",
+              "**Rights or interests** in securities"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Excluded",
+              "text": "A **unit linked insurance policy** or similar instrument giving a combined benefit of risk on life and investment is not a security (Explanation, added in 2010)."
+            },
+            {
+              "label": "Marketable",
+              "text": "In **Sahara v. SEBI (2012)** the Supreme Court held optionally fully convertible debentures of unlisted companies to be securities: they were debentures, and freely transferable, hence marketable."
+            },
+            {
+              "label": "Pooled investment vehicle",
+              "text": "Section 2(da), added by the Finance Act, 2021: a SEBI-registered mutual fund, alternative investment fund, collective investment scheme or business trust."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "declared-securities",
+              "claim": "Instruments declared securities under Section 2(h)(iia)",
+              "value": "Electronic gold receipts (24 December 2021); zero coupon zero principal instruments (15 July 2022)",
+              "as_of": "2022-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance, Department of Economic Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derivative",
+      "title": "Derivative (Section 2(ac))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inserted by the **Securities Laws (Amendment) Act, 1999**. \"Derivative\" **includes**:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "(A)",
+              "text": "A security derived from a **debt instrument, share, loan** (secured or unsecured), **risk instrument** or **contract for differences**, or any other form of security."
+            },
+            {
+              "label": "(B)",
+              "text": "A contract which derives its value from the **prices, or index of prices, of underlying securities**."
+            },
+            {
+              "label": "(C)",
+              "text": "**Commodity derivatives**, added by the Finance Act, 2015 when the Forward Markets Commission merged with SEBI on 28 September 2015."
+            },
+            {
+              "label": "(D)",
+              "text": "Such other instruments as the Central Government **declares** to be derivatives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Spot delivery, option and related terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Spot delivery contract",
+              "definition": "Section 2(i): actual delivery of securities and payment of the price **on the same day or the next day**, ignoring time taken in the post if the parties are in different towns; or transfer by a depository between beneficial owners' accounts."
+            },
+            {
+              "term": "Option in securities",
+              "definition": "Section 2(d): a contract for the purchase or sale of a **right to buy or sell, or a right to buy and sell**, securities in future; includes a teji, a mandi, a teji mandi, a galli, a put, a call or a put and call."
+            },
+            {
+              "term": "Ready delivery contract",
+              "definition": "Section 2(ea): for **goods**, delivery and payment immediately or within **eleven days** of the contract."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A agrees on Monday to sell 500 shares to B, both in Mumbai. In case 1, delivery and payment are fixed for Tuesday. In case 2, they are fixed for Thursday. Which is a spot delivery contract?",
+          "steps": [
+            "Section 2(i) requires delivery and payment on the day of the contract or the next day.",
+            "Case 1: Tuesday is the next day. It qualifies.",
+            "Case 2: Thursday is three days later. Both parties are in one town, so no postal time is excluded. It does not qualify."
+          ],
+          "answer": "Case 1 is a spot delivery contract; case 2 is not."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Spot delivery contract",
+            "definition": "For securities; delivery and payment on the same or next day (Section 2(i))."
+          },
+          "b": {
+            "term": "Ready delivery contract",
+            "definition": "For goods; delivery and payment immediately or within eleven days (Section 2(ea))."
+          },
+          "difference": "One is for securities and one day; the other is for goods and eleven days.",
+          "test": "Is the subject matter shares or a commodity?",
+          "common_error": "Quoting eleven days for a spot delivery contract in securities."
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending change: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in Parliament on **18 December 2025**; the Standing Committee reported on it on **23 July 2026**. It would replace the **SEBI Act, 1992**, the **Securities Contracts (Regulation) Act, 1956** and the **Depositories Act, 1996** with one law. It is **not enacted** as of December 2026, so the section numbers in this note are still the law. If it is enacted, the rules will be renumbered; check which law is in force on your exam date."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Which is not a security under Section 2(h): unit linked insurance policy (distractors: security receipt, mutual fund unit, government security)."
+            },
+            {
+              "angle": "Spot delivery contract: same day or next day (distractors: two days, eleven days)."
+            },
+            {
+              "angle": "Clause defining derivative: Section 2(ac) (distractors: 2(h), 2(d))."
+            },
+            {
+              "angle": "Terms included in option in securities: teji, mandi, galli, put, call."
+            },
+            {
+              "angle": "Commodity derivatives entered the definition through the Finance Act, 2015, on the merger of the Forward Markets Commission with SEBI."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

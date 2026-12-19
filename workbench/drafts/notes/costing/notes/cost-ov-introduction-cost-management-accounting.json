@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-ov-introduction-cost-management-accounting",
+  "title": "Introduction to cost and management accounting",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Overview of Cost & Management Accounting",
+    "topic_id": "2c138ddd-ab02-4eb2-9cd7-3ebc8be561a4",
+    "microtopic_id": "539e43d7-73e6-4a2a-a03f-fe99dcb282f6",
+    "microtopic_name": "Introduction to cost and management accounting"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology",
+    "Companies Act, 2013, Section 148 and the Companies (Cost Records and Audit) Rules, 2014"
+  ],
+  "one_line": "Cost accounting ascertains and controls the cost of products and services; management accounting uses cost and financial data to help managers plan, control and decide.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "costing",
+      "prompt": "Distinguish costing, cost accounting and cost accountancy.",
+      "answer": "Costing is the technique of ascertaining cost; cost accounting records and classifies costs; cost accountancy is the whole field, including cost audit and control.",
+      "section_key": "terms"
+    },
+    {
+      "key": "objectives",
+      "prompt": "State three objectives of cost accounting.",
+      "answer": "Ascertaining cost, controlling and reducing cost, and providing information for pricing and decisions.",
+      "section_key": "objectives"
+    },
+    {
+      "key": "unit",
+      "prompt": "What is a cost unit?",
+      "answer": "A unit of product, service or time to which costs are attached, such as a tonne of steel or a passenger-kilometre.",
+      "section_key": "terms"
+    },
+    {
+      "key": "centre",
+      "prompt": "What is a cost centre?",
+      "answer": "A location, person or item of equipment for which costs are collected and controlled.",
+      "section_key": "terms"
+    },
+    {
+      "key": "ma",
+      "prompt": "How does management accounting differ from financial accounting?",
+      "answer": "It is internal, forward-looking, not bound by law or standards, and reports as often and in as much detail as managers need.",
+      "section_key": "compare"
+    },
+    {
+      "key": "s148",
+      "prompt": "Which provision requires cost records and cost audit?",
+      "answer": "Section 148 of the Companies Act, 2013, for specified classes of companies.",
+      "section_key": "law"
+    },
+    {
+      "key": "profit",
+      "prompt": "What is a profit centre?",
+      "answer": "A segment responsible for both revenue and cost, and so for profit.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Basic terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Cost",
+              "definition": "The amount of expenditure, actual or notional, incurred on or attributable to a given thing."
+            },
+            {
+              "term": "Costing",
+              "definition": "The technique and process of ascertaining costs."
+            },
+            {
+              "term": "Cost accounting",
+              "definition": "Recording, classifying and allocating expenditure to determine the cost of products or services, and presenting it for control."
+            },
+            {
+              "term": "Cost accountancy",
+              "definition": "The application of costing and cost accounting principles, including cost control and cost audit."
+            },
+            {
+              "term": "Cost object",
+              "definition": "Anything for which a separate measurement of cost is wanted: a product, job, customer or department."
+            },
+            {
+              "term": "Cost unit",
+              "definition": "The unit of output in which cost is expressed."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Industry",
+            "Usual cost unit"
+          ],
+          "rows": [
+            [
+              "Steel, cement, sugar",
+              "Tonne"
+            ],
+            [
+              "Power",
+              "Kilowatt-hour"
+            ],
+            [
+              "Transport",
+              "Passenger-kilometre or tonne-kilometre"
+            ],
+            [
+              "Hospital",
+              "Patient-day or bed-day"
+            ],
+            [
+              "Hotel",
+              "Room-day"
+            ],
+            [
+              "Brick making",
+              "1,000 bricks"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Responsibility centre",
+            "Manager is accountable for"
+          ],
+          "rows": [
+            [
+              "Cost centre",
+              "Costs only"
+            ],
+            [
+              "Revenue centre",
+              "Revenue only"
+            ],
+            [
+              "Profit centre",
+              "Revenue and costs"
+            ],
+            [
+              "Investment centre",
+              "Profit and the capital invested (ROI, residual income)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cost centres are also classified as **production** and **service** centres, and as **personal** and **impersonal** centres."
+        }
+      ]
+    },
+    {
+      "key": "objectives",
+      "title": "Objectives and advantages",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ascertainment of cost",
+              "text": "Cost per unit, job, process or service."
+            },
+            {
+              "label": "Determination of selling price",
+              "text": "Cost is the starting point for pricing and for tenders."
+            },
+            {
+              "label": "Cost control",
+              "text": "Compare actual cost with budgets and standards and act on variances."
+            },
+            {
+              "label": "Cost reduction",
+              "text": "A permanent, real reduction in unit cost without loss of quality."
+            },
+            {
+              "label": "Profit of each activity",
+              "text": "Shows which products, departments or customers earn or lose money."
+            },
+            {
+              "label": "Decision support",
+              "text": "Make or buy, shut down or continue, product mix, pricing of special orders."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A factory makes 2,000 units. Direct material is ₹80,000, direct labour ₹50,000, factory overhead ₹30,000 and administration overhead ₹20,000. Find the cost per unit and the price for a profit of 20% on cost.",
+          "steps": [
+            "Total cost = 80,000 + 50,000 + 30,000 + 20,000 = ₹1,80,000.",
+            "Cost per unit = 1,80,000 ÷ 2,000 = ₹90.",
+            "Price = 90 × 1.20 = ₹108."
+          ],
+          "answer": "Cost ₹90 per unit; selling price ₹108 per unit."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Financial, cost and management accounting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Financial accounting",
+            "Cost accounting",
+            "Management accounting"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "Report profit and position to outsiders",
+              "Ascertain and control cost",
+              "Help managers plan and decide"
+            ],
+            [
+              "Users",
+              "Shareholders, lenders, tax authorities",
+              "Internal management",
+              "Internal management"
+            ],
+            [
+              "Rules",
+              "Companies Act, accounting standards",
+              "Cost accounting standards; partly statutory",
+              "No fixed rules"
+            ],
+            [
+              "Time",
+              "Historical",
+              "Historical and predetermined",
+              "Mainly future-oriented"
+            ],
+            [
+              "Unit of analysis",
+              "The whole business",
+              "Product, job, process, department",
+              "Any segment or decision"
+            ],
+            [
+              "Data",
+              "Monetary only",
+              "Monetary and quantitative",
+              "Monetary and non-monetary"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cost accounting",
+            "definition": "Ascertains and controls costs of products and services."
+          },
+          "b": {
+            "term": "Management accounting",
+            "definition": "Uses cost, financial and other data for planning and decisions; wider in scope."
+          },
+          "difference": "Cost accounting supplies the data; management accounting interprets it for decisions.",
+          "test": "Budgeting, ratio analysis and funds flow belong to management accounting.",
+          "common_error": "Treating the two terms as identical."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Statutory position and installation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 148",
+              "text": "The Central Government may direct specified classes of companies to keep cost records and have them audited by a cost accountant in practice."
+            },
+            {
+              "label": "Cost Accounting Standards",
+              "text": "Issued by the Institute of Cost Accountants of India."
+            },
+            {
+              "label": "Installing a system",
+              "text": "Consider the nature of the product and process, the organisation structure, the information managers need, and the cost of running the system against its benefit."
+            },
+            {
+              "label": "Limitations",
+              "text": "Costing involves estimates and apportionment, so 'true cost' is a matter of convention; the system costs money; results differ from financial accounts and need reconciling."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is cost accounting compulsory for all companies?",
+              "a": "No. Cost records and audit apply only to the classes of companies and turnover thresholds prescribed under Section 148. Other firms keep cost accounts by choice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cost unit for transport: passenger-kilometre or tonne-kilometre."
+            },
+            {
+              "angle": "A centre responsible for both cost and revenue is a profit centre."
+            },
+            {
+              "angle": "Management accounting is not bound by statutory formats."
+            },
+            {
+              "angle": "Cost audit is provided for under Section 148 of the Companies Act, 2013."
+            },
+            {
+              "angle": "Costing is the technique and process of ascertaining cost."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

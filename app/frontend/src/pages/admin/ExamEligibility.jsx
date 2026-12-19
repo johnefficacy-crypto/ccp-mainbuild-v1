@@ -5,7 +5,7 @@ import { api } from "../../lib/api";
 import { LoadingSkeleton } from "../../shared/ui/core";
 import useApiAction from "../../lib/hooks/useApiAction";
 
-const SCOPES = ["all", "general", "obc", "sc", "st", "ews", "pwd", "ex_serviceman", "women"];
+const SCOPES = ["all", "general", "obc", "sc", "st", "ews", "pwd", "ex_serviceman", "women", "transgender"];
 const RULE_TYPES = ["age_min", "age_max", "education_min_level", "nationality", "gender", "attempts_max"];
 const NUMERIC_TYPES = new Set(["age_min", "age_max", "attempts_max"]);
 const TEXT_TYPES = new Set(["education_min_level", "nationality", "gender"]);

@@ -1,0 +1,267 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-sarfaesi-consortium-consent-s14-assistance",
+  "title": "SARFAESI: consortium consent (s.13(9)) and magistrate's help (s.14)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002",
+    "topic_id": "ad7560a1-d3ef-4749-8eb1-6942a264e675",
+    "microtopic_id": "e6bfb488-e8c0-41fe-bea3-9c698a5928fb",
+    "microtopic_name": "SARFAESI — consortium consent (s.13(9)) and CMM/DM assistance (s.14)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SARFAESI Act, 2002, Sections 13(9) and 14",
+    "Enforcement of Security Interest and Recovery of Debts Laws (Amendment) Act, 2012",
+    "R.D. Jain and Co. v. Capital First Ltd (Supreme Court, 2022)",
+    "NKGSB Co-operative Bank v. Subir Chakravarty (Supreme Court, 2022)"
+  ],
+  "one_line": "With several lenders, Section 13(4) action needs consent of creditors holding at least 60% of the outstanding amount; the CMM or DM must order possession within 30 days, extendable to 60.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "sixty",
+      "prompt": "What consent does Section 13(9) require for enforcement in joint financing?",
+      "answer": "Secured creditors holding not less than 60% in value of the amount outstanding on the record date.",
+      "section_key": "consortium"
+    },
+    {
+      "key": "old",
+      "prompt": "What was the consent threshold before the 2012 amendment?",
+      "answer": "Three-fourths (75%) in value; it became 60% from 15 January 2013.",
+      "section_key": "consortium"
+    },
+    {
+      "key": "binding",
+      "prompt": "Does a 60% decision bind dissenting lenders?",
+      "answer": "Yes. Section 13(9) makes the action binding on all the secured creditors.",
+      "section_key": "consortium"
+    },
+    {
+      "key": "who",
+      "prompt": "Whom does a secured creditor approach under Section 14?",
+      "answer": "The Chief Metropolitan Magistrate or the District Magistrate within whose jurisdiction the secured asset or its documents are situated.",
+      "section_key": "s14"
+    },
+    {
+      "key": "days",
+      "prompt": "Within what time must the CMM or DM pass the order?",
+      "answer": "30 days from the application; for recorded reasons a further period, but not more than 60 days in all.",
+      "section_key": "s14"
+    },
+    {
+      "key": "affidavit",
+      "prompt": "What must accompany a Section 14 application?",
+      "answer": "An affidavit of the authorised officer confirming the loan, default, NPA classification, the Section 13(2) notice and the reply to the borrower's objections.",
+      "section_key": "s14"
+    },
+    {
+      "key": "s14-3",
+      "prompt": "Can a CMM's or DM's act under Section 14 be questioned?",
+      "answer": "Not in any court or before any authority (Section 14(3)); the borrower's remedy is Section 17 before the DRT.",
+      "section_key": "nature"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two practical hurdles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 13(4) lets a secured creditor take possession without a court. Two problems arise in practice. Where **several lenders** share the security, one of them should not be able to act alone. And where the borrower **resists**, the creditor needs the State's help to take physical possession. **Section 13(9)** answers the first; **Section 14** answers the second. The demand notice and the Section 13(4) measures themselves are in the FSA note on Section 13."
+        }
+      ]
+    },
+    {
+      "key": "consortium",
+      "title": "Joint financing: Section 13(9)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where a financial asset is financed by **more than one secured creditor**, or jointly, no secured creditor may exercise Section 13(4) rights unless secured creditors representing **not less than 60% in value of the amount outstanding on a record date** agree. The action then **binds all** secured creditors. The rule is subject to the Insolvency and Bankruptcy Code."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s13-9-consent",
+              "claim": "Consent needed for enforcement in joint financing (Section 13(9))",
+              "value": "60% in value of the amount outstanding on the record date (75% before 15 January 2013)",
+              "as_of": "2013-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Record date",
+              "text": "The date agreed by secured creditors holding at least 60% in value of the outstanding amount."
+            },
+            {
+              "label": "By value, not number",
+              "text": "One large lender can cross 60% alone; three small lenders together may not."
+            },
+            {
+              "label": "Company in liquidation",
+              "text": "Sale proceeds are distributed under the Companies Act rule on overriding preferential payments (Section 529A of the 1956 Act, now Section 326 of the 2013 Act). A creditor that realises its security outside the winding up keeps the proceeds only after depositing **workmen's dues** with the liquidator."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Three banks have lent against one factory. Outstanding on the record date: Bank A ₹45 crore, Bank B ₹35 crore, Bank C ₹20 crore. Can A enforce alone? Can A and C together?",
+          "steps": [
+            "Total outstanding: ₹100 crore, so each crore is 1%.",
+            "A alone holds 45%, below 60%. A cannot act alone.",
+            "A and C together hold 65%, which is not less than 60%.",
+            "Their decision binds B, even though B holds 35% and objects."
+          ],
+          "answer": "A alone: no. A with C: yes, and the action binds B."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SARFAESI consortium",
+            "definition": "Enforcement needs secured creditors with 60% in value of the outstanding amount (Section 13(9))."
+          },
+          "b": {
+            "term": "IBC committee",
+            "definition": "Key decisions of the committee of creditors need 66% of voting share; routine ones 51%."
+          },
+          "difference": "60% is for enforcing security; 66% is for resolving the company.",
+          "test": "Is the forum a committee of creditors under the Code? Then 66%.",
+          "common_error": "Quoting 75% for Section 13(9); that was the pre-2013 figure."
+        }
+      ]
+    },
+    {
+      "key": "s14",
+      "title": "Help from the CMM or DM: Section 14",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Who applies",
+              "The secured creditor, through its **authorised officer**, in writing"
+            ],
+            [
+              "To whom",
+              "The **Chief Metropolitan Magistrate (CMM)** or **District Magistrate (DM)** in whose jurisdiction the secured asset or documents are situated or found"
+            ],
+            [
+              "Affidavit (2013)",
+              "Declares the amount lent and claimed, the security created, the default, **NPA** classification, service of the **60-day notice**, the reply to the borrower's representation, and compliance with the Act and rules"
+            ],
+            [
+              "Order",
+              "After satisfying himself of the affidavit's contents, the CMM or DM passes orders within **30 days** of the application"
+            ],
+            [
+              "Extension (2016)",
+              "If that is not possible for reasons beyond control, reasons are recorded and the order passed within a further period, **not exceeding 60 days in all**"
+            ],
+            [
+              "Execution",
+              "The CMM or DM takes possession of the asset and documents and **forwards them to the secured creditor**; may authorise a subordinate officer (Section 14(1A)); may use necessary **force** (Section 14(2))"
+            ],
+            [
+              "Finality",
+              "No act done under the section can be questioned in any court or before any authority (Section 14(3))"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s14-time",
+              "claim": "Time for the CMM or DM to pass a Section 14 order",
+              "value": "30 days from the application; up to 60 days in all with recorded reasons",
+              "as_of": "2016-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nature",
+      "title": "What the magistrate does and does not decide",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ministerial, not adjudicatory",
+              "text": "The CMM or DM checks the affidavit and assists. Disputes about the debt or the notice are for the **DRT under Section 17**, after possession is taken."
+            },
+            {
+              "label": "Who may act",
+              "text": "In **R.D. Jain and Co. v. Capital First (2022)** the Supreme Court held that an **Additional** District Magistrate or Additional CMM can exercise Section 14 powers."
+            },
+            {
+              "label": "Advocate commissioner",
+              "text": "In **NKGSB Co-operative Bank v. Subir Chakravarty (2022)** the Court allowed the CMM or DM to appoint an advocate to take possession."
+            },
+            {
+              "label": "Non-metropolitan areas",
+              "text": "In **Indian Bank v. D. Visalakshi (2019)** the Court held that a Chief Judicial Magistrate can act where there is no CMM."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Must the borrower be heard before a Section 14 order?",
+              "a": "The section does not provide for a hearing. The magistrate acts on the affidavit, and the borrower's statutory remedy is an application to the DRT under Section 17."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Consent for enforcement by a consortium: 60% in value (distractors: 51%, 66%, 75%)."
+            },
+            {
+              "angle": "Authority under Section 14: CMM or District Magistrate (distractors: DRT, civil judge, police commissioner)."
+            },
+            {
+              "angle": "Time for the Section 14 order: 30 days, extendable to 60 in all."
+            },
+            {
+              "angle": "Document that must accompany the application: affidavit of the authorised officer."
+            },
+            {
+              "angle": "The 60% is measured by: value outstanding on the record date, not the number of lenders."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

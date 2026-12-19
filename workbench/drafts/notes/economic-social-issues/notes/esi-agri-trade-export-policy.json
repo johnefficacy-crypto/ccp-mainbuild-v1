@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-trade-export-policy",
+  "title": "Agricultural trade and the Agriculture Export Policy, 2018",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "61c4b3c3-5391-41c0-99c5-ee6ba3111979",
+    "microtopic_name": "Agricultural trade and export policy"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Agriculture Export Policy, 2018 (Department of Commerce)",
+    "WTO Agreement on Agriculture; Bali Ministerial Decision on Public Stockholding (2013)",
+    "APEDA Act, 1985; MPEDA Act, 1972",
+    "Department of Commerce export data, 2025-26"
+  ],
+  "one_line": "India exports about US$52 billion of farm products a year, led by rice and marine products; the Agriculture Export Policy, 2018 aims at US$100 billion through clusters, stable policy and State action plans.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "aep",
+      "prompt": "What targets did the Agriculture Export Policy, 2018 set?",
+      "answer": "Double farm exports to over US$60 billion by 2022 and reach US$100 billion in the following years with a stable trade policy regime.",
+      "section_key": "policy"
+    },
+    {
+      "key": "apeda",
+      "prompt": "Which bodies promote exports of processed food and of marine products?",
+      "answer": "APEDA (set up 1986 under the APEDA Act, 1985; New Delhi) and MPEDA (1972; Kochi).",
+      "section_key": "bodies"
+    },
+    {
+      "key": "rice",
+      "prompt": "What is India's position in world rice trade?",
+      "answer": "Largest exporter, with roughly 40% of world rice exports.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "deminimis",
+      "prompt": "What is the de minimis limit on trade-distorting support for developing countries under the Agreement on Agriculture?",
+      "answer": "10% of the value of production, product-specific and non-product-specific separately (5% for developed countries).",
+      "section_key": "wto"
+    },
+    {
+      "key": "peace",
+      "prompt": "What is the 'peace clause' on public stockholding?",
+      "answer": "The Bali (2013) decision that members will not challenge a developing country breaching its limit through food-security stockholding programmes, pending a permanent solution.",
+      "section_key": "wto"
+    },
+    {
+      "key": "boxes",
+      "prompt": "Which WTO 'box' holds minimally trade-distorting subsidies with no ceiling?",
+      "answer": "The Green Box (research, extension, food-security stockholding, direct income support not linked to output).",
+      "section_key": "wto"
+    },
+    {
+      "key": "imports",
+      "prompt": "Which two commodity groups dominate India's farm imports?",
+      "answer": "Edible oils (over half of consumption is imported) and pulses.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where farm trade stands",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has been a **net exporter** of agricultural products since the reforms of 1991. Exports are concentrated in a few commodities: rice (basmati and non-basmati), marine products, spices, buffalo meat and sugar. Imports are dominated by **edible oils** and **pulses**. The policy problem is that trade measures are often used for domestic price control: when food inflation rises, exports are restricted, which hurts farmers and India's reputation as a reliable supplier."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "agri-exports",
+              "claim": "Agricultural exports, 2025-26 (Department of Commerce)",
+              "value": "US$52.55 billion, up 2.8% from US$51.12 billion in 2024-25",
+              "as_of": "2026-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Commerce"
+            },
+            {
+              "key": "rice-exports",
+              "claim": "Rice exports, 2024-25 (APEDA)",
+              "value": "US$12.47 billion; India is the largest rice exporter with about 40% of world trade",
+              "as_of": "2025-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "APEDA"
+            },
+            {
+              "key": "world-share",
+              "claim": "India's share in world agricultural exports (WTO, 2022), cited in Economic Survey 2023-24",
+              "value": "About 2.4%, eighth largest exporter",
+              "as_of": "2024-07-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "About half of consumption of edible oil is met by imports, mainly palm oil from Indonesia and Malaysia, soyabean oil from Argentina and Brazil and sunflower oil from Russia and Ukraine. The National Mission on Edible Oils targets this dependence."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Agriculture Export Policy, 2018",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Approved",
+              "text": "Union Cabinet, **December 2018**; nodal department is the Department of Commerce."
+            },
+            {
+              "label": "Targets",
+              "text": "Exports of **US$60 billion-plus by 2022** and **US$100 billion** thereafter; double India's share in world farm exports."
+            },
+            {
+              "label": "Stable policy",
+              "text": "No export restrictions on **processed and organic products**; restrictions on primary commodities only after high-level review."
+            },
+            {
+              "label": "Clusters",
+              "text": "Export-oriented clusters for specific products (for example bananas in Theni, grapes in Nashik, mangoes in Lucknow), with State nodal agencies and State action plans."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "Pre-harvest and post-harvest logistics, sea protocols, and a monitoring framework chaired by the Commerce Secretary."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Policy instruments used on the trade side are the **minimum export price**, export duty, prohibition, import duty and stock limits. They are notified by the Directorate General of Foreign Trade under the Foreign Trade (Development and Regulation) Act, 1992. Wheat exports were prohibited in **May 2022**; non-basmati white rice exports were prohibited in **July 2023** and reopened in **September 2024**."
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Export promotion bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Set up",
+            "Headquarters",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "APEDA",
+              "1986 (Act of 1985)",
+              "New Delhi",
+              "Scheduled products: fruit, vegetables, meat, dairy, cereals including rice, organic certification (NPOP)"
+            ],
+            [
+              "MPEDA",
+              "1972",
+              "Kochi",
+              "Marine products"
+            ],
+            [
+              "Tea Board",
+              "1954",
+              "Kolkata",
+              "Tea"
+            ],
+            [
+              "Coffee Board",
+              "1942",
+              "Bengaluru",
+              "Coffee"
+            ],
+            [
+              "Spices Board",
+              "1987",
+              "Kochi",
+              "52 scheduled spices"
+            ],
+            [
+              "Tobacco Board",
+              "1976",
+              "Guntur",
+              "Flue-cured Virginia tobacco"
+            ],
+            [
+              "National Turmeric Board",
+              "2025",
+              "Nizamabad",
+              "Turmeric"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wto",
+      "title": "WTO Agreement on Agriculture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Agreement (in force 1995) has three pillars: **market access**, **domestic support** and **export competition**. Domestic support is sorted into boxes."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Amber Box",
+              "definition": "Trade-distorting support such as price support and input subsidies, measured as the Aggregate Measurement of Support. Developing countries without AMS commitments must stay within de minimis: **10%** of value of production."
+            },
+            {
+              "term": "Blue Box",
+              "definition": "Direct payments under production-limiting programmes; no ceiling."
+            },
+            {
+              "term": "Green Box",
+              "definition": "Minimally distorting support; no ceiling."
+            },
+            {
+              "term": "Development Box",
+              "definition": "Article 6.2: investment and input subsidies for low-income, resource-poor farmers in developing countries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Market price support is measured against a fixed **1986-88 external reference price**, which inflates India's calculated support. The Nairobi (2015) decision requires export subsidies to be eliminated."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year India's rice output is valued at US$44 billion and product-specific support to rice, as calculated under WTO rules, is US$5 billion. Is the de minimis limit breached?",
+          "steps": [
+            "De minimis ceiling = 10% of value of production = US$4.4 billion.",
+            "Support given = US$5 billion, which is 5 / 44 = 11.4% of value of production.",
+            "Support exceeds the ceiling by US$0.6 billion."
+          ],
+          "answer": "Yes; the limit is breached, and India must invoke the Bali peace clause, as it has done for rice since marketing year 2018-19."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "De minimis",
+            "definition": "Permitted trade-distorting support up to 10% of value of production for developing members."
+          },
+          "b": {
+            "term": "Peace clause",
+            "definition": "Interim immunity from dispute when stockholding for food security pushes support beyond the limit."
+          },
+          "difference": "De minimis is the limit; the peace clause protects a breach of it.",
+          "test": "If the question mentions notification to WTO after breaching the limit, it is the peace clause.",
+          "common_error": "Saying the peace clause raises the limit above 10%."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Target of Agriculture Export Policy, 2018: US$60 billion by 2022 and US$100 billion later (distractor: US$50 billion)."
+            },
+            {
+              "angle": "Headquarters match: APEDA New Delhi, MPEDA Kochi, Tobacco Board Guntur, Coffee Board Bengaluru."
+            },
+            {
+              "angle": "De minimis for developing countries: 10% (distractors: 5%, 8.5%, 15%)."
+            },
+            {
+              "angle": "Ministerial conference that gave the peace clause: Bali, 2013 (distractors: Doha 2001, Nairobi 2015, Buenos Aires 2017)."
+            },
+            {
+              "angle": "India's largest agricultural export item by value: rice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

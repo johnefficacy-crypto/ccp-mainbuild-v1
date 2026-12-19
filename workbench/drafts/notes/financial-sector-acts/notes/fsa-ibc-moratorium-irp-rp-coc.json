@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ibc-moratorium-irp-rp-coc",
+  "title": "IBC: moratorium, IRP and RP, and how the CoC decides",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insolvency and Bankruptcy Code, 2016",
+    "topic_id": "65c6b768-c582-43f3-8d70-70bd7271868c",
+    "microtopic_id": "046c263c-6f86-4f80-ad6c-ddb6ca7cad16",
+    "microtopic_name": "IBC — moratorium, IRP/RP and CoC decision-making"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insolvency and Bankruptcy Code, 2016, Sections 13 to 28",
+    "IBBI (Insolvency Resolution Process for Corporate Persons) Regulations, 2016",
+    "P. Mohanraj v. Shah Brothers Ispat (Supreme Court, 2021)"
+  ],
+  "one_line": "On admission the NCLT declares a moratorium under Section 14 and appoints an IRP; the committee of financial creditors decides routine matters by 51% and key matters by 66%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s14",
+      "prompt": "What does the Section 14 moratorium prohibit?",
+      "answer": "Suits and proceedings against the debtor, transfer of its assets, enforcement of security (including under SARFAESI) and recovery of property by owners or lessors.",
+      "section_key": "moratorium"
+    },
+    {
+      "key": "guarantor",
+      "prompt": "Does the moratorium protect a guarantor of the corporate debtor?",
+      "answer": "No. Section 14(3)(b) excludes a surety in a contract of guarantee to the corporate debtor.",
+      "section_key": "moratorium"
+    },
+    {
+      "key": "irp",
+      "prompt": "When is the IRP appointed and what happens to the board?",
+      "answer": "On the insolvency commencement date; management vests in the IRP and the board's powers are suspended (Sections 16, 17).",
+      "section_key": "irp-rp"
+    },
+    {
+      "key": "coc",
+      "prompt": "Who sits on the committee of creditors?",
+      "answer": "All financial creditors; related-party financial creditors have no right to participate or vote (Section 21).",
+      "section_key": "coc"
+    },
+    {
+      "key": "routine",
+      "prompt": "What vote decides routine CoC matters?",
+      "answer": "Not less than 51% of the voting share (Section 21(8)).",
+      "section_key": "coc"
+    },
+    {
+      "key": "key-vote",
+      "prompt": "Which decisions need 66%?",
+      "answer": "Appointing or replacing the RP, Section 28 actions, extending CIRP, approving a plan and deciding to liquidate.",
+      "section_key": "coc"
+    },
+    {
+      "key": "first-meeting",
+      "prompt": "When must the first CoC meeting be held?",
+      "answer": "Within seven days of the committee being constituted (Section 22).",
+      "section_key": "irp-rp"
+    }
+  ],
+  "sections": [
+    {
+      "key": "moratorium",
+      "title": "Moratorium (Sections 13 and 14)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When the NCLT admits an application it must, under **Section 13**, declare a **moratorium**, order a public announcement and appoint an **interim resolution professional (IRP)**. The moratorium gives the debtor a calm period in which to be kept running as a going concern."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section 14",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "(1)(a)",
+              "No suits or proceedings may be started or continued against the corporate debtor, including execution of decrees"
+            ],
+            [
+              "(1)(b)",
+              "The debtor cannot transfer, encumber or dispose of its assets"
+            ],
+            [
+              "(1)(c)",
+              "No action to enforce security, including under the **SARFAESI Act**"
+            ],
+            [
+              "(1)(d)",
+              "An owner or lessor cannot recover property in the debtor's possession"
+            ],
+            [
+              "Explanation (2020)",
+              "Government licences, permits and concessions cannot be terminated for insolvency if current dues are paid"
+            ],
+            [
+              "(2), (2A)",
+              "Supply of **essential** goods and services, and supplies the IRP or RP treats as **critical**, cannot be cut off if current dues are paid"
+            ],
+            [
+              "(3)",
+              "Does **not** apply to transactions notified by the Central Government, or to a **surety** for the corporate debtor"
+            ],
+            [
+              "(4)",
+              "Lasts from the order until CIRP ends: plan approval under Section 31 or a liquidation order under Section 33"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In **P. Mohanraj v. Shah Brothers Ispat (2021)** the Supreme Court held that cheque-dishonour cases under Section 138 of the NI Act against the company are stayed by the moratorium, but continue against its directors. Guarantors can be pursued (**SBI v. V. Ramakrishnan, 2018**)."
+        }
+      ]
+    },
+    {
+      "key": "irp-rp",
+      "title": "IRP and resolution professional",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appointment",
+              "text": "The IRP is appointed on the **insolvency commencement date** (Section 16) and stays until the resolution professional (RP) is appointed under Section 22."
+            },
+            {
+              "label": "Control",
+              "text": "Management of the debtor **vests in the IRP**; the powers of the board or partners are **suspended**; officers report to the IRP (Section 17)."
+            },
+            {
+              "label": "Duties",
+              "text": "Collect information, receive and collate claims after the public announcement, take control of assets, and **constitute the CoC** (Section 18). The IRP runs the debtor as a going concern and may raise interim finance (Section 20)."
+            },
+            {
+              "label": "First meeting",
+              "text": "Held within **seven days** of the CoC being constituted. By **66%** the CoC confirms the IRP as RP or replaces the IRP (Section 22)."
+            },
+            {
+              "label": "RP",
+              "text": "Conducts the whole CIRP (Section 23): prepares the information memorandum, invites resolution applicants, and presents plans to the CoC (Section 25). The CoC can replace the RP by 66% (Section 27)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IRP",
+            "definition": "Appointed by the NCLT on admission; collates claims and forms the committee of creditors."
+          },
+          "b": {
+            "term": "Resolution professional",
+            "definition": "Confirmed or chosen by the committee at its first meeting; runs the process and presents plans."
+          },
+          "difference": "The NCLT picks the IRP; the creditors pick the RP.",
+          "test": "Is the committee of creditors already formed and voting? Then it is the RP.",
+          "common_error": "Saying the board of directors continues to manage the company during CIRP."
+        }
+      ]
+    },
+    {
+      "key": "coc",
+      "title": "Committee of creditors (Sections 21, 24, 28)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Members",
+              "text": "All **financial creditors**. A related-party financial creditor cannot be represented, participate or vote, unless it is a regulated lender related only through conversion of debt into equity."
+            },
+            {
+              "label": "No financial creditors",
+              "text": "The committee is formed of the **18 largest operational creditors** by value, with one representative each of workmen and employees."
+            },
+            {
+              "label": "Operational creditors",
+              "text": "Those with at least **10%** of the debt receive notice and may attend, without a vote (Section 24)."
+            },
+            {
+              "label": "Classes",
+              "text": "Home buyers and debenture holders vote through an **authorised representative**, who votes as more than 50% of those voting decide (Section 25A(3A))."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Decision",
+            "Voting share needed"
+          ],
+          "rows": [
+            [
+              "Routine decisions (Section 21(8))",
+              "**51%**"
+            ],
+            [
+              "Appoint or replace the RP (Sections 22, 27)",
+              "**66%**"
+            ],
+            [
+              "Section 28 actions: interim finance above the set limit, new security, change in capital structure or management, related-party transactions",
+              "**66%**"
+            ],
+            [
+              "Extend CIRP beyond 180 days (Section 12)",
+              "**66%**"
+            ],
+            [
+              "Approve a resolution plan (Section 30(4)) or decide to liquidate (Section 33(2))",
+              "**66%**"
+            ],
+            [
+              "Withdraw the admitted application (Section 12A)",
+              "**90%**"
+            ]
+          ],
+          "caption": "Thresholds since the 2018 amendment; most were 75% before June 2018."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "coc-thresholds",
+              "claim": "CoC voting thresholds",
+              "value": "51% routine; 66% key decisions; 90% withdrawal",
+              "as_of": "2018-06-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A CoC has four lenders with voting shares A 40%, B 25%, C 20% and D 15%. A and B support (i) raising interim finance above the limit the CoC set and (ii) appointing a valuer as a routine matter. C and D vote against. Do the resolutions pass?",
+          "steps": [
+            "Votes in favour: 40% + 25% = 65%.",
+            "Interim finance above the limit is a Section 28 action: it needs 66%. 65% falls short.",
+            "A routine matter needs 51%. 65% is enough."
+          ],
+          "answer": "(i) fails; (ii) passes."
+        }
+      ]
+    },
+    {
+      "key": "links",
+      "title": "Related notes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Who may file and the ₹1 crore threshold are in the FSA note on CIRP initiation. Time limits, plan contents and Section 29A are in the note on CIRP timelines. The moratorium's bar on SARFAESI action is the reason a Section 13(4) possession stops once CIRP is admitted; see the SARFAESI notes."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section 14 moratorium does not cover: a surety or guarantor of the corporate debtor."
+            },
+            {
+              "angle": "Vote for routine CoC decisions: 51% (distractors: 66%, 75%)."
+            },
+            {
+              "angle": "First CoC meeting: within seven days of constitution (distractors: 14, 30 days)."
+            },
+            {
+              "angle": "During CIRP the board's powers are: suspended and exercised by the IRP."
+            },
+            {
+              "angle": "CoC with no financial creditors: 18 largest operational creditors plus one workmen and one employee representative."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

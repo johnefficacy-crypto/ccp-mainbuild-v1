@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-chemical-properties-salinity",
+  "title": "Soil chemical properties and salinity: pH, CEC, saline and sodic soils",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "35289561-8879-4e6b-b604-82034480f67b",
+    "microtopic_name": "Soil chemical properties and salinity"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "USDA Salinity Laboratory, Handbook 60: Diagnosis and Improvement of Saline and Alkali Soils (Richards, 1954)",
+    "ICAR-Central Soil Salinity Research Institute, Karnal: salt-affected soils of India (state-wise extent)",
+    "ICAR, Handbook of Agriculture (soil chemical properties, acid soils)"
+  ],
+  "one_line": "Saline soils have ECe above 4 dS/m, sodic soils ESP above 15 and pH above 8.5; India has 6.73 million hectares of salt-affected land, reclaimed by leaching (saline) or gypsum (sodic).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "saline",
+      "prompt": "What are the limits for a saline soil?",
+      "answer": "ECe above 4 dS/m, ESP below 15 and pH below 8.5. Also called white alkali or solonchak.",
+      "section_key": "classes"
+    },
+    {
+      "key": "sodic",
+      "prompt": "What are the limits for a sodic (alkali) soil?",
+      "answer": "ECe below 4 dS/m, ESP above 15 and pH above 8.5. Also called black alkali or solonetz.",
+      "section_key": "classes"
+    },
+    {
+      "key": "area",
+      "prompt": "How much salt-affected land does India have, and how is it split?",
+      "answer": "6.73 million hectares: about 3.77 million sodic and 2.96 million saline.",
+      "section_key": "india"
+    },
+    {
+      "key": "state",
+      "prompt": "Which state has the largest salt-affected area?",
+      "answer": "Gujarat, about 2.22 million hectares, followed by Uttar Pradesh, about 1.37 million hectares.",
+      "section_key": "india"
+    },
+    {
+      "key": "gypsum",
+      "prompt": "Which amendment reclaims sodic soils, and which reclaims acid soils?",
+      "answer": "Gypsum (calcium sulphate) for sodic soils; lime (calcium carbonate) for acid soils.",
+      "section_key": "reclaim"
+    },
+    {
+      "key": "sar",
+      "prompt": "What is the formula for the sodium adsorption ratio?",
+      "answer": "SAR = Na divided by the square root of (Ca + Mg)/2, with concentrations in milliequivalents per litre.",
+      "section_key": "classes"
+    },
+    {
+      "key": "cssri",
+      "prompt": "Which ICAR institute works on salt-affected soils?",
+      "answer": "ICAR-Central Soil Salinity Research Institute (CSSRI), Karnal, Haryana, set up in 1969.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why chemistry matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Soil reaction, exchange capacity and salt content decide which nutrients a crop can take up and which crops can be grown at all. Salt-affected and acid soils are the two large chemical constraints in India, and both are reclaimable. Physical properties are in the note on soil physical properties and soil moisture; nutrient testing is in the note on soil health management and testing."
+        }
+      ]
+    },
+    {
+      "key": "properties",
+      "title": "pH, exchange capacity and organic matter",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Soil pH",
+              "definition": "Negative logarithm of hydrogen ion activity. Most nutrients are best available between **6.5 and 7.5**. Below 5.5, aluminium and manganese become toxic and phosphorus is fixed by iron and aluminium; above 8.5, phosphorus, iron and zinc become unavailable."
+            },
+            {
+              "term": "Cation exchange capacity (CEC)",
+              "definition": "Total exchangeable cations a soil can hold, in cmol(+)/kg. Rises with clay and humus: kaolinite low, montmorillonite high, humus highest."
+            },
+            {
+              "term": "Base saturation",
+              "definition": "Share of the CEC occupied by basic cations (calcium, magnesium, potassium, sodium). High in neutral and alkaline soils, low in acid soils."
+            },
+            {
+              "term": "Electrical conductivity (EC)",
+              "definition": "Measure of soluble salts. **ECe** is the EC of the saturation extract, in dS/m at 25°C."
+            },
+            {
+              "term": "Exchangeable sodium percentage (ESP)",
+              "definition": "Exchangeable sodium as a percentage of CEC."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Acid soils** (pH below 6.5) form under high rainfall that leaches bases; they occur in the north-east, the eastern plateau (Jharkhand, Odisha, West Bengal), Kerala and the Western Ghats, and the Himalayan belt. They are corrected by **liming**."
+        }
+      ]
+    },
+    {
+      "key": "classes",
+      "title": "Saline, saline-sodic and sodic soils",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "ECe (dS/m)",
+            "ESP",
+            "pH",
+            "Other names",
+            "Appearance"
+          ],
+          "rows": [
+            [
+              "Saline",
+              "Above 4",
+              "Below 15",
+              "Below 8.5",
+              "White alkali, solonchak",
+              "White salt crust; good structure (flocculated)"
+            ],
+            [
+              "Saline-sodic",
+              "Above 4",
+              "Above 15",
+              "Usually below 8.5",
+              "",
+              "Salts and sodium both high"
+            ],
+            [
+              "Sodic (alkali)",
+              "Below 4",
+              "Above 15",
+              "Above 8.5",
+              "Black alkali, solonetz",
+              "Dispersed clay, dark surface stain, poor permeability"
+            ]
+          ],
+          "caption": "USDA Salinity Laboratory classification (Richards, 1954)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Local names for salt-affected land are **reh**, **usar**, **kallar**, **thur** and **chopan**. Saline soils hold chlorides and sulphates of sodium, calcium and magnesium; sodic soils hold sodium carbonate and bicarbonate. Irrigation water is rated by salinity (C1 to C4) and by **SAR** (S1 to S4); SAR = Na / √((Ca + Mg)/2)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A soil has CEC 20 cmol(+)/kg, exchangeable sodium 5 cmol(+)/kg, ECe 2.5 dS/m and pH 9.2. Classify it and name the reclamation.",
+          "steps": [
+            "ESP = exchangeable Na / CEC × 100 = 5 / 20 × 100 = 25.",
+            "ECe is 2.5 dS/m, below 4, so the soil is not saline.",
+            "ESP 25 is above 15 and pH 9.2 is above 8.5: sodic (alkali) soil.",
+            "Sodium on the exchange complex must be replaced by calcium: apply gypsum on the basis of the gypsum requirement, then pond water to leach the displaced sodium."
+          ],
+          "answer": "Sodic soil (ESP 25): reclaim with gypsum followed by leaching; grow rice first."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Extent in India",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "ICAR-CSSRI, Karnal, with the National Remote Sensing Centre and NBSS&LUP, maps **6.73 million hectares** of salt-affected soil. Sodic soils dominate the Indo-Gangetic plain (Uttar Pradesh, Haryana, Punjab); saline soils dominate the coast and arid west (Gujarat, West Bengal, Rajasthan)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "salt-area",
+              "claim": "Salt-affected soils in India",
+              "value": "6.73 million ha: sodic about 3.77 million ha, saline about 2.96 million ha",
+              "as_of": "2010-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-CSSRI, Karnal"
+            },
+            {
+              "key": "salt-states",
+              "claim": "Leading states by salt-affected area",
+              "value": "Gujarat 2.22 million ha; Uttar Pradesh 1.37; Maharashtra 0.61; West Bengal 0.44; Rajasthan 0.37",
+              "as_of": "2010-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-CSSRI, Karnal"
+            },
+            {
+              "key": "acid-area",
+              "claim": "Acid soils in India",
+              "value": "About 49 million ha of arable land with pH below 6.5, of which about 25 million ha below pH 5.5",
+              "as_of": "2010-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reclaim",
+      "title": "Reclamation and management",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Saline soils",
+              "text": "**Leaching** with good-quality water and **drainage** (surface or sub-surface) to carry salts below the root zone; scraping and flushing of surface crust. No chemical amendment is needed."
+            },
+            {
+              "label": "Sodic soils",
+              "text": "**Gypsum** (CaSO4·2H2O) is the standard amendment; **pyrites** and sulphur are alternatives where the soil has free lime. Follow with ponding, then a **rice–wheat** rotation; rice tolerates sodicity and standing water aids leaching."
+            },
+            {
+              "label": "Acid soils",
+              "text": "**Lime** (calcium carbonate), dolomite or basic slag, applied on the lime requirement; furrow application of small doses is economical."
+            },
+            {
+              "label": "Tolerant crops",
+              "text": "Salinity: barley, cotton, sugar beet, date palm (tolerant); pulses are sensitive. CSSRI has released salt-tolerant CSR rice and KRL wheat varieties."
+            },
+            {
+              "label": "Finance",
+              "text": "Reclamation of salt-affected and waterlogged land is a land-development activity eligible for bank term loans with NABARD refinance, and states take up sub-surface drainage and reclamation projects with public funds."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Saline soil",
+            "definition": "Excess neutral soluble salts; ECe above 4 dS/m, ESP below 15, pH below 8.5; structure stays good."
+          },
+          "b": {
+            "term": "Sodic soil",
+            "definition": "Excess exchangeable sodium; ESP above 15, pH above 8.5, ECe below 4; clay disperses."
+          },
+          "difference": "Saline is a salt problem cured by leaching; sodic is a sodium problem needing gypsum.",
+          "test": "Look at pH and ESP: pH above 8.5 with ESP above 15 is sodic, whatever the crust colour.",
+          "common_error": "Prescribing gypsum for a saline soil, or calling white alkali a sodic soil."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "ECe above 4 dS/m, ESP below 15, pH below 8.5: saline soil (distractors: sodic, saline-sodic)."
+            },
+            {
+              "angle": "Amendment for alkali soil: gypsum (distractors: lime, dolomite, rock phosphate)."
+            },
+            {
+              "angle": "Salt-affected area of India: 6.73 million ha; largest state Gujarat (distractor: Rajasthan, Uttar Pradesh)."
+            },
+            {
+              "angle": "Black alkali refers to sodic soil; white alkali to saline soil."
+            },
+            {
+              "angle": "CSSRI is at Karnal (distractors: Jodhpur, Nagpur, Dehradun)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

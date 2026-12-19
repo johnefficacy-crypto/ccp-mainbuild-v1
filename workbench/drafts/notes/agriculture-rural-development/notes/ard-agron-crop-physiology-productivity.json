@@ -1,0 +1,334 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-crop-physiology-productivity",
+  "title": "Crop physiology: C3 and C4 pathways, growth indices and harvest index",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "77c5282e-d8c6-4881-88fb-965c0efc5891",
+    "microtopic_name": "Crop physiology and productivity"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reddy, T. Y. and Reddi, G. H. S., Principles of Agronomy (growth analysis and photosynthesis chapters)",
+    "ICAR Handbook of Agriculture, crop physiology section",
+    "Donald, C. M. (1962) on harvest index; Watson, D. J. (1947) on leaf area index"
+  ],
+  "one_line": "Yield is dry matter produced multiplied by the share partitioned to the economic part: C4 crops fix carbon more efficiently, leaf area index drives growth, and harvest index measures partitioning.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "c4-crops",
+      "prompt": "Name the main C4 field crops.",
+      "answer": "Maize, sorghum, sugarcane, pearl millet and the other millets. Rice, wheat, pulses, oilseeds, cotton and potato are C3.",
+      "section_key": "pathways"
+    },
+    {
+      "key": "first-product",
+      "prompt": "What is the first stable product of C3 and of C4 photosynthesis?",
+      "answer": "C3: 3-phosphoglyceric acid (3 carbons), enzyme RuBisCO. C4: oxaloacetic acid (4 carbons), enzyme PEP carboxylase.",
+      "section_key": "pathways"
+    },
+    {
+      "key": "lai",
+      "prompt": "Define leaf area index and name who proposed it.",
+      "answer": "Leaf area per unit ground area (no unit); Watson, 1947.",
+      "section_key": "indices"
+    },
+    {
+      "key": "hi",
+      "prompt": "Define harvest index and name who proposed it.",
+      "answer": "Economic yield divided by biological yield, times 100; Donald, 1962.",
+      "section_key": "indices"
+    },
+    {
+      "key": "photoperiod",
+      "prompt": "Give two short-day and two long-day field crops.",
+      "answer": "Short-day: rice, soybean. Long-day: wheat, barley.",
+      "section_key": "environment"
+    },
+    {
+      "key": "stress-hormone",
+      "prompt": "Which hormone is called the stress hormone, and which is gaseous?",
+      "answer": "Abscisic acid closes stomata under water stress; ethylene is the gaseous hormone that ripens fruit.",
+      "section_key": "hormones"
+    },
+    {
+      "key": "liebig",
+      "prompt": "State Liebig's law of the minimum.",
+      "answer": "Growth is limited by the essential factor present in the least amount relative to need (1840).",
+      "section_key": "environment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Yield as a physiological product",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Crop physiology explains why one field out-yields another under the same inputs. **Biological yield** is total dry matter; **economic yield** is the part harvested for use (grain, lint, cane, tuber). Economic yield = biological yield x harvest index. Dry matter in turn depends on how much sunlight the canopy intercepts (leaf area), how efficiently it is converted (photosynthetic pathway) and for how long (crop duration). The Green Revolution dwarf wheats and rices raised yield mainly by lifting **harvest index**, not total biomass."
+        }
+      ]
+    },
+    {
+      "key": "pathways",
+      "title": "Photosynthetic pathways",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "C3 (Calvin cycle)",
+            "C4 (Hatch-Slack)",
+            "CAM"
+          ],
+          "rows": [
+            [
+              "First stable product",
+              "3-PGA (3-carbon)",
+              "Oxaloacetic acid (4-carbon)",
+              "Oxaloacetic acid, at night"
+            ],
+            [
+              "Carboxylating enzyme",
+              "RuBisCO",
+              "PEP carboxylase, then RuBisCO",
+              "PEP carboxylase, then RuBisCO"
+            ],
+            [
+              "Leaf anatomy",
+              "No bundle-sheath chloroplasts",
+              "Kranz anatomy",
+              "Succulent"
+            ],
+            [
+              "Photorespiration",
+              "High",
+              "Negligible",
+              "Low"
+            ],
+            [
+              "Optimum temperature",
+              "20 to 25 degrees C",
+              "30 to 40 degrees C",
+              "Hot, dry"
+            ],
+            [
+              "Water-use efficiency",
+              "Lower",
+              "Higher",
+              "Highest"
+            ],
+            [
+              "Crops",
+              "Rice, wheat, pulses, oilseeds, cotton, potato",
+              "Maize, sorghum, sugarcane, pearl millet, millets",
+              "Pineapple, sisal, agave"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Photorespiration** is the light-dependent release of carbon dioxide when RuBisCO binds oxygen instead; it wastes fixed carbon in C3 plants under heat. C4 plants concentrate carbon dioxide in bundle-sheath cells and avoid it, which is why millets and maize suit hot, dry tracts. The economic point: C4 crops give more dry matter per unit of water, the basis of the case for millets in rainfed areas."
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "Growth analysis indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Meaning",
+            "Unit",
+            "Proposed by"
+          ],
+          "rows": [
+            [
+              "Leaf area index (LAI)",
+              "Leaf area / ground area",
+              "None",
+              "Watson"
+            ],
+            [
+              "Crop growth rate (CGR)",
+              "Dry matter gain per unit ground area per unit time",
+              "g per square metre per day",
+              "Watson"
+            ],
+            [
+              "Relative growth rate (RGR)",
+              "Dry matter gain per unit existing dry matter per unit time",
+              "g per g per day",
+              "Blackman"
+            ],
+            [
+              "Net assimilation rate (NAR)",
+              "Dry matter gain per unit leaf area per unit time",
+              "g per square metre leaf per day",
+              "Gregory"
+            ],
+            [
+              "Leaf area duration (LAD)",
+              "LAI integrated over time",
+              "Days",
+              "Power and others"
+            ],
+            [
+              "Harvest index (HI)",
+              "Economic yield / biological yield x 100",
+              "Per cent",
+              "Donald"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "CGR = NAR x LAI. Growth rises with LAI until lower leaves are shaded; the LAI giving maximum CGR is the **optimum LAI**, about 4 to 6 for cereals with erect leaves. Typical harvest index: about **0.45 to 0.50** for modern rice and wheat, lower for tall traditional varieties and for pulses."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A wheat plot gives 5.0 t/ha grain and 6.5 t/ha straw. Dry matter was 320 g per square metre on day 60 and 500 g per square metre on day 75. Find harvest index and crop growth rate.",
+          "steps": [
+            "Biological yield = grain + straw = 5.0 + 6.5 = 11.5 t/ha.",
+            "Harvest index = 5.0 / 11.5 x 100 = 43.5%.",
+            "CGR = (500 - 320) / (75 - 60) = 180 / 15 = 12 g per square metre per day."
+          ],
+          "answer": "Harvest index 43.5%; CGR 12 g per square metre per day."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Crop growth rate",
+            "definition": "Dry matter added per unit ground area per day; a property of the whole crop stand."
+          },
+          "b": {
+            "term": "Net assimilation rate",
+            "definition": "Dry matter added per unit leaf area per day; a measure of leaf efficiency."
+          },
+          "difference": "CGR is per unit land; NAR is per unit leaf.",
+          "test": "Check the denominator: ground area means CGR, leaf area means NAR.",
+          "common_error": "Assuming higher LAI always raises yield; beyond the optimum, shading lowers NAR."
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "title": "Light, temperature and limiting factors",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Photoperiodism",
+              "text": "Flowering response to day length (Garner and Allard, 1920). **Short-day plants**: rice, soybean, sorghum, tobacco. **Long-day plants**: wheat, barley, oats, sugar beet. **Day-neutral**: sunflower, tomato, cotton. Photo-insensitive varieties allowed rice to be grown in any season."
+            },
+            {
+              "label": "Vernalisation",
+              "text": "Cold treatment that hastens flowering, as in winter wheat."
+            },
+            {
+              "label": "Thermal time",
+              "text": "Growing degree days = sum of (mean daily temperature minus base temperature); used to predict crop stages."
+            },
+            {
+              "label": "Liebig's law of the minimum (1840)",
+              "text": "Yield is set by the scarcest essential factor."
+            },
+            {
+              "label": "Blackman's law of limiting factors (1905)",
+              "text": "A process governed by several factors proceeds at the pace of the slowest."
+            },
+            {
+              "label": "Mitscherlich's law",
+              "text": "Each added unit of a limiting factor gives a smaller yield increase: diminishing returns."
+            },
+            {
+              "label": "Source and sink",
+              "text": "Leaves are the source of assimilates; grains, tubers and bolls are sinks. Yield is limited by whichever is smaller."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hormones",
+      "title": "Plant growth regulators",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Hormone",
+            "Main actions",
+            "Farm use"
+          ],
+          "rows": [
+            [
+              "Auxins (IAA, IBA, NAA, 2,4-D)",
+              "Cell elongation, apical dominance, rooting",
+              "Rooting of cuttings; 2,4-D as herbicide; preventing fruit drop"
+            ],
+            [
+              "Gibberellins (GA3)",
+              "Stem elongation, breaks dormancy, bolting",
+              "Berry size in seedless grapes; cane elongation; hybrid rice seed production"
+            ],
+            [
+              "Cytokinins",
+              "Cell division, delays senescence",
+              "Tissue culture; shelf life of leafy vegetables"
+            ],
+            [
+              "Ethylene (ethephon)",
+              "Fruit ripening, abscission; gaseous",
+              "Ripening banana and mango; latex flow in rubber"
+            ],
+            [
+              "Abscisic acid",
+              "Stomatal closure, dormancy",
+              "Stress hormone; antitranspirant action"
+            ],
+            [
+              "Growth retardants (cycocel, paclobutrazol)",
+              "Shorten internodes",
+              "Lodging control in wheat; flowering in mango"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Which is a C4 crop: maize, sorghum, sugarcane, pearl millet (distractors: rice, wheat, soybean)."
+            },
+            {
+              "angle": "Harvest index formula and its author: economic / biological yield x 100; Donald (distractors: Watson, Gregory)."
+            },
+            {
+              "angle": "Kranz anatomy and absence of photorespiration are features of C4 plants."
+            },
+            {
+              "angle": "Short-day versus long-day: rice and soybean short-day; wheat and barley long-day."
+            },
+            {
+              "angle": "Hormone matching: ethylene ripening; ABA stomatal closure; cytokinin delays senescence; gibberellin breaks dormancy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-sheep-goat-breeds",
+  "title": "Sheep and goat breeds: home tracts, products and exotic breeds",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "cc9c9016-9240-4d13-956b-830ee380b547",
+    "microtopic_name": "Sheep and goat breeds"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Animal Husbandry (sheep and goat chapters)",
+    "ICAR-Central Sheep and Wool Research Institute, Avikanagar and ICAR-Central Institute for Research on Goats, Makhdoom: breed profiles",
+    "20th Livestock Census 2019; Basic Animal Husbandry Statistics 2025",
+    "Department of Animal Husbandry and Dairying: National Livestock Mission operational guidelines"
+  ],
+  "one_line": "Jamunapari, Beetal, Barbari and Black Bengal are the key goat breeds; Chokla, Nali, Marwari, Nellore and Deccani the key sheep breeds; Rajasthan gives 47.85% of India's 34.57 million kg of wool.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "jamunapari",
+      "prompt": "Which is the tallest Indian goat breed, and where is it from?",
+      "answer": "Jamunapari, from Etawah district, Uttar Pradesh; a dual-purpose (milk and meat) breed with a convex 'Roman' nose and long drooping ears.",
+      "section_key": "goats"
+    },
+    {
+      "key": "black-bengal",
+      "prompt": "What is the Black Bengal goat known for?",
+      "answer": "High prolificacy (twins and triplets), excellent chevon and fine skin; found in West Bengal, Bihar, Jharkhand and Odisha.",
+      "section_key": "goats"
+    },
+    {
+      "key": "pashmina",
+      "prompt": "Which animals give pashmina and mohair?",
+      "answer": "Pashmina comes from Changthangi (and Chegu) goats of Ladakh and Himachal Pradesh; mohair comes from the Angora goat.",
+      "section_key": "goats"
+    },
+    {
+      "key": "chokla",
+      "prompt": "Which Indian sheep breed gives the finest carpet wool?",
+      "answer": "Chokla of Rajasthan (Churu, Sikar, Jhunjhunu), often called the Merino of Rajasthan.",
+      "section_key": "sheep"
+    },
+    {
+      "key": "merino",
+      "prompt": "Which exotic sheep breed gives the finest wool, and where did it originate?",
+      "answer": "Merino, from Spain; Rambouillet is the French Merino.",
+      "section_key": "exotic"
+    },
+    {
+      "key": "wool",
+      "prompt": "How much wool did India produce in 2024-25, and which state led?",
+      "answer": "34.57 million kg; Rajasthan led with 47.85%, followed by Jammu and Kashmir with 22.88%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "institutes",
+      "prompt": "Where are the national sheep and goat research institutes?",
+      "answer": "ICAR-CSWRI at Avikanagar (Tonk, Rajasthan); ICAR-CIRG at Makhdoom (Mathura, Uttar Pradesh).",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Small ruminants in the rural economy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sheep and goats are kept mostly by landless, marginal and pastoral households. They need little capital, breed fast, live on grazing and browse, and can be sold at any time, which is why the goat is called the **poor man's cow**. Goats give meat (**chevon**), milk, skin and fibre; sheep give **mutton**, wool, skin and manure. Questions match a breed with its home tract and its product. Gestation (about 150 days) and terms such as wether and kidding are in the notes on reproduction and terminology."
+        }
+      ]
+    },
+    {
+      "key": "goats",
+      "title": "Goat breeds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Breed",
+            "Home tract",
+            "Use and point to remember"
+          ],
+          "rows": [
+            [
+              "Jamunapari",
+              "Etawah, Uttar Pradesh",
+              "Milk and meat; tallest breed; Roman nose"
+            ],
+            [
+              "Beetal",
+              "Punjab (Gurdaspur, Amritsar)",
+              "Milk and meat; similar to but smaller than Jamunapari"
+            ],
+            [
+              "Barbari",
+              "Agra, Mathura, Etawah; Bharatpur",
+              "Small, short erect ears; suited to stall feeding in towns"
+            ],
+            [
+              "Sirohi",
+              "Sirohi and Ajmer, Rajasthan",
+              "Meat; hardy in arid conditions"
+            ],
+            [
+              "Jakhrana",
+              "Alwar, Rajasthan",
+              "Milk"
+            ],
+            [
+              "Black Bengal",
+              "West Bengal, Bihar, Jharkhand, Odisha",
+              "Meat and skin; most prolific"
+            ],
+            [
+              "Osmanabadi",
+              "Maharashtra",
+              "Meat"
+            ],
+            [
+              "Malabari (Tellicherry)",
+              "North Kerala",
+              "Milk and meat"
+            ],
+            [
+              "Surti",
+              "Surat and Vadodara, Gujarat",
+              "Milk"
+            ],
+            [
+              "Changthangi; Chegu",
+              "Ladakh; Himachal Pradesh",
+              "Pashmina fibre"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pashmina",
+            "definition": "Fine undercoat fibre of Changthangi and Chegu goats of the cold desert; used for the costliest shawls."
+          },
+          "b": {
+            "term": "Mohair",
+            "definition": "Long lustrous fibre of the Angora goat, a breed of Turkish origin."
+          },
+          "difference": "Pashmina is the winter down of Himalayan goats; mohair is the fleece of the Angora goat.",
+          "test": "'Ladakh' or 'cashmere' means pashmina; 'Angora goat' means mohair. Angora wool is from the Angora rabbit.",
+          "common_error": "Saying pashmina comes from a sheep, or that mohair comes from the Angora rabbit."
+        }
+      ]
+    },
+    {
+      "key": "sheep",
+      "title": "Sheep breeds by region",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Region",
+            "Breeds",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Northern temperate",
+              "Gaddi, Rampur Bushair, Gurez, Karnah, Bhakarwal, Changthangi",
+              "Finer apparel and carpet wool; migratory flocks"
+            ],
+            [
+              "North-western arid",
+              "Chokla, Nali, Marwari, Magra, Jaisalmeri, Pugal, Malpura, Sonadi, Patanwadi, Muzaffarnagri",
+              "Carpet wool belt; Chokla finest, Magra lustrous, Marwari most numerous"
+            ],
+            [
+              "Southern peninsular",
+              "Deccani, Nellore, Bellary, Hassan, Mandya, Mecheri, Madras Red, Nilgiri",
+              "Mostly hairy mutton breeds; Nellore tallest; Mandya best meat conformation; Nilgiri gives fine wool"
+            ],
+            [
+              "Eastern",
+              "Chottanagpuri, Ganjam, Balangir, Garole, Tibetan",
+              "Garole of the Sundarbans is highly prolific (source of the FecB twinning gene)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Most Indian wool is coarse **carpet grade**; fine apparel wool is a small share and is largely imported. Sheep are shorn twice a year, around March to April and September to October."
+        }
+      ]
+    },
+    {
+      "key": "exotic",
+      "title": "Exotic breeds and crossbreds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Species",
+            "Breed",
+            "Origin",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Sheep",
+              "Merino",
+              "Spain",
+              "Finest wool"
+            ],
+            [
+              "Sheep",
+              "Rambouillet",
+              "France",
+              "Fine wool; used for crossbreeding in India"
+            ],
+            [
+              "Sheep",
+              "Corriedale",
+              "New Zealand",
+              "Dual purpose"
+            ],
+            [
+              "Sheep",
+              "Suffolk, Dorset, Southdown",
+              "England",
+              "Mutton"
+            ],
+            [
+              "Sheep",
+              "Karakul",
+              "Central Asia",
+              "Lamb pelts"
+            ],
+            [
+              "Goat",
+              "Saanen",
+              "Switzerland",
+              "Milk queen of the goat world"
+            ],
+            [
+              "Goat",
+              "Toggenburg; Alpine",
+              "Switzerland; the Alps",
+              "Milk"
+            ],
+            [
+              "Goat",
+              "Anglo-Nubian",
+              "England",
+              "Milk and meat"
+            ],
+            [
+              "Goat",
+              "Boer",
+              "South Africa",
+              "Meat"
+            ],
+            [
+              "Goat",
+              "Angora",
+              "Turkey",
+              "Mohair"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Crossbred sheep from CSWRI: **Avivastra** (Rambouillet × Chokla), **Avikalin** (Rambouillet × Malpura) and **Bharat Merino**."
+            },
+            {
+              "text": "**Hissardale** (Australian Merino × Bikaneri) was developed at Hisar; **Kashmir Merino** in Jammu and Kashmir."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers, institutions and finance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Population",
+              "text": "20th Livestock Census (2019): **148.88 million goats** (up 10.1%; Rajasthan first) and **74.26 million sheep** (up 14.1%; Telangana first)."
+            },
+            {
+              "label": "Wool",
+              "text": "**34.57 million kg** in 2024-25: Rajasthan 47.85%, Jammu and Kashmir 22.88%, Gujarat 6.22%, Maharashtra 4.75%, Himachal Pradesh 4.30%."
+            },
+            {
+              "label": "Institutions",
+              "text": "**ICAR-CSWRI, Avikanagar** (1962); **ICAR-CIRG, Makhdoom** (1979); **Central Wool Development Board, Jodhpur** (1987, Ministry of Textiles)."
+            },
+            {
+              "label": "National Livestock Mission",
+              "text": "Entrepreneurs setting up a breeding unit of **500 females and 25 males** get a **50% capital subsidy up to ₹50 lakh**, released in two instalments through the lending bank."
+            },
+            {
+              "label": "Credit",
+              "text": "Goat and sheep units are standard investment-credit activities; NABARD refinances the bank loans, and self-help groups commonly use goat rearing as a first livelihood activity."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An entrepreneur's sheep-breeding project (500 ewes and 25 rams) costs ₹80 lakh. A second project of the same size costs ₹1.2 crore. What capital subsidy does each get under the National Livestock Mission?",
+          "steps": [
+            "Subsidy = 50% of project cost, subject to a ceiling of ₹50 lakh.",
+            "Project 1: 50% of ₹80 lakh = ₹40 lakh, below the ceiling.",
+            "Project 2: 50% of ₹1.2 crore = ₹60 lakh, which exceeds the ceiling, so it is capped.",
+            "The balance is met by bank loan and the promoter's own contribution."
+          ],
+          "answer": "₹40 lakh for the first project; ₹50 lakh (the ceiling) for the second."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sheep-goat-census",
+              "claim": "Goat and sheep population, 20th Livestock Census",
+              "value": "Goats 148.88 million; sheep 74.26 million",
+              "as_of": "2019-10-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "wool-output",
+              "claim": "Wool production, 2024-25",
+              "value": "34.57 million kg; Rajasthan 47.85%",
+              "as_of": "2025-11-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Animal Husbandry and Dairying"
+            },
+            {
+              "key": "small-ruminant-breeds",
+              "claim": "Registered indigenous breeds at the January 2025 round",
+              "value": "Goat 41; sheep 46",
+              "as_of": "2025-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-National Bureau of Animal Genetic Resources"
+            },
+            {
+              "key": "nlm-sheep-goat",
+              "claim": "National Livestock Mission subsidy for sheep and goat breeding units",
+              "value": "50% of project cost, up to ₹50 lakh for 500 females and 25 males",
+              "as_of": "2021-07-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Home tract of Jamunapari: Etawah, Uttar Pradesh (distractors: Punjab, Rajasthan, Kerala)."
+            },
+            {
+              "angle": "Breed that gives pashmina: Changthangi goat (distractors: Angora goat, Gaddi sheep, Merino)."
+            },
+            {
+              "angle": "Finest carpet wool breed of India: Chokla (distractors: Marwari, Nali, Deccani)."
+            },
+            {
+              "angle": "Milk queen among goats: Saanen (distractors: Boer, Toggenburg, Beetal)."
+            },
+            {
+              "angle": "State with the largest sheep population in 2019: Telangana (distractors: Rajasthan, Andhra Pradesh, Karnataka)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -79,6 +79,10 @@ def launch_pyq_practice(study_task_id: UUID, user: dict = Depends(get_current_us
             exam_id=payload["exam_id"],
             # idempotent for the same task while the attempt is in-progress.
             blueprint_id=_launch_blueprint_id(user_id, str(study_task_id)),
+            # IPL-l: a planner task is a recommended set (the planner picked
+            # the topic), so the EXPO-1 cooldown applies. Learner-picked topic,
+            # rollup and interactive launches never pass this.
+            exposure_cooldown=True,
         )
     except (pyq_practice.PracticeInputError, ValueError) as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc

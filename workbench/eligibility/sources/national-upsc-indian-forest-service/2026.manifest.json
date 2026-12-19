@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-upsc-indian-forest-service",
+  "cycle_year": 2026,
+  "official_url": "https://www.upsc.gov.in/uploads/2026/05/Indian-Forest-Service-Preliminary-Examination-2026-through-CSP-Examination-2026-Notice-E.pdf",
+  "pdf_filename": "upsc-ifos-2026.pdf",
+  "pdf_sha256": "43ebdf4a95e4c54f6e8478a25bda83c5bdf63331505ce04ba3580f088844ad35",
+  "page_count": 56,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-07",
+  "server_text_path": "workbench/eligibility/sources/national-upsc-indian-forest-service/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

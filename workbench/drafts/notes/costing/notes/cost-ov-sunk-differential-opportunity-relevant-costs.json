@@ -1,0 +1,255 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-ov-sunk-differential-opportunity-relevant-costs",
+  "title": "Sunk, differential, opportunity and relevant costs",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Overview of Cost & Management Accounting",
+    "topic_id": "2c138ddd-ab02-4eb2-9cd7-3ebc8be561a4",
+    "microtopic_id": "3296b37a-2381-43b1-8d1b-9318ebd22458",
+    "microtopic_name": "Sunk, differential, opportunity and relevant costs"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology",
+    "Horngren, Datar and Rajan, Cost Accounting: A Managerial Emphasis"
+  ],
+  "one_line": "A relevant cost is a future cash flow that differs between alternatives; sunk and committed costs are ignored, while differential and opportunity costs decide the choice.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "relevant",
+      "prompt": "What makes a cost relevant?",
+      "answer": "It is a future cost, it is a cash flow, and it differs between the alternatives.",
+      "section_key": "relevant"
+    },
+    {
+      "key": "sunk",
+      "prompt": "What is a sunk cost?",
+      "answer": "A cost already incurred that cannot be changed by any present or future decision.",
+      "section_key": "sunk"
+    },
+    {
+      "key": "diff",
+      "prompt": "What is differential cost?",
+      "answer": "The difference in total cost between two alternatives; incremental if it rises, decremental if it falls.",
+      "section_key": "differential"
+    },
+    {
+      "key": "opp",
+      "prompt": "What is opportunity cost?",
+      "answer": "The benefit forgone from the best alternative use of a resource.",
+      "section_key": "opportunity"
+    },
+    {
+      "key": "fixed",
+      "prompt": "When are fixed costs relevant?",
+      "answer": "Only when they change because of the decision: specific or avoidable fixed costs.",
+      "section_key": "relevant"
+    },
+    {
+      "key": "material",
+      "prompt": "What is the relevant cost of material in stock that is regularly used?",
+      "answer": "Its replacement cost.",
+      "section_key": "relevant"
+    },
+    {
+      "key": "book",
+      "prompt": "Is the book value of an old machine relevant to a replacement decision?",
+      "answer": "No; it is sunk. Its resale value is relevant.",
+      "section_key": "sunk"
+    }
+  ],
+  "sections": [
+    {
+      "key": "relevant",
+      "title": "Relevant cost",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For a decision, a cost is **relevant** only if it passes three tests: it lies in the **future**, it is a **cash flow**, and it is **different** under the alternatives."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Relevant",
+            "Irrelevant"
+          ],
+          "rows": [
+            [
+              "Incremental (differential) costs and revenues",
+              "Sunk costs"
+            ],
+            [
+              "Avoidable costs",
+              "Committed costs that will be paid either way"
+            ],
+            [
+              "Opportunity costs",
+              "Apportioned general fixed overheads"
+            ],
+            [
+              "Specific fixed costs caused by the decision",
+              "Non-cash items: depreciation, notional charges with no alternative use"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Material situation",
+            "Relevant cost"
+          ],
+          "rows": [
+            [
+              "Not in stock; must be bought",
+              "Current purchase price"
+            ],
+            [
+              "In stock and in regular use",
+              "Replacement cost"
+            ],
+            [
+              "In stock, no other use",
+              "Net realisable (scrap) value"
+            ],
+            [
+              "In stock, usable as a substitute elsewhere",
+              "Higher of scrap value and saving from substitute use"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sunk",
+      "title": "Sunk cost",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **sunk cost** has already been spent. Nothing done now can recover it, so it is **irrelevant**. Examples: the purchase price or book value of an existing machine, money spent on research or a market survey, stock bought and unsaleable."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A machine bought for ₹5,00,000 has a book value of ₹2,00,000 and can be sold for ₹60,000. A new machine costs ₹3,50,000 and would save ₹1,00,000 a year in operating cost for 4 years. Ignore the time value of money. Should it be replaced?",
+          "steps": [
+            "Book value of ₹2,00,000 is sunk: ignore.",
+            "Net outlay = 3,50,000 − 60,000 = ₹2,90,000.",
+            "Savings = 1,00,000 × 4 = ₹4,00,000.",
+            "Net gain = 4,00,000 − 2,90,000 = ₹1,10,000."
+          ],
+          "answer": "Replace: net benefit ₹1,10,000. The ₹1,40,000 book loss on the old machine does not enter the decision."
+        }
+      ]
+    },
+    {
+      "key": "differential",
+      "title": "Differential cost",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Differential cost** is the change in total cost between two alternatives or two levels of activity. An increase is **incremental cost**, a decrease **decremental cost**. It includes any change in fixed cost, so it is wider than marginal cost."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm working at 8,000 units (variable cost ₹50, fixed cost ₹2,00,000) is offered an export order for 2,000 units at ₹70. Capacity is available, but special packing adds ₹3 per unit and extra supervision ₹20,000. Accept?",
+          "steps": [
+            "Incremental revenue = 2,000 × 70 = ₹1,40,000.",
+            "Incremental cost = 2,000 × 53 + 20,000 = ₹1,26,000.",
+            "Existing fixed cost is unchanged: irrelevant."
+          ],
+          "answer": "Accept: profit rises by ₹14,000, though the price of ₹70 is below the full cost of ₹75."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Differential cost",
+            "definition": "Change in total cost between alternatives; includes changes in fixed cost."
+          },
+          "b": {
+            "term": "Marginal cost",
+            "definition": "Change in total cost from one more unit; equals variable cost while fixed cost is unchanged."
+          },
+          "difference": "They coincide only when fixed cost does not change.",
+          "test": "Does the decision alter fixed cost? Then use differential cost.",
+          "common_error": "Leaving out the extra fixed cost of a special order."
+        }
+      ]
+    },
+    {
+      "key": "opportunity",
+      "title": "Opportunity cost",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Opportunity cost** is the value of the **best alternative forgone**. It is not recorded in the books but is always relevant. Examples: rent lost by using own premises, contribution lost on Product A when its scarce labour is moved to Product B."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A job needs 100 hours of skilled labour paid ₹200 an hour. The workers are fully employed on a product that earns a contribution of ₹150 per labour hour after charging wages. What is the relevant labour cost?",
+          "steps": [
+            "Wages = 100 × 200 = ₹20,000.",
+            "Contribution forgone = 100 × 150 = ₹15,000."
+          ],
+          "answer": "Relevant cost = ₹35,000: the wage plus the contribution lost."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Idle labour",
+              "text": "If the workers would be paid anyway and have no other work, the relevant labour cost is nil."
+            },
+            {
+              "label": "Avoidable and unavoidable",
+              "text": "Avoidable costs are saved if an activity is dropped; unavoidable costs continue."
+            },
+            {
+              "label": "Out-of-pocket cost",
+              "text": "Cost needing current cash payment; relevant for price floors in a recession."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do people keep counting sunk costs?",
+              "a": "Because of the 'sunk cost fallacy': a reluctance to admit a past outlay was wasted. The rational test is to compare future cash flows only."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Sunk costs are irrelevant for decision-making."
+            },
+            {
+              "angle": "Opportunity cost is the benefit forgone from the next best alternative."
+            },
+            {
+              "angle": "Book value of an old machine is a sunk cost."
+            },
+            {
+              "angle": "Relevant costs are future cash flows that differ between alternatives."
+            },
+            {
+              "angle": "Differential cost is the difference in total cost between two alternatives."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

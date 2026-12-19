@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-services-an-auditor-may-render",
+  "title": "Services an auditor may render",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "e1ef8b37-74c3-487d-ad0c-651b121d0713",
+    "microtopic_name": "Services an auditor may render"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 142, 143, 144, 177",
+    "Companies (Audit and Auditors) Rules, 2014",
+    "ICAI Code of Ethics; Chartered Accountants Regulations, 1988"
+  ],
+  "one_line": "Beyond the statutory audit, an auditor may provide only those other services that the Board or audit committee approves and that are not among the services prohibited by s.144.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "test",
+      "prompt": "What two conditions must any other service by the auditor satisfy?",
+      "answer": "Approval by the Board or audit committee, and not being a service prohibited by s.144.",
+      "section_key": "test"
+    },
+    {
+      "key": "who",
+      "prompt": "Which body approves where an audit committee exists?",
+      "answer": "The audit committee.",
+      "section_key": "test"
+    },
+    {
+      "key": "examples",
+      "prompt": "Give three services an auditor may render.",
+      "answer": "Tax audit, certification work, limited review, tax representation, due diligence, company law advice.",
+      "section_key": "permitted"
+    },
+    {
+      "key": "fees",
+      "prompt": "What does 'remuneration' of an auditor exclude?",
+      "answer": "Remuneration paid for any other service rendered at the company's request: s.142(2).",
+      "section_key": "fees"
+    },
+    {
+      "key": "disclose",
+      "prompt": "Where are auditor's fees for other services disclosed?",
+      "answer": "In the notes to the statement of profit and loss, by category, under Schedule III.",
+      "section_key": "fees"
+    },
+    {
+      "key": "duties",
+      "prompt": "Name two statutory duties that are part of the audit itself.",
+      "answer": "Reporting on internal financial controls; reporting fraud to the Central Government under s.143(12).",
+      "section_key": "audit"
+    },
+    {
+      "key": "cap",
+      "prompt": "What limits does ICAI place on non-audit fees?",
+      "answer": "For certain entities, fees for other work should not exceed the aggregate statutory audit fee.",
+      "section_key": "fees"
+    }
+  ],
+  "sections": [
+    {
+      "key": "test",
+      "title": "The two-part test",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 144 is framed permissively and then restrictively: an auditor 'shall provide to the company **only such other services as are approved by the Board of Directors or the audit committee**, as the case may be, but which shall **not include**' the listed services. So a service may be rendered if:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "1. Approved",
+              "By the **audit committee** where the company has one (s.177), otherwise by the **Board**"
+            ],
+            [
+              "2. Not prohibited",
+              "Not within s.144(a) to (i), whether rendered directly or indirectly, to the company, its holding or subsidiary"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Both must hold. Approval cannot legitimise a prohibited service, and a harmless service still needs approval."
+        }
+      ]
+    },
+    {
+      "key": "permitted",
+      "title": "What an auditor may do",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Service",
+            "Why permitted"
+          ],
+          "rows": [
+            [
+              "**Tax audit** under s.44AB of the Income-tax Act",
+              "An audit, not accounting; not on the list"
+            ],
+            [
+              "**Limited review** of quarterly results; audit of consolidated financial statements",
+              "Part of the assurance role"
+            ],
+            [
+              "**Certification** required by statutes, regulators, banks or stock exchanges",
+              "Attestation of facts"
+            ],
+            [
+              "Report on **corporate governance** compliance",
+              "Assurance"
+            ],
+            [
+              "**Tax returns, representation** before tax authorities, tax advice",
+              "Not listed in s.144"
+            ],
+            [
+              "**Company law** and secretarial advice; assistance with filings",
+              "Not listed"
+            ],
+            [
+              "**Due diligence** and other agreed-upon procedures",
+              "Assurance-type work"
+            ],
+            [
+              "**Special-purpose audits**: GST audit, grants, inventory",
+              "Audit work"
+            ],
+            [
+              "Comfort letters for offer documents",
+              "Assurance"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Independence still governs",
+              "text": "ICAI's Code of Ethics requires the auditor to assess self-review, self-interest, advocacy and familiarity threats even for permitted services."
+            },
+            {
+              "label": "Valuation",
+              "text": "A registered valuer cannot value assets of a company in which he has an interest; an auditor valuing what he audits faces a self-review threat."
+            },
+            {
+              "label": "Cost audit",
+              "text": "The statutory auditor cannot be appointed cost auditor of the same company (s.148(3))."
+            },
+            {
+              "label": "Internal audit",
+              "text": "Barred by s.144(b)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "audit",
+      "title": "Services that are the audit itself",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Duty under s.143",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Report to members",
+              "Whether the financial statements give a true and fair view; s.143(2), (3)"
+            ],
+            [
+              "Inquiries: s.143(1)",
+              "Loans and advances properly secured; book-entry transactions; personal expenses charged to revenue; shares allotted for cash"
+            ],
+            [
+              "Internal financial controls: s.143(3)(i)",
+              "Whether adequate controls are in place and operating effectively (exempt for certain small private companies)"
+            ],
+            [
+              "CARO 2020",
+              "Additional matters by Central Government order under s.143(11)"
+            ],
+            [
+              "Fraud reporting: s.143(12)",
+              "Fraud of **₹1 crore or above** by officers or employees: report to the **Central Government**; below that, to the audit committee or Board"
+            ],
+            [
+              "Attendance: s.146",
+              "Auditor to attend general meetings unless exempted"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The audit committee of V Ltd is asked to approve the following assignments for the statutory auditor: (a) tax audit; (b) certification of export turnover for a bank; (c) preparing the monthly management accounts; (d) GST advisory and representation; (e) designing the internal control system for a new treasury platform; (f) due diligence on an acquisition target. Which can it approve?",
+          "steps": [
+            "(a) Yes.",
+            "(b) Yes.",
+            "(c) No: accounting and book-keeping.",
+            "(d) Yes: not listed; consider independence threats.",
+            "(e) No: design and implementation of a financial information system.",
+            "(f) Yes, as assurance work; not if it shades into investment banking or management decisions."
+          ],
+          "answer": "Approvable: (a), (b), (d), (f). Barred: (c), (e)."
+        }
+      ]
+    },
+    {
+      "key": "fees",
+      "title": "Remuneration and disclosure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Fixing audit remuneration: s.142(1)",
+              "In **general meeting** or in the manner it determines; the **Board** fixes it for the first auditor it appoints"
+            ],
+            [
+              "What it includes: s.142(2)",
+              "Expenses incurred in connection with the audit and any facility extended; but **not remuneration for any other service** rendered at the company's request"
+            ],
+            [
+              "Disclosure",
+              "Schedule III: payments to the auditor as (a) auditor, (b) for taxation matters, (c) for company law matters, (d) for other services, (e) for reimbursement of expenses"
+            ],
+            [
+              "ICAI ceiling",
+              "For public sector undertakings, listed companies and other public companies above a turnover threshold, fees for other work should not exceed the aggregate statutory audit fee"
+            ],
+            [
+              "Listed entities",
+              "Total fees for all services paid by the entity and its subsidiaries to the auditor and its network are disclosed in the corporate governance report"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Permitted service",
+            "definition": "Approved, and outside the s.144 list."
+          },
+          "b": {
+            "term": "Prohibited service",
+            "definition": "Within the s.144 list, whatever approval is given."
+          },
+          "difference": "Approval is necessary but not sufficient.",
+          "test": "Tax audit: permitted. Book-keeping: prohibited.",
+          "common_error": "Saying audit committee approval can permit internal audit."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Audit remuneration",
+            "definition": "For the statutory audit; fixed by members."
+          },
+          "b": {
+            "term": "Fees for other services",
+            "definition": "For approved non-audit work; approved by the Board or audit committee."
+          },
+          "difference": "Two heads, separately approved and disclosed.",
+          "test": "Section 142(2) keeps them apart.",
+          "common_error": "Adding consultancy fees into 'remuneration' for s.147 multiples."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why allow any non-audit services at all?",
+              "a": "Some services draw on knowledge the auditor already has and pose little threat, such as tax audit and certification. Parliament chose a targeted bar on services that involve self-review or management functions, with Board or audit committee oversight for the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An auditor may render other services approved by the Board or audit committee."
+            },
+            {
+              "angle": "Such services must not fall within s.144."
+            },
+            {
+              "angle": "Tax audit and certification may be done by the statutory auditor."
+            },
+            {
+              "angle": "Remuneration under s.142 excludes fees for other services."
+            },
+            {
+              "angle": "Fraud of ₹1 crore or more is reported to the Central Government."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-concepts-risk-free-instruments-risk-categories",
+  "title": "Risk-free instruments and risk categories",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Concepts & Analysis",
+    "topic_id": "afca87c4-ec1f-4362-a63f-02939fea3b4d",
+    "microtopic_id": "027ddbab-051d-45f4-a7c7-b2c25673391c",
+    "microtopic_name": "Risk-free instruments and risk categories"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Government Securities Market in India: A Primer (risks in holding government securities)",
+    "Basel Committee on Banking Supervision, Basel Framework (definitions of credit, market and operational risk)",
+    "SEBI Master Circular for Mutual Funds (risk-o-meter)"
+  ],
+  "one_line": "Treasury bills and government securities are free of default risk, not of interest rate risk; total risk splits into systematic risk, which diversification cannot remove, and unsystematic risk, which it can.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rf",
+      "prompt": "Which instruments are treated as risk-free in India?",
+      "answer": "Treasury bills and Government of India securities: free of default risk in rupees.",
+      "section_key": "riskfree"
+    },
+    {
+      "key": "rf-not",
+      "prompt": "What risk does a government security still carry?",
+      "answer": "Interest rate (price) risk, reinvestment risk and inflation risk.",
+      "section_key": "riskfree"
+    },
+    {
+      "key": "systematic",
+      "prompt": "What is systematic risk?",
+      "answer": "Market-wide risk that affects all securities and cannot be diversified away; measured by beta.",
+      "section_key": "split"
+    },
+    {
+      "key": "unsystematic",
+      "prompt": "What is unsystematic risk?",
+      "answer": "Risk specific to a firm or industry; it can be reduced by diversification.",
+      "section_key": "split"
+    },
+    {
+      "key": "oprisk",
+      "prompt": "How does Basel define operational risk?",
+      "answer": "Risk of loss from inadequate or failed internal processes, people and systems, or from external events; it includes legal risk.",
+      "section_key": "types"
+    },
+    {
+      "key": "sharpe",
+      "prompt": "What does the Sharpe ratio measure?",
+      "answer": "Excess return over the risk-free rate per unit of total risk (standard deviation).",
+      "section_key": "measure"
+    },
+    {
+      "key": "riskometer",
+      "prompt": "How many levels does SEBI's risk-o-meter have?",
+      "answer": "Six, from Low to Very High.",
+      "section_key": "measure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "riskfree",
+      "title": "What 'risk-free' means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An asset is **risk-free** when its return over the holding period is known for certain. In practice the label goes to obligations of the sovereign in its own currency, because the government can tax and, in the last resort, the central bank can create money. In India the **91-day Treasury bill** yield is the usual short-term risk-free rate and the **10-year government security** yield the long-term one."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Free of",
+              "text": "Default (credit) risk. Government securities carry a zero risk weight for banks' capital."
+            },
+            {
+              "label": "Not free of",
+              "text": "**Interest rate risk**: the price falls when yields rise. **Reinvestment risk**: coupons may be reinvested at lower rates. **Inflation risk**: the real return may be negative."
+            },
+            {
+              "label": "Truly risk-free",
+              "text": "Only a zero-coupon government security held to a maturity equal to the investor's horizon; a Treasury bill held to maturity is the nearest example."
+            },
+            {
+              "label": "State and foreign-currency debt",
+              "text": "State Government Securities carry a small spread over central securities. A sovereign's foreign-currency debt is not risk-free, as defaults show."
+            },
+            {
+              "label": "Risk premium",
+              "text": "The extra expected return on a risky asset over the risk-free rate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "split",
+      "title": "Systematic and unsystematic risk",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Decomposition of risk",
+          "latex": "\\text{Total risk} = \\text{Systematic risk} + \\text{Unsystematic risk}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Systematic risk",
+            "Unsystematic risk"
+          ],
+          "rows": [
+            [
+              "Also called",
+              "Market or non-diversifiable risk",
+              "Specific, idiosyncratic or diversifiable risk"
+            ],
+            [
+              "Source",
+              "Economy-wide factors: interest rates, inflation, recession, war, exchange rates",
+              "Firm or industry factors: a strike, fraud, product failure, loss of a licence"
+            ],
+            [
+              "Removed by diversification",
+              "No",
+              "Yes, largely with 20-30 unrelated stocks"
+            ],
+            [
+              "Measured by",
+              "Beta",
+              "Residual variance"
+            ],
+            [
+              "Rewarded with higher return",
+              "Yes",
+              "No, because it can be avoided free of cost"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Components of systematic risk are **market risk**, **interest rate risk** and **purchasing power risk**. Components of unsystematic risk are **business risk** (from operations and operating leverage) and **financial risk** (from debt)."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Risk categories used by regulators",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Credit risk",
+              "definition": "The borrower or counterparty fails to pay as agreed."
+            },
+            {
+              "term": "Market risk",
+              "definition": "Loss from movements in interest rates, equity prices, exchange rates and commodity prices."
+            },
+            {
+              "term": "Liquidity risk",
+              "definition": "Funding liquidity: unable to meet obligations as they fall due. Market liquidity: unable to sell an asset without a large price cut."
+            },
+            {
+              "term": "Operational risk",
+              "definition": "Loss from inadequate or failed internal processes, people and systems, or external events. Includes legal risk; excludes strategic and reputational risk."
+            },
+            {
+              "term": "Settlement risk",
+              "definition": "One side delivers and the other does not; in foreign exchange it is called Herstatt risk."
+            },
+            {
+              "term": "Concentration risk",
+              "definition": "Too much exposure to one borrower, group, sector or region."
+            },
+            {
+              "term": "Systemic risk",
+              "definition": "Failure of one institution spreads to the whole system. It is not the same as systematic risk."
+            },
+            {
+              "term": "Country and sovereign risk",
+              "definition": "Losses from a country's political or economic actions, including transfer restrictions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measuring and comparing",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Sharpe ratio",
+          "latex": "S = \\frac{R_p - R_f}{\\sigma_p}"
+        },
+        {
+          "type": "formula",
+          "label": "Treynor ratio",
+          "latex": "T = \\frac{R_p - R_f}{\\beta_p}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standard deviation",
+              "text": "Measures total risk: the dispersion of returns around the mean."
+            },
+            {
+              "label": "Beta",
+              "text": "Measures systematic risk: sensitivity of a security's return to the market's."
+            },
+            {
+              "label": "Value at risk",
+              "text": "The loss that will not be exceeded over a set period at a given confidence level."
+            },
+            {
+              "label": "Risk-o-meter",
+              "text": "SEBI requires every mutual fund scheme to show one of **six** risk levels: Low, Low to Moderate, Moderate, Moderately High, High and Very High, reviewed monthly. Debt schemes also show a potential risk class matrix of interest rate risk against credit risk."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Fund A returned 14% with a standard deviation of 10% and beta 1.2. Fund B returned 12% with a standard deviation of 6% and beta 0.8. The Treasury bill rate is 7%. Which fund did better for the risk taken?",
+          "steps": [
+            "Sharpe ratio of A = (14 − 7) ÷ 10 = 0.70.",
+            "Sharpe ratio of B = (12 − 7) ÷ 6 = 0.83.",
+            "Treynor ratio of A = (14 − 7) ÷ 1.2 = 5.83.",
+            "Treynor ratio of B = (12 − 7) ÷ 0.8 = 6.25.",
+            "B is ahead on both measures although A earned the higher raw return."
+          ],
+          "answer": "Fund B: Sharpe 0.83 against 0.70; Treynor 6.25 against 5.83."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two similar words",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Systematic risk",
+            "definition": "Market-wide risk common to all securities; cannot be diversified; measured by beta."
+          },
+          "b": {
+            "term": "Systemic risk",
+            "definition": "Risk that one institution's failure cascades through the financial system."
+          },
+          "difference": "Systematic is about a portfolio's exposure to the market; systemic is about contagion.",
+          "test": "'Beta' or 'diversification' means systematic; 'too big to fail' or 'contagion' means systemic.",
+          "common_error": "Calling government securities free of all risk. They carry interest rate risk."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why use Sharpe for one fund and Treynor for another?",
+              "a": "Sharpe suits an investor's whole portfolio, where total risk matters. Treynor suits one part of a well-diversified portfolio, where only systematic risk matters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Risk that cannot be removed by diversification: systematic (market) risk."
+            },
+            {
+              "angle": "Instrument regarded as risk-free in India: Treasury bill (distractors: bank fixed deposit, AAA corporate bond)."
+            },
+            {
+              "angle": "Basel definition of operational risk includes: legal risk (excludes strategic and reputational risk)."
+            },
+            {
+              "angle": "Sharpe ratio uses: standard deviation; Treynor ratio uses: beta."
+            },
+            {
+              "angle": "Levels on SEBI's risk-o-meter: six."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

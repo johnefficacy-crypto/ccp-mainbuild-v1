@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-industrial-policy-manufacturing",
+  "title": "Industrial policy and manufacturing",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "af53b54e-1844-450a-b3e2-e16020be4533",
+    "microtopic_name": "Industrial policy and manufacturing"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Industrial Policy Resolutions of 1948 and 1956; Statement on Industrial Policy, 1991",
+    "National Manufacturing Policy, 2011",
+    "Production Linked Incentive scheme notifications (2020-21)",
+    "Economic Survey 2025-26, chapter on industry"
+  ],
+  "one_line": "Industrial policy moved from the public-sector-led resolutions of 1948 and 1956 to delicensing in 1991 and incentive-led manufacturing: Make in India (2014) and Production Linked Incentives of ₹1.97 lakh crore for 14 sectors.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ipr1956",
+      "prompt": "What did the Industrial Policy Resolution of 1956 do?",
+      "answer": "Classified industries into Schedule A (17, State monopoly), Schedule B (12, progressively State-owned) and the rest for private enterprise.",
+      "section_key": "history"
+    },
+    {
+      "key": "nmp",
+      "prompt": "What targets did the National Manufacturing Policy, 2011 set?",
+      "answer": "Raise manufacturing to 25% of GDP and create 100 million jobs by 2022.",
+      "section_key": "post"
+    },
+    {
+      "key": "mii",
+      "prompt": "When was Make in India launched?",
+      "answer": "25 September 2014; it now covers 27 sectors.",
+      "section_key": "post"
+    },
+    {
+      "key": "pli",
+      "prompt": "What is the scale of the PLI schemes?",
+      "answer": "₹1.97 lakh crore across 14 sectors, announced from 2020.",
+      "section_key": "pli"
+    },
+    {
+      "key": "share",
+      "prompt": "What is manufacturing's share in gross value added?",
+      "answer": "About 17%, well below the 25% target.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "reserved",
+      "prompt": "Which industries remain reserved for the public sector?",
+      "answer": "Atomic energy and railway operations.",
+      "section_key": "history"
+    },
+    {
+      "key": "ism",
+      "prompt": "What is the outlay of the India Semiconductor Mission?",
+      "answer": "₹76,000 crore, approved in December 2021.",
+      "section_key": "pli"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "Policy before 1991",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Policy",
+            "Core idea"
+          ],
+          "rows": [
+            [
+              "1948",
+              "Industrial Policy Resolution",
+              "Mixed economy; four categories of industry"
+            ],
+            [
+              "1951",
+              "Industries (Development and Regulation) Act",
+              "Licensing of capacity and location"
+            ],
+            [
+              "1956",
+              "Industrial Policy Resolution",
+              "'Economic constitution': Schedule A (17 industries, State only), Schedule B (12, State to lead), rest private; heavy industry under the Mahalanobis strategy"
+            ],
+            [
+              "1969",
+              "MRTP Act",
+              "Control of large houses"
+            ],
+            [
+              "1977",
+              "Industrial Policy Statement",
+              "Small-scale and cottage industry; District Industries Centres"
+            ],
+            [
+              "1980",
+              "Industrial Policy Statement",
+              "Efficiency, export promotion, regularisation of excess capacity"
+            ],
+            [
+              "1991",
+              "New Industrial Policy",
+              "Delicensing, dereservation, foreign investment, MRTP relaxation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The licence-permit system achieved a diversified base, from steel to machine tools, but at high cost and low quality. The **1991 policy** ended licensing except for a short list on security, health and environmental grounds, and left only **two** industries reserved for the public sector."
+        }
+      ]
+    },
+    {
+      "key": "post",
+      "title": "Policy after 1991",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Manufacturing Policy, 2011",
+              "text": "Manufacturing at **25% of GDP** and **100 million** jobs by 2022; National Investment and Manufacturing Zones."
+            },
+            {
+              "label": "Make in India",
+              "text": "**25 September 2014**: investment facilitation, FDI liberalisation, ease of doing business, and industrial corridors; **27 sectors** under 'Make in India 2.0'."
+            },
+            {
+              "label": "Tax",
+              "text": "Corporate tax cut in September 2019 to 22% for existing companies and 15% for new manufacturing companies."
+            },
+            {
+              "label": "Atmanirbhar Bharat, 2020",
+              "text": "Self-reliance through domestic capacity in strategic and import-dependent sectors; public procurement preference for local content; a new public sector enterprise policy keeping a bare minimum presence in four strategic sectors."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "National Industrial Corridor Development Programme (12 new industrial smart cities approved in August 2024), PM Gati Shakti, National Logistics Policy."
+            },
+            {
+              "label": "National Manufacturing Mission",
+              "text": "Announced in Budget 2025-26 to cover small, medium and large industries, with focus on clean-technology manufacturing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pli",
+      "title": "Production Linked Incentives",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **Production Linked Incentive (PLI)** pays selected firms a percentage, typically 4% to 6%, of their **incremental sales** of goods made in India over a base year, for about five years, subject to investment and sales thresholds. It rewards output rather than investment, aims at scale and export competitiveness, and is consistent with WTO rules because it is not contingent on exports."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Sectors"
+          ],
+          "rows": [
+            [
+              "Electronics",
+              "Mobile phones and components; IT hardware; telecom and networking products; white goods (air conditioners, LEDs)"
+            ],
+            [
+              "Health",
+              "Bulk drugs (key starting materials); medical devices; pharmaceuticals"
+            ],
+            [
+              "Mobility",
+              "Automobiles and auto components; advanced chemistry cell batteries; drones"
+            ],
+            [
+              "Energy and materials",
+              "High-efficiency solar PV modules; speciality steel"
+            ],
+            [
+              "Consumer",
+              "Food products; textiles (man-made fibre and technical textiles)"
+            ]
+          ],
+          "caption": "The 14 PLI sectors."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pli-outlay",
+              "claim": "Total outlay of the PLI schemes for 14 sectors",
+              "value": "₹1.97 lakh crore",
+              "as_of": "2021-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Department for Promotion of Industry and Internal Trade"
+            },
+            {
+              "key": "ism-outlay",
+              "claim": "India Semiconductor Mission outlay",
+              "value": "₹76,000 crore; fiscal support of up to 50% of project cost for fabs and assembly units",
+              "as_of": "2021-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm's eligible sales of mobile phones were ₹8,000 crore in the base year and ₹14,000 crore in the scheme's second year. The incentive rate is 5% on incremental sales. What incentive does it earn?",
+          "steps": [
+            "Incremental sales = 14,000 − 8,000 = ₹6,000 crore.",
+            "Incentive = 5% of 6,000 = ₹300 crore.",
+            "It is paid only if the firm also meets the year's minimum incremental investment and sales thresholds."
+          ],
+          "answer": "₹300 crore for that year, conditional on meeting the thresholds."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Where manufacturing stands",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mfg-share",
+              "claim": "Share of manufacturing in gross value added",
+              "value": "About 17%",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance, Economic Survey 2025-26"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Successes",
+              "text": "Mobile phone assembly and exports, pharmaceuticals, automobiles and two-wheelers, defence production."
+            },
+            {
+              "label": "Constraints",
+              "text": "High logistics and power costs, land acquisition, small firm size, skill gaps, dependence on imported components (especially from China), and inverted duty structures."
+            },
+            {
+              "label": "Employment",
+              "text": "Manufacturing employs about 11% of workers, a share that has barely moved in two decades."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "A distinction to hold",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Licensing regime",
+            "definition": "Before 1991: the State decided who could produce what, how much and where."
+          },
+          "b": {
+            "term": "Incentive regime",
+            "definition": "After 2014: entry is free and the State offers fiscal incentives for scale, as under PLI."
+          },
+          "difference": "One controlled entry; the other rewards output.",
+          "test": "'Schedule A' and 'capacity licence' are pre-1991 terms; 'incremental sales' is PLI.",
+          "common_error": "Calling PLI an export subsidy; it is paid on domestic production whatever the destination."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of industries in Schedule A of the 1956 Resolution: 17."
+            },
+            {
+              "angle": "Target share of manufacturing under the National Manufacturing Policy: 25% of GDP."
+            },
+            {
+              "angle": "Launch date of Make in India: 25 September 2014."
+            },
+            {
+              "angle": "Number of PLI sectors and total outlay: 14; ₹1.97 lakh crore."
+            },
+            {
+              "angle": "Basis of PLI payment: incremental sales over the base year (distractor: investment made)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

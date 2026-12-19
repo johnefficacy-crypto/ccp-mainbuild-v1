@@ -1,69 +1,72 @@
-import React, {
-  useCallback,
-  useEffect,
-  useReducer,
-  useRef,
-} from "react";
-import { CheckCircle2, Loader2, ShieldCheck, X, XCircle } from "lucide-react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
+import PropTypes from "prop-types";
+import { Loader2, ShieldCheck, X } from "lucide-react";
 
 import { api } from "../../lib/api";
+import useApiAction from "../../lib/hooks/useApiAction";
+import useAnswerSync, { SYNC } from "../../pages/study/mocks/useAnswerSync";
+import MathRenderer from "../../pages/study/mocks/components/questions/shared/MathRenderer";
+import { formatOptionLabel } from "../../pages/study/mocks/optionLabels";
+import PracticeShell from "../study/practice/PracticeShell";
+import { tolerateAnswerLocked } from "../study/practice/practiceSets";
 
-// State machine for one drill session:
-//   idle → loading → playing(n) → revealed(n) → playing(n+1) → … → done
-// Errors are a terminal sibling state.
-const INITIAL = {
-  phase: "idle", // idle | loading | playing | revealed | done | error
-  questions: [],
-  index: 0,
-  pickedByIndex: {},
-  meta: null,
-  error: "",
+const ATTEMPTS = "/api/study/mocks/attempts";
+
+/**
+ * Trap-awareness drill (TRAP-1).
+ *
+ * The drill is a server-graded practice attempt: opening the modal posts
+ * `/trap-drill/start` (the drill's own selection, frozen as an
+ * `interactive_practice` attempt in `practise`), then plays it in the shared
+ * PracticeShell. Each answer is checked on the server's check route; the
+ * verdict, explanation and "Why this trap" insights come back with the check.
+ * Nothing here knows the answer key or reports a result.
+ */
+function byDisplayOrder(a, b) {
+  const ad = a?.display_order;
+  const bd = b?.display_order;
+  if (ad == null && bd == null) return 0;
+  if (ad == null) return 1;
+  if (bd == null) return -1;
+  return ad - bd;
+}
+
+function Options({ q, selected, locked, verdict, onChoose }) {
+  const ordered = [...(q.options || [])].sort(byDisplayOrder);
+  return (
+    <div className="space-y-2" role="radiogroup" aria-label="Options">
+      {ordered.map((o, pos) => {
+        let tone = "border-clay-200 hover:bg-clay-50";
+        if (verdict && o.id === verdict.correct) tone = "border-emerald-500 bg-emerald-50";
+        else if (verdict && o.id === selected) tone = "border-rose-500 bg-rose-50";
+        else if (o.id === selected) tone = "border-sage-500 bg-sage-50";
+        return (
+          <button
+            key={o.id}
+            type="button"
+            role="radio"
+            aria-checked={o.id === selected}
+            disabled={locked}
+            onClick={() => onChoose(o.id)}
+            className={`w-full text-left rounded-xl border px-3 py-2 text-sm flex gap-2 ${tone}`}
+            data-testid={`trap-drill-option-${o.id}`}
+          >
+            <span className="font-semibold shrink-0">{formatOptionLabel(o, pos)}</span>
+            <MathRenderer text={o.option_text} />
+          </button>
+        );
+      })}
+    </div>
+  );
+}
+
+Options.propTypes = {
+  q: PropTypes.shape({ options: PropTypes.arrayOf(PropTypes.object) }).isRequired,
+  selected: PropTypes.string,
+  locked: PropTypes.bool,
+  verdict: PropTypes.shape({ correct: PropTypes.string }),
+  onChoose: PropTypes.func.isRequired,
 };
-
-function reducer(state, action) {
-  switch (action.type) {
-    case "load":
-      return { ...INITIAL, phase: "loading" };
-    case "loaded":
-      if (!action.questions?.length) {
-        return { ...INITIAL, phase: "done", meta: action.meta };
-      }
-      return {
-        ...INITIAL,
-        phase: "playing",
-        questions: action.questions,
-        meta: action.meta,
-        drillSeed: action.drillSeed ?? null,
-      };
-    case "error":
-      return { ...INITIAL, phase: "error", error: action.message };
-    case "pick":
-      return {
-        ...state,
-        phase: "revealed",
-        pickedByIndex: { ...state.pickedByIndex, [state.index]: action.optionId },
-      };
-    case "next": {
-      const nextIndex = state.index + 1;
-      if (nextIndex >= state.questions.length) {
-        return { ...state, phase: "done" };
-      }
-      return { ...state, index: nextIndex, phase: "playing" };
-    }
-    case "restart":
-      return INITIAL;
-    default:
-      return state;
-  }
-}
-
-function tally(state) {
-  let correct = 0;
-  state.questions.forEach((q, i) => {
-    if (state.pickedByIndex[i] === q.correct_option_id) correct += 1;
-  });
-  return { correct, total: state.questions.length };
-}
 
 export default function TrapDrillModal({
   open,
@@ -74,88 +77,83 @@ export default function TrapDrillModal({
   initialSeed = null,
   onSeedChange,
 }) {
-  const [state, dispatch] = useReducer(reducer, INITIAL);
-  const dialogRef = useRef(null);
+  const [phase, setPhase] = useState("idle"); // idle | loading | answering | done | empty | error
+  const [attempt, setAttempt] = useState(null);
+  const [answers, setAnswers] = useState({});
+  const [checkedIds, setCheckedIds] = useState(() => new Set());
+  const [message, setMessage] = useState("");
+  const { run, busy } = useApiAction();
   const closeBtnRef = useRef(null);
-  // Track which drill we've already logged so we don't double-write
-  // when React re-renders the "done" phase.
-  const loggedSeedRef = useRef(null);
+  const attemptId = attempt?.attempt_id || null;
+
+  // A save landing after its question was checked is refused 409
+  // answer_locked; the server already holds the checked answer.
+  const postAnswer = useCallback(
+    (payload) => tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p))(payload),
+    [attemptId]
+  );
+  const sync = useAnswerSync({ postAnswer, debounceMs: 300 });
 
   const startDrill = useCallback(
-    (seed = initialSeed) => {
-      if (!examSlug) return;
-      dispatch({ type: "load" });
-      loggedSeedRef.current = null;
-      const params = new URLSearchParams();
-      if (topicId) params.set("topic_id", topicId);
-      if (size) params.set("size", String(size));
-      if (seed) params.set("seed", String(seed));
-      const qs = params.toString() ? `?${params.toString()}` : "";
-      api
-        .get(`/api/exam-intelligence/exams/${examSlug}/trap-drill${qs}`)
-        .then((d) => {
-          dispatch({
-            type: "loaded",
-            questions: d?.questions || [],
-            drillSeed: d?.drill_seed ?? null,
-            meta: {
-              total_pool_size: d?.total_pool_size || 0,
-              trap_annotated_pool_size: d?.trap_annotated_pool_size || 0,
-              adaptive_summary: d?.adaptive_summary || null,
-              personalised_for_user: Boolean(d?.personalised_for_user),
-            },
-          });
-          if (d?.drill_seed && onSeedChange) onSeedChange(d.drill_seed);
-        })
-        .catch((e) => {
-          dispatch({ type: "error", message: e?.message || "Couldn't load drill." });
-        });
+    async (seed) => {
+      setMessage("");
+      setPhase("loading");
+      const out = await run({
+        action: async () => {
+          let started;
+          try {
+            started = await api.post(`/api/exam-intelligence/exams/${examSlug}/trap-drill/start`, {
+              topic_id: topicId || null,
+              size,
+              seed: seed ?? null,
+            });
+          } catch (e) {
+            if (e?.status === 409) return { empty: true };
+            throw e;
+          }
+          const a = await api.get(`${ATTEMPTS}/${started.attempt_id}`);
+          return { started, attempt: a };
+        },
+        errorMessage: "Couldn’t start the drill. Please try again.",
+      });
+      if (!out?.ok) {
+        setPhase("error");
+        return;
+      }
+      const { empty, started, attempt: a } = out.data || {};
+      if (empty) {
+        setPhase("empty");
+        return;
+      }
+      if (started?.drill_seed && onSeedChange) onSeedChange(started.drill_seed);
+      const restored = {};
+      (a?.questions || []).forEach((q) => {
+        if (q.selected_option_id) restored[q.question_id] = q.selected_option_id;
+      });
+      setAnswers(restored);
+      setCheckedIds(new Set((a?.questions || []).filter((q) => q.checked).map((q) => q.question_id)));
+      setAttempt(a);
+      setPhase(a?.status && a.status !== "in_progress" ? "done" : "answering");
     },
-    [examSlug, topicId, size, initialSeed, onSeedChange]
+    [run, examSlug, topicId, size, onSeedChange]
   );
 
-  // Log the run on first transition to "done", once.
+  // Start on open, reset on close.
   useEffect(() => {
-    if (state.phase !== "done") return;
-    if (!examSlug || !state.questions.length) return;
-    if (loggedSeedRef.current && loggedSeedRef.current === state.drillSeed) return;
-    const attempts = state.questions
-      .map((q, i) => {
-        const picked = state.pickedByIndex[i];
-        if (!picked) return null; // user closed mid-drill — skip the unanswered ones
-        return {
-          question_id: q.id,
-          option_id: picked,
-          is_correct: picked === q.correct_option_id,
-          topic_id: topicId || null,
-        };
-      })
-      .filter(Boolean);
-    if (!attempts.length) return;
-    loggedSeedRef.current = state.drillSeed ?? "logged";
-    api
-      .post(`/api/exam-intelligence/exams/${examSlug}/trap-drill/attempts`, {
-        drill_seed: state.drillSeed ?? null,
-        attempts,
-      })
-      .catch(() => {
-        // Fire-and-forget; surfacing this error would distract from
-        // the user's drill summary which is the important thing.
-      });
-  }, [state.phase, state.questions, state.pickedByIndex, state.drillSeed, examSlug, topicId]);
+    if (open) startDrill(initialSeed);
+    else {
+      setAttempt(null);
+      setAnswers({});
+      setCheckedIds(new Set());
+      setPhase("idle");
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [open]);
 
-  // Auto-start on open, reset on close.
-  useEffect(() => {
-    if (open) startDrill();
-    else dispatch({ type: "restart" });
-  }, [open, startDrill]);
-
-  // Focus the close button when the modal opens so escape / tab work.
   useEffect(() => {
     if (open && closeBtnRef.current) closeBtnRef.current.focus();
   }, [open]);
 
-  // Close on Escape.
   useEffect(() => {
     if (!open) return undefined;
     const onKey = (e) => {
@@ -165,7 +163,49 @@ export default function TrapDrillModal({
     return () => document.removeEventListener("keydown", onKey);
   }, [open, onClose]);
 
+  const choose = (qid, optionId, seconds) => {
+    if (checkedIds.has(qid)) return; // locked by Check
+    setAnswers((s) => ({ ...s, [qid]: optionId }));
+    sync.queueSave(qid, {
+      question_id: qid,
+      selected_option_id: optionId,
+      is_marked_for_review: false,
+      time_spent_sec: Math.max(0, Number(seconds) || 0),
+    });
+  };
+
+  // The server grades what it holds, so this question's save must land first.
+  const beforeCheck = async (qid, seconds) => {
+    if (answers[qid] != null && !checkedIds.has(qid)) {
+      sync.queueSave(qid, {
+        question_id: qid,
+        selected_option_id: answers[qid],
+        is_marked_for_review: false,
+        time_spent_sec: Math.max(0, Number(seconds) || 0),
+      });
+    }
+    const { failedIds } = await sync.flushAll();
+    return !failedIds.includes(qid);
+  };
+
+  const finish = async () => {
+    setMessage("");
+    const { failedIds, answeredCount } = await sync.flushAll();
+    if (failedIds.length) {
+      setMessage(`${failedIds.length} answer(s) didn’t save. Retry before finishing.`);
+      return;
+    }
+    const out = await run({
+      action: () => api.post(`${ATTEMPTS}/${attemptId}/submit`, { claimed_answered_count: answeredCount || null }),
+      errorMessage: "Couldn’t finish the drill. Your answers are saved — try again.",
+    });
+    if (out?.ok) setPhase("done");
+  };
+
   if (!open) return null;
+
+  const qs = attempt?.questions || [];
+  const answered = qs.filter((q) => answers[q.question_id] != null).length;
 
   return (
     <div
@@ -178,22 +218,14 @@ export default function TrapDrillModal({
         if (e.target === e.currentTarget) onClose?.();
       }}
     >
-      <div
-        ref={dialogRef}
-        className="bg-white rounded-2xl shadow-xl w-full max-w-2xl max-h-[90vh] overflow-y-auto"
-      >
+      <div className="bg-white rounded-2xl shadow-xl w-full max-w-2xl max-h-[90vh] overflow-y-auto">
         <header className="flex items-start justify-between gap-3 px-5 py-4 border-b border-clay-100">
           <div className="min-w-0">
             <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
               Trap-awareness drill
             </div>
-            <h2
-              id="trap-drill-title"
-              className="font-heading text-xl font-semibold mt-0.5"
-            >
-              {state.phase === "done"
-                ? "Drill complete"
-                : "Spot the trap"}
+            <h2 id="trap-drill-title" className="font-heading text-xl font-semibold mt-0.5">
+              {phase === "done" ? "Drill complete" : "Spot the trap"}
             </h2>
           </div>
           <div className="flex items-center gap-2">
@@ -217,224 +249,113 @@ export default function TrapDrillModal({
         </header>
 
         <div className="px-5 py-5">
-          <Body state={state} dispatch={dispatch} onRestart={startDrill} />
-        </div>
-      </div>
-    </div>
-  );
-}
-
-function Body({ state, dispatch, onRestart }) {
-  if (state.phase === "idle" || state.phase === "loading") {
-    return (
-      <div
-        className="flex items-center gap-2 text-sm text-muted-foreground py-10 justify-center"
-        aria-busy="true"
-        data-testid="trap-drill-loading"
-      >
-        <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
-        Building your drill…
-      </div>
-    );
-  }
-  if (state.phase === "error") {
-    return (
-      <div role="alert" data-testid="trap-drill-error">
-        <div className="font-heading text-base font-semibold">
-          Couldn't load the drill
-        </div>
-        <p className="mt-1 text-sm text-muted-foreground">{state.error}</p>
-        <button
-          type="button"
-          onClick={onRestart}
-          className="btn btn-primary mt-3"
-        >
-          Try again
-        </button>
-      </div>
-    );
-  }
-  if (state.phase === "done") {
-    return <Summary state={state} onRestart={onRestart} />;
-  }
-  if (
-    (state.phase === "playing" || state.phase === "revealed") &&
-    state.questions[state.index]
-  ) {
-    return <Question state={state} dispatch={dispatch} />;
-  }
-  return null;
-}
-
-function Question({ state, dispatch }) {
-  const q = state.questions[state.index];
-  const picked = state.pickedByIndex[state.index] || null;
-  const revealed = state.phase === "revealed";
-  const insightsByOption = {};
-  for (const i of q.trap_insights || []) {
-    if (!i.option_id) continue;
-    if (!insightsByOption[i.option_id]) insightsByOption[i.option_id] = [];
-    insightsByOption[i.option_id].push(i);
-  }
-  return (
-    <div data-testid="trap-drill-question">
-      <div
-        className="text-[11px] text-muted-foreground"
-        aria-live="polite"
-      >
-        Question {state.index + 1} of {state.questions.length}
-        {q.year ? ` · ${q.year}` : ""}
-      </div>
-      <h3 className="font-heading text-base font-semibold mt-1">
-        {q.question_text || "—"}
-      </h3>
-      <ul className="mt-4 space-y-2" role="radiogroup" aria-label="Options">
-        {q.options.map((o) => {
-          const isCorrect = o.id === q.correct_option_id;
-          const isPicked = o.id === picked;
-          let stateClass = "border-clay-200 bg-white hover:bg-clay-50";
-          let icon = null;
-          if (revealed && isCorrect) {
-            stateClass = "border-sage-400 bg-sage-50";
-            icon = (
-              <CheckCircle2
-                className="h-4 w-4 text-sage-600 shrink-0"
-                aria-label="Correct answer"
-              />
-            );
-          } else if (revealed && isPicked && !isCorrect) {
-            stateClass = "border-rose-300 bg-rose-50";
-            icon = (
-              <XCircle
-                className="h-4 w-4 text-rose-600 shrink-0"
-                aria-label="Your incorrect pick"
-              />
-            );
-          }
-          const insights = insightsByOption[o.id] || [];
-          return (
-            <li key={o.id}>
-              <button
-                type="button"
-                role="radio"
-                aria-checked={isPicked}
-                disabled={revealed}
-                onClick={() => dispatch({ type: "pick", optionId: o.id })}
-                className={`w-full text-left rounded-lg border px-3 py-2 transition-colors focus:outline-none focus:ring-2 focus:ring-sage-300 ${stateClass}`}
-                data-testid={`drill-option-${o.label || o.id}`}
-              >
-                <div className="flex items-start gap-2">
-                  <span className="font-mono text-sm font-semibold text-clay-700 shrink-0">
-                    {o.label || "•"}.
-                  </span>
-                  <span className="text-sm flex-1">{o.text}</span>
-                  {icon}
-                </div>
-                {revealed && insights.length > 0 && (
-                  <ul className="mt-2 ml-6 space-y-1">
-                    {insights.map((ins, idx) => (
-                      <li
-                        key={`${o.id}-${idx}`}
-                        className="text-xs text-muted-foreground"
-                      >
-                        {ins.note}
-                      </li>
-                    ))}
-                  </ul>
-                )}
+          {(phase === "idle" || phase === "loading") && (
+            <div className="flex items-center gap-2 text-sm text-muted-foreground" data-testid="trap-drill-loading">
+              <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+              Building your drill…
+            </div>
+          )}
+          {phase === "empty" && (
+            <p className="text-sm text-muted-foreground" data-testid="trap-drill-empty">
+              No verified past-paper questions are ready for a drill on this exam yet.
+            </p>
+          )}
+          {phase === "error" && (
+            <div className="space-y-3" data-testid="trap-drill-error">
+              <p className="text-sm text-rose-700" role="alert">
+                Couldn’t start the drill. Please try again.
+              </p>
+              <button type="button" className="btn btn-primary" onClick={() => startDrill(null)}>
+                Try again
               </button>
-            </li>
-          );
-        })}
-      </ul>
-      {revealed && (
-        <div className="mt-5 flex justify-end">
-          <button
-            type="button"
-            onClick={() => dispatch({ type: "next" })}
-            className="btn btn-primary"
-            data-testid="trap-drill-next"
-          >
-            {state.index + 1 === state.questions.length
-              ? "Finish"
-              : "Next question"}
-          </button>
+            </div>
+          )}
+          {phase === "answering" && (
+            <div data-testid="trap-drill-shell">
+              <PracticeShell
+                attempt={attempt}
+                isAnswered={(q) => answers[q.question_id] != null}
+                beforeCheck={beforeCheck}
+                onChecked={(qid) => setCheckedIds((s) => new Set(s).add(qid))}
+                meta={
+                  <span className="text-xs text-muted-foreground" data-testid="trap-drill-progress">
+                    {answered} of {qs.length} answered
+                    {sync.pendingCount ? " · saving…" : ""}
+                  </span>
+                }
+                renderQuestion={(q, { locked, verdict, secondsSpent }) => (
+                  <>
+                    <div className="text-sm mb-3" data-testid="trap-drill-stem">
+                      <MathRenderer text={q.question_text} />
+                    </div>
+                    <Options
+                      q={q}
+                      selected={answers[q.question_id]}
+                      locked={locked}
+                      verdict={verdict}
+                      onChoose={(opt) => choose(q.question_id, opt, secondsSpent())}
+                    />
+                    {sync.syncStates[q.question_id]?.state === SYNC.FAILED && (
+                      <p className="text-xs text-rose-700 mt-2" role="alert">
+                        This answer didn’t save.{" "}
+                        <button type="button" className="underline" onClick={() => sync.retryNow(q.question_id)}>
+                          Retry
+                        </button>
+                      </p>
+                    )}
+                  </>
+                )}
+                footer={
+                  <button
+                    type="button"
+                    className="btn btn-primary"
+                    onClick={finish}
+                    disabled={busy}
+                    data-testid="trap-drill-finish"
+                  >
+                    {busy ? "Finishing…" : `Finish drill (${answered}/${qs.length})`}
+                  </button>
+                }
+              />
+              {message && (
+                <p className="text-sm text-rose-700 mt-2" role="alert">
+                  {message}
+                </p>
+              )}
+            </div>
+          )}
+          {phase === "done" && (
+            <div className="space-y-3" data-testid="trap-drill-done">
+              <p className="text-sm">Drill finished. Your answers are saved.</p>
+              <div className="flex flex-wrap gap-2">
+                {attemptId && (
+                  <a className="btn btn-secondary" href={`/app/study/mocks/attempts/${attemptId}/review`}>
+                    Review answers
+                  </a>
+                )}
+                <button
+                  type="button"
+                  className="btn btn-primary"
+                  onClick={() => startDrill(null)}
+                  data-testid="trap-drill-restart"
+                >
+                  Run another drill
+                </button>
+              </div>
+            </div>
+          )}
         </div>
-      )}
+      </div>
     </div>
   );
 }
 
-function Summary({ state, onRestart }) {
-  const { correct, total } = tally(state);
-  if (total === 0) {
-    return (
-      <div data-testid="trap-drill-empty">
-        <div className="font-heading text-base font-semibold">
-          No drill questions available
-        </div>
-        <p className="mt-1 text-sm text-muted-foreground">
-          This exam doesn't have verified PYQs ready for a drill yet. Once
-          admins verify more past-paper questions, drills will appear here.
-        </p>
-      </div>
-    );
-  }
-  return (
-    <div data-testid="trap-drill-summary">
-      <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
-        Drill summary
-      </div>
-      <div className="font-heading text-2xl font-semibold mt-1">
-        {correct} of {total} correct
-      </div>
-      <p className="mt-1 text-xs text-muted-foreground">
-        {state.meta?.trap_annotated_pool_size || 0} trap-annotated questions in
-        the pool · drill is verified-only.
-      </p>
-      <ol className="mt-5 space-y-3">
-        {state.questions.map((q, i) => {
-          const picked = state.pickedByIndex[i];
-          const ok = picked === q.correct_option_id;
-          const pickedOpt = q.options.find((o) => o.id === picked);
-          const correctOpt = q.options.find(
-            (o) => o.id === q.correct_option_id
-          );
-          return (
-            <li
-              key={q.id}
-              className="rounded-lg border border-clay-100 bg-clay-50/40 px-3 py-2"
-            >
-              <div className="text-xs text-muted-foreground">
-                Q{i + 1}
-                {q.year ? ` · ${q.year}` : ""} ·{" "}
-                <span className={ok ? "text-sage-700" : "text-rose-700"}>
-                  {ok ? "Correct" : "Missed"}
-                </span>
-              </div>
-              <div className="text-sm font-medium mt-0.5 truncate">
-                {q.question_text}
-              </div>
-              {!ok && (
-                <div className="mt-1 text-xs text-muted-foreground">
-                  Your pick: {pickedOpt?.text || "—"} · Correct:{" "}
-                  {correctOpt?.text || "—"}
-                </div>
-              )}
-            </li>
-          );
-        })}
-      </ol>
-      <div className="mt-5 flex justify-end">
-        <button
-          type="button"
-          onClick={onRestart}
-          className="btn btn-primary"
-          data-testid="trap-drill-restart"
-        >
-          Run another drill
-        </button>
-      </div>
-    </div>
-  );
-}
+TrapDrillModal.propTypes = {
+  open: PropTypes.bool,
+  onClose: PropTypes.func,
+  examSlug: PropTypes.string.isRequired,
+  topicId: PropTypes.string,
+  size: PropTypes.number,
+  initialSeed: PropTypes.number,
+  onSeedChange: PropTypes.func,
+};

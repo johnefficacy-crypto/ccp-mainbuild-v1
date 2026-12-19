@@ -1,0 +1,288 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-doubling-farmers-income",
+  "title": "Doubling farmers' income: the Dalwai Committee and earlier commissions",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "bf4bcb8a-87b2-4d3d-a9ac-8616297436c9",
+    "microtopic_name": "Doubling farmers' income and its committees"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the Committee on Doubling Farmers' Income (Chairman: Ashok Dalwai), Volumes I to XIV, 2017-18",
+    "NITI Aayog Policy Paper No. 1/2017, Doubling Farmers' Income (Ramesh Chand)",
+    "National Commission on Farmers, Fifth and Final Report (2006)",
+    "NSS 77th Round, Situation Assessment of Agricultural Households, 2019"
+  ],
+  "one_line": "The Dalwai Committee (2016 to 2018, 14 volumes) set out how to double farmers' real income by 2022-23 over 2015-16, which needed about 10.4% annual growth.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "target",
+      "prompt": "What was the doubling target?",
+      "answer": "Double farmers' real income by 2022-23 over the base year 2015-16.",
+      "section_key": "target"
+    },
+    {
+      "key": "rate",
+      "prompt": "What annual growth in real income did doubling in seven years require?",
+      "answer": "About 10.4% a year.",
+      "section_key": "target"
+    },
+    {
+      "key": "dalwai",
+      "prompt": "Who chaired the Committee on Doubling Farmers' Income?",
+      "answer": "Ashok Dalwai; set up in April 2016, it submitted its 14-volume report in September 2018.",
+      "section_key": "dalwai"
+    },
+    {
+      "key": "seven",
+      "prompt": "How many sources of income growth did NITI Aayog identify?",
+      "answer": "Seven: crop productivity, livestock productivity, resource-use efficiency, cropping intensity, diversification, better price realisation, and shift to non-farm work.",
+      "section_key": "sources"
+    },
+    {
+      "key": "ncf",
+      "prompt": "What did the National Commission on Farmers recommend on MSP?",
+      "answer": "MSP at least 50% above the weighted average cost of production (the C2 cost).",
+      "section_key": "earlier"
+    },
+    {
+      "key": "sas",
+      "prompt": "What was the average monthly income of an agricultural household in 2018-19?",
+      "answer": "₹10,218, against ₹6,426 in 2012-13 (both nominal).",
+      "section_key": "evidence"
+    },
+    {
+      "key": "shanta",
+      "prompt": "What did the Shanta Kumar Committee (2015) find about MSP reach?",
+      "answer": "Only about 6% of farmers sell to procurement agencies at MSP.",
+      "section_key": "earlier"
+    }
+  ],
+  "sections": [
+    {
+      "key": "target",
+      "title": "The goal",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Prime Minister announced the goal of doubling farmers' income by **2022**, the 75th year of Independence, at a rally in Bareilly on **28 February 2016**; the Budget of 2016-17 repeated it. It marked a shift in the stated aim of farm policy from raising **output** to raising **income**. An inter-ministerial committee under **Ashok Dalwai** clarified the terms: income means **real** income, the base year is **2015-16**, the target year **2022-23**, and the unit is the agricultural household."
+        },
+        {
+          "type": "formula",
+          "label": "Growth rate needed to double in n years",
+          "latex": "g = 2^{1/n} - 1"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "What compound annual growth doubles real income between 2015-16 and 2022-23? Cross-check with the Rule of 72.",
+          "steps": [
+            "Number of years n = 7.",
+            "g = 2^(1/7) − 1 = 1.1041 − 1 = 10.41%.",
+            "Rule of 72: 72 / 7 = 10.3%, a close approximation."
+          ],
+          "answer": "About 10.4% a year in real terms, against the 3 to 4% farm income growth achieved in earlier decades."
+        }
+      ]
+    },
+    {
+      "key": "dalwai",
+      "title": "Dalwai Committee",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Set up",
+              "text": "**April 2016**, Ministry of Agriculture; chaired by Ashok Dalwai, then Additional Secretary and later Chief Executive of the National Rainfed Area Authority."
+            },
+            {
+              "label": "Report",
+              "text": "**14 volumes**, final submission **September 2018**."
+            },
+            {
+              "label": "Base income",
+              "text": "Estimated average annual income of an agricultural household in 2015-16 at about ₹96,703."
+            },
+            {
+              "label": "Approach",
+              "text": "Treat agriculture as an enterprise: raise productivity, cut cost, secure remunerative prices and expand non-farm income. The ratio of farm to non-farm income was to move from 60:40 to 70:30."
+            },
+            {
+              "label": "Marketing",
+              "text": "India needs about 10,000 wholesale and 20,000 rural retail markets; hence Gramin Agricultural Markets, e-NAM and warehouse-based trading."
+            },
+            {
+              "label": "Other recommendations",
+              "text": "Place agricultural marketing in the Concurrent List; value-system approach; extension through FPOs; an empowered body to monitor implementation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Seven sources of growth",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Within agriculture",
+            "Outside or at the margin"
+          ],
+          "rows": [
+            [
+              "1. Higher crop productivity",
+              "6. Better price realisation by farmers"
+            ],
+            [
+              "2. Higher livestock productivity",
+              "7. Shift of cultivators to non-farm occupations"
+            ],
+            [
+              "3. Resource-use efficiency (saving in cost)",
+              ""
+            ],
+            [
+              "4. Higher cropping intensity",
+              ""
+            ],
+            [
+              "5. Diversification to high-value crops",
+              ""
+            ]
+          ],
+          "caption": "NITI Aayog Policy Paper, Ramesh Chand (2017)."
+        }
+      ]
+    },
+    {
+      "key": "earlier",
+      "title": "Earlier commissions",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "National Commission on Farmers",
+              "definition": "Chaired by M. S. Swaminathan, November 2004 to October 2006; five reports. Recommended MSP at least 50% above weighted average cost (C2), land reform, and a National Policy for Farmers, adopted in 2007."
+            },
+            {
+              "term": "Shanta Kumar Committee",
+              "definition": "High Level Committee on restructuring the Food Corporation of India, January 2015: only about 6% of farmers benefit from MSP procurement; proposed cash transfers and cutting food-security coverage from 67% to about 40%."
+            },
+            {
+              "term": "Committee on MSP",
+              "definition": "Set up in July 2022 under Sanjay Agrawal, former Agriculture Secretary, on making MSP more effective, natural farming and crop diversification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "evidence",
+      "title": "What happened",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sas-income",
+              "claim": "Average monthly income per agricultural household, NSS 77th Round (2018-19)",
+              "value": "₹10,218; ₹6,426 in the 70th Round (2012-13)",
+              "as_of": "2021-09-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "National Statistical Office"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Income source, 2018-19",
+            "₹ a month",
+            "Share"
+          ],
+          "rows": [
+            [
+              "Wages and salaries",
+              "4,063",
+              "40%"
+            ],
+            [
+              "Crop production",
+              "3,798",
+              "37%"
+            ],
+            [
+              "Farming of animals",
+              "1,582",
+              "15%"
+            ],
+            [
+              "Non-farm business",
+              "641",
+              "6%"
+            ],
+            [
+              "Leasing out land",
+              "134",
+              "1%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nominal income rose about 59% in six years, which is far short of doubling in real terms, and **wages overtook cultivation** as the largest source. No official survey has measured household income for 2022-23. ICAR published 75,000 farmer success stories in 2022, while the Parliamentary Standing Committee on Agriculture noted in 2022 that income had fallen in some States."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nominal doubling",
+            "definition": "Income in current rupees doubles; part of the rise is only inflation."
+          },
+          "b": {
+            "term": "Real doubling",
+            "definition": "Income adjusted for price rise doubles; purchasing power doubles."
+          },
+          "difference": "The target was real income; nominal doubling is easier.",
+          "test": "If inflation is 5%, a 10.4% real target needs roughly 15 to 16% nominal growth.",
+          "common_error": "Reading the ₹6,426 to ₹10,218 rise as real growth."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Base and target years: 2015-16 and 2022-23 (distractors: 2016-17 and 2022; 2014-15 and 2024-25)."
+            },
+            {
+              "angle": "Required annual growth: 10.4% (distractors: 7.2%, 14.3%)."
+            },
+            {
+              "angle": "Chairman of the DFI Committee: Ashok Dalwai (distractors: Ramesh Chand, M. S. Swaminathan, Shanta Kumar)."
+            },
+            {
+              "angle": "Largest income source of agricultural households in 2018-19: wages (distractor: crop production)."
+            },
+            {
+              "angle": "C2 + 50% formula was recommended by: National Commission on Farmers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

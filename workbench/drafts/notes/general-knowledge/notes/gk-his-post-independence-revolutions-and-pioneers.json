@@ -1,0 +1,394 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-his-post-independence-revolutions-and-pioneers",
+  "title": "Post-independence revolutions and their pioneers",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "05d91fb6-221d-4e09-8477-c3d0f8a50138",
+    "microtopic_id": "ccbfabdf-b027-428d-9267-190ccaf56498",
+    "microtopic_name": "Post-independence revolutions and their pioneers"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Agriculture and Farmers Welfare; Department of Animal Husbandry and Dairying",
+    "National Dairy Development Board, Operation Flood",
+    "India Year Book (Publications Division, Government of India)",
+    "NCERT Economics, Indian Economic Development"
+  ],
+  "one_line": "India's sectoral 'revolutions' are named by colour: Green for foodgrains under M.S. Swaminathan, White for milk under Verghese Kurien, Blue for fish, Yellow for oilseeds and Golden for horticulture.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "green",
+      "prompt": "Who is the father of the Green Revolution in India, and worldwide?",
+      "answer": "M.S. Swaminathan in India; Norman Borlaug worldwide.",
+      "section_key": "green"
+    },
+    {
+      "key": "white",
+      "prompt": "Who led the White Revolution?",
+      "answer": "Verghese Kurien, the 'Milkman of India', through Operation Flood from 1970.",
+      "section_key": "white"
+    },
+    {
+      "key": "blue",
+      "prompt": "What does the Blue Revolution relate to?",
+      "answer": "Fish and aquaculture.",
+      "section_key": "colours"
+    },
+    {
+      "key": "yellow",
+      "prompt": "What does the Yellow Revolution relate to?",
+      "answer": "Oilseeds.",
+      "section_key": "colours"
+    },
+    {
+      "key": "pink",
+      "prompt": "What does the Pink Revolution relate to?",
+      "answer": "Prawns, and also onions and meat processing.",
+      "section_key": "colours"
+    },
+    {
+      "key": "term",
+      "prompt": "Who coined the term 'Green Revolution'?",
+      "answer": "William Gaud of USAID, in 1968.",
+      "section_key": "green"
+    },
+    {
+      "key": "ever",
+      "prompt": "Who proposed an 'Evergreen Revolution'?",
+      "answer": "M.S. Swaminathan: higher productivity without ecological harm.",
+      "section_key": "green"
+    }
+  ],
+  "sections": [
+    {
+      "key": "green",
+      "title": "Green Revolution",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Began in **1966–67** with **high-yielding variety (HYV) seeds** of wheat (from CIMMYT, Mexico) and rice (IR-8 from IRRI, Philippines), with **fertilisers, irrigation and pesticides**."
+            },
+            {
+              "text": "**M.S. Swaminathan** led the scientific effort; **C. Subramaniam** was Food and Agriculture Minister; **Norman Borlaug** (Nobel Peace Prize, 1970) bred the dwarf wheat. Swaminathan received the first World Food Prize (1987) and the Bharat Ratna (2024, posthumous)."
+            },
+            {
+              "text": "First phase: **Punjab, Haryana and western Uttar Pradesh**, mainly in wheat."
+            },
+            {
+              "text": "Results: self-sufficiency in foodgrains; end of 'ship-to-mouth' PL-480 imports; buffer stocks."
+            },
+            {
+              "text": "Limits: regional and crop imbalance, falling water tables, soil degradation, heavy chemical use."
+            },
+            {
+              "text": "**Second Green Revolution** and **Bringing Green Revolution to Eastern India** (2010–11) aim at the eastern States and pulses and oilseeds; the **Evergreen Revolution** stresses sustainability."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Related institution",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Food Corporation of India (1965)",
+              "Procurement, storage and distribution"
+            ],
+            [
+              "Agricultural Prices Commission (1965), now CACP",
+              "Recommends minimum support prices"
+            ],
+            [
+              "NABARD (1982)",
+              "Refinance for agriculture and rural development"
+            ],
+            [
+              "ICAR; State agricultural universities",
+              "Research and extension; G.B. Pant University (1960) was the first"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "white",
+      "title": "White Revolution",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Operation Flood** was launched in **1970** by the **National Dairy Development Board** (NDDB, Anand, 1965), in three phases to 1996."
+            },
+            {
+              "text": "**Verghese Kurien** built the **Anand pattern** of village milk cooperatives; **Amul** (Kaira District Co-operative Milk Producers' Union, 1946) grew from Tribhuvandas Patel's leadership."
+            },
+            {
+              "text": "It created a national milk grid and made India the **world's largest milk producer** (since 1998)."
+            },
+            {
+              "text": "**National Milk Day** is 26 November, Kurien's birthday; **White Revolution 2.0** was launched in 2024 to raise cooperative milk procurement."
+            },
+            {
+              "text": "Kurien's books: *I Too Had a Dream*; *An Unfinished Dream*."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "colours",
+      "title": "The colour chart",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Revolution",
+            "Sector",
+            "Associated person"
+          ],
+          "rows": [
+            [
+              "Green",
+              "Foodgrains",
+              "M.S. Swaminathan"
+            ],
+            [
+              "White",
+              "Milk",
+              "Verghese Kurien"
+            ],
+            [
+              "Blue",
+              "Fish and aquaculture",
+              "Hiralal Chaudhuri and Arun Krishnan"
+            ],
+            [
+              "Yellow",
+              "Oilseeds",
+              "Sam Pitroda (Technology Mission on Oilseeds, 1986)"
+            ],
+            [
+              "Golden",
+              "Horticulture and honey",
+              "Nirpakh Tutej"
+            ],
+            [
+              "Golden Fibre",
+              "Jute",
+              "—"
+            ],
+            [
+              "Silver",
+              "Eggs and poultry",
+              "—"
+            ],
+            [
+              "Silver Fibre",
+              "Cotton",
+              "—"
+            ],
+            [
+              "Pink",
+              "Prawns; onions; meat",
+              "Durgesh Patel"
+            ],
+            [
+              "Red",
+              "Meat and tomato",
+              "Vishal Tewari"
+            ],
+            [
+              "Round",
+              "Potato",
+              "—"
+            ],
+            [
+              "Grey",
+              "Fertilisers",
+              "—"
+            ],
+            [
+              "Black",
+              "Petroleum",
+              "—"
+            ],
+            [
+              "Brown",
+              "Leather; cocoa; non-conventional energy",
+              "—"
+            ],
+            [
+              "Rainbow",
+              "All sectors together: National Agriculture Policy, 2000",
+              "—"
+            ],
+            [
+              "Protein",
+              "Second, technology-driven green revolution in pulses",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Only the Green and White revolutions were formal national programmes with clear architects. The other labels, and the names attached to them, come from coaching literature and vary by source; treat the sector as the tested fact."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other post-independence landmarks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme or event",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Community Development Programme",
+              "1952",
+              "First rural development programme"
+            ],
+            [
+              "Bhoodan movement",
+              "1951",
+              "Vinoba Bhave; began at Pochampally"
+            ],
+            [
+              "Zamindari abolition; land ceilings",
+              "1950s",
+              "Land reforms"
+            ],
+            [
+              "Nationalisation of banks",
+              "1969 (14 banks); 1980 (6 banks)",
+              "Indira Gandhi"
+            ],
+            [
+              "Chipko movement",
+              "1973",
+              "Chamoli; Gaura Devi, Chandi Prasad Bhatt, Sunderlal Bahuguna"
+            ],
+            [
+              "Operation Flood",
+              "1970",
+              "Dairy"
+            ],
+            [
+              "Telecom and IT push",
+              "1980s",
+              "C-DOT (1984) under Sam Pitroda"
+            ],
+            [
+              "Economic reforms",
+              "1991",
+              "Liberalisation, privatisation, globalisation: P.V. Narasimha Rao and Manmohan Singh"
+            ],
+            [
+              "Blue Revolution scheme; PM Matsya Sampada Yojana",
+              "2015–16; 2020",
+              "Fisheries"
+            ],
+            [
+              "National Mission on Edible Oils",
+              "2021 (oil palm); 2024 (oilseeds)",
+              "Reducing import dependence"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match the revolution to the product: (a) Silver; (b) Yellow; (c) Round; (d) Golden Fibre; (e) Blue; (f) Grey; (g) Black. Then name the person associated with each of: dwarf wheat; the Anand pattern; Bhoodan.",
+          "steps": [
+            "(a) Eggs.",
+            "(b) Oilseeds.",
+            "(c) Potato.",
+            "(d) Jute.",
+            "(e) Fish.",
+            "(f) Fertiliser.",
+            "(g) Petroleum.",
+            "Norman Borlaug; Verghese Kurien; Vinoba Bhave."
+          ],
+          "answer": "Eggs; oilseeds; potato; jute; fish; fertiliser; petroleum. Borlaug; Kurien; Bhave."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Green Revolution",
+            "definition": "Seed–fertiliser–irrigation technology in cereals; led by scientists and the State."
+          },
+          "b": {
+            "term": "White Revolution",
+            "definition": "Cooperative organisation of small milk producers."
+          },
+          "difference": "Technology versus institution-building.",
+          "test": "Both ended import dependence in their sectors.",
+          "common_error": "Crediting Kurien with the Green Revolution."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Silver Revolution",
+            "definition": "Eggs and poultry."
+          },
+          "b": {
+            "term": "Silver Fibre Revolution",
+            "definition": "Cotton."
+          },
+          "difference": "The word 'fibre' changes the answer.",
+          "test": "Likewise Golden (horticulture) and Golden Fibre (jute).",
+          "common_error": "Linking Silver with cotton."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which crop gained most from the Green Revolution?",
+              "a": "Wheat, followed by rice. Pulses, oilseeds and coarse cereals gained little at first, which is why later missions targeted them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "M.S. Swaminathan is the father of India's Green Revolution."
+            },
+            {
+              "angle": "Verghese Kurien led the White Revolution."
+            },
+            {
+              "angle": "Blue Revolution relates to fisheries."
+            },
+            {
+              "angle": "Yellow Revolution relates to oilseeds."
+            },
+            {
+              "angle": "Operation Flood was launched in 1970."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

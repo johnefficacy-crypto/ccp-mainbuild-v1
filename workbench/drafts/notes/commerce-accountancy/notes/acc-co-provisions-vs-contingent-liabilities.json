@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-co-provisions-vs-contingent-liabilities",
+  "title": "Provisions vs contingent liabilities",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Company Final Accounts & Presentation",
+    "topic_id": "7234a7d5-4074-415c-ae41-fd5fbb552021",
+    "microtopic_id": "47c349ea-b81e-4411-8e63-7a7b17466aee",
+    "microtopic_name": "Provisions vs contingent liabilities"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 29 (Revised), Provisions, Contingent Liabilities and Contingent Assets",
+    "Ind AS 37, Provisions, Contingent Liabilities and Contingent Assets",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "A provision is a present obligation with a probable outflow and a reliable estimate, and is recognised; a contingent liability is a possible obligation, or one failing those tests, and is only disclosed.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "provision",
+      "prompt": "Define a provision.",
+      "answer": "A liability that can be measured only by using a substantial degree of estimation (AS 29); a liability of uncertain timing or amount (Ind AS 37).",
+      "section_key": "provision"
+    },
+    {
+      "key": "three",
+      "prompt": "State the three recognition conditions for a provision.",
+      "answer": "A present obligation from a past event, a probable outflow of resources, and a reliable estimate of the amount.",
+      "section_key": "provision"
+    },
+    {
+      "key": "cl",
+      "prompt": "Define a contingent liability.",
+      "answer": "A possible obligation confirmed only by uncertain future events, or a present obligation where outflow is not probable or cannot be measured reliably.",
+      "section_key": "contingent"
+    },
+    {
+      "key": "treat",
+      "prompt": "How is a contingent liability treated?",
+      "answer": "Not recognised; disclosed in the notes unless the possibility of outflow is remote.",
+      "section_key": "contingent"
+    },
+    {
+      "key": "asset",
+      "prompt": "How is a contingent asset treated?",
+      "answer": "Not recognised. Under AS 29 it is not disclosed in the financial statements; under Ind AS 37 it is disclosed when an inflow is probable.",
+      "section_key": "asset"
+    },
+    {
+      "key": "discount",
+      "prompt": "Are provisions discounted?",
+      "answer": "Not under AS 29 (except decommissioning and similar liabilities); under Ind AS 37, yes, where the effect is material.",
+      "section_key": "compare"
+    },
+    {
+      "key": "probable",
+      "prompt": "What does 'probable' mean?",
+      "answer": "More likely than not.",
+      "section_key": "provision"
+    }
+  ],
+  "sections": [
+    {
+      "key": "provision",
+      "title": "Provision",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **liability** is a present obligation arising from past events, the settlement of which is expected to result in an outflow of resources. A **provision** is a liability whose **timing or amount is uncertain**. It is **recognised** when all three conditions hold."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Present obligation from a past event",
+              "An obligating event has occurred, leaving no realistic alternative to settling"
+            ],
+            [
+              "Probable outflow",
+              "**More likely than not** that resources will be needed to settle"
+            ],
+            [
+              "Reliable estimate",
+              "The amount can be estimated with sufficient reliability"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Measurement",
+              "text": "The best estimate of the expenditure required to settle at the balance sheet date."
+            },
+            {
+              "label": "Review",
+              "text": "Reviewed at each balance sheet date; reversed if an outflow is no longer probable."
+            },
+            {
+              "label": "Use",
+              "text": "Used only for the expenditure for which it was created."
+            },
+            {
+              "label": "Future operating losses",
+              "text": "No provision."
+            },
+            {
+              "label": "Reimbursement",
+              "text": "Recognised as a separate asset only when virtually certain (Ind AS 37) or reasonably certain (AS 29); not netted in the balance sheet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "contingent",
+      "title": "Contingent liability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **contingent liability** is either (a) a **possible obligation** from past events whose existence will be confirmed only by uncertain future events not wholly within the entity's control, or (b) a **present obligation** that is not recognised because an outflow is **not probable** or the amount **cannot be measured reliably**. It is **disclosed**, not provided for, unless the possibility of outflow is **remote**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Likelihood of outflow",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "Probable (more likely than not), reliably measurable",
+              "**Recognise a provision**"
+            ],
+            [
+              "Possible but not probable",
+              "**Disclose** as a contingent liability"
+            ],
+            [
+              "Remote",
+              "No provision; no disclosure"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "At year end a company faces: (a) a product warranty under which past experience shows 3% of units need repair, expected cost ₹6 lakh; (b) a lawsuit where lawyers judge a 30% chance of losing ₹50 lakh; (c) a guarantee for a subsidiary's loan, where the subsidiary is sound; (d) a claim its lawyers call frivolous, with a remote chance of loss.",
+          "steps": [
+            "(a) Present obligation, probable outflow, reliable estimate: provision of ₹6 lakh.",
+            "(b) Outflow possible, not probable: disclose as contingent liability of ₹50 lakh.",
+            "(c) Possible obligation: disclose the guarantee.",
+            "(d) Remote: nothing."
+          ],
+          "answer": "Provision ₹6 lakh; two items disclosed; one ignored."
+        }
+      ]
+    },
+    {
+      "key": "asset",
+      "title": "Contingent asset",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **contingent asset** is a possible asset from past events whose existence will be confirmed by uncertain future events, such as a claim the company is pursuing in court. It is **never recognised**, since that could record income that may never be realised. When realisation becomes **virtually certain**, the asset is no longer contingent and is recognised."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Framework",
+            "Disclosure of a contingent asset"
+          ],
+          "rows": [
+            [
+              "AS 29",
+              "Not disclosed in the financial statements; usually mentioned in the report of the approving authority (Board's report) where an inflow is probable"
+            ],
+            [
+              "Ind AS 37",
+              "Disclosed in the notes where an inflow of economic benefits is probable"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Provision",
+            "Contingent liability"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Present obligation",
+              "Possible obligation, or present obligation failing the recognition tests"
+            ],
+            [
+              "Outflow",
+              "Probable",
+              "Possible, not probable"
+            ],
+            [
+              "Measurement",
+              "Reliable estimate possible",
+              "May not be measurable"
+            ],
+            [
+              "Balance sheet",
+              "Recognised as a liability",
+              "Not recognised"
+            ],
+            [
+              "Profit and loss",
+              "Charged",
+              "No charge"
+            ],
+            [
+              "Presentation",
+              "Long-term or short-term provisions",
+              "Note: 'Contingent liabilities and commitments (to the extent not provided for)'"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "AS 29",
+            "Ind AS 37"
+          ],
+          "rows": [
+            [
+              "Constructive obligations",
+              "Not recognised as such; obligations arise from law or normal business practice",
+              "Recognised"
+            ],
+            [
+              "Discounting",
+              "Not permitted, except for decommissioning, restoration and similar liabilities",
+              "Required where the time value of money is material"
+            ],
+            [
+              "Restructuring",
+              "Provision only on general recognition criteria",
+              "Specific rules based on a detailed formal plan and valid expectation"
+            ],
+            [
+              "Onerous contracts",
+              "Present obligation recognised",
+              "Explicit guidance: provide the unavoidable cost"
+            ],
+            [
+              "Contingent asset disclosure",
+              "In the Board's report",
+              "In the notes"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Provision",
+            "definition": "A liability of uncertain timing or amount; recognised."
+          },
+          "b": {
+            "term": "Reserve",
+            "definition": "An appropriation of profit, part of shareholders' funds; not a liability."
+          },
+          "difference": "A provision is a charge against profit; a reserve is an appropriation.",
+          "test": "Provision for doubtful debts is a charge; general reserve is an appropriation.",
+          "common_error": "Calling general reserve a provision."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Examples of provisions",
+              "text": "Warranties, pending litigation likely to be lost, onerous contracts, decommissioning obligations."
+            },
+            {
+              "label": "Not covered",
+              "text": "Financial instruments carried at fair value, executory contracts (unless onerous), insurance contracts with policyholders, and items covered by other standards such as income taxes, employee benefits and leases."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is 'provision for depreciation' a provision under AS 29?",
+              "a": "No. That expression describes an adjustment to the carrying amount of an asset. AS 29 deals only with provisions that are liabilities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A provision is recognised when an outflow is probable and reliably estimable."
+            },
+            {
+              "angle": "A contingent liability is disclosed, not recognised."
+            },
+            {
+              "angle": "A contingent asset is not recognised."
+            },
+            {
+              "angle": "No disclosure is needed where the possibility of outflow is remote."
+            },
+            {
+              "angle": "Ind AS 37 requires discounting of provisions where material."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

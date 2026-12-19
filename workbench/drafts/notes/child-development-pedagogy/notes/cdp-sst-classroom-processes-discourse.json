@@ -1,0 +1,247 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sst-classroom-processes-discourse",
+  "title": "Classroom processes, activities and discourse in social science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Social Studies",
+    "topic_id": "eebc06d7-6cde-4ef5-bffd-5dacec742051",
+    "microtopic_id": "42739281-6253-4e91-9067-97a0c64b256f",
+    "microtopic_name": "Class Room Processes, activities and discourse"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Social Sciences (2006)",
+    "NCERT, Social and Political Life textbooks (Classes VI–VIII)"
+  ],
+  "one_line": "Social science classrooms should be places of dialogue: children share experiences, discuss, debate, role-play, read maps and sources, and the teacher builds on their views to reach concepts and multiple perspectives.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "discourse",
+      "prompt": "What is classroom discourse?",
+      "answer": "The talk and exchange of ideas among children and teacher that shapes learning.",
+      "section_key": "discourse"
+    },
+    {
+      "key": "dialogue",
+      "prompt": "What kind of classroom does NCF 2005 want in social science?",
+      "answer": "A dialogic one where children's voices and experiences are valued and ideas are discussed.",
+      "section_key": "discourse"
+    },
+    {
+      "key": "activities",
+      "prompt": "Name four activities in social science.",
+      "answer": "Discussion, debate, role play, map work, timelines, field visits, interviews, mock parliament.",
+      "section_key": "activities"
+    },
+    {
+      "key": "mock",
+      "prompt": "What does a mock parliament teach?",
+      "answer": "How laws are debated and made, procedures, and democratic participation.",
+      "section_key": "activities"
+    },
+    {
+      "key": "timeline",
+      "prompt": "What is a timeline used for?",
+      "answer": "Showing events in chronological order to build a sense of time and change.",
+      "section_key": "activities"
+    },
+    {
+      "key": "multiple",
+      "prompt": "Why present multiple perspectives?",
+      "answer": "So children see that events are viewed differently by different groups and learn to weigh evidence.",
+      "section_key": "discourse"
+    },
+    {
+      "key": "teacher",
+      "prompt": "What is the teacher's role in discourse?",
+      "answer": "Facilitator who asks open questions, includes every voice and guides towards concepts.",
+      "section_key": "discourse"
+    }
+  ],
+  "sections": [
+    {
+      "key": "discourse",
+      "title": "Classroom discourse",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Discourse** is the pattern of talk in a classroom. In a traditional social science class, the teacher talks and children answer recall questions. NCF 2005 wants a **dialogic** class: children speak from experience, listen, disagree respectfully and build understanding together. Social and Political Life chapters, for instance, use stories of real people and ask children what they think."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Monologic discourse",
+            "definition": "Teacher talks; children listen and give short, expected answers."
+          },
+          "b": {
+            "term": "Dialogic discourse",
+            "definition": "Teacher and children exchange views; ideas are built and questioned together."
+          },
+          "difference": "Monologic transmits; dialogic co-constructs.",
+          "test": "Do children respond to each other's ideas? Then dialogic.",
+          "common_error": "Calling a teacher's question–answer drill a discussion."
+        }
+      ]
+    },
+    {
+      "key": "activities",
+      "title": "Activities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Activity",
+            "What it builds"
+          ],
+          "rows": [
+            [
+              "Discussion and debate",
+              "Reasoning, listening, multiple perspectives"
+            ],
+            [
+              "Role play and simulation",
+              "Empathy; understanding of institutions (mock panchayat, mock parliament)"
+            ],
+            [
+              "Map work",
+              "Spatial understanding; locating places and features"
+            ],
+            [
+              "Timelines",
+              "Chronology and sense of change"
+            ],
+            [
+              "Source analysis",
+              "Historical thinking, evidence use"
+            ],
+            [
+              "Field visits and interviews",
+              "Local history, community life, data"
+            ],
+            [
+              "Case studies",
+              "Real situations: a farmer's debt, a market chain"
+            ],
+            [
+              "Storytelling",
+              "Engagement with the past and with lives of others"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Good discourse depends on **open questions** ('Why might the farmers have protested?'), **wait time**, **ground rules** for respectful disagreement, and the teacher's skill in **summarising** and **linking** children's ideas to concepts. Sensitive topics such as caste, religion and gender are handled with care, using cases and evidence rather than opinion alone."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 7 teacher wants to teach how a law is made. Which classroom process fits NCF 2005?",
+          "steps": [
+            "Children hold a mock parliament on a school-related bill, such as banning plastic.",
+            "Groups take roles: ministers, opposition, Speaker.",
+            "They debate, vote and discuss the process afterwards.",
+            "The teacher links it to the stages of a bill in Parliament."
+          ],
+          "answer": "A simulation with debate and reflection, linked to the real process."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Simulation",
+              "definition": "An activity imitating a real process, such as an election or a court."
+            },
+            {
+              "term": "Case study",
+              "definition": "Detailed look at one real situation to understand a concept."
+            },
+            {
+              "term": "Wait time",
+              "definition": "Pause after a question so children can think before answering."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if children's views reflect prejudice?",
+              "a": "Do not silence or shame; ask for reasons, present evidence and other perspectives, and discuss constitutional values."
+            },
+            {
+              "q": "Do activities take time from the syllabus?",
+              "a": "They build understanding that makes content meaningful; NCF 2005 favours depth over coverage."
+            },
+            {
+              "q": "Should the teacher stay neutral?",
+              "a": "On contested questions she presents perspectives and evidence fairly; on constitutional values such as equality she upholds them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ground-rules",
+      "title": "Setting up dialogic discussion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Dialogue does not happen by itself. The teacher agrees **ground rules** with the class: one speaker at a time, listen before replying, criticise ideas not people, give reasons. She plans a few **key questions**, uses **pair talk** before whole-class discussion so every child has something to say, and ends with a **summary** linking children's points to the concept. Over time, children begin to ask each other 'Why do you think so?' without prompting."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How can quiet children be included?",
+              "a": "Pair talk first, roles such as recorder or reporter, and invitations by name to share what a partner said."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best classroom process: discussion and dialogue; trap 'lecture and note-taking'."
+            },
+            {
+              "angle": "Mock parliament teaches law-making and participation."
+            },
+            {
+              "angle": "Multiple perspectives are encouraged; trap 'one correct version'."
+            },
+            {
+              "angle": "Teacher as facilitator of discourse."
+            },
+            {
+              "angle": "Handling a prejudiced remark: probe and discuss; trap 'punish'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,15 @@
 """ROADMAP-01 — the aspirant's syllabus roadmap, derived at read time.
 
 Answers "where am I across my syllabus": every topic the user is scoped to for
-one exam, grouped subject → macro topic → microtopic, each with a state derived
-from evidence that already exists. Nothing here writes; no state is stored.
+one exam, grouped paper → (subject →) macro topic → microtopic, each with a
+state derived from evidence that already exists. Nothing here writes; no state
+is stored.
+
+GROUPING (SYL-GROUP-1, rules in ``paper_groups``)
+    Each macro sits under its canonical coverage row's exam paper (section
+    label, phase-prefixed when the coverage spans phases), else under its
+    subject. A paper with >1 subject carries ``subject_groups``. Rollups at
+    paper, subject-group and exam level; the exam level counts each macro once.
 
 NODE UNIVERSE (the denominator)
     The user's scoped LOCKED coverage for the exam
@@ -28,19 +35,46 @@ DEFINITIONS (ROADMAP-01 §2, locked)
     Macro flags   weak, revise (independent booleans)
     Micro state   studied | not_started — no score, attempts or flags.
 
+SYL-1 (L1, L3, L4)
+    Depth      The tree is recursive: every active descendant of a covered
+               node (``topics.parent_topic_id``, any depth — topic, microtopic,
+               concept) and every ancestor needed to reach the macro. Mastery
+               stays at the macro; deeper nodes carry studied fields only.
+    Studied    A node is studied when ANY source tags it (nothing stored):
+                 task  a ``completed`` study_task on the node;
+                 pyq   >=1 ANSWERED response in a PYQ-practice attempt
+                       (``mock_generated_blueprints.source`` pyq_practice_*);
+                 mock  >=1 ANSWERED response in a generated-mock attempt
+                       (source exam_realistic | personalized) or a
+                       template-mock attempt (template_id, no blueprint), or a
+                       logged mock review (mock_tests manual_log |
+                       imported_result) whose mock_topic_breakdowns row has
+                       correct + wrong >= 1;
+                 self  a ``user_topic_self_marks`` row.
+               Answered = the response carries an answer (option, numeric or
+               text), so an empty attempt marks nothing. Independent of the
+               SPINE-1 mastery floors. A signal counts only for the node it is
+               tagged to (frozen ``question_snapshot.topic_id`` /
+               ``microtopic_id``) — no push-down, no push-up. Self-marks never
+               affect mastered/weak/revise.
+    Covered    Unit = each leaf under a macro (the macro itself when it has no
+               children). pct_covered = units studied-or-mastered / units.
+
 FAILURE
     Any read that fails raises :class:`RoadmapReadError`; the endpoint answers
     503. A partial tree is never rendered as complete.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import datetime, timedelta, timezone
 from typing import Any, Callable
 
 from app.common.pagination import paginate
+from app.study_os import paper_groups as PG
 from app.study_os import roadmap_thresholds as T
 from app.study_os.planner import load_scoped_coverage_checked
+from app.study_os.response_shape import ANSWER_COLUMNS, response_answered
 
 # The study_tasks status value that means done (api/canonical.py TASK_STATES).
 TASK_COMPLETED = "completed"
@@ -51,6 +85,32 @@ STATE_NOT_STARTED = "not_started"
 
 # ``.in_()`` with thousands of ids overflows the PostgREST URL.
 _IN_CHUNK = 300
+
+# Hops walked up (ancestors) or down (descendants) from covered nodes. The
+# schema allows topic → microtopic → concept; the bound is a cycle guard.
+_MAX_DEPTH = 10
+
+# Studied sources, in display order.
+SOURCE_TASK = "task"
+SOURCE_PYQ = "pyq"
+SOURCE_MOCK = "mock"
+SOURCE_SELF = "self"
+STUDIED_SOURCES = (SOURCE_TASK, SOURCE_PYQ, SOURCE_MOCK, SOURCE_SELF)
+
+# mock_tests.source_type values that are user-logged reviews (migration 148);
+# 'platform_attempt' rows are excluded — counted from their responses instead.
+LOGGED_MOCK_SOURCE_TYPES = ("manual_log", "imported_result")
+
+# mock_generated_blueprints.source → studied source (migrations 174, 231).
+# A template attempt (template_id set, no blueprint — migration 175's XOR
+# check) is a mock too: SOURCE_MOCK (SYL-1-FIX1, T1).
+_BLUEPRINT_SOURCE = {
+    "pyq_practice_paper": SOURCE_PYQ,
+    "pyq_practice_section": SOURCE_PYQ,
+    "pyq_practice_topic": SOURCE_PYQ,
+    "exam_realistic": SOURCE_MOCK,
+    "personalized": SOURCE_MOCK,
+}
 
 
 class RoadmapReadError(RuntimeError):
@@ -67,6 +127,12 @@ class RoadmapInputs:
     mastery_rows: list[dict[str, Any]] = field(default_factory=list)
     audit_rows: list[dict[str, Any]] = field(default_factory=list)
     task_rows: list[dict[str, Any]] = field(default_factory=list)
+    # SYL-1: per-topic studied signals other than tasks, already bounded to
+    # the universe: {topic_id: {"pyq", "mock"}} and the self-marked ids.
+    practice_sources: dict[str, set[str]] = field(default_factory=dict)
+    self_marked: set[str] = field(default_factory=set)
+    # SYL-GROUP-1: section_id → paper label / phase, for the covered rows.
+    sections: dict[str, PG.SectionInfo] = field(default_factory=dict)
 
 
 # ─── loader ─────────────────────────────────────────────────────────────────
@@ -98,6 +164,65 @@ def _priority_key(row: dict[str, Any]) -> float:
 
 def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInputs:
     """Read the node universe and the user's evidence on it. Raises on any failure."""
+    universe = _load_universe(supabase, exam_id=exam_id, user_id=user_id)
+    return _with_evidence(supabase, user_id, universe, sorted(universe.nodes))
+
+
+def load_topic_inputs(
+    supabase: Any, user_id: str, exam_id: str, topic_id: str
+) -> RoadmapInputs | None:
+    """NOTES-3 single-topic loader: the same universe as :func:`load_roadmap_inputs`
+    (so the coverage gate and the macro/child split are identical), but the
+    user's evidence is read only for ``topic_id`` and its descendants.
+
+    ``None`` when the topic is not in the user's scoped locked-coverage universe
+    (the route answers 404). :func:`derive_roadmap` over the result yields the
+    same entry for ``topic_id`` as the full roadmap: a node's state reads only
+    its own evidence and its descendants'. Raises :class:`RoadmapReadError`.
+    """
+    universe = _load_universe(supabase, exam_id=exam_id, user_id=user_id)
+    if topic_id not in universe.nodes:
+        return None
+    return _with_evidence(supabase, user_id, universe, subtree_ids(universe.nodes, topic_id))
+
+
+def subtree_ids(nodes: dict[str, dict[str, Any]], topic_id: str) -> list[str]:
+    """``topic_id`` plus every descendant inside ``nodes``, sorted. Pure."""
+    kids: dict[str, list[str]] = {}
+    for tid, node in nodes.items():
+        parent = node.get("parent_topic_id")
+        if parent and parent in nodes and parent != tid:
+            kids.setdefault(parent, []).append(tid)
+    seen: set[str] = set()
+    stack = [topic_id]
+    while stack:
+        cur = stack.pop()
+        if cur in seen:
+            continue
+        seen.add(cur)
+        stack.extend(kids.get(cur, []))
+    return sorted(seen)
+
+
+def find_entry(
+    groups: list[dict[str, Any]], topic_id: str
+) -> tuple[dict[str, Any], bool] | None:
+    """``(entry, is_macro)`` for ``topic_id`` in a :func:`derive_roadmap` tree. Pure."""
+    for g in groups:
+        for macro in g.get("macros") or []:
+            if macro.get("topic_id") == topic_id:
+                return macro, True
+            stack = list(macro.get("children") or [])
+            while stack:
+                node = stack.pop()
+                if node.get("topic_id") == topic_id:
+                    return node, False
+                stack.extend(node.get("children") or [])
+    return None
+
+
+def _load_universe(supabase: Any, *, exam_id: str, user_id: str) -> RoadmapInputs:
+    """Coverage + structure only (no evidence). Raises on any failure."""
     try:
         coverage, ok = load_scoped_coverage_checked(supabase, user_id, exam_id)
     except Exception as exc:  # noqa: BLE001
@@ -105,18 +230,18 @@ def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInp
     if not ok:
         raise RoadmapReadError("coverage")
 
-    # One coverage row per topic: a topic can appear under more than one phase.
-    # Keep the highest-priority row so priority, band and high-yield come from
-    # the same row rather than being mixed across rows.
+    # One coverage row per topic. ``load_scoped_coverage_checked`` already
+    # applied the canonical rule (COV-PHASE-01 + COV-RESECT-1 R3: cycle-attached
+    # first, earliest phase_order, then coverage_id), so a topic placed on
+    # several phases shows once, on its earliest phase's paper. Keep that row
+    # whole — priority, band, high-yield and section come from the same row.
+    # A topic with rows of equal canonical standing cannot reach here.
     coverage_by_topic: dict[str, dict[str, Any]] = {}
     for row in coverage:
         tid = row.get("topic_id")
         if not tid:
             continue
-        tid = str(tid)
-        held = coverage_by_topic.get(tid)
-        if held is None or _priority_key(row) > _priority_key(held):
-            coverage_by_topic[tid] = row
+        coverage_by_topic.setdefault(str(tid), row)
 
     nodes: dict[str, dict[str, Any]] = {}
     subject_names: dict[str, str] = {}
@@ -134,37 +259,90 @@ def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInp
         subject_names.setdefault(str(sid), row.get("subject_name") or "")
 
     subject_ids = sorted(subject_names)
-    parent_ids = sorted(
-        {n["parent_topic_id"] for n in nodes.values() if n["parent_topic_id"]} - set(nodes)
-    )
-    for chunk in _chunks(parent_ids):
-        rows = _read_all(
-            lambda a, b, ids=chunk: (
-                supabase.table("topics")
-                .select("id, name, subject_id, parent_topic_id, level, is_active")
-                .in_("id", ids)
-                .in_("subject_id", subject_ids)
-                .order("id")
-                .range(a, b)
-                .execute()
-            ),
-            op="roadmap.parent_topics",
-        )
-        for t in rows:
-            if t.get("is_active") is False or not t.get("id"):
-                continue
-            nodes[str(t["id"])] = {
-                "id": str(t["id"]),
-                "name": t.get("name"),
-                "subject_id": str(t.get("subject_id")),
-                "parent_topic_id": str(t["parent_topic_id"]) if t.get("parent_topic_id") else None,
-                "level": t.get("level"),
-            }
 
-    topic_ids = sorted(nodes)
+    def _add_topic(t: dict[str, Any]) -> bool:
+        if t.get("is_active") is False or not t.get("id"):
+            return False
+        tid = str(t["id"])
+        if tid in nodes:
+            return False
+        nodes[tid] = {
+            "id": tid,
+            "name": t.get("name"),
+            "subject_id": str(t.get("subject_id")),
+            "parent_topic_id": str(t["parent_topic_id"]) if t.get("parent_topic_id") else None,
+            "level": t.get("level"),
+        }
+        return True
+
+    # Ancestors: walk up until every parent is in the universe (or inactive).
+    for _ in range(_MAX_DEPTH):
+        parent_ids = sorted(
+            {n["parent_topic_id"] for n in nodes.values() if n["parent_topic_id"]} - set(nodes)
+        )
+        added = False
+        for chunk in _chunks(parent_ids):
+            rows = _read_all(
+                lambda a, b, ids=chunk: (
+                    supabase.table("topics")
+                    .select("id, name, subject_id, parent_topic_id, level, is_active")
+                    .in_("id", ids)
+                    .in_("subject_id", subject_ids)
+                    .order("id")
+                    .range(a, b)
+                    .execute()
+                ),
+                op="roadmap.parent_topics",
+            )
+            for t in rows:
+                added = _add_topic(t) or added
+        if not added:
+            break
+
+    # Descendants of covered nodes, any depth (SYL-1 L1). Only below covered
+    # nodes: an uncovered ancestor's other children stay out.
+    frontier = sorted(coverage_by_topic.keys() & nodes.keys())
+    for _ in range(_MAX_DEPTH):
+        if not frontier:
+            break
+        found: list[str] = []
+        for chunk in _chunks(frontier):
+            rows = _read_all(
+                lambda a, b, ids=chunk: (
+                    supabase.table("topics")
+                    .select("id, name, subject_id, parent_topic_id, level, is_active")
+                    .in_("parent_topic_id", ids)
+                    .in_("subject_id", subject_ids)
+                    .order("id")
+                    .range(a, b)
+                    .execute()
+                ),
+                op="roadmap.child_topics",
+            )
+            for t in rows:
+                if _add_topic(t):
+                    found.append(str(t["id"]))
+        frontier = sorted(found)
+
+    return RoadmapInputs(
+        nodes=nodes,
+        coverage_by_topic=coverage_by_topic,
+        subject_names=subject_names,
+        sections=PG.load_section_info(
+            _read_all, supabase, (r.get("section_id") for r in coverage_by_topic.values())
+        ),
+    )
+
+
+def _with_evidence(
+    supabase: Any, user_id: str, universe: RoadmapInputs, topic_ids: list[str]
+) -> RoadmapInputs:
+    """``universe`` plus the user's evidence on ``topic_ids``. Raises on any failure."""
+    subject_ids = sorted(universe.subject_names)
     mastery_rows: list[dict[str, Any]] = []
     audit_rows: list[dict[str, Any]] = []
     task_rows: list[dict[str, Any]] = []
+    self_rows: list[dict[str, Any]] = []
     for chunk in _chunks(topic_ids):
         mastery_rows += _read_all(
             lambda a, b, ids=chunk: (
@@ -204,15 +382,184 @@ def load_roadmap_inputs(supabase: Any, user_id: str, exam_id: str) -> RoadmapInp
             ),
             op="roadmap.study_tasks",
         )
+        self_rows += _read_all(
+            lambda a, b, ids=chunk: (
+                supabase.table("user_topic_self_marks")
+                .select("topic_id, marked_at")
+                .eq("user_id", user_id)
+                .in_("topic_id", ids)
+                .order("topic_id")
+                .range(a, b)
+                .execute()
+            ),
+            op="roadmap.user_topic_self_marks",
+        )
 
-    return RoadmapInputs(
-        nodes=nodes,
-        coverage_by_topic=coverage_by_topic,
-        subject_names=subject_names,
+    return replace(
+        universe,
         mastery_rows=mastery_rows,
         audit_rows=audit_rows,
         task_rows=task_rows,
+        practice_sources=load_practice_sources(supabase, user_id, set(topic_ids)),
+        self_marked={str(r["topic_id"]) for r in self_rows if r.get("topic_id")},
     )
+
+
+def _answered(row: dict[str, Any]) -> bool:
+    """A response carries an answer: any shape ``response_shape.response_answered``
+    counts (option, number, IPL-5 ``text_answer``, or an EWP-SW-2 authored
+    arrangement — ANS-SHAPE-1), or a non-blank descriptive ``answer_text``."""
+    if response_answered(row):
+        return True
+    text = row.get("answer_text")
+    return isinstance(text, str) and bool(text.strip())
+
+
+def _response_topic_ids(row: dict[str, Any]) -> set[str]:
+    """Topics a response is tagged to, from the FROZEN question snapshot."""
+    snap = row.get("question_snapshot") if isinstance(row.get("question_snapshot"), dict) else {}
+    out = set()
+    for alias, key in (("snap_topic_id", "topic_id"), ("snap_microtopic_id", "microtopic_id")):
+        value = row.get(alias) or snap.get(key)
+        if value:
+            out.add(str(value))
+    return out
+
+
+def load_practice_sources(
+    supabase: Any, user_id: str, universe: set[str]
+) -> dict[str, set[str]]:
+    """``{topic_id: {"pyq"|"mock"}}`` from the user's answered responses.
+
+    Reads attempts → their blueprint source (the mode column) → responses.
+    Only answered responses count; only topic ids inside ``universe`` are kept.
+    Raises :class:`RoadmapReadError` on any failed read.
+    """
+    if not universe:
+        return {}
+    attempts = _read_all(
+        lambda a, b: (
+            supabase.table("mock_attempts")
+            .select("id, template_id, generated_blueprint_id")
+            .eq("user_id", user_id)
+            .order("id")
+            .range(a, b)
+            .execute()
+        ),
+        op="roadmap.mock_attempts",
+    )
+    blueprint_ids = sorted(
+        {str(r["generated_blueprint_id"]) for r in attempts if r.get("generated_blueprint_id")}
+    )
+    source_of_blueprint: dict[str, str] = {}
+    for chunk in _chunks(blueprint_ids):
+        for r in _read_all(
+            lambda a, b, ids=chunk: (
+                supabase.table("mock_generated_blueprints")
+                .select("id, source")
+                .in_("id", ids)
+                .order("id")
+                .range(a, b)
+                .execute()
+            ),
+            op="roadmap.mock_generated_blueprints",
+        ):
+            kind = _BLUEPRINT_SOURCE.get(str(r.get("source") or ""))
+            if kind and r.get("id"):
+                source_of_blueprint[str(r["id"])] = kind
+
+    source_of_attempt: dict[str, str] = {}
+    for r in attempts:
+        if not r.get("id"):
+            continue
+        blueprint = r.get("generated_blueprint_id")
+        if blueprint:
+            kind = source_of_blueprint.get(str(blueprint))
+            if kind:
+                source_of_attempt[str(r["id"])] = kind
+        elif r.get("template_id"):
+            source_of_attempt[str(r["id"])] = SOURCE_MOCK
+    out: dict[str, set[str]] = {}
+    for tid in load_logged_mock_topics(supabase, user_id, universe):
+        out.setdefault(tid, set()).add(SOURCE_MOCK)
+    for chunk in _chunks(sorted(source_of_attempt)):
+        responses = _read_all(
+            lambda a, b, ids=chunk: (
+                supabase.table("mock_attempt_responses")
+                .select(
+                    f"id, attempt_id, {ANSWER_COLUMNS}, answer_text, "
+                    "snap_topic_id:question_snapshot->>topic_id, "
+                    "snap_microtopic_id:question_snapshot->>microtopic_id"
+                )
+                .in_("attempt_id", ids)
+                .order("id")
+                .range(a, b)
+                .execute()
+            ),
+            op="roadmap.mock_attempt_responses",
+        )
+        for r in responses:
+            kind = source_of_attempt.get(str(r.get("attempt_id")))
+            if not kind or not _answered(r):
+                continue
+            for tid in _response_topic_ids(r) & universe:
+                out.setdefault(tid, set()).add(kind)
+    return out
+
+
+def _num_or_zero(value: Any) -> float:
+    n = _num(value)
+    return n if n is not None else 0.0
+
+
+def load_logged_mock_topics(supabase: Any, user_id: str, universe: set[str]) -> set[str]:
+    """Topics with >=1 answered question in the user's LOGGED mock reviews.
+
+    SYL-1-FIX2. Logged mocks are ``mock_tests`` rows the user entered by hand
+    (``manual_log``) or imported (``imported_result``); their per-topic counts
+    live in ``mock_topic_breakdowns`` (``mock_test_id`` → ``mock_tests.id``).
+    A topic counts when ``correct_answers + wrong_answers >= 1``; a
+    skipped-only entry marks nothing. ``platform_attempt`` rows are ignored —
+    those attempts are already counted from their responses.
+
+    One read for the user's logged mocks, then their breakdowns in id chunks.
+    Raises :class:`RoadmapReadError` on any failed read.
+    """
+    if not universe:
+        return set()
+    mocks = _read_all(
+        lambda a, b: (
+            supabase.table("mock_tests")
+            .select("id")
+            .eq("user_id", user_id)
+            .in_("source_type", list(LOGGED_MOCK_SOURCE_TYPES))
+            .order("id")
+            .range(a, b)
+            .execute()
+        ),
+        op="roadmap.logged_mock_tests",
+    )
+    mock_ids = sorted({str(m["id"]) for m in mocks if m.get("id")})
+    out: set[str] = set()
+    for chunk in _chunks(mock_ids):
+        rows = _read_all(
+            lambda a, b, ids=chunk: (
+                supabase.table("mock_topic_breakdowns")
+                .select("id, mock_test_id, topic_id, correct_answers, wrong_answers")
+                .in_("mock_test_id", ids)
+                .order("id")
+                .range(a, b)
+                .execute()
+            ),
+            op="roadmap.mock_topic_breakdowns",
+        )
+        for r in rows:
+            tid = str(r.get("topic_id") or "")
+            if tid not in universe:
+                continue
+            if _num_or_zero(r.get("correct_answers")) + _num_or_zero(r.get("wrong_answers")) >= 1:
+                out.add(tid)
+    return out
 
 
 # ─── pure derivation ────────────────────────────────────────────────────────
@@ -312,7 +659,7 @@ def _root_of(tid: str, nodes: dict[str, dict[str, Any]]) -> str:
 
 
 def derive_roadmap(inputs: RoadmapInputs, *, now: datetime) -> list[dict[str, Any]]:
-    """Build the subject → macro → micro tree. Pure: no reads, no clock."""
+    """Build the subject → macro → recursive children tree. Pure: no reads, no clock."""
     nodes = inputs.nodes
     cov = inputs.coverage_by_topic
     scores = _latest_mastery(inputs.mastery_rows)
@@ -322,96 +669,221 @@ def derive_roadmap(inputs: RoadmapInputs, *, now: datetime) -> list[dict[str, An
         if r.get("topic_id"):
             tasks[str(r["topic_id"])] = tasks.get(str(r["topic_id"]), 0) + 1
 
-    # A node is a macro when its parent is outside the universe; everything
-    # below it (at any depth) is listed as one of its micros.
-    micros_of: dict[str, list[str]] = {}
+    def sources_of(tid: str) -> list[str]:
+        have = set(inputs.practice_sources.get(tid, ()))
+        if tasks.get(tid, 0) >= 1:
+            have.add(SOURCE_TASK)
+        if tid in inputs.self_marked:
+            have.add(SOURCE_SELF)
+        return [s for s in STUDIED_SOURCES if s in have]
+
+    # A node is a macro when its parent is outside the universe. Children are
+    # the nodes whose parent is in the universe — a recursive tree (SYL-1 L1).
+    children_of: dict[str, list[str]] = {}
     macros: list[str] = []
-    for tid in nodes:
-        root = _root_of(tid, nodes)
-        if root == tid:
-            macros.append(tid)
+    for tid, node in nodes.items():
+        parent = node.get("parent_topic_id")
+        if parent and parent in nodes and _root_of(tid, nodes) != tid:
+            children_of.setdefault(parent, []).append(tid)
         else:
-            micros_of.setdefault(root, []).append(tid)
+            macros.append(tid)
+
+    def descendants(tid: str) -> list[str]:
+        out: list[str] = []
+        stack, seen = list(children_of.get(tid, [])), {tid}
+        while stack:
+            cur = stack.pop()
+            if cur in seen:
+                continue
+            seen.add(cur)
+            out.append(cur)
+            stack.extend(children_of.get(cur, []))
+        return out
 
     def priority(tid: str) -> float:
         row = cov.get(tid)
         return _priority_key(row) if row else float("-inf")
 
     def macro_priority(tid: str) -> float:
-        return max([priority(tid)] + [priority(m) for m in micros_of.get(tid, [])])
+        return max([priority(tid)] + [priority(m) for m in descendants(tid)])
 
     def order(ids: list[str], key: Callable[[str], float]) -> list[str]:
         return sorted(ids, key=lambda t: (-key(t), (nodes[t].get("name") or "").casefold(), t))
 
-    subjects: dict[str, list[dict[str, Any]]] = {}
+    def studied_fields(tid: str) -> dict[str, Any]:
+        sources = sources_of(tid)
+        return {
+            "studied": bool(sources),
+            "studied_sources": sources,
+            "self_marked": SOURCE_SELF in sources,
+        }
+
+    def child_node(tid: str, seen: frozenset[str]) -> dict[str, Any]:
+        fields = studied_fields(tid)
+        seen = seen | {tid}
+        return {
+            "topic_id": tid,
+            "name": nodes[tid].get("name"),
+            "level": nodes[tid].get("level"),
+            "state": micro_state(1 if fields["studied"] else 0),
+            **fields,
+            "completed_tasks": tasks.get(tid, 0),
+            "is_high_yield": bool((cov.get(tid) or {}).get("is_high_yield")),
+            "predictability_band": (cov.get(tid) or {}).get("predictability_band"),
+            "children": [
+                child_node(c, seen)
+                for c in order(children_of.get(tid, []), priority)
+                if c not in seen
+            ],
+        }
+
+    # SYL-GROUP-1: the paper a macro is shown under comes from its own
+    # canonical coverage row, else its highest-priority covered descendant's.
+    prefix_phase = PG.spans_phases(cov.values(), inputs.sections)
+
+    def group_of(tid: str) -> PG.Group:
+        candidates = [t for t in [tid, *descendants(tid)] if t in cov]
+        row = max(candidates, key=lambda t: (priority(t), t), default=None)
+        sid = nodes[tid]["subject_id"]
+        return PG.group_for(
+            cov.get(row) if row else None,
+            subject_id=sid,
+            subject_name=inputs.subject_names.get(sid) or "",
+            sections=inputs.sections,
+            prefix_phase=prefix_phase,
+        )
+
+    groups: dict[str, PG.Group] = {}
+    grouped: dict[str, list[dict[str, Any]]] = {}  # group key → macros
     for tid in order(macros, macro_priority):
         node = nodes[tid]
         s = stats.get(tid, {})
         attempts = int(s.get("attempts", 0))
         last_practiced = s.get("last_practiced")
         completed = tasks.get(tid, 0)
+        fields = studied_fields(tid)
 
-        # Score source: own row → attempts-weighted mean of child rows → null.
+        # Score source: own row → attempts-weighted mean of descendant rows → null.
         score = scores.get(tid)
         if score is None:
             weighted = [
                 (scores[m], stats.get(m, {}).get("attempts", 0))
-                for m in micros_of.get(tid, [])
+                for m in descendants(tid)
                 if m in scores
             ]
             weight = sum(w for _, w in weighted)
             if weight > 0:
                 score = sum(v * w for v, w in weighted) / weight
 
-        state = macro_state(score, attempts, completed)
-        subjects.setdefault(node["subject_id"], []).append(
-            {
-                "topic_id": tid,
-                "name": node.get("name"),
-                "state": state,
-                "score": round(score, 2) if score is not None else None,
-                "attempts": attempts,
-                "last_practiced": last_practiced.isoformat() if last_practiced else None,
-                "weak": is_weak(score, attempts),
-                "revise": is_revise(state, last_practiced, now),
-                "history": list(s.get("history", [])),
-                "completed_tasks": completed,
-                "micros": [
-                    {
-                        "topic_id": m,
-                        "name": nodes[m].get("name"),
-                        "state": micro_state(tasks.get(m, 0)),
-                        "completed_tasks": tasks.get(m, 0),
-                        "is_high_yield": bool((cov.get(m) or {}).get("is_high_yield")),
-                        "predictability_band": (cov.get(m) or {}).get("predictability_band"),
-                    }
-                    for m in order(micros_of.get(tid, []), priority)
-                ],
-            }
-        )
+        # Any studied source makes a macro studied; only the score + audited
+        # attempts make it mastered (a self-mark never does).
+        state = macro_state(score, attempts, 1 if fields["studied"] else 0)
+        children = [child_node(c, frozenset({tid})) for c in order(children_of.get(tid, []), priority)]
+        macro = {
+            "topic_id": tid,
+            "name": node.get("name"),
+            "level": node.get("level"),
+            "state": state,
+            **fields,
+            "score": round(score, 2) if score is not None else None,
+            "attempts": attempts,
+            "last_practiced": last_practiced.isoformat() if last_practiced else None,
+            "weak": is_weak(score, attempts),
+            "revise": is_revise(state, last_practiced, now),
+            "history": list(s.get("history", [])),
+            "completed_tasks": completed,
+            "children": children,
+        }
+        macro["subject_id"] = node["subject_id"]
+        group = group_of(tid)
+        groups.setdefault(group.key, group)
+        grouped.setdefault(group.key, []).append(macro)
 
     out: list[dict[str, Any]] = []
-    for sid, macro_rows in subjects.items():
-        counts = {STATE_NOT_STARTED: 0, STATE_STUDIED: 0, STATE_MASTERED: 0}
+    for key, macro_rows in grouped.items():
+        group = groups[key]
+        by_subject: dict[str, list[dict[str, Any]]] = {}
         for m in macro_rows:
-            counts[m["state"]] += 1
-        total = len(macro_rows)
-        out.append(
-            {
-                "subject_id": sid,
-                "name": inputs.subject_names.get(sid) or "",
-                "rollup": {
-                    **counts,
-                    "weak_count": sum(1 for m in macro_rows if m["weak"]),
-                    "revise_count": sum(1 for m in macro_rows if m["revise"]),
-                    # Percentage (0-100) of macro topics mastered.
-                    "pct_mastered": round(100.0 * counts[STATE_MASTERED] / total, 1) if total else 0.0,
-                },
-                "macros": macro_rows,
-            }
-        )
-    out.sort(key=lambda s: (s["name"].casefold(), s["subject_id"]))
+            by_subject.setdefault(m["subject_id"], []).append(m)
+        entry: dict[str, Any] = {
+            "group_key": key,
+            "group_type": group.type,
+            "group_label": group.label,
+            # Back-compat: one subject → its id; a multi-subject paper has none.
+            "subject_id": next(iter(by_subject)) if len(by_subject) == 1 else None,
+            "name": group.label,
+            "rollup": macro_rollup(macro_rows),
+            "macros": macro_rows,
+        }
+        # >1 subject inside a paper → a subject sub-heading level; one subject
+        # (or a subject group) → topics directly, no extra level.
+        if len(by_subject) > 1:
+            entry["subject_groups"] = sorted(
+                (
+                    {
+                        "subject_id": sid,
+                        "name": inputs.subject_names.get(sid) or "",
+                        "rollup": macro_rollup(rows),
+                        "macros": rows,
+                    }
+                    for sid, rows in by_subject.items()
+                ),
+                key=lambda g: (g["name"].casefold(), g["subject_id"]),
+            )
+        out.append(entry)
+    out.sort(key=lambda g: (groups[g["group_key"]].order, g["group_key"]))
     return out
+
+
+def macro_units(macro: dict[str, Any]) -> tuple[int, int]:
+    """L4 countable units (covered, total): the deepest nodes, else the macro."""
+    if not macro["children"]:
+        return (1 if macro["state"] != STATE_NOT_STARTED else 0), 1
+    covered = total = 0
+    stack = list(macro["children"])
+    while stack:
+        n = stack.pop()
+        if n["children"]:
+            stack.extend(n["children"])
+        else:
+            total += 1
+            covered += 1 if n["studied"] else 0
+    return covered, total
+
+
+def macro_rollup(macro_rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Counts + Covered / Mastered over a list of macros (a paper or subject)."""
+    counts = {STATE_NOT_STARTED: 0, STATE_STUDIED: 0, STATE_MASTERED: 0}
+    covered_units = total_units = 0
+    for m in macro_rows:
+        counts[m["state"]] += 1
+        c, t = macro_units(m)
+        covered_units += c
+        total_units += t
+    return {
+        **counts,
+        "weak_count": sum(1 for m in macro_rows if m["weak"]),
+        "revise_count": sum(1 for m in macro_rows if m["revise"]),
+        # Percentage (0-100) of macro topics mastered.
+        "pct_mastered": _pct(counts[STATE_MASTERED], len(macro_rows)),
+        # Percentage (0-100) of countable units studied or mastered.
+        "pct_covered": _pct(covered_units, total_units),
+    }
+
+
+def _pct(part: int, whole: int) -> float:
+    return round(100.0 * part / whole, 1) if whole else 0.0
+
+
+def exam_rollup(groups: list[dict[str, Any]]) -> dict[str, float]:
+    """Exam-level Covered / Mastered. Each macro counted once (by topic_id),
+    so a topic is never double-counted however the groups are drawn."""
+    unique: dict[str, dict[str, Any]] = {}
+    for g in groups:
+        for m in g["macros"]:
+            unique.setdefault(m["topic_id"], m)
+    rollup = macro_rollup(list(unique.values()))
+    return {"pct_covered": rollup["pct_covered"], "pct_mastered": rollup["pct_mastered"]}
 
 
 def thresholds_payload() -> dict[str, Any]:
@@ -427,9 +899,117 @@ def build_roadmap(supabase: Any, user_id: str, exam_id: str, *, now: datetime | 
     """Loader + derivation. Raises :class:`RoadmapReadError` on any failed read."""
     now = now or datetime.now(timezone.utc)
     inputs = load_roadmap_inputs(supabase, user_id, exam_id)
+    subjects = derive_roadmap(inputs, now=now)
     return {
         "exam_id": exam_id,
         "generated_at": now.isoformat(),
         "thresholds": thresholds_payload(),
-        "subjects": derive_roadmap(inputs, now=now),
+        "rollup": exam_rollup(subjects),
+        "subjects": subjects,
     }
+
+
+# ─── self-mark (SYL-1 L2) ───────────────────────────────────────────────────
+#
+# The ONLY writer of ``user_topic_self_marks``. Service role via FastAPI; never
+# touches ``user_topic_mastery`` or its audit.
+
+
+def active_plan_exam_ids(supabase: Any, user_id: str) -> set[str]:
+    """Exam ids of the user's ``status='active'`` study plans. Raises on failure."""
+    rows = _read_all(
+        lambda a, b: (
+            supabase.table("study_plans")
+            .select("id, exam_id")
+            .eq("user_id", user_id)
+            .eq("status", "active")
+            .order("id")
+            .range(a, b)
+            .execute()
+        ),
+        op="roadmap.active_study_plans",
+    )
+    return {str(r["exam_id"]) for r in rows if r.get("exam_id")}
+
+
+def _topic_and_ancestors(supabase: Any, topic_id: str) -> list[str] | None:
+    """``[topic_id, parent, grandparent, …]`` over active topics; ``None`` when
+    the topic does not exist or is inactive."""
+    chain: list[str] = []
+    cur: str | None = topic_id
+    for _ in range(_MAX_DEPTH + 1):
+        if not cur or cur in chain:
+            break
+        rows = _read_all(
+            lambda a, b, tid=cur: (
+                supabase.table("topics")
+                .select("id, parent_topic_id, is_active")
+                .eq("id", tid)
+                .order("id")
+                .range(a, b)
+                .execute()
+            ),
+            op="roadmap.self_mark_topic",
+        )
+        if not rows or rows[0].get("is_active") is False:
+            return None if not chain else chain
+        chain.append(cur)
+        parent = rows[0].get("parent_topic_id")
+        cur = str(parent) if parent else None
+    return chain or None
+
+
+def self_mark_in_scope(supabase: Any, user_id: str, topic_id: str) -> bool:
+    """May this user self-mark ``topic_id``?
+
+    True when the topic is active and it — or an ancestor, since the roadmap
+    lists every descendant of a covered node (L1) — has a LOCKED
+    ``exam_topic_coverage`` row for an exam on one of the user's active study
+    plans. Raises :class:`RoadmapReadError` on any failed read.
+    """
+    exam_ids = sorted(active_plan_exam_ids(supabase, user_id))
+    if not exam_ids:
+        return False
+    chain = _topic_and_ancestors(supabase, topic_id)
+    if not chain:
+        return False
+    rows = _read_all(
+        lambda a, b: (
+            supabase.table("exam_topic_coverage")
+            .select("id")
+            .eq("reviewer_status", "locked")
+            .in_("exam_id", exam_ids)
+            .in_("topic_id", chain)
+            .order("id")
+            .range(a, b)
+            .execute()
+        ),
+        op="roadmap.self_mark_coverage",
+    )
+    return bool(rows)
+
+
+def set_self_mark(supabase: Any, user_id: str, topic_id: str) -> None:
+    """Idempotent: an existing mark is kept as-is (``marked_at`` unchanged)."""
+    try:
+        supabase.table("user_topic_self_marks").upsert(
+            {"user_id": user_id, "topic_id": topic_id},
+            on_conflict="user_id,topic_id",
+            ignore_duplicates=True,
+        ).execute()
+    except Exception as exc:  # noqa: BLE001
+        raise RoadmapReadError("self_mark.upsert") from exc
+
+
+def clear_self_mark(supabase: Any, user_id: str, topic_id: str) -> None:
+    """Idempotent: deleting an absent mark is a no-op."""
+    try:
+        (
+            supabase.table("user_topic_self_marks")
+            .delete()
+            .eq("user_id", user_id)
+            .eq("topic_id", topic_id)
+            .execute()
+        )
+    except Exception as exc:  # noqa: BLE001
+        raise RoadmapReadError("self_mark.delete") from exc

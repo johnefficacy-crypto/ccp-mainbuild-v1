@@ -87,3 +87,44 @@ def derive_mastery_deltas(
             )
         )
     return out
+
+
+def derive_mastery_deltas_from_totals(
+    user_id: str,
+    topic_totals: dict[str, tuple[int, int]],
+    current_mastery_by_topic: dict[str, Decimal],
+) -> list[MasteryDelta]:
+    """SPINE-2: the same delta as ``derive_mastery_deltas`` for self-reported
+    per-topic totals ``{topic_id: (correct, wrong)}`` from a mock review.
+
+    A review carries no per-question difficulty, source or timing, so every
+    answered question weighs 1.0 — the weight ``derive_mastery_deltas`` gives
+    a medium, authored question answered within time. Expected accuracy,
+    volume discount and the ±0.15 cap are identical. Answered = correct + wrong;
+    a topic with none answered yields no delta.
+    """
+    out: list[MasteryDelta] = []
+    for topic_id in sorted(topic_totals):
+        correct, wrong = topic_totals[topic_id]
+        attempted = int(correct) + int(wrong)
+        if attempted <= 0:
+            continue
+        current = current_mastery_by_topic.get(topic_id, D("0.5"))
+        expected = expected_accuracy_for_mastery(current)
+        observed = D(int(correct)) / D(attempted)
+        weight_volume = min(D("1.0"), D(attempted) / D("5.0"))
+        raw = (observed - expected) * weight_volume
+        capped = min(D("0.15"), max(D("-0.15"), raw))
+        out.append(
+            MasteryDelta(
+                user_id=user_id,
+                topic_id=topic_id,
+                current_mastery=current,
+                expected_accuracy=expected,
+                observed_accuracy=observed,
+                raw_delta=raw,
+                capped_delta=capped,
+                attempted=attempted,
+            )
+        )
+    return out

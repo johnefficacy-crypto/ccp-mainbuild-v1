@@ -1,0 +1,490 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-net-web-browsers-and-browsing-privacy",
+  "title": "Web browsers and browsing privacy",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Networking and the Internet",
+    "topic_id": "0fd6aa9b-0283-4402-a081-91bb675f3c2a",
+    "microtopic_id": "7e50d38b-7732-4446-8519-b4089ca994ac",
+    "microtopic_name": "Web browsers and browsing privacy"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)",
+    "Mozilla MDN Web Docs (HTTP cookies; private browsing)",
+    "World Wide Web Consortium (W3C) standards overview"
+  ],
+  "one_line": "A web browser retrieves and displays web pages; cookies, cache and history record activity, and private or incognito mode stops the browser saving them locally without making the user anonymous online.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "Which was the first web browser?",
+      "answer": "WorldWideWeb (later Nexus), by Tim Berners-Lee in 1990; Mosaic (1993) was the first popular graphical one.",
+      "section_key": "browsers"
+    },
+    {
+      "key": "cookie",
+      "prompt": "What is a cookie?",
+      "answer": "A small text file a website stores in the browser to remember the user and preferences.",
+      "section_key": "data"
+    },
+    {
+      "key": "cache",
+      "prompt": "What is the browser cache?",
+      "answer": "Local copies of page files kept to load sites faster on later visits.",
+      "section_key": "data"
+    },
+    {
+      "key": "incog",
+      "prompt": "What does incognito mode not save?",
+      "answer": "Browsing history, cookies and site data, and form entries, after the window is closed.",
+      "section_key": "privacy"
+    },
+    {
+      "key": "hide",
+      "prompt": "Does incognito mode hide activity from the ISP or employer?",
+      "answer": "No. It only stops local saving.",
+      "section_key": "privacy"
+    },
+    {
+      "key": "lock",
+      "prompt": "What does the padlock in the address bar show?",
+      "answer": "The connection is encrypted with HTTPS.",
+      "section_key": "privacy"
+    },
+    {
+      "key": "names",
+      "prompt": "Name four web browsers.",
+      "answer": "Google Chrome, Mozilla Firefox, Microsoft Edge, Apple Safari (also Opera, Brave).",
+      "section_key": "browsers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "browsers",
+      "title": "Web browsers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **web browser** is application software that **requests pages from web servers** using HTTP or HTTPS and **renders HTML, CSS and JavaScript** for the user."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Browser",
+            "Developer",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "WorldWideWeb (Nexus)",
+              "Tim Berners-Lee",
+              "1990",
+              "First browser"
+            ],
+            [
+              "Mosaic",
+              "NCSA (Marc Andreessen)",
+              "1993",
+              "First widely used graphical browser"
+            ],
+            [
+              "Netscape Navigator",
+              "Netscape",
+              "1994",
+              "Dominant in the 1990s"
+            ],
+            [
+              "Internet Explorer",
+              "Microsoft",
+              "1995",
+              "Retired in 2022"
+            ],
+            [
+              "Opera",
+              "Opera Software",
+              "1995",
+              "—"
+            ],
+            [
+              "Safari",
+              "Apple",
+              "2003",
+              "Default on Apple devices"
+            ],
+            [
+              "Firefox",
+              "Mozilla",
+              "2004",
+              "Open source"
+            ],
+            [
+              "Chrome",
+              "Google",
+              "2008",
+              "Most widely used"
+            ],
+            [
+              "Edge",
+              "Microsoft",
+              "2015",
+              "Chromium-based since 2020"
+            ],
+            [
+              "Brave, Tor Browser",
+              "—",
+              "—",
+              "Privacy-focused; Tor routes traffic through relays"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Part of the browser",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Address bar (URL bar, omnibox)",
+              "Enter a web address or search"
+            ],
+            [
+              "Tabs",
+              "Open several pages in one window"
+            ],
+            [
+              "Back, Forward, Refresh (F5), Home",
+              "Navigation"
+            ],
+            [
+              "Bookmarks (Favourites)",
+              "Saved links"
+            ],
+            [
+              "History",
+              "List of pages visited"
+            ],
+            [
+              "Downloads",
+              "Files received"
+            ],
+            [
+              "Extensions (add-ons, plug-ins)",
+              "Add features"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Shortcut",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Ctrl + T / Ctrl + W",
+              "New tab / close tab"
+            ],
+            [
+              "Ctrl + N",
+              "New window"
+            ],
+            [
+              "Ctrl + Shift + N",
+              "New incognito window (Chrome, Edge)"
+            ],
+            [
+              "Ctrl + Shift + P",
+              "New private window (Firefox)"
+            ],
+            [
+              "Ctrl + H / Ctrl + J",
+              "History / downloads"
+            ],
+            [
+              "Ctrl + D",
+              "Bookmark the page"
+            ],
+            [
+              "Ctrl + Shift + T",
+              "Reopen the last closed tab"
+            ],
+            [
+              "Ctrl + F",
+              "Find on page"
+            ],
+            [
+              "F5 or Ctrl + R",
+              "Reload"
+            ],
+            [
+              "F11",
+              "Full screen"
+            ],
+            [
+              "Ctrl + Shift + Delete",
+              "Clear browsing data"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "data",
+      "title": "What the browser stores",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "What it is",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "**Cookies**",
+              "Small text files set by websites",
+              "Keep you logged in, remember preferences and cart; used for tracking"
+            ],
+            [
+              "**Cache**",
+              "Stored copies of images, scripts and pages",
+              "Faster loading; can show stale content"
+            ],
+            [
+              "**History**",
+              "Addresses visited",
+              "Convenience; reveals activity to anyone using the device"
+            ],
+            [
+              "Saved passwords and autofill",
+              "Credentials and form data",
+              "Convenience; a risk on shared machines"
+            ],
+            [
+              "Download list",
+              "Record of files downloaded",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Cookie type",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Session cookie",
+              "Deleted when the browser closes"
+            ],
+            [
+              "Persistent cookie",
+              "Stays until its expiry date"
+            ],
+            [
+              "First-party cookie",
+              "Set by the site being visited"
+            ],
+            [
+              "Third-party cookie",
+              "Set by another domain, such as an advertiser; used for cross-site tracking"
+            ],
+            [
+              "Secure / HttpOnly cookie",
+              "Sent only over HTTPS / not readable by scripts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "privacy",
+      "title": "Private browsing and safe browsing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Private / incognito mode does",
+            "It does not"
+          ],
+          "rows": [
+            [
+              "Not save browsing history on the device",
+              "Hide activity from the **internet service provider**"
+            ],
+            [
+              "Delete cookies and site data when the window closes",
+              "Hide activity from the **employer or school network**"
+            ],
+            [
+              "Not save information entered in forms",
+              "Hide your **IP address** from websites"
+            ],
+            [
+              "Let you sign in to a second account separately",
+              "Protect against **viruses, malware or phishing**"
+            ],
+            [
+              "—",
+              "Remove **downloaded files or bookmarks** you create"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Name of the mode",
+            "Browser"
+          ],
+          "rows": [
+            [
+              "Incognito",
+              "Chrome"
+            ],
+            [
+              "InPrivate",
+              "Edge"
+            ],
+            [
+              "Private Browsing / Private Window",
+              "Firefox, Safari"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "HTTPS and the padlock",
+              "text": "Show that the connection is encrypted and the site holds a valid certificate; they do not prove the site is honest."
+            },
+            {
+              "label": "Pop-up blocker",
+              "text": "Stops unwanted pop-up windows."
+            },
+            {
+              "label": "Do Not Track",
+              "text": "A request to sites not to track; not binding on them."
+            },
+            {
+              "label": "VPN",
+              "text": "Encrypts traffic and masks the IP address from sites; the VPN provider can still see activity."
+            },
+            {
+              "label": "Clearing browsing data",
+              "text": "Removes history, cookies and cache from the device."
+            },
+            {
+              "label": "Good practice",
+              "text": "Update the browser; check the URL before entering credentials; avoid saving passwords on shared computers; log out after banking; use two-factor authentication."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An officer uses a cyber café PC in incognito mode to log in to net banking, downloads a statement, and closes the window. (a) Will the next user see the bank site in history? (b) Is the statement gone? (c) Could the café's network administrator have seen which site was visited? (d) Could a keylogger on the PC have captured the password? (e) What should the officer have done?",
+          "steps": [
+            "(a) No: history and cookies from the session are discarded.",
+            "(b) No: the downloaded file remains on the disk.",
+            "(c) Yes: the site visited is visible to the network, though HTTPS hides the content.",
+            "(d) Yes: private mode gives no protection against malware.",
+            "(e) Avoid public computers for banking; if unavoidable, use the virtual keyboard, delete the download, log out and change the password later from a trusted device."
+          ],
+          "answer": "Incognito protects only against the next user's casual look at history; the file, the network and malware are separate risks."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cookie",
+            "definition": "Data a site stores to recognise the user."
+          },
+          "b": {
+            "term": "Cache",
+            "definition": "Copies of site files stored to speed up loading."
+          },
+          "difference": "Identity and preferences versus speed.",
+          "test": "Clearing cookies logs you out; clearing cache only slows the next load.",
+          "common_error": "Using the two words as the same."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Web browser",
+            "definition": "Software on your device that displays pages."
+          },
+          "b": {
+            "term": "Search engine",
+            "definition": "A website that finds pages by keyword."
+          },
+          "difference": "Tool to view versus service to find.",
+          "test": "Chrome is a browser; Google Search is a search engine.",
+          "common_error": "Calling Google a browser."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Incognito mode",
+            "definition": "Stops local saving of history and cookies."
+          },
+          "b": {
+            "term": "VPN",
+            "definition": "Encrypts traffic and hides the IP address from sites."
+          },
+          "difference": "Local privacy versus network privacy.",
+          "test": "Neither makes a user fully anonymous.",
+          "common_error": "Believing incognito hides you from the ISP."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are cookies harmful?",
+              "a": "They are plain text and cannot run programs or carry viruses. The concern is privacy: third-party cookies can follow a user across sites. Browsers now let users block them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chrome, Firefox, Edge and Safari are web browsers."
+            },
+            {
+              "angle": "A cookie is a small text file stored by a website in the browser."
+            },
+            {
+              "angle": "Incognito mode does not save browsing history."
+            },
+            {
+              "angle": "Ctrl + Shift + N opens an incognito window in Chrome."
+            },
+            {
+              "angle": "HTTPS with a padlock indicates an encrypted connection."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

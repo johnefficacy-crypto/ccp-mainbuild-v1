@@ -1,0 +1,364 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-waves-sound-and-optics",
+  "title": "Waves, sound and optics: the spectrum, reflection, refraction and optical phenomena",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "f04a60bb-56c1-4a4c-b7af-01f85fed4f9d",
+    "microtopic_name": "Waves, sound and optics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Science, Class IX, chapter on sound",
+    "NCERT Science, Class X, chapters on light and the human eye",
+    "NCERT Physics, Class XI (Parts I and II), chapters on oscillations and waves",
+    "NCERT Physics, Class XII (Parts I and II), chapters 8 to 10"
+  ],
+  "one_line": "Sound is a longitudinal wave needing a medium; light is a transverse electromagnetic wave at about 3 × 10⁸ m/s in vacuum; most optical phenomena follow from refraction, scattering or total internal reflection.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "audible",
+      "prompt": "What is the audible range for humans?",
+      "answer": "About 20 Hz to 20,000 Hz; below is infrasound, above is ultrasound.",
+      "section_key": "sound"
+    },
+    {
+      "key": "speed",
+      "prompt": "In which medium does sound travel fastest?",
+      "answer": "Solids, then liquids, then gases; about 343 m/s in air at 20 °C, 1,480 m/s in water, 5,000 m/s in steel.",
+      "section_key": "sound"
+    },
+    {
+      "key": "sky",
+      "prompt": "Why is the sky blue?",
+      "answer": "Rayleigh scattering: air molecules scatter short (blue) wavelengths far more than long (red) ones.",
+      "section_key": "phenomena"
+    },
+    {
+      "key": "tir",
+      "prompt": "What principle carries light through an optical fibre?",
+      "answer": "Total internal reflection.",
+      "section_key": "phenomena"
+    },
+    {
+      "key": "mirror",
+      "prompt": "Which mirror is used as a vehicle's rear-view mirror?",
+      "answer": "Convex: always gives an erect, diminished image and a wide field of view.",
+      "section_key": "optics"
+    },
+    {
+      "key": "myopia",
+      "prompt": "Which lens corrects myopia?",
+      "answer": "A concave (diverging) lens; hypermetropia needs a convex lens.",
+      "section_key": "eye"
+    },
+    {
+      "key": "raman",
+      "prompt": "What is the Raman effect, and when was it discovered?",
+      "answer": "Change in wavelength of light scattered by molecules; C. V. Raman, 28 February 1928 (National Science Day).",
+      "section_key": "phenomena"
+    }
+  ],
+  "sections": [
+    {
+      "key": "waves",
+      "title": "Waves and the electromagnetic spectrum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mechanical waves need a medium; electromagnetic waves do not. In a **longitudinal** wave particles vibrate along the direction of travel (sound); in a **transverse** wave across it (light, waves on a string). Speed = frequency × wavelength. Only transverse waves can be polarised."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Band (long to short wavelength)",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Radio waves",
+              "Broadcasting, mobile telephony, radar, MRI"
+            ],
+            [
+              "Microwaves",
+              "Ovens (heat water molecules), satellite links, Wi-Fi, radar"
+            ],
+            [
+              "Infrared",
+              "Remote controls, night vision, heat lamps; the greenhouse effect"
+            ],
+            [
+              "Visible (red about 700 nm to violet about 400 nm)",
+              "Vision; photosynthesis"
+            ],
+            [
+              "Ultraviolet",
+              "Sterilising water; vitamin D synthesis; absorbed by ozone"
+            ],
+            [
+              "X-rays",
+              "Medical imaging, airport scanners, crystal studies"
+            ],
+            [
+              "Gamma rays",
+              "Radiotherapy; sterilisation; highest frequency and energy"
+            ]
+          ],
+          "caption": "All travel at the same speed in vacuum"
+        }
+      ]
+    },
+    {
+      "key": "sound",
+      "title": "Sound",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Needs a medium",
+              "text": "No sound on the Moon or in vacuum."
+            },
+            {
+              "label": "Speed",
+              "text": "Rises with temperature and humidity; does not depend on pressure at constant temperature."
+            },
+            {
+              "label": "Pitch, loudness, quality",
+              "text": "Pitch depends on frequency, loudness on amplitude (decibel), quality (timbre) on waveform."
+            },
+            {
+              "label": "Echo",
+              "text": "Needs a reflector at least about **17 m** away, because the ear retains a sound for 0.1 second."
+            },
+            {
+              "label": "Ultrasound",
+              "text": "Above 20 kHz: sonography, echocardiography, cleaning, flaw detection, breaking kidney stones; bats and dolphins echolocate."
+            },
+            {
+              "label": "Infrasound",
+              "text": "Below 20 Hz: earthquakes, elephants, whales."
+            },
+            {
+              "label": "SONAR",
+              "text": "Sound navigation and ranging; ultrasonic pulses measure sea depth. RADAR uses radio waves instead."
+            },
+            {
+              "label": "Doppler effect",
+              "text": "Apparent frequency rises as source and observer approach; used in speed guns and, for light, in the red shift of galaxies."
+            },
+            {
+              "label": "Mach number",
+              "text": "Speed relative to sound; above Mach 1 is supersonic, above Mach 5 hypersonic. A sonic boom is the shock wave."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "optics",
+      "title": "Reflection and refraction",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device",
+            "Image",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Plane mirror",
+              "Virtual, erect, same size, laterally inverted",
+              "Looking glass; periscope"
+            ],
+            [
+              "Concave mirror",
+              "Real and inverted, or enlarged and erect when the object is close",
+              "Shaving mirror, dentist's mirror, headlights, solar furnace"
+            ],
+            [
+              "Convex mirror",
+              "Always virtual, erect, diminished",
+              "Rear-view mirror; shop security mirror"
+            ],
+            [
+              "Convex lens",
+              "Converging",
+              "Magnifying glass, camera, corrects hypermetropia"
+            ],
+            [
+              "Concave lens",
+              "Diverging",
+              "Corrects myopia; peepholes"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Refraction is the bending of light as its speed changes between media. Refractive index = speed in vacuum ÷ speed in medium: water 1.33, glass about 1.5, **diamond 2.42**."
+            },
+            {
+              "text": "Lens power is in **dioptre** = 1 ÷ focal length in metres; convex positive, concave negative."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "phenomena",
+      "title": "Optical phenomena",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phenomenon",
+            "Cause"
+          ],
+          "rows": [
+            [
+              "Blue sky; red sunrise and sunset",
+              "Rayleigh scattering"
+            ],
+            [
+              "White clouds",
+              "Scattering of all colours by large droplets (Mie scattering)"
+            ],
+            [
+              "Rainbow",
+              "Refraction, dispersion and total internal reflection in raindrops; red outermost"
+            ],
+            [
+              "Twinkling of stars; early sunrise, delayed sunset",
+              "Atmospheric refraction"
+            ],
+            [
+              "Mirage; sparkle of diamond; optical fibre",
+              "Total internal reflection"
+            ],
+            [
+              "Colours of soap bubbles and oil films",
+              "Interference"
+            ],
+            [
+              "Bending of light round edges; colours on a compact disc",
+              "Diffraction"
+            ],
+            [
+              "Sunglasses cutting glare; 3D cinema",
+              "Polarisation"
+            ],
+            [
+              "Tyndall effect",
+              "Scattering by colloidal particles; beam visible in dusty air"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Red is used for danger signals because it is scattered least and travels farthest. Planets do not twinkle because they are extended sources. A **laser** gives coherent, single-colour, highly directional light."
+        }
+      ]
+    },
+    {
+      "key": "eye",
+      "title": "The human eye",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Parts",
+              "text": "Cornea does most of the refraction; the iris controls pupil size; the lens focuses on the retina, where the image is real and inverted. Rods sense dim light, cones sense colour."
+            },
+            {
+              "label": "Myopia",
+              "text": "Near-sightedness; image forms before the retina; concave lens."
+            },
+            {
+              "label": "Hypermetropia",
+              "text": "Far-sightedness; image forms behind the retina; convex lens."
+            },
+            {
+              "label": "Presbyopia",
+              "text": "Age-related loss of accommodation; bifocal lens."
+            },
+            {
+              "label": "Astigmatism",
+              "text": "Uneven corneal curvature; cylindrical lens."
+            },
+            {
+              "label": "Cataract",
+              "text": "Clouding of the lens; treated by surgery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which of the following are explained by total internal reflection? (1) Sparkle of a cut diamond (2) Blue colour of the sky (3) Working of an optical fibre (4) Twinkling of stars.",
+          "steps": [
+            "Diamond: high refractive index, small critical angle (about 24°), so light is trapped and reflected many times. Yes.",
+            "Blue sky: scattering. No.",
+            "Optical fibre: repeated total internal reflection at the core-cladding boundary. Yes.",
+            "Twinkling: atmospheric refraction. No."
+          ],
+          "answer": "1 and 3 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SONAR",
+            "definition": "Uses ultrasonic sound pulses; works under water where radio waves fade quickly."
+          },
+          "b": {
+            "term": "RADAR",
+            "definition": "Uses radio or microwave pulses; works in air and space."
+          },
+          "difference": "Sound waves versus electromagnetic waves.",
+          "test": "Submarine or sea depth: sonar. Aircraft, weather or speed tracking: radar.",
+          "common_error": "Saying radar is used to map the ocean floor from a ship."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of phenomenon and cause: rainbow, mirage, blue sky, twinkling; the usual wrong pair gives 'mirage' to scattering."
+            },
+            {
+              "angle": "Statement set on sound: 'sound travels faster in air than in steel' or 'sound can travel through vacuum' are the traps."
+            },
+            {
+              "angle": "Assertion-reason: danger signals are red (A) because red is scattered least (R); both true, R explains A."
+            },
+            {
+              "angle": "Ordering the electromagnetic spectrum by wavelength or frequency; the trap places X-rays beyond gamma rays or microwaves below radio."
+            },
+            {
+              "angle": "Statement on mirrors and lenses: 'a convex mirror can form a real image' (never) or 'myopia is corrected by a convex lens' (concave)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

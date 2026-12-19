@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-sufi-traditions",
+  "title": "Sufi traditions: silsilas, saints, practices and terms",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "37160da9-cb5f-4b8f-93c3-e76b7b328a6c",
+    "microtopic_name": "Sufi traditions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part II (Bhakti-Sufi Traditions)",
+    "Satish Chandra, History of Medieval India",
+    "Amir Hasan Sijzi, Fawaid-ul-Fuad",
+    "S.A.A. Rizvi, A History of Sufism in India"
+  ],
+  "one_line": "Sufism reached India as organised silsilas: the Chishtis of Ajmer and Delhi kept aloof from the state and used sama, the Suhrawardis accepted state patronage, and the Naqshbandis stressed orthodoxy.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "ajmer",
+      "prompt": "Who brought the Chishti order to India, and where is his dargah?",
+      "answer": "Khwaja Muinuddin Chishti, about 1192; Ajmer.",
+      "section_key": "chishti"
+    },
+    {
+      "key": "nizam",
+      "prompt": "Who was Nizamuddin Auliya's most famous disciple?",
+      "answer": "Amir Khusrau, poet and musician; the conversations of the Shaikh are recorded in Fawaid-ul-Fuad.",
+      "section_key": "chishti"
+    },
+    {
+      "key": "suhra",
+      "prompt": "Who established the Suhrawardi order in India?",
+      "answer": "Bahauddin Zakariya, at Multan.",
+      "section_key": "orders"
+    },
+    {
+      "key": "sirhindi",
+      "prompt": "Who was called Mujaddid Alf-i-Sani?",
+      "answer": "Shaikh Ahmad Sirhindi of the Naqshbandi order, who taught wahdat-ul-shuhud and opposed Akbar's eclecticism.",
+      "section_key": "orders"
+    },
+    {
+      "key": "khanqah",
+      "prompt": "What is a khanqah?",
+      "answer": "A Sufi hospice headed by a shaikh (pir), where disciples (murids) lived and visitors were fed.",
+      "section_key": "terms"
+    },
+    {
+      "key": "urs",
+      "prompt": "What does urs mean?",
+      "answer": "The death anniversary of a saint, celebrated as his 'marriage' or union with God.",
+      "section_key": "terms"
+    },
+    {
+      "key": "farid",
+      "prompt": "Which Chishti saint's verses are in the Guru Granth Sahib?",
+      "answer": "Baba Farid (Fariduddin Ganj-i-Shakar) of Ajodhan (Pakpattan).",
+      "section_key": "chishti"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sufism is the mystical current of Islam, stressing love of God, inner purification and a guide (**pir**). By the twelfth century Sufis were organised in orders or **silsilas** ('chains'), each tracing a spiritual lineage to the Prophet. The earliest Persian treatise on Sufism written in the subcontinent is the **Kashf-ul-Mahjub** of Ali Hujwiri (**Data Ganj Bakhsh**) of Lahore. Orders are **ba-shara** (within Islamic law) or **be-shara** (outside it, such as qalandars and malangs)."
+        }
+      ]
+    },
+    {
+      "key": "chishti",
+      "title": "The Chishti silsila",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Saint",
+            "Seat",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Muinuddin Chishti",
+              "Ajmer",
+              "'Gharib Nawaz'; Akbar visited the dargah repeatedly"
+            ],
+            [
+              "Qutbuddin Bakhtiyar Kaki",
+              "Delhi (Mehrauli)",
+              "Iltutmish's contemporary; the Qutb Minar is associated with his name by tradition"
+            ],
+            [
+              "Fariduddin Ganj-i-Shakar",
+              "Ajodhan (Pakpattan)",
+              "Punjabi verses; Guru Granth Sahib"
+            ],
+            [
+              "Nizamuddin Auliya",
+              "Delhi (Ghiyaspur)",
+              "'Mahbub-i-Ilahi'; saw seven sultans, attended no court"
+            ],
+            [
+              "Nasiruddin Chiragh-i-Dehli",
+              "Delhi",
+              "Last of the great Delhi Chishtis"
+            ],
+            [
+              "Gesu Daraz (Bandanawaz)",
+              "Gulbarga",
+              "Carried the order to the Deccan"
+            ],
+            [
+              "Salim Chishti",
+              "Fatehpur Sikri",
+              "Akbar's patron saint; Jahangir named after him"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Practices",
+              "text": "Simple living, charity through the **langar**, breath control, and **sama** (devotional music) leading to ecstasy; **qawwali** grew at their shrines."
+            },
+            {
+              "label": "State",
+              "text": "Refused jagirs and court posts but accepted unasked gifts (futuh)."
+            },
+            {
+              "label": "Language",
+              "text": "Used Hindavi; Chishti influence on early Hindi and Urdu verse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "orders",
+      "title": "Other orders",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Order",
+            "Indian founder or figure",
+            "Region",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Suhrawardi",
+              "Bahauddin Zakariya",
+              "Multan, Sindh",
+              "Accepted wealth and state posts"
+            ],
+            [
+              "Firdausi",
+              "Sharfuddin Yahya Maneri",
+              "Bihar",
+              "Branch of the Suhrawardis; Maktubat"
+            ],
+            [
+              "Qadiri",
+              "Shah Niamatullah; Miyan Mir",
+              "Punjab, Sindh",
+              "Dara Shikoh was a follower (through Mulla Shah)"
+            ],
+            [
+              "Naqshbandi",
+              "Khwaja Baqi Billah; Ahmad Sirhindi",
+              "Delhi, Punjab",
+              "Strict sharia; opposed sama; influence on Aurangzeb"
+            ],
+            [
+              "Shattari",
+              "Muhammad Ghaus of Gwalior",
+              "Gwalior, Gujarat",
+              "Tansen was a devotee"
+            ],
+            [
+              "Rishi order",
+              "Nuruddin Wali (Nund Rishi)",
+              "Kashmir",
+              "Local order drawing on Lal Ded's legacy"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wahdat-ul-wujud",
+              "text": "'Unity of being', taught by Ibn Arabi: God and creation are one reality. Held by most Chishtis and Qadiris."
+            },
+            {
+              "label": "Wahdat-ul-shuhud",
+              "text": "'Unity of appearance', taught by Sirhindi: the oneness is only in the mystic's perception."
+            },
+            {
+              "label": "Dara Shikoh",
+              "text": "Wrote Majma-ul-Bahrain ('Mingling of Two Oceans') and had the Upanishads translated as Sirr-i-Akbar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Pir, shaikh, murshid",
+              "definition": "Spiritual guide."
+            },
+            {
+              "term": "Murid",
+              "definition": "Disciple."
+            },
+            {
+              "term": "Khalifa or wali",
+              "definition": "Designated successor."
+            },
+            {
+              "term": "Khanqah",
+              "definition": "Hospice."
+            },
+            {
+              "term": "Dargah",
+              "definition": "Tomb-shrine of a saint."
+            },
+            {
+              "term": "Ziyarat",
+              "definition": "Pilgrimage to a dargah."
+            },
+            {
+              "term": "Zikr",
+              "definition": "Remembrance of God by repeating His names."
+            },
+            {
+              "term": "Fana",
+              "definition": "Annihilation of the self in God."
+            },
+            {
+              "term": "Malfuzat",
+              "definition": "Recorded conversations of a saint."
+            },
+            {
+              "term": "Maktubat",
+              "definition": "Collected letters."
+            },
+            {
+              "term": "Tazkira",
+              "definition": "Biographical account of saints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. The Chishtis accepted state service as a matter of policy. 2. The Naqshbandi order opposed musical gatherings. 3. Fawaid-ul-Fuad records the conversations of Nizamuddin Auliya. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the Chishtis avoided state posts; the Suhrawardis accepted them. Wrong.",
+            "Statement 2: Naqshbandis rejected sama as against the sharia. Correct.",
+            "Statement 3: compiled by Amir Hasan Sijzi. Correct.",
+            "Two are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chishti order",
+            "definition": "Order centred on Ajmer and Delhi; poverty, sama, distance from rulers."
+          },
+          "b": {
+            "term": "Suhrawardi order",
+            "definition": "Order centred on Multan; accepted land grants, wealth and state offices; restrained in music."
+          },
+          "difference": "Attitude to the state and to wealth.",
+          "test": "Ajmer, Delhi, Ajodhan are Chishti seats; Multan and Uch are Suhrawardi.",
+          "common_error": "Placing Bahauddin Zakariya in the Chishti line."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of saints and seats: Ajmer, Mehrauli, Ajodhan, Gulbarga, Multan, Maner."
+            },
+            {
+              "angle": "Statement set on Sufi practice; the trap says all orders rejected the sharia or all favoured music."
+            },
+            {
+              "angle": "Assertion-reason: Chishti shrines drew people of all faiths because of the langar, the use of local language and openness to all."
+            },
+            {
+              "angle": "Chronological ordering of Muinuddin, Baba Farid, Nizamuddin Auliya and Ahmad Sirhindi."
+            },
+            {
+              "angle": "Term-meaning: urs, ziyarat, malfuzat, khanqah, silsila, be-shara."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

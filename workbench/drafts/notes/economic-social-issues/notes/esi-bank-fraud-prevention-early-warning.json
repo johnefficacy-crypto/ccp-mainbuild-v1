@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-fraud-prevention-early-warning",
+  "title": "Bank fraud: early warning signals, red-flagging and reporting",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "5dbf06cd-9975-4aed-b9a2-c480190d381b",
+    "microtopic_name": "Bank fraud prevention and early warning"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Directions on Fraud Risk Management in Commercial Banks (including RRBs) and All India Financial Institutions, 15 July 2024",
+    "Supreme Court, State Bank of India v. Rajesh Agarwal (27 March 2023)",
+    "RBI circular on Customer Protection: Limiting Liability of Customers in Unauthorised Electronic Banking Transactions (6 July 2017)",
+    "RBI Annual Report 2024-25, Chapter VI"
+  ],
+  "one_line": "RBI's July 2024 fraud risk management directions require an early warning system, a show-cause notice with at least 21 days to reply before fraud classification, and reporting to RBI within 14 days.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "md",
+      "prompt": "Which RBI directions now govern fraud risk management in banks?",
+      "answer": "The Master Directions on Fraud Risk Management of 15 July 2024, issued separately for commercial banks, cooperative banks and NBFCs.",
+      "section_key": "framework"
+    },
+    {
+      "key": "natural-justice",
+      "prompt": "What must a bank do before classifying an account as fraud?",
+      "answer": "Issue a detailed show-cause notice, give at least 21 days to respond, and pass a reasoned order; this follows the Supreme Court's 2023 ruling.",
+      "section_key": "framework"
+    },
+    {
+      "key": "scbmf",
+      "prompt": "Which board committee monitors fraud cases?",
+      "answer": "The Special Committee of the Board for Monitoring and Follow-up of cases of Frauds, with at least three directors, headed by an independent or non-executive director.",
+      "section_key": "framework"
+    },
+    {
+      "key": "fmr",
+      "prompt": "Within what time must a fraud be reported to RBI?",
+      "answer": "Within 14 days of classification, through the Fraud Monitoring Return.",
+      "section_key": "reporting"
+    },
+    {
+      "key": "rfa",
+      "prompt": "Within how long must a red-flagged account be resolved?",
+      "answer": "Within 180 days the bank must either classify it as fraud or remove the red flag.",
+      "section_key": "ews"
+    },
+    {
+      "key": "cbi",
+      "prompt": "Above what amount does a public sector bank refer a fraud to the CBI?",
+      "answer": "₹6 crore and above; smaller cases go to the State police.",
+      "section_key": "reporting"
+    },
+    {
+      "key": "zero",
+      "prompt": "When does a customer have zero liability for an unauthorised electronic transaction?",
+      "answer": "When the fault is the bank's, or in a third-party breach if the customer reports within three working days.",
+      "section_key": "customer"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Scale and pattern",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A bank fraud is a deliberate act of deception that causes wrongful loss to a bank or its customer. Two patterns coexist. By **number**, most frauds are small digital ones in cards and internet banking, concentrated in private banks. By **value**, most of the loss is in loans (advances), concentrated in public sector banks, where cases are often detected years after the event. Delay in detection is the central weakness the regulatory framework tries to correct."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fraud-2024-25",
+              "claim": "Frauds reported by banks and financial institutions, 2024-25 (RBI Annual Report 2024-25)",
+              "value": "23,953 cases involving ₹36,014 crore; 36,060 cases and ₹12,230 crore in 2023-24",
+              "as_of": "2025-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "framework",
+      "title": "The 2024 Master Directions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Issued",
+              "text": "**15 July 2024**, replacing the 2016 directions; three sets: commercial banks and all-India financial institutions, cooperative banks, and NBFCs including housing finance companies."
+            },
+            {
+              "label": "Board policy",
+              "text": "A **board-approved policy** on fraud risk management, reviewed at least once in three years, setting out roles of the board, its committees and senior management."
+            },
+            {
+              "label": "Natural justice",
+              "text": "Following **State Bank of India v. Rajesh Agarwal (2023)**, the bank must issue a **show-cause notice** with full details, allow **not less than 21 days** for a reply, and record a **reasoned order** before declaring a person or account as fraud."
+            },
+            {
+              "label": "Committee",
+              "text": "The **Special Committee of the Board for Monitoring and Follow-up of cases of Frauds**: at least three directors, including a whole-time director and at least two independent or non-executive directors."
+            },
+            {
+              "label": "Staff accountability",
+              "text": "To be examined in a time-bound manner; for public sector banks, cases of ₹3 crore and above involving senior officers go first to the **Advisory Board for Banking and Financial Frauds** set up by the Central Vigilance Commission."
+            },
+            {
+              "label": "Penal measures",
+              "text": "Borrowers classified as fraud, and their associated entities, are barred from fresh credit for **five years** from full repayment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ews",
+      "title": "Early warning signals and red-flagging",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Early warning signals (EWS)",
+              "definition": "Indicators of possible wrongdoing in a loan or other account: frequent change of auditors, diversion of funds, bouncing of high-value cheques, sales routed outside the lending bank, unexplained related-party transactions."
+            },
+            {
+              "term": "Red-flagged account (RFA)",
+              "definition": "An account in which one or more signals suggest fraud; it triggers deeper investigation, usually a forensic audit."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "System",
+              "text": "Every bank must run an **EWS framework** integrated with its core banking system, overseen by the Risk Management Committee of the board, with a data analytics and market intelligence unit."
+            },
+            {
+              "label": "180 days",
+              "text": "Once an account is red-flagged, the bank must classify it as fraud or lift the flag within **180 days**."
+            },
+            {
+              "label": "Consortium",
+              "text": "A lender that red-flags an account informs the other lenders; each decides independently."
+            },
+            {
+              "label": "Audit",
+              "text": "External and internal auditors must report suspected fraud to senior management and, if needed, the audit committee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reporting",
+      "title": "Reporting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report to",
+            "When"
+          ],
+          "rows": [
+            [
+              "Reserve Bank (Fraud Monitoring Return; data held in the Central Fraud Registry)",
+              "Within 14 days of classification"
+            ],
+            [
+              "State police",
+              "Private and foreign banks: ₹1 lakh and above. Public sector banks: below ₹6 crore"
+            ],
+            [
+              "Serious Fraud Investigation Office (in addition)",
+              "Private and foreign banks: ₹1 crore and above"
+            ],
+            [
+              "Central Bureau of Investigation",
+              "Public sector banks: ₹6 crore and above"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Red-flagged account",
+            "definition": "A suspect account under investigation; no finding of fraud yet."
+          },
+          "b": {
+            "term": "Fraud account",
+            "definition": "An account declared fraud after notice, reply and reasoned order."
+          },
+          "difference": "Red flag is a warning stage; fraud is the final classification with penal consequences.",
+          "test": "Count the days: a flag cannot stay beyond 180 days.",
+          "common_error": "Treating wilful default (unwilling to pay) as the same thing as fraud."
+        }
+      ]
+    },
+    {
+      "key": "customer",
+      "title": "Customer protection in digital frauds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Customer's liability"
+          ],
+          "rows": [
+            [
+              "Bank's negligence or deficiency",
+              "Zero, whether or not reported"
+            ],
+            [
+              "Third-party breach, reported within 3 working days",
+              "Zero"
+            ],
+            [
+              "Third-party breach, reported in 4 to 7 working days",
+              "Limited: transaction value or ₹5,000 to ₹25,000 by account type, whichever is lower"
+            ],
+            [
+              "Reported after 7 working days",
+              "As per the bank's board-approved policy"
+            ],
+            [
+              "Customer's own negligence (for example sharing credentials)",
+              "Customer bears the loss until reporting"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A fraudster abroad clones a savings bank customer's card and withdraws ₹60,000 on Monday. The customer notices the SMS and informs the bank on (a) Wednesday and (b) the following Tuesday. The limit for savings accounts in the 4 to 7 day slab is ₹10,000. What does the customer bear?",
+          "steps": [
+            "The breach is by a third party, with no fault of the bank or customer.",
+            "(a) Wednesday is within three working days: liability is zero, and the bank credits ₹60,000 within 10 working days.",
+            "(b) The following Tuesday is the sixth working day: liability is the lower of ₹60,000 and ₹10,000."
+          ],
+          "answer": "Nothing in case (a); ₹10,000 in case (b)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tools",
+              "text": "Cybercrime helpline **1930**; the Reserve Bank Innovation Hub's **MuleHunter.AI** to detect mule accounts; the exclusive **bank.in** internet domain for banks; additional factor authentication."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum time to reply to a show-cause notice before fraud classification: 21 days (distractors: 7, 15, 30)."
+            },
+            {
+              "angle": "Time limit to resolve a red-flagged account: 180 days."
+            },
+            {
+              "angle": "Agency for public sector bank frauds of ₹6 crore and above: CBI (distractors: SFIO, State police)."
+            },
+            {
+              "angle": "Zero liability window for third-party breach: three working days."
+            },
+            {
+              "angle": "Case behind the natural-justice requirement: SBI v. Rajesh Agarwal, 2023."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

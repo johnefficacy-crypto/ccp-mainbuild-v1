@@ -1,0 +1,234 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-dfi-national-housing-bank",
+  "title": "National Housing Bank: housing finance apex body",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Development Financial Institutions",
+    "topic_id": "485378a3-8fad-422c-96b8-7e5ebc08b951",
+    "microtopic_id": "64926994-9dbc-45f2-9e98-7efef362c601",
+    "microtopic_name": "National Housing Bank"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Housing Bank Act, 1987 (as amended by the Finance (No. 2) Act, 2019)",
+    "NHB Annual Report and Report on Trend and Progress of Housing in India",
+    "RBI press release on regulation of HFCs, 13 August 2019",
+    "RBI Master Direction – Reserve Bank of India (All India Financial Institutions) directions and FAQs"
+  ],
+  "one_line": "National Housing Bank, set up on 9 July 1988 under the NHB Act, 1987, refinances housing lenders and supervises housing finance companies; their regulation moved to RBI in August 2019.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When was NHB set up?",
+      "answer": "9 July 1988, under the National Housing Bank Act, 1987.",
+      "section_key": "origin"
+    },
+    {
+      "key": "owner",
+      "prompt": "Who owns NHB now?",
+      "answer": "The Government of India, wholly, since 2019; RBI originally owned all of it.",
+      "section_key": "origin"
+    },
+    {
+      "key": "reg-2019",
+      "prompt": "Who regulates housing finance companies since August 2019?",
+      "answer": "RBI; NHB continues to supervise them.",
+      "section_key": "role"
+    },
+    {
+      "key": "residex",
+      "prompt": "What is RESIDEX?",
+      "answer": "NHB's index of residential property prices, launched in 2007.",
+      "section_key": "role"
+    },
+    {
+      "key": "uidf",
+      "prompt": "Which fund announced in Budget 2023-24 does NHB manage?",
+      "answer": "The Urban Infrastructure Development Fund, for tier-2 and tier-3 cities.",
+      "section_key": "role"
+    },
+    {
+      "key": "hq",
+      "prompt": "Where is NHB headquartered?",
+      "answer": "New Delhi.",
+      "section_key": "origin"
+    },
+    {
+      "key": "clss",
+      "prompt": "What was NHB's role in PMAY-Urban's credit-linked subsidy?",
+      "answer": "A Central Nodal Agency, with HUDCO and SBI, routing interest subsidy to lenders.",
+      "section_key": "role"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin and ownership",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **High Level Group on Housing** under **Dr C. Rangarajan** recommended a national-level housing finance institution. Parliament passed the **National Housing Bank Act, 1987**, and NHB opened on **9 July 1988** in **New Delhi** as a wholly owned subsidiary of the **RBI**. The **Finance (No. 2) Act, 2019** transferred RBI's entire shareholding to the **Government of India** and moved the regulation of housing finance companies to the RBI. NHB is now one of the five AIFIs."
+        }
+      ]
+    },
+    {
+      "key": "role",
+      "title": "What NHB does",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Role",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Refinance",
+              "To HFCs, scheduled banks, RRBs and co-operative banks for housing loans, with schemes for affordable and rural housing"
+            ],
+            [
+              "Supervision",
+              "On-site and off-site supervision of HFCs; registration of HFCs passed to RBI in 2019"
+            ],
+            [
+              "Funds managed",
+              "Rural Housing Fund; **Urban Infrastructure Development Fund** (Budget 2023-24) from priority sector shortfall"
+            ],
+            [
+              "Government schemes",
+              "Central Nodal Agency, with HUDCO and SBI, for the **Credit Linked Subsidy Scheme** under PMAY-Urban"
+            ],
+            [
+              "Market data",
+              "**RESIDEX** house price index (2007); Report on Trend and Progress of Housing in India"
+            ],
+            [
+              "Grievances",
+              "Complaints against HFCs through its grievance portal"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Refinance",
+              "definition": "NHB lends to a housing lender against loans it has already made, so the lender can make more loans."
+            },
+            {
+              "term": "Rural Housing Fund",
+              "definition": "Fund set up at NHB in 2008-09 from banks' priority sector shortfall, for refinance of rural housing loans to weaker sections."
+            },
+            {
+              "term": "Affordable Housing Fund",
+              "definition": "Fund at NHB announced in the Budget 2018-19, also from priority sector shortfall, for affordable housing refinance."
+            },
+            {
+              "term": "Housing finance company (HFC)",
+              "definition": "An NBFC whose main business is home loans; at least 60% of assets in housing finance. See the HFC note of this subject."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hfc-reg",
+              "claim": "Regulator of housing finance companies",
+              "value": "Reserve Bank of India (from 9 August 2019); supervision by NHB",
+              "as_of": "2019-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Reserve Bank of India; National Housing Bank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A question says: 'NHB registers new HFCs, regulates them and is owned by RBI.' Mark each part.",
+          "steps": [
+            "Registers new HFCs: wrong since 2019; HFCs register with RBI.",
+            "Regulates them: wrong since 9 August 2019; RBI regulates.",
+            "Owned by RBI: wrong since 2019; the Government owns NHB.",
+            "What is right: NHB supervises HFCs and refinances housing lenders."
+          ],
+          "answer": "All three parts are outdated; NHB now supervises and refinances only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Regulation of HFCs",
+            "definition": "Writing the rules (capital, NOF, prudential norms) for HFCs: RBI since 2019."
+          },
+          "b": {
+            "term": "Supervision of HFCs",
+            "definition": "Inspecting HFCs and monitoring compliance: still NHB."
+          },
+          "difference": "RBI writes the rules; NHB checks compliance.",
+          "test": "Ask whether the act is a rule or an inspection.",
+          "common_error": "Answering 'NHB' for who regulates HFCs today."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why was HFC regulation moved to the RBI?",
+              "a": "The IL&FS default (September 2018) and the collapse of DHFL (2019) showed that large HFCs could threaten the whole system. The **Budget 2019-20** announced the shift so that one regulator, the RBI, would write the rules for HFCs and other NBFCs alike; NHB kept supervision and refinance."
+            },
+            {
+              "q": "Is NHB the same as HUDCO?",
+              "a": "No. HUDCO (1970) is a Government company that lends directly for housing and urban infrastructure projects. NHB is a statutory apex body that mainly refinances other lenders and supervises HFCs."
+            },
+            {
+              "q": "Can I take a home loan from NHB?",
+              "a": "No. NHB does not lend to individual home buyers. It refinances banks, HFCs and co-operative lenders that do, and gives project finance to public housing agencies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NHB: 9 July 1988, NHB Act 1987, New Delhi (distractors: Mumbai, 1982)."
+            },
+            {
+              "angle": "Recommended by the High Level Group under C. Rangarajan."
+            },
+            {
+              "angle": "Regulator of HFCs now: RBI (distractors: NHB, SEBI, Ministry of Housing)."
+            },
+            {
+              "angle": "RESIDEX is published by NHB."
+            },
+            {
+              "angle": "Which fund is managed by NHB: Urban Infrastructure Development Fund (distractor: RIDF – NABARD)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

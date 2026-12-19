@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-natural-vegetation",
+  "title": "Natural vegetation of India: forest types and forest cover",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "9b419dbd-411b-464c-9d3d-cc10e5845a20",
+    "microtopic_name": "Natural vegetation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 5 (Natural Vegetation)",
+    "Forest Survey of India, India State of Forest Report 2023",
+    "National Forest Policy, 1988"
+  ],
+  "one_line": "Rainfall sets India's forest type: evergreen above 200 cm, moist deciduous at 100-200 cm, dry deciduous at 70-100 cm, thorn below 50 cm; deciduous forests are the most widespread.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "widest",
+      "prompt": "Which forest type is most widespread in India?",
+      "answer": "Tropical deciduous (monsoon) forest.",
+      "section_key": "types"
+    },
+    {
+      "key": "evergreen",
+      "prompt": "Where are tropical evergreen forests found in India?",
+      "answer": "Western slopes of the Western Ghats, hills of the north-east, and the Andaman and Nicobar Islands.",
+      "section_key": "types"
+    },
+    {
+      "key": "teak-sal",
+      "prompt": "Which forest type yields teak and sal?",
+      "answer": "Moist deciduous forest, in areas with 100 to 200 cm of rain.",
+      "section_key": "types"
+    },
+    {
+      "key": "shola",
+      "prompt": "What are sholas?",
+      "answer": "Temperate evergreen forests in the valleys of the Nilgiris, Anaimalai and Palani hills, interspersed with grasslands.",
+      "section_key": "montane"
+    },
+    {
+      "key": "bugyal",
+      "prompt": "What are bugyals?",
+      "answer": "Alpine pastures of the Himalayas above about 3,000 m, used by transhumant groups such as the Gujjars, Bakarwals, Bhotiyas and Gaddis.",
+      "section_key": "montane"
+    },
+    {
+      "key": "policy",
+      "prompt": "What forest-cover target does the National Forest Policy set?",
+      "answer": "One-third of the geographical area: two-thirds in hills and mountains.",
+      "section_key": "cover"
+    },
+    {
+      "key": "density",
+      "prompt": "How does FSI classify forest by canopy density?",
+      "answer": "Very dense 70% and above; moderately dense 40 to 70%; open 10 to 40%; scrub below 10%.",
+      "section_key": "cover"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Forest types of the lowlands",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Rainfall",
+            "Where",
+            "Trees"
+          ],
+          "rows": [
+            [
+              "**Tropical evergreen**",
+              "Over 200 cm; mean temperature above 22 degrees Celsius",
+              "Western slope of the Western Ghats, north-east hills, Andaman and Nicobar",
+              "Rosewood, mahogany, aini, ebony; trees up to 60 m; no common leaf-fall season"
+            ],
+            [
+              "**Semi-evergreen**",
+              "Slightly less",
+              "Less rainy parts of the same regions",
+              "White cedar, hollock, kail"
+            ],
+            [
+              "**Moist deciduous**",
+              "100 to 200 cm",
+              "Himalayan foothills, eastern slopes of the Western Ghats, Odisha, north-east",
+              "**Teak, sal**, shisham, hurra, mahua, amla, semul, kusum, sandalwood"
+            ],
+            [
+              "**Dry deciduous**",
+              "70 to 100 cm",
+              "Rainier peninsula, plains of Uttar Pradesh and Bihar",
+              "Tendu, palas, amaltas, bel, khair, axlewood"
+            ],
+            [
+              "**Tropical thorn**",
+              "Under 50 cm",
+              "South-west Punjab, Haryana, Rajasthan, Gujarat, Madhya Pradesh, Uttar Pradesh",
+              "Babool, ber, wild date palm, khair, neem, khejri, palas"
+            ],
+            [
+              "**Littoral and swamp**",
+              "Tidal coasts",
+              "Sundarbans, deltas of the Mahanadi, Godavari and Krishna, Andamans",
+              "Mangroves; **sundari** in the Sundarbans"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Deciduous trees shed leaves for six to eight weeks in the dry season to conserve water. Thorn-forest plants have long roots, succulent stems and small or spiny leaves."
+        }
+      ]
+    },
+    {
+      "key": "montane",
+      "title": "Montane forests",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Height",
+            "Vegetation"
+          ],
+          "rows": [
+            [
+              "Foothills",
+              "Deciduous forest"
+            ],
+            [
+              "1,000 to 2,000 m",
+              "Wet temperate evergreen broadleaf: oak, chestnut"
+            ],
+            [
+              "1,500 to 1,750 m",
+              "Chir pine"
+            ],
+            [
+              "1,500 to 3,000 m",
+              "Temperate conifers: **deodar** (endemic to the western Himalaya), blue pine, spruce"
+            ],
+            [
+              "3,000 to 4,000 m",
+              "Silver fir, juniper, pine, birch, rhododendron"
+            ],
+            [
+              "Above that",
+              "Alpine pastures (**bugyals**), then mosses and lichens of the tundra type"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The southern slopes of the Himalayas carry thicker vegetation than the drier northern slopes. In the Nilgiris, Anaimalai and Palani hills the temperate forests are called **sholas**; magnolia, laurel, cinchona and wattle grow there."
+        }
+      ]
+    },
+    {
+      "key": "cover",
+      "title": "Forest cover",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Forest area** is land recorded as forest by the government, whether or not it has trees. **Forest cover** is land of one hectare or more with canopy density of 10% or more, whatever its ownership or legal status, measured by satellite. The two differ in every State. The Environment note on Indian flora and forest produce covers species and produce; this note covers types and extent."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "isfr-total",
+              "claim": "Forest and tree cover of India (ISFR 2023)",
+              "value": "8,27,357 sq km, 25.17% of geographical area: forest cover 21.76%, tree cover 3.41%",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Forest Survey of India",
+              "source_url": "https://fsi.nic.in/forest-report-2023"
+            },
+            {
+              "key": "isfr-states",
+              "claim": "Largest forest cover by area (ISFR 2023)",
+              "value": "Madhya Pradesh, then Arunachal Pradesh, Chhattisgarh",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "isfr-pct",
+              "claim": "Highest forest cover as a share of area (ISFR 2023)",
+              "value": "Lakshadweep (about 91%), Mizoram (about 85%), Andaman and Nicobar Islands (about 82%)",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "mangrove",
+              "claim": "Mangrove cover of India (ISFR 2023)",
+              "value": "4,992 sq km; West Bengal has the largest share, then Gujarat",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Forest Survey of India"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy target",
+              "text": "The National Forest Policy of **1988** (like that of 1952) seeks 33% of the area under forest or tree cover."
+            },
+            {
+              "label": "Social forestry",
+              "text": "Urban forestry, rural forestry (agro-forestry and community forestry) and farm forestry, as classed by the National Commission on Agriculture, 1976."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Tropical evergreen forests shed their leaves together in the dry season. (2) Teak is a characteristic tree of moist deciduous forests. (3) 'Forest cover' in the India State of Forest Report includes only land legally notified as forest. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: evergreen trees have no common season of leaf-fall, so the forest looks green all year. Wrong.",
+            "Statement 2: teak and sal dominate the moist deciduous belt. Correct.",
+            "Statement 3: cover is measured by canopy, irrespective of legal status or ownership. Wrong.",
+            "Count: one. The definitional statement is the trap; forest area and forest cover are different measures."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Recorded forest area",
+            "definition": "Land entered as forest in government records; may have no trees."
+          },
+          "b": {
+            "term": "Forest cover",
+            "definition": "Any land of a hectare or more with at least 10% tree canopy."
+          },
+          "difference": "A legal category versus a measured canopy.",
+          "test": "Satellite, canopy or density words mean forest cover.",
+          "common_error": "Quoting the forest-cover percentage as the legally protected forest area."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: forest type with tree (evergreen-rosewood and ebony; moist deciduous-teak and sal; thorn-babool and khejri; mangrove-sundari)."
+            },
+            {
+              "angle": "Ordering Himalayan vegetation by altitude: sal, oak, chir pine, deodar, silver fir, alpine pasture."
+            },
+            {
+              "angle": "Statement set on ISFR definitions and density classes; the trap sets the open-forest threshold at 40%."
+            },
+            {
+              "angle": "Map-based: where sholas, mangroves or thorn forests occur."
+            },
+            {
+              "angle": "Assertion-reason: deciduous trees shed leaves in summer because it reduces loss of water by transpiration."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

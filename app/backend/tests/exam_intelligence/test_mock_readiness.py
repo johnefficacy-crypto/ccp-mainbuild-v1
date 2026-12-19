@@ -78,6 +78,7 @@ def _stocked_sb(*, n_questions: int, coverage_status: str = "locked") -> SBStub:
                 "marks": 200,
                 "duration_mins": 120,
                 "sort_order": 0,
+                "negative_marking": "-0.5000",
             }
         ],
         mock_question_bank=[_mcq(i) for i in range(n_questions)],
@@ -186,7 +187,8 @@ def test_structure_flags_missing_fields():
         exam_phases=[{"id": PHASE, "exam_id": EXAM}],
         exam_phase_sections=[
             {"id": SEC, "exam_phase_id": PHASE, "subject_id": SUBJ, "section_label": "A",
-             "question_count": None, "marks": 10, "duration_mins": None, "sort_order": 0},
+             "question_count": None, "marks": 10, "duration_mins": None, "sort_order": 0,
+             "negative_marking": "-0.5000"},
         ],
     )
     out = section_structure_completeness(sb, EXAM)
@@ -211,7 +213,8 @@ def test_structure_duration_falls_back_to_phase_common_timer():
         exam_phases=[{"id": PHASE, "exam_id": EXAM, "duration_mins": 120}],
         exam_phase_sections=[
             {"id": SEC, "exam_phase_id": PHASE, "subject_id": SUBJ, "section_label": "A",
-             "question_count": 100, "marks": 200, "duration_mins": None, "sort_order": 0},
+             "question_count": 100, "marks": 200, "duration_mins": None, "sort_order": 0,
+             "negative_marking": "-0.5000"},
         ],
     )
     sec = section_structure_completeness(sb, EXAM)["sections"][0]
@@ -225,7 +228,8 @@ def test_structure_duration_missing_when_neither_section_nor_phase():
         exam_phases=[{"id": PHASE, "exam_id": EXAM}],  # no phase-level duration
         exam_phase_sections=[
             {"id": SEC, "exam_phase_id": PHASE, "subject_id": SUBJ, "section_label": "A",
-             "question_count": 100, "marks": 200, "duration_mins": None, "sort_order": 0},
+             "question_count": 100, "marks": 200, "duration_mins": None, "sort_order": 0,
+             "negative_marking": "-0.5000"},
         ],
     )
     sec = section_structure_completeness(sb, EXAM)["sections"][0]
@@ -445,7 +449,8 @@ def test_verdict_counts_phase_level_sectionless_locked_coverage():
         exam_phases=[{"id": PHASE, "exam_id": EXAM, "duration_mins": 120}],
         exam_phase_sections=[
             {"id": SEC, "exam_phase_id": PHASE, "subject_id": SUBJ, "section_label": "A",
-             "question_count": 100, "marks": 200, "duration_mins": 120, "sort_order": 0},
+             "question_count": 100, "marks": 200, "duration_mins": 120, "sort_order": 0,
+             "negative_marking": "-0.5000"},
         ],
         mock_question_bank=[_mcq(i) for i in range(40)],
         exam_topic_coverage=[
@@ -473,7 +478,8 @@ def test_verdict_structural_only_for_bundle_driven_ga():
         exam_phase_sections=[
             {"id": SEC, "exam_phase_id": PHASE, "subject_id": SUBJ,
              "section_label": "General Awareness", "question_count": 25,
-             "marks": 50, "duration_mins": 120, "sort_order": 0},
+             "marks": 50, "duration_mins": 120, "sort_order": 0,
+             "negative_marking": "-0.5000"},
         ],
         subjects=[
             {"id": SUBJ, "slug": "general-awareness",
@@ -504,7 +510,8 @@ def test_verdict_ga_still_blocks_on_missing_structure():
         exam_phase_sections=[
             {"id": SEC, "exam_phase_id": PHASE, "subject_id": SUBJ,
              "section_label": "General Awareness", "question_count": None,
-             "marks": None, "duration_mins": 120, "sort_order": 0},
+             "marks": None, "duration_mins": 120, "sort_order": 0,
+             "negative_marking": "-0.5000"},
         ],
         subjects=[
             {"id": SUBJ, "slug": "general-awareness",
@@ -577,9 +584,11 @@ def _two_phase_sb() -> SBStub:
         ],
         exam_phase_sections=[
             {"id": SEC1, "exam_phase_id": P1, "subject_id": SUBJ1, "section_label": "A",
-             "question_count": 100, "marks": 200, "duration_mins": 120, "sort_order": 0},
+             "question_count": 100, "marks": 200, "duration_mins": 120, "sort_order": 0,
+             "negative_marking": "-0.5000"},
             {"id": SEC2, "exam_phase_id": P2, "subject_id": SUBJ2, "section_label": "B",
-             "question_count": 100, "marks": 200, "duration_mins": 120, "sort_order": 0},
+             "question_count": 100, "marks": 200, "duration_mins": 120, "sort_order": 0,
+             "negative_marking": "-0.5000"},
         ],
         mock_question_bank=bank,
         exam_topic_coverage=[

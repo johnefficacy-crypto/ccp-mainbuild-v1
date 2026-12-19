@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-ratio-turnover-receivables-working-capital-inventory",
+  "title": "Turnover ratios: receivables, working capital, inventory",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ratio Analysis",
+    "topic_id": "06626996-1baa-4333-990c-0abece287c9a",
+    "microtopic_id": "640cfa6f-a758-40c4-9657-b719bd6ce6b5",
+    "microtopic_name": "Turnover ratios — receivables, working capital, inventory"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (Intermediate), chapter on Ratio Analysis",
+    "Standard texts (Khan and Jain, Financial Management; Pandey, Financial Management)",
+    "Companies Act, 2013, Schedule III (ratio disclosures, effective 1 April 2021)"
+  ],
+  "one_line": "Turnover ratios measure how efficiently assets are used: inventory turnover is cost of goods sold over average inventory; receivables turnover, credit sales over average receivables; working capital turnover, sales over net working capital.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "inv",
+      "prompt": "Give the inventory turnover ratio formula.",
+      "answer": "Cost of goods sold ÷ average inventory.",
+      "section_key": "inventory"
+    },
+    {
+      "key": "days-inv",
+      "prompt": "How is the inventory holding period found?",
+      "answer": "365 (or 12 months) ÷ inventory turnover ratio.",
+      "section_key": "inventory"
+    },
+    {
+      "key": "rec",
+      "prompt": "Give the receivables turnover ratio formula.",
+      "answer": "Net credit sales ÷ average trade receivables.",
+      "section_key": "receivables"
+    },
+    {
+      "key": "acp",
+      "prompt": "Give the average collection period formula.",
+      "answer": "365 ÷ receivables turnover, or average receivables ÷ credit sales × 365.",
+      "section_key": "receivables"
+    },
+    {
+      "key": "wc",
+      "prompt": "Give the working capital turnover ratio formula.",
+      "answer": "Net sales ÷ net working capital.",
+      "section_key": "working-capital"
+    },
+    {
+      "key": "pay",
+      "prompt": "Give the payables turnover ratio formula.",
+      "answer": "Net credit purchases ÷ average trade payables.",
+      "section_key": "working-capital"
+    },
+    {
+      "key": "gross",
+      "prompt": "Are provisions for doubtful debts deducted from receivables?",
+      "answer": "No. Receivables are taken gross, and include bills receivable.",
+      "section_key": "receivables"
+    }
+  ],
+  "sections": [
+    {
+      "key": "inventory",
+      "title": "Inventory turnover",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Inventory (stock) turnover ratio",
+          "latex": "\\frac{\\text{Cost of goods sold}}{\\text{Average inventory}}"
+        },
+        {
+          "type": "formula",
+          "label": "Inventory holding period",
+          "latex": "\\frac{365}{\\text{Inventory turnover ratio}}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Cost of goods sold",
+              "definition": "Opening stock + purchases + direct expenses − closing stock; or sales − gross profit."
+            },
+            {
+              "term": "Average inventory",
+              "definition": "(Opening + closing) ÷ 2; closing inventory if the opening figure is not given."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It shows how many times stock is **sold and replaced** in the year. A **high** ratio means fast-moving stock and less money locked up, though too high a ratio may mean stock-outs. A **low** ratio suggests over-stocking, slow-moving or obsolete items. If cost of goods sold is not available, sales are used; Schedule III permits either."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Sales ₹24,00,000; gross profit 25% on sales; opening stock ₹2,80,000; closing stock ₹3,20,000. Compute inventory turnover and the holding period.",
+          "steps": [
+            "Cost of goods sold = 75% × 24,00,000 = ₹18,00,000.",
+            "Average inventory = (2,80,000 + 3,20,000) ÷ 2 = ₹3,00,000.",
+            "Turnover = 18,00,000 ÷ 3,00,000 = 6 times.",
+            "Holding period = 365 ÷ 6 = 61 days."
+          ],
+          "answer": "Inventory turns 6 times a year; stock is held about 61 days."
+        }
+      ]
+    },
+    {
+      "key": "receivables",
+      "title": "Receivables turnover",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Receivables (debtors) turnover ratio",
+          "latex": "\\frac{\\text{Net credit sales}}{\\text{Average trade receivables}}"
+        },
+        {
+          "type": "formula",
+          "label": "Average collection period",
+          "latex": "\\frac{\\text{Average trade receivables}}{\\text{Net credit sales}} \\times 365"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trade receivables",
+              "text": "Debtors **plus bills receivable**, **before** deducting provision for doubtful debts."
+            },
+            {
+              "label": "Credit sales",
+              "text": "Net of returns; if not given separately, total sales are used."
+            },
+            {
+              "label": "Reading",
+              "text": "A high turnover and short collection period mean prompt collection. Compare the period with the **credit terms allowed**: 50 days against terms of 30 points to slack collection."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Credit sales ₹18,25,000; opening debtors ₹2,00,000; closing debtors ₹2,50,000; closing bills receivable ₹50,000 (opening nil); provision for doubtful debts ₹15,000. Compute debtors turnover and the collection period.",
+          "steps": [
+            "Opening receivables = ₹2,00,000; closing = 2,50,000 + 50,000 = ₹3,00,000 (provision ignored).",
+            "Average = ₹2,50,000.",
+            "Turnover = 18,25,000 ÷ 2,50,000 = 7.3 times.",
+            "Collection period = 365 ÷ 7.3 = 50 days."
+          ],
+          "answer": "Receivables turn 7.3 times; customers take about 50 days to pay."
+        }
+      ]
+    },
+    {
+      "key": "working-capital",
+      "title": "Working capital and payables turnover",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Working capital turnover ratio",
+          "latex": "\\frac{\\text{Net sales}}{\\text{Net working capital}}"
+        },
+        {
+          "type": "formula",
+          "label": "Payables (creditors) turnover ratio",
+          "latex": "\\frac{\\text{Net credit purchases}}{\\text{Average trade payables}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Working capital turnover** shows the sales generated per rupee of working capital. A high ratio indicates efficient use, but a very high figure may signal **over-trading**: too little working capital for the level of business. **Payables turnover** and the **average payment period** (365 ÷ payables turnover) show how quickly suppliers are paid; a longer period helps cash flow but may cost discounts and goodwill."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Sales ₹24,00,000; current assets ₹8,00,000; current liabilities ₹4,00,000; credit purchases ₹14,60,000; average creditors ₹2,00,000. Compute working capital turnover and the payment period.",
+          "steps": [
+            "Net working capital = ₹4,00,000; turnover = 24,00,000 ÷ 4,00,000 = 6 times.",
+            "Payables turnover = 14,60,000 ÷ 2,00,000 = 7.3 times.",
+            "Payment period = 365 ÷ 7.3 = 50 days."
+          ],
+          "answer": "Working capital turns 6 times; suppliers are paid in about 50 days."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other activity ratios",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ratio",
+            "Formula"
+          ],
+          "rows": [
+            [
+              "Fixed assets turnover",
+              "Net sales ÷ net fixed assets"
+            ],
+            [
+              "Total assets turnover",
+              "Net sales ÷ total assets"
+            ],
+            [
+              "Capital turnover (net capital turnover)",
+              "Net sales ÷ capital employed (Schedule III: net sales ÷ working capital)"
+            ],
+            [
+              "Raw material turnover",
+              "Raw material consumed ÷ average raw material stock"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "Likely meaning"
+          ],
+          "rows": [
+            [
+              "Inventory turnover falling",
+              "Stock building up; weaker demand or poor purchasing"
+            ],
+            [
+              "Collection period lengthening",
+              "Looser credit or collection problems; risk of bad debts"
+            ],
+            [
+              "Payment period lengthening",
+              "Liquidity strain, or stronger bargaining power"
+            ],
+            [
+              "Fixed assets turnover rising",
+              "Better capacity use, or ageing depreciated assets"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Turnover ratio",
+            "definition": "Number of times an asset is converted in a year; higher means faster."
+          },
+          "b": {
+            "term": "Holding or collection period",
+            "definition": "Days taken for one conversion; lower means faster."
+          },
+          "difference": "They are reciprocals: period = 365 ÷ turnover.",
+          "test": "Turnover 6 times = about 61 days.",
+          "common_error": "Using sales in place of cost of goods sold without noting the gross profit."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why use cost of goods sold for inventory turnover but sales for receivables turnover?",
+              "a": "Because each ratio must compare like with like. Inventory is carried at cost; receivables are carried at selling price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Inventory turnover = cost of goods sold ÷ average inventory."
+            },
+            {
+              "angle": "Debtors turnover = net credit sales ÷ average trade receivables."
+            },
+            {
+              "angle": "Average collection period = 365 ÷ debtors turnover."
+            },
+            {
+              "angle": "Working capital turnover = net sales ÷ net working capital."
+            },
+            {
+              "angle": "Bills receivable are included in trade receivables."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

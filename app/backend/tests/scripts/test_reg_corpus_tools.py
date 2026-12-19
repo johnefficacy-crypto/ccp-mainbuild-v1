@@ -84,9 +84,14 @@ def _cst(corpus) -> list[dict]:
 def test_whole_corpus_converts_with_no_errors(corpus, catalogue, factcheck):
     rows, errors = conv.build(corpus, topics=_topics(catalogue), catalogue=catalogue, factcheck=factcheck)
     assert all(not e for e in errors.values()), errors
-    # 1,850 REG + 3,315 QRE; 16 + 8 batches
-    assert sum(len(r) for r in rows.values()) == 5165
-    assert len(rows) == 24
+    # 1,850 REG + 4,383 QRE (3,315 + 108 QRE-ENG-RULES + 895 CNT-BANK-1 confident after FACT-BANK-1 drops:
+    # BANK-A 359, FIN-A 153, CK-A 383; the 1 held item in QRE-FIN-A.HELD.json is not imported; + 65 QRE-GIR-C);
+    # 16 + 13 batches; + 2,560 QA-REF-1 items in 10 QRE-QA-REF-* batches (64 microtopics x 40);
+    # + 200 EWP-SW-2 Sentence Workshop items in QRE-ENG-SW (120 Precise word + 80 Combine)
+    # + 1,560 EN-REF-1 items in 8 QRE-ENG-REF-* batches (39 microtopics x 40)
+    # + 2,680 QR-REF-1 items in 13 QRE-GIR-REF-* batches (67 microtopics x 40)
+    assert sum(len(r) for r in rows.values()) == 6233 + 2560 + 200 + 1560 + 2680
+    assert len(rows) == 29 + 10 + 1 + 8 + 13
     # every factcheck row (REG-FACTCHECK-1 + QRE-FACTCHECK-GK) reaches its row's metadata
     verdicts = [r["metadata"]["factcheck_verdict"] for rs in rows.values() for r in rs]
     assert verdicts.count("confirmed") == 931 + 820
@@ -419,3 +424,119 @@ def test_importer_rejects_an_invalid_exam_tier_in_metadata():
            "metadata": {"exam_tier": "graduate"}}
     preview = dry_run(SBStub(), {"id": "a"}, json.dumps([row]).encode(), "application/json")
     assert preview["error_count"] == 1
+
+
+# ── CNT-ENG-1: source_note passthrough ─────────────────────────────────────────
+
+def _one_row(q: dict) -> dict:
+    return conv.to_import_row(q, subject_id="S", topic_id="T", batch="QRE-ENG-B")
+
+
+def test_source_note_is_copied_unchanged_into_metadata(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    assert "source_note" not in q
+    note = {"card_code": "eng-rule-articles", "section_key": "art-a-an-sound"}
+    base = _one_row(q)["metadata"]
+    with_note = _one_row({**q, "source_note": note})["metadata"]
+    assert with_note == {**base, "source_note": note}
+
+
+def test_metadata_without_source_note_is_byte_identical(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    meta = _one_row(q)["metadata"]
+    # pinned from main before the passthrough landed
+    assert json.dumps(meta) == json.dumps({
+        "corpus_id": q["id"], "batch": "QRE-ENG-B", "corpus_version": "v1",
+        "verify_fact": bool(q.get("verify_fact")), "factcheck_verdict": "not_flagged",
+        "exam_tier": q["exam_tier"],
+    })
+
+
+# ── QA-REF-1: generic corpus-metadata passthrough (band / stretch) ─────────────
+
+def test_corpus_metadata_is_copied_unchanged_after_converter_keys(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    base = _one_row(q)["metadata"]
+    extra = {"band": 3, "stretch": True}
+    meta = _one_row({**q, "metadata": extra})["metadata"]
+    assert meta == {**base, **extra}
+    assert list(meta)[-2:] == ["band", "stretch"]
+
+
+def test_row_without_corpus_metadata_is_byte_identical(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    assert "metadata" not in q
+    assert json.dumps(_one_row(q)) == json.dumps(_one_row({**q, "metadata": {}}))
+
+
+def test_corpus_metadata_may_not_override_converter_keys(corpus, catalogue, factcheck):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    with pytest.raises(conv.CorpusError, match="converter-owned"):
+        _one_row({**q, "metadata": {"exam_tier": "officer"}})
+    rows, errors = conv.build({"QRE-ENG-B": [{**q, "metadata": {"batch": "X"}}]}, topics=_topics(catalogue),
+                              catalogue=catalogue, factcheck=factcheck)
+    assert rows["QRE-ENG-B"] == [] and "converter-owned" in errors["QRE-ENG-B"][0]
+
+
+def test_band_and_stretch_survive_the_importer_parser(corpus):
+    q = copy.deepcopy(corpus["QRE-ENG-B"][0])
+    row = conv.to_import_row({**q, "metadata": {"band": 2, "stretch": True}},
+                             subject_id=_id("s"), topic_id=_id("t"), batch="QRE-ENG-B")
+    parsed, errs = conv._parse_row(row, 2)
+    assert not errs, errs
+    assert json.dumps(parsed).count('"band"') >= 1 and '"stretch": true' in json.dumps(parsed)
+
+
+def test_qre_eng_sw_sequence_records_survive_conversion_and_the_importer_parser(corpus, catalogue, factcheck):
+    """EWP-SW-2: a Combine row's signed ``metadata.correct_order`` reaches the bank
+    row unchanged, next to ``corpus_id`` — the id its digest is bound to — and
+    still validates there; a Precise word row carries none."""
+    seq = _load_backend_module("sequence_order", "app/study_os/sequence_order.py")
+    rows, errors = conv.build({"QRE-ENG-SW": corpus["QRE-ENG-SW"]}, topics=_topics(catalogue),
+                              catalogue=catalogue, factcheck=factcheck)
+    assert not errors["QRE-ENG-SW"]
+    rr = rows["QRE-ENG-SW"]
+    assert len(rr) == 200
+    with_record = [r for r in rr if "correct_order" in r["metadata"]]
+    assert len(with_record) == 80
+    for r in with_record:
+        rec = r["metadata"]["correct_order"]
+        assert seq.validate_authored_record(rec, r["metadata"]["corpus_id"]), r["external_id"]
+        assert rec["correct_option_index"] == int(r["correct_option"]) - 1
+    parsed, errs = conv._parse_row(with_record[0], 2)
+    assert not errs, errs
+    assert parsed["metadata"]["correct_order"] == with_record[0]["metadata"]["correct_order"]
+
+
+def _load_backend_module(name: str, rel: str):
+    spec = importlib.util.spec_from_file_location(name, _ROOT / "app" / "backend" / rel)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_qre_eng_rules_rows_carry_a_valid_source_note(corpus, catalogue, factcheck):
+    rows, errors = conv.build({"QRE-ENG-RULES": corpus["QRE-ENG-RULES"]}, topics=_topics(catalogue),
+                              catalogue=catalogue, factcheck=factcheck)
+    assert not errors["QRE-ENG-RULES"]
+    rr = rows["QRE-ENG-RULES"]
+    assert len(rr) == 108
+    assert {r["metadata"]["corpus_version"] for r in rr} == {"v1"}
+    notes_dir = _ROOT / "workbench" / "drafts" / "notes" / "english-language" / "notes"
+    sections = {
+        n["card_code"]: {s["key"] for s in n["sections"]}
+        for n in (json.loads(p.read_text(encoding="utf-8")) for p in notes_dir.glob("*.json"))
+    }
+    for r in rr:
+        sn = r["metadata"]["source_note"]
+        assert set(sn) == {"card_code", "section_key"}
+        assert sn["section_key"] in sections[sn["card_code"]]
+        assert sn["section_key"] != "how-asked"
+
+
+def test_held_batches_are_never_loaded(tmp_path):
+    """CNT-BANK-1-FIX1: items held back as uncertain (``<batch>.HELD.json``) never reach the import."""
+    for name, batch in (("QRE-X-A.json", "QRE-X-A"), ("QRE-X-A.HELD.json", "QRE-X-A.HELD")):
+        (tmp_path / name).write_text(json.dumps({"batch": batch, "questions": [{"id": batch}]}), encoding="utf-8")
+    assert list(conv.load_corpus(tmp_path)) == ["QRE-X-A"]
+    assert not [b for b in conv.load_corpus() if b.endswith(".HELD")]

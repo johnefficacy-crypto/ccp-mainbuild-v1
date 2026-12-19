@@ -156,7 +156,7 @@ def basis_cycle(cycle: Mapping[str, Any] | None) -> dict[str, Any] | None:
 _CATEGORY = {"sc": "SC", "st": "ST", "obc": "OBC", "ews": "EWS", "general": "General"}
 _RELAXATION_KIND = {
     "pwbd": "PwBD", "ex_serviceman": "ex-servicemen", "experience": "experience",
-    "qualification": "qualification", "other": "other",
+    "qualification": "qualification", "gender": "gender", "other": "other",
 }
 _RULE_LABEL = {
     "dob_window": "age window",

@@ -1,0 +1,405 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-current-events-international",
+  "title": "International current events: summits, trade pacts and reports (2025 to mid-2026)",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "General Knowledge & Current Events",
+    "topic_id": "419e1387-2705-4ba2-b5b6-f182ce20fdb8",
+    "microtopic_id": "1326ca6c-e981-4960-8229-e3e61c4b91ab",
+    "microtopic_name": "Current events of international importance"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Official summit declarations and host-country releases: G20 South Africa 2025, BRICS Brazil 2025, UNFCCC COP30",
+    "Ministry of Commerce and Industry (PIB) releases on India-UK CETA, India-EFTA TEPA and India-EU FTA",
+    "Nobel Foundation announcements, October 2025; UNDP, WEF and WIPO index reports, 2025"
+  ],
+  "one_line": "Anchor facts for 2025 to mid-2026: G20 at Johannesburg (November 2025), BRICS at Rio (July 2025) with India chairing in 2026, COP30 at Belém, and India's trade pacts with the UK, EFTA and EU.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "g20-2025",
+      "prompt": "Where was the 2025 G20 summit held?",
+      "answer": "Johannesburg, South Africa, 22 to 23 November 2025: the first G20 summit in Africa.",
+      "section_key": "summits"
+    },
+    {
+      "key": "brics",
+      "prompt": "Where was the 17th BRICS summit, and who chairs BRICS in 2026?",
+      "answer": "Rio de Janeiro, 6 to 7 July 2025; India chairs in 2026.",
+      "section_key": "summits"
+    },
+    {
+      "key": "cop30",
+      "prompt": "Where was COP30 held?",
+      "answer": "Belém, Brazil, in November 2025.",
+      "section_key": "summits"
+    },
+    {
+      "key": "uk",
+      "prompt": "When was the India-UK trade agreement signed?",
+      "answer": "24 July 2025 (Comprehensive Economic and Trade Agreement).",
+      "section_key": "trade"
+    },
+    {
+      "key": "efta",
+      "prompt": "When did the India-EFTA agreement enter into force, and what investment does it pledge?",
+      "answer": "1 October 2025; US$ 100 billion over 15 years.",
+      "section_key": "trade"
+    },
+    {
+      "key": "nobel-eco",
+      "prompt": "Who won the 2025 Nobel memorial prize in economics?",
+      "answer": "Joel Mokyr, Philippe Aghion and Peter Howitt, for work on innovation-driven growth.",
+      "section_key": "awards"
+    },
+    {
+      "key": "hdi",
+      "prompt": "What was India's HDI rank in the Human Development Report 2025?",
+      "answer": "130 out of 193.",
+      "section_key": "indices"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "How to use this note",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Current-affairs questions in the regulatory exams usually draw on the **six to eight months before the exam** and favour events with an economic or financial angle: summits, trade agreements, reports and indices, heads of international bodies, and awards. A note cannot keep pace with the news. This one fixes the **anchor facts from 2025 to mid-2026** that stay examinable, and each item carries a date so that newer editions (the next summit, the next report) can be slotted in. **Events after mid-2026 are not covered** and must be added from a current source."
+        }
+      ]
+    },
+    {
+      "key": "summits",
+      "title": "Summits and groupings",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Forum",
+            "Latest summit covered",
+            "Next / presidency"
+          ],
+          "rows": [
+            [
+              "G20",
+              "Johannesburg, South Africa, 22-23 November 2025; first on African soil",
+              "United States holds the 2026 presidency"
+            ],
+            [
+              "BRICS",
+              "17th summit, Rio de Janeiro, 6-7 July 2025; Indonesia joined as full member in January 2025",
+              "India holds the 2026 chair"
+            ],
+            [
+              "UN climate conference",
+              "COP30, Belém, Brazil, November 2025",
+              "COP31 in Türkiye, 2026"
+            ],
+            [
+              "SCO",
+              "Tianjin, China, 31 August - 1 September 2025",
+              "Kyrgyzstan chairs for 2025-26"
+            ],
+            [
+              "G7",
+              "Kananaskis, Canada, June 2025",
+              "France holds the 2026 presidency"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "g20-presidency-2026",
+              "claim": "G20 presidency for 2026",
+              "value": "United States",
+              "as_of": "2025-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "G20"
+            },
+            {
+              "key": "brics-chair-2026",
+              "claim": "BRICS chair for 2026",
+              "value": "India",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "BRICS"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trade",
+      "title": "Trade and economic agreements involving India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agreement",
+            "Status and date",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "India-UK Comprehensive Economic and Trade Agreement",
+              "Signed 24 July 2025",
+              "Tariff cuts on most Indian exports; companion social-security convention"
+            ],
+            [
+              "India-EFTA Trade and Economic Partnership Agreement",
+              "In force 1 October 2025",
+              "EFTA = Switzerland, Norway, Iceland, Liechtenstein; US$ 100 billion investment commitment over 15 years"
+            ],
+            [
+              "India-Oman Comprehensive Economic Partnership Agreement",
+              "Signed 18 December 2025",
+              "India's second such pact in the Gulf after the UAE"
+            ],
+            [
+              "India-New Zealand FTA",
+              "Negotiations concluded December 2025",
+              "Signature and ratification to follow"
+            ],
+            [
+              "India-EU Free Trade Agreement",
+              "Negotiations concluded 27 January 2026",
+              "Signature and ratification to follow"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the United States, sweeping **reciprocal tariffs** were announced on 2 April 2025; duties on Indian goods were raised to **50%** from 27 August 2025, including a penalty linked to purchases of Russian oil, and were later reduced under a bilateral understanding in early 2026. The position has moved repeatedly and must be checked."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "india-eu-fta-status",
+              "claim": "Status of the India-EU Free Trade Agreement",
+              "value": "Negotiations concluded 27 January 2026; not yet in force",
+              "as_of": "2026-01-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            },
+            {
+              "key": "india-uk-ceta-status",
+              "claim": "Status of the India-UK CETA",
+              "value": "Signed 24 July 2025",
+              "as_of": "2025-07-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "Reports and India's rank",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report (edition)",
+            "Publisher",
+            "India"
+          ],
+          "rows": [
+            [
+              "Human Development Report 2025",
+              "UNDP",
+              "Rank 130 of 193; HDI 0.685"
+            ],
+            [
+              "Global Gender Gap Report 2025",
+              "World Economic Forum",
+              "Rank 131 of 148"
+            ],
+            [
+              "Global Innovation Index 2025",
+              "WIPO",
+              "Rank 38"
+            ],
+            [
+              "Global Hunger Index 2025",
+              "Concern Worldwide and Welthungerhilfe",
+              "Rank 102 of 123"
+            ],
+            [
+              "World Economic Outlook",
+              "IMF, April and October with updates in January and July",
+              "India the fastest-growing major economy"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hdi-rank-2025",
+              "claim": "India's rank, Human Development Index (HDR 2025)",
+              "value": "130 of 193",
+              "as_of": "2025-05-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "UNDP"
+            },
+            {
+              "key": "gii-innovation-2025",
+              "claim": "India's rank, Global Innovation Index 2025",
+              "value": "38",
+              "as_of": "2025-09-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "WIPO"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An exam is held in March 2027. Which edition of each of these should a candidate quote: Human Development Report, Global Gender Gap Report, G20 summit?",
+          "steps": [
+            "HDR is released around May: the latest before March 2027 is the 2026 report, not the 2025 one in this note.",
+            "Global Gender Gap Report is released around June: the 2026 edition.",
+            "G20: the summit under the 2026 United States presidency.",
+            "Each must be looked up; this note's 2025 figures become the 'previous' value."
+          ],
+          "answer": "The 2026 editions and the 2026 summit; use this note only for the earlier comparison."
+        }
+      ]
+    },
+    {
+      "key": "awards",
+      "title": "Awards and heads of bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Nobel Prize 2025",
+            "Laureate"
+          ],
+          "rows": [
+            [
+              "Peace",
+              "María Corina Machado (Venezuela)"
+            ],
+            [
+              "Economic Sciences",
+              "Joel Mokyr, Philippe Aghion, Peter Howitt"
+            ],
+            [
+              "Literature",
+              "László Krasznahorkai (Hungary)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Head"
+          ],
+          "rows": [
+            [
+              "IMF",
+              "Kristalina Georgieva, Managing Director"
+            ],
+            [
+              "World Bank",
+              "Ajay Banga, President"
+            ],
+            [
+              "WTO",
+              "Ngozi Okonjo-Iweala, Director-General (second term from September 2025)"
+            ],
+            [
+              "Asian Development Bank",
+              "Masato Kanda, President (from February 2025)"
+            ],
+            [
+              "New Development Bank",
+              "Dilma Rousseff, President"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "imf-md",
+              "claim": "Managing Director of the IMF",
+              "value": "Kristalina Georgieva",
+              "as_of": "2024-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "IMF"
+            },
+            {
+              "key": "wb-president",
+              "claim": "President of the World Bank",
+              "value": "Ajay Banga",
+              "as_of": "2023-06-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Bank"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "G20 presidency",
+            "definition": "Rotates yearly among members; 2025 South Africa, 2026 United States."
+          },
+          "b": {
+            "term": "BRICS chair",
+            "definition": "Rotates yearly among members; 2025 Brazil, 2026 India."
+          },
+          "difference": "India chairs BRICS, not the G20, in 2026.",
+          "test": "Is the grouping the 20 largest economies or the BRICS bloc?",
+          "common_error": "Carrying India's 2023 G20 presidency forward to 2026."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Host of the 2025 G20 summit: South Africa (Johannesburg)."
+            },
+            {
+              "angle": "EFTA members and the US$ 100 billion commitment."
+            },
+            {
+              "angle": "India's HDI rank 130; publisher UNDP."
+            },
+            {
+              "angle": "2025 economics Nobel: Mokyr, Aghion, Howitt."
+            },
+            {
+              "angle": "Match the international body to its head."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

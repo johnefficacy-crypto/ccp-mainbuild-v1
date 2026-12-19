@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-differentiated-banks-rural-banking",
+  "title": "Differentiated banks and rural banking: RRBs, small finance and payments banks",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "a2db3cb7-0c21-4406-a745-adc9d09d8e75",
+    "microtopic_name": "Differentiated banks and rural banking"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Regional Rural Banks Act, 1976; DFS notification on amalgamation of RRBs effective 1 May 2025",
+    "RBI Guidelines for Licensing of Small Finance Banks (2014) and 'on tap' guidelines (2019)",
+    "RBI Guidelines for Licensing of Payments Banks (2014); Operating Guidelines (2016)",
+    "RBI Master Directions on Priority Sector Lending, 2025"
+  ],
+  "one_line": "Regional Rural Banks (1975) are owned 50:15:35 by the Centre, State and sponsor bank and number 28 after 'One State, One RRB' in May 2025; small finance banks lend, payments banks cannot.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rrb-own",
+      "prompt": "How is the capital of an RRB shared?",
+      "answer": "Central Government 50%, State Government 15%, sponsor bank 35%.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "rrb-start",
+      "prompt": "When were RRBs first set up?",
+      "answer": "2 October 1975 under an ordinance, on the Narasimham Working Group's recommendation; the RRB Act followed in 1976.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "rrb-count",
+      "prompt": "How many RRBs are there after the 2025 amalgamation?",
+      "answer": "28, from 43, under 'One State, One RRB' with effect from 1 May 2025.",
+      "section_key": "rrb"
+    },
+    {
+      "key": "sfb-psl",
+      "prompt": "What is the priority sector target for small finance banks?",
+      "answer": "60% of adjusted net bank credit from 2025-26, reduced from 75%.",
+      "section_key": "sfb"
+    },
+    {
+      "key": "sfb-cap",
+      "prompt": "What is the minimum capital for a small finance bank?",
+      "answer": "₹200 crore under the 2019 on-tap guidelines (₹100 crore under the 2014 guidelines).",
+      "section_key": "sfb"
+    },
+    {
+      "key": "pb-limit",
+      "prompt": "What is the maximum balance a customer can hold in a payments bank?",
+      "answer": "₹2 lakh at the end of the day, raised from ₹1 lakh in April 2021.",
+      "section_key": "pb"
+    },
+    {
+      "key": "pb-lend",
+      "prompt": "Can a payments bank lend?",
+      "answer": "No. It cannot give loans or issue credit cards and must hold at least 75% of demand deposits in government securities.",
+      "section_key": "pb"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The idea of differentiated banks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A universal bank does everything everywhere. A **differentiated bank** is licensed for a narrower job: a region, a customer segment or a product. India has used the idea twice. In 1975 it created **Regional Rural Banks** to combine the local feel of cooperatives with the resources of commercial banks. In 2014, following the **Nachiket Mor Committee**, the Reserve Bank created **small finance banks** and **payments banks** to push credit and payments to those the large banks did not reach. Licensing detail of the 2014 banks is in the finance note on differentiated banks; this note takes the rural angle."
+        }
+      ]
+    },
+    {
+      "key": "rrb",
+      "title": "Regional Rural Banks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Narasimham Working Group, 1975; first five RRBs on **2 October 1975**, the first being Prathama Bank, Moradabad; **RRB Act, 1976**."
+            },
+            {
+              "label": "Ownership",
+              "text": "**50:15:35** among the Centre, the State and the sponsor bank. A 2015 amendment lets RRBs raise capital from other sources provided the combined holding of the Centre and sponsor bank stays at 51% or more."
+            },
+            {
+              "label": "Regulation",
+              "text": "Regulated by RBI, supervised by **NABARD**; scheduled commercial banks."
+            },
+            {
+              "label": "Clientele",
+              "text": "Small and marginal farmers, agricultural labourers, artisans and small entrepreneurs in notified districts."
+            },
+            {
+              "label": "Priority sector",
+              "text": "**75%** of adjusted net bank credit."
+            },
+            {
+              "label": "Consolidation",
+              "text": "196 RRBs at the peak; amalgamation from 2005 (Vyas Committee) cut them to 43 by 2021. The fourth phase, **'One State, One RRB'**, effective **1 May 2025**, merged 26 RRBs in 11 States and Union Territories."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rrb-count",
+              "claim": "Number of Regional Rural Banks after 'One State, One RRB'",
+              "value": "28, operating in 26 States and 2 Union Territories",
+              "as_of": "2025-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sfb",
+      "title": "Small finance banks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Purpose",
+              "text": "Savings vehicles and credit for small business units, small and marginal farmers, micro and small industries and the unorganised sector."
+            },
+            {
+              "label": "Capital",
+              "text": "**₹200 crore** (on-tap guidelines, December 2019); ₹100 crore for urban cooperative banks converting voluntarily."
+            },
+            {
+              "label": "Lending mix",
+              "text": "**60%** of adjusted net bank credit to the priority sector from 2025-26 (40% under the standard sub-targets and 20% to any priority sub-sector); at least **50%** of the loan book in loans up to **₹25 lakh**."
+            },
+            {
+              "label": "Branches",
+              "text": "At least **25%** of branches in unbanked rural centres."
+            },
+            {
+              "label": "Origin of licensees",
+              "text": "Most were microfinance NBFCs; a small finance bank can apply to become a universal bank after five years with a net worth of ₹1,000 crore, and the first in-principle approval was given in 2025."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A small finance bank has adjusted net bank credit of ₹10,000 crore. What are its minimum priority sector advances from 2025-26 and how much of that must follow the standard sub-targets? How much could it shift out compared with the earlier 75% norm?",
+          "steps": [
+            "Total priority sector = 60% × 10,000 = ₹6,000 crore.",
+            "Under standard sub-targets (40%) = ₹4,000 crore; free choice within priority sector (20%) = ₹2,000 crore.",
+            "Earlier norm = 75% = ₹7,500 crore, so ₹1,500 crore is freed for other lending."
+          ],
+          "answer": "₹6,000 crore, of which ₹4,000 crore under the sub-targets; ₹1,500 crore is released by the 2025 change."
+        }
+      ]
+    },
+    {
+      "key": "pb",
+      "title": "Payments banks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Purpose",
+              "text": "Small savings accounts and payments or remittance services for migrant workers, low-income households and small businesses."
+            },
+            {
+              "label": "Capital",
+              "text": "**₹100 crore**."
+            },
+            {
+              "label": "Deposits",
+              "text": "Demand deposits only (savings and current), with a maximum balance of **₹2 lakh** per customer; no fixed deposits, no NRI deposits."
+            },
+            {
+              "label": "Assets",
+              "text": "**No lending**. At least **75%** of demand deposit balances in government securities and Treasury bills eligible for SLR, and up to 25% with other scheduled commercial banks."
+            },
+            {
+              "label": "Can do",
+              "text": "Debit cards, remittances, bill payments, and distribution of mutual funds, insurance and pension as a business correspondent."
+            },
+            {
+              "label": "Example",
+              "text": "**India Post Payments Bank** (2018), wholly owned by the Government, uses post offices and postmen for doorstep banking."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Small finance bank",
+            "definition": "Takes all types of deposits and lends, mainly small-ticket and priority sector."
+          },
+          "b": {
+            "term": "Payments bank",
+            "definition": "Takes demand deposits up to ₹2 lakh and provides payments; cannot lend."
+          },
+          "difference": "The power to lend is the difference.",
+          "test": "If the entity gives a loan or a fixed deposit, it is not a payments bank.",
+          "common_error": "Stating the payments bank balance limit as ₹1 lakh, the pre-2021 figure."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other rural banking forms",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Local Area Banks",
+              "text": "1996; minimum capital ₹5 crore; three contiguous districts; only a few survive."
+            },
+            {
+              "label": "Rural cooperative banks",
+              "text": "State and district central cooperative banks; see the cooperatives note."
+            },
+            {
+              "label": "Business correspondents",
+              "text": "Agents who extend branchless banking for all of the above; Bank Mitras deliver most Jan Dhan services in villages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Shareholding in RRBs: 50:15:35 (Centre:State:sponsor bank)."
+            },
+            {
+              "angle": "Supervisor of RRBs: NABARD (regulator: RBI)."
+            },
+            {
+              "angle": "Priority sector target: RRBs 75%; small finance banks 60% from 2025-26."
+            },
+            {
+              "angle": "Payments bank deposit cap: ₹2 lakh; lending: not permitted."
+            },
+            {
+              "angle": "Committee behind differentiated banks of 2014: Nachiket Mor (distractors: Narasimham, Usha Thorat)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

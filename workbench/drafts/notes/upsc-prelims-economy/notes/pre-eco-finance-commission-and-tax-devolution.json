@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-finance-commission-and-tax-devolution",
+  "title": "Finance Commission: Article 280 and the 16th Commission's award",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "61120bdd-8061-4267-820f-e7a862164e8c",
+    "microtopic_name": "Finance Commission and tax devolution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 270, 275, 280, 281, 243-I",
+    "Finance Commission (Miscellaneous Provisions) Act, 1951",
+    "Report of the Sixteenth Finance Commission (2026-31)",
+    "Report of the Fifteenth Finance Commission (2021-26)"
+  ],
+  "one_line": "The Finance Commission, appointed by the President under Article 280 every five years, recommends States' share in the divisible pool; the 16th Commission kept it at 41% for 2026-31.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "a280",
+      "prompt": "Who constitutes the Finance Commission and how often?",
+      "answer": "The President, under Article 280, every fifth year or earlier.",
+      "section_key": "law"
+    },
+    {
+      "key": "members",
+      "prompt": "What is its composition?",
+      "answer": "A Chairman and four other members; Parliament fixes qualifications by law.",
+      "section_key": "law"
+    },
+    {
+      "key": "first",
+      "prompt": "Who chaired the first Finance Commission?",
+      "answer": "K.C. Neogy, 1951.",
+      "section_key": "list"
+    },
+    {
+      "key": "fc16",
+      "prompt": "Who chairs the 16th Finance Commission and what period does it cover?",
+      "answer": "Arvind Panagariya; 1 April 2026 to 31 March 2031.",
+      "section_key": "sixteenth"
+    },
+    {
+      "key": "share",
+      "prompt": "What share of the divisible pool goes to States under the 16th Commission?",
+      "answer": "41%, the same as under the 15th.",
+      "section_key": "sixteenth"
+    },
+    {
+      "key": "new-crit",
+      "prompt": "Which horizontal criterion is new in the 16th Commission's formula?",
+      "answer": "Contribution to GDP, with 10% weight; tax and fiscal effort was dropped.",
+      "section_key": "sixteenth"
+    },
+    {
+      "key": "pool",
+      "prompt": "What is excluded from the divisible pool?",
+      "answer": "Cesses, surcharges and the cost of collection.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why it exists",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Union collects the more buoyant taxes while States carry most spending responsibilities: a **vertical fiscal imbalance**. States also differ in their own capacity to raise revenue: a **horizontal imbalance**. The Constitution corrects both through a periodic, independent **Finance Commission**. The Mains GS2 note on fiscal federalism discusses the disputes around it; this note holds the provisions and numbers."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Constitutional provisions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "270",
+              "Taxes levied and collected by the Union and distributed between the Union and States, **except** cesses and surcharges"
+            ],
+            [
+              "275",
+              "Grants-in-aid to States in need of assistance, charged on the Consolidated Fund of India"
+            ],
+            [
+              "**280**",
+              "President constitutes a Finance Commission every five years or earlier: Chairman and four members"
+            ],
+            [
+              "281",
+              "President lays the recommendations, with an explanatory memorandum of action taken, before each House"
+            ],
+            [
+              "243-I, 243-Y",
+              "Governor constitutes a **State Finance Commission** every five years for panchayats and municipalities"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Duties under Article 280(3)",
+              "text": "(a) distribution of the net proceeds of shareable taxes between the Union and States and among States; (b) principles governing grants-in-aid; (c) measures to augment State Consolidated Funds to supplement panchayats and municipalities, on the basis of State Finance Commission reports; (d) any other matter referred by the President."
+            },
+            {
+              "label": "Qualifications (1951 Act)",
+              "text": "Chairman: experience in public affairs. Members: a person qualified to be a High Court judge; one with special knowledge of government finance and accounts; one with wide experience in financial administration; one with special knowledge of economics."
+            },
+            {
+              "label": "Status",
+              "text": "Constitutional and quasi-judicial; its recommendations are **advisory**, though by convention the devolution award is accepted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "title": "Commissions to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Commission",
+            "Chairman",
+            "Award period",
+            "States' share"
+          ],
+          "rows": [
+            [
+              "1st",
+              "K.C. Neogy",
+              "1952-57",
+              "—"
+            ],
+            [
+              "10th",
+              "K.C. Pant",
+              "1995-2000",
+              "Proposed pooling all central taxes (led to the 80th Amendment, 2000)"
+            ],
+            [
+              "12th",
+              "C. Rangarajan",
+              "2005-10",
+              "30.5%"
+            ],
+            [
+              "13th",
+              "Vijay Kelkar",
+              "2010-15",
+              "32%"
+            ],
+            [
+              "14th",
+              "Y.V. Reddy",
+              "2015-20",
+              "**42%**"
+            ],
+            [
+              "15th",
+              "N.K. Singh",
+              "2020-21 and 2021-26",
+              "**41%** (after Jammu and Kashmir became a Union Territory)"
+            ],
+            [
+              "16th",
+              "Arvind Panagariya",
+              "2026-31",
+              "**41%**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sixteenth",
+      "title": "The 16th Finance Commission",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Criterion",
+            "15th FC weight",
+            "16th FC weight"
+          ],
+          "rows": [
+            [
+              "Income distance (per capita GSDP)",
+              "45%",
+              "**42.5%**"
+            ],
+            [
+              "Population (2011 Census)",
+              "15%",
+              "**17.5%**"
+            ],
+            [
+              "Demographic performance",
+              "12.5%",
+              "**10%**"
+            ],
+            [
+              "Area",
+              "15%",
+              "**10%**"
+            ],
+            [
+              "Forest and ecology",
+              "10%",
+              "**10%**"
+            ],
+            [
+              "Contribution to GDP",
+              "—",
+              "**10%** (new)"
+            ],
+            [
+              "Tax and fiscal effort",
+              "2.5%",
+              "Dropped"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Constituted on **31 December 2023**; report tabled in Parliament with the Budget on **1 February 2026**."
+            },
+            {
+              "text": "**Income distance** gives more to States with lower per capita income (equity); **contribution to GDP** rewards larger economies (efficiency)."
+            },
+            {
+              "text": "**Revenue deficit grants** and sector- and State-specific grants are discontinued; grants go mainly to **local bodies** and **disaster management**."
+            },
+            {
+              "text": "Fiscal path proposed: Centre's fiscal deficit down to 3.5% of GDP by 2030-31; States' at 3% of GSDP; off-budget borrowing to end."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fc16-vertical",
+              "claim": "States' share in the divisible pool, 2026-31",
+              "value": "41% (many States had asked for 50%)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Sixteenth Finance Commission"
+            },
+            {
+              "key": "fc16-grants",
+              "claim": "Grants recommended for 2026-31",
+              "value": "About ₹9.47 lakh crore in all, of which about ₹8 lakh crore for rural and urban local bodies",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Sixteenth Finance Commission"
+            },
+            {
+              "key": "fc16-disaster",
+              "claim": "Disaster management allocation, 2026-31",
+              "value": "About ₹2.04 lakh crore for State disaster response and mitigation funds",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Sixteenth Finance Commission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The Finance Commission's recommendations are binding on the Union Government. (2) Surcharges form part of the divisible pool. (3) The 16th Finance Commission introduced 'contribution to GDP' as a criterion for horizontal devolution. How many are correct?",
+          "steps": [
+            "Statement 1: the body is advisory; Article 281 only requires the report and action taken to be laid. Incorrect.",
+            "Statement 2: Article 270 excludes cesses and surcharges. Incorrect.",
+            "Statement 3: 10% weight, first used for 2026-31. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Vertical devolution",
+            "definition": "Split of the divisible pool between the Union and all States together."
+          },
+          "b": {
+            "term": "Horizontal devolution",
+            "definition": "Split of the States' share among individual States by a weighted formula."
+          },
+          "difference": "First Union versus States; then State versus State.",
+          "test": "A percentage like 41% is vertical; weights like 42.5% are horizontal.",
+          "common_error": "Reading 41% as the share of gross tax revenue; it is a share of the divisible pool."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Article 280: appointed by the President, five members in all, quinquennial. Trap: 'chairman must be a former judge'."
+            },
+            {
+              "angle": "Pair-matching commission to chairman: 13th with Kelkar, 14th with Y.V. Reddy, 15th with N.K. Singh, 16th with Panagariya."
+            },
+            {
+              "angle": "Statement set on criteria: highest weight is income distance; population data from 2011. Trap: '1971 population is still used'."
+            },
+            {
+              "angle": "'Which of the following is not a function of the Finance Commission?' Allocating plan funds or approving State borrowing."
+            },
+            {
+              "angle": "Assertion-reason: rising use of cesses reduces transfers to States, because cesses stay outside the divisible pool."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

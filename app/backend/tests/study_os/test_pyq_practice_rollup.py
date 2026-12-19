@@ -276,3 +276,18 @@ def test_rollup_adds_no_authored_rows_for_an_unkeyed_exam():
         sb, user_id="u1", mode="topic_rollup", target_id=AUTH_PARENT, exam_id=UPSC
     )
     assert res["outcome"] == "empty_pool"
+
+
+def test_rollup_keeps_a_shared_stimulus_set_contiguous():
+    # IPL-3: roll-up orders exactly as topic mode, set anchors included.
+    sb = _rollup_db([
+        _q("q1", topic=TOPIC, microtopic=MICRO, year=2024),
+        _q("q2", topic=TOPIC, microtopic=MICRO_B, year=2024),
+        _q("q3", topic=TOPIC, microtopic=MICRO, year=2024),
+    ])
+    sb.db["mock_question_stimuli"] = [
+        {"id": f"s-{q}", "mock_question_id": q, "pyq_stimulus_id": "pst-1", "display_order": 1}
+        for q in ("q1", "q3")
+    ]
+    rows = svc.select_rollup_practice_rows(sb, exam_id=EXAM, target_id=TOPIC, limit=10)
+    assert [r["id"] for r in rows] == ["q1", "q3", "q2"]

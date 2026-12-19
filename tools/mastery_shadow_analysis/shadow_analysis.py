@@ -268,7 +268,8 @@ _SR_THRESHOLDS: dict[str, Any] = {
 
 # Shadow self-consistency gate (shadow mode only).
 #
-# Population: mock_mastery_shadow WHERE flag_state='shadow'.
+# Population: mock_mastery_shadow WHERE flag_state='shadow' AND attempt_id IS NOT NULL
+# (platform attempts only; SPINE-2 self-reported review rows carry mock_test_id).
 # For each attempt, calls attempt_derivation.load_attempt_inputs to get
 # analytics + trust_level + classification_coverage, then
 # load_persisted_shadow_decisions for the stored baseline state, then
@@ -337,7 +338,7 @@ def shadow_replay(
                 "id,attempt_id,user_id,topic_id,proposed_delta_db,"
                 "proposed_delta_db_unweighted,current_mastery_db,"
                 "would_be_mastery_db,trust_level,flag_state,decided_at"
-            ).eq("flag_state", "shadow")
+            ).eq("flag_state", "shadow").not_.is_("attempt_id", "null")
             if from_utc:
                 q = q.gte("decided_at", from_utc)
             if to_utc:
@@ -357,6 +358,7 @@ def shadow_replay(
                     "would_be_mastery_db,trust_level,flag_state,decided_at"
                 )
                 .eq("flag_state", "shadow")
+                .not_.is_("attempt_id", "null")
                 .gte("decided_at", since)
             )
 
@@ -850,7 +852,8 @@ _LAC_THRESHOLDS: dict[str, Any] = {
 }
 
 # Live audit comparison — CANARY-ONLY.
-# Population: mock_mastery_shadow WHERE flag_state='live' (NOT shadow).
+# Population: mock_mastery_shadow WHERE flag_state='live' (NOT shadow) AND attempt_id
+# IS NOT NULL (platform attempts only; SPINE-2 review rows excluded).
 # Audit rows: user_topic_mastery_audit WHERE reason='mock_submit'.
 # Join key: (attempt_id, topic_id).
 # Requires delta_applied_db within 0.01 db.
@@ -877,6 +880,7 @@ def live_audit_compare(
                     "would_be_mastery_db,trust_level,flag_state"
                 )
                 .eq("flag_state", "live")
+                .not_.is_("attempt_id", "null")
                 .gte("decided_at", since)
             ),
             batch_size=1000,
@@ -1157,7 +1161,7 @@ def multi_exam_coverage(
         q = t.select(
             "id, attempt_id, user_id, topic_id, "
             "proposed_delta_db, current_mastery_db, would_be_mastery_db, decided_at"
-        ).eq("flag_state", "shadow")
+        ).eq("flag_state", "shadow").not_.is_("attempt_id", "null")
         if window_start:
             q = q.gte("decided_at", window_start)
         if window_end:
@@ -1757,7 +1761,11 @@ def _fetch_shadow_output_in_window(
     attempts outside the submitted candidate population (decided_at is used ONLY
     for stray detection here — never to define the population)."""
     def query_fn(q: Any) -> Any:
-        q = q.select("id,attempt_id,flag_state,decided_at").eq("flag_state", "shadow")
+        q = (
+            q.select("id,attempt_id,flag_state,decided_at")
+            .eq("flag_state", "shadow")
+            .not_.is_("attempt_id", "null")
+        )
         if from_utc:
             q = q.gte("decided_at", from_utc)
         if to_utc:

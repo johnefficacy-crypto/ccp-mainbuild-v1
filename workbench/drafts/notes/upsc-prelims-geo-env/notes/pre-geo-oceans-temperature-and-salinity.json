@@ -1,0 +1,309 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-oceans-temperature-and-salinity",
+  "title": "Oceans: relief of the floor, temperature and salinity",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "ace3fd37-5231-432d-87c4-5dde90a2be6b",
+    "microtopic_name": "Oceans: temperature and salinity"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 13 (Water: Oceans)",
+    "NOAA National Ocean Service, ocean facts",
+    "Oxford School Atlas; Survey of India physical and political maps"
+  ],
+  "one_line": "Ocean water averages 35 parts per thousand of salt; salinity peaks near the tropics, not the Equator, and temperature falls sharply through the thermocline.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "avg-sal",
+      "prompt": "What is the average salinity of sea water?",
+      "answer": "About 35 parts per thousand; in the open ocean it ranges from 33 to 37.",
+      "section_key": "salinity"
+    },
+    {
+      "key": "max-sal",
+      "prompt": "Why is salinity highest near 20 degrees latitude and not at the Equator?",
+      "answer": "High evaporation and little rain in the subtropics; the Equator receives heavy rain that dilutes surface water.",
+      "section_key": "salinity"
+    },
+    {
+      "key": "lakes",
+      "prompt": "Which water bodies have the highest salinity?",
+      "answer": "Lake Van in Turkey (about 330 parts per thousand), the Dead Sea (238) and the Great Salt Lake (220).",
+      "section_key": "salinity"
+    },
+    {
+      "key": "bob",
+      "prompt": "Why is the Bay of Bengal less saline than the Arabian Sea?",
+      "answer": "It receives a large inflow of river water; the Arabian Sea has high evaporation and little fresh water.",
+      "section_key": "salinity"
+    },
+    {
+      "key": "thermocline",
+      "prompt": "What is the thermocline?",
+      "answer": "The layer, roughly 500 to 1,000 m thick, where temperature falls rapidly with depth, between warm surface water and cold deep water.",
+      "section_key": "temperature"
+    },
+    {
+      "key": "shelf",
+      "prompt": "How deep is the continental shelf?",
+      "answer": "Up to about 200 m, ending at the shelf break; its average width is about 80 km.",
+      "section_key": "relief"
+    },
+    {
+      "key": "mariana",
+      "prompt": "Which is the deepest point of the oceans?",
+      "answer": "The Challenger Deep in the Mariana Trench, western Pacific, about 11 km deep.",
+      "section_key": "relief"
+    }
+  ],
+  "sections": [
+    {
+      "key": "water",
+      "title": "Water on the planet",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Oceans cover about **71%** of the earth's surface and hold about **97%** of its water. Ice caps and glaciers hold roughly 2%, groundwater most of the rest; rivers, lakes and the atmosphere together hold a tiny fraction. The **Pacific** is the largest and deepest ocean, followed by the Atlantic, Indian, Southern and Arctic."
+        }
+      ]
+    },
+    {
+      "key": "relief",
+      "title": "Relief of the ocean floor",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Division",
+            "Depth",
+            "Features"
+          ],
+          "rows": [
+            [
+              "**Continental shelf**",
+              "To about 200 m",
+              "Gentle gradient of 1 degree or less; average width 80 km; the Siberian shelf in the Arctic is the widest at 1,500 km; rich fishing grounds and petroleum"
+            ],
+            [
+              "**Continental slope**",
+              "200 to 3,000 m",
+              "Gradient 2 to 5 degrees; canyons and trenches"
+            ],
+            [
+              "**Deep sea (abyssal) plain**",
+              "3,000 to 6,000 m",
+              "Flattest, smoothest regions on earth; covered by clay and silt"
+            ],
+            [
+              "**Oceanic deeps (trenches)**",
+              "3 to 5 km below the surrounding floor",
+              "At the base of continental slopes and along island arcs; most are in the Pacific"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Mid-oceanic ridge",
+              "definition": "Two chains of mountains separated by a large depression; peaks may rise above the sea, as in Iceland."
+            },
+            {
+              "term": "Seamount",
+              "definition": "Volcanic mountain with a pointed summit that does not reach the surface; the Emperor seamount is an extension of the Hawaiian Islands."
+            },
+            {
+              "term": "Guyot",
+              "definition": "Flat-topped seamount."
+            },
+            {
+              "term": "Submarine canyon",
+              "definition": "Deep valley cut across shelf and slope; the Hudson Canyon is the best known."
+            },
+            {
+              "term": "Atoll",
+              "definition": "Low coral island in tropical oceans, enclosing a central lagoon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "temperature",
+      "title": "Temperature",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Controls",
+              "text": "Latitude; unequal distribution of land and water; prevailing winds; ocean currents."
+            },
+            {
+              "label": "Surface",
+              "text": "About **27 degrees Celsius** near the Equator, falling towards the poles. The highest readings are slightly north of the Equator."
+            },
+            {
+              "label": "Hemispheres",
+              "text": "Northern oceans are warmer than southern ones because they touch more land."
+            },
+            {
+              "label": "Enclosed seas",
+              "text": "In low latitudes they are warmer than the open ocean (the Red Sea); in high latitudes colder."
+            },
+            {
+              "label": "With depth",
+              "text": "A warm top layer about 500 m thick; the **thermocline**; then very cold deep water. About 90% of ocean water lies below the thermocline."
+            },
+            {
+              "label": "Onshore and offshore winds",
+              "text": "Offshore winds drive warm surface water away and cold water **upwells**; onshore winds pile warm water against the coast."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "salinity",
+      "title": "Salinity",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Salinity is the weight of dissolved salt in 1,000 grams of sea water, written in parts per thousand. Water above about 24.7 parts per thousand is taken as the upper limit of brackish water. The main ions, in order, are **chloride, sodium, sulphate, magnesium, calcium and potassium**; common salt dominates."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Water body",
+            "Salinity",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Open ocean",
+              "33 to 37",
+              "Balance of evaporation and precipitation"
+            ],
+            [
+              "**Red Sea**",
+              "About 41",
+              "High evaporation, landlocked, no rivers"
+            ],
+            [
+              "**Baltic Sea**",
+              "Very low",
+              "River inflow, low evaporation"
+            ],
+            [
+              "**Black Sea**",
+              "Low",
+              "Enormous fresh-water influx from rivers"
+            ],
+            [
+              "**Mediterranean Sea**",
+              "High",
+              "Evaporation exceeds inflow"
+            ],
+            [
+              "North Sea",
+              "Higher than its latitude suggests",
+              "Saline water brought by the North Atlantic Drift"
+            ],
+            [
+              "**Bay of Bengal**",
+              "Low",
+              "Ganga-Brahmaputra and other river water"
+            ],
+            [
+              "**Arabian Sea**",
+              "Higher",
+              "High evaporation, low fresh-water inflow"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Factors",
+              "text": "Evaporation and precipitation; river inflow at coasts; freezing and thawing of ice in polar regions; winds and currents that move water."
+            },
+            {
+              "label": "Halocline",
+              "text": "The zone where salinity increases sharply with depth."
+            },
+            {
+              "label": "Density",
+              "text": "Rises with salinity and falls with temperature, so cold saline water sinks; this drives deep circulation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Surface salinity is highest at the Equator. (2) The Black Sea has low salinity because of large river inflow. (3) About 90% of the volume of ocean water lies below the thermocline. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: heavy equatorial rain dilutes the surface; the maximum lies near 20 degrees North and South. Wrong.",
+            "Statement 2: the Danube, Dnieper and Don pour fresh water into a nearly enclosed basin. Correct.",
+            "Statement 3: only a thin top layer is warm. Correct.",
+            "Count: two. Statement 1 is the trap because temperature, and so evaporation, is high at the Equator."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Thermocline",
+            "definition": "Layer where temperature drops rapidly with depth."
+          },
+          "b": {
+            "term": "Halocline",
+            "definition": "Layer where salinity changes sharply with depth."
+          },
+          "difference": "One is a temperature boundary, the other a salinity boundary.",
+          "test": "Thermo means heat; halo means salt. A pycnocline is the matching density boundary.",
+          "common_error": "Using thermocline for any layered change in sea water."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on factors of salinity; the trap claims maximum salinity at the Equator or in polar seas."
+            },
+            {
+              "angle": "Ordering water bodies by salinity: Baltic, Bay of Bengal, open ocean, Red Sea, Dead Sea."
+            },
+            {
+              "angle": "Pair-matching of relief features: guyot (flat-topped), seamount (pointed), atoll (coral ring), canyon (Hudson)."
+            },
+            {
+              "angle": "Assertion-reason: the Arabian Sea is saltier than the Bay of Bengal because fewer large rivers drain into it."
+            },
+            {
+              "angle": "Statement set on the continental shelf: depth limit of 200 m, gradient, and its value for fisheries and petroleum."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

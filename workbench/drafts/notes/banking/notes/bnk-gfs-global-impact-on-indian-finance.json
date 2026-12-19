@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-gfs-global-impact-on-indian-finance",
+  "title": "How global financial developments reach India",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Global Financial System Developments",
+    "topic_id": "42503c7b-ad2a-4ba4-afb8-3530364c69af",
+    "microtopic_id": "9525570d-d1e1-4cb9-970c-d4fceb98513b",
+    "microtopic_name": "Impact on the Indian financial system"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Financial Stability Report (June and December issues)",
+    "RBI Annual Report and Weekly Statistical Supplement (foreign exchange reserves)",
+    "RBI Report on Currency and Finance 2008-09 and Annual Report 2013-14 (global crisis and taper tantrum responses)",
+    "RBI circular on the Fully Accessible Route for non-resident investment in government securities, 30 March 2020"
+  ],
+  "one_line": "Global shocks reach India through capital flows, the rupee, interest rates, oil prices and confidence; India's buffers are forex reserves, a flexible rupee, RBI liquidity tools and well-capitalised banks.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "channels",
+      "prompt": "Name four channels through which global shocks reach India.",
+      "answer": "Capital flows, the exchange rate, global interest rates and commodity prices (also trade and confidence).",
+      "section_key": "channels"
+    },
+    {
+      "key": "gfc",
+      "prompt": "How far did RBI cut the repo rate after the 2008 crisis?",
+      "answer": "From 9% in October 2008 to 4.75% by April 2009; CRR came down from 9% to 5%.",
+      "section_key": "episodes"
+    },
+    {
+      "key": "taper",
+      "prompt": "What was the 'taper tantrum'?",
+      "answer": "The market sell-off after the US Federal Reserve hinted in May 2013 at slowing bond purchases; the rupee fell sharply that summer.",
+      "section_key": "episodes"
+    },
+    {
+      "key": "fcnr",
+      "prompt": "Which RBI step in 2013 drew in foreign currency deposits?",
+      "answer": "A concessional swap window for banks' fresh FCNR(B) deposits, which raised about US$ 34 billion.",
+      "section_key": "episodes"
+    },
+    {
+      "key": "far",
+      "prompt": "What is the Fully Accessible Route?",
+      "answer": "A route, from 30 March 2020, letting non-residents invest without limit in specified government securities.",
+      "section_key": "integration"
+    },
+    {
+      "key": "jpm",
+      "prompt": "When did Indian G-secs enter JP Morgan's GBI-EM index?",
+      "answer": "From 28 June 2024, phased in over ten months to a 10% weight.",
+      "section_key": "integration"
+    },
+    {
+      "key": "dsib",
+      "prompt": "Which Indian banks are domestic systemically important banks?",
+      "answer": "SBI, HDFC Bank and ICICI Bank.",
+      "section_key": "buffers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "channels",
+      "title": "How shocks travel",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Channel",
+            "How it hits India"
+          ],
+          "rows": [
+            [
+              "**Capital flows**",
+              "Foreign portfolio investors sell Indian shares and bonds when global risk rises"
+            ],
+            [
+              "**Exchange rate**",
+              "Outflows weaken the rupee, raising import costs and inflation"
+            ],
+            [
+              "**Global interest rates**",
+              "Higher US rates pull money out of emerging markets and raise Indian borrowing costs abroad"
+            ],
+            [
+              "**Commodity prices**",
+              "India imports most of its crude oil; price spikes widen the current account deficit"
+            ],
+            [
+              "**Trade**",
+              "Slower world demand or higher tariffs hurt exports"
+            ],
+            [
+              "**Confidence and funding**",
+              "Banks and companies find foreign loans costlier or unavailable"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "episodes",
+      "title": "Three episodes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Episode",
+            "What happened",
+            "India's response"
+          ],
+          "rows": [
+            [
+              "**Global Financial Crisis** (2008)",
+              "Lehman Brothers failed on 15 September 2008; credit froze worldwide",
+              "Repo cut from **9% to 4.75%**, CRR from **9% to 5%**; special liquidity for NBFCs and mutual funds; fiscal stimulus"
+            ],
+            [
+              "**Taper tantrum** (2013)",
+              "US Fed signalled slower bond buying in **May 2013**; money left emerging markets",
+              "Concessional swap for **FCNR(B)** deposits drew about **US$ 34 billion**; curbs on gold imports"
+            ],
+            [
+              "**COVID-19** (2020)",
+              "Global sell-off; dollar shortage",
+              "Rate cuts, targeted long-term repos, moratorium on loan repayments, dollar swaps"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2022 Russia–Ukraine war and US rate rises of 2022–23 tested the same channels: oil prices, a weaker rupee and outflows. RBI drew on reserves and raised the repo rate."
+        }
+      ]
+    },
+    {
+      "key": "buffers",
+      "title": "Buffers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forex reserves",
+              "text": "RBI holds foreign currency assets, gold, SDRs and the IMF reserve tranche to calm the rupee."
+            },
+            {
+              "label": "Flexible rupee",
+              "text": "A market-determined rate absorbs part of a shock; RBI intervenes only to curb volatility."
+            },
+            {
+              "label": "Bank regulation",
+              "text": "Basel III capital and liquidity rules; three **D-SIBs** (**SBI, HDFC Bank, ICICI Bank**) hold extra capital."
+            },
+            {
+              "label": "Monitoring",
+              "text": "RBI's half-yearly **Financial Stability Report** runs stress tests on banks for global and domestic shocks."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fx-peak",
+              "claim": "India's foreign exchange reserves, record high",
+              "value": "US$ 785.71 billion in the week ended 4 September 2026",
+              "as_of": "2026-09-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "integration",
+      "title": "Deeper integration since 2020",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fully Accessible Route",
+              "text": "From **30 March 2020**, non-residents may invest without limit in specified government securities."
+            },
+            {
+              "label": "Index inclusion",
+              "text": "Indian G-secs entered **JP Morgan's GBI-EM** index from **28 June 2024** (10% weight over ten months), followed by Bloomberg and FTSE Russell emerging market bond indices."
+            },
+            {
+              "label": "Rupee trade",
+              "text": "Since **July 2022** banks may settle trade in rupees through **Special Rupee Vostro Accounts**."
+            },
+            {
+              "label": "Benchmarks",
+              "text": "When **LIBOR** ended in **2023**, Indian contracts moved to alternative rates; FBIL publishes the Modified MIFOR."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "More foreign money in Indian bonds lowers borrowing costs but makes them more sensitive to global sentiment."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "The US Fed raises rates sharply and crude oil jumps by 20%. Trace the likely effects on India.",
+          "steps": [
+            "Foreign investors sell Indian bonds and shares: **capital outflow**.",
+            "Outflows and a costlier oil import bill weaken the **rupee**.",
+            "A weaker rupee and dearer oil push up **inflation**.",
+            "RBI may sell dollars from reserves and tighten policy; the current account deficit widens."
+          ],
+          "answer": "Outflows, weaker rupee, higher inflation; RBI uses reserves and rates."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Current account deficit",
+            "definition": "Imports of goods and services exceed exports plus net income and transfers."
+          },
+          "b": {
+            "term": "Capital outflow",
+            "definition": "Foreign or domestic investors move money out of Indian assets."
+          },
+          "difference": "One is trade-side, the other investment-side.",
+          "test": "Oil bills hit the current account; FPI selling is capital account.",
+          "common_error": "Saying FPI selling widens the current account deficit."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Lehman Brothers collapse: 15 September 2008; RBI cut repo to 4.75%."
+            },
+            {
+              "angle": "Taper tantrum year: 2013 (distractors: 2008, 2016)."
+            },
+            {
+              "angle": "Indian G-secs in JP Morgan GBI-EM from June 2024 (distractors: 2020, 2022)."
+            },
+            {
+              "angle": "Which is not part of forex reserves: FPI holdings of Indian shares."
+            },
+            {
+              "angle": "D-SIBs in India: SBI, HDFC Bank, ICICI Bank."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

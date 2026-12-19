@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-farm-implements-mechanisation",
+  "title": "Farm implements and mechanisation: classes of machinery, SMAM and custom hiring",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "8a8a6a97-f141-4f6b-aa19-b9c277bba87c",
+    "microtopic_name": "Farm implements and mechanisation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Sub-Mission on Agricultural Mechanisation (SMAM) Operational Guidelines, Department of Agriculture and Farmers Welfare",
+    "Standing Committee on Agriculture, Report on Research and Development in Farm Mechanisation for Small and Marginal Farmers (2023)",
+    "Namo Drone Didi scheme guidelines (2024)"
+  ],
+  "one_line": "India's farm operations are about 47% mechanised; the Sub-Mission on Agricultural Mechanisation (2014-15) subsidises machines and custom hiring centres so that small holders can hire rather than own.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "level",
+      "prompt": "What is India's overall farm mechanisation level?",
+      "answer": "About 47%, against roughly 60% in China and 75% in Brazil (Standing Committee on Agriculture, 2023).",
+      "section_key": "level"
+    },
+    {
+      "key": "smam",
+      "prompt": "When was SMAM launched and what does it promote?",
+      "answer": "In 2014-15; subsidy on machines, custom hiring centres, farm machinery banks, hi-tech hubs, and training and testing.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "mb-plough",
+      "prompt": "Which plough inverts the soil, and name its main parts.",
+      "answer": "The mould board plough: share, mould board, landside and frog.",
+      "section_key": "implements"
+    },
+    {
+      "key": "drill-planter",
+      "prompt": "How does a planter differ from a seed drill?",
+      "answer": "A drill drops seed continuously in rows; a planter places seeds at a set seed-to-seed spacing within the row.",
+      "section_key": "implements"
+    },
+    {
+      "key": "tfc",
+      "prompt": "Give the formula for theoretical field capacity.",
+      "answer": "Width of implement (m) × speed (km/h) ÷ 10, in hectares per hour.",
+      "section_key": "capacity"
+    },
+    {
+      "key": "budni",
+      "prompt": "Where is the oldest farm machinery training and testing institute?",
+      "answer": "Budni, Madhya Pradesh (Central Farm Machinery Training and Testing Institute, 1955).",
+      "section_key": "schemes"
+    },
+    {
+      "key": "drone-didi",
+      "prompt": "What does Namo Drone Didi provide?",
+      "answer": "Drones to 15,000 women self-help groups, with 80% central assistance up to ₹8 lakh per drone; outlay ₹1,261 crore.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why mechanisation is examined",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Farm mechanisation** is the use of machines and improved implements in place of human and animal power for field operations. It raises timeliness, cropping intensity and input efficiency, and cuts drudgery and cost. With **86%** of holdings small or marginal, individual ownership of tractors and combines is rarely viable, so policy pushes **custom hiring**. See the note on farm power and rural electrification for power sources, and the note on tillage systems for the operations themselves."
+        }
+      ]
+    },
+    {
+      "key": "implements",
+      "title": "Classes of implements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Operation",
+            "Implements",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Primary tillage",
+              "Mould board plough, disc plough, chisel plough, subsoiler, country (desi) plough",
+              "Mould board inverts soil; disc plough suits hard, dry, stony or sticky land; desi plough opens a V-shaped furrow without inversion"
+            ],
+            [
+              "Secondary tillage",
+              "Disc harrow, spike-tooth harrow, cultivator, rotavator, planker, leveller",
+              "Rotavator does both tillage steps in one pass; laser land leveller evens the field and saves irrigation water"
+            ],
+            [
+              "Sowing and planting",
+              "Seed drill, seed-cum-fertiliser drill, planter, zero-till drill, Happy Seeder, paddy transplanter, dibbler",
+              "Happy Seeder sows wheat into standing paddy stubble"
+            ],
+            [
+              "Interculture",
+              "Hoe, wheel hoe, cono weeder, power weeder",
+              "Cono weeder is used in line-planted rice"
+            ],
+            [
+              "Plant protection",
+              "Knapsack sprayer, power sprayer, duster, drone sprayer",
+              "Knapsack sprayer is the commonest"
+            ],
+            [
+              "Harvest and threshing",
+              "Sickle, reaper, reaper-binder, thresher, combine harvester",
+              "Combine reaps, threshes and cleans in one pass; a Super Straw Management System on it spreads the straw"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Mould board plough parts",
+              "definition": "**Share** cuts the furrow slice, **mould board** lifts and inverts it, **landside** takes the side thrust, **frog** joins the parts."
+            },
+            {
+              "term": "Seed drill",
+              "definition": "Sows seed in rows at uniform depth and in a continuous stream; Jethro Tull built the first in 1701."
+            },
+            {
+              "term": "Planter",
+              "definition": "Meters single seeds or hills at a fixed spacing; used for maize, cotton, groundnut."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Seed drill",
+            "definition": "Places seed continuously in rows at uniform depth; no control over spacing between seeds."
+          },
+          "b": {
+            "term": "Planter",
+            "definition": "Places seeds or hills at a fixed seed-to-seed spacing within the row."
+          },
+          "difference": "Only the planter controls plant-to-plant distance.",
+          "test": "Wide-spaced, bold-seeded crops (maize, cotton) point to a planter; wheat points to a drill.",
+          "common_error": "Calling a zero-till drill a planter because it works in untilled soil."
+        }
+      ]
+    },
+    {
+      "key": "capacity",
+      "title": "Field capacity",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Theoretical field capacity (TFC)",
+              "text": "Area covered per hour at full width and constant speed = width (m) × speed (km/h) ÷ 10, in ha/h."
+            },
+            {
+              "label": "Effective field capacity (EFC)",
+              "text": "Actual area covered per hour, after turning, overlaps and stoppages."
+            },
+            {
+              "label": "Field efficiency",
+              "text": "EFC ÷ TFC × 100."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A 2 m wide seed-cum-fertiliser drill works at 5 km/h with a field efficiency of 80%. How long does it take to sow 8 ha?",
+          "steps": [
+            "TFC = 2 × 5 ÷ 10 = 1.0 ha/h.",
+            "EFC = 1.0 × 0.80 = 0.8 ha/h.",
+            "Time = 8 ÷ 0.8 = 10 hours."
+          ],
+          "answer": "10 hours, at an effective field capacity of 0.8 ha/h."
+        }
+      ]
+    },
+    {
+      "key": "level",
+      "title": "Level of mechanisation in India",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Mechanisation is highest in seed-bed preparation and lowest in harvesting and threshing of crops other than wheat and rice. It is concentrated in Punjab, Haryana and western Uttar Pradesh and is low in the north-eastern and hill States. India is the world's largest tractor manufacturer."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mech-level",
+              "claim": "Overall farm mechanisation level, India",
+              "value": "About 47% (China about 60%, Brazil about 75%)",
+              "as_of": "2022-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Standing Committee on Agriculture / Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "holdings-share",
+              "claim": "Share of small and marginal holdings (below 2 ha) in operational holdings",
+              "value": "86.1% (Agriculture Census 2015-16)",
+              "as_of": "2018-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Agriculture Census, Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes and institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "SMAM",
+              "text": "**Sub-Mission on Agricultural Mechanisation**, launched **2014-15** by the Department of Agriculture and Farmers Welfare under the National Mission on Agricultural Extension and Technology; since 2022-23 it is run as a component of Rashtriya Krishi Vikas Yojana. It gives **40-50%** subsidy on machines to individual farmers (the higher rate for small, marginal, women and SC/ST farmers), **40%** of project cost for **custom hiring centres** and hi-tech hubs, and **80%** for village-level **farm machinery banks** run by farmer groups."
+            },
+            {
+              "label": "Crop Residue Management",
+              "text": "Central scheme since **2018-19** for Punjab, Haryana, Uttar Pradesh and Delhi: **50%** subsidy to individuals and **80%** to custom hiring centres for Happy Seeders, Super Seeders, balers and similar machines."
+            },
+            {
+              "label": "Drones",
+              "text": "Under SMAM, ICAR institutes and KVKs get full funding for drone demonstrations; custom hiring centres get 40%. **Namo Drone Didi** (approved November 2023, **₹1,261 crore**, 2024-25 to 2025-26) equips **15,000** women self-help groups with drones to rent out for spraying."
+            },
+            {
+              "label": "Testing institutes",
+              "text": "Farm Machinery Training and Testing Institutes at **Budni** (Madhya Pradesh, 1955), **Hisar** (Haryana), **Anantapur** (Andhra Pradesh) and **Biswanath Chariali** (Assam). ICAR's **Central Institute of Agricultural Engineering** is at Bhopal (1976)."
+            },
+            {
+              "label": "Credit and NABARD",
+              "text": "Bank loans for tractors, implements and custom hiring centres are term (investment) credit and count as **priority sector agriculture**. NABARD supports them with long-term refinance and reflects the credit potential for mechanisation in each district's Potential Linked Credit Plan. Drone purchases by self-help groups can use Agriculture Infrastructure Fund loans with **3%** interest subvention."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "drone-didi",
+              "claim": "Namo Drone Didi: outlay, coverage and assistance",
+              "value": "₹1,261 crore; 15,000 women SHGs; 80% of drone cost up to ₹8 lakh",
+              "as_of": "2023-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "smam-subsidy",
+              "claim": "SMAM assistance pattern",
+              "value": "40-50% to individuals; 40% for custom hiring centres; 80% for farm machinery banks of farmer groups",
+              "as_of": "2022-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "India's mechanisation level: about 47% (distractors: 27%, 60%, 75%)."
+            },
+            {
+              "angle": "Implement that inverts the furrow slice: mould board plough (distractors: desi plough, cultivator, chisel plough)."
+            },
+            {
+              "angle": "Machine that sows wheat in standing paddy stubble: Happy Seeder (distractors: rotavator, reaper, laser leveller)."
+            },
+            {
+              "angle": "Location of the Central Farm Machinery Training and Testing Institute: Budni (distractors: Hisar, Bhopal, Ludhiana)."
+            },
+            {
+              "angle": "Namo Drone Didi target: 15,000 women SHGs with 80% assistance up to ₹8 lakh."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

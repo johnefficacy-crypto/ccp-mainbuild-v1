@@ -1,0 +1,389 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-refugee-and-humanitarian-crises",
+  "title": "Refugee and humanitarian crises: definitions, agencies, India's position and major displacements",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "f087e4aa-804e-435a-98d1-c682e268f4b5",
+    "microtopic_name": "Refugee and humanitarian crises"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Convention relating to the Status of Refugees (1951) and Protocol (1967)",
+    "UNHCR, Global Trends: Forced Displacement",
+    "UN OCHA, Global Humanitarian Overview",
+    "National Human Rights Commission v. State of Arunachal Pradesh (Supreme Court, 1996); Citizenship (Amendment) Act, 2019"
+  ],
+  "one_line": "A refugee has crossed a border fearing persecution; an internally displaced person has not. The 1951 Convention bars return to danger (non-refoulement, Article 33); India is not a party and has no refugee statute.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "grounds",
+      "prompt": "On which five grounds does the 1951 Convention recognise fear of persecution?",
+      "answer": "Race, religion, nationality, membership of a particular social group, and political opinion.",
+      "section_key": "terms"
+    },
+    {
+      "key": "refoul",
+      "prompt": "What is non-refoulement?",
+      "answer": "The rule in Article 33 that a refugee must not be returned to a territory where life or freedom would be threatened.",
+      "section_key": "terms"
+    },
+    {
+      "key": "unhcr",
+      "prompt": "When was UNHCR set up, and where is it based?",
+      "answer": "14 December 1950; Geneva. It won the Nobel Peace Prize in 1954 and 1981.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "unrwa",
+      "prompt": "Which agency looks after Palestine refugees?",
+      "answer": "UNRWA, created in 1949; they fall outside UNHCR's mandate.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "india",
+      "prompt": "Is India a party to the Refugee Convention?",
+      "answer": "No, neither to the 1951 Convention nor the 1967 Protocol; refugees are dealt with under laws on foreigners.",
+      "section_key": "india"
+    },
+    {
+      "key": "ipc5",
+      "prompt": "What does IPC Phase 5 denote?",
+      "answer": "Famine (catastrophe), the highest phase of the Integrated Food Security Phase Classification.",
+      "section_key": "agencies"
+    },
+    {
+      "key": "wrd",
+      "prompt": "When is World Refugee Day?",
+      "answer": "20 June.",
+      "section_key": "terms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Who is who",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Refugee",
+              "definition": "A person outside the country of nationality with a well-founded fear of persecution on a Convention ground, unable or unwilling to return."
+            },
+            {
+              "term": "Asylum seeker",
+              "definition": "A person who has asked for protection and whose claim is not yet decided."
+            },
+            {
+              "term": "Internally displaced person",
+              "definition": "Forced from home but within the country; covered by the non-binding Guiding Principles of 1998, not by the Convention."
+            },
+            {
+              "term": "Stateless person",
+              "definition": "Not considered a national by any State; conventions of 1954 and 1961."
+            },
+            {
+              "term": "Migrant",
+              "definition": "A person who moves by choice, chiefly for work or family; not a legal category of protection."
+            },
+            {
+              "term": "Climate-displaced person",
+              "definition": "Not covered by the 1951 definition."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The 1951 Convention originally covered events in Europe before 1951; the **1967 Protocol** removed the time and place limits."
+            },
+            {
+              "text": "Non-refoulement is widely regarded as customary international law, binding even on non-parties."
+            },
+            {
+              "text": "Durable solutions: voluntary repatriation, local integration, resettlement in a third country."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agencies",
+      "title": "Agencies and instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Seat",
+            "Role"
+          ],
+          "rows": [
+            [
+              "UNHCR",
+              "Geneva",
+              "Protection of refugees, stateless persons and many displaced people; Nansen Refugee Award"
+            ],
+            [
+              "UNRWA",
+              "Amman and Gaza",
+              "Palestine refugees in Gaza, the West Bank, Jordan, Lebanon and Syria"
+            ],
+            [
+              "IOM",
+              "Geneva",
+              "Migration; founded 1951; a UN-related organisation since 2016"
+            ],
+            [
+              "OCHA",
+              "New York and Geneva",
+              "Coordinates relief; runs the Central Emergency Response Fund"
+            ],
+            [
+              "World Food Programme",
+              "Rome",
+              "Food assistance; Nobel Peace Prize 2020"
+            ],
+            [
+              "ICRC",
+              "Geneva",
+              "Founded 1863 by Henry Dunant; guardian of the Geneva Conventions; not a UN body"
+            ],
+            [
+              "Global Compact on Refugees",
+              "2018",
+              "Non-binding; Global Refugee Forum every four years (2019, 2023)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Integrated Food Security Phase Classification** has five phases. Famine is declared when at least 20% of households face extreme food shortage, 30% of children are acutely malnourished, and deaths exceed two per 10,000 people a day."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's law and practice",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India has no refugee statute. Foreigners, including asylum seekers, fall under the Immigration and Foreigners Act, 2025 (earlier the Foreigners Act, 1946) and the Citizenship Act, 1955; treatment has been decided group by group through executive orders."
+            },
+            {
+              "text": "In **NHRC v. State of Arunachal Pradesh** (1996) the Supreme Court held that Article 21 protects all persons, including Chakma refugees."
+            },
+            {
+              "text": "The **Citizenship (Amendment) Act, 2019** offers a path to citizenship for Hindus, Sikhs, Buddhists, Jains, Parsis and Christians from Pakistan, Afghanistan and Bangladesh who entered by 31 December 2014; rules were notified in March 2024. The Government describes it as relief for persecuted minorities; petitioners before the Supreme Court argue that a religion-based classification offends Article 14. The challenge is pending."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Since",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Tibetans",
+              "1959",
+              "Dharamshala; settlements in Karnataka and elsewhere"
+            ],
+            [
+              "From East Pakistan (1971)",
+              "1971",
+              "About ten million crossed; most returned after the war"
+            ],
+            [
+              "Chakma and Hajong",
+              "1960s",
+              "Arunachal Pradesh; displaced by the Kaptai dam and persecution"
+            ],
+            [
+              "Sri Lankan Tamils",
+              "1983 onwards",
+              "Camps in Tamil Nadu"
+            ],
+            [
+              "Rohingya",
+              "2012 onwards",
+              "The Government treats them as illegal migrants; UNHCR registers some"
+            ],
+            [
+              "From Myanmar after 2021",
+              "2021",
+              "Mizoram and Manipur"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "crises",
+      "title": "Major displacement situations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Where people have gone",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Syria",
+              "Türkiye, Lebanon, Jordan, Germany",
+              "Returns rose after December 2024"
+            ],
+            [
+              "Afghanistan",
+              "Iran, Pakistan",
+              "Large forced returns from both since 2023"
+            ],
+            [
+              "Ukraine",
+              "Germany, Poland, other European States",
+              "Since February 2022"
+            ],
+            [
+              "Sudan",
+              "Within Sudan; Chad, Egypt, South Sudan",
+              "Largest displacement crisis since April 2023"
+            ],
+            [
+              "Rohingya (Myanmar)",
+              "Cox's Bazar, Bangladesh; Kutupalong camp; Bhasan Char island",
+              "Exodus of August 2017"
+            ],
+            [
+              "Venezuela",
+              "Colombia, Peru, Brazil",
+              "—"
+            ],
+            [
+              "Democratic Republic of the Congo",
+              "Within the east; Uganda, Burundi",
+              "—"
+            ],
+            [
+              "Gaza",
+              "Within the Gaza Strip",
+              "Most of the population displaced since October 2023"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "global-trends",
+              "claim": "People forcibly displaced worldwide, end-2025",
+              "value": "117.8 million, down from 123.2 million a year earlier; about 41.6 million refugees and 68.7 million internally displaced",
+              "as_of": "2026-06-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNHCR, Global Trends",
+              "source_url": "https://www.unhcr.org/sites/default/files/2026-06/global-trends-report-2025.pdf"
+            },
+            {
+              "key": "gho-2027",
+              "claim": "Global Humanitarian Overview 2027",
+              "value": "Appeal of about USD 37 billion to reach 148 million people in 41 countries",
+              "as_of": "2026-12-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UN OCHA"
+            },
+            {
+              "key": "unhcr-chief",
+              "claim": "UN High Commissioner for Refugees",
+              "value": "Barham Salih of Iraq, from 1 January 2026, succeeding Filippo Grandi",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "UNHCR"
+            },
+            {
+              "key": "famine",
+              "claim": "Recent famine determinations",
+              "value": "Parts of North Darfur, Sudan (2024); Gaza Governorate (August 2025)",
+              "as_of": "2025-08-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Integrated Food Security Phase Classification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Internally displaced persons are protected by the 1951 Refugee Convention. (2) India has ratified the 1967 Protocol. (3) UNRWA works for Palestine refugees. How many are correct?",
+          "steps": [
+            "Statement 1: the Convention covers only those who have crossed a border. Wrong.",
+            "Statement 2: India is party to neither instrument. Wrong.",
+            "Statement 3: correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Refugee",
+            "definition": "Has crossed an international border; protected by the 1951 Convention and UNHCR's mandate."
+          },
+          "b": {
+            "term": "Internally displaced person",
+            "definition": "Remains inside the home country; the national government is primarily responsible."
+          },
+          "difference": "The border crossing is the dividing line.",
+          "test": "People displaced within Sudan are internally displaced; those in Chad are refugees.",
+          "common_error": "Adding the two as 'refugees' when quoting totals."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on India and the Refugee Convention; 'India signed but did not ratify' is the trap; it did neither."
+            },
+            {
+              "angle": "Pair-matching of agency and mandate: UNHCR, UNRWA, IOM, ICRC; 'ICRC: a UN specialised agency' is the wrong pair."
+            },
+            {
+              "angle": "Pair-matching of refugee group and Indian State: Chakma-Arunachal Pradesh, Tibetans-Himachal Pradesh, Sri Lankan Tamils-Tamil Nadu."
+            },
+            {
+              "angle": "Statement on definitions: climate change or poverty is planted as a Convention ground."
+            },
+            {
+              "angle": "Map question: Cox's Bazar (Bangladesh), Darfur (western Sudan), Kakuma and Dadaab (Kenya), Zaatari (Jordan)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

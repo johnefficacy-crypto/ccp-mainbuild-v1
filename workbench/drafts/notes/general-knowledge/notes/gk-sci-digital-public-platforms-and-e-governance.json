@@ -1,0 +1,394 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-sci-digital-public-platforms-and-e-governance",
+  "title": "Digital public platforms and e-governance technology",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "General Science",
+    "topic_id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0",
+    "microtopic_id": "32f83c7c-b513-4853-bb49-c6ffc6a19b40",
+    "microtopic_name": "Digital public platforms and e-governance technology"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Electronics and Information Technology, Digital India programme",
+    "National Payments Corporation of India",
+    "Unique Identification Authority of India",
+    "Reserve Bank of India, Payment Systems reports",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "India's digital public infrastructure rests on Aadhaar for identity, UPI for payments and DigiLocker and Account Aggregator for data sharing, with sector platforms such as CoWIN, e-NAM, GeM and ONDC built on top.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "stack",
+      "prompt": "What is India Stack?",
+      "answer": "A set of open digital layers: identity (Aadhaar), payments (UPI) and data (DigiLocker, Account Aggregator).",
+      "section_key": "dpi"
+    },
+    {
+      "key": "upi",
+      "prompt": "Who operates UPI, and when was it launched?",
+      "answer": "The National Payments Corporation of India; launched on 11 April 2016.",
+      "section_key": "dpi"
+    },
+    {
+      "key": "aadhaar",
+      "prompt": "How many digits does Aadhaar have, and who issues it?",
+      "answer": "Twelve digits; the Unique Identification Authority of India.",
+      "section_key": "dpi"
+    },
+    {
+      "key": "jam",
+      "prompt": "What is the JAM trinity?",
+      "answer": "Jan Dhan accounts, Aadhaar and Mobile: the base for direct benefit transfer.",
+      "section_key": "dpi"
+    },
+    {
+      "key": "gem",
+      "prompt": "What is GeM?",
+      "answer": "Government e-Marketplace: the online portal for public procurement, launched in August 2016.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "ondc",
+      "prompt": "What is ONDC?",
+      "answer": "Open Network for Digital Commerce: an open protocol network for e-commerce, promoted by DPIIT.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "erupee",
+      "prompt": "What is the e₹?",
+      "answer": "The digital rupee: RBI's central bank digital currency, piloted from late 2022.",
+      "section_key": "payments"
+    }
+  ],
+  "sections": [
+    {
+      "key": "dpi",
+      "title": "Digital public infrastructure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Layer",
+            "Platform",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Identity",
+              "**Aadhaar**",
+              "12-digit number based on biometric and demographic data; **UIDAI** (set up 2009; statutory under the Aadhaar Act, 2016); e-KYC, Aadhaar-enabled Payment System"
+            ],
+            [
+              "Payments",
+              "**UPI**",
+              "Unified Payments Interface; **NPCI**; launched **11 April 2016**; instant, round-the-clock, bank-to-bank transfers by virtual payment address"
+            ],
+            [
+              "Data",
+              "**DigiLocker**",
+              "Cloud wallet for government-issued documents (2015); legally equivalent to originals"
+            ],
+            [
+              "Data",
+              "**Account Aggregator**",
+              "Consent-based sharing of financial data; RBI-regulated NBFC-AA; launched September 2021"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Digital India",
+              "text": "Launched on **1 July 2015**; three vision areas: digital infrastructure as a utility, governance and services on demand, digital empowerment of citizens."
+            },
+            {
+              "label": "JAM trinity",
+              "text": "**J**an Dhan, **A**adhaar, **M**obile; enables **direct benefit transfer (DBT)**."
+            },
+            {
+              "label": "G20 2023",
+              "text": "Under India's presidency the G20 adopted a framework for digital public infrastructure."
+            },
+            {
+              "label": "Data protection",
+              "text": "Digital Personal Data Protection Act, 2023."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "payments",
+      "title": "Payment platforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "BHIM",
+              "UPI app by NPCI (December 2016)"
+            ],
+            [
+              "RuPay",
+              "India's own card network (2012)"
+            ],
+            [
+              "IMPS, NEFT, RTGS",
+              "Instant retail transfer (NPCI); deferred net settlement (RBI); real-time gross settlement for large values (RBI)"
+            ],
+            [
+              "AePS",
+              "Banking through Aadhaar authentication at micro-ATMs"
+            ],
+            [
+              "Bharat BillPay (BBPS)",
+              "Interoperable bill payments"
+            ],
+            [
+              "FASTag / NETC",
+              "RFID-based electronic toll collection"
+            ],
+            [
+              "UPI Lite, UPI 123PAY",
+              "Small-value offline wallet; UPI for feature phones"
+            ],
+            [
+              "e-RUPI",
+              "Purpose-specific prepaid e-voucher (August 2021)"
+            ],
+            [
+              "**e₹ (digital rupee)**",
+              "Central bank digital currency: wholesale pilot from **1 November 2022**, retail from **1 December 2022**"
+            ],
+            [
+              "Unified Lending Interface (ULI)",
+              "RBI platform for frictionless credit, piloted in 2023 and named in 2024"
+            ],
+            [
+              "UPI abroad",
+              "Accepted or linked in countries including Singapore, UAE, France, Bhutan, Nepal, Sri Lanka and Mauritius"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "platforms",
+      "title": "Sector platforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "Sector",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "**CoWIN**",
+              "Health",
+              "Vaccination management (2021); U-WIN for routine immunisation"
+            ],
+            [
+              "Ayushman Bharat Digital Mission",
+              "Health",
+              "ABHA health ID and health records"
+            ],
+            [
+              "e-Sanjeevani",
+              "Health",
+              "Telemedicine"
+            ],
+            [
+              "**e-NAM**",
+              "Agriculture",
+              "Electronic National Agriculture Market, 14 April 2016; links mandis"
+            ],
+            [
+              "AgriStack, Kisan e-Mitra",
+              "Agriculture",
+              "Farmer registry and digital services; AI chatbot for PM-KISAN"
+            ],
+            [
+              "**GeM**",
+              "Procurement",
+              "Government e-Marketplace, 9 August 2016"
+            ],
+            [
+              "**ONDC**",
+              "Commerce",
+              "Open network; incorporated December 2021"
+            ],
+            [
+              "DIKSHA, SWAYAM",
+              "Education",
+              "School content; online courses"
+            ],
+            [
+              "UMANG",
+              "Services",
+              "One app for central and state services (2017)"
+            ],
+            [
+              "MyGov",
+              "Participation",
+              "Citizen engagement (2014)"
+            ],
+            [
+              "e-Shram",
+              "Labour",
+              "Database of unorganised workers (August 2021)"
+            ],
+            [
+              "SVAMITVA",
+              "Land",
+              "Drone survey of village property; property cards"
+            ],
+            [
+              "PM GatiShakti",
+              "Infrastructure",
+              "GIS-based national master plan (October 2021)"
+            ],
+            [
+              "DigiYatra",
+              "Aviation",
+              "Face-recognition boarding"
+            ],
+            [
+              "Bhashini",
+              "Language",
+              "AI translation across Indian languages"
+            ],
+            [
+              "PRAGATI",
+              "Governance",
+              "PM's platform to review projects and grievances (2015)"
+            ],
+            [
+              "BharatNet",
+              "Connectivity",
+              "Broadband to gram panchayats"
+            ],
+            [
+              "Common Service Centres",
+              "Access",
+              "Village-level service delivery points"
+            ],
+            [
+              "Sanchar Saathi",
+              "Telecom",
+              "Tracing lost phones; checking connections in one's name"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Name the platform: (a) a farmer in Karnataka wants to sell to a buyer in another State's mandi online; (b) a government office must buy 50 laptops; (c) a borrower wants to share bank statements with a lender digitally, with consent; (d) a small kirana store wants to be discoverable on many shopping apps at once; (e) a pensioner wants a digital copy of his driving licence accepted as valid; (f) a migrant worker wants registration for social security schemes.",
+          "steps": [
+            "(a) e-NAM.",
+            "(b) GeM.",
+            "(c) Account Aggregator.",
+            "(d) ONDC.",
+            "(e) DigiLocker.",
+            "(f) e-Shram."
+          ],
+          "answer": "e-NAM; GeM; Account Aggregator; ONDC; DigiLocker; e-Shram."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "UPI",
+            "definition": "A payment rail moving money between bank accounts."
+          },
+          "b": {
+            "term": "e₹ (CBDC)",
+            "definition": "Digital currency issued by RBI; a liability of the central bank."
+          },
+          "difference": "Payment system versus form of money.",
+          "test": "A UPI payment moves bank deposits; e₹ is like digital cash.",
+          "common_error": "Calling UPI a digital currency."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NPCI",
+            "definition": "Runs retail payment systems: UPI, IMPS, RuPay, FASTag."
+          },
+          "b": {
+            "term": "RBI",
+            "definition": "Regulates payments and runs RTGS and NEFT."
+          },
+          "difference": "Operator versus regulator.",
+          "test": "NPCI was set up by RBI and the Indian Banks' Association in 2008.",
+          "common_error": "Saying UPI is operated by RBI."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "GeM",
+            "definition": "Government buys goods and services."
+          },
+          "b": {
+            "term": "e-NAM",
+            "definition": "Farmers sell produce."
+          },
+          "difference": "Public procurement versus farm marketing.",
+          "test": "Both date from 2016.",
+          "common_error": "Mixing up the two portals."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Aadhaar proof of citizenship?",
+              "a": "No. It is proof of identity and residence. The Aadhaar Act itself says the number does not confer citizenship or domicile."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "UPI was developed by NPCI and launched in 2016."
+            },
+            {
+              "angle": "Aadhaar is a 12-digit number issued by UIDAI."
+            },
+            {
+              "angle": "GeM is the Government e-Marketplace."
+            },
+            {
+              "angle": "e-NAM is the electronic National Agriculture Market."
+            },
+            {
+              "angle": "Digital India was launched on 1 July 2015."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

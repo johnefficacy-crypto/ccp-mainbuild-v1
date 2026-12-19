@@ -1,4 +1,5 @@
-"""Quant performance signals — sibling to mastery, SHADOW only (GQR-Q8).
+"""Quant and Reasoning performance signals — sibling to mastery, SHADOW only
+(GQR-Q8; Reasoning added by IPL-9 under the locked IPL-i decision).
 
 Derives an independent accuracy + time-ratio signal from attempt analytics
 (§3.3). This is NOT a mastery tier and NEVER writes ``user_topic_mastery``: the
@@ -8,6 +9,14 @@ untouched: any reconciliation of the two writers is a separate governed decision
 Thresholds are shadow defaults — centrally VERSIONED (``policy_version``) and
 covered by deterministic tests, to be recalibrated from real attempt
 distributions before any activation (GQR-Q9, blocked on the Lane A gate).
+
+Families (IPL-i): ``quant`` and ``reasoning`` share the derivation and the
+``quant_performance_signals`` table. Each family has its own policy constants
+and its own ``policy_version``, so the table's unique key
+``(user_id, exam_id, topic_id, microtopic_id, policy_version)`` keeps the two
+apart without a schema change. Quant output (labels, version, fingerprint) is
+unchanged by the family parameter. Nothing calls ``derive_signals`` or
+``persist_signals`` in production yet; wiring a caller is a separate change.
 """
 from __future__ import annotations
 
@@ -32,6 +41,36 @@ QUANT_SIGNAL_POLICY: dict[str, Any] = {
     "outlier_time_ratio": 6.0,  # per-item ratio above this is an extreme dwell → excluded
     "confidence_target": 20,   # sample count at which confidence saturates to 1.0
 }
+
+# Versioned shadow policy for Reasoning (IPL-i). Same shape as the quant policy.
+# Reasoning items have no arithmetic layer, so there is no calculation_gap band
+# (``calc_time_ratio`` is None): a slow-but-accurate Reasoning topic is a
+# speed_gap. Shadow defaults, recalibrated from real attempt distributions later.
+REASONING_SIGNAL_POLICY: dict[str, Any] = {
+    "version": "rsp_v1",
+    "min_samples": 5,
+    "concept_accuracy": 0.40,
+    "application_accuracy": 0.70,
+    "speed_time_ratio": 1.25,
+    "calc_time_ratio": None,
+    "outlier_time_ratio": 6.0,
+    "confidence_target": 20,
+}
+
+SIGNAL_POLICIES: dict[str, dict[str, Any]] = {
+    "quant": QUANT_SIGNAL_POLICY,
+    "reasoning": REASONING_SIGNAL_POLICY,
+}
+SIGNAL_FAMILIES = tuple(SIGNAL_POLICIES)
+
+
+def policy_for(family: str) -> dict[str, Any]:
+    """The versioned shadow policy for ``family``; ValueError for an unknown one."""
+    try:
+        return SIGNAL_POLICIES[family]
+    except KeyError:
+        raise ValueError(f"unknown signal family: {family!r}") from None
+
 
 # Recommendation labels (§3.3).
 SIGNAL_TYPES = (
@@ -89,7 +128,8 @@ def _label(*, sample_count: int, accuracy: float, median_ratio: float | None, po
         return "application_gap"
     # Accuracy is acceptable — distinguish thinking-speed vs arithmetic-speed.
     if median_ratio is not None:
-        if median_ratio >= policy["calc_time_ratio"]:
+        calc_ratio = policy.get("calc_time_ratio")
+        if calc_ratio is not None and median_ratio >= calc_ratio:
             return "calculation_gap"
         if median_ratio >= policy["speed_time_ratio"]:
             return "speed_gap"
@@ -108,6 +148,7 @@ def derive_signals(
     attempt_trusted: bool = False,
     attempt_complete: bool = False,
     policy: dict | None = None,
+    family: str = "quant",
 ) -> list[dict[str, Any]]:
     """Derive one shadow signal per (topic_id, microtopic_id) from a SINGLE
     eligible evidence set (§3.3).
@@ -123,8 +164,13 @@ def derive_signals(
     ``sample_count``, not ``accuracy``, not the label. A topic whose rows are all
     excluded still surfaces an ``insufficient_evidence`` signal (sample_count 0)
     so the absence is explicit rather than silent.
+
+    ``family`` (``quant`` | ``reasoning``) picks the versioned policy when no
+    explicit ``policy`` is passed. The caller is responsible for passing only
+    that family's analytics rows.
     """
-    policy = policy or QUANT_SIGNAL_POLICY
+    family_policy = policy_for(family)
+    policy = policy or family_policy
     if not (attempt_trusted and attempt_complete):
         return []
     outlier_cap = policy["outlier_time_ratio"]
@@ -182,6 +228,7 @@ def persist_signals(
     signals: list[dict[str, Any]],
     exam_id: str | None = None,
     now_iso: str | None = None,
+    family: str = "quant",
 ) -> int:
     """SHADOW-write derived signals to ``quant_performance_signals``.
 
@@ -189,7 +236,16 @@ def persist_signals(
     recompute overwrites the current signal rather than accumulating rows. NEVER
     touches ``user_topic_mastery`` — this is a sibling shadow signal only.
     Returns the number of signals written.
+
+    ``family`` guards against cross-family writes: a signal carrying another
+    family's policy version is refused (ValueError) before anything is written.
     """
+    policy_for(family)
+    foreign = {
+        p["version"] for f, p in SIGNAL_POLICIES.items() if f != family
+    }
+    if any(s.get("policy_version") in foreign for s in signals):
+        raise ValueError(f"signal policy_version belongs to another family than {family!r}")
     if not signals:
         return 0
     from datetime import datetime, timezone

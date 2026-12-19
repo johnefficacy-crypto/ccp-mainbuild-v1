@@ -1,0 +1,138 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ibps-rrb-officer-scale-i-ii-iii",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "ae98e1b38b87281940c6ecdfad643f5c73d2656ad7881751253e8730247e269e",
+    "document_kind": "notification",
+    "title": "IBPS CRP RRBs-XV - Notification (Revised)",
+    "manifest_path": "workbench/eligibility/sources/national-ibps-rrb-officer-scale-i-ii-iii/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ibps-rrb-officer-scale-i-ii-iii/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "prelims",
+      "answer_mode": "objective",
+      "total_questions": 80,
+      "total_marks": 80,
+      "duration_mins": 45,
+      "sections": [
+        {
+          "section_label": "Reasoning",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "Quantitative Aptitude",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.total_questions",
+      "claim_value": 80,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "Total 80 80 45 minutes"
+    },
+    {
+      "field_path": "phases.0.total_marks",
+      "claim_value": 80,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "Total 80 80 45 minutes"
+    },
+    {
+      "field_path": "phases.0.duration_mins",
+      "claim_value": 45,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "Total 80 80 45 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 40,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "1 Reasoning * 40 40 25 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 40,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "1 Reasoning * 40 40 25 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 25,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "1 Reasoning * 40 40 25 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "one fourth or 0.25 of the marks assigned to that question will be deducted as penalty"
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 40,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "Aptitude * 40 40 20 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 40,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "Aptitude * 40 40 20 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 20,
+      "page_start": 21,
+      "page_end": 21,
+      "quote": "Aptitude * 40 40 20 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "one fourth or 0.25 of the marks assigned to that question will be deducted as penalty"
+    }
+  ]
+}

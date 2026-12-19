@@ -1,0 +1,253 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-inclusion-business-correspondents",
+  "title": "Business correspondents",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Inclusion & Technology",
+    "topic_id": "e0f205f1-850e-4a41-9caf-63a70301e567",
+    "microtopic_id": "ff802acc-4a13-46e0-9d0d-ded14ef55b87",
+    "microtopic_name": "Business correspondents"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI circular, Financial Inclusion by Extension of Banking Services: Use of Business Facilitators and Correspondents, 25 January 2006",
+    "RBI circular, Rationalisation of Branch Authorisation Policy: Revision of Guidelines, 18 May 2017 (banking outlet)",
+    "RBI Master Circular / Directions on Branch Authorisation and Business Correspondents"
+  ],
+  "one_line": "A business correspondent is an agent who delivers a bank's services at locations without a branch; RBI allowed the model in January 2006 and the bank stays fully responsible for the agent's acts.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "year",
+      "prompt": "When did RBI permit banks to use business correspondents?",
+      "answer": "January 2006, on the recommendation of the Khan Committee (2005).",
+      "section_key": "origin"
+    },
+    {
+      "key": "bf-bc",
+      "prompt": "How does a business facilitator differ from a business correspondent?",
+      "answer": "A facilitator only sources and refers customers; a correspondent also handles cash and transactions on the bank's behalf.",
+      "section_key": "origin"
+    },
+    {
+      "key": "liable",
+      "prompt": "Who is responsible for the acts of a business correspondent?",
+      "answer": "The bank, as principal.",
+      "section_key": "rules"
+    },
+    {
+      "key": "charge",
+      "prompt": "Can a business correspondent charge the customer a fee?",
+      "answer": "No. Only the bank may levy reasonable, disclosed service charges; it pays the correspondent a commission.",
+      "section_key": "rules"
+    },
+    {
+      "key": "outlet",
+      "prompt": "When does a BC point count as a banking outlet?",
+      "answer": "When it is a fixed point open at least four hours a day for at least five days a week.",
+      "section_key": "outlet"
+    },
+    {
+      "key": "forprofit",
+      "prompt": "Since when can for-profit companies act as business correspondents?",
+      "answer": "September 2010; non-deposit-taking NBFCs were allowed in June 2014.",
+      "section_key": "who"
+    },
+    {
+      "key": "books",
+      "prompt": "By when must BC transactions be reflected in the bank's books?",
+      "answer": "By the end of the day or the next working day.",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Why the model exists",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A full branch in a small village rarely pays for itself. The **Internal Group on Rural Credit and Microfinance (H. R. Khan Committee, 2005)** proposed that banks reach such places through agents. RBI's circular of **25 January 2006** allowed two kinds."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Business facilitator (BF)",
+            "Business correspondent (BC)"
+          ],
+          "rows": [
+            [
+              "Role",
+              "Refers and supports",
+              "Transacts as the bank's agent"
+            ],
+            [
+              "Typical work",
+              "Identifying borrowers, collecting applications, financial education, follow-up for recovery",
+              "All of that plus opening accounts, accepting deposits, paying withdrawals, disbursing small loans and collecting repayments"
+            ],
+            [
+              "Handles cash",
+              "No",
+              "Yes"
+            ],
+            [
+              "Technology",
+              "None required",
+              "Micro-ATM or handheld device with biometric authentication, linked to the bank's core system"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "BCs became the delivery channel for Jan Dhan accounts, direct benefit transfers and the Aadhaar-enabled Payment System, where a customer withdraws cash with a fingerprint at a BC's micro-ATM."
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who can be a business correspondent",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Individuals",
+              "text": "Retired bank employees, teachers and government staff, ex-servicemen, owners of kirana, medical and fair price shops, agents of small savings schemes and insurance companies, and members of well-run self-help groups linked to banks."
+            },
+            {
+              "label": "Not-for-profit entities",
+              "text": "NGOs and microfinance institutions set up as societies or trusts, Section 8 companies, and co-operative societies."
+            },
+            {
+              "label": "Companies",
+              "text": "For-profit companies registered under the Companies Act have been eligible since **September 2010**; non-deposit-taking **NBFCs** since **June 2014**."
+            },
+            {
+              "label": "Others",
+              "text": "Post offices, and payments banks and small finance banks acting as BCs of another bank."
+            },
+            {
+              "label": "Sub-agents",
+              "text": "A corporate BC works through its own agents, often called customer service points or Bank Mitras."
+            },
+            {
+              "label": "BC Sakhi",
+              "text": "Under the rural livelihoods mission, women self-help group members are trained and certified as BCs, with the aim of one in each gram panchayat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Conduct rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Principal's liability",
+              "text": "The bank is responsible to the customer for every act and omission of its BC. Outsourcing does not dilute this."
+            },
+            {
+              "label": "Due diligence",
+              "text": "The bank's board approves a BC policy; the bank checks the agent's reputation, limits cash holding and monitors transactions."
+            },
+            {
+              "label": "Charges",
+              "text": "A BC **cannot charge the customer** directly. The bank may collect reasonable service charges disclosed in advance and pays the BC a commission."
+            },
+            {
+              "label": "Accounting",
+              "text": "Every transaction must be accounted for in the bank's books **by the end of the day or the next working day**."
+            },
+            {
+              "label": "Receipts",
+              "text": "The customer gets a receipt on the bank's behalf, and transactions are authenticated biometrically or by PIN."
+            },
+            {
+              "label": "Scope",
+              "text": "Small-value deposits and credit, remittances, recovery, and distribution of micro-insurance, mutual fund and pension products."
+            },
+            {
+              "label": "Grievances",
+              "text": "Complaints lie against the bank and are covered by the Reserve Bank Integrated Ombudsman Scheme."
+            },
+            {
+              "label": "Interoperability",
+              "text": "A customer of one bank can transact at another bank's BC through AePS and RuPay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "outlet",
+      "title": "Banking outlet",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "RBI's **May 2017** branch authorisation policy replaced 'branch' with **banking outlet**: a fixed point service delivery unit, manned by the bank's staff or its BC, where deposits, cheque encashment, cash withdrawal or lending are provided for **at least four hours a day and five days a week**. A BC point that meets this test counts as an outlet. Banks must open at least **25%** of new outlets in a year in **unbanked rural centres**, that is, centres with a population below 10,000 that have no core-banking-enabled outlet."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank opens 40 new fixed points in a year. Of these, 12 are in unbanked rural centres: 4 small branches and 8 BC points. Six of the BC points open 5 hours a day for 6 days a week; two open 3 hours a day. Has the bank met the 25% rule?",
+          "steps": [
+            "A BC point counts as a banking outlet only if open at least 4 hours a day, 5 days a week.",
+            "Six BC points qualify; the two open 3 hours a day are 'part-time banking outlets' and do not count in full.",
+            "Qualifying outlets in unbanked rural centres = 4 branches + 6 BC points = 10.",
+            "Required in unbanked rural centres = 25% × 40 new outlets = 10.",
+            "10 qualifying outlets meet the requirement exactly; the two part-time points cannot be counted as full outlets."
+          ],
+          "answer": "Yes: 10 qualifying outlets in unbanked rural centres against a requirement of 10."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Business facilitator",
+            "definition": "Refers customers and supports the bank; does not handle cash or transactions."
+          },
+          "b": {
+            "term": "Business correspondent",
+            "definition": "Agent who conducts banking transactions, including cash, on the bank's behalf."
+          },
+          "difference": "Only the correspondent transacts; the facilitator stops at referral.",
+          "test": "If cash is accepted or paid, the agent is a correspondent.",
+          "common_error": "Saying a BC can charge a fee to the customer. Only the bank can levy charges."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year RBI permitted the BC model: 2006."
+            },
+            {
+              "angle": "Committee that recommended it: H. R. Khan Committee (distractors: Nachiket Mor, Rangarajan)."
+            },
+            {
+              "angle": "Entity liable for a BC's acts: the bank."
+            },
+            {
+              "angle": "Minimum hours for a BC point to count as a banking outlet: four hours a day, five days a week."
+            },
+            {
+              "angle": "Share of new outlets required in unbanked rural centres: 25%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

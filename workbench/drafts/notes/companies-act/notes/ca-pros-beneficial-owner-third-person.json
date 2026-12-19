@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-pros-beneficial-owner-third-person",
+  "title": "Beneficial owner: when a third person qualifies",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. III — Prospectus & Allotment of Securities",
+    "topic_id": "d95f9620-df5f-4190-9fd3-21f7bd716501",
+    "microtopic_id": "24a8a157-a476-485e-b0fe-b9040993d4b6",
+    "microtopic_name": "Beneficial owner — when a third person qualifies"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 88, 89 and 90",
+    "Companies (Management and Administration) Rules, 2014, rule 9",
+    "Companies (Significant Beneficial Owners) Rules, 2018 (as amended in 2019)",
+    "Depositories Act, 1996, ss. 2(1)(a) and 10"
+  ],
+  "one_line": "A beneficial owner is the person who enjoys the benefits of securities held in another's name; ss.89 and 90 require such interests, and significant beneficial ownership of 10% or more, to be declared.",
+  "est_minutes": 10,
+  "remember": [
+    {
+      "key": "meaning",
+      "prompt": "Who is a beneficial owner under the Depositories Act?",
+      "answer": "A person whose name is recorded as such with a depository.",
+      "section_key": "depository"
+    },
+    {
+      "key": "s89",
+      "prompt": "What does s.89 require?",
+      "answer": "A registered holder who does not hold the beneficial interest, and the person who holds it, must each declare this to the company.",
+      "section_key": "s89"
+    },
+    {
+      "key": "forms",
+      "prompt": "Which forms are used under s.89?",
+      "answer": "MGT-4 by the registered owner, MGT-5 by the beneficial owner, MGT-6 by the company to the Registrar; each within 30 days.",
+      "section_key": "s89"
+    },
+    {
+      "key": "interest",
+      "prompt": "What does 'beneficial interest in a share' include?",
+      "answer": "The right, directly or indirectly, to exercise rights attached to the share or to receive or participate in dividend or other distribution.",
+      "section_key": "s89"
+    },
+    {
+      "key": "sbo",
+      "prompt": "Who is a significant beneficial owner?",
+      "answer": "An individual who, alone or with others, indirectly or with direct holdings, holds 10% or more of shares, voting rights or dividend rights, or exercises significant influence or control.",
+      "section_key": "sbo"
+    },
+    {
+      "key": "ben1",
+      "prompt": "Which forms apply to significant beneficial owners?",
+      "answer": "BEN-1 declaration by the individual; BEN-2 return by the company within 30 days; BEN-3 register; BEN-4 notice by the company.",
+      "section_key": "sbo"
+    },
+    {
+      "key": "tribunal",
+      "prompt": "What can the company do if a person does not give the information sought?",
+      "answer": "Apply to the Tribunal within 15 days for an order restricting rights attached to the shares.",
+      "section_key": "sbo"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "Registered owner and beneficial owner",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Company law normally looks only at the **register of members**: the person named there is the member. But shares are often held by one person **for the benefit of another**: a nominee, a trustee, a depository, a holding company's officer holding one share in a subsidiary. The person whose name appears is the **registered owner**; the **third person** who actually enjoys the dividends and controls the vote is the **beneficial owner**. The Act requires the arrangement to be disclosed so that real ownership is transparent."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Registered owner",
+            "Beneficial owner"
+          ],
+          "rows": [
+            [
+              "Demat holding",
+              "Depository (NSDL or CDSL)",
+              "Investor recorded with the depository"
+            ],
+            [
+              "Nominee shareholder of a wholly owned subsidiary",
+              "The individual nominee",
+              "The holding company"
+            ],
+            [
+              "Shares held by a trustee",
+              "Trustee",
+              "Beneficiaries of the trust"
+            ],
+            [
+              "Shares bought in an employee's or relative's name with another's funds",
+              "The named holder",
+              "The person who paid and enjoys the benefits"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "depository",
+      "title": "Under the Depositories Act",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Section 2(1)(a)**: 'beneficial owner' means a person **whose name is recorded as such with a depository**."
+            },
+            {
+              "text": "**Section 10**: the **depository is deemed the registered owner** for the purpose of effecting transfer of ownership on behalf of a beneficial owner, but it has **no voting rights or other rights** in the securities."
+            },
+            {
+              "text": "The **beneficial owner is entitled to all the rights and benefits** and subject to all the liabilities of the securities held by the depository."
+            },
+            {
+              "text": "Under **s.88(3)** of the Companies Act, the register and index of beneficial owners maintained by a depository is **deemed to be the register of members** of the company."
+            },
+            {
+              "text": "Section 89 declarations are not needed for this relationship: s.89 is aimed at arrangements **outside** the depository record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "s89",
+      "title": "Declaration of beneficial interest (s.89)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Who",
+            "What",
+            "Form and time"
+          ],
+          "rows": [
+            [
+              "Registered owner who does not hold the beneficial interest",
+              "Declares the name and particulars of the person who holds it",
+              "**MGT-4**, within **30 days** of his name being entered in the register"
+            ],
+            [
+              "Person who holds or acquires a beneficial interest",
+              "Declares the nature of his interest and particulars of the registered owner",
+              "**MGT-5**, within **30 days** of acquiring it"
+            ],
+            [
+              "Either, on any change",
+              "Declares the change",
+              "Within 30 days of the change"
+            ],
+            [
+              "Company",
+              "Notes the declaration in the register and files a return with the Registrar",
+              "**MGT-6**, within **30 days** of receiving the declaration"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Meaning of beneficial interest (s.89(10))",
+              "text": "Includes, directly or indirectly, through any contract, arrangement or otherwise, the **right or entitlement** of a person alone or together with any other person to (i) **exercise or cause to be exercised any or all of the rights attached** to the share; or (ii) **receive or participate in any dividend or other distribution**."
+            },
+            {
+              "label": "Effect of non-declaration (s.89(8))",
+              "text": "No right in relation to the share is **enforceable** by the beneficial owner or anyone claiming through him."
+            },
+            {
+              "label": "Dividend",
+              "text": "The company's obligation to pay dividend to its members is not affected."
+            },
+            {
+              "label": "Penalty",
+              "text": "On the person: ₹50,000, plus ₹200 a day for continuing failure, up to ₹5 lakh. On the company and officers for not filing: ₹1,000 a day, up to ₹5 lakh (company) and ₹2 lakh (officer)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "P Ltd holds 9,999 of the 10,000 shares of S Ltd. The remaining share is registered in the name of Mr R, P Ltd's finance head, who holds it on P Ltd's behalf and passes the dividend to P Ltd. Who is the beneficial owner of that share and what must be done?",
+          "steps": [
+            "Mr R is the registered owner; he has no beneficial interest.",
+            "P Ltd, the third person, receives the dividend and directs the vote: it holds the beneficial interest.",
+            "Mr R files MGT-4 with S Ltd within 30 days of entry in the register; P Ltd files MGT-5 within 30 days.",
+            "S Ltd notes these in its register and files MGT-6 with the Registrar within 30 days of receipt."
+          ],
+          "answer": "P Ltd is the beneficial owner; three declarations follow, each within 30 days."
+        }
+      ]
+    },
+    {
+      "key": "sbo",
+      "title": "Significant beneficial owner (s.90)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 90 goes behind layers of companies, trusts and partnerships to the **individual** who ultimately owns or controls a reporting company. The Act sets a threshold of **25% or such other percentage as prescribed**; the **Rules prescribe 10%**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Test",
+            "An individual qualifies if he"
+          ],
+          "rows": [
+            [
+              "Shares",
+              "Holds **indirectly, or together with any direct holdings, not less than 10% of the shares**"
+            ],
+            [
+              "Voting",
+              "Holds indirectly, or together with direct holdings, **not less than 10% of the voting rights** in the shares"
+            ],
+            [
+              "Dividend",
+              "Has the right to receive or participate in **not less than 10% of the total distributable dividend** or other distribution in a financial year, through indirect holdings alone or together with direct holdings"
+            ],
+            [
+              "Control",
+              "Has the right to exercise, or actually exercises, **significant influence or control** in any manner other than through direct holdings alone"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indirect only",
+              "text": "An individual who holds **only directly** is not a significant beneficial owner: his name is already on the register."
+            },
+            {
+              "label": "Looking through",
+              "text": "Member is a body corporate: the individual holding a **majority stake** in it or in its ultimate holding company. HUF: the **karta**. Partnership: a partner, or the individual holding a majority stake in a body corporate partner. Trust: the **trustee** (discretionary or charitable), **beneficiary** (specific) or **author** (revocable)."
+            },
+            {
+              "label": "Forms",
+              "text": "**BEN-1**: declaration by the individual to the company within 30 days of acquiring or changing the interest. **BEN-2**: return by the company to the Registrar within 30 days of receiving it. **BEN-3**: register. **BEN-4**: notice by the company seeking information."
+            },
+            {
+              "label": "Company's duty",
+              "text": "To take necessary steps to identify such individuals and give notice to any person it believes to be one, who must reply within 30 days."
+            },
+            {
+              "label": "Tribunal",
+              "text": "If information is not given or is unsatisfactory, the company applies to the Tribunal **within 15 days**; the Tribunal may **restrict transfer, suspend voting and dividend rights**. The aggrieved person may apply for relaxation within one year, failing which the shares go to the IEPF Authority."
+            },
+            {
+              "label": "Not applicable to",
+              "text": "Shares held by the IEPF Authority, a holding reporting company (details in BEN-2), governments, SEBI-registered investment vehicles such as mutual funds, AIFs, REITs and InvITs, and vehicles regulated by RBI, IRDAI or PFRDA."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Beneficial interest (s.89)",
+            "definition": "Any person, including a company, who enjoys rights in shares held in another's name."
+          },
+          "b": {
+            "term": "Significant beneficial owner (s.90)",
+            "definition": "Only an individual, holding 10% or more indirectly or exercising control."
+          },
+          "difference": "Section 89 covers any holding; s.90 looks through to the ultimate individual.",
+          "test": "A holding company can be a beneficial owner under s.89 but never an SBO.",
+          "common_error": "Calling a company a significant beneficial owner."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a pledge make the lender a beneficial owner?",
+              "a": "Not by itself. Until the pledge is invoked, the pledgor keeps voting and dividend rights. If the terms give the lender the right to exercise those rights, a beneficial interest within s.89(10) arises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Beneficial owner under the Depositories Act: a person whose name is recorded as such with a depository."
+            },
+            {
+              "angle": "The depository is the registered owner; the investor is the beneficial owner."
+            },
+            {
+              "angle": "Declaration of beneficial interest in shares: s.89."
+            },
+            {
+              "angle": "Significant beneficial owner threshold under the Rules: 10%."
+            },
+            {
+              "angle": "Form BEN-2 is filed by the company with the Registrar within 30 days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

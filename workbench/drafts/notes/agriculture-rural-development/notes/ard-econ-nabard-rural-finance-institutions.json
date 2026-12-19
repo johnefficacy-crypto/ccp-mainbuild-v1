@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-nabard-rural-finance-institutions",
+  "title": "NABARD and rural finance institutions: who regulates, who supervises",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "b5dce0fd-9f1d-40c6-844b-3f3503f68be3",
+    "microtopic_name": "NABARD and rural finance institutions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Bank for Agriculture and Rural Development Act, 1981 (as amended in 2018)",
+    "Banking Regulation Act, 1949, Section 35(6) and Part V (as applicable to co-operative societies)",
+    "Regional Rural Banks Act, 1976; Department of Financial Services notification on RRB amalgamation (effective 1 May 2025)",
+    "NABARD Annual Report 2024-25"
+  ],
+  "one_line": "NABARD, set up on 12 July 1982, refinances and supervises rural co-operative banks and RRBs; RBI regulates them, while PACS answer only to the state Registrar of Co-operative Societies.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When was NABARD established, and under which Act?",
+      "answer": "12 July 1982, under the NABARD Act, 1981.",
+      "section_key": "origin"
+    },
+    {
+      "key": "committee",
+      "prompt": "Which committee recommended setting up NABARD?",
+      "answer": "CRAFICARD, chaired by B. Sivaraman (report 1981).",
+      "section_key": "origin"
+    },
+    {
+      "key": "owner",
+      "prompt": "Who owns NABARD?",
+      "answer": "The Government of India, 100%; RBI sold its remaining stake in 2019. Authorised capital is ₹30,000 crore since the 2018 amendment.",
+      "section_key": "origin"
+    },
+    {
+      "key": "s35-6",
+      "prompt": "Under which provision does NABARD inspect StCBs, DCCBs and RRBs?",
+      "answer": "Section 35(6) of the Banking Regulation Act, 1949; RBI remains the regulator.",
+      "section_key": "who"
+    },
+    {
+      "key": "rrb-share",
+      "prompt": "What is the shareholding pattern of an RRB?",
+      "answer": "Centre 50%, sponsor bank 35%, state government 15%.",
+      "section_key": "who"
+    },
+    {
+      "key": "rrb-count",
+      "prompt": "How many RRBs exist after the 'One State, One RRB' amalgamation?",
+      "answer": "28, down from 43, effective 1 May 2025.",
+      "section_key": "who"
+    },
+    {
+      "key": "pacs",
+      "prompt": "Who regulates Primary Agricultural Credit Societies?",
+      "answer": "The state Registrar of Co-operative Societies; PACS are outside the Banking Regulation Act and are not supervised by RBI or NABARD.",
+      "section_key": "who"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin and constitution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **National Bank for Agriculture and Rural Development (NABARD)** came into being on **12 July 1982** under the **NABARD Act, 1981**, on the recommendation of the Committee to Review Arrangements for Institutional Credit for Agriculture and Rural Development (**CRAFICARD**, chair **B. Sivaraman**). It took over the Agricultural Credit Department and Rural Planning and Credit Cell of RBI and the whole of the Agricultural Refinance and Development Corporation (ARDC). Head office: **Mumbai**. It is an all-India financial institution regulated by RBI and owned **100% by the Government of India**; the **2018 amendment** raised authorised capital from ₹5,000 crore to **₹30,000 crore** and RBI exited in 2019. The finance note on development financial institutions compares NABARD with SIDBI, NHB, NaBFID and EXIM Bank; this note covers the rural credit structure around it."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "What NABARD does",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "Main instruments"
+          ],
+          "rows": [
+            [
+              "Refinance",
+              "Short-term (seasonal agricultural operations) refinance to State Co-operative Banks and RRBs; long-term refinance to banks for investment credit. Fed by the Short Term Co-operative Rural Credit Fund and Long Term Rural Credit Fund, built from banks' priority-sector shortfall"
+            ],
+            [
+              "Direct lending",
+              "RIDF loans to states; NABARD Infrastructure Development Assistance (NIDA); Long Term Irrigation Fund; Micro Irrigation Fund; Warehouse Infrastructure Fund; Food Processing Fund; loans to co-operative banks and federations"
+            ],
+            [
+              "Development",
+              "SHG-Bank Linkage Programme (pilot **1992**), Joint Liability Groups, Farmer Producer Organisations, Watershed Development Fund, Tribal Development Fund (wadi), Financial Inclusion Fund, PACS computerisation"
+            ],
+            [
+              "Supervision",
+              "Statutory inspection of StCBs, DCCBs and RRBs; voluntary inspection of State Co-operative Agriculture and Rural Development Banks"
+            ],
+            [
+              "Credit planning",
+              "Potential Linked Credit Plans for each district; State Focus Papers; monitoring the ground-level credit target"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Subsidiaries include **NABKISAN** (FPO lending), **NABSAMRUDDHI**, **NABFINS** (microfinance), **NABCONS** (consultancy), **NABVENTURES**, **NABFOUNDATION** and **NABSanrakshan** (credit guarantee trustee)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nabard-infra-cum",
+              "claim": "NABARD cumulative infrastructure financing, sanctions and disbursements",
+              "value": "Sanctions ₹8.9 lakh crore; disbursements ₹6.8 lakh crore",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "NABARD Annual Report 2024-25"
+            },
+            {
+              "key": "nabard-capital",
+              "claim": "NABARD authorised capital",
+              "value": "₹30,000 crore",
+              "as_of": "2018-01-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-13",
+              "institution": "NABARD Act, 1981 (2018 amendment)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Rural credit institutions: regulator and supervisor",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Law",
+            "Regulator",
+            "Supervisor / inspection"
+          ],
+          "rows": [
+            [
+              "State Co-operative Banks, District Central Co-operative Banks",
+              "State Co-operative Societies Act; Banking Regulation Act (as applicable to co-operative societies)",
+              "RBI for banking; state Registrar of Co-operative Societies (RCS) for incorporation and management",
+              "NABARD, under Section 35(6)"
+            ],
+            [
+              "Regional Rural Banks",
+              "RRB Act, 1976",
+              "RBI",
+              "NABARD, under Section 35(6)"
+            ],
+            [
+              "PACS",
+              "State Co-operative Societies Act",
+              "State RCS",
+              "State RCS (audit by the co-operative department)"
+            ],
+            [
+              "SCARDBs and PCARDBs (long-term)",
+              "State Co-operative Societies Act",
+              "State RCS; not banks under the Banking Regulation Act",
+              "NABARD, voluntary inspection of SCARDBs"
+            ],
+            [
+              "Urban Co-operative Banks",
+              "Banking Regulation Act",
+              "RBI",
+              "RBI"
+            ],
+            [
+              "NBFC-MFIs",
+              "RBI Act, Chapter III-B",
+              "RBI",
+              "RBI; MFIN and Sa-Dhan are self-regulatory organisations"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Short-term structure",
+              "text": "Three tiers: **StCB** (state), **DCCB** (district), **PACS** (village). PACS give crop loans to members and are the base of the system."
+            },
+            {
+              "label": "Long-term structure",
+              "text": "Two tiers: SCARDB and PCARDB, lending for land development and farm investment."
+            },
+            {
+              "label": "RRBs",
+              "text": "First RRB: **Prathama Bank**, Moradabad, **2 October 1975**. Capital held **50:15:35** by Centre, state and sponsor bank. Amalgamation under 'One State, One RRB' cut the number to **28** from **1 May 2025**."
+            },
+            {
+              "label": "SHG-bank linkage",
+              "text": "SHGs are informal groups, not regulated entities; banks lend to them under RBI's priority sector rules. NABARD promotes and refinances; DAY-NRLM forms most new groups."
+            },
+            {
+              "label": "Microfinance",
+              "text": "RBI's 2022 framework defines a microfinance loan as collateral-free credit to a household with annual income up to **₹3 lakh**, whoever the lender."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rrb-number",
+              "claim": "Number of Regional Rural Banks",
+              "value": "28 (26 states and 2 union territories)",
+              "as_of": "2025-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Regulation",
+            "definition": "Making the rules: licensing, capital, prudential norms. For rural co-operative banks and RRBs this is RBI."
+          },
+          "b": {
+            "term": "Supervision",
+            "definition": "Checking compliance through inspection and returns. For StCBs, DCCBs and RRBs this is NABARD."
+          },
+          "difference": "RBI writes the norms; NABARD inspects against them under Section 35(6).",
+          "test": "'Licence', 'CRR/SLR', 'directions' point to RBI; 'inspection' of StCB, DCCB or RRB points to NABARD.",
+          "common_error": "Saying NABARD regulates RRBs, or that RBI or NABARD inspects PACS."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the map",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A farmer borrows a crop loan from a PACS affiliated to a DCCB, which draws on its State Co-operative Bank. Trace the refinance and say who inspects each tier.",
+          "steps": [
+            "PACS lends to the farmer; it borrows from the DCCB.",
+            "The DCCB borrows from the StCB.",
+            "The StCB draws short-term (seasonal agricultural operations) refinance from NABARD at a concessional rate.",
+            "Inspection: StCB and DCCB by NABARD under Section 35(6); RBI regulates both.",
+            "The PACS is inspected and audited under the state Registrar of Co-operative Societies; neither RBI nor NABARD supervises it."
+          ],
+          "answer": "NABARD refinances at the top tier and inspects the two upper tiers; the PACS answers only to the state RCS."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NABARD's date and parent committee: 12 July 1982, CRAFICARD under B. Sivaraman (distractors: 1975, Narasimham; 1969, Gadgil)."
+            },
+            {
+              "angle": "Who supervises RRBs: NABARD; who regulates: RBI (distractors: sponsor bank, Ministry of Finance)."
+            },
+            {
+              "angle": "RRB shareholding 50:15:35, Centre: state: sponsor bank (distractors: 50:35:15 with state and sponsor swapped)."
+            },
+            {
+              "angle": "Which is not under the Banking Regulation Act: PACS or SCARDB (distractors: DCCB, StCB, UCB)."
+            },
+            {
+              "angle": "Institutions merged into NABARD at formation: ARDC and RBI's ACD and RPCC (distractors: IFCI, IDBI, AFC)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

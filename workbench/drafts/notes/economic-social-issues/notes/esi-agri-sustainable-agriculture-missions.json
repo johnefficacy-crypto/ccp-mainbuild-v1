@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-sustainable-agriculture-missions",
+  "title": "Sustainable agriculture missions: NMSA, soil health and the crop missions",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "4d2ef984-313a-468f-87f4-d5027de94736",
+    "microtopic_name": "Sustainable agriculture missions"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Mission for Sustainable Agriculture operational guidelines (DA&FW)",
+    "Soil Health Card scheme guidelines (2015)",
+    "Union Cabinet decisions: 3 October 2024 (PM-RKVY and Krishonnati Yojana; NMEO-Oilseeds), 16 July 2025 (PM Dhan-Dhaanya Krishi Yojana), 1 October 2025 (Mission for Aatmanirbharta in Pulses)",
+    "PM-PRANAM scheme, CCEA decision of 28 June 2023"
+  ],
+  "one_line": "The National Mission for Sustainable Agriculture (2014-15) covers rain-fed area development and soil health; newer missions target oilseeds (₹10,103 crore), pulses (₹11,440 crore) and 100 lagging districts under PM Dhan-Dhaanya Krishi Yojana.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nmsa",
+      "prompt": "Under which plan does NMSA fall and when did it become operational?",
+      "answer": "It is one of the eight missions of the National Action Plan on Climate Change; operational from 2014-15.",
+      "section_key": "nmsa"
+    },
+    {
+      "key": "shc",
+      "prompt": "When and where was the Soil Health Card scheme launched?",
+      "answer": "19 February 2015 at Suratgarh, Rajasthan.",
+      "section_key": "soil"
+    },
+    {
+      "key": "params",
+      "prompt": "How many parameters does a Soil Health Card report?",
+      "answer": "Twelve: N, P, K, S; zinc, iron, copper, manganese, boron; and pH, electrical conductivity and organic carbon.",
+      "section_key": "soil"
+    },
+    {
+      "key": "umbrella",
+      "prompt": "Into which two umbrella schemes were agriculture schemes rationalised in October 2024?",
+      "answer": "PM Rashtriya Krishi Vikas Yojana and Krishonnati Yojana, with a combined outlay of ₹1,01,321.61 crore.",
+      "section_key": "umbrella"
+    },
+    {
+      "key": "pulses",
+      "prompt": "What are the outlay and target of the Mission for Aatmanirbharta in Pulses?",
+      "answer": "₹11,440 crore over 2025-26 to 2030-31; pulses output of 350 lakh tonnes by 2030-31.",
+      "section_key": "missions"
+    },
+    {
+      "key": "ddky",
+      "prompt": "What is PM Dhan-Dhaanya Krishi Yojana?",
+      "answer": "A scheme for 100 low-performing agricultural districts with ₹24,000 crore a year for six years from 2025-26, converging 36 schemes of 11 departments.",
+      "section_key": "missions"
+    },
+    {
+      "key": "pranam",
+      "prompt": "What incentive does PM-PRANAM give?",
+      "answer": "A State that cuts chemical fertiliser use gets 50% of the fertiliser subsidy saved as a grant.",
+      "section_key": "soil"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What 'sustainable' means here",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sustainable agriculture keeps output rising without running down soil, water and biodiversity. India's pressures are well known: imbalanced fertiliser use tilted towards urea, falling soil organic carbon, groundwater decline, and half the net sown area dependent on rain. Policy has two strands. One protects the resource base (soil health, water-use efficiency, rain-fed systems). The other diversifies away from rice and wheat towards pulses, oilseeds and millets, which need less water and reduce import dependence."
+        }
+      ]
+    },
+    {
+      "key": "nmsa",
+      "title": "National Mission for Sustainable Agriculture",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "One of eight missions of the National Action Plan on Climate Change (2008); operational from **2014-15**."
+            },
+            {
+              "label": "Rainfed Area Development",
+              "text": "Integrated farming systems combining crops, horticulture, livestock and fishery in clusters."
+            },
+            {
+              "label": "Soil Health Management",
+              "text": "Soil testing laboratories, the Soil Health Card, integrated nutrient management."
+            },
+            {
+              "label": "On-Farm Water Management",
+              "text": "Micro-irrigation; became 'Per Drop More Crop' under PMKSY in 2015."
+            },
+            {
+              "label": "Linked schemes",
+              "text": "Paramparagat Krishi Vikas Yojana, the Sub-Mission on Agroforestry (2016-17) and the restructured National Bamboo Mission (2018-19) were placed under it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "soil",
+      "title": "Soil health and fertiliser",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Soil Health Card",
+              "text": "Launched **19 February 2015** at Suratgarh. Each card reports **12 parameters** and gives crop-wise fertiliser doses. Samples are drawn on a grid of 2.5 ha in irrigated and 10 ha in rain-fed areas. Since 2022-23 it runs as 'Soil Health and Fertility' under RKVY."
+            },
+            {
+              "label": "Neem-coated urea",
+              "text": "Mandatory for all urea since 2015; slows nitrogen release and prevents diversion to industry."
+            },
+            {
+              "label": "Nutrient Based Subsidy",
+              "text": "Since 2010 for phosphatic and potassic fertiliser; urea stays under price control at ₹242 for a 45 kg bag, which skews use towards nitrogen against the ideal N:P:K ratio of 4:2:1."
+            },
+            {
+              "label": "PM-PRANAM",
+              "text": "PM Programme for Restoration, Awareness, Nourishment and Amelioration of Mother Earth, **June 2023**. No separate budget: funded from subsidy saved."
+            },
+            {
+              "label": "Others",
+              "text": "Nano urea (2021), 'One Nation One Fertiliser' under the Bharat brand (2022), and PM Kisan Samriddhi Kendras as one-stop input shops."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A State's chemical fertiliser use falls so that the Centre saves ₹1,000 crore of subsidy compared with the State's three-year average. What does the State get under PM-PRANAM and how must it be used?",
+          "steps": [
+            "Grant = 50% of subsidy saved = ₹500 crore.",
+            "70% of the grant (₹350 crore) is for asset creation related to alternative fertilisers and their production at village, block and district level.",
+            "30% (₹150 crore) is for incentives to farmers, panchayats, FPOs and self-help groups that reduce use and spread awareness."
+          ],
+          "answer": "₹500 crore: ₹350 crore for assets and ₹150 crore for incentives."
+        }
+      ]
+    },
+    {
+      "key": "umbrella",
+      "title": "The 2024 rationalisation",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "umbrella-outlay",
+              "claim": "Combined outlay of PM-RKVY and Krishonnati Yojana approved on 3 October 2024",
+              "value": "₹1,01,321.61 crore: PM-RKVY ₹57,074.72 crore, Krishonnati Yojana ₹44,246.89 crore",
+              "as_of": "2024-10-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Union Cabinet"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PM-RKVY",
+            "definition": "Cafeteria of State-driven components for sustainable agriculture: soil health, rain-fed area, micro-irrigation, organic farming, mechanisation."
+          },
+          "b": {
+            "term": "Krishonnati Yojana",
+            "definition": "Mission-mode components for food security and self-sufficiency: food and nutrition security, oilseeds, horticulture, seeds, marketing."
+          },
+          "difference": "PM-RKVY promotes sustainable practices; Krishonnati targets production and self-sufficiency.",
+          "test": "States may reallocate funds between components within PM-RKVY.",
+          "common_error": "Listing the Soil Health Card under Krishonnati Yojana."
+        }
+      ]
+    },
+    {
+      "key": "missions",
+      "title": "Crop and area missions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Approved",
+            "Outlay and period",
+            "Target"
+          ],
+          "rows": [
+            [
+              "National Mission on Edible Oils: Oil Palm",
+              "August 2021",
+              "₹11,040 crore",
+              "Oil palm area of 10 lakh ha; viability price for growers; focus on the north-east and Andaman and Nicobar"
+            ],
+            [
+              "National Mission on Edible Oils: Oilseeds",
+              "October 2024",
+              "₹10,103 crore; 2024-25 to 2030-31",
+              "Primary oilseed output from 39 to 69.7 million tonnes"
+            ],
+            [
+              "Mission for Aatmanirbharta in Pulses",
+              "1 October 2025",
+              "₹11,440 crore; 2025-26 to 2030-31",
+              "350 lakh tonnes of pulses; assured purchase of tur, urad and masur from registered farmers for four years"
+            ],
+            [
+              "PM Dhan-Dhaanya Krishi Yojana",
+              "16 July 2025; launched October 2025",
+              "₹24,000 crore a year for six years",
+              "100 districts chosen for low productivity, low cropping intensity and low credit; modelled on the Aspirational Districts Programme"
+            ],
+            [
+              "National Food Security and Nutrition Mission",
+              "2007-08; renamed 2024-25",
+              "Under Krishonnati Yojana",
+              "Rice, wheat, pulses, coarse cereals and nutri-cereals (Shree Anna)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pulses-mission",
+              "claim": "Mission for Aatmanirbharta in Pulses",
+              "value": "₹11,440 crore, 2025-26 to 2030-31; target 350 lakh tonnes by 2030-31",
+              "as_of": "2025-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Union Cabinet"
+            },
+            {
+              "key": "ddky",
+              "claim": "PM Dhan-Dhaanya Krishi Yojana",
+              "value": "100 districts; ₹24,000 crore a year for six years from 2025-26",
+              "as_of": "2025-07-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Union Cabinet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Soil Health Card launch: 19 February 2015, Suratgarh (distractors: Sehore, Bareilly)."
+            },
+            {
+              "angle": "Number of parameters on a Soil Health Card: 12."
+            },
+            {
+              "angle": "PM-PRANAM grant: 50% of fertiliser subsidy saved (distractors: 25%, 100%)."
+            },
+            {
+              "angle": "Pulses mission outlay and period: ₹11,440 crore, 2025-26 to 2030-31."
+            },
+            {
+              "angle": "Number of districts under PM Dhan-Dhaanya Krishi Yojana: 100; annual outlay ₹24,000 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

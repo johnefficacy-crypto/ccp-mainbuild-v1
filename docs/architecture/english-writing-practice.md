@@ -1006,6 +1006,8 @@ Run synchronously at submission. No external calls. Returns in < 100ms.
 - Required format elements (from `exam_descriptive_requirements.format_rules`)
 - Précis compression ratio
 
+**Précis compression (EWP-SW-3, SW3-c).** `deterministic.compress_check(source_text, answer_text, band, limit)` computes answer words / source words against a target band (default 0.30–0.40, inclusive edges; a malformed band falls back to the default) plus an optional hard word limit. It emits at most one finding, typed `word_limit` (an existing `writing_issue_events` type), always `advisory`. It makes no claim about key-point coverage, which needs semantic evaluation (Track B) or a human. The language evaluator runs it only for `precis_practice` / `summary_writing` with a source text (`lang-mock-v4`). It is inert while `paragraph_release` is closed, because no précis or summary prompt can be activated. The claim payload does not yet carry a per-prompt band or `max_words`; threading them through the prompt snapshot belongs with the `paragraph_release` migration.
+
 **Word count policy:** stored as `deterministic_evaluator_version` on `writing_evaluations`. Punctuation, hyphenated words and Unicode text can produce inconsistent counts; the version makes the counting rule auditable.
 
 **`word_count_source`:** `'client'` during autosave, `'server'` after submit. The client displays a live count; the server recomputes on submit. Only `server_word_count` is authoritative for evaluation.
@@ -1886,3 +1888,22 @@ Minimum reviewed prompt bank before aspirant launch:
 50 vocabulary-in-context prompts
 20 scaffolded paragraph prompts
 ```
+
+### 17.5 Learner-text system prompts (EWP-SW-3, IPL-k option 1)
+
+Learner-authored text enters EWP through governed system prompts, one per exercise type, instead of a nullable `prompt_id`. Each is an ordinary `writing_prompts` row:
+- marked `metadata.source = 'learner_text'`, with `metadata.external_key = 'ewp-sw-3:learner-text:<type>'`;
+- loaded pending and inactive by `scripts/load_learner_text_prompts.py` (dry run → `--live --plan-sha`); the loader never verifies or activates.
+
+The unit answer is the learner's text. No schema or RPC change.
+
+| Type | Words | Target | State |
+|---|---|---|---|
+| `sentence_construction` | 15–80, one to three sentences | active global | launchable once verified + activated in Content Studio |
+| `paragraph_writing` | 60–250 | none | inactive, awaiting `paragraph_release` |
+| `precis_practice`, `summary_writing` | — | none | inactive, awaiting `paragraph_release`; reference the loader-seeded précis rubric |
+
+- **Entry (only):** "Polish in Sentence Workshop" on an Essay Builder spine block. `POST /api/study/practice/english/learner-text/launch {exercise_type}` resolves the prompt server-side (`learner_text.resolve_learner_text_prompt_id`: verified + active + English subject + runtime-ready + global applicability, smallest id) and creates the session through the single birth path with no study task. 409 `no_learner_text_prompt` until activation. The block text travels in router state only (never the URL or the launch request) and prefills unit 1; the shell clears it from history state after capture. Over 80 words the link explains the limit and does not launch.
+- **Isolation:** planner launch, subject launch and planner-task generation exclude learner-text prompts. A global target makes them applicable in every exam context, so without the exclusion a planner task could land on an empty "bring your own text" prompt.
+- **Feedback:** the advisory style pass runs as for any `sentence_construction` answer (SW-a: advisory issues earn no mastery evidence).
+

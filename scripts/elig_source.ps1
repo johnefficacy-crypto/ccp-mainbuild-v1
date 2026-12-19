@@ -2,6 +2,9 @@
 .SYNOPSIS
   ELIG source step for one notification PDF: writes the layout text, the server-parity text and the
   manifest under workbench/eligibility/sources/<exam>/<year>.*  (ELIG-SRC-1 + ELIG-SRC-2 in one go).
+  -OutDir / -Name (optional) write elsewhere, e.g. a pattern source that is not a notification:
+  -OutDir workbench/pattern/sources/<exam> -Name <doc-stem>  ->  <OutDir>/<Name>.txt, .server.txt, .manifest.json.
+  Omitted, they default to workbench/eligibility/sources/<exam> and <year> (unchanged behaviour).
 
 .EXAMPLE
   .\scripts\elig_source.ps1 -Exam upsc-cse -Year 2027 `
@@ -16,7 +19,9 @@ param(
   [Parameter(Mandatory)][string]$Exam,
   [Parameter(Mandatory)][int]$Year,
   [Parameter(Mandatory)][string]$Pdf,
-  [Parameter(Mandatory)][string]$Url
+  [Parameter(Mandatory)][string]$Url,
+  [string]$OutDir = "",
+  [string]$Name = ""
 )
 $ErrorActionPreference = "Stop"
 $PypdfVersion = "6.13.3"
@@ -40,12 +45,15 @@ if (-not (Test-Path $py)) {
 
 # 2. output paths (repo-relative, forward slashes in the manifest)
 $repo = (git rev-parse --show-toplevel).Trim()
-$relDir = "workbench/eligibility/sources/$Exam"
+$relDir = if ($OutDir) { ($OutDir -replace '\\', '/').TrimEnd('/') } else { "workbench/eligibility/sources/$Exam" }
+if ($relDir -match '^(/|[A-Za-z]:)' -or $relDir -match '(^|/)\.\.(/|$)') { throw "OutDir must be a relative path inside the repo." }
+if (-not $Name) { $Name = "$Year" }
+if ($Name -notmatch '^[A-Za-z0-9][A-Za-z0-9._-]*$') { throw "Name must be a plain file stem." }
 $dir = Join-Path $repo $relDir
 New-Item -ItemType Directory -Force $dir | Out-Null
-$layout = Join-Path $dir "$Year.txt"
-$server = Join-Path $dir "$Year.server.txt"
-$manifest = Join-Path $dir "$Year.manifest.json"
+$layout = Join-Path $dir "$Name.txt"
+$server = Join-Path $dir "$Name.server.txt"
+$manifest = Join-Path $dir "$Name.manifest.json"
 
 # 3. layout text (reading aid)
 pdftotext -layout -enc UTF-8 "$Pdf" "$layout"
@@ -56,7 +64,7 @@ $pages = [int]((pdfinfo "$Pdf" | Select-String '^Pages:\s+(\d+)').Matches[0].Gro
 $code = @'
 import sys, json, hashlib, pathlib, datetime
 from pypdf import PdfReader
-pdf, server, manifest, exam, year, url, page_count, rel_dir, ver = sys.argv[1:10]
+pdf, server, manifest, exam, year, url, page_count, rel_dir, ver, name = sys.argv[1:11]
 raw = pathlib.Path(pdf).read_bytes()
 texts = []
 for p in PdfReader(pdf).pages:
@@ -71,7 +79,7 @@ m = {
   "pdf_filename": pathlib.Path(pdf).name, "pdf_sha256": hashlib.sha256(raw).hexdigest(),
   "page_count": int(page_count), "extracted_with": "pdftotext -layout -enc UTF-8",
   "downloaded_on": datetime.date.today().isoformat(),
-  "server_text_path": f"{rel_dir}/{year}.server.txt",
+  "server_text_path": f"{rel_dir}/{name}.server.txt",
   "server_extracted_with": f"pypdf=={ver} page.extract_text(), stripped (backend text_extract parity)",
 }
 pathlib.Path(manifest).write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
@@ -81,7 +89,7 @@ print(f"{len(texts)}|{empty}|{chars}|{m['pdf_sha256']}")
 '@
 $tmp = Join-Path $env:TEMP "elig_source_extract.py"
 Set-Content -Encoding ASCII -LiteralPath $tmp -Value $code
-$out = (& $py -I $tmp "$Pdf" "$server" "$manifest" $Exam $Year $Url $pages $relDir $PypdfVersion).Trim()
+$out = (& $py -I $tmp "$Pdf" "$server" "$manifest" $Exam $Year $Url $pages $relDir $PypdfVersion $Name).Trim()
 $serverPages, $empty, $chars, $sha = $out.Split("|")
 
 # 5. checks
@@ -93,4 +101,4 @@ $perPage = [int]([int]$chars / [math]::Max([int]$serverPages, 1))
 $ok = $true
 if ([int]$serverPages -ne $pages -or $layoutFf -ne $pages) { Write-Warning "Page counts disagree - do not commit; tell Claude."; $ok = $false }
 if ($perPage -lt 300 -or [int]$empty -gt [math]::Floor($pages / 2)) { Write-Warning "Text is nearly empty (scanned PDF?) - do not commit; tell Claude."; $ok = $false }
-if ($ok) { "OK - wrote $relDir/$Year.txt, $Year.server.txt, $Year.manifest.json" }
+if ($ok) { "OK - wrote $relDir/$Name.txt, $Name.server.txt, $Name.manifest.json" }

@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-role-linking-function-of-the-manager",
+  "title": "Linking function of the manager",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Managerial Roles",
+    "topic_id": "1e9a8ce8-ff22-45f3-8cf1-b37f8f788d21",
+    "microtopic_id": "0a64b1dd-dbcc-41a0-a7a7-7c6d7bcabe63",
+    "microtopic_name": "Linking function of the manager"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Likert, R. (1961), New Patterns of Management",
+    "Likert, R. (1967), The Human Organization",
+    "Mintzberg, H. (1973), The Nature of Managerial Work",
+    "Koontz and Weihrich, Essentials of Management"
+  ],
+  "one_line": "A manager links his team with the level above and with other units: in Likert's linking pin model each manager leads one group and is a member of the next higher group.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who proposed the linking pin model?",
+      "answer": "Rensis Likert, in New Patterns of Management (1961).",
+      "section_key": "likert"
+    },
+    {
+      "key": "idea",
+      "prompt": "State the linking pin idea.",
+      "answer": "Each manager is a member of two overlapping groups: the superior of one and a subordinate in the next higher one.",
+      "section_key": "likert"
+    },
+    {
+      "key": "liaison",
+      "prompt": "Which Mintzberg role is the linking role with outsiders and peers?",
+      "answer": "Liaison.",
+      "section_key": "roles"
+    },
+    {
+      "key": "supervisor",
+      "prompt": "Who links management with the workers?",
+      "answer": "The first-line supervisor.",
+      "section_key": "levels"
+    },
+    {
+      "key": "middle",
+      "prompt": "What is the linking role of middle management?",
+      "answer": "To interpret top management's policies to lower levels and carry feedback upward.",
+      "section_key": "levels"
+    },
+    {
+      "key": "upward",
+      "prompt": "What must a linking pin have to be effective?",
+      "answer": "Upward influence: the ability to represent the group to higher management.",
+      "section_key": "likert"
+    },
+    {
+      "key": "coordination",
+      "prompt": "How does linking relate to coordination?",
+      "answer": "It is the means by which the efforts of different groups and levels are synchronised.",
+      "section_key": "coordination"
+    }
+  ],
+  "sections": [
+    {
+      "key": "likert",
+      "title": "Likert's linking pin model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Rensis Likert** viewed an organisation not as a set of individuals in boxes but as a structure of **overlapping groups**. Every manager (except the top and the bottom) belongs to **two groups**: he is the **leader of his own unit** and a **member of his superior's unit**. He is thus a '**linking pin**' joining the two. The whole organisation is held together by such pins."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Group decision-making",
+              "text": "Each group decides together; the manager carries the group's view upward and the higher group's decisions downward."
+            },
+            {
+              "label": "Upward influence",
+              "text": "A linking pin is effective only if he has influence with his own superior; a supervisor seen as powerless above loses the confidence of those below."
+            },
+            {
+              "label": "Lateral linking",
+              "text": "Likert later added horizontal links through cross-functional groups and committees."
+            },
+            {
+              "label": "Supportive relationships",
+              "text": "Each member should feel the group supports his sense of worth."
+            },
+            {
+              "label": "System 4",
+              "text": "The linking pin structure belongs to Likert's participative-group management system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "levels",
+      "title": "Linking at each level",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Links",
+            "How"
+          ],
+          "rows": [
+            [
+              "Top management",
+              "The organisation with its environment: owners, government, public",
+              "Sets objectives and policy; represents the organisation"
+            ],
+            [
+              "Middle management",
+              "Top management with operating management",
+              "Interprets and explains policy downward; passes results and problems upward; coordinates departments"
+            ],
+            [
+              "Supervisory management",
+              "Management with the workers",
+              "Passes instructions and targets down; carries grievances and suggestions up"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The supervisor is the classic '**man in the middle**': to workers he represents management, to management he represents the workers. Middle managers have been called the **linking pins of the hierarchy**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Head office announces a new performance-linked pay scheme. A regional manager must implement it across 30 branches, where staff fear it will cut pay. Describe his linking function.",
+          "steps": [
+            "Downward: explain the scheme's logic and safeguards in branch meetings, in language staff understand.",
+            "Upward: report the specific fears and suggest a transition period to head office.",
+            "Lateral: agree common answers with other regional managers and with HR.",
+            "Result: head office amends the scheme; branches accept it."
+          ],
+          "answer": "He translated policy downward and reaction upward, and aligned with peers. Had he only forwarded the circular, the link would have been a mere relay."
+        }
+      ]
+    },
+    {
+      "key": "roles",
+      "title": "The linking function in other frameworks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Framework",
+            "Linking element"
+          ],
+          "rows": [
+            [
+              "Mintzberg's roles",
+              "**Liaison**: contacts outside the vertical chain; **disseminator** and **spokesperson**: passing information in and out"
+            ],
+            [
+              "Fayol",
+              "**Scalar chain** for vertical links; **gang plank** for horizontal links"
+            ],
+            [
+              "Matrix and project structures",
+              "Project managers and **integrators** link functions"
+            ],
+            [
+              "Boundary spanning",
+              "Roles that connect the organisation with customers, suppliers and regulators"
+            ],
+            [
+              "Communication",
+              "Upward, downward and lateral channels meet in the manager"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Linking pin (Likert)",
+            "definition": "A manager as a member of two overlapping groups in the hierarchy."
+          },
+          "b": {
+            "term": "Liaison role (Mintzberg)",
+            "definition": "A manager's web of contacts outside his own chain of command."
+          },
+          "difference": "Vertical overlap of groups versus horizontal and external contacts.",
+          "test": "Both describe the manager as a connector.",
+          "common_error": "Attributing the linking pin to Mintzberg."
+        }
+      ]
+    },
+    {
+      "key": "coordination",
+      "title": "Why the linking function matters",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coordination",
+              "text": "Departments are specialised and see only their own tasks; the manager aligns them with the whole."
+            },
+            {
+              "label": "Two-way communication",
+              "text": "Policy is understood below, and reality is understood above."
+            },
+            {
+              "label": "Integration of goals",
+              "text": "Individual and group goals are reconciled with organisational goals."
+            },
+            {
+              "label": "Speed",
+              "text": "Direct lateral links avoid the delay of going up and down the chain."
+            },
+            {
+              "label": "Trust",
+              "text": "People accept decisions more readily from a superior who has represented them."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Failure of the link",
+            "Symptom"
+          ],
+          "rows": [
+            [
+              "Manager only passes orders down",
+              "Low commitment; rumours"
+            ],
+            [
+              "Manager filters bad news going up",
+              "Top management decides on wrong information"
+            ],
+            [
+              "No lateral contact",
+              "Departmental silos; duplicated or conflicting work"
+            ],
+            [
+              "No upward influence",
+              "Team loses faith in its manager"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Relay",
+            "definition": "Passes messages on unchanged."
+          },
+          "b": {
+            "term": "Link",
+            "definition": "Interprets, adds context, represents each side to the other and resolves differences."
+          },
+          "difference": "A link adds value to what it carries.",
+          "test": "Explaining why a policy was made is linking; forwarding the circular is relaying.",
+          "common_error": "Thinking linking means merely transmitting information."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the linking function a separate function of management?",
+              "a": "No. It is a way of describing the manager's coordinating position in the structure, exercised mainly through communication and leadership."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The linking pin model was given by Rensis Likert."
+            },
+            {
+              "angle": "A linking pin is a member of two overlapping groups."
+            },
+            {
+              "angle": "The supervisor links management and workers."
+            },
+            {
+              "angle": "Middle management links top and lower levels."
+            },
+            {
+              "angle": "Liaison is Mintzberg's interpersonal role for outside contacts."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

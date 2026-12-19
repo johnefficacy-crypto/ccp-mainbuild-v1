@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-disease-vectors-and-public-health",
+  "title": "Disease vectors and public health interventions: mosquitoes, flies, ticks and control programmes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "bd5847e7-c281-4b2b-a588-34cb0be4e89e",
+    "microtopic_name": "Disease vectors and public health interventions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Center for Vector Borne Diseases Control, programme guidelines",
+    "National Framework for Malaria Elimination in India 2016–2030",
+    "WHO, World Malaria Report and vector-borne disease fact sheets",
+    "NCERT Biology, Class XII, chapter on human health and disease"
+  ],
+  "one_line": "Anopheles carries malaria, Aedes carries dengue, chikungunya and Zika, Culex carries Japanese encephalitis and filariasis, and the sandfly carries kala-azar; India's vector-borne disease programme covers these six diseases.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "anoph",
+      "prompt": "Which mosquito transmits malaria?",
+      "answer": "The female Anopheles; it bites mainly at night and breeds in clean, still water.",
+      "section_key": "vectors"
+    },
+    {
+      "key": "aedes",
+      "prompt": "Name four diseases spread by Aedes aegypti.",
+      "answer": "Dengue, chikungunya, Zika and yellow fever; it bites by day.",
+      "section_key": "vectors"
+    },
+    {
+      "key": "kala",
+      "prompt": "What is the vector of kala-azar?",
+      "answer": "The sandfly, Phlebotomus argentipes; the parasite is Leishmania donovani.",
+      "section_key": "vectors"
+    },
+    {
+      "key": "kfd",
+      "prompt": "What is Kyasanur Forest Disease?",
+      "answer": "A tick-borne viral fever first identified in 1957 in Shivamogga district, Karnataka; also called monkey fever.",
+      "section_key": "vectors"
+    },
+    {
+      "key": "six",
+      "prompt": "Which six diseases does India's vector-borne disease programme cover?",
+      "answer": "Malaria, dengue, chikungunya, Japanese encephalitis, lymphatic filariasis and kala-azar.",
+      "section_key": "programme"
+    },
+    {
+      "key": "r21",
+      "prompt": "Which malaria vaccines has WHO recommended?",
+      "answer": "RTS,S/AS01 (October 2021) and R21/Matrix-M (October 2023), both for children.",
+      "section_key": "tools"
+    },
+    {
+      "key": "gambusia",
+      "prompt": "Which fish are released to eat mosquito larvae?",
+      "answer": "Gambusia and guppy.",
+      "section_key": "tools"
+    }
+  ],
+  "sections": [
+    {
+      "key": "vectors",
+      "title": "Vectors and what they carry",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A vector carries a pathogen from one host to another. Biological vectors (mosquitoes, ticks) let the pathogen develop inside them; mechanical vectors (houseflies) merely carry it on the body."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Vector",
+            "Disease",
+            "Pathogen or note"
+          ],
+          "rows": [
+            [
+              "Female Anopheles",
+              "Malaria",
+              "Plasmodium (protozoan); P. falciparum the deadliest, P. vivax the most widespread in India"
+            ],
+            [
+              "Aedes aegypti, Aedes albopictus",
+              "Dengue, chikungunya, Zika, yellow fever",
+              "Viruses; day-biting; breed in clean stored water. India has no yellow fever"
+            ],
+            [
+              "Culex",
+              "Japanese encephalitis; lymphatic filariasis; West Nile",
+              "JE virus has pigs and wading birds as hosts; filariasis is caused by the worm Wuchereria bancrofti"
+            ],
+            [
+              "Sandfly (Phlebotomus)",
+              "Kala-azar (visceral leishmaniasis)",
+              "Leishmania donovani; Bihar, Jharkhand, West Bengal, Uttar Pradesh"
+            ],
+            [
+              "Ticks",
+              "Kyasanur Forest Disease; Crimean-Congo haemorrhagic fever; Lyme disease",
+              "KFD is found along the Western Ghats"
+            ],
+            [
+              "Mite larvae (chiggers)",
+              "Scrub typhus",
+              "Orientia tsutsugamushi (bacterium)"
+            ],
+            [
+              "Rat flea",
+              "Bubonic plague",
+              "Yersinia pestis"
+            ],
+            [
+              "Tsetse fly",
+              "Sleeping sickness",
+              "Trypanosoma; Africa"
+            ],
+            [
+              "Blackfly",
+              "River blindness (onchocerciasis)",
+              "Filarial worm"
+            ],
+            [
+              "Housefly",
+              "Typhoid, cholera, dysentery",
+              "Mechanical carrier"
+            ],
+            [
+              "Fruit bat (Pteropus)",
+              "Nipah",
+              "A reservoir host, not an insect vector"
+            ],
+            [
+              "Freshwater snail",
+              "Schistosomiasis",
+              "Intermediate host"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Malaria was linked to the mosquito by **Ronald Ross** at Secunderabad on 20 August 1897 (World Mosquito Day); he won the 1902 Medicine Nobel."
+            },
+            {
+              "text": "Dengue has **four serotypes**; a second infection with a different serotype can be more severe. Platelets fall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Control tools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Long-lasting insecticidal nets",
+              "Protect sleepers from night-biting Anopheles"
+            ],
+            [
+              "Indoor residual spraying",
+              "Insecticide on walls kills resting mosquitoes and sandflies; DDT use in India is limited to public health"
+            ],
+            [
+              "Source reduction",
+              "Removing stagnant water; weekly 'dry day'"
+            ],
+            [
+              "Larvivorous fish",
+              "Gambusia and guppy eat larvae"
+            ],
+            [
+              "Biolarvicides",
+              "Bacillus thuringiensis israelensis (Bti)"
+            ],
+            [
+              "Mass drug administration",
+              "For filariasis: DEC with albendazole, or triple-drug therapy adding ivermectin"
+            ],
+            [
+              "Wolbachia method",
+              "Aedes carrying the bacterium Wolbachia transmit dengue poorly"
+            ],
+            [
+              "Sterile insect technique; gene drive",
+              "Releases of sterile or modified males to shrink populations; gene drives remain experimental"
+            ],
+            [
+              "Vaccines",
+              "Japanese encephalitis vaccine in endemic districts; malaria vaccines RTS,S and R21; dengue vaccines Dengvaxia and Qdenga abroad"
+            ],
+            [
+              "Drugs",
+              "Artemisinin-based combination therapy for falciparum malaria; Tu Youyou's artemisinin won the 2015 Nobel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "programme",
+      "title": "India's programme and targets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **National Center for Vector Borne Diseases Control**, under the Directorate General of Health Services, runs one programme for six diseases. Malaria, kala-azar and filariasis are slated for elimination; dengue, chikungunya and Japanese encephalitis for control. India was declared free of guinea-worm disease in 2000 and of trachoma as a public health problem in 2024."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "malaria-target",
+              "claim": "Malaria elimination targets",
+              "value": "Zero indigenous cases by 2027; elimination by 2030",
+              "as_of": "2016-02-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Framework for Malaria Elimination 2016–2030"
+            },
+            {
+              "key": "malaria-2026",
+              "claim": "India in the World Malaria Report 2026",
+              "value": "Incidence down about 77% over 2015–2025; India still had about half the region's confirmed cases in 2025",
+              "as_of": "2026-12-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Health Organization"
+            },
+            {
+              "key": "lf-target",
+              "claim": "Lymphatic filariasis elimination target",
+              "value": "2027, three years ahead of the global target of 2030",
+              "as_of": "2023-01-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "kala-target",
+              "claim": "Kala-azar elimination threshold",
+              "value": "Below one case per 10,000 population in every endemic block; reported as met since 2023, WHO validation awaited",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Center for Vector Borne Diseases Control"
+            },
+            {
+              "key": "adfalcivax",
+              "claim": "Indigenous malaria vaccine candidate AdFalciVax",
+              "value": "Developed by ICMR; technology licensed to manufacturers in 2025; not yet in use",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Council of Medical Research"
+            },
+            {
+              "key": "dengiall",
+              "claim": "Indigenous dengue vaccine candidate DengiAll",
+              "value": "Phase 3 trial enrolment complete (about 10,300 participants); results awaited",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Council of Medical Research; Panacea Biotec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Japanese encephalitis: Culex. (2) Chikungunya: Anopheles. (3) Kala-azar: sandfly. (4) Scrub typhus: tick. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Culex, with pigs as amplifying hosts. Correct.",
+            "Pair 2: chikungunya is carried by Aedes. Wrong.",
+            "Pair 3: Phlebotomus sandfly. Correct.",
+            "Pair 4: scrub typhus is carried by mite larvae, not ticks. Wrong; the close-sounding vector is the trap."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Anopheles",
+            "definition": "Night-biting; rests at an angle to the surface; carries malaria only among the major Indian diseases."
+          },
+          "b": {
+            "term": "Aedes",
+            "definition": "Day-biting; black with white bands; breeds in containers; carries dengue, chikungunya, Zika."
+          },
+          "difference": "Anopheles bites at night; Aedes by day.",
+          "test": "Bed nets work against Anopheles; container clean-up works against Aedes.",
+          "common_error": "Listing dengue among diseases prevented chiefly by bed nets."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of disease and vector, four pairs, 'how many are correct'; the wrong pair usually moves a disease between Aedes, Anopheles and Culex."
+            },
+            {
+              "angle": "Statement set on dengue: 'caused by a protozoan' or 'spread by a night-biting mosquito' are the traps."
+            },
+            {
+              "angle": "'Which of the following are spread by the same mosquito as dengue?' with Zika and chikungunya correct and malaria or filariasis planted."
+            },
+            {
+              "angle": "Statement on programme targets: malaria elimination by 2030 against filariasis by 2027; the years are swapped."
+            },
+            {
+              "angle": "Map question: kala-azar endemic States (Bihar, Jharkhand, West Bengal, Uttar Pradesh) or Kyasanur Forest Disease (Karnataka, Western Ghats)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

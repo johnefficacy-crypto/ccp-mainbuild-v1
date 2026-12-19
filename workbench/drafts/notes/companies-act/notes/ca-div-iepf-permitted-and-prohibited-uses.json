@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-div-iepf-permitted-and-prohibited-uses",
+  "title": "IEPF: permitted and prohibited uses",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. VIII — Declaration & Payment of Dividend",
+    "topic_id": "43bd2629-2bad-48bf-b7b9-6bd65726bfb8",
+    "microtopic_id": "83bd9251-f493-4860-8e39-d6df81d7c929",
+    "microtopic_name": "IEPF — permitted and prohibited uses"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 37, 38, 124, 125(3), (4), 245",
+    "Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016"
+  ],
+  "one_line": "Section 125(3) confines the Fund to five uses: refunds to investors, investor education and protection, distributing disgorged amounts, reimbursing legal expenses of class actions, and incidental purposes.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "List the uses of the Fund under s.125(3).",
+      "answer": "Refunds of unclaimed amounts; investor education, awareness and protection; distribution of disgorged amounts; reimbursement of class action legal expenses; incidental purposes.",
+      "section_key": "uses"
+    },
+    {
+      "key": "refund",
+      "prompt": "Which amounts can be refunded from the Fund?",
+      "answer": "Unclaimed dividends, matured deposits, matured debentures, application money due for refund, and interest on them.",
+      "section_key": "uses"
+    },
+    {
+      "key": "class",
+      "prompt": "Under which sections are the class actions whose expenses may be reimbursed?",
+      "answer": "Sections 37 and 245, as sanctioned by the Tribunal.",
+      "section_key": "uses"
+    },
+    {
+      "key": "disgorge",
+      "prompt": "To whom are disgorged amounts distributed?",
+      "answer": "Eligible and identifiable applicants, shareholders, debenture-holders or depositors who suffered losses due to wrong actions, under court orders.",
+      "section_key": "uses"
+    },
+    {
+      "key": "not",
+      "prompt": "Name two things the Fund cannot be used for.",
+      "answer": "General government expenditure; a company's own needs; compensating ordinary market losses.",
+      "section_key": "prohibited"
+    },
+    {
+      "key": "entitled",
+      "prompt": "Does a person keep the right to claim after transfer to the Fund?",
+      "answer": "Yes: s.125(3) proviso and s.124 allow claims under the rules.",
+      "section_key": "uses"
+    },
+    {
+      "key": "form",
+      "prompt": "Which form is used to claim a refund?",
+      "answer": "Form IEPF-5.",
+      "section_key": "uses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "uses",
+      "title": "Permitted uses (s.125(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'The Fund shall be utilised for':"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "The **refund** in respect of **unclaimed dividends, matured deposits, matured debentures, the application money due for refund and interest thereon**"
+            ],
+            [
+              "(b)",
+              "**Promotion of investors' education, awareness and protection**"
+            ],
+            [
+              "(c)",
+              "**Distribution of any disgorged amount** among eligible and identifiable applicants for shares or debentures, shareholders, debenture-holders or depositors who have **suffered losses due to wrong actions by any person**, in accordance with the **orders made by the Court** which had ordered disgorgement"
+            ],
+            [
+              "(d)",
+              "**Reimbursement of legal expenses** incurred in pursuing **class action suits under sections 37 and 245** by members, debenture-holders or depositors, as may be **sanctioned by the Tribunal**"
+            ],
+            [
+              "(e)",
+              "Any other purpose **incidental** thereto, in accordance with prescribed rules"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Proviso and s.125(4)**: a person whose amounts were transferred to the Fund (including under the 1956 Act) after remaining unclaimed for seven years is **entitled to get a refund** out of the Fund, by applying to the Authority (Form **IEPF-5**). Transfer to the Fund therefore does not extinguish the investor's claim."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 37",
+              "text": "Action by any person, group of persons or association affected by a **misleading statement in a prospectus**."
+            },
+            {
+              "label": "Section 245",
+              "text": "**Class action** before the Tribunal by members or depositors where the company's affairs are conducted prejudicially: at least 100 members or the prescribed percentage."
+            },
+            {
+              "label": "Section 38(4)",
+              "text": "Gains disgorged from a person convicted of personation in securities applications are credited to the Fund."
+            },
+            {
+              "label": "Investor education",
+              "text": "Awareness programmes with professional institutes, media campaigns, investor helplines and websites, research and surveys, support to registered investor associations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "prohibited",
+      "title": "What the Fund cannot be used for",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Not a permitted use",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "General expenditure of the Government unrelated to investors",
+              "The Fund is earmarked; s.125(9) allows spending only 'for carrying out the objects' in s.125(3)"
+            ],
+            [
+              "Meeting a company's working capital, losses or dues",
+              "Money in the Fund is held for investors"
+            ],
+            [
+              "Paying dividend or deposits **not yet** unclaimed for seven years",
+              "Those remain the company's liability from its own accounts"
+            ],
+            [
+              "Compensating investors for ordinary market losses or business failure",
+              "Clause (c) covers only **disgorged amounts** distributed under court orders"
+            ],
+            [
+              "Legal expenses of any private suit",
+              "Clause (d) covers only class actions under ss.37 and 245, on the Tribunal's sanction"
+            ],
+            [
+              "Refund of unclaimed deposits of banking companies",
+              "These never enter the Fund"
+            ],
+            [
+              "Speculative investment of the corpus",
+              "Idle money is invested only in permitted government securities and instruments"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "State whether the IEPF can be used for each: (a) refunding a dividend of 2015-16 that a shareholder forgot to claim; (b) a television campaign warning investors against ponzi schemes; (c) reimbursing lawyers' fees of 150 depositors who won a class action under s.245, as sanctioned by the Tribunal; (d) compensating shareholders of a company whose share price fell 60% after poor results; (e) funding a loss-making public sector company; (f) distributing money disgorged from promoters, by court order, among identified defrauded debenture-holders.",
+          "steps": [
+            "(a) Yes: clause (a).",
+            "(b) Yes: clause (b).",
+            "(c) Yes: clause (d).",
+            "(d) No: market loss without disgorgement or a court order.",
+            "(e) No: unrelated to the Fund's objects.",
+            "(f) Yes: clause (c)."
+          ],
+          "answer": "Permitted: (a), (b), (c), (f). Not permitted: (d), (e)."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Sources and uses side by side",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Comes into the Fund (s.125(2))",
+            "Goes out of the Fund (s.125(3))"
+          ],
+          "rows": [
+            [
+              "Unclaimed dividends after seven years",
+              "Refund of unclaimed dividends to claimants"
+            ],
+            [
+              "Matured deposits and debentures unclaimed for seven years",
+              "Refund of those, with interest"
+            ],
+            [
+              "Application money due for refund, unclaimed for seven years",
+              "Refund of that money"
+            ],
+            [
+              "Disgorged gains under s.38(4)",
+              "Distribution of disgorged amounts under court orders"
+            ],
+            [
+              "Grants, donations, investment income",
+              "Investor education, awareness and protection; class action expenses"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Refund (clause a)",
+            "definition": "Returns to the investor money that was his all along."
+          },
+          "b": {
+            "term": "Disgorgement payout (clause c)",
+            "definition": "Distributes wrongdoers' gains to victims under a court order."
+          },
+          "difference": "Own money returned versus loss made good.",
+          "test": "A refund needs only proof of entitlement; compensation needs a court order.",
+          "common_error": "Saying the Fund compensates every investor loss."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Class action expenses (clause d)",
+            "definition": "Reimbursed from the Fund on the Tribunal's sanction."
+          },
+          "b": {
+            "term": "Ordinary litigation costs",
+            "definition": "Borne by the litigant."
+          },
+          "difference": "Only ss.37 and 245 class actions qualify.",
+          "test": "This encourages collective action by small investors.",
+          "common_error": "Extending reimbursement to oppression petitions under s.241."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is there a deadline to claim a refund from the Fund?",
+              "a": "No. A claimant or legal heir can apply at any time in Form IEPF-5, with one consolidated claim per company in a financial year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The IEPF is used for refund of unclaimed dividends, matured deposits and debentures."
+            },
+            {
+              "angle": "It promotes investors' education, awareness and protection."
+            },
+            {
+              "angle": "It reimburses legal expenses of class action suits under ss.37 and 245."
+            },
+            {
+              "angle": "It distributes disgorged amounts under court orders."
+            },
+            {
+              "angle": "It cannot be used to compensate ordinary market losses."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

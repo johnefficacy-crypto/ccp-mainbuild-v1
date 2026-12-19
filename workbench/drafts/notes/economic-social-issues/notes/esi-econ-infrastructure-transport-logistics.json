@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-infrastructure-transport-logistics",
+  "title": "Infrastructure, transport and logistics",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "c433edd3-ad2d-408b-bd3e-fbf1828a030d",
+    "microtopic_name": "Infrastructure, transport and logistics"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PM Gati Shakti National Master Plan (October 2021)",
+    "National Logistics Policy, 2022 (DPIIT)",
+    "Union Budget 2026-27 documents",
+    "DPIIT-NCAER, Assessment of Logistics Cost in India (2025)"
+  ],
+  "one_line": "PM Gati Shakti (13 October 2021) plans multimodal connectivity on one GIS platform; the National Logistics Policy (17 September 2022) targets lower logistics cost and a top-25 Logistics Performance Index rank by 2030.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "gatishakti",
+      "prompt": "When was PM Gati Shakti launched and what is it?",
+      "answer": "13 October 2021; a National Master Plan for multimodal connectivity that brings ministries' infrastructure plans onto one GIS-based platform.",
+      "section_key": "planning"
+    },
+    {
+      "key": "nlp",
+      "prompt": "When was the National Logistics Policy launched and what are its targets?",
+      "answer": "17 September 2022; bring logistics cost to global benchmarks, rank in the top 25 of the Logistics Performance Index by 2030, and build data-driven decision support.",
+      "section_key": "planning"
+    },
+    {
+      "key": "cost",
+      "prompt": "What is India's logistics cost as a share of GDP?",
+      "answer": "About 8% (7.97% for 2023-24 in the DPIIT-NCAER assessment), lower than the 13% to 14% often quoted earlier.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "dfc",
+      "prompt": "What are the two Dedicated Freight Corridors?",
+      "answer": "Eastern (Ludhiana to Sonnagar, 1,337 km) and Western (Dadri to Jawaharlal Nehru Port, 1,506 km).",
+      "section_key": "modes"
+    },
+    {
+      "key": "udan",
+      "prompt": "What is UDAN?",
+      "answer": "Ude Desh ka Aam Nagrik (2016): the regional air connectivity scheme with viability gap funding and capped fares.",
+      "section_key": "modes"
+    },
+    {
+      "key": "sagarmala",
+      "prompt": "What is Sagarmala?",
+      "answer": "The 2015 port-led development programme: port modernisation, connectivity, port-linked industrialisation and coastal community development.",
+      "section_key": "modes"
+    },
+    {
+      "key": "capex",
+      "prompt": "What is the Centre's capital expenditure allocation for 2026-27?",
+      "answer": "About ₹12.2 lakh crore.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why infrastructure leads the growth strategy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Infrastructure (transport, energy, communications, water) raises the productivity of everything else and crowds in private investment; estimates in the Budget documents put the multiplier of capital expenditure at about three. Since 2020 the Centre has made **public capital expenditure** the main engine of growth, while trying to lower **logistics cost**, the cost of moving and storing goods, to make manufacturing and exports competitive."
+        }
+      ]
+    },
+    {
+      "key": "planning",
+      "title": "Planning frameworks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PM Gati Shakti",
+              "text": "**13 October 2021**. A GIS-based **National Master Plan** on which railways, roads, ports, aviation, power, telecom, petroleum and other ministries and all States map existing and planned assets, so that projects are planned together and last-mile gaps are found early. A Network Planning Group evaluates projects; the platform is built by BISAG-N."
+            },
+            {
+              "label": "National Logistics Policy",
+              "text": "**17 September 2022**. Targets: logistics cost comparable to global benchmarks by 2030; **top 25** in the Logistics Performance Index by 2030; an efficient logistics ecosystem through data. Tools: the **Unified Logistics Interface Platform**, the Logistics Data Bank, and Ease of Logistics services."
+            },
+            {
+              "label": "National Infrastructure Pipeline and Monetisation Pipeline",
+              "text": "Project pipeline and asset recycling; see the pipeline note."
+            },
+            {
+              "label": "Financing",
+              "text": "Budget capital expenditure, 50-year interest-free loans to States, NaBFID, NIIF, InvITs and public-private partnerships."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PM Gati Shakti",
+            "definition": "A planning platform that integrates infrastructure projects of different ministries on one digital map."
+          },
+          "b": {
+            "term": "National Logistics Policy",
+            "definition": "A policy for the services, processes, regulation and skills that move goods over that infrastructure."
+          },
+          "difference": "Gati Shakti is about building assets coherently; the logistics policy is about using them efficiently.",
+          "test": "'Unified Logistics Interface Platform' belongs to the policy; 'National Master Plan' to Gati Shakti.",
+          "common_error": "Treating Gati Shakti as a fund; it has no separate project budget."
+        }
+      ]
+    },
+    {
+      "key": "modes",
+      "title": "Mode by mode",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mode",
+            "Programmes and facts"
+          ],
+          "rows": [
+            [
+              "Roads",
+              "Bharatmala Pariyojana (2017) for economic corridors, border and coastal roads; national highway length has grown from about 91,000 km in 2014 to over 1.46 lakh km; FASTag electronic tolling; Parvatmala ropeways"
+            ],
+            [
+              "Railways",
+              "Dedicated Freight Corridors: Eastern 1,337 km and Western 1,506 km; near-complete electrification of the broad-gauge network; Vande Bharat trains; Kavach collision avoidance; Amrit Bharat station redevelopment; Mumbai-Ahmedabad high-speed rail"
+            ],
+            [
+              "Ports and shipping",
+              "Sagarmala (2015); 12 major ports under the Major Port Authorities Act, 2021; Vadhavan deep-draft port in Maharashtra approved in 2024; Maritime India Vision 2030"
+            ],
+            [
+              "Inland waterways",
+              "111 national waterways under the National Waterways Act, 2016; Jal Marg Vikas on the Ganga (National Waterway 1)"
+            ],
+            [
+              "Civil aviation",
+              "UDAN (2016) regional connectivity; operational airports more than doubled since 2014; Budget 2025-26 announced a modified UDAN for 120 new destinations"
+            ],
+            [
+              "Urban transport",
+              "Metro rail operational in over 20 cities, the third-largest network in the world; PM e-Bus Sewa"
+            ],
+            [
+              "Multimodal",
+              "Multi-Modal Logistics Parks; Gati Shakti cargo terminals"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "capex-be-2026-27",
+              "claim": "Capital expenditure of the Centre, Budget Estimate 2026-27",
+              "value": "About ₹12.2 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "logistics-cost",
+              "claim": "Logistics cost in India, 2023-24 (DPIIT-NCAER assessment)",
+              "value": "7.97% of GDP",
+              "as_of": "2025-09-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department for Promotion of Industry and Internal Trade"
+            },
+            {
+              "key": "lpi-rank",
+              "claim": "India in the Logistics Performance Index 2023",
+              "value": "38th of 139 countries (44th in 2018)",
+              "as_of": "2023-04-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Bank"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm ships goods worth ₹50 crore a year. Compare its logistics bill at 13% and at 8% of value, and the change in a landed price of ₹1,000 per unit if only logistics cost changes.",
+          "steps": [
+            "At 13%: 0.13 × 50 = ₹6.5 crore.",
+            "At 8%: 0.08 × 50 = ₹4.0 crore.",
+            "Saving = ₹2.5 crore a year, 5% of the value of goods.",
+            "A unit priced at ₹1,000 could be about ₹50 cheaper."
+          ],
+          "answer": "The firm saves ₹2.5 crore; the product can be about 5% cheaper, which is the competitiveness argument for the logistics policy."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Modal mix",
+              "text": "Roads carry about two-thirds of freight although rail and water are cheaper and cleaner per tonne-kilometre; the freight corridors aim to raise rail's share."
+            },
+            {
+              "label": "Delays",
+              "text": "Land acquisition, clearances and contract disputes cause time and cost overruns."
+            },
+            {
+              "label": "Private participation",
+              "text": "Fell after the public-private partnership stress of the early 2010s; hybrid annuity and toll-operate-transfer models and InvITs are meant to revive it."
+            },
+            {
+              "label": "Maintenance and safety",
+              "text": "Asset upkeep and road and rail safety receive less attention than new construction."
+            },
+            {
+              "label": "Climate",
+              "text": "Infrastructure must be resilient to floods and heat; India leads the Coalition for Disaster Resilient Infrastructure (2019)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of PM Gati Shakti: 13 October 2021."
+            },
+            {
+              "angle": "Launch date of the National Logistics Policy: 17 September 2022."
+            },
+            {
+              "angle": "LPI target under the logistics policy: top 25 by 2030."
+            },
+            {
+              "angle": "Length of the Western Dedicated Freight Corridor: 1,506 km (Eastern: 1,337 km)."
+            },
+            {
+              "angle": "Scheme for regional air connectivity: UDAN, 2016."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

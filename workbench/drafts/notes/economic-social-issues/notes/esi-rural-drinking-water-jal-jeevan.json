@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-drinking-water-jal-jeevan",
+  "title": "Drinking water supply and the Jal Jeevan Mission",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "310e83a2-a013-4231-a509-9290fb95ced9",
+    "microtopic_name": "Drinking water supply and Jal Jeevan Mission"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Jal Jeevan Mission Operational Guidelines (Department of Drinking Water and Sanitation, 2019)",
+    "Union Budget 2025-26 speech (extension of the Mission to 2028)",
+    "JJM dashboard (ejalshakti.gov.in)",
+    "Bureau of Indian Standards IS 10500: drinking water specification"
+  ],
+  "one_line": "The Jal Jeevan Mission (15 August 2019) aims at a functional tap giving 55 litres per person per day in every rural household; coverage has risen from about 17% to over 80%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was the Jal Jeevan Mission launched?",
+      "answer": "15 August 2019.",
+      "section_key": "design"
+    },
+    {
+      "key": "norm",
+      "prompt": "What service level does it promise?",
+      "answer": "A Functional Household Tap Connection giving 55 litres per capita per day of prescribed quality, regularly and long term.",
+      "section_key": "design"
+    },
+    {
+      "key": "baseline",
+      "prompt": "What was the baseline coverage in August 2019?",
+      "answer": "3.23 crore rural households, about 17%, had tap connections.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "outlay",
+      "prompt": "What was the Mission's original outlay?",
+      "answer": "₹3.60 lakh crore, of which the Central share was ₹2.08 lakh crore.",
+      "section_key": "design"
+    },
+    {
+      "key": "extend",
+      "prompt": "To what year has the Mission been extended?",
+      "answer": "2028, announced in Budget 2025-26, with focus on quality of infrastructure and operation and maintenance.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "pani",
+      "prompt": "Who manages the in-village water supply?",
+      "answer": "The Pani Samiti or Village Water and Sanitation Committee, a sub-committee of the gram panchayat with at least 50% women.",
+      "section_key": "community"
+    },
+    {
+      "key": "first",
+      "prompt": "Which was the first 'Har Ghar Jal' State?",
+      "answer": "Goa, in October 2020.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From habitations to households",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rural water supply began with the Accelerated Rural Water Supply Programme (1972-73) and moved through the Rajiv Gandhi National Drinking Water Mission (1991), Swajaldhara (2002) and the **National Rural Drinking Water Programme (2009)**. These covered **habitations**, mostly with hand pumps and public standposts at 40 litres per person. Women and girls still spent hours fetching water, and sources often failed or were contaminated with fluoride and arsenic. The **Jal Jeevan Mission (JJM)** changed the unit to the **household** and the standard to a working tap at home."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**15 August 2019**; Department of Drinking Water and Sanitation, **Ministry of Jal Shakti**; subsumed the earlier programme."
+            },
+            {
+              "label": "Goal",
+              "text": "'**Har Ghar Jal**': a **Functional Household Tap Connection (FHTC)** to every rural household, originally by 2024."
+            },
+            {
+              "label": "Service level",
+              "text": "**55 litres per capita per day**, of quality meeting **BIS 10500**, on a regular basis."
+            },
+            {
+              "label": "Outlay",
+              "text": "**₹3.60 lakh crore**; Central share **₹2.08 lakh crore**."
+            },
+            {
+              "label": "Funding pattern",
+              "text": "**50:50** Centre and State; **90:10** for Himalayan and north-eastern States; 100% for Union Territories without legislatures."
+            },
+            {
+              "label": "Priority areas",
+              "text": "Quality-affected habitations, drought-prone and desert areas, aspirational districts, SC and ST majority villages, Sansad Adarsh Gram Yojana villages."
+            },
+            {
+              "label": "Institutions too",
+              "text": "Tap water to schools, Anganwadi centres, health centres and gram panchayat buildings."
+            },
+            {
+              "label": "Source sustainability",
+              "text": "Recharge and reuse through grey water management, water conservation and rainwater harvesting, in convergence with MGNREGA and Finance Commission tied grants."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Progress",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "jjm-baseline",
+              "claim": "Rural households with tap connections at launch (15 August 2019)",
+              "value": "3.23 crore of about 19.3 crore (about 17%)",
+              "as_of": "2019-08-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Department of Drinking Water and Sanitation"
+            },
+            {
+              "key": "jjm-coverage",
+              "claim": "Rural households with tap connections, 2025",
+              "value": "Over 15.6 crore, more than 80%",
+              "as_of": "2025-08-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Drinking Water and Sanitation"
+            },
+            {
+              "key": "jjm-extension",
+              "claim": "Jal Jeevan Mission period",
+              "value": "Extended to 2028 with an enhanced outlay (Budget 2025-26)",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Goa** was the first State to report 100% coverage (October 2020); Telangana, Haryana, Gujarat, Punjab, Himachal Pradesh and several small States and Union Territories followed. Large gaps remain in Rajasthan, West Bengal, Kerala and Jharkhand. The extension to 2028 shifts attention from new connections to **functionality**: whether taps deliver the promised quantity and quality every day."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A village has 300 households and 1,500 people; 240 households have working taps. What is its coverage, and how much water must the scheme supply daily at the Mission's norm once all are connected?",
+          "steps": [
+            "Coverage = 240 / 300 = 80%.",
+            "Daily requirement = 1,500 × 55 litres = 82,500 litres.",
+            "That is 82.5 kilolitres a day, or about 275 litres per household."
+          ],
+          "answer": "80% coverage; the system must deliver 82,500 litres a day for full coverage at 55 lpcd."
+        }
+      ]
+    },
+    {
+      "key": "community",
+      "title": "Community management and quality",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Village Action Plan",
+              "text": "Prepared by the gram panchayat or its **Pani Samiti** (10 to 15 members, at least **50% women**, with representation of SCs and STs), covering source, supply, grey water and maintenance."
+            },
+            {
+              "label": "Contribution",
+              "text": "Community contribution of 5% of in-village capital cost in hilly, north-eastern and SC/ST majority villages and 10% elsewhere, in cash, kind or labour."
+            },
+            {
+              "label": "Operation and maintenance",
+              "text": "By the panchayat, funded from user charges and tied grants."
+            },
+            {
+              "label": "Water quality",
+              "text": "Five women in each village trained to test with **Field Test Kits**; over 2,000 laboratories opened to the public; a Water Quality Management Information System."
+            },
+            {
+              "label": "Technology",
+              "text": "Sensor-based monitoring pilots; a public dashboard down to household level."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Functional Household Tap Connection",
+            "definition": "A tap in the home or premises giving 55 lpcd of safe water regularly."
+          },
+          "b": {
+            "term": "Public standpost",
+            "definition": "A shared tap or hand pump serving a habitation, the unit of earlier programmes."
+          },
+          "difference": "The Mission counts households served at home, not habitations 'covered'.",
+          "test": "'Functional' adds quantity, quality and regularity to the mere existence of a tap.",
+          "common_error": "Placing the Mission under the Rural Development ministry; it is under Jal Shakti."
+        }
+      ]
+    },
+    {
+      "key": "allied",
+      "title": "Allied programmes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "Jal Jeevan Mission (Urban)",
+              "Tap connections in statutory towns, implemented through AMRUT 2.0"
+            ],
+            [
+              "Atal Bhujal Yojana",
+              "Community groundwater management in water-stressed blocks of seven States"
+            ],
+            [
+              "Jal Shakti Abhiyan: Catch the Rain",
+              "Annual rainwater harvesting campaign"
+            ],
+            [
+              "Swachh Bharat Mission (Grameen) Phase II",
+              "Grey water and solid and liquid waste management"
+            ],
+            [
+              "Fifteenth Finance Commission tied grants",
+              "60% of grants to rural local bodies earmarked for water and sanitation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Source",
+              "text": "Most schemes depend on groundwater that is already stressed."
+            },
+            {
+              "label": "Reported versus real",
+              "text": "Connections recorded on the dashboard do not always deliver water; third-party functionality assessments show shortfalls in regularity."
+            },
+            {
+              "label": "Cost and capacity",
+              "text": "Panchayats lack skilled operators and revenue for upkeep."
+            },
+            {
+              "label": "Quality",
+              "text": "Arsenic, fluoride, iron and salinity need treatment or new sources."
+            },
+            {
+              "label": "Benefits",
+              "text": "Time saved for women, fewer water-borne diseases and school days lost; a WHO-supported estimate credits full coverage with averting about four lakh diarrhoeal deaths."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of the Jal Jeevan Mission: 15 August 2019."
+            },
+            {
+              "angle": "Service norm: 55 litres per capita per day."
+            },
+            {
+              "angle": "Funding pattern for general States: 50:50."
+            },
+            {
+              "angle": "Minimum share of women in the Pani Samiti: 50%."
+            },
+            {
+              "angle": "First State with 100% tap water coverage: Goa."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

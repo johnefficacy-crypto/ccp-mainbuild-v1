@@ -394,12 +394,21 @@ def test_threshold_values_drive_outcome_not_service_body():
     assert strict["outcome"] == "thin_bank"
 
 
-def test_rejects_non_exam_realistic_source():
+def test_rejects_an_unknown_source():
     with pytest.raises(ValueError):
         build_blueprint_payload(
             _cgl_sb(), exam_id=EXAM, exam_phase_id=PHASE, user_id="u",
-            source="personalized", **_CANARY_THRESHOLDS,
+            source="bogus", **_CANARY_THRESHOLDS,
         )
+
+
+def test_accepts_personalized_source_for_the_adaptive_mock():
+    # ADAPT-1: 'personalized' is the adaptive mock's source (DB CHECK allows it).
+    payload = build_blueprint_payload(
+        _cgl_sb(), exam_id=EXAM, exam_phase_id=PHASE, user_id="u",
+        source="personalized", **_CANARY_THRESHOLDS,
+    )
+    assert payload["source"] == "personalized"
 
 
 # ── hard-validation of readiness inputs (a skipped verdict must not pass as a

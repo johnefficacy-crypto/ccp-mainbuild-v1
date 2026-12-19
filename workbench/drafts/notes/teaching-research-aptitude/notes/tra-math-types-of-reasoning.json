@@ -1,0 +1,259 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-math-types-of-reasoning",
+  "title": "Types of reasoning: deductive, inductive, abductive, analogical and mathematical",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Mathematical Reasoning and Aptitude",
+    "topic_id": "80642451-2c57-4333-a502-9bc077bdba95",
+    "microtopic_id": "03e344d2-2ff6-47ff-8334-56f7b5136f30",
+    "microtopic_name": "Types of reasoning"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VI Mathematical Reasoning and Aptitude (National Testing Agency)",
+    "C.S. Peirce, Collected Papers, vol. 5 (on abduction); Copi, Cohen and McMahon, Introduction to Logic",
+    "NCERT Mathematics textbooks, Classes VIII to XI (comparing quantities, ratio, sequences and series, mathematical reasoning)"
+  ],
+  "one_line": "NET asks you to name the reasoning in a short example: deduction guarantees, induction generalises, abduction picks the best explanation, analogy transfers, and mathematical proof uses induction or contradiction.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "abduction",
+      "prompt": "What is abductive reasoning?",
+      "answer": "Inference to the best explanation of an observation; named by C.S. Peirce. The conclusion is plausible, not guaranteed.",
+      "section_key": "types"
+    },
+    {
+      "key": "abduction-eg",
+      "prompt": "Give an everyday example of abduction.",
+      "answer": "The grass is wet; the best explanation is that it rained overnight. A doctor's diagnosis from symptoms is the classic case.",
+      "section_key": "types"
+    },
+    {
+      "key": "math-ind",
+      "prompt": "What are the two steps of mathematical induction?",
+      "answer": "Base case: true for n = 1. Inductive step: if true for n = k, then true for n = k + 1.",
+      "section_key": "proof"
+    },
+    {
+      "key": "math-ind-type",
+      "prompt": "Is mathematical induction inductive reasoning?",
+      "answer": "No. Despite the name it is a deductive proof technique; its conclusion is certain.",
+      "section_key": "proof"
+    },
+    {
+      "key": "contradiction",
+      "prompt": "What is proof by contradiction?",
+      "answer": "Assume the statement false, derive a contradiction, conclude it is true; e.g. the proof that √2 is irrational.",
+      "section_key": "proof"
+    },
+    {
+      "key": "counter",
+      "prompt": "How is a universal claim disproved?",
+      "answer": "By one counter-example.",
+      "section_key": "proof"
+    },
+    {
+      "key": "verbal",
+      "prompt": "Distinguish verbal and non-verbal reasoning questions.",
+      "answer": "Verbal reasoning uses words and statements; non-verbal uses figures, patterns and series of shapes.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What this unit tests",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The syllabus lists 'Types of reasoning' under **Mathematical Reasoning and Aptitude**. Questions give a short example (a scientist's hypothesis, a detective's conclusion, a geometry proof) and ask which type of reasoning it shows, or test reasoning patterns in numbers. The logic of argument forms and fallacies is covered in the logical reasoning note on deductive and inductive reasoning; this note focuses on recognising types and on mathematical proof."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "The types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Movement",
+            "Strength of conclusion",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Deductive**",
+              "From premises to what they guarantee",
+              "Certain, if valid and premises true",
+              "All prime numbers above 2 are odd; 7 is a prime above 2; so 7 is odd"
+            ],
+            [
+              "**Inductive**",
+              "From observed cases to a general rule or prediction",
+              "Probable",
+              "The sun has risen every day on record; it will rise tomorrow"
+            ],
+            [
+              "**Abductive** (Peirce)",
+              "From an observation to its best explanation",
+              "Plausible",
+              "Patient has fever, rash and joint pain in a dengue season; dengue is the likely cause"
+            ],
+            [
+              "**Analogical**",
+              "From similarity in known respects to similarity in another",
+              "Probable",
+              "Earth and Mars are both rocky planets with seasons, so Mars may have held water"
+            ],
+            [
+              "**Causal**",
+              "From correlation and control to cause",
+              "Probable",
+              "Crop yield rose only where the new fertiliser was used"
+            ],
+            [
+              "**Statistical**",
+              "From proportions in a sample to a population or case",
+              "Probable",
+              "90% of graduates of this course pass NET; Ravi is one, so he will probably pass"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Verbal reasoning",
+              "text": "Statements and conclusions, assumptions, arguments, course of action."
+            },
+            {
+              "label": "Non-verbal reasoning",
+              "text": "Figure series, mirror and water images, embedded figures, paper folding."
+            },
+            {
+              "label": "Quantitative reasoning",
+              "text": "Number series, codes, relationships, arithmetic aptitude: see the separate notes in this unit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "proof",
+      "title": "Reasoning in mathematics",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Steps",
+            "Classic use"
+          ],
+          "rows": [
+            [
+              "**Direct proof**",
+              "From axioms and earlier theorems straight to the result",
+              "Sum of angles of a triangle is 180°"
+            ],
+            [
+              "**Mathematical induction**",
+              "Base case n = 1; assume for k; prove for k + 1",
+              "1 + 2 + … + n = n(n + 1)/2"
+            ],
+            [
+              "**Contradiction** (reductio ad absurdum)",
+              "Assume the negation; derive a contradiction",
+              "√2 is irrational; infinitely many primes (Euclid)"
+            ],
+            [
+              "**Contrapositive**",
+              "Prove 'if not Q then not P' instead of 'if P then Q'",
+              "If n² is even then n is even"
+            ],
+            [
+              "**Counter-example**",
+              "One case where the claim fails",
+              "'All primes are odd' fails at 2"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Mathematics discovers patterns **inductively** (checking cases) but justifies them **deductively**. Checking many cases never proves a universal statement: n² + n + 41 gives primes for n = 0 to 39 but fails at n = 40."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Name the reasoning: (a) A mechanic hears a knocking engine and concludes a bearing is worn, as that best explains the sound. (b) A student checks that 1, 1 + 3, 1 + 3 + 5 give 1, 4, 9 and concludes the first n odd numbers sum to n². (c) She then proves it for n = 1 and shows that if it holds for k it holds for k + 1.",
+          "steps": [
+            "(a) Best explanation of an observation: **abductive**.",
+            "(b) Generalising from cases: **inductive** (a conjecture).",
+            "(c) Base case plus inductive step: **mathematical induction**, a **deductive** proof."
+          ],
+          "answer": "(a) Abductive; (b) inductive; (c) deductive (mathematical induction)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inductive reasoning",
+            "definition": "Generalises from observed cases; conclusion probable and open to revision."
+          },
+          "b": {
+            "term": "Mathematical induction",
+            "definition": "Deductive proof over natural numbers using a base case and an inductive step; conclusion certain."
+          },
+          "difference": "Probable generalisation versus certain proof.",
+          "test": "Is there a base case and a k to k + 1 step? Then it is mathematical induction.",
+          "common_error": "Calling mathematical induction inductive reasoning because of its name."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is abduction the same as induction?",
+              "a": "Both are non-deductive, but induction generalises from many cases to a rule, while abduction moves from one surprising observation to a hypothesis that would explain it. Peirce saw abduction as the step that generates hypotheses, deduction as deriving their consequences, and induction as testing them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Identify the reasoning in a medical-diagnosis or detective example: abductive; distractor is deductive."
+            },
+            {
+              "angle": "Statement set: 'mathematical induction yields only probable conclusions' is false."
+            },
+            {
+              "angle": "Assertion–reason: one counter-example disproves a universal claim because a universal admits no exception."
+            },
+            {
+              "angle": "Match method with use: contradiction–irrationality of √2, induction–sum of first n numbers."
+            },
+            {
+              "angle": "Arrange Peirce's stages of inquiry: abduction, deduction, induction."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

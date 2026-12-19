@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-share-rights-issue-ex-right-price-value-of-right",
+  "title": "Rights issue: ex-right price and value of right",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Share Capital Transactions",
+    "topic_id": "e49adb13-c7ba-46d0-bb1a-2d0d1bc8cd65",
+    "microtopic_id": "6376eec0-d336-4b65-9274-f5f8ee5b0a17",
+    "microtopic_name": "Rights issue — ex-right price and value of right"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Advanced Accounting (Intermediate)",
+    "Companies Act, 2013, Section 62(1)(a)",
+    "AS 20 / Ind AS 33, Earnings per Share"
+  ],
+  "one_line": "After a rights issue the theoretical ex-right price is the weighted average of the cum-right market price and the issue price; the value of a right is the cum-right price less that ex-right price.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "terp",
+      "prompt": "Give the theoretical ex-right price formula.",
+      "answer": "(Cum-right price × existing shares + issue price × rights shares) ÷ (existing shares + rights shares).",
+      "section_key": "formula"
+    },
+    {
+      "key": "value",
+      "prompt": "Give the value of a right per existing share.",
+      "answer": "Cum-right market price − theoretical ex-right price.",
+      "section_key": "formula"
+    },
+    {
+      "key": "per-right",
+      "prompt": "Give the value of the right to buy one new share.",
+      "answer": "Theoretical ex-right price − issue price.",
+      "section_key": "formula"
+    },
+    {
+      "key": "wealth",
+      "prompt": "Does a shareholder who subscribes gain or lose?",
+      "answer": "Neither: the fall in price is offset by the discount on the new shares.",
+      "section_key": "wealth"
+    },
+    {
+      "key": "ignore",
+      "prompt": "What happens to a shareholder who neither subscribes nor sells the rights?",
+      "answer": "He loses the value of the rights: his holding is diluted.",
+      "section_key": "wealth"
+    },
+    {
+      "key": "bonus",
+      "prompt": "What is the bonus element in a rights issue?",
+      "answer": "The discount to market price, treated as a bonus for EPS: adjustment factor = cum-right price ÷ ex-right price.",
+      "section_key": "eps"
+    },
+    {
+      "key": "renounce",
+      "prompt": "What is renunciation?",
+      "answer": "Selling or transferring the right to subscribe to another person.",
+      "section_key": "wealth"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formula",
+      "title": "Formulae",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **rights issue** offers new shares to **existing shareholders in proportion to their holdings**, usually **below the market price**. Before the shares go 'ex-rights' the price is **cum-right**: the buyer gets the entitlement. Afterwards the price should fall to the **theoretical ex-right price (TERP)**."
+        },
+        {
+          "type": "formula",
+          "label": "Theoretical ex-right price",
+          "latex": "\\text{TERP} = \\frac{(M \\times N) + (S \\times R)}{N + R}"
+        },
+        {
+          "type": "formula",
+          "label": "Value of right per existing share",
+          "latex": "\\text{Value of right} = M - \\text{TERP}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "M",
+              "definition": "Cum-right market price per share."
+            },
+            {
+              "term": "N",
+              "definition": "Number of existing shares required for the entitlement."
+            },
+            {
+              "term": "S",
+              "definition": "Subscription (issue) price of a rights share."
+            },
+            {
+              "term": "R",
+              "definition": "Number of rights shares offered for N existing shares."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company offers 1 rights share for every 4 held at ₹100. The cum-right market price is ₹150. Find the ex-right price and the value of a right.",
+          "steps": [
+            "TERP = (150 × 4 + 100 × 1) ÷ 5 = 700 ÷ 5 = ₹140.",
+            "Value of right per existing share = 150 − 140 = ₹10.",
+            "Value of the right to one new share = 140 − 100 = ₹40 (= 10 × 4)."
+          ],
+          "answer": "Ex-right price ₹140; each existing share carries a right worth ₹10; four shares together give a right worth ₹40."
+        }
+      ]
+    },
+    {
+      "key": "wealth",
+      "title": "Effect on a shareholder's wealth",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An investor holds 400 shares in that company. Compare his wealth if he (a) subscribes, (b) sells the rights, (c) does nothing.",
+          "steps": [
+            "Before: 400 × 150 = ₹60,000.",
+            "(a) Subscribes to 100 shares for ₹10,000: holds 500 × 140 = ₹70,000; less cash paid 10,000 = ₹60,000.",
+            "(b) Sells rights: 400 × 140 = ₹56,000 + rights sold 400 × 10 = ₹4,000 = ₹60,000.",
+            "(c) Does nothing: 400 × 140 = ₹56,000."
+          ],
+          "answer": "Wealth is preserved at ₹60,000 by subscribing or by selling the rights; ignoring the offer loses ₹4,000."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why the price falls",
+              "text": "New shares are issued below market price, so the average value per share drops."
+            },
+            {
+              "label": "No free gain",
+              "text": "The 'discount' is not a benefit: existing holders give up value through the lower ex-right price."
+            },
+            {
+              "label": "Renunciation",
+              "text": "The right can be renounced in favour of another person, in whole or in part, unless the articles provide otherwise; rights entitlements of listed companies trade on the exchange."
+            },
+            {
+              "label": "Control",
+              "text": "A holder who subscribes fully keeps the same percentage holding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eps",
+      "title": "Rights issue and EPS",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because a rights issue below fair value contains a **bonus element**, AS 20 and Ind AS 33 adjust the number of shares for all periods **before** the issue."
+        },
+        {
+          "type": "formula",
+          "label": "Adjustment factor",
+          "latex": "\\frac{\\text{Fair value per share immediately before exercise of rights}}{\\text{Theoretical ex-rights fair value per share}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In the example, the company had 4,00,000 shares before the rights issue, made on 1 October of a year ending 31 March. Profit for the year is ₹54,00,000. Compute basic EPS.",
+          "steps": [
+            "Factor = 150 ÷ 140 = 1.0714.",
+            "Shares after issue = 5,00,000.",
+            "Weighted shares = 4,00,000 × 1.0714 × 6/12 + 5,00,000 × 6/12 = 2,14,286 + 2,50,000 = 4,64,286.",
+            "EPS = 54,00,000 ÷ 4,64,286."
+          ],
+          "answer": "Basic EPS = ₹11.63. Last year's EPS is restated by dividing it by 1.0714."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Further points",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Quantity",
+            "Formula",
+            "In the example"
+          ],
+          "rows": [
+            [
+              "Amount raised",
+              "Rights shares × issue price",
+              "1,00,000 × 100 = ₹1 crore"
+            ],
+            [
+              "Market capitalisation after",
+              "Old capitalisation + cash raised",
+              "6 crore + 1 crore = ₹7 crore"
+            ],
+            [
+              "TERP check",
+              "Market capitalisation ÷ total shares",
+              "7 crore ÷ 5,00,000 = ₹140"
+            ],
+            [
+              "Dilution if not subscribed",
+              "Old % × old shares ÷ new shares",
+              "A 10% holder falls to 8%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Actual price",
+              "text": "The market's ex-right price may differ from TERP, depending on how the use of funds is viewed."
+            },
+            {
+              "label": "Deep discount",
+              "text": "A lower issue price needs more shares for the same funds and gives a lower TERP, but leaves subscribing holders no worse off."
+            },
+            {
+              "label": "Under-subscription",
+              "text": "Unsubscribed shares may be disposed of by the Board in a manner not disadvantageous to shareholders and the company."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cum-right price",
+            "definition": "Price with the entitlement to rights attached."
+          },
+          "b": {
+            "term": "Ex-right price",
+            "definition": "Price after the entitlement has separated: lower."
+          },
+          "difference": "The value of the right is the difference.",
+          "test": "Cum-right − ex-right = value of right per share.",
+          "common_error": "Taking market price minus issue price as the value of a right."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is the value of a right not simply market price minus issue price?",
+              "a": "Because the market price itself falls once the new, cheaper shares are issued. The saving on a new share is measured against the ex-right price, and it took N old shares to earn that one right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "TERP = (cum-right price × old shares + issue price × new shares) ÷ total shares."
+            },
+            {
+              "angle": "Value of right = cum-right price − ex-right price."
+            },
+            {
+              "angle": "A shareholder who subscribes neither gains nor loses."
+            },
+            {
+              "angle": "Rights issue 1 : 4 at ₹100, market price ₹150: ex-right price ₹140."
+            },
+            {
+              "angle": "For EPS, the adjustment factor is cum-right price ÷ theoretical ex-right price."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

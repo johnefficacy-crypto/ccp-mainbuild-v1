@@ -1,0 +1,332 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-div-s125-constitution-of-iepf",
+  "title": "s.125 constitution of the IEPF",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. VIII — Declaration & Payment of Dividend",
+    "topic_id": "43bd2629-2bad-48bf-b7b9-6bd65726bfb8",
+    "microtopic_id": "41de6b70-bf9b-4c37-ab4d-6f9e32ff9468",
+    "microtopic_name": "s.125 constitution of the IEPF"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 125",
+    "Investor Education and Protection Fund Authority (Accounting, Audit, Transfer and Refund) Rules, 2016",
+    "Investor Education and Protection Fund Authority (Appointment of Chairperson and Members, Holding of Meetings and Provision for Offices and Officers) Rules, 2016"
+  ],
+  "one_line": "Section 125 has the Central Government establish the Investor Education and Protection Fund, lists what is credited to it, and places it under an Authority.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who establishes the IEPF?",
+      "answer": "The Central Government: s.125(1).",
+      "section_key": "fund"
+    },
+    {
+      "key": "authority",
+      "prompt": "What is the composition of the IEPF Authority?",
+      "answer": "A chairperson, not more than seven other members and a chief executive officer.",
+      "section_key": "authority"
+    },
+    {
+      "key": "chair",
+      "prompt": "Who chairs the Authority?",
+      "answer": "The Secretary, Ministry of Corporate Affairs.",
+      "section_key": "authority"
+    },
+    {
+      "key": "audit",
+      "prompt": "Who audits the Fund's accounts?",
+      "answer": "The Comptroller and Auditor-General of India.",
+      "section_key": "authority"
+    },
+    {
+      "key": "seven",
+      "prompt": "After what period do matured deposits, debentures and application money enter the Fund?",
+      "answer": "After remaining unclaimed and unpaid for seven years from the date they became due.",
+      "section_key": "credits"
+    },
+    {
+      "key": "credits",
+      "prompt": "Name four amounts credited to the Fund.",
+      "answer": "Unpaid dividend account balances; matured deposits and debentures; application money due for refund; grants and donations; sale proceeds of fractional shares.",
+      "section_key": "credits"
+    },
+    {
+      "key": "when",
+      "prompt": "When was the IEPF Authority set up?",
+      "answer": "On 7 September 2016.",
+      "section_key": "authority"
+    }
+  ],
+  "sections": [
+    {
+      "key": "fund",
+      "title": "Establishment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 125(1)**: 'The **Central Government shall establish** a Fund to be called the **Investor Education and Protection Fund**.' A fund of the same name existed under s.205C of the Companies Act, 1956 (set up in 2001); its balance was carried into the new Fund. The Fund forms part of the public account of India, and amounts are released to the Authority through the budget."
+        }
+      ]
+    },
+    {
+      "key": "credits",
+      "title": "Amounts credited (s.125(2))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Amount credited to the Fund"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Amount given by the Central Government by way of **grants** after due appropriation by Parliament"
+            ],
+            [
+              "(b)",
+              "**Donations** by the Central Government, State Governments, companies or any other institution"
+            ],
+            [
+              "(c)",
+              "Amount in the **Unpaid Dividend Account** of companies transferred under s.124(5)"
+            ],
+            [
+              "(d)",
+              "Amount in the general revenue account of the Central Government transferred under s.205A(5) of the 1956 Act and remaining unpaid or unclaimed"
+            ],
+            [
+              "(e)",
+              "Amount lying in the Investor Education and Protection Fund under s.205C of the 1956 Act"
+            ],
+            [
+              "(f)",
+              "**Interest or other income** from investments made from the Fund"
+            ],
+            [
+              "(g)",
+              "Amount received under s.38(4): **disgorgement** of gains from personation in applications for securities"
+            ],
+            [
+              "(h)",
+              "**Application money** received for allotment of securities and **due for refund**"
+            ],
+            [
+              "(i)",
+              "**Matured deposits** with companies other than banking companies"
+            ],
+            [
+              "(j)",
+              "**Matured debentures** with companies"
+            ],
+            [
+              "(k)",
+              "**Interest accrued** on the amounts in (h) to (j)"
+            ],
+            [
+              "(l)",
+              "**Sale proceeds of fractional shares** arising out of issue of bonus shares, merger and amalgamation, for seven or more years"
+            ],
+            [
+              "(m)",
+              "**Redemption amount of preference shares** remaining unpaid or unclaimed for seven or more years"
+            ],
+            [
+              "(n)",
+              "Such other amount as may be prescribed"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Proviso**: no amount in clauses **(h) to (j)** shall form part of the Fund unless it has **remained unclaimed and unpaid for seven years** from the date it became due for payment."
+        }
+      ]
+    },
+    {
+      "key": "authority",
+      "title": "The Authority and administration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "125(5)",
+              "The Central Government shall constitute an **Authority** for administration of the Fund, consisting of a **chairperson and such other members, not exceeding seven, and a chief executive officer**, as it may appoint"
+            ],
+            [
+              "125(6)",
+              "The manner of administration, appointment of members, holding of meetings: as prescribed"
+            ],
+            [
+              "125(7)",
+              "The Central Government may provide the Authority such offices, officers, employees and resources as needed"
+            ],
+            [
+              "125(8)",
+              "The Authority shall administer the Fund and **maintain separate accounts** and records, in a form prescribed after consultation with the **Comptroller and Auditor-General of India**"
+            ],
+            [
+              "125(9)",
+              "It may **spend money out of the Fund** for the objects in s.125(3)"
+            ],
+            [
+              "125(10)",
+              "Accounts are **audited by the CAG** at intervals he specifies; audited accounts and the audit report are forwarded annually to the Central Government"
+            ],
+            [
+              "125(11)",
+              "The Authority prepares an **annual report** for each financial year, forwarded to the Central Government and **laid before each House of Parliament**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Set up",
+              "text": "The IEPF Authority was established on **7 September 2016**, under the Ministry of Corporate Affairs."
+            },
+            {
+              "label": "Chairperson",
+              "text": "**Secretary, Ministry of Corporate Affairs**, ex officio."
+            },
+            {
+              "label": "Members",
+              "text": "Include nominees of RBI and SEBI and experts in investor education and protection."
+            },
+            {
+              "label": "Chief executive officer",
+              "text": "An officer not below the rank of Joint Secretary to the Government of India."
+            },
+            {
+              "label": "Functions",
+              "text": "Refunds of shares, unclaimed dividends, matured deposits and debentures to investors; investor awareness programmes; registering investor associations."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify whether each goes to the IEPF, and when: (a) a fixed deposit with a company that matured on 1 June 2019 and was never claimed; (b) share application money refundable since 15 March 2021; (c) a donation of ₹10 lakh by a company; (d) proceeds of fractional bonus shares sold by trustees in 2017 and unclaimed; (e) a matured deposit with a banking company.",
+          "steps": [
+            "(a) Clause (i): after seven years from the due date: after 1 June 2026.",
+            "(b) Clause (h): after seven years: after 15 March 2028.",
+            "(c) Clause (b): credited on receipt; no waiting period.",
+            "(d) Clause (l): after seven years: from 2024.",
+            "(e) Not covered: banking companies are excluded; unclaimed bank deposits go to RBI's Depositor Education and Awareness Fund after ten years."
+          ],
+          "answer": "(a), (b) and (d) after seven years; (c) immediately; (e) never."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IEPF (Companies Act)",
+            "definition": "For unclaimed dividends, shares, company deposits and debentures; seven years; under MCA."
+          },
+          "b": {
+            "term": "Depositor Education and Awareness Fund",
+            "definition": "Under the Banking Regulation Act: for unclaimed bank deposits; ten years; under RBI."
+          },
+          "difference": "Corporate investors versus bank depositors.",
+          "test": "A bank's unclaimed dividend on its own shares still goes to the IEPF.",
+          "common_error": "Sending matured bank deposits to the IEPF."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 124",
+            "definition": "The company's duties: Unpaid Dividend Account and transfer after seven years."
+          },
+          "b": {
+            "term": "Section 125",
+            "definition": "The Fund itself: establishment, credits, uses and the Authority."
+          },
+          "difference": "Obligations of companies versus the constitution of the Fund.",
+          "test": "'Who administers?' is s.125(5); 'when to transfer?' is s.124(5).",
+          "common_error": "Citing s.124 for the composition of the Authority."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Central Government",
+              "Establishes the Fund; constitutes the Authority"
+            ],
+            [
+              "IEPF Authority",
+              "Administers the Fund; processes refunds"
+            ],
+            [
+              "CAG",
+              "Audits the accounts"
+            ],
+            [
+              "Parliament",
+              "Receives the annual report; appropriates grants"
+            ],
+            [
+              "Company's nodal officer",
+              "Verifies claims"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the IEPF the same as SEBI's Investor Protection and Education Fund?",
+              "a": "No. SEBI's fund is set up under the SEBI Act and is fed by penalties and disgorgements ordered by SEBI. The IEPF is created under the Companies Act and is fed mainly by unclaimed corporate money."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The IEPF is established by the Central Government under s.125."
+            },
+            {
+              "angle": "The Authority has a chairperson, up to seven members and a chief executive officer."
+            },
+            {
+              "angle": "Matured deposits and debentures go to the Fund after seven years."
+            },
+            {
+              "angle": "The Fund's accounts are audited by the CAG."
+            },
+            {
+              "angle": "Sale proceeds of fractional shares are credited to the IEPF."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

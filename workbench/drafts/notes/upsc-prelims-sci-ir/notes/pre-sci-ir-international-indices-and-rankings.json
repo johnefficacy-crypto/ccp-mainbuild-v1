@@ -1,0 +1,453 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-international-indices-and-rankings",
+  "title": "International indices and rankings: publishers, components and India's position",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "cebc029d-90b8-402b-8076-e5e2f980fe32",
+    "microtopic_name": "International indices and rankings"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UNDP, Human Development Report and technical notes",
+    "World Economic Forum, Global Gender Gap Report; WIPO, Global Innovation Index",
+    "Concern Worldwide and Welthungerhilfe, Global Hunger Index",
+    "NITI Aayog, notes on global indices; Press Information Bureau statements on index methodology"
+  ],
+  "one_line": "Indices are asked by publisher and components: UNDP publishes the Human Development Index (health, education, income), WIPO the Global Innovation Index, and the World Economic Forum the Global Gender Gap Report.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "hdi",
+      "prompt": "What are the three dimensions of the HDI?",
+      "answer": "A long and healthy life, knowledge and a decent standard of living; combined as a geometric mean.",
+      "section_key": "undp"
+    },
+    {
+      "key": "ghi",
+      "prompt": "Who publishes the Global Hunger Index, and on which indicators?",
+      "answer": "Concern Worldwide and Welthungerhilfe; undernourishment, child stunting, child wasting and child mortality.",
+      "section_key": "others"
+    },
+    {
+      "key": "ggg",
+      "prompt": "What are the four sub-indices of the Global Gender Gap Index?",
+      "answer": "Economic participation and opportunity, educational attainment, health and survival, political empowerment.",
+      "section_key": "wef"
+    },
+    {
+      "key": "gii",
+      "prompt": "Who publishes the Global Innovation Index?",
+      "answer": "The World Intellectual Property Organization.",
+      "section_key": "others"
+    },
+    {
+      "key": "cpi",
+      "prompt": "Who publishes the Corruption Perceptions Index, and how is it scored?",
+      "answer": "Transparency International; 0 (highly corrupt) to 100 (very clean).",
+      "section_key": "others"
+    },
+    {
+      "key": "bready",
+      "prompt": "What replaced the World Bank's Doing Business report?",
+      "answer": "Business Ready (B-READY), first published in October 2024; Doing Business was discontinued in 2021.",
+      "section_key": "banks"
+    },
+    {
+      "key": "press",
+      "prompt": "Who publishes the World Press Freedom Index?",
+      "answer": "Reporters Without Borders (RSF), Paris.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "undp",
+      "title": "UNDP indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "Human Development Index",
+              "Life expectancy at birth; expected and mean years of schooling; GNI per capita (PPP)"
+            ],
+            [
+              "Inequality-adjusted HDI",
+              "HDI discounted for inequality in each dimension"
+            ],
+            [
+              "Gender Development Index",
+              "Ratio of female to male HDI"
+            ],
+            [
+              "Gender Inequality Index",
+              "Reproductive health, empowerment, labour market"
+            ],
+            [
+              "Multidimensional Poverty Index",
+              "With Oxford's OPHI; ten indicators across health, education, living standards"
+            ],
+            [
+              "Planetary pressures-adjusted HDI",
+              "HDI adjusted for carbon emissions and material footprint"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The first Human Development Report appeared in **1990**, devised by Mahbub ul Haq with Amartya Sen."
+            },
+            {
+              "text": "Tiers: very high (0.800 and above), high (0.700–0.799), medium (0.550–0.699), low (below 0.550)."
+            },
+            {
+              "text": "NITI Aayog's national MPI adds maternal health and bank accounts, giving twelve indicators."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wef",
+      "title": "World Economic Forum",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Report",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Global Gender Gap Report",
+              "Since 2006; score from 0 to 1, 1 being parity"
+            ],
+            [
+              "Global Risks Report",
+              "Released before the Davos meeting each January"
+            ],
+            [
+              "Energy Transition Index",
+              "System performance and transition readiness"
+            ],
+            [
+              "Travel and Tourism Development Index",
+              "Biennial"
+            ],
+            [
+              "Future of Jobs Report",
+              "Skills outlook"
+            ],
+            [
+              "Global Competitiveness Report",
+              "Not ranked since 2020; distinct from the IMD World Competitiveness Ranking, Lausanne"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "banks",
+      "title": "World Bank, IMF and UN agencies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Publisher",
+            "Reports and indices"
+          ],
+          "rows": [
+            [
+              "World Bank",
+              "World Development Report; B-READY; Logistics Performance Index; Human Capital Index; Global Economic Prospects"
+            ],
+            [
+              "IMF",
+              "World Economic Outlook; Global Financial Stability Report; Fiscal Monitor"
+            ],
+            [
+              "UNCTAD",
+              "World Investment Report; Trade and Development Report"
+            ],
+            [
+              "ILO",
+              "World Employment and Social Outlook; Global Wage Report"
+            ],
+            [
+              "FAO with IFAD, UNICEF, WFP, WHO",
+              "State of Food Security and Nutrition in the World"
+            ],
+            [
+              "UNEP",
+              "Emissions Gap Report; Adaptation Gap Report"
+            ],
+            [
+              "WMO",
+              "State of the Global Climate"
+            ],
+            [
+              "UNESCO",
+              "Global Education Monitoring Report"
+            ],
+            [
+              "UNFPA; UN DESA",
+              "State of World Population; World Population Prospects"
+            ],
+            [
+              "UNHCR; IOM; UNODC",
+              "Global Trends; World Migration Report; World Drug Report"
+            ],
+            [
+              "ITU",
+              "Global Cybersecurity Index"
+            ],
+            [
+              "IEA",
+              "World Energy Outlook"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other publishers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Publisher"
+          ],
+          "rows": [
+            [
+              "Global Hunger Index",
+              "Concern Worldwide (Ireland) and Welthungerhilfe (Germany)"
+            ],
+            [
+              "Global Innovation Index",
+              "WIPO"
+            ],
+            [
+              "Corruption Perceptions Index",
+              "Transparency International, Berlin"
+            ],
+            [
+              "World Press Freedom Index",
+              "Reporters Without Borders"
+            ],
+            [
+              "World Happiness Report",
+              "Wellbeing Research Centre, Oxford, with Gallup and the UN Sustainable Development Solutions Network; released around 20 March"
+            ],
+            [
+              "Global Peace Index; Global Terrorism Index",
+              "Institute for Economics and Peace, Sydney"
+            ],
+            [
+              "Democracy Index; Global Liveability Index",
+              "Economist Intelligence Unit"
+            ],
+            [
+              "Freedom in the World",
+              "Freedom House"
+            ],
+            [
+              "Rule of Law Index",
+              "World Justice Project"
+            ],
+            [
+              "Climate Change Performance Index",
+              "Germanwatch, NewClimate Institute, Climate Action Network"
+            ],
+            [
+              "Environmental Performance Index",
+              "Yale and Columbia universities"
+            ],
+            [
+              "Living Planet Report",
+              "WWF"
+            ],
+            [
+              "Sustainable Development Report (SDG Index)",
+              "Sustainable Development Solutions Network"
+            ],
+            [
+              "Henley Passport Index",
+              "Henley & Partners, using IATA data"
+            ],
+            [
+              "World Inequality Report",
+              "World Inequality Lab, Paris"
+            ],
+            [
+              "SIPRI Yearbook",
+              "Stockholm International Peace Research Institute"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Government of India has contested the method of several perception- or survey-based indices: it has said the Global Hunger Index relies on a small-sample opinion poll for undernourishment and that three of its four indicators concern children; it has made similar objections to press freedom and democracy rankings. The publishers defend their methods as consistent across countries."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's latest positions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ranks change yearly; each entry names the edition it comes from."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hdi-2026",
+              "claim": "Human Development Index (HDR 2026)",
+              "value": "Rank 127 of 193, value 0.700, entering the 'high' category; HDR 2025 gave rank 130, value 0.685",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "UNDP"
+            },
+            {
+              "key": "ghi-2026",
+              "claim": "Global Hunger Index 2026",
+              "value": "Rank 100 of 122, score 24.1 ('serious'); 2025: 102 of 123",
+              "as_of": "2026-10-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Concern Worldwide; Welthungerhilfe"
+            },
+            {
+              "key": "gii-2026",
+              "claim": "Global Innovation Index 2026",
+              "value": "Rank 38 of 139, unchanged from 2025; first among lower-middle-income economies",
+              "as_of": "2026-09-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "WIPO",
+              "source_url": "https://www.wipo.int/edocs/gii-ranking/2026/in.pdf"
+            },
+            {
+              "key": "ggg-2026",
+              "claim": "Global Gender Gap Index 2026",
+              "value": "Rank 131 of 145, with 64.5% of the gap closed; 2025: 131 of 148",
+              "as_of": "2026-09-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Economic Forum"
+            },
+            {
+              "key": "rsf-2026",
+              "claim": "World Press Freedom Index 2026",
+              "value": "Rank 157 of 180; 2025: 151",
+              "as_of": "2026-04-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Reporters Without Borders"
+            },
+            {
+              "key": "cpi-2025",
+              "claim": "Corruption Perceptions Index 2025 (released February 2026)",
+              "value": "Rank 91 of 182, score 39",
+              "as_of": "2026-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Transparency International"
+            },
+            {
+              "key": "ccpi-2027",
+              "claim": "Climate Change Performance Index 2027",
+              "value": "Rank 28 (score 60.85), down from 23; the first three ranks were left vacant",
+              "as_of": "2026-11-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Germanwatch"
+            },
+            {
+              "key": "gdp-rank",
+              "claim": "India's rank by nominal GDP (IMF, October 2026)",
+              "value": "Sixth in 2026, behind Japan and the United Kingdom; projected fourth in 2027",
+              "as_of": "2026-10-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "International Monetary Fund"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Global Gender Gap Report: UNDP. (2) Global Innovation Index: WIPO. (3) World Investment Report: UNCTAD. (4) Global Hunger Index: FAO. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the World Economic Forum publishes it; UNDP's is the Gender Inequality Index. Wrong.",
+            "Pair 2: correct.",
+            "Pair 3: correct.",
+            "Pair 4: two non-governmental organisations publish it; the FAO leads the State of Food Security report. Wrong."
+          ],
+          "answer": "Only two pairs (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gender Inequality Index",
+            "definition": "UNDP; reproductive health, empowerment, labour market; lower is better."
+          },
+          "b": {
+            "term": "Global Gender Gap Index",
+            "definition": "World Economic Forum; four sub-indices; a score of 1 means parity."
+          },
+          "difference": "Different publishers and different scales.",
+          "test": "'Davos' or 'WEF' means Gender Gap; 'Human Development Report' means Gender Inequality.",
+          "common_error": "Attributing the Gender Gap ranking to the United Nations."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of report and publisher, four pairs; UN agencies and the World Economic Forum are swapped."
+            },
+            {
+              "angle": "'Which of the following are used in computing the HDI?' with infant mortality or literacy rate planted; neither is a current component."
+            },
+            {
+              "angle": "Statement set on the Global Hunger Index indicators; 'adult obesity' or 'food production' is planted."
+            },
+            {
+              "angle": "'Which of the following are published by the World Bank?' with the World Economic Outlook (IMF) planted."
+            },
+            {
+              "angle": "Assertion-reason: the HDI uses a geometric mean (A) so that a low score in one dimension is not fully offset by another (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

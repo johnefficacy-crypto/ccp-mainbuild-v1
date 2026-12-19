@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-functions-investment-of-insurance-funds",
+  "title": "Investment of insurance funds: the prescribed pattern",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Functions Performed by Insurers",
+    "topic_id": "e0e5b038-b3a9-4a36-945c-db01d70a7015",
+    "microtopic_id": "1c1baab2-f591-4339-963a-926846182e92",
+    "microtopic_name": "Investment of insurance funds"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938, Sections 27, 27A to 27E",
+    "IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024 (replacing the IRDAI (Investment) Regulations, 2016)",
+    "IRDAI master circular on investments, 2024"
+  ],
+  "one_line": "A life insurer must keep at least 50% of its life fund in government and other approved securities (25% in central government securities) and at least 15% in housing and infrastructure.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "life-gsec",
+      "prompt": "Minimum share of a life fund in central government securities?",
+      "answer": "25%.",
+      "section_key": "life"
+    },
+    {
+      "key": "life-approved",
+      "prompt": "Minimum share of a life fund in government and other approved securities together?",
+      "answer": "50%.",
+      "section_key": "life"
+    },
+    {
+      "key": "infra",
+      "prompt": "Minimum investment in housing and infrastructure for life and general insurers?",
+      "answer": "15% of the fund.",
+      "section_key": "life"
+    },
+    {
+      "key": "general-gsec",
+      "prompt": "Minimum for a general insurer in central government securities, and in government securities overall?",
+      "answer": "20% and 30% respectively.",
+      "section_key": "general"
+    },
+    {
+      "key": "other",
+      "prompt": "Ceiling on 'other than approved' investments?",
+      "answer": "15% of the fund.",
+      "section_key": "life"
+    },
+    {
+      "key": "abroad",
+      "prompt": "Can policyholders' funds be invested outside India?",
+      "answer": "No; Section 27E prohibits it.",
+      "section_key": "law"
+    },
+    {
+      "key": "ulip",
+      "prompt": "Minimum share of approved investments in a unit-linked fund?",
+      "answer": "75%; other investments up to 25%.",
+      "section_key": "life"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why investments are prescribed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Insurers collect premium now and pay claims later, sometimes decades later. The money in between belongs in substance to policyholders, and for a life insurer investment income is as important as premium. The law therefore does not leave asset allocation to the insurer. It prescribes **where** funds may go (approved investments), **how much** must go to government securities and social sectors, and **how concentrated** exposures may be. Insurers are, as a result, among the largest holders of government bonds and a captive source of long-term finance for the State."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Legal basis",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "Section 27",
+              "Investment of assets by life insurers: minimum in government and approved securities"
+            ],
+            [
+              "Section 27A",
+              "Further provisions on investments; approved investments"
+            ],
+            [
+              "Section 27B",
+              "Investment of assets by general insurers"
+            ],
+            [
+              "Section 27D",
+              "Manner and conditions of investment; IRDAI may specify by regulation"
+            ],
+            [
+              "Section 27E",
+              "Prohibition on investing policyholders' funds outside India"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The detailed pattern sits in regulations: the IRDAI (Investment) Regulations, 2016, now consolidated into the **IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024**. The statutory text is treated in the financial-sector-acts note on Insurance Act investments, loans and commission controls."
+        }
+      ]
+    },
+    {
+      "key": "life",
+      "title": "Life insurers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Life fund",
+            "Pension and general annuity fund",
+            "Unit-linked fund"
+          ],
+          "rows": [
+            [
+              "Central government securities",
+              "Not less than 25%",
+              "Not less than 20%",
+              "No floor"
+            ],
+            [
+              "Central and State government and other approved securities (including the above)",
+              "Not less than 50%",
+              "Not less than 40%",
+              "No floor"
+            ],
+            [
+              "Housing and infrastructure",
+              "Not less than 15%",
+              "No separate floor",
+              "No floor"
+            ],
+            [
+              "Approved investments",
+              "Balance, up to 50%",
+              "Balance, up to 60%",
+              "Not less than 75%"
+            ],
+            [
+              "Other than approved investments",
+              "Not more than 15%",
+              "Not allowed",
+              "Not more than 25%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In a unit-linked plan the investment risk is the policyholder's, so the pattern follows the fund chosen and only the approved/other split is fixed."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "life-fund-gsec-min",
+              "claim": "Minimum share of life fund in central government securities",
+              "value": "25%",
+              "as_of": "2016-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "life-fund-govt-approved-min",
+              "claim": "Minimum share of life fund in government and other approved securities",
+              "value": "50%",
+              "as_of": "2016-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "insurer-housing-infra-min",
+              "claim": "Minimum investment in housing and infrastructure (life fund; general insurers)",
+              "value": "15%",
+              "as_of": "2016-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "general",
+      "title": "General, health and reinsurance companies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Share of investment assets"
+          ],
+          "rows": [
+            [
+              "Central government securities",
+              "Not less than 20%"
+            ],
+            [
+              "Central and State government and other approved securities (including the above)",
+              "Not less than 30%"
+            ],
+            [
+              "Housing and infrastructure (including loans to State governments for housing and fire-fighting equipment)",
+              "Not less than 15%"
+            ],
+            [
+              "Other than approved investments",
+              "Not more than 15%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "General insurers' liabilities are short-term, so the government-securities floor is lower than for life insurers and more may be held in liquid approved investments."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A life insurer's life fund is ₹1,000 crore, held as: central government securities ₹280 crore, State government securities ₹170 crore, infrastructure bonds ₹160 crore, approved equity and corporate bonds ₹300 crore, unrated venture investments ₹90 crore. Is the pattern met?",
+          "steps": [
+            "Central government securities: 280 / 1,000 = 28%; floor 25%: met.",
+            "Government and approved securities: (280 + 170) / 1,000 = 45%; floor 50%: not met; short by ₹50 crore.",
+            "Housing and infrastructure: 16%; floor 15%: met.",
+            "Other than approved: 9%; ceiling 15%: met."
+          ],
+          "answer": "No. It must move at least ₹50 crore into government or other approved securities."
+        }
+      ]
+    },
+    {
+      "key": "governance",
+      "title": "Exposure and governance norms",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exposure limits",
+              "text": "Ceilings apply to investment in any one **investee company**, one **group** and one **industry sector**, measured against the fund and the investee's capital."
+            },
+            {
+              "label": "Rating",
+              "text": "Debt must generally be rated **AA or above**; lower-rated paper counts as 'other than approved'."
+            },
+            {
+              "label": "Investment committee",
+              "text": "A board-level committee with the CEO, CFO, CIO, Appointed Actuary and directors frames the investment policy, reviewed by the board."
+            },
+            {
+              "label": "Separation",
+              "text": "Front, mid and back office are segregated; a custodian holds securities; a concurrent auditor checks transactions."
+            },
+            {
+              "label": "Policyholders and shareholders",
+              "text": "Funds are maintained and reported separately."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Approved investments",
+            "definition": "Securities listed in the Act and regulations as eligible: government paper, highly rated bonds, dividend-paying equity and the like."
+          },
+          "b": {
+            "term": "Other than approved",
+            "definition": "Investments outside that list, allowed only up to 15% of the fund (25% for unit-linked)."
+          },
+          "difference": "Approved is the norm; 'other' is a capped exception.",
+          "test": "Is the instrument unrated, low-rated or an unlisted exposure? Likely 'other than approved'.",
+          "common_error": "Treating 'approved securities' (government-type paper) and 'approved investments' (wider list) as the same thing."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Life fund minimum in government and approved securities: 50%; in central government securities: 25%."
+            },
+            {
+              "angle": "General insurer: 20% central government, 30% government overall."
+            },
+            {
+              "angle": "Housing and infrastructure floor: 15%."
+            },
+            {
+              "angle": "Section barring investment abroad of policyholders' funds: 27E."
+            },
+            {
+              "angle": "Ceiling on other than approved investments: 15%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

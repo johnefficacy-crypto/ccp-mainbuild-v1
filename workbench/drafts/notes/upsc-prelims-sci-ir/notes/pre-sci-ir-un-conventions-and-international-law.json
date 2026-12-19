@@ -1,0 +1,434 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-un-conventions-and-international-law",
+  "title": "UN conventions and international law: major treaties, courts and India's status",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "fa11b813-bdaa-4873-b94e-3667973490de",
+    "microtopic_name": "UN conventions and international law"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations Treaty Collection, status of multilateral treaties deposited with the Secretary-General",
+    "Statute of the International Court of Justice, Article 38",
+    "Vienna Convention on the Law of Treaties (1969)",
+    "Constitution of India, Articles 51(c), 73 and 253"
+  ],
+  "one_line": "Treaties bind only States that ratify or accede; India is party to the ICCPR, ICESCR, CEDAW, CRC and UNCLOS, but not to the Refugee Convention, Rome Statute or Arms Trade Treaty.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art38",
+      "prompt": "What are the sources of international law under Article 38 of the ICJ Statute?",
+      "answer": "Treaties, international custom, general principles of law, and (as subsidiary means) judicial decisions and writings of publicists.",
+      "section_key": "basics"
+    },
+    {
+      "key": "udhr",
+      "prompt": "When was the Universal Declaration of Human Rights adopted?",
+      "answer": "10 December 1948 (Human Rights Day); it is a declaration, not a treaty.",
+      "section_key": "rights"
+    },
+    {
+      "key": "covenants",
+      "prompt": "Which two covenants, with the UDHR, form the International Bill of Human Rights?",
+      "answer": "The ICCPR and the ICESCR, adopted 1966, in force 1976; India acceded in 1979.",
+      "section_key": "rights"
+    },
+    {
+      "key": "a253",
+      "prompt": "Which Article lets Parliament legislate to implement a treaty, even on a State subject?",
+      "answer": "Article 253.",
+      "section_key": "basics"
+    },
+    {
+      "key": "icc",
+      "prompt": "Is India a party to the Rome Statute?",
+      "answer": "No. The Statute (1998) set up the International Criminal Court, in force 2002.",
+      "section_key": "courts"
+    },
+    {
+      "key": "cat",
+      "prompt": "What is India's status under the Convention against Torture?",
+      "answer": "Signed in 1997, not ratified.",
+      "section_key": "rights"
+    },
+    {
+      "key": "jadhav",
+      "prompt": "On which treaty did the ICJ decide the Jadhav case in 2019?",
+      "answer": "The Vienna Convention on Consular Relations, 1963, Article 36 (consular access).",
+      "section_key": "courts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "How treaties work",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Signature",
+              "definition": "Shows intent; the State must not defeat the treaty's object, but is not yet bound."
+            },
+            {
+              "term": "Ratification",
+              "definition": "Formal consent to be bound, after domestic approval."
+            },
+            {
+              "term": "Accession",
+              "definition": "Joining a treaty already negotiated or in force, in a single step."
+            },
+            {
+              "term": "Reservation",
+              "definition": "A unilateral statement excluding or modifying a provision, if the treaty permits."
+            },
+            {
+              "term": "Entry into force",
+              "definition": "When the required number of ratifications is reached."
+            },
+            {
+              "term": "Customary law",
+              "definition": "General practice of States accepted as law; binds all States except persistent objectors."
+            },
+            {
+              "term": "Jus cogens",
+              "definition": "Peremptory norms allowing no derogation: bans on genocide, slavery, aggression, torture."
+            },
+            {
+              "term": "Advisory opinion",
+              "definition": "A non-binding opinion of the ICJ, requested by a UN organ or agency."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In India treaty-making is an executive act under Article 73; no parliamentary ratification is required. A treaty affecting rights needs a law to operate domestically, and Article 253 lets Parliament make it. Article 51(c) directs the State to foster respect for international law."
+        }
+      ]
+    },
+    {
+      "key": "rights",
+      "title": "Human rights and humanitarian conventions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "India"
+          ],
+          "rows": [
+            [
+              "Genocide Convention",
+              "1948",
+              "Party (1959)"
+            ],
+            [
+              "Geneva Conventions (four)",
+              "1949",
+              "Party; Additional Protocols of 1977 not ratified"
+            ],
+            [
+              "Refugee Convention; Protocol",
+              "1951; 1967",
+              "Not a party"
+            ],
+            [
+              "Convention on Racial Discrimination (CERD)",
+              "1965",
+              "Party (1968)"
+            ],
+            [
+              "ICCPR; ICESCR",
+              "1966",
+              "Acceded 1979"
+            ],
+            [
+              "CEDAW (women)",
+              "1979",
+              "Ratified 1993"
+            ],
+            [
+              "Convention against Torture",
+              "1984",
+              "Signed, not ratified"
+            ],
+            [
+              "Convention on the Rights of the Child",
+              "1989",
+              "Acceded 1992; the most widely ratified human rights treaty"
+            ],
+            [
+              "Rights of Persons with Disabilities",
+              "2006",
+              "Ratified 2007"
+            ],
+            [
+              "Enforced Disappearance",
+              "2006",
+              "Signed, not ratified"
+            ],
+            [
+              "Migrant Workers Convention",
+              "1990",
+              "Not a party"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Security, environment and crime",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "India"
+          ],
+          "rows": [
+            [
+              "Vienna Conventions on Diplomatic and Consular Relations",
+              "1961; 1963",
+              "Party"
+            ],
+            [
+              "Outer Space Treaty",
+              "1967",
+              "Party"
+            ],
+            [
+              "Biological Weapons Convention",
+              "1972",
+              "Party"
+            ],
+            [
+              "UNCLOS",
+              "1982; in force 1994",
+              "Ratified 1995"
+            ],
+            [
+              "Chemical Weapons Convention",
+              "1993; in force 1997",
+              "Party; stockpile destroyed by 2009"
+            ],
+            [
+              "UNFCCC; CBD; UNCCD ('Rio conventions')",
+              "1992; 1992; 1994",
+              "Party to all"
+            ],
+            [
+              "Ottawa Convention (anti-personnel mines)",
+              "1997",
+              "Not a party"
+            ],
+            [
+              "UN Convention against Transnational Organized Crime (Palermo)",
+              "2000",
+              "Ratified 2011"
+            ],
+            [
+              "UN Convention against Corruption",
+              "2003",
+              "Ratified 2011"
+            ],
+            [
+              "Arms Trade Treaty",
+              "2013",
+              "Not a party"
+            ],
+            [
+              "Treaty on the Prohibition of Nuclear Weapons",
+              "2017; in force 2021",
+              "Not a party"
+            ],
+            [
+              "BBNJ Agreement (high seas biodiversity)",
+              "2023",
+              "Signed September 2024"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bbnj",
+              "claim": "BBNJ Agreement",
+              "value": "In force 17 January 2026; India's ratification approved by the Cabinet in December 2026; first COP due January 2027",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "United Nations; Ministry of Earth Sciences"
+            },
+            {
+              "key": "pandemic",
+              "claim": "WHO Pandemic Agreement",
+              "value": "Adopted 20 May 2025; not open for signature until the pathogen access and benefit-sharing annex is agreed",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Health Organization"
+            },
+            {
+              "key": "plastics",
+              "claim": "Global plastics treaty",
+              "value": "No text agreed; talks at Busan (2024) and Geneva (August 2025) ended without a treaty",
+              "as_of": "2026-02-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UN Environment Programme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "courts",
+      "title": "Courts and tribunals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Seat",
+            "Jurisdiction"
+          ],
+          "rows": [
+            [
+              "International Court of Justice",
+              "The Hague",
+              "Disputes between States that consent; advisory opinions"
+            ],
+            [
+              "International Criminal Court",
+              "The Hague",
+              "Individuals, for genocide, crimes against humanity, war crimes, aggression; not a UN organ"
+            ],
+            [
+              "Permanent Court of Arbitration",
+              "The Hague (1899)",
+              "Administers arbitrations, including under UNCLOS Annex VII"
+            ],
+            [
+              "International Tribunal for the Law of the Sea",
+              "Hamburg",
+              "UNCLOS disputes; 21 judges"
+            ],
+            [
+              "WTO Dispute Settlement Body",
+              "Geneva",
+              "Trade disputes; Appellate Body without quorum since December 2019"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jadhav (India v. Pakistan), 2019",
+              "text": "The ICJ found a breach of consular access and ordered review of the conviction."
+            },
+            {
+              "label": "Enrica Lexie, 2020",
+              "text": "An UNCLOS tribunal held that the Italian marines had immunity and India was owed compensation."
+            },
+            {
+              "label": "Chagos advisory opinion, 2019",
+              "text": "The ICJ said the United Kingdom should end its administration of the archipelago."
+            },
+            {
+              "label": "Climate advisory opinion, 23 July 2025",
+              "text": "The ICJ held that States have legal obligations to protect the climate system."
+            },
+            {
+              "label": "United States and others",
+              "text": "The United States, China, Russia and India are not parties to the Rome Statute."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "icc-parties",
+              "claim": "States Parties to the Rome Statute",
+              "value": "125; Burkina Faso, Mali and Niger notified withdrawal in June 2026, effective after one year",
+              "as_of": "2026-07-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Criminal Court"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India is a party to which of the following? (1) UN Convention against Torture (2) Convention on the Rights of the Child (3) 1951 Refugee Convention (4) UN Convention against Corruption.",
+          "steps": [
+            "Torture Convention: signed in 1997, never ratified, so not a party. No.",
+            "Child Rights Convention: acceded in 1992. Yes.",
+            "Refugee Convention: neither signed nor ratified. No.",
+            "Corruption Convention: ratified in 2011. Yes.",
+            "The test is ratification or accession, not signature."
+          ],
+          "answer": "2 and 4 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "International Court of Justice",
+            "definition": "A principal UN organ; decides disputes between States; no criminal jurisdiction."
+          },
+          "b": {
+            "term": "International Criminal Court",
+            "definition": "Treaty body under the Rome Statute; tries individuals for the gravest crimes."
+          },
+          "difference": "The ICJ judges States; the ICC tries individuals.",
+          "test": "Both sit at The Hague; only the ICJ is created by the UN Charter.",
+          "common_error": "Saying the ICC is the UN's criminal court or that India is a member."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'India has ratified which of the following?' lists; the Torture Convention (signed only) and the Refugee Convention are the traps."
+            },
+            {
+              "angle": "Pair-matching of court and seat: ICJ, ICC and PCA at The Hague; ITLOS at Hamburg; the trap moves ITLOS to The Hague."
+            },
+            {
+              "angle": "Statement set on the ICJ and ICC; the roles are swapped or the ICC is called a UN organ."
+            },
+            {
+              "angle": "Assertion-reason: Parliament can legislate on a State subject to implement a treaty (A) because of Article 253 (R); both true, R explains A."
+            },
+            {
+              "angle": "Chronological ordering: UDHR (1948), Refugee Convention (1951), ICCPR (1966), CEDAW (1979), CRC (1989), Rome Statute (1998)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

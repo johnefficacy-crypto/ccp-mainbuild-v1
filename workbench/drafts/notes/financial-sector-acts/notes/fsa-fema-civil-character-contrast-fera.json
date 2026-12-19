@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-fema-civil-character-contrast-fera",
+  "title": "FEMA: civil character and contrast with FERA",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange Management Act, 1999",
+    "topic_id": "5a9c1bc2-5643-4418-a4b4-695533d30165",
+    "microtopic_id": "79fab4af-6d14-4e3a-bd1c-cf3688d6c962",
+    "microtopic_name": "FEMA — civil character and contrast with FERA"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management Act, 1999, Preamble and Sections 1, 13 to 15 and 49",
+    "Foreign Exchange Regulation Act, 1973 (repealed)",
+    "Finance Act, 2015 (Sections 13(1A) to 13(1D) and 37A of FEMA)"
+  ],
+  "one_line": "FEMA, in force from 1 June 2000, replaced FERA, 1973: contraventions are civil wrongs met by penalties and compounding, and the aim shifted from conserving foreign exchange to managing it.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "dates",
+      "prompt": "When was FEMA enacted and brought into force?",
+      "answer": "It received assent on 29 December 1999 and came into force on 1 June 2000.",
+      "section_key": "context"
+    },
+    {
+      "key": "aim",
+      "prompt": "What is FEMA's stated objective?",
+      "answer": "Facilitating external trade and payments, and promoting the orderly development and maintenance of the foreign exchange market in India.",
+      "section_key": "context"
+    },
+    {
+      "key": "fera",
+      "prompt": "What was FERA's objective, and when did it take effect?",
+      "answer": "Conservation of foreign exchange and its proper use; FERA, 1973 came into force on 1 January 1974.",
+      "section_key": "contrast"
+    },
+    {
+      "key": "civil",
+      "prompt": "Why is FEMA called a civil law?",
+      "answer": "A contravention attracts a monetary penalty by adjudication and can be compounded; there is no prosecution for ordinary contraventions.",
+      "section_key": "contrast"
+    },
+    {
+      "key": "s14",
+      "prompt": "When can a person be imprisoned under Section 14?",
+      "answer": "On failure to pay the penalty within 90 days of the notice: civil imprisonment up to three years if the demand exceeds ₹1 crore, otherwise up to six months.",
+      "section_key": "exceptions"
+    },
+    {
+      "key": "s13-1c",
+      "prompt": "What is the one criminal provision in FEMA?",
+      "answer": "Section 13(1C), added in 2015: imprisonment up to five years and fine for holding foreign assets above the prescribed threshold in contravention of Section 4.",
+      "section_key": "exceptions"
+    },
+    {
+      "key": "sunset",
+      "prompt": "What was the sunset clause for FERA offences?",
+      "answer": "No court could take cognisance of a FERA offence after two years from FEMA's commencement, that is after 31 May 2002 (Section 49(3)).",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From FERA to FEMA",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Foreign Exchange Regulation Act, 1973** (FERA), in force from **1 January 1974**, was written for an economy short of foreign exchange. After the 1991 reforms and India's acceptance of **current account convertibility** under Article VIII of the IMF's Articles in **August 1994**, a control law no longer fitted. The **Foreign Exchange Management Act, 1999** received assent on **29 December 1999** and came into force on **1 June 2000**. **Section 49** repealed FERA, with a **two-year sunset**: no court could take cognisance of a FERA offence after 31 May 2002."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extent",
+              "text": "FEMA extends to the **whole of India** and applies to all branches, offices and agencies outside India owned or controlled by a person resident in India, and to contraventions committed outside India by any person to whom the Act applies (Section 1(3))."
+            },
+            {
+              "label": "Size",
+              "text": "FEMA has **49 sections** in seven chapters; FERA had 81 sections."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "contrast",
+      "title": "FERA and FEMA compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "FERA, 1973",
+            "FEMA, 1999"
+          ],
+          "rows": [
+            [
+              "Objective",
+              "**Conserve** foreign exchange and prevent its misuse",
+              "**Facilitate** external trade and payments; orderly development of the foreign exchange market"
+            ],
+            [
+              "Approach",
+              "Everything prohibited unless specifically permitted",
+              "Current account transactions free unless restricted; capital account as permitted"
+            ],
+            [
+              "Nature of violation",
+              "**Criminal offence**",
+              "**Civil contravention**"
+            ],
+            [
+              "Mental state",
+              "Culpable mental state **presumed**; burden on the accused",
+              "No such presumption; the department must establish the contravention"
+            ],
+            [
+              "Consequence",
+              "Prosecution and **imprisonment**",
+              "**Penalty** up to thrice the sum involved (Section 13)"
+            ],
+            [
+              "Compounding",
+              "Not available",
+              "Available under **Section 15**"
+            ],
+            [
+              "Arrest",
+              "Enforcement officers could arrest",
+              "No power of arrest for contraventions"
+            ],
+            [
+              "Residence test",
+              "Tied to citizenship and intention",
+              "Based mainly on stay of **more than 182 days** in the preceding financial year"
+            ],
+            [
+              "Appeals",
+              "Appellate Board, then High Court",
+              "Special Director (Appeals), Appellate Tribunal, then High Court"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The companion law for the criminal side of illicit money, the **Prevention of Money-laundering Act, 2002**, was introduced alongside. Both laws are enforced by the **Directorate of Enforcement**, while RBI and the Central Government frame FEMA's regulations and rules."
+        }
+      ]
+    },
+    {
+      "key": "exceptions",
+      "title": "Where FEMA still bites",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Civil imprisonment (Section 14)",
+              "text": "If the penalty is not paid within **90 days** of the notice, the person may be sent to civil prison: up to **three years** where the demand exceeds **₹1 crore**, and up to **six months** in other cases. This enforces payment; it is not punishment for the contravention."
+            },
+            {
+              "label": "Criminal provision (Section 13(1A) to 13(1D))",
+              "text": "Added by the **Finance Act, 2015**. A person holding foreign exchange, foreign security or immovable property outside India above the prescribed threshold, in contravention of Section 4, faces a penalty of up to three times the value, confiscation of equivalent assets in India and, on prosecution, **imprisonment up to five years** with fine."
+            },
+            {
+              "label": "Seizure (Section 37A)",
+              "text": "Also added in 2015: equivalent assets **in India** can be seized where foreign assets are suspected to be held in contravention of Section 4."
+            },
+            {
+              "label": "Confiscation (Section 13(2))",
+              "text": "The Adjudicating Authority may confiscate the currency, security or property involved and direct that foreign holdings be brought back to India."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An exporter fails to realise and repatriate export proceeds of ₹50 lakh within the period RBI prescribes. What follows under FEMA, and how would FERA have treated it?",
+          "steps": [
+            "Nature: a contravention of Sections 7 and 8, which is a civil wrong.",
+            "Maximum penalty under Section 13(1): three times ₹50 lakh, that is ₹1.5 crore, after adjudication.",
+            "Alternative: the exporter may apply to RBI to compound the contravention under Section 15.",
+            "Imprisonment: only if an imposed penalty remains unpaid for 90 days (Section 14).",
+            "Under FERA the same default was an offence open to prosecution, with a presumption of guilty intent."
+          ],
+          "answer": "A penalty of up to ₹1.5 crore, or compounding; no prosecution or arrest."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 14 imprisonment",
+            "definition": "Civil detention to compel payment of a penalty already imposed. Ends when the penalty is paid."
+          },
+          "b": {
+            "term": "Section 13(1C) imprisonment",
+            "definition": "Criminal punishment of up to five years for illegal foreign assets above the threshold."
+          },
+          "difference": "One enforces a debt; the other punishes an offence.",
+          "test": "Was a penalty left unpaid for 90 days, or were undisclosed foreign assets found?",
+          "common_error": "Saying FEMA has no imprisonment at all."
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "How FEMA is organised",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Chapter",
+            "Sections",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "I",
+              "1 to 2",
+              "Preliminary and definitions"
+            ],
+            [
+              "II",
+              "3 to 9",
+              "Regulation and management of foreign exchange"
+            ],
+            [
+              "III",
+              "10 to 12",
+              "Authorised person"
+            ],
+            [
+              "IV",
+              "13 to 15",
+              "Contravention and penalties"
+            ],
+            [
+              "V",
+              "16 to 35",
+              "Adjudication and appeal"
+            ],
+            [
+              "VI",
+              "36 to 38",
+              "Directorate of Enforcement"
+            ],
+            [
+              "VII",
+              "39 to 49",
+              "Miscellaneous"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each chapter has its own note in this set: residential status, current and capital account transactions, authorised persons, penalties and compounding, and adjudication and appeals."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "FEMA came into force on 1 June 2000 (distractors: 29 December 1999, 1 January 2000, 1 April 2000)."
+            },
+            {
+              "angle": "FERA made violations criminal offences; FEMA makes them civil contraventions."
+            },
+            {
+              "angle": "Objective of FEMA: facilitate external trade and payments (distractor: conserve foreign exchange)."
+            },
+            {
+              "angle": "Compounding of contraventions: available under FEMA Section 15, not under FERA."
+            },
+            {
+              "angle": "Sunset period for FERA prosecutions after FEMA: two years (distractors: one year, five years)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

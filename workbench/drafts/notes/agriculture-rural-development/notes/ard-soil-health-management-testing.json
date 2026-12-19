@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-health-management-testing",
+  "title": "Soil health management and testing: Soil Health Card, 12 parameters, ratings",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "26fec480-b396-43d1-891d-8bc0b24d5a30",
+    "microtopic_name": "Soil health management and testing"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Agriculture and Farmers Welfare, Soil Health Card scheme guidelines and Soil Health Card portal (soilhealth.dac.gov.in)",
+    "PIB releases on Soil Health Card progress (February 2025; July 2026)",
+    "ICAR-Indian Institute of Soil Science, Bhopal: soil test methods and fertility ratings"
+  ],
+  "one_line": "The Soil Health Card scheme (19 February 2015) tests 12 parameters on a 2.5 ha irrigated or 10 ha rainfed grid; over 25.89 crore cards have been generated and the scheme now runs under RKVY.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When and where was the Soil Health Card scheme launched?",
+      "answer": "19 February 2015 at Suratgarh, Rajasthan, by the Prime Minister.",
+      "section_key": "shc"
+    },
+    {
+      "key": "params",
+      "prompt": "How many parameters does a Soil Health Card report?",
+      "answer": "Twelve: N, P, K; S; Zn, Fe, Cu, Mn, B; and pH, EC, organic carbon.",
+      "section_key": "shc"
+    },
+    {
+      "key": "grid",
+      "prompt": "What is the soil sampling grid under the scheme?",
+      "answer": "One sample per 2.5 hectares in irrigated areas and per 10 hectares in rainfed areas, located by GPS.",
+      "section_key": "shc"
+    },
+    {
+      "key": "cards",
+      "prompt": "How many Soil Health Cards have been generated?",
+      "answer": "Over 25.89 crore (government statement, July 2026).",
+      "section_key": "shc"
+    },
+    {
+      "key": "oc",
+      "prompt": "What are the organic carbon ratings for soil fertility?",
+      "answer": "Low below 0.5%, medium 0.5–0.75%, high above 0.75%.",
+      "section_key": "ratings"
+    },
+    {
+      "key": "npk",
+      "prompt": "What are the low, medium and high limits for available nitrogen?",
+      "answer": "Low below 280 kg/ha, medium 280–560 kg/ha, high above 560 kg/ha (alkaline permanganate method).",
+      "section_key": "ratings"
+    },
+    {
+      "key": "day",
+      "prompt": "When is World Soil Day observed?",
+      "answer": "5 December each year (UN/FAO).",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What soil health means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Soil health** is the capacity of a soil to function as a living system that sustains crops: its physical condition, its chemical fertility and its biological activity together. Indian soils are widely low in organic carbon and nitrogen, and fertiliser use is skewed towards urea against the commonly cited ideal N:P:K ratio of **4:2:1**. Soil testing is the tool for correcting this. **World Soil Day** is 5 December; 2015 was the International Year of Soils. Fertiliser materials are in the note on manures, fertilizers and biofertilizers; deficiency symptoms are in the note on plant nutrients."
+        }
+      ]
+    },
+    {
+      "key": "shc",
+      "title": "The Soil Health Card scheme",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**19 February 2015**, Suratgarh (Rajasthan); Department of Agriculture and Farmers Welfare; tagline 'Swasth Dharaa, Khet Haraa'."
+            },
+            {
+              "label": "What the farmer gets",
+              "text": "A printed card for the holding with the status of **12 parameters** and crop-wise fertiliser, micronutrient and amendment recommendations."
+            },
+            {
+              "label": "Parameters",
+              "text": "Macronutrients **N, P, K**; secondary nutrient **S**; micronutrients **Zn, Fe, Cu, Mn, B**; and **pH, EC, organic carbon**."
+            },
+            {
+              "label": "Sampling",
+              "text": "Grid of **2.5 ha irrigated / 10 ha rainfed**, by GPS; originally a two-year cycle (Cycle I 2015–17, Cycle II 2017–19), then model-village pilots from 2019-20."
+            },
+            {
+              "label": "Recent change",
+              "text": "From **2022-23** the scheme is merged into **Rashtriya Krishi Vikas Yojana (RKVY)** as the 'Soil Health and Fertility' component. The portal was rebuilt with a mobile app that geo-tags samples and generates cards online, and guidelines of 2023 allow **village-level soil testing labs** run by rural youth, self-help groups, FPOs, PACS and schools."
+            },
+            {
+              "label": "Labs",
+              "text": "Static, mobile, mini and village-level soil testing laboratories."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "shc-cards",
+              "claim": "Soil Health Cards generated since 2015",
+              "value": "Over 25.89 crore",
+              "as_of": "2026-07-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "shc-labs",
+              "claim": "Soil testing laboratories",
+              "value": "8,272: 1,068 static, 163 mobile, 6,376 mini and 665 village-level",
+              "as_of": "2025-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "shc-funds",
+              "claim": "Funds released to states and UTs under the scheme",
+              "value": "₹1,706.18 crore",
+              "as_of": "2025-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "testing",
+      "title": "Sampling and test methods",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sampling",
+              "text": "Scrape the surface, make a **V-shaped cut to 15 cm** (plough layer) at 8–10 spots in a zig-zag, mix, and reduce by quartering to about **500 g**. Avoid bunds, shade, manure heaps and recently fertilised patches. Sample deeper layers for orchards."
+            },
+            {
+              "label": "When",
+              "text": "After harvest or before sowing."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Parameter",
+            "Standard method"
+          ],
+          "rows": [
+            [
+              "Organic carbon",
+              "Walkley and Black wet oxidation"
+            ],
+            [
+              "Available nitrogen",
+              "Alkaline potassium permanganate (Subbiah and Asija)"
+            ],
+            [
+              "Available phosphorus",
+              "Olsen (neutral to alkaline soils); Bray (acid soils)"
+            ],
+            [
+              "Available potassium",
+              "Neutral normal ammonium acetate; flame photometer"
+            ],
+            [
+              "Zn, Fe, Cu, Mn",
+              "DTPA extraction (Lindsay and Norvell); atomic absorption spectrophotometer"
+            ],
+            [
+              "Boron",
+              "Hot-water extraction"
+            ],
+            [
+              "pH and EC",
+              "pH meter and conductivity meter in a 1:2.5 soil–water suspension"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ratings",
+      "title": "Fertility ratings and using the result",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Parameter",
+            "Low",
+            "Medium",
+            "High"
+          ],
+          "rows": [
+            [
+              "Organic carbon (%)",
+              "Below 0.5",
+              "0.5–0.75",
+              "Above 0.75"
+            ],
+            [
+              "Available N (kg/ha)",
+              "Below 280",
+              "280–560",
+              "Above 560"
+            ],
+            [
+              "Available P (kg/ha)",
+              "Below 10",
+              "10–25",
+              "Above 25"
+            ],
+            [
+              "Available K (kg/ha)",
+              "Below 110",
+              "110–280",
+              "Above 280"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The critical limit for DTPA-extractable **zinc is 0.6 ppm**; zinc is the most widespread micronutrient deficiency in Indian soils. The usual rule is to apply the general recommended dose on medium soils, about **25% more on low** soils and **25% less on high** soils. The more exact **soil test crop response (STCR)** approach sets the dose for a targeted yield."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The recommended dose for wheat is 120 kg N/ha. A soil test shows available nitrogen of 210 kg/ha. How much urea is needed per hectare?",
+          "steps": [
+            "210 kg/ha is below 280, so the soil is rated low in nitrogen.",
+            "Raise the recommended dose by 25%: 120 × 1.25 = 150 kg N/ha.",
+            "Urea contains 46% N, so urea needed = 150 / 0.46 = 326 kg/ha."
+          ],
+          "answer": "About 326 kg of urea per hectare, in split doses."
+        }
+      ]
+    },
+    {
+      "key": "management",
+      "title": "Managing soil health",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Integrated nutrient management",
+              "text": "Combine fertilisers with farmyard manure, compost, green manure, crop residues and biofertilisers to maintain organic carbon."
+            },
+            {
+              "label": "Balanced use",
+              "text": "Nutrient-based doses from the card; neem-coated urea; micronutrient and sulphur correction; lime or gypsum where pH demands."
+            },
+            {
+              "label": "PM-PRANAM (2023)",
+              "text": "Incentive to states that reduce chemical fertiliser consumption: **50% of the fertiliser subsidy saved** is passed to the state as a grant."
+            },
+            {
+              "label": "Institutions",
+              "text": "ICAR-Indian Institute of Soil Science, Bhopal, coordinates soil test crop response and micronutrient research."
+            },
+            {
+              "label": "NABARD and banks",
+              "text": "A soil testing laboratory is an eligible venture under the **Agri-Clinics and Agri-Business Centres** scheme (2002), whose credit-linked subsidy is routed through NABARD: **36%** of project cost, **44%** for women, SC/ST and north-east and hill-state candidates."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Soil fertility",
+            "definition": "Capacity of a soil to supply nutrients in adequate amounts and proportion; a chemical property measured by soil test."
+          },
+          "b": {
+            "term": "Soil health",
+            "definition": "Capacity of soil to function as a living system: physical, chemical and biological condition together."
+          },
+          "difference": "Fertility is one part; health includes structure, water holding and soil life.",
+          "test": "If the question mentions organic carbon, microbes or structure along with nutrients, it is about soil health.",
+          "common_error": "Assuming a fertile soil is always productive; salinity, compaction or waterlogging can still limit yield."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of parameters on a Soil Health Card: 12 (distractors: 10, 14, 16)."
+            },
+            {
+              "angle": "Launch place and date: Suratgarh, Rajasthan, 19 February 2015 (distractors: Karnal, Bhopal)."
+            },
+            {
+              "angle": "Sampling grid: 2.5 ha irrigated, 10 ha rainfed (distractors reverse the two)."
+            },
+            {
+              "angle": "Method for organic carbon: Walkley and Black (distractors: Olsen, Kjeldahl)."
+            },
+            {
+              "angle": "Soil rated low in organic carbon: below 0.5% (distractors: 0.75%, 1%)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,359 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-ecosystems-and-their-types",
+  "title": "Ecosystems: components, biomes, productivity and succession",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "acd9d6ba-7f75-4e78-84a1-f7f451ad9ede",
+    "microtopic_name": "Ecosystems and their types"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology, Unit X (Ecology), Chapter on Ecosystem",
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 15 (Life on the Earth)",
+    "Millennium Ecosystem Assessment, 2005 (ecosystem services)"
+  ],
+  "one_line": "An ecosystem is a community interacting with its physical environment; net primary productivity is gross productivity minus respiration, and succession moves a bare area towards a climax community.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "tansley",
+      "prompt": "Who coined the term ecosystem?",
+      "answer": "A.G. Tansley, in 1935. Ernst Haeckel coined 'ecology' in 1869.",
+      "section_key": "basics"
+    },
+    {
+      "key": "npp",
+      "prompt": "How is net primary productivity defined?",
+      "answer": "Gross primary productivity minus the respiration losses of producers: NPP = GPP - R.",
+      "section_key": "productivity"
+    },
+    {
+      "key": "ecotone",
+      "prompt": "What is an ecotone?",
+      "answer": "A zone of transition between two ecosystems, such as a mangrove or estuary; it often shows the edge effect of higher species density.",
+      "section_key": "basics"
+    },
+    {
+      "key": "pioneer",
+      "prompt": "Which organisms are pioneers on bare rock and in water?",
+      "answer": "Lichens on bare rock; phytoplankton in water.",
+      "section_key": "succession"
+    },
+    {
+      "key": "estuary",
+      "prompt": "Why are estuaries highly productive?",
+      "answer": "Rivers and tides both bring nutrients, and the mixing traps them; shallow water lets light reach producers.",
+      "section_key": "aquatic"
+    },
+    {
+      "key": "climax",
+      "prompt": "What is a climax community?",
+      "answer": "The stable community in near equilibrium with the environment at the end of succession.",
+      "section_key": "succession"
+    },
+    {
+      "key": "zones",
+      "prompt": "Name the zones of a lake from shore to deep water.",
+      "answer": "Littoral (shallow, rooted plants), limnetic (open, lit water), profundal (deep, dark), with the benthic zone at the bottom.",
+      "section_key": "aquatic"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Structure and levels",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An ecosystem is the functional unit of nature in which living organisms interact among themselves and with the physical environment. Its four functions are **productivity, decomposition, energy flow and nutrient cycling**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Members",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**Abiotic**",
+              "Light, temperature, water, soil, inorganic nutrients",
+              "Set the conditions for life"
+            ],
+            [
+              "**Producers**",
+              "Green plants, phytoplankton, algae",
+              "Fix solar energy"
+            ],
+            [
+              "**Consumers**",
+              "Herbivores, carnivores, omnivores",
+              "Transfer energy up trophic levels"
+            ],
+            [
+              "**Decomposers**",
+              "Bacteria and fungi",
+              "Return nutrients to the soil"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Levels of organisation",
+              "definition": "Organism, population, community, ecosystem, biome, biosphere."
+            },
+            {
+              "term": "Ecotone",
+              "definition": "Transition zone between two communities; conditions are intermediate."
+            },
+            {
+              "term": "Edge effect",
+              "definition": "Greater number and density of some species in the ecotone than in either adjoining community."
+            },
+            {
+              "term": "Stratification",
+              "definition": "Vertical layering of species: trees, shrubs, herbs and grasses in a forest."
+            },
+            {
+              "term": "Ecosystem services",
+              "definition": "Provisioning (food, timber), regulating (climate, floods, pollination), supporting (soil formation, nutrient cycling) and cultural services."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "biomes",
+      "title": "Terrestrial biomes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Biome",
+            "Climate",
+            "Life"
+          ],
+          "rows": [
+            [
+              "**Tundra**",
+              "Very cold; permafrost; under 25 cm precipitation",
+              "Mosses, lichens, sedges; no trees; reindeer, Arctic fox"
+            ],
+            [
+              "**Taiga (boreal forest)**",
+              "Long cold winters",
+              "Conifers: spruce, fir, pine; acidic podzol soil"
+            ],
+            [
+              "**Temperate deciduous forest**",
+              "Moderate; rain all year",
+              "Oak, beech, maple; fertile brown soil"
+            ],
+            [
+              "**Temperate grassland**",
+              "Semi-arid interiors",
+              "Prairies, steppes, pampas; deep fertile soil"
+            ],
+            [
+              "**Tropical rainforest**",
+              "Hot, wet all year",
+              "Greatest diversity; poor, leached soil; nutrients are locked in the biomass"
+            ],
+            [
+              "**Savanna**",
+              "Tropical, with a long dry season",
+              "Grasses with scattered trees; large herbivores"
+            ],
+            [
+              "**Desert**",
+              "Under 25 cm rain",
+              "Succulents, thorny shrubs; nocturnal animals"
+            ],
+            [
+              "**Chaparral (Mediterranean)**",
+              "Dry summer, wet winter",
+              "Evergreen shrubs; fire-adapted"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "aquatic",
+      "title": "Aquatic ecosystems",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Freshwater",
+              "text": "**Lentic** (standing: lakes, ponds) and **lotic** (running: rivers)."
+            },
+            {
+              "label": "Lake zones",
+              "text": "Littoral, limnetic, profundal and benthic."
+            },
+            {
+              "label": "Oligotrophic and eutrophic",
+              "text": "Oligotrophic lakes are deep, clear and nutrient-poor; eutrophic lakes are shallow, green and nutrient-rich."
+            },
+            {
+              "label": "Marine",
+              "text": "The **photic** zone is lit to about 200 m; the **aphotic** zone lies below."
+            },
+            {
+              "label": "Estuary",
+              "text": "A semi-enclosed coastal body where river water meets the sea; brackish; among the most productive ecosystems and a nursery for fish."
+            },
+            {
+              "label": "Life forms",
+              "text": "Plankton drift; nekton swim; benthos live on the bottom; neuston live at the air-water surface; periphyton attach to stems and leaves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "productivity",
+      "title": "Productivity",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gross primary productivity",
+              "definition": "Rate at which producers make organic matter by photosynthesis."
+            },
+            {
+              "term": "Net primary productivity",
+              "definition": "GPP minus respiration; the biomass available to consumers."
+            },
+            {
+              "term": "Secondary productivity",
+              "definition": "Rate at which consumers form new organic matter."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Per unit area the most productive ecosystems are **tropical rainforests, swamps and marshes, estuaries and coral reefs**; the least productive are deserts and the open ocean. Because of their size the oceans still contribute a large share of global production: NCERT gives about 170 billion tons of dry weight a year for the biosphere, of which the oceans contribute about 55 billion although they cover some 70% of the surface."
+        }
+      ]
+    },
+    {
+      "key": "succession",
+      "title": "Ecological succession",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Starts on",
+            "Speed",
+            "Sequence"
+          ],
+          "rows": [
+            [
+              "**Primary**",
+              "Lifeless area: bare rock, cooled lava, new pond",
+              "Very slow",
+              "Rock: lichens, mosses, herbs, shrubs, forest"
+            ],
+            [
+              "**Secondary**",
+              "Area where life was destroyed but soil remains: burnt forest, abandoned farm",
+              "Faster",
+              "Grasses, shrubs, trees"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sere",
+              "text": "The whole sequence of communities; each stage is a seral community."
+            },
+            {
+              "label": "Hydrarch and xerarch",
+              "text": "Succession in water and on dry rock; both end in a medium-moisture (**mesic**) climax."
+            },
+            {
+              "label": "Trend",
+              "text": "Species diversity, total biomass and soil humus all rise towards the climax."
+            },
+            {
+              "label": "Water sequence",
+              "text": "Phytoplankton, rooted submerged plants, rooted floating plants, free-floating plants, reed swamp, marsh meadow, scrub, forest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Net primary productivity is always greater than gross primary productivity. (2) Lichens are pioneer species in primary succession on rocks. (3) Secondary succession is faster than primary succession. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: NPP is GPP minus respiration, so it is always smaller. Wrong.",
+            "Statement 2: lichens secrete acids that break rock and begin soil formation. Correct.",
+            "Statement 3: soil and seeds are already present. Correct.",
+            "Count: two. The open ocean is also not highly productive per unit area; that reversal is the other common trap."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ecotone",
+            "definition": "Transition zone between two ecosystems, with species of both."
+          },
+          "b": {
+            "term": "Ecological niche",
+            "definition": "The functional role and resource use of one species within its community."
+          },
+          "difference": "A place between communities versus the role of a species.",
+          "test": "Mangrove, estuary or forest edge means ecotone.",
+          "common_error": "Calling the edge effect a reduction in diversity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Ordering ecosystems by productivity per unit area: desert, open ocean, grassland, estuary, rainforest. The trap ranks the open ocean high."
+            },
+            {
+              "angle": "Statement set on succession: pioneers, direction of change, primary against secondary."
+            },
+            {
+              "angle": "Pair-matching: biome with feature (taiga-conifers, tundra-permafrost, savanna-scattered trees, chaparral-dry summer)."
+            },
+            {
+              "angle": "Assertion-reason: tropical rainforest soils are poor because rapid decomposition and uptake keep nutrients in living biomass."
+            },
+            {
+              "angle": "Statement set on lake zones and oligotrophic against eutrophic lakes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

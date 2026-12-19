@@ -1,0 +1,234 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-primary-anchor-investors-lock-in",
+  "title": "Anchor investors and lock-in in a public issue",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Primary Issuance",
+    "topic_id": "8cbbe54f-002c-4037-96c3-f935d11f41a8",
+    "microtopic_id": "d5730793-96f4-40bb-92b5-ff3a27a73d89",
+    "microtopic_name": "Anchor investors and lock-in"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018: Regulations 6, 14-17, 32 and Schedule XIII",
+    "SEBI (ICDR) (Amendment) Regulations notified in 2022 (anchor lock-in) and 2025 (anchor allocation)"
+  ],
+  "one_line": "An anchor investor is a QIB bidding at least ₹10 crore a day before a book-built issue opens; anchors may take up to 60% of the QIB portion, locked in for 30 and 90 days.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who can be an anchor investor in a main-board IPO?",
+      "answer": "A qualified institutional buyer applying for at least ₹10 crore in a book-built issue.",
+      "section_key": "anchor"
+    },
+    {
+      "key": "share",
+      "prompt": "What share of the QIB portion can go to anchors?",
+      "answer": "Up to 60%, allotted on a discretionary basis.",
+      "section_key": "anchor"
+    },
+    {
+      "key": "when",
+      "prompt": "When do anchor investors bid?",
+      "answer": "One working day before the issue opens to the public.",
+      "section_key": "anchor"
+    },
+    {
+      "key": "lock",
+      "prompt": "What is the lock-in on anchor shares?",
+      "answer": "30 days from allotment on 50% of the shares and 90 days on the other 50%.",
+      "section_key": "lockin"
+    },
+    {
+      "key": "mf",
+      "prompt": "What part of the anchor portion is reserved for domestic mutual funds?",
+      "answer": "One-third; a further slice is reserved for life insurers and pension funds, taking the reservation to 40%.",
+      "section_key": "anchor"
+    },
+    {
+      "key": "promoter",
+      "prompt": "How long is the minimum promoters' contribution locked in?",
+      "answer": "18 months from allotment; three years if most of the fresh issue funds capital expenditure.",
+      "section_key": "lockin"
+    },
+    {
+      "key": "mpc",
+      "prompt": "What is the minimum promoters' contribution?",
+      "answer": "20% of the post-issue capital.",
+      "section_key": "lockin"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why anchors exist",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A book-built IPO discovers its price from bids. If large institutions commit **before** the book opens, other investors get a signal about quality and price. SEBI introduced **anchor investors** in 2009 for this purpose. Because anchors get discretionary allotment, the rules restrict who they can be, fix how much they can take, and lock their shares so they cannot sell on listing day."
+        }
+      ]
+    },
+    {
+      "key": "anchor",
+      "title": "Anchor investor rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Eligibility",
+              "text": "Only a **qualified institutional buyer (QIB)**. Minimum application **₹10 crore** in a main-board issue (₹1 crore in an SME issue)."
+            },
+            {
+              "label": "Size of portion",
+              "text": "Up to **60% of the QIB portion** may be allocated to anchors, at the issuer's discretion in consultation with the lead managers."
+            },
+            {
+              "label": "Reservation",
+              "text": "**One-third** of the anchor portion is reserved for domestic mutual funds. A 2025 amendment added a reserved slice for life insurance companies and pension funds, raising the total reservation to **40%**."
+            },
+            {
+              "label": "Timing",
+              "text": "Anchors bid **one working day before** the issue opens and pay the full amount with the application."
+            },
+            {
+              "label": "Price",
+              "text": "If the final issue price is higher than the anchor allocation price, anchors pay the difference. If it is lower, they get no refund."
+            },
+            {
+              "label": "Who is barred",
+              "text": "Promoters, the promoter group and persons related to them. Entities related to the lead managers are barred, except their mutual funds, insurers, AIFs and FPIs meeting the conditions."
+            },
+            {
+              "label": "Disclosure",
+              "text": "Names of anchors and shares allotted are published before the issue opens."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "anchor-reservation",
+              "claim": "Reserved share of the anchor portion",
+              "value": "40%: one-third for mutual funds, the rest for life insurers and pension funds",
+              "as_of": "2025-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lockin",
+      "title": "Lock-in periods under ICDR",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Holder",
+            "Shares covered",
+            "Lock-in from date of allotment"
+          ],
+          "rows": [
+            [
+              "Anchor investors",
+              "50% of shares allotted",
+              "30 days"
+            ],
+            [
+              "Anchor investors",
+              "Remaining 50%",
+              "90 days"
+            ],
+            [
+              "Promoters",
+              "Minimum promoters' contribution: 20% of post-issue capital",
+              "18 months (3 years if the majority of the fresh issue is for capital expenditure)"
+            ],
+            [
+              "Promoters",
+              "Holding above the 20% contribution",
+              "6 months (1 year in the capital-expenditure case)"
+            ],
+            [
+              "Other pre-issue shareholders",
+              "Entire pre-issue holding",
+              "6 months"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 90-day leg for anchors applies to issues opening on or after **1 April 2022**; before that the whole anchor allotment was locked for 30 days. The promoter periods were cut in 2021 from three years and one year. Shares held by venture capital funds, Category I and II AIFs and foreign venture capital investors must have been held for at least six months from acquisition; employee stock option shares held by employees are exempt."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the limits",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A main-board IPO of ₹3,000 crore is made under Regulation 6(1), so the QIB portion is 50%. How much can anchors get, how much of that is reserved for mutual funds, and when can anchors sell?",
+          "steps": [
+            "QIB portion = 50% × ₹3,000 crore = ₹1,500 crore.",
+            "Anchor portion = up to 60% × ₹1,500 crore = ₹900 crore.",
+            "Reserved for domestic mutual funds = one-third × ₹900 crore = ₹300 crore.",
+            "Of the balance QIB portion (₹600 crore), 5% is reserved for mutual funds in the regular book.",
+            "Anchors may sell half their shares 30 days after allotment and the rest after 90 days."
+          ],
+          "answer": "Anchors: up to ₹900 crore, of which ₹300 crore for mutual funds; lock-in 30 days on half and 90 days on half."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Anchor investor",
+            "definition": "A QIB allotted shares on a discretionary basis a day before the issue opens; shares are locked in."
+          },
+          "b": {
+            "term": "Other QIBs",
+            "definition": "Institutions bidding in the public book; allotment is proportionate and shares carry no lock-in."
+          },
+          "difference": "Anchors get discretionary allotment with a 30/90-day lock-in; other QIBs get proportionate allotment, freely tradable.",
+          "test": "A bid made before the issue opens, or any lock-in on an institution, signals an anchor.",
+          "common_error": "Computing the anchor portion as 60% of the whole issue rather than 60% of the QIB portion."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum anchor allocation: 60% of the QIB portion (distractors: 60% of the issue, 30% of the QIB portion)."
+            },
+            {
+              "angle": "Minimum anchor application in a main-board issue: ₹10 crore."
+            },
+            {
+              "angle": "Anchor lock-in: 30 days on 50% and 90 days on 50% (distractor: 30 days on all)."
+            },
+            {
+              "angle": "Lock-in on minimum promoters' contribution: 18 months."
+            },
+            {
+              "angle": "Day on which anchors bid: one working day before the issue opens."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

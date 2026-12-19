@@ -1,0 +1,282 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-ppp-invits-reits",
+  "title": "InvITs and REITs: structure, limits and distribution rules",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Alternate Finance & PPP",
+    "topic_id": "163b5155-15f7-4154-a510-73e5e11a0f9a",
+    "microtopic_id": "53bf1e3b-881b-44cd-9dc7-f385d16ae13c",
+    "microtopic_name": "InvITs and REITs"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Infrastructure Investment Trusts) Regulations, 2014",
+    "SEBI (Real Estate Investment Trusts) Regulations, 2014",
+    "RBI circular on banks' investment in units of REITs and InvITs, 18 April 2017"
+  ],
+  "one_line": "InvITs and REITs are SEBI-regulated trusts that pool money into operating infrastructure or rent-yielding property, keep at least 80% in completed assets and distribute at least 90% of cash flows.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "year",
+      "prompt": "When did SEBI notify the InvIT and REIT Regulations?",
+      "answer": "26 September 2014.",
+      "section_key": "structure"
+    },
+    {
+      "key": "eighty",
+      "prompt": "What minimum share of a REIT's assets must be in completed, rent-generating property?",
+      "answer": "80% of the value of its assets.",
+      "section_key": "limits"
+    },
+    {
+      "key": "ninety",
+      "prompt": "What share of net distributable cash flows must an InvIT or REIT distribute?",
+      "answer": "At least 90%, at least once every six months for publicly offered trusts.",
+      "section_key": "limits"
+    },
+    {
+      "key": "borrow",
+      "prompt": "What is the borrowing ceiling for a REIT?",
+      "answer": "Consolidated net borrowings up to 49% of the value of its assets.",
+      "section_key": "limits"
+    },
+    {
+      "key": "invit-70",
+      "prompt": "How high can an InvIT's leverage go?",
+      "answer": "Up to 70% of asset value, subject to a AAA rating and a record of six continuous distributions.",
+      "section_key": "limits"
+    },
+    {
+      "key": "bank-limit",
+      "prompt": "How much of a REIT's or InvIT's unit capital may a bank hold?",
+      "answer": "Not more than 10%, within the bank's overall 20% of net worth ceiling for equity-type investments.",
+      "section_key": "banks"
+    },
+    {
+      "key": "first",
+      "prompt": "Which were India's first listed InvIT and REIT?",
+      "answer": "IRB InvIT Fund (2017) and Embassy Office Parks REIT (2019).",
+      "section_key": "structure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "structure",
+      "title": "What they are",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **Infrastructure Investment Trust (InvIT)** holds revenue-generating infrastructure such as roads, transmission lines and pipelines. A **Real Estate Investment Trust (REIT)** holds income-generating commercial property. Both are trusts under the Indian Trusts Act, 1882, registered with SEBI under separate regulations notified on **26 September 2014**. They let developers release capital locked in finished assets and give investors a listed, yield-bearing unit."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Party",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Sponsor",
+              "Sets up the trust and transfers assets or SPV shares to it; must hold a minimum stake of units after listing"
+            ],
+            [
+              "Trustee",
+              "A SEBI-registered debenture trustee, independent of the sponsor; holds assets for unitholders"
+            ],
+            [
+              "Investment manager (InvIT) / Manager (REIT)",
+              "Takes investment decisions and runs the trust"
+            ],
+            [
+              "Project manager (InvIT)",
+              "Operates and maintains the infrastructure assets"
+            ],
+            [
+              "SPV / Holdco",
+              "Company that owns the asset; the trust holds its equity and debt"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The first InvIT to list was **IRB InvIT Fund** (May 2017); the first REIT was **Embassy Office Parks REIT** (April 2019)."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Key regulatory limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "REIT",
+            "InvIT (publicly offered)"
+          ],
+          "rows": [
+            [
+              "Completed, income-generating assets",
+              "At least 80% of asset value",
+              "At least 80% of asset value"
+            ],
+            [
+              "Under-construction and other permitted assets",
+              "Up to 20%",
+              "Up to 20%"
+            ],
+            [
+              "Distribution",
+              "At least 90% of net distributable cash flows, half-yearly",
+              "At least 90%, half-yearly"
+            ],
+            [
+              "Borrowing",
+              "Up to 49% of asset value",
+              "Up to 49%; up to 70% with AAA rating and six continuous distributions"
+            ],
+            [
+              "Borrowing above 25%",
+              "Needs credit rating and unitholder approval",
+              "Needs credit rating and unitholder approval"
+            ],
+            [
+              "Minimum asset value / offer size",
+              "₹500 crore / ₹250 crore",
+              "₹500 crore / ₹250 crore"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trading lot",
+              "text": "Since July 2021 the trading lot is **one unit** and the minimum application is ₹10,000-15,000, which opened both products to retail investors."
+            },
+            {
+              "label": "Small and Medium REITs",
+              "text": "Introduced in March 2024 for property pools of **₹50 crore to under ₹500 crore**, bringing fractional-ownership platforms under regulation."
+            },
+            {
+              "label": "Private InvITs",
+              "text": "Privately placed InvITs take money only from institutional and body-corporate investors, with a minimum investment of ₹1 crore."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "reit-equity",
+              "claim": "Treatment of REIT units for mutual fund investment limits",
+              "value": "Classified as equity from 1 January 2026; InvIT units remain hybrid",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            },
+            {
+              "key": "sm-reit-size",
+              "claim": "Asset size band for a Small and Medium REIT scheme",
+              "value": "₹50 crore to less than ₹500 crore",
+              "as_of": "2024-03-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "banks",
+      "title": "Why banks and RBI care",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Refinancing",
+              "text": "A bank's long project loan can be repaid when the finished asset moves into an InvIT that raises bonds or units. This frees bank capital for new projects."
+            },
+            {
+              "label": "Investment limit",
+              "text": "RBI (April 2017) lets banks invest in REIT/InvIT units within the overall ceiling of **20% of net worth** for shares, convertible instruments and similar exposures, and a bank may not hold more than **10% of the unit capital** of any one trust."
+            },
+            {
+              "label": "Lending",
+              "text": "Banks may lend to InvITs under a board-approved policy, watching the trust's leverage and the cash flows of the underlying SPVs."
+            },
+            {
+              "label": "Asset monetisation",
+              "text": "Public-sector InvITs, for example those sponsored by NHAI and POWERGRID, are a main channel of the National Monetisation Pipeline."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the limits",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A listed REIT has assets valued at ₹10,000 crore and net distributable cash flow of ₹600 crore this year. What are its minimum completed-asset holding, maximum borrowing and minimum distribution?",
+          "steps": [
+            "Completed, rent-generating assets: at least 80% × ₹10,000 crore = ₹8,000 crore.",
+            "Under-construction and other assets: at most ₹2,000 crore.",
+            "Borrowing ceiling: 49% × ₹10,000 crore = ₹4,900 crore; anything above 25% (₹2,500 crore) needs a rating and unitholder approval.",
+            "Minimum distribution: 90% × ₹600 crore = ₹540 crore."
+          ],
+          "answer": "₹8,000 crore completed assets, ₹4,900 crore maximum debt, ₹540 crore minimum payout."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "InvIT",
+            "definition": "Trust holding operating infrastructure such as roads and power lines; revenue is tolls, tariffs or annuities."
+          },
+          "b": {
+            "term": "REIT",
+            "definition": "Trust holding completed commercial real estate; revenue is rent from tenants."
+          },
+          "difference": "Underlying asset and revenue differ; InvITs may also be privately placed and borrow up to 70%.",
+          "test": "Rent and office parks point to a REIT; tolls or transmission tariffs point to an InvIT.",
+          "common_error": "Saying both must be publicly listed. Private unlisted and privately placed listed InvITs exist."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum distribution of net distributable cash flows: 90% (distractors: 75%, 80%, 100%)."
+            },
+            {
+              "angle": "Minimum investment in completed, revenue-generating assets: 80%."
+            },
+            {
+              "angle": "Regulator of InvITs and REITs: SEBI (distractors: RBI, NHAI, RERA)."
+            },
+            {
+              "angle": "Maximum leverage of a REIT: 49% of asset value; of an InvIT with AAA rating: 70%."
+            },
+            {
+              "angle": "Bank's ceiling in one trust's unit capital: 10%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

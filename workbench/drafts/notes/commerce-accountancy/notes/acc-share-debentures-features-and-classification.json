@@ -1,0 +1,359 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-share-debentures-features-and-classification",
+  "title": "Debentures: features and classification",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Share Capital Transactions",
+    "topic_id": "e49adb13-c7ba-46d0-bb1a-2d0d1bc8cd65",
+    "microtopic_id": "550e4f33-4f30-4218-88ff-d3b92df7b26b",
+    "microtopic_name": "Debentures — features and classification"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Sections 2(30) and 71",
+    "Companies (Share Capital and Debentures) Rules, 2014, Rule 18",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "A debenture is an instrument acknowledging a company's debt, carrying fixed interest and no voting rights; debentures are classified by security, redemption, convertibility, registration and coupon, and regulated by Section 71.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "How does Section 2(30) define a debenture?",
+      "answer": "It includes debenture stock, bonds or any other instrument of a company evidencing a debt, whether or not constituting a charge on its assets.",
+      "section_key": "features"
+    },
+    {
+      "key": "vote",
+      "prompt": "Do debentures carry voting rights?",
+      "answer": "No (Section 71(2)).",
+      "section_key": "features"
+    },
+    {
+      "key": "classes",
+      "prompt": "Name five bases of classification.",
+      "answer": "Security, redemption (tenure), convertibility, registration (transferability) and coupon rate.",
+      "section_key": "classification"
+    },
+    {
+      "key": "trustee",
+      "prompt": "When must a debenture trustee be appointed?",
+      "answer": "When debentures are offered to the public or to more than 500 persons.",
+      "section_key": "law"
+    },
+    {
+      "key": "drr",
+      "prompt": "What is the debenture redemption reserve?",
+      "answer": "A reserve created out of profits available for dividend, used only for redeeming debentures.",
+      "section_key": "law"
+    },
+    {
+      "key": "tenure",
+      "prompt": "What is the maximum tenure of secured debentures?",
+      "answer": "Ten years; up to thirty years for infrastructure and certain other companies.",
+      "section_key": "law"
+    },
+    {
+      "key": "interest",
+      "prompt": "Is debenture interest a charge or an appropriation?",
+      "answer": "A charge against profit, payable whether or not there is profit.",
+      "section_key": "features"
+    }
+  ],
+  "sections": [
+    {
+      "key": "features",
+      "title": "Features",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 2(30)**: 'debenture' includes **debenture stock, bonds or any other instrument of a company evidencing a debt**, whether constituting a charge on the assets of the company or not. A debenture is a **loan** to the company, usually issued under its common seal or signature as a certificate."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Debenture holders are **creditors**, not owners."
+            },
+            {
+              "text": "A **fixed rate of interest** is payable at fixed intervals; it is a **charge against profit**."
+            },
+            {
+              "text": "**No voting rights** (Section 71(2))."
+            },
+            {
+              "text": "Usually **redeemable** at a fixed date or by instalments."
+            },
+            {
+              "text": "May be **secured** by a charge on assets."
+            },
+            {
+              "text": "Rank **before shareholders** on winding up."
+            },
+            {
+              "text": "Interest is **tax-deductible** for the company; tax is deducted at source on payment."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Shares",
+            "Debentures"
+          ],
+          "rows": [
+            [
+              "Status of holder",
+              "Owner",
+              "Creditor"
+            ],
+            [
+              "Return",
+              "Dividend, out of profits",
+              "Interest, a charge on profits"
+            ],
+            [
+              "Voting",
+              "Yes (equity)",
+              "No"
+            ],
+            [
+              "Repayment",
+              "Not during the life of the company, except buy-back or redemption of preference shares",
+              "Redeemed on the terms of issue"
+            ],
+            [
+              "Security",
+              "None",
+              "Generally secured"
+            ],
+            [
+              "Issue at discount",
+              "Prohibited",
+              "Allowed"
+            ],
+            [
+              "Priority on winding up",
+              "Last",
+              "Before shareholders"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classification",
+      "title": "Classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Security",
+              "Secured (mortgage); unsecured (naked)",
+              "With or without a fixed or floating charge on assets"
+            ],
+            [
+              "Redemption",
+              "Redeemable; irredeemable (perpetual)",
+              "Repayable at a fixed time, or only on winding up or at the company's option"
+            ],
+            [
+              "Convertibility",
+              "Fully convertible (FCD); partly convertible (PCD); non-convertible (NCD); optionally convertible (OCD)",
+              "Whether, and how far, convertible into equity shares"
+            ],
+            [
+              "Registration",
+              "Registered; bearer",
+              "Transferable by transfer deed and recorded in the register, or by delivery"
+            ],
+            [
+              "Coupon",
+              "Specific coupon rate; zero coupon",
+              "Stated interest, or issued at a deep discount with no periodic interest"
+            ],
+            [
+              "Priority",
+              "First; second",
+              "Order of repayment"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Convertible debentures",
+              "text": "Issue with an option to convert, wholly or partly, into shares needs a **special resolution** (Section 71(1))."
+            },
+            {
+              "label": "Zero coupon bonds",
+              "text": "The difference between issue price and redemption value is the return."
+            },
+            {
+              "label": "Collateral security",
+              "text": "Debentures issued to a lender as additional security for a loan; no interest runs on them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "entries",
+      "title": "Issue and redemption terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Entry on issue (face value ₹100)"
+          ],
+          "rows": [
+            [
+              "At par, redeemable at par",
+              "Bank Dr. 100; To Debentures 100"
+            ],
+            [
+              "At discount of 5%, redeemable at par",
+              "Bank Dr. 95; Discount on Issue Dr. 5; To Debentures 100"
+            ],
+            [
+              "At premium of 5%, redeemable at par",
+              "Bank Dr. 105; To Debentures 100; To Securities Premium 5"
+            ],
+            [
+              "At par, redeemable at premium of 10%",
+              "Bank Dr. 100; Loss on Issue Dr. 10; To Debentures 100; To Premium on Redemption 10"
+            ],
+            [
+              "At discount of 5%, redeemable at premium of 10%",
+              "Bank Dr. 95; Loss on Issue Dr. 15; To Debentures 100; To Premium on Redemption 10"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company issues 5,000, 9% debentures of ₹100 at ₹96, redeemable after 5 years at ₹105. Compute the loss on issue, the annual interest and the annual write-off on a straight-line basis.",
+          "steps": [
+            "Discount = 5,000 × 4 = ₹20,000; premium on redemption = 5,000 × 5 = ₹25,000.",
+            "Loss on issue = ₹45,000.",
+            "Interest = 9% × 5,00,000 = ₹45,000 a year.",
+            "Write-off = 45,000 ÷ 5 = ₹9,000 a year."
+          ],
+          "answer": "Loss on issue ₹45,000, written off at ₹9,000 a year; interest ₹45,000 a year on the face value."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Premium on redemption** is a liability, provided at the time of issue. **Discount or loss on issue** is a capital loss, written off against securities premium or over the life of the debentures."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Section 71 and Rule 18",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Voting",
+              "No debentures with voting rights"
+            ],
+            [
+              "Secured debentures",
+              "Redemption within **10 years**; up to **30 years** for infrastructure companies and certain others"
+            ],
+            [
+              "Debenture trust deed and trustee",
+              "Trustee must be appointed before a prospectus or offer to the public or to **more than 500 persons**"
+            ],
+            [
+              "Debenture redemption reserve (DRR)",
+              "Created out of profits available for dividend; used only for redemption"
+            ],
+            [
+              "DRR: who is exempt",
+              "Listed companies, All India Financial Institutions, banks, and NBFCs and housing finance companies for privately placed debentures (after the 2019 amendment)"
+            ],
+            [
+              "DRR: unlisted companies (other than NBFCs and HFCs)",
+              "**10%** of the value of outstanding debentures"
+            ],
+            [
+              "Investment or deposit",
+              "By 30 April each year, at least **15%** of the debentures maturing in the year ending the next 31 March is invested or deposited in specified securities, where the rule applies"
+            ],
+            [
+              "Default",
+              "Holders or the trustee may apply to the Tribunal, which can order redemption"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Debenture",
+            "definition": "A debt instrument: fixed interest, creditor status, no vote."
+          },
+          "b": {
+            "term": "Preference share",
+            "definition": "Share capital: fixed dividend out of profits, owner status, limited vote."
+          },
+          "difference": "Loan versus ownership.",
+          "test": "Interest is paid even in a loss; preference dividend is not.",
+          "common_error": "Calling debenture interest an appropriation of profit."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a company issue irredeemable debentures?",
+              "a": "The Act recognises perpetual debentures, but secured debentures must be redeemable within the prescribed period, so in practice company debentures are redeemable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Debenture holders are creditors of the company."
+            },
+            {
+              "angle": "Debentures carry no voting rights."
+            },
+            {
+              "angle": "Debenture interest is a charge against profit."
+            },
+            {
+              "angle": "A debenture trustee is needed when offering to more than 500 persons."
+            },
+            {
+              "angle": "Debentures can be issued at a discount."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

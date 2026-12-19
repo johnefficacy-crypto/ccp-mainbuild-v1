@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-share-journal-entries-for-share-issues",
+  "title": "Journal entries for share issues",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Share Capital Transactions",
+    "topic_id": "e49adb13-c7ba-46d0-bb1a-2d0d1bc8cd65",
+    "microtopic_id": "a087d0ef-97d5-42ab-a2ed-2270151859b8",
+    "microtopic_name": "Journal entries for share issues"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Accounting (Foundation)",
+    "Companies Act, 2013, Sections 23, 39 and 42",
+    "Companies (Share Capital and Debentures) Rules, 2014"
+  ],
+  "one_line": "Shares are issued through application, allotment and calls; each stage has a receipt entry and a transfer to share capital, with excess application money refunded or adjusted and unpaid amounts shown as calls in arrears.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "stages",
+      "prompt": "Name the stages at which share money is collected.",
+      "answer": "Application, allotment and calls (first call, final call).",
+      "section_key": "stages"
+    },
+    {
+      "key": "app-entry",
+      "prompt": "Give the entry on receipt of application money.",
+      "answer": "Bank A/c Dr.; To Share Application A/c.",
+      "section_key": "entries"
+    },
+    {
+      "key": "allot-entry",
+      "prompt": "Give the entry for allotment money due.",
+      "answer": "Share Allotment A/c Dr.; To Share Capital A/c (and Securities Premium A/c).",
+      "section_key": "entries"
+    },
+    {
+      "key": "min-sub",
+      "prompt": "What is minimum subscription?",
+      "answer": "The minimum amount stated in the prospectus that must be subscribed; SEBI sets it at 90% of the issue.",
+      "section_key": "rules"
+    },
+    {
+      "key": "app-money",
+      "prompt": "What is the minimum application money?",
+      "answer": "At least 5% of the nominal value of the security (Section 39); SEBI requires at least 25% of the issue price.",
+      "section_key": "rules"
+    },
+    {
+      "key": "prorata",
+      "prompt": "What is pro rata allotment?",
+      "answer": "Allotment in proportion to shares applied for when an issue is oversubscribed.",
+      "section_key": "oversub"
+    },
+    {
+      "key": "consideration",
+      "prompt": "How are shares issued to vendors for assets recorded?",
+      "answer": "Assets A/c Dr.; To Vendor; then Vendor Dr.; To Share Capital (and Securities Premium).",
+      "section_key": "other"
+    }
+  ],
+  "sections": [
+    {
+      "key": "stages",
+      "title": "Stages and terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Authorised (nominal) capital",
+              "The maximum share capital the memorandum allows the company to issue"
+            ],
+            [
+              "Issued capital",
+              "The part offered for subscription"
+            ],
+            [
+              "Subscribed capital",
+              "The part taken up by the public"
+            ],
+            [
+              "Called-up capital",
+              "The amount the company has asked shareholders to pay"
+            ],
+            [
+              "Paid-up capital",
+              "Called-up capital less calls in arrears"
+            ],
+            [
+              "Reserve capital",
+              "Uncalled capital to be called only on winding up"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A public issue runs: prospectus → **application** → **allotment** → **calls**. Shares may be issued **at par** or **at a premium**; issue at a discount is prohibited by Section 53, except sweat equity shares."
+        }
+      ]
+    },
+    {
+      "key": "entries",
+      "title": "Standard entries",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Debit",
+            "Credit"
+          ],
+          "rows": [
+            [
+              "Application money received",
+              "Bank",
+              "Share Application"
+            ],
+            [
+              "Application money transferred on allotment",
+              "Share Application",
+              "Share Capital"
+            ],
+            [
+              "Allotment money due",
+              "Share Allotment",
+              "Share Capital (and Securities Premium, if payable now)"
+            ],
+            [
+              "Allotment money received",
+              "Bank",
+              "Share Allotment"
+            ],
+            [
+              "Call money due",
+              "Share First Call",
+              "Share Capital"
+            ],
+            [
+              "Call money received",
+              "Bank; Calls in Arrears (if unpaid)",
+              "Share First Call"
+            ],
+            [
+              "Application money refunded",
+              "Share Application",
+              "Bank"
+            ],
+            [
+              "Excess application money adjusted",
+              "Share Application",
+              "Share Allotment"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company issues 10,000 equity shares of ₹10 at par: ₹3 on application, ₹4 on allotment and ₹3 on first and final call. All money is received except the call on 200 shares. Pass the entries.",
+          "steps": [
+            "Bank Dr. 30,000; To Share Application 30,000.",
+            "Share Application Dr. 30,000; To Share Capital 30,000.",
+            "Share Allotment Dr. 40,000; To Share Capital 40,000. Bank Dr. 40,000; To Share Allotment 40,000.",
+            "Share First and Final Call Dr. 30,000; To Share Capital 30,000.",
+            "Bank Dr. 29,400; Calls in Arrears Dr. 600; To Share First and Final Call 30,000."
+          ],
+          "answer": "Share capital ₹1,00,000 called up; calls in arrears ₹600; paid-up capital ₹99,400."
+        }
+      ]
+    },
+    {
+      "key": "oversub",
+      "title": "Over-subscription and pro rata allotment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When applications exceed the shares offered, the company may **reject** some applications and refund their money, allot **pro rata**, or do both. Under pro rata allotment the **excess application money** is applied towards allotment (and calls, if the articles permit); any further excess is refunded."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company offers 10,000 shares of ₹10: ₹3 on application, ₹4 on allotment, ₹3 on call. Applications are received for 15,000 shares. Applications for 3,000 shares are rejected; the remaining 12,000 are allotted 10,000 shares pro rata. Show the application money entries and the cash due on allotment.",
+          "steps": [
+            "Application money received = 15,000 × 3 = ₹45,000.",
+            "Refund on rejected applications = 3,000 × 3 = ₹9,000.",
+            "On 10,000 shares allotted, application money due = ₹30,000; received on 12,000 = ₹36,000; excess ₹6,000 adjusted against allotment.",
+            "Entry: Share Application Dr. 45,000; To Share Capital 30,000; To Share Allotment 6,000; To Bank 9,000.",
+            "Allotment due = 10,000 × 4 = ₹40,000; cash to be received = 40,000 − 6,000 = ₹34,000."
+          ],
+          "answer": "Refund ₹9,000; ₹6,000 carried to allotment; ₹34,000 to be collected on allotment."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Legal rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Minimum subscription",
+              "text": "No allotment unless the amount stated in the prospectus as the minimum has been subscribed and application money received (Section 39). SEBI's ICDR Regulations set it at **90%** of the offer."
+            },
+            {
+              "label": "Application money",
+              "text": "Not less than **5% of the nominal value** (Section 39); for public issues SEBI requires at least **25% of the issue price**."
+            },
+            {
+              "label": "Refund",
+              "text": "If minimum subscription is not received within the specified period, application money is returned."
+            },
+            {
+              "label": "Separate bank account",
+              "text": "Application money is kept in a separate account with a scheduled bank until allotment."
+            },
+            {
+              "label": "Return of allotment",
+              "text": "Filed with the Registrar in Form PAS-3."
+            },
+            {
+              "label": "ASBA",
+              "text": "In public issues, application money stays blocked in the applicant's bank account until allotment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Other issues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Entry"
+          ],
+          "rows": [
+            [
+              "Shares issued to vendors for assets",
+              "Sundry Assets Dr.; To Vendor. Then Vendor Dr.; To Share Capital; To Securities Premium"
+            ],
+            [
+              "Shares issued to promoters for services",
+              "Goodwill (or Incorporation Costs) Dr.; To Share Capital"
+            ],
+            [
+              "Forfeiture for non-payment",
+              "Share Capital Dr. (called-up amount); To Calls in Arrears; To Forfeited Shares"
+            ],
+            [
+              "Reissue of forfeited shares at a discount",
+              "Bank Dr.; Forfeited Shares Dr. (discount); To Share Capital"
+            ],
+            [
+              "Profit on reissue",
+              "Forfeited Shares Dr.; To Capital Reserve"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "200 shares of ₹10, on which ₹7 was paid and the ₹3 call was unpaid, are forfeited and reissued as fully paid at ₹8. Pass the entries.",
+          "steps": [
+            "Forfeiture: Share Capital Dr. 2,000; To Calls in Arrears 600; To Forfeited Shares 1,400.",
+            "Reissue: Bank Dr. 1,600; Forfeited Shares Dr. 400; To Share Capital 2,000.",
+            "Balance in Forfeited Shares = 1,400 − 400 = ₹1,000: transfer to Capital Reserve."
+          ],
+          "answer": "Capital reserve ₹1,000. The discount on reissue (₹2 a share) cannot exceed the amount forfeited (₹7 a share)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Share application account",
+            "definition": "Holds money received with applications until allotment; a liability to applicants."
+          },
+          "b": {
+            "term": "Share capital account",
+            "definition": "Records capital of allotted shares; credited only on allotment and calls."
+          },
+          "difference": "Before allotment versus after allotment.",
+          "test": "Unallotted application money is refundable.",
+          "common_error": "Crediting share capital directly on receipt of application money."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can all the money be collected with the application?",
+              "a": "Yes. The company may ask for the full amount on application; then only the application and allotment-transfer entries are needed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "On receipt of application money: Bank Dr., To Share Application."
+            },
+            {
+              "angle": "Minimum application money: 5% of nominal value."
+            },
+            {
+              "angle": "Minimum subscription under SEBI rules: 90% of the issue."
+            },
+            {
+              "angle": "Excess application money in pro rata allotment is adjusted towards allotment."
+            },
+            {
+              "angle": "Profit on reissue of forfeited shares goes to capital reserve."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

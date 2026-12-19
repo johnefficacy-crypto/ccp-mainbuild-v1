@@ -1,0 +1,372 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-brd-audit-committee-composition-and-role",
+  "title": "Audit Committee: composition and role",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XII — Meetings of Board & its Powers",
+    "topic_id": "e89331ae-0250-4ea7-abe1-fca709304eeb",
+    "microtopic_id": "83935d3b-fe54-47ec-aa59-ff4a4e8ec5a3",
+    "microtopic_name": "Audit Committee — composition and role"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 177",
+    "Companies (Meetings of Board and its Powers) Rules, 2014, rules 6, 6A and 7",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regulation 18 and Schedule II, Part C"
+  ],
+  "one_line": "Section 177 requires listed public companies and prescribed public companies to have an Audit Committee of at least three directors with independent directors in the majority, overseeing auditors, financial statements, related party transactions and controls.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "which",
+      "prompt": "Which companies must have an Audit Committee?",
+      "answer": "Every listed public company, and public companies with paid-up capital ₹10 crore, turnover ₹100 crore, or loans, debentures and deposits above ₹50 crore.",
+      "section_key": "who"
+    },
+    {
+      "key": "size",
+      "prompt": "What is the minimum composition under the Act?",
+      "answer": "Three directors, with independent directors forming a majority.",
+      "section_key": "composition"
+    },
+    {
+      "key": "literate",
+      "prompt": "What financial ability is required?",
+      "answer": "A majority of members, including the chairperson, must be able to read and understand financial statements.",
+      "section_key": "composition"
+    },
+    {
+      "key": "lodr",
+      "prompt": "What does the LODR require for a listed entity?",
+      "answer": "At least three directors, two-thirds independent, all financially literate, one with accounting expertise, and an independent chairperson.",
+      "section_key": "composition"
+    },
+    {
+      "key": "rpt",
+      "prompt": "Which transactions need the committee's approval?",
+      "answer": "Related party transactions and their subsequent modification; it may give omnibus approval.",
+      "section_key": "role"
+    },
+    {
+      "key": "vigil",
+      "prompt": "To whom does the vigil mechanism give direct access?",
+      "answer": "The chairperson of the Audit Committee, in appropriate or exceptional cases.",
+      "section_key": "vigil"
+    },
+    {
+      "key": "disagree",
+      "prompt": "What if the Board does not accept the committee's recommendation?",
+      "answer": "The Board's report must disclose this with reasons.",
+      "section_key": "role"
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "Which companies (s.177(1) and rule 6)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Threshold"
+          ],
+          "rows": [
+            [
+              "Listed public companies",
+              "All"
+            ],
+            [
+              "Public companies: paid-up share capital",
+              "**₹10 crore or more**"
+            ],
+            [
+              "Public companies: turnover",
+              "**₹100 crore or more**"
+            ],
+            [
+              "Public companies: aggregate outstanding loans, debentures and deposits",
+              "**Exceeding ₹50 crore**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Figures are taken from the latest audited financial statements. Joint ventures, wholly owned subsidiaries and dormant companies are exempt from the rule 6 requirement. Private companies are not required to have one."
+        }
+      ]
+    },
+    {
+      "key": "composition",
+      "title": "Composition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Companies Act, s.177(2)",
+            "LODR, regulation 18"
+          ],
+          "rows": [
+            [
+              "Size",
+              "Minimum **three directors**",
+              "Minimum three directors"
+            ],
+            [
+              "Independence",
+              "**Independent directors forming a majority**",
+              "At least **two-thirds independent**; all independent where SR equity shares are outstanding"
+            ],
+            [
+              "Financial ability",
+              "**Majority of members including the chairperson** able to read and understand the financial statement",
+              "**All financially literate**; at least **one with accounting or related financial management expertise**"
+            ],
+            [
+              "Chairperson",
+              "Not specified beyond financial ability",
+              "An **independent director**; must attend the annual general meeting to answer shareholders' queries"
+            ],
+            [
+              "Secretary",
+              "—",
+              "The company secretary"
+            ],
+            [
+              "Meetings",
+              "—",
+              "At least **four a year**; gap not more than **120 days**"
+            ],
+            [
+              "Quorum",
+              "—",
+              "**Two members or one-third**, whichever is greater, with at least **two independent directors**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Board's report under s.134(3) discloses the **composition** of the committee (s.177(8))."
+        }
+      ]
+    },
+    {
+      "key": "role",
+      "title": "Terms of reference (s.177(4))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Function"
+          ],
+          "rows": [
+            [
+              "(i)",
+              "**Recommendation for appointment, remuneration and terms of appointment of auditors**"
+            ],
+            [
+              "(ii)",
+              "**Review and monitor the auditor's independence and performance**, and effectiveness of the audit process"
+            ],
+            [
+              "(iii)",
+              "**Examination of the financial statement and the auditors' report** thereon"
+            ],
+            [
+              "(iv)",
+              "**Approval or any subsequent modification of transactions with related parties**; it may grant **omnibus approval**"
+            ],
+            [
+              "(v)",
+              "**Scrutiny of inter-corporate loans and investments**"
+            ],
+            [
+              "(vi)",
+              "**Valuation of undertakings or assets** of the company, wherever necessary"
+            ],
+            [
+              "(vii)",
+              "**Evaluation of internal financial controls and risk management systems**"
+            ],
+            [
+              "(viii)",
+              "**Monitoring the end use of funds raised through public offers** and related matters"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Related party transactions",
+              "text": "Omnibus approval is valid for up to **one financial year**, for repetitive transactions, with a cap of ₹1 crore per unforeseen transaction (rule 6A). A transaction other than one under s.188 that the committee does not approve goes to the Board with its recommendation. A transaction up to **₹1 crore** entered without approval and **not ratified within three months** is voidable at the committee's option. Transactions with a **wholly owned subsidiary** (other than those under s.188) are exempt."
+            },
+            {
+              "label": "Powers: s.177(5), (6)",
+              "text": "May call for auditors' comments on internal control systems and the scope of audit, discuss issues with internal and statutory auditors and management; has **authority to investigate** any matter in its terms of reference or referred by the Board, to obtain **professional advice from external sources**, and **full access to information** in the company's records."
+            },
+            {
+              "label": "Right to be heard: s.177(7)",
+              "text": "The **auditors and key managerial personnel** have a right to be heard at meetings when the committee considers the auditor's report, but **no right to vote**."
+            },
+            {
+              "label": "Board's disagreement: s.177(8)",
+              "text": "Where the Board has **not accepted any recommendation** of the committee, this is **disclosed in the Board's report along with the reasons**."
+            },
+            {
+              "label": "Auditor appointment: s.139(11)",
+              "text": "Where a company must have an Audit Committee, all appointments of auditors, including casual vacancies, are made after considering its recommendations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vigil",
+      "title": "Vigil mechanism (s.177(9), (10))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Every **listed company**, and (rule 7) companies that **accept deposits from the public** or have **borrowed money from banks and public financial institutions in excess of ₹50 crore**, shall establish a **vigil mechanism** for **directors and employees to report genuine concerns**."
+            },
+            {
+              "text": "It must provide **adequate safeguards against victimisation** of persons who use it and **direct access to the chairperson of the Audit Committee** in appropriate or exceptional cases."
+            },
+            {
+              "text": "The Audit Committee oversees it; where a company has no Audit Committee, the Board nominates a director to play that role."
+            },
+            {
+              "text": "Details are disclosed on the company's **website**, if any, and in the **Board's report**."
+            },
+            {
+              "text": "Repeated frivolous complaints may lead to reprimand."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "R Ltd is an unlisted public company with paid-up capital of ₹8 crore, turnover of ₹140 crore and bank borrowings of ₹65 crore. Its proposed Audit Committee has the managing director as chair and two independent directors, one of them a chartered accountant. Review.",
+          "steps": [
+            "Turnover of ₹140 crore (and borrowings above ₹50 crore) trigger s.177: a committee is mandatory.",
+            "Three directors: met. Independent directors form a majority (two of three): met.",
+            "Majority of members including the chairperson must read and understand financial statements: the managing director must have that ability.",
+            "The Act does not bar an executive chair for an unlisted company; the LODR would require an independent chair if listed.",
+            "Borrowings from banks above ₹50 crore: a vigil mechanism is also required."
+          ],
+          "answer": "The composition satisfies the Act; a vigil mechanism must be added."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons and penalty",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Minimum composition under the Act"
+          ],
+          "rows": [
+            [
+              "Audit Committee: s.177",
+              "Three directors; independent directors in the majority"
+            ],
+            [
+              "Nomination and Remuneration Committee: s.178(1)",
+              "Three or more non-executive directors; not less than half independent"
+            ],
+            [
+              "Stakeholders Relationship Committee: s.178(5)",
+              "Non-executive chairperson; other members as the Board decides"
+            ],
+            [
+              "CSR Committee: s.135",
+              "Three or more directors; at least one independent"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Penalty: s.178(8)",
+              "text": "Contravention of s.177 or s.178: company **₹5 lakh**; every officer in default **₹1 lakh**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Majority independent",
+            "definition": "The Companies Act test for the Audit Committee."
+          },
+          "b": {
+            "term": "Two-thirds independent",
+            "definition": "The LODR test for listed entities."
+          },
+          "difference": "More than half versus at least two-thirds.",
+          "test": "A three-member committee satisfies both with two independent directors.",
+          "common_error": "Quoting two-thirds as the Companies Act requirement."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Audit Committee",
+            "definition": "Board committee overseeing financial reporting, auditors and controls."
+          },
+          "b": {
+            "term": "Statutory auditor",
+            "definition": "External professional who audits and reports to members."
+          },
+          "difference": "Oversight within the Board versus independent assurance from outside.",
+          "test": "The auditor may be heard by the committee but has no vote.",
+          "common_error": "Saying the auditor is a member of the Audit Committee."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can the committee's recommendation on auditors be overruled?",
+              "a": "The Board may disagree, but it must refer the matter back for reconsideration under rule 3 of the audit rules and, if it still differs, record reasons and send its own recommendation to members. The Board's report must disclose the non-acceptance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Audit Committee: minimum three directors with independent directors forming a majority."
+            },
+            {
+              "angle": "Majority of members including the chairperson must be able to read and understand financial statements."
+            },
+            {
+              "angle": "It approves related party transactions and may grant omnibus approval."
+            },
+            {
+              "angle": "It recommends appointment and remuneration of auditors."
+            },
+            {
+              "angle": "Vigil mechanism provides direct access to the chairperson of the Audit Committee."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

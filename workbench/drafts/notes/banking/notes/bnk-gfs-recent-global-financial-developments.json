@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-gfs-recent-global-financial-developments",
+  "title": "Recent developments in the global financial system",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Global Financial System Developments",
+    "topic_id": "42503c7b-ad2a-4ba4-afb8-3530364c69af",
+    "microtopic_id": "d8d86a60-b013-4575-a0ed-14c0dee15923",
+    "microtopic_name": "Recent developments in the global financial system"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Financial Stability Board, list of global systemically important banks (annual, November)",
+    "Basel Committee on Banking Supervision, Basel III: Finalising post-crisis reforms (December 2017)",
+    "EU Markets in Crypto-Assets Regulation (MiCA), 2023; US GENIUS Act, 2025",
+    "Bank for International Settlements, Annual Economic Report; RBI Financial Stability Report"
+  ],
+  "one_line": "Recent global developments include the 2023 bank failures (SVB, Credit Suisse), Basel III finalisation, new stablecoin laws in the EU and US, cross-border payment links and climate risk rules.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "svb",
+      "prompt": "When did Silicon Valley Bank fail?",
+      "answer": "10 March 2023; Signature Bank followed on 12 March.",
+      "section_key": "banks"
+    },
+    {
+      "key": "cs",
+      "prompt": "What happened to Credit Suisse?",
+      "answer": "UBS agreed to take it over on 19 March 2023, in a deal arranged by Swiss authorities.",
+      "section_key": "banks"
+    },
+    {
+      "key": "basel",
+      "prompt": "When did the Basel Committee finalise Basel III reforms?",
+      "answer": "December 2017; often called 'Basel III endgame' or 'Basel IV'.",
+      "section_key": "rules"
+    },
+    {
+      "key": "mica",
+      "prompt": "Which law regulates crypto-assets across the EU?",
+      "answer": "MiCA, the Markets in Crypto-Assets Regulation, fully applicable from 30 December 2024.",
+      "section_key": "digital"
+    },
+    {
+      "key": "genius",
+      "prompt": "Which US law set rules for payment stablecoins?",
+      "answer": "The GENIUS Act, signed on 18 July 2025.",
+      "section_key": "digital"
+    },
+    {
+      "key": "nexus",
+      "prompt": "Which multilateral fast-payments project did RBI join in 2024?",
+      "answer": "Project Nexus, with Malaysia, the Philippines, Singapore and Thailand, to link instant payment systems.",
+      "section_key": "digital"
+    },
+    {
+      "key": "ngfs",
+      "prompt": "When did RBI join the Network for Greening the Financial System?",
+      "answer": "April 2021.",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why these matter for a bank exam",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Global events shape RBI policy and appear in banking-awareness questions as 'which bank failed', 'which law', 'which project India joined'. This note gives the standing background first: the bodies that set global rules (the **Basel Committee**, the **Financial Stability Board**, the **BIS**) and then the developments of 2023 to 2025. The companion note in this subject traces how such shocks reach India."
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Who sets global rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**BIS** (1930, Basel)",
+              "Central banks' bank; hosts the Basel Committee and the Innovation Hub"
+            ],
+            [
+              "**Basel Committee** (1974)",
+              "Bank capital and liquidity standards (Basel I 1988, II 2004, III 2010)"
+            ],
+            [
+              "**Financial Stability Board** (2009)",
+              "Successor to the Financial Stability Forum; names **global systemically important banks** each November"
+            ],
+            [
+              "**IMF** and **World Bank**",
+              "Surveillance, crisis lending and development finance"
+            ],
+            [
+              "**FATF** (1989)",
+              "Anti-money-laundering standards; India a member since 2010"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "banks",
+      "title": "Bank failures of 2023",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Event"
+          ],
+          "rows": [
+            [
+              "10 March 2023",
+              "**Silicon Valley Bank** (US) fails after deposit flight and bond losses"
+            ],
+            [
+              "12 March 2023",
+              "**Signature Bank** (US) closed"
+            ],
+            [
+              "19 March 2023",
+              "**UBS** agrees to take over **Credit Suisse**; Additional Tier 1 bonds written off"
+            ],
+            [
+              "1 May 2023",
+              "**First Republic Bank** fails; sold to **JPMorgan Chase**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Lessons drawn by regulators, including the RBI: uninsured deposits can run in hours through mobile banking; banks must account for interest-rate risk on bond holdings; and concentration in one depositor group is dangerous."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules, standards and climate risk",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Basel III finalisation",
+              "text": "Standards of **December 2017** revise credit, market and operational risk calculations and set an **output floor**; jurisdictions are implementing them on different timetables."
+            },
+            {
+              "label": "LIBOR's end",
+              "text": "The last US dollar LIBOR settings ended on **30 June 2023**; markets moved to SOFR and other risk-free rates."
+            },
+            {
+              "label": "IMF quotas",
+              "text": "The 16th General Review approved a **50%** quota increase in **December 2023**, without changing shares."
+            },
+            {
+              "label": "Climate risk",
+              "text": "The **Network for Greening the Financial System** (2017) groups central banks and supervisors; **RBI joined in April 2021**. The **ISSB** issued its first sustainability disclosure standards in **June 2023**. India has issued sovereign green bonds since **January 2023**, and RBI has issued draft disclosure rules on climate-related financial risks for banks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "digital",
+      "title": "Digital money and payments",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stablecoins",
+              "text": "The EU's **MiCA** applies fully from **30 December 2024**; the US **GENIUS Act** (**18 July 2025**) requires payment stablecoins to be fully backed by safe, liquid assets."
+            },
+            {
+              "label": "CBDCs",
+              "text": "The Bahamas (Sand Dollar, 2020), Nigeria (eNaira, 2021) and Jamaica (JAM-DEX, 2022) launched retail CBDCs; China and India run large pilots."
+            },
+            {
+              "label": "Cross-border links",
+              "text": "The BIS-designed **Project Nexus** links national fast-payment systems; **RBI joined in June 2024** with Malaysia, the Philippines, Singapore and Thailand."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "genius",
+              "claim": "US federal law on payment stablecoins",
+              "value": "GENIUS Act signed 18 July 2025",
+              "as_of": "2025-07-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "United States Congress"
+            },
+            {
+              "key": "nexus-ind",
+              "claim": "India's participation in Project Nexus",
+              "value": "RBI a founding member since June 2024, with Malaysia, Philippines, Singapore, Thailand",
+              "as_of": "2024-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Bank for International Settlements; Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A question asks which of these failed in March 2023: (a) Lehman Brothers, (b) Silicon Valley Bank, (c) Credit Suisse, (d) First Republic Bank.",
+          "steps": [
+            "Lehman Brothers failed in September 2008: wrong period.",
+            "Silicon Valley Bank failed on 10 March 2023: correct.",
+            "Credit Suisse was rescued by UBS on 19 March 2023: correct.",
+            "First Republic failed on 1 May 2023: not March."
+          ],
+          "answer": "(b) and (c)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Basel Committee",
+            "definition": "Sets global standards for bank capital and liquidity; housed at the BIS."
+          },
+          "b": {
+            "term": "Financial Stability Board",
+            "definition": "Co-ordinates financial regulation for the G20; names G-SIBs."
+          },
+          "difference": "Basel writes bank rules; FSB co-ordinates across sectors.",
+          "test": "A list of G-SIBs points to the FSB.",
+          "common_error": "Saying the IMF publishes the G-SIB list."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Bank that failed on 10 March 2023: Silicon Valley Bank (distractors: Lehman, Deutsche Bank)."
+            },
+            {
+              "angle": "Credit Suisse was taken over by UBS (distractors: JPMorgan, HSBC)."
+            },
+            {
+              "angle": "EU crypto law: MiCA; US stablecoin law: GENIUS Act (2025)."
+            },
+            {
+              "angle": "Payments project India joined in 2024: Project Nexus (distractors: mBridge, Dunbar)."
+            },
+            {
+              "angle": "G-SIB list published by: Financial Stability Board."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

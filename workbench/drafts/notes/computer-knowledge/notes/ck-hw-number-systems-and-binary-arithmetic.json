@@ -1,0 +1,448 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-hw-number-systems-and-binary-arithmetic",
+  "title": "Number systems and binary arithmetic",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Hardware, Peripherals and Storage",
+    "topic_id": "11bfcffc-7bf7-4349-9c43-58eb3b4e99d5",
+    "microtopic_id": "46cbe099-2829-4f3b-accd-366e5beebfde",
+    "microtopic_name": "Number systems and binary arithmetic"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "M. Morris Mano, Digital Logic and Computer Design",
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers"
+  ],
+  "one_line": "Computers use the binary system (base 2); octal (base 8) and hexadecimal (base 16) are shorthand for it. Conversion uses repeated division or positional weights, and negative numbers use two's complement.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "bases",
+      "prompt": "State the bases of binary, octal, decimal and hexadecimal.",
+      "answer": "2, 8, 10 and 16.",
+      "section_key": "systems"
+    },
+    {
+      "key": "hex",
+      "prompt": "Which symbols does hexadecimal use?",
+      "answer": "0 to 9 and A to F, where A is 10 and F is 15.",
+      "section_key": "systems"
+    },
+    {
+      "key": "d2b",
+      "prompt": "How is a decimal integer converted to binary?",
+      "answer": "Divide repeatedly by 2 and read the remainders from bottom to top.",
+      "section_key": "convert"
+    },
+    {
+      "key": "group",
+      "prompt": "How is binary converted to octal and hexadecimal?",
+      "answer": "Group bits in threes for octal and fours for hexadecimal, from the right.",
+      "section_key": "convert"
+    },
+    {
+      "key": "add",
+      "prompt": "What is 1 + 1 in binary?",
+      "answer": "10: sum 0, carry 1.",
+      "section_key": "arith"
+    },
+    {
+      "key": "twos",
+      "prompt": "How is two's complement found?",
+      "answer": "Invert all bits (one's complement) and add 1.",
+      "section_key": "arith"
+    },
+    {
+      "key": "ascii",
+      "prompt": "How many characters can 7-bit ASCII represent?",
+      "answer": "128.",
+      "section_key": "codes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "systems",
+      "title": "The four systems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Base (radix)",
+            "Digits",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Binary",
+              "2",
+              "0, 1",
+              "1011₂"
+            ],
+            [
+              "Octal",
+              "8",
+              "0 to 7",
+              "13₈"
+            ],
+            [
+              "Decimal",
+              "10",
+              "0 to 9",
+              "11₁₀"
+            ],
+            [
+              "Hexadecimal",
+              "16",
+              "0 to 9, A to F",
+              "B₁₆"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "All are **positional**: each digit's value is the digit times the base raised to its position. 1011₂ = 1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8 + 0 + 2 + 1 = 11."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Decimal",
+            "Binary",
+            "Octal",
+            "Hex"
+          ],
+          "rows": [
+            [
+              "0",
+              "0000",
+              "0",
+              "0"
+            ],
+            [
+              "1",
+              "0001",
+              "1",
+              "1"
+            ],
+            [
+              "2",
+              "0010",
+              "2",
+              "2"
+            ],
+            [
+              "3",
+              "0011",
+              "3",
+              "3"
+            ],
+            [
+              "4",
+              "0100",
+              "4",
+              "4"
+            ],
+            [
+              "5",
+              "0101",
+              "5",
+              "5"
+            ],
+            [
+              "6",
+              "0110",
+              "6",
+              "6"
+            ],
+            [
+              "7",
+              "0111",
+              "7",
+              "7"
+            ],
+            [
+              "8",
+              "1000",
+              "10",
+              "8"
+            ],
+            [
+              "9",
+              "1001",
+              "11",
+              "9"
+            ],
+            [
+              "10",
+              "1010",
+              "12",
+              "A"
+            ],
+            [
+              "11",
+              "1011",
+              "13",
+              "B"
+            ],
+            [
+              "12",
+              "1100",
+              "14",
+              "C"
+            ],
+            [
+              "13",
+              "1101",
+              "15",
+              "D"
+            ],
+            [
+              "14",
+              "1110",
+              "16",
+              "E"
+            ],
+            [
+              "15",
+              "1111",
+              "17",
+              "F"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "convert",
+      "title": "Conversions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "From → to",
+            "Method"
+          ],
+          "rows": [
+            [
+              "Decimal → binary, octal, hex",
+              "Divide repeatedly by 2, 8 or 16; write remainders from **last to first**. For fractions, multiply repeatedly and take the integer parts in order"
+            ],
+            [
+              "Binary, octal, hex → decimal",
+              "Multiply each digit by its positional weight and add"
+            ],
+            [
+              "Binary → octal",
+              "Group bits in **threes** from the binary point"
+            ],
+            [
+              "Binary → hexadecimal",
+              "Group bits in **fours** from the binary point"
+            ],
+            [
+              "Octal or hex → binary",
+              "Replace each digit by its 3-bit or 4-bit equivalent"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Convert (a) 45₁₀ to binary; (b) 110101₂ to decimal; (c) 110101₂ to octal and hexadecimal; (d) 2F₁₆ to decimal; (e) 0.625₁₀ to binary.",
+          "steps": [
+            "(a) 45 ÷ 2 = 22 r 1; 22 ÷ 2 = 11 r 0; 11 ÷ 2 = 5 r 1; 5 ÷ 2 = 2 r 1; 2 ÷ 2 = 1 r 0; 1 ÷ 2 = 0 r 1. Read upward: 101101₂.",
+            "(b) 32 + 16 + 0 + 4 + 0 + 1 = 53₁₀.",
+            "(c) Octal: 110 101 = 65₈. Hex: 0011 0101 = 35₁₆.",
+            "(d) 2×16 + 15 = 47₁₀.",
+            "(e) 0.625 × 2 = 1.25 → 1; 0.25 × 2 = 0.5 → 0; 0.5 × 2 = 1.0 → 1. So 0.101₂."
+          ],
+          "answer": "101101₂; 53; 65₈ and 35₁₆; 47; 0.101₂."
+        }
+      ]
+    },
+    {
+      "key": "arith",
+      "title": "Binary arithmetic",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Operation",
+            "Rules"
+          ],
+          "rows": [
+            [
+              "Addition",
+              "0+0 = 0; 0+1 = 1; 1+0 = 1; 1+1 = 0 carry 1; 1+1+1 = 1 carry 1"
+            ],
+            [
+              "Subtraction",
+              "0−0 = 0; 1−0 = 1; 1−1 = 0; 0−1 = 1 with borrow 1"
+            ],
+            [
+              "Multiplication",
+              "0×0 = 0; 0×1 = 0; 1×0 = 0; 1×1 = 1"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Representation of signed numbers",
+            "Method"
+          ],
+          "rows": [
+            [
+              "Sign-magnitude",
+              "Leftmost bit is the sign: 0 positive, 1 negative"
+            ],
+            [
+              "One's complement",
+              "Invert every bit"
+            ],
+            [
+              "Two's complement",
+              "One's complement **plus 1**; the standard in computers, since subtraction becomes addition"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "(a) Add 1011₂ and 0110₂. (b) Find the two's complement of 00010100₂ (decimal 20). (c) Compute 9 − 5 in 4-bit binary using two's complement.",
+          "steps": [
+            "(a) 1011 + 0110: 1+0 = 1; 1+1 = 0 carry 1; 0+1+1 = 0 carry 1; 1+0+1 = 0 carry 1. Result 10001₂ = 17.",
+            "(b) One's complement: 11101011. Add 1: 11101100. This represents −20.",
+            "(c) 9 = 1001; 5 = 0101; two's complement of 5 = 1010 + 1 = 1011. 1001 + 1011 = 1 0100; discard the carry: 0100 = 4."
+          ],
+          "answer": "10001₂; 11101100₂; 0100₂ = 4."
+        }
+      ]
+    },
+    {
+      "key": "codes",
+      "title": "Character and number codes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Code",
+            "Full form",
+            "Bits",
+            "Characters"
+          ],
+          "rows": [
+            [
+              "BCD",
+              "Binary Coded Decimal",
+              "4 per decimal digit",
+              "Digits 0 to 9"
+            ],
+            [
+              "ASCII",
+              "American Standard Code for Information Interchange",
+              "7",
+              "128; 'A' = 65, 'a' = 97, '0' = 48"
+            ],
+            [
+              "Extended ASCII",
+              "—",
+              "8",
+              "256"
+            ],
+            [
+              "EBCDIC",
+              "Extended Binary Coded Decimal Interchange Code",
+              "8",
+              "256; IBM mainframes"
+            ],
+            [
+              "Unicode",
+              "—",
+              "Up to 32 (UTF-8, UTF-16, UTF-32)",
+              "All world scripts, including Indian languages"
+            ],
+            [
+              "ISCII",
+              "Indian Script Code for Information Interchange",
+              "8",
+              "Indian scripts"
+            ],
+            [
+              "Gray code",
+              "—",
+              "—",
+              "Successive values differ in one bit"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Binary",
+            "definition": "Base 2; what the hardware actually uses."
+          },
+          "b": {
+            "term": "Hexadecimal",
+            "definition": "Base 16; a compact way to write binary, four bits per digit."
+          },
+          "difference": "Machine form versus human shorthand.",
+          "test": "FF₁₆ = 1111 1111₂ = 255.",
+          "common_error": "Treating A to F as invalid digits."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "One's complement",
+            "definition": "All bits inverted."
+          },
+          "b": {
+            "term": "Two's complement",
+            "definition": "All bits inverted, then 1 added."
+          },
+          "difference": "Two's complement = one's complement + 1.",
+          "test": "Two's complement has a single representation of zero.",
+          "common_error": "Forgetting to add 1."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do computers use binary?",
+              "a": "Electronic components have two stable states, on and off, which map naturally to 1 and 0. Two-state circuits are simple, reliable and tolerant of noise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Binary has base 2; octal 8; hexadecimal 16."
+            },
+            {
+              "angle": "Hexadecimal digit F equals decimal 15."
+            },
+            {
+              "angle": "Decimal 10 in binary is 1010."
+            },
+            {
+              "angle": "Two's complement = one's complement + 1."
+            },
+            {
+              "angle": "ASCII is a 7-bit code with 128 characters."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

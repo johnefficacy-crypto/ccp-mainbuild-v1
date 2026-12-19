@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sci-approaches-integrated",
+  "title": "Approaches to science teaching and the integrated approach",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Science",
+    "topic_id": "9a1cc163-1dc3-42f9-8bfd-bd9013582a30",
+    "microtopic_id": "a2d3ec36-bbde-49fa-9bf1-7590a28528ee",
+    "microtopic_name": "Approaches/Integrated Approach"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Science (2006)",
+    "Biological Sciences Curriculum Study, 5E instructional model (1987)"
+  ],
+  "one_line": "Science is taught through inquiry, discovery, problem-solving, project, demonstration and constructivist approaches; the integrated approach links science with daily life, technology, society and environment.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "inquiry",
+      "prompt": "What is the inquiry approach?",
+      "answer": "Learners ask questions, investigate, gather evidence and build explanations, with the teacher as guide.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "s-5e",
+      "prompt": "Name the 5E phases.",
+      "answer": "Engage, Explore, Explain, Elaborate, Evaluate (BSCS, 1987).",
+      "section_key": "approaches"
+    },
+    {
+      "key": "heuristic",
+      "prompt": "Who proposed the heuristic method?",
+      "answer": "H. E. Armstrong: the learner finds out as a discoverer.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "project",
+      "prompt": "Who developed the project method?",
+      "answer": "W. H. Kilpatrick (1918), building on Dewey.",
+      "section_key": "approaches"
+    },
+    {
+      "key": "integrated",
+      "prompt": "What is the integrated approach in science?",
+      "answer": "Linking science concepts with daily life, other subjects, technology, society and environment.",
+      "section_key": "integrated"
+    },
+    {
+      "key": "sts",
+      "prompt": "What does STS stand for?",
+      "answer": "Science–Technology–Society: teaching science through its links with technology and social issues.",
+      "section_key": "integrated"
+    },
+    {
+      "key": "demo",
+      "prompt": "When is demonstration appropriate?",
+      "answer": "For dangerous, costly or delicate experiments, with children predicting, observing and discussing.",
+      "section_key": "approaches"
+    }
+  ],
+  "sections": [
+    {
+      "key": "approaches",
+      "title": "Approaches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Key idea",
+            "Teacher's role"
+          ],
+          "rows": [
+            [
+              "Lecture",
+              "Teacher explains",
+              "Transmitter"
+            ],
+            [
+              "Demonstration",
+              "Teacher shows an experiment",
+              "Performer, questioner"
+            ],
+            [
+              "Inquiry",
+              "Learners investigate questions",
+              "Guide, facilitator"
+            ],
+            [
+              "Discovery (Bruner)",
+              "Learners find principles",
+              "Organiser of experiences"
+            ],
+            [
+              "Heuristic (Armstrong)",
+              "Learner as discoverer",
+              "Sets problems, steps back"
+            ],
+            [
+              "Problem-solving",
+              "Real problems drive learning",
+              "Poses problems"
+            ],
+            [
+              "Project (Kilpatrick, 1918)",
+              "Purposeful extended task",
+              "Facilitator"
+            ],
+            [
+              "Constructivist (5E)",
+              "Engage, Explore, Explain, Elaborate, Evaluate",
+              "Designer of experiences"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inquiry approach",
+            "definition": "Children investigate questions and build explanations from evidence."
+          },
+          "b": {
+            "term": "Demonstration method",
+            "definition": "Teacher performs an experiment while children observe."
+          },
+          "difference": "Inquiry is learner-led investigation; demonstration is teacher-led showing.",
+          "test": "Who does the investigating?",
+          "common_error": "Calling a teacher demonstration inquiry because children watched."
+        }
+      ]
+    },
+    {
+      "key": "integrated",
+      "title": "The integrated approach",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NCF 2005 asks that science be connected to **daily life**, **other subjects**, **technology**, **society** and the **environment**. In the upper primary stage, science is a separate subject but should not be cut off from children's world."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Link",
+            "Example in 'Water'"
+          ],
+          "rows": [
+            [
+              "Daily life",
+              "Purifying water at home"
+            ],
+            [
+              "Other subjects",
+              "Graphs of rainfall (maths), water conflicts (social science)"
+            ],
+            [
+              "Technology",
+              "Hand pumps, filters, drip irrigation"
+            ],
+            [
+              "Society",
+              "Access to safe water; who fetches it"
+            ],
+            [
+              "Environment",
+              "Groundwater depletion, pollution"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "STS / STSE",
+              "definition": "Science–Technology–Society(–Environment) approach linking concepts with real issues."
+            },
+            {
+              "term": "Concept map",
+              "definition": "Diagram linking concepts with labelled connections (J. D. Novak)."
+            },
+            {
+              "term": "Thematic integration",
+              "definition": "Organising teaching around a theme drawing on several subjects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **5E** lesson on dissolving: **Engage** (why does sugar disappear in tea?), **Explore** (groups dissolve sugar, salt, sand and chalk), **Explain** (children share; teacher introduces soluble and insoluble), **Elaborate** (does temperature matter? fair test), **Evaluate** (children predict for new substances and explain)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Which approach best teaches 'conditions for germination' in Class 6?",
+          "steps": [
+            "Option A: teacher dictates three conditions.",
+            "Option B: teacher shows a chart.",
+            "Option C: groups set up seeds with and without water, air and warmth, predict, observe for a week and conclude.",
+            "Option C is inquiry with a fair test; children find out themselves."
+          ],
+          "answer": "Option C: inquiry-based investigation."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is lecture ever acceptable?",
+              "a": "Brief explanations help after exploration, but lecture alone does not build process skills or understanding."
+            },
+            {
+              "q": "Does inquiry suit large classes?",
+              "a": "Yes, with group work, simple materials and clear roles."
+            },
+            {
+              "q": "What is guided inquiry?",
+              "a": "Inquiry where the teacher gives the question and some structure, and children design and carry out the investigation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "choosing",
+      "title": "Choosing an approach",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "No single approach suits every topic. **Inquiry** and **discovery** suit concepts children can explore with simple materials. **Demonstration** suits experiments that are dangerous, delicate or costly, with children predicting and explaining. **Projects** suit topics with local links that need time, such as studying a pond over a month. **Problem-solving** suits applied topics, such as designing a cheap water filter. A brief **explanation** has a place after exploration, to name and organise what children found."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Topic",
+            "Suitable approach"
+          ],
+          "rows": [
+            [
+              "Conditions for germination",
+              "Inquiry with fair tests"
+            ],
+            [
+              "Reaction of sodium with water",
+              "Teacher demonstration (unsafe for children)"
+            ],
+            [
+              "Water quality in the locality",
+              "Project"
+            ],
+            [
+              "Designing a solar cooker",
+              "Problem-solving and making"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How is the project method different from an activity?",
+              "a": "A project is a longer, purposeful task planned and carried out by children, often over days or weeks, with a real product or finding; an activity is usually short and part of one lesson."
+            },
+            {
+              "q": "What does the teacher do during inquiry?",
+              "a": "She asks probing questions, supplies materials, checks safety, notices misconceptions and helps children draw conclusions from evidence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best approach: inquiry or hands-on; trap 'lecture with notes'."
+            },
+            {
+              "angle": "5E order: Engage, Explore, Explain, Elaborate, Evaluate."
+            },
+            {
+              "angle": "Heuristic: Armstrong; project: Kilpatrick."
+            },
+            {
+              "angle": "Integrated approach links science to life, technology, society."
+            },
+            {
+              "angle": "Demonstration suits dangerous experiments, with prediction and discussion."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

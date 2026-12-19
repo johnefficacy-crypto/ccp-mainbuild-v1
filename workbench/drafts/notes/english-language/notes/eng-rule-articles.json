@@ -1,0 +1,535 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eng-rule-articles",
+  "title": "Articles: a, an, the and no article",
+  "subject": "english-language",
+  "topic_ref": {
+    "topic_name": "Error Spotting",
+    "topic_id": "753c269c-2db7-461f-ac5d-ecd6e5b5307b",
+    "microtopic_id": "f9c12eec-a497-4d10-b219-2da6b28a92f7",
+    "microtopic_name": "Preposition and article errors"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "national-nabard-grade-a",
+    "national-ssc-combined-graduate-level-cgl",
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard British English usage, as followed in Indian competitive examinations",
+    "Cambridge Dictionary, grammar reference"
+  ],
+  "one_line": "Choose a or an by the first sound, use the for what is unique or already identified, and leave nouns bare when they are meant in general.",
+  "est_minutes": 11,
+  "remember": [
+    {
+      "key": "a-an",
+      "prompt": "Which article goes before 'hour', 'MLA' and 'union'?",
+      "answer": "An hour, an MLA (vowel sounds); a union (it begins with the sound 'you').",
+      "section_key": "art-a-an-sound"
+    },
+    {
+      "key": "second-mention",
+      "prompt": "Which article does a noun take the second time it is mentioned?",
+      "answer": "The: the reader now knows which one is meant.",
+      "section_key": "art-the-identified"
+    },
+    {
+      "key": "most-of",
+      "prompt": "Is 'the most of the members' correct?",
+      "answer": "No. Most meaning 'the majority of' takes no article: most of the members.",
+      "section_key": "art-the-superlative"
+    },
+    {
+      "key": "rivers-lakes",
+      "prompt": "Which take the: rivers, ranges, single lakes or single peaks?",
+      "answer": "Rivers and mountain ranges take the; single lakes and single peaks take none.",
+      "section_key": "art-geography"
+    },
+    {
+      "key": "instrument-game",
+      "prompt": "Play the tabla or play tabla; play cricket or play the cricket?",
+      "answer": "Play the tabla (instrument); play cricket (game).",
+      "section_key": "art-newspapers-instruments"
+    },
+    {
+      "key": "advice",
+      "prompt": "Can advice, information or equipment take a or an?",
+      "answer": "No. They are uncountable: use advice, or a piece of advice.",
+      "section_key": "art-zero-general"
+    },
+    {
+      "key": "bed-school",
+      "prompt": "What does 'go to school' mean that 'go to the school' does not?",
+      "answer": "Going as a pupil, for the school's purpose; 'the school' is the building, visited for another reason.",
+      "section_key": "art-zero-institution-purpose"
+    }
+  ],
+  "sections": [
+    {
+      "key": "art-a-an-sound",
+      "title": "A or an: the first sound decides",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use **a** before a consonant sound and **an** before a vowel sound. Pronunciation decides, not spelling, so a word or abbreviation takes the article that suits the way its first letter is said."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "She waited for **an hour** at the gate.",
+              "She waited for a hour at the gate."
+            ],
+            [
+              "He joined **a university** in Pune.",
+              "He joined an university in Pune."
+            ],
+            [
+              "The branch lodged **an FIR** the same day.",
+              "The branch lodged a FIR the same day."
+            ],
+            [
+              "It was **a one-sided** debate.",
+              "It was an one-sided debate."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Silent h takes an: an hour, an honest officer, an heir, an honorary post."
+            },
+            {
+              "text": "A sounded h takes a: a hotel, a hundred, a historic judgment."
+            },
+            {
+              "text": "U and eu said 'you' take a: a union, a useful tool, a European bank."
+            },
+            {
+              "text": "O said 'w' takes a: a one-time payment, a one-rupee coin."
+            },
+            {
+              "text": "Letters read one by one go by the letter's name: an MLA, an SP, an X-ray, but a UPSC aspirant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "art-the-identified",
+      "title": "The: unique, already mentioned or made specific",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use **the** when the noun is unique, has been mentioned before, or is made specific by a phrase or clause after it. A singular countable noun mentioned for the first time takes a or an."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "**The sun** rises earlier in June.",
+              "A sun rises earlier in June."
+            ],
+            [
+              "I bought a pen and a diary; **the diary** cost more.",
+              "I bought a pen and a diary; a diary cost more."
+            ],
+            [
+              "**The file** you sent yesterday is missing.",
+              "File you sent yesterday is missing."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A unique thing described in one of its states can take a: a full moon, a clear sky."
+            },
+            {
+              "text": "Planets named as proper nouns take no article (Mars, Jupiter); the sun, the moon and the sky take the."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "art-the-superlative",
+      "title": "The with superlatives, ordinals, only and same",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A superlative, an ordinal (first, second, last) and the words **only** and **same** single out one thing, so the noun takes **the**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "She was **the first** woman to head the branch.",
+              "She was first woman to head the branch."
+            ],
+            [
+              "This is **the most** reliable estimate so far.",
+              "This is most reliable estimate so far."
+            ],
+            [
+              "He is **the only** auditor who objected.",
+              "He is only auditor who objected."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Most meaning 'the majority of' takes no article: Most banks have cut their rates."
+            },
+            {
+              "text": "Most meaning 'very' takes a: It was a most generous offer."
+            },
+            {
+              "text": "Next and last counted from today take no article: next week, last Monday."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "the most + adjective",
+            "definition": "The superlative: the highest degree, compared with all the others."
+          },
+          "b": {
+            "term": "most + plural noun",
+            "definition": "The majority of; no article before most."
+          },
+          "difference": "The superlative takes the; the 'majority' sense takes none.",
+          "test": "If 'the majority of' fits in its place, drop the.",
+          "common_error": "Writing 'the most of the members' for 'most of the members'."
+        }
+      ]
+    },
+    {
+      "key": "art-geography",
+      "title": "Geographical names: rivers and ranges versus lakes and peaks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rivers, seas, oceans, gulfs, canals, deserts, mountain ranges and groups of islands take **the**. Single lakes, single peaks, single islands, continents, most countries and cities take no article."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "**The Godavari** flows into **the Bay of Bengal**.",
+              "Godavari flows into Bay of Bengal."
+            ],
+            [
+              "They trekked in **the Western Ghats**.",
+              "They trekked in Western Ghats."
+            ],
+            [
+              "**Lake Pichola** is in Udaipur.",
+              "The Lake Pichola is in Udaipur."
+            ],
+            [
+              "**Kanchenjunga** lies on the border of Sikkim and Nepal.",
+              "The Kanchenjunga lies on the border of Sikkim and Nepal."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Country names that are plural or built from a common noun take the: the Netherlands, the Maldives, the United Kingdom, the UAE."
+            },
+            {
+              "text": "A state or union territory takes no article: Arunachal Pradesh, Ladakh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "art-newspapers-instruments",
+      "title": "Newspapers and musical instruments; no article for games",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Names of newspapers and the musical instrument a person plays take **the**. Games and sports take no article."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "She reads **the Hindustan Times** every morning.",
+              "She reads Hindustan Times every morning."
+            ],
+            [
+              "He plays **the tabla** at weddings.",
+              "He plays tabla at weddings."
+            ],
+            [
+              "They play **cricket** on Sundays.",
+              "They play the cricket on Sundays."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "An instrument as an object you own or buy takes a: She bought a sitar."
+            },
+            {
+              "text": "Magazine titles without 'The' in the name are written without it: India Today, Frontline."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "play the violin",
+            "definition": "A musical instrument: the + instrument when you mean playing it."
+          },
+          "b": {
+            "term": "play cricket",
+            "definition": "A game or sport: no article."
+          },
+          "difference": "Instruments take the; games and sports take none.",
+          "test": "Can you make music on it? Then use the.",
+          "common_error": "Writing 'play the chess' by analogy with 'play the flute'."
+        }
+      ]
+    },
+    {
+      "key": "art-institutions",
+      "title": "Unique institutions and official bodies",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The name of a unique institution, office or document built from common nouns takes **the**: the Supreme Court, the Reserve Bank of India, the Election Commission, the Constitution of India."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "The petition is pending before **the Supreme Court**.",
+              "The petition is pending before Supreme Court."
+            ],
+            [
+              "**The Reserve Bank of India** sets the repo rate.",
+              "Reserve Bank of India sets the repo rate."
+            ],
+            [
+              "**The Election Commission** announced the schedule.",
+              "Election Commission announced the schedule."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Initialisms read letter by letter keep the: the RBI, the UN, the IMF."
+            },
+            {
+              "text": "Acronyms read as a word usually drop it: NABARD, NASA, UNESCO."
+            },
+            {
+              "text": "A name that begins with a place or person usually drops it (Delhi University), but the University of Delhi."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "art-zero-meals-games-languages",
+      "title": "No article: meals, games and languages",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Meals, games and languages used in a general sense take no article: have lunch, play chess, speak Marathi. Add an article only when the noun is made specific or is described."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "We usually have **lunch** in the canteen.",
+              "We usually have the lunch in the canteen."
+            ],
+            [
+              "She speaks **Telugu** fluently.",
+              "She speaks the Telugu fluently."
+            ],
+            [
+              "They played **chess** till midnight.",
+              "They played the chess till midnight."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A meal made specific or described takes an article: the lunch we had at Rahul's, a working lunch, a heavy dinner."
+            },
+            {
+              "text": "With the word language the article returns: the Tamil language."
+            },
+            {
+              "text": "A game name used as an adjective goes with its noun: the chess tournament."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "art-zero-general",
+      "title": "No article: abstract and uncountable nouns used in general",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An abstract noun (honesty, patience, justice) or an uncountable noun (information, advice, furniture, equipment) used in a general sense takes no article. It takes **the** when a phrase makes it specific, and it never takes a or an."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "**Patience** is essential in fieldwork.",
+              "The patience is essential in fieldwork."
+            ],
+            [
+              "She gave me **useful advice**.",
+              "She gave me a useful advice."
+            ],
+            [
+              "**The information** in your letter was correct.",
+              "Information in your letter was correct."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Some abstract nouns take a when described: a good education, a sound knowledge of tax law."
+            },
+            {
+              "text": "For one unit of an uncountable noun, use a piece of or an item of: a piece of advice, an item of equipment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "art-zero-institution-purpose",
+      "title": "School, hospital, prison: purpose versus building",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "With school, college, hospital, prison, court, church and bed, no article means the place is used for its main purpose; **the** means the building, or one particular place, visited for another reason."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "✓ Correct",
+            "✗ Incorrect"
+          ],
+          "rows": [
+            [
+              "It is late; go to **bed**.",
+              "It is late; go to the bed."
+            ],
+            [
+              "The mason went to **the school** to repair the roof.",
+              "The mason went to school to repair the roof."
+            ],
+            [
+              "Visitors may go to **the prison** only on Sundays.",
+              "Visitors may go to prison only on Sundays."
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Indian examinations follow British usage: in hospital, to hospital; American English says in the hospital."
+            },
+            {
+              "text": "Home takes neither an article nor to after go or come: go home."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Articles appear in all three formats. SSC and clerk papers test single rules; officer papers put two articles in one blank pair or hide the error in a long segment. For a few, the few, a little and the little, see the Quantifiers note."
+        },
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Error spotting: an before 'useful', 'union' or 'European', or a before 'hour', 'honest' or 'MLA'; the keyed segment holds the article."
+            },
+            {
+              "angle": "Error spotting: the missing before a superlative, an ordinal or 'only'; distractors are the verb segments."
+            },
+            {
+              "angle": "Fill-in: the before rivers, oceans and ranges; trap options add the to a lake or a single peak."
+            },
+            {
+              "angle": "Sentence improvement: 'an advice', 'an equipment' becomes 'advice', 'a piece of equipment'."
+            },
+            {
+              "angle": "Error spotting: the before a meal, game or language used generally, or 'went to school' for a visitor; officer items use a double blank (first mention a, second mention the)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

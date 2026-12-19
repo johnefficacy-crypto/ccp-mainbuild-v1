@@ -1,0 +1,309 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-div-interim-dividend-permitted-sources",
+  "title": "Interim dividend: permitted sources",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. VIII — Declaration & Payment of Dividend",
+    "topic_id": "43bd2629-2bad-48bf-b7b9-6bd65726bfb8",
+    "microtopic_id": "1fa97223-1ca0-4648-942a-fedd3a466d3f",
+    "microtopic_name": "Interim dividend — permitted sources"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(35), 123, 127",
+    "Companies (Declaration and Payment of Dividend) Rules, 2014"
+  ],
+  "one_line": "The Board may declare interim dividend out of surplus in the profit and loss account or current profits; after a loss, the rate is capped at the three-year average.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who declares interim dividend?",
+      "answer": "The Board of Directors.",
+      "section_key": "interim"
+    },
+    {
+      "key": "when",
+      "prompt": "When may it be declared?",
+      "answer": "During any financial year, or from the closure of the financial year till the holding of the annual general meeting.",
+      "section_key": "interim"
+    },
+    {
+      "key": "sources",
+      "prompt": "Name the three permitted sources.",
+      "answer": "Surplus in the profit and loss account; profits of the financial year for which it is declared; profits generated in the year till the quarter preceding declaration.",
+      "section_key": "interim"
+    },
+    {
+      "key": "loss",
+      "prompt": "What cap applies if the company has a loss up to the preceding quarter?",
+      "answer": "The rate shall not exceed the average of dividends declared during the three immediately preceding financial years.",
+      "section_key": "interim"
+    },
+    {
+      "key": "definition",
+      "prompt": "Does 'dividend' include interim dividend?",
+      "answer": "Yes: s.2(35).",
+      "section_key": "interim"
+    },
+    {
+      "key": "final",
+      "prompt": "Who declares final dividend?",
+      "answer": "Members at the annual general meeting, on the Board's recommendation; they cannot increase the amount recommended.",
+      "section_key": "final"
+    },
+    {
+      "key": "deposits",
+      "prompt": "When is a company barred from declaring equity dividend?",
+      "answer": "While it remains in default under ss.73 and 74 on deposits.",
+      "section_key": "final"
+    }
+  ],
+  "sections": [
+    {
+      "key": "interim",
+      "title": "Interim dividend (s.123(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'The **Board of Directors** of a company may declare **interim dividend during any financial year or at any time during the period from closure of financial year till holding of the annual general meeting** out of the **surplus in the profit and loss account** or out of **profits of the financial year for which such interim dividend is sought to be declared** or out of **profits generated in the financial year till the quarter preceding the date of declaration** of the interim dividend.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Surplus in the profit and loss account",
+              "Accumulated undistributed profits brought forward"
+            ],
+            [
+              "Profits of the financial year for which it is declared",
+              "Covers a declaration after year-end but before the annual general meeting"
+            ],
+            [
+              "Profits generated in the financial year till the quarter preceding the date of declaration",
+              "Current year's profits as shown by the latest quarterly accounts"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Proviso**: 'in case the company has incurred **loss during the current financial year up to the end of the quarter immediately preceding** the date of declaration of interim dividend, such interim dividend shall **not be declared at a rate higher than the average dividends declared by the company during the immediately preceding three financial years**.'"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Section 2(35)**: 'dividend' **includes any interim dividend**, so the provisions on deposit in a bank, payment within 30 days, unpaid dividend account and the IEPF all apply."
+            },
+            {
+              "text": "Depreciation must be provided before computing profits (s.123(1))."
+            },
+            {
+              "text": "Free reserves and capital reserves are **not** a listed source for interim dividend."
+            },
+            {
+              "text": "The words allowing declaration between year-end and the annual general meeting were added by the **2017 Amendment Act**."
+            },
+            {
+              "text": "Once declared, an interim dividend is a **debt** due from the company, as it must be deposited within five days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustrations",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "B Ltd declared dividends of 12%, 15% and 9% in the last three financial years. In the current year it has a loss of ₹2 crore for April to September, and a brought-forward surplus of ₹30 crore in the profit and loss account. In November the Board wishes to declare an interim dividend of 14%. Advise.",
+          "steps": [
+            "A source exists: surplus in the profit and loss account.",
+            "But there is a loss up to the end of the quarter immediately preceding declaration (September).",
+            "Cap = average of the preceding three years = (12 + 15 + 9) ÷ 3 = 12%.",
+            "14% exceeds the cap."
+          ],
+          "answer": "The Board may declare interim dividend at not more than 12%."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "C Ltd closes its year on 31 March with a profit of ₹8 crore. Its annual general meeting is on 20 August. On 15 May the Board declares an interim dividend for the year just ended. Is this valid, and from what source?",
+          "steps": [
+            "Interim dividend may be declared 'at any time during the period from closure of financial year till holding of the annual general meeting'.",
+            "Source: profits of the financial year for which it is sought to be declared."
+          ],
+          "answer": "Valid; the amount must be deposited in a separate bank account by 20 May."
+        }
+      ]
+    },
+    {
+      "key": "final",
+      "title": "Final dividend and common rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Interim dividend",
+            "Final dividend"
+          ],
+          "rows": [
+            [
+              "Declared by",
+              "Board",
+              "Members at the annual general meeting, on the Board's recommendation"
+            ],
+            [
+              "When",
+              "During the year, or after it but before the annual general meeting",
+              "At the annual general meeting"
+            ],
+            [
+              "Sources",
+              "The three in s.123(3)",
+              "Current profits after depreciation, past undistributed profits, or government money under a guarantee; free reserves in case of inadequacy, per rules"
+            ],
+            [
+              "Authority in articles",
+              "Table F, regulation 81, permits it",
+              "—"
+            ],
+            [
+              "Members' power",
+              "None needed",
+              "May reduce but not increase the recommended amount"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule common to both",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Deposit",
+              "In a separate account with a scheduled bank within **5 days** of declaration: s.123(4)"
+            ],
+            [
+              "Payment",
+              "Within **30 days** of declaration: s.127"
+            ],
+            [
+              "To whom",
+              "Registered shareholder, his order or banker; in cash, not kind: s.123(5)"
+            ],
+            [
+              "Mode",
+              "Cheque, warrant or electronic mode"
+            ],
+            [
+              "Bar",
+              "A company that fails to comply with ss.73 and 74 (deposits) shall not declare dividend on **equity shares** while the failure continues: s.123(6)"
+            ],
+            [
+              "Losses first",
+              "Carried-over losses and depreciation not provided in earlier years must be set off against current profit before dividend (rule 3 and proviso to s.123(1))"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dividend out of reserves (rule 3), when profits are inadequate",
+              "text": "Rate not above the **average of the three preceding years** (not applicable if no dividend was declared in those years); amount drawn not above **one-tenth of paid-up capital and free reserves**; amount drawn first set off against losses of the year; reserves after withdrawal not below **15% of paid-up share capital**."
+            },
+            {
+              "label": "Only free reserves",
+              "text": "No dividend from capital reserves, revaluation reserves or unrealised gains."
+            },
+            {
+              "label": "Transfer to reserves",
+              "text": "Voluntary under the 2013 Act; such percentage of profits as the company considers appropriate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Points that are confused",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Interim dividend",
+            "definition": "Declared by the Board between two annual general meetings."
+          },
+          "b": {
+            "term": "Final dividend",
+            "definition": "Declared by members at the annual general meeting."
+          },
+          "difference": "Board versus shareholders.",
+          "test": "Both become debts on declaration and both go to the unpaid dividend account if unclaimed.",
+          "common_error": "Saying interim dividend needs shareholders' approval."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Three-year average: interim dividend",
+            "definition": "Applies when there is a loss in the current year up to the preceding quarter."
+          },
+          "b": {
+            "term": "Three-year average: from reserves",
+            "definition": "Applies when annual profits are inadequate and free reserves are drawn."
+          },
+          "difference": "Same cap, different triggers and sections.",
+          "test": "The interim cap is in s.123(3); the reserves cap is in rule 3.",
+          "common_error": "Applying the reserves conditions (one-tenth, 15%) to interim dividend."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can an interim dividend be revoked?",
+              "a": "Under the earlier law the Board could rescind it before payment. Since 'dividend' now includes interim dividend and it must be deposited in a separate bank account within five days, it is treated as a debt once declared and cannot be revoked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Interim dividend is declared by the Board of Directors."
+            },
+            {
+              "angle": "Sources: surplus in profit and loss account, current year's profits, or profits up to the preceding quarter."
+            },
+            {
+              "angle": "After a loss in the current year, rate capped at the average of the three preceding years."
+            },
+            {
+              "angle": "It may be declared from year-end till the annual general meeting."
+            },
+            {
+              "angle": "Dividend includes interim dividend: s.2(35)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

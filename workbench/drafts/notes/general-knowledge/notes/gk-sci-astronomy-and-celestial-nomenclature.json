@@ -1,0 +1,376 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-sci-astronomy-and-celestial-nomenclature",
+  "title": "Astronomy and celestial nomenclature",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "General Science",
+    "topic_id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0",
+    "microtopic_id": "4fb4c478-d456-4d9d-ad58-08af61c9025d",
+    "microtopic_name": "Astronomy and celestial nomenclature"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Science textbooks, Classes VI to X; NCERT Geography, Class XI (Fundamentals of Physical Geography)",
+    "International Astronomical Union, naming conventions and resolutions",
+    "Indian Space Research Organisation, mission pages and annual report"
+  ],
+  "one_line": "Astronomical distances are measured in astronomical units, light years and parsecs; the International Astronomical Union names celestial bodies and their features, and defined 'planet' in 2006.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "ly",
+      "prompt": "What is a light year?",
+      "answer": "The distance light travels in one year: about 9.46 trillion km. It is a unit of distance, not time.",
+      "section_key": "units"
+    },
+    {
+      "key": "au",
+      "prompt": "What is an astronomical unit?",
+      "answer": "The mean distance between the Earth and the Sun: about 149.6 million km.",
+      "section_key": "units"
+    },
+    {
+      "key": "near",
+      "prompt": "Which star is nearest to the Sun?",
+      "answer": "Proxima Centauri, about 4.24 light years away.",
+      "section_key": "objects"
+    },
+    {
+      "key": "iau",
+      "prompt": "Which body names celestial objects?",
+      "answer": "The International Astronomical Union (IAU), founded in 1919, headquartered in Paris.",
+      "section_key": "names"
+    },
+    {
+      "key": "pluto",
+      "prompt": "When was Pluto reclassified as a dwarf planet?",
+      "answer": "In August 2006, by the IAU General Assembly at Prague.",
+      "section_key": "names"
+    },
+    {
+      "key": "shiv",
+      "prompt": "What is the Chandrayaan-3 landing site called?",
+      "answer": "Shiv Shakti point; the name was approved by the IAU in March 2024.",
+      "section_key": "names"
+    },
+    {
+      "key": "chandra",
+      "prompt": "What is the Chandrasekhar limit?",
+      "answer": "About 1.44 solar masses: the maximum mass of a stable white dwarf.",
+      "section_key": "objects"
+    }
+  ],
+  "sections": [
+    {
+      "key": "units",
+      "title": "Units of distance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unit",
+            "Value",
+            "Used for"
+          ],
+          "rows": [
+            [
+              "Astronomical unit (AU)",
+              "About **149.6 million km**: mean Earth–Sun distance",
+              "Distances within the solar system"
+            ],
+            [
+              "Light year",
+              "About **9.46 × 10¹² km**: distance light travels in a year at about 3,00,000 km/s",
+              "Distances to stars"
+            ],
+            [
+              "Parsec",
+              "**3.26 light years**",
+              "Distances between stars and galaxies"
+            ],
+            [
+              "Light minute, light second",
+              "Sunlight reaches Earth in about **8 minutes 20 seconds**; moonlight in about **1.3 seconds**",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **universe** is about **13.8 billion years** old (Big Bang theory). **Hubble's law**: galaxies are moving away from us at speeds proportional to their distance, so the universe is expanding."
+        }
+      ]
+    },
+    {
+      "key": "objects",
+      "title": "Celestial objects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Object",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Star",
+              "A luminous ball of gas producing energy by nuclear **fusion** of hydrogen into helium"
+            ],
+            [
+              "Galaxy",
+              "A system of billions of stars; ours is the **Milky Way** (Akash Ganga), a spiral galaxy; **Andromeda** is the nearest large galaxy"
+            ],
+            [
+              "Constellation",
+              "A recognised pattern of stars; the IAU lists **88**. Ursa Major (Saptarishi), Orion (Mriga)"
+            ],
+            [
+              "Pole star (Polaris, Dhruva Tara)",
+              "Appears fixed over the North Pole; shows north"
+            ],
+            [
+              "Sirius (Dog Star)",
+              "Brightest star in the night sky"
+            ],
+            [
+              "Proxima Centauri",
+              "Nearest star after the Sun; Alpha Centauri is the nearest star system"
+            ],
+            [
+              "Nebula",
+              "A cloud of gas and dust where stars form"
+            ],
+            [
+              "Supernova",
+              "Explosion of a massive star at the end of its life"
+            ],
+            [
+              "White dwarf, neutron star, black hole",
+              "End states of stars by rising mass; a black hole's gravity lets not even light escape"
+            ],
+            [
+              "Pulsar, quasar",
+              "Rotating neutron star emitting pulses; extremely bright galactic nucleus"
+            ],
+            [
+              "Comet",
+              "Icy body with a tail pointing away from the Sun; **Halley's Comet** returns about every 76 years (last 1986, next 2061)"
+            ],
+            [
+              "Asteroid",
+              "Rocky body; most lie in the belt between **Mars and Jupiter**; Ceres is the largest"
+            ],
+            [
+              "Meteoroid, meteor, meteorite",
+              "Body in space; its streak in the atmosphere ('shooting star'); the piece that reaches the ground"
+            ],
+            [
+              "Exoplanet",
+              "A planet orbiting a star other than the Sun"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Chandrasekhar limit",
+              "text": "About **1.44 times the Sun's mass**; named after Subrahmanyan Chandrasekhar (Nobel Prize in Physics, 1983)."
+            },
+            {
+              "label": "Star colour",
+              "text": "Blue stars are hottest; red are coolest; the Sun is a yellow dwarf."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "names",
+      "title": "Nomenclature",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **IAU** (1919; Paris) is the recognised authority for naming planets, moons, asteroids, comets and surface features."
+            },
+            {
+              "text": "**2006, Prague**: a planet must (i) orbit the Sun, (ii) be nearly round, and (iii) have **cleared the neighbourhood** of its orbit. **Pluto** failed the third test and became a **dwarf planet**."
+            },
+            {
+              "text": "Five recognised dwarf planets: **Ceres, Pluto, Haumea, Makemake, Eris**."
+            },
+            {
+              "text": "Planets are named after Roman gods; Uranus after a Greek god; Earth is the exception."
+            },
+            {
+              "text": "Comets are usually named after their discoverers; asteroids get a number and a name proposed by the discoverer."
+            },
+            {
+              "text": "Features on Venus are named after women; craters on Mercury after artists, writers and musicians."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Indian name",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "**Shiv Shakti**",
+              "Landing site of Chandrayaan-3's Vikram lander (23 August 2023); IAU approval March 2024"
+            ],
+            [
+              "**Tiranga**",
+              "Impact point of Chandrayaan-2's lander (2019)"
+            ],
+            [
+              "**Jawahar Point**",
+              "Impact site of Chandrayaan-1's Moon Impact Probe (2008)"
+            ],
+            [
+              "**Bibha** and **Santamasa**",
+              "Star HD 86081 and its planet, named by India in the IAU's 2019 NameExoWorlds campaign; Bibha honours physicist Bibha Chowdhuri"
+            ],
+            [
+              "Sarabhai crater",
+              "Lunar crater named after Vikram Sarabhai"
+            ],
+            [
+              "Asteroids named after Indians",
+              "Include Ramanujan, Chandrasekhar and several scientists and musicians"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "events",
+      "title": "Sky events and Earth's motions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Solar eclipse",
+              "The **Moon** comes between the Sun and the Earth; on a **new moon** day. Total, partial or annular ('ring of fire')"
+            ],
+            [
+              "Lunar eclipse",
+              "The **Earth** comes between the Sun and the Moon; on a **full moon** day"
+            ],
+            [
+              "Equinox",
+              "Day and night equal: about **21 March** and **23 September**"
+            ],
+            [
+              "Solstice",
+              "Longest day in the northern hemisphere about **21 June**; shortest about **22 December**"
+            ],
+            [
+              "Perihelion / aphelion",
+              "Earth nearest the Sun (about 3 January) / farthest (about 4 July)"
+            ],
+            [
+              "Supermoon",
+              "Full moon near perigee, looking larger"
+            ],
+            [
+              "Blue moon",
+              "Second full moon in a calendar month"
+            ],
+            [
+              "Transit",
+              "A planet crossing the face of the Sun, as seen from Earth: possible only for Mercury and Venus"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Proxima Centauri is 4.24 light years away. (a) How long does its light take to reach us? (b) About how far is that in kilometres? (c) Why is the light year not a unit of time? (d) Is a solar eclipse possible on a full moon day?",
+          "steps": [
+            "(a) 4.24 years, by definition.",
+            "(b) 4.24 × 9.46 × 10¹² ≈ 4.0 × 10¹³ km: about 40 trillion km.",
+            "(c) It measures the distance covered by light in a year.",
+            "(d) No. A solar eclipse needs the Moon between the Sun and the Earth, which is the new moon position."
+          ],
+          "answer": "4.24 years; about 4 × 10¹³ km; a unit of distance; no."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Meteor",
+            "definition": "The glowing streak as a body burns in the atmosphere."
+          },
+          "b": {
+            "term": "Meteorite",
+            "definition": "The fragment that survives and lands."
+          },
+          "difference": "In the sky versus on the ground.",
+          "test": "Before entry it is a meteoroid.",
+          "common_error": "Calling a shooting star a star."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Solar eclipse",
+            "definition": "Moon blocks the Sun; new moon."
+          },
+          "b": {
+            "term": "Lunar eclipse",
+            "definition": "Earth's shadow falls on the Moon; full moon."
+          },
+          "difference": "Which body is in the middle.",
+          "test": "Lunar eclipses are safe to watch with the naked eye.",
+          "common_error": "Reversing the moon phases."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is Pluto not a planet now?",
+              "a": "It orbits the Sun and is round, but it shares its orbital zone with many Kuiper belt objects, so it has not cleared its neighbourhood, the third condition in the IAU's 2006 definition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A light year is a unit of distance."
+            },
+            {
+              "angle": "The nearest star to the Sun is Proxima Centauri."
+            },
+            {
+              "angle": "Pluto was reclassified as a dwarf planet in 2006."
+            },
+            {
+              "angle": "Chandrayaan-3's landing site is named Shiv Shakti."
+            },
+            {
+              "angle": "The asteroid belt lies between Mars and Jupiter."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

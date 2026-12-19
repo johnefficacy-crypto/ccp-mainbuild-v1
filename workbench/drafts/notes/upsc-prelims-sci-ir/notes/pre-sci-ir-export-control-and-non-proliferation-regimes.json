@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-export-control-and-non-proliferation-regimes",
+  "title": "Export control and non-proliferation regimes: NSG, MTCR, Wassenaar, Australia Group and the treaties",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "edb85caf-ff68-4e7e-88c4-8a2352a2c1f4",
+    "microtopic_name": "Export control and non-proliferation regimes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Treaty on the Non-Proliferation of Nuclear Weapons (1968); Comprehensive Nuclear-Test-Ban Treaty (1996)",
+    "Official websites and guidelines of the NSG, MTCR, Wassenaar Arrangement and Australia Group",
+    "Ministry of External Affairs, annual report and briefs (disarmament and international security affairs)",
+    "SIPRI Yearbook, world nuclear forces"
+  ],
+  "one_line": "India belongs to three of the four export control regimes: MTCR (2016), Wassenaar Arrangement (2017) and Australia Group (2018); it is outside the NSG, the NPT and the CTBT.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nsg",
+      "prompt": "Why and when was the NSG formed?",
+      "answer": "In 1974–75, after India's nuclear test of May 1974, to control nuclear exports; it has 48 members.",
+      "section_key": "regimes"
+    },
+    {
+      "key": "three",
+      "prompt": "Which export control regimes has India joined, and when?",
+      "answer": "MTCR on 27 June 2016, Wassenaar Arrangement on 8 December 2017, Australia Group on 19 January 2018.",
+      "section_key": "regimes"
+    },
+    {
+      "key": "ag",
+      "prompt": "What does the Australia Group control?",
+      "answer": "Exports that could aid chemical and biological weapons; formed 1985.",
+      "section_key": "regimes"
+    },
+    {
+      "key": "npt",
+      "prompt": "When did the NPT enter into force, and who is outside it?",
+      "answer": "5 March 1970; India, Pakistan, Israel and South Sudan never joined, and North Korea announced withdrawal in 2003.",
+      "section_key": "treaties"
+    },
+    {
+      "key": "nws",
+      "prompt": "How does the NPT define a nuclear-weapon State?",
+      "answer": "A State that exploded a nuclear device before 1 January 1967: the United States, Russia, United Kingdom, France, China.",
+      "section_key": "treaties"
+    },
+    {
+      "key": "ctbt",
+      "prompt": "Why is the CTBT not in force?",
+      "answer": "All 44 Annex 2 States must ratify; several have not, including the United States, China, India and Pakistan.",
+      "section_key": "treaties"
+    },
+    {
+      "key": "waiver",
+      "prompt": "What did the NSG decide on 6 September 2008?",
+      "answer": "A waiver allowing civil nuclear trade with India despite its being outside the NPT.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "regimes",
+      "title": "The four export control regimes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These are informal, consensus-based groups of supplier States, not treaties. Members align national export licensing with agreed control lists."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Regime",
+            "Formed",
+            "Controls",
+            "Members",
+            "India"
+          ],
+          "rows": [
+            [
+              "Nuclear Suppliers Group",
+              "1974–75",
+              "Nuclear material, equipment, dual-use items",
+              "48",
+              "Not a member; applied 2016"
+            ],
+            [
+              "Missile Technology Control Regime",
+              "1987",
+              "Missiles and drones able to carry 500 kg to 300 km",
+              "35",
+              "Member, 2016"
+            ],
+            [
+              "Wassenaar Arrangement",
+              "1996; Vienna",
+              "Conventional arms and dual-use goods",
+              "42",
+              "Member, 2017"
+            ],
+            [
+              "Australia Group",
+              "1985",
+              "Chemical and biological agents and equipment",
+              "43 (with the EU)",
+              "Member, 2018"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **Zangger Committee** (1971) of NPT exporters keeps a 'trigger list' of items needing IAEA safeguards."
+            },
+            {
+              "text": "China is in the NSG but not in the MTCR, the Wassenaar Arrangement or the Australia Group."
+            },
+            {
+              "text": "The Wassenaar Arrangement succeeded the Cold War-era COCOM."
+            },
+            {
+              "text": "The **Hague Code of Conduct** (2002) is a voluntary code against ballistic missile proliferation; India subscribed in 2016."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "treaties",
+      "title": "Treaties",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Treaty",
+            "Dates",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Partial Test Ban Treaty",
+              "1963",
+              "Bans tests in atmosphere, outer space and under water; India is a party"
+            ],
+            [
+              "NPT",
+              "Opened 1968; in force 1970; extended indefinitely 1995",
+              "Three pillars: non-proliferation, disarmament (Article VI), peaceful use; 191 parties"
+            ],
+            [
+              "Biological Weapons Convention",
+              "1972; in force 1975",
+              "No verification body"
+            ],
+            [
+              "Chemical Weapons Convention",
+              "1993; in force 1997",
+              "Verified by the OPCW, The Hague (Nobel Peace Prize 2013)"
+            ],
+            [
+              "CTBT",
+              "Adopted 1996",
+              "Bans all nuclear explosions; CTBTO Preparatory Commission, Vienna; Russia withdrew its ratification in 2023"
+            ],
+            [
+              "Treaty on the Prohibition of Nuclear Weapons",
+              "2017; in force 22 January 2021",
+              "No nuclear-armed State has joined"
+            ],
+            [
+              "Fissile Material Cut-off Treaty",
+              "Proposed",
+              "Stalled in the Conference on Disarmament, Geneva"
+            ],
+            [
+              "INF Treaty",
+              "1987–2019",
+              "United States-Soviet ban on ground-launched missiles of 500–5,500 km; ended in 2019"
+            ],
+            [
+              "New START",
+              "2010",
+              "Capped deployed strategic warheads at 1,550 each for the United States and Russia"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "IAEA",
+              "text": "Founded 1957, Vienna; applies safeguards. India has an India-specific safeguards agreement (2009) and an Additional Protocol (in force 2014)."
+            },
+            {
+              "label": "UNSC Resolution 1540 (2004)",
+              "text": "Requires all States to prevent non-State actors acquiring weapons of mass destruction."
+            },
+            {
+              "label": "Nuclear-weapon-free zones",
+              "text": "Tlatelolco (Latin America, 1967), Rarotonga (South Pacific, 1985), Bangkok (South-East Asia, 1995), Pelindaba (Africa, 1996), Semipalatinsk (Central Asia, 2006)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "new-start",
+              "claim": "New START",
+              "value": "Expired on 5 February 2026 with no successor agreement",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "US Department of State; Russian Ministry of Foreign Affairs"
+            },
+            {
+              "key": "npt-revcon",
+              "claim": "NPT Review Conference, 2026",
+              "value": "Ended in New York on 22 May 2026 without a consensus final document, as in 2015 and 2022",
+              "as_of": "2026-05-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "United Nations Office for Disarmament Affairs"
+            },
+            {
+              "key": "warheads",
+              "claim": "Estimated nuclear warheads, January 2025",
+              "value": "World about 12,240; Russia and the United States hold about 90%; India about 180, Pakistan about 170, China about 600",
+              "as_of": "2025-06-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "SIPRI Yearbook 2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's position",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India calls the NPT discriminatory because it freezes the nuclear-weapon States as those that tested before 1967; it supports universal, non-discriminatory and verifiable disarmament."
+            },
+            {
+              "text": "It observes a voluntary moratorium on testing since May 1998 and has not signed the CTBT."
+            },
+            {
+              "text": "The **2008 NSG waiver** followed the India-US civil nuclear agreement and the separation of civilian and military facilities."
+            },
+            {
+              "text": "NSG membership needs consensus; China and some others have asked for criteria covering all non-NPT applicants, which would include Pakistan."
+            },
+            {
+              "text": "Domestic controls: the **SCOMET** list (Special Chemicals, Organisms, Materials, Equipment and Technologies) under the Foreign Trade (Development and Regulation) Act, 1992, and the Weapons of Mass Destruction and their Delivery Systems (Prohibition of Unlawful Activities) Act, 2005."
+            },
+            {
+              "text": "India is not a participant in the Proliferation Security Initiative."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) India is a member of the Australia Group. (2) China is a member of the MTCR. (3) The CTBT has entered into force. How many are correct?",
+          "steps": [
+            "Statement 1: joined January 2018. Correct.",
+            "Statement 2: China is not an MTCR member. Wrong.",
+            "Statement 3: Annex 2 ratifications are incomplete. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Wassenaar Arrangement",
+            "definition": "Controls exports of conventional weapons and dual-use goods and technologies; 42 members."
+          },
+          "b": {
+            "term": "Australia Group",
+            "definition": "Controls exports usable for chemical and biological weapons; 43 members."
+          },
+          "difference": "Conventional and dual-use versus chemical and biological.",
+          "test": "Pathogens, precursors, fermenters: Australia Group. Machine tools, sensors, munitions: Wassenaar.",
+          "common_error": "Thinking the Australia Group is a regional body of Pacific States."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'India is a member of which of the following?' with the NSG planted among MTCR, Wassenaar and the Australia Group."
+            },
+            {
+              "angle": "Pair-matching of regime and subject: NSG-nuclear, MTCR-missiles, Australia Group-chemical and biological, Wassenaar-conventional and dual-use."
+            },
+            {
+              "angle": "Statement set on the NPT: 'India signed but did not ratify' is the trap; India never signed."
+            },
+            {
+              "angle": "Chronological ordering: PTBT (1963), NPT (1968), NSG (1974–75), MTCR (1987), CTBT (1996), TPNW (2017)."
+            },
+            {
+              "angle": "Pair-matching of nuclear-weapon-free zone treaty and region: Tlatelolco, Rarotonga, Bangkok, Pelindaba; the trap gives Pelindaba to the Pacific."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

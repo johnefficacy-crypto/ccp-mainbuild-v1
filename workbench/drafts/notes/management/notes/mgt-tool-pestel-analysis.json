@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-pestel-analysis",
+  "title": "PESTEL analysis",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "76297f97-4f7f-4429-9a31-b60d1fddbd39",
+    "microtopic_name": "PESTEL analysis"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Aguilar, F.J. (1967), Scanning the Business Environment",
+    "Wheelen and Hunger, Strategic Management and Business Policy",
+    "Johnson, Scholes and Whittington, Exploring Corporate Strategy"
+  ],
+  "one_line": "PESTEL analysis scans the macro-environment under six heads (political, economic, social, technological, environmental and legal) to identify the opportunities and threats that lie outside an organisation's control.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "expand",
+      "prompt": "Expand PESTEL.",
+      "answer": "Political, Economic, Social, Technological, Environmental, Legal.",
+      "section_key": "six"
+    },
+    {
+      "key": "origin",
+      "prompt": "Who originated the framework, and under what name?",
+      "answer": "Francis Aguilar (1967), as ETPS: economic, technical, political, social.",
+      "section_key": "six"
+    },
+    {
+      "key": "level",
+      "prompt": "Which environment does PESTEL analyse?",
+      "answer": "The external macro (general, remote) environment.",
+      "section_key": "six"
+    },
+    {
+      "key": "swot",
+      "prompt": "Which part of SWOT does PESTEL feed?",
+      "answer": "Opportunities and threats.",
+      "section_key": "use"
+    },
+    {
+      "key": "political",
+      "prompt": "Give two political factors.",
+      "answer": "Government stability, tax policy, trade policy, foreign policy, public spending priorities.",
+      "section_key": "six"
+    },
+    {
+      "key": "legal",
+      "prompt": "Give two legal factors.",
+      "answer": "Company, labour, consumer protection, competition, data protection and environmental laws.",
+      "section_key": "six"
+    },
+    {
+      "key": "variants",
+      "prompt": "Name two variants of the acronym.",
+      "answer": "PEST, STEP, STEEP, STEEPLE (adds ethics), PESTLE.",
+      "section_key": "use"
+    }
+  ],
+  "sections": [
+    {
+      "key": "six",
+      "title": "The six factors",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**PESTEL** is a checklist for **environmental scanning**. It derives from **Francis Aguilar's ETPS** (1967): economic, technical, political and social; later rearranged as **PEST**, with **environmental** and **legal** added. It examines the **macro-environment**: broad forces that affect all firms in an economy and that **no single firm can control**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Factor",
+            "What to examine",
+            "Examples for an Indian pension fund manager"
+          ],
+          "rows": [
+            [
+              "Political",
+              "Government stability, policy direction, taxation policy, trade and foreign policy, public spending, political risk",
+              "Government commitment to pension reform; policy on the old and new pension schemes for government staff"
+            ],
+            [
+              "Economic",
+              "Growth, inflation, interest rates, exchange rates, employment, income levels, business cycle",
+              "Bond yields and equity returns; wage growth; inflation eroding real returns"
+            ],
+            [
+              "Social (socio-cultural)",
+              "Demographics, education, lifestyles, values, attitudes to saving, urbanisation",
+              "Ageing population; breakdown of joint families; low retirement awareness in the informal sector"
+            ],
+            [
+              "Technological",
+              "Innovation, automation, digital infrastructure, R&D, rate of obsolescence",
+              "Online onboarding, e-KYC, mobile apps, account aggregators, cyber security"
+            ],
+            [
+              "Environmental (ecological)",
+              "Climate change, pollution, resource scarcity, sustainability expectations",
+              "ESG investing norms; climate risk in the investment portfolio"
+            ],
+            [
+              "Legal",
+              "Legislation and regulation: company, labour, consumer, competition, tax, data protection",
+              "PFRDA regulations; investment guidelines; data protection law; tax treatment of contributions and withdrawals"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The order of letters varies: **PEST, STEP, PESTLE, STEEP, STEEPLE** (adding **ethical**), **STEEPLED** (adding demographic)."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "How it is used",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "List the relevant factors under each head"
+            ],
+            [
+              "2",
+              "Assess each: is it an opportunity or a threat? How likely and how large?"
+            ],
+            [
+              "3",
+              "Identify the **key drivers of change**: the few factors with high impact"
+            ],
+            [
+              "4",
+              "Build scenarios for uncertain drivers"
+            ],
+            [
+              "5",
+              "Feed the results into the **O and T** of SWOT and into strategy"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An electric two-wheeler maker prepares a PESTEL analysis. Classify: (a) a subsidy scheme for electric vehicles; (b) rising lithium prices and interest rates; (c) young urban buyers' concern about air pollution; (d) faster-charging battery technology; (e) city-level low-emission zones planned to curb pollution; (f) a new battery safety standard and a battery waste disposal rule.",
+          "steps": [
+            "(a) Political: government policy.",
+            "(b) Economic.",
+            "(c) Social.",
+            "(d) Technological.",
+            "(e) Environmental (with a political and legal side).",
+            "(f) Legal."
+          ],
+          "answer": "Opportunities: (a), (c), (d), (e). Threats: (b), and compliance costs under (f). Overlaps between heads are normal; what matters is that the factor is captured."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Level of environment",
+            "Tool"
+          ],
+          "rows": [
+            [
+              "Macro (general)",
+              "PESTEL"
+            ],
+            [
+              "Industry (task, micro)",
+              "Porter's five forces; competitor analysis"
+            ],
+            [
+              "Internal",
+              "Value chain, resource audit, VRIO"
+            ],
+            [
+              "Integration",
+              "SWOT / TOWS"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Distinctions",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Political factors",
+            "definition": "What government intends and does as policy: priorities, stability, taxation stance."
+          },
+          "b": {
+            "term": "Legal factors",
+            "definition": "What the law requires: Acts, rules, regulations and court rulings in force."
+          },
+          "difference": "Policy direction versus binding rules.",
+          "test": "A proposed labour reform is political; an enacted labour code is legal.",
+          "common_error": "Putting all government-related items under 'political'."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Social factors",
+            "definition": "People: demographics, culture, lifestyles, attitudes."
+          },
+          "b": {
+            "term": "Environmental factors",
+            "definition": "Nature: climate, pollution, resources."
+          },
+          "difference": "Society versus ecology.",
+          "test": "'E' in PESTEL stands for both economic and environmental; do not confuse 'environmental' with the business environment in general.",
+          "common_error": "Listing consumer attitudes under environmental."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Macro-environment",
+            "definition": "Remote forces affecting all industries: PESTEL."
+          },
+          "b": {
+            "term": "Micro (task) environment",
+            "definition": "Customers, suppliers, competitors, intermediaries in the firm's own industry."
+          },
+          "difference": "General versus immediate.",
+          "test": "An interest rate change is macro; a competitor's price cut is micro.",
+          "common_error": "Including competitors in a PESTEL analysis."
+        }
+      ]
+    },
+    {
+      "key": "assess",
+      "title": "Merits and limitations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Merits",
+            "Limitations"
+          ],
+          "rows": [
+            [
+              "Simple, comprehensive checklist",
+              "Can become a long list with no priorities"
+            ],
+            [
+              "Makes managers look outward and ahead",
+              "Factors overlap and interact; categories are arbitrary"
+            ],
+            [
+              "Spots opportunities and threats early",
+              "Based on assumptions about an uncertain future; quickly outdated"
+            ],
+            [
+              "Useful before entering a new country or market",
+              "Collecting reliable data is costly"
+            ],
+            [
+              "Basis for scenario planning",
+              "Describes the environment; does not give strategy"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Good practice",
+              "text": "Concentrate on the key drivers; update regularly; involve several functions; link every factor to 'so what?' for the business."
+            },
+            {
+              "label": "Environmental scanning modes (Aguilar)",
+              "text": "Undirected viewing, conditioned viewing, informal search, formal search."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is PESTEL an internal or external analysis?",
+              "a": "Entirely external, and at the macro level. It supplies the opportunities and threats in a SWOT; strengths and weaknesses come from internal analysis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PESTEL: political, economic, social, technological, environmental, legal."
+            },
+            {
+              "angle": "PESTEL analyses the external macro-environment."
+            },
+            {
+              "angle": "Interest rates and inflation are economic factors."
+            },
+            {
+              "angle": "Demographic changes are social factors."
+            },
+            {
+              "angle": "PESTEL feeds the opportunities and threats of SWOT."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

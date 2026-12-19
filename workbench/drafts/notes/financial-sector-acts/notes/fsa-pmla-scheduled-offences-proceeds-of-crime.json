@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pmla-scheduled-offences-proceeds-of-crime",
+  "title": "PMLA: scheduled offences and proceeds of crime",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Prevention of Money-laundering Act, 2002",
+    "topic_id": "32e769f8-1ecb-4aa3-b939-79f419c14005",
+    "microtopic_id": "09aaa11e-b32e-4427-9646-1cf5b28de2b3",
+    "microtopic_name": "PMLA — scheduled offences and proceeds of crime"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prevention of Money-laundering Act, 2002, Sections 2(1)(u), 2(1)(v), 2(1)(y), 2(1)(ra) and the Schedule",
+    "Prevention of Money-laundering (Amendment) Act, 2012",
+    "Finance Act, 2015; Finance Act, 2018; Finance (No. 2) Act, 2019",
+    "Vijay Madanlal Choudhary v. Union of India (Supreme Court, 2022)"
+  ],
+  "one_line": "Proceeds of crime are property derived from a scheduled offence: any Part A offence, a Part B offence involving ₹1 crore or more, or a Part C cross-border offence.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "sched",
+      "prompt": "How does Section 2(1)(y) define a scheduled offence?",
+      "answer": "Offences in Part A; offences in Part B if the total value involved is ₹1 crore or more; offences in Part C.",
+      "section_key": "schedule"
+    },
+    {
+      "key": "part-b",
+      "prompt": "What does Part B of the Schedule contain today?",
+      "answer": "The offence of false declaration or false documents under Section 132 of the Customs Act, 1962.",
+      "section_key": "schedule"
+    },
+    {
+      "key": "limit",
+      "prompt": "How has the Part B value threshold changed?",
+      "answer": "₹30 lakh originally; raised to ₹1 crore by the Finance Act, 2015.",
+      "section_key": "threshold"
+    },
+    {
+      "key": "y2012",
+      "prompt": "What did the 2012 amendment do to the Schedule?",
+      "answer": "It moved the then Part B offences into Part A, so they no longer needed a value threshold; in force 15 February 2013.",
+      "section_key": "threshold"
+    },
+    {
+      "key": "poc",
+      "prompt": "What are proceeds of crime under Section 2(1)(u)?",
+      "answer": "Property derived or obtained, directly or indirectly, from criminal activity relating to a scheduled offence, or the value of such property.",
+      "section_key": "proceeds"
+    },
+    {
+      "key": "abroad",
+      "prompt": "What if the tainted property is held outside India?",
+      "answer": "Property of equivalent value held in India or abroad can be treated as proceeds of crime (added in 2015 and 2018).",
+      "section_key": "proceeds"
+    },
+    {
+      "key": "part-c",
+      "prompt": "What does Part C cover?",
+      "answer": "Offences with cross-border implications: Part A offences, offences against property under the Penal Code, and wilful tax evasion under the Black Money Act, 2015.",
+      "section_key": "schedule"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the Schedule matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Money laundering is a **derivative offence**. Section 3 bites only on **proceeds of crime**, and property becomes proceeds of crime only if it flows from a **scheduled offence**, often called the predicate offence. So the first question in any PMLA problem is whether the underlying crime is in the Schedule. The note on Sections 3 and 4 covers the laundering offence itself."
+        }
+      ]
+    },
+    {
+      "key": "schedule",
+      "title": "The three Parts of the Schedule",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Part",
+            "Contents",
+            "Value threshold"
+          ],
+          "rows": [
+            [
+              "A",
+              "**29 paragraphs** of offences under listed statutes",
+              "None"
+            ],
+            [
+              "B",
+              "Section 132 of the **Customs Act, 1962** (false declaration, false documents)",
+              "**₹1 crore or more**"
+            ],
+            [
+              "C",
+              "Offences with **cross-border implications**",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Part A examples",
+              "text": "Indian Penal Code offences (paragraph 1: criminal conspiracy, cheating, forgery, counterfeiting, extortion, murder and others); **NDPS Act** (paragraph 2); Unlawful Activities (Prevention) Act; Arms Act; Wild Life (Protection) Act; **Prevention of Corruption Act**; **SEBI Act** (insider trading and fraudulent practices); Customs Act, Section 135; Copyright and Trade Marks Acts; Information Technology Act; environmental laws; and **Section 447 of the Companies Act, 2013** (fraud), added in 2018."
+            },
+            {
+              "label": "Part B",
+              "text": "Inserted in its present form by the **Finance Act, 2015**. It is the only place where the amount decides whether the offence is scheduled."
+            },
+            {
+              "label": "Part C",
+              "text": "A Part A offence, or an offence against property under Chapter XVII of the Penal Code, that has **cross-border implications** as defined in **Section 2(1)(ra)**; and, since 2019, **wilful attempt to evade tax** under Section 51 of the Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Section 2(1)(ra) treats an offence as cross-border where the conduct takes place **outside India** and the proceeds are brought **into India**, or the offence is committed **in India** and the proceeds are moved **out**. The Penal Code was replaced by the **Bharatiya Nyaya Sanhita, 2023** from 1 July 2024; Schedule references are read as the corresponding new provisions."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "part-b-limit",
+              "claim": "Value threshold for Part B scheduled offences",
+              "value": "₹1 crore or more (₹30 lakh before the Finance Act, 2015)",
+              "as_of": "2015-05-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Parliament of India (PMLA, 2002)"
+            },
+            {
+              "key": "part-a-count",
+              "claim": "Paragraphs in Part A of the Schedule",
+              "value": "29, the last being Section 447 of the Companies Act, 2013",
+              "as_of": "2018-04-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Parliament of India (PMLA, 2002)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "threshold",
+      "title": "How the threshold has moved",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Change"
+          ],
+          "rows": [
+            [
+              "2005",
+              "Act in force. Part A had a few grave offences with no threshold; Part B offences counted only at **₹30 lakh or more**"
+            ],
+            [
+              "2012 (in force 15 February 2013)",
+              "All Part B offences moved to Part A; the ₹30 lakh test stopped applying to them"
+            ],
+            [
+              "2015",
+              "New Part B (Customs Act, Section 132); threshold set at **₹1 crore**"
+            ],
+            [
+              "2018, 2019",
+              "Companies Act fraud added to Part A; Black Money Act evasion added to Part C"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Three cases: (1) cheating that yields ₹5 lakh; (2) a false customs declaration involving goods worth ₹80 lakh; (3) a false customs declaration involving ₹1.2 crore. Which are scheduled offences?",
+          "steps": [
+            "Cheating is a Penal Code offence in paragraph 1 of Part A. Part A has no value threshold.",
+            "Section 132 of the Customs Act is in Part B, which applies only at ₹1 crore or more. ₹80 lakh is below it.",
+            "₹1.2 crore meets the Part B threshold."
+          ],
+          "answer": "Cases (1) and (3) are scheduled offences; case (2) is not, so no laundering charge can rest on it."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Part A offence",
+            "definition": "Scheduled whatever the amount involved; covers most listed crimes."
+          },
+          "b": {
+            "term": "Part B offence",
+            "definition": "Scheduled only if the total value involved is ₹1 crore or more; today only Customs Act Section 132."
+          },
+          "difference": "Only Part B has a monetary threshold.",
+          "test": "Check the statute first; apply the ₹1 crore test only for Customs Act Section 132.",
+          "common_error": "Applying the old ₹30 lakh threshold, or any threshold, to cheating or corruption."
+        }
+      ]
+    },
+    {
+      "key": "proceeds",
+      "title": "Proceeds of crime (Section 2(1)(u))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Core",
+              "text": "Any **property derived or obtained, directly or indirectly**, by any person as a result of **criminal activity relating to a scheduled offence**, or the **value** of any such property."
+            },
+            {
+              "label": "Held abroad",
+              "text": "If the property is taken or held outside India, property **equivalent in value held within India** (2015) **or abroad** (2018) is treated as proceeds."
+            },
+            {
+              "label": "2019 Explanation",
+              "text": "Proceeds include property derived from the scheduled offence and also property derived from any criminal activity **relatable to** the scheduled offence."
+            },
+            {
+              "label": "Property",
+              "text": "Section 2(1)(v): assets of every description, movable or immovable, tangible or intangible, wherever located."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Vijay Madanlal Choudhary (2022)** read the definition strictly: the property must result from criminal activity relating to a scheduled offence. Wealth that is merely undisclosed to the tax authorities is not, by that fact alone, proceeds of crime. The note on Sections 3 and 4 explains what follows if the accused is acquitted of the scheduled offence."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Value threshold for Part B offences: ₹1 crore (distractors: ₹30 lakh, ₹50 lakh, ₹5 crore)."
+            },
+            {
+              "angle": "Only offence in Part B today: Section 132 of the Customs Act (distractors: Section 135 Customs Act, Section 447 Companies Act)."
+            },
+            {
+              "angle": "Part C deals with offences having cross-border implications."
+            },
+            {
+              "angle": "Definition of proceeds of crime: Section 2(1)(u) (distractors: 2(1)(y), 2(1)(v))."
+            },
+            {
+              "angle": "Fraud under Section 447 of the Companies Act is a Part A scheduled offence, added in 2018."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

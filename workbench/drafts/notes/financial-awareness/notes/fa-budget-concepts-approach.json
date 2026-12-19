@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-budget-concepts-approach",
+  "title": "Budget concepts: receipts, expenditure, deficits and approaches",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Union Budget",
+    "topic_id": "0a3ab407-34ae-410a-b2ef-101aa9365728",
+    "microtopic_id": "3cce1ed9-2cf1-4bcc-9d21-a121db409aaa",
+    "microtopic_name": "Budget concepts and approach"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 112, 266 and 267",
+    "Fiscal Responsibility and Budget Management Act, 2003, and the 2018 amendments",
+    "Union Budget: Budget at a Glance and Key to Budget Documents"
+  ],
+  "one_line": "The Budget is the Annual Financial Statement under Article 112; fiscal deficit is total expenditure minus revenue receipts and non-debt capital receipts, and primary deficit is fiscal deficit minus interest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "art112",
+      "prompt": "Under which Article is the Budget presented?",
+      "answer": "Article 112, as the Annual Financial Statement.",
+      "section_key": "context"
+    },
+    {
+      "key": "fd",
+      "prompt": "How is fiscal deficit defined?",
+      "answer": "Total expenditure minus (revenue receipts + non-debt capital receipts); equal to the Government's total borrowing requirement.",
+      "section_key": "deficits"
+    },
+    {
+      "key": "rd",
+      "prompt": "What is revenue deficit?",
+      "answer": "Revenue expenditure minus revenue receipts.",
+      "section_key": "deficits"
+    },
+    {
+      "key": "pd",
+      "prompt": "What is primary deficit?",
+      "answer": "Fiscal deficit minus interest payments.",
+      "section_key": "deficits"
+    },
+    {
+      "key": "erd",
+      "prompt": "What is effective revenue deficit?",
+      "answer": "Revenue deficit minus grants given for creation of capital assets.",
+      "section_key": "deficits"
+    },
+    {
+      "key": "funds",
+      "prompt": "Which three funds hold the Union's money?",
+      "answer": "Consolidated Fund (Article 266(1)), Public Account (Article 266(2)) and Contingency Fund (Article 267).",
+      "section_key": "funds"
+    },
+    {
+      "key": "frbm",
+      "prompt": "What fiscal deficit does the FRBM Act set as the target?",
+      "answer": "3% of GDP; the 2018 amendment added debt targets of 40% (Centre) and 60% (general government).",
+      "section_key": "frbm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The Annual Financial Statement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution does not use the word 'budget'. **Article 112** requires the President to cause to be laid before Parliament, each financial year, an **Annual Financial Statement**: the estimated receipts and expenditure of the Government of India for that year. It shows expenditure **charged** on the Consolidated Fund (such as interest and judges' salaries, not put to vote) separately from **voted** expenditure, and distinguishes expenditure on **revenue account** from other expenditure. The financial year runs from **1 April to 31 March**."
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Receipts and expenditure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Revenue account",
+            "Capital account"
+          ],
+          "rows": [
+            [
+              "Receipts",
+              "Tax revenue (net of States' share) and non-tax revenue (interest, dividends, fees). They neither create a liability nor reduce an asset",
+              "Borrowings (debt-creating); recovery of loans and disinvestment (non-debt). They create a liability or reduce an asset"
+            ],
+            [
+              "Expenditure",
+              "Salaries, pensions, interest, subsidies, grants. Creates no asset",
+              "Creation of assets, investment, loans to States and others"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Since 2017-18 the **plan / non-plan** distinction has been dropped; expenditure is shown as revenue and capital, and by scheme type (central-sector and centrally sponsored schemes, establishment, other)."
+        }
+      ]
+    },
+    {
+      "key": "deficits",
+      "title": "The deficit measures",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Revenue deficit",
+          "latex": "\\text{RD} = \\text{Revenue expenditure} - \\text{Revenue receipts}"
+        },
+        {
+          "type": "formula",
+          "label": "Fiscal deficit",
+          "latex": "\\text{FD} = \\text{Total expenditure} - (\\text{Revenue receipts} + \\text{Non-debt capital receipts})"
+        },
+        {
+          "type": "formula",
+          "label": "Primary deficit",
+          "latex": "\\text{PD} = \\text{FD} - \\text{Interest payments}"
+        },
+        {
+          "type": "formula",
+          "label": "Effective revenue deficit",
+          "latex": "\\text{ERD} = \\text{RD} - \\text{Grants for creation of capital assets}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A government has revenue receipts of 340, recovery of loans and disinvestment of 10, revenue expenditure of 390 (including interest of 125 and capital-asset grants of 40) and capital expenditure of 110. Compute the four deficits.",
+          "steps": [
+            "Revenue deficit = 390 - 340 = 50.",
+            "Total expenditure = 390 + 110 = 500.",
+            "Fiscal deficit = 500 - (340 + 10) = 150.",
+            "Primary deficit = 150 - 125 = 25.",
+            "Effective revenue deficit = 50 - 40 = 10."
+          ],
+          "answer": "Revenue deficit 50; fiscal deficit 150; primary deficit 25; effective revenue deficit 10."
+        },
+        {
+          "type": "paragraph",
+          "text": "The fiscal deficit equals **borrowings and other liabilities**. A primary deficit of zero means the Government borrows only to pay interest. Monetised deficit, borrowing from RBI, is no longer a budget concept since automatic ad hoc Treasury Bills ended in 1997."
+        }
+      ]
+    },
+    {
+      "key": "funds",
+      "title": "The three funds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fund",
+            "Article",
+            "What goes in",
+            "Withdrawal"
+          ],
+          "rows": [
+            [
+              "Consolidated Fund of India",
+              "266(1)",
+              "All revenues, loans raised and loan recoveries",
+              "Only under an appropriation made by Parliament"
+            ],
+            [
+              "Public Account of India",
+              "266(2)",
+              "Money held in trust: provident funds, small savings, deposits",
+              "By executive action; no parliamentary vote"
+            ],
+            [
+              "Contingency Fund of India",
+              "267",
+              "A corpus of ₹30,000 crore, at the President's disposal",
+              "For unforeseen expenditure, pending Parliament's approval"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "contingency-fund-corpus",
+              "claim": "Corpus of the Contingency Fund of India",
+              "value": "₹30,000 crore",
+              "as_of": "2021-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frbm",
+      "title": "The fiscal rule: FRBM Act, 2003",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Original targets",
+              "text": "Fiscal deficit of **3% of GDP** and elimination of the revenue deficit, with annual reduction steps."
+            },
+            {
+              "label": "2018 amendment",
+              "text": "Following the N. K. Singh Committee: fiscal deficit of 3% as the operating target; **central debt 40%** and **general government debt 60%** of GDP; an **escape clause** permitting deviation of up to 0.5 percentage point on specified grounds."
+            },
+            {
+              "label": "Statements",
+              "text": "The Act requires a Macro-economic Framework Statement and a Medium-term Fiscal Policy cum Fiscal Policy Strategy Statement with the Budget."
+            },
+            {
+              "label": "Current practice",
+              "text": "Targets were overtaken by the pandemic; the Government followed a glide path to below 4.5% by 2025-26 and from 2026-27 a debt path towards about 50% of GDP by March 2031."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "approach",
+      "title": "Budgeting approaches",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Line-item (incremental) budgeting",
+              "definition": "Last year's allocation plus an increment; focuses on inputs."
+            },
+            {
+              "term": "Performance budgeting",
+              "definition": "Links allocations to physical outputs."
+            },
+            {
+              "term": "Zero-based budgeting",
+              "definition": "Every activity is justified afresh from zero each year."
+            },
+            {
+              "term": "Outcome budgeting",
+              "definition": "States the measurable outcomes expected from each scheme; introduced in 2005-06, now the Output-Outcome Monitoring Framework."
+            },
+            {
+              "term": "Gender budgeting",
+              "definition": "A statement of allocations benefiting women; since 2005-06."
+            },
+            {
+              "term": "Balanced, surplus and deficit budgets",
+              "definition": "Estimated receipts equal to, more than, or less than estimated expenditure."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Revenue deficit",
+            "definition": "Excess of revenue expenditure over revenue receipts: borrowing to meet current consumption."
+          },
+          "b": {
+            "term": "Fiscal deficit",
+            "definition": "Excess of total expenditure over all non-borrowed receipts: total borrowing."
+          },
+          "difference": "Fiscal deficit includes capital spending; revenue deficit does not.",
+          "test": "Does the measure include capital expenditure and non-debt capital receipts?",
+          "common_error": "Subtracting all capital receipts, including borrowings, when computing fiscal deficit."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Article for the Annual Financial Statement: 112 (distractors 110, 114, 266)."
+            },
+            {
+              "angle": "Fiscal deficit less interest payments: primary deficit."
+            },
+            {
+              "angle": "Compute the deficits from a small table of receipts and expenditure."
+            },
+            {
+              "angle": "Provident fund deposits go to the Public Account, not the Consolidated Fund."
+            },
+            {
+              "angle": "FRBM fiscal deficit target: 3% of GDP; escape clause 0.5 percentage point."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

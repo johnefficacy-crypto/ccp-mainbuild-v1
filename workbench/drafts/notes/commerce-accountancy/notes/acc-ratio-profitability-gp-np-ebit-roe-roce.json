@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-ratio-profitability-gp-np-ebit-roe-roce",
+  "title": "Profitability ratios: GP, NP, EBIT margin, ROE, ROCE",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ratio Analysis",
+    "topic_id": "06626996-1baa-4333-990c-0abece287c9a",
+    "microtopic_id": "092d9550-09b4-4f5a-a5b2-c1add1aac460",
+    "microtopic_name": "Profitability ratios — GP, NP, EBIT margin, ROE, ROCE"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (Intermediate), chapter on Ratio Analysis",
+    "Standard texts (Khan and Jain, Financial Management; Pandey, Financial Management)",
+    "Companies Act, 2013, Schedule III (ratio disclosures, effective 1 April 2021)"
+  ],
+  "one_line": "Profitability ratios relate profit either to sales (gross, operating and net margins) or to investment (return on capital employed, on equity and on assets); DuPont analysis links margin, asset turnover and leverage.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gp",
+      "prompt": "Give the gross profit ratio.",
+      "answer": "Gross profit ÷ net sales × 100.",
+      "section_key": "sales"
+    },
+    {
+      "key": "np",
+      "prompt": "Give the net profit ratio.",
+      "answer": "Net profit after tax ÷ net sales × 100.",
+      "section_key": "sales"
+    },
+    {
+      "key": "ebit",
+      "prompt": "Give the EBIT (operating) margin.",
+      "answer": "EBIT ÷ net sales × 100.",
+      "section_key": "sales"
+    },
+    {
+      "key": "roce",
+      "prompt": "Give the ROCE formula.",
+      "answer": "EBIT ÷ capital employed × 100.",
+      "section_key": "investment"
+    },
+    {
+      "key": "ce",
+      "prompt": "How is capital employed computed?",
+      "answer": "Shareholders' funds + long-term debt; or fixed assets + net working capital.",
+      "section_key": "investment"
+    },
+    {
+      "key": "roe",
+      "prompt": "Give the ROE formula.",
+      "answer": "(Profit after tax − preference dividend) ÷ equity shareholders' funds × 100.",
+      "section_key": "investment"
+    },
+    {
+      "key": "dupont",
+      "prompt": "State the DuPont identity.",
+      "answer": "ROE = net profit margin × total assets turnover × equity multiplier.",
+      "section_key": "dupont"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sales",
+      "title": "Profit in relation to sales",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ratio",
+            "Formula",
+            "Shows"
+          ],
+          "rows": [
+            [
+              "Gross profit ratio",
+              "Gross profit ÷ net sales × 100",
+              "Trading margin: pricing and production or purchasing efficiency"
+            ],
+            [
+              "Operating profit ratio",
+              "Operating profit ÷ net sales × 100",
+              "Margin after operating expenses"
+            ],
+            [
+              "EBIT margin",
+              "EBIT ÷ net sales × 100",
+              "Margin before financing and tax"
+            ],
+            [
+              "Net profit ratio",
+              "Net profit after tax ÷ net sales × 100",
+              "Overall margin left for owners"
+            ],
+            [
+              "Operating ratio",
+              "(Cost of goods sold + operating expenses) ÷ net sales × 100",
+              "Cost per ₹100 of sales; 100 − operating profit ratio"
+            ],
+            [
+              "Expense ratios",
+              "Each expense ÷ net sales × 100",
+              "Where the margin is going"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gross profit",
+              "definition": "Net sales − cost of goods sold."
+            },
+            {
+              "term": "Operating profit",
+              "definition": "Gross profit − operating expenses (administration, selling, depreciation); excludes non-operating income and expenses."
+            },
+            {
+              "term": "EBIT",
+              "definition": "Profit before interest and tax; equals operating profit plus non-operating income, if any."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Sales ₹50,00,000; cost of goods sold ₹35,00,000; operating expenses ₹8,00,000; interest ₹2,00,000; tax 25%. Compute the margins.",
+          "steps": [
+            "Gross profit = ₹15,00,000; GP ratio = 30%.",
+            "EBIT = 15,00,000 − 8,00,000 = ₹7,00,000; EBIT margin = 14%.",
+            "Profit before tax = ₹5,00,000; tax ₹1,25,000; profit after tax ₹3,75,000.",
+            "NP ratio = 3,75,000 ÷ 50,00,000 = 7.5%.",
+            "Operating ratio = 43,00,000 ÷ 50,00,000 = 86%."
+          ],
+          "answer": "GP 30%; EBIT margin 14%; NP 7.5%; operating ratio 86%."
+        }
+      ]
+    },
+    {
+      "key": "investment",
+      "title": "Profit in relation to investment",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Return on capital employed",
+          "latex": "\\text{ROCE} = \\frac{\\text{EBIT}}{\\text{Capital employed}} \\times 100"
+        },
+        {
+          "type": "formula",
+          "label": "Return on equity",
+          "latex": "\\text{ROE} = \\frac{\\text{PAT} - \\text{Preference dividend}}{\\text{Equity shareholders' funds}} \\times 100"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Ratio",
+            "Numerator",
+            "Denominator"
+          ],
+          "rows": [
+            [
+              "ROCE (return on investment)",
+              "EBIT",
+              "Capital employed = shareholders' funds + long-term debt (Schedule III: tangible net worth + total debt + deferred tax liability)"
+            ],
+            [
+              "ROE (return on net worth)",
+              "Profit after tax less preference dividend",
+              "Equity share capital + reserves (average, where possible)"
+            ],
+            [
+              "Return on assets (ROA)",
+              "Profit after tax (or EBIT(1 − t))",
+              "Average total assets"
+            ],
+            [
+              "Return on total shareholders' funds",
+              "Profit after tax",
+              "Equity + preference capital + reserves"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**ROCE** judges management's use of **all long-term funds**, whoever supplied them, so it uses profit **before interest**. **ROE** judges the return to **owners**, so it uses profit **after interest, tax and preference dividend**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Continuing the example: equity share capital ₹10,00,000; reserves ₹5,00,000; 10% debentures ₹20,00,000. Compute ROCE and ROE.",
+          "steps": [
+            "Capital employed = 10,00,000 + 5,00,000 + 20,00,000 = ₹35,00,000.",
+            "ROCE = 7,00,000 ÷ 35,00,000 = 20%.",
+            "ROE = 3,75,000 ÷ 15,00,000 = 25%."
+          ],
+          "answer": "ROCE 20%; ROE 25%. ROE exceeds the after-tax ROCE of 15% because the debentures cost only 7.5% after tax."
+        }
+      ]
+    },
+    {
+      "key": "dupont",
+      "title": "DuPont analysis",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Three-step DuPont",
+          "latex": "\\text{ROE} = \\frac{\\text{PAT}}{\\text{Sales}} \\times \\frac{\\text{Sales}}{\\text{Total assets}} \\times \\frac{\\text{Total assets}}{\\text{Equity}}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Measures",
+            "Lever"
+          ],
+          "rows": [
+            [
+              "Net profit margin",
+              "Profitability",
+              "Pricing, cost control"
+            ],
+            [
+              "Total assets turnover",
+              "Efficiency",
+              "Asset utilisation"
+            ],
+            [
+              "Equity multiplier",
+              "Financial leverage",
+              "Use of debt"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In the example, total assets equal capital employed of ₹35,00,000. Verify ROE by DuPont.",
+          "steps": [
+            "Margin = 3,75,000 ÷ 50,00,000 = 7.5%.",
+            "Turnover = 50,00,000 ÷ 35,00,000 = 1.43 times.",
+            "Multiplier = 35,00,000 ÷ 15,00,000 = 2.33.",
+            "ROE = 7.5% × 1.43 × 2.33."
+          ],
+          "answer": "ROE = 25%, as before. A third of it comes from leverage."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two firms with the same ROE can be quite different: a supermarket earns it on a thin margin and fast turnover, a jeweller on a wide margin and slow turnover."
+        }
+      ]
+    },
+    {
+      "key": "interpret",
+      "title": "Interpretation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "GP ratio falls",
+              "text": "Lower selling prices, higher input costs, or stock undervalued."
+            },
+            {
+              "label": "GP steady, NP falls",
+              "text": "Operating or finance costs are rising."
+            },
+            {
+              "label": "ROCE against cost of capital",
+              "text": "A business creates value only if ROCE exceeds its weighted average cost of capital."
+            },
+            {
+              "label": "ROE against ROCE",
+              "text": "ROE above ROCE shows leverage is working; the reverse shows debt is costing more than it earns."
+            },
+            {
+              "label": "Averages",
+              "text": "Where balance sheet figures change much in the year, use average capital or equity."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ROCE",
+            "definition": "Return on all long-term funds; before interest and tax."
+          },
+          "b": {
+            "term": "ROE",
+            "definition": "Return on equity shareholders' funds; after interest, tax and preference dividend."
+          },
+          "difference": "Whose funds and which profit.",
+          "test": "Interest is added back for ROCE.",
+          "common_error": "Using profit after interest in ROCE."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a company have a good net profit ratio and a poor ROCE?",
+              "a": "Yes, if it needs a great deal of capital to produce each rupee of sales. Margin measures profit per rupee of sales; ROCE also reflects how hard the capital works."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Gross profit ratio = gross profit ÷ net sales × 100."
+            },
+            {
+              "angle": "ROCE = EBIT ÷ capital employed."
+            },
+            {
+              "angle": "ROE = profit available to equity shareholders ÷ equity shareholders' funds."
+            },
+            {
+              "angle": "Operating ratio + operating profit ratio = 100%."
+            },
+            {
+              "angle": "DuPont: ROE = margin × asset turnover × equity multiplier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

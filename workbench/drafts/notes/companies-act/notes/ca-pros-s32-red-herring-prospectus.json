@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-pros-s32-red-herring-prospectus",
+  "title": "s.32 red herring prospectus and filing window",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. III — Prospectus & Allotment of Securities",
+    "topic_id": "d95f9620-df5f-4190-9fd3-21f7bd716501",
+    "microtopic_id": "6557930d-b856-447f-9b1f-6e3c248497f0",
+    "microtopic_name": "s.32 red herring prospectus and filing window"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 26, 31, 32, 33",
+    "Companies (Prospectus and Allotment of Securities) Rules, 2014",
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018"
+  ],
+  "one_line": "A red herring prospectus omits complete particulars of the quantum or price of the securities; under s.32 it must be filed with the Registrar at least three days before the subscription list and offer open.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "meaning",
+      "prompt": "Define a red herring prospectus.",
+      "answer": "A prospectus which does not include complete particulars of the quantum or price of the securities included in it.",
+      "section_key": "rhp"
+    },
+    {
+      "key": "window",
+      "prompt": "When must it be filed with the Registrar?",
+      "answer": "At least three days prior to the opening of the subscription list and the offer.",
+      "section_key": "rhp"
+    },
+    {
+      "key": "obligations",
+      "prompt": "What obligations does it carry?",
+      "answer": "The same as a prospectus; any variation between it and the prospectus must be highlighted as variations in the prospectus.",
+      "section_key": "rhp"
+    },
+    {
+      "key": "closing",
+      "prompt": "What must be filed on closing of the offer?",
+      "answer": "A prospectus stating the total capital raised, the closing price and other details not in the red herring prospectus, with the Registrar and SEBI.",
+      "section_key": "rhp"
+    },
+    {
+      "key": "shelf",
+      "prompt": "How long is a shelf prospectus valid?",
+      "answer": "For the period specified, not exceeding one year from the opening of the first offer under it.",
+      "section_key": "others"
+    },
+    {
+      "key": "abridged",
+      "prompt": "What is an abridged prospectus?",
+      "answer": "A memorandum containing the salient features of a prospectus as specified by SEBI; it must accompany every application form.",
+      "section_key": "others"
+    },
+    {
+      "key": "deemed",
+      "prompt": "What is a deemed prospectus?",
+      "answer": "A document by which securities allotted to an intermediary are offered for sale to the public: s.25.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rhp",
+      "title": "Red herring prospectus (s.32)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "32(1)",
+              "A company proposing to make an offer of securities may issue a red herring prospectus **prior to the issue of a prospectus**"
+            ],
+            [
+              "32(2)",
+              "It shall be **filed with the Registrar at least three days prior to the opening of the subscription list and the offer**"
+            ],
+            [
+              "32(3)",
+              "It carries the **same obligations as are applicable to a prospectus**; any **variation** between the red herring prospectus and the prospectus shall be **highlighted as variations** in the prospectus"
+            ],
+            [
+              "32(4)",
+              "**Upon the closing of the offer**, the prospectus stating the **total capital raised**, whether by debt or share capital, the **closing price** of the securities and any other details not included in the red herring prospectus shall be filed with the **Registrar and SEBI**"
+            ],
+            [
+              "Explanation",
+              "'Red herring prospectus' means a prospectus which **does not include complete particulars of the quantum or price** of the securities included therein"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It is used in **book-built issues**, where the price is discovered from investors' bids within a **price band**. The document therefore cannot state the final price or, sometimes, the number of shares. The name comes from the red-ink legend on the cover of such documents in the United States warning that the information is incomplete."
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Where it sits in a book-built IPO",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Document",
+            "Filed with"
+          ],
+          "rows": [
+            [
+              "1",
+              "Draft red herring prospectus (DRHP)",
+              "SEBI and the stock exchanges, for observations and public comments"
+            ],
+            [
+              "2",
+              "Red herring prospectus (RHP), with price band or floor price",
+              "Registrar of Companies: **at least 3 days before opening**"
+            ],
+            [
+              "3",
+              "Bidding period; price discovery",
+              "—"
+            ],
+            [
+              "4",
+              "Final prospectus, with price and quantum",
+              "Registrar and SEBI, on closing of the offer"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company's IPO subscription list is to open on Monday, 20 July. The red herring prospectus states a price band of ₹310 to ₹326 and is filed with the Registrar on Friday, 17 July. After bidding, the issue price is fixed at ₹326 and the object clause shows ₹40 crore less for capital expenditure than the RHP stated. Comment.",
+          "steps": [
+            "Filing must be at least three days prior to the opening: counting back from 20 July, the latest date is 17 July. The filing is just in time.",
+            "A price band without a final price is exactly what makes the document a red herring prospectus.",
+            "After closing, a prospectus with the price of ₹326, the total capital raised and other missing details must be filed with the Registrar and SEBI.",
+            "The change in the objects is a variation and must be highlighted as a variation in the prospectus."
+          ],
+          "answer": "The filing window is met; the final prospectus must state price and capital raised and highlight the variation."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other kinds of prospectus",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Section",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "Prospectus",
+              "2(70), 26",
+              "Any document described or issued as a prospectus, including a red herring or shelf prospectus, notice, circular or advertisement **inviting offers from the public** for subscription or purchase of securities"
+            ],
+            [
+              "Deemed prospectus (offer for sale)",
+              "25",
+              "Where a company allots securities with a view to their being offered to the public, the document of offer is deemed a prospectus. Presumed if the offer is made **within six months** of allotment, or the company had not received the whole consideration when the offer was made"
+            ],
+            [
+              "Shelf prospectus",
+              "31",
+              "For classes of companies specified by SEBI; covers one or more issues over a period **not exceeding one year** from the opening of the first offer, without a fresh prospectus. An **information memorandum** on material changes is filed before each later offer"
+            ],
+            [
+              "Red herring prospectus",
+              "32",
+              "Lacks complete particulars of quantum or price"
+            ],
+            [
+              "Abridged prospectus",
+              "2(1), 33",
+              "Memorandum of salient features as specified by SEBI; **must accompany every application form** for securities"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Date and signature",
+              "text": "A prospectus is dated and signed; a copy signed by every director or proposed director is delivered to the Registrar **on or before the date of publication** (s.26(4))."
+            },
+            {
+              "label": "Validity",
+              "text": "A prospectus cannot be issued **more than 90 days** after the copy is delivered to the Registrar (s.26(8))."
+            },
+            {
+              "label": "Variation of contract or objects",
+              "text": "Only by **special resolution**; dissenting shareholders get an exit offer from promoters (s.27)."
+            },
+            {
+              "label": "Experts",
+              "text": "A statement by an expert needs his written consent; he must not be engaged in the promotion or management of the company (s.26(5))."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "liability",
+      "title": "Liability for misstatement",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Liability"
+          ],
+          "rows": [
+            [
+              "34: criminal liability",
+              "Every person who authorises the issue of a prospectus containing an untrue or misleading statement, or omission, is liable under **s.447** (fraud). Defence: statement immaterial, or reasonable grounds to believe it true"
+            ],
+            [
+              "35: civil liability",
+              "Directors, proposed directors, promoters, persons who authorised the issue and experts must **compensate** every person who sustained loss"
+            ],
+            [
+              "36: fraudulently inducing persons to invest",
+              "Liable under s.447"
+            ],
+            [
+              "37: class action",
+              "By any person, group or association affected by a misleading prospectus"
+            ],
+            [
+              "38: personation",
+              "Applications in fictitious names or multiple applications: liable under s.447; gains may be disgorged and credited to the IEPF"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Red herring prospectus",
+            "definition": "Price or quantum incomplete; precedes the prospectus in a book-built issue."
+          },
+          "b": {
+            "term": "Shelf prospectus",
+            "definition": "Complete for the first offer; reused for later offers within one year."
+          },
+          "difference": "One issue with price to be discovered versus several issues under one document.",
+          "test": "'Three days before opening' is s.32; 'one year validity' is s.31.",
+          "common_error": "Giving the shelf prospectus a three-day filing rule."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Red herring prospectus",
+            "definition": "Statutory document filed with the Registrar; carries full prospectus liability."
+          },
+          "b": {
+            "term": "Draft red herring prospectus",
+            "definition": "Draft filed with SEBI for observations under the ICDR Regulations."
+          },
+          "difference": "The DRHP is a regulatory draft; the RHP is the offer document.",
+          "test": "The three-day window in s.32 applies to the RHP.",
+          "common_error": "Saying the RHP is filed with SEBI three days before opening."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a red herring prospectus a 'prospectus' for liability?",
+              "a": "Yes. Section 2(70) includes it in the definition and s.32(3) applies the same obligations, so ss.34 and 35 apply to misstatements in it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A red herring prospectus lacks complete particulars of quantum or price of securities."
+            },
+            {
+              "angle": "It is filed with the Registrar at least three days before the opening of the subscription list and the offer."
+            },
+            {
+              "angle": "It carries the same obligations as a prospectus."
+            },
+            {
+              "angle": "A shelf prospectus is valid for not more than one year."
+            },
+            {
+              "angle": "An abridged prospectus must accompany every application form."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

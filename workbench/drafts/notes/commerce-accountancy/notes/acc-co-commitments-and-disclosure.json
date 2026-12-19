@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-co-commitments-and-disclosure",
+  "title": "Commitments and disclosure",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Company Final Accounts & Presentation",
+    "topic_id": "7234a7d5-4074-415c-ae41-fd5fbb552021",
+    "microtopic_id": "74180ebf-be07-40a6-8d28-ef0e0a20ff06",
+    "microtopic_name": "Commitments and disclosure"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Schedule III (as amended with effect from 1 April 2021)",
+    "ICAI, Guidance Note on Division I of Schedule III to the Companies Act, 2013",
+    "AS 29 (Revised); AS 10 (Revised); AS 19"
+  ],
+  "one_line": "Schedule III requires a note on contingent liabilities and commitments, to the extent not provided for: commitments cover capital contracts yet to be executed, uncalled liability on partly paid shares and other commitments.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "note",
+      "prompt": "Under which note heading are commitments disclosed?",
+      "answer": "Contingent liabilities and commitments (to the extent not provided for).",
+      "section_key": "schedule"
+    },
+    {
+      "key": "three",
+      "prompt": "Name the three classes of commitments.",
+      "answer": "Estimated amount of contracts remaining to be executed on capital account and not provided for; uncalled liability on shares and other investments partly paid; other commitments.",
+      "section_key": "schedule"
+    },
+    {
+      "key": "commitment",
+      "prompt": "What is a commitment?",
+      "answer": "A future liability for contractual expenditure: a binding obligation to pay or perform in future under an existing contract.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "capital",
+      "prompt": "What is a capital commitment?",
+      "answer": "The unexecuted portion of contracts for acquiring fixed assets.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "cl",
+      "prompt": "Name the three classes of contingent liabilities in the note.",
+      "answer": "Claims against the company not acknowledged as debt; guarantees; other money for which the company is contingently liable.",
+      "section_key": "schedule"
+    },
+    {
+      "key": "dividend",
+      "prompt": "Where is a proposed dividend disclosed?",
+      "answer": "In the notes, with arrears of fixed cumulative preference dividends; it is not provided for.",
+      "section_key": "other"
+    },
+    {
+      "key": "recognise",
+      "prompt": "Are commitments recognised in the balance sheet?",
+      "answer": "No. They are disclosed in the notes.",
+      "section_key": "meaning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "What a commitment is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **commitment** is a **future liability for contractual expenditure**: the company has signed a contract, so it is bound, but the other party has not yet performed, so no asset or liability is recorded. Such **executory contracts** stay off the balance sheet, but they will claim future cash, so they are **disclosed**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Accounting"
+          ],
+          "rows": [
+            [
+              "Contract signed, nothing delivered",
+              "Commitment: disclose"
+            ],
+            [
+              "Advance paid",
+              "Capital advance under long-term loans and advances; the balance remains a commitment"
+            ],
+            [
+              "Asset delivered, invoice unpaid",
+              "Asset and liability recognised"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schedule",
+      "title": "The Schedule III note",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "(i) Contingent liabilities",
+            "(ii) Commitments"
+          ],
+          "rows": [
+            [
+              "(a) Claims against the company not acknowledged as debt",
+              "(a) Estimated amount of contracts remaining to be executed on capital account and not provided for"
+            ],
+            [
+              "(b) Guarantees",
+              "(b) Uncalled liability on shares and other investments partly paid"
+            ],
+            [
+              "(c) Other money for which the company is contingently liable",
+              "(c) Other commitments (specify nature)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The heading reads '**Contingent liabilities and commitments (to the extent not provided for)**'. Where a provision has already been made, that part is excluded."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company has ordered plant for ₹8 crore; ₹2 crore has been paid as an advance and plant worth ₹3 crore has been delivered and capitalised (paid for, apart from the advance adjusted). It also holds 1,00,000 shares of ₹10 each in another company, ₹6 called and paid. What is disclosed under commitments?",
+          "steps": [
+            "Contract value ₹8 crore; executed (delivered) ₹3 crore; remaining to be executed ₹5 crore.",
+            "Capital commitment is usually stated net of advances: 5 − unadjusted advance. If the ₹2 crore advance relates to undelivered plant, net commitment = ₹3 crore.",
+            "Uncalled liability on shares = 1,00,000 × ₹4 = ₹4,00,000."
+          ],
+          "answer": "Capital commitment ₹5 crore (₹3 crore net of advances); uncalled liability on partly paid shares ₹4 lakh."
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "Other commitments and related disclosures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Other commitments",
+              "text": "The ICAI Guidance Note limits disclosure to **non-cancellable contractual commitments** (cancellation would attract a penalty disproportionate to the benefit) that are **material and relevant** to understanding the statements: long-term purchase or take-or-pay contracts, commitments to fund subsidiaries or associates, export obligations under duty schemes, commitments under derivative contracts."
+            },
+            {
+              "label": "Proposed dividend",
+              "text": "The amount of dividends proposed to be distributed and the amount per share, with **arrears of fixed cumulative dividends** on preference shares, are disclosed separately. Since AS 4 was revised (2016), dividends declared after the balance sheet date are **not recognised** as a liability."
+            },
+            {
+              "label": "Unutilised issue proceeds",
+              "text": "Where securities were issued for a specific purpose and not wholly used by the balance sheet date, the note states how the unutilised amounts have been used or invested."
+            },
+            {
+              "label": "Lease commitments",
+              "text": "AS 19 requires lessees to disclose future minimum lease payments under non-cancellable operating leases, by maturity bands."
+            },
+            {
+              "label": "Other standards",
+              "text": "AS 10 requires contractual commitments for acquisition of PPE; AS 26 for intangible assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "why",
+      "title": "Why they matter",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Future cash needs",
+              "text": "Analysts add capital commitments to planned capital expenditure and check them against available finance."
+            },
+            {
+              "label": "Hidden leverage",
+              "text": "Guarantees and take-or-pay contracts can behave like debt."
+            },
+            {
+              "label": "Audit attention",
+              "text": "Completeness is the main risk: auditors read board minutes and contracts, and obtain management representations."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Commitment",
+            "definition": "A certain future obligation under an existing contract, not yet a liability because the contract is unexecuted."
+          },
+          "b": {
+            "term": "Contingent liability",
+            "definition": "An obligation that may or may not arise, depending on an uncertain future event."
+          },
+          "difference": "A commitment is certain to arise if the contract proceeds; a contingent liability is uncertain.",
+          "test": "An order for machinery is a commitment; a pending lawsuit is a contingent liability.",
+          "common_error": "Recording a capital commitment as a liability."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "Bills discounted, not yet matured",
+              "Contingent liability"
+            ],
+            [
+              "Guarantee given for another company's loan",
+              "Contingent liability"
+            ],
+            [
+              "Disputed income tax or GST demand under appeal",
+              "Contingent liability (claim not acknowledged as debt), unless loss is probable"
+            ],
+            [
+              "Contract for a new building, half built",
+              "Unbuilt portion: capital commitment"
+            ],
+            [
+              "Partly paid shares held as investment",
+              "Uncalled amount: commitment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indas",
+      "title": "Under Ind AS (Division II)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The same note heading and classes apply."
+            },
+            {
+              "text": "Ind AS 116 brings most lease commitments of lessees onto the balance sheet as lease liabilities."
+            },
+            {
+              "text": "Ind AS 16 and Ind AS 38 require disclosure of contractual commitments for acquiring property, plant and equipment and intangible assets."
+            },
+            {
+              "text": "Ind AS 37 governs contingent liabilities; Ind AS 109 governs loan commitments and financial guarantees."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is every purchase order a commitment to be disclosed?",
+              "a": "No. Routine orders for goods and services in the normal course of business are not listed. Disclosure covers capital contracts and other material, non-cancellable commitments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Capital commitments are disclosed in the notes, not recognised."
+            },
+            {
+              "angle": "Uncalled liability on partly paid shares held is a commitment."
+            },
+            {
+              "angle": "Guarantees are contingent liabilities."
+            },
+            {
+              "angle": "Claims against the company not acknowledged as debt: contingent liabilities."
+            },
+            {
+              "angle": "Proposed dividend is disclosed in the notes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,10 +1,11 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { Pin, PinOff, Plus, Search, Tag, Trash2 } from "lucide-react";
 import { notesService } from "../services/studyToolsService";
+import { PAYMENTS_ENABLED } from "../shared/config/env";
 
 export default function Notes() {
   const [notes, setNotes] = useState([]);
-  const [meta, setMeta] = useState({ count: 0, free_limit: 25, is_pro: false });
+  const [meta, setMeta] = useState({ count: 0, free_limit: 25, is_pro: false, cap_enforced: PAYMENTS_ENABLED });
   const [query, setQuery] = useState("");
   const [tagFilter, setTagFilter] = useState("");
   const [editing, setEditing] = useState(null);
@@ -20,7 +21,10 @@ export default function Notes() {
       if (tagFilter) params.tag = tagFilter;
       const data = await notesService.list(params);
       setNotes(data.notes || []);
-      setMeta({ count: data.count, free_limit: data.free_limit, is_pro: data.is_pro });
+      // MONEY-1: the API says whether the free-plan cap applies; fall back to
+      // the payments flag for an older backend that does not send it.
+      const capEnforced = typeof data.cap_enforced === "boolean" ? data.cap_enforced : PAYMENTS_ENABLED && !data.is_pro;
+      setMeta({ count: data.count, free_limit: data.free_limit, is_pro: data.is_pro, cap_enforced: capEnforced });
       setError(null);
     } catch (e) {
       setError(e.message || "Failed to load notes");
@@ -56,7 +60,7 @@ export default function Notes() {
     return Array.from(s).sort();
   }, [notes]);
 
-  const cap = !meta.is_pro && meta.count >= meta.free_limit;
+  const cap = meta.cap_enforced && !meta.is_pro && meta.count >= meta.free_limit;
 
   return (
     <div className="space-y-6" data-testid="notes-page">
@@ -65,7 +69,11 @@ export default function Notes() {
           <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">Personal notes</div>
           <h1 className="font-heading text-4xl font-semibold tracking-tight mt-1">Your study notes</h1>
           <p className="text-muted-foreground mt-1">
-            {meta.is_pro ? "Unlimited notes — Pro plan." : `${meta.count} of ${meta.free_limit} notes used on the free plan.`}
+            {meta.is_pro
+              ? "Unlimited notes — Pro plan."
+              : meta.cap_enforced
+                ? `${meta.count} of ${meta.free_limit} notes used on the free plan.`
+                : `${meta.count} ${meta.count === 1 ? "note" : "notes"}.`}
           </p>
         </div>
         <button

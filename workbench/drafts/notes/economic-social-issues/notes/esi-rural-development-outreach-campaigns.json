@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-development-outreach-campaigns",
+  "title": "Rural development outreach and saturation campaigns",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "e964c391-e97b-48d3-8321-c140b0a30260",
+    "microtopic_name": "Rural development outreach campaigns"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Rural Development and Ministry of Panchayati Raj campaign guidelines",
+    "PIB releases on Viksit Bharat Sankalp Yatra (2023-24)",
+    "Mission Amrit Sarovar guidelines (2022)",
+    "People's Plan Campaign (Sabki Yojana Sabka Vikas) guidelines"
+  ],
+  "one_line": "Outreach campaigns such as Gram Swaraj Abhiyan (2018), Viksit Bharat Sankalp Yatra (from 15 November 2023) and the annual People's Plan Campaign aim at 'saturation': enrolling every eligible household in existing schemes.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "saturation",
+      "prompt": "What does 'saturation' mean in scheme delivery?",
+      "answer": "Covering 100% of eligible beneficiaries in an area so that nobody has to apply or be chosen.",
+      "section_key": "context"
+    },
+    {
+      "key": "gsa",
+      "prompt": "What was Gram Swaraj Abhiyan?",
+      "answer": "A campaign from 14 April to 5 May 2018 to saturate seven flagship schemes in about 21,000 villages, later extended to aspirational districts.",
+      "section_key": "campaigns"
+    },
+    {
+      "key": "vbsy",
+      "prompt": "When did Viksit Bharat Sankalp Yatra begin?",
+      "answer": "15 November 2023 from Khunti, Jharkhand; information vans visited gram panchayats and urban wards until January 2024.",
+      "section_key": "campaigns"
+    },
+    {
+      "key": "ppc",
+      "prompt": "What is the People's Plan Campaign?",
+      "answer": "'Sabki Yojana Sabka Vikas': an annual drive from 2 October in which Gram Sabhas prepare Gram Panchayat Development Plans.",
+      "section_key": "campaigns"
+    },
+    {
+      "key": "amrit",
+      "prompt": "What is Mission Amrit Sarovar?",
+      "answer": "Launched 24 April 2022 to build or rejuvenate 75 water bodies of about one acre in every district.",
+      "section_key": "campaigns"
+    },
+    {
+      "key": "antyodaya",
+      "prompt": "What is Mission Antyodaya?",
+      "answer": "A 2017 convergence framework with an annual survey ranking gram panchayats on infrastructure and services.",
+      "section_key": "campaigns"
+    },
+    {
+      "key": "shs",
+      "prompt": "When is Swachhata Hi Seva observed?",
+      "answer": "A fortnight from 17 September to 2 October each year.",
+      "section_key": "campaigns"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why campaigns",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most rural schemes are entitlements for defined groups, yet many eligible households stay out because they do not know of the scheme, lack documents or cannot reach an office. A **campaign** compresses outreach into a fixed period with a visible target, senior officers in the field and public reporting. The guiding idea since 2018 is **saturation**: instead of selecting beneficiaries, cover everyone eligible, which also removes discretion and leakage. Campaigns have no budget of their own; they are a delivery method layered on existing schemes."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Jan Bhagidari",
+              "definition": "People's participation; campaigns are designed as mass movements."
+            },
+            {
+              "term": "Convergence",
+              "definition": "Several ministries delivering together in the same village at the same time."
+            },
+            {
+              "term": "Last-mile delivery",
+              "definition": "Camps at the panchayat where enrolment, cards and corrections are done on the spot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "campaigns",
+      "title": "Campaigns to know",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Campaign",
+            "When",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Gram Uday se Bharat Uday",
+              "14 to 24 April 2016",
+              "Social harmony, panchayat strengthening, farmers' welfare"
+            ],
+            [
+              "Mission Antyodaya",
+              "2017 onwards",
+              "Convergence for poverty-free panchayats; annual survey and ranking of gram panchayats"
+            ],
+            [
+              "Gram Swaraj Abhiyan",
+              "14 April to 5 May 2018; second phase June to August 2018",
+              "Saturation of seven schemes: Ujjwala, Saubhagya, UJALA, Jan Dhan, PM Jeevan Jyoti Bima, PM Suraksha Bima and Mission Indradhanush"
+            ],
+            [
+              "Jal Shakti Abhiyan: Catch the Rain",
+              "Annual since 2019",
+              "Rainwater harvesting and water conservation before the monsoon"
+            ],
+            [
+              "People's Plan Campaign",
+              "Annual from 2 October",
+              "Gram Sabhas prepare Gram Panchayat Development Plans"
+            ],
+            [
+              "Mission Amrit Sarovar",
+              "From 24 April 2022",
+              "75 ponds per district; over 68,000 completed"
+            ],
+            [
+              "Meri Maati Mera Desh",
+              "August to October 2023",
+              "Tribute to freedom fighters; soil from villages carried to Delhi"
+            ],
+            [
+              "Viksit Bharat Sankalp Yatra",
+              "15 November 2023 to January 2024",
+              "Information vans to all gram panchayats and towns; on-the-spot enrolment in Central schemes; 'Meri Kahani Meri Zubani' beneficiary stories"
+            ],
+            [
+              "Sampoornata Abhiyan",
+              "July to September 2024",
+              "Saturation of six indicators in aspirational districts and blocks"
+            ],
+            [
+              "Viksit Krishi Sankalp Abhiyan",
+              "29 May to 12 June 2025",
+              "Teams of scientists and officials visit villages before kharif sowing"
+            ],
+            [
+              "Swachhata Hi Seva",
+              "17 September to 2 October each year",
+              "Shramdaan for cleanliness"
+            ],
+            [
+              "Poshan Maah",
+              "September each year",
+              "Nutrition awareness"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Financial inclusion has its own saturation drives at gram panchayat level for Jan Dhan accounts, re-KYC and enrolment in the Jan Suraksha insurance and pension schemes, run by the Department of Financial Services through banks."
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measuring a campaign",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "In a block of 40,000 households, 26,000 are eligible for a health card and 18,200 hold one. A campaign enrols 5,460 more. What was coverage before and after, and how many remain?",
+          "steps": [
+            "Before = 18,200 / 26,000 = 70%.",
+            "After = (18,200 + 5,460) / 26,000 = 23,660 / 26,000 = 91%.",
+            "Remaining = 26,000 − 23,660 = 2,340 households."
+          ],
+          "answer": "Coverage rises from 70% to 91%; 2,340 eligible households are still to be reached before the block is 'saturated'."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Campaign",
+            "definition": "A time-bound drive to raise awareness and enrolment in existing schemes; no separate entitlement."
+          },
+          "b": {
+            "term": "Scheme",
+            "definition": "A standing programme with its own guidelines, budget and benefits."
+          },
+          "difference": "A campaign is a method of delivery; a scheme is what is delivered.",
+          "test": "Gram Swaraj Abhiyan delivered Ujjwala connections; Ujjwala is the scheme.",
+          "common_error": "Listing Viksit Bharat Sankalp Yatra as a welfare scheme with benefits of its own."
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Tools that campaigns use",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dashboards",
+              "text": "Real-time counts by village; ranking of districts."
+            },
+            {
+              "label": "Field officers",
+              "text": "Central 'Prabhari' officers assigned to districts; State nodal officers."
+            },
+            {
+              "label": "Community workers",
+              "text": "Self-help group members, ASHAs, Anganwadi workers, Bank Mitras, Krishi Sakhis."
+            },
+            {
+              "label": "Technology",
+              "text": "Aadhaar-based e-KYC, face authentication, mobile vans, drones for demonstration."
+            },
+            {
+              "label": "Gram Sabha",
+              "text": "Special sittings on Republic Day, Independence Day, Gandhi Jayanti and other notified days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Strengths",
+              "text": "Speed, visibility, on-the-spot resolution, and a clear measure of success."
+            },
+            {
+              "label": "Weaknesses",
+              "text": "Burst-and-fade effect once the campaign ends; pressure to report numbers can inflate data; frontline workers are pulled from regular duties; overlap of many campaigns in a year."
+            },
+            {
+              "label": "Good practice",
+              "text": "Tie campaigns to permanent systems: updated beneficiary registries, standing service camps at panchayats, and the Gram Panchayat Development Plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Campaign that saturated seven schemes in 2018: Gram Swaraj Abhiyan."
+            },
+            {
+              "angle": "Start date and place of Viksit Bharat Sankalp Yatra: 15 November 2023, Khunti."
+            },
+            {
+              "angle": "Annual campaign for Gram Panchayat Development Plans: People's Plan Campaign (Sabki Yojana Sabka Vikas)."
+            },
+            {
+              "angle": "Target of Mission Amrit Sarovar: 75 water bodies per district."
+            },
+            {
+              "angle": "Fortnight of Swachhata Hi Seva: 17 September to 2 October."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

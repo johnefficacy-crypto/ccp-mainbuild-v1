@@ -1,0 +1,276 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-minority-welfare-schemes",
+  "title": "Minority welfare schemes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "01534867-865e-4720-ae7a-fc57ff1502c8",
+    "microtopic_name": "Minority welfare schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Commission for Minorities Act, 1992",
+    "Pradhan Mantri Jan Vikas Karyakram guidelines (Ministry of Minority Affairs, 2022)",
+    "Prime Minister's New 15 Point Programme for the Welfare of Minorities (2006)",
+    "Report of the Sachar Committee (2006)"
+  ],
+  "one_line": "Six communities are notified minorities; the Ministry of Minority Affairs (2006) runs Pradhan Mantri Jan Vikas Karyakram for infrastructure, scholarships, PM VIKAS for skills and NMDFC concessional loans.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "six",
+      "prompt": "Which communities are notified as minorities?",
+      "answer": "Muslims, Christians, Sikhs, Buddhists, Parsis (Zoroastrians) and Jains; Jains were added in January 2014.",
+      "section_key": "context"
+    },
+    {
+      "key": "ministry",
+      "prompt": "When was the Ministry of Minority Affairs created?",
+      "answer": "29 January 2006, carved out of the Ministry of Social Justice and Empowerment.",
+      "section_key": "context"
+    },
+    {
+      "key": "pmjvk",
+      "prompt": "What is PMJVK?",
+      "answer": "Pradhan Mantri Jan Vikas Karyakram: a Centrally Sponsored scheme building education, health and skill infrastructure in areas with minority concentration; restructured from the Multi-sectoral Development Programme in 2018.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "pmvikas",
+      "prompt": "What is PM VIKAS?",
+      "answer": "Pradhan Mantri Virasat Ka Samvardhan: an integrated scheme for skilling, entrepreneurship and education of minorities that merges five earlier schemes.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "nmdfc",
+      "prompt": "What is the NMDFC?",
+      "answer": "The National Minorities Development and Finance Corporation (1994), which gives concessional loans for self-employment and education through State agencies.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "sachar",
+      "prompt": "What did the Sachar Committee study?",
+      "answer": "The social, economic and educational status of Muslims; it reported in November 2006.",
+      "section_key": "context"
+    },
+    {
+      "key": "jiyo",
+      "prompt": "What is Jiyo Parsi?",
+      "answer": "A scheme since 2013-14 to arrest the decline of the Parsi population through medical assistance and advocacy.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Who the minorities are",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Constitution uses 'minority' in Articles 29 and 30 without defining it. Under the **National Commission for Minorities Act, 1992** the Centre has notified **six religious communities**. In Census 2011 they were about **19.3%** of the population: Muslims 14.2%, Christians 2.3%, Sikhs 1.7%, Buddhists 0.7%, Jains 0.4% and Parsis about 57,000 persons. Linguistic minorities are defined State by State and served by a Commissioner under Article 350B. The **Sachar Committee (2006)** found Muslims lagging in education, formal employment and access to credit, which led to the **Prime Minister's New 15 Point Programme** (2006) and area-based development."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Year",
+            "Role"
+          ],
+          "rows": [
+            [
+              "National Commission for Minorities",
+              "1992 Act (set up 1993)",
+              "Monitors safeguards and hears complaints"
+            ],
+            [
+              "National Commission for Minority Educational Institutions",
+              "2004",
+              "Decides minority status of institutions and affiliation disputes"
+            ],
+            [
+              "Ministry of Minority Affairs",
+              "2006",
+              "Policy and schemes"
+            ],
+            [
+              "Central Waqf Council",
+              "1964",
+              "Advises on waqf administration"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Scheme",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Area development",
+              "Pradhan Mantri Jan Vikas Karyakram",
+              "Schools, hostels, colleges, health centres, skill centres and women-focused projects; since 2022 open to all districts in catchments with at least 25% minority population; 60:40 sharing"
+            ],
+            [
+              "Education",
+              "Pre-matric, post-matric and merit-cum-means scholarships",
+              "For students from the six communities within income ceilings; at least 30% for girls; paid by direct benefit transfer"
+            ],
+            [
+              "Skills and livelihoods",
+              "PM VIKAS",
+              "Merges Seekho aur Kamao, USTTAD, Hamari Dharohar, Nai Roshni and Nai Manzil: skilling, craft heritage, women's leadership and education for dropouts"
+            ],
+            [
+              "Credit",
+              "National Minorities Development and Finance Corporation",
+              "Term loans, micro-finance and education loans at concessional rates through State channelising agencies"
+            ],
+            [
+              "Population",
+              "Jiyo Parsi",
+              "Medical, advocacy and care components for Parsis"
+            ],
+            [
+              "Pilgrimage and endowments",
+              "Haj management; waqf modernisation",
+              "Digital Haj process; computerisation of waqf records"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "15 Point Programme",
+              "text": "Earmarks, where possible, **15%** of targets and outlays of selected schemes for minorities and monitors education, employment, living conditions and prevention of communal violence."
+            },
+            {
+              "label": "Priority sector",
+              "text": "Loans to minority communities count under 'weaker sections' in bank priority sector lending."
+            },
+            {
+              "label": "Rationalisation",
+              "text": "Since 2022 several schemes have been merged or closed, including the Maulana Azad National Fellowship and the pre-matric scholarship for Classes 1 to 8 (covered by the Right to Education Act)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A block has 1,20,000 people of whom 33,000 belong to notified minorities. Does a cluster in it meet the PMJVK test of minority concentration, and how is the cost of a ₹10 crore residential school shared in a general-category State?",
+          "steps": [
+            "Minority share = 33,000 / 1,20,000 = 27.5%.",
+            "The test is at least 25% minority population in the catchment: met.",
+            "Sharing 60:40: Centre ₹6 crore, State ₹4 crore."
+          ],
+          "answer": "Yes, at 27.5%; the Centre funds ₹6 crore and the State ₹4 crore."
+        }
+      ]
+    },
+    {
+      "key": "waqf",
+      "title": "Waqf law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A waqf is a permanent dedication of property for religious or charitable purposes under Muslim law, managed by State Waqf Boards under the Waqf Act, 1995. The **Waqf (Amendment) Act, 2025**, in force from April 2025, renamed the law, requires registration of waqf properties on a central portal, changes the composition of boards and the role of district officials in determining government land claimed as waqf, and removes 'waqf by user' for the future. Several provisions were challenged in the Supreme Court."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "minority-share",
+              "claim": "Notified minorities in the population, Census 2011",
+              "value": "About 19.3%: Muslims 14.2%, Christians 2.3%, Sikhs 1.7%, Buddhists 0.7%, Jains 0.4%",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Two commissions",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "National Commission for Minorities",
+            "definition": "Statutory body under the 1992 Act that safeguards the rights of the six notified communities."
+          },
+          "b": {
+            "term": "Commission for Minority Institutions",
+            "definition": "The NCMEI: quasi-judicial body under a 2004 Act that decides minority status of educational institutions."
+          },
+          "difference": "One protects communities; the other deals with institutions under Article 30.",
+          "test": "A dispute over a college's minority status goes to the second.",
+          "common_error": "Saying Jains were among the original five notified minorities; they were added in 2014."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Progress",
+              "text": "Enrolment of minority girls, especially Muslim girls, has risen; area projects have added schools and hostels."
+            },
+            {
+              "label": "Gaps",
+              "text": "Under-spending of allocations; low share in formal jobs and bank credit; school dropout at secondary level."
+            },
+            {
+              "label": "Debate",
+              "text": "Targeted schemes versus universal schemes with saturation; the Government's stated approach is 'development for all' with minority-specific support in education and skills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of notified minority communities: six."
+            },
+            {
+              "angle": "Community added to the list in 2014: Jains."
+            },
+            {
+              "angle": "Year the Ministry of Minority Affairs was created: 2006."
+            },
+            {
+              "angle": "Committee on the status of Muslims: Sachar, 2006."
+            },
+            {
+              "angle": "Scheme for the Parsi population: Jiyo Parsi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,349 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-plant-propagation-methods",
+  "title": "Plant propagation methods: seed, cutting, layering, grafting and budding",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "aa8c299f-4a40-4d5c-84f4-7d424c99228c",
+    "microtopic_name": "Plant propagation methods"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Horticulture: propagation and nursery management",
+    "Hartmann and Kester's Plant Propagation: Principles and Practices (standard reference)",
+    "National Horticulture Board: guidelines for accreditation of horticulture nurseries"
+  ],
+  "one_line": "Vegetative propagation gives true-to-type, early-bearing plants; the commercial method differs by crop: veneer or softwood grafting in mango, air layering in litchi, hardwood cuttings in grape, T-budding in rose and citrus.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mango",
+      "prompt": "What are the commercial propagation methods of mango?",
+      "answer": "Veneer grafting and softwood grafting; stone (epicotyl) grafting in the Konkan; inarching is the older method.",
+      "section_key": "by-crop"
+    },
+    {
+      "key": "litchi",
+      "prompt": "How is litchi commercially propagated?",
+      "answer": "By air layering, also called gootee or marcottage.",
+      "section_key": "by-crop"
+    },
+    {
+      "key": "grape",
+      "prompt": "How is grape commercially propagated?",
+      "answer": "By hardwood stem cuttings.",
+      "section_key": "by-crop"
+    },
+    {
+      "key": "iba",
+      "prompt": "Which growth regulator is most used to induce rooting in cuttings and layers?",
+      "answer": "Indole-3-butyric acid (IBA); naphthalene acetic acid (NAA) is also used.",
+      "section_key": "methods"
+    },
+    {
+      "key": "polyembryony",
+      "prompt": "What is polyembryony and where is it found?",
+      "answer": "More than one embryo in a seed; nucellar seedlings are true to type. Found in citrus, jamun and some mango varieties.",
+      "section_key": "sexual"
+    },
+    {
+      "key": "tbud",
+      "prompt": "For which crops is T-budding (shield budding) standard?",
+      "answer": "Rose, citrus, peach and ber.",
+      "section_key": "methods"
+    },
+    {
+      "key": "sapota-stock",
+      "prompt": "Which rootstock is used for sapota?",
+      "answer": "Khirni (Manilkara hexandra).",
+      "section_key": "by-crop"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two routes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Propagation** is the multiplication of plants. **Sexual** propagation uses seed; **asexual (vegetative)** propagation uses a part of the mother plant, so every plant is a **clone**. Most fruit crops are highly heterozygous and do not breed true from seed, which is why orchards are raised from grafts, layers or cuttings. The quality of planting material decides the yield of an orchard for its whole life; that is the reason for nursery accreditation by the National Horticulture Board and for the Clean Plant Programme."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Seed (sexual)",
+            "Vegetative (asexual)"
+          ],
+          "rows": [
+            [
+              "Progeny",
+              "Variable; not true to type",
+              "True to type"
+            ],
+            [
+              "Bearing",
+              "Late; long juvenile phase",
+              "Early"
+            ],
+            [
+              "Tree",
+              "Large, long-lived, deep-rooted",
+              "Smaller, easier to manage"
+            ],
+            [
+              "Disease",
+              "Most viruses not carried by seed",
+              "Viruses pass to the progeny"
+            ],
+            [
+              "Use",
+              "Papaya, coconut, arecanut, rootstocks, breeding",
+              "Almost all commercial fruit varieties"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sexual",
+      "title": "Seed propagation points",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Polyembryony",
+              "definition": "Several embryos in one seed; the nucellar ones are clones of the mother. Citrus, jamun, and mango varieties of the west coast."
+            },
+            {
+              "term": "Apomixis",
+              "definition": "Seed formed without fertilisation; seedlings are true to type."
+            },
+            {
+              "term": "Stratification",
+              "definition": "Moist chilling of seed to break dormancy in temperate fruits such as apple and peach."
+            },
+            {
+              "term": "Scarification",
+              "definition": "Weakening a hard seed coat by abrasion, acid or hot water."
+            },
+            {
+              "term": "Rootstock and scion",
+              "definition": "The rootstock supplies the root system; the scion is the shoot of the desired variety joined to it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Vegetative methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "How it works",
+            "Types and examples"
+          ],
+          "rows": [
+            [
+              "Cutting",
+              "A detached piece is induced to root",
+              "Hardwood: grape, pomegranate, fig. Semi-hardwood: lemon. Softwood or herbaceous: chrysanthemum, carnation. Leaf: Begonia, Bryophyllum"
+            ],
+            [
+              "Layering",
+              "A stem roots while still attached to the mother plant",
+              "Air layering: litchi, guava, pomegranate. Mound (stool): apple rootstocks, guava. Serpentine: jasmine"
+            ],
+            [
+              "Grafting",
+              "A scion shoot with several buds is united with a rootstock",
+              "Veneer, softwood, stone: mango. Inarching (approach): mango, sapota. Tongue: apple, pear"
+            ],
+            [
+              "Budding",
+              "A single bud is the scion",
+              "T (shield): rose, citrus, ber. Patch: aonla, jamun. Forkert: rubber. Chip: grape, apple"
+            ],
+            [
+              "Specialised organs",
+              "Natural storage or runner structures",
+              "Sucker: banana, pineapple. Runner: strawberry. Rhizome: ginger, turmeric. Corm: gladiolus. Bulb: onion, tulip. Tuber: potato. Offshoot: date palm"
+            ],
+            [
+              "Micropropagation",
+              "Tissue culture in the laboratory",
+              "Banana, gerbera, date palm; see the note on tissue culture and nursery techniques"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rooting hormone",
+              "text": "**IBA** is the standard, applied as a quick dip or in talc; cuttings root best under intermittent mist."
+            },
+            {
+              "label": "Top working",
+              "text": "Changing the variety of an established tree by grafting or budding onto its cut-back limbs."
+            },
+            {
+              "label": "Bridge grafting",
+              "text": "A repair graft across a girdled trunk."
+            },
+            {
+              "label": "Graft incompatibility",
+              "text": "Failure of stock and scion to form a lasting union, as between distant species."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "by-crop",
+      "title": "Commercial method by crop",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Commercial method",
+            "Rootstock or note"
+          ],
+          "rows": [
+            [
+              "Mango",
+              "Veneer, softwood and stone grafting",
+              "Seedling stocks; polyembryonic stocks for uniformity"
+            ],
+            [
+              "Guava",
+              "Air layering, stooling, wedge grafting",
+              ""
+            ],
+            [
+              "Litchi",
+              "Air layering",
+              ""
+            ],
+            [
+              "Citrus (mandarin, sweet orange)",
+              "T-budding",
+              "Rough lemon, Rangpur lime; acid lime is raised from seed"
+            ],
+            [
+              "Grape",
+              "Hardwood cuttings",
+              "Dogridge stock in saline or dry soils"
+            ],
+            [
+              "Banana",
+              "Sword suckers; tissue culture",
+              ""
+            ],
+            [
+              "Sapota",
+              "Inarching, softwood grafting",
+              "Khirni"
+            ],
+            [
+              "Apple",
+              "Tongue grafting, chip budding",
+              "M9 dwarfing, MM106 semi-dwarfing"
+            ],
+            [
+              "Ber, rose",
+              "T-budding",
+              "Ziziphus rotundifolia for ber"
+            ],
+            [
+              "Aonla",
+              "Patch budding",
+              ""
+            ],
+            [
+              "Cashew, jackfruit",
+              "Softwood grafting",
+              ""
+            ],
+            [
+              "Papaya, coconut",
+              "Seed",
+              ""
+            ],
+            [
+              "Tea, black pepper",
+              "Single-node cuttings; runner-shoot cuttings",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A nursery must supply 9,000 rooted pomegranate plants. Rooting success of hardwood cuttings is 75% and 10% of rooted cuttings are lost in hardening. How many cuttings should be planted?",
+          "steps": [
+            "Plants surviving per cutting = 0.75 × 0.90 = 0.675.",
+            "Cuttings needed = 9,000 ÷ 0.675 = 13,333.",
+            "Round up and keep a margin: plant about 13,500 cuttings."
+          ],
+          "answer": "About 13,500 cuttings. Nursery costing for a bank loan starts from this kind of success rate."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Grafting",
+            "definition": "The scion is a shoot piece carrying two or more buds, joined to the rootstock."
+          },
+          "b": {
+            "term": "Budding",
+            "definition": "The scion is a single bud with a patch of bark, inserted into the rootstock."
+          },
+          "difference": "Several buds on a shoot against one bud; budding saves scion wood.",
+          "test": "If only one bud is inserted (T, patch, chip, ring), it is budding.",
+          "common_error": "Calling veneer or tongue a budding method, or T and patch grafting methods."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Commercial propagation of litchi: air layering (distractors: T-budding, veneer grafting, seed)."
+            },
+            {
+              "angle": "Crop propagated by hardwood cuttings: grape (distractors: mango, papaya)."
+            },
+            {
+              "angle": "Other names for air layering: gootee, marcottage."
+            },
+            {
+              "angle": "Rooting hormone: IBA (distractors: GA3, ethrel, cytokinin)."
+            },
+            {
+              "angle": "Match organ to crop: sucker banana, runner strawberry, corm gladiolus, rhizome ginger, offshoot date palm."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

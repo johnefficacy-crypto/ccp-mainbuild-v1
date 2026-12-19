@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-fema-authorised-persons-rbi-directions",
+  "title": "FEMA: authorised persons and RBI directions (Sections 10 to 12)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange Management Act, 1999",
+    "topic_id": "5a9c1bc2-5643-4418-a4b4-695533d30165",
+    "microtopic_id": "0f3d81f5-4fa3-466f-bdbf-0257b08972ae",
+    "microtopic_name": "FEMA — authorised persons and RBI directions (s.10 to s.12)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management Act, 1999, Sections 2(c) and 10 to 12",
+    "RBI Master Direction: Money Changing Activities",
+    "RBI A.P. (DIR Series) circulars issued under Sections 10(4) and 11(1)"
+  ],
+  "one_line": "Only persons authorised by RBI under Section 10 may deal in foreign exchange; they must follow RBI directions, and RBI can fine them up to ₹10,000 plus ₹2,000 a day under Section 11(3).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who is an 'authorised person' under Section 2(c)?",
+      "answer": "An authorised dealer, money changer, off-shore banking unit or any other person authorised under Section 10(1) to deal in foreign exchange or foreign securities.",
+      "section_key": "authorisation"
+    },
+    {
+      "key": "grant",
+      "prompt": "Who grants the authorisation, and in what form?",
+      "answer": "The Reserve Bank of India, on application, in writing and subject to conditions (Section 10(1), 10(2)).",
+      "section_key": "authorisation"
+    },
+    {
+      "key": "revoke",
+      "prompt": "When can RBI revoke an authorisation?",
+      "answer": "In the public interest, or for failure to comply with a condition or contravention of the Act, after a reasonable opportunity to make a representation (Section 10(3)).",
+      "section_key": "authorisation"
+    },
+    {
+      "key": "declaration",
+      "prompt": "What must an authorised person obtain before a transaction (Section 10(5))?",
+      "answer": "A declaration and information from the customer that reasonably satisfy it that the transaction will not contravene or evade the Act.",
+      "section_key": "duties"
+    },
+    {
+      "key": "refuse",
+      "prompt": "What if the customer refuses to give the declaration or information?",
+      "answer": "The authorised person must refuse the transaction in writing and, if it suspects a contravention, report the matter to RBI.",
+      "section_key": "duties"
+    },
+    {
+      "key": "s11-3",
+      "prompt": "What penalty can RBI impose on an authorised person under Section 11(3)?",
+      "answer": "Up to ₹10,000, and up to ₹2,000 for every day a contravention continues, after a hearing.",
+      "section_key": "directions"
+    },
+    {
+      "key": "s12",
+      "prompt": "What does Section 12 empower RBI to do?",
+      "answer": "Inspect the business of any authorised person through an officer specially authorised in writing, and examine its officers on oath.",
+      "section_key": "directions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why authorised persons matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 3** bars anyone from dealing in or transferring foreign exchange except through an **authorised person**, unless the Act, rules or RBI permit it. Chapter III (**Sections 10 to 12**) makes these persons the channel through which the public reaches the foreign exchange market, and the first line of compliance. RBI steers them through **A.P. (DIR Series) circulars** and Master Directions. For how those directions are organised, see the finance note on the FEMA framework and Master Directions; this note covers the statutory text."
+        }
+      ]
+    },
+    {
+      "key": "authorisation",
+      "title": "Authorisation and revocation (Section 10)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Grant",
+              "text": "RBI may, **on application**, authorise any person to deal in foreign exchange or foreign securities as an **authorised dealer, money changer or off-shore banking unit**, or in any other manner (Section 10(1))."
+            },
+            {
+              "label": "Form",
+              "text": "The authorisation is **in writing** and subject to the conditions in it (Section 10(2))."
+            },
+            {
+              "label": "Revocation",
+              "text": "RBI may revoke it at any time if satisfied that it is in the **public interest**, or that the person has **failed to comply with a condition** or has contravened the Act, rules or directions. The person must first get a **reasonable opportunity of making a representation** (Section 10(3))."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Typical entities",
+            "Scope"
+          ],
+          "rows": [
+            [
+              "Authorised Dealer Category I",
+              "Commercial banks",
+              "All current and capital account transactions permitted by RBI"
+            ],
+            [
+              "Authorised Dealer Category II",
+              "Upgraded money changers and select co-operative, regional rural and small finance banks",
+              "Specified non-trade current account transactions, plus money changing"
+            ],
+            [
+              "Authorised Dealer Category III",
+              "Select financial and other institutions",
+              "Foreign exchange transactions incidental to their own business"
+            ],
+            [
+              "Full-Fledged Money Changer",
+              "Non-bank entities",
+              "Buying foreign currency and selling it for private and business travel"
+            ]
+          ],
+          "caption": "Categories used by RBI when granting authorisation under Section 10"
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ffmc-nof",
+              "claim": "Minimum net owned funds for a Full-Fledged Money Changer",
+              "value": "₹25 lakh for a single branch; ₹50 lakh for multiple branches",
+              "as_of": "2016-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "duties",
+      "title": "Duties of an authorised person (Section 10(4) to 10(6))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Follow directions",
+              "text": "Comply with RBI's general or special directions, and do **not** undertake a transaction outside the terms of the authorisation without RBI's **previous permission** (Section 10(4))."
+            },
+            {
+              "label": "Customer declaration",
+              "text": "Before any transaction on a customer's behalf, obtain a **declaration and information** that reasonably satisfy it that the transaction does not involve, and is not designed for, contravention or evasion of the Act (Section 10(5))."
+            },
+            {
+              "label": "Refusal",
+              "text": "If the customer refuses or the reply is unsatisfactory, **refuse in writing** to undertake the transaction; if a contravention seems to be contemplated, **report to RBI**."
+            },
+            {
+              "label": "End use",
+              "text": "A person who buys foreign exchange for a declared purpose and does not use it for that purpose, or does not **surrender** it to an authorised person within the specified period, is **deemed to have contravened** the Act (Section 10(6))."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "directions",
+      "title": "RBI directions, penalty and inspection (Sections 11 and 12)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 11(1)",
+              "text": "RBI may direct authorised persons on making payments or on doing or desisting from any act relating to foreign exchange or foreign security."
+            },
+            {
+              "label": "Section 11(3)",
+              "text": "Where an authorised person contravenes a direction or fails to file a return, RBI may, after a **reasonable opportunity of being heard**, impose a penalty of up to **₹10,000** and, for a continuing contravention, up to **₹2,000 for every day** it continues."
+            },
+            {
+              "label": "Section 12",
+              "text": "RBI may **inspect** the business of an authorised person through an officer **specially authorised in writing**, to verify statements or obtain information not furnished. Directors, partners and officers must produce books and may be **examined on oath**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An authorised dealer fails to file a return that RBI directed it to file by 1 March. It files on 21 March. What is the maximum penalty RBI can impose under Section 11(3)?",
+          "steps": [
+            "Base penalty for the contravention: up to ₹10,000.",
+            "Continuing contravention: 2 March to 21 March is 20 days; 20 × ₹2,000 = ₹40,000.",
+            "Total: ₹10,000 + ₹40,000."
+          ],
+          "answer": "Up to ₹50,000, after RBI gives the dealer a hearing."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Section 11(3) penalty",
+            "definition": "Imposed by RBI on an authorised person for breaching a direction. Up to ₹10,000 plus ₹2,000 a day."
+          },
+          "b": {
+            "term": "Section 13 penalty",
+            "definition": "Imposed by an Adjudicating Authority on any person. Up to thrice the sum involved."
+          },
+          "difference": "Different imposing body, different target, different cap.",
+          "test": "Is the defaulter an authorised person breaching an RBI direction? Then Section 11(3).",
+          "common_error": "Saying RBI adjudicates Section 13 penalties."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limits of the role",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does an authorised dealer need RBI approval for each remittance?",
+              "a": "No. Most current account payments, and capital account payments within the regulations, are made by the dealer on the customer's declaration. Only cases outside the delegated powers go to RBI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Who authorises persons to deal in foreign exchange: RBI under Section 10 (distractors: Central Government, Enforcement Directorate)."
+            },
+            {
+              "angle": "Penalty under Section 11(3): up to ₹10,000, plus ₹2,000 per day (distractors: ₹5,000 per day, ₹2 lakh)."
+            },
+            {
+              "angle": "Who is an authorised person: authorised dealer, money changer, off-shore banking unit (distractor: any scheduled bank by default)."
+            },
+            {
+              "angle": "If the customer refuses a declaration: refuse the transaction in writing and report to RBI if contravention is suspected."
+            },
+            {
+              "angle": "RBI's power to inspect authorised persons: Section 12 (distractors: Sections 10, 37)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-share-rights-issue-offer-period-and-procedure",
+  "title": "Rights issue: offer period and procedure",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Share Capital Transactions",
+    "topic_id": "e49adb13-c7ba-46d0-bb1a-2d0d1bc8cd65",
+    "microtopic_id": "c378a9dd-5680-4e1d-9419-9a7b7ea4f5fd",
+    "microtopic_name": "Rights issue — offer period and procedure"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Section 62",
+    "Companies (Share Capital and Debentures) Rules, 2014, Rule 12A (inserted 2021)",
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Chapter III (as amended in 2025)",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "Under Section 62(1)(a) further shares are offered first to existing equity shareholders in proportion to paid-up capital, by a letter of offer open for 7 to 30 days, with a right to renounce.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "section",
+      "prompt": "Which provision gives the pre-emptive right?",
+      "answer": "Section 62(1)(a) of the Companies Act, 2013.",
+      "section_key": "law"
+    },
+    {
+      "key": "who",
+      "prompt": "To whom must further shares be offered first?",
+      "answer": "Existing equity shareholders, in proportion to the paid-up capital on their shares, as nearly as circumstances admit.",
+      "section_key": "law"
+    },
+    {
+      "key": "period",
+      "prompt": "For how long must the offer remain open?",
+      "answer": "Not less than 7 days (15 days in the Act, reduced by rule) and not more than 30 days.",
+      "section_key": "period"
+    },
+    {
+      "key": "notice",
+      "prompt": "How and when is the notice sent?",
+      "answer": "By registered post, speed post or electronic mode, at least three days before the issue opens.",
+      "section_key": "period"
+    },
+    {
+      "key": "renounce",
+      "prompt": "Does the offer include a right to renounce?",
+      "answer": "Yes, unless the articles provide otherwise.",
+      "section_key": "law"
+    },
+    {
+      "key": "others",
+      "prompt": "How can shares be issued to others?",
+      "answer": "To employees under an ESOP by special resolution; or to any persons by special resolution on a valuation report: preferential allotment.",
+      "section_key": "exceptions"
+    },
+    {
+      "key": "decline",
+      "prompt": "What happens if the offer is declined or lapses?",
+      "answer": "The Board may dispose of the shares in a manner not disadvantageous to the shareholders and the company.",
+      "section_key": "procedure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "Section 62: the pre-emptive right",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Where a company having a share capital proposes to **increase its subscribed capital by issuing further shares**, **Section 62(1)(a)** requires them to be offered first to **persons who are holders of equity shares** at the date of the offer, **in proportion, as nearly as circumstances admit, to the paid-up share capital on those shares**. This protects existing shareholders from **dilution** of their ownership and control."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition of the offer",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Form",
+              "A **notice (letter of offer)** specifying the number of shares offered"
+            ],
+            [
+              "Time limit",
+              "Between the minimum and **30 days** from the date of the offer; if not accepted within it, the offer is **deemed declined**"
+            ],
+            [
+              "Renunciation",
+              "Unless the articles provide otherwise, the offer includes a right to **renounce** the shares in favour of any other person; the notice must say so"
+            ],
+            [
+              "After expiry or refusal",
+              "The Board may dispose of the shares in a manner **not disadvantageous** to the shareholders and the company"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "period",
+      "title": "Offer period and notice",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Minimum period in the Act",
+              "Not less than **15 days**, 'or such lesser number of days as may be prescribed'"
+            ],
+            [
+              "Prescribed minimum",
+              "**7 days** from the date of the offer (Rule 12A, Companies (Share Capital and Debentures) Rules, inserted in 2021)"
+            ],
+            [
+              "Maximum period",
+              "**30 days**"
+            ],
+            [
+              "Despatch of notice",
+              "By registered post, speed post, electronic mode, courier or any other mode with proof of delivery, to all existing shareholders **at least 3 days before the opening** of the issue"
+            ],
+            [
+              "Private companies",
+              "The periods may be shortened if **90% of the members** consent in writing or electronically"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Listed companies: SEBI ICDR Regulations",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Subscription period",
+              "Minimum 7 days and maximum 30 days"
+            ],
+            [
+              "Record date",
+              "Fixed and announced to the exchanges to identify eligible shareholders"
+            ],
+            [
+              "Rights entitlements",
+              "Credited in demat form and traded on the stock exchange during the issue"
+            ],
+            [
+              "Overall timeline (2025 amendments)",
+              "Rights issues to be completed within 23 working days of Board approval; draft letter of offer filed with the exchanges, not SEBI"
+            ],
+            [
+              "Payment",
+              "Through ASBA: funds blocked in the applicant's bank account"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An unlisted public company sends its letter of offer dated 1 June for a rights issue. What is the earliest date the offer can close, and the latest? By when must the notice have been despatched?",
+          "steps": [
+            "Minimum period 7 days from the date of the offer: not before 8 June.",
+            "Maximum 30 days: not after 1 July.",
+            "Notice at least 3 days before the issue opens."
+          ],
+          "answer": "The offer may close between 8 June and 1 July; the notice must be despatched at least 3 days before opening."
+        }
+      ]
+    },
+    {
+      "key": "procedure",
+      "title": "Procedure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Check that authorised capital is sufficient; increase it first if needed"
+            ],
+            [
+              "2",
+              "Board meeting: approve the issue, ratio, price, record date and letter of offer"
+            ],
+            [
+              "3",
+              "Despatch the letter of offer with the application and renunciation forms"
+            ],
+            [
+              "4",
+              "Offer open for 7 to 30 days; receive applications and money"
+            ],
+            [
+              "5",
+              "Board allots shares; unsubscribed shares disposed of as the Board decides"
+            ],
+            [
+              "6",
+              "File the return of allotment (Form PAS-3) within the time allowed"
+            ],
+            [
+              "7",
+              "Issue share certificates or credit demat accounts; listed companies obtain listing and trading approval"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No shareholder approval",
+              "text": "A rights issue under Section 62(1)(a) needs only a **Board resolution**; no special resolution is required."
+            },
+            {
+              "label": "No prospectus",
+              "text": "A rights issue is not a public offer; a letter of offer is used."
+            },
+            {
+              "label": "Minimum subscription",
+              "text": "SEBI's rules on minimum subscription apply to listed rights issues, with exceptions."
+            },
+            {
+              "label": "Accounting",
+              "text": "As for any issue: Bank Dr.; To Equity Share Capital; To Securities Premium."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "exceptions",
+      "title": "Issues to others: Section 62(1)(b) and (c)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "To whom",
+            "Condition"
+          ],
+          "rows": [
+            [
+              "62(1)(a)",
+              "Existing equity shareholders: **rights issue**",
+              "Board resolution; letter of offer"
+            ],
+            [
+              "62(1)(b)",
+              "Employees under a scheme of **employees' stock option**",
+              "Special resolution (ordinary resolution for private companies by exemption)"
+            ],
+            [
+              "62(1)(c)",
+              "Any persons, whether or not existing holders: **preferential allotment**",
+              "Special resolution; price determined by a registered valuer's report; for cash or other consideration"
+            ],
+            [
+              "62(3)",
+              "Lenders: conversion of debentures or loans into shares",
+              "Terms approved earlier by special resolution"
+            ],
+            [
+              "62(4)",
+              "Government: conversion of its loans or debentures in public interest",
+              "By order"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rights issue",
+            "definition": "Offer to existing shareholders in proportion to holdings; Board resolution."
+          },
+          "b": {
+            "term": "Preferential allotment",
+            "definition": "Issue to selected persons; special resolution and valuation."
+          },
+          "difference": "Proportionate offer to all holders versus selective issue.",
+          "test": "A rights issue does not dilute a holder who subscribes.",
+          "common_error": "Requiring a special resolution for a rights issue."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rights issue",
+            "definition": "Shares are paid for; cash comes in; net worth rises."
+          },
+          "b": {
+            "term": "Bonus issue",
+            "definition": "Shares are free; reserves are capitalised; net worth is unchanged."
+          },
+          "difference": "Fresh funds versus capitalisation of reserves.",
+          "test": "Both go to existing holders in proportion.",
+          "common_error": "Treating the discount on a rights issue as a bonus issue in law."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a shareholder accept only part of the rights offer?",
+              "a": "Yes. He may accept in part, renounce the rest or let it lapse; a part not accepted within the offer period is treated as declined."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Rights issue is governed by Section 62(1)(a)."
+            },
+            {
+              "angle": "The offer cannot remain open for more than 30 days."
+            },
+            {
+              "angle": "The minimum offer period is 7 days by rule (15 days in the Act)."
+            },
+            {
+              "angle": "The offer includes a right to renounce, unless the articles provide otherwise."
+            },
+            {
+              "angle": "Notice must be sent at least 3 days before the issue opens."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

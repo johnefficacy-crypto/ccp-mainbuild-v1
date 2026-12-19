@@ -1,24 +1,34 @@
 /**
- * EnglishDrills — verbal-ability drills over the verified PYQ corpus.
+ * EnglishDrills — verbal-ability drills over the reviewed question corpus
+ * (verified PYQs plus the published authored rows the topic launch serves for
+ * the learner's exam and tier, CAT-ENG-3). The learner sees one count; the page
+ * never says which kind a question is (CE3-c).
  *
  * Every question comes from the corpus through the EXISTING topic-practice path;
  * this page adds no endpoint and ships no questions of its own:
  *
  *   scope    GET  /api/study/topics?subject_id=<English>  — the caller's current
  *            exam's LOCKED coverage (load_scoped_coverage), with verified PYQ
- *            count + account mastery per topic. Modules are narrowed to it.
- *   launch   POST /api/study/subjects/<English>/practice/start {topic_pyq} —
+ *            count, authored_count and account mastery per topic. Modules are narrowed to it.
+ *   launch   POST /api/study/subjects/<English>/practice/start
+ *            {interactive_practice, presentation_mode: learn|practise} —
  *            server resolves the exam, re-checks the topic is locked for this
- *            subject, and assembles a verified, actively-projected PYQ attempt.
+ *            subject, and assembles a verified, actively-projected PYQ attempt
+ *            (the topic_pyq assembly). If the server rejects the new mode with
+ *            a 4xx other than 409, the page falls back to {topic_pyq}.
  *   answer   POST /api/study/mocks/attempts/:id/answer   (useAnswerSync: retry
  *            with backoff, idempotent client_seq — the offline path)
- *   check    POST /api/study/mocks/attempts/:id/submit   (server grades; mastery
+ *   check    POST /api/study/mocks/attempts/:id/questions/:qid/check  (IPL-2;
+ *            learn/practise only: one answer's verdict, then it is locked)
+ *   submit   POST /api/study/mocks/attempts/:id/submit   (server grades; mastery
  *            write-back — the account is the source of truth for progress)
  *   verdict  GET  /api/study/mocks/attempts/:id/review   (correct option,
  *            explanation, reviewed parajumble order)
  *
- * The attempt API never reveals an answer before submit, so verdicts (buzzer,
- * shake, rule) play when the set is checked, question by question.
+ * The set renders through the shared practice shell (IPL-3,
+ * features/study/practice): a passage shared by several questions shows once.
+ * In learn/practise each answer can be checked on its own (buzzer on check);
+ * a topic_pyq fallback attempt has no Check and verdicts play after submit.
  */
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
 
@@ -29,16 +39,21 @@ import useAnswerSync, { SYNC } from "../../../pages/study/mocks/useAnswerSync";
 import MathRenderer from "../../../pages/study/mocks/components/questions/shared/MathRenderer";
 import PyqExplanationPanel from "../../../pages/study/mocks/components/questions/shared/PyqExplanationPanel";
 import { formatOptionLabel } from "../../../pages/study/mocks/optionLabels";
-import { ENGLISH_SUBJECT_ID, MODULES } from "./drillModules";
+import PracticeShell from "../practice/PracticeShell";
+import ReorderList from "../practice/ReorderList";
+import { canCheck, tolerateAnswerLocked } from "../practice/practiceSets";
+import { ENGLISH_SUBJECT_ID, INTERACTIVE_PRACTICE_ENABLED, MODULES } from "./drillModules";
 import {
   clearAttemptPointer,
+  DRILL_PRESENTATION_MODES,
   initialArrangement,
   loadAttemptPointer,
-  matchArrangement,
-  moveItem,
+  loadPresentationMode,
+  REFUSED_ORDER_NOTE,
+  isOrderNotInChoices,
   saveAttemptPointer,
+  savePresentationMode,
   scopeModules,
-  swapItems,
   weakestModule,
 } from "./drillEngine";
 import { playVerdict, shake } from "./drillSound";
@@ -60,6 +75,33 @@ const K = {
 
 const TOPICS_URL = "/api/study/topics";
 const ATTEMPTS = "/api/study/mocks/attempts";
+const LAUNCH_URL = `/api/study/subjects/${ENGLISH_SUBJECT_ID}/practice/start`;
+
+/**
+ * Start a drill set for one topic. Posts `interactive_practice` with the
+ * learner's Learn | Practise choice when enabled; a
+ * 4xx for that mode (e.g. a backend without it) falls back to the existing
+ * `topic_pyq` launch. 409 is not a rejection of the mode — it means no verified
+ * set for this topic, and `topic_pyq` assembles the same set — so it is
+ * returned to the caller as the empty state without a second request.
+ */
+async function launchDrillSet(topicId, presentationMode) {
+  if (INTERACTIVE_PRACTICE_ENABLED) {
+    try {
+      return await api.post(LAUNCH_URL, {
+        mode: "interactive_practice",
+        presentation_mode: presentationMode,
+        topic_id: topicId,
+      });
+    } catch (e) {
+      const status = e?.status;
+      if (!(status >= 400 && status < 500) || status === 409) throw e;
+      // eslint-disable-next-line no-console
+      console.warn(`English drills: interactive_practice launch rejected (${status}); using topic_pyq`);
+    }
+  }
+  return api.post(LAUNCH_URL, { mode: "topic_pyq", topic_id: topicId });
+}
 
 function byDisplayOrder(a, b) {
   const ad = a?.display_order;
@@ -115,7 +157,7 @@ export default function EnglishDrills() {
           <span className="ed-brand-tag">English</span>
         </button>
         <div className="ed-stats">
-          <Stat label="Verified PYQs" value={topics.status === "live" ? String(verifiedTotal) : "—"} testId="ed-verified" />
+          <Stat label="Questions" value={topics.status === "live" ? String(verifiedTotal) : "—"} testId="ed-verified" />
           <Stat label="Mastery" value={masteryAvg == null ? "—" : `${masteryAvg}%`} testId="ed-mastery" />
           <button type="button" className="ed-btn ed-btn--sm" aria-pressed={sound} onClick={() => setSound((x) => !x)}>
             {sound ? "♪ Sound on" : "♪ Sound off"}
@@ -203,10 +245,10 @@ function Home({ scoped, lockedCount, go }) {
   return (
     <div className="ed-stack" style={{ gap: 32 }}>
       <div>
-        <div className="ed-kicker">Verbal ability · past-paper questions from your exam</div>
+        <div className="ed-kicker">Verbal ability · reviewed questions for your exam</div>
         <h1 className="ed-hero-title">The English section, drilled daily.</h1>
         <p className="ed-lede">
-          Every question here is a verified past-paper question from your current exam. Answer a set, check it, and
+          Every question here is reviewed and set for your current exam. Answer a set, check it, and
           each miss buzzes and shows the correct answer with its explanation. Progress is saved to your account.
         </p>
         <p className="ed-kicker ed-num" style={{ marginTop: 12 }} data-testid="ed-scope-line">
@@ -236,7 +278,7 @@ function Home({ scoped, lockedCount, go }) {
             const foot = !s.locked.length
               ? "Not in your exam"
               : !s.practiceable.length
-                ? "No verified questions yet"
+                ? "No reviewed questions yet"
                 : s.mastery == null
                   ? "Not started"
                   : `${s.mastery}% mastery`;
@@ -301,7 +343,7 @@ function ModuleView({ scope, tab, setTab, sound, onChecked }) {
       )}
       {active && active.verified === 0 && (
         <Note testId="ed-topic-empty">
-          No verified past-paper questions yet for “{active.label}” in your exam.
+          No reviewed questions yet for “{active.label}” in your exam.
         </Note>
       )}
       {active && active.verified > 0 && (
@@ -321,13 +363,51 @@ function DrillSet({ topic, module, sound, onChecked }) {
   const [phase, setPhase] = useState("idle"); // idle | loading | answering | review | empty | error
   const [attempt, setAttempt] = useState(null);
   const [answers, setAnswers] = useState({});
+  const [texts, setTexts] = useState({}); // qid -> typed answer (IPL-5 text_entry)
   const [idx, setIdx] = useState(0);
   const [review, setReview] = useState(null);
   const [message, setMessage] = useState("");
+  const [presentationMode, setPresentationMode] = useState(loadPresentationMode);
+  const [checkedIds, setCheckedIds] = useState(() => new Set());
+  // EWP-SW-2-FIX1/FIX2: a sequence answer is an arrangement the SERVER
+  // resolves. `arrangements` holds each question's last saved arrangement;
+  // `refused` the last one the server said no choice names (PYQ only). An
+  // authored item saves any arrangement and learns nothing until Check.
+  const [arrangements, setArrangements] = useState({});
+  const [refused, setRefused] = useState({});
   const { run, busy } = useApiAction();
   const attemptId = attempt?.attempt_id || null;
 
-  const postAnswer = useCallback((payload) => api.post(`${ATTEMPTS}/${attemptId}/answer`, payload), [attemptId]);
+  // IPL-b: a save that lands after its question was checked is refused 409
+  // answer_locked. The checked answer is the one the server holds, so that
+  // refusal is success here, never an error shown to the learner.
+  const postAnswer = useCallback(
+    async (payload) => {
+      const post = tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p));
+      if (!Array.isArray(payload.arrangement)) return post(payload);
+      const qid = payload.question_id;
+      try {
+        const res = await post(payload);
+        if (res?.locked) return res;
+        // A PYQ save names the option its order matched; an authored save
+        // never does (SW2F2-a) and is answered by its arrangement alone.
+        if (res?.selected_option_id) setAnswers((a) => ({ ...a, [qid]: res.selected_option_id }));
+        setArrangements((m) => ({ ...m, [qid]: payload.arrangement }));
+        setRefused((m) => ({ ...m, [qid]: null }));
+        return res;
+      } catch (e) {
+        // 422 order_not_in_choices: nothing was written, the server keeps the
+        // previous answer. A refusal the learner fixes by rearranging, not a
+        // failed save to retry.
+        if (isOrderNotInChoices(e)) {
+          setRefused((m) => ({ ...m, [qid]: payload.arrangement }));
+          return { ok: false, refused: true };
+        }
+        throw e;
+      }
+    },
+    [attemptId],
+  );
   const sync = useAnswerSync({ postAnswer, debounceMs: 300 });
 
   const loadReview = useCallback(async (id) => {
@@ -352,6 +432,18 @@ function DrillSet({ topic, module, sound, onChecked }) {
         if (q.selected_option_id) restored[q.question_id] = q.selected_option_id;
       });
       setAnswers(restored);
+      const arranged = {};
+      (a?.questions || []).forEach((q) => {
+        if (Array.isArray(q.arrangement)) arranged[q.question_id] = q.arrangement;
+      });
+      setArrangements(arranged);
+      setRefused({});
+      const typed = {};
+      (a?.questions || []).forEach((q) => {
+        if (typeof q.text_answer === "string" && q.text_answer) typed[q.question_id] = q.text_answer;
+      });
+      setTexts(typed);
+      setCheckedIds(new Set((a?.questions || []).filter((q) => q.checked).map((q) => q.question_id)));
       setIdx(0);
       setPhase("answering");
     },
@@ -374,10 +466,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
     run({
       action: async () => {
         try {
-          return await api.post(`/api/study/subjects/${ENGLISH_SUBJECT_ID}/practice/start`, {
-            mode: "topic_pyq",
-            topic_id: topic.id,
-          });
+          return await launchDrillSet(topic.id, presentationMode);
         } catch (e) {
           // 409 = no verified, projected set for this topic in this exam: an
           // honest empty state, not an error toast.
@@ -405,12 +494,85 @@ function DrillSet({ topic, module, sound, onChecked }) {
     });
   };
 
-  const choose = (qid, optionId) => {
+  // `seconds`: the question's cumulative active seconds from PracticeShell
+  // (TIME-1 parity, IPL-9). The server keeps the max, so it never decreases.
+  const choose = (qid, optionId, seconds) => {
+    if (checkedIds.has(qid)) return; // locked by Check (IPL-b)
     setAnswers((a) => ({ ...a, [qid]: optionId }));
-    sync.queueSave(qid, { question_id: qid, selected_option_id: optionId, is_marked_for_review: false, time_spent_sec: 0 });
+    sync.queueSave(qid, {
+      question_id: qid,
+      selected_option_id: optionId,
+      is_marked_for_review: false,
+      time_spent_sec: Math.max(0, Number(seconds) || 0),
+    });
   };
 
-  const check = async () => {
+  // EWP-SW-2-FIX1: a sequence question saves the arrangement itself; the
+  // server maps it to an option (or refuses it 422) and the reply updates
+  // `answers` in postAnswer. Nothing is matched on the device.
+  const arrange = (qid, order, seconds) => {
+    if (checkedIds.has(qid)) return; // locked by Check (IPL-b)
+    sync.queueSave(qid, {
+      question_id: qid,
+      arrangement: order,
+      is_marked_for_review: false,
+      time_spent_sec: Math.max(0, Number(seconds) || 0),
+    });
+  };
+
+  // IPL-5: a typed answer for a text_entry item. Saved as `text_answer`; the
+  // server grades it against the frozen accepted forms.
+  const type = (qid, text, seconds) => {
+    if (checkedIds.has(qid)) return; // locked by Check (IPL-b)
+    setTexts((t) => ({ ...t, [qid]: text }));
+    sync.queueSave(qid, {
+      question_id: qid,
+      text_answer: text,
+      is_marked_for_review: false,
+      time_spent_sec: Math.max(0, Number(seconds) || 0),
+    });
+  };
+
+  // Before a Check: the server grades what it holds, so this question's save
+  // must have landed. The save carries the latest active seconds.
+  const beforeCheck = async (qid, seconds) => {
+    if (texts[qid] && !checkedIds.has(qid)) {
+      sync.queueSave(qid, {
+        question_id: qid,
+        text_answer: texts[qid],
+        is_marked_for_review: false,
+        time_spent_sec: Math.max(0, Number(seconds) || 0),
+      });
+    } else if (arrangements[qid] && !checkedIds.has(qid)) {
+      sync.queueSave(qid, {
+        question_id: qid,
+        arrangement: arrangements[qid],
+        is_marked_for_review: false,
+        time_spent_sec: Math.max(0, Number(seconds) || 0),
+      });
+    } else if (answers[qid] != null && !checkedIds.has(qid)) {
+      sync.queueSave(qid, {
+        question_id: qid,
+        selected_option_id: answers[qid],
+        is_marked_for_review: false,
+        time_spent_sec: Math.max(0, Number(seconds) || 0),
+      });
+    }
+    const { failedIds } = await sync.flushAll();
+    return !failedIds.includes(qid);
+  };
+
+  const onQuestionChecked = (qid, result) => {
+    setCheckedIds((s) => new Set(s).add(qid));
+    if (sound) playVerdict(result?.is_correct === true);
+  };
+
+  const chooseMode = (mode) => {
+    setPresentationMode(mode);
+    savePresentationMode(mode);
+  };
+
+  const submit = async () => {
     setMessage("");
     const { failedIds, answeredCount } = await sync.flushAll();
     if (failedIds.length) {
@@ -432,6 +594,10 @@ function DrillSet({ topic, module, sound, onChecked }) {
     setAttempt(null);
     setReview(null);
     setAnswers({});
+    setTexts({});
+    setArrangements({});
+    setRefused({});
+    setCheckedIds(new Set());
     setPhase("idle");
   };
 
@@ -440,15 +606,37 @@ function DrillSet({ topic, module, sound, onChecked }) {
       <div className="ed-card" data-testid="ed-set-start">
         <div className="ed-kicker ed-kicker--acc">{topic.label}</div>
         <h3 style={{ fontWeight: 600, fontSize: 28, margin: "6px 0 8px" }}>
-          {topic.verified} verified past-paper question{topic.verified === 1 ? "" : "s"}
+          {topic.verified} reviewed question{topic.verified === 1 ? "" : "s"}
         </h3>
         <p style={{ margin: "0 0 16px", fontSize: 15 }}>
-          Newest papers first. Answer as many as you like, then check the set to hear each verdict and read why.
+          Check each answer as you go, or answer them all and finish the set to see every verdict.
         </p>
+        {INTERACTIVE_PRACTICE_ENABLED && (
+          <div className="ed-stack" style={{ gap: 8, marginBottom: 8 }}>
+            <div className="ed-tabs" role="group" aria-label="How to work through this set" data-testid="ed-mode">
+              {DRILL_PRESENTATION_MODES.map((m) => (
+                <button
+                  key={m}
+                  type="button"
+                  className="ed-tab"
+                  aria-pressed={presentationMode === m}
+                  data-testid={`ed-mode-${m}`}
+                  onClick={() => chooseMode(m)}
+                >
+                  {m === "learn" ? "Learn" : "Practise"}
+                </button>
+              ))}
+            </div>
+            <span className="ed-kicker" style={{ textTransform: "none", letterSpacing: 0 }} data-testid="ed-mode-note">
+              {presentationMode === "learn"
+                ? "Learn: work slowly; check each answer and read the explanation before moving on."
+                : "Practise: answer at exam pace; check any answer when you want its verdict."}
+            </span>
+          </div>
+        )}
         {phase === "empty" && (
           <Note testId="ed-set-empty">
-            No verified practice set is ready for “{topic.label}” in your exam yet — its questions are not projected
-            for practice.
+            No practice set is ready for “{topic.label}” in your exam yet.
           </Note>
         )}
         {phase === "error" && <Note tone="bad" testId="ed-set-error">Couldn’t open this set. Please try again.</Note>}
@@ -462,55 +650,66 @@ function DrillSet({ topic, module, sound, onChecked }) {
   if (phase === "loading") return <Note testId="ed-set-loading">Loading set…</Note>;
 
   if (phase === "review") {
-    return <ReviewWalk review={review} idx={idx} setIdx={setIdx} sound={sound} onNewSet={newSet} topic={topic} />;
+    return (
+      <ReviewWalk review={review} idx={idx} setIdx={setIdx} sound={sound} onNewSet={newSet} topic={topic} checkedIds={checkedIds} />
+    );
   }
 
   const qs = attempt?.questions || [];
-  const q = qs[idx];
-  const answered = Object.keys(answers).length;
+  const isAnswered = (q) =>
+    answers[q.question_id] != null || !!(texts[q.question_id] || "").trim() || !!arrangements[q.question_id];
+  const answered = qs.filter(isAnswered).length;
   const pending = sync.pendingCount;
+  const checking = canCheck(attempt?.presentation_mode);
   return (
     <div data-testid="ed-answering">
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 12, marginBottom: 12, flexWrap: "wrap" }}>
-        <span className="ed-kicker ed-num" data-testid="ed-counter">
-          {topic.label} · question {idx + 1} of {qs.length}
-        </span>
-        <span className="ed-kicker ed-num" data-testid="ed-sync">
-          {answered} answered
-          {pending ? " · saving…" : ""}
-          {sync.failedCount ? ` · ${sync.failedCount} not saved` : ""}
-        </span>
-      </div>
-      <div className="ed-progress" style={{ marginBottom: 20 }}>
-        <div style={{ width: `${((idx + 1) / Math.max(1, qs.length)) * 100}%` }} />
-      </div>
-      {q && (
-        <div className="ed-card" data-testid="ed-card">
-          <QuestionBody q={q} selected={answers[q.question_id]} onChoose={(opt) => choose(q.question_id, opt)} sequenceModule={!!module.sequence} />
-          {sync.syncStates[q.question_id]?.state === SYNC.FAILED && (
-            <Note tone="bad" testId="ed-save-failed">
-              This answer didn’t save.{" "}
-              <button type="button" className="ed-btn ed-btn--sm" onClick={() => sync.retryNow(q.question_id)}>
-                Retry
-              </button>
-            </Note>
-          )}
-        </div>
-      )}
+      <PracticeShell
+        attempt={attempt}
+        isAnswered={isAnswered}
+        answerFor={(q) => ({ selectedOptionId: answers[q.question_id] || null, textAnswer: texts[q.question_id] || "" })}
+        onAnswer={(qid, patch, seconds) =>
+          "text_answer" in patch ? type(qid, patch.text_answer, seconds) : choose(qid, patch.selected_option_id, seconds)
+        }
+        beforeCheck={beforeCheck}
+        onChecked={onQuestionChecked}
+        meta={
+          <span className="ed-kicker ed-num" data-testid="ed-sync">
+            {topic.label} · {answered} answered
+            {pending ? " · saving…" : ""}
+            {sync.failedCount ? ` · ${sync.failedCount} not saved` : ""}
+          </span>
+        }
+        renderQuestion={(q, { locked, verdict, secondsSpent, primitive }) => (
+          <>
+            <QuestionBody
+              q={q}
+              selected={answers[q.question_id]}
+              onChoose={(opt) => choose(q.question_id, opt, secondsSpent())}
+              onArrange={(order) => arrange(q.question_id, order, secondsSpent())}
+              arrangement={arrangements[q.question_id] || null}
+              refusedOrder={refused[q.question_id] || null}
+              sequenceModule={!!module.sequence}
+              locked={locked}
+              verdict={verdict}
+              primitive={primitive}
+            />
+            {sync.syncStates[q.question_id]?.state === SYNC.FAILED && (
+              <Note tone="bad" testId="ed-save-failed">
+                This answer didn’t save.{" "}
+                <button type="button" className="ed-btn ed-btn--sm" onClick={() => sync.retryNow(q.question_id)}>
+                  Retry
+                </button>
+              </Note>
+            )}
+          </>
+        )}
+        footer={
+          <button type="button" className="ed-btn ed-btn--primary" style={{ padding: "10px 22px" }} onClick={submit} disabled={busy}>
+            {busy ? "Submitting…" : `${checking ? "Finish set" : "Check set"} (${answered}/${qs.length})`}
+          </button>
+        }
+      />
       {message && <Note tone="bad" testId="ed-message">{message}</Note>}
-      <div className="ed-actions">
-        <div style={{ display: "flex", gap: 10 }}>
-          <button type="button" className="ed-btn" disabled={idx === 0} onClick={() => setIdx((i) => Math.max(0, i - 1))}>
-            ← Previous
-          </button>
-          <button type="button" className="ed-btn" disabled={idx >= qs.length - 1} onClick={() => setIdx((i) => Math.min(qs.length - 1, i + 1))}>
-            Next →
-          </button>
-        </div>
-        <button type="button" className="ed-btn ed-btn--primary" style={{ padding: "10px 22px" }} onClick={check} disabled={busy}>
-          {busy ? "Checking…" : `Check set (${answered}/${qs.length})`}
-        </button>
-      </div>
     </div>
   );
 }
@@ -532,12 +731,19 @@ function Passage({ stimuli }) {
   );
 }
 
-function QuestionBody({ q, selected, onChoose, sequenceModule }) {
+function QuestionBody({ q, selected, onChoose, onArrange, arrangement, refusedOrder, sequenceModule, locked, verdict, primitive }) {
+  // The passage is rendered once per set by the practice shell's StimulusPanel.
   return (
     <>
-      <Passage stimuli={q.stimuli} />
       {q.sequence ? (
-        <SequenceAnswer q={q} selected={selected} onChoose={onChoose} />
+        <SequenceAnswer
+          q={q}
+          selected={selected}
+          arrangement={arrangement}
+          refusedOrder={refusedOrder}
+          onArrange={onArrange}
+          locked={locked}
+        />
       ) : (
         <>
           <div className="ed-stem" data-testid="ed-stem">
@@ -548,14 +754,14 @@ function QuestionBody({ q, selected, onChoose, sequenceModule }) {
               This question has no reviewed order yet, so it is answered as a choice.
             </p>
           )}
-          <Options options={q.options} selected={selected} onChoose={onChoose} />
+          {primitive || <Options options={q.options} selected={selected} onChoose={onChoose} verdict={verdict} locked={locked} />}
         </>
       )}
     </>
   );
 }
 
-function Options({ options, selected, onChoose, verdict }) {
+function Options({ options, selected, onChoose, verdict, locked }) {
   const ordered = orderedOptions(options);
   return (
     <div className="ed-stack" style={{ gap: 8 }}>
@@ -581,7 +787,7 @@ function Options({ options, selected, onChoose, verdict }) {
             className="ed-opt"
             data-testid={`ed-opt-${pos}`}
             aria-pressed={o.id === selected}
-            disabled={!!verdict}
+            disabled={!!verdict || !!locked}
             onClick={() => onChoose && onChoose(o.id)}
             style={{ display: "flex", alignItems: "center", gap: 12, padding: "12px 15px", borderColor: border, background: bg, fontSize: 16, lineHeight: 1.4 }}
           >
@@ -597,140 +803,101 @@ function Options({ options, selected, onChoose, verdict }) {
 }
 
 /**
- * Drag-to-reorder over N segments (N from the reviewed record — 4, 5, 6…).
- * "Use this order" submits the OPTION whose reviewed order equals the
- * arrangement; the server grades that option. An arrangement no option names
- * is simply not one of the choices the paper offered.
+ * Sequence answer over N segments (N from the reviewed record — 4, 5, 6…),
+ * a thin wrapper over the shared ReorderList (IPL-h). "Use this order" sends
+ * the ARRANGEMENT; the server resolves it to an option (EWP-SW-2-FIX1,
+ * SW2F-b) — an option's own order, or for a workshop item any other correct
+ * order, which grades as the key — and grades that option. An arrangement the
+ * server refuses (422) is not one of the choices. A question whose record did
+ * not validate arrives with no `sequence` and renders as a plain MCQ.
  */
-function SequenceAnswer({ q, selected, onChoose }) {
+function SequenceAnswer({ q, selected, arrangement, refusedOrder, onArrange, locked }) {
   const seq = q.sequence;
   const textByLabel = useMemo(() => Object.fromEntries(seq.segments.map((s) => [s.label, s.text])), [seq]);
-  const [order, setOrder] = useState(() => (selected && seq.option_orders[selected]) || initialArrangement(seq));
-  const [sel, setSel] = useState(null);
-  const [drag, setDrag] = useState({ from: null, over: null });
-  const [note, setNote] = useState("");
+  const [order, setOrder] = useState(
+    () => arrangement || (selected && seq.option_orders[selected]) || initialArrangement(seq),
+  );
+  const same = (a, b) => Array.isArray(a) && Array.isArray(b) && a.join("\u0001") === b.join("\u0001");
 
-  const commit = () => {
-    const opt = matchArrangement(seq.option_orders, order);
-    if (!opt) {
-      setNote("That order isn’t one of the answer choices on the paper. Rearrange and try again.");
-      return;
-    }
-    setNote("");
-    onChoose(opt);
-  };
-  const touch = (next) => {
-    setOrder(next);
-    setNote("");
-  };
-  const chosenLabel = selected ? optionLabel(q.options, selected) : "";
-  const chosenIsThis = selected && (seq.option_orders[selected] || []).join() === order.join();
+  const authored = seq.kind === "authored";
+  const commit = () => onArrange(order);
+  // SW2F2-e: an authored item is never told an arrangement is "not a
+  // choice" — the server saves it and grades it at Check. PYQ unchanged.
+  const note = !authored && same(refusedOrder, order) ? REFUSED_ORDER_NOTE.pyq : "";
+  const saved = arrangement || (selected ? seq.option_orders[selected] : null);
+  const chosenIsThis = same(saved, order) && (authored || !!selected);
+  // A PYQ save names its option; an authored save names none before Check.
+  const chosenLabel =
+    !authored && chosenIsThis && same(seq.option_orders[selected], order) ? optionLabel(q.options, selected) : "";
 
   return (
     <div className="ed-stack" style={{ gap: 16 }}>
       {seq.lead && <MathRenderer text={seq.lead} />}
-      <div className="ed-kicker">{seq.segments.length} parts · drag, or tap two rows to swap</div>
-      <div className="ed-stack" style={{ gap: 8 }} data-testid="ed-pj-list">
-        {order.map((label, pos) => {
-          const hot = sel === pos || (drag.over === pos && drag.from !== pos);
-          return (
-            <div
-              key={label}
-              role="button"
-              tabIndex={0}
-              draggable
-              aria-pressed={sel === pos}
-              aria-label={`Part ${label}, position ${pos + 1}: ${textByLabel[label]}`}
-              data-testid={`ed-pj-row-${pos}`}
-              className="ed-pj-row"
-              style={{ borderColor: hot ? K.acc : K.line, background: hot ? K.accT : K.paper, opacity: drag.from === pos ? 0.45 : 1 }}
-              onDragStart={(e) => {
-                try {
-                  e.dataTransfer.effectAllowed = "move";
-                  e.dataTransfer.setData("text/plain", String(pos));
-                } catch (_) {
-                  /* some browsers reject setData */
-                }
-                setDrag({ from: pos, over: null });
-              }}
-              onDragOver={(e) => {
-                e.preventDefault();
-                if (drag.over !== pos) setDrag((d) => ({ ...d, over: pos }));
-              }}
-              onDrop={(e) => {
-                e.preventDefault();
-                touch(moveItem(order, drag.from, pos));
-                setDrag({ from: null, over: null });
-              }}
-              onDragEnd={() => setDrag({ from: null, over: null })}
-              onClick={() => {
-                if (sel == null) setSel(pos);
-                else if (sel === pos) setSel(null);
-                else {
-                  touch(swapItems(order, sel, pos));
-                  setSel(null);
-                }
-              }}
-              onKeyDown={(e) => {
-                if (e.key === "Enter" || e.key === " ") {
-                  e.preventDefault();
-                  e.currentTarget.click();
-                }
-              }}
-            >
-              <span className="ed-num" style={{ fontSize: 12, color: "var(--color-neutral-600)", width: 14 }}>
-                {pos + 1}
-              </span>
-              <span className="ed-pj-badge">{label}</span>
-              <span style={{ flex: 1, minWidth: 0, fontSize: 18, lineHeight: 1.5, textWrap: "pretty" }}>{textByLabel[label]}</span>
-              <span aria-hidden="true" style={{ color: "var(--color-neutral-400)", fontSize: 18, letterSpacing: -2 }}>
-                ⋮⋮
-              </span>
-            </div>
-          );
-        })}
+      <div className="ed-kicker">
+        {seq.segments.length} parts · drag, tap two rows to swap, or press Space and use the arrow keys
       </div>
+      <ReorderList
+        order={order}
+        onChange={(next) => setOrder(next)}
+        disabled={!!locked}
+        label="Parts in your order"
+        testIdPrefix="ed-pj"
+        itemName={(label) => `Part ${label}`}
+        describeItem={(label) => textByLabel[label]}
+        renderItem={(label) => (
+          <>
+            <span className="ed-pj-badge">{label}</span>
+            <span style={{ flex: 1, minWidth: 0, fontSize: 18, lineHeight: 1.5, textWrap: "pretty" }}>{textByLabel[label]}</span>
+          </>
+        )}
+      />
       {seq.tail && <MathRenderer text={seq.tail} />}
       <div style={{ display: "flex", alignItems: "center", gap: 14, flexWrap: "wrap" }}>
         <span style={{ fontSize: 13, color: K.mut }}>Your sequence</span>
         <span data-testid="ed-pj-code" style={{ fontFamily: "var(--font-heading)", fontSize: 24, fontWeight: 600, letterSpacing: "0.14em" }}>
           {order.join(" ")}
         </span>
-        <button type="button" className="ed-btn ed-btn--primary" onClick={commit}>
-          Use this order
-        </button>
+        {!locked && (
+          <button type="button" className="ed-btn ed-btn--primary" onClick={commit}>
+            Use this order
+          </button>
+        )}
         {chosenIsThis && (
           <span className="ed-kicker ed-kicker--acc" data-testid="ed-pj-chosen">
-            Answer saved · option {chosenLabel}
+            {chosenLabel ? `Answer saved · option ${chosenLabel}` : "Answer saved"}
           </span>
         )}
       </div>
-      {note && (
-        <Note testId="ed-pj-note">{note}</Note>
-      )}
+      {note && <Note testId="ed-pj-note">{note}</Note>}
     </div>
   );
 }
 
 // ── verdicts after the set is checked ───────────────────────────────────
-function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic }) {
+function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic, checkedIds }) {
   const items = review?.questions || [];
   const cardRef = useRef(null);
   const played = useRef(new Set());
   const it = items[idx];
   const snap = it?.question_snapshot || {};
-  const verdict = it ? (it.selected_option_id == null ? "skipped" : it.is_correct ? "ok" : "bad") : null;
+  // EWP-SW-2-FIX2: an authored arrangement that resolved to no option was
+  // still answered — and is wrong, not skipped.
+  const answeredItem = (x) => x.selected_option_id != null || Array.isArray(x.arrangement);
+  const verdict = it ? (!answeredItem(it) ? "skipped" : it.is_correct ? "ok" : "bad") : null;
+
+  const wasChecked = !!(it && checkedIds && checkedIds.has(it.question_id));
 
   useEffect(() => {
     if (!it || played.current.has(it.question_id)) return;
     played.current.add(it.question_id);
-    if (verdict === "skipped") return;
+    // A question checked during the set already played its verdict.
+    if (verdict === "skipped" || wasChecked) return;
     if (sound) playVerdict(verdict === "ok");
     if (verdict === "bad") shake(cardRef.current);
-  }, [it, verdict, sound]);
+  }, [it, verdict, sound, wasChecked]);
 
-  const correct = items.filter((x) => x.selected_option_id != null && x.is_correct).length;
-  const wrong = items.filter((x) => x.selected_option_id != null && !x.is_correct).length;
+  const correct = items.filter((x) => answeredItem(x) && x.is_correct).length;
+  const wrong = items.filter((x) => answeredItem(x) && !x.is_correct).length;
   const skipped = items.length - correct - wrong;
   const seq = snap.sequence;
   const textByLabel = seq ? Object.fromEntries((seq.segments || []).map((s) => [s.label, s.text])) : {};
@@ -764,6 +931,12 @@ function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic }) {
         <div ref={cardRef} className="ed-card" data-testid="ed-card">
           <span className="ed-kicker ed-num">
             Question {idx + 1} of {items.length}
+            {wasChecked && (
+              <span className="ed-kicker--acc" data-testid="ed-checked-mark">
+                {" "}
+                · checked during the set
+              </span>
+            )}
           </span>
           <Passage stimuli={snap.stimuli} />
           {seq ? (

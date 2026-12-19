@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-wildlife-protection-act",
+  "title": "Wild Life (Protection) Act, 1972 and its 2022 amendment",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "42380d00-29fa-4012-ab52-e75b7ca0a93f",
+    "microtopic_name": "Wildlife Protection Act"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Wild Life (Protection) Act, 1972 (sections 2, 5A, 9, 11, 12, 38L, 38Y, 62, 62A)",
+    "Wild Life (Protection) Amendment Act, 2022 (in force 1 April 2023)",
+    "Convention on International Trade in Endangered Species of Wild Fauna and Flora, 1973",
+    "Constitution of India, Articles 48A, 51A(g); Seventh Schedule, List III entries 17A and 17B"
+  ],
+  "one_line": "The 1972 Act bans hunting of scheduled animals and creates protected areas; the 2022 amendment cut six schedules to four, added a CITES chapter and powers over invasive alien species.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "schedules",
+      "prompt": "How many schedules does the Act have after the 2022 amendment?",
+      "answer": "Four: I (animals with highest protection), II (animals with lesser protection), III (protected plants) and IV (specimens listed under CITES).",
+      "section_key": "schedules"
+    },
+    {
+      "key": "nbwl",
+      "prompt": "Who chairs the National Board for Wild Life?",
+      "answer": "The Prime Minister; its Standing Committee is chaired by the Environment Minister.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "ntca",
+      "prompt": "When was the National Tiger Conservation Authority created?",
+      "answer": "By the 2006 amendment; it is chaired by the Union Environment Minister.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "hunt",
+      "prompt": "Who can permit the hunting of a Schedule I animal?",
+      "answer": "The Chief Wild Life Warden, only if the animal has become dangerous to human life or is disabled or diseased beyond recovery.",
+      "section_key": "hunting"
+    },
+    {
+      "key": "list",
+      "prompt": "In which legislative list are forests and wildlife?",
+      "answer": "The Concurrent List, moved from the State List by the 42nd Amendment, 1976.",
+      "section_key": "basics"
+    },
+    {
+      "key": "cites",
+      "prompt": "What do the three CITES appendices mean?",
+      "answer": "Appendix I: threatened with extinction, commercial trade banned. Appendix II: trade regulated. Appendix III: protected in one country that seeks cooperation.",
+      "section_key": "cites"
+    },
+    {
+      "key": "vermin",
+      "prompt": "How is an animal declared vermin now?",
+      "answer": "The Central Government may notify any wild animal in Schedule II as vermin for a specified area and period.",
+      "section_key": "schedules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Basis and scheme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act was passed in 1972, when wildlife was a State subject, on resolutions of State legislatures under **Article 252**; the 42nd Amendment (1976) then placed forests and protection of wild animals and birds in the Concurrent List. **Article 48A** directs the State to protect forests and wildlife and **Article 51A(g)** makes it a citizen's duty. The Act prohibits hunting, regulates trade, creates protected areas and sets up authorities. The note on in-situ conservation covers the protected-area categories."
+        }
+      ]
+    },
+    {
+      "key": "schedules",
+      "title": "Schedules before and after 2022",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Before the 2022 amendment",
+            "After (from 1 April 2023)"
+          ],
+          "rows": [
+            [
+              "Schedule I and Part II of Schedule II: highest protection",
+              "**Schedule I**: animal species with the highest protection"
+            ],
+            [
+              "Schedules III and IV: protected, lower penalties",
+              "**Schedule II**: animal species with a lesser degree of protection"
+            ],
+            [
+              "Schedule V: vermin (common crow, fruit bats, rats, mice)",
+              "Schedule V removed; vermin are declared by notification under section 62"
+            ],
+            [
+              "Schedule VI: specified plants",
+              "**Schedule III**: protected plant species"
+            ],
+            [
+              "No CITES schedule",
+              "**Schedule IV**: specimens listed in the CITES appendices"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Penalties raised in 2022",
+              "text": "General violations: fine up to Rs 1 lakh (earlier Rs 25,000). Offences involving specially protected animals: minimum fine Rs 25,000 (earlier Rs 10,000), with imprisonment of three to seven years."
+            },
+            {
+              "label": "Elephants",
+              "text": "Section 43 as amended allows transfer or transport of a captive elephant for 'a religious or any other purpose' by a person holding a valid ownership certificate, subject to rules."
+            },
+            {
+              "label": "Invasive species",
+              "text": "New section 62A; see the note on alien species."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hunting",
+      "title": "Hunting and its exceptions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 9",
+              "text": "Prohibits hunting of any wild animal specified in the Schedules."
+            },
+            {
+              "label": "Section 11",
+              "text": "The Chief Wild Life Warden may permit hunting of a Schedule I animal that has become dangerous to human life or is disabled or diseased beyond recovery; killing in good-faith self-defence is not an offence, but the carcass is government property."
+            },
+            {
+              "label": "Section 12",
+              "text": "Permits for education, scientific research, scientific management (such as translocation) and collection for recognised zoos."
+            },
+            {
+              "label": "Tribal exception",
+              "text": "The hunting rights of the Scheduled Tribes of the Nicobar Islands are protected."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Authorities under the Act",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Section and year",
+            "Composition and role"
+          ],
+          "rows": [
+            [
+              "**National Board for Wild Life**",
+              "Section 5A; 2002 amendment",
+              "Chaired by the Prime Minister; advises on policy; its Standing Committee clears projects in and around protected areas"
+            ],
+            [
+              "**State Board for Wild Life**",
+              "Section 6",
+              "Chaired by the Chief Minister"
+            ],
+            [
+              "**Central Zoo Authority**",
+              "Section 38A; 1991 amendment",
+              "Recognises and regulates zoos"
+            ],
+            [
+              "**National Tiger Conservation Authority**",
+              "Section 38L; 2006 amendment",
+              "Approves tiger conservation plans; lays down standards"
+            ],
+            [
+              "**Wildlife Crime Control Bureau**",
+              "Section 38Y; 2006 amendment",
+              "Intelligence and coordination against organised wildlife crime"
+            ],
+            [
+              "**Chief Wild Life Warden**",
+              "Section 4",
+              "Statutory head of wildlife administration in a State"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cites",
+      "title": "CITES and the new Chapter VB",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**CITES** was signed at Washington in 1973 and came into force in 1975; India became a party in 1976. It regulates international trade, not domestic use, through permits. The 2022 amendment inserted **Chapter VB** to implement it: the Union designates a **Management Authority** (to grant export and import permits) and a **Scientific Authority** (to advise on the effect of trade on survival); possession of live scheduled specimens must be reported and registered."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cites-cop20",
+              "claim": "Most recent CITES conference of the parties",
+              "value": "CoP20, Samarkand, Uzbekistan, November-December 2025",
+              "as_of": "2025-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "CITES Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the Wild Life (Protection) Act, 1972 as amended in 2022: (1) It has six schedules. (2) The National Board for Wild Life is chaired by the Union Environment Minister. (3) It contains a schedule of specimens listed under CITES. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the six schedules were reduced to four. Wrong.",
+            "Statement 2: the Prime Minister chairs the Board; the Minister chairs its Standing Committee and the NTCA. Wrong.",
+            "Statement 3: Schedule IV lists CITES specimens. Correct.",
+            "Count: one. Who chairs which body is the most repeated trap in this Act."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "National Board for Wild Life",
+            "definition": "Apex advisory body under section 5A; chaired by the Prime Minister."
+          },
+          "b": {
+            "term": "NTCA",
+            "definition": "Statutory tiger authority under section 38L; chaired by the Environment Minister."
+          },
+          "difference": "Different chairpersons and mandates: all wildlife policy versus tiger reserves.",
+          "test": "Tiger conservation plans and reserve standards point to the NTCA.",
+          "common_error": "Saying the Prime Minister chairs the NTCA."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the 2022 amendment: number of schedules, CITES chapter, invasive species, elephants. The trap keeps Schedule V for vermin."
+            },
+            {
+              "angle": "Statement set on what an animal's listing in Schedule I implies: same protection as the tiger, no hunting except under section 11, highest penalties."
+            },
+            {
+              "angle": "Pair-matching: body with chairperson (NBWL-Prime Minister, State Board-Chief Minister, NTCA-Environment Minister)."
+            },
+            {
+              "angle": "Chronological ordering of amendments: 1991, 2002, 2006, 2022, with one feature of each."
+            },
+            {
+              "angle": "Statement set on CITES appendices; the trap says CITES regulates domestic trade or is legally binding without national legislation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

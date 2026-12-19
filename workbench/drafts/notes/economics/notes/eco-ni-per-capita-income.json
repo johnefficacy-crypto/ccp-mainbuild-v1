@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ni-per-capita-income",
+  "title": "Per capita income",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "National Income",
+    "topic_id": "15359774-ac2d-4f9f-9295-944957341b6c",
+    "microtopic_id": "f779e3de-96b0-43c3-808c-ba39793625af",
+    "microtopic_name": "Per capita income"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, National Accounts Statistics; press note on the new series of national accounts (base 2022-23), 27 February 2026",
+    "World Bank, country classification by income level (GNI per capita, Atlas method)",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)"
+  ],
+  "one_line": "Per capita income is national income divided by population; in India it means per capita Net National Income, ₹1,92,774 at current prices in 2024-25, and it hides how income is distributed.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "formula",
+      "prompt": "How is per capita income calculated?",
+      "answer": "National income divided by total population.",
+      "section_key": "definition"
+    },
+    {
+      "key": "india-measure",
+      "prompt": "Which aggregate does India use for per capita income?",
+      "answer": "Per capita Net National Income (NNI).",
+      "section_key": "india"
+    },
+    {
+      "key": "india-value",
+      "prompt": "What was India's per capita NNI at current prices in 2024-25?",
+      "answer": "₹1,92,774 (2022-23 series), up from ₹1,76,465 in 2023-24.",
+      "section_key": "india"
+    },
+    {
+      "key": "real",
+      "prompt": "Which measure shows the change in living standards over time?",
+      "answer": "Real per capita income, at constant prices.",
+      "section_key": "definition"
+    },
+    {
+      "key": "growth",
+      "prompt": "How is per capita income growth related to GDP and population growth?",
+      "answer": "Approximately real income growth minus population growth.",
+      "section_key": "definition"
+    },
+    {
+      "key": "limits",
+      "prompt": "Name two limitations of per capita income as a welfare measure.",
+      "answer": "It ignores income distribution and non-market activity (also environmental costs and leisure).",
+      "section_key": "limits"
+    },
+    {
+      "key": "wb",
+      "prompt": "Which measure does the World Bank use to classify countries?",
+      "answer": "GNI per capita in US dollars, Atlas method.",
+      "section_key": "comparisons"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Definition",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Per capita income",
+          "latex": "\\text{Per capita income} = \\frac{\\text{National income}}{\\text{Population}}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nominal",
+              "text": "At current prices; rises with inflation as well as real growth."
+            },
+            {
+              "label": "Real",
+              "text": "At constant (base-year) prices; shows the change in average real income."
+            },
+            {
+              "label": "Growth rule",
+              "text": "Growth of real per capita income ≈ growth of real national income − growth of population."
+            },
+            {
+              "label": "Why it is used",
+              "text": "It allows comparison across countries and over time by removing the effect of population size; a large economy can still have a low income per person."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Real national income grows 7% in a year and population grows 1%. Nominal national income grows 10%. What is the growth of real per capita income?",
+          "steps": [
+            "Use real income, not nominal.",
+            "Real per capita growth ≈ 7% − 1%.",
+            "Exact: 1.07 ÷ 1.01 − 1 = 5.94%."
+          ],
+          "answer": "About 6%."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's official per capita income is **per capita Net National Income**, published by the NSO at current and constant prices. State-level figures use **per capita Net State Domestic Product (NSDP)**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pc-nni",
+              "claim": "Per capita Net National Income at current prices, 2024-25 (2022-23 series)",
+              "value": "₹1,92,774 (₹1,76,465 in 2023-24)",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-01",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)"
+            },
+            {
+              "key": "gdp-base-year",
+              "claim": "Base year of India's national accounts",
+              "value": "2022-23 (new series released 27 February 2026; earlier base 2011-12)",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)",
+              "source_url": "https://www.pib.gov.in/FaqDetails.aspx?NoteId=157582"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Level",
+              "text": "India is a **lower-middle-income** country in the World Bank classification."
+            },
+            {
+              "label": "Regional spread",
+              "text": "Per capita NSDP varies several-fold across states; small states and union territories such as Goa, Sikkim and Delhi are near the top, and Bihar is at the bottom."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "comparisons",
+      "title": "International comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "How",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Market exchange rate",
+              "Convert national income to US dollars at the market rate",
+              "Ranks economic size in dollar terms"
+            ],
+            [
+              "World Bank Atlas method",
+              "GNI per capita in dollars, with exchange rates smoothed over three years",
+              "Classifying countries as low, lower-middle, upper-middle or high income"
+            ],
+            [
+              "Purchasing power parity (PPP)",
+              "Convert using the rate that equalises the cost of a common basket",
+              "Comparing living standards; raises the measured income of low-price countries such as India"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nominal per capita income (market rate)",
+            "definition": "Income converted at the market exchange rate; understates poor countries' living standards."
+          },
+          "b": {
+            "term": "PPP per capita income",
+            "definition": "Income adjusted for differences in price levels across countries."
+          },
+          "difference": "PPP corrects for cheaper non-traded goods in poorer countries.",
+          "test": "For living standards use PPP; for dollar size use market rates.",
+          "common_error": "Comparing one country's PPP figure with another's nominal figure."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limits as a measure of welfare",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Distribution",
+              "text": "An average says nothing about how income is shared. Inequality is measured separately, by the Lorenz curve and Gini coefficient."
+            },
+            {
+              "label": "Non-market activity",
+              "text": "Unpaid household work and much of the informal economy are missed."
+            },
+            {
+              "label": "Composition of output",
+              "text": "Defence spending and consumer goods count equally."
+            },
+            {
+              "label": "Externalities",
+              "text": "Pollution and resource depletion are not deducted; leisure is not valued."
+            },
+            {
+              "label": "Alternatives",
+              "text": "The UNDP's **Human Development Index** combines income (GNI per capita, PPP) with health and education."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Country A has a national income of $500 billion and a population of 100 million. Country B has $300 billion and 30 million. Which has the higher per capita income?",
+          "steps": [
+            "A: 500,000 ÷ 100 = $5,000.",
+            "B: 300,000 ÷ 30 = $10,000."
+          ],
+          "answer": "Country B, at $10,000, even though its national income is smaller."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can per capita income fall while GDP rises?",
+              "a": "Yes, if population grows faster than real income, or, for nominal comparisons in dollars, if the currency depreciates sharply."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Per capita income = national income ÷ population."
+            },
+            {
+              "angle": "India's per capita income is measured by per capita NNI."
+            },
+            {
+              "angle": "The best single indicator of economic growth per person is real per capita income."
+            },
+            {
+              "angle": "The World Bank classifies countries using GNI per capita (Atlas method)."
+            },
+            {
+              "angle": "Per capita income does not reflect the distribution of income."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

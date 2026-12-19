@@ -23,6 +23,7 @@ Trust / correctness posture:
 from __future__ import annotations
 
 import logging
+import math
 import uuid as _uuid
 from typing import Any
 from datetime import datetime, timedelta, timezone
@@ -31,8 +32,10 @@ from app.exam_intelligence.authored_scope import (
     apply_authored_filters,
     authored_rows_for_exam,
 )
+from app.study_os import interaction_meta, mock_exposure
 from app.study_os.generated_mock_attempt import _load_questions
-from app.study_os.mock_engine import _question_snapshot
+from app.study_os.mock_engine import _numeric_answer_spec, _question_snapshot
+from app.study_os.topic_leaf import resolve_leaf_topic_id
 from app.utils.safe import safe_required
 from app.common.pagination import paginate
 
@@ -90,6 +93,13 @@ ROLLUP_MODE = "topic_rollup"
 _ROLLUP_SOURCE = _MODES["topic"][0]
 # topics.level is topic -> microtopic -> concept; bounds the descendant walk.
 _ROLLUP_MAX_DEPTH = 3
+
+# ``interactive_practice`` (IPL-a): the subject launch freezes this marker and the
+# learner's presentation mode into the attempt's template. Selection, tier rules
+# and exposure are topic mode's; only the frozen record differs.
+INTERACTIVE_PRACTICE_RUNTIME = "interactive_practice"
+PRESENTATION_MODES: tuple[str, ...] = ("learn", "practise", "timed")
+DEFAULT_PRESENTATION_MODE = "practise"
 
 
 def _now_iso() -> str:
@@ -245,30 +255,43 @@ def _row_level_id(row: dict) -> str | None:
     """The single coverage-lock id a bank row belongs to, under either shape.
 
     ``microtopic_id`` when the row carries one (post-270 split row), else its
-    ``topic_id``. Never both — a row is practised at exactly one level.
+    ``topic_id``. Never both — a row is practised at exactly one level. This is
+    the IPL-p leaf rule; see :func:`app.study_os.topic_leaf.resolve_leaf_topic_id`.
     """
-    microtopic_id = row.get("microtopic_id")
-    if microtopic_id:
-        return str(microtopic_id)
-    topic_id = row.get("topic_id")
-    return str(topic_id) if topic_id else None
+    return resolve_leaf_topic_id(row)
 
 
 # Authored rows (REG-CORPUS-02) join TOPIC mode only: they carry no paper or
 # section, so paper/section practice and the per-paper ready counts stay PYQ-only.
-# MCQ only — the practice freeze aborts on any row without options/correct option.
+# MCQ and integer (IMP-NUM-2). An integer row is served only with a valid
+# ``numeric_answer`` spec (:func:`_authored_servable`); the freeze aborts on an
+# MCQ without options/correct option or an integer without a spec.
+_AUTHORED_QUESTION_TYPES = ("mcq", "integer")
 _AUTHORED_SELECT = (
     "id,pyq_question_id,pyq_paper_id,section_id,topic_id,microtopic_id,"
-    "exam_id,reviewer_status,valid_until,pyq_year,source_kind,metadata"
+    "exam_id,reviewer_status,valid_until,pyq_year,source_kind,metadata,"
+    "question_type,numeric_answer"
 )
 
 
-def _authored_bank_query(sb, now_iso: str):
+# The count path (``authored_topic_counts``) reads only what the eligibility,
+# tier and validity rule needs: the authored predicate (source_kind,
+# pyq_question_id, exam_id), the practised level (topic_id / microtopic_id),
+# status, validity and the tier (``metadata.exam_tier`` only, never the whole
+# metadata blob). Reshaped back to ``metadata: {exam_tier}`` after the read.
+_AUTHORED_COUNT_SELECT = (
+    "id,pyq_question_id,topic_id,microtopic_id,exam_id,reviewer_status,"
+    "valid_until,source_kind,question_type,numeric_answer,"
+    "exam_tier:metadata->exam_tier"
+)
+
+
+def _authored_bank_query(sb, now_iso: str, select: str = _AUTHORED_SELECT):
     q = (
         sb.table("mock_question_bank")
-        .select(_AUTHORED_SELECT)
+        .select(select)
         .in_("reviewer_status", list(_SELECTABLE))
-        .eq("question_type", "mcq")
+        .in_("question_type", list(_AUTHORED_QUESTION_TYPES))
     )
     return apply_authored_filters(q).or_(f"valid_until.is.null,valid_until.gt.{now_iso}")
 
@@ -277,17 +300,76 @@ def _authored_unexpired(rows: list[dict], now_iso: str) -> list[dict]:
     return [r for r in rows if not r.get("valid_until") or str(r["valid_until"]) > now_iso]
 
 
+def _numeric_spec_ok(spec: Any) -> bool:
+    """A frozen integer spec the grader can mark correct: finite value and
+    tolerance (``_numeric_answer_spec`` output, or ``None``)."""
+    return (
+        isinstance(spec, dict)
+        and math.isfinite(spec.get("value", math.nan))
+        and math.isfinite(spec.get("tolerance", math.nan))
+    )
+
+
+def _authored_servable(row: dict) -> bool:
+    """IMP-NUM-2: an integer row is served only with a valid ``numeric_answer``;
+    every other row (MCQ, or a row read without ``question_type``) passes."""
+    if (row.get("question_type") or "mcq") != "integer":
+        return True
+    return _numeric_spec_ok(_numeric_answer_spec(row))
+
+
+def _drop_unservable(rows: list[dict], *, exam_id: str | None) -> list[dict]:
+    kept = [r for r in rows if _authored_servable(r)]
+    if len(kept) != len(rows):
+        logger.warning(
+            "pyq_practice: skipped %d authored integer row(s) without a valid "
+            "numeric_answer (exam=%s; e.g. %s)",
+            len(rows) - len(kept), exam_id,
+            [r.get("id") for r in rows if not _authored_servable(r)][:5],
+        )
+    return kept
+
+
 def _authored_rows_for_targets(
     sb, *, exam_id: str | None, target_ids: list[str], now_iso: str,
-    same_tier_only: bool = True,
+    same_tier_only: bool = True, count_only: bool = False,
 ) -> list[dict]:
     """Authored rows eligible for ``exam_id`` whose practised level is one of
     ``target_ids``. Empty (and no bank read) for an exam with no topic-exam key
     and no body-agnostic section. Topic practice serves the exam's own tier
-    (``metadata.exam_tier``) unless ``same_tier_only`` is False."""
+    (``metadata.exam_tier``) unless ``same_tier_only`` is False.
+
+    ``count_only`` (``authored_topic_counts``) selects the narrow
+    :data:`_AUTHORED_COUNT_SELECT` projection and range-pages every chunk read
+    to exhaustion, so a chunk past PostgREST ``max_rows`` is never truncated.
+    The rows it returns carry no question payload: count them, never serve them.
+    The launch read (``count_only=False``) is unchanged."""
     ids = [str(t) for t in dict.fromkeys(target_ids) if t]
     if not ids:
         return []
+
+    def _read(chunk: list[str], col: str) -> list[dict] | None:
+        if not count_only:
+            return safe_required(
+                lambda: _authored_bank_query(sb, now_iso).in_(col, chunk).execute(),
+                op="pyq_practice.authored_rows",
+                log=logger,
+                allow_empty=True,
+            )
+        rows = _read_paged(
+            lambda f, t: _authored_bank_query(sb, now_iso, _AUTHORED_COUNT_SELECT)
+            .in_(col, chunk)
+            .order("id")
+            .range(f, t),
+            op="pyq_practice.authored_counts",
+        )
+        if rows is None:
+            return None
+        return [
+            {**{k: v for k, v in r.items() if k != "exam_tier"},
+             "metadata": {"exam_tier": r.get("exam_tier")}}
+            for r in rows
+        ]
 
     def _fetch() -> list[dict]:
         found: dict[str, dict] = {}
@@ -295,19 +377,14 @@ def _authored_rows_for_targets(
         # _topic_target_or_filter); read each column per chunk and union by id.
         for chunk in _chunks(ids, _ID_BATCH):
             for col in ("topic_id", "microtopic_id"):
-                rows = safe_required(
-                    lambda c=chunk, k=col: _authored_bank_query(sb, now_iso).in_(k, c).execute(),
-                    op="pyq_practice.authored_rows",
-                    log=logger,
-                    allow_empty=True,
-                )
+                rows = _read(chunk, col)
                 if rows is None:
                     raise RuntimeError("pyq_practice: could not read authored rows")
                 found.update({r["id"]: r for r in rows if r.get("id")})
         return list(found.values())
 
     wanted = set(ids)
-    return [
+    rows = [
         r
         for r in _authored_unexpired(
             authored_rows_for_exam(
@@ -320,17 +397,167 @@ def _authored_rows_for_targets(
         )
         if (_row_level_id(r) or "") in wanted
     ]
+    return _drop_unservable(rows, exam_id=exam_id)
 
 
-def _topic_order_key(r: dict) -> tuple:
+def authored_topic_counts(
+    sb, *, exam_id: str | None, topic_ids: list[str], same_tier_only: bool = True,
+) -> dict[str, int]:
+    """``{topic_id: n}``: authored rows a topic-practice launch would serve for
+    each of ``topic_ids`` in ``exam_id`` (CAT-ENG-3, CE3-b).
+
+    Uses the launch's own read (:func:`_authored_rows_for_targets`): the same
+    selectable statuses, question types (MCQ, and integer with a valid
+    ``numeric_answer``), validity, topic-exam key / body-agnostic
+    eligibility, and tier rule (``same_tier_only`` defaults to the launch's
+    default, the exam's own tier), over a narrow column projection, range-paged
+    to exhaustion per chunk. Batched reads for all ids, never one per topic. A topic absent from the result has 0. Fails closed: any failure is
+    logged and yields ``{}`` (every count 0), like the ``strict=False`` topic
+    read. The launch cap (``limit``) is not applied: this is the pool size.
+    """
+    ids = [str(t) for t in topic_ids if t]
+    if not exam_id or not ids:
+        return {}
+    try:
+        rows = _authored_rows_for_targets(
+            sb, exam_id=exam_id, target_ids=ids, now_iso=_now_iso(),
+            same_tier_only=same_tier_only, count_only=True,
+        )
+    except Exception:  # a count must never break the topic list
+        logger.warning("pyq_practice: authored topic counts read failed (exam=%s)", exam_id, exc_info=True)
+        return {}
+    counts: dict[str, int] = {}
+    for r in rows:
+        lid = _row_level_id(r)
+        if lid:
+            counts[str(lid)] = counts.get(str(lid), 0) + 1
+    return counts
+
+
+def _pyq_set_anchors(sb, rows: list[dict]) -> dict[str, tuple[int, str]]:
+    """Sort anchors that keep a PYQ stimulus set contiguous (IPL-3, IPL-c).
+
+    A PYQ row's set is the lineage ``pyq_stimulus_id`` of its first stimulus in
+    display order: the rule :func:`stimulus_set_key` freezes. Only a set with
+    two or more rows in ``rows`` gets an anchor: every member sorts at the
+    set's newest year and its lowest row id, so the set lands where its first
+    member would have and stays together. A row in no shared set gets no
+    anchor and keeps its exact pre-IPL-3 position relative to other such rows.
+    Fail-closed on a read failure, like the freeze that reads the same table.
+    """
+    pyq_ids = [str(r["id"]) for r in rows if r.get("pyq_question_id")]
+    if len(pyq_ids) < 2:
+        return {}
+    return _anchors_from_first_stimuli(_pyq_first_stimuli(sb, pyq_ids), rows)
+
+
+def _pyq_first_stimuli(sb, pyq_ids: list[str]) -> dict[str, str]:
+    """``bank row id -> pyq_stimulus_id`` of its first lineage stimulus in
+    display order. Raises on a read failure."""
+    stimuli: list[dict] = []
+    for chunk in _chunks(pyq_ids, _ID_BATCH):
+        page = safe_required(
+            lambda c=chunk: sb.table("mock_question_stimuli")
+            .select("id,mock_question_id,pyq_stimulus_id,display_order")
+            .in_("mock_question_id", c)
+            .execute(),
+            op="pyq_practice.set_anchors",
+            log=logger,
+            allow_empty=True,
+        )
+        if page is None:
+            raise RuntimeError("pyq_practice: could not read PYQ stimuli to order stimulus sets")
+        stimuli.extend(page)
+    first: dict[str, tuple] = {}
+    for st in stimuli:
+        if not st.get("pyq_stimulus_id"):
+            continue
+        qid = str(st.get("mock_question_id"))
+        rank = (st.get("display_order") is None, _num(st.get("display_order")), str(st.get("id")))
+        if qid not in first or rank < first[qid][0]:
+            first[qid] = (rank, str(st["pyq_stimulus_id"]))
+    return {qid: sid for qid, (_rank, sid) in first.items()}
+
+
+def _anchors_from_first_stimuli(first: dict[str, str], rows: list[dict]) -> dict[str, tuple[int, str]]:
+    """Anchors for the PYQ sets among ``rows`` (see :func:`_pyq_set_anchors`)."""
+    members: dict[str, list[dict]] = {}
+    by_id = {str(r["id"]): r for r in rows if r.get("pyq_question_id")}
+    for qid, sid in first.items():
+        if qid in by_id:
+            members.setdefault(sid, []).append(by_id[qid])
+    anchors: dict[str, tuple[int, str]] = {}
+    for group in members.values():
+        if len(group) < 2:
+            continue
+        anchor = (
+            max(int(r.get("pyq_year") or 0) for r in group),
+            min(str(r["id"]) for r in group),
+        )
+        for r in group:
+            anchors[str(r["id"])] = anchor
+    return anchors
+
+
+def _authored_rounds(rows: list[dict]) -> dict[str, tuple[int, str]]:
+    """``{row_id: (round, family_key)}`` for the authored rows among ``rows``
+    (VARIANT-SEL-1, VS-a..d). Computed once per pool, like ``anchors``.
+
+    A row's family is ``metadata.variant_family`` (QA-REF-1), else its
+    ``metadata.stimulus_group``, else its own id. A case set
+    (``stimulus_group``) is one unit at round 0 under its group key, so it stays
+    contiguous. Standalone rows are grouped by family and sorted by id; the
+    member at index k gets round k. Sorting by ``(round, family_key, id)``
+    therefore serves every family's first member, then every second member, and
+    so on: number-swapped siblings are spread apart, nothing is dropped, and a
+    cap takes one member per family before any second member. A row with no
+    family is a family of one keyed by its id (round 0), so a pool with no
+    families keeps exactly the pre-interleave order. PYQ rows get no entry."""
+    out: dict[str, tuple[int, str]] = {}
+    families: dict[str, list[str]] = {}
+    for r in rows:
+        if r.get("pyq_question_id"):
+            continue
+        rid = str(r.get("id"))
+        group = _authored_group(r)
+        if group:
+            out[rid] = (0, group)
+            continue
+        meta = r.get("metadata") if isinstance(r.get("metadata"), dict) else {}
+        family = meta.get("variant_family")
+        families.setdefault(str(family) if family else rid, []).append(rid)
+    for family, members in families.items():
+        for k, rid in enumerate(sorted(members)):
+            out[rid] = (k, family)
+    return out
+
+
+def _topic_order_key(
+    r: dict,
+    anchors: dict[str, tuple[int, str]] | None = None,
+    rounds: dict[str, tuple[int, str]] | None = None,
+) -> tuple:
     """Topic-mode order: PYQ rows first, newest year then id (the pre-authored
-    order, unchanged); then authored rows with each case set kept contiguous
-    (``metadata.stimulus_group``), then id."""
+    order, unchanged), with a shared-stimulus PYQ set kept contiguous at its
+    anchor (:func:`_pyq_set_anchors`); then authored rows.
+
+    Authored rows sort by ``(round, family_key, id)`` from :func:`_authored_rounds`
+    (VARIANT-SEL-1): variant siblings are interleaved round-robin across
+    families, and a case set (``metadata.stimulus_group``) stays contiguous at
+    round 0. ``rounds=None`` gives the pre-interleave key exactly: each case set
+    contiguous, then id."""
     if r.get("pyq_question_id"):
-        return (0, -(r.get("pyq_year") or 0), "", str(r.get("id")))
+        rid = str(r.get("id"))
+        anchor = (anchors or {}).get(rid)
+        year, lead = anchor if anchor else (r.get("pyq_year") or 0, rid)
+        return (0, -year, "", lead, rid)
+    rid = str(r.get("id"))
     meta = r.get("metadata") if isinstance(r.get("metadata"), dict) else {}
     group = meta.get("stimulus_group")
-    return (1, 0, str(group) if group else str(r.get("id")), str(r.get("id")))
+    rank = (rounds or {}).get(rid)
+    if rank is not None:
+        return (1, rank[0], rank[1], rid)
+    return (1, 0, str(group) if group else rid, rid)
 
 
 def _authored_group(r: dict) -> str | None:
@@ -342,36 +569,108 @@ def _authored_group(r: dict) -> str | None:
     return str(group) if group else None
 
 
-def _cap_topic_rows(rows: list[dict], limit: int) -> list[dict]:
-    """Cap topic-ordered rows at ``limit`` without splitting a case set.
+def _cap_topic_rows(
+    rows: list[dict], limit: int, anchors: dict[str, tuple[int, str]] | None = None,
+) -> list[dict]:
+    """Cap topic-ordered rows at ``limit`` without splitting a set (IPL-4).
 
-    A case set (authored rows sharing ``metadata.stimulus_group``, contiguous
-    after :func:`_topic_order_key`) is taken whole or not at all: one that
-    would cross the cap is skipped and later rows keep filling the slots. Rows
-    with no group, including every PYQ row, are capped exactly as before."""
+    A set is either an authored case set (rows sharing ``metadata.stimulus_group``)
+    or a PYQ stimulus set (rows sharing an anchor from :func:`_pyq_set_anchors`).
+    Both are contiguous after :func:`_topic_order_key`. A set is taken whole or
+    not at all: one that would cross the cap is skipped and later rows keep
+    filling the slots. If the very first set is larger than the cap on its own,
+    it is served whole rather than serving nothing. Rows in no set are capped
+    exactly as before, so a pool with no sets gives the same rows."""
     out: list[dict] = []
     i = 0
     while i < len(rows) and len(out) < limit:
-        group = _authored_group(rows[i])
+        unit = _set_unit(rows[i], anchors)
         j = i + 1
-        if group:
-            while j < len(rows) and _authored_group(rows[j]) == group:
+        if unit:
+            while j < len(rows) and _set_unit(rows[j], anchors) == unit:
                 j += 1
-        if len(out) + (j - i) <= limit:
+        if len(out) + (j - i) <= limit or (i == 0 and unit):
             out.extend(rows[i:j])
         i = j
     return out
 
 
+def _set_unit(r: dict, anchors: dict[str, tuple[int, str]] | None) -> tuple | None:
+    """The set a row belongs to for capping, or None for a standalone row."""
+    group = _authored_group(r)
+    if group:
+        return ("authored", group)
+    anchor = (anchors or {}).get(str(r.get("id")))
+    return ("pyq", anchor) if anchor else None
+
+
+def _topic_units(pool: list[dict], anchors: dict[str, tuple[int, str]]) -> list[list[dict]]:
+    """Split topic-ordered rows into the units the learner sees together: a
+    contiguous PYQ stimulus set (shared anchor), a contiguous authored case set
+    (``metadata.stimulus_group``), or a single row."""
+    def _unit_key(r: dict) -> tuple:
+        rid = str(r.get("id"))
+        if r.get("pyq_question_id"):
+            anchor = anchors.get(rid)
+            return ("pyq", anchor) if anchor else ("row", rid)
+        group = _authored_group(r)
+        return ("authored", group) if group else ("row", rid)
+
+    units: list[list[dict]] = []
+    last = None
+    for r in pool:
+        key = _unit_key(r)
+        if units and key == last and key[0] != "row":
+            units[-1].append(r)
+        else:
+            units.append([r])
+        last = key
+    return units
+
+
+def _cooldown_topic_pool(
+    pool: list[dict], anchors: dict[str, tuple[int, str]], seen: dict, now: datetime,
+) -> list[dict]:
+    """EXPO-1 on a topic-ordered pool (IPL-l, recommended sets only).
+
+    Same windows and fallback as the mock rung (``mock_exposure``): a unit whose
+    every question is still cooling is held back behind every fresh unit, and
+    the held-back units refill oldest answer first (wrong before correct on a
+    tie, then id). The cap that follows keeps the set's size, so cooling rows
+    are dropped only while fresh rows can fill the slots. A stimulus or case set
+    moves as one unit and is never split.
+    """
+    fresh: list[list[dict]] = []
+    cooling: list[tuple[tuple, list[dict]]] = []
+    for unit in _topic_units(pool, anchors):
+        entries = [seen.get(str(r["id"])) for r in unit]
+        if all(mock_exposure.is_cooling(e, now) for e in entries):
+            key = max(mock_exposure.refill_key(e, str(r["id"])) for e, r in zip(entries, unit))
+            cooling.append((key, unit))
+        else:
+            fresh.append(unit)
+    cooling.sort(key=lambda kv: kv[0])
+    return [r for unit in fresh for r in unit] + [r for _, unit in cooling for r in unit]
+
+
 def select_practice_rows(
     sb, *, mode: str, exam_id: str | None, target_id: str, limit: int,
     include_other_tier: bool = False,
+    seen: dict | None = None,
+    now: datetime | None = None,
 ) -> list[dict]:
     """Resolve the projected-PYQ bank rows for a practice request.
 
     Returns bank rows (not just ids), ordered by the source printed order for
     paper/section modes and newest-year-first for topic mode, capped to ``limit``.
+
+    ``seen`` (``mock_exposure.load_seen_set``) applies the EXPO-1 cooldown to
+    topic mode before the cap (:func:`_cooldown_topic_pool`); the chosen rows
+    keep topic order. ``None`` (every learner-picked launch) leaves the
+    selection exactly as before. Paper/section modes refuse it.
     """
+    if seen is not None and mode != "topic":
+        raise PracticeInputError("exposure cooldown applies only to topic practice")
     if mode not in _MODES:
         raise PracticeInputError(f"unknown practice mode: {mode!r}")
     _, filter_col = _MODES[mode]
@@ -445,21 +744,42 @@ def select_practice_rows(
                 str(r.get("id")),
             )
         pool.sort(key=_key)
-    else:  # topic: newest PYQ year first, then id; authored rows after PYQ
-        pool.sort(key=_topic_order_key)
-        return _cap_topic_rows(pool, limit)
+    else:  # topic: newest PYQ year first, then id; authored rows after PYQ,
+        # variant siblings interleaved round-robin across families and each
+        # case set contiguous (VARIANT-SEL-1). The rank is computed once for
+        # the pool, so the cooldown re-sort after the cap keeps the interleave.
+        anchors = _pyq_set_anchors(sb, pool)
+        rounds = _authored_rounds(pool)
+        pool.sort(key=lambda r: _topic_order_key(r, anchors, rounds))
+        if seen is not None:
+            cooled = _cooldown_topic_pool(pool, anchors, seen, now or datetime.now(timezone.utc))
+            return sorted(
+                _cap_topic_rows(cooled, limit, anchors),
+                key=lambda r: _topic_order_key(r, anchors, rounds),
+            )
+        return _cap_topic_rows(pool, limit, anchors)
     return pool[:limit]
 
 
+def _snap_servable(snap: dict) -> bool:
+    """The freeze predicate. An MCQ snapshot needs options AND a
+    ``correct_option_id``. IMP-NUM-2: an AUTHORED integer snapshot needs a valid
+    frozen ``numeric_answer`` instead; a PYQ integer row stays unservable (PYQ
+    numerical projection is not in scope)."""
+    if snap.get("question_type") == "integer":
+        return not snap.get("pyq_question_id") and _numeric_spec_ok(snap.get("numeric_answer"))
+    return bool(snap.get("options") and snap.get("correct_option_id"))
+
+
 def _snapshot_ready(q: dict | None) -> bool:
-    """A bank row is launch-ready iff its frozen MCQ snapshot carries options AND
-    a ``correct_option_id`` — the SAME predicate ``_build_practice_payload`` aborts
+    """A bank row is launch-ready iff its frozen snapshot passes
+    :func:`_snap_servable` — the SAME predicate ``_build_practice_payload`` aborts
     the whole attempt on. Reusing the real ``_question_snapshot`` builder keeps the
     availability probe from drifting away from the freeze contract."""
     if q is None:
         return False
     snap = _question_snapshot(q, marks_per_correct=_MARKS_PER_CORRECT, marks_per_wrong=_MARKS_PER_WRONG)
-    return bool(snap.get("options") and snap.get("correct_option_id"))
+    return _snap_servable(snap)
 
 
 def practice_ready_counts_by_paper(
@@ -622,9 +942,21 @@ def practiceable_topic_ids(
         by_topic.setdefault(str(_row_level_id(r)), []).append(r)
     selected_by_topic: dict[str, list[str]] = {}
     selected_ids: list[str] = []
+    # IPL-5: order and cap with the same PYQ set anchors launch uses, so a set
+    # straddling the cap is judged exactly as launch would serve it. One
+    # stimulus read for every topic; each topic's anchors come from its own
+    # rows, as launch computes them from its own pool.
+    pyq_ids = [str(r["id"]) for r in pool if r.get("pyq_question_id")]
+    try:
+        first_stimuli = _pyq_first_stimuli(sb, pyq_ids) if len(pyq_ids) >= 2 else {}
+    except Exception:  # noqa: BLE001 — fail-closed, like launch's ordering read
+        logger.warning("practiceable_topic_ids: stimulus read failed", exc_info=True)
+        return set()
     for tid, rows in by_topic.items():
-        rows.sort(key=_topic_order_key)
-        chosen = [str(r["id"]) for r in _cap_topic_rows(rows, limit)]
+        anchors = _anchors_from_first_stimuli(first_stimuli, rows)
+        rounds = _authored_rounds(rows)
+        rows.sort(key=lambda r, a=anchors, rk=rounds: _topic_order_key(r, a, rk))
+        chosen = [str(r["id"]) for r in _cap_topic_rows(rows, limit, anchors)]
         selected_by_topic[tid] = chosen
         selected_ids.extend(chosen)
 
@@ -771,8 +1103,10 @@ def select_rollup_practice_rows(
             pool.append(r)
     if not pool:
         return []
-    pool.sort(key=_topic_order_key)
-    return _cap_topic_rows(pool, limit)
+    anchors = _pyq_set_anchors(sb, pool)
+    rounds = _authored_rounds(pool)
+    pool.sort(key=lambda r: _topic_order_key(r, anchors, rounds))
+    return _cap_topic_rows(pool, limit, anchors)
 
 
 def practiceable_rollup_topic_ids(
@@ -826,6 +1160,85 @@ def _resolve_exam_phase(sb, mode: str, target_id: str, rows: list[dict]) -> str 
     return next(iter(phases)) if len(phases) == 1 else None
 
 
+def _load_subject_names(sb, subject_ids: list) -> dict[str, str]:
+    """``{subject_id: name}`` for the section breakdown labels (D5).
+
+    Display-only READ: a failed read returns ``{}`` (logged) and the sections
+    read "General" instead of blocking the launch."""
+    ids = sorted({str(i) for i in subject_ids if i})
+    out: dict[str, str] = {}
+    for chunk in _chunks(ids, _ID_BATCH):
+        rows = safe_required(
+            lambda c=chunk: sb.table("subjects").select("id,name").in_("id", c).execute(),
+            op="pyq_practice.subject_names",
+            log=logger,
+            allow_empty=True,
+        )
+        if rows is None:
+            logger.warning("subject names unavailable; practice sections read 'General'")
+            return {}
+        for row in rows:
+            if row.get("id") and row.get("name"):
+                out[str(row["id"])] = row["name"]
+    return out
+
+
+def stimulus_set_key(q: dict | None) -> str | None:
+    """Shared-stimulus set key for one loaded bank row (IPL-c), or ``None``.
+
+    A projected PYQ is keyed on the lineage ``pyq_stimulus_id`` of its first
+    stimulus in display order; an authored case-set row on its
+    ``metadata.stimulus_group``. The prefix keeps the two id spaces apart. Rows
+    with neither carry no key. No table: the key is only frozen into the
+    question snapshot so a later shell (IPL-3) can render the set as one.
+    """
+    if not q:
+        return None
+    for s in q.get("stimuli") or []:
+        sid = s.get("pyq_stimulus_id") if isinstance(s, dict) else None
+        if sid:
+            return f"pyq_stimulus:{sid}"
+    meta = q.get("metadata") if isinstance(q.get("metadata"), dict) else {}
+    group = meta.get("stimulus_group")
+    return f"stimulus_group:{group}" if group else None
+
+
+def _freeze_interactive(
+    template_snapshot: dict,
+    response_rows: list[dict],
+    questions_by_id: dict[str, dict],
+    *,
+    presentation_mode: str,
+) -> None:
+    """Stamp an ``interactive_practice`` attempt's frozen record in place.
+
+    Adds the runtime marker and presentation mode to the template, and a
+    ``stimulus_set_key`` to each question snapshot where one is derivable.
+    Grading, timer and review read none of these keys. ``timed`` only records
+    the value; the countdown is still owned by ``duration_sec``."""
+    if presentation_mode not in PRESENTATION_MODES:
+        raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
+    template_snapshot["runtime_mode"] = INTERACTIVE_PRACTICE_RUNTIME
+    template_snapshot["presentation_mode"] = presentation_mode
+    board_holder: dict[str, str] = {}
+    for row in response_rows:
+        snap = row["question_snapshot"]
+        key = stimulus_set_key(questions_by_id.get(row["question_id"]))
+        if key:
+            snap["stimulus_set_key"] = key
+        # IPL-8 (P1): a board (seating / grid) belongs to the set, so it is
+        # frozen once — on the first question of the set, in attempt order, that
+        # carries one. A second copy on a later question of the same set is
+        # dropped, so the private solution is never duplicated across
+        # snapshots; that question renders the set's board through the lead.
+        frozen = snap.get("interaction")
+        if key and isinstance(frozen, dict) and frozen.get("kind") in interaction_meta.SET_LEVEL_KINDS:
+            if key in board_holder:
+                snap.pop("interaction")
+            else:
+                board_holder[key] = row["question_id"]
+
+
 def _build_practice_payload(
     ids: list[str],
     questions_by_id: dict[str, dict],
@@ -836,10 +1249,23 @@ def _build_practice_payload(
     mode: str,
     target_id: str,
     duration_sec: int | None = None,
+    subject_names: dict[str, str] | None = None,
 ) -> tuple[dict, list[dict], list[str]]:
     """Freeze the attempt payload. Fail-closed (mirrors generated attempts): every
-    selected id must resolve to a usable MCQ snapshot and the frozen set must
-    equal the selection exactly — a projected set never persists shrunk."""
+    selected id must resolve to a usable snapshot (:func:`_snap_servable`) and the frozen set must
+    equal the selection exactly — a projected set never persists shrunk.
+
+    D5 (MOCK-FIX-1): each snapshot's section is the question's SUBJECT —
+    ``section_name`` the subject name (``subject_names``; "General" when the
+    question has no subject or its name is unknown), ``section_index`` the order
+    in which that subject first appears in the attempt.
+
+    IPL-4: practice freezes a validated ``metadata.interaction`` record into
+    each snapshot, except paper mode, which replays a whole paper as a mock
+    (``mock_trend_mode`` counts it as a full mock) and so stays plain."""
+    names = subject_names or {}
+    freeze_interaction = mode != "paper"
+    section_index_of: dict = {}
     response_rows: list[dict] = []
     ordered_ids: list[str] = []
     missing_ids: list[str] = []
@@ -849,8 +1275,17 @@ def _build_practice_payload(
         if q is None:
             missing_ids.append(qid)
             continue
-        snap = _question_snapshot(q, marks_per_correct=_MARKS_PER_CORRECT, marks_per_wrong=_MARKS_PER_WRONG)
-        if not snap.get("options") or not snap.get("correct_option_id"):
+        subject_id = q.get("subject_id")
+        sec_idx = section_index_of.setdefault(subject_id, len(section_index_of))
+        snap = _question_snapshot(
+            q,
+            marks_per_correct=_MARKS_PER_CORRECT,
+            marks_per_wrong=_MARKS_PER_WRONG,
+            section_index=sec_idx,
+            section_name=(names.get(str(subject_id)) if subject_id else None) or "General",
+            freeze_interaction=freeze_interaction,
+        )
+        if not _snap_servable(snap):
             bad_snapshot_ids.append(qid)
         response_rows.append({"question_id": qid, "question_snapshot": snap})
         ordered_ids.append(qid)
@@ -862,8 +1297,9 @@ def _build_practice_payload(
         )
     if bad_snapshot_ids:
         raise RuntimeError(
-            f"pyq_practice freeze aborted: {len(bad_snapshot_ids)} MCQ snapshot(s) "
-            f"missing options/correct_option_id (e.g. {bad_snapshot_ids[:5]})"
+            f"pyq_practice freeze aborted: {len(bad_snapshot_ids)} snapshot(s) "
+            f"missing options/correct_option_id (MCQ) or a valid numeric_answer "
+            f"(integer) (e.g. {bad_snapshot_ids[:5]})"
         )
     if len(response_rows) != len(ids):
         raise RuntimeError(
@@ -921,6 +1357,8 @@ def start_pyq_practice(
     duration_sec: int | None = None,
     seconds_per_question: int | None = None,
     include_other_tier: bool = False,
+    presentation_mode: str | None = None,
+    exposure_cooldown: bool = False,
 ) -> dict:
     """Assemble and atomically start a PYQ practice attempt.
 
@@ -936,7 +1374,22 @@ def start_pyq_practice(
     a duplicate. Task-bound launchers (PR-9) derive it from the study task id so a
     double-click / retry returns the same attempt; once that attempt is submitted,
     the same id correctly starts a fresh attempt. Omit for a one-shot attempt.
+
+    ``presentation_mode``: set only by the ``interactive_practice`` launch. When
+    given it must be one of :data:`PRESENTATION_MODES` (else
+    ``PracticeInputError``), and the attempt is frozen as an interactive one (see
+    :func:`_freeze_interactive`). ``None`` leaves the frozen record exactly as
+    before.
+
+    ``exposure_cooldown`` (IPL-l): set only by a mixed or recommended launch,
+    never by one where the learner picked the topic. It reads the learner's
+    seen-set once and applies the EXPO-1 cooldown to topic-mode selection
+    (:func:`select_practice_rows`). Any other mode refuses it
+    (``PracticeInputError``). ``False`` leaves selection and the frozen record
+    exactly as before.
     """
+    if presentation_mode is not None and presentation_mode not in PRESENTATION_MODES:
+        raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
     is_rollup = mode == ROLLUP_MODE
     if mode not in _MODES and not is_rollup:
         raise PracticeInputError(f"unknown practice mode: {mode!r}")
@@ -951,6 +1404,8 @@ def start_pyq_practice(
         raise PracticeInputError("exam_id is required for topic practice")
     if is_rollup and not exam_id:
         raise PracticeInputError("exam_id is required for topic practice")
+    if exposure_cooldown and mode != "topic":
+        raise PracticeInputError("exposure_cooldown applies only to recommended topic practice")
 
     source = _ROLLUP_SOURCE if is_rollup else _MODES[mode][0]
     limit = max(1, min(int(limit or _DEFAULT_LIMIT), _MAX_LIMIT))
@@ -960,6 +1415,12 @@ def start_pyq_practice(
             sb, exam_id=exam_id, target_id=target_id, limit=limit,
             include_other_tier=include_other_tier,
         )
+    elif exposure_cooldown:
+        rows = select_practice_rows(
+            sb, mode=mode, exam_id=exam_id, target_id=target_id, limit=limit,
+            include_other_tier=include_other_tier,
+            seen=mock_exposure.load_seen_set(sb, user_id),
+        )
     else:
         rows = select_practice_rows(
             sb, mode=mode, exam_id=exam_id, target_id=target_id, limit=limit,
@@ -968,6 +1429,43 @@ def start_pyq_practice(
     if not rows:
         return {"outcome": "empty_pool", "question_count": 0}
 
+    return _start_from_rows(
+        sb,
+        rows=rows,
+        user_id=user_id,
+        mode=mode,
+        target_id=target_id,
+        exam_id=exam_id,
+        source=source,
+        blueprint_id=blueprint_id,
+        duration_sec=duration_sec,
+        seconds_per_question=seconds_per_question,
+        presentation_mode=presentation_mode,
+        selector_extra={"exposure_cooldown": True} if exposure_cooldown else None,
+    )
+
+
+def _start_from_rows(
+    sb,
+    *,
+    rows: list[dict],
+    user_id: str,
+    mode: str,
+    target_id: str,
+    exam_id: str | None,
+    source: str,
+    blueprint_id: str | None,
+    duration_sec: int | None,
+    seconds_per_question: int | None,
+    presentation_mode: str | None,
+    selector_extra: dict | None = None,
+    finalize: Any = None,
+) -> dict:
+    """Freeze ``rows`` (already selected, in order) and start the attempt.
+
+    Shared by :func:`start_pyq_practice` and :func:`start_practice_from_rows`.
+    ``finalize(template_snapshot, response_rows)`` runs last, before the RPC,
+    so a caller can stamp extra private fields into the frozen record."""
     # Single-exam invariant: never assemble an attempt spanning exams (would
     # contaminate attempt/analytics/mastery metadata under one recorded exam_id).
     pool_exams = {r.get("exam_id") for r in rows if r.get("exam_id")}
@@ -988,6 +1486,9 @@ def start_pyq_practice(
 
     # _load_questions fails closed if the projected passage read fails.
     questions_by_id = _load_questions(sb, ids)
+    subject_names = _load_subject_names(
+        sb, [q.get("subject_id") for q in questions_by_id.values()]
+    )
     template_snapshot, response_rows, ordered_ids = _build_practice_payload(
         ids,
         questions_by_id,
@@ -997,13 +1498,25 @@ def start_pyq_practice(
         mode=mode,
         target_id=target_id,
         duration_sec=duration_sec,
+        subject_names=subject_names,
     )
+    if presentation_mode is not None:
+        _freeze_interactive(
+            template_snapshot, response_rows, questions_by_id,
+            presentation_mode=presentation_mode,
+        )
+
+    if finalize is not None:
+        finalize(template_snapshot, response_rows)
 
     blueprint_for_rpc = {
         "source": source,
         "template_snapshot": template_snapshot,
         "section_snapshot": template_snapshot["sections"],
-        "selector_snapshot": {"mode": mode, "target_id": target_id, "exam_id": resolved_exam_id},
+        "selector_snapshot": {
+            "mode": mode, "target_id": target_id, "exam_id": resolved_exam_id,
+            **(selector_extra or {}),
+        },
         "question_ids": ordered_ids,
         "readiness_snapshot": {"question_count": len(ordered_ids)},
     }
@@ -1049,6 +1562,94 @@ def start_pyq_practice(
         "source": source,
         "exam_id": resolved_exam_id,
     }
+
+
+def projected_bank_rows_for_pyqs(sb, *, exam_id: str, pyq_question_ids: list[str]) -> dict[str, dict]:
+    """``pyq_questions.id -> mock_question_bank row`` for the PYQs that have a
+    launchable projected twin in ``exam_id``: selectable reviewer status,
+    unexpired, and an ACTIVE projection. PYQs with none are absent.
+
+    Reads the exam's projected bank once (paged), not one ``.in_`` per PYQ id —
+    a drill's candidate list can be the exam's whole verified corpus. Where a
+    PYQ has more than one projected row, the lowest bank id wins, so the
+    mapping is deterministic. Raises on read failure (fail-closed)."""
+    _require_uuid(exam_id, "exam_id")
+    wanted = {str(p) for p in pyq_question_ids if p}
+    if not wanted:
+        return {}
+    now_iso = _now_iso()
+    rows = _read_paged(
+        lambda a, b: sb.table("mock_question_bank")
+        .select(
+            "id,pyq_question_id,pyq_paper_id,section_id,topic_id,microtopic_id,"
+            "exam_id,reviewer_status,valid_until,pyq_year"
+        )
+        .eq("exam_id", exam_id)
+        .in_("reviewer_status", list(_SELECTABLE))
+        .not_.is_("pyq_question_id", "null")
+        .order("id")
+        .range(a, b),
+        op="pyq_practice.projected_bank_for_pyqs",
+    )
+    if rows is None:
+        raise RuntimeError("pyq_practice: could not read the projected bank")
+    candidates = [
+        r for r in rows
+        if str(r.get("pyq_question_id")) in wanted
+        and (not r.get("valid_until") or str(r["valid_until"]) > now_iso)
+    ]
+    if not candidates:
+        return {}
+    active = _active_projection_ids(sb, [r["id"] for r in candidates])
+    out: dict[str, dict] = {}
+    for r in sorted(candidates, key=lambda r: str(r["id"])):
+        if r["id"] in active:
+            out.setdefault(str(r["pyq_question_id"]), r)
+    return out
+
+
+def start_practice_from_rows(
+    sb,
+    *,
+    user_id: str,
+    rows: list[dict],
+    exam_id: str,
+    practice_mode: str,
+    target_id: str,
+    presentation_mode: str,
+    blueprint_id: str | None = None,
+    finalize: Any = None,
+) -> dict:
+    """Start an ``interactive_practice`` attempt over an EXPLICIT, ordered list
+    of projected bank rows (TRAP-1). The caller owns selection; this freezes
+    exactly ``rows`` in the given order, with no re-sorting, capping or
+    cooldown. The blueprint source is topic practice's (the migration-231
+    CHECK allows no other practice tag); ``practice_mode`` is the free-text
+    label frozen into the template. Same fail-closed freeze, idempotency
+    (``blueprint_id``) and RPC as :func:`start_pyq_practice`."""
+    if presentation_mode not in PRESENTATION_MODES:
+        raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
+    _require_uuid(exam_id, "exam_id")
+    _require_uuid(target_id, "target_id")
+    if not rows:
+        return {"outcome": "empty_pool", "question_count": 0}
+    if any(r.get("exam_id") and str(r["exam_id"]) != str(exam_id) for r in rows):
+        raise PracticeInputError("explicit practice rows span another exam")
+    return _start_from_rows(
+        sb,
+        rows=rows,
+        user_id=user_id,
+        mode=practice_mode,
+        target_id=target_id,
+        exam_id=exam_id,
+        source=_MODES["topic"][0],
+        blueprint_id=blueprint_id,
+        duration_sec=None,
+        seconds_per_question=None,
+        presentation_mode=presentation_mode,
+        selector_extra={"explicit": True},
+        finalize=finalize,
+    )
 
 
 # ── Paper-practice eligibility + empty-pool diagnosis (PRACTICE-PAPER-01) ────

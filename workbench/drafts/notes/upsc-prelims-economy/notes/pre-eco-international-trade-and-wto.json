@@ -1,0 +1,396 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-international-trade-and-wto",
+  "title": "International trade and the WTO: agreements, boxes, ministerials",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "803e588e-6423-4725-a93f-3aebf0c6e313",
+    "microtopic_name": "International trade and WTO"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Marrakesh Agreement Establishing the World Trade Organization, 1994, and annexed agreements",
+    "WTO, Ministerial Declarations and Decisions (Bali 2013 to Yaoundé 2026)",
+    "Foreign Trade Policy 2023; Foreign Trade (Development and Regulation) Act, 1992",
+    "Department of Commerce, annual report"
+  ],
+  "one_line": "The WTO replaced GATT on 1 January 1995 and rests on most-favoured-nation and national treatment; farm subsidies are sorted into amber, blue and green boxes, with a 10% de minimis limit for developing countries.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "wto",
+      "prompt": "When was the WTO established and where is it based?",
+      "answer": "1 January 1995, under the Marrakesh Agreement; Geneva. It succeeded GATT (1947).",
+      "section_key": "wto"
+    },
+    {
+      "key": "mfn",
+      "prompt": "What is the most-favoured-nation principle?",
+      "answer": "A trade concession given to one member must be extended to all members.",
+      "section_key": "wto"
+    },
+    {
+      "key": "nt",
+      "prompt": "What is national treatment?",
+      "answer": "Imported goods, once inside the border, must be treated no less favourably than domestic goods.",
+      "section_key": "wto"
+    },
+    {
+      "key": "amber",
+      "prompt": "What is the amber box?",
+      "answer": "Trade-distorting farm support such as price support; capped by de minimis: 5% of output value for developed, 10% for developing members.",
+      "section_key": "boxes"
+    },
+    {
+      "key": "peace",
+      "prompt": "What is the Bali 'peace clause'?",
+      "answer": "A 2013 decision, made open-ended in 2014, shielding developing countries' public food stockholding from challenge even if subsidy limits are breached.",
+      "section_key": "boxes"
+    },
+    {
+      "key": "ab",
+      "prompt": "Why is the Appellate Body not working?",
+      "answer": "The United States has blocked appointments; it has lacked a quorum since December 2019.",
+      "section_key": "wto"
+    },
+    {
+      "key": "ftp",
+      "prompt": "What export target does the Foreign Trade Policy 2023 set?",
+      "answer": "US$2 trillion of goods and services exports by 2030; the policy has no end date.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "From GATT to WTO",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **General Agreement on Tariffs and Trade (1947)** was a provisional treaty among 23 countries, India included. Its eighth round, the **Uruguay Round (1986-94)**, ended in the **Marrakesh Agreement** (April 1994), which created the **World Trade Organization** on **1 January 1995**. Unlike GATT, the WTO is a permanent organisation, covers services and intellectual property, and has a binding dispute settlement system."
+        }
+      ]
+    },
+    {
+      "key": "wto",
+      "title": "WTO essentials",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "Headquarters",
+              "Geneva"
+            ],
+            [
+              "Top body",
+              "Ministerial Conference, normally every two years; the General Council acts between sessions"
+            ],
+            [
+              "Decision-making",
+              "Consensus; one member, one vote"
+            ],
+            [
+              "Principles",
+              "**MFN** (GATT Article I); **national treatment** (Article III); bound tariffs; transparency"
+            ],
+            [
+              "Dispute settlement",
+              "Consultations, panel, **Appellate Body** (seven members; non-functional since December 2019)"
+            ],
+            [
+              "Exceptions",
+              "Free trade areas and customs unions; special and differential treatment; general and security exceptions"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Agreement",
+            "Covers"
+          ],
+          "rows": [
+            [
+              "GATT 1994",
+              "Trade in goods"
+            ],
+            [
+              "**GATS**",
+              "Services, in four modes: cross-border supply, consumption abroad, commercial presence, movement of natural persons"
+            ],
+            [
+              "**TRIPS**",
+              "Minimum standards for intellectual property"
+            ],
+            [
+              "TRIMS",
+              "Investment measures such as local-content rules"
+            ],
+            [
+              "Agreement on Agriculture",
+              "Market access, domestic support, export competition"
+            ],
+            [
+              "SPS; TBT",
+              "Food safety and plant and animal health; technical standards"
+            ],
+            [
+              "Subsidies and Countervailing Measures",
+              "Prohibited and actionable subsidies"
+            ],
+            [
+              "Trade Facilitation Agreement",
+              "Customs procedures; in force February 2017"
+            ],
+            [
+              "Fisheries Subsidies Agreement",
+              "Adopted 2022; in force September 2025; curbs subsidies to illegal fishing and overfished stocks"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wto-members",
+              "claim": "WTO membership",
+              "value": "166 members (Comoros and Timor-Leste joined in August 2024)",
+              "as_of": "2024-08-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Trade Organization"
+            },
+            {
+              "key": "wto-dg",
+              "claim": "Director-General of the WTO",
+              "value": "Ngozi Okonjo-Iweala; second term began 1 September 2025",
+              "as_of": "2025-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Trade Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "boxes",
+      "title": "Agriculture subsidies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Box",
+            "What it holds",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "**Amber**",
+              "Support that distorts production and trade: minimum support prices, input subsidies",
+              "De minimis: 5% of value of production for developed, **10%** for developing members"
+            ],
+            [
+              "**Blue**",
+              "Amber-type support tied to limiting production",
+              "No limit"
+            ],
+            [
+              "**Green**",
+              "Minimal or no distortion: research, extension, food security stocks at market prices, decoupled income support",
+              "No limit"
+            ],
+            [
+              "Development box (Article 6.2)",
+              "Input and investment subsidies for low-income, resource-poor farmers in developing countries",
+              "No limit"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Support is measured against a fixed **1986-88 external reference price**, which inflates India's measured MSP support; India and the G-33 seek a permanent solution on **public stockholding**."
+            },
+            {
+              "text": "**Special Safeguard Mechanism**: a proposed right for developing countries to raise tariffs against import surges."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mc",
+      "title": "Ministerial conferences to remember",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Conference",
+            "Place, year",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "MC4",
+              "Doha, 2001",
+              "Doha Development Agenda; declaration on TRIPS and public health"
+            ],
+            [
+              "MC9",
+              "Bali, 2013",
+              "Trade Facilitation Agreement; peace clause"
+            ],
+            [
+              "MC10",
+              "Nairobi, 2015",
+              "Decision to end farm export subsidies"
+            ],
+            [
+              "MC12",
+              "Geneva, 2022",
+              "Fisheries subsidies agreement; partial TRIPS waiver for COVID-19 vaccines"
+            ],
+            [
+              "MC13",
+              "Abu Dhabi, 2024",
+              "E-commerce duty moratorium extended to MC14"
+            ],
+            [
+              "MC14",
+              "Yaoundé, Cameroon, March 2026",
+              "No consensus on agriculture or on extending the moratorium"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mc14",
+              "claim": "MC14 outcome on e-commerce",
+              "value": "Moratorium on customs duties on electronic transmissions lapsed on 30 March 2026, the first lapse since 1998",
+              "as_of": "2026-03-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Trade Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's trade policy",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Foreign Trade Policy 2023",
+              "text": "In force 1 April 2023; no sunset date; target **US$2 trillion** exports by 2030; administered by the **DGFT**."
+            },
+            {
+              "label": "Schemes",
+              "text": "RoDTEP (refund of embedded duties and taxes), RoSCTL (textiles), Advance Authorisation (duty-free inputs), EPCG (capital goods), Districts as Export Hubs."
+            },
+            {
+              "label": "Integration ladder",
+              "text": "Preferential trade agreement → free trade area → customs union (common external tariff) → common market → economic union."
+            },
+            {
+              "label": "Agreements",
+              "text": "CEPA with the UAE (2022); ECTA with Australia (2022); TEPA with EFTA (signed 2024, in force 1 October 2025); CETA with the United Kingdom (signed 24 July 2025). India left the RCEP talks in November 2019."
+            },
+            {
+              "label": "Trade remedies",
+              "text": "The DGTR recommends anti-dumping, countervailing and safeguard duties."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fta-watch",
+              "claim": "Recent trade agreements",
+              "value": "EU FTA talks concluded January 2026 (signature pending); New Zealand FTA signed 27 April 2026; US talks continuing",
+              "as_of": "2026-09-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Commerce"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Under WTO rules, direct payments to farmers not linked to production fall in the green box. (2) The de minimis limit for developing countries is 5% of the value of production. (3) National treatment means equal tariffs for all trading partners. How many are correct?",
+          "steps": [
+            "Statement 1: decoupled income support is green box. Correct.",
+            "Statement 2: 10% for developing members; 5% is for developed. Incorrect.",
+            "Statement 3: that describes MFN; national treatment concerns imports versus domestic goods. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Free trade area",
+            "definition": "Members remove tariffs among themselves; each keeps its own tariff on outsiders."
+          },
+          "b": {
+            "term": "Customs union",
+            "definition": "Members also adopt a common external tariff."
+          },
+          "difference": "A common external tariff exists only in a customs union.",
+          "test": "If rules of origin are needed to stop trade deflection, it is a free trade area.",
+          "common_error": "Calling ASEAN's FTA or NAFTA a customs union."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching box to measure: amber with price support, blue with production-limiting payments, green with research and decoupled support (asked directly)."
+            },
+            {
+              "angle": "Statement set on principles: MFN is non-discrimination between members; national treatment between imported and domestic goods. The definitions are swapped."
+            },
+            {
+              "angle": "Pair-matching conference to outcome: Doha with development agenda, Bali with the peace clause, Nairobi with export subsidies, Geneva with fisheries."
+            },
+            {
+              "angle": "'The terms Agreement on Agriculture, SPS and peace clause appear in the news in the context of' the WTO (asked in this form)."
+            },
+            {
+              "angle": "Chronological ordering: GATT (1947), Uruguay Round ends (1994), WTO (1995), Doha Round (2001), Bali package (2013)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

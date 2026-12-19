@@ -1,0 +1,366 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-plant-nutrients-deficiency",
+  "title": "Plant nutrients: the 17 essential elements, functions and deficiency symptoms",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "cd8eba60-75a0-420a-b213-8de420de23e2",
+    "microtopic_name": "Plant nutrients, their functions and deficiency symptoms"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Arnon, D.I. and Stout, P.R. (1939): criteria of essentiality of mineral elements",
+    "Tisdale, Nelson, Beaton and Havlin, Soil Fertility and Fertilizers",
+    "ICAR Handbook of Agriculture (plant nutrition and nutrient management)",
+    "ICAR-Indian Institute of Soil Science: AICRP on Micro and Secondary Nutrients, soil deficiency status"
+  ],
+  "one_line": "Plants need 17 essential elements; deficiencies of mobile nutrients (N, P, K, Mg) show on older leaves and of immobile ones (Ca, S, Fe, B) on young leaves; zinc is India's most widespread micronutrient deficiency.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "count",
+      "prompt": "How many elements are essential for plants, and who gave the criteria of essentiality?",
+      "answer": "17; Arnon and Stout (1939). Nickel was the last to be added.",
+      "section_key": "classification"
+    },
+    {
+      "key": "groups",
+      "prompt": "Name the primary and secondary nutrients.",
+      "answer": "Primary: nitrogen, phosphorus, potassium. Secondary: calcium, magnesium, sulphur.",
+      "section_key": "classification"
+    },
+    {
+      "key": "mobility",
+      "prompt": "On which leaves does nitrogen deficiency appear first, and why?",
+      "answer": "Older, lower leaves, because nitrogen is mobile in the plant and moves to new growth.",
+      "section_key": "symptoms"
+    },
+    {
+      "key": "khaira",
+      "prompt": "Khaira disease of rice is caused by deficiency of which nutrient?",
+      "answer": "Zinc; corrected with zinc sulphate, about 25 kg per hectare to the soil or a 0.5% foliar spray.",
+      "section_key": "symptoms"
+    },
+    {
+      "key": "whiptail",
+      "prompt": "Whiptail of cauliflower is caused by deficiency of which nutrient?",
+      "answer": "Molybdenum; browning of cauliflower curd is boron deficiency.",
+      "section_key": "symptoms"
+    },
+    {
+      "key": "mg",
+      "prompt": "Which nutrient is the central atom of chlorophyll?",
+      "answer": "Magnesium; its deficiency causes interveinal chlorosis of older leaves.",
+      "section_key": "functions"
+    },
+    {
+      "key": "liebig",
+      "prompt": "State Liebig's law of the minimum.",
+      "answer": "Growth is limited by the essential nutrient in shortest supply relative to need, whatever the level of the others.",
+      "section_key": "economics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Essentiality",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An element is **essential** (Arnon and Stout, **1939**) if the plant cannot complete its life cycle without it, no other element can replace it, and it is directly involved in the plant's nutrition. **Seventeen** elements meet the test. Carbon, hydrogen and oxygen come from air and water and make up about **95%** of dry matter; the other fourteen come from soil and are the subject of fertiliser policy. Fertiliser materials and grades are in the note on manures, fertilisers and biofertilisers; soil testing is in the note on soil health management."
+        }
+      ]
+    },
+    {
+      "key": "classification",
+      "title": "Classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Elements",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Basic (structural)",
+              "C, H, O",
+              "From carbon dioxide and water"
+            ],
+            [
+              "Primary (macro)",
+              "N, P, K",
+              "Needed in the largest amounts; the fertiliser elements"
+            ],
+            [
+              "Secondary (macro)",
+              "Ca, Mg, S",
+              "Supplied by gypsum, lime, SSP"
+            ],
+            [
+              "Micronutrients (8)",
+              "Fe, Mn, Zn, Cu, B, Mo, Cl, Ni",
+              "Needed in traces; nickel added last"
+            ],
+            [
+              "Beneficial, not essential",
+              "Si, Na, Co, Se",
+              "Silicon for rice; cobalt for nitrogen fixation in legumes"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Forms absorbed",
+              "definition": "Nitrogen as nitrate and ammonium ions; phosphorus as H2PO4 and HPO4 ions; potassium as K+; sulphur as sulphate; boron as boric acid."
+            },
+            {
+              "term": "Mobile in the plant",
+              "definition": "N, P, K, Mg (also Cl and Mo): deficiency shows first on **older** leaves."
+            },
+            {
+              "term": "Immobile in the plant",
+              "definition": "Ca, S, Fe, Mn, Cu, B (Zn is poorly mobile): deficiency shows first on **young** leaves and growing points."
+            },
+            {
+              "term": "Hidden hunger",
+              "definition": "Yield loss from a mild deficiency before any visible symptom appears."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mobile nutrient",
+            "definition": "Moves from old tissue to new growth through the phloem; symptoms start on older leaves. Example: nitrogen."
+          },
+          "b": {
+            "term": "Immobile nutrient",
+            "definition": "Stays where first deposited; symptoms start on young leaves and buds. Example: calcium, iron."
+          },
+          "difference": "The location of the first symptom differs: old leaves for mobile, young leaves for immobile.",
+          "test": "Yellowing of lower leaves: think N or Mg. Yellowing of the newest leaves: think S or Fe.",
+          "common_error": "Confusing nitrogen and sulphur deficiency; both yellow the leaf, but sulphur yellows young leaves first."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "Main functions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Nutrient",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Nitrogen",
+              "Part of chlorophyll, amino acids and proteins; drives vegetative growth"
+            ],
+            [
+              "Phosphorus",
+              "Energy transfer (ATP), root growth, early maturity, seed formation"
+            ],
+            [
+              "Potassium",
+              "Enzyme activation, stomatal opening, water regulation, disease resistance, quality"
+            ],
+            [
+              "Calcium",
+              "Cell-wall formation (calcium pectate), cell division"
+            ],
+            [
+              "Magnesium",
+              "Central atom of chlorophyll"
+            ],
+            [
+              "Sulphur",
+              "Amino acids cysteine and methionine; oil synthesis in oilseeds; pungency of onion and mustard"
+            ],
+            [
+              "Zinc",
+              "Synthesis of the growth hormone auxin; enzyme activator"
+            ],
+            [
+              "Iron",
+              "Chlorophyll synthesis; part of cytochromes"
+            ],
+            [
+              "Boron",
+              "Pollen germination, sugar transport, cell-wall formation"
+            ],
+            [
+              "Molybdenum",
+              "Part of nitrate reductase and nitrogenase; needed for nitrogen fixation"
+            ],
+            [
+              "Manganese and chlorine",
+              "Splitting of water in photosynthesis"
+            ],
+            [
+              "Nickel",
+              "Part of the enzyme urease"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "symptoms",
+      "title": "Deficiency symptoms and named disorders",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Nutrient",
+            "Symptom or disorder"
+          ],
+          "rows": [
+            [
+              "Nitrogen",
+              "Uniform yellowing of older leaves; V-shaped yellowing from the tip in maize; stunting"
+            ],
+            [
+              "Phosphorus",
+              "Dark green leaves turning purple or reddish; poor rooting"
+            ],
+            [
+              "Potassium",
+              "Scorching of tips and margins of older leaves; lodging"
+            ],
+            [
+              "Calcium",
+              "Blossom-end rot of tomato; bitter pit of apple; death of growing tips"
+            ],
+            [
+              "Magnesium",
+              "Interveinal chlorosis of older leaves; sand drown of tobacco"
+            ],
+            [
+              "Sulphur",
+              "Yellowing of young leaves; tea yellows"
+            ],
+            [
+              "Zinc",
+              "Khaira of rice; white bud of maize; little leaf and mottle leaf of fruit trees"
+            ],
+            [
+              "Iron",
+              "Interveinal chlorosis of young leaves, common on calcareous soils"
+            ],
+            [
+              "Manganese",
+              "Grey speck of oats; marsh spot of pea"
+            ],
+            [
+              "Copper",
+              "Die-back of citrus; reclamation disease of cereals"
+            ],
+            [
+              "Boron",
+              "Browning and hollow stem of cauliflower; heart rot of sugar beet; internal cork of apple"
+            ],
+            [
+              "Molybdenum",
+              "Whiptail of cauliflower"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A rice field of 2.5 ha shows khaira. The recommendation is 5 kg zinc per hectare as zinc sulphate heptahydrate (21% Zn). How much fertiliser is needed?",
+          "steps": [
+            "Zinc sulphate per hectare = 5 ÷ 0.21 = 23.8 kg, in practice 25 kg.",
+            "For 2.5 ha at 25 kg per hectare = 62.5 kg."
+          ],
+          "answer": "About 62.5 kg of zinc sulphate heptahydrate for the field."
+        }
+      ]
+    },
+    {
+      "key": "economics",
+      "title": "India picture and the economic point",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deficiency status",
+              "text": "Nitrogen is low in most Indian soils, phosphorus low to medium and potassium medium to high. Among micronutrients **zinc** deficiency is the most widespread, followed by **boron**; sulphur deficiency is common under oilseeds and pulses."
+            },
+            {
+              "label": "Laws",
+              "text": "**Liebig's law of the minimum**: the scarcest nutrient limits yield. **Mitscherlich's law**: each added unit of a nutrient gives a smaller yield gain."
+            },
+            {
+              "label": "Interactions",
+              "text": "Excess phosphorus induces zinc deficiency; excess potassium depresses magnesium uptake."
+            },
+            {
+              "label": "Correctives",
+              "text": "Zinc sulphate (21% Zn), borax (about 11% B), ferrous sulphate sprays, gypsum for calcium and sulphur in groundnut at pegging, ammonium molybdate."
+            },
+            {
+              "label": "Policy link",
+              "text": "Imbalanced use tilted to urea lowers the yield response to fertiliser. The Soil Health Card reports **12 parameters** including secondary and micronutrients, and the Nutrient Based Subsidy pays an additional amount for fertilisers fortified with **boron and zinc**."
+            },
+            {
+              "label": "Lender's view",
+              "text": "Scale-of-finance estimates for crop loans assume the recommended nutrient dose, so balanced fertilisation affects both input cost and repayment capacity."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "zn-status",
+              "claim": "Most widespread micronutrient deficiency in Indian soils",
+              "value": "Zinc, in roughly a third or more of soil samples; boron next",
+              "as_of": "2020-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-Indian Institute of Soil Science"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Disorder and nutrient matching: khaira of rice with zinc, whiptail of cauliflower with molybdenum, blossom-end rot of tomato with calcium."
+            },
+            {
+              "angle": "Number of essential elements: 17 (distractors: 16, 18, 20); last added: nickel."
+            },
+            {
+              "angle": "Central atom of chlorophyll: magnesium (distractors: iron, manganese, nitrogen)."
+            },
+            {
+              "angle": "Deficiency appearing first on young leaves: sulphur, iron or calcium (distractor: nitrogen)."
+            },
+            {
+              "angle": "Which is not a micronutrient: sulphur or magnesium placed among Fe, Zn, B, Mo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-hes-value-environmental-education",
+  "title": "Value education and environmental education",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Higher Education System",
+    "topic_id": "ff46bbf7-012d-4ae7-83ca-e78174c0b943",
+    "microtopic_id": "ea8692cc-0e43-477b-aab8-d17c2a2dafaa",
+    "microtopic_name": "Value education and environmental education"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit X Higher Education System (National Testing Agency)",
+    "UNESCO, Learning: The Treasure Within (Delors Report, 1996); Tbilisi Declaration (1977)",
+    "National Education Policy 2020, Ministry of Education, Government of India",
+    "M.C. Mehta v. Union of India, Supreme Court order of 22 November 1991 (environmental education)"
+  ],
+  "one_line": "Value education builds constitutional and human values (Delors' four pillars, NEP 2020); environmental education follows Belgrade (1975) and Tbilisi (1977) and is compulsory after M.C. Mehta (1991).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "delors",
+      "prompt": "Name the four pillars of the Delors Report.",
+      "answer": "Learning to know, learning to do, learning to live together, learning to be (UNESCO, 1996).",
+      "section_key": "value"
+    },
+    {
+      "key": "belgrade",
+      "prompt": "What did the Belgrade Charter (1975) do?",
+      "answer": "Set a global framework and goals for environmental education at a UNESCO–UNEP international workshop.",
+      "section_key": "environment"
+    },
+    {
+      "key": "tbilisi",
+      "prompt": "What was the Tbilisi Conference?",
+      "answer": "The first intergovernmental conference on environmental education (1977, UNESCO–UNEP), which set its objectives.",
+      "section_key": "environment"
+    },
+    {
+      "key": "objectives",
+      "prompt": "List the Tbilisi objectives of environmental education.",
+      "answer": "Awareness, knowledge, attitudes, skills and participation.",
+      "section_key": "environment"
+    },
+    {
+      "key": "mcmehta",
+      "prompt": "Which case made environmental education compulsory in India?",
+      "answer": "M.C. Mehta v. Union of India (1991 order); the Supreme Court directed it at all levels of education.",
+      "section_key": "environment"
+    },
+    {
+      "key": "s-51ag",
+      "prompt": "Which Fundamental Duty concerns the environment?",
+      "answer": "Article 51A(g): protect and improve the natural environment and have compassion for living creatures.",
+      "section_key": "environment"
+    },
+    {
+      "key": "naitalim",
+      "prompt": "What was Nai Talim?",
+      "answer": "Gandhi's scheme of basic education through productive craft, adopted at the Wardha conference (1937).",
+      "section_key": "value"
+    }
+  ],
+  "sections": [
+    {
+      "key": "value",
+      "title": "Value education",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Value education develops the **ethical, social, constitutional and human values** that guide conduct. NEP 2020 lists values such as **seva, ahimsa, swachhata, satya, nishkam karma, shanti**, respect for diversity, and **constitutional values** (justice, liberty, equality, fraternity), alongside Indian knowledge systems."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "**Delors Report** (UNESCO, 1996), *Learning: The Treasure Within*",
+              "Four pillars: learning to **know**, to **do**, to **live together**, to **be**"
+            ],
+            [
+              "**Radhakrishnan Commission** (1948–49)",
+              "Moral and spiritual education in a non-sectarian sense"
+            ],
+            [
+              "**Sri Prakasa Committee** (1959)",
+              "Religious and moral instruction in schools"
+            ],
+            [
+              "**Gandhi's Nai Talim** (Wardha, 1937)",
+              "Learning through productive work; dignity of labour"
+            ],
+            [
+              "**NEP 2020**",
+              "Ethical reasoning, constitutional values, service, Indian knowledge systems"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "UGC's guidelines on human values and professional ethics in higher-education institutions ask universities to embed values in governance as well as teaching: transparent administration, codes of conduct for teachers and students, and grievance redressal."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Approaches: **direct** (separate courses), **indirect** (through subjects and school life), **integrated** (across the curriculum), and **experiential** (community service, NSS, NCC)."
+            },
+            {
+              "text": "Values are **caught** (by example) as much as **taught**; the teacher's conduct is the strongest influence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "environment",
+      "title": "Environmental education",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Stockholm Conference",
+              "1972",
+              "Called for environmental education"
+            ],
+            [
+              "**Belgrade Charter**",
+              "1975",
+              "Framework and goals (International Environmental Education Programme, UNESCO–UNEP)"
+            ],
+            [
+              "**Tbilisi Declaration**",
+              "1977",
+              "First intergovernmental conference; objectives: awareness, knowledge, attitudes, skills, participation"
+            ],
+            [
+              "**M.C. Mehta v. Union of India**",
+              "1991",
+              "Supreme Court directs environmental education at all levels"
+            ],
+            [
+              "UGC core module on environmental studies",
+              "2003–04",
+              "Compulsory course for all undergraduates"
+            ],
+            [
+              "UN Decade of Education for Sustainable Development",
+              "2005–2014",
+              "Led by UNESCO"
+            ],
+            [
+              "ESD for 2030 (UNESCO)",
+              "2019",
+              "Framework after the decade"
+            ],
+            [
+              "**Mission LiFE**",
+              "2022",
+              "Lifestyle for Environment: individual pro-planet behaviour"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Constitutional basis: **Article 48A** (State shall protect the environment) and **Article 51A(g)** (citizens' duty)."
+            },
+            {
+              "text": "In universities, environmental education works through the compulsory course, eco-clubs, green audits, campus energy and water saving, and field projects with local communities."
+            },
+            {
+              "text": "**Education for sustainable development (ESD)** adds social and economic dimensions to environmental knowledge, linking to **SDG target 4.7**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A college wants a programme that moves students from knowing about plastic pollution to acting on it. Arrange the Tbilisi objectives it should follow.",
+          "steps": [
+            "**Awareness**: notice plastic litter on campus.",
+            "**Knowledge**: understand sources and effects.",
+            "**Attitudes**: develop concern and responsibility.",
+            "**Skills**: learn segregation and waste audit methods.",
+            "**Participation**: run a plastic-free campus drive."
+          ],
+          "answer": "Awareness, knowledge, attitudes, skills, participation."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Belgrade Charter (1975)",
+            "definition": "Workshop output giving the global framework and goal statement for environmental education."
+          },
+          "b": {
+            "term": "Tbilisi Declaration (1977)",
+            "definition": "First intergovernmental conference; set the objectives and guiding principles adopted by governments."
+          },
+          "difference": "Expert framework versus intergovernmental declaration.",
+          "test": "If the stem says 'first intergovernmental', it is Tbilisi.",
+          "common_error": "Calling Belgrade the first intergovernmental conference."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is value education the same as religious education?",
+              "a": "No. Indian policy since the Radhakrishnan Commission has favoured non-sectarian moral and spiritual education grounded in shared human and constitutional values rather than instruction in a particular religion."
+            },
+            {
+              "q": "How does environmental education relate to value education?",
+              "a": "It shares the affective aim: Tbilisi's 'attitudes' objective is a values objective. Respect for living beings in Article 51A(g) is both an environmental and an ethical value."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match document with year: Belgrade 1975, Tbilisi 1977, Delors 1996, ESD for 2030 in 2019."
+            },
+            {
+              "angle": "Arrange Tbilisi objectives in order from awareness to participation."
+            },
+            {
+              "angle": "Statement set: 'Article 51A(g) is a Directive Principle' is false; it is a Fundamental Duty (Article 48A is the Directive Principle)."
+            },
+            {
+              "angle": "Match Delors pillar with description: learning to live together–understanding others."
+            },
+            {
+              "angle": "Assertion–reason: values are caught as well as taught because learners imitate teachers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

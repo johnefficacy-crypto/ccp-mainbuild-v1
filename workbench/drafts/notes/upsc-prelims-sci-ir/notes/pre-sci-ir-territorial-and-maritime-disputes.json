@@ -1,0 +1,394 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-territorial-and-maritime-disputes",
+  "title": "Territorial and maritime disputes: claimants, locations and rulings",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "f732797f-5c48-4b11-96a1-4fcd587edfcc",
+    "microtopic_name": "Territorial and maritime disputes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations Convention on the Law of the Sea (1982)",
+    "Permanent Court of Arbitration, South China Sea Arbitration (Philippines v. China), Award of 12 July 2016",
+    "International Court of Justice, judgments and advisory opinions (Chagos 2019; Temple of Preah Vihear 1962 and 2013)",
+    "Ministry of External Affairs, annual report and briefs"
+  ],
+  "one_line": "Disputes are asked as place-claimant pairs: Senkaku (Japan, China), Kuril Islands (Russia, Japan), Falklands (United Kingdom, Argentina), Chagos (United Kingdom, Mauritius), and the South China Sea, where a 2016 tribunal rejected the nine-dash line.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "scs2016",
+      "prompt": "What did the 2016 South China Sea award hold?",
+      "answer": "China's historic-rights claim within the nine-dash line has no basis under UNCLOS; China rejects the award.",
+      "section_key": "asia"
+    },
+    {
+      "key": "senkaku",
+      "prompt": "Who administers the Senkaku Islands, and who else claims them?",
+      "answer": "Japan administers them; China (as Diaoyu) and Taiwan claim them. They lie in the East China Sea.",
+      "section_key": "asia"
+    },
+    {
+      "key": "kuril",
+      "prompt": "Which countries dispute the southern Kuril Islands?",
+      "answer": "Russia, which holds them, and Japan, which calls them the Northern Territories.",
+      "section_key": "asia"
+    },
+    {
+      "key": "chagos",
+      "prompt": "What did the ICJ say on Chagos in 2019?",
+      "answer": "In an advisory opinion, that the United Kingdom should end its administration as rapidly as possible; Diego Garcia hosts a US-UK base.",
+      "section_key": "africa"
+    },
+    {
+      "key": "golan",
+      "prompt": "From whom did Israel capture the Golan Heights, and when?",
+      "answer": "From Syria, in the Six-Day War of 1967; annexed in effect by a 1981 law.",
+      "section_key": "west"
+    },
+    {
+      "key": "aksai",
+      "prompt": "Which territory did Pakistan cede to China in 1963?",
+      "answer": "The Shaksgam Valley (Trans-Karakoram Tract), which India claims as part of Jammu and Kashmir.",
+      "section_key": "india"
+    },
+    {
+      "key": "preah",
+      "prompt": "Which countries dispute the area round Preah Vihear temple?",
+      "answer": "Cambodia and Thailand; the ICJ awarded the temple to Cambodia in 1962.",
+      "section_key": "asia"
+    }
+  ],
+  "sections": [
+    {
+      "key": "asia",
+      "title": "East and South-East Asia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dispute",
+            "Location",
+            "Parties and status"
+          ],
+          "rows": [
+            [
+              "Spratly and Paracel Islands; Scarborough Shoal",
+              "South China Sea",
+              "China and Taiwan claim nearly all; Vietnam, Philippines, Malaysia and Brunei claim parts; China holds the Paracels and Scarborough Shoal"
+            ],
+            [
+              "Senkaku (Diaoyu)",
+              "East China Sea",
+              "Japan, China, Taiwan"
+            ],
+            [
+              "Southern Kurils (Northern Territories)",
+              "Between Hokkaido and Kamchatka",
+              "Russia and Japan; four islands; no peace treaty since 1945"
+            ],
+            [
+              "Dokdo (Takeshima)",
+              "Sea of Japan (East Sea)",
+              "South Korea holds; Japan claims"
+            ],
+            [
+              "Taiwan",
+              "Taiwan Strait",
+              "The People's Republic of China claims it; Taiwan governs itself"
+            ],
+            [
+              "Preah Vihear and border temples",
+              "Dangrek range",
+              "Cambodia and Thailand"
+            ],
+            [
+              "Natuna waters",
+              "Southern South China Sea",
+              "Indonesia's EEZ overlaps the nine-dash line"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **nine-dash line** is China's map claim over most of the South China Sea. ASEAN and China adopted a non-binding Declaration on Conduct in 2002; a binding Code of Conduct is still under negotiation."
+            },
+            {
+              "text": "India is not a claimant; it supports freedom of navigation and overflight under UNCLOS."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's borders",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "With",
+            "Position"
+          ],
+          "rows": [
+            [
+              "Aksai Chin (about 38,000 sq km)",
+              "China",
+              "Held by China since the 1950s; claimed by India as part of Ladakh"
+            ],
+            [
+              "Arunachal Pradesh",
+              "China",
+              "A State of India; China claims about 90,000 sq km as 'South Tibet'"
+            ],
+            [
+              "Shaksgam Valley",
+              "China and Pakistan",
+              "Ceded by Pakistan in 1963"
+            ],
+            [
+              "Pakistan-occupied Jammu and Kashmir; Gilgit-Baltistan",
+              "Pakistan",
+              "Claimed by India under the Instrument of Accession of 1947"
+            ],
+            [
+              "Siachen Glacier",
+              "Pakistan",
+              "Held by India since 1984; the 1949 line was not drawn beyond point NJ9842"
+            ],
+            [
+              "Sir Creek",
+              "Pakistan",
+              "Whether the boundary runs mid-channel or along the eastern bank"
+            ],
+            [
+              "Kalapani, Lipulekh, Limpiyadhura; Susta",
+              "Nepal",
+              "Nepal's 2020 map shows them as its territory"
+            ],
+            [
+              "Katchatheevu",
+              "Sri Lanka",
+              "On the Sri Lankan side under the 1974 agreement"
+            ],
+            [
+              "New Moore (South Talpatti)",
+              "Bangladesh",
+              "Settled by the 2014 maritime award"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "west",
+      "title": "West Asia, Europe and the Caucasus",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dispute",
+            "Parties and status"
+          ],
+          "rows": [
+            [
+              "West Bank, East Jerusalem, Gaza",
+              "Occupied by Israel in 1967; claimed for a Palestinian State; India supports a two-State solution"
+            ],
+            [
+              "Golan Heights",
+              "Israel and Syria"
+            ],
+            [
+              "Abu Musa and the Tunb islands",
+              "Iran holds; the UAE claims; near the Strait of Hormuz"
+            ],
+            [
+              "Crimea; Donetsk, Luhansk, Zaporizhzhia, Kherson",
+              "Annexation declared by Russia in 2014 and 2022; not recognised by the UN General Assembly"
+            ],
+            [
+              "Nagorno-Karabakh",
+              "Azerbaijan took full control in September 2023; the Armenian population left"
+            ],
+            [
+              "Cyprus",
+              "Divided since 1974; the northern entity is recognised only by Türkiye"
+            ],
+            [
+              "Kosovo",
+              "Declared independence from Serbia in 2008; not recognised by India"
+            ],
+            [
+              "Gibraltar",
+              "United Kingdom territory claimed by Spain"
+            ],
+            [
+              "Abkhazia and South Ossetia; Transnistria",
+              "Breakaway regions of Georgia and of Moldova"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "africa",
+      "title": "Africa, the Indian Ocean and the Americas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dispute",
+            "Parties and status"
+          ],
+          "rows": [
+            [
+              "Western Sahara",
+              "Morocco controls most; the Polisario Front seeks independence; a UN mission (MINURSO) has been present since 1991"
+            ],
+            [
+              "Chagos Archipelago",
+              "United Kingdom and Mauritius"
+            ],
+            [
+              "Hala'ib Triangle",
+              "Egypt and Sudan"
+            ],
+            [
+              "Abyei",
+              "Sudan and South Sudan"
+            ],
+            [
+              "Bakassi Peninsula",
+              "The ICJ awarded it to Cameroon over Nigeria in 2002"
+            ],
+            [
+              "Somaliland",
+              "Self-declared independent from Somalia in 1991"
+            ],
+            [
+              "Falkland Islands (Malvinas)",
+              "United Kingdom territory claimed by Argentina; war in 1982"
+            ],
+            [
+              "Essequibo",
+              "Venezuela claims about two-thirds of Guyana; case before the ICJ"
+            ],
+            [
+              "Greenland",
+              "Autonomous territory of Denmark; the United States has pressed for control or wider access"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "chagos-treaty",
+              "claim": "UK-Mauritius treaty on Chagos",
+              "value": "Signed 22 May 2025, giving Mauritius sovereignty with a 99-year lease of Diego Garcia; ratification stalled in 2026",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "UK Foreign, Commonwealth and Development Office"
+            },
+            {
+              "key": "essequibo",
+              "claim": "Guyana v. Venezuela (ICJ)",
+              "value": "Hearings on the merits held in May 2026; judgment awaited",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Court of Justice"
+            },
+            {
+              "key": "thai-cambodia",
+              "claim": "Thailand-Cambodia border",
+              "value": "Armed clashes in July and December 2025; ceasefire of 27 December 2025; later position to be checked",
+              "as_of": "2025-12-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "ASEAN chair statements"
+            },
+            {
+              "key": "somaliland",
+              "claim": "Recognition of Somaliland",
+              "value": "Israel announced recognition in December 2025, the first UN member to do so; verify later developments",
+              "as_of": "2025-12-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; African Union"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of disputed area and countries: (1) Senkaku Islands: Japan and China. (2) Dokdo: Japan and Russia. (3) Essequibo: Guyana and Venezuela. (4) Hala'ib Triangle: Egypt and Libya. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: correct.",
+            "Pair 2: Dokdo is between South Korea and Japan; the Kurils involve Russia. Wrong.",
+            "Pair 3: correct.",
+            "Pair 4: the triangle is on the Egypt-Sudan border. Wrong.",
+            "Each wrong pair keeps one correct country, the usual design."
+          ],
+          "answer": "Only two pairs (1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Spratly Islands",
+            "definition": "Southern South China Sea; claimed by six parties; scattered reefs, several built up into bases."
+          },
+          "b": {
+            "term": "Paracel Islands",
+            "definition": "Northern South China Sea; held by China since 1974; claimed by Vietnam and Taiwan."
+          },
+          "difference": "Spratlys are southern and multi-party; Paracels northern and China-Vietnam.",
+          "test": "The Philippines and Malaysia claim only in the Spratlys.",
+          "common_error": "Naming the Philippines as a Paracel claimant."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of disputed territory and parties, four pairs; one correct country is kept in each wrong pair."
+            },
+            {
+              "angle": "Map question: place the Senkakus, Paracels, Spratlys and Scarborough Shoal in the East or South China Sea."
+            },
+            {
+              "angle": "Statement set on the 2016 award: the forum was an UNCLOS Annex VII tribunal, not the ICJ; China did not take part."
+            },
+            {
+              "angle": "Statement on India's borders: Shaksgam Valley (ceded 1963) against Aksai Chin; the two are swapped."
+            },
+            {
+              "angle": "Pair-matching of ICJ ruling and outcome: Bakassi-Cameroon, Preah Vihear-Cambodia, Chagos-advisory opinion against the United Kingdom."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

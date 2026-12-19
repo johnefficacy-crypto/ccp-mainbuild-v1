@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-mot-herzberg-two-factor-motivators-vs-hygiene",
+  "title": "Herzberg two-factor theory: motivators vs hygiene",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Motivation & Incentives",
+    "topic_id": "c1278e6c-3509-4cac-a435-8aeb6dde7063",
+    "microtopic_id": "ea4a8537-7ec6-4b55-8370-cf46944e9e7f",
+    "microtopic_name": "Herzberg two-factor theory — motivators vs hygiene"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Herzberg, Mausner and Snyderman (1959), The Motivation to Work",
+    "Herzberg, F. (1968), 'One More Time: How Do You Motivate Employees?', Harvard Business Review",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Herzberg found that job satisfaction and dissatisfaction come from different sources: motivators in the work itself create satisfaction, while hygiene factors in the job context only prevent dissatisfaction.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who gave the two-factor theory, and when?",
+      "answer": "Frederick Herzberg, in 1959.",
+      "section_key": "study"
+    },
+    {
+      "key": "sample",
+      "prompt": "Whom did Herzberg study?",
+      "answer": "About 200 engineers and accountants in Pittsburgh, using the critical incident method.",
+      "section_key": "study"
+    },
+    {
+      "key": "motivators",
+      "prompt": "Name four motivators.",
+      "answer": "Achievement, recognition, the work itself, responsibility, advancement and growth.",
+      "section_key": "factors"
+    },
+    {
+      "key": "hygiene",
+      "prompt": "Name four hygiene factors.",
+      "answer": "Company policy and administration, supervision, salary, working conditions, interpersonal relations, job security, status.",
+      "section_key": "factors"
+    },
+    {
+      "key": "opposite",
+      "prompt": "What is the opposite of satisfaction in this theory?",
+      "answer": "No satisfaction, not dissatisfaction.",
+      "section_key": "idea"
+    },
+    {
+      "key": "salary",
+      "prompt": "Is salary a motivator or a hygiene factor?",
+      "answer": "A hygiene factor.",
+      "section_key": "factors"
+    },
+    {
+      "key": "enrich",
+      "prompt": "Which practical technique follows from the theory?",
+      "answer": "Job enrichment: building motivators into the job (vertical loading).",
+      "section_key": "use"
+    }
+  ],
+  "sections": [
+    {
+      "key": "study",
+      "title": "The study",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Frederick Herzberg** and his colleagues interviewed about **200 engineers and accountants** in the Pittsburgh area. Using the **critical incident method**, they asked each to describe a time he felt **exceptionally good** about his job and a time he felt **exceptionally bad**. The findings appeared in ***The Motivation to Work*** (**1959**). The theory is also called the **motivation–hygiene theory** or **dual-factor theory**."
+        }
+      ]
+    },
+    {
+      "key": "idea",
+      "title": "The central idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The factors named in 'good' stories were **different** from those in 'bad' stories. Herzberg concluded that satisfaction and dissatisfaction are **not opposite ends of one scale** but **two separate scales**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Traditional view",
+            "Herzberg's view"
+          ],
+          "rows": [
+            [
+              "Satisfaction ←→ Dissatisfaction",
+              "Motivators: Satisfaction ←→ **No satisfaction**"
+            ],
+            [
+              "—",
+              "Hygiene factors: **No dissatisfaction** ←→ Dissatisfaction"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Removing the causes of dissatisfaction brings **peace, not motivation**. To motivate, the manager must add factors that create satisfaction."
+        }
+      ]
+    },
+    {
+      "key": "factors",
+      "title": "The two sets of factors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Motivators (satisfiers): intrinsic, job content",
+            "Hygiene factors (dissatisfiers, maintenance factors): extrinsic, job context"
+          ],
+          "rows": [
+            [
+              "Achievement",
+              "Company policy and administration"
+            ],
+            [
+              "Recognition",
+              "Supervision"
+            ],
+            [
+              "The work itself",
+              "Relationship with supervisor, peers and subordinates"
+            ],
+            [
+              "Responsibility",
+              "Working conditions"
+            ],
+            [
+              "Advancement",
+              "Salary"
+            ],
+            [
+              "Growth",
+              "Status; job security; personal life"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hygiene",
+              "text": "The term comes from medicine: hygiene prevents disease but does not make one healthier. These factors prevent dissatisfaction but do not motivate."
+            },
+            {
+              "label": "Motivators",
+              "text": "Relate to what a person **does**; hygiene factors to the **environment** in which he does it."
+            },
+            {
+              "label": "Salary",
+              "text": "Classed as a hygiene factor, although Herzberg's data showed it appearing on both sides."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A software firm raises salaries by 15%, renovates the office and relaxes leave rules. Complaints stop, but attrition among its best programmers continues and exit interviews say the work is 'maintenance, with no ownership'. Explain with Herzberg and prescribe.",
+          "steps": [
+            "Salary, working conditions and company policy are hygiene factors: improving them removed dissatisfaction (complaints stopped).",
+            "They do not create satisfaction: motivators are missing.",
+            "Prescription: job enrichment. Give teams ownership of whole modules, direct contact with clients, authority over technical choices, visible recognition and a path to senior technical roles."
+          ],
+          "answer": "The firm moved people from 'dissatisfied' to 'not dissatisfied'. To retain them it must add achievement, responsibility, recognition and growth."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Job enrichment",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Herzberg's remedy is **job enrichment**: redesigning jobs to build in motivators, which he called **vertical job loading**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Principle of vertical loading",
+            "Motivator involved"
+          ],
+          "rows": [
+            [
+              "Remove some controls while retaining accountability",
+              "Responsibility, achievement"
+            ],
+            [
+              "Increase accountability of individuals for their own work",
+              "Responsibility, recognition"
+            ],
+            [
+              "Give a complete natural unit of work",
+              "Responsibility, achievement, recognition"
+            ],
+            [
+              "Grant additional authority and job freedom",
+              "Responsibility, achievement, recognition"
+            ],
+            [
+              "Make periodic reports available directly to the worker",
+              "Internal recognition"
+            ],
+            [
+              "Introduce new and more difficult tasks",
+              "Growth and learning"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Job enrichment",
+            "definition": "Vertical expansion: more planning, control and responsibility; adds depth."
+          },
+          "b": {
+            "term": "Job enlargement",
+            "definition": "Horizontal expansion: more tasks of the same level; adds variety only."
+          },
+          "difference": "Depth versus breadth.",
+          "test": "Herzberg dismissed enlargement as adding 'zero to zero'.",
+          "common_error": "Calling job rotation job enrichment."
+        },
+        {
+          "type": "paragraph",
+          "text": "In his 1968 article Herzberg coined **KITA** ('kick in the pants') for attempts to move people by threats or rewards: they produce **movement, not motivation**."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Contributions",
+            "Criticisms"
+          ],
+          "rows": [
+            [
+              "Showed the importance of the job itself",
+              "Method-bound: people credit themselves for good events and blame the environment for bad ones (self-serving bias)"
+            ],
+            [
+              "Led to job enrichment and job design movement",
+              "Sample limited to professionals; may not hold for blue-collar workers"
+            ],
+            [
+              "Warned managers against relying on pay and perks alone",
+              "Assumes satisfaction leads to productivity, but measured only satisfaction"
+            ],
+            [
+              "Simple and practical",
+              "A factor can be a satisfier for one person and a dissatisfier for another; pay often motivates"
+            ],
+            [
+              "—",
+              "No overall measure of satisfaction was used"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Maslow",
+            "Herzberg"
+          ],
+          "rows": [
+            [
+              "Physiological, safety, social needs",
+              "Hygiene factors"
+            ],
+            [
+              "Esteem (partly), self-actualisation",
+              "Motivators"
+            ],
+            [
+              "Any unsatisfied need motivates",
+              "Only higher-order factors motivate"
+            ],
+            [
+              "Descriptive",
+              "Prescriptive: enrich jobs"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Motivators",
+            "definition": "Present: satisfaction. Absent: no satisfaction."
+          },
+          "b": {
+            "term": "Hygiene factors",
+            "definition": "Present: no dissatisfaction. Absent: dissatisfaction."
+          },
+          "difference": "Each set works on its own scale.",
+          "test": "Good pay with dull work: not dissatisfied, not motivated.",
+          "common_error": "Saying the absence of motivators causes dissatisfaction."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does Herzberg say pay does not matter?",
+              "a": "No. Inadequate or unfair pay causes strong dissatisfaction, so it must be got right. His point is that once pay is acceptable, raising it further does not produce lasting motivation; that comes from the work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Two-factor theory: Frederick Herzberg."
+            },
+            {
+              "angle": "Salary and working conditions are hygiene factors."
+            },
+            {
+              "angle": "Achievement, recognition and responsibility are motivators."
+            },
+            {
+              "angle": "Hygiene factors are also called maintenance factors or dissatisfiers."
+            },
+            {
+              "angle": "Job enrichment is based on Herzberg's theory."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

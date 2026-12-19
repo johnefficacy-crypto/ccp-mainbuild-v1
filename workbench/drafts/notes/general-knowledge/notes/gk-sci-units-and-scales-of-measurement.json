@@ -1,0 +1,528 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-sci-units-and-scales-of-measurement",
+  "title": "Units and scales of measurement",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "General Science",
+    "topic_id": "424cc8f1-b96f-4fef-b2db-76128e34c7d0",
+    "microtopic_id": "1086ea3f-d400-4ef1-a31a-67b153780627",
+    "microtopic_name": "Units and scales of measurement"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bureau International des Poids et Mesures, The International System of Units (SI Brochure, 9th edition)",
+    "NCERT Science textbooks, Classes VI to X; NCERT Geography, Class XI (Fundamentals of Physical Geography)",
+    "India Meteorological Department, glossary"
+  ],
+  "one_line": "The SI system has seven base units: metre, kilogram, second, ampere, kelvin, mole and candela; special scales measure earthquakes, wind, hardness, acidity and sound.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "seven",
+      "prompt": "Name the seven SI base units.",
+      "answer": "Metre, kilogram, second, ampere, kelvin, mole and candela.",
+      "section_key": "si"
+    },
+    {
+      "key": "richter",
+      "prompt": "What does the Richter scale measure?",
+      "answer": "The magnitude (energy released) of an earthquake.",
+      "section_key": "scales"
+    },
+    {
+      "key": "ph",
+      "prompt": "What is the pH of pure water, and the range of the scale?",
+      "answer": "7 (neutral); the scale runs from 0 to 14.",
+      "section_key": "scales"
+    },
+    {
+      "key": "mohs",
+      "prompt": "What does the Mohs scale measure?",
+      "answer": "Hardness of minerals: talc is 1 and diamond is 10.",
+      "section_key": "scales"
+    },
+    {
+      "key": "db",
+      "prompt": "In what unit is sound intensity measured?",
+      "answer": "The decibel.",
+      "section_key": "scales"
+    },
+    {
+      "key": "knot",
+      "prompt": "What is a knot?",
+      "answer": "A speed of one nautical mile (1.852 km) per hour.",
+      "section_key": "others"
+    },
+    {
+      "key": "forty",
+      "prompt": "At what temperature do Celsius and Fahrenheit read the same?",
+      "answer": "−40 degrees.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "si",
+      "title": "The SI system",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Quantity",
+            "Base unit",
+            "Symbol"
+          ],
+          "rows": [
+            [
+              "Length",
+              "metre",
+              "m"
+            ],
+            [
+              "Mass",
+              "kilogram",
+              "kg"
+            ],
+            [
+              "Time",
+              "second",
+              "s"
+            ],
+            [
+              "Electric current",
+              "ampere",
+              "A"
+            ],
+            [
+              "Thermodynamic temperature",
+              "kelvin",
+              "K"
+            ],
+            [
+              "Amount of substance",
+              "mole",
+              "mol"
+            ],
+            [
+              "Luminous intensity",
+              "candela",
+              "cd"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The SI (Système International) was adopted in 1960. On **20 May 2019** (World Metrology Day) the kilogram, ampere, kelvin and mole were **redefined in terms of fundamental constants**; the kilogram now rests on the **Planck constant**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Quantity",
+            "Derived unit"
+          ],
+          "rows": [
+            [
+              "Force",
+              "newton (N)"
+            ],
+            [
+              "Energy, work, heat",
+              "joule (J)"
+            ],
+            [
+              "Power",
+              "watt (W)"
+            ],
+            [
+              "Pressure",
+              "pascal (Pa)"
+            ],
+            [
+              "Frequency",
+              "hertz (Hz)"
+            ],
+            [
+              "Electric charge",
+              "coulomb (C)"
+            ],
+            [
+              "Potential difference",
+              "volt (V)"
+            ],
+            [
+              "Resistance",
+              "ohm (Ω)"
+            ],
+            [
+              "Capacitance",
+              "farad (F)"
+            ],
+            [
+              "Magnetic flux density",
+              "tesla (T)"
+            ],
+            [
+              "Illuminance",
+              "lux"
+            ],
+            [
+              "Radioactivity",
+              "becquerel (Bq)"
+            ],
+            [
+              "Radiation dose",
+              "gray (Gy), sievert (Sv)"
+            ],
+            [
+              "Power of a lens",
+              "dioptre"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scales",
+      "title": "Special scales",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scale",
+            "Measures",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Richter**",
+              "Earthquake **magnitude**",
+              "Logarithmic: each whole number is ten times the amplitude; recorded by a **seismograph**"
+            ],
+            [
+              "Moment magnitude (Mw)",
+              "Earthquake magnitude",
+              "Now preferred for large earthquakes"
+            ],
+            [
+              "**Mercalli** (modified)",
+              "Earthquake **intensity** (effects felt)",
+              "I to XII"
+            ],
+            [
+              "**Beaufort**",
+              "Wind force",
+              "0 (calm) to 12 (hurricane)"
+            ],
+            [
+              "Saffir–Simpson",
+              "Hurricane intensity",
+              "Categories 1 to 5"
+            ],
+            [
+              "Fujita (enhanced)",
+              "Tornado intensity",
+              "EF0 to EF5"
+            ],
+            [
+              "**pH**",
+              "Acidity or alkalinity",
+              "0 to 14; **7 neutral**; below 7 acidic; above 7 basic"
+            ],
+            [
+              "**Decibel**",
+              "Sound intensity",
+              "Logarithmic; 0 dB is the threshold of hearing"
+            ],
+            [
+              "**Mohs**",
+              "Hardness of minerals",
+              "Talc 1 … **diamond 10**"
+            ],
+            [
+              "Kelvin, Celsius, Fahrenheit",
+              "Temperature",
+              "0 K = −273.15 °C (absolute zero)"
+            ],
+            [
+              "Dobson unit",
+              "Thickness of the ozone layer",
+              "—"
+            ],
+            [
+              "Air Quality Index",
+              "Air pollution",
+              "India: 0 to 500 in six bands"
+            ],
+            [
+              "Carat",
+              "Mass of gems (200 mg); purity of gold",
+              "24 carat is pure gold"
+            ],
+            [
+              "Octane number",
+              "Anti-knock quality of petrol",
+              "Cetane number for diesel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other units and instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unit",
+            "Value or use"
+          ],
+          "rows": [
+            [
+              "Nautical mile",
+              "1.852 km; distance at sea"
+            ],
+            [
+              "Knot",
+              "One nautical mile per hour; speed of ships and aircraft"
+            ],
+            [
+              "Fathom",
+              "6 feet; depth of water"
+            ],
+            [
+              "Light year, parsec",
+              "Astronomical distance"
+            ],
+            [
+              "Angstrom",
+              "10⁻¹⁰ m; wavelengths, atomic sizes"
+            ],
+            [
+              "Micron",
+              "10⁻⁶ m"
+            ],
+            [
+              "Horsepower",
+              "About 746 watts"
+            ],
+            [
+              "Kilowatt-hour",
+              "The commercial 'unit' of electricity: 3.6 × 10⁶ J"
+            ],
+            [
+              "Calorie",
+              "4.186 joules"
+            ],
+            [
+              "Barrel (oil)",
+              "About 159 litres"
+            ],
+            [
+              "Hectare",
+              "10,000 m² = 2.47 acres"
+            ],
+            [
+              "Quintal",
+              "100 kg"
+            ],
+            [
+              "Tonne",
+              "1,000 kg"
+            ],
+            [
+              "Bar",
+              "10⁵ pascal; atmospheric pressure is about 1.013 bar"
+            ],
+            [
+              "Mach number",
+              "Speed relative to the speed of sound"
+            ],
+            [
+              "Troy ounce",
+              "31.1 g; precious metals"
+            ],
+            [
+              "Mole",
+              "6.022 × 10²³ particles (Avogadro's number)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "Barometer",
+              "Atmospheric pressure"
+            ],
+            [
+              "Hygrometer",
+              "Humidity"
+            ],
+            [
+              "Anemometer",
+              "Wind speed"
+            ],
+            [
+              "Rain gauge",
+              "Rainfall"
+            ],
+            [
+              "Seismograph",
+              "Earthquakes"
+            ],
+            [
+              "Altimeter",
+              "Altitude"
+            ],
+            [
+              "Lactometer",
+              "Purity of milk"
+            ],
+            [
+              "Hydrometer",
+              "Density of liquids"
+            ],
+            [
+              "Sphygmomanometer",
+              "Blood pressure"
+            ],
+            [
+              "Ammeter / voltmeter",
+              "Current / potential difference"
+            ],
+            [
+              "Odometer / speedometer",
+              "Distance travelled / speed"
+            ],
+            [
+              "Pyrometer",
+              "Very high temperatures"
+            ],
+            [
+              "Fathometer (sonar)",
+              "Depth of the sea"
+            ],
+            [
+              "Geiger counter",
+              "Radioactivity"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Celsius to Fahrenheit",
+          "latex": "F = \\frac{9}{5}C + 32"
+        },
+        {
+          "type": "formula",
+          "label": "Celsius to Kelvin",
+          "latex": "K = C + 273.15"
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "(a) Convert 37 °C to Fahrenheit and Kelvin. (b) An earthquake of magnitude 7 has how many times the wave amplitude of magnitude 5? (c) A ship sails at 20 knots for 5 hours: distance in km? (d) A solution has pH 3: acidic or basic? (e) A 2 kW heater runs for 3 hours: units of electricity?",
+          "steps": [
+            "(a) F = 9/5 × 37 + 32 = 98.6 °F; K = 310.15 K.",
+            "(b) Two whole numbers apart: 10 × 10 = 100 times.",
+            "(c) 20 × 5 = 100 nautical miles = 185.2 km.",
+            "(d) Below 7: acidic.",
+            "(e) 2 × 3 = 6 kWh = 6 units."
+          ],
+          "answer": "98.6 °F and 310.15 K; 100 times; 185.2 km; acidic; 6 units."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Richter scale",
+            "definition": "Magnitude: energy released at the source; one value per earthquake."
+          },
+          "b": {
+            "term": "Mercalli scale",
+            "definition": "Intensity: effects at a place; varies with location."
+          },
+          "difference": "Cause versus felt effect.",
+          "test": "Seismographs give magnitude; observers give intensity.",
+          "common_error": "Saying the Richter scale measures damage."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mass",
+            "definition": "Amount of matter; kilogram; same everywhere."
+          },
+          "b": {
+            "term": "Weight",
+            "definition": "Force of gravity on a mass; newton; changes with place."
+          },
+          "difference": "Scalar quantity versus force.",
+          "test": "On the Moon, weight is one-sixth; mass is unchanged.",
+          "common_error": "Giving weight in kilograms in physics questions."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Knot",
+            "definition": "Unit of speed."
+          },
+          "b": {
+            "term": "Nautical mile",
+            "definition": "Unit of distance."
+          },
+          "difference": "Speed versus distance.",
+          "test": "One knot is one nautical mile per hour.",
+          "common_error": "Calling a knot a distance."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the litre an SI unit?",
+              "a": "It is not an SI base or derived unit, but it is accepted for use with the SI. One litre is one cubic decimetre, or 0.001 cubic metre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The SI unit of force is the newton; of power, the watt."
+            },
+            {
+              "angle": "The Richter scale measures earthquake magnitude."
+            },
+            {
+              "angle": "The Mohs scale measures hardness."
+            },
+            {
+              "angle": "Sound is measured in decibels."
+            },
+            {
+              "angle": "The pH of a neutral solution is 7."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

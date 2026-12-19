@@ -1,0 +1,461 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-his-freedom-movement-leaders-and-their-offices",
+  "title": "Freedom-movement leaders and their offices",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "05d91fb6-221d-4e09-8477-c3d0f8a50138",
+    "microtopic_id": "0ac1a472-16a9-46ae-85f8-fff7215ee3d9",
+    "microtopic_name": "Freedom-movement leaders and their offices"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bipan Chandra and others, India's Struggle for Independence",
+    "NCERT History textbooks (Our Pasts I to III; Themes in Indian History I to III)",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "The freedom movement's leaders are asked through the offices they held: Congress presidents and sessions, founders of organisations and newspapers, Viceroys of the day and the first holders of posts in free India.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "inc",
+      "prompt": "Who founded the Indian National Congress, and who was its first president?",
+      "answer": "A.O. Hume, in 1885; W.C. Bonnerjee presided at Bombay.",
+      "section_key": "congress"
+    },
+    {
+      "key": "women",
+      "prompt": "Who were the first woman and first Indian woman presidents of the Congress?",
+      "answer": "Annie Besant (1917) and Sarojini Naidu (1925).",
+      "section_key": "congress"
+    },
+    {
+      "key": "gandhi",
+      "prompt": "Which Congress session did Gandhi preside over?",
+      "answer": "Belgaum, 1924: the only one.",
+      "section_key": "congress"
+    },
+    {
+      "key": "purna",
+      "prompt": "At which session was Purna Swaraj adopted?",
+      "answer": "Lahore, December 1929, under Jawaharlal Nehru.",
+      "section_key": "congress"
+    },
+    {
+      "key": "first",
+      "prompt": "Who were free India's first President, Prime Minister and Governor-General?",
+      "answer": "Rajendra Prasad; Jawaharlal Nehru; Lord Mountbatten, then C. Rajagopalachari as the first Indian Governor-General.",
+      "section_key": "offices"
+    },
+    {
+      "key": "ca",
+      "prompt": "Who chaired the Constituent Assembly and its Drafting Committee?",
+      "answer": "Rajendra Prasad; B.R. Ambedkar.",
+      "section_key": "offices"
+    },
+    {
+      "key": "ina",
+      "prompt": "Who founded the Forward Bloc and led the Indian National Army?",
+      "answer": "Subhas Chandra Bose.",
+      "section_key": "leaders"
+    }
+  ],
+  "sections": [
+    {
+      "key": "congress",
+      "title": "Congress sessions and presidents",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Place",
+            "President",
+            "Significance"
+          ],
+          "rows": [
+            [
+              "1885",
+              "Bombay",
+              "W.C. Bonnerjee",
+              "First session; 72 delegates"
+            ],
+            [
+              "1886",
+              "Calcutta",
+              "Dadabhai Naoroji",
+              "—"
+            ],
+            [
+              "1887",
+              "Madras",
+              "Badruddin Tyabji",
+              "First Muslim president"
+            ],
+            [
+              "1888",
+              "Allahabad",
+              "George Yule",
+              "First English president"
+            ],
+            [
+              "1905",
+              "Benares",
+              "G.K. Gokhale",
+              "Swadeshi endorsed"
+            ],
+            [
+              "1906",
+              "Calcutta",
+              "Dadabhai Naoroji",
+              "'Swaraj' declared the goal"
+            ],
+            [
+              "1907",
+              "Surat",
+              "Rash Behari Ghosh",
+              "Split into Moderates and Extremists"
+            ],
+            [
+              "1916",
+              "Lucknow",
+              "A.C. Majumdar",
+              "Reunion; Lucknow Pact with the Muslim League"
+            ],
+            [
+              "1917",
+              "Calcutta",
+              "**Annie Besant**",
+              "First woman president"
+            ],
+            [
+              "1920",
+              "Nagpur",
+              "C. Vijayaraghavachariar",
+              "Non-cooperation confirmed"
+            ],
+            [
+              "1924",
+              "Belgaum",
+              "**M.K. Gandhi**",
+              "His only presidency"
+            ],
+            [
+              "1925",
+              "Kanpur",
+              "**Sarojini Naidu**",
+              "First Indian woman president"
+            ],
+            [
+              "1929",
+              "Lahore",
+              "**Jawaharlal Nehru**",
+              "**Purna Swaraj**; 26 January 1930 as Independence Day"
+            ],
+            [
+              "1931",
+              "Karachi",
+              "Vallabhbhai Patel",
+              "Fundamental Rights resolution; Gandhi–Irwin Pact endorsed"
+            ],
+            [
+              "1938; 1939",
+              "Haripura; Tripuri",
+              "**Subhas Chandra Bose**",
+              "Re-elected in 1939 against Pattabhi Sitaramayya, then resigned"
+            ],
+            [
+              "1940–46",
+              "Ramgarh",
+              "**Abul Kalam Azad**",
+              "Longest-serving; president during Quit India"
+            ],
+            [
+              "1947",
+              "Meerut (1946) and after",
+              "J.B. Kripalani",
+              "President at independence"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "leaders",
+      "title": "Leaders, organisations and titles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Leader",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Dadabhai Naoroji",
+              "'Grand Old Man of India'; drain theory; first Indian in the British House of Commons"
+            ],
+            [
+              "Bal Gangadhar Tilak",
+              "'Lokmanya'; 'Swaraj is my birthright'; *Kesari* and *Mahratta*; Home Rule League (1916)"
+            ],
+            [
+              "Gopal Krishna Gokhale",
+              "Servants of India Society (1905); Gandhi's political guru"
+            ],
+            [
+              "Lala Lajpat Rai",
+              "'Punjab Kesari'; died after the Simon Commission protest (1928)"
+            ],
+            [
+              "Bipin Chandra Pal",
+              "With Lal and Bal, the Extremist trio"
+            ],
+            [
+              "Mahatma Gandhi",
+              "Champaran (1917); Non-cooperation (1920); Dandi March (1930); Quit India (1942); *Young India*, *Harijan*"
+            ],
+            [
+              "Vallabhbhai Patel",
+              "'Sardar' after Bardoli (1928); 'Iron Man'; integration of princely States"
+            ],
+            [
+              "Jawaharlal Nehru",
+              "*Discovery of India*; Objectives Resolution (1946)"
+            ],
+            [
+              "Subhas Chandra Bose",
+              "'Netaji'; Forward Bloc (1939); Indian National Army; 'Jai Hind'"
+            ],
+            [
+              "B.R. Ambedkar",
+              "Drafting Committee; Poona Pact (1932); *Mooknayak*"
+            ],
+            [
+              "Bhagat Singh",
+              "HSRA; 'Inquilab Zindabad'; hanged 23 March 1931"
+            ],
+            [
+              "Annie Besant",
+              "Home Rule League; Theosophical Society; *New India*"
+            ],
+            [
+              "Abul Kalam Azad",
+              "*Al-Hilal*; first Education Minister"
+            ],
+            [
+              "Khan Abdul Ghaffar Khan",
+              "'Frontier Gandhi'; Khudai Khidmatgar"
+            ],
+            [
+              "Raja Ram Mohan Roy; Dayanand Saraswati; Vivekananda",
+              "Brahmo Samaj (1828); Arya Samaj (1875); Ramakrishna Mission (1897)"
+            ],
+            [
+              "Muhammad Ali Jinnah",
+              "Muslim League leader; Lahore Resolution (1940)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "offices",
+      "title": "Offices at and after independence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Office",
+            "First holder"
+          ],
+          "rows": [
+            [
+              "Governor-General of independent India",
+              "Lord Mountbatten; **C. Rajagopalachari** was the first and only Indian"
+            ],
+            [
+              "President",
+              "**Rajendra Prasad**"
+            ],
+            [
+              "Vice-President",
+              "**S. Radhakrishnan**"
+            ],
+            [
+              "Prime Minister",
+              "**Jawaharlal Nehru**"
+            ],
+            [
+              "Deputy Prime Minister and Home Minister",
+              "**Vallabhbhai Patel**"
+            ],
+            [
+              "Law Minister",
+              "B.R. Ambedkar"
+            ],
+            [
+              "Finance Minister",
+              "R.K. Shanmukham Chetty"
+            ],
+            [
+              "Education Minister",
+              "Abul Kalam Azad"
+            ],
+            [
+              "Speaker of the Lok Sabha",
+              "G.V. Mavalankar"
+            ],
+            [
+              "Chief Justice of India",
+              "H.J. Kania"
+            ],
+            [
+              "Chief Election Commissioner",
+              "Sukumar Sen"
+            ],
+            [
+              "Commander-in-Chief (Indian)",
+              "K.M. Cariappa"
+            ],
+            [
+              "Constituent Assembly",
+              "Temporary chairman Sachchidananda Sinha; President Rajendra Prasad; constitutional adviser B.N. Rau"
+            ],
+            [
+              "Woman Governor; woman Chief Minister",
+              "Sarojini Naidu (United Provinces); Sucheta Kripalani (Uttar Pradesh)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Viceroy",
+            "Event"
+          ],
+          "rows": [
+            [
+              "Lord Curzon",
+              "Partition of Bengal (1905)"
+            ],
+            [
+              "Lord Minto",
+              "Morley–Minto Reforms (1909)"
+            ],
+            [
+              "Lord Hardinge",
+              "Capital moved to Delhi (1911)"
+            ],
+            [
+              "Lord Chelmsford",
+              "Jallianwala Bagh (1919); Montagu–Chelmsford Reforms"
+            ],
+            [
+              "Lord Irwin",
+              "Dandi March; Gandhi–Irwin Pact (1931)"
+            ],
+            [
+              "Lord Linlithgow",
+              "Quit India (1942)"
+            ],
+            [
+              "Lord Wavell",
+              "Shimla Conference; Cabinet Mission (1946)"
+            ],
+            [
+              "Lord Mountbatten",
+              "Partition plan of 3 June 1947"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Identify: (a) the Congress president when the tricolour was raised on the Ravi's bank; (b) the leader who won the 1939 presidency and then formed his own bloc; (c) the Congress president for the whole of the Second World War; (d) the only Indian to be Governor-General; (e) the Viceroy at the time of Jallianwala Bagh; (f) the founder of the Servants of India Society.",
+          "steps": [
+            "(a) Jawaharlal Nehru, Lahore 1929.",
+            "(b) Subhas Chandra Bose.",
+            "(c) Abul Kalam Azad.",
+            "(d) C. Rajagopalachari.",
+            "(e) Lord Chelmsford.",
+            "(f) G.K. Gokhale."
+          ],
+          "answer": "Nehru; Bose; Azad; Rajagopalachari; Chelmsford; Gokhale."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Annie Besant",
+            "definition": "First woman president of the Congress (1917); Irish-born."
+          },
+          "b": {
+            "term": "Sarojini Naidu",
+            "definition": "First Indian woman president (1925); first woman Governor."
+          },
+          "difference": "First woman versus first Indian woman.",
+          "test": "Nellie Sengupta (1933) was the third woman president.",
+          "common_error": "Naming Sarojini Naidu as the first woman president."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Moderates",
+            "definition": "Petitions and constitutional methods: Naoroji, Gokhale, Pherozeshah Mehta."
+          },
+          "b": {
+            "term": "Extremists",
+            "definition": "Swadeshi, boycott, mass action: Lal, Bal, Pal, Aurobindo."
+          },
+          "difference": "Methods differed; the goal converged.",
+          "test": "They split at Surat (1907) and reunited at Lucknow (1916).",
+          "common_error": "Placing Gokhale among the Extremists."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who was Congress president on 15 August 1947?",
+              "a": "J.B. Kripalani. Nehru had stepped down from the presidency on joining the interim government in 1946."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The first Congress president was W.C. Bonnerjee."
+            },
+            {
+              "angle": "Gandhi presided only over the Belgaum session, 1924."
+            },
+            {
+              "angle": "Purna Swaraj was adopted at Lahore in 1929."
+            },
+            {
+              "angle": "Annie Besant was the first woman president of the Congress."
+            },
+            {
+              "angle": "C. Rajagopalachari was the first Indian Governor-General."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

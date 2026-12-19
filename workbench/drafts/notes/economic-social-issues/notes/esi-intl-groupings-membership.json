@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-intl-groupings-membership",
+  "title": "International groupings and their membership",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "International Institutions, Indices and Reports",
+    "topic_id": "9b6f05e8-aeb8-4573-a2d8-ac9151bbdc46",
+    "microtopic_id": "163beae2-2624-4605-8851-b6ca21acf6f4",
+    "microtopic_name": "International groupings and their membership"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Official websites and charters of the groupings: G20, BRICS, SCO, ASEAN, SAARC, BIMSTEC",
+    "Ministry of External Affairs briefs on multilateral organisations",
+    "OPEC Statute; OECD Convention"
+  ],
+  "one_line": "India belongs to the G20, BRICS (11 members after expansion), the SCO (10), SAARC (8), BIMSTEC (7) and the Quad (4), but not to the G7, OECD, APEC, ASEAN or RCEP.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "brics",
+      "prompt": "Which countries are in BRICS after expansion?",
+      "answer": "Brazil, Russia, India, China, South Africa, plus Egypt, Ethiopia, Iran and the UAE (2024), Saudi Arabia, and Indonesia (2025).",
+      "section_key": "table"
+    },
+    {
+      "key": "sco",
+      "prompt": "How many members has the SCO and who joined last?",
+      "answer": "Ten; Iran joined in 2023 and Belarus in 2024.",
+      "section_key": "table"
+    },
+    {
+      "key": "saarc",
+      "prompt": "Which countries are in SAARC and where is its secretariat?",
+      "answer": "Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan and Sri Lanka; Kathmandu.",
+      "section_key": "south"
+    },
+    {
+      "key": "bimstec",
+      "prompt": "Which countries are in BIMSTEC and where is its secretariat?",
+      "answer": "Bangladesh, Bhutan, India, Nepal, Sri Lanka, Myanmar and Thailand; Dhaka.",
+      "section_key": "south"
+    },
+    {
+      "key": "asean",
+      "prompt": "How many members has ASEAN?",
+      "answer": "Eleven, after Timor-Leste joined in October 2025; secretariat in Jakarta.",
+      "section_key": "table"
+    },
+    {
+      "key": "g20",
+      "prompt": "How many members has the G20?",
+      "answer": "Nineteen countries plus the European Union and the African Union.",
+      "section_key": "table"
+    },
+    {
+      "key": "notin",
+      "prompt": "Which major groupings is India not a member of?",
+      "answer": "G7, OECD, APEC, ASEAN, RCEP, CPTPP, OPEC and NATO.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Types of grouping",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Groupings differ in what binds them: a **treaty with a secretariat** (ASEAN, SAARC, OPEC, OECD), an **informal leaders' forum** (G7, G20, BRICS, Quad), a **trade agreement** (RCEP, CPTPP) or a **security alliance** (NATO). Membership questions are of three kinds: count, odd one out, and whether India belongs. Counts change, so each should be learnt with its last change."
+        }
+      ]
+    },
+    {
+      "key": "table",
+      "title": "Membership table",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grouping",
+            "Formed",
+            "Members",
+            "Headquarters or secretariat",
+            "India"
+          ],
+          "rows": [
+            [
+              "G20",
+              "1999",
+              "19 countries + EU + African Union",
+              "None (rotating presidency)",
+              "Member"
+            ],
+            [
+              "G7",
+              "1975",
+              "US, UK, France, Germany, Italy, Canada, Japan",
+              "None",
+              "Invitee"
+            ],
+            [
+              "BRICS",
+              "2009 (BRIC); South Africa 2010",
+              "11",
+              "None; New Development Bank in Shanghai",
+              "Founder"
+            ],
+            [
+              "Shanghai Cooperation Organisation",
+              "2001",
+              "10: China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan, Uzbekistan, India, Pakistan, Iran, Belarus",
+              "Beijing",
+              "Member since 2017"
+            ],
+            [
+              "ASEAN",
+              "1967",
+              "11",
+              "Jakarta",
+              "Dialogue partner; FTA"
+            ],
+            [
+              "Quad",
+              "2007; revived 2017",
+              "India, US, Japan, Australia",
+              "None",
+              "Member"
+            ],
+            [
+              "OPEC",
+              "1960",
+              "12 after Angola left in 2024",
+              "Vienna",
+              "Not a member"
+            ],
+            [
+              "OECD",
+              "1961",
+              "38",
+              "Paris",
+              "Key partner, not a member"
+            ],
+            [
+              "European Union",
+              "1993 (Maastricht)",
+              "27",
+              "Brussels",
+              "Trade partner"
+            ],
+            [
+              "APEC",
+              "1989",
+              "21 economies",
+              "Singapore",
+              "Not a member"
+            ],
+            [
+              "RCEP",
+              "In force 2022",
+              "15: ASEAN ten plus China, Japan, Korea, Australia, New Zealand",
+              "n.a.",
+              "Withdrew in 2019"
+            ],
+            [
+              "CPTPP",
+              "2018",
+              "12 with the United Kingdom",
+              "n.a.",
+              "Not a member"
+            ],
+            [
+              "Indian Ocean Rim Association",
+              "1997",
+              "23",
+              "Ebène, Mauritius",
+              "Member"
+            ],
+            [
+              "Commonwealth",
+              "1949 (modern)",
+              "56",
+              "London",
+              "Member"
+            ],
+            [
+              "FATF",
+              "1989",
+              "38 jurisdictions + 2 regional organisations",
+              "Paris",
+              "Member since 2010"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "BRICS also created a category of **partner countries** at the Kazan summit in 2024. The G20's nineteen countries are Argentina, Australia, Brazil, Canada, China, France, Germany, India, Indonesia, Italy, Japan, Mexico, Russia, Saudi Arabia, South Africa, South Korea, Türkiye, the United Kingdom and the United States."
+        }
+      ]
+    },
+    {
+      "key": "south",
+      "title": "South Asia and the Bay of Bengal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "SAARC",
+            "BIMSTEC"
+          ],
+          "rows": [
+            [
+              "Founded",
+              "8 December 1985, Dhaka",
+              "6 June 1997, Bangkok Declaration"
+            ],
+            [
+              "Members",
+              "8: Afghanistan (joined 2007), Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, Sri Lanka",
+              "7: Bangladesh, Bhutan, India, Nepal, Sri Lanka, Myanmar, Thailand"
+            ],
+            [
+              "Secretariat",
+              "Kathmandu",
+              "Dhaka"
+            ],
+            [
+              "Status",
+              "No summit since 2014; the 2016 Islamabad summit was not held",
+              "Charter in force 2024; sixth summit at Bangkok in April 2025"
+            ],
+            [
+              "Trade arrangement",
+              "South Asian Free Trade Area (2006)",
+              "Free trade agreement under negotiation"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SAARC",
+            "definition": "Eight South Asian countries including Pakistan and Afghanistan; secretariat in Kathmandu."
+          },
+          "b": {
+            "term": "BIMSTEC",
+            "definition": "Seven Bay of Bengal countries: five from South Asia plus Myanmar and Thailand; secretariat in Dhaka."
+          },
+          "difference": "BIMSTEC excludes Pakistan, Afghanistan and Maldives and includes Myanmar and Thailand.",
+          "test": "A grouping that links South Asia with South-East Asia is BIMSTEC.",
+          "common_error": "Placing the SAARC secretariat in Dhaka; Dhaka hosted the founding summit and houses BIMSTEC."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's membership at a glance",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Sort these by India's status: G20, G7, BRICS, SCO, OECD, APEC, ASEAN, Quad, RCEP, OPEC, BIMSTEC, IORA.",
+          "steps": [
+            "Member: G20, BRICS, SCO, Quad, BIMSTEC, IORA.",
+            "Not a member: G7 (invitee), OECD (key partner), APEC, ASEAN (dialogue partner), RCEP (withdrew in November 2019), OPEC (India is a major importer)."
+          ],
+          "answer": "Six memberships and six non-memberships; the usual traps are APEC, RCEP and the G7."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India-led initiatives",
+              "text": "International Solar Alliance (2015, Gurugram), Coalition for Disaster Resilient Infrastructure (2019, New Delhi), Global Biofuels Alliance (2023), International Big Cat Alliance (2023)."
+            },
+            {
+              "label": "Mini-laterals",
+              "text": "I2U2 (India, Israel, UAE, US), IBSA (India, Brazil, South Africa), G4 (India, Brazil, Germany, Japan, seeking permanent Security Council seats)."
+            },
+            {
+              "label": "Economic frameworks",
+              "text": "Indo-Pacific Economic Framework: India joined the supply chain, clean economy and fair economy pillars but not the trade pillar."
+            },
+            {
+              "label": "Export control regimes",
+              "text": "India is in the Missile Technology Control Regime, the Wassenaar Arrangement and the Australia Group, but not the Nuclear Suppliers Group."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "energy",
+      "title": "Energy and commodity groupings",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "OPEC",
+              "text": "Organization of the Petroleum Exporting Countries, founded at Baghdad in 1960; **12 members** after Qatar (2019), Ecuador (2020) and Angola (2024) left."
+            },
+            {
+              "label": "OPEC+",
+              "text": "OPEC with ten other producers led by Russia, since 2016; sets production quotas."
+            },
+            {
+              "label": "International Energy Agency",
+              "text": "Paris, 1974; India is an association country seeking full membership."
+            },
+            {
+              "label": "Why it matters",
+              "text": "India imports over 85% of its crude oil, so OPEC+ decisions feed directly into inflation and the current account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of BRICS members after expansion: 11 (distractors: 5, 9, 10)."
+            },
+            {
+              "angle": "Latest member of ASEAN: Timor-Leste (2025)."
+            },
+            {
+              "angle": "Secretariat of BIMSTEC: Dhaka; of SAARC: Kathmandu."
+            },
+            {
+              "angle": "Grouping India is not part of: APEC (also OECD, RCEP, G7)."
+            },
+            {
+              "angle": "Latest country to join the SCO: Belarus (2024)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

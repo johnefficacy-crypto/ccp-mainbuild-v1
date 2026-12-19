@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-accounting-equation",
+  "title": "Accounting equation",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "6eba8a76-9b03-481b-a27e-10f18c8c5eca",
+    "microtopic_name": "Accounting equation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Accounting (Foundation)"
+  ],
+  "one_line": "Assets always equal liabilities plus capital, because every resource of a business is financed by owners or by outsiders; each transaction changes the equation on two counts and leaves it balanced.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "equation",
+      "prompt": "State the accounting equation.",
+      "answer": "Assets = Liabilities + Capital (owner's equity).",
+      "section_key": "equation"
+    },
+    {
+      "key": "expanded",
+      "prompt": "State the expanded equation.",
+      "answer": "Assets = Liabilities + Capital + Revenue − Expenses − Drawings.",
+      "section_key": "equation"
+    },
+    {
+      "key": "basis",
+      "prompt": "On which concept is the equation based?",
+      "answer": "The dual aspect concept.",
+      "section_key": "equation"
+    },
+    {
+      "key": "capital",
+      "prompt": "How is capital found from the equation?",
+      "answer": "Capital = Assets − Liabilities (net assets).",
+      "section_key": "equation"
+    },
+    {
+      "key": "credit-purchase",
+      "prompt": "What is the effect of buying goods on credit?",
+      "answer": "Assets (stock) increase and liabilities (creditors) increase.",
+      "section_key": "effects"
+    },
+    {
+      "key": "expense",
+      "prompt": "What is the effect of paying an expense in cash?",
+      "answer": "Assets (cash) decrease and capital decreases.",
+      "section_key": "effects"
+    },
+    {
+      "key": "profit",
+      "prompt": "How is profit found from opening and closing capital?",
+      "answer": "Closing capital − opening capital + drawings − additional capital.",
+      "section_key": "profit"
+    }
+  ],
+  "sections": [
+    {
+      "key": "equation",
+      "title": "The equation",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Accounting equation",
+          "latex": "\\text{Assets} = \\text{Liabilities} + \\text{Capital}"
+        },
+        {
+          "type": "formula",
+          "label": "Expanded form",
+          "latex": "\\text{Assets} = \\text{Liabilities} + \\text{Capital} + \\text{Revenue} - \\text{Expenses} - \\text{Drawings}"
+        },
+        {
+          "type": "paragraph",
+          "text": "The equation, also called the **balance sheet equation**, expresses the **dual aspect concept**. Every asset the business holds has been financed either by the owner (**capital**, internal equity) or by outsiders (**liabilities**, external equity). The two sides must therefore always be equal."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Assets",
+              "definition": "Resources controlled by the business from which future benefits are expected."
+            },
+            {
+              "term": "Liabilities",
+              "definition": "Obligations to outsiders."
+            },
+            {
+              "term": "Capital",
+              "definition": "The owner's claim: assets minus liabilities; also called net worth or owner's equity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "effects",
+      "title": "Effect of transactions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Transaction",
+            "Assets",
+            "Liabilities",
+            "Capital"
+          ],
+          "rows": [
+            [
+              "Owner brings in cash ₹1,00,000",
+              "+1,00,000 cash",
+              "—",
+              "+1,00,000"
+            ],
+            [
+              "Buys furniture for cash ₹20,000",
+              "+20,000 furniture; −20,000 cash",
+              "—",
+              "—"
+            ],
+            [
+              "Buys goods on credit ₹30,000",
+              "+30,000 stock",
+              "+30,000 creditors",
+              "—"
+            ],
+            [
+              "Sells goods costing ₹10,000 for ₹14,000 cash",
+              "+14,000 cash; −10,000 stock",
+              "—",
+              "+4,000 (profit)"
+            ],
+            [
+              "Pays rent ₹2,000",
+              "−2,000 cash",
+              "—",
+              "−2,000 (expense)"
+            ],
+            [
+              "Pays creditors ₹15,000",
+              "−15,000 cash",
+              "−15,000 creditors",
+              "—"
+            ],
+            [
+              "Owner withdraws ₹3,000",
+              "−3,000 cash",
+              "—",
+              "−3,000 (drawings)"
+            ],
+            [
+              "Salary outstanding ₹1,000",
+              "—",
+              "+1,000",
+              "−1,000"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using the table, find total assets, liabilities and capital after all eight transactions and verify the equation.",
+          "steps": [
+            "Cash = 1,00,000 − 20,000 + 14,000 − 2,000 − 15,000 − 3,000 = ₹74,000.",
+            "Stock = 30,000 − 10,000 = ₹20,000; furniture = ₹20,000. Total assets = ₹1,14,000.",
+            "Liabilities = creditors 15,000 + outstanding salary 1,000 = ₹16,000.",
+            "Capital = 1,00,000 + 4,000 − 2,000 − 3,000 − 1,000 = ₹98,000."
+          ],
+          "answer": "Assets ₹1,14,000 = liabilities ₹16,000 + capital ₹98,000."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type of change",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Asset up, asset down",
+              "Buying furniture for cash"
+            ],
+            [
+              "Asset up, liability up",
+              "Credit purchase; taking a loan"
+            ],
+            [
+              "Asset up, capital up",
+              "Capital introduced; revenue earned"
+            ],
+            [
+              "Asset down, liability down",
+              "Paying a creditor"
+            ],
+            [
+              "Asset down, capital down",
+              "Expenses paid; drawings"
+            ],
+            [
+              "Liability up, capital down",
+              "Outstanding expense"
+            ],
+            [
+              "Liability up, liability down",
+              "Bill accepted in favour of a creditor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "profit",
+      "title": "Using the equation to find profit",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Profit by the net worth method",
+          "latex": "\\text{Profit} = \\text{Closing capital} - \\text{Opening capital} + \\text{Drawings} - \\text{Capital introduced}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On 1 April assets were ₹8,00,000 and liabilities ₹3,00,000. On 31 March assets were ₹11,00,000 and liabilities ₹4,00,000. During the year the owner withdrew ₹1,20,000 and brought in ₹50,000. Find the profit.",
+          "steps": [
+            "Opening capital = 8,00,000 − 3,00,000 = ₹5,00,000.",
+            "Closing capital = 11,00,000 − 4,00,000 = ₹7,00,000.",
+            "Profit = 7,00,000 − 5,00,000 + 1,20,000 − 50,000."
+          ],
+          "answer": "Profit for the year = ₹2,70,000."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the **statement of affairs** approach used for **incomplete records** (single entry)."
+        }
+      ]
+    },
+    {
+      "key": "points",
+      "title": "Points to remember",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The equation holds **after every transaction**; a balance sheet is the equation set out in detail."
+            },
+            {
+              "text": "A transaction always affects **at least two items**; it may affect only one side."
+            },
+            {
+              "text": "**Revenue** increases capital; **expenses** and **drawings** reduce it."
+            },
+            {
+              "text": "For a company, capital is **shareholders' funds**: share capital plus reserves and surplus."
+            },
+            {
+              "text": "Rules of debit and credit follow from it: assets increase by debit; liabilities and capital increase by credit."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Liabilities",
+            "definition": "Claims of outsiders: creditors, loans, outstanding expenses."
+          },
+          "b": {
+            "term": "Capital",
+            "definition": "Residual claim of the owner after outsiders are paid."
+          },
+          "difference": "External equity versus internal equity.",
+          "test": "Capital = assets − liabilities.",
+          "common_error": "Treating a loan from the owner's relative as capital."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm has assets of ₹9,00,000 and capital of ₹5,50,000. It then takes a bank loan of ₹2,00,000 and uses ₹1,50,000 of it to pay creditors. Find liabilities before and after.",
+          "steps": [
+            "Before: liabilities = 9,00,000 − 5,50,000 = ₹3,50,000.",
+            "Loan: assets and liabilities both rise by 2,00,000.",
+            "Paying creditors: assets and liabilities both fall by 1,50,000.",
+            "After: assets ₹9,50,000; liabilities ₹4,00,000; capital unchanged at ₹5,50,000."
+          ],
+          "answer": "Liabilities rise from ₹3,50,000 to ₹4,00,000; capital is unaffected because neither transaction is income or expense."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can capital be negative?",
+              "a": "Yes. If accumulated losses and drawings exceed capital introduced, liabilities exceed assets and the capital account shows a debit balance. The equation still holds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assets = Liabilities + Capital."
+            },
+            {
+              "angle": "The accounting equation is based on the dual aspect concept."
+            },
+            {
+              "angle": "Purchase of goods on credit increases both assets and liabilities."
+            },
+            {
+              "angle": "Payment of an expense reduces assets and capital."
+            },
+            {
+              "angle": "Capital = assets − liabilities."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

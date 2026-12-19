@@ -1,0 +1,267 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-information-systems",
+  "title": "Horticulture information systems: CHAMAN, HAPIS, HORTNET and HortiNet",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "eee0196c-9a64-43f1-bc38-b0e77473ff5e",
+    "microtopic_name": "Horticulture information systems"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Agriculture and Farmers Welfare: Horticulture Statistics Division releases and Horticultural Statistics at a Glance",
+    "Mahalanobis National Crop Forecast Centre: CHAMAN project documents",
+    "APEDA: HortiNet traceability system user documentation",
+    "Mission for Integrated Development of Horticulture: HORTNET guidelines"
+  ],
+  "one_line": "CHAMAN estimates horticulture area and output by remote sensing, HAPIS collects district data, HORTNET runs MIDH subsidy workflow and APEDA's HortiNet traces export consignments back to the farm.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "chaman",
+      "prompt": "What does CHAMAN stand for and who implements it?",
+      "answer": "Coordinated Horticulture Assessment and Management using geoiNformatics; Mahalanobis National Crop Forecast Centre (MNCFC), with ISRO centres.",
+      "section_key": "estimation"
+    },
+    {
+      "key": "chaman-crops",
+      "prompt": "Which seven crops did CHAMAN first cover?",
+      "answer": "Banana, mango, citrus, potato, onion, tomato and chilli.",
+      "section_key": "estimation"
+    },
+    {
+      "key": "hapis",
+      "prompt": "What is HAPIS?",
+      "answer": "Horticulture Area Production Information System: a web portal through which districts and states report area and production data.",
+      "section_key": "estimation"
+    },
+    {
+      "key": "hortnet",
+      "prompt": "What is HORTNET used for?",
+      "answer": "Web-enabled workflow for MIDH: online application, sanction and direct benefit transfer of assistance to farmers.",
+      "section_key": "delivery"
+    },
+    {
+      "key": "hortinet",
+      "prompt": "Who runs HortiNet and what does it do?",
+      "answer": "APEDA; an internet-based traceability system for export of fruits and vegetables. GrapeNet was its first module.",
+      "section_key": "trade"
+    },
+    {
+      "key": "miews",
+      "prompt": "What is MIEWS?",
+      "answer": "Market Intelligence and Early Warning System: a NAFED-run portal under Operation Greens that tracks prices of tomato, onion and potato.",
+      "section_key": "prices"
+    },
+    {
+      "key": "release",
+      "prompt": "When were the Third Advance Estimates of horticulture for 2025-26 released?",
+      "answer": "17 November 2026.",
+      "section_key": "estimation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why separate systems exist",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Horticulture crops are hard to count. They are grown in small, scattered plots, harvested in several pickings, and cover more than a hundred commodities, so the crop-cutting methods used for foodgrains fit badly. Prices swing sharply because produce is perishable. Export markets demand proof of where and how produce was grown. India therefore runs four kinds of system: for **estimating** area and production, for **delivering** scheme assistance, for **prices and market intelligence**, and for **export traceability**."
+        }
+      ]
+    },
+    {
+      "key": "estimation",
+      "title": "Area and production estimates",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Horticulture Statistics Division",
+              "text": "In the Department of Agriculture and Farmers Welfare; compiles State and UT data and releases three **Advance Estimates** and a **Final Estimate** for each year. It publishes *Horticultural Statistics at a Glance*."
+            },
+            {
+              "label": "HAPIS",
+              "text": "**Horticulture Area Production Information System**: web portal on which district and State horticulture offices upload area and production data, which feeds the national estimates."
+            },
+            {
+              "label": "CHAMAN",
+              "text": "**Coordinated Horticulture Assessment and Management using geoiNformatics**, started in **2014** under MIDH. The **Mahalanobis National Crop Forecast Centre (MNCFC)**, New Delhi, with ISRO's space applications and remote sensing centres, uses satellite data and GIS to estimate area and production of **seven crops** (banana, mango, citrus, potato, onion, tomato, chilli) in major districts, and to plan sites for post-harvest infrastructure, orchard rejuvenation and crop intensification."
+            },
+            {
+              "label": "UPAg",
+              "text": "Unified Portal for Agricultural Statistics (2023): brings area, production, price and trade series from different sources onto one portal."
+            },
+            {
+              "label": "Digital Agriculture Mission",
+              "text": "Approved in September 2024 with **₹2,817.60 crore**; its Digital Crop Survey and AgriStack will, over time, supply plot-level crop data."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hort-3ae",
+              "claim": "Latest horticulture estimate: 2025-26 Third Advance Estimates",
+              "value": "386.9 million tonnes from 297.21 lakh hectares; released 17 November 2026",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "hort-2ae",
+              "claim": "2025-26 Second Advance Estimates (earlier release)",
+              "value": "377.78 million tonnes from 301.51 lakh hectares; released June 2026",
+              "as_of": "2026-06-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each later estimate supersedes the earlier one. A question that gives a figure should name the estimate; crop-wise numbers are in the note on horticulture production statistics."
+        }
+      ]
+    },
+    {
+      "key": "delivery",
+      "title": "Scheme delivery",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "HORTNET",
+              "text": "Web-enabled workflow system for MIDH. A farmer registers and applies online; the district office verifies, sanctions and pays assistance by **direct benefit transfer**; geo-tagged photographs record the asset. It gives the Ministry real-time physical and financial progress."
+            },
+            {
+              "label": "NHB portal",
+              "text": "The National Horticulture Board takes online applications for commercial horticulture and cold-storage subsidy; the lending bank's appraisal and loan sanction are uploaded because the subsidy is credit-linked."
+            },
+            {
+              "label": "Kisan Call Centre",
+              "text": "Toll-free **1800-180-1551** for crop advice in local languages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "prices",
+      "title": "Prices and market intelligence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Run by",
+            "What it gives"
+          ],
+          "rows": [
+            [
+              "AGMARKNET",
+              "Directorate of Marketing and Inspection, since 2000",
+              "Daily arrivals and prices from regulated markets"
+            ],
+            [
+              "NHB market information service",
+              "National Horticulture Board",
+              "Daily wholesale prices of fruits and vegetables from its market centres"
+            ],
+            [
+              "MIEWS",
+              "NAFED for the Ministry of Food Processing Industries",
+              "Price monitoring and glut alerts for tomato, onion and potato under Operation Greens"
+            ],
+            [
+              "e-NAM",
+              "Small Farmers' Agri-Business Consortium",
+              "Online trading platform; see the note on e-NAM"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trade",
+      "title": "Export traceability",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**HortiNet** is APEDA's internet-based traceability system. Farms are registered, inspected and sampled; residue-test results from accredited laboratories, pack-house records and phytosanitary certificates are logged, so each consignment can be traced to a plot. It grew out of **GrapeNet** (grapes for the European Union, 2006-07) and now covers pomegranate, mango, vegetables and other notified products. Sister systems are **TraceNet** for organic produce under the National Programme for Organic Production, and Peanut.Net, Basmati.Net and Meat.Net. APEDA's **Agri Exchange** portal publishes export statistics."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "HORTNET",
+            "definition": "MIDH's online workflow for applying, sanctioning and paying horticulture assistance to farmers by DBT."
+          },
+          "b": {
+            "term": "HortiNet",
+            "definition": "APEDA's traceability system that links export consignments of fruits and vegetables to registered farms."
+          },
+          "difference": "HORTNET delivers subsidy at home; HortiNet certifies exports abroad.",
+          "test": "APEDA, residue testing or export in the stem means HortiNet.",
+          "common_error": "Treating the two as one portal because the names sound alike."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Using the data: NABARD and banks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NABARD prepares a **Potential Linked Credit Plan (PLP)** for every district each year. The plantation and horticulture chapter uses area, yield and infrastructure data from these systems to estimate how much term credit the district can absorb. Banks use the same productivity figures, with State-level unit costs, to judge whether a project's yield assumptions are realistic."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "From the 2025-26 Third Advance Estimates, compute average horticulture productivity and compare it with the Second Advance Estimates.",
+          "steps": [
+            "Third AE: 3,869.15 lakh tonnes ÷ 297.21 lakh hectares = 13.02 tonnes per hectare.",
+            "Second AE: 3,777.76 lakh tonnes ÷ 301.51 lakh hectares = 12.53 tonnes per hectare.",
+            "Production was revised up by 91.39 lakh tonnes while area was revised down by 4.30 lakh hectares."
+          ],
+          "answer": "About 13.0 tonnes per hectare in the Third AE against 12.5 in the Second: the revision came from yield, not area."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Expansion of CHAMAN and its implementing agency: MNCFC (distractors: NHB, APEDA, NRSC alone)."
+            },
+            {
+              "angle": "HortiNet belongs to: APEDA (distractors: NHB, MIDH, DMI)."
+            },
+            {
+              "angle": "First traceability module of APEDA: GrapeNet (distractors: TraceNet, Anarnet)."
+            },
+            {
+              "angle": "Portal that tracks tomato, onion and potato prices under Operation Greens: MIEWS."
+            },
+            {
+              "angle": "System used for DBT of MIDH assistance: HORTNET (distractors: HAPIS, HortiNet)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

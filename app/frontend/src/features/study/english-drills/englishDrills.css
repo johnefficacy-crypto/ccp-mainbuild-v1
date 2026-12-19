@@ -50,6 +50,12 @@
   --ed-bad-ink: oklch(0.48 0.14 30);
   --ed-bad-tint: oklch(0.96 0.025 30);
 
+  /* The shared practice shell's verdict tokens, mapped onto this palette. */
+  --ps-ok: var(--ed-ok-ink);
+  --ps-ok-tint: var(--ed-ok-tint);
+  --ps-bad: var(--ed-bad-ink);
+  --ps-bad-tint: var(--ed-bad-tint);
+
   min-height: 100%;
   font-family: var(--font-body);
   color: var(--color-text);

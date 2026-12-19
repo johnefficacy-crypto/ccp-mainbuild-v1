@@ -23,6 +23,7 @@ from pydantic import BaseModel, Field
 from app.core.auth import get_current_user, get_optional_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import razorpay_client
+from app.payments.gate import require_payments_enabled
 
 logger = logging.getLogger("career_copilot.api.marketplace")
 router = APIRouter(prefix="/marketplace", tags=["marketplace"])
@@ -408,6 +409,10 @@ def create_order(course_id: str, body: OrderIn, user: dict = Depends(get_current
     sb = get_supabase_admin()
     course = _get_published_course(sb, course_id)
     price = int(course.get("price_inr") or 0)
+    # MONEY-1: this endpoint also serves free enrolment, so only a priced
+    # course is refused while payments are off — before any order read/write.
+    if price > 0:
+        require_payments_enabled()
 
     # Reuse the open order for this (user, course) when one exists. The partial
     # unique index makes the race-loss case a fast failure rather than a duplicate.
@@ -593,7 +598,7 @@ def _settle_paid_order(sb, order: dict[str, Any], *, payment_id: str, actor_id: 
     return {"order": order, "enrollment": enrollment, "already_settled": False}
 
 
-@router.post("/resources/{course_id}/verify")
+@router.post("/resources/{course_id}/verify", dependencies=[Depends(require_payments_enabled)])
 def verify_purchase(course_id: str, body: VerifyIn, user: dict = Depends(get_current_user)):
     if not razorpay_client.verify_signature(
         body.razorpay_order_id, body.razorpay_payment_id, body.razorpay_signature

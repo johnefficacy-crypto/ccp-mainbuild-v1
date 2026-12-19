@@ -1,5 +1,5 @@
 import React from "react";
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import PyqExplanationPanel from "../shared/PyqExplanationPanel";
 import QuestionRenderer from "../QuestionRenderer";
 
@@ -179,5 +179,92 @@ describe("QuestionRenderer wiring", () => {
       <QuestionRenderer mode="attempt" question={mcq({ pyq_explanation: expl() })} />,
     );
     expect(screen.queryByTestId("pyq-explanation-panel")).toBeNull();
+  });
+});
+
+// IPL-7: `review` must stay byte-identical to main. This snapshot was recorded
+// against main's panel before the `checked` mode was added.
+describe("PyqExplanationPanel review mode is unchanged (IPL-7)", () => {
+  test("review markup matches main", () => {
+    const { container } = render(
+      <PyqExplanationPanel
+        mode="review"
+        explanation={expl({
+          solution_steps: ["Identify the policy rate.", "Rule out reverse repo.", "Pick repo."],
+          formula_used: ["r = 6.5%"],
+        })}
+        options={options}
+      />,
+    );
+    expect(container.innerHTML).toMatchSnapshot();
+  });
+
+  test.each(["attempt", "preview", "timed", undefined])("mode %p renders nothing", (mode) => {
+    const { container } = render(
+      <PyqExplanationPanel mode={mode} explanation={expl()} options={options} />,
+    );
+    expect(container.innerHTML).toBe("");
+  });
+});
+
+describe("PyqExplanationPanel checked mode: step reveal (IPL-7)", () => {
+  const five = expl({ solution_steps: ["S1.", "S2.", "S3.", "S4.", "S5."] });
+  const renderChecked = (e = five) =>
+    render(<PyqExplanationPanel mode="checked" explanation={e} options={options} />);
+
+  test("shows step 1 only, with the counter", () => {
+    renderChecked();
+    expect(screen.getByTestId("pyq-step-1")).toHaveTextContent("S1.");
+    expect(screen.queryByTestId("pyq-step-2")).toBeNull();
+    expect(screen.getByTestId("pyq-step-counter")).toHaveTextContent("Step 1 of 5");
+    // Nothing is announced on mount.
+    expect(screen.getByTestId("pyq-step-announce")).toHaveTextContent("");
+    expect(screen.getByTestId("pyq-step-announce")).toHaveAttribute("aria-live", "polite");
+  });
+
+  test("Next step reveals step 2, moves focus to it and announces it", () => {
+    renderChecked();
+    fireEvent.click(screen.getByRole("button", { name: "Next step" }));
+    expect(screen.getByTestId("pyq-step-2")).toHaveTextContent("S2.");
+    expect(screen.queryByTestId("pyq-step-3")).toBeNull();
+    expect(screen.getByTestId("pyq-step-counter")).toHaveTextContent("Step 2 of 5");
+    expect(screen.getByTestId("pyq-step-2")).toHaveFocus();
+    expect(screen.getByTestId("pyq-step-announce")).toHaveTextContent("Step 2 of 5");
+  });
+
+  test("Show all reveals every step, focuses the first new one and hides the controls", () => {
+    renderChecked();
+    fireEvent.click(screen.getByRole("button", { name: "Next step" }));
+    fireEvent.click(screen.getByRole("button", { name: "Show all" }));
+    expect(screen.getByTestId("pyq-explanation-steps").querySelectorAll("li")).toHaveLength(5);
+    expect(screen.getByTestId("pyq-step-counter")).toHaveTextContent("Step 5 of 5");
+    expect(screen.getByTestId("pyq-step-3")).toHaveFocus();
+    expect(screen.getByTestId("pyq-step-announce")).toHaveTextContent("All 5 steps shown");
+    expect(screen.queryByRole("button", { name: "Next step" })).toBeNull();
+    expect(screen.queryByRole("button", { name: "Show all" })).toBeNull();
+  });
+
+  test("rationales, formula and traps render below the steps as in review", () => {
+    renderChecked(expl({ formula_used: ["r = 6.5%"] }));
+    const panel = screen.getByTestId("pyq-explanation-panel");
+    const order = ["pyq-step-reveal", "pyq-explanation-rationales", "pyq-explanation-formulas", "pyq-explanation-traps"]
+      .map((id) => panel.querySelector(`[data-testid="${id}"]`));
+    order.forEach((el) => expect(el).not.toBeNull());
+    for (let i = 1; i < order.length; i += 1) {
+      // eslint-disable-next-line no-bitwise
+      expect(order[i - 1].compareDocumentPosition(order[i]) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    }
+  });
+
+  test("a single step has no reveal controls", () => {
+    renderChecked(expl({ solution_steps: ["Only."] }));
+    expect(screen.getByTestId("pyq-step-counter")).toHaveTextContent("Step 1 of 1");
+    expect(screen.queryByRole("button", { name: "Next step" })).toBeNull();
+  });
+
+  test("review mode still shows every step at once with no controls", () => {
+    render(<PyqExplanationPanel mode="review" explanation={five} options={options} />);
+    expect(screen.getByTestId("pyq-explanation-steps").querySelectorAll("li")).toHaveLength(5);
+    expect(screen.queryByTestId("pyq-step-reveal")).toBeNull();
   });
 });

@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-capital-budgeting-under-risk",
+  "title": "Capital budgeting under risk",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "32022f21-f4e1-4e1f-81bc-1275f9e11335",
+    "microtopic_name": "Capital budgeting under risk"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice"
+  ],
+  "one_line": "Risk in project appraisal is handled either by raising the discount rate (risk-adjusted discount rate) or by scaling down the cash flows (certainty equivalents), and is measured by sensitivity, scenario and probability analysis.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "radr",
+      "prompt": "What is the risk-adjusted discount rate?",
+      "answer": "The risk-free rate plus a risk premium suited to the project; riskier projects are discounted at higher rates.",
+      "section_key": "adjust"
+    },
+    {
+      "key": "ce",
+      "prompt": "What is a certainty equivalent coefficient?",
+      "answer": "The ratio of the certain cash flow to the risky expected cash flow that the decision-maker regards as equally desirable; between 0 and 1.",
+      "section_key": "adjust"
+    },
+    {
+      "key": "ce-rate",
+      "prompt": "At what rate are certainty-equivalent cash flows discounted?",
+      "answer": "The risk-free rate.",
+      "section_key": "adjust"
+    },
+    {
+      "key": "sensitivity",
+      "prompt": "What does sensitivity analysis do?",
+      "answer": "Changes one variable at a time to see how much NPV changes.",
+      "section_key": "measure"
+    },
+    {
+      "key": "scenario",
+      "prompt": "How does scenario analysis differ from sensitivity analysis?",
+      "answer": "It changes several variables together under named cases such as best, base and worst.",
+      "section_key": "measure"
+    },
+    {
+      "key": "cv",
+      "prompt": "What is the coefficient of variation?",
+      "answer": "Standard deviation divided by expected value: risk per unit of return.",
+      "section_key": "measure"
+    },
+    {
+      "key": "simulation",
+      "prompt": "What is Monte Carlo simulation?",
+      "answer": "Repeated random sampling from the probability distributions of inputs to build a distribution of NPV.",
+      "section_key": "measure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Risk and uncertainty",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Cash flow estimates are forecasts. **Risk** is the possibility that actual cash flows will differ from those expected; it can be described by probabilities. **Uncertainty** is the case where probabilities cannot be assigned. Ignoring risk and discounting every project at one rate leads a firm to accept too many risky projects and reject safe ones. The techniques fall into two groups: those that **adjust** the appraisal for risk, and those that **measure** the risk so that managers can judge it."
+        }
+      ]
+    },
+    {
+      "key": "adjust",
+      "title": "Adjusting for risk",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Risk-adjusted discount rate",
+          "latex": "NPV = \\sum_{t=1}^{n} \\frac{CF_t}{(1 + k_r)^t} - C_0, \\qquad k_r = R_f + \\text{risk premium}"
+        },
+        {
+          "type": "formula",
+          "label": "Certainty equivalent",
+          "latex": "NPV = \\sum_{t=1}^{n} \\frac{\\alpha_t \\, CF_t}{(1 + R_f)^t} - C_0, \\qquad \\alpha_t = \\frac{\\text{Certain cash flow}}{\\text{Risky cash flow}}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Risk-adjusted discount rate",
+            "Certainty equivalent"
+          ],
+          "rows": [
+            [
+              "What is adjusted",
+              "The denominator: the discount rate is raised",
+              "The numerator: cash flows are scaled down"
+            ],
+            [
+              "Discount rate used",
+              "Risk-free rate plus premium",
+              "Risk-free rate"
+            ],
+            [
+              "Treatment of time",
+              "Risk is assumed to grow at a constant rate with time",
+              "A separate coefficient for each year"
+            ],
+            [
+              "Ease",
+              "Simple and widely used",
+              "Coefficients are subjective and hard to estimate"
+            ],
+            [
+              "Theory",
+              "Mixes time value and risk in one rate",
+              "Keeps time value and risk separate; conceptually better"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A project costs ₹80,000 and is expected to yield ₹50,000 in year 1 and ₹60,000 in year 2. Certainty equivalent coefficients are 0.9 and 0.8. The risk-free rate is 6% and the firm's risk-adjusted rate for such projects is 14%. Evaluate by both methods.",
+          "steps": [
+            "Certainty equivalent cash flows: 50,000 × 0.9 = ₹45,000; 60,000 × 0.8 = ₹48,000.",
+            "Discount at the risk-free rate: 45,000 ÷ 1.06 = 42,453; 48,000 ÷ 1.1236 = 42,720. Total ₹85,173.",
+            "NPV by certainty equivalent = 85,173 − 80,000 = +₹5,173.",
+            "Risk-adjusted rate: 50,000 ÷ 1.14 = 43,860; 60,000 ÷ 1.2996 = 46,168. Total ₹90,028.",
+            "NPV by RADR = 90,028 − 80,000 = +₹10,028."
+          ],
+          "answer": "Accept under both: NPV ₹5,173 (certainty equivalent) and ₹10,028 (RADR)."
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measuring risk",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Sensitivity analysis",
+              "definition": "Vary one input (price, volume, cost, life) while holding the rest, and record the change in NPV. It shows which variable matters most and the margin of safety, but ignores how likely the change is and how variables move together."
+            },
+            {
+              "term": "Scenario analysis",
+              "definition": "Evaluate the project under a few consistent sets of assumptions: optimistic, most likely and pessimistic."
+            },
+            {
+              "term": "Probability analysis",
+              "definition": "Assign probabilities to cash flows and compute the **expected NPV**, its **standard deviation** and the **coefficient of variation**."
+            },
+            {
+              "term": "Decision tree",
+              "definition": "A diagram of sequential decisions and chance events with probabilities; solved by rolling back from the end."
+            },
+            {
+              "term": "Simulation",
+              "definition": "Monte Carlo methods draw thousands of random combinations of inputs to produce a probability distribution of NPV."
+            },
+            {
+              "term": "Break-even analysis",
+              "definition": "The sales volume at which NPV is zero."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Expected value and risk",
+          "latex": "\\bar{X} = \\sum p_i X_i, \\qquad \\sigma = \\sqrt{\\sum p_i (X_i - \\bar{X})^2}, \\qquad CV = \\frac{\\sigma}{\\bar{X}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "When two projects have different expected NPVs, compare them by the **coefficient of variation**, not the standard deviation: the lower the CV, the less risk per rupee of expected value. If cash flows of different years are **independent**, the variances of their present values add; if **perfectly correlated**, the standard deviations add, giving a higher project risk."
+        }
+      ]
+    },
+    {
+      "key": "options",
+      "title": "Beyond the single estimate",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Real options",
+              "text": "Managers can expand, delay, switch or abandon a project as information arrives. These choices have value that a static NPV leaves out: strategic NPV = static NPV + value of options."
+            },
+            {
+              "label": "Abandonment",
+              "text": "If the salvage value at some date exceeds the present value of continuing, abandon; allowing for this raises expected NPV and lowers risk."
+            },
+            {
+              "label": "Project versus firm risk",
+              "text": "A project's stand-alone risk overstates its effect on a diversified firm; what matters to shareholders is its systematic risk, priced through a project beta."
+            },
+            {
+              "label": "Practical rule",
+              "text": "Many firms group projects into risk classes (replacement, expansion, new product, research) and apply a different hurdle rate to each."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two ways to adjust",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Risk-adjusted discount rate",
+            "definition": "Raises the discount rate by a premium to penalise risky cash flows."
+          },
+          "b": {
+            "term": "Certainty equivalent",
+            "definition": "Converts risky cash flows to smaller certain amounts, discounted at the risk-free rate."
+          },
+          "difference": "One changes the rate; the other changes the cash flows.",
+          "test": "Coefficients below 1 in the data mean certainty equivalent; a higher 'required rate for risky projects' means RADR.",
+          "common_error": "Applying both a higher rate and certainty coefficients, which counts risk twice."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a higher standard deviation always worse?",
+              "a": "Only for the same expected value. A project with a larger NPV may carry a larger standard deviation yet a lower coefficient of variation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Method that adjusts the discount rate for risk: RADR."
+            },
+            {
+              "angle": "Rate used to discount certainty-equivalent cash flows: the risk-free rate."
+            },
+            {
+              "angle": "Technique that changes one variable at a time: sensitivity analysis."
+            },
+            {
+              "angle": "Relative measure of risk for projects of different size: coefficient of variation."
+            },
+            {
+              "angle": "Technique for sequential decisions with probabilities: decision tree."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

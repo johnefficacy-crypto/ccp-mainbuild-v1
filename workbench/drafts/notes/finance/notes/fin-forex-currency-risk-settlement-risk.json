@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-forex-currency-risk-settlement-risk",
+  "title": "Currency risk and settlement risk",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange & External Sector",
+    "topic_id": "82448712-441f-4dec-b3bd-f15cb5f79dfb",
+    "microtopic_id": "bb62f21b-3994-4ad3-88ad-a1ed61e52944",
+    "microtopic_name": "Currency risk and settlement risk"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Risk Management and Inter-Bank Dealings",
+    "BIS Committee on Payments and Market Infrastructures, reports on settlement risk in foreign exchange transactions",
+    "RBI Directions on Unhedged Foreign Currency Exposure, 2022"
+  ],
+  "one_line": "Currency risk is the loss from exchange rate movements, in transaction, translation and economic forms; settlement (Herstatt) risk is paying out one currency and not receiving the other.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "transaction",
+      "prompt": "What is transaction exposure?",
+      "answer": "Risk that the home-currency value of a contracted foreign-currency receivable or payable changes before settlement.",
+      "section_key": "types"
+    },
+    {
+      "key": "translation",
+      "prompt": "What is translation exposure?",
+      "answer": "Accounting risk from converting a foreign subsidiary's financial statements into the parent's currency.",
+      "section_key": "types"
+    },
+    {
+      "key": "economic",
+      "prompt": "What is economic exposure?",
+      "answer": "Long-run effect of exchange rate changes on a firm's future cash flows and competitive position.",
+      "section_key": "types"
+    },
+    {
+      "key": "herstatt",
+      "prompt": "Why is settlement risk called Herstatt risk?",
+      "answer": "Bankhaus Herstatt was closed on 26 June 1974 after receiving Deutsche marks but before paying US dollars to counterparties.",
+      "section_key": "settlement"
+    },
+    {
+      "key": "pvp",
+      "prompt": "What mechanism removes foreign exchange settlement risk?",
+      "answer": "Payment versus payment: each leg is released only if the other is paid, as in CLS Bank.",
+      "section_key": "settlement"
+    },
+    {
+      "key": "ccil",
+      "prompt": "Who guarantees settlement of inter-bank USD/INR trades in India?",
+      "answer": "The Clearing Corporation of India Ltd, as central counterparty.",
+      "section_key": "settlement"
+    },
+    {
+      "key": "spot",
+      "prompt": "When does a spot foreign exchange deal settle?",
+      "answer": "Two working days after the trade date (T+2); 'cash' is T+0 and 'tom' is T+1.",
+      "section_key": "settlement"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Currency risk: three exposures",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Exposure",
+            "What is at risk",
+            "Horizon",
+            "Example",
+            "Managed by"
+          ],
+          "rows": [
+            [
+              "Transaction",
+              "Cash value of a known foreign-currency receivable or payable",
+              "Short: until settlement",
+              "An importer owes USD 1 million in three months",
+              "Forwards, futures, options, money market hedge"
+            ],
+            [
+              "Translation (accounting)",
+              "Reported value of foreign assets, liabilities and profits on consolidation",
+              "Each reporting date",
+              "A rupee company consolidating a US subsidiary",
+              "Balance sheet hedging; matching currency of assets and liabilities"
+            ],
+            [
+              "Economic (operating)",
+              "Present value of future cash flows and competitiveness",
+              "Long",
+              "An exporter loses orders when the rupee appreciates against rivals' currencies",
+              "Locating production, sourcing and pricing across currencies"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Transaction exposure is a realised cash gain or loss. Translation exposure is a paper entry that goes to reserves. Economic exposure is the widest and the hardest to hedge, because it affects even a firm with no foreign transactions that competes with imports."
+        }
+      ]
+    },
+    {
+      "key": "hedge",
+      "title": "Managing transaction risk",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Forward contract",
+              "definition": "Fix today the rate for a future date with a bank. The commonest hedge for Indian importers and exporters."
+            },
+            {
+              "term": "Money market hedge",
+              "definition": "Borrow or deposit in the foreign currency now so that the future receipt or payment is matched."
+            },
+            {
+              "term": "Option",
+              "definition": "Pay a premium for the right to buy or sell at a strike rate; protects against loss and keeps the upside."
+            },
+            {
+              "term": "Natural hedge",
+              "definition": "Match foreign-currency inflows with outflows in the same currency."
+            },
+            {
+              "term": "Leading and lagging",
+              "definition": "Bring forward or delay payments according to the expected rate movement."
+            },
+            {
+              "term": "Netting",
+              "definition": "Group companies offset mutual payables and settle only the balance."
+            },
+            {
+              "term": "Invoicing",
+              "definition": "Bill in the home currency, which shifts the risk to the other party."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An Indian importer must pay USD 1 million in three months. Spot is ₹84.00 and the three-month forward is ₹84.80. Compare a forward cover with no cover if the spot rate on the due date is (a) ₹86.00 and (b) ₹83.50.",
+          "steps": [
+            "Forward cover: cost is fixed at 10,00,000 × 84.80 = ₹8.48 crore in both cases.",
+            "(a) No cover at ₹86.00: cost = ₹8.60 crore. The forward saves ₹12 lakh.",
+            "(b) No cover at ₹83.50: cost = ₹8.35 crore. The forward costs ₹13 lakh more than staying open.",
+            "The forward premium paid = (84.80 − 84.00) × 10,00,000 = ₹8 lakh, about 3.8% a year, which reflects the interest differential.",
+            "The hedge removes uncertainty; it does not guarantee the cheaper outcome."
+          ],
+          "answer": "Hedged cost ₹8.48 crore either way; unhedged ₹8.60 crore or ₹8.35 crore."
+        }
+      ]
+    },
+    {
+      "key": "bank",
+      "title": "A bank's own currency risk",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Open position",
+              "text": "The difference between a bank's foreign-currency assets and liabilities, including forward positions, in each currency."
+            },
+            {
+              "label": "Net overnight open position limit (NOOPL)",
+              "text": "Fixed by each bank's board and capped by RBI at **25% of the bank's total capital** (Tier 1 plus Tier 2)."
+            },
+            {
+              "label": "Gap limits",
+              "text": "Aggregate gap limits control mismatches between maturities of forward purchases and sales."
+            },
+            {
+              "label": "Value at risk",
+              "text": "Banks compute VaR on their forex book and hold capital for market risk."
+            },
+            {
+              "label": "Unhedged exposure of borrowers",
+              "text": "Banks must make extra provisions and hold extra capital against loans to companies with large **unhedged foreign currency exposure**, since a sharp depreciation can turn currency risk into credit risk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "settlement",
+      "title": "Settlement risk",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A foreign exchange deal has two legs in two currencies, settled in two countries and time zones. **Settlement risk** is the risk that a bank pays the currency it sold but does not receive the currency it bought. The exposure is the **full principal**, not just a price difference. On **26 June 1974** German regulators closed **Bankhaus Herstatt** at the end of the German day; it had received Deutsche marks but its dollar payments in New York had not gone out."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mitigant",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Payment versus payment (PvP)",
+              "Final transfer of one currency occurs only if final transfer of the other occurs"
+            ],
+            [
+              "CLS Bank (2002)",
+              "Settles both legs simultaneously across its books for major currencies; the rupee is not a CLS currency"
+            ],
+            [
+              "CCIL",
+              "Central counterparty for inter-bank USD/INR cash, tom, spot and forward trades; settles by multilateral netting and guarantees the trades"
+            ],
+            [
+              "Bilateral netting",
+              "Two banks settle only the net amount in each currency under a master agreement"
+            ],
+            [
+              "Counterparty limits",
+              "Daily settlement limits for each counterparty"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Value dates: **cash** settles the same day, **tom** the next working day, **spot** on the second working day, and **forward** beyond that."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Settlement risk",
+            "definition": "Risk of losing the full principal because one side pays and the other fails on settlement day."
+          },
+          "b": {
+            "term": "Pre-settlement risk",
+            "definition": "Risk that the counterparty defaults before settlement; loss is the cost of replacing the contract."
+          },
+          "difference": "Settlement risk is for principal on the value date; pre-settlement risk is replacement cost before it.",
+          "test": "'Paid away but not received' means settlement risk.",
+          "common_error": "Calling translation losses cash losses. They are accounting adjustments until the investment is sold."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Exposure arising from consolidating a foreign subsidiary's accounts: translation exposure."
+            },
+            {
+              "angle": "Bank whose failure in 1974 named settlement risk: Herstatt."
+            },
+            {
+              "angle": "Mechanism that eliminates principal risk in forex settlement: payment versus payment."
+            },
+            {
+              "angle": "RBI cap on a bank's net overnight open position: 25% of total capital."
+            },
+            {
+              "angle": "Settlement date of a spot forex deal: T+2."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

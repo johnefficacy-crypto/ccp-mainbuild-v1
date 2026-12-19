@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "error": "pool_unavailable",
+    "message": "Database operation failed: authored_scope.authored pool"
+  }
+}

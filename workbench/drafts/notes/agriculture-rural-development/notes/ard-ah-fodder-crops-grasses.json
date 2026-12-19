@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-fodder-crops-grasses",
+  "title": "Fodder crops and grasses: classification, conservation and the feed gap",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "58d62c4e-fa96-4cd9-b858-fc269a89fb85",
+    "microtopic_name": "Fodder crops and grasses"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR-Indian Grassland and Fodder Research Institute, Jhansi: Vision 2050 and forage crop bulletins",
+    "ICAR Handbook of Agriculture (forage crops chapter)",
+    "Department of Animal Husbandry and Dairying: National Livestock Mission operational guidelines (Sub-Mission on Feed and Fodder Development)"
+  ],
+  "one_line": "Berseem is the king and lucerne the queen of fodder crops; surplus green fodder is conserved as hay or silage, and India is short of green fodder, dry fodder and concentrates.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "king-queen",
+      "prompt": "Which crops are called the king and the queen of fodder crops?",
+      "answer": "Berseem (Trifolium alexandrinum), a rabi annual legume, is the king; lucerne or alfalfa (Medicago sativa), a perennial legume, is the queen.",
+      "section_key": "classes"
+    },
+    {
+      "key": "hcn",
+      "prompt": "Which fodder crop carries a risk of prussic acid poisoning, and when?",
+      "answer": "Sorghum (jowar) when young or drought-stressed; the glucoside dhurrin releases hydrocyanic acid. Feed only after about 50% flowering.",
+      "section_key": "toxins"
+    },
+    {
+      "key": "silage",
+      "prompt": "What is silage, and which crops make the best silage?",
+      "answer": "Green fodder preserved by anaerobic lactic-acid fermentation at pH about 4; maize and sorghum are best because they are rich in sugars.",
+      "section_key": "conservation"
+    },
+    {
+      "key": "hay",
+      "prompt": "What moisture level makes safe hay, and which crops suit it?",
+      "answer": "About 15% moisture or less; thin-stemmed crops such as lucerne, berseem and oats.",
+      "section_key": "conservation"
+    },
+    {
+      "key": "igfri",
+      "prompt": "Where is the national fodder research institute?",
+      "answer": "ICAR-Indian Grassland and Fodder Research Institute (IGFRI), Jhansi, Uttar Pradesh, set up in 1962.",
+      "section_key": "gap"
+    },
+    {
+      "key": "deficit",
+      "prompt": "How large is India's feed and fodder deficit (IGFRI estimate)?",
+      "answer": "About 11.24% for green fodder, 23.4% for dry fodder and 28.9% for concentrates.",
+      "section_key": "gap"
+    },
+    {
+      "key": "dm-rule",
+      "prompt": "What is the thumb rule for a cow's daily dry matter need?",
+      "answer": "About 2.5% of body weight (3% for buffaloes and crossbreds), with two-thirds from roughage and one-third from concentrate.",
+      "section_key": "feeding"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why fodder matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Feed is **60 to 70%** of the cost of producing milk, so cheap green fodder decides whether a dairy unit pays. India keeps the world's largest livestock herd on about **4%** of its cropped area under fodder, plus shrinking pastures and crop residues. Feeds are grouped as **roughages** (more than 18% crude fibre: green fodder, hay, silage, straw) and **concentrates** (less fibre, more energy or protein: grains, oilcakes, brans). This note covers the crops, how they are conserved, their toxins and the deficit."
+        }
+      ]
+    },
+    {
+      "key": "classes",
+      "title": "Classification of fodder crops",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Crops",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Kharif cereal fodders",
+              "Maize, sorghum (jowar), bajra, teosinte",
+              "Maize is the safest and best for silage; sorghum can be multi-cut"
+            ],
+            [
+              "Rabi legumes",
+              "Berseem, lucerne",
+              "Berseem: king of fodders, 4 to 6 cuts, needs irrigation. Lucerne: queen of forages, perennial, deep-rooted"
+            ],
+            [
+              "Perennial cultivated grasses",
+              "Napier (elephant grass), hybrid Napier (bajra × Napier), Guinea grass, Para grass",
+              "Hybrid Napier gives the highest green yield; Para grass tolerates waterlogging"
+            ],
+            [
+              "Range grasses of dry areas",
+              "Anjan (Cenchrus ciliaris), Dhaman (Cenchrus setigerus), Sewan (Lasiurus sindicus), Marvel",
+              "Sewan is the main grass of the Thar desert"
+            ],
+            [
+              "Fodder trees",
+              "Subabul (Leucaena), Sesbania, Gliricidia, Khejri",
+              "Lopped for protein-rich leaf fodder in the dry season"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Legume fodders hold **15 to 20%** crude protein against **6 to 10%** in cereal fodders and grasses, so a cereal-legume mixture (maize with cowpea, oats with berseem) gives a balanced feed."
+        }
+      ]
+    },
+    {
+      "key": "toxins",
+      "title": "Anti-nutritional factors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fodder",
+            "Harmful factor",
+            "Effect and precaution"
+          ],
+          "rows": [
+            [
+              "Young sorghum",
+              "Dhurrin, giving hydrocyanic (prussic) acid",
+              "Sudden death; harvest after 50% flowering, irrigate stressed crops before grazing"
+            ],
+            [
+              "Berseem and lucerne",
+              "Saponins",
+              "Bloat (tympany) when fed wet and alone; mix with straw"
+            ],
+            [
+              "Oats and sorghum on heavily manured land",
+              "Nitrates",
+              "Nitrate poisoning"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "conservation",
+      "title": "Hay, silage and straw treatment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hay",
+              "text": "Fodder cut at flowering and dried to about **15% moisture**. Good hay is green, leafy and free of mould. Lucerne, berseem and oats make the best hay."
+            },
+            {
+              "label": "Silage",
+              "text": "Chopped green fodder with **30 to 35% dry matter** packed air-tight in a silo; bacteria turn sugars into **lactic acid**, bringing pH down to about **3.8 to 4.2**. It is ready in about 45 days and is called 'pickled green fodder'. Maize at the dough stage and sorghum at flowering are best; legumes alone make poor silage because they are low in sugar."
+            },
+            {
+              "label": "Azolla and hydroponic fodder",
+              "text": "Low-cost supplements promoted for landless dairy farmers."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hay",
+            "definition": "Green fodder preserved by drying to about 15% moisture; stored loose or baled; made from thin-stemmed crops."
+          },
+          "b": {
+            "term": "Silage",
+            "definition": "Green fodder preserved moist by anaerobic lactic-acid fermentation in a silo; made from sugar-rich maize or sorghum."
+          },
+          "difference": "Hay preserves by removing water; silage preserves by acid produced without air.",
+          "test": "'Drying', 'curing' or 'baling' means hay; 'fermentation', 'pit' or 'pH' means silage.",
+          "common_error": "Choosing berseem or lucerne as the best silage crop; they are the best hay crops."
+        }
+      ]
+    },
+    {
+      "key": "feeding",
+      "title": "Feeding thumb rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Dry matter: **2.5%** of body weight for zebu cattle, **3%** for buffaloes and crossbred cows."
+            },
+            {
+              "text": "Concentrate: about 1 to 1.5 kg for maintenance plus **1 kg for every 2.5 kg of milk** in cows and **every 2 kg of milk** in buffaloes."
+            },
+            {
+              "text": "Common salt and mineral mixture are added at about 1 to 2% of the concentrate."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A zebu cow weighs 400 kg. How much dry matter does she need a day, and how is it split between roughage and concentrate?",
+          "steps": [
+            "Dry matter = 2.5% of body weight = 0.025 × 400 = 10 kg.",
+            "Roughage share = two-thirds = 6.67 kg of dry matter.",
+            "Concentrate share = one-third = 3.33 kg of dry matter.",
+            "If green maize has 25% dry matter, 4 kg of roughage dry matter from it needs 16 kg of fresh fodder; the rest comes from straw."
+          ],
+          "answer": "10 kg of dry matter: about 6.7 kg from roughage and 3.3 kg from concentrate."
+        }
+      ]
+    },
+    {
+      "key": "gap",
+      "title": "The deficit, institutions and schemes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deficit",
+              "text": "IGFRI estimates a national shortfall of **11.24%** in green fodder, **23.4%** in dry fodder and **28.9%** in concentrates. Reasons: pressure to grow food and cash crops, degraded grazing land, little certified fodder seed, and burning of crop residue."
+            },
+            {
+              "label": "Institutions",
+              "text": "**ICAR-IGFRI, Jhansi (1962)** and the All India Coordinated Research Project on Forage Crops; Regional Fodder Stations and the Central Fodder Seed Production Farm at Hessarghatta under the Department of Animal Husbandry and Dairying."
+            },
+            {
+              "label": "National Livestock Mission",
+              "text": "Its Sub-Mission on Feed and Fodder Development supports fodder seed production and gives entrepreneurs a **50% capital subsidy up to ₹50 lakh** for hay, silage, total mixed ration and fodder block units."
+            },
+            {
+              "label": "NABARD",
+              "text": "Refinances bank loans for fodder cultivation and silage units within dairy projects; fodder cost enters the scale of finance for dairy working capital under the Kisan Credit Card."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fodder-deficit",
+              "claim": "National feed and fodder deficit",
+              "value": "Green fodder 11.24%, dry fodder 23.4%, concentrates 28.9%",
+              "as_of": "2022-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-Indian Grassland and Fodder Research Institute"
+            },
+            {
+              "key": "nlm-fodder-subsidy",
+              "claim": "National Livestock Mission capital subsidy for feed and fodder entrepreneurs",
+              "value": "50% of project cost, up to ₹50 lakh",
+              "as_of": "2021-07-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "King of fodder crops: berseem; queen: lucerne (options swap them or offer oats and maize)."
+            },
+            {
+              "angle": "Toxic principle in young sorghum: dhurrin or HCN (distractors: mimosine, oxalate, saponin)."
+            },
+            {
+              "angle": "Best crop for silage: maize (distractors: berseem, lucerne, cowpea)."
+            },
+            {
+              "angle": "Location of IGFRI: Jhansi (distractors: Karnal, Izatnagar, Hisar)."
+            },
+            {
+              "angle": "Grass suited to waterlogged land: Para grass (distractors: Anjan, Sewan, Guinea grass)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

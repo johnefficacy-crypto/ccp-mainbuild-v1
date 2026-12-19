@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-seed-classes-certification",
+  "title": "Seed classes, tag colours and certification under the Seeds Act, 1966",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "40f86afc-614f-4b8e-b34e-af04598b64ae",
+    "microtopic_name": "Seed production, classes and certification"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Seeds Act, 1966 (Sections 3 to 9) and Seeds Rules, 1968",
+    "Indian Minimum Seed Certification Standards, 2013 (DA&FW)",
+    "Seeds (Control) Order, 1983; National Seeds Policy, 2002; Protection of Plant Varieties and Farmers' Rights Act, 2001",
+    "DA&FW, draft Seeds Bill, 2025 (released for comments, November 2025)"
+  ],
+  "one_line": "Seed multiplies through nucleus, breeder (golden yellow tag), foundation (white) and certified (azure blue) classes; under the Seeds Act, 1966 labelling is compulsory for notified varieties but certification is voluntary.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "tags",
+      "prompt": "Give the tag colours for breeder, foundation and certified seed.",
+      "answer": "Breeder: golden yellow. Foundation: white. Certified: azure blue. Truthfully labelled seed carries an opal green label.",
+      "section_key": "classes"
+    },
+    {
+      "key": "chain",
+      "prompt": "What is the three-generation seed multiplication chain?",
+      "answer": "Breeder seed to foundation seed to certified seed; nucleus seed is the source of breeder seed.",
+      "section_key": "classes"
+    },
+    {
+      "key": "voluntary",
+      "prompt": "Under the Seeds Act, 1966, which is compulsory: labelling or certification?",
+      "answer": "Labelling of notified kinds and varieties (Section 7) is compulsory; certification (Section 9) is voluntary.",
+      "section_key": "law"
+    },
+    {
+      "key": "srr",
+      "prompt": "Define seed replacement rate and give the desired levels.",
+      "answer": "Share of cropped area sown with certified or quality seed rather than farm-saved seed; 25% self-pollinated, 35% cross-pollinated, 100% hybrids.",
+      "section_key": "ratios"
+    },
+    {
+      "key": "nsc",
+      "prompt": "When was the National Seeds Corporation set up?",
+      "answer": "1963; a Government of India undertaking producing foundation and certified seed.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "validity",
+      "prompt": "How long is a seed certification tag valid?",
+      "answer": "Nine months from the date of test; it can be extended by six months on revalidation.",
+      "section_key": "certification"
+    },
+    {
+      "key": "ppvfr",
+      "prompt": "How long is a variety protected under the PPV&FR Act, 2001?",
+      "answer": "15 years for field crops; 18 years for trees and vines.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why seed classes exist",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Seed is the cheapest input and sets the ceiling for every other. A new variety starts as a few kilograms with the breeder and must be multiplied to thousands of tonnes without losing genetic purity. India follows a **three-generation system** (breeder, foundation, certified) with quality checks at each step. **Seed** differs from **grain**: it is produced to be sown, must be genetically pure, viable, healthy and of known pedigree."
+        }
+      ]
+    },
+    {
+      "key": "classes",
+      "title": "Classes of seed",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Produced from",
+            "Produced by",
+            "Tag",
+            "Certification"
+          ],
+          "rows": [
+            [
+              "Nucleus seed",
+              "Selected individual plants",
+              "The originating breeder",
+              "None",
+              "Not certified; 100% genetic purity"
+            ],
+            [
+              "Breeder seed",
+              "Nucleus seed",
+              "Breeder at ICAR institutes and agricultural universities",
+              "Golden yellow",
+              "Not certified; checked by a joint monitoring team"
+            ],
+            [
+              "Foundation seed",
+              "Breeder seed",
+              "National Seeds Corporation, State seed corporations, State farms",
+              "White",
+              "Certified by the State Seed Certification Agency"
+            ],
+            [
+              "Certified seed",
+              "Foundation seed",
+              "Seed corporations, co-operatives, companies, registered growers",
+              "Azure blue",
+              "Certified by the State Seed Certification Agency"
+            ],
+            [
+              "Truthfully labelled seed",
+              "Any class",
+              "The producer, on own responsibility",
+              "Opal green label",
+              "Not certified; must meet the standards on its label"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Foundation and certified seed may each be multiplied through two stages (stage I and II), provided purity standards are met. Breeder seed is produced against indents placed by States with the Department of Agriculture and Farmers Welfare and allotted through ICAR."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Legal framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Seeds Act, 1966, Section 3",
+              "Central Seed Committee to advise the Centre and States"
+            ],
+            [
+              "Section 4",
+              "Central Seed Laboratory and State Seed Laboratories"
+            ],
+            [
+              "Section 5",
+              "Power to notify kinds or varieties"
+            ],
+            [
+              "Section 6",
+              "Minimum limits of germination and purity; mark or label"
+            ],
+            [
+              "Section 7",
+              "Sale of notified varieties only if labelled and conforming to minimum limits"
+            ],
+            [
+              "Section 8",
+              "State Seed Certification Agency"
+            ],
+            [
+              "Section 9",
+              "Grant of certificate by the certification agency"
+            ],
+            [
+              "Seeds (Control) Order, 1983",
+              "Issued under the Essential Commodities Act, 1955; licensing of seed dealers"
+            ],
+            [
+              "PPV&FR Act, 2001",
+              "Breeders' and farmers' rights; Authority in New Delhi; farmers may save, use, exchange and sell farm seed of a protected variety, but not as branded seed"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy",
+              "text": "New Policy on Seed Development, 1988 (liberalised imports); **National Seeds Policy, 2002**."
+            },
+            {
+              "label": "Pending change",
+              "text": "A Seeds Bill, 2004 never passed. A draft **Seeds Bill, 2025**, released for comments in November 2025, proposes compulsory registration of varieties and replacement of the 1966 Act; it had not been enacted at the time of writing."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "seeds-bill-status",
+              "claim": "Status of the Seeds Bill, 2025",
+              "value": "Draft published November 2025 (comments to 11 December 2025); not enacted; Seeds Act, 1966 remains in force",
+              "as_of": "2026-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "certification",
+      "title": "Certification and testing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phases",
+              "text": "Verification of seed source; field inspection for isolation, off-types and diseases; supervision of processing; sampling and laboratory test; grant of certificate, tagging and sealing."
+            },
+            {
+              "label": "Standards",
+              "text": "The Indian Minimum Seed Certification Standards set field standards (isolation distance, off-types) and seed standards (physical purity, germination, moisture). Minimum germination: **maize 90%, wheat 85%, rice 80%, soybean 70%**."
+            },
+            {
+              "label": "Isolation",
+              "text": "Small for self-pollinated crops (**3 m** for rice and wheat) and large for cross-pollinated ones (**400 m** foundation and **200 m** certified for maize)."
+            },
+            {
+              "label": "Tests",
+              "text": "Germination test; **tetrazolium test** for quick viability (living tissue stains red); **grow-out test** for genetic purity."
+            },
+            {
+              "label": "Validity",
+              "text": "**Nine months** from the test date, extendable by six months after retesting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ratios",
+      "title": "Seed replacement and multiplication",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Seed replacement rate (SRR)",
+              "definition": "Area sown with certified or quality seed as a percentage of total area of the crop. Desired: 25% for self-pollinated, 35% for cross-pollinated, 100% for hybrids."
+            },
+            {
+              "term": "Seed multiplication ratio (SMR)",
+              "definition": "Seeds obtained from one seed sown. Examples: wheat 1:20, rice 1:80, maize 1:80, gram 1:10, groundnut 1:8, mustard 1:100."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A State wants to sow 1,00,000 ha of wheat with certified seed. Seed rate is 100 kg/ha and SMR is 1:20. How much certified, foundation and breeder seed is needed?",
+          "steps": [
+            "Certified seed: 1,00,000 ha x 100 kg = 10,000 tonnes.",
+            "Foundation seed: 10,000 / 20 = 500 tonnes.",
+            "Breeder seed: 500 / 20 = 25 tonnes."
+          ],
+          "answer": "10,000 t certified, 500 t foundation and 25 t breeder seed; breeder seed must be indented two seasons ahead."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Certified seed",
+            "definition": "Produced from foundation seed and certified by the State agency after field and laboratory checks; azure blue tag."
+          },
+          "b": {
+            "term": "Truthfully labelled seed",
+            "definition": "Sold on the producer's own guarantee that it meets the label; no agency certification; opal green label."
+          },
+          "difference": "Certified seed has third-party assurance; truthfully labelled seed has self-declaration.",
+          "test": "A tag signed by the certification agency means certified; only the producer's label means truthfully labelled.",
+          "common_error": "Assuming all seed sold must be certified; most private hybrid seed is truthfully labelled."
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions and recent steps",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Seeds Corporation",
+              "text": "Set up in **1963**; produces foundation and certified seed of over 60 crops."
+            },
+            {
+              "label": "SATHI portal",
+              "text": "Seed Authentication, Traceability and Holistic Inventory, launched April 2023, tracks seed lots by QR code from breeder to farmer."
+            },
+            {
+              "label": "NABARD",
+              "text": "Refinances seed production and processing loans and supports seed FPOs and seed villages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Tag colour of foundation seed: white (distractors: golden yellow, azure blue, opal green)."
+            },
+            {
+              "angle": "Breeder seed is the progeny of: nucleus seed; certified by: none (monitored, not certified)."
+            },
+            {
+              "angle": "Year of the Seeds Act: 1966; Seeds (Control) Order: 1983; National Seeds Policy: 2002; PPV&FR Act: 2001."
+            },
+            {
+              "angle": "Desired seed replacement rate: 25% self-pollinated, 35% cross-pollinated, 100% hybrids."
+            },
+            {
+              "angle": "Test for genetic purity: grow-out test; for quick viability: tetrazolium test."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

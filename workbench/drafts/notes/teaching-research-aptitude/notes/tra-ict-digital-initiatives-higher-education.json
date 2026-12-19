@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-ict-digital-initiatives-higher-education",
+  "title": "Digital initiatives in higher education",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Information and Communication Technology (ICT)",
+    "topic_id": "00751774-579d-40f9-979c-e9e241e41d3b",
+    "microtopic_id": "5d4108b0-9e34-4394-9471-b1f7b71e5edf",
+    "microtopic_name": "Digital initiatives in higher education"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VIII Information and Communication Technology (National Testing Agency)",
+    "Ministry of Education, Government of India: SWAYAM, SWAYAM Prabha, NDLI, Academic Bank of Credits and NMEICT pages",
+    "UGC (Credit Framework for Online Learning Courses through SWAYAM) Regulations, 2021",
+    "UGC (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020"
+  ],
+  "one_line": "India's digital higher-education stack includes SWAYAM (MOOCs, 2017), SWAYAM Prabha (DTH channels), NDLI, NPTEL, e-PG Pathshala, Shodhganga, the Academic Bank of Credits and APAAR ID.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "swayam",
+      "prompt": "When was SWAYAM launched?",
+      "answer": "On 9 July 2017; it hosts MOOCs from school to postgraduate level.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "swayam-exp",
+      "prompt": "Expand SWAYAM.",
+      "answer": "Study Webs of Active-Learning for Young Aspiring Minds.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "credits",
+      "prompt": "What share of a programme's credits can come through SWAYAM?",
+      "answer": "Up to 40% in a semester, under UGC's 2021 credit framework regulations.",
+      "section_key": "rules"
+    },
+    {
+      "key": "prabha",
+      "prompt": "What is SWAYAM Prabha?",
+      "answer": "A group of free DTH television channels broadcasting educational programmes round the clock, via the GSAT-15 satellite.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "ndli",
+      "prompt": "Who hosts the National Digital Library of India?",
+      "answer": "IIT Kharagpur, under the Ministry of Education.",
+      "section_key": "platforms"
+    },
+    {
+      "key": "abc",
+      "prompt": "When was the Academic Bank of Credits launched?",
+      "answer": "29 July 2021, on the first anniversary of NEP 2020; it stores credits earned by students for multiple entry and exit.",
+      "section_key": "rules"
+    },
+    {
+      "key": "nmeict",
+      "prompt": "What is NMEICT?",
+      "answer": "National Mission on Education through ICT (2009), which funded NPTEL, e-PG Pathshala, Virtual Labs and campus connectivity.",
+      "section_key": "platforms"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why it matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**NEP 2020** asks for technology to widen access, improve teaching and support assessment. Most current platforms trace to the **National Mission on Education through ICT (NMEICT, 2009)**. The economic-social-issues note on online learning and the education market covers the private ed-tech side and the digital divide; this note lists the public initiatives, their hosts and their rules, which NET asks in matching form."
+        }
+      ]
+    },
+    {
+      "key": "platforms",
+      "title": "Platforms and their hosts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "What it is",
+            "Host or national coordinator"
+          ],
+          "rows": [
+            [
+              "**SWAYAM**",
+              "MOOC platform; launched **9 July 2017**",
+              "Ministry of Education; nine national coordinators"
+            ],
+            [
+              "**SWAYAM Prabha**",
+              "Free 24 × 7 educational DTH channels via GSAT-15",
+              "Ministry of Education; uplinked by BISAG-N, Gandhinagar"
+            ],
+            [
+              "**NPTEL**",
+              "Engineering and science video courses (2003)",
+              "IITs and IISc"
+            ],
+            [
+              "**e-PG Pathshala**",
+              "E-content for postgraduate subjects",
+              "UGC, through INFLIBNET"
+            ],
+            [
+              "**CEC (Consortium for Educational Communication)**",
+              "Undergraduate non-technical MOOCs",
+              "UGC inter-university centre"
+            ],
+            [
+              "**NDLI**",
+              "National Digital Library of India",
+              "IIT Kharagpur"
+            ],
+            [
+              "**Virtual Labs**",
+              "Online simulated laboratories",
+              "IIT Delhi coordinating"
+            ],
+            [
+              "**Spoken Tutorial**",
+              "Free software training",
+              "IIT Bombay"
+            ],
+            [
+              "**Shodhganga / e-ShodhSindhu**",
+              "Theses repository / e-journal consortium",
+              "INFLIBNET"
+            ],
+            [
+              "**IGNOU (for SWAYAM)**",
+              "National coordinator for certificate and diploma courses",
+              "IGNOU"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Credits, records and regulations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Credit transfer",
+              "text": "UGC's **Credit Framework for Online Learning Courses through SWAYAM Regulations, 2021** let institutions allow up to **40%** of a semester's credits through SWAYAM courses, up from **20%** under the 2016 regulations."
+            },
+            {
+              "label": "Online degrees",
+              "text": "UGC's **2020 regulations** on ODL and online programmes permit eligible institutions to offer full degrees online."
+            },
+            {
+              "label": "Academic Bank of Credits (ABC)",
+              "text": "Launched **29 July 2021**; a digital store of credits enabling **multiple entry and exit** under NEP."
+            },
+            {
+              "label": "APAAR ID",
+              "text": "Automated Permanent Academic Account Registry: a lifelong student ID linked to ABC and DigiLocker ('One Nation, One Student ID')."
+            },
+            {
+              "label": "National Academic Depository",
+              "text": "Digital repository of degrees and mark sheets, now delivered through **DigiLocker**."
+            },
+            {
+              "label": "Samarth",
+              "text": "Open-source e-governance suite for university administration."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "swayam-credit",
+              "claim": "Maximum share of semester credits through SWAYAM",
+              "value": "Up to 40%",
+              "as_of": "2021-03-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "University Grants Commission"
+            },
+            {
+              "key": "onos-link",
+              "claim": "Journal access for public institutions",
+              "value": "One Nation One Subscription, from 1 January 2025",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Education"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match the need with the initiative: (a) a rural student without internet wants televised lectures; (b) a B.Sc. student wants an online course whose credits count; (c) a scholar seeks a scanned rare book; (d) a student leaving after the first year wants her credits kept.",
+          "steps": [
+            "(a) DTH television: **SWAYAM Prabha**.",
+            "(b) Credit-bearing MOOC: **SWAYAM** (up to 40% of semester credits).",
+            "(c) Digital library: **NDLI**.",
+            "(d) Credit storage: **Academic Bank of Credits**."
+          ],
+          "answer": "SWAYAM Prabha; SWAYAM; NDLI; Academic Bank of Credits."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SWAYAM",
+            "definition": "Interactive MOOC platform with enrolment, assignments, exams and certificates; needs internet."
+          },
+          "b": {
+            "term": "SWAYAM Prabha",
+            "definition": "One-way educational DTH television channels; no internet needed."
+          },
+          "difference": "Interactive online courses versus broadcast TV.",
+          "test": "Ask whether the learner needs internet and earns credits.",
+          "common_error": "Treating SWAYAM Prabha as a credit-bearing platform."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who are SWAYAM's national coordinators?",
+              "a": "Several bodies prepare courses by sector: AICTE for self-paced international courses, NPTEL for engineering, UGC for postgraduate non-technical courses, CEC for undergraduate courses, NCERT and NIOS for school, IGNOU for out-of-school learners, IIMB for management and NITTTR for teacher training."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match initiative with host: NDLI–IIT Kharagpur, Spoken Tutorial–IIT Bombay, e-PG Pathshala–UGC (INFLIBNET)."
+            },
+            {
+              "angle": "Statement set: 'SWAYAM credits can make up 40% of a semester' is true; '60%' is the distractor."
+            },
+            {
+              "angle": "Expand SWAYAM or APAAR."
+            },
+            {
+              "angle": "Arrange chronologically: NMEICT 2009, SWAYAM 2017, ABC 2021, ONOS 2025."
+            },
+            {
+              "angle": "Assertion–reason: SWAYAM Prabha reaches learners without internet because it uses satellite DTH."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

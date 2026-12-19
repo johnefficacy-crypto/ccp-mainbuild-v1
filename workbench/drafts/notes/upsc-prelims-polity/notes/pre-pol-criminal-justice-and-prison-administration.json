@@ -1,0 +1,400 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-criminal-justice-and-prison-administration",
+  "title": "Criminal justice and prisons: new criminal laws, police and prison reform",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "835acb19-80b7-41b0-8878-65dce65aaabf",
+    "microtopic_name": "Criminal justice and prison administration"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Bharatiya Nyaya Sanhita, 2023; Bharatiya Nagarik Suraksha Sanhita, 2023; Bharatiya Sakshya Adhiniyam, 2023",
+    "Constitution of India (as amended), Seventh Schedule (List II entries 1, 2, 4; List III entries 1, 2)",
+    "Prakash Singh v. Union of India (2006)",
+    "National Crime Records Bureau, Prison Statistics India"
+  ],
+  "one_line": "Three new criminal laws replaced the Indian Penal Code, the Code of Criminal Procedure and the Evidence Act from 1 July 2024; police and prisons remain State List subjects.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When did the three new criminal laws come into force?",
+      "answer": "1 July 2024.",
+      "section_key": "laws"
+    },
+    {
+      "key": "sections",
+      "prompt": "How many sections do the three new laws have?",
+      "answer": "Bharatiya Nyaya Sanhita 358; Bharatiya Nagarik Suraksha Sanhita 531; Bharatiya Sakshya Adhiniyam 170.",
+      "section_key": "laws"
+    },
+    {
+      "key": "lists",
+      "prompt": "In which lists are police, prisons and criminal law?",
+      "answer": "Police and prisons: State List. Criminal law and criminal procedure: Concurrent List.",
+      "section_key": "lists"
+    },
+    {
+      "key": "community",
+      "prompt": "Which punishment did the Bharatiya Nyaya Sanhita introduce?",
+      "answer": "Community service, for certain petty offences.",
+      "section_key": "laws"
+    },
+    {
+      "key": "prakash",
+      "prompt": "How many directives did Prakash Singh (2006) give on police reform?",
+      "answer": "Seven, including a State Security Commission, fixed two-year tenure for the police chief and Police Complaints Authorities.",
+      "section_key": "police"
+    },
+    {
+      "key": "undertrial",
+      "prompt": "What relief does Section 479 of the new procedure code give first-time undertrials?",
+      "answer": "Release on bond after serving one-third of the maximum sentence; others after one-half.",
+      "section_key": "laws"
+    },
+    {
+      "key": "rarest",
+      "prompt": "Which case laid down the 'rarest of rare' test?",
+      "answer": "Bachan Singh v. State of Punjab (1980).",
+      "section_key": "prisons"
+    }
+  ],
+  "sections": [
+    {
+      "key": "laws",
+      "title": "The three new laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "New law",
+            "Replaces",
+            "Sections"
+          ],
+          "rows": [
+            [
+              "Bharatiya Nyaya Sanhita, 2023",
+              "Indian Penal Code, 1860 (511 sections)",
+              "358"
+            ],
+            [
+              "Bharatiya Nagarik Suraksha Sanhita, 2023",
+              "Code of Criminal Procedure, 1973 (484 sections)",
+              "531"
+            ],
+            [
+              "Bharatiya Sakshya Adhiniyam, 2023",
+              "Indian Evidence Act, 1872 (167 sections)",
+              "170"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Offences",
+              "text": "Sedition (old Section 124A) is dropped; Section 152 punishes acts endangering the sovereignty, unity and integrity of India. New offences: organised crime, terrorist act, mob lynching, snatching, and sexual intercourse by deceitful means."
+            },
+            {
+              "label": "Punishment",
+              "text": "Community service added as a form of punishment."
+            },
+            {
+              "label": "First information",
+              "text": "Zero FIR at any police station and electronic FIR recognised; preliminary inquiry allowed for offences punishable with three to seven years."
+            },
+            {
+              "label": "Forensics",
+              "text": "Forensic team must visit the scene for offences punishable with seven years or more."
+            },
+            {
+              "label": "Timelines",
+              "text": "Charges within 60 days of the first hearing; judgment within 45 days of the end of arguments."
+            },
+            {
+              "label": "Custody",
+              "text": "Police custody of 15 days may be taken in parts during the first 40 or 60 days of detention."
+            },
+            {
+              "label": "Absconders",
+              "text": "Trial in absentia of proclaimed offenders."
+            },
+            {
+              "label": "Evidence",
+              "text": "Electronic records are primary evidence; statements may be recorded by audio-video means."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Criminal Procedure (Identification) Act, 2022 replaced the Identification of Prisoners Act, 1920 and allows collection of biometric and physical samples."
+        }
+      ]
+    },
+    {
+      "key": "lists",
+      "title": "Who is responsible",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Subject",
+            "List and entry"
+          ],
+          "rows": [
+            [
+              "Public order",
+              "State List, entry 1"
+            ],
+            [
+              "Police",
+              "State List, entry 2"
+            ],
+            [
+              "Prisons, reformatories, Borstal institutions",
+              "State List, entry 4"
+            ],
+            [
+              "Criminal law",
+              "Concurrent List, entry 1"
+            ],
+            [
+              "Criminal procedure",
+              "Concurrent List, entry 2"
+            ],
+            [
+              "Preventive detention for security of a State",
+              "Concurrent List, entry 3"
+            ],
+            [
+              "Central Bureau of Intelligence and Investigation; Central armed forces",
+              "Union List, entries 8 and 2A"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Central Bureau of Investigation** works under the Delhi Special Police Establishment Act, 1946 and needs a State's consent (Section 6) to investigate there, unless a constitutional court orders the investigation."
+        }
+      ]
+    },
+    {
+      "key": "police",
+      "title": "Police reform",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body or case",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "National Police Commission",
+              "1977 to 1981",
+              "Eight reports"
+            ],
+            [
+              "Ribeiro Committee",
+              "1998",
+              "Follow-up on the Commission's reports"
+            ],
+            [
+              "Padmanabhaiah Committee",
+              "2000",
+              "Recruitment, training, accountability"
+            ],
+            [
+              "Malimath Committee",
+              "2003",
+              "Reform of the criminal justice system"
+            ],
+            [
+              "Soli Sorabjee Committee",
+              "2006",
+              "Model Police Act"
+            ],
+            [
+              "*Prakash Singh*",
+              "2006",
+              "Seven directives"
+            ],
+            [
+              "*Lalita Kumari*",
+              "2013",
+              "Registration of FIR is mandatory for a cognisable offence"
+            ],
+            [
+              "*Arnesh Kumar*",
+              "2014",
+              "No automatic arrest for offences punishable up to seven years"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Prakash Singh directives:** State Security Commission; merit-based selection and two-year tenure for the Director General of Police; two-year tenure for field officers; separation of investigation from law and order; Police Establishment Board; Police Complaints Authority at State and district levels; National Security Commission for central forces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "prisons",
+      "title": "Prisons and sentencing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Prisons Act, 1894",
+              "The colonial statute; States have their own prison manuals"
+            ],
+            [
+              "Model Prison Manual, 2016",
+              "Issued by the Home Ministry for adoption by States"
+            ],
+            [
+              "Model Prisons and Correctional Services Act, 2023",
+              "A model for States; covers open jails, parole and furlough, women and transgender inmates, technology"
+            ],
+            [
+              "Mulla Committee",
+              "1980 to 1983; All India Committee on Jail Reforms"
+            ],
+            [
+              "Krishna Iyer Committee",
+              "1987; women prisoners"
+            ],
+            [
+              "Justice Amitava Roy Committee",
+              "Appointed 2018 by the Supreme Court; overcrowding and undertrials"
+            ],
+            [
+              "*Sunil Batra*",
+              "1978, 1980; prisoners keep their Fundamental Rights; limits on solitary confinement"
+            ],
+            [
+              "*Sukanya Shantha*",
+              "2024; caste-based allocation of prison work and barracks held unconstitutional"
+            ],
+            [
+              "*Bachan Singh*",
+              "1980; death penalty only in the rarest of rare cases"
+            ],
+            [
+              "*Mithu*",
+              "1983; mandatory death sentence struck down"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Parole",
+              "definition": "Conditional temporary release for a specific need; the period does not count as sentence served."
+            },
+            {
+              "term": "Furlough",
+              "definition": "Periodic release earned by good conduct in long sentences; counts as sentence served."
+            },
+            {
+              "term": "Plea bargaining",
+              "definition": "Introduced in 2006; for offences punishable up to seven years, not for offences against women or children or socio-economic offences."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "prison-occupancy",
+              "claim": "Prison occupancy and undertrial share (Prison Statistics India 2022)",
+              "value": "Occupancy 131.4 per cent; undertrials 75.8 per cent of inmates; later editions to be checked",
+              "as_of": "2022-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "National Crime Records Bureau"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 notes on the judiciary cover undertrials and delay as governance issues."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Prisons are a subject in the Concurrent List. (2) The Bharatiya Nyaya Sanhita has more sections than the Indian Penal Code had. (3) Community service is a punishment under the Bharatiya Nyaya Sanhita. How many are correct?",
+          "steps": [
+            "Statement 1: prisons are State List entry 4; criminal law and procedure are Concurrent. Wrong.",
+            "Statement 2: 358 against 511; the penal code shrank, while the procedure code grew from 484 to 531. Wrong.",
+            "Statement 3: Section 4 lists community service. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Parole",
+            "definition": "Granted for a specific reason; not a right; time out is not counted as sentence."
+          },
+          "b": {
+            "term": "Furlough",
+            "definition": "Granted periodically for good conduct; counts towards the sentence."
+          },
+          "difference": "Need-based versus earned remission-like leave.",
+          "test": "Does the period count as sentence undergone? Then furlough.",
+          "common_error": "Treating bail and parole as the same; bail is for those not yet convicted."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of new and old laws with section counts: 358, 531 and 170 against 511, 484 and 167; the first two are exchanged."
+            },
+            {
+              "angle": "Statement set on lists: police, public order and prisons (State) against criminal law and procedure (Concurrent)."
+            },
+            {
+              "angle": "Statement set on the new penal code: 'sedition retained under the same name' and 'adultery restored' are false."
+            },
+            {
+              "angle": "Pair-matching of committees: Mulla (jails), Malimath (criminal justice), Sorabjee (Model Police Act), Krishna Iyer (women prisoners)."
+            },
+            {
+              "angle": "Assertion-reason: the CBI needs State consent because police is a State subject and the 1946 Act requires it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

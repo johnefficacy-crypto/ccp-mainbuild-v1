@@ -540,6 +540,22 @@ def test_replay_duplicate_shadow_key_detected():
 
 # ── Deterministic corrections ─────────────────────────────────────────────────
 
+_PAD_TOPIC = "t-pad"
+
+
+def _floor_pad(n: int = 5):
+    """CORR-1: corrections need >= 5 answered questions in the attempt. Correct
+    answers in a separate topic carry no error evidence, so they draft nothing."""
+    from app.study_os.mastery_engine.schemas import AttemptQuestionAnalytics, AttemptTopicAnalytics
+    from decimal import Decimal as D
+
+    qs = [
+        AttemptQuestionAnalytics(question_id=f"pad{i}", topic_id=_PAD_TOPIC, is_correct=True, attempted=True)
+        for i in range(n)
+    ]
+    return qs, AttemptTopicAnalytics(topic_id=_PAD_TOPIC, attempted=n, correct=n, accuracy_pct=D("100"))
+
+
 def _analytics_for_corrections(topic_id: str, is_correct: bool, error_type: str | None) -> object:
     from app.study_os.mastery_engine.schemas import (
         AttemptQuestionAnalytics,
@@ -561,7 +577,8 @@ def _analytics_for_corrections(topic_id: str, is_correct: bool, error_type: str 
         correct=1 if is_correct else 0,
         accuracy_pct=D("100") if is_correct else D("0"),
     )
-    return DerivedAttemptAnalytics(attempt_id=ATTEMPT, user_id=USER, questions=[q], topics=[t])
+    pad_qs, pad_t = _floor_pad()
+    return DerivedAttemptAnalytics(attempt_id=ATTEMPT, user_id=USER, questions=[q, *pad_qs], topics=[t, pad_t])
 
 
 def test_corrections_same_inputs_same_output():
@@ -651,6 +668,10 @@ def test_corrections_multiple_error_types_multiple_categories():
         ],
         topics=[AttemptTopicAnalytics(topic_id=T1, attempted=2, correct=0, accuracy_pct=D("0"))],
     )
+    pad_qs, pad_t = _floor_pad()
+    analytics = analytics.model_copy(update={
+        "questions": [*analytics.questions, *pad_qs], "topics": [*analytics.topics, pad_t],
+    })
     result = derive_attempt_evidence_corrections(analytics, "platform_verified")
     categories = [c["category"] for c in result]
     # At least one category produced

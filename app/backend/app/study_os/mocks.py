@@ -15,6 +15,7 @@ used to decide which gaps to address.
 from __future__ import annotations
 
 import logging
+import re
 from datetime import datetime, timezone
 from typing import Any, Callable, Iterable
 
@@ -24,6 +25,7 @@ from app.study_os.correction_policy import (
     correction_title,
     select_categories,
 )
+from app.study_os.mock_trend_mode import MODE_FULL, with_effective_modes
 from app.utils.safe import safe_required
 
 logger = logging.getLogger("career_copilot.study_os.mocks")
@@ -105,6 +107,9 @@ def _serialise_mock(row: dict[str, Any], breakdowns: Iterable[dict[str, Any]] | 
         "attempted_at": row.get("attempted_at"),
         "source_type": row.get("source_type") or "manual_log",
         "trust_level": row.get("trust_level") or "self_reported",
+        # TREND-1: resolved by list_mocks (mock_trend_mode.effective_mode);
+        # otherwise the stored column, NULL on rows before migration 335.
+        "mode": row.get("effective_mode") or row.get("mode"),
         "subject_breakdown": [
             _serialise_breakdown(b) for b in (breakdowns or [])
         ],
@@ -172,6 +177,7 @@ def list_mocks(supabase: Any, user_id: str, limit: int = 50) -> list[dict[str, A
         for b in (getattr(breakdowns, "data", None) or []):
             breakdown_map.setdefault(b["mock_test_id"], []).append(b)
 
+    items = with_effective_modes(supabase, items)
     return [_serialise_mock(r, breakdown_map.get(r["id"], [])) for r in items]
 
 
@@ -203,7 +209,21 @@ def get_mock(supabase: Any, user_id: str, mock_id: str) -> dict[str, Any] | None
     return _serialise_mock(row, getattr(breakdowns, "data", None) or [])
 
 
+def _evidence_entry(row: dict[str, Any], mock_id: str) -> dict[str, Any] | None:
+    """This mock's entry in ``metadata.evidence`` (CORR-1, migration 334), if any."""
+    for entry in ((row.get("metadata") or {}).get("evidence") or []):
+        if isinstance(entry, dict) and str(entry.get("mock_test_id")) == str(mock_id):
+            return entry
+    return None
+
+
 def list_correction_tasks(supabase: Any, user_id: str, mock_id: str) -> list[dict[str, Any]]:
+    """Corrections this mock created, plus open drafts it added evidence to.
+
+    CORR-1: one open correction per user × topic × category, so a mock whose
+    correction merged into an older open draft finds it through that draft's
+    ``metadata.evidence`` rather than its own ``mock_test_id``.
+    """
     rows = _safe(
         lambda: (
             supabase.table("mock_correction_tasks")
@@ -215,19 +235,288 @@ def list_correction_tasks(supabase: Any, user_id: str, mock_id: str) -> list[dic
         ),
         default=None,
     )
-    return [_serialise_correction(r) for r in (getattr(rows, "data", None) or [])]
+    merged = _safe(
+        lambda: (
+            supabase.table("mock_correction_tasks")
+            .select("*")
+            .eq("user_id", user_id)
+            .eq("state", "drafted")
+            .contains("metadata", {"evidence": [{"mock_test_id": mock_id}]})
+            .execute()
+        ),
+        default=None,
+    )
+    out: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for r in (getattr(rows, "data", None) or []) + (getattr(merged, "data", None) or []):
+        if r.get("state") == "superseded" or r.get("id") in seen:
+            continue
+        seen.add(r.get("id"))
+        out.append(_serialise_correction(r))
+    return out
 
 
-def mock_trend(mocks: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Reverse-chronological list → simple ordered trend points."""
+_UUID_LEN = 36
+
+
+def _looks_like_uuid(value: Any) -> bool:
+    text = str(value or "")
+    return len(text) == _UUID_LEN and text.count("-") == 4
+
+
+def list_attempt_correction_drafts(
+    supabase: Any,
+    user_id: str,
+    attempt_id: str,
+) -> list[dict[str, Any]]:
+    """The open correction drafts a platform attempt created or added evidence to.
+
+    Raises ``LookupError`` when the attempt is not the caller's. Returns ``[]``
+    while the attempt's mock_tests compat row is not written yet (corrections
+    are keyed on it). Reads: attempt ownership, the compat row, the caller's
+    open drafts (one batched read, filtered here), and topic names.
+    """
+    attempts = _safe(
+        lambda: (
+            supabase.table("mock_attempts")
+            .select("id")
+            .eq("id", attempt_id)
+            .eq("user_id", user_id)
+            .limit(1)
+            .execute()
+        ),
+        default=None,
+    )
+    if not (getattr(attempts, "data", None) or []):
+        raise LookupError("attempt not found")
+
+    compat = _safe(
+        lambda: (
+            supabase.table("mock_tests")
+            .select("id")
+            .eq("mock_attempt_id", attempt_id)
+            .eq("user_id", user_id)
+            .limit(1)
+            .execute()
+        ),
+        default=None,
+    )
+    compat_rows = getattr(compat, "data", None) or []
+    if not compat_rows:
+        return []
+    mock_id = str(compat_rows[0].get("id"))
+
+    drafts = _safe(
+        lambda: (
+            supabase.table("mock_correction_tasks")
+            .select("*")
+            .eq("user_id", user_id)
+            .eq("state", "drafted")
+            .order("created_at")
+            .execute()
+        ),
+        default=None,
+    )
+    touched: list[tuple[dict[str, Any], dict[str, Any] | None]] = []
+    for row in getattr(drafts, "data", None) or []:
+        entry = _evidence_entry(row, mock_id)
+        if str(row.get("mock_test_id")) == mock_id or entry is not None:
+            touched.append((row, entry))
+    if not touched:
+        return []
+
+    topic_ids = sorted({str(r.get("topic")) for r, _ in touched if _looks_like_uuid(r.get("topic"))})
+    names: dict[str, str] = {}
+    if topic_ids:
+        name_rows = _safe(
+            lambda: supabase.table("topics").select("id, name").in_("id", topic_ids).execute(),
+            default=None,
+        )
+        names = {str(r.get("id")): r.get("name") for r in (getattr(name_rows, "data", None) or [])}
+
+    out: list[dict[str, Any]] = []
+    for row, entry in touched:
+        topic = row.get("topic")
+        # A topic id resolves to its name; a manual label is already a name; an
+        # unresolved id is never shown to the learner.
+        topic_name = names.get(str(topic)) if _looks_like_uuid(topic) else topic
+        questions = (entry or {}).get("source_questions") if entry else row.get("source_questions")
+        out.append({
+            "id": row.get("id"),
+            "category": row.get("category"),
+            "title": row.get("title"),
+            "topic_name": topic_name or None,
+            "question_count": len(list(questions or [])),
+            "state": row.get("state") or "drafted",
+            "created_by_attempt": str(row.get("mock_test_id")) == mock_id,
+        })
+    return out
+
+
+def mock_trend(mocks: list[dict[str, Any]], mode: str = MODE_FULL) -> list[dict[str, Any]]:
+    """Reverse-chronological list → ordered trend points of one ``mode``.
+
+    TREND-1: a trend compares like with like, so only mocks whose effective
+    mode (set by ``list_mocks``) is ``mode`` — ``full`` by default — are points.
+    A mock with no resolved mode counts as ``full``.
+    """
     ordered = list(reversed(mocks or []))
     return [
-        {"id": m.get("id"), "name": m.get("name"), "percentage": m.get("percentage")}
+        {
+            "id": m.get("id"),
+            "name": m.get("name"),
+            "percentage": m.get("percentage"),
+            "mode": m.get("mode") or MODE_FULL,
+        }
         for m in ordered
+        if (m.get("mode") or MODE_FULL) == mode
     ]
 
 
 # ─────────────────────────── write operations ───────────────────────────────
+# MOCK-LOG-1: mock_tests.total_marks / duration_mins / correct_answers /
+# wrong_answers / questions_attempted are ``integer`` columns (migrations
+# 017, 063); scored_marks is ``numeric``. PostgREST rejects a JSON 200.0 for
+# an integer column (22P02), so integer columns are coerced at the boundary.
+WEAK_TOPIC_MAX_LEN = 80
+WEAK_TOPIC_MAX_ITEMS = 20
+
+# Postgres SQLSTATEs that mean "this row's data was refused", not "the
+# database is broken": invalid text representation, numeric out of range,
+# string too long, not-null, foreign key, check, invalid datetime.
+_DATA_REJECTED_CODES = frozenset({
+    "22P02", "22003", "22001", "22007", "22008", "23502", "23503", "23514",
+})
+
+
+class MockValidationError(ValueError):
+    """A manual mock log carries a value the mock_tests row cannot hold."""
+
+    def __init__(self, field: str | None, message: str) -> None:
+        super().__init__(message)
+        self.field = field
+        self.message = message
+
+
+def as_int_column(value: Any, field: str) -> int | None:
+    """Return ``value`` as an int for an ``integer`` column.
+
+    Accepts ints and integral floats (200.0 → 200). Refuses fractional,
+    non-finite, boolean and non-numeric values — never rounds.
+    """
+    if value is None:
+        return None
+    if isinstance(value, bool):
+        raise MockValidationError(field, f"{field} must be a whole number.")
+    if isinstance(value, int):
+        return value
+    if isinstance(value, float):
+        if value != value or value in (float("inf"), float("-inf")) or not value.is_integer():
+            raise MockValidationError(field, f"{field} must be a whole number.")
+        return int(value)
+    raise MockValidationError(field, f"{field} must be a whole number.")
+
+
+def _as_numeric_column(value: Any, field: str) -> float | int | None:
+    if value is None:
+        return None
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        raise MockValidationError(field, f"{field} must be a number.")
+    if isinstance(value, float) and (value != value or value in (float("inf"), float("-inf"))):
+        raise MockValidationError(field, f"{field} must be a finite number.")
+    return value
+
+
+def clean_weak_topics(value: Any) -> list[str]:
+    """Free-text weak topics → a bounded list of plain strings.
+
+    Accepts a list or one comma-separated string. Trims, strips control
+    characters (a NUL breaks jsonb), drops empties and duplicates, caps each
+    item at WEAK_TOPIC_MAX_LEN chars and the list at WEAK_TOPIC_MAX_ITEMS.
+    Does not resolve to topic ids.
+    """
+    if value is None:
+        return []
+    if isinstance(value, str):
+        raw = value.split(",")
+    elif isinstance(value, (list, tuple)):
+        raw = list(value)
+    else:
+        raw = [value]
+    out: list[str] = []
+    seen: set[str] = set()
+    for item in raw:
+        if item is None or isinstance(item, (dict, list, tuple)):
+            continue
+        text = "".join(ch for ch in str(item) if ch.isprintable() or ch == " ")
+        text = " ".join(text.split())[:WEAK_TOPIC_MAX_LEN].strip()
+        if not text or text.casefold() in seen:
+            continue
+        seen.add(text.casefold())
+        out.append(text)
+        if len(out) >= WEAK_TOPIC_MAX_ITEMS:
+            break
+    return out
+
+
+def _clean_error_patterns(value: Any) -> dict[str, int]:
+    out: dict[str, int] = {}
+    for key, count in dict(value or {}).items():
+        n = as_int_column(count, f"error_patterns.{key}")
+        if n is not None and n < 0:
+            raise MockValidationError(
+                f"error_patterns.{key}", f"error_patterns.{key} must be 0 or higher."
+            )
+        if n:
+            out[str(key)] = n
+    return out
+
+
+def _rejected_field(exc: Exception, row: dict[str, Any]) -> str | None:
+    """Best-effort: name the mock_tests column a PostgREST error refers to."""
+    text = " ".join(
+        str(getattr(exc, attr, "") or "") for attr in ("message", "details", "hint")
+    ) or str(exc)
+    m = re.search(r'column "([A-Za-z_][A-Za-z0-9_]*)"', text)
+    if m:
+        return m.group(1)
+    m = re.search(r':\s*"([^"]*)"', text)
+    if m:
+        bad = m.group(1)
+        for key, val in row.items():
+            if val is not None and not isinstance(val, (dict, list)) and str(val) == bad:
+                return key
+    return None
+
+
+def _insert_mock_row(supabase: Any, row: dict[str, Any]) -> dict[str, Any]:
+    """Insert one mock_tests row. Data refusals → MockValidationError (422);
+    anything else → RuntimeError (500), with the PostgREST message logged."""
+    try:
+        res = supabase.table("mock_tests").insert(row).execute()
+    except Exception as exc:  # noqa: BLE001 - classified below, never swallowed
+        code = str(getattr(exc, "code", "") or "")
+        logger.warning(
+            "db_op_failed op=mock_tests.insert code=%s err=%r", code or "-", exc
+        )
+        if code in _DATA_REJECTED_CODES:
+            field = _rejected_field(exc, row)
+            raise MockValidationError(
+                field,
+                f"The mock could not be saved: {field or 'a value'} is not valid.",
+            ) from exc
+        raise RuntimeError("mock_tests insert failed") from exc
+    items = getattr(res, "data", None)
+    if not items:
+        logger.warning("db_op_empty op=mock_tests.insert reason=empty_result")
+        raise RuntimeError("mock_tests insert returned no row")
+    return items[0]
+
+
+def _breakdown_int(b: dict[str, Any], key: str) -> int | None:
+    return as_int_column(b.get(key), f"subject_breakdown.{key}")
+
+
 def create_mock(
     supabase: Any,
     user_id: str,
@@ -238,17 +527,27 @@ def create_mock(
     The frontend speaks the legacy {name, exam_slug, score, max_score,
     duration_min, attempted, correct, weak_topics, error_patterns,
     subject_breakdown} shape — we map it onto the production columns.
+
+    Raises MockValidationError (→ 422) for a value the row cannot hold and
+    RuntimeError (→ 500) for an unexpected write failure.
     """
-    score = payload.get("score")
-    max_score = payload.get("max_score")
-    attempted = payload.get("attempted")
-    correct = payload.get("correct")
+    score = _as_numeric_column(payload.get("score"), "score")
+    max_score = as_int_column(payload.get("max_score"), "max_score")
+    duration = as_int_column(payload.get("duration_min"), "duration_min")
+    attempted = as_int_column(payload.get("attempted"), "attempted")
+    correct = as_int_column(payload.get("correct"), "correct")
+    for field, value in (("score", score), ("max_score", max_score),
+                         ("duration_min", duration), ("attempted", attempted),
+                         ("correct", correct)):
+        if value is not None and value < 0:
+            raise MockValidationError(field, f"{field} must be 0 or higher.")
+    if score is not None and max_score is not None and score > max_score:
+        raise MockValidationError("score", "score can't exceed max_score.")
+    if correct is not None and attempted is not None and correct > attempted:
+        raise MockValidationError("correct", "correct can't exceed attempted.")
     wrong = None
     if correct is not None and attempted is not None:
-        try:
-            wrong = max(0, int(attempted) - int(correct))
-        except (TypeError, ValueError):
-            wrong = None
+        wrong = attempted - correct
 
     row = {
         "user_id": user_id,
@@ -257,12 +556,12 @@ def create_mock(
         "exam_name": payload.get("exam_slug") or None,
         "scored_marks": score,
         "total_marks": max_score,
-        "duration_mins": payload.get("duration_min"),
+        "duration_mins": duration,
         "correct_answers": correct,
         "wrong_answers": wrong,
         "questions_attempted": attempted,
-        "weak_topics": list(payload.get("weak_topics") or []),
-        "error_patterns": dict(payload.get("error_patterns") or {}),
+        "weak_topics": clean_weak_topics(payload.get("weak_topics")),
+        "error_patterns": _clean_error_patterns(payload.get("error_patterns")),
         "review_state": payload.get("review_state") or "unreviewed",
         "attempted_at": payload.get("attempted_at") or _now_iso(),
         "notes": payload.get("notes"),
@@ -271,29 +570,25 @@ def create_mock(
         "mock_attempt_id": None,
     }
 
-    items = safe_required(
-        lambda: supabase.table("mock_tests").insert(row).execute(),
-        op="mock_tests.insert",
-        log=logger,
-    )
-    if not items:
-        raise RuntimeError("mock_tests insert returned no row")
-    mock = items[0]
-    mock_id = mock["id"]
-
+    # Validate breakdowns before the parent insert so a bad breakdown can't
+    # leave a half-written mock behind.
     breakdowns_payload = []
     for b in payload.get("subject_breakdown") or []:
         if not b or not b.get("subject"):
             continue
         breakdowns_payload.append({
-            "mock_test_id": mock_id,
             "subject": b.get("subject"),
-            "total_questions": b.get("total_questions"),
-            "correct_answers": b.get("correct_answers"),
-            "wrong_answers": b.get("wrong_answers"),
+            "total_questions": _breakdown_int(b, "total_questions"),
+            "correct_answers": _breakdown_int(b, "correct_answers"),
+            "wrong_answers": _breakdown_int(b, "wrong_answers"),
             "marks": b.get("marks"),
             "accuracy": b.get("accuracy"),
         })
+
+    mock = _insert_mock_row(supabase, row)
+    mock_id = mock["id"]
+    for b in breakdowns_payload:
+        b["mock_test_id"] = mock_id
     breakdown_rows: list[dict[str, Any]] = []
     if breakdowns_payload:
         bins = _safe(

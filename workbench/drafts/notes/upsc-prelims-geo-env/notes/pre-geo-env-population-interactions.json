@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-population-interactions",
+  "title": "Population interactions and population growth",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "cf0855dd-18dc-458d-988a-dbc790225c96",
+    "microtopic_name": "Population interactions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology, Unit X (Ecology), Chapter on Organisms and Populations (population interactions; population growth)",
+    "G.F. Gause, The Struggle for Existence (1934)"
+  ],
+  "one_line": "Mutualism benefits both species, commensalism one without harm to the other, amensalism harms one only; competition harms both, while predation and parasitism benefit one at the other's cost.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gause",
+      "prompt": "State Gause's competitive exclusion principle.",
+      "answer": "Two closely related species competing for the same limiting resource cannot coexist indefinitely; the inferior competitor is eliminated.",
+      "section_key": "interactions"
+    },
+    {
+      "key": "lichen",
+      "prompt": "What kind of interaction is a lichen?",
+      "answer": "Mutualism between a fungus and a photosynthetic alga or cyanobacterium.",
+      "section_key": "examples"
+    },
+    {
+      "key": "mycorrhiza",
+      "prompt": "What is mycorrhiza?",
+      "answer": "A mutualistic association between fungi and the roots of higher plants; the fungus helps absorb nutrients and receives carbohydrates.",
+      "section_key": "examples"
+    },
+    {
+      "key": "brood",
+      "prompt": "What is brood parasitism?",
+      "answer": "A bird lays its eggs in another species' nest and lets the host incubate them, as the koel does with the crow.",
+      "section_key": "examples"
+    },
+    {
+      "key": "egret",
+      "prompt": "What interaction links the cattle egret and grazing cattle?",
+      "answer": "Commensalism: the egret feeds on insects flushed by the cattle, which are unaffected.",
+      "section_key": "examples"
+    },
+    {
+      "key": "logistic",
+      "prompt": "What is carrying capacity?",
+      "answer": "The maximum population size (K) that a habitat's resources can sustain; logistic growth levels off at K.",
+      "section_key": "growth"
+    },
+    {
+      "key": "pyramid",
+      "prompt": "What shapes of age pyramid show growing, stable and declining populations?",
+      "answer": "Triangular for expanding, bell-shaped for stable and urn-shaped for declining.",
+      "section_key": "growth"
+    }
+  ],
+  "sections": [
+    {
+      "key": "interactions",
+      "title": "The six interactions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Interaction",
+            "Species A",
+            "Species B",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**Mutualism**",
+              "+",
+              "+",
+              "Both benefit"
+            ],
+            [
+              "**Competition**",
+              "-",
+              "-",
+              "Both lose"
+            ],
+            [
+              "**Predation**",
+              "+",
+              "-",
+              "Predator benefits, prey harmed"
+            ],
+            [
+              "**Parasitism**",
+              "+",
+              "-",
+              "Parasite benefits, host harmed"
+            ],
+            [
+              "**Commensalism**",
+              "+",
+              "0",
+              "One benefits, the other unaffected"
+            ],
+            [
+              "**Amensalism**",
+              "-",
+              "0",
+              "One harmed, the other unaffected"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Predation's roles",
+              "text": "Transfers energy up trophic levels, keeps prey populations in check and maintains species diversity by reducing competition among prey."
+            },
+            {
+              "label": "Competition",
+              "text": "Occurs when resources are limiting; even unrelated species compete, such as flamingoes and fishes for zooplankton in South American lakes."
+            },
+            {
+              "label": "Resource partitioning",
+              "text": "Competing species avoid exclusion by feeding at different times or places; MacArthur's five warblers on one tree."
+            },
+            {
+              "label": "Competitive release",
+              "text": "A species expands its range when a superior competitor is removed; Connell's barnacles, where Balanus excludes Chthamalus from the lower shore."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Examples to recognise",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Interaction",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Mutualism",
+              "Lichen (fungus and alga); mycorrhiza; Rhizobium in legume nodules; fig and its wasp pollinator; the orchid Ophrys, which mimics a female bee"
+            ],
+            [
+              "Commensalism",
+              "Orchid growing as an epiphyte on a mango branch; barnacles on a whale; cattle egret and cattle; sea anemone and clown fish; sucker fish on a shark"
+            ],
+            [
+              "Amensalism",
+              "Penicillium mould inhibiting bacteria"
+            ],
+            [
+              "Parasitism",
+              "Cuscuta (dodder) on hedge plants; lice on humans; ticks on dogs; liver fluke, which needs a snail and a fish as intermediate hosts; malarial parasite"
+            ],
+            [
+              "Brood parasitism",
+              "Koel laying eggs in a crow's nest; the eggs resemble the host's"
+            ],
+            [
+              "Predation",
+              "Tiger and deer; a sparrow eating seed; herbivores are predators of plants in the ecological sense"
+            ],
+            [
+              "Biological control",
+              "The prickly pear cactus in Australia was brought under control by a cactus-feeding moth from its native habitat"
+            ],
+            [
+              "Keystone predator",
+              "Removal of the starfish Pisaster from an intertidal area caused over ten invertebrate species to disappear"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Prey defences",
+              "text": "Camouflage in insects and frogs; the Monarch butterfly is distasteful because of a chemical gained from the milkweed it eats as a caterpillar."
+            },
+            {
+              "label": "Plant defences",
+              "text": "Thorns of Acacia and cactus; cardiac glycosides of Calotropis; nicotine, caffeine, quinine, strychnine and opium are defensive chemicals."
+            },
+            {
+              "label": "Invasive without predators",
+              "text": "Exotic species spread fast because the invaded land lacks their natural predators."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "growth",
+      "title": "Population attributes and growth",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Natality and mortality",
+              "definition": "Births and deaths per individual in a period; with immigration and emigration they change population density."
+            },
+            {
+              "term": "Age pyramid",
+              "definition": "Plot of pre-reproductive, reproductive and post-reproductive groups; triangular, bell or urn-shaped."
+            },
+            {
+              "term": "Exponential growth",
+              "definition": "With unlimited resources the population grows at its intrinsic rate r; the curve is J-shaped."
+            },
+            {
+              "term": "Logistic growth",
+              "definition": "With limited resources growth slows as numbers approach the carrying capacity K; the curve is S-shaped (sigmoid). Also called Verhulst-Pearl logistic growth."
+            },
+            {
+              "term": "r-selected species",
+              "definition": "Many small offspring, little parental care: insects, oysters, pelagic fishes."
+            },
+            {
+              "term": "K-selected species",
+              "definition": "Few large offspring, long life, much care: elephants, most birds and mammals."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Since resources are finite for most animal populations, the **logistic** model is considered the more realistic one."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) Barnacles on a whale - Commensalism. (2) Cuscuta on a hedge plant - Mutualism. (3) Fig and fig wasp - Mutualism. (4) Koel and crow - Brood parasitism. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: the barnacle gains transport and the whale is unaffected. Correct.",
+            "Pair 2: Cuscuta has lost its chlorophyll and draws nutrition from the host; parasitism. Wrong.",
+            "Pair 3: the wasp pollinates the fig and lays eggs in the fruit. Correct.",
+            "Pair 4: the koel leaves its eggs for the crow to incubate. Correct.",
+            "Count: three. Epiphytes and parasites are the pair examiners exchange: an orchid on a tree is a commensal, Cuscuta is a parasite."
+          ],
+          "answer": "Only three pairs (1, 3 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Commensalism",
+            "definition": "One species benefits; the other is neither helped nor harmed."
+          },
+          "b": {
+            "term": "Mutualism",
+            "definition": "Both species benefit, often obligately."
+          },
+          "difference": "One-sided benefit versus two-sided benefit.",
+          "test": "Ask what the second partner gains; if nothing, it is commensalism.",
+          "common_error": "Classing the epiphytic orchid on a mango tree as a parasite."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: example with interaction; Cuscuta, the epiphytic orchid and the lichen are the three test cases."
+            },
+            {
+              "angle": "Statement set on signs (+, -, 0) for each interaction; amensalism and commensalism are exchanged."
+            },
+            {
+              "angle": "Assertion-reason: predators maintain species diversity because they reduce the intensity of competition among prey species."
+            },
+            {
+              "angle": "Statement set on growth curves: J-shaped exponential against S-shaped logistic, and the meaning of K."
+            },
+            {
+              "angle": "Statement set on Gause's principle and how resource partitioning allows coexistence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

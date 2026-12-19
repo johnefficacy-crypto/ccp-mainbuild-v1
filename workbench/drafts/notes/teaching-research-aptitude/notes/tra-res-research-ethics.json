@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-res-research-ethics",
+  "title": "Research ethics: integrity, plagiarism levels and publication ethics",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Research Aptitude",
+    "topic_id": "5f392a7b-2f4f-4348-8c2f-a9c174dd1079",
+    "microtopic_id": "8ef5b48d-2ad4-4d12-844a-abbc25bf8124",
+    "microtopic_name": "Research ethics"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit II Research Aptitude (National Testing Agency)",
+    "UGC (Promotion of Academic Integrity and Prevention of Plagiarism in Higher Educational Institutions) Regulations, 2018",
+    "The Belmont Report (US National Commission, 1979); Declaration of Helsinki (World Medical Association, 1964)",
+    "ICMR National Ethical Guidelines for Biomedical and Health Research Involving Human Participants (2017)"
+  ],
+  "one_line": "Research misconduct is fabrication, falsification or plagiarism; UGC's 2018 regulations grade plagiarism by similarity, from Level 0 (up to 10%) to Level 3 (above 60%).",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "ffp",
+      "prompt": "What are the three forms of research misconduct?",
+      "answer": "Fabrication (inventing data), falsification (manipulating data) and plagiarism (using others' work without credit).",
+      "section_key": "misconduct"
+    },
+    {
+      "key": "level0",
+      "prompt": "What similarity is Level 0 under UGC's 2018 regulations?",
+      "answer": "Up to 10%: minor similarity, no penalty.",
+      "section_key": "ugc"
+    },
+    {
+      "key": "level3",
+      "prompt": "What happens to a student at Level 3 (above 60%)?",
+      "answer": "Registration for the programme is cancelled.",
+      "section_key": "ugc"
+    },
+    {
+      "key": "belmont",
+      "prompt": "What are the Belmont Report's three principles?",
+      "answer": "Respect for persons, beneficence and justice (1979).",
+      "section_key": "principles"
+    },
+    {
+      "key": "nuremberg",
+      "prompt": "Which code first required voluntary consent in research?",
+      "answer": "The Nuremberg Code, 1947, after the trials of Nazi doctors.",
+      "section_key": "principles"
+    },
+    {
+      "key": "cope",
+      "prompt": "What is COPE?",
+      "answer": "Committee on Publication Ethics (founded 1997): guidance for editors and publishers on misconduct.",
+      "section_key": "publication"
+    },
+    {
+      "key": "salami",
+      "prompt": "What is salami slicing?",
+      "answer": "Splitting one study into several minimal publications to inflate the count.",
+      "section_key": "publication"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why ethics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Research is trusted only if data are honest, participants are protected and credit is fair. UGC made a two-credit course on **Research and Publication Ethics** part of Ph.D. coursework from 2019, and its **2018 regulations** set a graded penalty for plagiarism."
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles and landmark codes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Code",
+            "Year",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "**Nuremberg Code**",
+              "1947",
+              "Voluntary informed consent is essential"
+            ],
+            [
+              "**Declaration of Helsinki** (WMA)",
+              "1964",
+              "Ethics of medical research; ethics committee review"
+            ],
+            [
+              "**Belmont Report** (USA)",
+              "1979",
+              "Respect for persons, beneficence, justice"
+            ],
+            [
+              "**ICMR guidelines** (India)",
+              "2017",
+              "Ethics committees and consent for health research"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Informed consent**: voluntary, informed, comprehending, with freedom to withdraw."
+            },
+            {
+              "text": "**Confidentiality and anonymity**: identity protected; data secured."
+            },
+            {
+              "text": "**No harm**: physical, psychological, social risks minimised; vulnerable groups given extra care."
+            },
+            {
+              "text": "**Honest reporting**: all results, including negative ones; conflicts of interest declared."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "misconduct",
+      "title": "Misconduct",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Fabrication",
+              "definition": "Making up data or results."
+            },
+            {
+              "term": "Falsification",
+              "definition": "Manipulating materials, data or processes so the record is inaccurate."
+            },
+            {
+              "term": "Plagiarism",
+              "definition": "Presenting another's words, ideas or data as one's own."
+            },
+            {
+              "term": "Self-plagiarism",
+              "definition": "Reusing one's own published text or data without disclosure."
+            },
+            {
+              "term": "Gift or ghost authorship",
+              "definition": "Naming someone who did not contribute, or omitting someone who did."
+            },
+            {
+              "term": "Duplicate publication",
+              "definition": "Publishing the same work twice."
+            },
+            {
+              "term": "Predatory journal",
+              "definition": "Charges fees but offers no genuine peer review."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ugc",
+      "title": "UGC Regulations, 2018: plagiarism levels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Similarity",
+            "Penalty for students (thesis)"
+          ],
+          "rows": [
+            [
+              "Level 0",
+              "Up to **10%**",
+              "None"
+            ],
+            [
+              "Level 1",
+              "Above 10% to **40%**",
+              "Submit revised script within **6 months**"
+            ],
+            [
+              "Level 2",
+              "Above 40% to **60%**",
+              "Debarred from submitting a revised script for **one year**"
+            ],
+            [
+              "Level 3",
+              "Above **60%**",
+              "**Registration cancelled**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "For **faculty publications**: Level 1, withdraw the manuscript; Level 2, withdraw, lose one annual increment and may not supervise for two years; Level 3, withdraw, lose two successive increments and may not supervise for three years."
+            },
+            {
+              "text": "Excluded from similarity: acknowledgements, references, quotations, generic terms, standard symbols and equations, and common knowledge."
+            },
+            {
+              "text": "Each institution sets up a **Departmental Academic Integrity Panel** and an **Institutional Academic Integrity Panel**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Ph.D. thesis shows 48% similarity after exclusions. What follows under the 2018 regulations?",
+          "steps": [
+            "48% lies in the band above 40% to 60%.",
+            "That is **Level 2**.",
+            "Level 2 for students: debarred from submitting a revised script for one year."
+          ],
+          "answer": "Level 2: no revised submission for one year."
+        }
+      ]
+    },
+    {
+      "key": "publication",
+      "title": "Publication ethics",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "COPE",
+              "text": "Committee on Publication Ethics, 1997: flowcharts for handling misconduct."
+            },
+            {
+              "label": "Salami slicing",
+              "text": "Least publishable units from one study."
+            },
+            {
+              "label": "Journal quality",
+              "text": "UGC ran the UGC-CARE reference list of journals from 2019 and discontinued it in 2025, leaving institutions to judge journal quality on stated parameters."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ugc-care",
+              "claim": "Status of the UGC-CARE journal list",
+              "value": "Discontinued from 11 February 2025; suggestive parameters for choosing journals issued 16 July 2025",
+              "as_of": "2025-07-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "University Grants Commission"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fabrication",
+            "definition": "Inventing data or results that were never obtained."
+          },
+          "b": {
+            "term": "Falsification",
+            "definition": "Altering or selectively omitting real data so the record is inaccurate."
+          },
+          "difference": "Invented versus distorted data.",
+          "test": "Ask whether the data ever existed.",
+          "common_error": "Calling dropped outliers fabrication."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who approves research with human participants?",
+              "a": "An Institutional Ethics Committee (in health research, constituted under the ICMR guidelines) reviews the protocol, consent forms and risk before data collection starts, and can monitor or halt the study."
+            },
+            {
+              "q": "Is quoting with citation plagiarism?",
+              "a": "No, provided the words are in quotation marks and the source is cited. Paraphrasing still needs a citation; changing a few words of someone else's text without citing them remains plagiarism."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match UGC level with similarity band and penalty; distractors shift the 40% and 60% boundaries."
+            },
+            {
+              "angle": "Statement set: 'self-plagiarism is not misconduct' is false."
+            },
+            {
+              "angle": "Match code with year: Nuremberg–1947, Helsinki–1964, Belmont–1979."
+            },
+            {
+              "angle": "Assertion–reason: informed consent must be voluntary because participants have the right to withdraw."
+            },
+            {
+              "angle": "Identify misconduct from a scenario: altering a graph to remove inconvenient points is falsification."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

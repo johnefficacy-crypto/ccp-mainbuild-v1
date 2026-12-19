@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gift-ifsc-gift-city-ecosystem",
+  "title": "GIFT City: zones, institutions and incentives",
+  "subject": "ifsca-gift-city",
+  "topic_ref": {
+    "topic_name": "IFSC & GIFT City",
+    "topic_id": "c40088aa-3031-4652-b97c-655eb1da88f3",
+    "microtopic_id": "ba7baa6e-c6aa-4961-9163-0f9ef870cd7c",
+    "microtopic_name": "GIFT City ecosystem"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Special Economic Zones Act, 2005, Section 18 (setting up of an IFSC)",
+    "IFSCA Annual Report 2024-25; GIFT City Company Ltd: master plan and fact sheet",
+    "Income-tax Act, 1961, Section 80LA (deduction for IFSC units), carried into the Income-tax Act, 2025"
+  ],
+  "one_line": "GIFT City, Gandhinagar, spans 886 acres (261-acre SEZ, 625-acre domestic area) and hosts India's first IFSC, operational since April 2015, with two exchanges, a bullion exchange and IFSC banking units.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "area",
+      "prompt": "What is the area of GIFT City and its two zones?",
+      "answer": "886 acres: a 261-acre multi-services SEZ and a 625-acre domestic tariff area.",
+      "section_key": "city"
+    },
+    {
+      "key": "where",
+      "prompt": "Where is GIFT City located?",
+      "answer": "Gandhinagar district, Gujarat, on the bank of the Sabarmati, between Ahmedabad and Gandhinagar.",
+      "section_key": "city"
+    },
+    {
+      "key": "first",
+      "prompt": "When did the IFSC at GIFT City become operational?",
+      "answer": "April 2015; it is India's first and only operational IFSC.",
+      "section_key": "city"
+    },
+    {
+      "key": "exchanges",
+      "prompt": "Which two international exchanges operate in GIFT IFSC?",
+      "answer": "India INX (BSE group, January 2017) and NSE International Exchange (NSE IX, June 2017).",
+      "section_key": "institutions"
+    },
+    {
+      "key": "iibx",
+      "prompt": "When was the India International Bullion Exchange launched?",
+      "answer": "29 July 2022.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "gift-nifty",
+      "prompt": "When did SGX Nifty trading shift fully to GIFT Nifty on NSE IX?",
+      "answer": "3 July 2023.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "tax",
+      "prompt": "What is the main income-tax incentive for an IFSC unit?",
+      "answer": "100% deduction of business income for 10 consecutive years chosen out of 15.",
+      "section_key": "incentives"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why India built an IFSC",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Much financial business connected to India, such as rupee derivatives, foreign-currency borrowing, aircraft leasing, reinsurance and fund management, was booked in Singapore, Dubai, London or Mauritius. An **International Financial Services Centre (IFSC)** brings that business onshore by creating a zone where transactions are in **foreign currency**, entities are treated as **non-residents for exchange-control purposes**, and tax and regulation are competitive with offshore centres. The zone is **GIFT City** (Gujarat International Finance Tec-City)."
+        }
+      ]
+    },
+    {
+      "key": "city",
+      "title": "The city and its zones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Location",
+              "Gandhinagar district, Gujarat, on the Sabarmati"
+            ],
+            [
+              "Developer",
+              "Gujarat International Finance Tec-City Company Ltd (GIFTCL), a Government of Gujarat undertaking"
+            ],
+            [
+              "Total area",
+              "886 acres"
+            ],
+            [
+              "SEZ",
+              "261 acres: multi-services SEZ that houses the IFSC"
+            ],
+            [
+              "Domestic tariff area (DTA)",
+              "625 acres: offices, housing, schools, hospitals; ordinary Indian law and currency"
+            ],
+            [
+              "IFSC operational",
+              "April 2015, after RBI, SEBI and IRDAI issued IFSC frameworks"
+            ],
+            [
+              "Regulator of the IFSC",
+              "IFSCA, headquartered in GIFT City, since 2020"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Only units inside the **SEZ** part are IFSC units. A company in the domestic area is an ordinary Indian resident entity."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gift-city-area",
+              "claim": "Area of GIFT City: total / SEZ / domestic tariff area",
+              "value": "886 / 261 / 625 acres",
+              "as_of": "2015-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "GIFT City Company Ltd"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Who operates there",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "Institutions and products"
+          ],
+          "rows": [
+            [
+              "Banking",
+              "IFSC Banking Units (IBUs) of Indian and foreign banks: foreign-currency loans, trade finance, deposits, derivatives"
+            ],
+            [
+              "Exchanges",
+              "India INX (trading from 16 January 2017) and NSE IX (5 June 2017): index and stock derivatives, currency and commodity derivatives, bonds; long trading hours"
+            ],
+            [
+              "GIFT Nifty",
+              "US-dollar Nifty futures on NSE IX; replaced SGX Nifty from 3 July 2023 under the NSE IX-SGX Connect"
+            ],
+            [
+              "Clearing and depository",
+              "India ICC and NSE IFSC Clearing Corporation; India International Depository IFSC"
+            ],
+            [
+              "Bullion",
+              "India International Bullion Exchange (IIBX), 29 July 2022: gold and silver imports by qualified jewellers and nominated agencies"
+            ],
+            [
+              "Insurance",
+              "IFSC Insurance Offices (IIOs) of insurers and reinsurers; insurance intermediaries"
+            ],
+            [
+              "Funds",
+              "Fund management entities running alternative investment funds and other schemes"
+            ],
+            [
+              "Leasing",
+              "Aircraft and ship leasing and financing companies"
+            ],
+            [
+              "Others",
+              "Finance companies, fintech firms, global in-house centres, foreign universities' campuses (Deakin University was the first)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "incentives",
+      "title": "Incentives",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Income tax",
+              "text": "**100% deduction** of income from IFSC business for **10 consecutive years out of 15**, at the unit's choice, under Section 80LA of the 1961 Act. The sunset date for starting operations was extended in the 2025 Budget to **31 March 2030**."
+            },
+            {
+              "label": "Minimum alternate tax",
+              "text": "**9%** for IFSC units, against 15% for other companies; not applicable to companies under the concessional regime."
+            },
+            {
+              "label": "Transaction taxes",
+              "text": "No securities transaction tax, commodities transaction tax or stamp duty on transactions on IFSC exchanges."
+            },
+            {
+              "label": "GST and customs",
+              "text": "As SEZ units: no GST on services received or on services to IFSC and offshore clients; duty-free imports."
+            },
+            {
+              "label": "Exchange control",
+              "text": "IFSC units are **persons resident outside India** under FEMA, so they deal freely in foreign currency."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ifsc-tax-holiday",
+              "claim": "Income-tax deduction for IFSC units",
+              "value": "100% for 10 consecutive years out of 15",
+              "as_of": "2019-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance (CBDT)"
+            },
+            {
+              "key": "ifsc-sunset",
+              "claim": "Sunset date for commencement to claim specified IFSC tax benefits",
+              "value": "31 March 2030",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance (CBDT)"
+            },
+            {
+              "key": "ifsc-mat",
+              "claim": "Minimum alternate tax rate for IFSC units",
+              "value": "9%",
+              "as_of": "2016-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance (CBDT)"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An IFSC unit starts business in 2022-23. It expects small profits in its first three years and large profits later. Which years should it choose for the 100% deduction, and when does the window close?",
+          "steps": [
+            "The window is 15 years from the year of commencement: 2022-23 to 2036-37.",
+            "The deduction runs for 10 consecutive years chosen within that window.",
+            "Skipping the three low-profit years, it can choose 2025-26 to 2034-35.",
+            "The latest possible block is 2027-28 to 2036-37."
+          ],
+          "answer": "Any 10 consecutive years inside 2022-23 to 2036-37; starting in 2025-26 shelters the high-profit years."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "SEZ area against domestic area",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "GIFT SEZ (IFSC)",
+            "definition": "261 acres; foreign-currency business; units are non-residents under FEMA; regulated by IFSCA."
+          },
+          "b": {
+            "term": "GIFT DTA",
+            "definition": "625 acres; rupee business under ordinary Indian law and domestic regulators."
+          },
+          "difference": "IFSC status attaches only to the SEZ.",
+          "test": "Is the unit transacting in foreign currency under an IFSCA licence?",
+          "common_error": "Describing the whole of GIFT City as the IFSC."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is GIFT City the only IFSC India can have?",
+              "a": "No. Section 18 of the SEZ Act lets the Central Government approve an IFSC in any SEZ, one per SEZ. GIFT IFSC is the only one operating."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "GIFT City is in Gandhinagar, Gujarat (distractors: Mumbai BKC, Ahmedabad city, Surat)."
+            },
+            {
+              "angle": "Area split: 886 acres = 261 SEZ + 625 DTA."
+            },
+            {
+              "angle": "Exchanges in the IFSC: India INX and NSE IX; bullion exchange: IIBX (2022)."
+            },
+            {
+              "angle": "GIFT Nifty replaced SGX Nifty on 3 July 2023."
+            },
+            {
+              "angle": "Tax holiday: 100% for 10 out of 15 years; MAT 9%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

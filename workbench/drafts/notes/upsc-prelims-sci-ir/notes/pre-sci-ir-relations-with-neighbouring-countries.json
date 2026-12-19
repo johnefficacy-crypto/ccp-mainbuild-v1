@@ -1,0 +1,358 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-relations-with-neighbouring-countries",
+  "title": "Relations with neighbouring countries: borders, treaties, rivers and current status",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "bac98697-b243-47f6-aff7-a3c40d662753",
+    "microtopic_name": "Relations with neighbouring countries"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, annual report and country briefs",
+    "Ministry of Home Affairs, Department of Border Management, annual report",
+    "Indus Waters Treaty (1960); Ganga Water Sharing Treaty (1996); Constitution (One Hundredth Amendment) Act, 2015",
+    "Agreement on the Maintenance of Peace and Tranquility along the Line of Actual Control (1993)"
+  ],
+  "one_line": "India shares land borders with seven countries, the longest with Bangladesh (4,096.7 km); the treaties to remember are Indus Waters (1960), Ganga Water (1996), the 1950 treaty with Nepal and the 2015 Land Boundary Agreement.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "longest",
+      "prompt": "With which country does India share its longest land border?",
+      "answer": "Bangladesh, 4,096.7 km; then China (3,488 km) and Pakistan (3,323 km).",
+      "section_key": "borders"
+    },
+    {
+      "key": "iwt",
+      "prompt": "How does the Indus Waters Treaty divide the rivers?",
+      "answer": "Eastern rivers (Ravi, Beas, Sutlej) to India; western rivers (Indus, Jhelum, Chenab) to Pakistan, with limited Indian use. Signed 1960; World Bank brokered.",
+      "section_key": "pak"
+    },
+    {
+      "key": "lba",
+      "prompt": "Which amendment gave effect to the Land Boundary Agreement with Bangladesh?",
+      "answer": "The 100th Constitutional Amendment Act, 2015; enclaves were exchanged on 31 July 2015.",
+      "section_key": "east"
+    },
+    {
+      "key": "nepal50",
+      "prompt": "Which treaty underlies the open border with Nepal?",
+      "answer": "The India-Nepal Treaty of Peace and Friendship, 1950.",
+      "section_key": "north"
+    },
+    {
+      "key": "bhutan07",
+      "prompt": "When was the India-Bhutan Friendship Treaty revised?",
+      "answer": "2007, replacing the 1949 treaty; the clause on guidance in foreign affairs was dropped.",
+      "section_key": "north"
+    },
+    {
+      "key": "mcmahon",
+      "prompt": "What is the McMahon Line?",
+      "answer": "The boundary in the eastern sector drawn at the Simla Convention of 1914; China does not accept it.",
+      "section_key": "china"
+    },
+    {
+      "key": "simla",
+      "prompt": "Which agreement converted the ceasefire line with Pakistan into the Line of Control?",
+      "answer": "The Simla Agreement of 2 July 1972.",
+      "section_key": "pak"
+    }
+  ],
+  "sections": [
+    {
+      "key": "borders",
+      "title": "Borders at a glance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Neighbour",
+            "Length (km)",
+            "Indian States and Union Territories"
+          ],
+          "rows": [
+            [
+              "Bangladesh",
+              "4,096.7",
+              "West Bengal, Assam, Meghalaya, Tripura, Mizoram"
+            ],
+            [
+              "China",
+              "3,488",
+              "Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh"
+            ],
+            [
+              "Pakistan",
+              "3,323",
+              "Gujarat, Rajasthan, Punjab, Jammu and Kashmir, Ladakh"
+            ],
+            [
+              "Nepal",
+              "1,751",
+              "Uttarakhand, Uttar Pradesh, Bihar, West Bengal, Sikkim"
+            ],
+            [
+              "Myanmar",
+              "1,643",
+              "Arunachal Pradesh, Nagaland, Manipur, Mizoram"
+            ],
+            [
+              "Bhutan",
+              "699",
+              "Sikkim, West Bengal, Assam, Arunachal Pradesh"
+            ],
+            [
+              "Afghanistan",
+              "106",
+              "Ladakh (through Pakistan-occupied territory)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sri Lanka and the Maldives are maritime neighbours: the Palk Strait and Gulf of Mannar separate India from Sri Lanka; the Eight Degree Channel separates Minicoy from the Maldives. West Bengal borders three countries: Bangladesh, Nepal and Bhutan; so does Sikkim (China, Nepal, Bhutan) and Arunachal Pradesh (China, Bhutan, Myanmar)."
+        }
+      ]
+    },
+    {
+      "key": "pak",
+      "title": "Pakistan and Afghanistan",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lines",
+              "text": "Radcliffe Line (1947) is the international boundary; the Line of Control runs in Jammu and Kashmir; the Actual Ground Position Line runs along Siachen, held by India since Operation Meghdoot (1984)."
+            },
+            {
+              "label": "Agreements",
+              "text": "Tashkent Declaration (1966); Simla Agreement (1972); Lahore Declaration (1999)."
+            },
+            {
+              "label": "Open issues",
+              "text": "Sir Creek, a 96 km tidal estuary in the Rann of Kutch; cross-border terrorism; Jammu and Kashmir."
+            },
+            {
+              "label": "Indus Waters Treaty",
+              "text": "Signed at Karachi on 19 September 1960 by Nehru and Ayub Khan; a Permanent Indus Commission meets yearly."
+            },
+            {
+              "label": "Kartarpur corridor",
+              "text": "Opened November 2019, linking Dera Baba Nanak with Gurdwara Darbar Sahib."
+            },
+            {
+              "label": "Afghanistan",
+              "text": "The Durand Line (1893) is the Afghanistan-Pakistan boundary. Indian projects include the Zaranj-Delaram road, the Parliament building and the Salma (Afghan-India Friendship) Dam."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "iwt-status",
+              "claim": "Indus Waters Treaty",
+              "value": "Held 'in abeyance' by India since 23 April 2025; a Court of Arbitration award of August 2026 is not accepted by India",
+              "as_of": "2026-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of External Affairs; Permanent Court of Arbitration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "china",
+      "title": "China",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Line of Actual Control",
+              "text": "Three sectors: western (Ladakh; Aksai Chin), middle (Himachal Pradesh, Uttarakhand) and eastern (Sikkim, Arunachal Pradesh)."
+            },
+            {
+              "label": "Agreements",
+              "text": "Panchsheel (1954); Peace and Tranquility (1993); confidence-building measures (1996); Political Parameters and Guiding Principles (2005); Border Defence Cooperation Agreement (2013)."
+            },
+            {
+              "label": "Flashpoints",
+              "text": "1962 war; Nathu La and Cho La (1967); Sumdorong Chu (1986–87); Doklam (2017); Galwan (15 June 2020)."
+            },
+            {
+              "label": "Disengagement",
+              "text": "A patrolling arrangement for Depsang and Demchok was announced on 21 October 2024."
+            },
+            {
+              "label": "Trade passes",
+              "text": "Lipulekh (Uttarakhand), Shipki La (Himachal Pradesh), Nathu La (Sikkim)."
+            },
+            {
+              "label": "Rivers",
+              "text": "No water-sharing treaty; memoranda on hydrological data for the Brahmaputra and Sutlej."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "north",
+      "title": "Nepal and Bhutan",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nepal",
+              "text": "Treaty of Sugauli (1816) fixed the Kali river as the western boundary; the dispute over Kalapani, Lipulekh and Limpiyadhura turns on the river's source. Water treaties: Kosi (1954), Gandak (1959), Mahakali (1996). Citizens of each may live and work in the other."
+            },
+            {
+              "label": "Bhutan",
+              "text": "India is its largest trade and development partner; hydropower projects include Chukha, Tala, Mangdechhu and Punatsangchhu. The Doklam plateau lies at the India-Bhutan-China tri-junction, near the Siliguri corridor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "east",
+      "title": "Bangladesh, Myanmar, Sri Lanka and the Maldives",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bangladesh",
+              "text": "Land Boundary Agreement of 1974, implemented in 2015: 111 Indian enclaves and 51 Bangladeshi enclaves exchanged. The maritime boundary was settled by an arbitral award in July 2014. The Ganga Water Treaty of 12 December 1996 shared the flow at Farakka for 30 years; Teesta sharing is unsettled. 54 rivers are common."
+            },
+            {
+              "label": "Myanmar",
+              "text": "Gateway to South-East Asia; Kaladan project and Trilateral Highway. In 2024 India decided to fence the border and curtail the Free Movement Regime, which had allowed border residents to cross without a visa."
+            },
+            {
+              "label": "Sri Lanka",
+              "text": "Maritime agreements of 1974 and 1976 placed Katchatheevu on the Sri Lankan side. The Indo-Sri Lanka Accord of 1987 led to the 13th Amendment and the Indian Peace Keeping Force (1987–90). A free trade agreement has been in force since 2000."
+            },
+            {
+              "label": "Maldives",
+              "text": "Operation Cactus (1988) foiled a coup. Indian military personnel operating aviation platforms were replaced by civilians in 2024."
+            },
+            {
+              "label": "Policies",
+              "text": "'Neighbourhood First'; the Gujral Doctrine (1996) of non-reciprocal accommodation towards smaller neighbours; 'Act East' (2014)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ganga-treaty",
+              "claim": "Ganga Water Treaty",
+              "value": "30-year term ended 12 December 2026; no renewal or successor reported; interim arrangement under discussion",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs; Ministry of Jal Shakti"
+            },
+            {
+              "key": "bd-govt",
+              "claim": "Government of Bangladesh",
+              "value": "BNP won the election of 12 February 2026; Tarique Rahman sworn in as Prime Minister on 17 February 2026",
+              "as_of": "2026-02-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Election Commission of Bangladesh"
+            },
+            {
+              "key": "np-govt",
+              "claim": "Government of Nepal",
+              "value": "Election of 5 March 2026 won by the Rastriya Swatantra Party; Balendra Shah Prime Minister from 27 March 2026",
+              "as_of": "2026-03-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Election Commission of Nepal"
+            },
+            {
+              "key": "mm-govt",
+              "claim": "Myanmar",
+              "value": "After elections in December 2025–January 2026, Min Aung Hlaing was elected President on 3 April 2026",
+              "as_of": "2026-04-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Press reports; Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which of the following Indian States share a border with both Bangladesh and Myanmar? (1) Tripura (2) Mizoram (3) Manipur (4) Assam.",
+          "steps": [
+            "Tripura: Bangladesh on three sides, no Myanmar border. No.",
+            "Mizoram: Bangladesh to the west, Myanmar to the east. Yes.",
+            "Manipur: Myanmar only. No.",
+            "Assam: Bangladesh and Bhutan, not Myanmar. No.",
+            "Only one State borders both."
+          ],
+          "answer": "2 only (Mizoram)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Line of Control",
+            "definition": "Military line with Pakistan in Jammu and Kashmir, delineated on maps after the 1972 Simla Agreement."
+          },
+          "b": {
+            "term": "Line of Actual Control",
+            "definition": "Undelineated line with China across Ladakh to Arunachal Pradesh; perceptions differ."
+          },
+          "difference": "The LoC is with Pakistan and mapped; the LAC is with China and not agreed.",
+          "test": "Galwan, Depsang, Doklam: LAC. Uri, Kargil, Poonch: LoC.",
+          "common_error": "Writing 'LoC' for the China border."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Map question: States bordering a given neighbour, or a State bordering three countries (West Bengal, Sikkim, Arunachal Pradesh)."
+            },
+            {
+              "angle": "Statement set on the Indus Waters Treaty; eastern and western rivers are swapped, or the United Nations is named as broker."
+            },
+            {
+              "angle": "Pair-matching of treaty and country: Sugauli-Nepal, Simla-Pakistan, Mahakali-Nepal, Farakka-Bangladesh."
+            },
+            {
+              "angle": "Chronological ordering: Panchsheel (1954), Indus Waters Treaty (1960), Simla Agreement (1972), Ganga Treaty (1996), Land Boundary Agreement (2015)."
+            },
+            {
+              "angle": "Pair-matching of pass and State: Nathu La-Sikkim, Shipki La-Himachal Pradesh, Lipulekh-Uttarakhand; the trap puts Lipulekh in Sikkim."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

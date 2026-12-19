@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-balance-of-payments-external-sector",
+  "title": "India's balance of payments and external sector",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "a0b3ccef-9ea8-4bce-9a3d-1eacb5cfe165",
+    "microtopic_name": "Balance of payments and the external sector"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI press release: Developments in India's Balance of Payments, Q4 2024-25 (June 2025)",
+    "RBI: India's External Debt as at end-March 2025",
+    "Economic Survey 2025-26, chapter on the external sector",
+    "Foreign Exchange Management Act, 1999"
+  ],
+  "one_line": "India runs a merchandise trade deficit offset largely by services exports and remittances; the current account deficit was 0.6% of GDP in 2024-25 and external debt 19.1% of GDP in March 2025.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cad",
+      "prompt": "What was India's current account deficit in 2024-25?",
+      "answer": "US$23.3 billion, 0.6% of GDP (0.7% in 2023-24).",
+      "section_key": "numbers"
+    },
+    {
+      "key": "structure",
+      "prompt": "What are the two main accounts of the balance of payments?",
+      "answer": "The current account (goods, services, primary and secondary income) and the capital and financial account.",
+      "section_key": "structure"
+    },
+    {
+      "key": "invisibles",
+      "prompt": "What are 'invisibles'?",
+      "answer": "Services, income from investment and employment, and transfers such as remittances: current account items other than merchandise.",
+      "section_key": "structure"
+    },
+    {
+      "key": "remit",
+      "prompt": "How large were remittances to India in 2024-25?",
+      "answer": "Gross inward remittances of about US$135.5 billion; India is the world's largest recipient.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "debt",
+      "prompt": "What was India's external debt at end-March 2025?",
+      "answer": "US$736.3 billion, 19.1% of GDP.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "conv",
+      "prompt": "How convertible is the rupee?",
+      "answer": "Fully convertible on the current account since August 1994; partially convertible on the capital account.",
+      "section_key": "policy"
+    },
+    {
+      "key": "cover",
+      "prompt": "What is import cover?",
+      "answer": "The number of months of imports that foreign exchange reserves can finance; India's is around 11 months.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "structure",
+      "title": "Structure of the accounts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **balance of payments** records all transactions between residents and the rest of the world in a period. The Reserve Bank compiles it quarterly, following the IMF manual. The theory of why it always balances is in the economics notes; this note gives India's pattern and numbers."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Account",
+            "Components",
+            "India's usual position"
+          ],
+          "rows": [
+            [
+              "Current: merchandise",
+              "Exports and imports of goods",
+              "Large deficit; oil, gold and electronics dominate imports"
+            ],
+            [
+              "Current: services",
+              "Software, business, travel, transport",
+              "Large surplus, led by software and business services"
+            ],
+            [
+              "Current: primary income",
+              "Interest, dividends, compensation of employees",
+              "Deficit (payments on foreign investment and debt)"
+            ],
+            [
+              "Current: secondary income",
+              "Private transfers (remittances), grants",
+              "Large surplus"
+            ],
+            [
+              "Capital and financial",
+              "FDI, portfolio investment, loans, banking capital including NRI deposits",
+              "Surplus that finances the current account deficit"
+            ],
+            [
+              "Reserves",
+              "Change in RBI's foreign exchange reserves",
+              "Balancing item"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Current account deficit",
+            "definition": "Shortfall on goods, services, income and transfers together."
+          },
+          "b": {
+            "term": "Trade deficit",
+            "definition": "Shortfall on goods alone (or on goods and services)."
+          },
+          "difference": "The current account adds invisibles to the trade balance.",
+          "test": "India's goods deficit is several times its current account deficit because invisibles are in surplus.",
+          "common_error": "Calling the current account deficit the 'twin' of the trade deficit; the twin deficit is fiscal plus current account."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cad-2024-25",
+              "claim": "Current account balance, 2024-25",
+              "value": "Deficit of US$23.3 billion, 0.6% of GDP",
+              "as_of": "2025-06-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "exports-2024-25",
+              "claim": "Total exports of goods and services, 2024-25",
+              "value": "About US$825 billion: merchandise about US$437 billion, services about US$388 billion",
+              "as_of": "2025-05-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Commerce"
+            },
+            {
+              "key": "remittances-2024-25",
+              "claim": "Gross inward remittances, 2024-25",
+              "value": "About US$135.5 billion",
+              "as_of": "2025-06-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "ext-debt-mar25",
+              "claim": "External debt, end-March 2025",
+              "value": "US$736.3 billion; 19.1% of GDP",
+              "as_of": "2025-06-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year a country has a merchandise deficit of US$290 billion, a services surplus of US$190 billion, a primary income deficit of US$50 billion and net transfers of US$125 billion. Net capital inflows are US$60 billion. Find the current account balance and the change in reserves, ignoring errors and omissions.",
+          "steps": [
+            "Current account = −290 + 190 − 50 + 125 = −US$25 billion.",
+            "Capital account surplus = +US$60 billion.",
+            "Overall balance = −25 + 60 = +US$35 billion."
+          ],
+          "answer": "A current account deficit of US$25 billion and an addition of US$35 billion to reserves."
+        },
+        {
+          "type": "paragraph",
+          "text": "Foreign exchange reserves crossed US$700 billion for the first time in September 2024. Useful vulnerability ratios are reserves to external debt, short-term debt to reserves, and import cover."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exchange rate",
+              "text": "Market-determined since March 1993; RBI intervenes to curb excess volatility without a target level."
+            },
+            {
+              "label": "Convertibility",
+              "text": "**Current account convertibility** since **August 1994** (Article VIII of the IMF). The **capital account** is opened gradually; the Tarapore Committees (1997, 2006) laid down preconditions."
+            },
+            {
+              "label": "Law",
+              "text": "The Foreign Exchange Management Act, 1999 replaced the Foreign Exchange Regulation Act, 1973."
+            },
+            {
+              "label": "Capital flows",
+              "text": "FDI is mostly under the automatic route; foreign portfolio investors face limits in debt; external commercial borrowings have ceilings and end-use rules; the Liberalised Remittance Scheme lets residents remit up to US$250,000 a year."
+            },
+            {
+              "label": "Trade policy",
+              "text": "Foreign Trade Policy 2023 targets US$2 trillion of exports by 2030; free trade agreements have been signed with the UAE, Australia, the EFTA countries and the United Kingdom."
+            },
+            {
+              "label": "Rupee internationalisation",
+              "text": "Trade settlement in rupees through special vostro accounts since July 2022; inclusion of Indian government bonds in global indices from June 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Sources of strength and risk",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Strengths",
+              "text": "Services exports and remittances are stable; reserves are large; external debt is low relative to GDP and mostly long-term."
+            },
+            {
+              "label": "Risks",
+              "text": "Dependence on imported crude oil (over 85%); gold imports; volatile portfolio flows; tariff actions by trading partners; a narrow goods export base."
+            },
+            {
+              "label": "Sustainability rule of thumb",
+              "text": "A current account deficit of about 2% to 2.5% of GDP is considered financeable without strain; it reached 4.8% in 2012-13, the year before the 'taper tantrum'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Crisis reference points",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Current account balance (% of GDP)",
+            "Context"
+          ],
+          "rows": [
+            [
+              "1990-91",
+              "−3.0",
+              "Balance of payments crisis; reserves under three weeks of imports"
+            ],
+            [
+              "2001-04",
+              "Surplus",
+              "Three years of small surpluses"
+            ],
+            [
+              "2012-13",
+              "−4.8",
+              "Record deficit; rupee fell sharply in 2013"
+            ],
+            [
+              "2020-21",
+              "+0.9",
+              "Pandemic compressed imports"
+            ],
+            [
+              "2024-25",
+              "−0.6",
+              "Services and remittances offset goods deficit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Current account deficit in 2024-25: 0.6% of GDP (distractors: 1.2%, 2.0%, 4.8%)."
+            },
+            {
+              "angle": "Largest recipient of remittances in the world: India."
+            },
+            {
+              "angle": "Year of current account convertibility: 1994 (distractors: 1991, 1993, 1999)."
+            },
+            {
+              "angle": "External debt to GDP at end-March 2025: 19.1%."
+            },
+            {
+              "angle": "Item not in the current account: foreign direct investment (it is in the financial account)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

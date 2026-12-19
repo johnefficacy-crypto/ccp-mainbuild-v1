@@ -1,0 +1,545 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-sec-file-formats-encoding-standards-multimedia",
+  "title": "File formats, encoding standards and multimedia",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Cyber Security and Digital Literacy",
+    "topic_id": "c9388e72-c686-415c-9a70-020953d0ced5",
+    "microtopic_id": "52fca341-f34d-46d1-b4c2-b4e4789e4eaf",
+    "microtopic_name": "File formats, encoding standards and multimedia"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)",
+    "Unicode Consortium, The Unicode Standard",
+    "ISO/IEC standards for JPEG, MPEG and PDF"
+  ],
+  "one_line": "A file's extension identifies its format: documents, images, audio, video, archives and executables each have their own; characters are encoded in ASCII or Unicode, and media files use lossy or lossless compression.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "docx",
+      "prompt": "What are the default extensions of Word, Excel and PowerPoint files?",
+      "answer": ".docx, .xlsx and .pptx.",
+      "section_key": "docs"
+    },
+    {
+      "key": "pdf",
+      "prompt": "Expand PDF and name its developer.",
+      "answer": "Portable Document Format; Adobe.",
+      "section_key": "docs"
+    },
+    {
+      "key": "jpeg",
+      "prompt": "Expand JPEG and state its compression type.",
+      "answer": "Joint Photographic Experts Group; lossy.",
+      "section_key": "media"
+    },
+    {
+      "key": "png",
+      "prompt": "Which image format gives lossless compression with transparency?",
+      "answer": "PNG: Portable Network Graphics.",
+      "section_key": "media"
+    },
+    {
+      "key": "gif",
+      "prompt": "What is special about GIF?",
+      "answer": "It supports simple animation and is limited to 256 colours.",
+      "section_key": "media"
+    },
+    {
+      "key": "unicode",
+      "prompt": "What is Unicode?",
+      "answer": "A universal character encoding standard covering the world's scripts; UTF-8 is its most common form.",
+      "section_key": "encoding"
+    },
+    {
+      "key": "mp3",
+      "prompt": "What is MP3?",
+      "answer": "MPEG-1 Audio Layer III: a lossy audio format.",
+      "section_key": "media"
+    }
+  ],
+  "sections": [
+    {
+      "key": "docs",
+      "title": "Document, data and program formats",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Extension",
+            "Type",
+            "Program"
+          ],
+          "rows": [
+            [
+              ".doc / **.docx**",
+              "Word document",
+              "MS Word"
+            ],
+            [
+              ".xls / **.xlsx**",
+              "Spreadsheet workbook",
+              "MS Excel"
+            ],
+            [
+              ".ppt / **.pptx**",
+              "Presentation",
+              "MS PowerPoint"
+            ],
+            [
+              ".ppsx",
+              "PowerPoint show: opens directly in slide show",
+              "MS PowerPoint"
+            ],
+            [
+              ".dotx, .xltx, .potx",
+              "Templates",
+              "Word, Excel, PowerPoint"
+            ],
+            [
+              ".docm, .xlsm",
+              "Macro-enabled files",
+              "Word, Excel"
+            ],
+            [
+              ".accdb / .mdb",
+              "Database",
+              "MS Access"
+            ],
+            [
+              ".txt",
+              "Plain text",
+              "Notepad"
+            ],
+            [
+              ".rtf",
+              "Rich Text Format",
+              "WordPad and others"
+            ],
+            [
+              ".pdf",
+              "**Portable Document Format**: keeps layout on any device",
+              "Adobe Reader, browsers"
+            ],
+            [
+              ".csv",
+              "Comma-separated values: plain-text table",
+              "Excel, any editor"
+            ],
+            [
+              ".odt, .ods, .odp",
+              "OpenDocument text, spreadsheet, presentation",
+              "LibreOffice"
+            ],
+            [
+              ".html / .htm",
+              "Web page",
+              "Browser"
+            ],
+            [
+              ".xml, .json",
+              "Structured data",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Extension",
+            "Type"
+          ],
+          "rows": [
+            [
+              ".exe, .com",
+              "Executable program"
+            ],
+            [
+              ".bat",
+              "Batch file of commands"
+            ],
+            [
+              ".dll",
+              "Dynamic link library"
+            ],
+            [
+              ".sys",
+              "System file"
+            ],
+            [
+              ".ini",
+              "Configuration file"
+            ],
+            [
+              ".tmp",
+              "Temporary file"
+            ],
+            [
+              ".lnk",
+              "Shortcut"
+            ],
+            [
+              ".iso",
+              "Disc image"
+            ],
+            [
+              ".apk",
+              "Android application package"
+            ],
+            [
+              ".zip, .rar, .7z, .tar, .gz",
+              "Compressed archives"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "media",
+      "title": "Image, audio and video formats",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Format",
+            "Full form",
+            "Compression",
+            "Features"
+          ],
+          "rows": [
+            [
+              "JPEG / JPG",
+              "Joint Photographic Experts Group",
+              "**Lossy**",
+              "Photographs; small size; no transparency"
+            ],
+            [
+              "PNG",
+              "Portable Network Graphics",
+              "**Lossless**",
+              "Transparency; web graphics, screenshots"
+            ],
+            [
+              "GIF",
+              "Graphics Interchange Format",
+              "Lossless (LZW)",
+              "**256 colours**; **animation**"
+            ],
+            [
+              "BMP",
+              "Bitmap",
+              "Usually none",
+              "Large files"
+            ],
+            [
+              "TIFF",
+              "Tagged Image File Format",
+              "Lossless",
+              "Printing, scanning"
+            ],
+            [
+              "SVG",
+              "Scalable Vector Graphics",
+              "—",
+              "**Vector** format; scales without loss"
+            ],
+            [
+              "WebP, HEIC",
+              "—",
+              "Lossy or lossless",
+              "Modern web and phone formats"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Audio format",
+            "Note"
+          ],
+          "rows": [
+            [
+              "MP3",
+              "MPEG-1 Audio Layer III; **lossy**"
+            ],
+            [
+              "WAV",
+              "Waveform Audio; uncompressed; large"
+            ],
+            [
+              "AAC",
+              "Advanced Audio Coding; lossy"
+            ],
+            [
+              "FLAC",
+              "Free Lossless Audio Codec; **lossless**"
+            ],
+            [
+              "WMA",
+              "Windows Media Audio"
+            ],
+            [
+              "MIDI",
+              "Musical instructions, not recorded sound"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Video format",
+            "Note"
+          ],
+          "rows": [
+            [
+              "MP4",
+              "MPEG-4 Part 14; most common container"
+            ],
+            [
+              "AVI",
+              "Audio Video Interleave; Microsoft"
+            ],
+            [
+              "MKV",
+              "Matroska container"
+            ],
+            [
+              "MOV",
+              "Apple QuickTime"
+            ],
+            [
+              "WMV",
+              "Windows Media Video"
+            ],
+            [
+              "FLV",
+              "Flash Video; obsolete"
+            ],
+            [
+              "3GP",
+              "For older mobile phones"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Multimedia",
+              "text": "Integration of **text, graphics, audio, video and animation**, often interactive."
+            },
+            {
+              "label": "Codec",
+              "text": "Coder-decoder: compresses and decompresses media, such as H.264, H.265 (HEVC), AV1."
+            },
+            {
+              "label": "Container",
+              "text": "A file format that holds video, audio and subtitles together: MP4, MKV."
+            },
+            {
+              "label": "Bit rate",
+              "text": "Bits per second of audio or video; higher means better quality and larger size."
+            },
+            {
+              "label": "Frame rate",
+              "text": "Frames per second (fps)."
+            },
+            {
+              "label": "Streaming",
+              "text": "Playing media while it downloads."
+            },
+            {
+              "label": "Raster and vector",
+              "text": "Raster images are grids of pixels and blur when enlarged; vector images are mathematical shapes and stay sharp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "encoding",
+      "title": "Encoding standards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Standard",
+            "Bits",
+            "Covers"
+          ],
+          "rows": [
+            [
+              "ASCII",
+              "7",
+              "128 characters: English letters, digits, symbols, control codes"
+            ],
+            [
+              "Extended ASCII",
+              "8",
+              "256 characters"
+            ],
+            [
+              "EBCDIC",
+              "8",
+              "IBM mainframes"
+            ],
+            [
+              "ISCII",
+              "8",
+              "Indian scripts; Bureau of Indian Standards, 1991"
+            ],
+            [
+              "**Unicode**",
+              "Variable",
+              "All major scripts, symbols and emoji; over 1,40,000 characters"
+            ],
+            [
+              "UTF-8",
+              "8 to 32 (1 to 4 bytes)",
+              "Most used on the web; backward compatible with ASCII"
+            ],
+            [
+              "UTF-16",
+              "16 or 32",
+              "Used internally by Windows and Java"
+            ],
+            [
+              "UTF-32",
+              "32",
+              "Fixed width"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Other encoding term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "MIME",
+              "Multipurpose Internet Mail Extensions: lets email carry attachments and non-ASCII text"
+            ],
+            [
+              "Base64",
+              "Represents binary data as text characters"
+            ],
+            [
+              "Hexadecimal colour code",
+              "#RRGGBB: #FF0000 is red"
+            ],
+            [
+              "QR code",
+              "Two-dimensional code storing text or links"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Choose the best format: (a) a circular that must look the same on every device and not be easily edited; (b) a logo with a transparent background for a website; (c) a holiday photograph to email; (d) a short looping animation; (e) a data table to import into any spreadsheet or database; (f) a logo that must be printed on both a visiting card and a hoarding; (g) a song with no loss of quality; (h) a document containing Hindi and Tamil text for the web.",
+          "steps": [
+            "(a) PDF.",
+            "(b) PNG.",
+            "(c) JPEG.",
+            "(d) GIF.",
+            "(e) CSV.",
+            "(f) SVG (vector).",
+            "(g) FLAC or WAV.",
+            "(h) Unicode text in UTF-8."
+          ],
+          "answer": "PDF; PNG; JPEG; GIF; CSV; SVG; FLAC; UTF-8."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "JPEG",
+            "definition": "Lossy; small; best for photographs; no transparency."
+          },
+          "b": {
+            "term": "PNG",
+            "definition": "Lossless; larger; sharp edges and transparency."
+          },
+          "difference": "Photos versus graphics.",
+          "test": "Repeated saving degrades a JPEG, not a PNG.",
+          "common_error": "Saying JPEG supports transparency."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ASCII",
+            "definition": "7-bit code for English characters."
+          },
+          "b": {
+            "term": "Unicode",
+            "definition": "Universal code for all scripts."
+          },
+          "difference": "128 characters versus over a lakh.",
+          "test": "The first 128 Unicode characters are the ASCII set.",
+          "common_error": "Saying ASCII can represent Devanagari."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": ".docx",
+            "definition": "Editable word-processing file."
+          },
+          "b": {
+            "term": ".pdf",
+            "definition": "Fixed-layout file meant for viewing and printing."
+          },
+          "difference": "Editing versus distribution.",
+          "test": "Word can save a document as PDF.",
+          "common_error": "Calling PDF a Microsoft format."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does changing a file's extension convert it?",
+              "a": "No. Renaming photo.jpg to photo.png only changes the label; the data inside is still JPEG. Conversion needs a program that re-encodes the content."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": ".docx is a Word file, .xlsx an Excel file, .pptx a PowerPoint file."
+            },
+            {
+              "angle": "PDF stands for Portable Document Format."
+            },
+            {
+              "angle": "JPEG is a lossy image format."
+            },
+            {
+              "angle": "GIF supports animation."
+            },
+            {
+              "angle": "Unicode can represent characters of all languages."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

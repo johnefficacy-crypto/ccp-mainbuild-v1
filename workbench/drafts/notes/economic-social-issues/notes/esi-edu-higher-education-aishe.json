@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-higher-education-aishe",
+  "title": "Higher education: enrolment, AISHE and the regulators",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "3b29fc1a-f888-4188-8f85-a828933d644e",
+    "microtopic_name": "Higher education, enrolment and AISHE"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "All India Survey on Higher Education 2021-22 (Ministry of Education, January 2024)",
+    "University Grants Commission Act, 1956; AICTE Act, 1987",
+    "Anusandhan National Research Foundation Act, 2023",
+    "PM-USHA guidelines (2023)"
+  ],
+  "one_line": "AISHE 2021-22 recorded 4.33 crore students in higher education and a gross enrolment ratio of 28.4% for ages 18 to 23; the National Education Policy targets 50% by 2035.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ger",
+      "prompt": "What was the higher education GER in AISHE 2021-22?",
+      "answer": "28.4% for the 18 to 23 age group; female GER 28.5%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "enrol",
+      "prompt": "How many students were enrolled in higher education in 2021-22?",
+      "answer": "About 4.33 crore, of whom 2.07 crore were women.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "target",
+      "prompt": "What GER does the National Education Policy 2020 target?",
+      "answer": "50% by 2035.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "aishe",
+      "prompt": "What is AISHE and since when?",
+      "answer": "The All India Survey on Higher Education, an annual web-based survey by the Ministry of Education since 2010-11.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "ugc",
+      "prompt": "When was the UGC established?",
+      "answer": "1953; statutory under the UGC Act, 1956.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "anrf",
+      "prompt": "What is the ANRF?",
+      "answer": "The Anusandhan National Research Foundation, set up under a 2023 Act to fund and steer research, with ₹50,000 crore planned over 2023-28.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "gpi",
+      "prompt": "What was the Gender Parity Index in higher education in 2021-22?",
+      "answer": "1.01, meaning female GER slightly exceeds male GER.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Size and shape",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has the world's second-largest higher education system by enrolment. It is made of **universities** (central, State, deemed and private), **colleges** affiliated to them, and **stand-alone institutions** such as polytechnics and nursing schools. Most students are in undergraduate arts, science and commerce courses in affiliated colleges; a majority of colleges are privately managed. The policy questions are access (raising enrolment), equity (gaps by caste, gender and region), quality and employability, and research."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "AISHE numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "aishe-enrolment",
+              "claim": "Total enrolment in higher education, AISHE 2021-22",
+              "value": "4.33 crore (4.14 crore in 2020-21); women 2.07 crore",
+              "as_of": "2024-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Education"
+            },
+            {
+              "key": "aishe-ger",
+              "claim": "Gross enrolment ratio in higher education (18 to 23 years), AISHE 2021-22",
+              "value": "28.4%; female 28.5%; Scheduled Castes 25.9%; Scheduled Tribes 21.2%",
+              "as_of": "2024-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Education"
+            },
+            {
+              "key": "aishe-institutions",
+              "claim": "Institutions, AISHE 2021-22",
+              "value": "1,168 universities and 45,473 colleges",
+              "as_of": "2024-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Education"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Gross enrolment ratio (higher education)",
+          "latex": "GER = \\frac{\\text{Enrolment in higher education, any age}}{\\text{Population aged 18 to 23}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A State has 60 lakh people aged 18 to 23 and 15.6 lakh students in higher education. Find its GER and the additional enrolment needed to reach the 50% target if the age-group population stays the same.",
+          "steps": [
+            "GER = 15.6 / 60 × 100 = 26%.",
+            "Enrolment needed for 50% = 0.50 × 60 = 30 lakh.",
+            "Additional enrolment = 30 − 15.6 = 14.4 lakh."
+          ],
+          "answer": "26%; enrolment must nearly double, by 14.4 lakh, to reach 50%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gross enrolment ratio",
+            "definition": "All students enrolled at a level, of any age, as a percentage of the official age-group population."
+          },
+          "b": {
+            "term": "Net enrolment ratio",
+            "definition": "Only students of the official age group, as a percentage of that age-group population."
+          },
+          "difference": "GER counts over-age and under-age students; NER does not.",
+          "test": "GER can exceed 100% at primary level; NER cannot.",
+          "common_error": "Using the 15 to 29 population as the denominator for higher education GER."
+        }
+      ]
+    },
+    {
+      "key": "regulators",
+      "title": "Regulators and quality bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Since",
+            "Role"
+          ],
+          "rows": [
+            [
+              "University Grants Commission",
+              "1953 (Act of 1956)",
+              "Coordination and standards in universities; recognition; grants"
+            ],
+            [
+              "All India Council for Technical Education",
+              "1945 (Act of 1987)",
+              "Technical and management education"
+            ],
+            [
+              "National Council for Teacher Education",
+              "1995 (Act of 1993)",
+              "Teacher education"
+            ],
+            [
+              "National Medical Commission",
+              "2020",
+              "Medical education; replaced the Medical Council of India"
+            ],
+            [
+              "National Assessment and Accreditation Council",
+              "1994",
+              "Accredits institutions"
+            ],
+            [
+              "National Institutional Ranking Framework",
+              "2015",
+              "Annual India Rankings by the education ministry"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2020 policy proposes a single **Higher Education Commission of India** with four verticals for regulation, accreditation, funding and academic standards, excluding medical and legal education. A Bill to create such a body was introduced in Parliament in December 2025."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Reform and funding measures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PM-USHA",
+              "text": "Pradhan Mantri Uchchatar Shiksha Abhiyan (2023), successor to the Rashtriya Uchchatar Shiksha Abhiyan (2013): Central support to State universities and colleges, with focus districts chosen for low enrolment and disadvantaged groups."
+            },
+            {
+              "label": "Higher Education Financing Agency",
+              "text": "2017: lends to public institutions for infrastructure."
+            },
+            {
+              "label": "Institutions of Eminence",
+              "text": "Selected public and private institutions given autonomy; public ones get up to ₹1,000 crore."
+            },
+            {
+              "label": "Anusandhan National Research Foundation",
+              "text": "2023 Act; chaired by the Prime Minister; to seed research in universities with funding largely from non-government sources."
+            },
+            {
+              "label": "One Nation One Subscription",
+              "text": "2024: national licence to research journals for public institutions."
+            },
+            {
+              "label": "Curriculum reforms",
+              "text": "Four-year undergraduate degree with multiple entry and exit, Academic Bank of Credits, National Credit Framework, and admission through common entrance tests."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inter-State spread",
+              "text": "Enrolment ratios in southern States are far above those in Bihar, Jharkhand and Assam."
+            },
+            {
+              "label": "Quality",
+              "text": "Faculty vacancies, small unviable colleges, low research output outside elite institutes."
+            },
+            {
+              "label": "Employability",
+              "text": "A gap between degrees and jobs motivates internships and skill credits."
+            },
+            {
+              "label": "Spending",
+              "text": "Public expenditure on research and development is about 0.6% to 0.7% of GDP."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "GER in higher education, AISHE 2021-22: 28.4% (distractors: 26.3%, 27.3%, 50%)."
+            },
+            {
+              "angle": "Age group for higher education GER: 18 to 23."
+            },
+            {
+              "angle": "NEP 2020 target for higher education GER: 50% by 2035."
+            },
+            {
+              "angle": "Ministry that conducts AISHE: Education."
+            },
+            {
+              "angle": "Body created by the 2023 Act to fund research: Anusandhan National Research Foundation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

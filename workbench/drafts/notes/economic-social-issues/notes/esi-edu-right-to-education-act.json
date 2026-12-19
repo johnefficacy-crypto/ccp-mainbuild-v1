@@ -1,0 +1,262 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-right-to-education-act",
+  "title": "Right of Children to Free and Compulsory Education Act, 2009",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "88076255-4d18-4da2-9791-782e06adf825",
+    "microtopic_name": "Right to Education Act"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right of Children to Free and Compulsory Education Act, 2009, as amended in 2012, 2017 and 2019",
+    "Constitution (Eighty-sixth Amendment) Act, 2002",
+    "Society for Unaided Private Schools of Rajasthan v. Union of India (2012); Pramati Educational and Cultural Trust v. Union of India (2014)"
+  ],
+  "one_line": "The RTE Act (in force 1 April 2010) gives every child of 6 to 14 a right to free elementary education under Article 21A and reserves 25% of entry-level private school seats for disadvantaged children.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "force",
+      "prompt": "When did the RTE Act come into force?",
+      "answer": "1 April 2010.",
+      "section_key": "context"
+    },
+    {
+      "key": "age",
+      "prompt": "Which age group and classes does it cover?",
+      "answer": "Children of 6 to 14 years; elementary education, Classes 1 to 8.",
+      "section_key": "context"
+    },
+    {
+      "key": "quota",
+      "prompt": "What does Section 12(1)(c) require?",
+      "answer": "Private unaided schools must admit at least 25% of entry-class children from weaker sections and disadvantaged groups, with reimbursement by government.",
+      "section_key": "provisions"
+    },
+    {
+      "key": "ptr",
+      "prompt": "What pupil-teacher ratios does the Act prescribe?",
+      "answer": "30:1 at primary level and 35:1 at upper primary level.",
+      "section_key": "norms"
+    },
+    {
+      "key": "detention",
+      "prompt": "What happened to the no-detention policy?",
+      "answer": "The 2019 amendment allows States to hold back a child in Class 5 or Class 8 after a re-examination.",
+      "section_key": "provisions"
+    },
+    {
+      "key": "smc",
+      "prompt": "Who makes up a School Management Committee?",
+      "answer": "At least three-fourths parents or guardians, with half the members women.",
+      "section_key": "provisions"
+    },
+    {
+      "key": "minority",
+      "prompt": "Does the Act apply to minority schools?",
+      "answer": "No; the Supreme Court in Pramati (2014) held it inapplicable to aided and unaided minority institutions.",
+      "section_key": "courts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Constitutional path",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The original Constitution placed free and compulsory education for children up to 14 in the Directive Principles (Article 45), to be achieved within ten years. In **Unni Krishnan (1993)** the Supreme Court read it into the right to life. The **86th Amendment, 2002** then inserted **Article 21A** (fundamental right for ages **6 to 14**), recast Article 45 for early childhood care, and added a fundamental duty on parents in Article 51A(k). The **Right of Children to Free and Compulsory Education Act, 2009** gives effect to Article 21A from **1 April 2010**. 'Free' means no fee or charge that prevents a child from completing elementary education; 'compulsory' is an obligation on the **government and local authority**, not on the child."
+        }
+      ]
+    },
+    {
+      "key": "provisions",
+      "title": "Main provisions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Right",
+              "text": "Free elementary education in a **neighbourhood school**: within 1 km for Classes 1 to 5 and 3 km for Classes 6 to 8 under the model rules."
+            },
+            {
+              "label": "Age-appropriate admission",
+              "text": "An out-of-school child is admitted to the class for his or her age and given special training."
+            },
+            {
+              "label": "25% reservation",
+              "text": "**Section 12(1)(c)**: private unaided schools admit at least **25%** of the entry class from disadvantaged groups and weaker sections; government reimburses the lower of its own per-child cost and the school's fee."
+            },
+            {
+              "label": "Prohibitions",
+              "text": "No capitation fee or screening test for admission (Section 13); no physical punishment or mental harassment (Section 17); no denial of admission for want of a birth certificate; no board examination before completion of elementary education; no private tuition by teachers."
+            },
+            {
+              "label": "Detention",
+              "text": "Section 16 originally barred holding back or expulsion till Class 8. The **2019 amendment** provides regular examinations in **Classes 5 and 8** and lets the appropriate government allow detention after a re-examination; no child may be expelled."
+            },
+            {
+              "label": "Recognition",
+              "text": "No school may run without recognition; schools must meet the norms in the Schedule."
+            },
+            {
+              "label": "School Management Committee",
+              "text": "For government and aided schools: **75%** parents, **50%** women; prepares the school development plan."
+            },
+            {
+              "label": "Teachers",
+              "text": "Minimum qualifications set by the National Council for Teacher Education, including the Teacher Eligibility Test."
+            },
+            {
+              "label": "Monitoring",
+              "text": "National and State Commissions for Protection of Child Rights."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "norms",
+      "title": "Norms in the Schedule",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Classes 1 to 5",
+            "Classes 6 to 8"
+          ],
+          "rows": [
+            [
+              "Pupil-teacher ratio",
+              "30:1",
+              "35:1; at least one teacher each for science and mathematics, social studies and languages"
+            ],
+            [
+              "Working days in a year",
+              "200",
+              "220"
+            ],
+            [
+              "Instructional hours in a year",
+              "800",
+              "1,000"
+            ],
+            [
+              "Teacher's working hours a week",
+              "45, including preparation",
+              "45"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Every school must also have an all-weather building with a classroom for every teacher, separate toilets for boys and girls, drinking water, a kitchen for the midday meal, a playground, a boundary wall and a library."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A private unaided school admits 40 children to Class 1, its entry class, and charges ₹60,000 a year. The State's per-child expenditure in its own schools is ₹32,000. How many seats are reserved and what does the State reimburse in the first year?",
+          "steps": [
+            "Reserved seats = 25% of 40 = 10.",
+            "Reimbursement per child = lower of ₹32,000 (State cost) and ₹60,000 (school fee) = ₹32,000.",
+            "Total = 10 × 32,000 = ₹3,20,000."
+          ],
+          "answer": "Ten seats; the State pays ₹3.2 lakh for the year, and the school bears the difference."
+        }
+      ]
+    },
+    {
+      "key": "courts",
+      "title": "Courts and coverage",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Society for Unaided Private Schools, 2012",
+              "text": "Upheld the Act and the 25% quota for all schools except unaided minority schools."
+            },
+            {
+              "label": "Pramati, 2014",
+              "text": "A Constitution Bench held the Act does not apply to **minority institutions**, aided or unaided, because of Article 30(1)."
+            },
+            {
+              "label": "Funding",
+              "text": "Implemented through Samagra Shiksha; cost shared by the Centre and States."
+            },
+            {
+              "label": "Gaps",
+              "text": "Children below 6 and above 14 are outside the Act; the 2020 education policy proposes extending the right to ages 3 to 18."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Achievements",
+              "text": "Near-universal enrolment at elementary level, more schools within reach, better infrastructure, and girls' toilets in almost all schools."
+            },
+            {
+              "label": "Weaknesses",
+              "text": "Focus on inputs rather than learning outcomes (ASER surveys show many Class 5 children cannot read a Class 2 text); uneven implementation of the 25% quota; teacher vacancies; closure of low-cost private schools that cannot meet the norms."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 21A",
+            "definition": "Fundamental right to free and compulsory education for ages 6 to 14; enforceable."
+          },
+          "b": {
+            "term": "Article 45",
+            "definition": "Directive Principle on early childhood care and education below 6; not enforceable."
+          },
+          "difference": "The 86th Amendment split the old directive: 6 to 14 became a right, below 6 stayed a directive.",
+          "test": "A claim for a pre-school seat rests on Article 45, not 21A.",
+          "common_error": "Saying the Act makes it compulsory for the child or punishes parents."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Age group under the RTE Act: 6 to 14 years (distractors: 3 to 18, 5 to 14)."
+            },
+            {
+              "angle": "Share of seats reserved in private unaided schools: 25%."
+            },
+            {
+              "angle": "Pupil-teacher ratio at primary level: 30:1."
+            },
+            {
+              "angle": "Amendment that inserted Article 21A: 86th, 2002."
+            },
+            {
+              "angle": "Year the no-detention policy was relaxed by amendment: 2019."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

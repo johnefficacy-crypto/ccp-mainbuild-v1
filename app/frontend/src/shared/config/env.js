@@ -15,6 +15,13 @@ const CAPTCHA_REQUIRED_FOR_ANON = Boolean(TURNSTILE_SITE_KEY);
 // Production builds must never render fake data to users.
 const ENABLE_DEMO_DATA = process.env.REACT_APP_ENABLE_DEMO_DATA === "true";
 
+// MONEY-1 (D-MONEY = hide): the app takes no money until the business is
+// registered. Every payment entry point and upsell is hidden unless this is
+// exactly "true" (case-insensitive). Unset = off. Pair with the backend's
+// PAYMENTS_ENABLED, which refuses the payment endpoints on its own.
+const PAYMENTS_ENABLED =
+  String(process.env.REACT_APP_PAYMENTS_ENABLED || "").toLowerCase() === "true";
+
 if (!BACKEND_URL) {
   throw new Error(
     "Missing REACT_APP_BACKEND_URL. Set it in app/frontend/.env (for local dev) or CI environment variables before running the frontend."
@@ -34,4 +41,5 @@ export {
   TURNSTILE_SITE_KEY,
   CAPTCHA_REQUIRED_FOR_ANON,
   ENABLE_DEMO_DATA,
+  PAYMENTS_ENABLED,
 };

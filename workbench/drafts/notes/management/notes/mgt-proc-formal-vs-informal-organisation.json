@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-proc-formal-vs-informal-organisation",
+  "title": "Formal vs informal organisation",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Management Processes",
+    "topic_id": "b7e5a0c8-8b9a-4807-8a08-49b803751574",
+    "microtopic_id": "9dbb5e85-0642-48e8-9d79-7423dec67e7c",
+    "microtopic_name": "Formal vs informal organisation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "NCERT, Business Studies, Class XII, Part I",
+    "Barnard, C. (1938), The Functions of the Executive",
+    "Roethlisberger and Dickson (1939), Management and the Worker"
+  ],
+  "one_line": "A formal organisation is the structure of jobs and authority deliberately designed by management; an informal organisation is the network of personal and social relationships that arises spontaneously among people at work.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "formal",
+      "prompt": "Define formal organisation.",
+      "answer": "A system of consciously coordinated activities of two or more persons towards a common objective (Barnard); deliberately designed by management.",
+      "section_key": "formal"
+    },
+    {
+      "key": "informal",
+      "prompt": "Define informal organisation.",
+      "answer": "A network of personal and social relations arising spontaneously as people associate with one another, not established by formal authority.",
+      "section_key": "informal"
+    },
+    {
+      "key": "grapevine",
+      "prompt": "What is the informal communication network called?",
+      "answer": "The grapevine.",
+      "section_key": "informal"
+    },
+    {
+      "key": "origin",
+      "prompt": "Which studies brought out the importance of informal groups?",
+      "answer": "The Hawthorne studies.",
+      "section_key": "informal"
+    },
+    {
+      "key": "authority",
+      "prompt": "Where does authority come from in each?",
+      "answer": "Formal: from position. Informal: from personal qualities and group acceptance.",
+      "section_key": "compare"
+    },
+    {
+      "key": "depend",
+      "prompt": "Can an informal organisation exist without a formal one?",
+      "answer": "No. It arises within and out of the formal organisation.",
+      "section_key": "compare"
+    },
+    {
+      "key": "rumour",
+      "prompt": "Name two disadvantages of informal organisation.",
+      "answer": "It spreads rumours, may resist change, and may put group norms above organisational goals.",
+      "section_key": "informal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formal",
+      "title": "Formal organisation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Chester Barnard**: a formal organisation is 'a system of **consciously coordinated activities** or forces of two or more persons'. It is the structure **deliberately created by management**: jobs, departments, authority, rules and reporting lines, as shown on the organisation chart."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Deliberately designed to achieve objectives."
+            },
+            {
+              "text": "Authority and responsibility of each position are clearly defined."
+            },
+            {
+              "text": "Based on rules and procedures; communication follows the scalar chain."
+            },
+            {
+              "text": "Stable; emphasis on work, not on interpersonal relations."
+            },
+            {
+              "text": "Coordinates the efforts of departments."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Advantages",
+            "Limitations"
+          ],
+          "rows": [
+            [
+              "Fixes responsibility: roles are clear",
+              "Procedural delays in decisions"
+            ],
+            [
+              "Avoids duplication of effort",
+              "Rigid rules can stifle creativity"
+            ],
+            [
+              "Unity of command through the chain",
+              "Ignores the social and emotional needs of people"
+            ],
+            [
+              "Stability through rules",
+              "Does not show how the organisation really works"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "informal",
+      "title": "Informal organisation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Keith Davis**: 'a network of **personal and social relations** not established or required by the formal organisation but arising **spontaneously** as people associate with one another.' Friendship groups, lunch circles, people from the same town or batch: these form on their own. The **Hawthorne studies** showed that such groups set their own norms of behaviour and output."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Arises spontaneously from social interaction; not created by management."
+            },
+            {
+              "text": "No fixed structure or lines of communication; the **grapevine** carries information in all directions."
+            },
+            {
+              "text": "Norms of the group, not written rules, govern behaviour."
+            },
+            {
+              "text": "Leadership is by acceptance, not appointment."
+            },
+            {
+              "text": "Membership is voluntary; a person may belong to several groups."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Advantages",
+            "Disadvantages"
+          ],
+          "rows": [
+            [
+              "Fast communication and quick feedback",
+              "Spreads rumours and distorted information"
+            ],
+            [
+              "Fulfils social needs: belonging, recognition",
+              "May resist change to protect the group"
+            ],
+            [
+              "Compensates for gaps in the formal structure",
+              "Group norms may restrict output"
+            ],
+            [
+              "Gives managers a channel to sense employee feeling",
+              "Group interest may override organisational interest"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Formal organisation",
+            "Informal organisation"
+          ],
+          "rows": [
+            [
+              "Formation",
+              "Deliberately created by management",
+              "Arises spontaneously"
+            ],
+            [
+              "Purpose",
+              "Organisational goals",
+              "Social and psychological needs of members"
+            ],
+            [
+              "Structure",
+              "Well-defined; shown on a chart",
+              "No definite structure"
+            ],
+            [
+              "Authority",
+              "From position; flows top down",
+              "From personal qualities; flows in all directions"
+            ],
+            [
+              "Behaviour",
+              "Governed by rules and procedures",
+              "Governed by group norms"
+            ],
+            [
+              "Communication",
+              "Official channels along the scalar chain",
+              "Grapevine"
+            ],
+            [
+              "Leadership",
+              "Managers are leaders by appointment",
+              "Leaders chosen by the group"
+            ],
+            [
+              "Stability",
+              "Stable and permanent",
+              "Unstable; changes with membership"
+            ],
+            [
+              "Flexibility",
+              "Rigid",
+              "Flexible"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Formal organisation",
+            "definition": "Official structure of positions and authority."
+          },
+          "b": {
+            "term": "Informal organisation",
+            "definition": "Unofficial web of relationships among the people in those positions."
+          },
+          "difference": "Designed versus spontaneous.",
+          "test": "The organisation chart shows only the formal one.",
+          "common_error": "Treating the informal organisation as harmful and to be suppressed."
+        }
+      ]
+    },
+    {
+      "key": "using",
+      "title": "Managing the two together",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The two are **not alternatives**: every formal organisation contains informal ones. Informal groups cannot be abolished, and attempts to suppress them make them hostile. A manager should **understand and use** them."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A department head announces a new shift schedule by circular. Before the circular reaches the floor, the grapevine says that overtime is being abolished, and workers begin a go-slow. What went wrong, and how should the informal organisation have been used?",
+          "steps": [
+            "The formal channel was slow and one-way; the grapevine filled the gap with a distorted version.",
+            "The head should have briefed informal leaders and supervisors first and explained the reasons face to face.",
+            "Feeding correct information early into the grapevine would have carried it faster than the circular.",
+            "Workers' concerns, picked up informally, could have shaped the schedule."
+          ],
+          "answer": "Ignoring the informal organisation let rumour set the agenda; working through its leaders would have won acceptance."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Identify informal leaders and win their support."
+            },
+            {
+              "text": "Give accurate information early to starve rumours."
+            },
+            {
+              "text": "Align group norms with organisational goals through participation."
+            },
+            {
+              "text": "Use the grapevine to sense morale and to transmit messages quickly."
+            },
+            {
+              "text": "Avoid actions that needlessly break up cohesive groups."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which is more powerful in practice?",
+              "a": "Formal authority decides what is officially required; the informal organisation often decides how willingly and how well it is done. Effective managers rely on both."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Informal organisation arises spontaneously out of social interaction."
+            },
+            {
+              "angle": "Grapevine is the communication network of the informal organisation."
+            },
+            {
+              "angle": "Formal organisation is deliberately created by management."
+            },
+            {
+              "angle": "In a formal organisation, authority arises from position."
+            },
+            {
+              "angle": "The Hawthorne studies highlighted informal groups."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

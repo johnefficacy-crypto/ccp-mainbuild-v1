@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-issue-of-shares-at-discount-exceptions",
+  "title": "Issue of shares at a discount: exceptions",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "a53a2319-80c8-4102-ab38-e076b82b1680",
+    "microtopic_name": "Issue of shares at a discount — exceptions"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 53, 54",
+    "Companies (Share Capital and Debentures) Rules, 2014, rule 8",
+    "Companies (Amendment) Act, 2017"
+  ],
+  "one_line": "Section 53 prohibits issue of shares at a discount and makes it void; the exceptions are sweat equity shares and shares issued to creditors on debt conversion under an approved restructuring.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rule",
+      "prompt": "What does s.53(1) provide?",
+      "answer": "Except as provided in s.54, a company shall not issue shares at a discount.",
+      "section_key": "rule"
+    },
+    {
+      "key": "void",
+      "prompt": "What is the status of shares issued at a discount?",
+      "answer": "The issue is void.",
+      "section_key": "rule"
+    },
+    {
+      "key": "ex1",
+      "prompt": "What is the first exception?",
+      "answer": "Sweat equity shares issued under s.54.",
+      "section_key": "exceptions"
+    },
+    {
+      "key": "ex2",
+      "prompt": "What is the second exception, added in 2017?",
+      "answer": "Shares issued at a discount to creditors when debt is converted into shares under a statutory resolution plan or RBI debt restructuring scheme.",
+      "section_key": "exceptions"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty on the company and officers in default?",
+      "answer": "An amount equal to the sum raised through the discounted issue or ₹5 lakh, whichever is less.",
+      "section_key": "penalty"
+    },
+    {
+      "key": "refund",
+      "prompt": "What must the company also do on contravention?",
+      "answer": "Refund all monies received with interest at 12% a year from the date of issue.",
+      "section_key": "penalty"
+    },
+    {
+      "key": "debentures",
+      "prompt": "Does s.53 bar debentures at a discount?",
+      "answer": "No. It applies only to shares.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 53",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "53(1)",
+              "**Except as provided in section 54**, a company shall **not issue shares at a discount**"
+            ],
+            [
+              "53(2)",
+              "Any share issued by a company at a discount shall be **void**"
+            ],
+            [
+              "53(2A)",
+              "A company may issue shares at a discount to its **creditors when its debt is converted into shares** under any **statutory resolution plan or debt restructuring scheme** in accordance with guidelines, directions or regulations of the **Reserve Bank of India** (inserted by the 2017 Amendment Act)"
+            ],
+            [
+              "53(3)",
+              "Penalty and refund on contravention"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A share is issued at a **discount** when the issue price is **below its nominal (face) value**: a ₹10 share issued at ₹8. The rule protects creditors and other shareholders by ensuring that the nominal capital shown is actually contributed (**maintenance of capital**). The 1956 Act (s.79) had allowed discount issues with Company Law Board sanction up to 10%; the 2013 Act removed that route."
+        }
+      ]
+    },
+    {
+      "key": "exceptions",
+      "title": "The exceptions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Exception",
+            "Essence",
+            "Conditions"
+          ],
+          "rows": [
+            [
+              "Sweat equity shares (s.54)",
+              "Equity shares issued to **directors or employees at a discount or for consideration other than cash**, for providing know-how, intellectual property rights or value additions",
+              "Special resolution; shares of a class already issued; valuation by a registered valuer; ceilings and a three-year lock-in under rule 8"
+            ],
+            [
+              "Debt-to-equity conversion (s.53(2A))",
+              "Shares issued to **creditors** at a discount on conversion of debt",
+              "Under a **statutory resolution plan** (such as under the Insolvency and Bankruptcy Code) or an **RBI debt restructuring scheme**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why the 2017 exception",
+              "text": "Lenders converting stressed loans often had to take shares of companies whose market or fair value was below face value; the prohibition blocked such restructuring."
+            },
+            {
+              "label": "Not exceptions",
+              "text": "Issue at a price below **market value** but at or above face value is not a discount under s.53. A **rights issue** below market price is common and lawful."
+            },
+            {
+              "label": "Bonus shares",
+              "text": "Not a discount issue: they are fully paid out of reserves."
+            },
+            {
+              "label": "Commission",
+              "text": "Underwriting commission under s.40(6) is a separate, permitted payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "penalty",
+      "title": "Consequences (s.53(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After the Companies (Amendment) Act, 2020, contravention is a civil default: 'such company and every officer who is in default shall be liable to a **penalty which may extend to an amount equal to the amount raised through the issue of shares at a discount or five lakh rupees, whichever is less**, and the company shall also be liable to **refund all monies received with interest at the rate of twelve per cent per annum** from the date of issue of such shares to the persons to whom such shares have been issued.' (Before 2020: fine of ₹1 lakh to ₹5 lakh on the company, and imprisonment up to six months or fine for officers.)"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company issues: (a) 1,00,000 shares of ₹10 at ₹9 to the public; (b) 20,000 shares of ₹10 at ₹6 to its chief technology officer for a patent, as sweat equity after a special resolution; (c) 5,00,000 shares of ₹10 at ₹4 to banks converting loans under an RBI restructuring framework; (d) a rights issue of ₹10 shares at ₹25 when the market price is ₹40. Which are valid? Compute the consequence for the invalid one.",
+          "steps": [
+            "(a) Discount of ₹1 with no exception: void. Amount raised = 1,00,000 × ₹9 = ₹9,00,000.",
+            "Penalty: lower of ₹9,00,000 and ₹5,00,000 = up to ₹5,00,000 on the company and on each officer in default.",
+            "Refund ₹9,00,000 with interest at 12% a year from the date of issue.",
+            "(b) Valid: s.54 exception.",
+            "(c) Valid: s.53(2A).",
+            "(d) Valid: ₹25 is above face value; a discount to market price is not a discount under s.53."
+          ],
+          "answer": "Only (a) fails: issue void, refund with 12% interest, penalty up to ₹5 lakh each."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Issue at a discount"
+          ],
+          "rows": [
+            [
+              "Shares",
+              "Prohibited, subject to the two exceptions"
+            ],
+            [
+              "Debentures",
+              "**Permitted**; no restriction in the Act. Discount is written off, and may be set against securities premium (non-Ind AS companies)"
+            ],
+            [
+              "Sweat equity shares",
+              "Permitted under s.54"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Discount to face value",
+            "definition": "Issue price below nominal value: prohibited."
+          },
+          "b": {
+            "term": "Discount to market value",
+            "definition": "Issue price below market price but at or above nominal value: allowed."
+          },
+          "difference": "Section 53 is measured against face value only.",
+          "test": "A ₹10 share trading at ₹8 cannot be issued at ₹8, except under s.53(2A) or s.54.",
+          "common_error": "Calling a rights issue below market price a discount issue."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sweat equity (s.54)",
+            "definition": "Reward to directors or employees for know-how or value addition; may be at a discount."
+          },
+          "b": {
+            "term": "ESOP (s.62(1)(b))",
+            "definition": "Option to employees to buy shares at a pre-determined price in future."
+          },
+          "difference": "Shares issued now for contribution versus an option to buy later.",
+          "test": "ESOP shares cannot be issued below face value.",
+          "common_error": "Listing ESOPs as an exception to s.53."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If an issue at a discount is void, is the allottee a member?",
+              "a": "No valid allotment results. The company must return the money with 12% interest. The Act chose voidness plus refund so that the allottee is not left holding shares on which the unpaid discount could later be claimed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A company cannot issue shares at a discount: s.53."
+            },
+            {
+              "angle": "Sweat equity shares under s.54 are an exception."
+            },
+            {
+              "angle": "Shares issued to creditors on conversion of debt under an RBI restructuring scheme may be at a discount."
+            },
+            {
+              "angle": "Shares issued at a discount are void."
+            },
+            {
+              "angle": "Refund carries interest at 12% per annum."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

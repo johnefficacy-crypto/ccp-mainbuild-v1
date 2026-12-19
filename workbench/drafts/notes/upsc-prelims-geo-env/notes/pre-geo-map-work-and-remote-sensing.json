@@ -1,0 +1,349 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-map-work-and-remote-sensing",
+  "title": "Map work and remote sensing: scale, projections, contours and satellites",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "bd9085aa-698b-4f52-bdab-6642e877c562",
+    "microtopic_name": "Map work and remote sensing"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Practical Work in Geography Part I (maps, scale, projections, topographical maps, remote sensing)",
+    "Survey of India, topographical map numbering",
+    "Indian Space Research Organisation, Earth observation and NavIC pages"
+  ],
+  "one_line": "A large-scale map shows a small area in detail; close contours mean steep slopes; passive sensors record reflected sunlight while active sensors such as radar supply their own energy.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "scale",
+      "prompt": "Which is the larger scale: 1:50,000 or 1:1,000,000?",
+      "answer": "1:50,000; the larger the fraction, the larger the scale and the smaller the area shown.",
+      "section_key": "maps"
+    },
+    {
+      "key": "mercator",
+      "prompt": "What does the Mercator projection preserve and distort?",
+      "answer": "It preserves direction and shape (lines of constant bearing are straight) but exaggerates area towards the poles.",
+      "section_key": "maps"
+    },
+    {
+      "key": "contour",
+      "prompt": "What do closely spaced contours show?",
+      "answer": "A steep slope; widely spaced contours show a gentle slope.",
+      "section_key": "contours"
+    },
+    {
+      "key": "isohyet",
+      "prompt": "What do isohyets, isobars and isobaths join?",
+      "answer": "Places of equal rainfall, equal pressure and equal depth of water respectively.",
+      "section_key": "contours"
+    },
+    {
+      "key": "active",
+      "prompt": "How do active and passive sensors differ?",
+      "answer": "Passive sensors record reflected solar or emitted energy; active sensors (radar, lidar) send out their own signal and work at night and through cloud.",
+      "section_key": "sensing"
+    },
+    {
+      "key": "fcc",
+      "prompt": "In what colour does healthy vegetation appear in a standard false colour composite?",
+      "answer": "Red, because vegetation reflects strongly in the near-infrared band.",
+      "section_key": "sensing"
+    },
+    {
+      "key": "navic",
+      "prompt": "What is NavIC?",
+      "answer": "India's regional satellite navigation system (IRNSS), covering India and about 1,500 km around it.",
+      "section_key": "sensing"
+    }
+  ],
+  "sections": [
+    {
+      "key": "maps",
+      "title": "Maps, scale and projections",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Scale",
+              "definition": "Ratio of map distance to ground distance; stated in words, as a representative fraction (1:50,000) or as a graphical bar. Only the bar stays true when a map is enlarged or reduced."
+            },
+            {
+              "term": "Large-scale maps",
+              "definition": "Cadastral (village) maps and topographical sheets; small area, great detail."
+            },
+            {
+              "term": "Small-scale maps",
+              "definition": "Atlas and wall maps; large area, little detail."
+            },
+            {
+              "term": "Thematic maps",
+              "definition": "Show one theme: choropleth (shaded areas), isopleth (lines of equal value), dot maps."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Projection",
+            "Property",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "**Mercator (cylindrical)**",
+              "True direction and shape; area grossly exaggerated in high latitudes; poles cannot be shown",
+              "Navigation charts; equatorial regions"
+            ],
+            [
+              "**Conical**",
+              "Accurate along the standard parallel",
+              "Mid-latitude countries of east-west extent"
+            ],
+            [
+              "**Zenithal (azimuthal)**",
+              "True direction from the centre",
+              "Polar regions"
+            ],
+            [
+              "**Equal-area (Mollweide)**",
+              "Area true, shape distorted",
+              "World distribution maps"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Survey of India** (founded 1767, headquarters Dehradun) publishes topographical sheets: million sheets of 4 by 4 degrees at 1:1,000,000; degree sheets at 1:250,000; and 15-minute sheets at **1:50,000**."
+        }
+      ]
+    },
+    {
+      "key": "contours",
+      "title": "Contours and isolines",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Contour",
+              "text": "A line joining places of equal height above mean sea level; the **contour interval** is constant on a sheet."
+            },
+            {
+              "label": "Slope",
+              "text": "Close contours: steep. Wide apart: gentle. Evenly spaced: uniform slope. Closer at the top: concave slope; closer at the bottom: convex."
+            },
+            {
+              "label": "Hill and depression",
+              "text": "Closed rings with values rising inward show a hill; falling inward, a depression."
+            },
+            {
+              "label": "Valley and spur",
+              "text": "V-shaped bends pointing to higher ground show a valley; pointing to lower ground, a spur."
+            },
+            {
+              "label": "Never",
+              "text": "Contours of different height do not cross, except at an overhanging cliff."
+            },
+            {
+              "label": "Conventional colours",
+              "text": "Blue for water, green for forest, brown for contours, yellow for cultivation, red for settlements and roads, black for railways and names."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Isoline",
+            "Equal"
+          ],
+          "rows": [
+            [
+              "Isotherm",
+              "Temperature"
+            ],
+            [
+              "Isobar",
+              "Pressure"
+            ],
+            [
+              "Isohyet",
+              "Rainfall"
+            ],
+            [
+              "Isohaline",
+              "Salinity"
+            ],
+            [
+              "Isobath",
+              "Depth below sea level"
+            ],
+            [
+              "Isohel",
+              "Sunshine"
+            ],
+            [
+              "Isoneph",
+              "Cloudiness"
+            ],
+            [
+              "Isoseismal",
+              "Earthquake intensity"
+            ],
+            [
+              "Isogonic line",
+              "Magnetic declination"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sensing",
+      "title": "Remote sensing, navigation and GIS",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**Passive sensor**",
+              "Records reflected sunlight or emitted heat; optical cameras and scanners; blocked by cloud"
+            ],
+            [
+              "**Active sensor**",
+              "Emits its own energy and records the return; synthetic aperture radar and lidar; all-weather, day and night"
+            ],
+            [
+              "**Spatial resolution**",
+              "Smallest ground object that can be distinguished"
+            ],
+            [
+              "**Spectral resolution**",
+              "Number and narrowness of wavelength bands"
+            ],
+            [
+              "**Temporal resolution**",
+              "Revisit time over the same place"
+            ],
+            [
+              "**Radiometric resolution**",
+              "Sensitivity to small differences in energy"
+            ],
+            [
+              "**Sun-synchronous orbit**",
+              "Near-polar, about 700 to 900 km; passes each place at the same local time; used by remote-sensing satellites"
+            ],
+            [
+              "**Geostationary orbit**",
+              "About 36,000 km above the Equator; fixed over one point; used by communication and weather satellites"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "False colour composite",
+              "text": "Infrared, red and green bands shown as red, green and blue: vegetation is **red**, clear water dark blue to black, built-up areas bluish grey."
+            },
+            {
+              "label": "Indian programme",
+              "text": "IRS-1A (1988) began the series; Resourcesat, Cartosat, Oceansat and RISAT (radar) followed; the National Remote Sensing Centre is at Hyderabad; **Bhuvan** is ISRO's geoportal."
+            },
+            {
+              "label": "Navigation systems",
+              "text": "GPS (USA), GLONASS (Russia), Galileo (EU), BeiDou (China), **NavIC** (India, regional), QZSS (Japan, regional)."
+            },
+            {
+              "label": "GIS",
+              "text": "Computer system that stores map layers as raster (grid cells) or vector (points, lines, polygons) data and analyses them together."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nisar",
+              "claim": "NASA-ISRO Synthetic Aperture Radar (NISAR) satellite",
+              "value": "Launched 30 July 2025 on GSLV-F16 from Sriharikota; dual-band radar (L and S)",
+              "as_of": "2025-07-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Indian Space Research Organisation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A map on a scale of 1:25,000 shows more detail than one on 1:250,000. (2) Radar remote sensing cannot be used at night. (3) Remote-sensing satellites are generally placed in geostationary orbit. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: 1:25,000 is the larger scale and shows a smaller area in more detail. Correct.",
+            "Statement 2: radar is an active sensor with its own energy; it works at night and through cloud. Wrong.",
+            "Statement 3: they use sun-synchronous near-polar orbits to cover the whole earth at constant lighting. Wrong.",
+            "Count: one. 'Large scale' is misread as 'large area'; that confusion underlies most map questions."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Large-scale map",
+            "definition": "Large fraction such as 1:25,000; small area, much detail."
+          },
+          "b": {
+            "term": "Small-scale map",
+            "definition": "Small fraction such as 1:10,000,000; large area, little detail."
+          },
+          "difference": "Scale grows as the denominator shrinks.",
+          "test": "A village plan is large scale; a world map is small scale.",
+          "common_error": "Calling a world map a large-scale map because it covers a large area."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on scale; the trap equates a larger denominator with a larger scale."
+            },
+            {
+              "angle": "Pair-matching of isolines with what they join: isohyet-rainfall, isobath-depth, isohaline-salinity, isoneph-cloud."
+            },
+            {
+              "angle": "Statement set on orbits: sun-synchronous for remote sensing, geostationary for communication and weather."
+            },
+            {
+              "angle": "Assertion-reason: Greenland looks as large as Africa on a Mercator map because the projection stretches high latitudes."
+            },
+            {
+              "angle": "Pair-matching of navigation systems with countries; NavIC is described as global, which it is not."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

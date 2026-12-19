@@ -1,0 +1,266 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-ov-imputed-notional-costs",
+  "title": "Imputed and notional costs",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Overview of Cost & Management Accounting",
+    "topic_id": "2c138ddd-ab02-4eb2-9cd7-3ebc8be561a4",
+    "microtopic_id": "db05f548-fef6-4ac7-ae25-bcf4b0901d5c",
+    "microtopic_name": "Imputed and notional costs"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Imputed or notional costs are hypothetical charges for resources the firm owns and uses, such as interest on own capital or rent on own premises; they involve no cash outlay but show true economic cost.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is an imputed (notional) cost?",
+      "answer": "A hypothetical cost for the use of a resource for which no actual payment is made.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "examples",
+      "prompt": "Give three examples.",
+      "answer": "Interest on owner's capital, rent on owned premises, salary of a working proprietor.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "cash",
+      "prompt": "Do imputed costs involve cash outflow?",
+      "answer": "No; they are not recorded in financial accounts.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "why",
+      "prompt": "Why are they included in cost accounts?",
+      "answer": "To show the true cost of an activity and make comparisons between units fair.",
+      "section_key": "uses"
+    },
+    {
+      "key": "recon",
+      "prompt": "How do notional costs affect reconciliation of profits?",
+      "answer": "They are charged only in cost accounts, so they are added back to costing profit to reach financial profit.",
+      "section_key": "recon"
+    },
+    {
+      "key": "opp",
+      "prompt": "How are imputed costs related to opportunity cost?",
+      "answer": "They are a form of opportunity cost: the return the owned resource could have earned elsewhere.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "outofpocket",
+      "prompt": "What is the opposite of an imputed cost?",
+      "answer": "An out-of-pocket (explicit) cost, which involves payment to outsiders.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **imputed cost**, also called a **notional cost**, is a cost that is **not actually incurred** but is **reckoned for the purpose of decision-making or performance measurement**. It represents the **value of a benefit forgone** by using one's own resource. CIMA defines notional cost as 'a cost used in product evaluation, decision-making and performance measurement to represent the cost of using resources which have no conventional actual cost'."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Imputed cost",
+            "What it stands for"
+          ],
+          "rows": [
+            [
+              "Interest on owner's capital",
+              "Return the capital would earn if lent or invested elsewhere"
+            ],
+            [
+              "Rent on owned building",
+              "Rent the building would fetch if let out"
+            ],
+            [
+              "Salary of proprietor or partner",
+              "Pay the owner could earn in employment"
+            ],
+            [
+              "Depreciation on fully written-down assets still in use",
+              "Value of the asset's services"
+            ],
+            [
+              "Interest on internally generated funds",
+              "Cost of retained earnings"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Economists call these **implicit costs**; costs actually paid are **explicit costs**. Economic profit is accounting profit less implicit costs."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Why they are used",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "True cost",
+              "text": "A product made in owned premises with owned funds is not really cheaper than one made in rented premises with borrowed funds."
+            },
+            {
+              "label": "Fair comparison",
+              "text": "Divisions or branches, some owning and some renting their premises, can be compared on the same footing."
+            },
+            {
+              "label": "Decisions",
+              "text": "Replacement of labour by machines, make or buy, and choice between projects with different capital needs require a charge for capital."
+            },
+            {
+              "label": "Pricing",
+              "text": "Prices that ignore notional rent or interest understate cost and cannot be sustained if the resource must later be hired."
+            },
+            {
+              "label": "Performance measures",
+              "text": "Residual income and economic value added deduct a notional charge for capital employed."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A proprietor's firm shows an accounting profit of ₹9,00,000. He has invested ₹40,00,000 (he could earn 9% elsewhere), uses his own shop (market rent ₹15,000 a month) and works full time (he could earn ₹4,00,000 a year). Find the profit after imputed costs.",
+          "steps": [
+            "Interest on capital = 9% × 40,00,000 = ₹3,60,000.",
+            "Rent = 15,000 × 12 = ₹1,80,000.",
+            "Salary = ₹4,00,000.",
+            "Total imputed cost = ₹9,40,000.",
+            "Economic result = 9,00,000 − 9,40,000 = −₹40,000."
+          ],
+          "answer": "After imputed costs the business shows a loss of ₹40,000: he would be slightly better off deploying his resources elsewhere."
+        }
+      ]
+    },
+    {
+      "key": "recon",
+      "title": "Treatment in accounts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Treatment"
+          ],
+          "rows": [
+            [
+              "Financial accounts",
+              "Not recorded: no transaction has taken place"
+            ],
+            [
+              "Cost accounts",
+              "May be charged; some firms include notional rent and interest, others exclude them"
+            ],
+            [
+              "Reconciliation",
+              "Items charged only in cost accounts are **added** to costing profit to arrive at financial profit"
+            ],
+            [
+              "Decision analysis",
+              "Included where the resource has an alternative use; ignored where it has none"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Costing profit is ₹2,10,000. Cost accounts include notional rent of ₹30,000 and notional interest of ₹20,000. Financial accounts include a loss on sale of an asset of ₹15,000 not in the cost accounts. Find the financial profit.",
+          "steps": [
+            "Add back notional items: 2,10,000 + 30,000 + 20,000 = ₹2,60,000.",
+            "Deduct the purely financial loss: 2,60,000 − 15,000."
+          ],
+          "answer": "Financial profit = ₹2,45,000."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Related cost terms",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Imputed (notional) cost",
+            "definition": "A hypothetical charge for using an owned resource; no cash is paid."
+          },
+          "b": {
+            "term": "Out-of-pocket cost",
+            "definition": "A cost that requires a cash payment to outsiders."
+          },
+          "difference": "The difference is whether cash goes out.",
+          "test": "Was anything paid? If not, the cost is imputed.",
+          "common_error": "Recording notional rent in the financial books."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Opportunity cost",
+              "definition": "The benefit of the best alternative forgone; imputed costs are a special case of it."
+            },
+            {
+              "term": "Sunk cost",
+              "definition": "Already incurred and irrecoverable; irrelevant to decisions."
+            },
+            {
+              "term": "Explicit cost",
+              "definition": "An actual payment; recorded in the books."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is depreciation an imputed cost?",
+              "a": "No. Ordinary depreciation allocates an actual past outlay. Only a charge for assets already fully written off, or interest on own capital, is notional."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Interest on own capital is an imputed (notional) cost."
+            },
+            {
+              "angle": "Notional costs do not involve any cash outlay."
+            },
+            {
+              "angle": "Notional rent charged in cost accounts is added to costing profit in reconciliation."
+            },
+            {
+              "angle": "Imputed costs are a type of opportunity cost."
+            },
+            {
+              "angle": "Rent of owned premises charged in cost accounts: notional cost."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

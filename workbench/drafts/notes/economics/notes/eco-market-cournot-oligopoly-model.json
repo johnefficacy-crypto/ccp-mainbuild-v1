@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-market-cournot-oligopoly-model",
+  "title": "Cournot's oligopoly model",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Market Structures",
+    "topic_id": "267f706a-560e-42c5-96ad-5aa5f24ced76",
+    "microtopic_id": "836be8e4-f1ea-41e6-b092-a3f68e53902b",
+    "microtopic_name": "Cournot's oligopoly model"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Cournot, A. (1838), Researches into the Mathematical Principles of the Theory of Wealth",
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)"
+  ],
+  "one_line": "In Cournot's duopoly each firm chooses output taking its rival's output as fixed; the outcome lies between monopoly and perfect competition, with industry output two-thirds of the competitive level.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "author",
+      "prompt": "Who proposed the first model of duopoly, and when?",
+      "answer": "Augustin Cournot, in 1838.",
+      "section_key": "setup"
+    },
+    {
+      "key": "assumption",
+      "prompt": "What is the key behavioural assumption in Cournot's model?",
+      "answer": "Each firm chooses its output assuming the rival's output will not change.",
+      "section_key": "setup"
+    },
+    {
+      "key": "reaction",
+      "prompt": "What is a reaction function?",
+      "answer": "A firm's profit-maximising output for each possible output of its rival.",
+      "section_key": "solution"
+    },
+    {
+      "key": "duopoly-output",
+      "prompt": "With two firms and zero cost, what share of the competitive output does each produce?",
+      "answer": "One-third each, so two-thirds in total.",
+      "section_key": "solution"
+    },
+    {
+      "key": "n-firms",
+      "prompt": "What is total output with n Cournot firms?",
+      "answer": "n ÷ (n + 1) of the competitive output.",
+      "section_key": "comparison"
+    },
+    {
+      "key": "bertrand",
+      "prompt": "How does Bertrand's model differ?",
+      "answer": "Firms compete in price, not quantity; with identical products price falls to marginal cost.",
+      "section_key": "comparison"
+    },
+    {
+      "key": "nash",
+      "prompt": "Why is the Cournot equilibrium a Nash equilibrium?",
+      "answer": "Each firm's output is its best response to the other's, so neither wants to change.",
+      "section_key": "solution"
+    }
+  ],
+  "sections": [
+    {
+      "key": "setup",
+      "title": "Setting and assumptions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Augustin Cournot (1838)** gave the first formal model of **oligopoly**, using a **duopoly** (two sellers). His example was two owners of mineral springs selling identical water at zero cost."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Two firms",
+              "text": "Selling a **homogeneous product**."
+            },
+            {
+              "label": "Quantity is the choice variable",
+              "text": "Each firm decides how much to produce; the market price then follows from total output."
+            },
+            {
+              "label": "Cournot conjecture",
+              "text": "Each firm assumes its rival will **hold output constant**, whatever it does itself."
+            },
+            {
+              "label": "Costs",
+              "text": "Identical, and zero in the original version."
+            },
+            {
+              "label": "Demand",
+              "text": "A known, straight-line market demand curve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "solution",
+      "title": "Reaction functions and equilibrium",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each firm maximises profit on the **residual demand** left after the rival's output. Its best output for each rival output is its **reaction function** (best-response function). Equilibrium is where the two reaction curves cross: neither firm wants to change its output given the other's. This is a **Nash equilibrium** in quantities, often called Cournot–Nash."
+        },
+        {
+          "type": "formula",
+          "label": "Linear case, zero cost",
+          "latex": "P = a - b(q_1 + q_2):\\quad q_1 = \\frac{a - b\\,q_2}{2b},\\quad q_2 = \\frac{a - b\\,q_1}{2b} \\;\\Rightarrow\\; q_1 = q_2 = \\frac{a}{3b}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Market demand is P = 120 − Q, with Q = q₁ + q₂, and both firms have zero cost. Find the Cournot equilibrium.",
+          "steps": [
+            "Firm 1's revenue = (120 − q₁ − q₂)q₁; MR₁ = 120 − 2q₁ − q₂.",
+            "Set MR₁ = 0: q₁ = 60 − ½q₂. By symmetry q₂ = 60 − ½q₁.",
+            "Solve: q₁ = 60 − ½(60 − ½q₁) gives q₁ = 40; so q₂ = 40.",
+            "Total output = 80; price = 120 − 80 = 40.",
+            "Each firm's profit = 40 × 40 = 1,600."
+          ],
+          "answer": "Each firm produces 40; price is 40; industry profit is 3,200."
+        },
+        {
+          "type": "paragraph",
+          "text": "Cournot's original story reaches the same point by steps: the first firm starts as a monopolist producing half the market; the second supplies half of what is left; the first then adjusts; and so on, converging to one-third each."
+        }
+      ]
+    },
+    {
+      "key": "comparison",
+      "title": "Comparison with monopoly and competition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Market (same demand, zero cost)",
+            "Total output",
+            "Price",
+            "Industry profit"
+          ],
+          "rows": [
+            [
+              "Monopoly or cartel",
+              "60 (half of competitive)",
+              "60",
+              "3,600"
+            ],
+            [
+              "Cournot duopoly",
+              "80 (two-thirds)",
+              "40",
+              "3,200"
+            ],
+            [
+              "Perfect competition",
+              "120",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "n identical Cournot firms",
+          "latex": "Q = \\frac{n}{n+1}\\,Q_c"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here Qc is the competitive output. With one firm this gives the monopoly result (half); with two firms, two-thirds; as n grows the outcome approaches **perfect competition**. The firms would earn more by colluding as a cartel (3,600 against 3,200), but each has an incentive to cheat by producing more, which is why collusion is unstable."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Firms choose",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "Cournot (1838)",
+              "Quantity, simultaneously",
+              "Between monopoly and competition"
+            ],
+            [
+              "Bertrand (1883)",
+              "Price, simultaneously",
+              "Price equals marginal cost with identical products: the 'Bertrand paradox'"
+            ],
+            [
+              "Stackelberg (1934)",
+              "Quantity, leader then follower",
+              "Leader produces more and earns more than under Cournot"
+            ],
+            [
+              "Sweezy (1939)",
+              "Price, with a kinked demand curve",
+              "Price rigidity"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cournot model",
+            "definition": "Firms compete in quantities; price stays above marginal cost."
+          },
+          "b": {
+            "term": "Bertrand model",
+            "definition": "Firms compete in prices; with identical products price falls to marginal cost."
+          },
+          "difference": "The choice variable differs: quantity versus price.",
+          "test": "Does undercutting win the whole market? Then it is Bertrand.",
+          "common_error": "Saying two firms always produce the competitive outcome."
+        }
+      ]
+    },
+    {
+      "key": "criticism",
+      "title": "Limitations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The assumption that the rival's output stays fixed is naive: firms see it change and do not learn."
+            },
+            {
+              "text": "The model is closed and static: it ignores entry and product differentiation."
+            },
+            {
+              "text": "Bertrand argued that firms set prices, not quantities."
+            },
+            {
+              "text": "Even so, it remains the standard starting point for oligopoly theory and for competition analysis of mergers."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why do Cournot firms produce more in total than a monopolist?",
+              "a": "Each firm considers only the effect of extra output on its own revenue, not the loss it imposes on its rival through a lower price. So each produces more than its share of the joint-profit-maximising output."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "In Cournot's duopoly, each firm assumes the rival's output is constant."
+            },
+            {
+              "angle": "Cournot duopoly output is two-thirds of the competitive output."
+            },
+            {
+              "angle": "The kinked demand curve is associated with Sweezy, not Cournot."
+            },
+            {
+              "angle": "In the Bertrand model with identical products, price equals marginal cost."
+            },
+            {
+              "angle": "As the number of Cournot firms increases, the outcome approaches perfect competition."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

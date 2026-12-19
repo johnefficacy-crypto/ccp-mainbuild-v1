@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-debt-day-count-conventions",
+  "title": "Day-count conventions",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Debt Market & Bond Analytics",
+    "topic_id": "5f1b95e4-f930-43a4-aafb-f39206249166",
+    "microtopic_id": "76530f7f-d60e-4188-bacb-25428a3ef2b1",
+    "microtopic_name": "Day-count conventions"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Government Securities Market in India: A Primer (day count and accrued interest)",
+    "SEBI circular on day count convention and payment of interest on debt securities, 11 November 2016",
+    "FIMMDA handbook of market practices"
+  ],
+  "one_line": "India uses 30/360 for dated government securities, Actual/365 for Treasury bills and money market instruments, and Actual/Actual for listed corporate bonds; the convention decides accrued interest.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gsec",
+      "prompt": "What day-count convention applies to dated government securities?",
+      "answer": "30/360: every month is taken as 30 days and the year as 360.",
+      "section_key": "india"
+    },
+    {
+      "key": "tbill",
+      "prompt": "What convention applies to Treasury bills and money market instruments?",
+      "answer": "Actual/365.",
+      "section_key": "india"
+    },
+    {
+      "key": "corp",
+      "prompt": "What convention does SEBI require for listed corporate bonds?",
+      "answer": "Actual/Actual: actual days elapsed over 365, or 366 in a leap year.",
+      "section_key": "india"
+    },
+    {
+      "key": "accrued",
+      "prompt": "Who receives accrued interest when a bond is sold between coupon dates?",
+      "answer": "The seller; the buyer pays it along with the clean price.",
+      "section_key": "accrued"
+    },
+    {
+      "key": "holiday-coupon",
+      "prompt": "If a G-sec coupon date falls on a holiday, when is it paid?",
+      "answer": "On the next working day.",
+      "section_key": "holidays"
+    },
+    {
+      "key": "holiday-redeem",
+      "prompt": "If a G-sec maturity date falls on a holiday, when is redemption paid?",
+      "answer": "On the previous working day.",
+      "section_key": "holidays"
+    },
+    {
+      "key": "usd",
+      "prompt": "What convention do US dollar money markets use?",
+      "answer": "Actual/360.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why conventions matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When a bond changes hands between coupon dates, the seller has earned part of the next coupon. The buyer pays this **accrued interest** on top of the quoted price. To compute it, both sides must agree how to count the days since the last coupon and how many days make a year. That agreement is the **day-count convention**, written as numerator/denominator. Different conventions give different amounts for the same bond and dates, so each market fixes its own."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Conventions by market",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Convention",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Dated central and state government securities",
+              "30/360",
+              "Each month 30 days; year 360 days"
+            ],
+            [
+              "Treasury bills, cash management bills",
+              "Actual/365",
+              "Actual days; year 365 days"
+            ],
+            [
+              "Call money, repo, CP, CD",
+              "Actual/365",
+              "Actual days; year 365 days"
+            ],
+            [
+              "Listed corporate bonds",
+              "Actual/Actual",
+              "Actual days; year 365, or 366 if the interest period includes 29 February"
+            ],
+            [
+              "Rupee overnight index swaps",
+              "Actual/365",
+              "Actual days; year 365 days"
+            ],
+            [
+              "US dollar money market, SOFR",
+              "Actual/360",
+              "Actual days; year 360 days"
+            ],
+            [
+              "US Treasury bonds",
+              "Actual/Actual",
+              "Actual days in the coupon period"
+            ],
+            [
+              "Eurobonds",
+              "30E/360",
+              "European variant of 30/360"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In **30/360** a holding from the 18th of one month to the 18th of the next is always 30 days, whether the month has 28 or 31. If a date falls on the 31st it is treated as the 30th."
+        }
+      ]
+    },
+    {
+      "key": "accrued",
+      "title": "Accrued interest and the dirty price",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Accrued interest",
+          "latex": "AI = \\text{Face value} \\times \\text{Coupon rate} \\times \\frac{\\text{Days since last coupon}}{\\text{Days in year}}"
+        },
+        {
+          "type": "formula",
+          "label": "Settlement amount",
+          "latex": "\\text{Dirty price} = \\text{Clean price} + AI"
+        },
+        {
+          "type": "formula",
+          "label": "Treasury bill yield",
+          "latex": "y = \\frac{100 - P}{P} \\times \\frac{365}{d} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A 7.10% government security pays coupons on 18 April and 18 October. A trade of ₹1 crore face value settles on 3 August at a clean price of ₹101.50. Compute accrued interest and the amount payable. What would Actual/365 give?",
+          "steps": [
+            "30/360 count from 18 April to 3 August: 18 April to 18 July = 3 months = 90 days; 18 July to 3 August = 15 days. Total 105 days.",
+            "Accrued interest per ₹100 = 7.10 × 105 ÷ 360 = ₹2.0708.",
+            "Dirty price = 101.50 + 2.0708 = ₹103.5708 per ₹100.",
+            "Amount payable = ₹1,00,00,000 × 103.5708 ÷ 100 = ₹1,03,57,083.",
+            "Actual days: April 12 + May 31 + June 30 + July 31 + August 3 = 107. Actual/365 would give 7.10 × 107 ÷ 365 = ₹2.0814, about ₹1,060 more on ₹1 crore."
+          ],
+          "answer": "Accrued interest ₹2,07,083; settlement amount ₹1,03,57,083 under 30/360."
+        }
+      ]
+    },
+    {
+      "key": "holidays",
+      "title": "Business-day rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Event falls on a holiday",
+            "Government securities",
+            "Listed corporate bonds (SEBI, 2016)"
+          ],
+          "rows": [
+            [
+              "Coupon payment",
+              "Paid on the next working day",
+              "Paid on the next working day; no interest for the delay"
+            ],
+            [
+              "Redemption",
+              "Paid on the previous working day",
+              "Paid on the previous working day, with interest up to that day"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coupon schedule unchanged",
+              "text": "A shifted payment does not move later coupon dates; they stay on the original schedule."
+            },
+            {
+              "label": "Leap years",
+              "text": "Under SEBI's rule, if the interest period includes 29 February the denominator is 366."
+            },
+            {
+              "label": "Why it matters to SEBI",
+              "text": "Mutual funds value bonds daily. A common convention keeps net asset values comparable across funds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "30/360 versus Actual/365",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "30/360",
+            "definition": "Counts every month as 30 days and the year as 360; used for dated government securities."
+          },
+          "b": {
+            "term": "Actual/365",
+            "definition": "Counts the real number of days over a 365-day year; used for T-bills and money market."
+          },
+          "difference": "30/360 standardises months; Actual/365 follows the calendar.",
+          "test": "Coupon-bearing G-sec means 30/360; anything issued at a discount for under a year means Actual/365.",
+          "common_error": "Counting actual calendar days for accrued interest on a G-sec."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the day of settlement included in the count?",
+              "a": "No. Interest accrues from the last coupon date up to, but not including, the settlement date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Day-count convention for dated government securities: 30/360 (distractors: Actual/365, Actual/360)."
+            },
+            {
+              "angle": "Convention for Treasury bill yields: Actual/365."
+            },
+            {
+              "angle": "Convention prescribed by SEBI for listed corporate bonds: Actual/Actual."
+            },
+            {
+              "angle": "Redemption date of a G-sec falling on a holiday: paid on the previous working day."
+            },
+            {
+              "angle": "Accrued interest is paid by: the buyer to the seller."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

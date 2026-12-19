@@ -3,9 +3,17 @@
 Routes (all under /api/study/mocks):
   POST /attempts/start          -> start or 409 active conflict
   GET  /attempts/:id            -> current attempt state
-  POST /attempts/:id/answer     -> idempotent upsert, reject if expired
+  POST /attempts/:id/answer     -> idempotent upsert, reject if expired;
+                                   409 answer_locked once checked (IPL-2)
+  POST /attempts/:id/questions/:qid/check
+                                -> interactive practice only (IPL-2): lock the
+                                   answer, return this question's verdict and
+                                   review fields
   POST /attempts/:id/submit     -> score + finalise, idempotent
   GET  /attempts/:id/result     -> score summary + per-question breakdown
+  POST /attempts/:id/blocks/advance -> close the open timing block early and
+                                       open the next (MOCK-FIX-3); on the last
+                                       block, submit
 """
 from __future__ import annotations
 
@@ -13,7 +21,7 @@ import logging
 from typing import Any, Literal
 
 from fastapi import APIRouter, Depends, HTTPException
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -22,13 +30,25 @@ from app.study_os.pyq_practice import (
     diagnose_empty_pool,
     start_pyq_practice,
 )
+from app.study_os.interaction_meta import TEXT_ANSWER_MAX
 from app.study_os.mastery_writer import (
     MasteryClassificationNotReady,
     MasteryWriter,
 )
 from app.study_os.mock_engine import (
+    AnswerLockedError,
+    OrderNotInChoicesError,
+    InvalidArrangementError,
     AnswerPersistenceError,
+    CheckNotAllowedError,
+    BoardCheckNotAllowedError,
+    HintNotAllowedError,
+    board_check,
+    check_answer,
+    reveal_hint,
     AttemptFinalizationError,
+    BlockClosedError,
+    advance_block,
     ConflictError,
     SubmissionPersistenceError,
     SubmitConsistencyError,
@@ -41,11 +61,14 @@ from app.study_os.mock_engine import (
     get_result,
     get_review,
     get_analytics,
+    get_stimulus_media,
     save_answer,
     start_attempt,
     submit_attempt,
     enter_section,
 )
+
+from app.study_os.stimulus_media import MediaReadError, MediaStorageError
 
 logger = logging.getLogger("career_copilot.api.mock_engine")
 
@@ -53,6 +76,12 @@ router = APIRouter(prefix="/study/mocks", tags=["mock-engine"])
 
 
 # ── request bodies ─────────────────────────────────────────────────────────────
+
+class BoardCheckBody(BaseModel):
+    # The learner's board, shaped per kind (interaction_boards). Validated by
+    # the service; a malformed board is a 422 and writes nothing.
+    board: dict[str, Any]
+
 
 class StartAttemptBody(BaseModel):
     template_slug: str
@@ -68,13 +97,36 @@ class AnswerBody(BaseModel):
     # Learner's typed value for integer/numerical questions (mutually exclusive
     # with selected_option_id). None for MCQ.
     numeric_answer: float | None = None
+    # IPL-5: a typed answer for a text_entry item; "" clears it. Absent for
+    # every other item, whose save writes exactly what it always did.
+    text_answer: str | None = None
+    # EWP-SW-2-FIX1 (SW2F-b): a segment order for a question whose frozen
+    # snapshot carries ``sequence``. The server resolves it to an option;
+    # mutually exclusive with selected_option_id.
+    arrangement: list[str] | None = Field(default=None, max_length=12)
     is_marked_for_review: bool = False
     client_seq: int = Field(ge=0)
     time_spent_sec: int = Field(default=0, ge=0)
 
+    @field_validator("text_answer")
+    @classmethod
+    def _trim_text_answer(cls, v: str | None) -> str | None:
+        if v is None:
+            return None
+        v = v.strip()
+        if len(v) > TEXT_ANSWER_MAX:
+            raise ValueError(f"text_answer must be at most {TEXT_ANSWER_MAX} characters")
+        return v
+
 
 class SubmitBody(BaseModel):
     claimed_answered_count: int | None = None
+
+
+class AdvanceBlockBody(BaseModel):
+    # The timing block the caller is leaving. A block the attempt has already
+    # left (double click, second tab, expiry) makes the call a no-op.
+    block_index: int = Field(ge=0)
 
 
 class StartPracticeBody(BaseModel):
@@ -195,13 +247,106 @@ async def answer(
             body.client_seq,
             body.time_spent_sec,
             numeric_answer=body.numeric_answer,
+            text_answer=body.text_answer,
+            arrangement=body.arrangement,
         )
+    except OrderNotInChoicesError:
+        raise HTTPException(status_code=422, detail={"code": "order_not_in_choices"})
+    except InvalidArrangementError:
+        raise HTTPException(status_code=422, detail={"code": "invalid_arrangement"})
     except LookupError as exc:
         raise HTTPException(status_code=404, detail=str(exc))
+    except BlockClosedError as exc:
+        # MOCK-FIX-3: the question's timing block is closed (or its deadline
+        # passed beyond the grace). The client re-fetches state and moves on.
+        raise HTTPException(
+            status_code=409,
+            detail={"code": "block_closed", "current_block_index": exc.current_block_index},
+        )
+    except AnswerLockedError:
+        # IPL-b: the answer was checked in interactive practice and is final.
+        raise HTTPException(status_code=409, detail={"code": "answer_locked"})
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc))
     except AnswerPersistenceError as exc:
         logger.error("answer persistence failed attempt=%s", attempt_id, exc_info=exc)
+        raise HTTPException(
+            status_code=503,
+            detail={"error": "persistence_failed", "detail": str(exc)},
+            headers={"Retry-After": "1"},
+        )
+
+
+@router.post("/attempts/{attempt_id}/questions/{question_id}/check")
+async def check(
+    attempt_id: str,
+    question_id: str,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """IPL-2: check one answer of an interactive practice attempt (learn /
+    practise). Locks the answer and returns this question's verdict and review
+    fields only. 404 not the owner / no such question; 409 not_in_progress;
+    403 check_not_available; 422 no_answer."""
+    try:
+        return check_answer(get_supabase_admin(), user["id"], attempt_id, question_id)
+    except LookupError as exc:
+        raise HTTPException(status_code=404, detail=str(exc))
+    except CheckNotAllowedError as exc:
+        raise HTTPException(status_code=exc.status, detail={"code": exc.code})
+    except AnswerPersistenceError as exc:
+        logger.error("check persistence failed attempt=%s", attempt_id, exc_info=exc)
+        raise HTTPException(
+            status_code=503,
+            detail={"error": "persistence_failed", "detail": str(exc)},
+            headers={"Retry-After": "1"},
+        )
+
+
+@router.post("/attempts/{attempt_id}/questions/{question_id}/hint")
+async def hint(
+    attempt_id: str,
+    question_id: str,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """IPL-6: reveal the next hint of a question's reviewed ladder (learn /
+    practise only). Before the question is checked this marks the answer
+    assisted, so it does not count toward mastery (IPL-f). 404 not the owner /
+    no such question / no_hints; 409 not_in_progress / hints_exhausted;
+    403 hints_not_available."""
+    try:
+        return reveal_hint(get_supabase_admin(), user["id"], attempt_id, question_id)
+    except LookupError as exc:
+        raise HTTPException(status_code=404, detail=str(exc))
+    except HintNotAllowedError as exc:
+        raise HTTPException(status_code=exc.status, detail={"code": exc.code})
+    except AnswerPersistenceError as exc:
+        logger.error("hint persistence failed attempt=%s", attempt_id, exc_info=exc)
+        raise HTTPException(
+            status_code=503,
+            detail={"error": "persistence_failed", "detail": str(exc)},
+            headers={"Retry-After": "1"},
+        )
+
+
+@router.post("/attempts/{attempt_id}/questions/{question_id}/board-check")
+async def board_check_route(
+    attempt_id: str,
+    question_id: str,
+    body: BoardCheckBody,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """IPL-8 "Check my board": ``{"complete_and_correct": bool}`` and nothing
+    else. Learn / practise only. Before a check this marks the set's unchecked
+    answers assisted (IPL-f). 404 not the owner / no such question / no_board;
+    409 not_in_progress; 403 board_check_not_available; 422 invalid_board."""
+    try:
+        return board_check(get_supabase_admin(), user["id"], attempt_id, question_id, body.board)
+    except LookupError as exc:
+        raise HTTPException(status_code=404, detail=str(exc))
+    except BoardCheckNotAllowedError as exc:
+        raise HTTPException(status_code=exc.status, detail={"code": exc.code})
+    except AnswerPersistenceError as exc:
+        logger.error("board check persistence failed attempt=%s", attempt_id, exc_info=exc)
         raise HTTPException(
             status_code=503,
             detail={"error": "persistence_failed", "detail": str(exc)},
@@ -303,6 +448,31 @@ async def submit(
         raise HTTPException(status_code=500, detail="Could not submit attempt.")
 
 
+@router.post("/attempts/{attempt_id}/blocks/advance")
+async def advance_block_route(
+    attempt_id: str,
+    body: AdvanceBlockBody,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """MOCK-FIX-3: leave the open timing block early (unused time is lost)."""
+    user_id = user["id"]
+    try:
+        out = advance_block(get_supabase_admin(), user_id, attempt_id, body.block_index)
+    except LookupError as exc:
+        raise HTTPException(status_code=404, detail=str(exc))
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))
+    except RuntimeError:
+        logger.exception("advance_block failed attempt=%s user=%s", attempt_id, user_id)
+        raise HTTPException(status_code=503, detail="Could not move to the next block.", headers={"Retry-After": "1"})
+    if out.get("submit"):
+        # The last block: submit through the normal path (scoring, analytics,
+        # mastery write-back) exactly as the Submit button does.
+        result = await submit(attempt_id, SubmitBody(), user)
+        return {**out, "status": "submitted", "result": result}
+    return out
+
+
 @router.get("/attempts/{attempt_id}/result")
 async def result(
     attempt_id: str,
@@ -329,6 +499,34 @@ async def review(
         raise HTTPException(status_code=404, detail=str(exc))
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
+
+
+@router.get("/attempts/{attempt_id}/stimuli/{stimulus_ref}/media")
+async def stimulus_media_url(
+    attempt_id: str,
+    stimulus_ref: str,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """A short-lived signed URL for an image, chart or diagram stimulus frozen
+    into the caller's own attempt (MEDIA-1, MD-c).
+
+    ``stimulus_ref`` is the attempt-local ``media.ref`` the attempt, check and
+    review payloads carry. 404 for a foreign attempt, an unknown ref, or a
+    stimulus that is no longer verified media; the file is never public.
+    """
+    from app.core.config import get_settings
+
+    try:
+        return get_stimulus_media(
+            get_supabase_admin(), user["id"], attempt_id, stimulus_ref,
+            ttl_seconds=int(get_settings().LIBRARY_DOWNLOAD_URL_TTL_SECONDS),
+        )
+    except LookupError:
+        raise HTTPException(status_code=404, detail="Media not found")
+    except MediaReadError:
+        raise HTTPException(status_code=503, detail="Media is unavailable right now")
+    except MediaStorageError as exc:
+        raise HTTPException(status_code=502, detail=str(exc)) from exc
 
 
 @router.get("/attempts/{attempt_id}/analytics")

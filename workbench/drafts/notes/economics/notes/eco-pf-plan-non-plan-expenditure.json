@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-pf-plan-non-plan-expenditure",
+  "title": "Plan and non-plan expenditure",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Public Finance",
+    "topic_id": "52b2c231-9f56-434d-b9c2-0230fbf0de5d",
+    "microtopic_id": "0a3778a1-aa66-4cad-805e-beb8ef4a9b2b",
+    "microtopic_name": "Plan and non-plan expenditure"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the High Level Expert Committee on Efficient Management of Public Expenditure (Chairman: C. Rangarajan, 2011)",
+    "Ministry of Finance, Union Budget 2017-18 and Expenditure Budget"
+  ],
+  "one_line": "Until 2016-17 central expenditure was split into plan (Five-Year Plan schemes) and non-plan (interest, defence, subsidies, salaries); from 2017-18 only the revenue–capital classification remains.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "plan",
+      "prompt": "What was plan expenditure?",
+      "answer": "Spending on schemes and projects under the Five-Year Plans, including central assistance to state plans.",
+      "section_key": "old"
+    },
+    {
+      "key": "non-plan",
+      "prompt": "What was non-plan expenditure?",
+      "answer": "All other spending: interest, defence, subsidies, salaries, pensions, and grants to states.",
+      "section_key": "old"
+    },
+    {
+      "key": "abolished",
+      "prompt": "From which Budget was the distinction dropped?",
+      "answer": "The Union Budget 2017-18.",
+      "section_key": "abolition"
+    },
+    {
+      "key": "committee",
+      "prompt": "Which committee recommended dropping it?",
+      "answer": "The Rangarajan Committee (2011).",
+      "section_key": "abolition"
+    },
+    {
+      "key": "why",
+      "prompt": "Why was it dropped?",
+      "answer": "The Five-Year Plans ended in March 2017 and the split had biased spending against the maintenance of assets.",
+      "section_key": "abolition"
+    },
+    {
+      "key": "now",
+      "prompt": "How is expenditure classified now?",
+      "answer": "Revenue and capital; and by type: establishment, central sector schemes, centrally sponsored schemes and transfers.",
+      "section_key": "present"
+    },
+    {
+      "key": "charged",
+      "prompt": "Which separate classification is constitutional?",
+      "answer": "Charged and voted expenditure (Article 112).",
+      "section_key": "present"
+    }
+  ],
+  "sections": [
+    {
+      "key": "old",
+      "title": "The old classification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "From the start of planning in **1951**, every item of central expenditure was labelled plan or non-plan, cutting across the revenue–capital division."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Plan expenditure",
+            "Non-plan expenditure"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "Spending on programmes of the current Five-Year Plan, approved by the Planning Commission",
+              "Everything else: committed and routine spending"
+            ],
+            [
+              "Revenue side",
+              "Scheme running costs; grants to states for plan schemes",
+              "Interest payments, subsidies, defence revenue expenditure, salaries, pensions, police, grants to states"
+            ],
+            [
+              "Capital side",
+              "Asset creation under plan schemes; central assistance to state and UT plans",
+              "Defence capital, loans to public enterprises, states and foreign governments"
+            ],
+            [
+              "Rough share",
+              "About a quarter to a third of the total",
+              "About two-thirds to three-quarters"
+            ],
+            [
+              "Perceived as",
+              "Developmental",
+              "Non-developmental (wrongly)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The largest non-plan items were **interest payments, defence, subsidies and pensions**. Plan expenditure was financed by **gross budgetary support** plus the resources of public enterprises."
+        }
+      ]
+    },
+    {
+      "key": "abolition",
+      "title": "Why and when it was dropped",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bias against maintenance",
+              "text": "Once a plan ended, the cost of running the assets it created (teachers' salaries, hospital upkeep) became non-plan and was starved, while new schemes were favoured."
+            },
+            {
+              "label": "Misleading labels",
+              "text": "Non-plan was treated as wasteful, though it included essential spending on health, education, defence and maintenance."
+            },
+            {
+              "label": "Fragmented view",
+              "text": "No ministry could see or manage the full cost of a service; outcomes could not be linked to total spending."
+            },
+            {
+              "label": "Rangarajan Committee (2011)",
+              "text": "Recommended removing the distinction and budgeting by revenue and capital, with a focus on outcomes."
+            },
+            {
+              "label": "End of planning",
+              "text": "The **Planning Commission** was replaced by **NITI Aayog** on 1 January 2015, and the **Twelfth Plan (2012–17)** was the last."
+            },
+            {
+              "label": "Effective date",
+              "text": "The distinction was removed from the **Union Budget 2017-18**; states followed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "present",
+      "title": "The present classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Categories"
+          ],
+          "rows": [
+            [
+              "Economic (constitutional)",
+              "**Revenue expenditure** and **capital expenditure**"
+            ],
+            [
+              "Legislative control",
+              "**Charged** expenditure (not voted: interest, salaries of the President, judges and the CAG) and **voted** expenditure"
+            ],
+            [
+              "Expenditure Budget",
+              "Establishment expenditure; **central sector schemes** (fully funded and run by the Centre); other central expenditure; **centrally sponsored schemes** (cost shared with states); Finance Commission transfers; other transfers"
+            ],
+            [
+              "Functional",
+              "General, social and economic services; grants-in-aid"
+            ],
+            [
+              "Analytical",
+              "Developmental and non-developmental; grants for creation of capital assets, giving **effective capital expenditure**"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "exp-2026-27",
+              "claim": "Union Budget 2026-27 (BE): expenditure",
+              "value": "Total ₹53.5 lakh crore, of which capital expenditure ₹12.2 lakh crore and interest payments ₹14.04 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Under the old system, a ministry builds a hospital under a plan scheme for ₹100 crore; after the plan ends, running it costs ₹20 crore a year. How was each classified before 2017-18, and how now?",
+          "steps": [
+            "Before: construction was **plan capital** expenditure; running cost after the plan was **non-plan revenue** expenditure.",
+            "Now: construction is **capital** expenditure and the running cost **revenue** expenditure, both under the same scheme or establishment head."
+          ],
+          "answer": "The plan label is gone; the ₹100 crore is capital and the ₹20 crore a year is revenue expenditure, visible together."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Plan versus non-plan",
+            "definition": "An administrative label tied to the Five-Year Plans; abolished from 2017-18."
+          },
+          "b": {
+            "term": "Revenue versus capital",
+            "definition": "An economic and constitutional classification: whether spending creates assets or reduces liabilities."
+          },
+          "difference": "Plan status depended on the scheme; capital status depends on asset creation.",
+          "test": "Salaries under a plan scheme were plan expenditure, yet revenue in nature.",
+          "common_error": "Equating plan with capital and non-plan with revenue."
+        }
+      ]
+    },
+    {
+      "key": "related",
+      "title": "Related changes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Centrally sponsored schemes",
+              "text": "Rationalised in 2016 on the advice of a chief ministers' sub-group into core of the core, core and optional schemes, with defined cost sharing."
+            },
+            {
+              "label": "Scheme life",
+              "text": "Schemes are now co-terminous with Finance Commission cycles and need an outcome review to continue."
+            },
+            {
+              "label": "Outcome budgeting",
+              "text": "An Output–Outcome Monitoring Framework accompanies the Budget."
+            },
+            {
+              "label": "Transfers to states",
+              "text": "Plan grants under the Gadgil–Mukherjee formula ended; tax devolution under the Finance Commission is now the main untied transfer."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do exam questions still use plan and non-plan?",
+              "a": "Yes, as history. Expect questions on when and why the distinction ended and on which items, such as interest and defence, were non-plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The plan/non-plan distinction was removed from the Budget of 2017-18."
+            },
+            {
+              "angle": "Interest payments were the largest item of non-plan expenditure."
+            },
+            {
+              "angle": "The Rangarajan Committee recommended abolishing the plan/non-plan classification."
+            },
+            {
+              "angle": "The Planning Commission was replaced by NITI Aayog in 2015."
+            },
+            {
+              "angle": "Expenditure is now classified as revenue and capital."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

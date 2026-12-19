@@ -1,0 +1,261 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-scholarships-student-support",
+  "title": "Scholarships and student support schemes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "572d0eaa-691a-4172-aa52-98a315b3f558",
+    "microtopic_name": "Scholarships and student support schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Means-cum-Merit Scholarship Scheme guidelines (Ministry of Education)",
+    "PM Vidyalaxmi scheme, Union Cabinet decision of 6 November 2024",
+    "Post-Matric Scholarship Scheme for Scheduled Castes, revised guidelines (2021)",
+    "PM-YASASVI and PM-USP guidelines"
+  ],
+  "one_line": "Central support for students runs through means-tested scholarships on the National Scholarship Portal (for example ₹12,000 a year under NMMSS) and loan support under PM Vidyalaxmi (2024), which gives 3% interest subvention.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nmmss",
+      "prompt": "What does the National Means-cum-Merit Scholarship give?",
+      "answer": "₹12,000 a year for Classes 9 to 12 to one lakh new students a year from families with income up to ₹3.5 lakh.",
+      "section_key": "school"
+    },
+    {
+      "key": "vidyalaxmi",
+      "prompt": "What is PM Vidyalaxmi?",
+      "answer": "A 2024 Central Sector scheme of collateral-free, guarantor-free education loans for students admitted to quality higher education institutions.",
+      "section_key": "loans"
+    },
+    {
+      "key": "subvention",
+      "prompt": "What interest subvention does PM Vidyalaxmi give?",
+      "answer": "3% on loans up to ₹10 lakh during the moratorium, for students with family income up to ₹8 lakh.",
+      "section_key": "loans"
+    },
+    {
+      "key": "guarantee",
+      "prompt": "What credit guarantee backs PM Vidyalaxmi loans?",
+      "answer": "75% Government guarantee on loans up to ₹7.5 lakh.",
+      "section_key": "loans"
+    },
+    {
+      "key": "pmssc",
+      "prompt": "How is the Post-Matric Scholarship for SC students funded and paid?",
+      "answer": "Shared 60:40 between Centre and States, paid by direct benefit transfer to the student's account.",
+      "section_key": "social"
+    },
+    {
+      "key": "nsp",
+      "prompt": "What is the National Scholarship Portal?",
+      "answer": "A single online platform, since 2015, for application, verification and direct transfer of Central and many State scholarships.",
+      "section_key": "context"
+    },
+    {
+      "key": "pmrf",
+      "prompt": "What is the Prime Minister's Research Fellowship?",
+      "answer": "A 2018 fellowship for doctoral study at IITs, IISc and similar institutes, paying ₹70,000 to ₹80,000 a month.",
+      "section_key": "higher"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why and how",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fees, living costs and earnings forgone keep many able students from poorer households out of secondary and higher education. Scholarships reduce the cost directly; interest subsidies and guarantees make loans possible without collateral. Central schemes are run by several ministries (Education, Social Justice, Tribal Affairs, Minority Affairs, Science and Technology) but converge on the **National Scholarship Portal** (2015), with one-time registration, Aadhaar-based verification and payment by **direct benefit transfer**. Most are 'means-cum-merit': an income ceiling plus a marks or test criterion."
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "School level",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Ministry",
+            "Benefit"
+          ],
+          "rows": [
+            [
+              "National Means-cum-Merit Scholarship (2008)",
+              "Education",
+              "₹12,000 a year in Classes 9 to 12 for students of government, aided and local-body schools selected by a State test in Class 8; income ceiling ₹3.5 lakh; one lakh new awards a year"
+            ],
+            [
+              "Pre-Matric Scholarships for SC, OBC, ST and minority students",
+              "Social Justice, Tribal Affairs, Minority Affairs",
+              "Classes 9 and 10 (earlier classes are covered by the Right to Education Act)"
+            ],
+            [
+              "PM-YASASVI (2021-22)",
+              "Social Justice",
+              "Umbrella for OBC, economically backward class and de-notified tribe students: pre-matric, post-matric, top-class school and college education, hostels"
+            ],
+            [
+              "INSPIRE (2008)",
+              "Science and Technology",
+              "Awards for science talent from school to research, including INSPIRE-MANAK for Classes 6 to 10"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "social",
+      "title": "Post-matric scholarships for disadvantaged groups",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scheduled Castes",
+              "text": "The Post-Matric Scholarship, among the oldest schemes (1944), was restructured in **December 2020**: fixed **60:40** Centre-State sharing in place of the 'committed liability' system, ₹59,048 crore over five years, and payment straight to students."
+            },
+            {
+              "label": "Scheduled Tribes",
+              "text": "Pre-matric and post-matric scholarships, National Fellowship and National Overseas Scholarship of the Ministry of Tribal Affairs."
+            },
+            {
+              "label": "Top Class Education",
+              "text": "Full fee and living support for SC and ST students in notified premier institutions."
+            },
+            {
+              "label": "Minorities",
+              "text": "Post-matric and merit-cum-means scholarships; the Maulana Azad National Fellowship was discontinued from 2022-23."
+            },
+            {
+              "label": "Persons with disabilities",
+              "text": "Scholarships of the Department of Empowerment of Persons with Disabilities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "higher",
+      "title": "Higher education and research",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PM-USP",
+              "text": "Pradhan Mantri Uchchatar Shiksha Protsahan: Central Sector scholarship for college and university students, up to 82,000 new awards a year for the top performers in Class 12 with family income up to ₹4.5 lakh; ₹12,000 a year at undergraduate level and ₹20,000 at postgraduate level."
+            },
+            {
+              "label": "AICTE Pragati and Saksham",
+              "text": "₹50,000 a year for girl students and for students with disabilities in technical courses."
+            },
+            {
+              "label": "Ishan Uday",
+              "text": "For students of the north-eastern region in general degree courses."
+            },
+            {
+              "label": "Prime Minister's Research Fellowship",
+              "text": "2018; Budget 2025-26 announced 10,000 more fellowships over five years."
+            },
+            {
+              "label": "PM Internship Scheme",
+              "text": "Piloted from October 2024: one-year internships in top companies for youth aged 21 to 24 with a monthly allowance of ₹5,000 and a one-time grant of ₹6,000."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "loans",
+      "title": "Education loans",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PM Vidyalaxmi",
+              "text": "Approved **6 November 2024**; ₹3,600 crore for 2024-25 to 2030-31. Any student admitted to one of the notified **quality higher education institutions** (about 860, based on national rankings) can get a **collateral-free, guarantor-free** loan covering tuition and other expenses through a single portal."
+            },
+            {
+              "label": "Guarantee",
+              "text": "**75%** credit guarantee on loans up to **₹7.5 lakh**."
+            },
+            {
+              "label": "Interest subvention",
+              "text": "**3%** on loans up to **₹10 lakh** during the moratorium for family income up to **₹8 lakh**, for one lakh students a year, with preference to government institutions and technical courses."
+            },
+            {
+              "label": "Lower-income students",
+              "text": "Full interest subsidy during the moratorium for family income up to ₹4.5 lakh under the earlier Central Sector Interest Subsidy scheme, now part of PM-USP."
+            },
+            {
+              "label": "Bank norms",
+              "text": "Under the model education loan scheme, loans up to ₹7.5 lakh need no collateral; education loans up to ₹25 lakh count as priority sector."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A student from a family earning ₹6.5 lakh a year takes a ₹10 lakh education loan at 9.5% for a four-year course at a notified institution. Moratorium is the course period plus one year. What does the 3% subvention save, counting simple interest on the full amount for illustration?",
+          "steps": [
+            "Moratorium = 4 + 1 = 5 years.",
+            "Interest at 9.5% a year = ₹95,000; subvention at 3% = ₹30,000 a year.",
+            "Saving over five years = 5 × 30,000 = ₹1,50,000.",
+            "Effective rate during the moratorium = 6.5%."
+          ],
+          "answer": "About ₹1.5 lakh over the moratorium; the student's effective rate is 6.5%. In practice the loan is drawn in stages, so the saving is somewhat lower."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Scholarship",
+            "definition": "A grant that is not repaid; usually means-tested and merit-linked."
+          },
+          "b": {
+            "term": "Interest subvention",
+            "definition": "A subsidy that lowers the interest on a loan, which must still be repaid."
+          },
+          "difference": "A scholarship reduces cost; subvention reduces the price of borrowing.",
+          "test": "PM Vidyalaxmi is a loan scheme, not a scholarship.",
+          "common_error": "Quoting the ₹8 lakh income limit for the full interest subsidy; that limit is ₹4.5 lakh."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Annual amount under NMMSS: ₹12,000 (distractors: ₹6,000, ₹36,000)."
+            },
+            {
+              "angle": "Interest subvention under PM Vidyalaxmi: 3% up to ₹10 lakh for income up to ₹8 lakh."
+            },
+            {
+              "angle": "Credit guarantee under PM Vidyalaxmi: 75% up to ₹7.5 lakh."
+            },
+            {
+              "angle": "Funding pattern of the SC Post-Matric Scholarship after 2020: 60:40."
+            },
+            {
+              "angle": "Education loan limit counted as priority sector: ₹25 lakh."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-meth-job-costing",
+  "title": "Job costing",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Methods of Costing",
+    "topic_id": "dfaf7614-f789-4647-9f30-d633091984f8",
+    "microtopic_id": "b65d24b6-0f30-43e0-8149-2f8f56f8f392",
+    "microtopic_name": "Job costing"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Job costing collects costs separately for each order made to a customer's specification: direct costs are traced through requisitions and time tickets, and overheads are absorbed at predetermined rates on a job cost sheet.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define job costing.",
+      "answer": "A form of specific order costing in which each job is a cost unit and costs are collected separately for it.",
+      "section_key": "features"
+    },
+    {
+      "key": "where",
+      "prompt": "Where is job costing used?",
+      "answer": "Printing, tool-making, repair shops, furniture to order, ship-building, audit and consulting firms, interior decoration.",
+      "section_key": "features"
+    },
+    {
+      "key": "docs",
+      "prompt": "Which documents trace direct costs to a job?",
+      "answer": "Material requisitions, time (job) tickets and direct expense vouchers, all bearing the job number.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "sheet",
+      "prompt": "What is a job cost sheet?",
+      "answer": "The record for one job showing material, labour, overheads, total cost and profit.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "overhead",
+      "prompt": "How are overheads charged to jobs?",
+      "answer": "By predetermined absorption rates, such as per labour hour or machine hour.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "wip",
+      "prompt": "How is work-in-progress valued in job costing?",
+      "answer": "As the total cost on incomplete job cost sheets.",
+      "section_key": "procedure"
+    },
+    {
+      "key": "types",
+      "prompt": "Name the forms of specific order costing.",
+      "answer": "Job costing, batch costing and contract costing.",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "features",
+      "title": "Features",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Job costing** applies where work is done **against specific orders**, each job being different and of short duration. It is one form of **specific order costing**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Each job is a separate **cost unit** and has a **job number**."
+            },
+            {
+              "text": "Work is done to the customer's specification, not for stock."
+            },
+            {
+              "text": "Costs are collected for each job, not for a period."
+            },
+            {
+              "text": "Jobs are usually carried out in the factory and move through departments."
+            },
+            {
+              "text": "Profit or loss is found for each job by comparing its cost with its price."
+            },
+            {
+              "text": "Work-in-progress is the cost of jobs still open at the period end."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "procedure",
+      "title": "Procedure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Document or action"
+          ],
+          "rows": [
+            [
+              "Enquiry and quotation",
+              "Estimate prepared; price quoted"
+            ],
+            [
+              "Order received",
+              "**Production order** issued with a job number"
+            ],
+            [
+              "Materials",
+              "**Material requisition** or bill of materials charged to the job"
+            ],
+            [
+              "Labour",
+              "**Job cards / time tickets** show hours spent on each job"
+            ],
+            [
+              "Direct expenses",
+              "Vouchers coded to the job"
+            ],
+            [
+              "Overheads",
+              "Absorbed at predetermined rates for each department"
+            ],
+            [
+              "Completion",
+              "**Job cost sheet** totalled; cost transferred to finished goods or cost of sales"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Job 207: materials ₹18,000. Labour: Machining 60 hours at ₹150; Assembly 40 hours at ₹120. Overheads: Machining ₹200 per machine hour (50 machine hours); Assembly 50% of direct wages. Administration overhead is 10% of works cost. The price gives a profit of 20% on selling price. Find the price.",
+          "steps": [
+            "Labour = 9,000 + 4,800 = ₹13,800. Prime cost = 18,000 + 13,800 = ₹31,800.",
+            "Overheads = 50 × 200 + 50% × 4,800 = 10,000 + 2,400 = ₹12,400.",
+            "Works cost = ₹44,200.",
+            "Administration = 10% × 44,200 = ₹4,420. Total cost = ₹48,620.",
+            "Profit 20% on price = 25% on cost = ₹12,155."
+          ],
+          "answer": "Selling price ₹60,775; profit ₹12,155."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Job, batch, contract and process costing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Job costing",
+            "Process costing"
+          ],
+          "rows": [
+            [
+              "Production",
+              "Against specific orders",
+              "Continuous, for stock"
+            ],
+            [
+              "Output",
+              "Different jobs",
+              "Homogeneous units"
+            ],
+            [
+              "Costs collected by",
+              "Job",
+              "Process and period"
+            ],
+            [
+              "Unit cost",
+              "Total job cost (÷ units in job)",
+              "Process cost ÷ units produced"
+            ],
+            [
+              "Transfers",
+              "None between jobs",
+              "Output of one process is input to the next"
+            ],
+            [
+              "WIP",
+              "May or may not exist",
+              "Normally present at both ends of the period"
+            ],
+            [
+              "Control",
+              "Harder: each job differs",
+              "Easier: standardised"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Job costing",
+            "definition": "A single order, usually small and done in the factory."
+          },
+          "b": {
+            "term": "Contract costing",
+            "definition": "A large job done at the customer's site over a long period, with progress payments."
+          },
+          "difference": "Size, duration and place of work.",
+          "test": "Most contract costs are direct to the contract; jobs carry more absorbed overhead.",
+          "common_error": "Treating a construction project as an ordinary job."
+        }
+      ]
+    },
+    {
+      "key": "points",
+      "title": "Points to remember",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Advantages",
+              "text": "Shows profit on each job; helps future estimates; identifies spoilage and defects by job; basis for cost-plus contracts."
+            },
+            {
+              "label": "Limitations",
+              "text": "Much clerical work; overhead absorption is approximate; costs are historical unless estimates or standards are used."
+            },
+            {
+              "label": "Spoilage on a job",
+              "text": "Normal spoilage is borne by the job or by overhead; abnormal spoilage goes to costing profit and loss."
+            },
+            {
+              "label": "Rectification",
+              "text": "Rework due to the job's special requirements is charged to the job."
+            },
+            {
+              "label": "Cost-plus pricing",
+              "text": "Price = cost + agreed percentage; common where cost cannot be estimated in advance."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Job card",
+              "definition": "Record of time spent by a worker on a job."
+            },
+            {
+              "term": "Job ledger",
+              "definition": "The set of job cost sheets; the work-in-progress subsidiary ledger."
+            },
+            {
+              "term": "Specific order costing",
+              "definition": "Job, batch and contract costing."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a service firm use job costing?",
+              "a": "Yes. An audit, a legal case, a repair or a consulting assignment is a job: staff time is the direct cost and office overhead is absorbed on hours charged."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Job costing is used in printing presses and repair workshops."
+            },
+            {
+              "angle": "In job costing, each job is a cost unit."
+            },
+            {
+              "angle": "Costs are accumulated on a job cost sheet."
+            },
+            {
+              "angle": "Job costing is a form of specific order costing."
+            },
+            {
+              "angle": "Time spent on a job is recorded on a job card or time ticket."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

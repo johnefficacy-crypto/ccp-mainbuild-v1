@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-foreign-investment-fdi-and-fpi",
+  "title": "Foreign investment: FDI, FPI, routes and sector caps",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "77b2c28a-d30e-4d63-826b-954b2db54477",
+    "microtopic_name": "Foreign investment — FDI and FPI"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management (Non-debt Instruments) Rules, 2019",
+    "DPIIT, Consolidated FDI Policy and Press Notes",
+    "SEBI (Foreign Portfolio Investors) Regulations, 2019",
+    "Report of the Committee for Rationalising the Definition of FDI and FII (Arvind Mayaram, 2014)"
+  ],
+  "one_line": "Foreign investment of 10% or more in a listed company, or any stake in an unlisted one, is FDI; below 10% it is FPI. Most sectors are open up to 100% on the automatic route.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ten",
+      "prompt": "What separates FDI from FPI in a listed company?",
+      "answer": "A holding of 10% or more of post-issue paid-up equity is FDI; below 10% is FPI.",
+      "section_key": "define"
+    },
+    {
+      "key": "routes",
+      "prompt": "What are the two entry routes for FDI?",
+      "answer": "Automatic route (no prior approval) and government route (approval of the ministry concerned through the Foreign Investment Facilitation Portal).",
+      "section_key": "routes"
+    },
+    {
+      "key": "fipb",
+      "prompt": "What happened to the FIPB?",
+      "answer": "The Foreign Investment Promotion Board was abolished in 2017; ministries now decide, with DPIIT coordinating.",
+      "section_key": "routes"
+    },
+    {
+      "key": "pn3",
+      "prompt": "What does Press Note 3 of 2020 require?",
+      "answer": "Prior government approval for investment from countries sharing a land border with India.",
+      "section_key": "routes"
+    },
+    {
+      "key": "ban",
+      "prompt": "Name three activities where FDI is prohibited.",
+      "answer": "Lottery and gambling, chit funds and Nidhi companies, and manufacture of cigarettes and tobacco products.",
+      "section_key": "caps"
+    },
+    {
+      "key": "mbrt",
+      "prompt": "What is the cap in multi-brand retail?",
+      "answer": "51%, under the government route, with conditions; States decide whether to allow it.",
+      "section_key": "caps"
+    },
+    {
+      "key": "ecom",
+      "prompt": "Which e-commerce model may receive FDI?",
+      "answer": "The marketplace model, up to 100% on the automatic route; the inventory-based model may not.",
+      "section_key": "caps"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the distinction matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Foreign capital adds to domestic saving and brings technology and market access. **FDI** is long-term, comes with management interest and creates no repayment obligation; **FPI** is financial investment in listed securities and can leave quickly, so it is called 'hot money'. Both are **non-debt-creating** when in equity. Policy is made by **DPIIT** (Commerce Ministry), rules under FEMA are notified by the **Finance Ministry**, and the **RBI** administers them."
+        }
+      ]
+    },
+    {
+      "key": "define",
+      "title": "FDI versus FPI",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "FDI",
+            "FPI"
+          ],
+          "rows": [
+            [
+              "Definition",
+              "Any investment in an unlisted company; **10% or more** in a listed company",
+              "**Less than 10%** in a listed company by a SEBI-registered investor"
+            ],
+            [
+              "Nature",
+              "Lasting interest; control or influence",
+              "Passive; returns only"
+            ],
+            [
+              "Stability",
+              "Stable",
+              "Volatile"
+            ],
+            [
+              "Route of entry",
+              "Primary: new shares, new plants, acquisitions",
+              "Mostly secondary market"
+            ],
+            [
+              "Brings",
+              "Capital, technology, management",
+              "Capital, market liquidity"
+            ],
+            [
+              "Regulator",
+              "DPIIT policy; RBI under FEMA",
+              "SEBI; RBI for debt limits"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "If an FPI's holding reaches 10%, the whole holding is reclassified as FDI (it may divest the excess within the time allowed)."
+            },
+            {
+              "text": "**Greenfield** FDI builds new facilities; **brownfield** FDI buys or expands existing ones."
+            },
+            {
+              "text": "FIIs and qualified foreign investors were merged into the single **FPI** class in 2014."
+            },
+            {
+              "text": "FPIs invest in debt through the general route, the **Voluntary Retention Route** and the **Fully Accessible Route**."
+            },
+            {
+              "text": "**Round-tripping**: domestic money routed abroad and brought back as foreign investment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "routes",
+      "title": "Routes and procedure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Automatic route",
+              "text": "No prior approval; only post-facto reporting to the RBI. Covers most sectors."
+            },
+            {
+              "label": "Government route",
+              "text": "Application on the **Foreign Investment Facilitation Portal**; the administrative ministry decides, in consultation with DPIIT. The FIPB was wound up in **2017**."
+            },
+            {
+              "label": "Land-border rule",
+              "text": "**Press Note 3 (April 2020)**: an entity of a country sharing a land border with India, or whose beneficial owner is there, can invest only with government approval."
+            },
+            {
+              "label": "Not FDI",
+              "text": "Investment by NRIs on a non-repatriation basis is treated as domestic investment."
+            },
+            {
+              "label": "Outward",
+              "text": "Overseas direct investment by Indian firms is governed by 2022 FEMA rules."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fdi-fy26",
+              "claim": "FDI inflows, 2025-26",
+              "value": "Gross inflow about US$94.5 billion, a record; equity inflow about US$58.8 billion (US$50.0 billion in 2024-25)",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "DPIIT; Reserve Bank of India"
+            },
+            {
+              "key": "fdi-source",
+              "claim": "Top source and sector of FDI equity, 2025-26",
+              "value": "Singapore the largest source, then Mauritius; computer software and hardware the largest sector",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "DPIIT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "caps",
+      "title": "Sector limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sector",
+            "Cap",
+            "Route"
+          ],
+          "rows": [
+            [
+              "Most manufacturing; telecom; coal mining; civil aviation airports; single-brand retail",
+              "100%",
+              "Automatic"
+            ],
+            [
+              "E-commerce marketplace",
+              "100%",
+              "Automatic; inventory model barred"
+            ],
+            [
+              "Insurance companies",
+              "100% (74% before 2026)",
+              "Automatic"
+            ],
+            [
+              "Defence manufacturing",
+              "74% automatic; up to 100% with approval",
+              "Mixed"
+            ],
+            [
+              "Private sector banks",
+              "74% (49% automatic)",
+              "Mixed"
+            ],
+            [
+              "Public sector banks",
+              "20%",
+              "Government"
+            ],
+            [
+              "Space: satellites / launch vehicles / components",
+              "74% / 49% / 100% automatic (2024)",
+              "Beyond these, government"
+            ],
+            [
+              "Pharmaceuticals",
+              "Greenfield 100% automatic; brownfield 74% automatic",
+              "Beyond 74%, government"
+            ],
+            [
+              "Multi-brand retail trading",
+              "51%",
+              "Government"
+            ],
+            [
+              "Print media (news); digital news media",
+              "26%",
+              "Government"
+            ],
+            [
+              "Scheduled air transport",
+              "49% automatic (100% for NRIs)",
+              "Mixed"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Prohibited**: lottery, gambling and betting; chit funds; Nidhi companies; trading in transferable development rights; real estate business and farm houses; manufacture of cigars, cigarettes and tobacco substitutes; sectors not open to private investment."
+            },
+            {
+              "text": "Atomic energy has been on the prohibited list; Parliament passed a new nuclear energy law in December 2025, so check the current FDI policy."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fdi-policy-watch",
+              "claim": "FDI policy changes to verify",
+              "value": "Insurance cap raised to 100% (February 2026); status of atomic energy and of the 20% cap in public sector banks",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "DPIIT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) A foreign investor buying 12% of a listed Indian company is making a portfolio investment. (2) FDI is permitted in the inventory-based model of e-commerce. (3) FDI in lottery business is prohibited. How many are correct?",
+          "steps": [
+            "Statement 1: 10% or more is FDI. Incorrect.",
+            "Statement 2: only the marketplace model, where the platform does not own the goods. Incorrect.",
+            "Statement 3: on the prohibited list. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Automatic route",
+            "definition": "Investor needs no prior approval; reports to RBI afterwards."
+          },
+          "b": {
+            "term": "Government route",
+            "definition": "Prior approval of the administrative ministry through the facilitation portal."
+          },
+          "difference": "Approval before versus reporting after.",
+          "test": "Sensitive sectors and land-border investors need the government route.",
+          "common_error": "Saying the FIPB still clears government-route proposals."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which one of the following is considered a major characteristic of FDI in India?' It is a largely non-debt-creating capital flow (asked in this form in 2020). Trap: 'investment essentially in listed companies'."
+            },
+            {
+              "angle": "Statement set on sector caps: multi-brand retail 51%, print news 26%, defence 74% automatic. One cap is usually altered."
+            },
+            {
+              "angle": "Statement set on prohibited sectors: chit funds, Nidhi, lottery, tobacco manufacture. Trap: including 'defence' or 'insurance'."
+            },
+            {
+              "angle": "Assertion-reason: FDI is preferred to FPI for financing a current account deficit, because it is stable and non-debt-creating."
+            },
+            {
+              "angle": "Pair-matching body to role: DPIIT with FDI policy, SEBI with FPI registration, RBI with FEMA reporting."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

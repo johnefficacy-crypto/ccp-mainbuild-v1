@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-irrigation-coverage-statistics",
+  "title": "Irrigation coverage in India: net and gross irrigated area, sources, potential",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "c0d24159-25cd-445d-bbc6-728832228351",
+    "microtopic_name": "Irrigation coverage and statistics"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Land Use Statistics at a Glance, Directorate of Economics and Statistics, Department of Agriculture and Farmers Welfare (2022-23 data)",
+    "RBI Handbook of Statistics on Indian States 2024-25: net and gross irrigated area tables",
+    "Sixth Census of Minor Irrigation Schemes (reference year 2017-18), Ministry of Jal Shakti, 2023",
+    "Central Water Commission: Reassessment of Water Availability in India using Space Inputs, 2019"
+  ],
+  "one_line": "About 79 million hectares, some 56% of India's net sown area, are irrigated; wells and tube wells supply over 60% of it, against an ultimate irrigation potential of 139.9 million hectares.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nia",
+      "prompt": "What is India's net irrigated area and its share of net sown area?",
+      "answer": "About 79.3 million hectares in 2022-23, roughly 56% of the net sown area of 140.7 million hectares.",
+      "section_key": "coverage"
+    },
+    {
+      "key": "gia",
+      "prompt": "What is India's gross irrigated area?",
+      "answer": "About 122.3 million hectares in 2022-23, against a gross cropped area of 219.4 million hectares.",
+      "section_key": "coverage"
+    },
+    {
+      "key": "uip",
+      "prompt": "What is India's ultimate irrigation potential and its break-up?",
+      "answer": "139.9 million hectares: 58.5 from major and medium projects and 81.4 from minor irrigation (64.1 groundwater, 17.4 surface).",
+      "section_key": "potential"
+    },
+    {
+      "key": "source",
+      "prompt": "Which source irrigates the largest share of net irrigated area?",
+      "answer": "Groundwater through tube wells and other wells, over 60%; canals give about a quarter and tanks only 2–3%.",
+      "section_key": "sources"
+    },
+    {
+      "key": "states",
+      "prompt": "Which State has the largest net irrigated area, and which the highest proportion irrigated?",
+      "answer": "Uttar Pradesh has the largest area; Punjab has the highest share of sown area irrigated, about 98%.",
+      "section_key": "sources"
+    },
+    {
+      "key": "mi-census",
+      "prompt": "How many minor irrigation schemes did the Sixth Minor Irrigation Census record?",
+      "answer": "23.14 million: 21.93 million groundwater schemes (94.8%) and 1.21 million surface schemes; Uttar Pradesh has the most.",
+      "section_key": "potential"
+    },
+    {
+      "key": "stress",
+      "prompt": "At what per-capita availability is a country water-stressed, and water-scarce?",
+      "answer": "Below 1,700 cubic metres a year is stress; below 1,000 is scarcity (Falkenmark indicator). India: about 1,486 in 2021.",
+      "section_key": "water"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The measures used",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Net sown area (NSA)",
+              "definition": "Area sown with crops in a year, counted once."
+            },
+            {
+              "term": "Gross cropped area (GCA)",
+              "definition": "Total area sown in the year, counting an area as many times as it is sown."
+            },
+            {
+              "term": "Net irrigated area (NIA)",
+              "definition": "Area irrigated through any source in the year, counted once."
+            },
+            {
+              "term": "Gross irrigated area (GIA)",
+              "definition": "Total area under irrigated crops in the year, counting an area each time it is irrigated in a different season."
+            },
+            {
+              "term": "Cropping intensity",
+              "definition": "GCA ÷ NSA × 100."
+            },
+            {
+              "term": "Irrigation intensity",
+              "definition": "GIA ÷ NIA × 100."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These come from the **Land Use Statistics** of the Directorate of Economics and Statistics, published with a lag of about two years. Schemes are in the note on irrigation and groundwater schemes; project size classes are in the note on irrigation projects and command area classification."
+        }
+      ]
+    },
+    {
+      "key": "coverage",
+      "title": "How much is irrigated",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nsa-gca",
+              "claim": "Net sown area and gross cropped area, 2022-23",
+              "value": "140.71 million ha and 219.36 million ha; cropping intensity about 156%",
+              "as_of": "2023-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "nia-gia",
+              "claim": "Net irrigated area and gross irrigated area, 2022-23",
+              "value": "79.31 million ha and 122.29 million ha",
+              "as_of": "2023-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            },
+            {
+              "key": "irrigated-share",
+              "claim": "Share of net sown area irrigated, 2022-23",
+              "value": "About 56%; the rest, about 44%, is rainfed",
+              "as_of": "2023-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Directorate of Economics and Statistics, DA&FW"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Coverage differs sharply by crop. **Wheat and sugarcane** are almost wholly irrigated (above 90%); **rice** is about two-thirds irrigated; **pulses, coarse cereals and oilseeds** are mostly rainfed, with well under a third of their area irrigated. That is why pulses and oilseeds output swings with the monsoon while wheat output does not."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "From the 2022-23 figures (NSA 140.71, GCA 219.36, NIA 79.31, GIA 122.29 million ha), find the share of net sown area irrigated, the cropping intensity and the irrigation intensity.",
+          "steps": [
+            "Share irrigated = 79.31 ÷ 140.71 × 100 = 56.4%.",
+            "Cropping intensity = 219.36 ÷ 140.71 × 100 = 155.9%.",
+            "Irrigation intensity = 122.29 ÷ 79.31 × 100 = 154.2%."
+          ],
+          "answer": "56.4% of net sown area is irrigated; cropping intensity is about 156% and irrigation intensity about 154%."
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Sources and States",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Share of net irrigated area",
+            "Leading States"
+          ],
+          "rows": [
+            [
+              "Tube wells",
+              "Largest single source, a little under half",
+              "Uttar Pradesh, Punjab, Madhya Pradesh, Rajasthan"
+            ],
+            [
+              "Other (dug) wells",
+              "About 15%",
+              "Maharashtra, Madhya Pradesh, Gujarat, Rajasthan"
+            ],
+            [
+              "Canals",
+              "About a quarter",
+              "Uttar Pradesh, Madhya Pradesh, Rajasthan, Andhra Pradesh"
+            ],
+            [
+              "Tanks",
+              "2–3%",
+              "Andhra Pradesh, Telangana, Tamil Nadu"
+            ],
+            [
+              "Other sources",
+              "Remainder",
+              "Lift from rivers and ponds: West Bengal, Bihar"
+            ]
+          ],
+          "caption": "Approximate shares; check the latest Land Use Statistics for exact values"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shift over time",
+              "text": "In 1950-51 canals were the largest source; groundwater overtook them from the 1970s with tube wells, rural electrification and institutional credit for minor irrigation."
+            },
+            {
+              "label": "Largest area",
+              "text": "**Uttar Pradesh** has the largest net irrigated area."
+            },
+            {
+              "label": "Highest proportion",
+              "text": "**Punjab**, with about **98%** of sown area irrigated, followed by Haryana."
+            },
+            {
+              "label": "Economic point",
+              "text": "Groundwater is farmer-controlled and reliable, so it raises yields more than canal water, but it has produced over-extraction in Punjab, Haryana and Rajasthan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "potential",
+      "title": "Potential and minor irrigation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ultimate irrigation potential",
+            "Million ha"
+          ],
+          "rows": [
+            [
+              "Major and medium projects",
+              "58.47"
+            ],
+            [
+              "Minor irrigation: surface water",
+              "17.38"
+            ],
+            [
+              "Minor irrigation: groundwater",
+              "64.05"
+            ],
+            [
+              "Total",
+              "139.90"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Sixth Minor Irrigation Census** (reference year **2017-18**, released 2023) counted **23.14 million** minor irrigation schemes, **94.8%** of them groundwater schemes; dug wells are the most numerous type and Uttar Pradesh has the most schemes. The first **Census of Water Bodies** (2023) counted about **24.24 lakh** water bodies, **97%** in rural areas, with West Bengal first."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Net irrigated area",
+            "definition": "Physical area irrigated at least once in the year; each hectare counted once."
+          },
+          "b": {
+            "term": "Gross irrigated area",
+            "definition": "Sum of irrigated crop areas over all seasons; a hectare irrigated in kharif and rabi counts twice."
+          },
+          "difference": "Gross counts repeat irrigation across seasons; net does not.",
+          "test": "The larger figure (about 122 million ha) is always gross; about 79 million ha is net.",
+          "common_error": "Dividing gross irrigated area by net sown area to get 'percentage irrigated'."
+        }
+      ]
+    },
+    {
+      "key": "water",
+      "title": "Water availability",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Endowment",
+              "text": "India has about **18%** of the world's people but about **4%** of its fresh water."
+            },
+            {
+              "label": "Availability",
+              "text": "Average annual water availability is **1,999 billion cubic metres (BCM)** (Central Water Commission, 2019); utilisable water is **1,123 BCM**: **690 BCM** surface and **433 BCM** groundwater."
+            },
+            {
+              "label": "Per head",
+              "text": "About **1,486 cubic metres** a year in 2021, projected to fall to **1,367** by 2031: below the 1,700 stress line."
+            },
+            {
+              "label": "Use",
+              "text": "Irrigation takes roughly **four-fifths** of all water withdrawn, so on-farm efficiency drives national water security."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "per-capita-water",
+              "claim": "Per-capita annual water availability in India",
+              "value": "About 1,486 cubic metres (2021); projected 1,367 by 2031",
+              "as_of": "2021-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Central Water Commission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Share of net sown area irrigated: about 56% (distractors: 35%, 45%, 75%)."
+            },
+            {
+              "angle": "Largest source of irrigation: tube wells and wells (distractors: canals, tanks)."
+            },
+            {
+              "angle": "Ultimate irrigation potential: 139.9 million ha, of which minor irrigation 81.4 (distractor: reversing the major and minor figures)."
+            },
+            {
+              "angle": "State with highest proportion of irrigated area: Punjab; largest irrigated area: Uttar Pradesh."
+            },
+            {
+              "angle": "Tank irrigation is concentrated in the peninsular States: Andhra Pradesh, Telangana and Tamil Nadu (distractors: Punjab, Uttar Pradesh)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

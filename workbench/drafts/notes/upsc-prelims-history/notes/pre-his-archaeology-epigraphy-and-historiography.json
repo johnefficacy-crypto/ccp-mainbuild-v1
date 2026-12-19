@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-archaeology-epigraphy-and-historiography",
+  "title": "Archaeology, epigraphy and historiography: institutions, inscriptions, dating and law",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "c14aa3ab-18e7-4bab-924a-743e4276aaa0",
+    "microtopic_name": "Archaeology, epigraphy and historiography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ancient Monuments and Archaeological Sites and Remains Act, 1958 (as amended 2010), ss. 2, 20A, 20B",
+    "Antiquities and Art Treasures Act, 1972, s. 2",
+    "NCERT Class XII, Themes in Indian History Part I",
+    "R.S. Sharma, India's Ancient Past"
+  ],
+  "one_line": "Indian history is reconstructed from excavations, inscriptions and coins: the ASI dates from 1861, Prinsep read Brahmi in 1837, and the 1958 Act protects monuments with 100-metre prohibited zones.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "asi",
+      "prompt": "When was the Archaeological Survey of India founded, and who first headed it?",
+      "answer": "1861; Alexander Cunningham was the first Archaeological Surveyor and, from 1871, Director General.",
+      "section_key": "inst"
+    },
+    {
+      "key": "prinsep",
+      "prompt": "Who deciphered Brahmi and Kharoshthi?",
+      "answer": "James Prinsep of the Asiatic Society, in 1837-38.",
+      "section_key": "epi"
+    },
+    {
+      "key": "zones",
+      "prompt": "What are the prohibited and regulated areas around a centrally protected monument?",
+      "answer": "Prohibited: 100 metres from the protected limit; regulated: a further 200 metres.",
+      "section_key": "law"
+    },
+    {
+      "key": "antiquity",
+      "prompt": "How old must an object be to count as an antiquity?",
+      "answer": "At least 100 years; a manuscript or record of scientific, historical or literary value, at least 75 years.",
+      "section_key": "law"
+    },
+    {
+      "key": "c14",
+      "prompt": "What is the half-life of carbon-14 and what can it date?",
+      "answer": "About 5,730 years; organic remains up to roughly 50,000 years old.",
+      "section_key": "dating"
+    },
+    {
+      "key": "aihole",
+      "prompt": "Who composed the Aihole inscription and what does it record?",
+      "answer": "Ravikirti, in 634 CE; the victories of Pulakeshin II, including the defeat of Harsha.",
+      "section_key": "epi"
+    },
+    {
+      "key": "eras",
+      "prompt": "Give the starting years of the Vikrama, Shaka and Gupta eras.",
+      "answer": "57 BCE, 78 CE and 319-320 CE.",
+      "section_key": "epi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sources of history are **archaeological** (sites, monuments, pottery), **epigraphic** (inscriptions on stone and copper), **numismatic** (coins) and **literary**. Epigraphy is the study of inscriptions; palaeography of old scripts; numismatics of coins. The sibling Mains note deals with how schools of historians interpret these sources; here the register of facts."
+        }
+      ]
+    },
+    {
+      "key": "inst",
+      "title": "Institutions and people",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event",
+            "Person"
+          ],
+          "rows": [
+            [
+              "1784",
+              "Asiatic Society of Bengal founded at Calcutta",
+              "William Jones"
+            ],
+            [
+              "1837",
+              "Brahmi deciphered",
+              "James Prinsep"
+            ],
+            [
+              "1861",
+              "Archaeological Survey of India set up",
+              "Alexander Cunningham"
+            ],
+            [
+              "1902",
+              "ASI reorganised; conservation policy",
+              "John Marshall (Director General 1902-28); Curzon as Viceroy"
+            ],
+            [
+              "1904",
+              "Ancient Monuments Preservation Act",
+              "Curzon"
+            ],
+            [
+              "1921-22",
+              "Harappa and Mohenjo-daro excavated",
+              "Daya Ram Sahni; R.D. Banerji"
+            ],
+            [
+              "1944-48",
+              "Stratigraphic method; Arikamedu and Brahmagiri digs",
+              "Mortimer Wheeler"
+            ],
+            [
+              "1950s-60s",
+              "Kalibangan, Lothal excavated",
+              "B.B. Lal and B.K. Thapar; S.R. Rao"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The ASI is an attached office of the **Ministry of Culture**. The **National Monuments Authority** was created by the 2010 amendment."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "asi-monuments",
+              "claim": "Centrally protected monuments and sites under the ASI",
+              "value": "About 3,690 monuments and archaeological sites of national importance",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Archaeological Survey of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "epi",
+      "title": "Inscriptions, scripts and eras",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Inscription",
+            "Ruler or author",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Ashokan edicts",
+              "Ashoka",
+              "Earliest deciphered inscriptions; Prakrit in Brahmi"
+            ],
+            [
+              "Besnagar pillar",
+              "Heliodorus",
+              "Greek envoy calls himself a Bhagavata"
+            ],
+            [
+              "Hathigumpha",
+              "Kharavela",
+              "Year-wise record of his reign"
+            ],
+            [
+              "Junagadh",
+              "Rudradaman",
+              "Sudarshana lake; early Sanskrit prose"
+            ],
+            [
+              "Allahabad pillar",
+              "Harisena",
+              "Samudragupta's conquests"
+            ],
+            [
+              "Aihole",
+              "Ravikirti",
+              "Pulakeshin II"
+            ],
+            [
+              "Banskhera and Madhuban plates",
+              "Harsha",
+              "Banskhera carries Harsha's signature"
+            ],
+            [
+              "Uttaramerur",
+              "Parantaka I Chola",
+              "Election of village committees by lot"
+            ],
+            [
+              "Halmidi",
+              "Kadambas",
+              "Oldest known Kannada inscription, about 450 CE"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scripts",
+              "text": "**Brahmi** runs left to right and is the parent of most Indian scripts; **Kharoshthi** runs right to left and derives from Aramaic; Tamil-Brahmi, Grantha and Vatteluttu in the south; Nagari from about the eighth century."
+            },
+            {
+              "label": "Copper plates",
+              "text": "Record land grants; give genealogy, date, boundaries and exemptions."
+            },
+            {
+              "label": "Eras",
+              "text": "Vikrama 57 BCE; Shaka 78 CE; Kalachuri-Chedi 248 CE; Gupta 319-320 CE; Harsha 606 CE; Hijri 622 CE."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dating",
+      "title": "Dating methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Material",
+            "Principle"
+          ],
+          "rows": [
+            [
+              "Radiocarbon (C-14)",
+              "Charcoal, bone, wood, seeds",
+              "Decay of carbon-14; half-life about 5,730 years"
+            ],
+            [
+              "Thermoluminescence",
+              "Fired pottery, burnt stone",
+              "Light emitted on reheating measures time since firing"
+            ],
+            [
+              "Potassium-argon",
+              "Volcanic rock",
+              "Very old hominin layers"
+            ],
+            [
+              "Dendrochronology",
+              "Wood",
+              "Tree-ring counting"
+            ],
+            [
+              "Stratigraphy",
+              "Soil layers",
+              "Relative dating: lower is older"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Legal protection",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "AMASR Act, 1958",
+              "text": "An 'ancient monument' is at least **100 years** old. After the **2010 amendment**: **prohibited area 100 metres**, **regulated area 200 metres** beyond it; construction in the regulated area needs permission through the National Monuments Authority."
+            },
+            {
+              "label": "Antiquities and Art Treasures Act, 1972",
+              "text": "Antiquity: 100 years or more; manuscripts and records: 75 years. Export only by the Central Government or its agencies; dealers need licences."
+            },
+            {
+              "label": "Constitution",
+              "text": "Article 49 (Directive Principle) and Article 51A(f) (duty to preserve composite culture). Entry 67 of the Union List covers monuments of national importance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Kharoshthi was written from left to right. 2. Under the 1958 Act as amended, the prohibited area around a protected monument extends to 100 metres. 3. The Asiatic Society of Bengal was founded by James Prinsep. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Kharoshthi runs right to left; Brahmi runs left to right. Wrong.",
+            "Statement 2: 100 metres prohibited, 200 metres regulated. Correct.",
+            "Statement 3: William Jones founded the Society in 1784; Prinsep was its later secretary. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Prohibited area",
+            "definition": "100 metres around a protected monument; no new construction except limited public works."
+          },
+          "b": {
+            "term": "Regulated area",
+            "definition": "A further 200 metres; construction or repair allowed only with permission of the competent authority."
+          },
+          "difference": "Ban within 100 metres; permission needed in the next 200 metres.",
+          "test": "Distances run from the protected limit, not the monument's centre.",
+          "common_error": "Quoting 300 metres as the prohibited area."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on scripts and decipherment; the trap credits Cunningham or Jones with reading Brahmi."
+            },
+            {
+              "angle": "Pair-matching of inscriptions and rulers: Aihole-Pulakeshin II, Hathigumpha-Kharavela, Uttaramerur-Parantaka I, Junagadh-Rudradaman."
+            },
+            {
+              "angle": "Assertion-reason: radiocarbon cannot date stone tools directly because it needs organic carbon."
+            },
+            {
+              "angle": "Chronological ordering of the Asiatic Society (1784), Brahmi decipherment (1837), ASI (1861) and the 1904 Act."
+            },
+            {
+              "angle": "Map or location: Aihole (Karnataka), Hathigumpha (Odisha), Junagadh (Gujarat), Uttaramerur (Tamil Nadu), Besnagar (Madhya Pradesh)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-comm-psychological-barriers",
+  "title": "Psychological barriers",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "428cf324-6bf9-4ac9-a1e4-b90bc9b4e019",
+    "microtopic_id": "ac3da1f3-1a00-4666-ba67-1e02a8eb32f1",
+    "microtopic_name": "Psychological barriers"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Business Studies, Class XII",
+    "Robbins and Judge, Organizational Behavior",
+    "Lesikar and Flatley, Basic Business Communication"
+  ],
+  "one_line": "Psychological barriers come from the state of mind of sender and receiver: premature evaluation, lack of attention, loss in transmission and poor retention, distrust, emotions, selective perception and filtering.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "List the psychological barriers given in NCERT.",
+      "answer": "Premature evaluation, lack of attention, loss by transmission and poor retention, and distrust.",
+      "section_key": "types"
+    },
+    {
+      "key": "premature",
+      "prompt": "What is premature evaluation?",
+      "answer": "Judging the meaning of a message before the sender has finished.",
+      "section_key": "types"
+    },
+    {
+      "key": "selective",
+      "prompt": "What is selective perception?",
+      "answer": "Receivers see and hear selectively, based on their needs, motives, experience and background.",
+      "section_key": "more"
+    },
+    {
+      "key": "filtering",
+      "prompt": "What is filtering?",
+      "answer": "A sender's purposeful manipulation of information so that it will be seen more favourably by the receiver.",
+      "section_key": "more"
+    },
+    {
+      "key": "retention",
+      "prompt": "What is poor retention?",
+      "answer": "The receiver's inability to retain information for long, especially when uninterested or inattentive.",
+      "section_key": "types"
+    },
+    {
+      "key": "distrust",
+      "prompt": "How does distrust act as a barrier?",
+      "answer": "If the parties do not believe each other, the message is not understood in its original sense.",
+      "section_key": "types"
+    },
+    {
+      "key": "remedy",
+      "prompt": "State one remedy for psychological barriers.",
+      "answer": "Active listening: hearing the whole message without prejudging; also building trust and choosing the right time.",
+      "section_key": "remedies"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "The four barriers in standard texts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Psychological (emotional) barriers** arise from the **mental and emotional state** of the people communicating. A worried, angry or distrustful person neither sends nor receives accurately."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Barrier",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Premature evaluation",
+              "The receiver forms a judgement before the message is complete, because of preconceived notions about the sender or subject",
+              "A manager dismisses a suggestion after the first sentence because it comes from a known complainer"
+            ],
+            [
+              "Lack of attention",
+              "The receiver's mind is preoccupied; he hears without listening",
+              "An officer explaining a problem to a boss who is reading an important file"
+            ],
+            [
+              "Loss by transmission and poor retention",
+              "Oral messages lose accuracy as they pass through levels; people forget what they do not attend to",
+              "An instruction passed through four levels arrives changed; staff forget a briefing by the next week"
+            ],
+            [
+              "Distrust",
+              "Sender and receiver do not believe each other",
+              "Workers treat a management announcement as a trick"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Studies of serial transmission suggest that a large part of an oral message can be lost by the time it has passed through several levels."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Other psychological barriers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Barrier",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Selective perception",
+              "People notice what fits their interests, expectations and attitudes and ignore the rest"
+            ],
+            [
+              "Filtering",
+              "The sender shapes the message to please the receiver; common in upward communication and with more hierarchical levels"
+            ],
+            [
+              "Emotions",
+              "Anger, fear, elation or depression colour how a message is sent and received"
+            ],
+            [
+              "Information overload",
+              "More information than can be processed leads to ignoring, forgetting or selecting"
+            ],
+            [
+              "Defensiveness",
+              "Feeling threatened, people attack, become sarcastic or question motives"
+            ],
+            [
+              "Communication apprehension",
+              "Anxiety about speaking or writing"
+            ],
+            [
+              "Status consciousness and ego",
+              "Unwillingness to listen to juniors or to admit not understanding"
+            ],
+            [
+              "Closed mind and stereotyping",
+              "Fixed views; judging by group label"
+            ],
+            [
+              "Halo effect",
+              "A general impression of the sender colours the judgement of every message"
+            ],
+            [
+              "Resistance to change",
+              "Messages that challenge habits are rejected"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "At a staff meeting a new branch manager announces longer customer hours. A senior clerk, who was passed over for the post, hears only 'more work'; a young officer, anxious about her probation, says nothing though she sees a flaw in the roster; the manager, sensing coolness, cuts the discussion short. A week later the roster fails. Identify the barriers.",
+          "steps": [
+            "Senior clerk: selective perception and premature evaluation, coloured by resentment.",
+            "Young officer: fear and filtering: she withholds unwelcome information.",
+            "Manager: defensiveness; no feedback was sought.",
+            "All: an undercurrent of distrust between a new boss and the team."
+          ],
+          "answer": "No word was misunderstood; the states of mind of all three blocked the communication."
+        }
+      ]
+    },
+    {
+      "key": "remedies",
+      "title": "Overcoming psychological barriers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Addresses"
+          ],
+          "rows": [
+            [
+              "Active listening: full attention, no interrupting, paraphrasing",
+              "Premature evaluation, inattention"
+            ],
+            [
+              "Choose the right time and place; one message at a time",
+              "Lack of attention, overload"
+            ],
+            [
+              "Put important messages in writing and repeat them",
+              "Loss in transmission, poor retention"
+            ],
+            [
+              "Build trust through openness and consistency",
+              "Distrust, filtering"
+            ],
+            [
+              "Restrain emotions; postpone when angry",
+              "Emotional distortion"
+            ],
+            [
+              "Encourage upward communication; reward candour",
+              "Filtering, fear"
+            ],
+            [
+              "Fewer levels; direct contact",
+              "Serial loss"
+            ],
+            [
+              "Empathy: see the message from the receiver's side",
+              "Selective perception, defensiveness"
+            ],
+            [
+              "Ask for feedback",
+              "All"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Active listening",
+              "text": "Make eye contact, show interest, avoid distracting actions, ask questions, paraphrase, avoid interrupting and over-talking, and do not prejudge."
+            },
+            {
+              "label": "Managers' responsibility",
+              "text": "Subordinates will not speak up unless they believe it is safe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison with other barriers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Barrier group",
+            "Source",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Semantic",
+              "Language and meaning",
+              "Jargon, ambiguous words, faulty translation"
+            ],
+            [
+              "Psychological",
+              "State of mind",
+              "Premature evaluation, inattention, distrust"
+            ],
+            [
+              "Organisational",
+              "Structure and rules",
+              "Rigid policies, status, many levels, poor facilities"
+            ],
+            [
+              "Personal",
+              "Attitudes of superiors and subordinates",
+              "Fear of challenge to authority, lack of confidence in subordinates, unwillingness to communicate, lack of incentives"
+            ],
+            [
+              "Physical",
+              "Environment",
+              "Noise, distance, faulty equipment"
+            ],
+            [
+              "Cultural",
+              "Background",
+              "Language, values, non-verbal differences"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Selective perception",
+            "definition": "The **receiver** takes in only part of the message."
+          },
+          "b": {
+            "term": "Filtering",
+            "definition": "The **sender** passes on only part of the message."
+          },
+          "difference": "Who distorts: receiver or sender.",
+          "test": "Hearing only the praise in an appraisal is selective perception; reporting only good news is filtering.",
+          "common_error": "Swapping the two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hearing",
+            "definition": "Passively receiving sound."
+          },
+          "b": {
+            "term": "Listening",
+            "definition": "Actively attending to and interpreting meaning."
+          },
+          "difference": "Physical versus mental activity.",
+          "test": "Lack of attention means hearing without listening.",
+          "common_error": "Assuming silence means the listener is listening."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are psychological barriers the sender's fault or the receiver's?",
+              "a": "Both. The receiver prejudges, drifts or distrusts; the sender filters, speaks in anger or chooses a bad moment. Overcoming them needs effort on both sides, starting with trust."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Premature evaluation is a psychological barrier."
+            },
+            {
+              "angle": "Lack of attention is a psychological barrier."
+            },
+            {
+              "angle": "Distrust between sender and receiver is a psychological barrier."
+            },
+            {
+              "angle": "Filtering is the sender's manipulation of information."
+            },
+            {
+              "angle": "Loss by transmission and poor retention is a psychological barrier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

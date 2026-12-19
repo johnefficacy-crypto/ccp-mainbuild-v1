@@ -1,0 +1,398 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-world-fauna-and-biogeography",
+  "title": "World fauna and biogeography",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "ef4941c2-a5b2-4a96-9b77-6888ec722344",
+    "microtopic_name": "World fauna and biogeography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "A.R. Wallace, The Geographical Distribution of Animals (1876); M.D.F. Udvardy, A Classification of the Biogeographical Provinces of the World (IUCN, 1975)",
+    "W.A. Rodgers and H.S. Panwar, Planning a Wildlife Protected Area Network in India (Wildlife Institute of India, 1988)",
+    "IUCN Red List of Threatened Species",
+    "Convention on the Conservation of Migratory Species of Wild Animals (Bonn, 1979)"
+  ],
+  "one_line": "The world is divided into eight biogeographic realms; the Wallace Line separates Asian from Australasian fauna; India falls in the Indomalayan and Palearctic realms and has ten biogeographic zones.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "wallace",
+      "prompt": "What does the Wallace Line separate?",
+      "answer": "The Indomalayan (Asian) fauna from the Australasian fauna; it runs between Bali and Lombok and between Borneo and Sulawesi.",
+      "section_key": "realms"
+    },
+    {
+      "key": "realms",
+      "prompt": "In which realms does India lie?",
+      "answer": "Mostly the Indomalayan realm; the Himalaya and trans-Himalaya fall in the Palearctic.",
+      "section_key": "realms"
+    },
+    {
+      "key": "zones",
+      "prompt": "How many biogeographic zones does India have?",
+      "answer": "Ten, in the Rodgers and Panwar classification; the Deccan Peninsula is the largest.",
+      "section_key": "india"
+    },
+    {
+      "key": "lemur",
+      "prompt": "Where are lemurs found in the wild?",
+      "answer": "Only on Madagascar.",
+      "section_key": "fauna"
+    },
+    {
+      "key": "monotreme",
+      "prompt": "Which mammals lay eggs?",
+      "answer": "The monotremes: the platypus and the echidnas of Australia and New Guinea.",
+      "section_key": "fauna"
+    },
+    {
+      "key": "hotspot",
+      "prompt": "What are the two criteria for a biodiversity hotspot?",
+      "answer": "At least 1,500 endemic vascular plant species and loss of at least 70% of original vegetation.",
+      "section_key": "hotspots"
+    },
+    {
+      "key": "amur",
+      "prompt": "Which small raptor stops in Nagaland on its migration to southern Africa?",
+      "answer": "The Amur falcon, which roosts in large numbers around the Doyang reservoir.",
+      "section_key": "migration"
+    }
+  ],
+  "sections": [
+    {
+      "key": "realms",
+      "title": "Biogeographic realms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Realm",
+            "Covers",
+            "Characteristic animals"
+          ],
+          "rows": [
+            [
+              "**Palearctic**",
+              "Europe, North Africa, Asia north of the Himalaya",
+              "Brown bear, wolf, snow leopard, saiga antelope, Bactrian camel"
+            ],
+            [
+              "**Nearctic**",
+              "North America",
+              "Bison, pronghorn, grizzly bear, bald eagle"
+            ],
+            [
+              "**Neotropical**",
+              "South and Central America",
+              "Jaguar, sloth, anaconda, capybara, llama, toucan"
+            ],
+            [
+              "**Afrotropical**",
+              "Africa south of the Sahara, Madagascar",
+              "African elephant, giraffe, gorilla, chimpanzee, okapi, lemurs"
+            ],
+            [
+              "**Indomalayan**",
+              "South and South-east Asia",
+              "Tiger, Asian elephant, orangutan, gibbons, king cobra"
+            ],
+            [
+              "**Australasian**",
+              "Australia, New Guinea, eastern Indonesia",
+              "Kangaroo, koala, platypus, cassowary, birds of paradise"
+            ],
+            [
+              "**Oceanian**",
+              "Pacific islands",
+              "Few land mammals; many endemic birds"
+            ],
+            [
+              "**Antarctic**",
+              "Antarctica and sub-Antarctic islands",
+              "Penguins, seals, krill"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wallace Line",
+              "text": "A deep-water boundary that was never bridged by land in the ice ages; Bali has Asian fauna, Lombok Australasian."
+            },
+            {
+              "label": "Weber and Lydekker Lines",
+              "text": "Further east; the islands between the Wallace and Lydekker Lines form the mixed zone called **Wallacea**."
+            },
+            {
+              "label": "Convergent evolution",
+              "text": "Unrelated animals in different realms look alike because they fill similar niches: marsupial and placental 'wolves' and 'moles'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fauna",
+      "title": "Animals and where they live",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Animal",
+            "Native range",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "Giant panda",
+              "Central China",
+              "Bamboo diet; reclassified from Endangered to Vulnerable in 2016"
+            ],
+            [
+              "Orangutan",
+              "Borneo and Sumatra",
+              "Critically Endangered; palm-oil expansion"
+            ],
+            [
+              "Bonobo; okapi",
+              "DR Congo only",
+              "Congo basin rainforest"
+            ],
+            [
+              "Mountain gorilla",
+              "Virunga volcanoes; Bwindi (Rwanda, Uganda, DR Congo)",
+              "Endangered"
+            ],
+            [
+              "Lemurs",
+              "Madagascar",
+              "Endemic primates"
+            ],
+            [
+              "Komodo dragon",
+              "Komodo and nearby islands, Indonesia",
+              "Largest lizard"
+            ],
+            [
+              "Kiwi; kakapo",
+              "New Zealand",
+              "Flightless birds"
+            ],
+            [
+              "Polar bear",
+              "Arctic",
+              "Vulnerable; depends on sea ice"
+            ],
+            [
+              "Penguins",
+              "Southern hemisphere",
+              "The Galapagos penguin lives at the Equator; none in the Arctic"
+            ],
+            [
+              "Vicuna, llama, alpaca",
+              "Andes",
+              "South American camelids"
+            ],
+            [
+              "Vaquita",
+              "Northern Gulf of California, Mexico",
+              "Rarest marine mammal"
+            ],
+            [
+              "Javan and Sumatran rhinoceros",
+              "Indonesia",
+              "Critically Endangered"
+            ],
+            [
+              "Asiatic cheetah",
+              "Iran",
+              "Critically Endangered"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Extinct in historic times: **dodo** (Mauritius), **passenger pigeon** (North America), **thylacine** (Tasmania), **quagga** (southern Africa), **Steller's sea cow** (Bering Sea)."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's biogeographic zones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Zone",
+            "Mark"
+          ],
+          "rows": [
+            [
+              "Trans-Himalaya",
+              "Cold desert of Ladakh and Spiti"
+            ],
+            [
+              "Himalaya",
+              "From Jammu and Kashmir to Arunachal Pradesh"
+            ],
+            [
+              "Desert",
+              "Thar and Kachchh"
+            ],
+            [
+              "Semi-arid",
+              "Punjab plains, Gujarat-Rajputana"
+            ],
+            [
+              "Western Ghats",
+              "Hotspot; high endemism"
+            ],
+            [
+              "Deccan Peninsula",
+              "Largest zone, about 42% of the country"
+            ],
+            [
+              "Gangetic Plain",
+              "Upper and lower Ganga plains"
+            ],
+            [
+              "Coasts",
+              "West and east coasts, Lakshadweep"
+            ],
+            [
+              "North-East",
+              "Brahmaputra valley and hills; gateway of Indo-Malayan fauna"
+            ],
+            [
+              "Islands",
+              "Andaman and Nicobar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hotspots",
+      "title": "Hotspots and megadiversity",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hotspot concept",
+              "text": "Proposed by **Norman Myers** in 1988; 36 hotspots are now recognised."
+            },
+            {
+              "label": "In India",
+              "text": "Himalaya, Indo-Burma, Western Ghats and Sri Lanka, Sundaland (Nicobar group)."
+            },
+            {
+              "label": "Megadiverse countries",
+              "text": "Seventeen countries holding most of the earth's species, among them Brazil, Indonesia, Colombia, China, Mexico, Australia, India, Madagascar and the DR Congo."
+            },
+            {
+              "label": "Endemism on islands",
+              "text": "Long isolation produces unique faunas: Madagascar, Galapagos, New Zealand, Hawaii."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "migration",
+      "title": "Migratory species",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Flyways",
+              "text": "India lies on the **Central Asian Flyway**, used by waterbirds breeding in Siberia and Central Asia."
+            },
+            {
+              "label": "Arctic tern",
+              "text": "Longest migration, from the Arctic to the Antarctic and back each year."
+            },
+            {
+              "label": "Bar-headed goose",
+              "text": "Crosses the Himalaya at great height to winter in India."
+            },
+            {
+              "label": "Amur falcon",
+              "text": "Breeds in south-east Siberia and north China; passes through Nagaland and Manipur to southern Africa."
+            },
+            {
+              "label": "Convention on Migratory Species",
+              "text": "Bonn Convention, 1979, under UNEP; Appendix I lists endangered migratory species; India hosted its COP13 at Gandhinagar in 2020."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Penguins and polar bears share the same natural habitat. (2) Lemurs are endemic to Madagascar. (3) The Wallace Line passes between Bali and Lombok. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: polar bears live only in the Arctic and penguins only in the southern hemisphere. Wrong.",
+            "Statement 2: lemurs occur naturally nowhere else. Correct.",
+            "Statement 3: the narrow but deep Lombok Strait marks the line. Correct.",
+            "Count: two. 'Naturally found in' questions hinge on realms: no tigers in Africa, no wild lions in South-east Asia."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Biodiversity hotspot",
+            "definition": "Region with at least 1,500 endemic plants that has lost 70% of its vegetation."
+          },
+          "b": {
+            "term": "Megadiverse country",
+            "definition": "One of 17 nations that together hold most of the world's species."
+          },
+          "difference": "A threatened region defined by endemism versus a country ranked by richness.",
+          "test": "A hotspot can cross borders (Indo-Burma); megadiversity is counted by State.",
+          "common_error": "Saying India has 17 hotspots or that there are four megadiverse countries."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: animal with native region (okapi-DR Congo, kiwi-New Zealand, vaquita-Mexico, komodo dragon-Indonesia)."
+            },
+            {
+              "angle": "Statement set on which animals occur naturally in India; orangutan, giraffe and jaguar are distractors."
+            },
+            {
+              "angle": "Statement set on hotspot criteria and the four hotspots touching India; the trap lists the Eastern Ghats."
+            },
+            {
+              "angle": "Map-based: the Wallace Line and the islands either side."
+            },
+            {
+              "angle": "Pair-matching of India's biogeographic zones with regions; the largest zone is asked directly."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

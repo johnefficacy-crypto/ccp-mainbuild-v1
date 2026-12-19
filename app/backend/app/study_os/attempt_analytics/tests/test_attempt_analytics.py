@@ -45,7 +45,8 @@ def test_derivation_decimal_negative_marking_and_classifications():
     responses[6].update({"is_visited": False, "selected_option_id": None})  # time_pressure
     responses[7].update({"is_marked_for_review": True, "selected_option_id": None})  # marked
 
-    attempt = {"id": "a1", "status": "submitted", "submitted_at": "2026-01-01T00:30:00+00:00", "template_snapshot": {"duration_sec": 1800}}
+    # Ran the full 30 minutes of a 30-minute limit → unanswered is time pressure (CORR-1).
+    attempt = {"id": "a1", "status": "submitted", "started_at": "2026-01-01T00:00:00+00:00", "submitted_at": "2026-01-01T00:30:00+00:00", "template_snapshot": {"duration_sec": 1800}}
     out = derive_attempt_analytics(attempt, responses, [])
     assert out.summary.score_raw.quantize(Decimal("0.01"))
     assert "mock_attempt_events missing; fallback to responses.time_spent_sec" in out.warnings

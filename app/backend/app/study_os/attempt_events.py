@@ -16,7 +16,12 @@ import logging
 from datetime import datetime, timezone
 from typing import Any
 
-from app.study_os.attempt_event_types import KNOWN_CLIENT_EVENTS
+from app.study_os.attempt_event_types import (
+    ELIMINATION_REASON,
+    EVIDENCE_PINNED,
+    KNOWN_CLIENT_EVENTS,
+)
+from app.study_os.interaction_meta import REASON_CODES
 
 logger = logging.getLogger("career_copilot.study_os.attempt_events")
 
@@ -36,6 +41,42 @@ def _safe(call, default=None):
     except Exception as exc:  # noqa: BLE001
         logger.warning("attempt_events supabase call failed: %s", exc)
         return default
+
+
+def _nonempty_str(v: Any) -> bool:
+    return isinstance(v, str) and bool(v.strip())
+
+
+def _offset(v: Any) -> bool:
+    return isinstance(v, int) and not isinstance(v, bool) and v >= 0
+
+
+def _elimination_payload_error(p: dict) -> str | None:
+    if set(p) != {"question_id", "option_id", "reason_code"}:
+        return "payload must be exactly {question_id, option_id, reason_code}"
+    if not (_nonempty_str(p["question_id"]) and _nonempty_str(p["option_id"])):
+        return "question_id and option_id must be non-empty strings"
+    if p["reason_code"] not in REASON_CODES:
+        return f"unknown reason_code: {p['reason_code']!r}"
+    return None
+
+
+def _pin_payload_error(p: dict) -> str | None:
+    if set(p) != {"question_id", "start", "end"}:
+        return "payload must be exactly {question_id, start, end}"
+    if not _nonempty_str(p["question_id"]):
+        return "question_id must be a non-empty string"
+    if not (_offset(p["start"]) and _offset(p["end"]) and p["start"] < p["end"]):
+        return "start and end must be integers with 0 <= start < end"
+    return None
+
+
+# IPL-5: event types whose payload is checked before it is stored. Every other
+# known type keeps its free-form payload.
+CLIENT_PAYLOAD_VALIDATORS = {
+    ELIMINATION_REASON: _elimination_payload_error,
+    EVIDENCE_PINNED: _pin_payload_error,
+}
 
 
 # ── public API ─────────────────────────────────────────────────────────────────
@@ -113,6 +154,14 @@ def ingest_client_events(
         if event_type not in KNOWN_CLIENT_EVENTS:
             rejected.append({"seq": seq, "reason": f"unknown event_type: {event_type!r}"})
             continue
+
+        # Validate a typed payload (IPL-5).
+        check = CLIENT_PAYLOAD_VALIDATORS.get(event_type)
+        if check is not None:
+            err = check(payload) if isinstance(payload, dict) else "payload must be an object"
+            if err:
+                rejected.append({"seq": seq, "reason": f"invalid {event_type} payload: {err}"})
+                continue
 
         # Validate occurred_at.
         if not occurred_at:

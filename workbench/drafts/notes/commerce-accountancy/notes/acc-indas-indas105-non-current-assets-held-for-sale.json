@@ -1,0 +1,315 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-indas-indas105-non-current-assets-held-for-sale",
+  "title": "Ind AS 105: non-current assets held for sale",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ind AS",
+    "topic_id": "bd5cee3f-558e-4a90-ac16-085b402e1425",
+    "microtopic_id": "22e6e517-14fc-4f79-9b19-cbb121681c15",
+    "microtopic_name": "Ind AS 105 — non-current assets held for sale"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ind AS 105, Non-current Assets Held for Sale and Discontinued Operations",
+    "Companies (Indian Accounting Standards) Rules, 2015 (as amended)",
+    "ICAI Study Material, Financial Reporting (Final)"
+  ],
+  "one_line": "A non-current asset is held for sale when a sale within a year is highly probable; it is measured at the lower of carrying amount and fair value less costs to sell, without depreciation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "criteria",
+      "prompt": "When is an asset classified as held for sale?",
+      "answer": "It is available for immediate sale in its present condition and the sale is highly probable.",
+      "section_key": "classify"
+    },
+    {
+      "key": "measure",
+      "prompt": "How is it measured?",
+      "answer": "At the lower of carrying amount and fair value less costs to sell.",
+      "section_key": "measure"
+    },
+    {
+      "key": "dep",
+      "prompt": "Is a held-for-sale asset depreciated?",
+      "answer": "No. Depreciation and amortisation cease on classification.",
+      "section_key": "measure"
+    },
+    {
+      "key": "year",
+      "prompt": "Within what period should the sale be expected?",
+      "answer": "One year from classification, extendable if the delay is beyond the entity's control.",
+      "section_key": "classify"
+    },
+    {
+      "key": "present",
+      "prompt": "How is it presented?",
+      "answer": "Separately from other assets in the balance sheet; liabilities of a disposal group separately from other liabilities.",
+      "section_key": "present"
+    },
+    {
+      "key": "disc",
+      "prompt": "What is a discontinued operation?",
+      "answer": "A component disposed of or held for sale that is a separate major line of business or geographical area, or a subsidiary acquired exclusively for resale.",
+      "section_key": "disc"
+    },
+    {
+      "key": "abandon",
+      "prompt": "Can an asset to be abandoned be classified as held for sale?",
+      "answer": "No; its carrying amount is recovered through use.",
+      "section_key": "classify"
+    }
+  ],
+  "sections": [
+    {
+      "key": "classify",
+      "title": "Classification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A non-current asset, or a **disposal group** (a group of assets and directly associated liabilities to be disposed of together), is **held for sale** if its carrying amount will be recovered **principally through a sale transaction rather than through continuing use**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Available for immediate sale",
+              "In its present condition, subject only to terms usual and customary for such sales"
+            ],
+            [
+              "Sale highly probable",
+              "Management at the appropriate level is **committed to a plan** to sell"
+            ],
+            [
+              "",
+              "An **active programme** to locate a buyer and complete the plan has begun"
+            ],
+            [
+              "",
+              "The asset is **actively marketed** at a price reasonable in relation to its current fair value"
+            ],
+            [
+              "",
+              "The sale is expected to qualify as a completed sale **within one year**"
+            ],
+            [
+              "",
+              "It is unlikely that the plan will be significantly changed or withdrawn"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extension beyond one year",
+              "text": "Allowed if the delay is caused by events beyond the entity's control and it remains committed to the plan."
+            },
+            {
+              "label": "Abandoned assets",
+              "text": "Not held for sale: their value is recovered through use until abandonment."
+            },
+            {
+              "label": "After the reporting date",
+              "text": "If the criteria are met only after the reporting period, the asset is not classified as held for sale in those statements; it is disclosed."
+            },
+            {
+              "label": "Held for distribution to owners",
+              "text": "The same rules apply when the entity is committed to distribute the asset to owners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measurement",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Measurement",
+          "latex": "\\min(\\text{Carrying amount},\\ \\text{Fair value less costs to sell})"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Before classification",
+              "text": "Measure the asset under its applicable Ind AS, including depreciation up to that date."
+            },
+            {
+              "label": "Impairment",
+              "text": "A write-down to fair value less costs to sell is an impairment loss in profit or loss."
+            },
+            {
+              "label": "Subsequent gain",
+              "text": "A later increase is recognised only up to the cumulative impairment loss previously recognised."
+            },
+            {
+              "label": "No depreciation",
+              "text": "Assets held for sale, or within a disposal group, are **not depreciated or amortised**; interest on liabilities of a disposal group continues."
+            },
+            {
+              "label": "Change of plan",
+              "text": "If the criteria are no longer met, measure at the lower of (a) the carrying amount before classification, adjusted for depreciation that would have been charged, and (b) recoverable amount at the date of the decision not to sell."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On 1 October a plant with a carrying amount of ₹60 lakh (after depreciation to that date) meets the held-for-sale criteria. Fair value is ₹52 lakh and costs to sell ₹2 lakh. At 31 March fair value is ₹58 lakh with the same costs. Annual depreciation had been ₹8 lakh. Show the treatment.",
+          "steps": [
+            "1 October: fair value less costs to sell = ₹50 lakh; impairment loss = 60 − 50 = ₹10 lakh.",
+            "No depreciation from 1 October to 31 March.",
+            "31 March: fair value less costs to sell = ₹56 lakh; the gain of ₹6 lakh is within the ₹10 lakh earlier loss, so it is recognised."
+          ],
+          "answer": "Carrying amount ₹50 lakh at 1 October and ₹56 lakh at 31 March; it cannot be written up above ₹60 lakh."
+        }
+      ]
+    },
+    {
+      "key": "present",
+      "title": "Presentation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Balance sheet",
+              "text": "Assets held for sale, and the assets of a disposal group, are shown **separately** from other assets; liabilities of a disposal group **separately** from other liabilities. They are not offset."
+            },
+            {
+              "label": "Classification",
+              "text": "Presented as current."
+            },
+            {
+              "label": "Comparatives",
+              "text": "Balance sheet comparatives are not re-presented."
+            },
+            {
+              "label": "Disclosure",
+              "text": "Description of the asset, facts and circumstances of the sale, expected manner and timing, the gain or loss recognised and the segment concerned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disc",
+      "title": "Discontinued operations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **discontinued operation** is a **component** of an entity (operations and cash flows clearly distinguishable from the rest) that has been disposed of or is held for sale, and (a) represents a **separate major line of business or geographical area** of operations, (b) is part of a single co-ordinated plan to dispose of such a line or area, or (c) is a **subsidiary acquired exclusively with a view to resale**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Statement of profit and loss",
+              "text": "A **single amount**: post-tax profit or loss of discontinued operations plus the post-tax gain or loss on measurement or disposal."
+            },
+            {
+              "label": "Analysis",
+              "text": "Revenue, expenses, pre-tax profit, tax and the gain or loss, in the notes or on the face."
+            },
+            {
+              "label": "Cash flows",
+              "text": "Net operating, investing and financing cash flows of discontinued operations disclosed."
+            },
+            {
+              "label": "Comparatives",
+              "text": "Prior periods are re-presented for discontinued operations."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Scope exclusion from measurement rules",
+            "Standard"
+          ],
+          "rows": [
+            [
+              "Deferred tax assets",
+              "Ind AS 12"
+            ],
+            [
+              "Assets from employee benefits",
+              "Ind AS 19"
+            ],
+            [
+              "Financial assets",
+              "Ind AS 109"
+            ],
+            [
+              "Biological assets at fair value less costs to sell",
+              "Ind AS 41"
+            ],
+            [
+              "Contractual rights under insurance contracts",
+              "Ind AS 104/117"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Held for sale",
+            "definition": "Value will be recovered through a sale expected within a year."
+          },
+          "b": {
+            "term": "Held for use",
+            "definition": "Value is recovered through continuing use; depreciation continues."
+          },
+          "difference": "Sale versus use as the main source of recovery.",
+          "test": "Is a committed, actively marketed sale under way? Then held for sale.",
+          "common_error": "Continuing to depreciate after classification."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is every asset sale a discontinued operation?",
+              "a": "No. Selling a machine or a single plant is a disposal of assets held for sale. It is a discontinued operation only when a separate major line of business or geographical area is involved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Held-for-sale assets: lower of carrying amount and fair value less costs to sell."
+            },
+            {
+              "angle": "Assets held for sale are not depreciated."
+            },
+            {
+              "angle": "The sale should be expected within one year."
+            },
+            {
+              "angle": "Discontinued operation: a separate major line of business or geographical area."
+            },
+            {
+              "angle": "Assets to be abandoned are not classified as held for sale."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

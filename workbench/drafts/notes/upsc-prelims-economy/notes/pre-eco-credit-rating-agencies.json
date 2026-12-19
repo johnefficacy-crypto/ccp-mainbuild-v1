@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-credit-rating-agencies",
+  "title": "Credit rating agencies: scales, Indian CRAs and sovereign ratings",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "2c510a52-d73c-4674-84bc-fcc5802dd07b",
+    "microtopic_name": "Credit rating agencies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Credit Rating Agencies) Regulations, 1999",
+    "Credit Information Companies (Regulation) Act, 2005",
+    "Economic Survey 2020-21, chapter 'Does India's Sovereign Credit Rating Reflect its Fundamentals?'",
+    "Rating actions on India by S&P Global, Moody's and Fitch"
+  ],
+  "one_line": "Credit rating agencies grade the likelihood of timely repayment; BBB- (Baa3 at Moody's) is the lowest investment grade, and SEBI regulates Indian agencies under its 1999 regulations.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ig",
+      "prompt": "What is the lowest investment-grade rating?",
+      "answer": "BBB- from S&P and Fitch; Baa3 from Moody's. Anything lower is speculative or 'junk'.",
+      "section_key": "scale"
+    },
+    {
+      "key": "crisil",
+      "prompt": "Which was India's first rating agency?",
+      "answer": "CRISIL, set up in 1987; S&P Global is its majority owner.",
+      "section_key": "indian"
+    },
+    {
+      "key": "regs",
+      "prompt": "Who regulates rating agencies in India?",
+      "answer": "SEBI, under the SEBI (Credit Rating Agencies) Regulations, 1999.",
+      "section_key": "indian"
+    },
+    {
+      "key": "big3",
+      "prompt": "Name the 'Big Three' global agencies.",
+      "answer": "S&P Global Ratings, Moody's and Fitch Ratings.",
+      "section_key": "scale"
+    },
+    {
+      "key": "model",
+      "prompt": "What is the issuer-pays model?",
+      "answer": "The borrower being rated pays the agency, which creates a conflict of interest.",
+      "section_key": "issues"
+    },
+    {
+      "key": "cic",
+      "prompt": "Who regulates credit information companies such as CIBIL?",
+      "answer": "The RBI, under the Credit Information Companies (Regulation) Act, 2005.",
+      "section_key": "issues"
+    },
+    {
+      "key": "sp",
+      "prompt": "What did S&P do to India's rating in August 2025?",
+      "answer": "Raised it from BBB- to BBB with a stable outlook, its first upgrade of India in over 18 years.",
+      "section_key": "sovereign"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What a rating is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **credit rating** is an agency's opinion on the ability and willingness of an issuer to pay interest and principal on time. It is an opinion on **credit risk** only, not a recommendation to buy and not a view on price. Ratings are given to instruments (bonds, commercial paper, loans), to issuers, and to countries (**sovereign ratings**). The finance-subject note on rating agencies covers their regulation in detail; this note holds the facts an objective paper needs."
+        }
+      ]
+    },
+    {
+      "key": "scale",
+      "title": "The rating scale",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Grade",
+            "S&P and Fitch",
+            "Moody's"
+          ],
+          "rows": [
+            [
+              "Highest safety",
+              "AAA",
+              "Aaa"
+            ],
+            [
+              "High",
+              "AA+, AA, AA-",
+              "Aa1, Aa2, Aa3"
+            ],
+            [
+              "Adequate",
+              "A+, A, A-",
+              "A1, A2, A3"
+            ],
+            [
+              "**Lowest investment grade**",
+              "BBB+, BBB, **BBB-**",
+              "Baa1, Baa2, **Baa3**"
+            ],
+            [
+              "Speculative ('junk')",
+              "BB+ and below",
+              "Ba1 and below"
+            ],
+            [
+              "Default",
+              "D",
+              "C"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "An **outlook** (positive, stable, negative) shows the likely direction over one to two years; a **rating watch** flags a possible change soon."
+            },
+            {
+              "text": "Short-term Indian scales run from **A1+** (highest) to A4 and D."
+            },
+            {
+              "text": "The suffix **(SO)** or **(CE)** marks structured or credit-enhanced obligations."
+            },
+            {
+              "text": "A lower rating means a higher borrowing cost; many funds may hold only investment-grade paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indian",
+      "title": "Agencies in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agency",
+            "Year",
+            "Link"
+          ],
+          "rows": [
+            [
+              "**CRISIL**",
+              "1987",
+              "India's first; S&P Global holds a majority"
+            ],
+            [
+              "**ICRA**",
+              "1991",
+              "Moody's is the largest shareholder"
+            ],
+            [
+              "**CARE Ratings**",
+              "1993",
+              "Indian institutions; sovereign ratings arm CareEdge Global (2024)"
+            ],
+            [
+              "India Ratings and Research",
+              "1990s",
+              "Fitch group"
+            ],
+            [
+              "Acuité Ratings",
+              "2005",
+              "Began as SMERA, for small enterprises"
+            ],
+            [
+              "Infomerics",
+              "2015 (as CRA)",
+              "Domestic"
+            ],
+            [
+              "Brickwork Ratings",
+              "2008",
+              "SEBI cancelled its registration in October 2022"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "SEBI rules: minimum net worth of **₹25 crore**; an agency cannot rate securities issued by its promoter; rating committee decisions and rationale must be published."
+            },
+            {
+              "text": "Rating is **mandatory** for commercial paper, public issues of debt, deposits of NBFCs and capital-protection schemes."
+            },
+            {
+              "text": "For bank capital rules the **RBI** accredits agencies as External Credit Assessment Institutions."
+            },
+            {
+              "text": "SEBI began registering **ESG rating providers** in 2023."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sovereign",
+      "title": "India's sovereign rating",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sp-india",
+              "claim": "S&P Global rating of India",
+              "value": "BBB, stable outlook (raised from BBB- on 14 August 2025)",
+              "as_of": "2025-08-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "S&P Global Ratings"
+            },
+            {
+              "key": "moodys-india",
+              "claim": "Moody's rating of India",
+              "value": "Baa3, stable outlook (unchanged since June 2020)",
+              "as_of": "2026-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Moody's Ratings"
+            },
+            {
+              "key": "fitch-india",
+              "claim": "Fitch rating of India",
+              "value": "BBB-, stable outlook (affirmed 11 August 2026)",
+              "as_of": "2026-08-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Fitch Ratings"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Sovereign ratings weigh growth, fiscal deficit and debt, external position, inflation, and institutional strength."
+            },
+            {
+              "text": "A country's rating usually acts as a **ceiling** for its companies' foreign-currency ratings."
+            },
+            {
+              "text": "The **Economic Survey 2020-21** argued that ratings did not reflect India's fundamentals, pointing to its record of never defaulting and its large reserves; the agencies cite high general government debt and interest burden. Both positions are on record."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Known problems and look-alikes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Issuer-pays conflict",
+              "text": "The rated entity pays the fee. Alternatives discussed: investor-pays and regulator-assigned agencies."
+            },
+            {
+              "label": "Rating shopping",
+              "text": "Approaching several agencies and publishing the best result."
+            },
+            {
+              "label": "Lagging action",
+              "text": "AAA ratings on US mortgage securities before 2008, and on IL&FS before its 2018 default, were cut only after trouble surfaced."
+            },
+            {
+              "label": "Credit information companies",
+              "text": "TransUnion CIBIL, Experian, Equifax and CRIF High Mark keep borrowers' repayment histories and issue **credit scores** (CIBIL: 300 to 900). Licensed by the **RBI**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) Credit rating agencies in India are regulated by the Reserve Bank of India. (2) A rating of BB+ is investment grade. (3) CRISIL was the first credit rating agency in India. How many are correct?",
+          "steps": [
+            "Statement 1: SEBI regulates rating agencies; the RBI regulates credit information companies. Incorrect.",
+            "Statement 2: investment grade stops at BBB-; BB+ is the first speculative notch. Incorrect.",
+            "Statement 3: 1987. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Credit rating agency",
+            "definition": "Rates debt instruments, companies and countries; regulated by SEBI."
+          },
+          "b": {
+            "term": "Credit information company",
+            "definition": "Scores individual and firm borrowers from repayment records; regulated by RBI."
+          },
+          "difference": "Different subjects rated and different regulators.",
+          "test": "A three-digit score points to a credit information company.",
+          "common_error": "Calling CIBIL a credit rating agency regulated by SEBI."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching Indian agency to global partner: CRISIL with S&P, ICRA with Moody's, India Ratings with Fitch."
+            },
+            {
+              "angle": "Statement set on regulators: SEBI for rating agencies, RBI for credit information companies. The two are usually swapped."
+            },
+            {
+              "angle": "Ordering ratings from safest to riskiest: AAA, AA, A, BBB, BB. Trap: placing BB above BBB."
+            },
+            {
+              "angle": "Assertion-reason: a sovereign downgrade raises borrowing costs for the country's companies, because the sovereign rating caps theirs."
+            },
+            {
+              "angle": "Statement set on what a rating is: an opinion on repayment capacity, revisable, not a buy recommendation. Trap: 'a guarantee of repayment'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

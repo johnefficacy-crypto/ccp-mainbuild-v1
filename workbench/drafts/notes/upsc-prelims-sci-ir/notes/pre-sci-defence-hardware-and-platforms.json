@@ -1,0 +1,449 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-defence-hardware-and-platforms",
+  "title": "Defence hardware and platforms: tanks, aircraft, ships, submarines and indigenisation",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "cd941d98-386c-4a64-a3b8-492266101979",
+    "microtopic_name": "Defence hardware and platforms"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Defence, annual report",
+    "Defence Acquisition Procedure, 2020",
+    "Indian Navy, Indian Air Force and Indian Army official platform pages",
+    "Hindustan Aeronautics Limited and Mazagon Dock Shipbuilders, annual reports"
+  ],
+  "one_line": "INS Vikrant (commissioned 2 September 2022) is India's first indigenous aircraft carrier, Tejas its indigenous light combat aircraft and Arihant its first nuclear ballistic missile submarine; platforms are asked by type, origin and maker.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "vikrant",
+      "prompt": "When was INS Vikrant commissioned, and who built it?",
+      "answer": "2 September 2022; Cochin Shipyard Limited; about 45,000 tonnes.",
+      "section_key": "navy"
+    },
+    {
+      "key": "arihant",
+      "prompt": "What is INS Arihant?",
+      "answer": "India's first indigenous nuclear-powered ballistic missile submarine (SSBN), commissioned in 2016.",
+      "section_key": "navy"
+    },
+    {
+      "key": "kalvari",
+      "prompt": "Which class are India's Scorpene submarines?",
+      "answer": "Kalvari class (Project 75), six diesel-electric boats built by Mazagon Dock with France's Naval Group.",
+      "section_key": "navy"
+    },
+    {
+      "key": "tejas",
+      "prompt": "Who makes the Tejas, and what engine does it use?",
+      "answer": "Hindustan Aeronautics Limited; a General Electric F404 engine.",
+      "section_key": "air"
+    },
+    {
+      "key": "rafale",
+      "prompt": "How many Rafale fighters did the Air Force buy, and where are they based?",
+      "answer": "36, under the 2016 agreement with France; Ambala and Hasimara.",
+      "section_key": "air"
+    },
+    {
+      "key": "arjun",
+      "prompt": "What is Arjun?",
+      "answer": "India's indigenous main battle tank, developed by DRDO; the T-90 'Bhishma' is of Russian origin.",
+      "section_key": "army"
+    },
+    {
+      "key": "ofb",
+      "prompt": "What happened to the Ordnance Factory Board in 2021?",
+      "answer": "It was dissolved and its 41 factories were grouped into seven defence public sector undertakings from 1 October 2021.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "army",
+      "title": "Army",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "Type",
+            "Origin or maker"
+          ],
+          "rows": [
+            [
+              "Arjun Mk-1A",
+              "Main battle tank",
+              "DRDO; Heavy Vehicles Factory, Avadi"
+            ],
+            [
+              "T-90 'Bhishma'; T-72 'Ajeya'",
+              "Main battle tanks",
+              "Russia; licence-built at Avadi"
+            ],
+            [
+              "Zorawar",
+              "Light tank for high altitude",
+              "DRDO with Larsen & Toubro"
+            ],
+            [
+              "K9 Vajra-T",
+              "155 mm self-propelled howitzer",
+              "L&T with Hanwha (South Korea)"
+            ],
+            [
+              "Dhanush",
+              "155 mm/45 calibre towed gun",
+              "Indigenous development of the Bofors design"
+            ],
+            [
+              "ATAGS",
+              "155 mm/52 calibre towed gun",
+              "DRDO with Bharat Forge and Tata"
+            ],
+            [
+              "M777",
+              "Ultra-light howitzer",
+              "United States (BAE Systems)"
+            ],
+            [
+              "Pinaka",
+              "Multi-barrel rocket launcher",
+              "DRDO"
+            ],
+            [
+              "BMP-2 'Sarath'",
+              "Infantry combat vehicle",
+              "Russian design; built at Medak"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "air",
+      "title": "Air Force",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "Role",
+            "Origin"
+          ],
+          "rows": [
+            [
+              "Tejas Mk-1 and Mk-1A",
+              "Light combat aircraft",
+              "HAL; first squadron No. 45 'Flying Daggers', Sulur"
+            ],
+            [
+              "Su-30MKI",
+              "Air-superiority fighter; largest fleet",
+              "Russia; licence-built by HAL"
+            ],
+            [
+              "Rafale",
+              "Multi-role fighter",
+              "France (Dassault)"
+            ],
+            [
+              "Mirage 2000; MiG-29; Jaguar",
+              "Fighters",
+              "France; Russia; Anglo-French"
+            ],
+            [
+              "C-17 Globemaster; C-130J",
+              "Heavy and tactical transport",
+              "United States"
+            ],
+            [
+              "C-295",
+              "Medium transport",
+              "Airbus; final assembly line with Tata at Vadodara"
+            ],
+            [
+              "Prachand",
+              "Light combat helicopter",
+              "HAL; inducted October 2022"
+            ],
+            [
+              "Dhruv; Rudra",
+              "Advanced light helicopter; its armed version",
+              "HAL"
+            ],
+            [
+              "Apache AH-64E; Chinook CH-47F",
+              "Attack and heavy-lift helicopters",
+              "United States (Boeing)"
+            ],
+            [
+              "Netra",
+              "Airborne early warning and control",
+              "DRDO on Embraer aircraft"
+            ],
+            [
+              "S-400 Triumf",
+              "Long-range air defence",
+              "Russia; 2018 contract for five squadrons"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **MiG-21**, in service since 1963, retired on 26 September 2025."
+            },
+            {
+              "text": "The **AMCA** is a planned fifth-generation stealth fighter designed by the Aeronautical Development Agency."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "navy",
+      "title": "Navy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class or ship",
+            "Type",
+            "Note"
+          ],
+          "rows": [
+            [
+              "INS Vikramaditya",
+              "Aircraft carrier",
+              "Ex-Admiral Gorshkov (Russia); commissioned 2013"
+            ],
+            [
+              "INS Vikrant",
+              "Aircraft carrier",
+              "Indigenous; ski-jump (STOBAR); MiG-29K"
+            ],
+            [
+              "Visakhapatnam class (Project 15B)",
+              "Destroyers",
+              "Visakhapatnam, Mormugao, Imphal, Surat"
+            ],
+            [
+              "Nilgiri class (Project 17A)",
+              "Stealth frigates",
+              "Seven ships, built by Mazagon Dock and GRSE"
+            ],
+            [
+              "Kalvari class (Project 75)",
+              "Conventional submarines",
+              "Kalvari, Khanderi, Karanj, Vela, Vagir, Vagsheer"
+            ],
+            [
+              "Arihant class",
+              "Nuclear ballistic missile submarines",
+              "Built at Visakhapatnam; carry K-15 and K-4 missiles"
+            ],
+            [
+              "Arnala class",
+              "Anti-submarine shallow-water craft",
+              "GRSE and Cochin Shipyard"
+            ],
+            [
+              "P-8I; MH-60R",
+              "Maritime patrol aircraft; multi-role helicopter",
+              "United States"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Ship prefixes: **SSBN** is a nuclear-powered submarine with ballistic missiles; **SSN** a nuclear-powered attack submarine; **SSK** a diesel-electric one. Air-independent propulsion lets an SSK stay submerged longer."
+            },
+            {
+              "text": "INS Surat, INS Nilgiri and INS Vagsheer were commissioned together on 15 January 2025."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "aridhaman",
+              "claim": "INS Aridhaman",
+              "value": "Third Arihant-class SSBN; commissioned 3 April 2026 at Visakhapatnam (INS Arighaat: 29 August 2024)",
+              "as_of": "2026-04-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Navy"
+            },
+            {
+              "key": "rafale-m",
+              "claim": "Rafale-Marine",
+              "value": "Inter-governmental agreement of 28 April 2025 for 26 carrier-borne fighters",
+              "as_of": "2025-04-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "p75i",
+              "claim": "Project 75(I) submarines",
+              "value": "Six boats with air-independent propulsion; contract not signed as of early December 2026",
+              "as_of": "2026-12-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Defence"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Indigenisation and procurement",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Defence Acquisition Procedure, 2020",
+              "text": "Highest priority to the 'Buy (Indian-IDDM)' category: indigenously designed, developed and manufactured."
+            },
+            {
+              "label": "Positive indigenisation lists",
+              "text": "Items that may be bought only from Indian industry after set dates; five lists for the services."
+            },
+            {
+              "label": "Industrial corridors",
+              "text": "Uttar Pradesh and Tamil Nadu."
+            },
+            {
+              "label": "iDEX",
+              "text": "Innovations for Defence Excellence (2018) funds start-ups."
+            },
+            {
+              "label": "FDI",
+              "text": "74% automatic route; up to 100% with Government approval."
+            },
+            {
+              "label": "Defence Acquisition Council",
+              "text": "Chaired by the Defence Minister; grants Acceptance of Necessity, the first step in a purchase."
+            },
+            {
+              "label": "Exports",
+              "text": "BrahMos to the Philippines; Akash and Pinaka to Armenia; target of ₹50,000 crore of exports by 2029."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "def-budget",
+              "claim": "Defence budget, 2026–27",
+              "value": "About ₹7.85 lakh crore, of which capital outlay about ₹2.19 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Union Budget 2026–27"
+            },
+            {
+              "key": "def-prod",
+              "claim": "Defence production and exports, 2024–25",
+              "value": "Production ₹1.51 lakh crore; exports ₹23,622 crore; figures for 2025–26 to be checked",
+              "as_of": "2025-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "tejas-mk1a",
+              "claim": "Tejas Mk-1A",
+              "value": "83 ordered in 2021 and 97 more in September 2025; first delivery still awaited in November 2026",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Defence; HAL"
+            },
+            {
+              "key": "mrfa",
+              "claim": "114 multi-role fighters",
+              "value": "Acceptance of Necessity granted 12 February 2026 for Rafale; no contract signed",
+              "as_of": "2026-02-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Defence Acquisition Council"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) INS Vagsheer: Scorpene-class submarine. (2) Prachand: light combat helicopter. (3) K9 Vajra: main battle tank. (4) INS Arighaat: aircraft carrier. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: sixth Kalvari-class boat. Correct.",
+            "Pair 2: correct.",
+            "Pair 3: K9 Vajra is a self-propelled howitzer. Wrong.",
+            "Pair 4: Arighaat is an SSBN. Wrong."
+          ],
+          "answer": "Only two pairs (1 and 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "INS Vikramaditya",
+            "definition": "Carrier bought from Russia, a refitted Kiev-class ship; commissioned 2013."
+          },
+          "b": {
+            "term": "INS Vikrant",
+            "definition": "Carrier designed and built in India at Cochin Shipyard; commissioned 2022."
+          },
+          "difference": "Vikramaditya is imported; Vikrant is indigenous.",
+          "test": "The name Vikrant also belonged to India's first carrier (1961–1997), bought from Britain.",
+          "common_error": "Calling Vikramaditya India's first indigenous carrier."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of platform and type (ship, submarine, helicopter, gun); a missile or tank name is planted among ships."
+            },
+            {
+              "angle": "Pair-matching of platform and country of origin: Rafale-France, S-400-Russia, Apache-United States, K9 Vajra-South Korea."
+            },
+            {
+              "angle": "Statement set on carriers: 'INS Vikrant uses a catapult launch system' is the trap; it has a ski-jump."
+            },
+            {
+              "angle": "Statement on submarines: SSBN against SSN; 'INS Arihant is a nuclear-powered attack submarine' is the trap."
+            },
+            {
+              "angle": "Chronological ordering of commissioning: Vikramaditya (2013), Arihant (2016), Vikrant (2022), Arighaat (2024)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

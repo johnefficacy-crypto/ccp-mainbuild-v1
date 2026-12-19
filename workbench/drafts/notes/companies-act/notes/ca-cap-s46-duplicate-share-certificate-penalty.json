@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-s46-duplicate-share-certificate-penalty",
+  "title": "s.46 duplicate share certificate and penalty",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "2383c38c-1bdc-4d2d-8e25-0aac4c542723",
+    "microtopic_name": "s.46 duplicate share certificate and penalty"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 46",
+    "Companies (Share Capital and Debentures) Rules, 2014, rules 5, 6 and 7"
+  ],
+  "one_line": "Section 46 makes a share certificate prima facie evidence of title and allows a duplicate only where the original is proved lost or destroyed, or is defaced and surrendered; fraudulent issue attracts a heavy fine.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "evidence",
+      "prompt": "What is the evidentiary value of a share certificate?",
+      "answer": "Prima facie evidence of the title of the person to the shares.",
+      "section_key": "certificate"
+    },
+    {
+      "key": "sign",
+      "prompt": "How is a share certificate authenticated?",
+      "answer": "Under the common seal, if any, or signed by two directors or by a director and the company secretary.",
+      "section_key": "certificate"
+    },
+    {
+      "key": "when",
+      "prompt": "When may a duplicate certificate be issued?",
+      "answer": "If the original is proved to have been lost or destroyed, or has been defaced, mutilated or torn and is surrendered to the company.",
+      "section_key": "duplicate"
+    },
+    {
+      "key": "fine",
+      "prompt": "What is the fine on a company issuing a duplicate with intent to defraud?",
+      "answer": "Not less than five times the face value of the shares involved, up to ten times the face value or ₹10 crore, whichever is higher.",
+      "section_key": "penalty"
+    },
+    {
+      "key": "officer",
+      "prompt": "What is the liability of officers in default for a fraudulent duplicate?",
+      "answer": "Action under s.447 (punishment for fraud).",
+      "section_key": "penalty"
+    },
+    {
+      "key": "time",
+      "prompt": "Within what time must a duplicate be issued?",
+      "answer": "Three months for an unlisted company, and 45 days for a listed company, from submission of complete documents.",
+      "section_key": "duplicate"
+    },
+    {
+      "key": "fee",
+      "prompt": "What is the maximum fee for a duplicate certificate?",
+      "answer": "₹50 per certificate, as the Board decides.",
+      "section_key": "duplicate"
+    }
+  ],
+  "sections": [
+    {
+      "key": "certificate",
+      "title": "The share certificate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "46(1)",
+              "A certificate, issued **under the common seal, if any, of the company or signed by two directors or by a director and the Company Secretary** (where the company has appointed one), specifying the shares held by any person, shall be **prima facie evidence of the title** of the person to such shares"
+            ],
+            [
+              "46(2)",
+              "A **duplicate certificate** may be issued if the original (a) is **proved to have been lost or destroyed**; or (b) has been **defaced, mutilated or torn and is surrendered** to the company"
+            ],
+            [
+              "46(3)",
+              "The manner of issue of a certificate or duplicate, the form, the particulars to be entered in the register of members and other matters shall be as prescribed"
+            ],
+            [
+              "46(4)",
+              "Shares held in **depository form**: the record of the depository is prima facie evidence of the interest of the beneficial owner"
+            ],
+            [
+              "46(5)",
+              "Penalty for issuing a duplicate with intent to defraud"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Form",
+              "text": "Certificate in **Form SH-1**, stating the name of the holder, the shares and the amount paid-up; issued on a Board resolution and on surrender of the letter of allotment."
+            },
+            {
+              "label": "Estoppel",
+              "text": "The company is estopped from denying the title certified, or the amount stated as paid, against a person who relied on the certificate in good faith."
+            },
+            {
+              "label": "Prima facie, not conclusive",
+              "text": "The certificate can be rebutted by evidence, for instance where it was obtained on a forged transfer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "duplicate",
+      "title": "Issuing a duplicate (rule 6)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Authority",
+              "**Prior consent of the Board**; evidence of loss and an **indemnity** as the Board thinks fit"
+            ],
+            [
+              "Fee",
+              "Not exceeding **₹50 per certificate**; plus out-of-pocket expenses of investigating the evidence"
+            ],
+            [
+              "Legend",
+              "The certificate states on its face that it is '**duplicate issued in lieu of share certificate No. …**' and bears the word '**DUPLICATE**' stamped or printed prominently"
+            ],
+            [
+              "Time limit",
+              "Within **three months** (unlisted company) or **45 days** (listed company) from the date of submission of complete documents"
+            ],
+            [
+              "Renewal: old, decrepit, worn out, or cages for transfers full",
+              "New certificate on **surrender** of the old one, stating it is 'issued in lieu of share certificate No. …, sub-divided/replaced/on consolidation'; fee up to ₹50"
+            ],
+            [
+              "Register",
+              "Particulars entered in the **Register of Renewed and Duplicate Share Certificates, Form SH-2**, kept at the registered office in the custody of the company secretary or an authorised person"
+            ],
+            [
+              "Blank forms",
+              "Kept in safe custody of the secretary or authorised person; printed only on Board authority; consecutively machine-numbered"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A member of an unlisted company reports that the certificate for 500 shares of ₹10 was destroyed in a fire and submits complete documents on 1 April. Separately, a director arranges a duplicate for 10,000 shares of ₹10 in a friend's favour, knowing the original is with a lender as security. State the procedure in the first case and the consequence in the second.",
+          "steps": [
+            "First case: evidence of loss and an indemnity; Board's prior consent; fee up to ₹50; certificate marked 'DUPLICATE' and 'issued in lieu of…'; entry in Form SH-2; issue within three months, that is by 1 July.",
+            "Second case: duplicate issued with intent to defraud: s.46(5).",
+            "Face value involved = 10,000 × ₹10 = ₹1,00,000. Minimum fine = 5 × ₹1,00,000 = ₹5,00,000.",
+            "Maximum = higher of 10 × face value (₹10,00,000) and ₹10 crore = ₹10 crore.",
+            "Every officer in default is liable for action under s.447."
+          ],
+          "answer": "Routine duplicate by 1 July; for the fraud, the company faces a fine of ₹5 lakh to ₹10 crore and the officers face s.447."
+        }
+      ]
+    },
+    {
+      "key": "penalty",
+      "title": "Penalty (s.46(5))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'If a company **with intent to defraud** issues a duplicate certificate of shares, the company shall be punishable with **fine which shall not be less than five times the face value of the shares involved** in the issue of the duplicate certificate but which may **extend to ten times the face value of such shares or rupees ten crores whichever is higher** and every **officer of the company who is in default shall be liable for action under section 447**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section 447: punishment for fraud",
+            "Punishment"
+          ],
+          "rows": [
+            [
+              "Fraud involving at least ₹10 lakh or 1% of turnover, whichever is lower",
+              "Imprisonment from **6 months to 10 years**, and fine from the amount involved up to **three times** that amount"
+            ],
+            [
+              "Fraud involving public interest",
+              "Imprisonment not less than **3 years**"
+            ],
+            [
+              "Fraud below that threshold, no public interest",
+              "Imprisonment up to 5 years, or fine up to ₹50 lakh, or both"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Duplicate certificate",
+            "definition": "Issued without the original, which is lost or destroyed."
+          },
+          "b": {
+            "term": "Renewed certificate",
+            "definition": "Issued in exchange for the surrendered original."
+          },
+          "difference": "Original unavailable versus original surrendered.",
+          "test": "A torn certificate that is surrendered leads to a fresh certificate on surrender.",
+          "common_error": "Treating sub-division or consolidation as issue of duplicates."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Share certificate",
+            "definition": "Evidence of title to physical shares; has distinctive numbers."
+          },
+          "b": {
+            "term": "Share warrant",
+            "definition": "Bearer document under the 1956 Act; not issuable under the 2013 Act."
+          },
+          "difference": "Registered title versus bearer title.",
+          "test": "Demat holdings need neither.",
+          "common_error": "Saying a certificate is conclusive proof of ownership."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a duplicate needed for demat shares?",
+              "a": "No. There is no certificate to lose; the depository's record is prima facie evidence of the beneficial owner's interest. This is one reason the law pushes companies towards dematerialisation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A share certificate is prima facie evidence of title."
+            },
+            {
+              "angle": "Duplicate certificate: when the original is lost or destroyed, or defaced and surrendered."
+            },
+            {
+              "angle": "Fraudulent duplicate: fine of five times to ten times face value or ₹10 crore, whichever is higher."
+            },
+            {
+              "angle": "Officers in default are liable under s.447."
+            },
+            {
+              "angle": "Register of renewed and duplicate share certificates: Form SH-2."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

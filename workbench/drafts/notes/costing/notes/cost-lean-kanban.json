@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-kanban",
+  "title": "KANBAN",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "1ac3d9ff-cd96-446c-b0b2-29033d5e5baa",
+    "microtopic_name": "KANBAN"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Ohno, T. (1988), Toyota Production System: Beyond Large-Scale Production",
+    "Monden, Y. (2011), Toyota Production System: An Integrated Approach to Just-In-Time"
+  ],
+  "one_line": "Kanban is a visual signal, usually a card on a container, that authorises a stage to produce or move a fixed quantity; it runs the pull system and caps work-in-progress.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "meaning",
+      "prompt": "What does kanban mean?",
+      "answer": "Signboard or visual card (Japanese); a signal to produce or move material.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "who",
+      "prompt": "Who developed the kanban system?",
+      "answer": "Taiichi Ohno at Toyota, inspired by supermarket shelf replenishment.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "types",
+      "prompt": "Name the two main types of kanban.",
+      "answer": "Production kanban and withdrawal (conveyance, move) kanban.",
+      "section_key": "types"
+    },
+    {
+      "key": "formula",
+      "prompt": "Give the formula for the number of kanbans.",
+      "answer": "(Demand per period × lead time × (1 + safety factor)) ÷ container size.",
+      "section_key": "number"
+    },
+    {
+      "key": "fewer",
+      "prompt": "What happens when kanbans are removed from the system?",
+      "answer": "Work-in-progress falls and hidden problems are exposed.",
+      "section_key": "number"
+    },
+    {
+      "key": "rule",
+      "prompt": "State one of Toyota's kanban rules.",
+      "answer": "No parts are made or moved without a kanban; defective parts are never passed on.",
+      "section_key": "rules"
+    },
+    {
+      "key": "ekanban",
+      "prompt": "What is e-kanban?",
+      "answer": "An electronic signal, by barcode, RFID or ERP message, replacing the physical card.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Kanban** is the **signalling device of the pull system**. Each standard container of parts carries a card. When the downstream process starts using a container, the card is released and travels back upstream as an **order to replace exactly that quantity**. Nothing is made or moved without a card, so the number of cards in circulation fixes the maximum work-in-progress."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Taiichi Ohno** took the idea from American **supermarkets**: shelves are refilled only with what customers have taken. A kanban may be a card, an empty bin, a marked square on the floor, a coloured ball or an electronic message."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Authorises",
+            "Travels between"
+          ],
+          "rows": [
+            [
+              "Production kanban",
+              "Making a fixed quantity of a part",
+              "The output store and the producing work centre"
+            ],
+            [
+              "Withdrawal (conveyance, move) kanban",
+              "Moving a container from the supplying to the using process",
+              "Using process and supplying process's store"
+            ],
+            [
+              "Supplier kanban",
+              "Delivery from an outside supplier",
+              "Plant and supplier"
+            ],
+            [
+              "Signal kanban",
+              "A batch run when stock reaches a reorder point",
+              "Batch processes such as presses"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "How it works"
+          ],
+          "rows": [
+            [
+              "Two-card",
+              "Separate withdrawal and production cards; used where work centres are far apart"
+            ],
+            [
+              "One-card",
+              "Only a withdrawal card; production follows a schedule"
+            ],
+            [
+              "Two-bin",
+              "An empty bin is itself the signal"
+            ],
+            [
+              "E-kanban",
+              "Barcode, RFID or ERP messages replace cards"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "number",
+      "title": "How many kanbans",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Number of kanbans",
+          "latex": "N = \\frac{D \\times L \\times (1 + S)}{C}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "D",
+              "definition": "Demand per unit of time."
+            },
+            {
+              "term": "L",
+              "definition": "Lead time to replenish: processing, waiting and conveyance."
+            },
+            {
+              "term": "S",
+              "definition": "Safety factor."
+            },
+            {
+              "term": "C",
+              "definition": "Container capacity."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A work centre uses 25 units an hour of a part. Replenishment lead time is 4 hours, the safety factor is 20% and each container holds 30 units. How many kanbans are needed? What is the maximum stock?",
+          "steps": [
+            "N = 25 × 4 × 1.2 ÷ 30 = 120 ÷ 30 = 4.",
+            "Maximum stock = 4 × 30 = 120 units."
+          ],
+          "answer": "4 kanbans; work-in-progress can never exceed 120 units of this part."
+        },
+        {
+          "type": "paragraph",
+          "text": "Management **deliberately removes cards** over time. Less stock exposes the next constraint (a long set-up, an unreliable machine), which is then fixed: 'lowering the water to reveal the rocks'."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "After a set-up reduction, lead time falls from 4 hours to 2.5 hours. Recompute.",
+          "steps": [
+            "N = 25 × 2.5 × 1.2 ÷ 30 = 2.5, rounded up to 3."
+          ],
+          "answer": "3 kanbans: stock falls from 120 to 90 units."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules and conditions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Toyota's kanban rules",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "The later process withdraws only what it needs, when it needs it",
+              "Pull"
+            ],
+            [
+              "The earlier process produces only the quantity withdrawn",
+              "No overproduction"
+            ],
+            [
+              "No items are made or moved without a kanban",
+              "Caps inventory"
+            ],
+            [
+              "A kanban is always attached to the goods",
+              "Visual control"
+            ],
+            [
+              "Defective products are never sent on",
+              "Quality at source"
+            ],
+            [
+              "The number of kanbans is reduced over time",
+              "Continuous improvement"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conditions",
+              "text": "Stable, repetitive demand; level schedules; short set-ups; reliable machines and suppliers; standard containers."
+            },
+            {
+              "label": "Benefits",
+              "text": "Simple and visual; prevents overproduction; cuts stock and lead time; needs little paperwork."
+            },
+            {
+              "label": "Limits",
+              "text": "Poor fit for highly variable or one-off demand; a failure anywhere stops the chain."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kanban",
+            "definition": "The signalling tool that triggers production or movement."
+          },
+          "b": {
+            "term": "Just-in-time",
+            "definition": "The overall philosophy of producing only what is needed, when needed."
+          },
+          "difference": "Kanban is a means; JIT is the system it serves.",
+          "test": "JIT can run with other signals; kanban without JIT discipline achieves little.",
+          "common_error": "Using the two terms as synonyms."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the kanban board used in software teams the same idea?",
+              "a": "It applies the same principles: visualise work, limit work-in-progress and pull new work only when capacity frees up. The cards represent tasks instead of containers of parts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Kanban means a visual card or signboard."
+            },
+            {
+              "angle": "Kanban is a tool of the pull (JIT) system."
+            },
+            {
+              "angle": "The two types are production kanban and withdrawal kanban."
+            },
+            {
+              "angle": "Kanban was developed by Taiichi Ohno at Toyota."
+            },
+            {
+              "angle": "Reducing the number of kanbans reduces work-in-progress."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

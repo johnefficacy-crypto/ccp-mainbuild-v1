@@ -1,0 +1,332 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-pay-cbdc-stablecoins-crypto-policy",
+  "title": "CBDC, stablecoins and crypto policy",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Payments, Fintech & Digital Finance",
+    "topic_id": "b3ed1a9b-ca7e-4c8a-9558-c773e62e9fa4",
+    "microtopic_id": "84bc7a94-9656-46c9-9de1-fd3340e27473",
+    "microtopic_name": "CBDC, stablecoins and crypto policy"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934: Sections 2(aiv) and 22A, as amended by the Finance Act, 2022",
+    "RBI, Concept Note on Central Bank Digital Currency, 7 October 2022",
+    "Income-tax Act, 1961: Sections 115BBH and 194S (virtual digital assets)",
+    "Internet and Mobile Association of India v. Reserve Bank of India, Supreme Court, 4 March 2020"
+  ],
+  "one_line": "The e-rupee is legal tender issued by RBI in digital form, piloted since late 2022; private crypto assets are not legal tender in India and gains on them are taxed at a flat 30%.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "cbdc",
+      "prompt": "What is a central bank digital currency?",
+      "answer": "Legal tender issued by the central bank in digital form; a liability of the central bank, like a banknote.",
+      "section_key": "cbdc"
+    },
+    {
+      "key": "w-pilot",
+      "prompt": "When did the wholesale e-rupee pilot begin?",
+      "answer": "1 November 2022, for settlement of secondary market trades in government securities.",
+      "section_key": "cbdc"
+    },
+    {
+      "key": "r-pilot",
+      "prompt": "When did the retail e-rupee pilot begin?",
+      "answer": "1 December 2022.",
+      "section_key": "cbdc"
+    },
+    {
+      "key": "law",
+      "prompt": "Which amendment enabled RBI to issue digital currency?",
+      "answer": "The Finance Act, 2022 amended the RBI Act so that 'bank note' includes notes in digital form.",
+      "section_key": "cbdc"
+    },
+    {
+      "key": "tax",
+      "prompt": "How is income from transfer of virtual digital assets taxed?",
+      "answer": "At a flat 30%, with no deduction other than cost of acquisition and no set-off of losses.",
+      "section_key": "crypto"
+    },
+    {
+      "key": "tds",
+      "prompt": "What TDS applies to transfers of virtual digital assets?",
+      "answer": "1% of the consideration, under Section 194S, from 1 July 2022.",
+      "section_key": "crypto"
+    },
+    {
+      "key": "sc",
+      "prompt": "What did the Supreme Court decide in March 2020?",
+      "answer": "It struck down RBI's April 2018 circular barring banks from servicing crypto businesses, as disproportionate.",
+      "section_key": "crypto"
+    }
+  ],
+  "sections": [
+    {
+      "key": "cbdc",
+      "title": "The e-rupee",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **central bank digital currency (CBDC)** is sovereign money in electronic form. It is a direct claim on the central bank, unlike a bank deposit, which is a claim on a commercial bank. The **Finance Act, 2022** amended the RBI Act: the definition of 'bank note' in **Section 2(aiv)** now covers notes in digital form, and **Section 22A** disapplies provisions that make sense only for paper. RBI's concept note of **October 2022** set the design."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Retail e-rupee (e₹-R)",
+            "Wholesale e-rupee (e₹-W)"
+          ],
+          "rows": [
+            [
+              "Users",
+              "Public: individuals and merchants",
+              "Banks and financial institutions"
+            ],
+            [
+              "Pilot start",
+              "1 December 2022",
+              "1 November 2022"
+            ],
+            [
+              "Use",
+              "Person-to-person and person-to-merchant payments through a bank's wallet app",
+              "Settlement of government securities trades; later inter-bank call money"
+            ],
+            [
+              "Form",
+              "Token-based, in the same denominations as notes and coins",
+              "Account-based"
+            ],
+            [
+              "Interest",
+              "None",
+              "None"
+            ],
+            [
+              "Distribution",
+              "Two-tier: RBI issues, banks distribute",
+              "Direct to participating banks"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why",
+              "text": "Lower cost of printing and handling cash, settlement finality in central bank money, a public alternative to private digital money, and cheaper cross-border payments."
+            },
+            {
+              "label": "Design choices",
+              "text": "No interest and holding limits, so that deposits do not drain out of banks. Anonymity for small values is being tested."
+            },
+            {
+              "label": "New features",
+              "text": "Offline payments and **programmability**, where money can be used only for a stated purpose, such as a subsidy."
+            },
+            {
+              "label": "Interoperability",
+              "text": "e-rupee wallets can scan UPI QR codes."
+            },
+            {
+              "label": "Abroad",
+              "text": "The Bahamas (Sand Dollar, 2020), Nigeria (eNaira, 2021) and Jamaica have launched retail CBDCs; China's e-CNY is the largest pilot."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "erupee-circ",
+              "claim": "e-rupee in circulation",
+              "value": "About ₹1,016 crore at end-March 2025 (₹234 crore a year earlier)",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India, Annual Report 2024-25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "crypto",
+      "title": "Crypto assets in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Event"
+          ],
+          "rows": [
+            [
+              "6 April 2018",
+              "RBI circular bars regulated entities from dealing with or servicing crypto businesses"
+            ],
+            [
+              "4 March 2020",
+              "Supreme Court strikes down the circular in the IAMAI case"
+            ],
+            [
+              "1 April 2022",
+              "Income from transfer of virtual digital assets taxed at 30% (Section 115BBH)"
+            ],
+            [
+              "1 July 2022",
+              "TDS of 1% on consideration for transfer (Section 194S)"
+            ],
+            [
+              "7 March 2023",
+              "Virtual digital asset service providers brought under the Prevention of Money Laundering Act; must register with FIU-IND"
+            ],
+            [
+              "2023",
+              "G20 under India's presidency adopts the IMF-FSB synthesis paper and a roadmap on crypto assets"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal status",
+              "text": "Crypto assets are **not legal tender** and not prohibited. There is no dedicated law; a Bill listed in 2021 was not introduced."
+            },
+            {
+              "label": "Definition",
+              "text": "A **virtual digital asset (VDA)** covers crypto tokens and non-fungible tokens, defined in the Income-tax Act."
+            },
+            {
+              "label": "Tax rules",
+              "text": "Flat **30%** plus surcharge and cess on gains; only the cost of acquisition is deductible; a loss on one VDA cannot be set off against gains on another or carried forward; a gift of a VDA is taxed in the recipient's hands."
+            },
+            {
+              "label": "RBI's view",
+              "text": "RBI has repeatedly said private crypto assets threaten monetary and financial stability and has favoured the CBDC instead."
+            },
+            {
+              "label": "Section numbers",
+              "text": "The Income-tax Act, 2025 applies from 1 April 2026 and renumbers these provisions; the rates above were carried over."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stable",
+      "title": "Stablecoins",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **stablecoin** is a crypto token designed to hold a stable value by reference to an asset, usually the US dollar, and backed by reserves such as Treasury bills. Dollar stablecoins are now used for trading, remittances and settlement."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "United States",
+              "text": "The **GENIUS Act**, signed in **July 2025**, created a federal framework for payment stablecoins: licensed issuers, one-to-one reserves in high-quality liquid assets, and no interest to holders."
+            },
+            {
+              "label": "European Union",
+              "text": "The **Markets in Crypto-Assets Regulation (MiCA)** applies to stablecoin issuers from June 2024 and to service providers from December 2024."
+            },
+            {
+              "label": "Concerns for India",
+              "text": "Currency substitution ('dollarisation'), loss of control over capital flows and monetary policy, runs on issuers, and illicit finance."
+            },
+            {
+              "label": "India's stance",
+              "text": "No framework permits rupee stablecoins. RBI prefers CBDC links between countries and tokenised bank deposits for the same efficiency gains."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "stablecoin-policy",
+              "claim": "India's policy on stablecoins",
+              "value": "No enabling framework; RBI favours CBDC and tokenised deposits",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India; Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Tax on a crypto trade",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An investor buys a crypto token for ₹2,00,000 and sells it for ₹3,00,000, paying ₹2,000 in exchange fees. In the same year she loses ₹40,000 on another token. Compute tax and TDS, ignoring surcharge.",
+          "steps": [
+            "Gain on the first token = 3,00,000 − 2,00,000 = ₹1,00,000. The ₹2,000 fee is not deductible; only cost of acquisition is.",
+            "The ₹40,000 loss on the other token cannot be set off or carried forward.",
+            "Tax = 30% × 1,00,000 = ₹30,000. Health and education cess at 4% = ₹1,200. Total ₹31,200.",
+            "TDS at 1% of the sale consideration = 1% × 3,00,000 = ₹3,000, deducted by the exchange and credited against her tax.",
+            "Balance payable = 31,200 − 3,000 = ₹28,200."
+          ],
+          "answer": "Tax ₹31,200 including cess, of which ₹3,000 is collected as TDS."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Three kinds of digital money",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CBDC (e-rupee)",
+            "definition": "Digital legal tender issued by RBI; a liability of the central bank; no credit risk."
+          },
+          "b": {
+            "term": "Stablecoin",
+            "definition": "Privately issued token pegged to a currency and backed by reserves; a claim on the issuer."
+          },
+          "difference": "A CBDC is sovereign money; a stablecoin is a private promise to redeem.",
+          "test": "Issuer is the central bank: CBDC. Issuer is a company holding reserves: stablecoin.",
+          "common_error": "Saying UPI is a digital currency. UPI is a payment system moving bank deposits; the e-rupee is itself money."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Legal basis for the e-rupee: amendment of the RBI Act by the Finance Act, 2022."
+            },
+            {
+              "angle": "Start of the retail e-rupee pilot: 1 December 2022."
+            },
+            {
+              "angle": "Tax rate on income from virtual digital assets: 30%."
+            },
+            {
+              "angle": "TDS rate on transfer of virtual digital assets: 1%."
+            },
+            {
+              "angle": "Year the Supreme Court set aside RBI's banking ban on crypto businesses: 2020."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

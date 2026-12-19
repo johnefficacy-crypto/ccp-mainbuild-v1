@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-brd-stakeholders-relationship-committee",
+  "title": "Stakeholders Relationship Committee",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XII — Meetings of Board & its Powers",
+    "topic_id": "e89331ae-0250-4ea7-abe1-fca709304eeb",
+    "microtopic_id": "6cb3b2f0-3c99-42ee-a562-d4d84b27df6a",
+    "microtopic_name": "Stakeholders Relationship Committee"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 178(5) to (8)",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regulation 20 and Schedule II, Part D"
+  ],
+  "one_line": "A company with more than one thousand shareholders, debenture-holders, deposit-holders and other security holders at any time in a financial year must form a Stakeholders Relationship Committee chaired by a non-executive director.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "thousand",
+      "prompt": "When must a company constitute this committee?",
+      "answer": "When it has more than one thousand shareholders, debenture-holders, deposit-holders and any other security holders at any time during a financial year.",
+      "section_key": "rule"
+    },
+    {
+      "key": "chair",
+      "prompt": "Who chairs it?",
+      "answer": "A non-executive director.",
+      "section_key": "rule"
+    },
+    {
+      "key": "members",
+      "prompt": "Who are the other members?",
+      "answer": "Such other members as the Board may decide.",
+      "section_key": "rule"
+    },
+    {
+      "key": "function",
+      "prompt": "What is its function under the Act?",
+      "answer": "To consider and resolve the grievances of security holders of the company.",
+      "section_key": "role"
+    },
+    {
+      "key": "agm",
+      "prompt": "Who must attend general meetings?",
+      "answer": "The chairperson of the committee, or in his absence another member authorised by him.",
+      "section_key": "role"
+    },
+    {
+      "key": "lodr",
+      "prompt": "What composition does the LODR require?",
+      "answer": "At least three directors with at least one independent director, chaired by a non-executive director.",
+      "section_key": "listed"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty for contravention?",
+      "answer": "Company ₹5 lakh; every officer in default ₹1 lakh.",
+      "section_key": "role"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 178(5)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'The Board of Directors of a company which **consists of more than one thousand shareholders, debenture-holders, deposit-holders and any other security holders at any time during a financial year** shall constitute a **Stakeholders Relationship Committee** consisting of a **chairperson who shall be a non-executive director** and **such other members as may be decided by the Board**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "More than one thousand",
+              "1,001 or more; the four categories are **counted together**"
+            ],
+            [
+              "At any time during a financial year",
+              "Crossing the number on any single day triggers the duty"
+            ],
+            [
+              "Applies to",
+              "Any company meeting the count: listed or unlisted, public or private"
+            ],
+            [
+              "Chairperson",
+              "A **non-executive director**"
+            ],
+            [
+              "Other members",
+              "As the Board decides: they may be directors or others; no minimum number or independence test in the Act"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It replaces the **shareholders'/investors' grievance committee** of the old listing agreement and widens it to all security holders."
+        }
+      ]
+    },
+    {
+      "key": "role",
+      "title": "Role, attendance and penalty",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "178(6)",
+              "The committee shall **consider and resolve the grievances of security holders** of the company"
+            ],
+            [
+              "178(7)",
+              "The **chairperson of each of the committees** constituted under s.178, or in his absence **any other member authorised by him**, shall **attend the general meetings** of the company"
+            ],
+            [
+              "178(8)",
+              "In case of contravention of s.177 or s.178, the **company** is liable to a penalty of **₹5 lakh** and **every officer in default** to **₹1 lakh**"
+            ],
+            [
+              "178(8), proviso",
+              "**Non-consideration of resolution of any grievance** by the committee **in good faith** shall **not constitute a contravention**"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Typical grievances",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Transfer and transmission",
+              "Delay in registering transmission; issue of duplicate certificates"
+            ],
+            [
+              "Corporate benefits",
+              "Non-receipt of declared dividends, interest or redemption money"
+            ],
+            [
+              "Communications",
+              "Non-receipt of annual report or notices"
+            ],
+            [
+              "Demat and records",
+              "Dematerialisation and rematerialisation requests; change of address or bank mandate"
+            ],
+            [
+              "Deposits and debentures",
+              "Non-payment of matured deposits or interest"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "listed",
+      "title": "Listed entities (LODR regulation 20)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Composition",
+              "At least **three directors**, with at least **one independent director**; all independent where SR equity shares are outstanding"
+            ],
+            [
+              "Chairperson",
+              "A **non-executive director**; must be **present at the annual general meeting** to answer security holders' queries"
+            ],
+            [
+              "Meetings",
+              "At least **once in a year**"
+            ],
+            [
+              "Role",
+              "Resolving grievances on transfer and transmission, non-receipt of annual report and dividends, issue of new or duplicate certificates, general meetings"
+            ],
+            [
+              "Further role",
+              "Reviewing measures for **effective exercise of voting rights**; adherence to **service standards** of the registrar and share transfer agent; measures to **reduce unclaimed dividends** and ensure timely receipt of dividend warrants, annual reports and statutory notices"
+            ],
+            [
+              "Applies to",
+              "Every listed entity, irrespective of the number of security holders"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "SCORES",
+              "text": "SEBI's online complaints system; listed entities must resolve complaints within the SEBI timeline (21 days) and file a quarterly statement of investor complaints."
+            },
+            {
+              "label": "Compliance officer",
+              "text": "The company secretary, responsible for investor grievance redressal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "T Ltd, an unlisted public company, had 720 shareholders throughout the year. On 14 November it accepted public deposits and by 20 November had 340 deposit-holders; by 31 March the number fell to 180. It has 40 debenture-holders. Must it form the committee? Who should chair it? Would the answer change if 60 of the deposit-holders were also shareholders?",
+          "steps": [
+            "Count on 20 November: 720 + 340 + 40 = 1,100 security holders: more than one thousand 'at any time during a financial year'.",
+            "The later fall to 720 + 180 + 40 = 940 does not undo the trigger for that year.",
+            "The committee is mandatory; its chairperson must be a non-executive director; other members as the Board decides.",
+            "If 60 persons are counted once across categories, the total is 1,040: still above one thousand. The section does not say whether overlapping holders are counted once; the cautious reading still requires the committee."
+          ],
+          "answer": "Yes: the threshold was crossed on 20 November. Chair: a non-executive director."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Trigger",
+            "Composition under the Act",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Audit",
+              "Listed public and prescribed public companies",
+              "Three directors; majority independent",
+              "Financial oversight"
+            ],
+            [
+              "Nomination and Remuneration",
+              "Same",
+              "Three or more non-executive; half independent",
+              "Appointments, evaluation, pay policy"
+            ],
+            [
+              "Stakeholders Relationship",
+              "More than 1,000 security holders",
+              "Non-executive chair; others as the Board decides",
+              "Grievances of security holders"
+            ],
+            [
+              "Corporate Social Responsibility",
+              "Net worth ₹500 crore, turnover ₹1,000 crore or net profit ₹5 crore",
+              "Three or more directors; one independent",
+              "CSR policy and spending"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Stakeholders Relationship Committee",
+            "definition": "Triggered by the number of security holders: more than 1,000."
+          },
+          "b": {
+            "term": "Audit Committee",
+            "definition": "Triggered by listing or financial thresholds."
+          },
+          "difference": "A head-count test versus capital, turnover and borrowing tests.",
+          "test": "A private company with 1,001 debenture-holders needs the first but not the second.",
+          "common_error": "Applying the ₹10 crore capital threshold to this committee."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Non-executive chairperson",
+            "definition": "Required by the Act for this committee."
+          },
+          "b": {
+            "term": "Independent chairperson",
+            "definition": "Required by the LODR for the Audit and Nomination and Remuneration Committees."
+          },
+          "difference": "Non-executive need not be independent.",
+          "test": "A promoter non-executive director can chair this committee.",
+          "common_error": "Saying the chair must be an independent director."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is every unresolved complaint a contravention?",
+              "a": "No. The proviso to s.178(8) protects the committee where it has considered a grievance in good faith but not resolved it. The contravention lies in not constituting the committee or not letting it function."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Required where security holders exceed one thousand at any time during a financial year."
+            },
+            {
+              "angle": "Chairperson shall be a non-executive director."
+            },
+            {
+              "angle": "It considers and resolves grievances of security holders."
+            },
+            {
+              "angle": "Its chairperson attends general meetings."
+            },
+            {
+              "angle": "Constituted under s.178(5)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

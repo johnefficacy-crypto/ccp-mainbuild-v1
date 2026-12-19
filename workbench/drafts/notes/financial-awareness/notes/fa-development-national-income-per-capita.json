@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-development-national-income-per-capita",
+  "title": "Measuring growth: GDP estimates, base years and per capita income",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Economic & Social Development",
+    "topic_id": "5a56a7cb-ca29-4ac7-b9b7-888bd75563cb",
+    "microtopic_id": "8b7921cf-e18e-489a-b064-521439563b66",
+    "microtopic_name": "Measurement of growth — national income and per capita income"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI/NSO press notes: Provisional Estimates of Annual GDP 2024-25 (30 May 2025); First Advance Estimates 2025-26 (January 2026)",
+    "MoSPI: release calendar and note on the new GDP series with base year 2022-23 (February 2026)",
+    "World Bank country classification by income level, FY2026"
+  ],
+  "one_line": "Growth is the change in real GDP, estimated by NSO under MoSPI; real GDP grew 6.5% in 2024-25, and per capita income is net national income divided by population.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who compiles India's national income estimates?",
+      "answer": "The National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation.",
+      "section_key": "context"
+    },
+    {
+      "key": "growth-fy25",
+      "prompt": "What was real GDP growth in 2024-25 (provisional estimates)?",
+      "answer": "6.5%.",
+      "section_key": "latest"
+    },
+    {
+      "key": "pci-def",
+      "prompt": "How is per capita income defined in Indian statistics?",
+      "answer": "Per capita net national income: NNI divided by mid-year population.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "gva-gdp",
+      "prompt": "How do GVA at basic prices and GDP at market prices differ?",
+      "answer": "GDP = GVA at basic prices + taxes on products - subsidies on products.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "base",
+      "prompt": "What is the base year of the new GDP series released in February 2026?",
+      "answer": "2022-23, replacing 2011-12.",
+      "section_key": "latest"
+    },
+    {
+      "key": "calendar",
+      "prompt": "When are the First Advance Estimates released?",
+      "answer": "In the first week of January, for use in the Budget.",
+      "section_key": "calendar"
+    },
+    {
+      "key": "wb-class",
+      "prompt": "In which World Bank income group is India?",
+      "answer": "Lower-middle-income.",
+      "section_key": "per-capita"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What 'growth' refers to",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When the Government or RBI quotes a growth rate, it means the percentage change in **real GDP**: gross domestic product at **constant (base-year) prices**, compiled by the **National Statistics Office (NSO)** of the **Ministry of Statistics and Programme Implementation (MoSPI)**. Nominal GDP, at current prices, matters for ratios such as the fiscal deficit. Definitions of GDP, GNP, NNP and the three methods of measurement are covered in the economics notes on national income; this note deals with how the estimates are produced and read."
+        }
+      ]
+    },
+    {
+      "key": "concepts",
+      "title": "Aggregates in one view",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aggregate",
+            "Relation"
+          ],
+          "rows": [
+            [
+              "GVA at basic prices",
+              "Output less intermediate consumption, summed over sectors"
+            ],
+            [
+              "GDP at market prices",
+              "GVA at basic prices + product taxes - product subsidies"
+            ],
+            [
+              "GNI",
+              "GDP + net primary income from abroad"
+            ],
+            [
+              "NNI",
+              "GNI - consumption of fixed capital (depreciation)"
+            ],
+            [
+              "Per capita income",
+              "NNI / population"
+            ],
+            [
+              "Real growth",
+              "Change in the aggregate at constant prices"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Real GDP growth",
+          "latex": "g = \\frac{\\text{Real GDP}_{t} - \\text{Real GDP}_{t-1}}{\\text{Real GDP}_{t-1}} \\times 100"
+        },
+        {
+          "type": "formula",
+          "label": "GDP deflator",
+          "latex": "\\text{Deflator} = \\frac{\\text{Nominal GDP}}{\\text{Real GDP}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Nominal GDP rises from ₹300 lakh crore to ₹330 lakh crore, while the GDP deflator rises from 150 to 155. Population grows 1%. Find nominal growth, real growth and approximate real per capita growth.",
+          "steps": [
+            "Nominal growth = (330 - 300) / 300 = 10%.",
+            "Real GDP, year 1 = 300 / 1.50 = 200; year 2 = 330 / 1.55 = 212.9.",
+            "Real growth = 12.9 / 200 = 6.45%.",
+            "Real per capita growth is about 6.45 - 1 = 5.4%."
+          ],
+          "answer": "Nominal 10%; real about 6.5%; real per capita about 5.4%."
+        }
+      ]
+    },
+    {
+      "key": "calendar",
+      "title": "The release calendar",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Release",
+            "Timing",
+            "Use"
+          ],
+          "rows": [
+            [
+              "First Advance Estimates (FAE)",
+              "First week of January",
+              "Input to the Union Budget; based on data for seven to eight months"
+            ],
+            [
+              "Second Advance Estimates (SAE)",
+              "End of February, with Q3 data",
+              "Revises FAE"
+            ],
+            [
+              "Provisional Estimates (PE)",
+              "End of May, with Q4 data",
+              "First full-year figure"
+            ],
+            [
+              "First Revised Estimates",
+              "End of February of the following year",
+              "Detailed data replace benchmarks"
+            ],
+            [
+              "Quarterly estimates",
+              "About two months after each quarter",
+              "Q1 end-August, Q2 end-November, Q3 end-February, Q4 end-May"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because of these revisions, a year's growth rate changes several times; a question should be answered with the estimate named in it."
+        }
+      ]
+    },
+    {
+      "key": "latest",
+      "title": "Recent numbers and the base-year change",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Provisional Estimates of **30 May 2025** put real GDP growth for **2024-25 at 6.5%** (against 9.2% for 2023-24), with nominal GDP of about **₹330.68 lakh crore**. For **2025-26**, the First Advance Estimates of January 2026 projected **7.4%**. In **February 2026** MoSPI moved the national accounts to a **new base year, 2022-23**, replacing 2011-12, with new data sources such as GST records; growth rates for recent years were restated in the new series. The CPI base was also changed, to 2024."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gdp-growth-2024-25",
+              "claim": "Real GDP growth, 2024-25 (Provisional Estimates, 2011-12 series)",
+              "value": "6.5%",
+              "as_of": "2025-05-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "MoSPI / NSO"
+            },
+            {
+              "key": "gdp-growth-2025-26-fae",
+              "claim": "Real GDP growth, 2025-26 (First Advance Estimates)",
+              "value": "7.4%",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "MoSPI / NSO"
+            },
+            {
+              "key": "gdp-base-year",
+              "claim": "Base year of the national accounts series",
+              "value": "2022-23 (earlier 2011-12)",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoSPI / NSO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "per-capita",
+      "title": "Per capita income",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Per capita income is the average, not the typical, income: it rises with GDP even if the gains are unevenly spread, so it is read alongside distribution and poverty measures. For 2024-25 the provisional estimate of **per capita net national income at current prices was about ₹2.05 lakh**. Internationally, the World Bank classifies countries by **GNI per capita** (Atlas method); India is a **lower-middle-income** country."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pc-nni-2024-25",
+              "claim": "Per capita net national income at current prices, 2024-25 (PE)",
+              "value": "About ₹2.05 lakh",
+              "as_of": "2025-05-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "MoSPI / NSO"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Real GDP",
+            "definition": "Output valued at base-year prices; changes reflect volume only."
+          },
+          "b": {
+            "term": "Nominal GDP",
+            "definition": "Output valued at current prices; changes reflect volume and price."
+          },
+          "difference": "Inflation: included in nominal, removed from real.",
+          "test": "Is the figure 'at constant prices' or 'at current prices'?",
+          "common_error": "Using nominal growth as 'the growth rate', or dividing the fiscal deficit by real GDP."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agency that releases GDP estimates: NSO, MoSPI (distractors: RBI, NITI Aayog, CSO as the old name)."
+            },
+            {
+              "angle": "GDP 2024-25 growth: 6.5% (provisional estimates)."
+            },
+            {
+              "angle": "New base year: 2022-23 (old 2011-12)."
+            },
+            {
+              "angle": "GDP at market prices = GVA at basic prices + net product taxes."
+            },
+            {
+              "angle": "Per capita income uses NNI, not GDP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

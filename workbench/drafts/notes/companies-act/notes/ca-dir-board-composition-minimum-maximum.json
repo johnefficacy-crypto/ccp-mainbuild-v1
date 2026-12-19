@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-dir-board-composition-minimum-maximum",
+  "title": "Board composition: minimum and maximum directors",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XI — Appointment & Qualifications of Directors",
+    "topic_id": "c1ae5cc8-5894-4500-81c9-9f2f07afd238",
+    "microtopic_id": "bee942a1-547c-4e90-a51e-ec85d7929b5c",
+    "microtopic_name": "Board composition — minimum and maximum directors"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 149, 165",
+    "Companies (Appointment and Qualification of Directors) Rules, 2014, rules 3, 4 and 5",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regulation 17"
+  ],
+  "one_line": "A Board needs at least three directors in a public company, two in a private company and one in a one person company; the maximum is fifteen unless a special resolution allows more.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "min",
+      "prompt": "State the minimum number of directors.",
+      "answer": "Public company: three. Private company: two. One person company: one.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "max",
+      "prompt": "What is the maximum number of directors?",
+      "answer": "Fifteen; more may be appointed after passing a special resolution.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "woman",
+      "prompt": "Which companies must have a woman director?",
+      "answer": "Every listed company; every other public company with paid-up share capital of ₹100 crore or more or turnover of ₹300 crore or more.",
+      "section_key": "special"
+    },
+    {
+      "key": "resident",
+      "prompt": "What is the resident director requirement?",
+      "answer": "At least one director who has stayed in India for a total of not less than 182 days during the financial year.",
+      "section_key": "special"
+    },
+    {
+      "key": "id",
+      "prompt": "How many independent directors must a listed public company have?",
+      "answer": "At least one-third of the total number of directors.",
+      "section_key": "special"
+    },
+    {
+      "key": "individual",
+      "prompt": "Can a body corporate be a director?",
+      "answer": "No. Only an individual can be appointed director.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "directorships",
+      "prompt": "How many directorships may one person hold?",
+      "answer": "Twenty companies, of which not more than ten may be public companies.",
+      "section_key": "special"
+    }
+  ],
+  "sections": [
+    {
+      "key": "numbers",
+      "title": "Minimum and maximum (s.149(1))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Every company shall have a **Board of Directors consisting of individuals as directors** and shall have':"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Minimum directors",
+            "Maximum"
+          ],
+          "rows": [
+            [
+              "Public company",
+              "**Three**",
+              "**Fifteen**"
+            ],
+            [
+              "Private company",
+              "**Two**",
+              "Fifteen"
+            ],
+            [
+              "One person company",
+              "**One**",
+              "Fifteen"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A company may appoint **more than fifteen directors after passing a special resolution**. (The 1956 Act needed Central Government approval beyond twelve.)"
+            },
+            {
+              "text": "The cap of fifteen does **not apply** to **government companies** and **section 8 companies**, by exemption notifications."
+            },
+            {
+              "text": "Only **individuals** can be directors: a firm, association or body corporate cannot (s.149(1) read with s.164)."
+            },
+            {
+              "text": "If numbers fall below the quorum, continuing directors may act only to increase the number to quorum or to summon a general meeting (s.174(2))."
+            },
+            {
+              "text": "A company's articles may fix a higher minimum or lower maximum within these limits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "special",
+      "title": "Mandatory kinds of director",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Requirement",
+            "Applies to",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "At least **one woman director**",
+              "Every **listed company**; every other **public company** with paid-up share capital of **₹100 crore or more** or turnover of **₹300 crore or more**",
+              "s.149(1), second proviso; rule 3"
+            ],
+            [
+              "At least **one resident director**",
+              "**Every company**: a director who **stays in India for a total period of not less than 182 days during the financial year** (proportionate for a newly incorporated company)",
+              "s.149(3)"
+            ],
+            [
+              "At least **one-third independent directors**",
+              "Every **listed public company**",
+              "s.149(4)"
+            ],
+            [
+              "At least **two independent directors**",
+              "Unlisted public companies with paid-up share capital of **₹10 crore or more**, or turnover of **₹100 crore or more**, or aggregate outstanding **loans, debentures and deposits exceeding ₹50 crore**",
+              "Rule 4"
+            ],
+            [
+              "**Small shareholders' director**",
+              "A listed company **may** have one",
+              "s.151"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Woman director vacancy",
+              "text": "An intermittent vacancy is filled by the Board at the earliest, not later than the **next Board meeting or three months**, whichever is later."
+            },
+            {
+              "label": "Independent director vacancy",
+              "text": "Filled at the earliest, not later than the next Board meeting or three months, whichever is later."
+            },
+            {
+              "label": "Exempt from rule 4",
+              "text": "Joint ventures, wholly owned subsidiaries and dormant companies."
+            },
+            {
+              "label": "Fraction",
+              "text": "In computing one-third, any fraction is rounded off as one."
+            },
+            {
+              "label": "Number of directorships: s.165",
+              "text": "Not more than **20 companies**, including alternate directorships; of these, **public companies not more than 10** (private companies that are holding or subsidiary of a public company count as public). Dormant companies and section 8 companies are excluded. Members may by special resolution set a lower number."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "listed",
+      "title": "Listed entities: LODR regulation 17",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "Mix",
+              "Optimum combination of executive and non-executive directors; at least **one woman director**; **not less than 50% non-executive**"
+            ],
+            [
+              "Independent woman director",
+              "Top 1,000 listed entities by market capitalisation: at least one **independent** woman director"
+            ],
+            [
+              "Independent directors",
+              "Chairperson **non-executive**: at least **one-third** independent. Chairperson executive, or a non-executive who is a promoter or related to promoters or management: at least **half** independent"
+            ],
+            [
+              "Minimum size",
+              "Top 2,000 listed entities: not less than **six directors**"
+            ],
+            [
+              "Meetings",
+              "At least four a year; gap not more than 120 days"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "M Ltd is an unlisted public company with paid-up capital of ₹120 crore, turnover of ₹250 crore and borrowings of ₹70 crore. Its Board has four directors, all men, all promoters; one lives in India throughout the year. State what the Act requires and where the Board falls short.",
+          "steps": [
+            "Minimum three directors: met (four).",
+            "Resident director: met.",
+            "Woman director: paid-up capital of ₹120 crore is at or above ₹100 crore: one woman director required. Not met.",
+            "Independent directors: paid-up capital exceeds ₹10 crore (and borrowings exceed ₹50 crore): at least two required. Not met.",
+            "Audit committee and nomination and remuneration committee also follow from the same thresholds."
+          ],
+          "answer": "M Ltd must add at least two independent directors, one of whom may be the woman director."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Companies Act, 1956",
+            "Companies Act, 2013"
+          ],
+          "rows": [
+            [
+              "Minimum: public / private",
+              "3 / 2",
+              "3 / 2 / 1 for a one person company"
+            ],
+            [
+              "Maximum",
+              "12; more with Central Government approval",
+              "15; more by special resolution"
+            ],
+            [
+              "Woman director",
+              "Not required",
+              "Required for specified companies"
+            ],
+            [
+              "Resident director",
+              "Not required",
+              "Required for every company"
+            ],
+            [
+              "Independent directors",
+              "Only under the listing agreement",
+              "In the Act"
+            ],
+            [
+              "Directorships",
+              "15 public companies",
+              "20, of which 10 public"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Minimum directors",
+            "definition": "Three, two or one, by type of company."
+          },
+          "b": {
+            "term": "Minimum members",
+            "definition": "Seven for a public company, two for a private company, one for a one person company."
+          },
+          "difference": "Directors manage; members own.",
+          "test": "A public company needs seven members but only three directors.",
+          "common_error": "Stating seven as the minimum number of directors."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "One-third independent directors",
+            "definition": "Companies Act rule for a listed public company."
+          },
+          "b": {
+            "term": "One-half independent directors",
+            "definition": "LODR rule where the chairperson is executive or promoter-related."
+          },
+          "difference": "The stricter LODR test applies to listed entities.",
+          "test": "Unlisted public companies above thresholds need two.",
+          "common_error": "Applying one-third to unlisted companies."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the 182-day resident director have to be an Indian citizen?",
+              "a": "No. The test is stay in India during the financial year, not nationality. A foreign national living in India for 182 days qualifies; an Indian citizen living abroad does not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum directors: public company 3, private company 2, one person company 1."
+            },
+            {
+              "angle": "Maximum directors: 15, more by special resolution."
+            },
+            {
+              "angle": "Resident director: stay in India for not less than 182 days in the financial year."
+            },
+            {
+              "angle": "Woman director: listed companies and public companies with paid-up capital ₹100 crore or turnover ₹300 crore."
+            },
+            {
+              "angle": "Listed public company: at least one-third independent directors."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

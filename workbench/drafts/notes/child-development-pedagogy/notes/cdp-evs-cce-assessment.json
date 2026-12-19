@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-cce-assessment",
+  "title": "Continuous and comprehensive evaluation in EVS",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "2f374de0-eb53-4e4c-8d94-923f71e741c3",
+    "microtopic_name": "CCE"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "Right of Children to Free and Compulsory Education Act, 2009, Section 29(2)(h)",
+    "NCERT, Source Book on Assessment for Classes I–V: Environmental Studies (2008)",
+    "National Curriculum Framework 2005 (NCERT)"
+  ],
+  "one_line": "EVS assessment is continuous and built into activities: teachers observe and record indicators such as observation, discussion, expression, classification, questioning, experimentation and cooperation, rather than testing memorised answers.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "cce",
+      "prompt": "What does CCE mean in EVS?",
+      "answer": "Continuous assessment during activities, covering concepts, skills and attitudes, not only end tests.",
+      "section_key": "what"
+    },
+    {
+      "key": "indicators",
+      "prompt": "Name four EVS assessment indicators in NCERT's source book.",
+      "answer": "Observation and recording, discussion, expression, explanation, classification, questioning, analysis, experimentation, concern for justice and equality, cooperation.",
+      "section_key": "indicators"
+    },
+    {
+      "key": "tools",
+      "prompt": "Name three tools of EVS assessment.",
+      "answer": "Observation, anecdotal records, portfolios, worksheets, oral questions, projects, checklists.",
+      "section_key": "tools"
+    },
+    {
+      "key": "no-rote",
+      "prompt": "What should EVS assessment avoid?",
+      "answer": "Testing memorised definitions and textbook answers.",
+      "section_key": "what"
+    },
+    {
+      "key": "rte",
+      "prompt": "Which RTE section requires CCE?",
+      "answer": "Section 29(2)(h).",
+      "section_key": "what"
+    },
+    {
+      "key": "report",
+      "prompt": "How should progress be reported?",
+      "answer": "Descriptively, with qualitative remarks on what the child can do, not only marks.",
+      "section_key": "tools"
+    },
+    {
+      "key": "source",
+      "prompt": "Which NCERT document guides EVS assessment at primary level?",
+      "answer": "Source Book on Assessment for Classes I–V: Environmental Studies (2008).",
+      "section_key": "indicators"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What CCE means in EVS",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**RTE Section 29(2)(h)** requires comprehensive and continuous evaluation. In EVS this means assessing **during** activities, discussions, field visits and projects, covering **concepts, skills and attitudes**. NCERT's **Source Book on Assessment for Classes I–V: Environmental Studies (2008)** gives indicators and examples."
+        }
+      ]
+    },
+    {
+      "key": "indicators",
+      "title": "Indicators of learning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "What the teacher looks for"
+          ],
+          "rows": [
+            [
+              "Observation and recording",
+              "Notices details; records through drawing, writing"
+            ],
+            [
+              "Discussion",
+              "Listens, shares, responds to others"
+            ],
+            [
+              "Expression",
+              "Expresses ideas through drawing, writing, speaking, acting"
+            ],
+            [
+              "Explanation",
+              "Gives reasons for what happens"
+            ],
+            [
+              "Classification",
+              "Groups things by features"
+            ],
+            [
+              "Questioning",
+              "Asks relevant questions"
+            ],
+            [
+              "Analysis",
+              "Predicts, infers, sees patterns"
+            ],
+            [
+              "Experimentation",
+              "Tries out, handles materials, tests ideas"
+            ],
+            [
+              "Concern for justice and equality",
+              "Sensitivity to fairness, gender, disability"
+            ],
+            [
+              "Cooperation",
+              "Works with others, shares, takes responsibility"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Tools",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Observation",
+              "definition": "Watching children during activities, guided by indicators."
+            },
+            {
+              "term": "Anecdotal record",
+              "definition": "Short, dated notes of significant learning moments."
+            },
+            {
+              "term": "Portfolio",
+              "definition": "Collection of drawings, worksheets, project work over time."
+            },
+            {
+              "term": "Open-ended worksheet",
+              "definition": "Tasks such as 'draw and label the plants near your house'."
+            },
+            {
+              "term": "Project",
+              "definition": "Extended work, such as a survey of water sources."
+            },
+            {
+              "term": "Self and peer assessment",
+              "definition": "Children reflect on their own and others' work."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Indicator-based assessment",
+            "definition": "Judging learning through observable behaviours tied to skills and attitudes."
+          },
+          "b": {
+            "term": "Content recall test",
+            "definition": "Questions asking children to reproduce textbook facts."
+          },
+          "difference": "Indicators show skills in action; recall tests show memory.",
+          "test": "Does the task ask the child to do or explain something new?",
+          "common_error": "Treating marks on a recall test as the whole of EVS assessment."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "During a field walk the teacher carries a simple checklist of two or three indicators, such as observation and questioning, and notes which children show them. Over a term, these notes, along with portfolios, give a picture of each child's progress. Reports describe what the child **can do**: 'Ritu notices differences among leaves and asks why.'"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "After a unit on 'Water', which assessment fits CCE in EVS? (a) Define water cycle. (b) Children record how their family uses water for a day, present it, and suggest one way to save water.",
+          "steps": [
+            "(a) tests recall of a definition.",
+            "(b) assesses observation and recording, expression, analysis and concern for others.",
+            "(b) also links learning to life and allows varied responses."
+          ],
+          "answer": "(b): activity-based, indicator-linked assessment."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is CCE just more frequent tests?",
+              "a": "No. It is assessment woven into teaching through observation and varied tasks."
+            },
+            {
+              "q": "Should every indicator be assessed in every activity?",
+              "a": "No. Choose a few relevant indicators per activity and rotate them."
+            },
+            {
+              "q": "Can EVS be assessed without writing?",
+              "a": "Yes. Drawing, oral explanation, sorting and role play all show learning, especially for young children."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles of EVS assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Assess what children **do and say**, not only what they write."
+            },
+            {
+              "text": "Use **varied tools** suited to young children: drawing, oral work, activity."
+            },
+            {
+              "text": "Make assessment part of **teaching**; avoid separate test days for small children."
+            },
+            {
+              "text": "Give **descriptive feedback** to children and parents."
+            },
+            {
+              "text": "Use findings to **adjust teaching** for the class and for individual children."
+            },
+            {
+              "text": "Include **attitudes** such as cooperation and concern for fairness, not only concepts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How can a teacher record observations for forty children?",
+              "a": "Focus on a few children and two or three indicators each day, rotating so every child is observed several times a term."
+            },
+            {
+              "q": "Should children be compared with each other in EVS reports?",
+              "a": "No. Reports describe each child's own progress against indicators, not rank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "CCE in EVS: during activities; trap 'end-of-term test only'."
+            },
+            {
+              "angle": "Identify the indicator from a description: grouping leaves is classification."
+            },
+            {
+              "angle": "Best tool for skills: observation with records; trap 'definitions test'."
+            },
+            {
+              "angle": "Reporting: descriptive remarks."
+            },
+            {
+              "angle": "RTE section: 29(2)(h)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

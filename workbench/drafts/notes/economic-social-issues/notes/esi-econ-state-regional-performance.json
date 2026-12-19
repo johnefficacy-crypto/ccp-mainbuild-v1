@@ -1,0 +1,323 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-state-regional-performance",
+  "title": "State and regional economic performance",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "c059c12d-9ad3-49fd-a46f-8d5795be868c",
+    "microtopic_name": "State and regional economic performance"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Handbook of Statistics on Indian States",
+    "NITI Aayog, SDG India Index 2023-24; Fiscal Health Index 2025",
+    "EAC-PM Working Paper: Relative Economic Performance of Indian States 1960-61 to 2023-24 (2024)",
+    "MoSPI, State Domestic Product data"
+  ],
+  "one_line": "Five States (Maharashtra, Tamil Nadu, Uttar Pradesh, Karnataka and Gujarat) produce nearly half of India's GDP; per capita income in the richest large States is four to five times that of Bihar.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "largest",
+      "prompt": "Which State has the largest gross State domestic product?",
+      "answer": "Maharashtra, about 13% of national GDP, followed by Tamil Nadu, Uttar Pradesh, Karnataka and Gujarat.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "poorest",
+      "prompt": "Which State has the lowest per capita income?",
+      "answer": "Bihar, at about one-third of the national average.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "gsdp",
+      "prompt": "What is GSDP?",
+      "answer": "Gross State domestic product: the value added within a State's boundaries, compiled by State Directorates of Economics and Statistics under MoSPI guidance.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "sdg",
+      "prompt": "Which States topped the SDG India Index 2023-24?",
+      "answer": "Kerala and Uttarakhand, with a score of 79; India's composite score was 71.",
+      "section_key": "indices"
+    },
+    {
+      "key": "fhi",
+      "prompt": "Which State topped NITI Aayog's first Fiscal Health Index (2025)?",
+      "answer": "Odisha.",
+      "section_key": "indices"
+    },
+    {
+      "key": "south",
+      "prompt": "What share of GDP do the five southern States contribute?",
+      "answer": "About 30%, according to the 2024 working paper of the Economic Advisory Council to the Prime Minister.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "converge",
+      "prompt": "What is convergence?",
+      "answer": "Poorer regions growing faster than richer ones so that income gaps narrow; India's States have diverged since the 1990s.",
+      "section_key": "concepts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Measuring State economies",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gross State domestic product (GSDP)",
+              "definition": "State-level counterpart of GDP; published at current and constant prices."
+            },
+            {
+              "term": "Net State domestic product per capita",
+              "definition": "The usual measure of a State's per capita income."
+            },
+            {
+              "term": "Convergence and divergence",
+              "definition": "Whether gaps in per capita income between States narrow or widen over time."
+            },
+            {
+              "term": "Fiscal capacity",
+              "definition": "A State's own tax and non-tax revenue relative to its GSDP; the basis of equalising transfers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Estimates are prepared by State Directorates of Economics and Statistics using a common method and reconciled by the National Statistics Office. The Reserve Bank's **Handbook of Statistics on Indian States** is the standard compilation."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "The picture",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "top-states",
+              "claim": "Largest State economies by GSDP (2023-24)",
+              "value": "Maharashtra about 13% of GDP; then Tamil Nadu, Uttar Pradesh, Karnataka, Gujarat; together nearly half",
+              "as_of": "2024-09-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "south-share",
+              "claim": "Share of the five southern States in GDP, 2023-24 (EAC-PM working paper)",
+              "value": "About 30%",
+              "as_of": "2024-09-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Economic Advisory Council to the Prime Minister"
+            },
+            {
+              "key": "pci-extremes",
+              "claim": "Relative per capita income, 2023-24 (national average = 100; EAC-PM working paper)",
+              "value": "Delhi about 251, Telangana about 194, Karnataka about 181, Haryana about 177; Bihar about 33",
+              "as_of": "2024-09-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Economic Advisory Council to the Prime Minister"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "States",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "High income, large",
+              "Maharashtra, Gujarat, Tamil Nadu, Karnataka, Telangana, Haryana",
+              "Industry and modern services; above-average per capita income"
+            ],
+            [
+              "High income, small",
+              "Goa, Sikkim, Delhi, Chandigarh",
+              "Highest per capita income"
+            ],
+            [
+              "Middle",
+              "Kerala, Punjab, Andhra Pradesh, Himachal Pradesh, Uttarakhand, West Bengal, Rajasthan",
+              "Mixed; Punjab and West Bengal have slipped in relative terms since the 1960s"
+            ],
+            [
+              "Low income",
+              "Bihar, Uttar Pradesh, Jharkhand, Madhya Pradesh, Odisha, Chhattisgarh, Assam",
+              "Large populations, lower urbanisation; Odisha and Madhya Pradesh have improved recently"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "State A has GSDP of ₹40 lakh crore and 13 crore people; State B has ₹9 lakh crore and 13 crore people. Compare per capita GSDP. If A grows 7% and B 10% a year, how many years until B's GSDP is half of A's?",
+          "steps": [
+            "A: 40,00,000 / 13 = about ₹3.08 lakh per person. B: 9,00,000 / 13 = about ₹0.69 lakh.",
+            "Ratio A to B = 4.4.",
+            "B must rise from 22.5% of A to 50%: a relative factor of 2.22.",
+            "B gains on A by 1.10 / 1.07 = 1.028 a year; years = ln 2.22 / ln 1.028 = 0.798 / 0.0277 = about 29."
+          ],
+          "answer": "A's per capita output is 4.4 times B's; even with a three-point growth advantage, B needs about 29 years to reach half of A's size."
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Why States differ",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "History and geography",
+              "text": "Coastal access, early industry and ports; the freight equalisation policy (1952 to 1993) weakened the mineral-rich east's advantage."
+            },
+            {
+              "label": "Human capital",
+              "text": "Southern and western States invested earlier in schooling and health."
+            },
+            {
+              "label": "Demography",
+              "text": "Fertility fell first in the south; the north has a younger population, a potential dividend if jobs follow."
+            },
+            {
+              "label": "Governance and infrastructure",
+              "text": "Power, roads, urbanisation and law and order attract investment; reforms after 1991 rewarded States that already had them."
+            },
+            {
+              "label": "Structure",
+              "text": "Poorer States depend more on agriculture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "Indices that rank States",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Publisher",
+            "Recent result"
+          ],
+          "rows": [
+            [
+              "SDG India Index 2023-24",
+              "NITI Aayog",
+              "India 71; Kerala and Uttarakhand 79; Bihar lowest at 57"
+            ],
+            [
+              "Fiscal Health Index 2025",
+              "NITI Aayog",
+              "Odisha first among 18 major States, followed by Chhattisgarh and Goa"
+            ],
+            [
+              "Multidimensional Poverty Index",
+              "NITI Aayog",
+              "Bihar has the highest share of multidimensionally poor; Kerala the lowest"
+            ],
+            [
+              "Export Preparedness Index",
+              "NITI Aayog",
+              "Coastal States lead"
+            ],
+            [
+              "Business Reforms Action Plan",
+              "DPIIT",
+              "States grouped by reform implementation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy responses",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Finance Commission",
+              "text": "Income distance has the largest weight in sharing taxes, so poorer States get more per head; richer States object that they are penalised."
+            },
+            {
+              "label": "Aspirational Districts and Blocks",
+              "text": "Target lagging districts within States."
+            },
+            {
+              "label": "Special assistance",
+              "text": "Interest-free capital loans to States; special packages; industrial schemes for the north-east and hill States."
+            },
+            {
+              "label": "Competitive federalism",
+              "text": "Rankings and conditional borrowing space push States to reform."
+            },
+            {
+              "label": "Purvodaya",
+              "text": "Budget 2024-25 plan for the eastern States of Bihar, Jharkhand, West Bengal, Odisha and Andhra Pradesh."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inter-State disparity",
+            "definition": "Differences in income and development between States."
+          },
+          "b": {
+            "term": "Intra-State disparity",
+            "definition": "Differences between districts or regions within a State, such as Marathwada in Maharashtra."
+          },
+          "difference": "A rich State can contain very poor districts.",
+          "test": "The Aspirational Districts Programme addresses the intra-State kind.",
+          "common_error": "Ranking States by total GSDP when the question asks about per capita income."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "State with the largest GSDP: Maharashtra."
+            },
+            {
+              "angle": "State with the lowest per capita income: Bihar."
+            },
+            {
+              "angle": "Top States in the SDG India Index 2023-24: Kerala and Uttarakhand."
+            },
+            {
+              "angle": "Publisher of the Fiscal Health Index: NITI Aayog; topper: Odisha."
+            },
+            {
+              "angle": "Finance Commission criterion that favours poorer States most: income distance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

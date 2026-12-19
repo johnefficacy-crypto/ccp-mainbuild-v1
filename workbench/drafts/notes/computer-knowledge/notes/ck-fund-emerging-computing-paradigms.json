@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-fund-emerging-computing-paradigms",
+  "title": "Emerging computing paradigms",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Computer Fundamentals and Evolution",
+    "topic_id": "12f99a63-79ff-4a62-a057-92d79ff890db",
+    "microtopic_id": "11f3dc6a-8c42-4933-bd54-4ea4fbd411c2",
+    "microtopic_name": "Emerging computing paradigms"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NIST Special Publication 800-145, The NIST Definition of Cloud Computing (2011)",
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "MeitY, National Strategy documents on AI, blockchain and quantum technologies"
+  ],
+  "one_line": "Emerging paradigms include cloud computing with its IaaS, PaaS and SaaS models, edge and quantum computing, artificial intelligence, the Internet of Things, blockchain and big data.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cloud",
+      "prompt": "Define cloud computing.",
+      "answer": "On-demand delivery of computing resources over the internet, with pay-as-you-use pricing.",
+      "section_key": "cloud"
+    },
+    {
+      "key": "models",
+      "prompt": "Name the three cloud service models.",
+      "answer": "Infrastructure as a Service, Platform as a Service, Software as a Service.",
+      "section_key": "cloud"
+    },
+    {
+      "key": "deploy",
+      "prompt": "Name the four cloud deployment models.",
+      "answer": "Public, private, hybrid and community cloud.",
+      "section_key": "cloud"
+    },
+    {
+      "key": "qubit",
+      "prompt": "What is the basic unit of quantum information?",
+      "answer": "The qubit, which can be 0, 1 or a superposition of both.",
+      "section_key": "others"
+    },
+    {
+      "key": "iot",
+      "prompt": "What is the Internet of Things?",
+      "answer": "A network of physical devices with sensors and software that collect and exchange data over the internet.",
+      "section_key": "others"
+    },
+    {
+      "key": "block",
+      "prompt": "What is a blockchain?",
+      "answer": "A decentralised, distributed ledger of blocks linked by cryptographic hashes, hard to alter.",
+      "section_key": "others"
+    },
+    {
+      "key": "five",
+      "prompt": "What are the 5 Vs of big data?",
+      "answer": "Volume, velocity, variety, veracity and value.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "cloud",
+      "title": "Cloud computing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The US National Institute of Standards and Technology defines cloud computing as a model for enabling **on-demand network access to a shared pool of configurable computing resources** (networks, servers, storage, applications, services) that can be **rapidly provisioned and released** with minimal management effort."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Service model",
+            "What the provider supplies",
+            "User manages",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**IaaS**: Infrastructure as a Service",
+              "Virtual machines, storage, networks",
+              "Operating system, applications, data",
+              "Amazon EC2, Microsoft Azure VMs, Google Compute Engine"
+            ],
+            [
+              "**PaaS**: Platform as a Service",
+              "Infrastructure plus operating system, runtime and development tools",
+              "Applications and data",
+              "Google App Engine, Heroku, Azure App Service"
+            ],
+            [
+              "**SaaS**: Software as a Service",
+              "Complete application over the internet",
+              "Only its use",
+              "Gmail, Google Docs, Microsoft 365, Salesforce, Zoom"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Deployment model",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Public cloud",
+              "Open to the general public; owned by a provider"
+            ],
+            [
+              "Private cloud",
+              "Used by one organisation"
+            ],
+            [
+              "Hybrid cloud",
+              "Combination of public and private"
+            ],
+            [
+              "Community cloud",
+              "Shared by organisations with common concerns"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Five essential characteristics (NIST)",
+              "text": "On-demand self-service; broad network access; resource pooling; rapid elasticity; measured service."
+            },
+            {
+              "label": "Enabling technology",
+              "text": "**Virtualisation**: many virtual machines on one physical server, managed by a hypervisor."
+            },
+            {
+              "label": "India",
+              "text": "**MeghRaj** is the Government of India's cloud initiative (GI Cloud); DigiLocker is a cloud-based document wallet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other paradigms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Paradigm",
+            "Essence",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Edge computing",
+              "Processing near the source of data instead of a distant data centre; lowers latency",
+              "Self-driving cars, smart cameras"
+            ],
+            [
+              "Fog computing",
+              "A layer between edge devices and the cloud",
+              "Smart city gateways"
+            ],
+            [
+              "Grid computing",
+              "Many loosely coupled computers pooled for one large task",
+              "Scientific research grids"
+            ],
+            [
+              "Quantum computing",
+              "Uses **qubits**, superposition and entanglement to solve certain problems far faster",
+              "Google Sycamore, IBM Quantum; India's National Quantum Mission (2023)"
+            ],
+            [
+              "Artificial intelligence (AI)",
+              "Machines performing tasks that need human intelligence",
+              "Chatbots, image recognition"
+            ],
+            [
+              "Machine learning (ML)",
+              "Subset of AI: systems learn from data without explicit programming",
+              "Spam filters, recommendations"
+            ],
+            [
+              "Deep learning",
+              "Subset of ML using multi-layer neural networks",
+              "Speech recognition"
+            ],
+            [
+              "Generative AI",
+              "Models that create text, images or code; large language models",
+              "ChatGPT, Gemini, Claude"
+            ],
+            [
+              "Internet of Things (IoT)",
+              "Connected devices with sensors exchanging data",
+              "Smart meters, wearables, precision farming"
+            ],
+            [
+              "Blockchain",
+              "Distributed, tamper-evident ledger; no central authority",
+              "Bitcoin (2009, Satoshi Nakamoto), Ethereum, smart contracts"
+            ],
+            [
+              "Big data",
+              "Data sets too large or complex for traditional tools: volume, velocity, variety, veracity, value",
+              "Hadoop, Spark"
+            ],
+            [
+              "Virtual and augmented reality",
+              "VR: fully simulated environment. AR: digital overlay on the real world",
+              "VR headsets; AR navigation"
+            ],
+            [
+              "5G",
+              "Fifth-generation mobile network: high speed, low latency, massive device connectivity",
+              "Launched in India on 1 October 2022"
+            ],
+            [
+              "Robotic process automation",
+              "Software robots perform repetitive rule-based tasks",
+              "Invoice processing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applications in agriculture and rural finance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Technology",
+            "Use"
+          ],
+          "rows": [
+            [
+              "IoT and sensors",
+              "Soil moisture and weather monitoring; precision irrigation"
+            ],
+            [
+              "Drones and remote sensing",
+              "Crop health mapping; crop insurance assessment; spraying"
+            ],
+            [
+              "AI and machine learning",
+              "Pest and yield prediction; credit scoring from alternative data"
+            ],
+            [
+              "Blockchain",
+              "Traceability of produce; land records; warehouse receipts"
+            ],
+            [
+              "Cloud",
+              "Core banking for cooperative and regional rural banks; farmer databases"
+            ],
+            [
+              "Big data analytics",
+              "Price forecasting; targeting of schemes"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify by cloud service model: (a) a cooperative bank rents virtual servers and installs its own software; (b) a start-up deploys its code on a managed platform without handling servers; (c) staff use web-based email and spreadsheets; (d) an agritech firm stores sensor data on rented storage and runs analytics it built itself.",
+          "steps": [
+            "(a) IaaS: the bank manages operating system and applications.",
+            "(b) PaaS: the platform manages infrastructure and runtime.",
+            "(c) SaaS: a finished application.",
+            "(d) IaaS for storage and compute."
+          ],
+          "answer": "IaaS; PaaS; SaaS; IaaS."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cloud computing",
+            "definition": "Centralised resources in remote data centres."
+          },
+          "b": {
+            "term": "Edge computing",
+            "definition": "Processing at or near the device producing the data."
+          },
+          "difference": "Central versus local processing.",
+          "test": "Edge suits tasks needing instant response.",
+          "common_error": "Treating edge as a kind of cloud deployment model."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Artificial intelligence",
+            "definition": "The broad goal of machines that act intelligently."
+          },
+          "b": {
+            "term": "Machine learning",
+            "definition": "A method within AI: learning patterns from data."
+          },
+          "difference": "Field versus technique.",
+          "test": "Deep learning is a further subset of machine learning.",
+          "common_error": "Using the three terms interchangeably."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bit",
+            "definition": "Classical unit: either 0 or 1."
+          },
+          "b": {
+            "term": "Qubit",
+            "definition": "Quantum unit: 0, 1, or both at once (superposition)."
+          },
+          "difference": "Definite state versus superposition.",
+          "test": "n qubits can represent 2 to the power n states together.",
+          "common_error": "Saying a qubit simply stores two bits."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is blockchain the same as cryptocurrency?",
+              "a": "No. Blockchain is the ledger technology; cryptocurrency is one application of it. The same technology is used for supply-chain records, land registries and central bank digital currency pilots."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cloud service models: IaaS, PaaS, SaaS."
+            },
+            {
+              "angle": "Gmail and Google Docs are examples of SaaS."
+            },
+            {
+              "angle": "The basic unit of quantum computing is the qubit."
+            },
+            {
+              "angle": "IoT connects physical devices through the internet."
+            },
+            {
+              "angle": "Blockchain is a distributed ledger technology."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

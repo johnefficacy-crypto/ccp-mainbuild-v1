@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-mgnrega-vb-g-ram-g",
+  "title": "MGNREGA, 2005 and its replacement by the VB-G RAM G Act, 2025",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "7e24fbed-8ce4-4cf1-946e-4f8e430b8e44",
+    "microtopic_name": "MGNREGA"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mahatma Gandhi National Rural Employment Guarantee Act, 2005 (sections 3, 6, 7, 17, 22; Schedules I and II)",
+    "Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+    "Ministry of Rural Development notification of 11 May 2026 appointing 1 July 2026 as the commencement date",
+    "PRS Legislative Research: Bill summary, VB-G RAM G Bill, 2025"
+  ],
+  "one_line": "MGNREGA guaranteed 100 days of unskilled wage work a year to every rural household; from 1 July 2026 it stands repealed and the VB-G RAM G Act, 2025 guarantees 125 days.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "days-old",
+      "prompt": "How many days of work did MGNREGA guarantee, and to whom?",
+      "answer": "At least 100 days in a financial year to every rural household whose adult members volunteer for unskilled manual work.",
+      "section_key": "mgnrega"
+    },
+    {
+      "key": "start",
+      "prompt": "When did the 2005 Act start, and where?",
+      "answer": "On 2 February 2006 in 200 districts; extended to all rural districts from 1 April 2008; renamed after Mahatma Gandhi on 2 October 2009.",
+      "section_key": "mgnrega"
+    },
+    {
+      "key": "allowance",
+      "prompt": "When was unemployment allowance due under MGNREGA, and at what rate?",
+      "answer": "If work was not given within 15 days of demand: at least one-fourth of the wage for the first 30 days, one-half thereafter, paid by the state.",
+      "section_key": "mgnrega"
+    },
+    {
+      "key": "ratio",
+      "prompt": "What was the wage to material ratio under MGNREGA?",
+      "answer": "60:40, with no contractors and no labour-displacing machinery.",
+      "section_key": "mgnrega"
+    },
+    {
+      "key": "women",
+      "prompt": "What share of MGNREGA beneficiaries had to be women?",
+      "answer": "At least one-third.",
+      "section_key": "mgnrega"
+    },
+    {
+      "key": "days-new",
+      "prompt": "How many days does the VB-G RAM G Act guarantee?",
+      "answer": "125 days of wage employment per rural household in a financial year.",
+      "section_key": "new-act"
+    },
+    {
+      "key": "commence",
+      "prompt": "When did the VB-G RAM G Act come into force?",
+      "answer": "On 1 July 2026, by notification dated 11 May 2026; MGNREGA was repealed from that date.",
+      "section_key": "new-act"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why a wage employment guarantee",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rural wage employment programmes run from the Maharashtra Employment Guarantee Scheme of the 1970s through the Jawahar Rozgar Yojana (1989) and the Sampoorna Grameen Rozgar Yojana (2001). The **National Rural Employment Guarantee Act, 2005** turned them into a **legal, demand-driven right**: work had to be provided when asked for, or an allowance paid. Two decades later Parliament replaced it with the **Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025**, short title VB-G RAM G. Both designs are examinable: questions set before July 2026 use the 2005 numbers."
+        }
+      ]
+    },
+    {
+      "key": "mgnrega",
+      "title": "MGNREGA, 2005: design",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Guarantee",
+              "text": "**100 days** of unskilled manual work per rural household per financial year; extra days were allowed in drought-notified areas and for certain forest-dwelling Scheduled Tribe households."
+            },
+            {
+              "label": "Roll-out",
+              "text": "**2 February 2006**, 200 districts, launched at Bandlapalli, Anantapur district, Andhra Pradesh; all rural districts from **1 April 2008**."
+            },
+            {
+              "label": "Time limit",
+              "text": "Work within **15 days** of demand, otherwise **unemployment allowance** from the state."
+            },
+            {
+              "label": "Wages",
+              "text": "Notified by the Centre under **section 6(1)**, state-wise, indexed to the Consumer Price Index for Agricultural Labourers; payable within 15 days."
+            },
+            {
+              "label": "Works",
+              "text": "Wage to material **60:40**; at least **60% of works by cost** in a district to create productive assets linked to agriculture, land, water and trees; Gram Panchayats to execute at least 50% of works by cost."
+            },
+            {
+              "label": "Women",
+              "text": "At least **one-third** of beneficiaries."
+            },
+            {
+              "label": "Funding",
+              "text": "Centre: 100% of unskilled wages and 75% of material cost. State: 25% of material cost and the whole unemployment allowance."
+            },
+            {
+              "label": "Accountability",
+              "text": "**Social audit by the Gram Sabha** (section 17); no contractors; Aadhaar-based payment mandatory from 1 January 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "new-act",
+      "title": "VB-G RAM G Act, 2025",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "MGNREGA, 2005",
+            "VB-G RAM G Act, 2025"
+          ],
+          "rows": [
+            [
+              "Guaranteed days",
+              "100",
+              "**125**"
+            ],
+            [
+              "Passage",
+              "Enacted September 2005",
+              "Introduced in Lok Sabha 16 December 2025; passed by both Houses on 18 December 2025"
+            ],
+            [
+              "In force",
+              "2 February 2006",
+              "**1 July 2026**; the 2005 Act repealed the same day"
+            ],
+            [
+              "Nature of funding",
+              "Demand-driven, open-ended central funding of wages",
+              "Centrally sponsored scheme with a state-wise **normative allocation** fixed by the Centre; states share the cost"
+            ],
+            [
+              "Farm season",
+              "No bar on works",
+              "States may notify periods, up to 60 days a year, around peak sowing and harvest when works are not taken up"
+            ],
+            [
+              "Works",
+              "Schedule I list",
+              "Four groups: water security, core rural infrastructure, livelihood infrastructure, works to mitigate extreme weather"
+            ],
+            [
+              "Planning",
+              "Gram Panchayat shelf of works",
+              "**Viksit Gram Panchayat Plans**, aggregated into a national rural infrastructure stack"
+            ],
+            [
+              "Administrative expenses",
+              "Up to 6%",
+              "Up to 9%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each state must notify its own scheme under the new Act; unemployment allowance and social audit by the Gram Sabha continue. The Ministry of Rural Development remains the nodal ministry. The pause during peak farm seasons answers the long-standing complaint that public works pulled labour away from agriculture at sowing and harvest."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "commencement",
+              "claim": "Status of the rural employment guarantee law",
+              "value": "VB-G RAM G Act, 2025 in force from 1 July 2026; MGNREGA, 2005 repealed",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "cost-share",
+              "claim": "Centre to state cost sharing under the VB-G RAM G Act",
+              "value": "60:40 for most states; 90:10 for north-eastern and Himalayan states",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "interim-allocation",
+              "claim": "Central interim allocation to states for 2026-27 under the new Act",
+              "value": "₹95,692.31 crore",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "state-schemes",
+              "claim": "States that had notified a state scheme at commencement",
+              "value": "24 states; 29 states and Union Territories had made budget provision",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the rules",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Under the 2005 Act, a household demanded work on 1 May and was offered none for 55 days. The notified wage was ₹300 a day. From which day was unemployment allowance due, and what was the minimum payable?",
+          "steps": [
+            "Allowance becomes due if work is not given within 15 days of demand, so it runs from day 16 to day 55: 40 days.",
+            "First 30 days: at least one-fourth of the wage = ₹75 × 30 = ₹2,250.",
+            "Remaining 10 days: at least one-half of the wage = ₹150 × 10 = ₹1,500.",
+            "The state government pays it, not the Centre."
+          ],
+          "answer": "At least ₹3,750 for 40 days, payable by the state government."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MGNREGA, 2005",
+            "definition": "Demand-driven right to 100 days; Centre paid all unskilled wages; no seasonal pause."
+          },
+          "b": {
+            "term": "VB-G RAM G Act, 2025",
+            "definition": "Guarantee of 125 days within a normative state allocation shared by Centre and state; seasonal pause allowed."
+          },
+          "difference": "100 days and open-ended central wage funding versus 125 days and shared, capped funding.",
+          "test": "Check the date in the stem: before 1 July 2026 the 2005 Act applies.",
+          "common_error": "Writing that MGNREGA was amended to 125 days; it was repealed and replaced."
+        }
+      ]
+    },
+    {
+      "key": "rural-link",
+      "title": "Link with agriculture and NABARD",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assets",
+              "text": "Most works are water conservation, farm ponds, land development and plantations on the land of small and marginal farmers, which raise cropping intensity."
+            },
+            {
+              "label": "Wages",
+              "text": "The guarantee sets a floor under farm wages; this helps labourers and raises costs for cultivators, the reason for the seasonal pause."
+            },
+            {
+              "label": "Convergence",
+              "text": "NABARD's watershed and tribal development (wadi) projects and RIDF-funded works are planned in convergence with employment guarantee labour budgets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Days guaranteed: 100 under the 2005 Act, 125 under the 2025 Act (distractors: 150, 200)."
+            },
+            {
+              "angle": "Dates: 2 February 2006 launch; 1 April 2008 all districts; 2 October 2009 renaming; 1 July 2026 replacement."
+            },
+            {
+              "angle": "Unemployment allowance: due after 15 days; one-fourth then one-half; paid by the state."
+            },
+            {
+              "angle": "Wage to material ratio 60:40 and at least one-third women beneficiaries."
+            },
+            {
+              "angle": "Section 17 social audit by the Gram Sabha (distractors: Gram Panchayat, Block Development Officer, CAG)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

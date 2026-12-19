@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-pf-indian-fiscal-year-budget-calendar",
+  "title": "Indian fiscal year and budget calendar",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Public Finance",
+    "topic_id": "52b2c231-9f56-434d-b9c2-0230fbf0de5d",
+    "microtopic_id": "5f286da2-e0b7-4c2c-a5c2-28958c9576c2",
+    "microtopic_name": "Indian fiscal year and budget calendar"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 112 to 117, 265 to 267",
+    "Lok Sabha Secretariat, Budgetary Process",
+    "Ministry of Finance, Budget Circular"
+  ],
+  "one_line": "India's fiscal year runs from 1 April to 31 March; the Union Budget is presented on 1 February and passes through general discussion, committee scrutiny, voting on demands, the Appropriation Bill and the Finance Bill.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "year",
+      "prompt": "What is India's fiscal year?",
+      "answer": "1 April to 31 March; followed since 1867.",
+      "section_key": "fiscal-year"
+    },
+    {
+      "key": "date",
+      "prompt": "On what date is the Union Budget presented?",
+      "answer": "1 February, since 2017; earlier it was the last working day of February.",
+      "section_key": "calendar"
+    },
+    {
+      "key": "article",
+      "prompt": "Which Article requires the Budget?",
+      "answer": "Article 112: the Annual Financial Statement.",
+      "section_key": "constitution"
+    },
+    {
+      "key": "three",
+      "prompt": "For which three years does the Budget give figures?",
+      "answer": "Actuals of the previous year, revised estimates of the current year and budget estimates of the coming year.",
+      "section_key": "calendar"
+    },
+    {
+      "key": "voa",
+      "prompt": "What is a vote on account?",
+      "answer": "An advance grant under Article 116 to meet expenditure until the full Budget is passed.",
+      "section_key": "constitution"
+    },
+    {
+      "key": "rail",
+      "prompt": "When was the Railway Budget merged with the Union Budget?",
+      "answer": "From 2017-18, on the Bibek Debroy Committee's recommendation.",
+      "section_key": "calendar"
+    },
+    {
+      "key": "survey",
+      "prompt": "When is the Economic Survey tabled?",
+      "answer": "Usually the day before the Budget; prepared by the Chief Economic Adviser's team.",
+      "section_key": "calendar"
+    }
+  ],
+  "sections": [
+    {
+      "key": "fiscal-year",
+      "title": "The fiscal year",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's **financial year** begins on **1 April and ends on 31 March**. The practice dates from **1867**, when it was aligned with the British government's year; before that it ran from 1 May to 30 April. The year is written as, for example, **2026-27**. The same year applies to the Centre, the states, income tax (the 'tax year') and company accounts."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Calls for change",
+              "text": "The **L.K. Jha Committee (1984)** recommended a January–December year, partly so that budgets could take account of the monsoon. A committee under **Shankar Acharya (2016)** re-examined the question. The April–March year has been retained."
+            },
+            {
+              "label": "Other countries",
+              "text": "The United States uses 1 October to 30 September; the United Kingdom, 6 April to 5 April for personal tax; many countries, including China, use the calendar year."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "constitution",
+      "title": "Constitutional provisions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "112",
+              "Annual Financial Statement: the President causes it to be laid before both Houses"
+            ],
+            [
+              "113",
+              "Estimates are submitted as **demands for grants**, which only the Lok Sabha votes on; charged expenditure is not voted"
+            ],
+            [
+              "114",
+              "**Appropriation Bill**: no money can be withdrawn from the Consolidated Fund without it"
+            ],
+            [
+              "115",
+              "Supplementary, additional and excess grants"
+            ],
+            [
+              "116",
+              "**Vote on account**, vote of credit and exceptional grants"
+            ],
+            [
+              "110 and 117",
+              "Money Bills and financial Bills; introduced only in the Lok Sabha on the President's recommendation"
+            ],
+            [
+              "265",
+              "No tax without authority of law: the basis of the **Finance Bill**"
+            ],
+            [
+              "266 and 267",
+              "Consolidated Fund and Public Account of India; Contingency Fund of India"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "calendar",
+      "title": "The budget calendar",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "When",
+            "Stage"
+          ],
+          "rows": [
+            [
+              "August–September",
+              "Finance Ministry's Budget Division issues the **Budget Circular**; ministries send estimates"
+            ],
+            [
+              "October–January",
+              "Pre-budget meetings; revised estimates finalised; consultations with industry, farmers and states"
+            ],
+            [
+              "End of January",
+              "Budget Session opens with the President's address; **Economic Survey** tabled"
+            ],
+            [
+              "1 February, 11 a.m.",
+              "Finance Minister presents the Budget in the Lok Sabha"
+            ],
+            [
+              "February",
+              "**General discussion** in both Houses; no voting"
+            ],
+            [
+              "Recess (about three weeks)",
+              "**Departmentally related standing committees** examine the demands for grants"
+            ],
+            [
+              "March",
+              "**Voting on demands** in the Lok Sabha; cut motions; undiscussed demands are put to vote together: the **guillotine**"
+            ],
+            [
+              "Before 31 March",
+              "**Appropriation Bill** and **Finance Bill** passed; the President assents"
+            ],
+            [
+              "1 April",
+              "The new financial year begins"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Three sets of figures",
+              "text": "Actuals for the previous year, **revised estimates (RE)** for the current year and **budget estimates (BE)** for the next."
+            },
+            {
+              "label": "Changes since 2017",
+              "text": "Presentation advanced to **1 February** so that spending can begin on 1 April; **Railway Budget merged**; plan and non-plan classification dropped."
+            },
+            {
+              "label": "Time of day",
+              "text": "Moved from 5 p.m. to **11 a.m. in 1999**."
+            },
+            {
+              "label": "Finance Bill deadline",
+              "text": "Tax proposals can take provisional effect at once; the Finance Bill must be enacted within **75 days** of introduction."
+            },
+            {
+              "label": "Rajya Sabha",
+              "text": "It discusses the Budget but cannot vote on demands; it may only recommend changes to Money Bills, within 14 days."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "budget-2026-27",
+              "claim": "Union Budget 2026-27",
+              "value": "Presented on Sunday, 1 February 2026; total expenditure ₹53.5 lakh crore (BE)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A general election is due in April–May 2029. What will be presented on 1 February 2029, and under which Article is spending authorised until the new government's Budget?",
+          "steps": [
+            "An outgoing government presents an **interim budget**, by convention without major policy changes.",
+            "Parliament passes a **vote on account** under Article 116 for the first few months of 2029-30.",
+            "The new government presents the full Budget, typically in July."
+          ],
+          "answer": "An interim budget with a vote on account under Article 116, followed by a full Budget after the election."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Vote on account",
+            "definition": "Covers only expenditure, for a few months; passed as a formality."
+          },
+          "b": {
+            "term": "Interim budget",
+            "definition": "A complete statement with receipts and expenditure, presented before an election."
+          },
+          "difference": "A vote on account is a grant; an interim budget is a full statement.",
+          "test": "Does it include revenue estimates? Then it is an interim budget.",
+          "common_error": "Using the two terms as the same thing."
+        }
+      ]
+    },
+    {
+      "key": "documents",
+      "title": "Budget documents",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Annual Financial Statement; Demands for Grants; Finance Bill; Appropriation Bill."
+            },
+            {
+              "text": "Statements under the FRBM Act: Medium-Term Fiscal Policy cum Fiscal Policy Strategy Statement and Macro-Economic Framework Statement."
+            },
+            {
+              "text": "Budget at a Glance; Receipt Budget; Expenditure Budget; Expenditure Profile."
+            },
+            {
+              "text": "Outcome Budget; Gender Budget and Child Budget statements."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the word 'Budget' used in the Constitution?",
+              "a": "No. The Constitution calls it the Annual Financial Statement (Article 112)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Budget is the Annual Financial Statement under Article 112."
+            },
+            {
+              "angle": "India's financial year is 1 April to 31 March."
+            },
+            {
+              "angle": "The Union Budget has been presented on 1 February since 2017."
+            },
+            {
+              "angle": "Vote on account: Article 116."
+            },
+            {
+              "angle": "The Railway Budget was merged with the General Budget from 2017-18."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

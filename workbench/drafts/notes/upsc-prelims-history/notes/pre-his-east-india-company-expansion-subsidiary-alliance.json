@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-east-india-company-expansion-subsidiary-alliance",
+  "title": "East India Company expansion: wars, subsidiary alliance and doctrine of lapse",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "daa689f2-76b9-4bc2-9f2e-b9f41d9fda18",
+    "microtopic_name": "East India Company expansion and subsidiary alliance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III (From Trade to Territory)",
+    "Bipan Chandra, History of Modern India",
+    "Treaty of Allahabad, 1765; Treaty of Bassein, 1802",
+    "Sumit Sarkar, Modern India 1885-1947"
+  ],
+  "one_line": "From Plassey (1757) and Buxar (1764) the Company became ruler of Bengal, then subdued Mysore, the Marathas and the Sikhs by war and bound other states by Wellesley's subsidiary alliance and Dalhousie's doctrine of lapse.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "plassey",
+      "prompt": "When was Plassey fought and who became Nawab after it?",
+      "answer": "23 June 1757; Mir Jafar replaced Siraj-ud-daula.",
+      "section_key": "bengal"
+    },
+    {
+      "key": "buxar",
+      "prompt": "Whom did the Company defeat at Buxar?",
+      "answer": "Mir Qasim, Shuja-ud-daula of Awadh and the Mughal emperor Shah Alam II, on 22 October 1764, under Hector Munro.",
+      "section_key": "bengal"
+    },
+    {
+      "key": "diwani",
+      "prompt": "What did the Treaty of Allahabad (1765) give the Company?",
+      "answer": "The diwani (revenue rights) of Bengal, Bihar and Orissa, from Shah Alam II.",
+      "section_key": "bengal"
+    },
+    {
+      "key": "first",
+      "prompt": "Which state first accepted the subsidiary alliance?",
+      "answer": "Hyderabad, in 1798; then Mysore (1799), Tanjore (1799), Awadh (1801) and the Peshwa (1802).",
+      "section_key": "alliance"
+    },
+    {
+      "key": "lapse",
+      "prompt": "Which states were annexed under the doctrine of lapse?",
+      "answer": "Satara (1848), Jaitpur and Sambalpur (1849), Baghat (1850), Udaipur (1852), Jhansi (1853), Nagpur (1854).",
+      "section_key": "alliance"
+    },
+    {
+      "key": "awadh",
+      "prompt": "On what ground was Awadh annexed in 1856?",
+      "answer": "Misgovernment, not lapse; Nawab Wajid Ali Shah was deposed.",
+      "section_key": "alliance"
+    },
+    {
+      "key": "tipu",
+      "prompt": "In which war did Tipu Sultan die?",
+      "answer": "The Fourth Anglo-Mysore War, 1799, defending Srirangapatna.",
+      "section_key": "wars"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Company moved from trade to territory in a century, **1757 to 1856**. Three instruments were used: **war**, **diplomatic control** (ring-fence, subsidiary alliance) and **annexation by legal doctrine** (lapse, misgovernment). The earlier Anglo-French contest is in the note on European arrival; the Maratha polity is in the note on regional kingdoms."
+        }
+      ]
+    },
+    {
+      "key": "bengal",
+      "title": "Bengal, 1757-72",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1756",
+              "Siraj-ud-daula takes Calcutta"
+            ],
+            [
+              "1757",
+              "Plassey: Clive wins through the conspiracy with Mir Jafar, Rai Durlabh and Jagat Seth"
+            ],
+            [
+              "1760",
+              "Mir Qasim made Nawab; shifts capital to Munger"
+            ],
+            [
+              "1764",
+              "Buxar"
+            ],
+            [
+              "1765",
+              "Treaty of Allahabad; **dual government**: Company holds diwani, Nawab holds nizamat"
+            ],
+            [
+              "1770",
+              "Bengal famine"
+            ],
+            [
+              "1772",
+              "Warren Hastings ends dual government"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Plassey was won largely by intrigue; **Buxar** was a military victory over the combined powers of north India and made the Company the real ruler."
+        }
+      ]
+    },
+    {
+      "key": "wars",
+      "title": "The wars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Series",
+            "War and years",
+            "Treaty or result"
+          ],
+          "rows": [
+            [
+              "Anglo-Mysore",
+              "First, 1767-69",
+              "Treaty of Madras"
+            ],
+            [
+              "Anglo-Mysore",
+              "Second, 1780-84",
+              "Hyder Ali dies (1782); Treaty of Mangalore"
+            ],
+            [
+              "Anglo-Mysore",
+              "Third, 1790-92",
+              "Treaty of Seringapatam; Tipu cedes half his territory (Cornwallis)"
+            ],
+            [
+              "Anglo-Mysore",
+              "Fourth, 1799",
+              "Tipu killed; Wodeyars restored under subsidiary alliance (Wellesley)"
+            ],
+            [
+              "Anglo-Maratha",
+              "First, 1775-82",
+              "Surat (1775), Purandar (1776), Wadgaon (1779), **Salbai (1782)**"
+            ],
+            [
+              "Anglo-Maratha",
+              "Second, 1803-05",
+              "After Bassein (1802); Assaye and Laswari; treaties of Deogaon and Surji-Arjangaon"
+            ],
+            [
+              "Anglo-Maratha",
+              "Third, 1817-19",
+              "Peshwaship abolished; Baji Rao II pensioned to Bithur (Lord Hastings)"
+            ],
+            [
+              "Anglo-Sikh",
+              "First, 1845-46",
+              "Treaty of Lahore (Hardinge)"
+            ],
+            [
+              "Anglo-Sikh",
+              "Second, 1848-49",
+              "Chillianwala, Gujrat; Punjab annexed (Dalhousie)"
+            ],
+            [
+              "Anglo-Nepal",
+              "1814-16",
+              "Treaty of Sugauli"
+            ],
+            [
+              "Anglo-Burmese",
+              "1824-26; 1852; 1885",
+              "Yandabo (1826); Lower Burma; Upper Burma"
+            ],
+            [
+              "Sindh",
+              "1843",
+              "Annexed by Charles Napier under Ellenborough"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "alliance",
+      "title": "Policies of control",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ring-fence",
+              "text": "Warren Hastings: defend neighbours' frontiers (Awadh) to protect the Company's own."
+            },
+            {
+              "label": "Subsidiary alliance",
+              "text": "**Wellesley, 1798**. The ruler (1) accepts a permanent British force in his territory and pays for it, often by ceding land; (2) keeps a **British Resident**; (3) employs no other Europeans; (4) conducts no war or negotiation without the Company's consent. The Company promises protection and non-interference in internal affairs."
+            },
+            {
+              "label": "Effect",
+              "text": "States lost independence in defence and foreign policy, disbanded their armies and fell into arrears."
+            },
+            {
+              "label": "Doctrine of lapse",
+              "text": "**Dalhousie, 1848-56**. A dependent state passed to the Company if the ruler died without a natural heir; adoption needed British sanction."
+            },
+            {
+              "label": "Other Dalhousie measures",
+              "text": "Annexed Punjab (1849), Lower Burma (1852), Berar (1853), Awadh (1856); abolished titles and pensions of the Carnatic and Tanjore lines and of Nana Saheb."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which of the following was/were annexed under the doctrine of lapse? 1. Satara. 2. Awadh. 3. Jhansi. 4. Punjab.",
+          "steps": [
+            "Satara (1848): the first lapse case. In.",
+            "Awadh (1856): annexed for alleged misgovernment. Out.",
+            "Jhansi (1853): adoption disallowed. In.",
+            "Punjab (1849): annexed by conquest after the Second Anglo-Sikh War. Out.",
+            "Eliminate every option containing 2 or 4."
+          ],
+          "answer": "1 and 3 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Subsidiary alliance",
+            "definition": "Wellesley's system: the state survives but hosts and pays for British troops and a Resident."
+          },
+          "b": {
+            "term": "Doctrine of lapse",
+            "definition": "Dalhousie's rule: the state is annexed when a ruler dies without a natural heir."
+          },
+          "difference": "Alliance controls a living state; lapse ends the state.",
+          "test": "Resident and subsidiary force signal the alliance; adoption signals lapse.",
+          "common_error": "Listing Awadh under lapse, or Hyderabad as annexed."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on subsidiary alliance terms; the trap says the Company paid for the force or promised to interfere in internal administration."
+            },
+            {
+              "angle": "Pair-matching of treaties and wars: Salbai, Seringapatam, Yandabo, Sugauli, Lahore."
+            },
+            {
+              "angle": "Chronological ordering of lapse annexations or of Plassey, Buxar, Allahabad and the end of dual government."
+            },
+            {
+              "angle": "Assertion-reason: Buxar mattered more than Plassey because it defeated the Mughal emperor and the Nawab of Awadh together."
+            },
+            {
+              "angle": "Governor-General matching: Wellesley-Fourth Mysore War, Lord Hastings-Third Maratha War, Dalhousie-Second Sikh War, Cornwallis-Third Mysore War."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

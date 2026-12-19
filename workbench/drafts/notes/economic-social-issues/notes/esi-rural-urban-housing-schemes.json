@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-urban-housing-schemes",
+  "title": "Rural and urban housing schemes: PMAY-Gramin and PMAY-Urban",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "a406cb7b-b61d-4987-8afe-2039eef3133b",
+    "microtopic_name": "Rural and urban housing schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Awaas Yojana - Gramin Framework for Implementation (Ministry of Rural Development)",
+    "Union Cabinet decision of 9 August 2024 on PMAY-G and PMAY-U 2.0",
+    "PMAY-Urban 2.0 operational guidelines (Ministry of Housing and Urban Affairs, 2024)"
+  ],
+  "one_line": "PMAY-Gramin gives ₹1.20 lakh (₹1.30 lakh in hilly areas) for a 25 sq m pucca house, with a target of 4.95 crore houses by 2029; PMAY-Urban 2.0 (2024) aims at one crore more urban houses.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pmayg",
+      "prompt": "When did PMAY-Gramin begin and what did it replace?",
+      "answer": "1 April 2016 (launched 20 November 2016 at Agra); it restructured the Indira Awaas Yojana.",
+      "section_key": "rural"
+    },
+    {
+      "key": "assist",
+      "prompt": "What unit assistance does PMAY-Gramin give?",
+      "answer": "₹1.20 lakh in plains and ₹1.30 lakh in hilly, north-eastern and difficult areas.",
+      "section_key": "rural"
+    },
+    {
+      "key": "size",
+      "prompt": "What is the minimum house size under PMAY-Gramin?",
+      "answer": "25 square metres, including a hygienic cooking space.",
+      "section_key": "rural"
+    },
+    {
+      "key": "target",
+      "prompt": "What is the overall PMAY-Gramin target?",
+      "answer": "4.95 crore houses: 2.95 crore by March 2024 plus 2 crore more during 2024-29.",
+      "section_key": "rural"
+    },
+    {
+      "key": "select",
+      "prompt": "How are PMAY-Gramin beneficiaries chosen?",
+      "answer": "From SECC 2011 housing deprivation data and the Awaas+ surveys, verified by the Gram Sabha.",
+      "section_key": "rural"
+    },
+    {
+      "key": "urban2",
+      "prompt": "What does PMAY-Urban 2.0 aim at?",
+      "answer": "One crore urban houses in five years from September 2024 with Government assistance of ₹2.30 lakh crore.",
+      "section_key": "urban"
+    },
+    {
+      "key": "verticals",
+      "prompt": "What are the four verticals of PMAY-Urban 2.0?",
+      "answer": "Beneficiary-led construction, affordable housing in partnership, affordable rental housing and the interest subsidy scheme.",
+      "section_key": "urban"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Housing for All",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Public housing for the rural poor began with the **Indira Awaas Yojana** (a sub-scheme from 1985, independent from 1996). In 2015 the Government set the goal of **Housing for All** and created two programmes: **Pradhan Mantri Awaas Yojana - Urban** (25 June 2015) under the housing and urban affairs ministry, and **Pradhan Mantri Awaas Yojana - Gramin** (1 April 2016) under the rural development ministry. Both give assistance to the household to build or buy, rather than building government colonies, and both were extended with new targets in **August 2024**."
+        }
+      ]
+    },
+    {
+      "key": "rural",
+      "title": "PMAY-Gramin",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Start",
+              "text": "**1 April 2016**; launched on **20 November 2016**."
+            },
+            {
+              "label": "House",
+              "text": "Pucca, at least **25 sq m** (20 sq m under the earlier scheme), with a kitchen; built by the beneficiary, with design options suited to the region."
+            },
+            {
+              "label": "Assistance",
+              "text": "**₹1.20 lakh** in plains; **₹1.30 lakh** in hilly States, north-eastern States and difficult and tribal (Integrated Action Plan) districts; paid in instalments by direct transfer, tracked by geo-tagged photographs."
+            },
+            {
+              "label": "Convergence",
+              "text": "**₹12,000** for a toilet under Swachh Bharat Mission; **90 or 95 person-days** of unskilled wages under the rural employment guarantee; electricity, LPG and tap water connections from the respective schemes."
+            },
+            {
+              "label": "Sharing",
+              "text": "Centre and State **60:40**; **90:10** for north-eastern and Himalayan States."
+            },
+            {
+              "label": "Selection",
+              "text": "Households that are houseless or live in zero, one or two-room kucha houses in **SECC 2011**, after exclusions; later additions through the **Awaas+** survey (2018) and a fresh Awaas+ survey from 2024, with relaxed exclusion criteria; lists verified by the **Gram Sabha**."
+            },
+            {
+              "label": "Ownership",
+              "text": "In the name of the woman or jointly, as far as possible."
+            },
+            {
+              "label": "Targets",
+              "text": "**2.95 crore** houses by March 2024; **2 crore more** in 2024-25 to 2028-29 at an outlay of about ₹3.06 lakh crore."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A landless SC family in a plains district is sanctioned a PMAY-Gramin house. The notified employment-guarantee wage is ₹300 a day. What is the total public support it can draw on?",
+          "steps": [
+            "Unit assistance = ₹1,20,000.",
+            "Toilet incentive under Swachh Bharat Mission = ₹12,000.",
+            "Wage support = 90 days × ₹300 = ₹27,000.",
+            "Total = 1,20,000 + 12,000 + 27,000 = ₹1,59,000."
+          ],
+          "answer": "About ₹1.59 lakh, besides free electricity, LPG and tap connections under other schemes."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmayg-target",
+              "claim": "PMAY-Gramin targets",
+              "value": "2.95 crore houses to March 2024; 2 crore more in 2024-29; total 4.95 crore",
+              "as_of": "2024-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "urban",
+      "title": "PMAY-Urban",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Vertical (2015 to 2024)",
+            "Content"
+          ],
+          "rows": [
+            [
+              "In-situ slum redevelopment",
+              "Private developers rehouse slum dwellers on the same land"
+            ],
+            [
+              "Credit-linked subsidy scheme",
+              "Interest subsidy on home loans for economically weaker, low and middle income groups"
+            ],
+            [
+              "Affordable housing in partnership",
+              "Central aid of ₹1.5 lakh per house in projects with at least 35% houses for the economically weaker section"
+            ],
+            [
+              "Beneficiary-led construction",
+              "₹1.5 lakh to families building on their own land"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "First phase",
+              "text": "About 1.18 crore houses sanctioned; technology sub-mission and Light House Projects with new construction methods; Affordable Rental Housing Complexes for migrants (2020)."
+            },
+            {
+              "label": "PMAY-Urban 2.0",
+              "text": "Approved **August 2024**, operational from **1 September 2024**: **one crore** houses in five years; total investment of about ₹10 lakh crore including Government assistance of **₹2.30 lakh crore**."
+            },
+            {
+              "label": "Income groups",
+              "text": "Economically weaker section: annual income up to ₹3 lakh; low income group: ₹3 lakh to ₹6 lakh; middle income group: ₹6 lakh to ₹9 lakh."
+            },
+            {
+              "label": "Verticals",
+              "text": "Beneficiary-led construction; affordable housing in partnership; **affordable rental housing**; **interest subsidy scheme** (4% subsidy on the first ₹8 lakh of loans up to ₹25 lakh, maximum ₹1.80 lakh)."
+            },
+            {
+              "label": "Assistance",
+              "text": "Fixed Government assistance of ₹2.50 lakh per house in the construction and partnership verticals, shared by the Centre and State."
+            },
+            {
+              "label": "Size",
+              "text": "Carpet area of 30 to 45 sq m."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmayu2",
+              "claim": "PMAY-Urban 2.0",
+              "value": "One crore houses in five years from September 2024; Government assistance ₹2.30 lakh crore",
+              "as_of": "2024-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Housing and Urban Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparing the two",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMAY-Gramin",
+            "definition": "Rural development ministry; grant of ₹1.20 or ₹1.30 lakh to SECC-listed households to build a 25 sq m house."
+          },
+          "b": {
+            "term": "PMAY-Urban",
+            "definition": "Housing and urban affairs ministry; several verticals including loan subsidy and partnership projects, by income group."
+          },
+          "difference": "Rural is a single grant model on deprivation lists; urban is multi-channel on income criteria.",
+          "test": "'Awaas+' and 'Gram Sabha' indicate Gramin; 'EWS, LIG, MIG' and 'interest subsidy' indicate Urban.",
+          "common_error": "Saying PMAY-Gramin gives interest subsidy on home loans."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Land",
+              "text": "The landless need a plot before a house; States are to allot land."
+            },
+            {
+              "label": "Cost",
+              "text": "Unit assistance has not been raised since 2016 while construction costs have."
+            },
+            {
+              "label": "Exclusion and delay",
+              "text": "Errors in beneficiary lists; incomplete houses where instalments stall."
+            },
+            {
+              "label": "Urban",
+              "text": "Slum redevelopment lagged; vacant houses in peripheral projects; rental housing is the new emphasis."
+            },
+            {
+              "label": "Special groups",
+              "text": "Houses for particularly vulnerable tribal groups under PM-JANMAN carry a higher unit cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Unit assistance under PMAY-Gramin in plains: ₹1.20 lakh (hilly: ₹1.30 lakh)."
+            },
+            {
+              "angle": "Minimum size of a PMAY-Gramin house: 25 sq m."
+            },
+            {
+              "angle": "Database used to select PMAY-Gramin beneficiaries: SECC 2011 and Awaas+."
+            },
+            {
+              "angle": "Target of PMAY-Urban 2.0: one crore houses."
+            },
+            {
+              "angle": "Ministry for PMAY-Urban: Housing and Urban Affairs; for PMAY-Gramin: Rural Development."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

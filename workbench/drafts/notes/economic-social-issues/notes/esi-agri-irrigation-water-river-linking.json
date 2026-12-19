@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-irrigation-water-river-linking",
+  "title": "Irrigation, water resources and river linking",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "cb66a58b-08bd-460a-bdef-681731413367",
+    "microtopic_name": "Irrigation, water resources and river linking"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Krishi Sinchayee Yojana guidelines; CCEA decision of 15 December 2021 (2021-26)",
+    "National Perspective Plan for Water Resources Development (1980); National Water Development Agency",
+    "Central Ground Water Board, Dynamic Ground Water Resources of India, 2024",
+    "National Water Policy, 2012"
+  ],
+  "one_line": "PMKSY (2015) carries the 'Har Khet Ko Pani' and 'Per Drop More Crop' goals; the National Perspective Plan of 1980 lists 30 river links, of which Ken-Betwa (₹44,605 crore) is the first under way.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pmksy",
+      "prompt": "When was PMKSY launched and what are its two mottos?",
+      "answer": "1 July 2015; 'Har Khet Ko Pani' and 'Per Drop More Crop'.",
+      "section_key": "pmksy"
+    },
+    {
+      "key": "class",
+      "prompt": "How are irrigation projects classified by culturable command area?",
+      "answer": "Major: above 10,000 hectares; medium: 2,000 to 10,000 hectares; minor: up to 2,000 hectares.",
+      "section_key": "basics"
+    },
+    {
+      "key": "npp",
+      "prompt": "How many river links does the National Perspective Plan identify?",
+      "answer": "30: 14 in the Himalayan component and 16 in the Peninsular component.",
+      "section_key": "links"
+    },
+    {
+      "key": "nwda",
+      "prompt": "Which agency prepares the feasibility reports of river links?",
+      "answer": "The National Water Development Agency, set up in 1982.",
+      "section_key": "links"
+    },
+    {
+      "key": "kb",
+      "prompt": "What is the cost and key structure of the Ken-Betwa Link Project?",
+      "answer": "₹44,605 crore at 2020-21 prices; the Daudhan dam on the Ken, within Panna Tiger Reserve.",
+      "section_key": "links"
+    },
+    {
+      "key": "atal",
+      "prompt": "What is Atal Bhujal Yojana?",
+      "answer": "A ₹6,000 crore community-led groundwater management scheme launched on 25 December 2019 in seven States, half funded by the World Bank.",
+      "section_key": "groundwater"
+    },
+    {
+      "key": "gw",
+      "prompt": "What is the stage of groundwater extraction in India?",
+      "answer": "About 60.5% of annual extractable resource in the 2024 assessment; about 11% of assessment units are over-exploited.",
+      "section_key": "groundwater"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Water and irrigation basics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has about 18% of the world's people and 4% of its fresh water. Agriculture takes about four-fifths of water used. Per capita availability, at about 1,486 cubic metres a year in 2021, is below the **1,700 cubic metre** water-stress mark. A little over half the gross cropped area is irrigated, and **groundwater** (wells and tube wells) supplies more than 60% of irrigated area, ahead of canals."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Culturable command area"
+          ],
+          "rows": [
+            [
+              "Major",
+              "More than 10,000 ha"
+            ],
+            [
+              "Medium",
+              "2,000 to 10,000 ha"
+            ],
+            [
+              "Minor",
+              "Up to 2,000 ha"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Water is a **State subject** (Entry 17, State List), subject to Parliament's power over inter-State rivers (Entry 56, Union List). **Article 262** lets Parliament provide for adjudication of inter-State water disputes; the Inter-State River Water Disputes Act, 1956 does so. The Ministry of Jal Shakti was formed in 2019."
+        }
+      ]
+    },
+    {
+      "key": "pmksy",
+      "title": "Pradhan Mantri Krishi Sinchayee Yojana",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Ministry",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Accelerated Irrigation Benefits Programme (1996-97)",
+              "Jal Shakti",
+              "Central aid to complete major and medium projects; 99 priority projects financed through the Long Term Irrigation Fund at NABARD"
+            ],
+            [
+              "Har Khet Ko Pani",
+              "Jal Shakti",
+              "Command area development, surface minor irrigation, repair and restoration of water bodies, groundwater"
+            ],
+            [
+              "Per Drop More Crop",
+              "Agriculture",
+              "Drip and sprinkler: subsidy of 55% for small and marginal farmers and 45% for others; under RKVY since 2022-23"
+            ],
+            [
+              "Watershed Development",
+              "Land Resources",
+              "Rain-fed area treatment; see the watershed note"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmksy-outlay",
+              "claim": "PMKSY outlay approved for 2021-22 to 2025-26",
+              "value": "₹93,068 crore, including ₹37,454 crore Central assistance to States",
+              "as_of": "2021-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Cabinet Committee on Economic Affairs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A sub-scheme, **Modernisation of Command Area Development and Water Management**, was approved in April 2025 with ₹1,600 crore for pilot projects in 2025-26."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A crop needs 500 mm of water at the root zone. Compare the water to be applied under flood irrigation with 50% application efficiency and drip irrigation with 90% efficiency.",
+          "steps": [
+            "Flood: 500 / 0.50 = 1,000 mm.",
+            "Drip: 500 / 0.90 = 556 mm.",
+            "Saving = 1,000 − 556 = 444 mm, or 44%."
+          ],
+          "answer": "Drip uses about 556 mm against 1,000 mm; this 44% saving is the logic of 'Per Drop More Crop'."
+        }
+      ]
+    },
+    {
+      "key": "groundwater",
+      "title": "Groundwater",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gw-stage",
+              "claim": "Stage of groundwater extraction, 2024 assessment",
+              "value": "60.47%; 751 of 6,746 assessment units (11.1%) over-exploited",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Central Ground Water Board"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Atal Bhujal Yojana",
+              "text": "Launched **25 December 2019**; **₹6,000 crore**, half a World Bank loan; water-stressed blocks of Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan and Uttar Pradesh; gram panchayat water security plans."
+            },
+            {
+              "label": "Jal Shakti Abhiyan: Catch the Rain",
+              "text": "Annual rainwater harvesting campaign since 2021."
+            },
+            {
+              "label": "Cause of depletion",
+              "text": "Free or flat-rate farm power and assured procurement of paddy and sugarcane in dry regions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "links",
+      "title": "Inter-linking of rivers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Plan",
+              "text": "**National Perspective Plan, 1980**: transfer water from surplus to deficit basins. **30 links**: 14 Himalayan, 16 Peninsular."
+            },
+            {
+              "label": "Agency",
+              "text": "**National Water Development Agency (1982)** under the Ministry of Jal Shakti."
+            },
+            {
+              "label": "Claimed benefits",
+              "text": "35 million hectares of additional irrigation and 34,000 MW of hydropower, plus flood moderation."
+            },
+            {
+              "label": "Ken-Betwa",
+              "text": "First link under the plan. Agreement among the Centre, Madhya Pradesh and Uttar Pradesh on **22 March 2021**; Cabinet approval December 2021 at **₹44,605 crore**; foundation stone 25 December 2024. Irrigation for 10.62 lakh hectares in Bundelkhand, drinking water for 62 lakh people, 103 MW hydro and 27 MW solar power."
+            },
+            {
+              "label": "Parbati-Kalisindh-Chambal",
+              "text": "Modified link merged with Rajasthan's Eastern Rajasthan Canal Project; agreement signed in December 2024."
+            },
+            {
+              "label": "Objections",
+              "text": "Submergence of forest and tiger habitat, displacement, doubts about 'surplus' water under climate change, cost, and inter-State consent."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Net irrigated area",
+            "definition": "Area irrigated at least once in the year; each hectare counted once."
+          },
+          "b": {
+            "term": "Gross irrigated area",
+            "definition": "Area irrigated under all crops in the year; a hectare irrigated twice counts twice."
+          },
+          "difference": "Gross counts every irrigated crop season; net counts land only once.",
+          "test": "Gross is always equal to or larger than net; their ratio is irrigation intensity.",
+          "common_error": "Comparing net irrigated area with gross cropped area to get coverage."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PMKSY launch: 1 July 2015 (distractors: 2014, 2016)."
+            },
+            {
+              "angle": "Number of links in the National Perspective Plan: 30 (14 Himalayan, 16 Peninsular)."
+            },
+            {
+              "angle": "Ken-Betwa link States: Madhya Pradesh and Uttar Pradesh; dam: Daudhan; reserve affected: Panna."
+            },
+            {
+              "angle": "Major irrigation project: CCA above 10,000 ha (distractors: 2,000 ha, 5,000 ha)."
+            },
+            {
+              "angle": "Constitutional article on inter-State river water disputes: Article 262."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

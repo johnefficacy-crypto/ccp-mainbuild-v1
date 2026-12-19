@@ -1,0 +1,1217 @@
+{
+ "blueprint_stocked": {
+  "authored_structure_scope": true,
+  "exam_id": "exam-cgl",
+  "exam_phase_id": "phase-tier1",
+  "outcome": "ready",
+  "persisted": false,
+  "question_ids": [
+   "q-0000",
+   "q-0001",
+   "q-0002",
+   "q-0003",
+   "q-0004",
+   "q-0005",
+   "q-0006",
+   "q-0007",
+   "q-0008",
+   "q-0009",
+   "q-0010",
+   "q-0011",
+   "q-0012",
+   "q-0013",
+   "q-0014",
+   "q-0015",
+   "q-0016",
+   "q-0017",
+   "q-0018",
+   "q-0019",
+   "q-0020",
+   "q-0021",
+   "q-0022",
+   "q-0023",
+   "q-0024",
+   "q-0035",
+   "q-0036",
+   "q-0037",
+   "q-0038",
+   "q-0039",
+   "q-0040",
+   "q-0041",
+   "q-0042",
+   "q-0043",
+   "q-0044",
+   "q-0045",
+   "q-0046",
+   "q-0047",
+   "q-0048",
+   "q-0049",
+   "q-0050",
+   "q-0051",
+   "q-0052",
+   "q-0053",
+   "q-0054",
+   "q-0055",
+   "q-0056",
+   "q-0057",
+   "q-0058",
+   "q-0059",
+   "q-0070",
+   "q-0071",
+   "q-0072",
+   "q-0073",
+   "q-0074",
+   "q-0075",
+   "q-0076",
+   "q-0077",
+   "q-0078",
+   "q-0079",
+   "q-0080",
+   "q-0081",
+   "q-0082",
+   "q-0083",
+   "q-0084",
+   "q-0085",
+   "q-0086",
+   "q-0087",
+   "q-0088",
+   "q-0089",
+   "q-0090",
+   "q-0091",
+   "q-0092",
+   "q-0093",
+   "q-0094"
+  ],
+  "readiness_snapshot": {
+   "summary": {
+    "blocked": 0,
+    "ready": 3,
+    "structural_only": 0,
+    "thin_bank": 0
+   },
+   "verdict": {
+    "exam_id": "exam-cgl",
+    "exam_phase_id": "phase-tier1",
+    "pool_scope": "subject",
+    "sections": [
+     {
+      "base_pool": 35,
+      "locked_coverage": 1,
+      "reasons": [],
+      "section_id": "sec-eng",
+      "section_label": "English Comprehension",
+      "subject_id": "subj-eng",
+      "verdict": "ready"
+     },
+     {
+      "base_pool": 35,
+      "locked_coverage": 1,
+      "reasons": [],
+      "section_id": "sec-reason",
+      "section_label": "General Intelligence & Reasoning",
+      "subject_id": "subj-reason",
+      "verdict": "ready"
+     },
+     {
+      "base_pool": 35,
+      "locked_coverage": 1,
+      "reasons": [],
+      "section_id": "sec-quant",
+      "section_label": "Quantitative Aptitude",
+      "subject_id": "subj-quant",
+      "verdict": "ready"
+     }
+    ],
+    "summary": {
+     "blocked": 0,
+     "ready": 3,
+     "structural_only": 0,
+     "thin_bank": 0
+    },
+    "thresholds": {
+     "min_locked_coverage": 1,
+     "min_per_section": 30
+    }
+   }
+  },
+  "scope_note": "readiness computed over AUTHORED exam_phase_sections only; whether that structure is officially complete (e.g. all real sections authored) is a human canary-prep gate, NOT enforced in code",
+  "section_shortfall": [],
+  "section_snapshot": [
+   {
+    "difficulty_level": "medium",
+    "duration_mins": null,
+    "duration_source": "phase",
+    "exam_phase_id": "phase-tier1",
+    "marks": 50,
+    "missing": [],
+    "negative_marking": "-0.50",
+    "question_count": 25,
+    "section_id": "sec-quant",
+    "section_label": "Quantitative Aptitude",
+    "sort_order": 0,
+    "structure_complete": true,
+    "subject_id": "subj-quant",
+    "weightage_percent": 25.0
+   },
+   {
+    "difficulty_level": "medium",
+    "duration_mins": null,
+    "duration_source": "phase",
+    "exam_phase_id": "phase-tier1",
+    "marks": 50,
+    "missing": [],
+    "negative_marking": "-0.50",
+    "question_count": 25,
+    "section_id": "sec-reason",
+    "section_label": "General Intelligence & Reasoning",
+    "sort_order": 1,
+    "structure_complete": true,
+    "subject_id": "subj-reason",
+    "weightage_percent": 25.0
+   },
+   {
+    "difficulty_level": "medium",
+    "duration_mins": null,
+    "duration_source": "phase",
+    "exam_phase_id": "phase-tier1",
+    "marks": 50,
+    "missing": [],
+    "negative_marking": "-0.50",
+    "question_count": 25,
+    "section_id": "sec-eng",
+    "section_label": "English Comprehension",
+    "sort_order": 2,
+    "structure_complete": true,
+    "subject_id": "subj-eng",
+    "weightage_percent": 25.0
+   }
+  ],
+  "selector_snapshot": {
+   "any_shortfall": false,
+   "ladder": [
+    "exposure_cooldown",
+    "personalization",
+    "source_mix",
+    "difficulty_mix"
+   ],
+   "non_relaxable": [
+    "section_count",
+    "timing",
+    "negative_marking",
+    "section_lock",
+    "interface_mode"
+   ],
+   "pool_predicate": "diagnostics.selectable_mcq_depth base pool: reviewer_status in selectable, MCQ only (msq/integer not generated-selectable while scoring is single-option), is_current/is_current_based excluded, e2e_fixture excluded / NULL provenance retained, not-expired; scoped by section subject_id. Equals the pool the readiness verdict was computed over.",
+   "sections": [
+    {
+     "eligible_pool_count": 35,
+     "question_count": 25,
+     "relaxed_rungs": [],
+     "rungs": [
+      {
+       "relaxed": false,
+       "rung": "exposure_cooldown",
+       "status": "inert_a_pr4_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "personalization",
+       "status": "inert_a_pr5_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "source_mix",
+       "status": "not_applicable_no_targets"
+      },
+      {
+       "relaxed": false,
+       "rung": "difficulty_mix",
+       "status": "applied_no_mix"
+      }
+     ],
+     "section_id": "sec-quant",
+     "section_label": "Quantitative Aptitude",
+     "selected_count": 25,
+     "shortfall": 0,
+     "source_basis": "readiness_base_pool",
+     "source_mix_actual_counts": {
+      "authored": 25
+     },
+     "source_mix_constraints": null,
+     "source_mix_policy_meta": null,
+     "source_mix_resolved": null,
+     "source_mix_source": "none",
+     "subject_id": "subj-quant"
+    },
+    {
+     "eligible_pool_count": 35,
+     "question_count": 25,
+     "relaxed_rungs": [],
+     "rungs": [
+      {
+       "relaxed": false,
+       "rung": "exposure_cooldown",
+       "status": "inert_a_pr4_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "personalization",
+       "status": "inert_a_pr5_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "source_mix",
+       "status": "not_applicable_no_targets"
+      },
+      {
+       "relaxed": false,
+       "rung": "difficulty_mix",
+       "status": "applied_no_mix"
+      }
+     ],
+     "section_id": "sec-reason",
+     "section_label": "General Intelligence & Reasoning",
+     "selected_count": 25,
+     "shortfall": 0,
+     "source_basis": "readiness_base_pool",
+     "source_mix_actual_counts": {
+      "authored": 25
+     },
+     "source_mix_constraints": null,
+     "source_mix_policy_meta": null,
+     "source_mix_resolved": null,
+     "source_mix_source": "none",
+     "subject_id": "subj-reason"
+    },
+    {
+     "eligible_pool_count": 35,
+     "question_count": 25,
+     "relaxed_rungs": [],
+     "rungs": [
+      {
+       "relaxed": false,
+       "rung": "exposure_cooldown",
+       "status": "inert_a_pr4_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "personalization",
+       "status": "inert_a_pr5_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "source_mix",
+       "status": "not_applicable_no_targets"
+      },
+      {
+       "relaxed": false,
+       "rung": "difficulty_mix",
+       "status": "applied_no_mix"
+      }
+     ],
+     "section_id": "sec-eng",
+     "section_label": "English Comprehension",
+     "selected_count": 25,
+     "shortfall": 0,
+     "source_basis": "readiness_base_pool",
+     "source_mix_actual_counts": {
+      "authored": 25
+     },
+     "source_mix_constraints": null,
+     "source_mix_policy_meta": null,
+     "source_mix_resolved": null,
+     "source_mix_source": "none",
+     "subject_id": "subj-eng"
+    }
+   ]
+  },
+  "service": "exam_realistic_blueprint",
+  "source": "exam_realistic",
+  "structural_envelope": {
+   "authored_section_count": 3,
+   "authored_structure_scope": true,
+   "exam_id": "exam-cgl",
+   "exam_phase_id": "phase-tier1",
+   "sections": [
+    {
+     "difficulty_level": "medium",
+     "duration_mins": null,
+     "duration_source": "phase",
+     "exam_phase_id": "phase-tier1",
+     "marks": 50,
+     "missing": [],
+     "negative_marking": "-0.50",
+     "question_count": 25,
+     "section_id": "sec-quant",
+     "section_label": "Quantitative Aptitude",
+     "sort_order": 0,
+     "structure_complete": true,
+     "subject_id": "subj-quant",
+     "weightage_percent": 25.0
+    },
+    {
+     "difficulty_level": "medium",
+     "duration_mins": null,
+     "duration_source": "phase",
+     "exam_phase_id": "phase-tier1",
+     "marks": 50,
+     "missing": [],
+     "negative_marking": "-0.50",
+     "question_count": 25,
+     "section_id": "sec-reason",
+     "section_label": "General Intelligence & Reasoning",
+     "sort_order": 1,
+     "structure_complete": true,
+     "subject_id": "subj-reason",
+     "weightage_percent": 25.0
+    },
+    {
+     "difficulty_level": "medium",
+     "duration_mins": null,
+     "duration_source": "phase",
+     "exam_phase_id": "phase-tier1",
+     "marks": 50,
+     "missing": [],
+     "negative_marking": "-0.50",
+     "question_count": 25,
+     "section_id": "sec-eng",
+     "section_label": "English Comprehension",
+     "sort_order": 2,
+     "structure_complete": true,
+     "subject_id": "subj-eng",
+     "weightage_percent": 25.0
+    }
+   ],
+   "sections_missing_structure": 0
+  },
+  "template_snapshot": {
+   "authored_section_count": 3,
+   "authored_structure_scope": true,
+   "envelope_present": true,
+   "exam_id": "exam-cgl",
+   "exam_phase_id": "phase-tier1",
+   "source": "exam_realistic",
+   "thresholds": {
+    "min_locked_coverage": 1,
+    "min_per_section": 30,
+    "selectable_statuses": [
+     "published"
+    ],
+    "verified_status": "verified"
+   }
+  },
+  "thresholds": {
+   "min_locked_coverage": 1,
+   "min_per_section": 30,
+   "selectable_statuses": [
+    "published"
+   ],
+   "verified_status": "verified"
+  },
+  "user_id": "u"
+ },
+ "blueprint_thin": {
+  "authored_structure_scope": true,
+  "exam_id": "exam-cgl",
+  "exam_phase_id": "phase-tier1",
+  "outcome": "thin_bank",
+  "persisted": false,
+  "question_ids": [
+   "q-0000",
+   "q-0001",
+   "q-0002",
+   "q-0003",
+   "q-0004",
+   "q-0005",
+   "q-0006",
+   "q-0007",
+   "q-0008",
+   "q-0009",
+   "q-0010",
+   "q-0011",
+   "q-0012",
+   "q-0013",
+   "q-0014",
+   "q-0015",
+   "q-0016",
+   "q-0017",
+   "q-0018",
+   "q-0019",
+   "q-0020",
+   "q-0021",
+   "q-0022",
+   "q-0023",
+   "q-0024",
+   "q-0025",
+   "q-0026",
+   "q-0027",
+   "q-0028",
+   "q-0029"
+  ],
+  "readiness_snapshot": {
+   "summary": {
+    "blocked": 0,
+    "ready": 0,
+    "structural_only": 0,
+    "thin_bank": 3
+   },
+   "verdict": {
+    "exam_id": "exam-cgl",
+    "exam_phase_id": "phase-tier1",
+    "pool_scope": "subject",
+    "sections": [
+     {
+      "base_pool": 10,
+      "locked_coverage": 1,
+      "reasons": [
+       "thin_mcq_pool"
+      ],
+      "section_id": "sec-eng",
+      "section_label": "English Comprehension",
+      "subject_id": "subj-eng",
+      "verdict": "thin_bank"
+     },
+     {
+      "base_pool": 10,
+      "locked_coverage": 1,
+      "reasons": [
+       "thin_mcq_pool"
+      ],
+      "section_id": "sec-reason",
+      "section_label": "General Intelligence & Reasoning",
+      "subject_id": "subj-reason",
+      "verdict": "thin_bank"
+     },
+     {
+      "base_pool": 10,
+      "locked_coverage": 1,
+      "reasons": [
+       "thin_mcq_pool"
+      ],
+      "section_id": "sec-quant",
+      "section_label": "Quantitative Aptitude",
+      "subject_id": "subj-quant",
+      "verdict": "thin_bank"
+     }
+    ],
+    "summary": {
+     "blocked": 0,
+     "ready": 0,
+     "structural_only": 0,
+     "thin_bank": 3
+    },
+    "thresholds": {
+     "min_locked_coverage": 1,
+     "min_per_section": 30
+    }
+   }
+  },
+  "scope_note": "readiness computed over AUTHORED exam_phase_sections only; whether that structure is officially complete (e.g. all real sections authored) is a human canary-prep gate, NOT enforced in code",
+  "section_shortfall": [
+   {
+    "base_pool": 10,
+    "min_per_section": 30,
+    "reasons": [
+     "thin_mcq_pool"
+    ],
+    "section_id": "sec-eng",
+    "section_label": "English Comprehension",
+    "shortfall": 20,
+    "subject_id": "subj-eng"
+   },
+   {
+    "base_pool": 10,
+    "min_per_section": 30,
+    "reasons": [
+     "thin_mcq_pool"
+    ],
+    "section_id": "sec-reason",
+    "section_label": "General Intelligence & Reasoning",
+    "shortfall": 20,
+    "subject_id": "subj-reason"
+   },
+   {
+    "base_pool": 10,
+    "min_per_section": 30,
+    "reasons": [
+     "thin_mcq_pool"
+    ],
+    "section_id": "sec-quant",
+    "section_label": "Quantitative Aptitude",
+    "shortfall": 20,
+    "subject_id": "subj-quant"
+   }
+  ],
+  "section_snapshot": [
+   {
+    "difficulty_level": "medium",
+    "duration_mins": null,
+    "duration_source": "phase",
+    "exam_phase_id": "phase-tier1",
+    "marks": 50,
+    "missing": [],
+    "negative_marking": "-0.50",
+    "question_count": 25,
+    "section_id": "sec-quant",
+    "section_label": "Quantitative Aptitude",
+    "sort_order": 0,
+    "structure_complete": true,
+    "subject_id": "subj-quant",
+    "weightage_percent": 25.0
+   },
+   {
+    "difficulty_level": "medium",
+    "duration_mins": null,
+    "duration_source": "phase",
+    "exam_phase_id": "phase-tier1",
+    "marks": 50,
+    "missing": [],
+    "negative_marking": "-0.50",
+    "question_count": 25,
+    "section_id": "sec-reason",
+    "section_label": "General Intelligence & Reasoning",
+    "sort_order": 1,
+    "structure_complete": true,
+    "subject_id": "subj-reason",
+    "weightage_percent": 25.0
+   },
+   {
+    "difficulty_level": "medium",
+    "duration_mins": null,
+    "duration_source": "phase",
+    "exam_phase_id": "phase-tier1",
+    "marks": 50,
+    "missing": [],
+    "negative_marking": "-0.50",
+    "question_count": 25,
+    "section_id": "sec-eng",
+    "section_label": "English Comprehension",
+    "sort_order": 2,
+    "structure_complete": true,
+    "subject_id": "subj-eng",
+    "weightage_percent": 25.0
+   }
+  ],
+  "selector_snapshot": {
+   "any_shortfall": true,
+   "ladder": [
+    "exposure_cooldown",
+    "personalization",
+    "source_mix",
+    "difficulty_mix"
+   ],
+   "non_relaxable": [
+    "section_count",
+    "timing",
+    "negative_marking",
+    "section_lock",
+    "interface_mode"
+   ],
+   "pool_predicate": "diagnostics.selectable_mcq_depth base pool: reviewer_status in selectable, MCQ only (msq/integer not generated-selectable while scoring is single-option), is_current/is_current_based excluded, e2e_fixture excluded / NULL provenance retained, not-expired; scoped by section subject_id. Equals the pool the readiness verdict was computed over.",
+   "sections": [
+    {
+     "eligible_pool_count": 10,
+     "question_count": 25,
+     "relaxed_rungs": [],
+     "rungs": [
+      {
+       "relaxed": false,
+       "rung": "exposure_cooldown",
+       "status": "inert_a_pr4_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "personalization",
+       "status": "inert_a_pr5_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "source_mix",
+       "status": "not_applicable_no_targets"
+      },
+      {
+       "relaxed": false,
+       "rung": "difficulty_mix",
+       "status": "applied_no_mix"
+      }
+     ],
+     "section_id": "sec-quant",
+     "section_label": "Quantitative Aptitude",
+     "selected_count": 10,
+     "shortfall": 15,
+     "source_basis": "readiness_base_pool",
+     "source_mix_actual_counts": {
+      "authored": 10
+     },
+     "source_mix_constraints": null,
+     "source_mix_policy_meta": null,
+     "source_mix_resolved": null,
+     "source_mix_source": "none",
+     "subject_id": "subj-quant"
+    },
+    {
+     "eligible_pool_count": 10,
+     "question_count": 25,
+     "relaxed_rungs": [],
+     "rungs": [
+      {
+       "relaxed": false,
+       "rung": "exposure_cooldown",
+       "status": "inert_a_pr4_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "personalization",
+       "status": "inert_a_pr5_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "source_mix",
+       "status": "not_applicable_no_targets"
+      },
+      {
+       "relaxed": false,
+       "rung": "difficulty_mix",
+       "status": "applied_no_mix"
+      }
+     ],
+     "section_id": "sec-reason",
+     "section_label": "General Intelligence & Reasoning",
+     "selected_count": 10,
+     "shortfall": 15,
+     "source_basis": "readiness_base_pool",
+     "source_mix_actual_counts": {
+      "authored": 10
+     },
+     "source_mix_constraints": null,
+     "source_mix_policy_meta": null,
+     "source_mix_resolved": null,
+     "source_mix_source": "none",
+     "subject_id": "subj-reason"
+    },
+    {
+     "eligible_pool_count": 10,
+     "question_count": 25,
+     "relaxed_rungs": [],
+     "rungs": [
+      {
+       "relaxed": false,
+       "rung": "exposure_cooldown",
+       "status": "inert_a_pr4_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "personalization",
+       "status": "inert_a_pr5_not_implemented"
+      },
+      {
+       "relaxed": false,
+       "rung": "source_mix",
+       "status": "not_applicable_no_targets"
+      },
+      {
+       "relaxed": false,
+       "rung": "difficulty_mix",
+       "status": "applied_no_mix"
+      }
+     ],
+     "section_id": "sec-eng",
+     "section_label": "English Comprehension",
+     "selected_count": 10,
+     "shortfall": 15,
+     "source_basis": "readiness_base_pool",
+     "source_mix_actual_counts": {
+      "authored": 10
+     },
+     "source_mix_constraints": null,
+     "source_mix_policy_meta": null,
+     "source_mix_resolved": null,
+     "source_mix_source": "none",
+     "subject_id": "subj-eng"
+    }
+   ]
+  },
+  "service": "exam_realistic_blueprint",
+  "source": "exam_realistic",
+  "structural_envelope": {
+   "authored_section_count": 3,
+   "authored_structure_scope": true,
+   "exam_id": "exam-cgl",
+   "exam_phase_id": "phase-tier1",
+   "sections": [
+    {
+     "difficulty_level": "medium",
+     "duration_mins": null,
+     "duration_source": "phase",
+     "exam_phase_id": "phase-tier1",
+     "marks": 50,
+     "missing": [],
+     "negative_marking": "-0.50",
+     "question_count": 25,
+     "section_id": "sec-quant",
+     "section_label": "Quantitative Aptitude",
+     "sort_order": 0,
+     "structure_complete": true,
+     "subject_id": "subj-quant",
+     "weightage_percent": 25.0
+    },
+    {
+     "difficulty_level": "medium",
+     "duration_mins": null,
+     "duration_source": "phase",
+     "exam_phase_id": "phase-tier1",
+     "marks": 50,
+     "missing": [],
+     "negative_marking": "-0.50",
+     "question_count": 25,
+     "section_id": "sec-reason",
+     "section_label": "General Intelligence & Reasoning",
+     "sort_order": 1,
+     "structure_complete": true,
+     "subject_id": "subj-reason",
+     "weightage_percent": 25.0
+    },
+    {
+     "difficulty_level": "medium",
+     "duration_mins": null,
+     "duration_source": "phase",
+     "exam_phase_id": "phase-tier1",
+     "marks": 50,
+     "missing": [],
+     "negative_marking": "-0.50",
+     "question_count": 25,
+     "section_id": "sec-eng",
+     "section_label": "English Comprehension",
+     "sort_order": 2,
+     "structure_complete": true,
+     "subject_id": "subj-eng",
+     "weightage_percent": 25.0
+    }
+   ],
+   "sections_missing_structure": 0
+  },
+  "template_snapshot": {
+   "authored_section_count": 3,
+   "authored_structure_scope": true,
+   "envelope_present": true,
+   "exam_id": "exam-cgl",
+   "exam_phase_id": "phase-tier1",
+   "source": "exam_realistic",
+   "thresholds": {
+    "min_locked_coverage": 1,
+    "min_per_section": 30,
+    "selectable_statuses": [
+     "published"
+    ],
+    "verified_status": "verified"
+   }
+  },
+  "thresholds": {
+   "min_locked_coverage": 1,
+   "min_per_section": 30,
+   "selectable_statuses": [
+    "published"
+   ],
+   "verified_status": "verified"
+  },
+  "user_id": "u"
+ },
+ "readiness_stocked": {
+  "exam_id": "exam-cgl",
+  "exam_phase_id": "phase-tier1",
+  "phases": [
+   {
+    "exam_phase_id": "phase-tier1",
+    "locked_coverage": {
+     "by_section": {
+      "sec-eng": {
+       "locked": 1
+      },
+      "sec-quant": {
+       "locked": 1
+      },
+      "sec-reason": {
+       "locked": 1
+      }
+     },
+     "by_status": {
+      "locked": 3
+     },
+     "exam_id": "exam-cgl",
+     "exam_phase_id": "phase-tier1",
+     "total": 3
+    },
+    "phase_name": "Tier 1",
+    "phase_slug": "tier-1",
+    "readiness_verdict": {
+     "exam_id": "exam-cgl",
+     "exam_phase_id": "phase-tier1",
+     "pool_scope": "subject",
+     "sections": [
+      {
+       "base_pool": 35,
+       "locked_coverage": 1,
+       "reasons": [],
+       "section_id": "sec-eng",
+       "section_label": "English Comprehension",
+       "subject_id": "subj-eng",
+       "verdict": "ready"
+      },
+      {
+       "base_pool": 35,
+       "locked_coverage": 1,
+       "reasons": [],
+       "section_id": "sec-reason",
+       "section_label": "General Intelligence & Reasoning",
+       "subject_id": "subj-reason",
+       "verdict": "ready"
+      },
+      {
+       "base_pool": 35,
+       "locked_coverage": 1,
+       "reasons": [],
+       "section_id": "sec-quant",
+       "section_label": "Quantitative Aptitude",
+       "subject_id": "subj-quant",
+       "verdict": "ready"
+      }
+     ],
+     "summary": {
+      "blocked": 0,
+      "ready": 3,
+      "structural_only": 0,
+      "thin_bank": 0
+     },
+     "thresholds": {
+      "min_locked_coverage": 1,
+      "min_per_section": 30
+     }
+    },
+    "section_structure": {
+     "exam_id": "exam-cgl",
+     "exam_phase_id": "phase-tier1",
+     "phase_count": 1,
+     "section_count": 3,
+     "sections": [
+      {
+       "complete": true,
+       "duration_mins": null,
+       "duration_source": "phase",
+       "exam_phase_id": "phase-tier1",
+       "marks": 50,
+       "missing": [],
+       "question_count": 25,
+       "section_id": "sec-eng",
+       "section_label": "English Comprehension",
+       "subject_group": null,
+       "subject_id": "subj-eng",
+       "subject_slug": null
+      },
+      {
+       "complete": true,
+       "duration_mins": null,
+       "duration_source": "phase",
+       "exam_phase_id": "phase-tier1",
+       "marks": 50,
+       "missing": [],
+       "question_count": 25,
+       "section_id": "sec-reason",
+       "section_label": "General Intelligence & Reasoning",
+       "subject_group": null,
+       "subject_id": "subj-reason",
+       "subject_slug": null
+      },
+      {
+       "complete": true,
+       "duration_mins": null,
+       "duration_source": "phase",
+       "exam_phase_id": "phase-tier1",
+       "marks": 50,
+       "missing": [],
+       "question_count": 25,
+       "section_id": "sec-quant",
+       "section_label": "Quantitative Aptitude",
+       "subject_group": null,
+       "subject_id": "subj-quant",
+       "subject_slug": null
+      }
+     ],
+     "sections_missing_structure": 0
+    },
+    "verified_pyq_tag_depth": {
+     "depth": [],
+     "exam_id": "exam-cgl",
+     "exam_phase_id": "phase-tier1",
+     "total": 0,
+     "verified_status": "verified"
+    }
+   }
+  ],
+  "selectable_mcq_depth": {
+   "attribution": "per-section via subject_id; mock_question_bank has no phase column",
+   "base_depth": [
+    {
+     "count": 35,
+     "difficulty": "medium",
+     "subject_id": "subj-eng",
+     "topic_id": "topic-1"
+    },
+    {
+     "count": 35,
+     "difficulty": "medium",
+     "subject_id": "subj-quant",
+     "topic_id": "topic-1"
+    },
+    {
+     "count": 35,
+     "difficulty": "medium",
+     "subject_id": "subj-reason",
+     "topic_id": "topic-1"
+    }
+   ],
+   "base_total": 105,
+   "current_depth": [],
+   "current_total": 0,
+   "exam_id": "exam-cgl",
+   "pool_scope": "subject",
+   "scope": "exam",
+   "selectable_statuses": [
+    "published"
+   ]
+  },
+  "skipped": [],
+  "source_distribution": {
+   "base_source_distribution": {
+    "by_bank_source_kind": {
+     "authored": 105
+    },
+    "by_bank_source_type": {
+     "authored": 105
+    },
+    "by_sources_table_source_kind": {}
+   },
+   "current_source_distribution": {
+    "by_bank_source_kind": {},
+    "by_bank_source_type": {},
+    "by_sources_table_source_kind": {}
+   },
+   "exam_id": "exam-cgl",
+   "selectable_statuses": [
+    "published"
+   ]
+  },
+  "status_value_census": {
+   "exam_topic_coverage.reviewer_status": {
+    "locked": 3
+   },
+   "mock_question_bank.reviewer_status": {
+    "published": 105
+   },
+   "pyq_papers.trust_status": {},
+   "pyq_question_topic_tags.reviewer_status": {},
+   "pyq_questions.reviewer_status": {}
+  }
+ },
+ "readiness_thin": {
+  "exam_id": "exam-cgl",
+  "exam_phase_id": "phase-tier1",
+  "phases": [
+   {
+    "exam_phase_id": "phase-tier1",
+    "locked_coverage": {
+     "by_section": {
+      "sec-eng": {
+       "locked": 1
+      },
+      "sec-quant": {
+       "locked": 1
+      },
+      "sec-reason": {
+       "locked": 1
+      }
+     },
+     "by_status": {
+      "locked": 3
+     },
+     "exam_id": "exam-cgl",
+     "exam_phase_id": "phase-tier1",
+     "total": 3
+    },
+    "phase_name": "Tier 1",
+    "phase_slug": "tier-1",
+    "readiness_verdict": {
+     "exam_id": "exam-cgl",
+     "exam_phase_id": "phase-tier1",
+     "pool_scope": "subject",
+     "sections": [
+      {
+       "base_pool": 10,
+       "locked_coverage": 1,
+       "reasons": [
+        "thin_mcq_pool"
+       ],
+       "section_id": "sec-eng",
+       "section_label": "English Comprehension",
+       "subject_id": "subj-eng",
+       "verdict": "thin_bank"
+      },
+      {
+       "base_pool": 10,
+       "locked_coverage": 1,
+       "reasons": [
+        "thin_mcq_pool"
+       ],
+       "section_id": "sec-reason",
+       "section_label": "General Intelligence & Reasoning",
+       "subject_id": "subj-reason",
+       "verdict": "thin_bank"
+      },
+      {
+       "base_pool": 10,
+       "locked_coverage": 1,
+       "reasons": [
+        "thin_mcq_pool"
+       ],
+       "section_id": "sec-quant",
+       "section_label": "Quantitative Aptitude",
+       "subject_id": "subj-quant",
+       "verdict": "thin_bank"
+      }
+     ],
+     "summary": {
+      "blocked": 0,
+      "ready": 0,
+      "structural_only": 0,
+      "thin_bank": 3
+     },
+     "thresholds": {
+      "min_locked_coverage": 1,
+      "min_per_section": 30
+     }
+    },
+    "section_structure": {
+     "exam_id": "exam-cgl",
+     "exam_phase_id": "phase-tier1",
+     "phase_count": 1,
+     "section_count": 3,
+     "sections": [
+      {
+       "complete": true,
+       "duration_mins": null,
+       "duration_source": "phase",
+       "exam_phase_id": "phase-tier1",
+       "marks": 50,
+       "missing": [],
+       "question_count": 25,
+       "section_id": "sec-eng",
+       "section_label": "English Comprehension",
+       "subject_group": null,
+       "subject_id": "subj-eng",
+       "subject_slug": null
+      },
+      {
+       "complete": true,
+       "duration_mins": null,
+       "duration_source": "phase",
+       "exam_phase_id": "phase-tier1",
+       "marks": 50,
+       "missing": [],
+       "question_count": 25,
+       "section_id": "sec-reason",
+       "section_label": "General Intelligence & Reasoning",
+       "subject_group": null,
+       "subject_id": "subj-reason",
+       "subject_slug": null
+      },
+      {
+       "complete": true,
+       "duration_mins": null,
+       "duration_source": "phase",
+       "exam_phase_id": "phase-tier1",
+       "marks": 50,
+       "missing": [],
+       "question_count": 25,
+       "section_id": "sec-quant",
+       "section_label": "Quantitative Aptitude",
+       "subject_group": null,
+       "subject_id": "subj-quant",
+       "subject_slug": null
+      }
+     ],
+     "sections_missing_structure": 0
+    },
+    "verified_pyq_tag_depth": {
+     "depth": [],
+     "exam_id": "exam-cgl",
+     "exam_phase_id": "phase-tier1",
+     "total": 0,
+     "verified_status": "verified"
+    }
+   }
+  ],
+  "selectable_mcq_depth": {
+   "attribution": "per-section via subject_id; mock_question_bank has no phase column",
+   "base_depth": [
+    {
+     "count": 10,
+     "difficulty": "medium",
+     "subject_id": "subj-eng",
+     "topic_id": "topic-1"
+    },
+    {
+     "count": 10,
+     "difficulty": "medium",
+     "subject_id": "subj-quant",
+     "topic_id": "topic-1"
+    },
+    {
+     "count": 10,
+     "difficulty": "medium",
+     "subject_id": "subj-reason",
+     "topic_id": "topic-1"
+    }
+   ],
+   "base_total": 30,
+   "current_depth": [],
+   "current_total": 0,
+   "exam_id": "exam-cgl",
+   "pool_scope": "subject",
+   "scope": "exam",
+   "selectable_statuses": [
+    "published"
+   ]
+  },
+  "skipped": [],
+  "source_distribution": {
+   "base_source_distribution": {
+    "by_bank_source_kind": {
+     "authored": 30
+    },
+    "by_bank_source_type": {
+     "authored": 30
+    },
+    "by_sources_table_source_kind": {}
+   },
+   "current_source_distribution": {
+    "by_bank_source_kind": {},
+    "by_bank_source_type": {},
+    "by_sources_table_source_kind": {}
+   },
+   "exam_id": "exam-cgl",
+   "selectable_statuses": [
+    "published"
+   ]
+  },
+  "status_value_census": {
+   "exam_topic_coverage.reviewer_status": {
+    "locked": 3
+   },
+   "mock_question_bank.reviewer_status": {
+    "published": 30
+   },
+   "pyq_papers.trust_status": {},
+   "pyq_question_topic_tags.reviewer_status": {},
+   "pyq_questions.reviewer_status": {}
+  }
+ }
+}

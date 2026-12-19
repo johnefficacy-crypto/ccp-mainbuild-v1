@@ -1,0 +1,278 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ni-gdp-gnp-nnp-ndp-concepts",
+  "title": "GDP, GNP, NNP and NDP concepts",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "National Income",
+    "topic_id": "15359774-ac2d-4f9f-9295-944957341b6c",
+    "microtopic_id": "3b99d1e4-a26b-4bb9-8754-9cee350bd157",
+    "microtopic_name": "GDP, GNP, NNP and NDP concepts"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, National Accounts Statistics; press note on the new series of national accounts (base 2022-23), 27 February 2026",
+    "United Nations, System of National Accounts 2008",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)"
+  ],
+  "one_line": "Domestic versus national turns on net factor income from abroad, gross versus net on depreciation, and market price versus factor cost on net indirect taxes; NNP at factor cost is national income.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "gdp",
+      "prompt": "Define GDP.",
+      "answer": "The market value of all final goods and services produced within a country's domestic territory in a year.",
+      "section_key": "gdp"
+    },
+    {
+      "key": "gnp",
+      "prompt": "How do you get GNP from GDP?",
+      "answer": "Add net factor income from abroad (NFIA).",
+      "section_key": "three-switches"
+    },
+    {
+      "key": "net",
+      "prompt": "How do you get a net aggregate from a gross one?",
+      "answer": "Subtract depreciation (consumption of fixed capital).",
+      "section_key": "three-switches"
+    },
+    {
+      "key": "fc",
+      "prompt": "How do you move from market price to factor cost?",
+      "answer": "Subtract net indirect taxes (indirect taxes minus subsidies).",
+      "section_key": "three-switches"
+    },
+    {
+      "key": "ni",
+      "prompt": "Which aggregate is called national income?",
+      "answer": "NNP at factor cost.",
+      "section_key": "three-switches"
+    },
+    {
+      "key": "nfia",
+      "prompt": "For India, is GNP usually higher or lower than GDP?",
+      "answer": "Lower, because net factor income from abroad is negative.",
+      "section_key": "india"
+    },
+    {
+      "key": "base",
+      "prompt": "What is the base year of India's national accounts?",
+      "answer": "2022-23, under the new series released on 27 February 2026 (earlier 2011-12).",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "gdp",
+      "title": "Gross domestic product",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Gross domestic product (GDP)** is the market value of all **final** goods and services produced within the **domestic territory** of a country during a year."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Final, not intermediate",
+              "text": "Only goods for final use are counted. Counting intermediate goods as well would be **double counting**."
+            },
+            {
+              "label": "Domestic territory",
+              "text": "Production inside the country's economic territory, whoever owns the factors: a foreign-owned plant in India adds to India's GDP."
+            },
+            {
+              "label": "Current production",
+              "text": "Sales of second-hand goods and of shares are excluded; the broker's commission on them is included."
+            },
+            {
+              "label": "Transfers excluded",
+              "text": "Pensions, scholarships, gifts and remittances are not payments for production."
+            },
+            {
+              "label": "Mostly marketed output",
+              "text": "Unpaid household work is excluded; imputed rent of owner-occupied houses and own-consumption of farm output are included."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "three-switches",
+      "title": "Three switches give every aggregate",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Switch",
+            "From",
+            "To",
+            "Adjustment"
+          ],
+          "rows": [
+            [
+              "Domestic → National",
+              "GDP",
+              "GNP",
+              "Add net factor income from abroad (NFIA)"
+            ],
+            [
+              "Gross → Net",
+              "GDP",
+              "NDP",
+              "Subtract depreciation"
+            ],
+            [
+              "Market price → Factor cost",
+              "MP",
+              "FC",
+              "Subtract net indirect taxes (indirect taxes − subsidies)"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Core identities",
+          "latex": "GNP = GDP + NFIA,\\qquad NNP = GNP - \\text{Depreciation},\\qquad NNP_{FC} = NNP_{MP} - (\\text{Indirect taxes} - \\text{Subsidies})"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "NFIA",
+              "definition": "Factor income (wages, rent, interest, profit) earned by residents abroad minus factor income earned by non-residents in the country."
+            },
+            {
+              "term": "Depreciation",
+              "definition": "Consumption of fixed capital: normal wear and tear and expected obsolescence."
+            },
+            {
+              "term": "National income",
+              "definition": "**NNP at factor cost**: the total factor income earned by a country's residents."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "GDP at market price is ₹1,000 crore, NFIA is −₹20 crore, depreciation is ₹80 crore, indirect taxes are ₹120 crore and subsidies ₹30 crore. Find GNP at MP, NNP at MP and national income.",
+          "steps": [
+            "GNP at MP = 1,000 − 20 = 980.",
+            "NNP at MP = 980 − 80 = 900.",
+            "Net indirect taxes = 120 − 30 = 90.",
+            "NNP at FC = 900 − 90 = 810."
+          ],
+          "answer": "GNP at MP ₹980 crore; NNP at MP ₹900 crore; national income ₹810 crore."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "GDP",
+            "definition": "Value of output produced within the country's territory, by residents and non-residents alike."
+          },
+          "b": {
+            "term": "GNP",
+            "definition": "Value of output produced by the country's residents, at home and abroad."
+          },
+          "difference": "GDP is about where; GNP is about who.",
+          "test": "GNP = GDP + NFIA.",
+          "common_error": "Treating remittances as part of NFIA; they are transfers, not factor income."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who compiles",
+              "text": "The **National Statistics Office (NSO)** under MoSPI compiles the national accounts."
+            },
+            {
+              "label": "Headline measures",
+              "text": "Since the 2011-12 series India reports **GVA at basic prices** for sectors and **GDP at market prices** as the headline. GNP is now termed **Gross National Income (GNI)**."
+            },
+            {
+              "label": "NFIA",
+              "text": "India's net factor income from abroad is **negative** (interest and dividends paid abroad exceed factor income received), so **GNI is slightly below GDP**. Remittances from workers abroad are **transfers**, counted in gross national disposable income, not in GNI."
+            },
+            {
+              "label": "Financial year",
+              "text": "1 April to 31 March."
+            },
+            {
+              "label": "Estimates calendar",
+              "text": "For each year the NSO issues First and Second Advance Estimates (January and end-February), Provisional Estimates (end-May) and then Revised Estimates over the next three years, so growth figures for a year keep changing."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gdp-base-year",
+              "claim": "Base year of India's national accounts",
+              "value": "2022-23 (new series released 27 February 2026; earlier base 2011-12)",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)",
+              "source_url": "https://www.pib.gov.in/FaqDetails.aspx?NoteId=157582"
+            },
+            {
+              "key": "real-gdp-growth",
+              "claim": "Real GDP growth, 2025-26 (Second Advance Estimates, 2022-23 series)",
+              "value": "7.6% (7.1% in 2024-25)",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-01",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is national income at factor cost still published in India?",
+              "a": "Yes. Net National Income is published, and per capita NNI is the official measure of per capita income, though the headline growth number is GDP at market prices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "National income is NNP at factor cost."
+            },
+            {
+              "angle": "GNP − GDP = net factor income from abroad."
+            },
+            {
+              "angle": "GDP − NDP = depreciation."
+            },
+            {
+              "angle": "Market price − factor cost = net indirect taxes."
+            },
+            {
+              "angle": "Transfer payments are excluded from national income."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

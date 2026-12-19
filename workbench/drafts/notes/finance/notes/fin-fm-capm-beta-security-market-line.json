@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-capm-beta-security-market-line",
+  "title": "CAPM, beta and the security market line",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "3a51b5c6-a0a9-47c5-ab07-00e378011059",
+    "microtopic_name": "CAPM, beta and the security market line"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice",
+    "Sharpe, Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk, Journal of Finance, 1964"
+  ],
+  "one_line": "Under CAPM the required return on a security equals the risk-free rate plus beta times the market risk premium; beta measures systematic risk and the SML plots required return against beta.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "capm",
+      "prompt": "State the CAPM equation.",
+      "answer": "Required return = risk-free rate + beta × (market return − risk-free rate).",
+      "section_key": "model"
+    },
+    {
+      "key": "beta",
+      "prompt": "How is beta computed?",
+      "answer": "Covariance of the security's returns with market returns divided by the variance of market returns.",
+      "section_key": "beta"
+    },
+    {
+      "key": "beta-one",
+      "prompt": "What is the beta of the market portfolio and of a risk-free asset?",
+      "answer": "1 and 0.",
+      "section_key": "beta"
+    },
+    {
+      "key": "sml",
+      "prompt": "What does the security market line plot?",
+      "answer": "Required return against beta, for all securities and portfolios.",
+      "section_key": "sml"
+    },
+    {
+      "key": "cml",
+      "prompt": "What does the capital market line plot?",
+      "answer": "Expected return against total risk (standard deviation), for efficient portfolios only.",
+      "section_key": "sml"
+    },
+    {
+      "key": "above",
+      "prompt": "What does a security plotting above the SML indicate?",
+      "answer": "It is undervalued: its expected return exceeds the return required for its beta (positive alpha).",
+      "section_key": "sml"
+    },
+    {
+      "key": "who",
+      "prompt": "Who developed CAPM?",
+      "answer": "William Sharpe (1964), with John Lintner and Jan Mossin.",
+      "section_key": "model"
+    }
+  ],
+  "sections": [
+    {
+      "key": "model",
+      "title": "The model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Investors can remove firm-specific risk by diversifying, so the market pays a premium only for risk that cannot be removed: **systematic risk**. The **Capital Asset Pricing Model**, developed by **William Sharpe** (1964), **Lintner** and **Mossin**, states how much."
+        },
+        {
+          "type": "formula",
+          "label": "CAPM",
+          "latex": "E(R_i) = R_f + \\beta_i \\, [E(R_m) - R_f]"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Risk-free rate (Rf)",
+              "text": "Yield on Treasury bills or government securities."
+            },
+            {
+              "label": "Market risk premium",
+              "text": "E(Rm) − Rf: the extra return investors expect for holding the market portfolio."
+            },
+            {
+              "label": "Security risk premium",
+              "text": "Beta times the market risk premium."
+            },
+            {
+              "label": "Assumptions",
+              "text": "Investors are risk-averse and hold diversified portfolios; they share the same expectations and a single-period horizon; unlimited borrowing and lending at the risk-free rate; no taxes or transaction costs; assets are divisible and markets are perfect."
+            },
+            {
+              "label": "Uses",
+              "text": "Cost of equity for the firm (see the note on cost of capital), the discount rate for risky projects, and the benchmark for judging fund managers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "beta",
+      "title": "Beta",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Beta",
+          "latex": "\\beta_i = \\frac{Cov(R_i, R_m)}{\\sigma_m^2} = \\rho_{im} \\, \\frac{\\sigma_i}{\\sigma_m}"
+        },
+        {
+          "type": "formula",
+          "label": "Portfolio beta",
+          "latex": "\\beta_p = \\sum w_i \\beta_i"
+        },
+        {
+          "type": "formula",
+          "label": "Levered beta (Hamada)",
+          "latex": "\\beta_L = \\beta_U \\left[ 1 + (1 - t) \\frac{D}{E} \\right]"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Beta",
+            "Meaning",
+            "Called"
+          ],
+          "rows": [
+            [
+              "Equal to 1",
+              "Moves with the market",
+              "Neutral"
+            ],
+            [
+              "Greater than 1",
+              "Moves more than the market",
+              "Aggressive"
+            ],
+            [
+              "Between 0 and 1",
+              "Moves less than the market",
+              "Defensive"
+            ],
+            [
+              "Equal to 0",
+              "Unrelated to the market",
+              "Risk-free asset"
+            ],
+            [
+              "Negative",
+              "Moves against the market",
+              "Rare; a hedge"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Beta is the slope of the **characteristic line**, the regression of a security's excess return on the market's excess return. The intercept of that line is **alpha**. A firm's equity beta rises with financial leverage; removing the effect of debt gives the asset (unlevered) beta."
+        }
+      ]
+    },
+    {
+      "key": "sml",
+      "title": "SML and CML",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Security market line",
+            "Capital market line"
+          ],
+          "rows": [
+            [
+              "Risk on the x-axis",
+              "Beta (systematic risk)",
+              "Standard deviation (total risk)"
+            ],
+            [
+              "Applies to",
+              "All securities and portfolios, efficient or not",
+              "Efficient portfolios only: mixes of the risk-free asset and the market portfolio"
+            ],
+            [
+              "Slope",
+              "Market risk premium, Rm − Rf",
+              "Sharpe ratio of the market, (Rm − Rf) ÷ σm"
+            ],
+            [
+              "Intercept",
+              "Risk-free rate",
+              "Risk-free rate"
+            ],
+            [
+              "Use",
+              "Pricing individual securities",
+              "Choosing a portfolio by risk appetite"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Capital market line",
+          "latex": "E(R_p) = R_f + \\frac{E(R_m) - R_f}{\\sigma_m} \\, \\sigma_p"
+        },
+        {
+          "type": "formula",
+          "label": "Jensen's alpha",
+          "latex": "\\alpha = R_i - \\left[ R_f + \\beta_i (R_m - R_f) \\right]"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The risk-free rate is 7% and the expected market return 13%. Share A has a beta of 1.5 and analysts expect it to return 18%; share B has a beta of 0.8 and an expected return of 11%. Find the required returns and say whether each is under- or over-valued.",
+          "steps": [
+            "Market risk premium = 13 − 7 = 6%.",
+            "Required return on A = 7 + 1.5 × 6 = 16%. Expected 18% exceeds 16%: alpha = +2%. A plots above the SML and is undervalued: buy.",
+            "Required return on B = 7 + 0.8 × 6 = 11.8%. Expected 11% is below 11.8%: alpha = −0.8%. B plots below the SML and is overvalued: sell.",
+            "A portfolio with 60% in A and 40% in B has beta = 0.6 × 1.5 + 0.4 × 0.8 = 1.22 and required return = 7 + 1.22 × 6 = 14.32%."
+          ],
+          "answer": "A: required 16%, undervalued. B: required 11.8%, overvalued."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "Limits and alternatives",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Unobservable market portfolio",
+              "text": "Roll's critique: the true market portfolio includes every asset, so the model cannot really be tested with a share index."
+            },
+            {
+              "label": "Unstable beta",
+              "text": "Betas estimated from past returns change with the period and the index chosen."
+            },
+            {
+              "label": "Single factor",
+              "text": "Size, value and momentum also explain returns. The **Fama-French three-factor model** adds size and book-to-market factors."
+            },
+            {
+              "label": "Arbitrage Pricing Theory",
+              "text": "Ross (1976): return depends on several macroeconomic factors, each with its own beta; it needs fewer assumptions than CAPM."
+            },
+            {
+              "label": "Still used",
+              "text": "CAPM remains the standard way to estimate the cost of equity because it is simple and its inputs are available."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Security market line",
+            "definition": "Required return against beta; holds for every security and portfolio."
+          },
+          "b": {
+            "term": "Capital market line",
+            "definition": "Expected return against standard deviation; holds only for efficient portfolios."
+          },
+          "difference": "SML prices systematic risk; CML prices total risk of efficient portfolios.",
+          "test": "Beta on the axis means SML; standard deviation means CML.",
+          "common_error": "Saying a share above the SML is overvalued. Above means higher return than required: undervalued."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Required return when Rf = 6%, Rm = 12% and beta = 1.5: 15%."
+            },
+            {
+              "angle": "Beta of the market portfolio: 1."
+            },
+            {
+              "angle": "Risk measured by beta: systematic (non-diversifiable) risk."
+            },
+            {
+              "angle": "A security plotting below the SML is: overvalued."
+            },
+            {
+              "angle": "Line relating expected return to total risk of efficient portfolios: capital market line."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

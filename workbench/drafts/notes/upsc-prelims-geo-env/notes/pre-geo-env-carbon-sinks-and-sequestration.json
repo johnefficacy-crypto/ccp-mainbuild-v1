@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-carbon-sinks-and-sequestration",
+  "title": "Carbon sinks and sequestration",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "9b6155ff-703a-45ba-956b-96845914c396",
+    "microtopic_name": "Carbon sinks and sequestration"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IPCC Sixth Assessment Report (AR6), 2021-2023, Working Group I Chapter 5 and Working Group III Chapter 12",
+    "Global Carbon Project, Global Carbon Budget",
+    "NITI Aayog, Carbon Capture, Utilisation and Storage Policy Framework and its Deployment Mechanism in India (2022)",
+    "Forest Survey of India, India State of Forest Report 2023"
+  ],
+  "one_line": "Oceans and land absorb about half of human carbon dioxide emissions; sequestration is biological (forests, soil, blue carbon) or geological (capture and storage in deep rock formations).",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "sink",
+      "prompt": "What is a carbon sink?",
+      "answer": "Any process, activity or reservoir that absorbs more carbon from the atmosphere than it releases; a source does the opposite.",
+      "section_key": "basics"
+    },
+    {
+      "key": "ocean",
+      "prompt": "Roughly what share of human carbon dioxide emissions do the oceans absorb?",
+      "answer": "About a quarter; land ecosystems take up a little more, and the rest stays in the atmosphere.",
+      "section_key": "natural"
+    },
+    {
+      "key": "blue",
+      "prompt": "What is blue carbon?",
+      "answer": "Carbon captured and stored by coastal and marine ecosystems: mangroves, seagrass meadows and salt marshes.",
+      "section_key": "natural"
+    },
+    {
+      "key": "peat",
+      "prompt": "Why are peatlands important carbon stores?",
+      "answer": "They cover about 3% of land but hold more carbon than all the world's forest biomass; draining or burning them releases it.",
+      "section_key": "natural"
+    },
+    {
+      "key": "ccs",
+      "prompt": "What are the three steps of carbon capture and storage?",
+      "answer": "Capture of carbon dioxide from a large source, transport by pipeline or ship, and injection into deep geological formations.",
+      "section_key": "engineered"
+    },
+    {
+      "key": "dac",
+      "prompt": "What is direct air capture?",
+      "answer": "Chemical removal of carbon dioxide from ambient air, for storage or use; it needs much energy because the gas is dilute.",
+      "section_key": "engineered"
+    },
+    {
+      "key": "india-sink",
+      "prompt": "What sink has India pledged in its NDC?",
+      "answer": "An additional 2.5 to 3 billion tonnes of CO2 equivalent through forest and tree cover by 2030.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Reservoir (pool)",
+              "definition": "A store of carbon: atmosphere, ocean, soil, vegetation, fossil deposits, rock."
+            },
+            {
+              "term": "Sink and source",
+              "definition": "A net absorber and a net emitter. A young growing forest is a sink; a burning or degraded forest is a source."
+            },
+            {
+              "term": "Sequestration",
+              "definition": "Long-term removal of carbon dioxide from the atmosphere into a reservoir."
+            },
+            {
+              "term": "Net zero",
+              "definition": "Balance between human emissions and human removals of greenhouse gases over a period."
+            },
+            {
+              "term": "Carbon negative",
+              "definition": "Removing more than is emitted; Bhutan and Suriname describe themselves so because of forest cover."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Colour label",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "**Green carbon**",
+              "Stored in forests and their soils"
+            ],
+            [
+              "**Blue carbon**",
+              "Stored in coastal and ocean ecosystems"
+            ],
+            [
+              "**Teal carbon**",
+              "Stored in inland freshwater wetlands"
+            ],
+            [
+              "**Black carbon**",
+              "Soot from incomplete combustion; a warming particulate, not a sink"
+            ],
+            [
+              "**Brown carbon**",
+              "Light-absorbing organic aerosol from biomass burning"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "natural",
+      "title": "Natural sinks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sink",
+            "How it works",
+            "Limit or risk"
+          ],
+          "rows": [
+            [
+              "**Oceans**",
+              "Carbon dioxide dissolves in cold surface water and sinks (solubility pump); phytoplankton fix carbon that settles as organic matter (biological pump)",
+              "Uptake acidifies sea water; warm water holds less gas"
+            ],
+            [
+              "**Forests and other vegetation**",
+              "Photosynthesis stores carbon in wood, roots and litter",
+              "Fire, drought, pests and logging return it"
+            ],
+            [
+              "**Soils**",
+              "Hold more carbon than the atmosphere and vegetation together, as organic matter",
+              "Tillage, erosion and warming release it"
+            ],
+            [
+              "**Peatlands**",
+              "Waterlogging prevents decay, so plant remains accumulate",
+              "Drainage for farming and peat fires"
+            ],
+            [
+              "**Blue-carbon ecosystems**",
+              "Mangroves, seagrass and salt marsh bury carbon in sediment at high rates per hectare",
+              "Coastal development, aquaculture"
+            ],
+            [
+              "**Permafrost**",
+              "Frozen organic matter in Arctic soils",
+              "A store turning into a source as it thaws"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sinks are not permanent. The ocean and land together have taken up roughly half of emissions so far, but the fraction is expected to fall as warming continues."
+        }
+      ]
+    },
+    {
+      "key": "engineered",
+      "title": "Engineered and enhanced removal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "What it is",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Carbon capture and storage (CCS)**",
+              "Capture at power plants, cement kilns or steelworks; storage in saline aquifers, depleted oil and gas fields or unmineable coal seams",
+              "Sleipner in the Norwegian North Sea has stored carbon dioxide since 1996"
+            ],
+            [
+              "**CCUS**",
+              "Adds utilisation: enhanced oil recovery, urea, methanol, building materials",
+              "Use often re-releases the gas later"
+            ],
+            [
+              "**Mineral carbonation**",
+              "Carbon dioxide reacts with basalt to form solid carbonate",
+              "CarbFix, Iceland"
+            ],
+            [
+              "**Direct air capture**",
+              "Sorbents remove the gas from open air",
+              "Plants in Iceland pair it with basalt storage"
+            ],
+            [
+              "**BECCS**",
+              "Bioenergy with capture: plants absorb carbon, are burnt for energy, and the emissions are stored",
+              "Needs land and water"
+            ],
+            [
+              "**Enhanced weathering**",
+              "Crushed silicate rock spread on land to speed natural uptake",
+              "Mining and transport costs"
+            ],
+            [
+              "**Biochar; soil carbon**",
+              "Charred biomass and better farm practice raise soil carbon",
+              "The '4 per 1000' initiative (2015) promotes it"
+            ],
+            [
+              "**Ocean fertilisation**",
+              "Iron added to stimulate plankton",
+              "Uncertain storage; restricted under the London Protocol"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Capture routes",
+              "definition": "Post-combustion (from flue gas), pre-combustion (from gasified fuel) and oxy-fuel combustion (burning in oxygen)."
+            },
+            {
+              "term": "Permanence and leakage",
+              "definition": "Stored carbon must stay stored; sites need monitoring."
+            },
+            {
+              "term": "Abated and unabated",
+              "definition": "Fossil fuel use with and without capture; the terms appear in COP decisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pledge",
+              "text": "Additional sink of 2.5 to 3 billion tonnes of CO2 equivalent by 2030 (NDC)."
+            },
+            {
+              "label": "Coastal",
+              "text": "**MISHTI** (2023) for mangrove plantation; India joined the Mangrove Alliance for Climate launched at COP27."
+            },
+            {
+              "label": "CCUS",
+              "text": "NITI Aayog's 2022 framework identifies steel, cement, refineries and coal-based power as candidates; storage potential lies in saline aquifers and the Deccan basalts."
+            },
+            {
+              "label": "Soil",
+              "text": "Soil Health Cards and natural farming aim, among other things, to restore soil organic carbon."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "isfr-carbon",
+              "claim": "Carbon stock of India's forests (ISFR 2023)",
+              "value": "About 7,285 million tonnes",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "sink-progress",
+              "claim": "Additional carbon sink achieved against the 2005 base",
+              "value": "About 2.29 billion tonnes of CO2 equivalent, as reported with ISFR 2023",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            },
+            {
+              "key": "ccus-budget",
+              "claim": "Union Budget 2026-27 provision for CCUS",
+              "value": "A multi-year CCUS outlay was announced; amount and scheme details need checking",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Black carbon is a form of carbon sink. (2) Seagrass meadows are a blue-carbon ecosystem. (3) Carbon dioxide can be stored in deep saline aquifers. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: black carbon is soot that warms the atmosphere; the colour label is misleading. Wrong.",
+            "Statement 2: with mangroves and salt marshes, seagrass buries carbon in sediment. Correct.",
+            "Statement 3: saline formations are the largest potential geological store. Correct.",
+            "Count: two. The colour names are tested because two of them (black and brown) are pollutants, not stores."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Carbon capture and storage",
+            "definition": "Captures carbon dioxide at a point source before it reaches the air."
+          },
+          "b": {
+            "term": "Direct air capture",
+            "definition": "Removes carbon dioxide already in the atmosphere."
+          },
+          "difference": "Avoided emission versus actual removal.",
+          "test": "Only removal from the air can produce net-negative emissions.",
+          "common_error": "Calling capture at a coal plant a 'negative emission'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set: which of the listed are carbon sinks or sequestration methods; black carbon and methane hydrates are the intruders."
+            },
+            {
+              "angle": "Statement set on possible geological storage sites: abandoned coal seams, depleted oil and gas reservoirs, saline formations. All three are valid."
+            },
+            {
+              "angle": "Pair-matching: colour of carbon with meaning (blue-coastal, green-forest, teal-freshwater wetland, black-soot)."
+            },
+            {
+              "angle": "Assertion-reason: ocean uptake of carbon dioxide slows warming but harms shell-forming organisms because it lowers pH."
+            },
+            {
+              "angle": "Statement set on India's sink pledge and the figure reported as achieved."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

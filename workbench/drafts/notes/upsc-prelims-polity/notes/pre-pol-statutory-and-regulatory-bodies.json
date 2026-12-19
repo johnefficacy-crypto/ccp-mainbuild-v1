@@ -1,0 +1,376 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-statutory-and-regulatory-bodies",
+  "title": "Statutory, regulatory and quasi-judicial bodies",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "66a6ed8a-da45-4316-91bd-76b02672e6bc",
+    "microtopic_name": "Statutory and regulatory bodies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Protection of Human Rights Act, 1993 (as amended in 2019)",
+    "Right to Information Act, 2005 (as amended in 2019)",
+    "Central Vigilance Commission Act, 2003; Lokpal and Lokayuktas Act, 2013",
+    "Digital Personal Data Protection Act, 2023"
+  ],
+  "one_line": "The NHRC (1993 Act), Central Information Commission (2005 Act), Central Vigilance Commission (2003 Act) and Lokpal (2013 Act) are statutory, not constitutional; each has its own selection committee and term.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "nhrc-chair",
+      "prompt": "Who can chair the NHRC?",
+      "answer": "A former Chief Justice of India or a former Supreme Court judge (since the 2019 amendment); term three years or age 70.",
+      "section_key": "watchdogs"
+    },
+    {
+      "key": "cvc-term",
+      "prompt": "What is the term of the Central Vigilance Commissioner?",
+      "answer": "Four years or age 65, whichever is earlier.",
+      "section_key": "watchdogs"
+    },
+    {
+      "key": "lokpal-size",
+      "prompt": "What is the composition of the Lokpal?",
+      "answer": "A Chairperson and up to eight members, half of them judicial, and half from Scheduled Castes, Tribes, backward classes, minorities and women.",
+      "section_key": "watchdogs"
+    },
+    {
+      "key": "cic-size",
+      "prompt": "How many Information Commissioners can the Central Commission have?",
+      "answer": "The Chief Information Commissioner and up to ten Information Commissioners.",
+      "section_key": "watchdogs"
+    },
+    {
+      "key": "cbi",
+      "prompt": "Under which law does the CBI work?",
+      "answer": "The Delhi Special Police Establishment Act, 1946; the CBI itself was set up by a Home Ministry resolution in 1963.",
+      "section_key": "watchdogs"
+    },
+    {
+      "key": "niti",
+      "prompt": "What is NITI Aayog's legal basis?",
+      "answer": "A Union Cabinet resolution of 1 January 2015; it is neither constitutional nor statutory.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "one-year",
+      "prompt": "What time limit applies to NHRC inquiries?",
+      "answer": "It cannot inquire into a matter after one year from the date of the alleged violation.",
+      "section_key": "watchdogs"
+    }
+  ],
+  "sections": [
+    {
+      "key": "watchdogs",
+      "title": "Rights and integrity bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Law",
+            "Composition",
+            "Selection committee",
+            "Term"
+          ],
+          "rows": [
+            [
+              "National Human Rights Commission",
+              "1993 Act",
+              "Chairperson, five members, and seven ex officio members (heads of the national commissions and the Chief Commissioner for Persons with Disabilities)",
+              "Prime Minister (chair), Speaker, Home Minister, Leaders of the Opposition in both Houses, Deputy Chairman of the Rajya Sabha",
+              "Three years or 70"
+            ],
+            [
+              "Central Information Commission",
+              "2005 Act",
+              "Chief and up to ten Commissioners",
+              "Prime Minister, Leader of the Opposition in the Lok Sabha, a Union Cabinet Minister",
+              "As prescribed by the Centre since 2019: three years"
+            ],
+            [
+              "Central Vigilance Commission",
+              "2003 Act",
+              "Commissioner and up to two Vigilance Commissioners",
+              "Prime Minister, Home Minister, Leader of the Opposition in the Lok Sabha",
+              "Four years or 65"
+            ],
+            [
+              "Lokpal",
+              "2013 Act",
+              "Chairperson and up to eight members",
+              "Prime Minister, Speaker, Leader of the Opposition in the Lok Sabha, Chief Justice of India or his nominee judge, an eminent jurist",
+              "Five years or 70"
+            ],
+            [
+              "Central Bureau of Investigation (Director)",
+              "1946 Act",
+              "Director",
+              "Prime Minister, Leader of the Opposition in the Lok Sabha, Chief Justice of India or his nominee judge",
+              "Two years, extendable up to five"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The NHRC has a civil court's powers, but its recommendations are **not binding**; for the armed forces it can only seek a report from the Centre."
+            },
+            {
+              "text": "The CVC grew out of the **Santhanam Committee** (1962 to 1964); *Vineet Narain* (1997) led to its statutory status and to its superintendence over the CBI in corruption cases."
+            },
+            {
+              "text": "The Lokpal Act came into force on **16 January 2014**; the first Lokpal, Justice P. C. Ghose, was appointed in **March 2019**. Its jurisdiction includes the Prime Minister, with exceptions for security, public order and international relations."
+            },
+            {
+              "text": "States have Lokayuktas, State Human Rights Commissions and State Information Commissions."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lokpal-chair",
+              "claim": "Chairperson of the Lokpal",
+              "value": "Justice A. M. Khanwilkar, in office since 10 March 2024",
+              "as_of": "2024-03-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Lokpal of India"
+            },
+            {
+              "key": "nhrc-chair-now",
+              "claim": "Chairperson of the NHRC",
+              "value": "Justice V. Ramasubramanian, appointed December 2024",
+              "as_of": "2024-12-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "National Human Rights Commission"
+            },
+            {
+              "key": "cic-now",
+              "claim": "Chief Information Commissioner",
+              "value": "Raj Kumar Goyal, sworn in on 15 December 2025",
+              "as_of": "2025-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Central Information Commission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "commissions",
+      "title": "Commissions for groups",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Act",
+            "Point"
+          ],
+          "rows": [
+            [
+              "National Commission for Women",
+              "1990",
+              "Set up in 1992"
+            ],
+            [
+              "National Commission for Minorities",
+              "1992",
+              "Six notified minorities: Muslims, Christians, Sikhs, Buddhists, Parsis and, since 2014, Jains"
+            ],
+            [
+              "National Commission for Protection of Child Rights",
+              "2005",
+              "Set up in 2007"
+            ],
+            [
+              "National Commission for Safai Karamcharis",
+              "1993 Act lapsed in 2004",
+              "Now a non-statutory body under the Ministry of Social Justice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regulators",
+      "title": "Regulators and tribunals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Act and year",
+            "Sector"
+          ],
+          "rows": [
+            [
+              "Reserve Bank of India",
+              "RBI Act, 1934",
+              "Money and banking"
+            ],
+            [
+              "Securities and Exchange Board of India",
+              "Set up 1988; SEBI Act, 1992",
+              "Securities markets"
+            ],
+            [
+              "Telecom Regulatory Authority of India",
+              "1997",
+              "Telecom and broadcasting; appeals to TDSAT"
+            ],
+            [
+              "Insurance Regulatory and Development Authority of India",
+              "1999",
+              "Insurance"
+            ],
+            [
+              "Competition Commission of India",
+              "Competition Act, 2002",
+              "Replaced the MRTP Commission; appeals to NCLAT"
+            ],
+            [
+              "Central Electricity Regulatory Commission",
+              "Electricity Act, 2003",
+              "Inter-State power tariffs"
+            ],
+            [
+              "National Green Tribunal",
+              "2010",
+              "Environmental disputes; principal Bench at New Delhi"
+            ],
+            [
+              "Pension Fund Regulatory and Development Authority",
+              "2013",
+              "Pensions"
+            ],
+            [
+              "Insolvency and Bankruptcy Board of India",
+              "2016",
+              "Insolvency professionals and processes"
+            ],
+            [
+              "Unique Identification Authority of India",
+              "Aadhaar Act, 2016",
+              "Aadhaar"
+            ],
+            [
+              "National Medical Commission",
+              "2019",
+              "Replaced the Medical Council of India"
+            ],
+            [
+              "Data Protection Board of India",
+              "Digital Personal Data Protection Act, 2023",
+              "Personal data breaches and penalties"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Statutory body",
+              "definition": "Created by an Act; its powers and composition are in the Act."
+            },
+            {
+              "term": "Regulatory body",
+              "definition": "A statutory authority that licenses, sets standards and enforces them in a sector."
+            },
+            {
+              "term": "Quasi-judicial body",
+              "definition": "A non-court authority that decides disputes after hearing parties, such as tribunals and commissions."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dpdp-rules",
+              "claim": "Digital Personal Data Protection Rules",
+              "value": "Notified in November 2025, with phased commencement; the Act also amended Section 8(1)(j) of the RTI Act",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on statutory, regulatory and quasi-judicial bodies discusses independence and overlap; this note holds the basis, composition and dates."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Chief Justice of India is a member of the committee that selects the Central Vigilance Commissioner. (2) The chairperson of the NHRC must be a retired Chief Justice of India. (3) The Lokpal can inquire into allegations against the Prime Minister. How many are correct?",
+          "steps": [
+            "Statement 1: the CVC committee is the Prime Minister, Home Minister and Leader of the Opposition. The Chief Justice sits on the Lokpal and CBI committees. Wrong.",
+            "Statement 2: since 2019 a former Supreme Court judge also qualifies. Wrong.",
+            "Statement 3: yes, subject to the excluded subjects and a full-bench decision. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Central Vigilance Commission",
+            "definition": "Advisory vigilance body for Central government staff; supervises the CBI in corruption cases."
+          },
+          "b": {
+            "term": "Lokpal",
+            "definition": "Ombudsman that inquires into and prosecutes corruption by public functionaries, including ministers and MPs."
+          },
+          "difference": "Advice on vigilance versus inquiry and prosecution.",
+          "test": "Does its remit reach ministers and the Prime Minister? Then Lokpal.",
+          "common_error": "Saying the CVC can prosecute a minister."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of body and selection committee; the trap puts the Chief Justice of India on the CVC or CIC panel."
+            },
+            {
+              "angle": "Statement set on terms: NHRC (three years or 70), CVC (four years or 65), Lokpal (five years or 70), CIC (three years as prescribed)."
+            },
+            {
+              "angle": "'Which of these is neither constitutional nor statutory': NITI Aayog and the Law Commission; the CBI derives powers from a statute but was created by resolution."
+            },
+            {
+              "angle": "Chronological ordering: SEBI Act (1992), NHRC (1993), TRAI (1997), CVC Act (2003), RTI Act (2005), NGT (2010), Lokpal Act (2013)."
+            },
+            {
+              "angle": "Statement set on the NHRC: 'can punish violators', 'recommendations are binding' and 'no time limit' are false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

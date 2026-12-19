@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mm-treasury-bills",
+  "title": "Treasury bills",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Money Market",
+    "topic_id": "8a8d14e3-e482-404a-86d7-7aea345f8270",
+    "microtopic_id": "4623fffb-b9ec-4558-90d5-f3f24d504e06",
+    "microtopic_name": "Treasury bills"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Government Securities Market in India: A Primer (Treasury bills, cash management bills)",
+    "Government Securities Act, 2006",
+    "RBI indicative calendar for issuance of Treasury bills (quarterly)"
+  ],
+  "one_line": "Treasury bills are zero-coupon Government of India securities of 91, 182 and 364 days, issued at a discount in weekly Wednesday auctions with a minimum of ₹10,000.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tenors",
+      "prompt": "What are the tenors of Treasury bills?",
+      "answer": "91 days, 182 days and 364 days.",
+      "section_key": "what"
+    },
+    {
+      "key": "zero",
+      "prompt": "How does a Treasury bill pay a return?",
+      "answer": "It is issued at a discount and redeemed at face value; it carries no coupon.",
+      "section_key": "what"
+    },
+    {
+      "key": "min",
+      "prompt": "What is the minimum investment in a Treasury bill?",
+      "answer": "₹10,000, and in multiples of ₹10,000.",
+      "section_key": "auction"
+    },
+    {
+      "key": "day",
+      "prompt": "When are Treasury bills auctioned and settled?",
+      "answer": "Auctioned every Wednesday; settled on the next working day.",
+      "section_key": "auction"
+    },
+    {
+      "key": "cmb",
+      "prompt": "What are cash management bills?",
+      "answer": "Short-term bills of less than 91 days, issued since 2010 to meet temporary cash mismatches of the government.",
+      "section_key": "others"
+    },
+    {
+      "key": "adhoc",
+      "prompt": "When were ad hoc Treasury bills discontinued?",
+      "answer": "1 April 1997; Ways and Means Advances replaced them.",
+      "section_key": "others"
+    },
+    {
+      "key": "states",
+      "prompt": "Can state governments issue Treasury bills?",
+      "answer": "No. Only the Central Government issues them; states issue State Government Securities (SDLs).",
+      "section_key": "what"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What they are",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Treasury bills (T-bills)** are short-term debt of the **Government of India**, issued through RBI to meet temporary gaps between receipts and spending. They are **zero-coupon**: issued at a discount and redeemed at par. A 91-day bill of face value ₹100 issued at ₹98.40 returns ₹1.60 as interest. They carry no default risk and are the base of the money market yield curve."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Issuer",
+              "Central Government only; state governments do not issue T-bills"
+            ],
+            [
+              "Tenors",
+              "91 days, 182 days, 364 days"
+            ],
+            [
+              "Form",
+              "Electronic, in SGL or gilt accounts; or through RBI Retail Direct"
+            ],
+            [
+              "Minimum amount",
+              "₹10,000 and multiples of ₹10,000"
+            ],
+            [
+              "Return",
+              "Discount to face value; no coupon"
+            ],
+            [
+              "Eligibility",
+              "Counted for banks' SLR; accepted as collateral in repo and RBI's liquidity facilities"
+            ],
+            [
+              "Day count",
+              "Actual/365"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "auction",
+      "title": "How they are issued",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Calendar",
+              "text": "RBI announces a **quarterly calendar** with the notified amount for each tenor."
+            },
+            {
+              "label": "Auction day",
+              "text": "Every **Wednesday** on the e-Kuber system; payment and issue on the **next working day**."
+            },
+            {
+              "label": "Method",
+              "text": "A **price-based, multiple-price auction**: each successful competitive bidder pays the price it bid."
+            },
+            {
+              "label": "Competitive bidders",
+              "text": "Banks, primary dealers, mutual funds, insurers, corporates and others, directly or through a primary dealer or bank."
+            },
+            {
+              "label": "Non-competitive bidders",
+              "text": "State governments, eligible provident funds and retail investors can bid without quoting a price and are allotted at the **weighted average price** of the auction."
+            },
+            {
+              "label": "Secondary market",
+              "text": "Traded on NDS-OM; settlement on T+1 through CCIL."
+            },
+            {
+              "label": "Tax",
+              "text": "The discount is taxed as income at the investor's rate; no tax is deducted at source."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "yield",
+      "title": "Yield",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Yield on a Treasury bill",
+          "latex": "y = \\frac{100 - P}{P} \\times \\frac{365}{d} \\times 100"
+        },
+        {
+          "type": "formula",
+          "label": "Price for a given yield",
+          "latex": "P = \\frac{100}{1 + y \\times \\dfrac{d}{365}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A 91-day Treasury bill is issued at ₹98.40 per ₹100. Find its yield. What price would give a yield of 6.75% on a 182-day bill? An investor puts ₹5 lakh face value into the 91-day bill: what does she pay and earn?",
+          "steps": [
+            "Yield = (100 − 98.40) ÷ 98.40 × 365 ÷ 91 = 1.626% × 4.011 = 6.52% a year.",
+            "182-day bill at 6.75%: P = 100 ÷ (1 + 0.0675 × 182 ÷ 365) = 100 ÷ 1.033658 = ₹96.74.",
+            "Cost of ₹5 lakh face value of the 91-day bill = 5,00,000 × 98.40 ÷ 100 = ₹4,92,000.",
+            "She receives ₹5,00,000 at maturity: income of ₹8,000 in 91 days."
+          ],
+          "answer": "Yield 6.52%; 182-day price ₹96.74; she pays ₹4,92,000 and earns ₹8,000."
+        },
+        {
+          "type": "paragraph",
+          "text": "The yield is computed on the **price paid**, not on face value; computing it on face value gives the lower 'discount rate'."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Related instruments and history",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Tenor",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Cash management bills",
+              "Less than 91 days",
+              "Issued since 2010 when needed; same features as T-bills; not on a fixed calendar"
+            ],
+            [
+              "14-day intermediate Treasury bills",
+              "14 days",
+              "Not auctioned; issued to state governments and others to park surplus cash with the Centre"
+            ],
+            [
+              "Ad hoc Treasury bills",
+              "91 days",
+              "Issued to RBI on tap to finance the deficit; discontinued from 1 April 1997 and replaced by Ways and Means Advances"
+            ],
+            [
+              "Dated securities",
+              "Above 1 year",
+              "Carry coupons; part of the capital market, not the money market"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why ad hocs went",
+              "text": "They meant automatic monetisation of the deficit: whenever the government's balance fell, RBI created money against new bills. Agreements of 1994 and 1997 ended this."
+            },
+            {
+              "label": "Signal",
+              "text": "The cut-off yield in the weekly auction shows liquidity conditions and rate expectations; the 182-day yield is the base for floating rate bonds, and T-bill yields are permitted external benchmarks for bank loans."
+            },
+            {
+              "label": "Borrowing limit",
+              "text": "Net T-bill issuance is part of the Centre's financing of the fiscal deficit shown in the Budget."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tbill-min",
+              "claim": "Minimum bid in a Treasury bill auction",
+              "value": "₹10,000",
+              "as_of": "2021-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Treasury bill",
+            "definition": "Central Government's zero-coupon paper of 91, 182 or 364 days, sold on a weekly calendar."
+          },
+          "b": {
+            "term": "Cash management bill",
+            "definition": "Central Government's zero-coupon paper of under 91 days, issued only when cash is short."
+          },
+          "difference": "T-bills follow a fixed calendar and three tenors; CMBs are ad hoc and shorter.",
+          "test": "A tenor below 91 days or 'temporary mismatch' means CMB.",
+          "common_error": "Saying T-bills pay interest half-yearly. They pay no coupon at all."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Tenor not available for Treasury bills: 14-day auction bills (available: 91, 182, 364 days)."
+            },
+            {
+              "angle": "Treasury bills are issued: at a discount, redeemed at par."
+            },
+            {
+              "angle": "Auction day for Treasury bills: Wednesday."
+            },
+            {
+              "angle": "Minimum investment: ₹10,000."
+            },
+            {
+              "angle": "Instrument that replaced ad hoc Treasury bills in 1997: Ways and Means Advances."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-money-opportunity-cost-holding-currency",
+  "title": "Opportunity cost of holding currency",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Money & Banking",
+    "topic_id": "d1a300c4-6388-4204-b1b6-352a9a9dcf2e",
+    "microtopic_id": "3a9ca80e-2fd2-42a7-a9e6-040e2654bb8b",
+    "microtopic_name": "Opportunity cost of holding currency"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Baumol (1952) and Tobin (1956), inventory approach to the transactions demand for money",
+    "Keynes (1936), liquidity preference",
+    "Standard texts (Mishkin, The Economics of Money, Banking and Financial Markets; Dornbusch, Fischer and Startz, Macroeconomics)"
+  ],
+  "one_line": "Currency earns no interest, so holding it costs the nominal interest rate forgone: the real rate plus expected inflation. That is why money demand falls as interest rates rise.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is the opportunity cost of holding currency?",
+      "answer": "The interest income forgone by not holding an interest-bearing asset: the nominal interest rate.",
+      "section_key": "cost"
+    },
+    {
+      "key": "fisher",
+      "prompt": "How is the nominal interest rate decomposed?",
+      "answer": "Nominal rate = real interest rate + expected inflation (the Fisher relation).",
+      "section_key": "cost"
+    },
+    {
+      "key": "inflation",
+      "prompt": "Why is inflation a cost of holding currency?",
+      "answer": "It erodes the purchasing power of cash: the 'inflation tax'.",
+      "section_key": "cost"
+    },
+    {
+      "key": "demand",
+      "prompt": "How does the demand for money respond to a higher interest rate?",
+      "answer": "It falls, because holding money becomes costlier.",
+      "section_key": "demand"
+    },
+    {
+      "key": "baumol",
+      "prompt": "What does the Baumol–Tobin model show?",
+      "answer": "Even transactions balances fall as interest rises: optimal cash holding is proportional to the square root of income and inversely to the square root of the interest rate.",
+      "section_key": "demand"
+    },
+    {
+      "key": "deposits",
+      "prompt": "What is the opportunity cost of holding a deposit that pays interest?",
+      "answer": "The difference between the bond rate and the deposit rate.",
+      "section_key": "cost"
+    },
+    {
+      "key": "trap",
+      "prompt": "What happens when the interest rate is near zero?",
+      "answer": "The cost of holding money vanishes and money demand becomes very elastic: the liquidity trap.",
+      "section_key": "demand"
+    }
+  ],
+  "sections": [
+    {
+      "key": "cost",
+      "title": "What the cost is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Opportunity cost** is the value of the best alternative given up. **Currency pays no interest.** A person holding ₹1 lakh in cash gives up what it would have earned in a savings account, fixed deposit or bond. The opportunity cost of holding currency is therefore the **nominal interest rate** on the alternative asset."
+        },
+        {
+          "type": "formula",
+          "label": "Fisher relation",
+          "latex": "i = r + \\pi^e"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Meaning for a cash holder"
+          ],
+          "rows": [
+            [
+              "Real interest rate (r)",
+              "Real return forgone on the alternative asset"
+            ],
+            [
+              "Expected inflation (πᵉ)",
+              "Loss of purchasing power of the cash itself: the **inflation tax**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cash has a real return of **minus the inflation rate**; a bond has a real return of r. The gap is r + πᵉ = i. For a **deposit that pays interest**, the cost is smaller: the bond rate minus the deposit rate."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A household keeps ₹2,00,000 in cash for a year. The savings deposit rate is 3% and a one-year fixed deposit pays 7%. Inflation is 5%. What is the opportunity cost against each alternative, and the loss of purchasing power?",
+          "steps": [
+            "Against the savings account: 3% × 2,00,000 = ₹6,000.",
+            "Against the fixed deposit: 7% × 2,00,000 = ₹14,000.",
+            "Purchasing power lost to inflation: 5% × 2,00,000 = ₹10,000."
+          ],
+          "answer": "₹6,000 or ₹14,000 of interest forgone, depending on the alternative; the cash also loses about ₹10,000 of purchasing power."
+        }
+      ]
+    },
+    {
+      "key": "demand",
+      "title": "Link to the demand for money",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "People hold money despite the cost because it is **liquid**. Keynes named three motives."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Motive",
+            "Depends on",
+            "Interest sensitivity"
+          ],
+          "rows": [
+            [
+              "Transactions",
+              "Income",
+              "Low in Keynes; negative in Baumol–Tobin"
+            ],
+            [
+              "Precautionary",
+              "Income and uncertainty",
+              "Low"
+            ],
+            [
+              "Speculative",
+              "Interest rate",
+              "High: money is held when rates are low and expected to rise"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Baumol–Tobin square-root rule",
+          "latex": "M^* = \\sqrt{\\frac{bY}{2i}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here b is the fixed cost of each conversion between deposits and cash, Y is spending and i the interest rate. A higher interest rate makes it worth visiting the bank more often and holding less cash. So the **demand for money falls as the interest rate rises**; this gives the **LM curve** its upward slope."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Liquidity trap",
+              "text": "When interest rates are near zero the opportunity cost disappears, and people hold any extra money as idle balances."
+            },
+            {
+              "label": "Hyperinflation",
+              "text": "When expected inflation is very high the cost of holding cash is enormous: people spend money at once ('flight from money') and velocity soars."
+            },
+            {
+              "label": "Friedman rule",
+              "text": "Friedman argued the ideal nominal interest rate is zero, so that holding money, which is costless to produce, is costless to hold."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nominal interest rate",
+            "definition": "The stated rate; the opportunity cost of holding currency."
+          },
+          "b": {
+            "term": "Real interest rate",
+            "definition": "The nominal rate minus expected inflation; the cost of borrowing in terms of goods."
+          },
+          "difference": "Money demand responds to the nominal rate; investment responds to the real rate.",
+          "test": "Is the asset being compared cash? Then use the nominal rate.",
+          "common_error": "Using the real rate as the cost of holding cash."
+        }
+      ]
+    },
+    {
+      "key": "applications",
+      "title": "Applications",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Currency–deposit ratio",
+              "text": "Higher deposit rates and easier digital payments (UPI) reduce the cash people hold, which raises the money multiplier."
+            },
+            {
+              "label": "Monetary transmission",
+              "text": "When RBI raises the repo rate, deposit and bond yields rise, the cost of holding idle cash rises, and money demand falls."
+            },
+            {
+              "label": "Seigniorage",
+              "text": "Government and the central bank earn revenue from issuing non-interest-bearing currency; the public's opportunity cost is their gain."
+            },
+            {
+              "label": "Digital rupee",
+              "text": "RBI's e-rupee pays **no interest**, by design, so that it does not draw deposits away from banks; its opportunity cost is the same as that of cash."
+            },
+            {
+              "label": "Banks",
+              "text": "CRR balances earn nothing, so CRR imposes an opportunity cost on banks equal to the return they forgo."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If cash is costly to hold, why is so much still held?",
+              "a": "Because it is anonymous, universally accepted, works without power or networks, and is needed for small payments. Some is also held to avoid taxes. These benefits offset the interest forgone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The opportunity cost of holding money is the nominal rate of interest."
+            },
+            {
+              "angle": "As the interest rate rises, the demand for money falls."
+            },
+            {
+              "angle": "Nominal interest rate = real interest rate + expected inflation (Fisher)."
+            },
+            {
+              "angle": "The speculative demand for money is inversely related to the interest rate."
+            },
+            {
+              "angle": "In a liquidity trap, the demand for money is perfectly interest-elastic."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

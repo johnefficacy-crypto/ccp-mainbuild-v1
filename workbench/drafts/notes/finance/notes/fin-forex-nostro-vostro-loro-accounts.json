@@ -1,0 +1,272 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-forex-nostro-vostro-loro-accounts",
+  "title": "Nostro, vostro and loro accounts",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange & External Sector",
+    "topic_id": "82448712-441f-4dec-b3bd-f15cb5f79dfb",
+    "microtopic_id": "d07b71e7-488b-4546-9b22-29b47798c224",
+    "microtopic_name": "Nostro, vostro and loro accounts"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Risk Management and Inter-Bank Dealings",
+    "RBI circular, International Trade Settlement in Indian Rupees (INR), 11 July 2022",
+    "FEDAI rules on correspondent banking and nostro reconciliation"
+  ],
+  "one_line": "A nostro account is our bank's foreign-currency account with a bank abroad; a vostro account is a foreign bank's rupee account with us; loro refers to a third bank's account.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nostro",
+      "prompt": "What is a nostro account?",
+      "answer": "'Our account with you': an account an Indian bank keeps with a foreign bank abroad, in foreign currency.",
+      "section_key": "three"
+    },
+    {
+      "key": "vostro",
+      "prompt": "What is a vostro account?",
+      "answer": "'Your account with us': an account a foreign bank keeps with an Indian bank, in rupees.",
+      "section_key": "three"
+    },
+    {
+      "key": "loro",
+      "prompt": "What is a loro account?",
+      "answer": "'Their account with them': how a bank refers to another bank's account with a third bank.",
+      "section_key": "three"
+    },
+    {
+      "key": "same",
+      "prompt": "How are nostro and vostro related?",
+      "answer": "They are the same account seen from the two banks' sides.",
+      "section_key": "three"
+    },
+    {
+      "key": "srva",
+      "prompt": "What is a Special Rupee Vostro Account?",
+      "answer": "A rupee account of a foreign bank with an Indian authorised dealer bank, used to settle trade in rupees under RBI's July 2022 framework.",
+      "section_key": "srva"
+    },
+    {
+      "key": "mirror",
+      "prompt": "What is a mirror account?",
+      "answer": "The bank's own shadow record of its nostro account, used to reconcile with the correspondent's statement.",
+      "section_key": "work"
+    },
+    {
+      "key": "surplus",
+      "prompt": "Where can a surplus balance in a Special Rupee Vostro Account be invested?",
+      "answer": "In Government of India securities and Treasury bills, among other permitted uses.",
+      "section_key": "srva"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three",
+      "title": "Three names, one arrangement",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A bank cannot hold foreign currency in its own vault in any useful way: US dollars live in the United States banking system, euros in the euro area. To pay and receive foreign currency, a bank keeps accounts with **correspondent banks** in each currency's home country. The Latin names describe whose account it is, from the speaker's point of view."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning",
+            "Whose account, where, in what currency",
+            "Example from State Bank of India's view"
+          ],
+          "rows": [
+            [
+              "Nostro",
+              "Our account with you",
+              "Domestic bank's account with a foreign bank, in foreign currency",
+              "SBI's US dollar account with a New York bank"
+            ],
+            [
+              "Vostro",
+              "Your account with us",
+              "Foreign bank's account with the domestic bank, in domestic currency",
+              "A London bank's rupee account with SBI, Mumbai"
+            ],
+            [
+              "Loro",
+              "Their account with them",
+              "A third bank's account with another bank",
+              "SBI referring to Bank of Baroda's dollar account with the same New York bank"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nostro and vostro are **the same account**. SBI's dollar account in New York is a nostro for SBI and a vostro for the New York bank."
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "title": "How payments move",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Import payment",
+              "text": "An Indian importer pays USD 1 lakh. Its bank debits the importer in rupees and instructs its New York correspondent to **debit the nostro** and pay the exporter's bank."
+            },
+            {
+              "label": "Export receipt",
+              "text": "The buyer's bank credits the Indian bank's **nostro**; the Indian bank credits the exporter in rupees."
+            },
+            {
+              "label": "Funding",
+              "text": "A bank keeps only working balances in a nostro, because idle balances earn little. It funds the account by buying currency in the inter-bank market for value on the day payments fall due."
+            },
+            {
+              "label": "Messaging",
+              "text": "Instructions travel by SWIFT; the money moves across the correspondent's books or the local payment system."
+            },
+            {
+              "label": "Mirror account",
+              "text": "The bank's own record of what it believes is in the nostro. It is **reconciled** against the correspondent's statement; unreconciled entries are a classic operational and fraud risk."
+            },
+            {
+              "label": "Exchange position and cash position",
+              "text": "A purchase of dollars changes the bank's exchange position at once but its nostro balance only on the value date."
+            },
+            {
+              "label": "Vostro for remittances",
+              "text": "Exchange houses abroad fund rupee vostro accounts to pay out remittances to families in India under the Rupee Drawing Arrangement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "srva",
+      "title": "Special Rupee Vostro Accounts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On **11 July 2022** RBI allowed invoicing, payment and settlement of exports and imports in **Indian rupees**. A bank in the partner country opens a **Special Rupee Vostro Account (SRVA)** with an authorised dealer bank in India."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Imports",
+              "text": "The Indian importer pays rupees into the partner bank's SRVA."
+            },
+            {
+              "label": "Exports",
+              "text": "The Indian exporter is paid in rupees from the balance in the SRVA."
+            },
+            {
+              "label": "Surplus",
+              "text": "Balances may be used for permitted current and capital account transactions, including investment in Government of India securities and Treasury bills."
+            },
+            {
+              "label": "Exchange rate",
+              "text": "Market-determined between the two currencies."
+            },
+            {
+              "label": "Approval",
+              "text": "Authorised dealer banks at first needed RBI's prior approval to open each SRVA. In **August 2025** RBI removed this requirement, so banks can open them under their own due diligence."
+            },
+            {
+              "label": "Purpose",
+              "text": "To promote trade settlement in rupees, reduce dependence on hard currency and support trade with countries facing payment restrictions."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "srva-approval",
+              "claim": "RBI approval for opening a Special Rupee Vostro Account",
+              "value": "Not required since August 2025; AD banks may open them without referring to RBI",
+              "as_of": "2025-08-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An Indian exporter ships goods worth ₹50 lakh to a buyer in country X, and an Indian importer buys ₹80 lakh of goods from country X. A bank in X holds an SRVA with an Indian bank with an opening balance of ₹10 lakh. Trace the entries and the closing balance.",
+          "steps": [
+            "Import: the Indian importer pays ₹80 lakh, credited to the SRVA. Balance = 10 + 80 = ₹90 lakh.",
+            "Export: the Indian exporter is paid ₹50 lakh by debit to the SRVA. Balance = 90 − 50 = ₹40 lakh.",
+            "The bank in X settles with its own importer and exporter in local currency at the market exchange rate.",
+            "The surplus ₹40 lakh may be invested by the bank in X in Indian government securities or used for other permitted payments.",
+            "No US dollars were used at any stage."
+          ],
+          "answer": "Closing SRVA balance ₹40 lakh, investible in Indian government securities."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Whose account is it",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Nostro account",
+            "definition": "Our account abroad, in foreign currency, held with a foreign correspondent."
+          },
+          "b": {
+            "term": "Vostro account",
+            "definition": "A foreign bank's account with us, in our currency."
+          },
+          "difference": "Nostro is an asset of the domestic bank held abroad; vostro is its liability held at home.",
+          "test": "Ask in whose books the account sits. In the foreign bank's books: nostro. In ours: vostro.",
+          "common_error": "Thinking a nostro is kept in rupees. It is in the currency of the country where it is held."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a loro account a separate account?",
+              "a": "No. It is only a way of referring to another bank's nostro. If SBI asks its New York correspondent to pay into Bank of Baroda's account with the same correspondent, SBI calls that account loro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Account of an Indian bank with a foreign bank in foreign currency: nostro."
+            },
+            {
+              "angle": "Account of a foreign bank with an Indian bank in rupees: vostro."
+            },
+            {
+              "angle": "Term for a third bank's account with a correspondent: loro."
+            },
+            {
+              "angle": "Framework introduced by RBI in July 2022: settlement of international trade in rupees through Special Rupee Vostro Accounts."
+            },
+            {
+              "angle": "Bank's own shadow record of its nostro: mirror account."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

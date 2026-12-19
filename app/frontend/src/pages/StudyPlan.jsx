@@ -107,6 +107,18 @@ function switchNoticeFor(reason) {
   );
 }
 
+/**
+ * SYL-1 (L5): `?tab=arrange[&topic_id=<uuid>]` opens Arrange, optionally
+ * filtered to one topic (the roadmap's Schedule link). Read once at mount from
+ * the URL; `null` when the link did not ask for Arrange.
+ */
+function arrangeLinkFromLocation() {
+  if (typeof window === "undefined") return null;
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("tab") !== "arrange") return null;
+  return { topicId: params.get("topic_id") || null };
+}
+
 export default function StudyPlan() {
   const [plan, setPlan] = useState({ tasks: [], plan: null });
   const [focus, setFocus] = useState({ total_hours_7d: 0, week: [] });
@@ -138,7 +150,9 @@ export default function StudyPlan() {
   const [examSearch, setExamSearch] = useState("");
   const [showOtherExams, setShowOtherExams] = useState(false);
   const [reloadKey, setReloadKey] = useState(0);
-  const [tab, setTab] = useState("plan");
+  const [arrangeLink] = useState(arrangeLinkFromLocation);
+  const [tab, setTab] = useState(arrangeLink ? "arrange" : "plan");
+  const [arrangeTopicId, setArrangeTopicId] = useState(arrangeLink?.topicId || null);
   const { run: runTaskAction } = useApiAction();
   const { run: runApply } = useApiAction();
   const {
@@ -701,7 +715,10 @@ export default function StudyPlan() {
             </Card>
           }
         >
-          <PlannerBoard />
+          <PlannerBoard
+            topicId={arrangeTopicId}
+            onClearTopic={() => setArrangeTopicId(null)}
+          />
         </Suspense>
       ) : tab === "changes" ? (
         <Suspense

@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-budget-cash-budget-preparation",
+  "title": "Cash budget preparation",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "b5f03bdc-9ac4-4d44-a315-4da15a93ba36",
+    "microtopic_name": "Cash budget preparation"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "A cash budget lists expected cash receipts and payments period by period to give the closing balance; only cash items enter, at the time cash actually moves, so credit lags matter and depreciation does not.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is a cash budget?",
+      "answer": "A period-wise estimate of cash receipts, cash payments and the resulting balance.",
+      "section_key": "format"
+    },
+    {
+      "key": "methods",
+      "prompt": "Name the three methods of preparing a cash budget.",
+      "answer": "Receipts and payments method, adjusted profit and loss method, and balance sheet method.",
+      "section_key": "methods"
+    },
+    {
+      "key": "exclude",
+      "prompt": "Name three items excluded from a cash budget.",
+      "answer": "Depreciation, provisions, and write-offs such as bad debts or goodwill written off.",
+      "section_key": "rules"
+    },
+    {
+      "key": "lag",
+      "prompt": "How are credit sales treated?",
+      "answer": "Included in the month the cash is collected, not the month of sale.",
+      "section_key": "rules"
+    },
+    {
+      "key": "closing",
+      "prompt": "How is the closing balance found?",
+      "answer": "Opening balance + receipts − payments; it becomes the next period's opening balance.",
+      "section_key": "format"
+    },
+    {
+      "key": "use",
+      "prompt": "What is the main use?",
+      "answer": "To foresee shortages and surpluses so that borrowing or investment can be arranged in time.",
+      "section_key": "use"
+    },
+    {
+      "key": "short",
+      "prompt": "Which method suits short-term budgets?",
+      "answer": "The receipts and payments method.",
+      "section_key": "methods"
+    }
+  ],
+  "sections": [
+    {
+      "key": "format",
+      "title": "Format",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Line",
+            "Contents"
+          ],
+          "rows": [
+            [
+              "Opening balance",
+              "Cash and bank at the start of the period"
+            ],
+            [
+              "Add: receipts",
+              "Cash sales, collections from debtors, interest and dividends, sale of assets, loans raised, share issues"
+            ],
+            [
+              "Less: payments",
+              "Creditors, wages, overheads, tax, dividends, capital expenditure, loan repayments"
+            ],
+            [
+              "Closing balance",
+              "Carried forward as the next opening balance"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The budget is prepared **month by month** (or week by week) because a satisfactory annual total can hide a shortage in a particular month."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cash basis",
+              "text": "Record items when cash moves, whatever period they relate to."
+            },
+            {
+              "label": "Time lags",
+              "text": "Credit sales and purchases are entered in the month of collection or payment; wages and overheads may be paid partly in arrears."
+            },
+            {
+              "label": "Non-cash items excluded",
+              "text": "Depreciation, provisions, amortisation, outstanding and prepaid adjustments."
+            },
+            {
+              "label": "Capital items included",
+              "text": "Purchase of assets, issue of shares and repayment of loans appear, though they are not in the profit and loss account."
+            },
+            {
+              "label": "Discounts and bad debts",
+              "text": "Collections are net of cash discount and expected bad debts."
+            },
+            {
+              "label": "Overdraft interest",
+              "text": "Computed on the shortfall and paid as stated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "A worked cash budget",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Opening cash on 1 January is ₹50,000. Sales: December ₹3,00,000; January ₹4,00,000; February ₹5,00,000; March ₹6,00,000. 20% is for cash; the rest is collected in the following month. Purchases, paid one month after purchase: December ₹2,00,000; January ₹2,40,000; February ₹3,00,000. Wages and expenses of ₹80,000 are paid each month. A machine costing ₹1,50,000 is paid for in February. Depreciation is ₹10,000 a month. Prepare the cash budget for January to March.",
+          "steps": [
+            "January receipts: cash sales 80,000 + December debtors 2,40,000 = ₹3,20,000.",
+            "January payments: creditors 2,00,000 + expenses 80,000 = ₹2,80,000. Closing = 50,000 + 3,20,000 − 2,80,000 = ₹90,000.",
+            "February receipts: 1,00,000 + 3,20,000 = ₹4,20,000.",
+            "February payments: 2,40,000 + 80,000 + machine 1,50,000 = ₹4,70,000. Closing = 90,000 + 4,20,000 − 4,70,000 = ₹40,000.",
+            "March receipts: 1,20,000 + 4,00,000 = ₹5,20,000.",
+            "March payments: 3,00,000 + 80,000 = ₹3,80,000. Closing = 40,000 + 5,20,000 − 3,80,000 = ₹1,80,000.",
+            "Depreciation is ignored throughout."
+          ],
+          "answer": "Closing balances: January ₹90,000; February ₹40,000; March ₹1,80,000. February is the tight month because of the machine."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "January",
+            "February",
+            "March"
+          ],
+          "rows": [
+            [
+              "Opening balance",
+              "50,000",
+              "90,000",
+              "40,000"
+            ],
+            [
+              "Receipts",
+              "3,20,000",
+              "4,20,000",
+              "5,20,000"
+            ],
+            [
+              "Payments",
+              "2,80,000",
+              "4,70,000",
+              "3,80,000"
+            ],
+            [
+              "Closing balance",
+              "90,000",
+              "40,000",
+              "1,80,000"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "How",
+            "Suits"
+          ],
+          "rows": [
+            [
+              "Receipts and payments",
+              "List all expected cash inflows and outflows",
+              "Short periods: weekly or monthly"
+            ],
+            [
+              "Adjusted profit and loss (cash flow)",
+              "Start with budgeted profit; add back non-cash charges; adjust for changes in working capital and capital items",
+              "Long-term forecasts"
+            ],
+            [
+              "Balance sheet",
+              "Prepare a budgeted balance sheet; cash is the balancing figure",
+              "Long-term forecasts"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Budgeted profit is ₹3,00,000 after depreciation of ₹60,000. Debtors will rise by ₹40,000, stock by ₹30,000 and creditors by ₹20,000. Plant of ₹1,50,000 will be bought and a dividend of ₹50,000 paid. Opening cash is ₹70,000. Estimate closing cash by the adjusted profit and loss method.",
+          "steps": [
+            "Cash from operations = 3,00,000 + 60,000 − 40,000 − 30,000 + 20,000 = ₹3,10,000.",
+            "Less plant 1,50,000 and dividend 50,000: net increase ₹1,10,000.",
+            "Closing cash = 70,000 + 1,10,000."
+          ],
+          "answer": "Closing cash ₹1,80,000."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Use",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shortages",
+              "text": "Arrange an overdraft, delay capital spending, speed up collections or stretch payments."
+            },
+            {
+              "label": "Surpluses",
+              "text": "Invest short term, repay debt or take cash discounts."
+            },
+            {
+              "label": "Minimum balance",
+              "text": "If a minimum balance is required, the budget shows the borrowing needed to maintain it."
+            },
+            {
+              "label": "Control",
+              "text": "Actual cash flows are compared with the budget."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cash budget",
+            "definition": "A forward estimate of cash receipts and payments."
+          },
+          "b": {
+            "term": "Cash flow statement",
+            "definition": "A historical statement of cash flows for a past period, classified under Ind AS 7."
+          },
+          "difference": "One looks ahead; the other reports the past.",
+          "test": "Budget = plan; statement = record.",
+          "common_error": "Including depreciation as a payment."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a profitable business always cash-rich?",
+              "a": "No. Profit includes credit sales and non-cash items, while cash is absorbed by stock, debtors and capital spending. A growing, profitable firm can run short of cash, which is what the cash budget is meant to reveal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Depreciation does not appear in a cash budget."
+            },
+            {
+              "angle": "Credit sales are shown in the month of collection."
+            },
+            {
+              "angle": "Closing cash balance = opening balance + receipts − payments."
+            },
+            {
+              "angle": "The receipts and payments method suits short-term cash budgets."
+            },
+            {
+              "angle": "Purchase of a fixed asset is shown as a payment in a cash budget."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

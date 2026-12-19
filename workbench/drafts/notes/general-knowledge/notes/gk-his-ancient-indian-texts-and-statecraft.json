@@ -1,0 +1,414 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-his-ancient-indian-texts-and-statecraft",
+  "title": "Ancient Indian texts and statecraft",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "05d91fb6-221d-4e09-8477-c3d0f8a50138",
+    "microtopic_id": "93d15d96-99b2-489a-a9bf-56ebf8c76ae2",
+    "microtopic_name": "Ancient Indian texts and statecraft"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT History textbooks (Our Pasts I to III; Themes in Indian History I to III)",
+    "R.S. Sharma, India's Ancient Past; Satish Chandra, History of Medieval India",
+    "R.P. Kangle, The Kautiliya Arthashastra (translation)"
+  ],
+  "one_line": "Ancient India's ideas on governance come from texts such as Kautilya's Arthashastra with its seven limbs of the state, the Dharmashastras, the epics, Ashoka's edicts and accounts by Megasthenes, Fa-Hien and Hiuen Tsang.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "artha",
+      "prompt": "Who wrote the Arthashastra, and what is it about?",
+      "answer": "Kautilya (Chanakya, Vishnugupta), minister of Chandragupta Maurya; statecraft, economy and military strategy.",
+      "section_key": "artha"
+    },
+    {
+      "key": "seven",
+      "prompt": "Name the seven limbs (saptanga) of the state.",
+      "answer": "Swami (king), amatya (ministers), janapada (territory and people), durga (fort), kosha (treasury), danda (army), mitra (ally).",
+      "section_key": "artha"
+    },
+    {
+      "key": "indica",
+      "prompt": "Who wrote Indica?",
+      "answer": "Megasthenes, the Greek ambassador of Seleucus at the court of Chandragupta Maurya.",
+      "section_key": "accounts"
+    },
+    {
+      "key": "vedas",
+      "prompt": "Name the four Vedas.",
+      "answer": "Rigveda, Samaveda, Yajurveda and Atharvaveda; the Rigveda is the oldest.",
+      "section_key": "texts"
+    },
+    {
+      "key": "dhamma",
+      "prompt": "In which script and language are most of Ashoka's edicts?",
+      "answer": "Brahmi script and Prakrit language; deciphered by James Prinsep in 1837.",
+      "section_key": "accounts"
+    },
+    {
+      "key": "mandala",
+      "prompt": "What is the mandala theory?",
+      "answer": "Kautilya's theory of a circle of states: the immediate neighbour is a natural enemy and the neighbour's neighbour a natural ally.",
+      "section_key": "artha"
+    },
+    {
+      "key": "sangam",
+      "prompt": "What is Sangam literature?",
+      "answer": "Early Tamil literature composed in assemblies of poets under the Pandyas; Tolkappiyam is its grammar.",
+      "section_key": "texts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "texts",
+      "title": "Texts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Text",
+            "Author or tradition",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "Rigveda",
+              "Oldest Veda; 10 mandalas, 1,028 hymns",
+              "Hymns; the Gayatri mantra; sabha and samiti assemblies"
+            ],
+            [
+              "Samaveda; Yajurveda; Atharvaveda",
+              "—",
+              "Chants (root of Indian music); sacrificial formulae; charms and medicine"
+            ],
+            [
+              "Upanishads",
+              "108; philosophy",
+              "'Satyameva Jayate' is from the Mundaka Upanishad"
+            ],
+            [
+              "Ramayana; Mahabharata",
+              "Valmiki; Vyasa",
+              "Epics; the Bhagavad Gita and the Shanti Parva (on kingship) are in the Mahabharata"
+            ],
+            [
+              "Manusmriti and other Dharmashastras",
+              "—",
+              "Law and social conduct"
+            ],
+            [
+              "**Arthashastra**",
+              "Kautilya",
+              "Statecraft, in 15 books; manuscript found by R. Shamasastry in 1905"
+            ],
+            [
+              "Ashtadhyayi; Mahabhashya",
+              "Panini; Patanjali",
+              "Sanskrit grammar"
+            ],
+            [
+              "Mudrarakshasa",
+              "Vishakhadatta",
+              "Play on Chanakya and Chandragupta"
+            ],
+            [
+              "Abhijnanashakuntalam; Meghaduta",
+              "Kalidasa",
+              "Gupta-age drama and poetry"
+            ],
+            [
+              "Harshacharita; Kadambari",
+              "Banabhatta",
+              "Biography of Harsha"
+            ],
+            [
+              "Rajatarangini",
+              "Kalhana",
+              "History of Kashmir (12th century)"
+            ],
+            [
+              "Tripitaka; Jatakas",
+              "Buddhist canon in Pali",
+              "Vinaya, Sutta, Abhidhamma; birth stories of the Buddha"
+            ],
+            [
+              "Angas",
+              "Jain canon in Prakrit",
+              "—"
+            ],
+            [
+              "Tolkappiyam; Tirukkural; Silappadikaram",
+              "Tolkappiyar; Tiruvalluvar; Ilango Adigal",
+              "Tamil grammar; ethics and polity; epic"
+            ],
+            [
+              "Charaka Samhita; Sushruta Samhita",
+              "Charaka; Sushruta",
+              "Medicine; surgery"
+            ],
+            [
+              "Aryabhatiya; Brihat Samhita",
+              "Aryabhata; Varahamihira",
+              "Astronomy and mathematics"
+            ],
+            [
+              "Nitisara",
+              "Kamandaka",
+              "Polity, after Kautilya"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "artha",
+      "title": "Kautilya's statecraft",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Limb (saptanga)",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Swami",
+              "The king"
+            ],
+            [
+              "Amatya",
+              "Ministers and officials"
+            ],
+            [
+              "Janapada",
+              "Territory and population"
+            ],
+            [
+              "Durga",
+              "Fortified capital"
+            ],
+            [
+              "Kosha",
+              "Treasury"
+            ],
+            [
+              "Danda",
+              "Army and justice"
+            ],
+            [
+              "Mitra",
+              "Ally"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mandala theory",
+              "text": "The conqueror (**vijigishu**) is surrounded by a circle of kings; neighbours are enemies, their neighbours friends."
+            },
+            {
+              "label": "Six-fold policy (shadgunya)",
+              "text": "Peace (sandhi), war (vigraha), neutrality (asana), marching (yana), seeking shelter (samshraya), double policy (dvaidhibhava)."
+            },
+            {
+              "label": "Four expedients (upayas)",
+              "text": "Sama (conciliation), dama (gifts), bheda (dissension), danda (force)."
+            },
+            {
+              "label": "Welfare",
+              "text": "'In the happiness of his subjects lies the king's happiness.'"
+            },
+            {
+              "label": "Administration",
+              "text": "Superintendents (adhyakshas) for departments; spies; taxation: land tax commonly one-sixth of produce (bhaga)."
+            },
+            {
+              "label": "Mauryan officials",
+              "text": "Samaharta (revenue collector), sannidhata (treasurer), rajukas (rural officers), dhamma mahamatras (Ashoka's officers of morality)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Assembly or body",
+            "Period",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Sabha and samiti",
+              "Vedic",
+              "Tribal assemblies; the vidatha was the oldest"
+            ],
+            [
+              "Mantriparishad",
+              "Mauryan",
+              "Council of ministers"
+            ],
+            [
+              "Gana-sanghas",
+              "6th century BCE",
+              "Republics such as the Lichchhavis of Vaishali"
+            ],
+            [
+              "Ur, sabha, nagaram",
+              "Chola",
+              "Village self-government; the Uttaramerur inscription describes elections by lot (kudavolai)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "accounts",
+      "title": "Inscriptions and foreign accounts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Ashoka's edicts",
+              "Rock and pillar edicts on **dhamma**; Rock Edict XIII describes the Kalinga war; the Lion Capital at Sarnath is the national emblem"
+            ],
+            [
+              "Hathigumpha inscription",
+              "Kharavela of Kalinga"
+            ],
+            [
+              "Junagadh (Girnar) inscription",
+              "Rudradaman; first long Sanskrit inscription; Sudarshana lake"
+            ],
+            [
+              "Allahabad pillar (Prayag Prashasti)",
+              "Harisena on Samudragupta"
+            ],
+            [
+              "Aihole inscription",
+              "Ravikirti on Pulakeshin II"
+            ],
+            [
+              "Megasthenes",
+              "Greek; *Indica*; Mauryan Pataliputra"
+            ],
+            [
+              "Fa-Hien (Faxian)",
+              "Chinese pilgrim in the reign of Chandragupta II"
+            ],
+            [
+              "Hiuen Tsang (Xuanzang)",
+              "Chinese pilgrim in Harsha's reign; *Si-Yu-Ki*; studied at Nalanda"
+            ],
+            [
+              "Al-Biruni",
+              "Came with Mahmud of Ghazni; *Kitab-ul-Hind*"
+            ],
+            [
+              "Ibn Battuta",
+              "Moroccan; court of Muhammad bin Tughlaq; *Rihla*"
+            ],
+            [
+              "Marco Polo; Nicolo Conti; Abdur Razzaq",
+              "Visitors to south India and Vijayanagara"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match: (a) the text listing treasury and army among the limbs of the state; (b) the traveller who described Harsha's assembly at Kanauj; (c) the inscription praising Samudragupta; (d) the grammar of Sanskrit; (e) the Tamil work on ethics and polity; (f) the source of India's national motto; (g) the inscription describing Chola village elections.",
+          "steps": [
+            "(a) Arthashastra.",
+            "(b) Hiuen Tsang.",
+            "(c) Allahabad pillar inscription by Harisena.",
+            "(d) Ashtadhyayi of Panini.",
+            "(e) Tirukkural.",
+            "(f) Mundaka Upanishad.",
+            "(g) Uttaramerur."
+          ],
+          "answer": "Arthashastra; Hiuen Tsang; Prayag Prashasti; Ashtadhyayi; Tirukkural; Mundaka Upanishad; Uttaramerur."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Shruti",
+            "definition": "'Heard' revelation: the Vedas, Brahmanas, Upanishads."
+          },
+          "b": {
+            "term": "Smriti",
+            "definition": "'Remembered' tradition: epics, Puranas, Dharmashastras."
+          },
+          "difference": "Revealed versus composed.",
+          "test": "The Arthashastra is neither; it is a secular treatise.",
+          "common_error": "Calling the Manusmriti a Veda."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Megasthenes",
+            "definition": "Greek envoy; Chandragupta Maurya's time."
+          },
+          "b": {
+            "term": "Fa-Hien",
+            "definition": "Chinese pilgrim; Chandragupta II's time (Gupta)."
+          },
+          "difference": "Two Chandraguptas, six centuries apart.",
+          "test": "Hiuen Tsang came later, under Harsha.",
+          "common_error": "Placing Fa-Hien in the Mauryan court."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is Kautilya the same as Chanakya?",
+              "a": "Tradition identifies Kautilya, Chanakya and Vishnugupta as one person, the Brahmin teacher who helped Chandragupta Maurya overthrow the Nandas around 321 BCE."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Arthashastra was written by Kautilya."
+            },
+            {
+              "angle": "Indica was written by Megasthenes."
+            },
+            {
+              "angle": "The Rigveda is the oldest Veda."
+            },
+            {
+              "angle": "Hiuen Tsang visited India during Harsha's reign."
+            },
+            {
+              "angle": "Satyameva Jayate comes from the Mundaka Upanishad."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

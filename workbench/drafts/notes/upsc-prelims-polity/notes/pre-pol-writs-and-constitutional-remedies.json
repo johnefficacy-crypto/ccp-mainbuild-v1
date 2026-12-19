@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-writs-and-constitutional-remedies",
+  "title": "Writs and constitutional remedies: Articles 32 and 226",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "601b76a3-2ece-408a-8212-84b3c02e6a37",
+    "microtopic_name": "Writs and constitutional remedies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 32, 139, 226 and 359",
+    "L. Chandra Kumar v. Union of India (1997)",
+    "S. P. Gupta v. Union of India (1981)",
+    "NCERT Class XI, Indian Constitution at Work, chapter 2"
+  ],
+  "one_line": "Article 32 lets a person move the Supreme Court for Fundamental Rights only; Article 226 lets High Courts issue the same five writs for Fundamental Rights and for any other purpose.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art32",
+      "prompt": "Why is Article 32 special among remedies?",
+      "answer": "It is itself a Fundamental Right; Ambedkar called it the heart and soul of the Constitution.",
+      "section_key": "compare"
+    },
+    {
+      "key": "wider",
+      "prompt": "Whose writ jurisdiction is wider, and why?",
+      "answer": "The High Court's: Article 226 covers Fundamental Rights and 'any other purpose'; Article 32 covers Fundamental Rights only.",
+      "section_key": "compare"
+    },
+    {
+      "key": "habeas",
+      "prompt": "Against whom can habeas corpus issue?",
+      "answer": "Against public authorities and private individuals alike.",
+      "section_key": "five"
+    },
+    {
+      "key": "mandamus",
+      "prompt": "Against whom can mandamus not issue?",
+      "answer": "A private individual or body, the President or a Governor, and a Chief Justice acting judicially; nor to enforce a contract or a discretionary duty.",
+      "section_key": "five"
+    },
+    {
+      "key": "quo",
+      "prompt": "Who may seek quo warranto?",
+      "answer": "Any interested person, not only the aggrieved one; the office must be a substantive public office created by statute or the Constitution.",
+      "section_key": "five"
+    },
+    {
+      "key": "prohibition",
+      "prompt": "How does prohibition differ from certiorari?",
+      "answer": "Prohibition is preventive, issued while proceedings are pending; certiorari also quashes an order already made.",
+      "section_key": "five"
+    },
+    {
+      "key": "basic",
+      "prompt": "Which case held Articles 32 and 226 to be basic structure?",
+      "answer": "L. Chandra Kumar (1997).",
+      "section_key": "compare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "five",
+      "title": "The five writs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Writ",
+            "Meaning",
+            "Issued",
+            "Not available"
+          ],
+          "rows": [
+            [
+              "Habeas corpus",
+              "'To have the body'",
+              "To any authority or private person detaining another, to produce him and justify the detention",
+              "Where detention is lawful, by a competent court, or for contempt of court or legislature"
+            ],
+            [
+              "Mandamus",
+              "'We command'",
+              "To a public official, body, corporation, inferior court or tribunal to perform a public duty",
+              "Against private persons, the President or Governors; for discretionary or contractual duties"
+            ],
+            [
+              "Prohibition",
+              "'To forbid'",
+              "By a higher court to a lower court or tribunal to stop it exceeding jurisdiction",
+              "Against administrative or legislative bodies and private persons"
+            ],
+            [
+              "Certiorari",
+              "'To be certified'",
+              "To transfer a pending case or quash an order of a lower court or tribunal; since 1991 also against administrative authorities affecting rights",
+              "Against legislative bodies and private persons"
+            ],
+            [
+              "Quo warranto",
+              "'By what authority'",
+              "To test a person's claim to a public office",
+              "For ministerial or private offices"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "These are the English **prerogative writs**; in Britain they issued from the Crown as the fountain of justice."
+            },
+            {
+              "text": "**Res judicata** applies to writ petitions, except habeas corpus."
+            },
+            {
+              "text": "Only habeas corpus and quo warranto can be sought by someone **other than the aggrieved person** as of course; public interest litigation later relaxed standing for the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Article 32 against Article 226",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Supreme Court, Article 32",
+            "High Court, Article 226"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "Fundamental Rights only",
+              "Fundamental Rights and any other legal right"
+            ],
+            [
+              "Nature",
+              "A Fundamental Right; the Court is its guarantor",
+              "A constitutional power; discretionary"
+            ],
+            [
+              "Territory",
+              "Throughout India",
+              "Within the State, or where the cause of action arises wholly or partly (15th Amendment, 1963)"
+            ],
+            [
+              "Refusal",
+              "The Court may not refuse merely because another remedy exists, though it often directs parties to the High Court first",
+              "May refuse if an adequate alternative remedy exists"
+            ],
+            [
+              "Suspension",
+              "Enforcement can be suspended under Article 359, except for Articles 20 and 21",
+              "Not suspended as such, but an Article 359 order bars enforcement in any court"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Supreme Court's jurisdiction under Article 32 is **original but not exclusive**; it is concurrent with the High Courts."
+            },
+            {
+              "text": "Article **32(3)**: Parliament may empower any other court to issue these writs."
+            },
+            {
+              "text": "Article **139**: Parliament may give the Supreme Court power to issue writs for purposes other than Fundamental Rights."
+            },
+            {
+              "text": "Article **227** gives High Courts superintendence over all courts and tribunals in their territory, except those under armed-forces law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pil",
+      "title": "Public interest litigation and related remedies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Public interest litigation",
+              "Standing relaxed so that any public-spirited person may move the court for those unable to; developed by Justices P. N. Bhagwati and V. R. Krishna Iyer from 1979"
+            ],
+            [
+              "*Hussainara Khatoon* (1979)",
+              "Undertrial prisoners in Bihar; the first reported case of the kind"
+            ],
+            [
+              "*S. P. Gupta* (1981)",
+              "Stated the rule of liberalised standing"
+            ],
+            [
+              "Epistolary jurisdiction",
+              "A letter or postcard to the court treated as a petition"
+            ],
+            [
+              "Compensation",
+              "Awarded in writ jurisdiction for violation of Article 21: *Rudul Sah* (1983), *Nilabati Behera* (1993)"
+            ],
+            [
+              "Curative petition",
+              "Last remedy after review is dismissed; *Rupa Ashok Hurra* (2002)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 notes on the judiciary discuss judicial activism and overreach; this note keeps to the remedies."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A writ of mandamus can be issued against a private company to enforce a contract. (2) The Supreme Court can issue a writ to enforce a statutory right that is not a Fundamental Right. (3) A stranger to the dispute can apply for quo warranto. How many are correct?",
+          "steps": [
+            "Statement 1: mandamus lies for a public duty, not against a private body for a contractual one. Wrong.",
+            "Statement 2: Article 32 is confined to Fundamental Rights; only Parliament can widen it under Article 139, and it has not. Wrong.",
+            "Statement 3: quo warranto can be sought by any member of the public. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Prohibition",
+            "definition": "Issued before the lower court decides, to stop proceedings beyond its jurisdiction."
+          },
+          "b": {
+            "term": "Certiorari",
+            "definition": "Issued to quash a decision already made, or to transfer a pending case."
+          },
+          "difference": "Preventive only versus preventive and curative.",
+          "test": "Has the order already been passed? If yes, certiorari.",
+          "common_error": "Saying prohibition can be issued to a minister or a legislature."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of writ and meaning or use: certiorari and prohibition are exchanged; quo warranto is paired with 'public duty' instead of 'public office'."
+            },
+            {
+              "angle": "Statement set on Articles 32 and 226: 'the Supreme Court's writ jurisdiction is wider' is the classic false statement."
+            },
+            {
+              "angle": "Assertion-reason: Article 32 cannot be suspended 'except as otherwise provided by this Constitution'; Article 359 is that provision."
+            },
+            {
+              "angle": "'Against whom': habeas corpus alone runs freely against private persons; mandamus against the President or a Governor is barred by Article 361."
+            },
+            {
+              "angle": "Statement set on public interest litigation: it is a judge-made device, not created by statute or by the text of the Constitution."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

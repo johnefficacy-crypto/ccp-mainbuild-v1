@@ -1,0 +1,380 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-lead-fiedler-contingency-theory",
+  "title": "Fiedler's contingency theory",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Leadership",
+    "topic_id": "9e85a56e-a1c2-4fbd-9ae4-653cbe462a65",
+    "microtopic_id": "ee76fe04-1401-4094-bf17-82bf3dee3a04",
+    "microtopic_name": "Fiedler's contingency theory"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Fiedler, F.E. (1967), A Theory of Leadership Effectiveness",
+    "Robbins and Judge, Organizational Behavior",
+    "Luthans, Organizational Behavior"
+  ],
+  "one_line": "Fiedler held that a leader's style is fixed and that effectiveness depends on matching it to the situation: task-oriented leaders do best in very favourable or very unfavourable situations, relationship-oriented leaders in moderate ones.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Who proposed the first contingency model of leadership?",
+      "answer": "Fred E. Fiedler, in 1967.",
+      "section_key": "idea"
+    },
+    {
+      "key": "lpc",
+      "prompt": "What does LPC stand for?",
+      "answer": "Least Preferred Co-worker: a questionnaire that measures leadership style.",
+      "section_key": "lpc"
+    },
+    {
+      "key": "high",
+      "prompt": "What does a high LPC score indicate?",
+      "answer": "A relationship-oriented leader.",
+      "section_key": "lpc"
+    },
+    {
+      "key": "low",
+      "prompt": "What does a low LPC score indicate?",
+      "answer": "A task-oriented leader.",
+      "section_key": "lpc"
+    },
+    {
+      "key": "three",
+      "prompt": "Name the three situational variables.",
+      "answer": "Leader–member relations, task structure and position power.",
+      "section_key": "situation"
+    },
+    {
+      "key": "match",
+      "prompt": "In which situations do task-oriented leaders perform best?",
+      "answer": "Very favourable and very unfavourable situations.",
+      "section_key": "match"
+    },
+    {
+      "key": "fixed",
+      "prompt": "How can effectiveness be improved, according to Fiedler?",
+      "answer": "Change the situation or the leader, because style is fixed.",
+      "section_key": "match"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Fred Fiedler's contingency model** (1967) was the first comprehensive situational theory of leadership. Its claim: **group performance depends on the match between the leader's style and the degree to which the situation gives the leader control**. There is no one best style. And, unlike later theorists, Fiedler held that a leader's style is **fixed**: it reflects personality and cannot easily be changed."
+        }
+      ]
+    },
+    {
+      "key": "lpc",
+      "title": "Measuring style: the LPC scale",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The leader thinks of the **one co-worker he least enjoyed working with** and rates that person on about 16 bipolar adjectives (pleasant–unpleasant, friendly–unfriendly, cooperative–uncooperative) on a scale of 1 to 8."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "LPC score",
+            "Meaning",
+            "Style"
+          ],
+          "rows": [
+            [
+              "High",
+              "Describes even the least preferred co-worker in favourable terms",
+              "**Relationship-oriented**"
+            ],
+            [
+              "Low",
+              "Describes the least preferred co-worker in harsh terms",
+              "**Task-oriented**"
+            ],
+            [
+              "Middle",
+              "Falls outside the theory's predictions",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The logic: a person who values relationships sees good in someone hard to work with; a person who values task accomplishment judges that co-worker severely for getting in the way."
+        }
+      ]
+    },
+    {
+      "key": "situation",
+      "title": "The situation: three variables",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Variable",
+            "Meaning",
+            "Favourable when"
+          ],
+          "rows": [
+            [
+              "Leader–member relations",
+              "Degree of confidence, trust and respect members have for the leader",
+              "Good"
+            ],
+            [
+              "Task structure",
+              "Degree to which job assignments are procedurised",
+              "High (structured)"
+            ],
+            [
+              "Position power",
+              "Leader's authority to hire, fire, discipline, promote and reward",
+              "Strong"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Leader–member relations** is the most important, **position power** the least. Combining the three (good/poor, high/low, strong/weak) gives **eight situations (octants)**, from most to least favourable for the leader."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Octant",
+            "Leader–member relations",
+            "Task structure",
+            "Position power",
+            "Favourableness",
+            "Best style"
+          ],
+          "rows": [
+            [
+              "I",
+              "Good",
+              "High",
+              "Strong",
+              "Very favourable",
+              "Task-oriented"
+            ],
+            [
+              "II",
+              "Good",
+              "High",
+              "Weak",
+              "Very favourable",
+              "Task-oriented"
+            ],
+            [
+              "III",
+              "Good",
+              "Low",
+              "Strong",
+              "Very favourable",
+              "Task-oriented"
+            ],
+            [
+              "IV",
+              "Good",
+              "Low",
+              "Weak",
+              "Moderate",
+              "Relationship-oriented"
+            ],
+            [
+              "V",
+              "Poor",
+              "High",
+              "Strong",
+              "Moderate",
+              "Relationship-oriented"
+            ],
+            [
+              "VI",
+              "Poor",
+              "High",
+              "Weak",
+              "Moderate",
+              "Relationship-oriented"
+            ],
+            [
+              "VII",
+              "Poor",
+              "Low",
+              "Strong",
+              "Unfavourable",
+              "Task-oriented"
+            ],
+            [
+              "VIII",
+              "Poor",
+              "Low",
+              "Weak",
+              "Very unfavourable",
+              "Task-oriented"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "match",
+      "title": "Matching leader and situation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Very favourable (I–III)",
+              "text": "The group is ready to be led; a task-oriented leader gets on with the job."
+            },
+            {
+              "label": "Moderately favourable (IV–VI)",
+              "text": "Some things are wrong; a relationship-oriented leader builds cooperation."
+            },
+            {
+              "label": "Very unfavourable (VII–VIII)",
+              "text": "Nothing is in the leader's favour; firm task direction is needed."
+            },
+            {
+              "label": "Implication",
+              "text": "Since style is fixed, **fit the job to the leader**: select a leader who suits the situation, or re-engineer the situation by restructuring tasks or changing position power."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A newly formed task force must design an untried product (unstructured task). Its head is respected by members but has no authority over their pay or postings. Which leader does Fiedler recommend? What if relations were poor instead?",
+          "steps": [
+            "Relations good, task structure low, position power weak: octant IV, moderately favourable.",
+            "Recommended: relationship-oriented (high LPC) leader.",
+            "With poor relations: octant VIII, very unfavourable: task-oriented (low LPC) leader."
+          ],
+          "answer": "Relationship-oriented in the first case; task-oriented if relations are poor. If the available head is of the wrong type, give him more authority or structure the task, or appoint someone else."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment and related theories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strengths",
+            "Criticisms"
+          ],
+          "rows": [
+            [
+              "First to show that effectiveness depends on the situation",
+              "LPC logic is unclear and scores are not stable"
+            ],
+            [
+              "Considerable research support for the overall model",
+              "Situational variables are hard to assess in practice"
+            ],
+            [
+              "Practical message: match leaders to situations",
+              "Assumes style cannot change, which many dispute"
+            ],
+            [
+              "—",
+              "Treats style as one dimension: task or relationship, not both"
+            ],
+            [
+              "—",
+              "Says little about middle-LPC leaders and about followers"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Contingency factor"
+          ],
+          "rows": [
+            [
+              "Fiedler",
+              "Situational favourableness: relations, task structure, position power"
+            ],
+            [
+              "Hersey–Blanchard",
+              "Followers' readiness"
+            ],
+            [
+              "House's path–goal",
+              "Followers' characteristics and task environment"
+            ],
+            [
+              "Vroom–Yetton",
+              "Nature of the decision"
+            ],
+            [
+              "Cognitive resource theory (Fiedler and Garcia)",
+              "Stress, intelligence and experience"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fiedler",
+            "definition": "Style is fixed; change the situation to fit the leader."
+          },
+          "b": {
+            "term": "Hersey–Blanchard",
+            "definition": "Style is flexible; the leader changes it to fit followers' readiness."
+          },
+          "difference": "Fixed versus adaptable style.",
+          "test": "'Engineer the job to fit the manager' is Fiedler's advice.",
+          "common_error": "Saying Fiedler asks leaders to adapt their style."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a low LPC score mean a bad leader?",
+              "a": "No. It means a task-oriented leader, who is the better performer in five of the eight situations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "LPC scale: Fiedler's contingency model."
+            },
+            {
+              "angle": "High LPC: relationship-oriented; low LPC: task-oriented."
+            },
+            {
+              "angle": "Situational variables: leader–member relations, task structure, position power."
+            },
+            {
+              "angle": "Task-oriented leaders are effective in extreme (very favourable or unfavourable) situations."
+            },
+            {
+              "angle": "Fiedler assumed leadership style is fixed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

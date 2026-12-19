@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pmla-provisional-attachment-adjudicating-authority",
+  "title": "PMLA: provisional attachment and the Adjudicating Authority",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Prevention of Money-laundering Act, 2002",
+    "topic_id": "32e769f8-1ecb-4aa3-b939-79f419c14005",
+    "microtopic_id": "01fd3427-afd5-41b7-8874-9a4afff1d040",
+    "microtopic_name": "PMLA — provisional attachment and Adjudicating Authority"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prevention of Money-laundering Act, 2002, Sections 5, 6, 8, 9 and 10",
+    "Prevention of Money-laundering (Amendment) Act, 2012; Finance Act, 2018; Finance (No. 2) Act, 2019",
+    "Vijay Madanlal Choudhary v. Union of India (Supreme Court, 2022)"
+  ],
+  "one_line": "Property can be provisionally attached under Section 5 for up to 180 days; a complaint goes to the Adjudicating Authority within 30 days, which confirms or releases after at least 30 days' notice.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "days180",
+      "prompt": "For how long can property be provisionally attached under Section 5?",
+      "answer": "Not more than 180 days from the date of the order.",
+      "section_key": "attach"
+    },
+    {
+      "key": "who",
+      "prompt": "Who can order provisional attachment?",
+      "answer": "The Director, or an officer not below Deputy Director authorised by the Director, on reasons to believe recorded in writing.",
+      "section_key": "attach"
+    },
+    {
+      "key": "days30",
+      "prompt": "Within how many days must a complaint be filed before the Adjudicating Authority?",
+      "answer": "30 days from the attachment (Section 5(5)).",
+      "section_key": "attach"
+    },
+    {
+      "key": "notice",
+      "prompt": "What notice does the Adjudicating Authority give under Section 8(1)?",
+      "answer": "A notice of not less than 30 days to show the sources of income or assets used to acquire the property.",
+      "section_key": "confirm"
+    },
+    {
+      "key": "bench",
+      "prompt": "How is the Adjudicating Authority composed?",
+      "answer": "A Chairperson and two other Members, with one Member each from law, administration, and finance or accountancy.",
+      "section_key": "authority"
+    },
+    {
+      "key": "days365",
+      "prompt": "After confirmation, how long does attachment continue during investigation?",
+      "answer": "Up to 365 days, or during the pendency of proceedings before a court (Section 8(3), as amended in 2019; it was 90 days after 2018).",
+      "section_key": "confirm"
+    },
+    {
+      "key": "vest",
+      "prompt": "When does the property vest in the Central Government?",
+      "answer": "On a confiscation order by the Special Court; it then vests absolutely, free from all encumbrances (Section 9).",
+      "section_key": "after"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why attachment comes first",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Act targets the **property** as much as the person. Attachment freezes suspected proceeds of crime so that they are still available if the Special Court later orders confiscation. Section 2(1)(d) defines attachment as a **prohibition on transfer, conversion, disposition or movement** of property. The decision is taken in two steps by two different bodies: the Enforcement Directorate attaches, and the independent **Adjudicating Authority** decides whether the attachment stands."
+        }
+      ]
+    },
+    {
+      "key": "attach",
+      "title": "Provisional attachment (Section 5)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who",
+              "text": "The **Director**, or an officer **not below the rank of Deputy Director** authorised by the Director."
+            },
+            {
+              "label": "Reason to believe",
+              "text": "Recorded **in writing**, on material in possession, that a person holds **proceeds of crime** and that they are likely to be **concealed, transferred or dealt with** so as to frustrate confiscation."
+            },
+            {
+              "label": "Duration",
+              "text": "Not more than **180 days** from the order. Time during which a High Court stays the proceedings is excluded, plus up to **30 days** after the stay is vacated (2018)."
+            },
+            {
+              "label": "Pre-condition",
+              "text": "A police report under Section 173 of the criminal procedure code, or a complaint, must have been filed for the scheduled offence. The **second proviso** allows attachment without it where immediate attachment is needed to avoid frustrating the proceedings."
+            },
+            {
+              "label": "Sealed envelope",
+              "text": "A copy of the order and the material goes at once to the Adjudicating Authority (Section 5(2))."
+            },
+            {
+              "label": "Complaint",
+              "text": "The officer files a complaint before the Adjudicating Authority within **30 days** of the attachment (Section 5(5))."
+            },
+            {
+              "label": "Enjoyment",
+              "text": "A person may continue to enjoy attached **immovable** property (Section 5(4))."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Provisional attachment",
+            "definition": "A temporary freeze by the ED for up to 180 days; title stays with the owner."
+          },
+          "b": {
+            "term": "Confiscation",
+            "definition": "A final order of the Special Court after trial; title vests in the Central Government."
+          },
+          "difference": "Attachment only stops dealings; confiscation takes ownership away.",
+          "test": "Who passed the order: the ED and Adjudicating Authority, or the Special Court?",
+          "common_error": "Saying attached property vests in the Central Government."
+        }
+      ]
+    },
+    {
+      "key": "authority",
+      "title": "The Adjudicating Authority (Section 6)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appointment",
+              "text": "By the **Central Government**, by notification."
+            },
+            {
+              "label": "Composition",
+              "text": "A **Chairperson and two other Members**; one Member each must have experience in **law**, **administration**, and **finance or accountancy**."
+            },
+            {
+              "label": "Benches",
+              "text": "Jurisdiction may be exercised by Benches of one or two Members. The Authority ordinarily sits at **New Delhi**."
+            },
+            {
+              "label": "Procedure",
+              "text": "Not bound by the Code of Civil Procedure; guided by the **principles of natural justice**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It is a civil adjudicatory body. It decides only whether property is involved in money laundering; it does not try the offence."
+        }
+      ]
+    },
+    {
+      "key": "confirm",
+      "title": "Confirmation (Section 8)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Notice",
+              "8(1)",
+              "Not less than **30 days**, asking the person to show the sources of income, earnings or assets out of which the property was acquired"
+            ],
+            [
+              "Finding",
+              "8(2)",
+              "After the reply and a hearing, a recorded finding on whether the property is involved in money laundering"
+            ],
+            [
+              "Confirmation",
+              "8(3)",
+              "Attachment continues for up to **365 days** during investigation, or while proceedings are pending before a court"
+            ],
+            [
+              "Possession",
+              "8(4)",
+              "The Director takes possession of the confirmed property"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because a provisional order lapses after 180 days (Section 5(3)), the Authority must confirm within that period. The same procedure applies to property **seized or frozen** in a search under Sections 17 and 18."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "attach-periods",
+              "claim": "Time limits for attachment under the PMLA",
+              "value": "180 days provisional; complaint in 30 days; notice of at least 30 days; 365 days after confirmation during investigation",
+              "as_of": "2019-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Parliament of India (PMLA, 2002)"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The ED provisionally attaches a flat on 1 January of a non-leap year. By when must it file its complaint, and by when must the Adjudicating Authority confirm the attachment?",
+          "steps": [
+            "Complaint: within 30 days of 1 January, that is by 31 January.",
+            "The Authority gives at least 30 days' notice before it can decide.",
+            "Provisional attachment lasts 180 days. January to June of a non-leap year has 181 days, so 180 days from 1 January ends on 30 June.",
+            "No High Court stay is assumed, so nothing is excluded."
+          ],
+          "answer": "Complaint by 31 January; confirmation by 30 June, or the attachment lapses."
+        }
+      ]
+    },
+    {
+      "key": "after",
+      "title": "After confirmation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appeal",
+              "text": "To the Appellate Tribunal within 45 days; see the note on arrest, bail and the Appellate Tribunal."
+            },
+            {
+              "label": "Conviction",
+              "text": "If the Special Court finds the offence committed, it orders **confiscation** to the Central Government (Section 8(5)); if not, it orders **release** (Section 8(6))."
+            },
+            {
+              "label": "No trial possible",
+              "text": "Where the accused has **died** or is a **proclaimed offender**, the Special Court decides confiscation or release on an application (Section 8(7))."
+            },
+            {
+              "label": "Restoration",
+              "text": "The Special Court may restore confiscated property to a **claimant with a legitimate interest** who acted in good faith and suffered a quantifiable loss (Section 8(8))."
+            },
+            {
+              "label": "Vesting",
+              "text": "Confiscated property vests **absolutely** in the Central Government, **free from all encumbrances** (Section 9)."
+            },
+            {
+              "label": "Management",
+              "text": "An **Administrator** receives and manages confiscated property (Section 10)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum period of provisional attachment: 180 days (distractors: 90, 150, 365)."
+            },
+            {
+              "angle": "Complaint to the Adjudicating Authority after attachment: within 30 days."
+            },
+            {
+              "angle": "Composition of the Adjudicating Authority: Chairperson and two Members (distractor: Chairperson and four Members)."
+            },
+            {
+              "angle": "Lowest rank that can order attachment: Deputy Director, when authorised by the Director (distractor: Assistant Director)."
+            },
+            {
+              "angle": "Confiscated property vests in the Central Government under Section 9, free from encumbrances (distractor: State Government)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

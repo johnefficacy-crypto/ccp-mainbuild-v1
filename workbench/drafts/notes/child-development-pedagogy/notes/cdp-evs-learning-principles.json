@@ -1,0 +1,261 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-evs-learning-principles",
+  "title": "Learning principles in EVS",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Environmental Studies",
+    "topic_id": "d72859d8-7cfb-4ef7-96e3-f424641d5325",
+    "microtopic_id": "6cafa17d-bdf5-4b50-a6d3-9d498ca73395",
+    "microtopic_name": "Learning Principles"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Syllabus for Elementary Level, Vol. I: Environmental Studies (Classes III–V), 2006",
+    "NCERT, Looking Around: EVS textbooks for Classes III–V"
+  ],
+  "one_line": "EVS teaching follows constructivist principles: start from children's experience and ideas, move from known to unknown and concrete to abstract, learn by doing and talking, and connect local to global.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "known",
+      "prompt": "Which principle starts from children's familiar world?",
+      "answer": "Known to unknown: begin with home and neighbourhood before distant places.",
+      "section_key": "principles"
+    },
+    {
+      "key": "concrete",
+      "prompt": "What does 'concrete to abstract' mean in EVS?",
+      "answer": "Begin with real objects and experiences before generalisations, such as handling seeds before learning germination.",
+      "section_key": "principles"
+    },
+    {
+      "key": "doing",
+      "prompt": "What is learning by doing?",
+      "answer": "Children learn through hands-on activities, experiments, projects and fieldwork.",
+      "section_key": "principles"
+    },
+    {
+      "key": "prior",
+      "prompt": "Why should the teacher find out children's prior ideas?",
+      "answer": "Children construct new ideas on existing ones, which may include alternative conceptions.",
+      "section_key": "principles"
+    },
+    {
+      "key": "local-global",
+      "prompt": "Which principle links neighbourhood to world?",
+      "answer": "Local to global: from local water sources to water issues in other places.",
+      "section_key": "principles"
+    },
+    {
+      "key": "social",
+      "prompt": "Why is discussion a learning principle?",
+      "answer": "Children build understanding by sharing and comparing ideas with others.",
+      "section_key": "principles"
+    },
+    {
+      "key": "constructivist",
+      "prompt": "Which view of learning underlies EVS?",
+      "answer": "Constructivism: children actively build knowledge from experience and interaction.",
+      "section_key": "basis"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basis",
+      "title": "Basis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "NCF 2005 bases EVS on a **constructivist** view: children are active learners who construct knowledge from experience, interaction and reflection. The **Looking Around** books reflect this through narratives, open questions, 'find out' tasks and activities instead of definitions."
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "The principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "EVS example"
+          ],
+          "rows": [
+            [
+              "Known to unknown",
+              "Own family, then families elsewhere"
+            ],
+            [
+              "Simple to complex",
+              "Name plants around school, then compare their leaves and roots"
+            ],
+            [
+              "Concrete to abstract",
+              "Handle seeds and soak them, then discuss germination"
+            ],
+            [
+              "Local to global",
+              "Village pond, then water scarcity in other regions"
+            ],
+            [
+              "Whole to part",
+              "See the whole plant, then its parts"
+            ],
+            [
+              "Learning by doing",
+              "Grow a plant, make a map, conduct a survey"
+            ],
+            [
+              "From prior ideas",
+              "Ask what children think before teaching"
+            ],
+            [
+              "Learning through discussion",
+              "Compare and argue ideas in groups"
+            ],
+            [
+              "Learning in context",
+              "Use local plants, foods, festivals and work"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A lesson that follows these principles starts with a **question about children's own lives**, invites them to **share what they think**, gives them **something to do** (observe, collect, sort, try), lets them **talk about what they found**, and ends with the teacher helping them **connect it to a bigger idea**. Textbook reading comes in support of this, not instead of it."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Known to unknown",
+            "definition": "Start from familiar experiences and move to new ones."
+          },
+          "b": {
+            "term": "Concrete to abstract",
+            "definition": "Start from real objects and actions and move to ideas and symbols."
+          },
+          "difference": "One is about familiarity; the other about tangibility.",
+          "test": "Is the move from nearby to distant (known–unknown) or from object to idea (concrete–abstract)?",
+          "common_error": "Treating the two principles as the same thing."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 4 teacher is introducing 'animals that live in water'. Which plan follows EVS principles?",
+          "steps": [
+            "Ask children which water animals they have seen locally (known, prior ideas).",
+            "Visit a pond or show a fish in a bowl; children observe and draw (concrete).",
+            "Groups discuss how these animals breathe and move (discussion).",
+            "Extend to sea animals using pictures and stories (local to global)."
+          ],
+          "answer": "Start local and concrete, use observation and talk, then extend."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if children's prior ideas are wrong?",
+              "a": "They are starting points. The teacher creates experiences that let children test and revise them."
+            },
+            {
+              "q": "Do these principles mean no textbook?",
+              "a": "No. The textbook supports activities and discussion and offers stories and questions; it is not read and memorised."
+            },
+            {
+              "q": "Is 'learning by doing' always outdoors?",
+              "a": "No. It includes classroom activities, simple experiments, making models and role play."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "misread",
+      "title": "Common misreadings",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "'Known to unknown' does not mean staying only with the known; the aim is to move outward."
+            },
+            {
+              "text": "'Concrete to abstract' does not mean abstraction is banned; children are helped to generalise from experiences."
+            },
+            {
+              "text": "'Learning by doing' does not mean any activity; it must be purposeful and followed by reflection."
+            },
+            {
+              "text": "'Child-centred' does not mean the teacher stands aside; she plans, questions and connects."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These principles are not separate rules but a single view: **children learn by making sense of experience with others' help**."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which principle applies when a teacher starts the 'Travel' theme with the route children take to school?",
+              "a": "Known to unknown and local to global: the familiar route leads later to journeys in other places."
+            },
+            {
+              "q": "How do these principles relate to Piaget?",
+              "a": "Primary children are mostly in the concrete operational stage, so concrete experience before abstraction matches their thinking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best EVS lesson starts from children's experience; trap 'definition first'."
+            },
+            {
+              "angle": "Identify principle from example: soaking seeds before discussing germination is concrete to abstract."
+            },
+            {
+              "angle": "Constructivism underlies EVS."
+            },
+            {
+              "angle": "Prior ideas should be elicited; trap 'ignored'."
+            },
+            {
+              "angle": "Local to global: village pond to world water issues."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

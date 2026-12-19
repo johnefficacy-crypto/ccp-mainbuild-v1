@@ -1,0 +1,377 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-biotechnology-and-its-applications",
+  "title": "Biotechnology and its applications: recombinant DNA, GM crops, gene editing and regulation",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "21c46069-e9a1-419f-8dba-5cca10bf64e3",
+    "microtopic_name": "Biotechnology and its applications"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Biology, Class XII, chapters on biotechnology: principles, processes and applications",
+    "Rules for Manufacture, Use, Import, Export and Storage of Hazardous Microorganisms, Genetically Engineered Organisms or Cells, 1989",
+    "Department of Biotechnology, BioE3 Policy (2024)",
+    "Cartagena Protocol on Biosafety (2000)"
+  ],
+  "one_line": "Recombinant DNA technology cuts DNA with restriction enzymes and joins it with ligase; Bt cotton (2002) is the only genetically modified crop approved for commercial cultivation in India, cleared by the GEAC.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "scissors",
+      "prompt": "What are 'molecular scissors'?",
+      "answer": "Restriction endonucleases, which cut DNA at specific sequences; DNA ligase joins the pieces.",
+      "section_key": "tools"
+    },
+    {
+      "key": "btcotton",
+      "prompt": "Which GM crop is approved for commercial cultivation in India?",
+      "answer": "Only Bt cotton, approved in 2002.",
+      "section_key": "crops"
+    },
+    {
+      "key": "geac",
+      "prompt": "Which body appraises GM organisms for environmental release in India?",
+      "answer": "The Genetic Engineering Appraisal Committee, under the Environment Ministry, set up by the 1989 Rules under the Environment (Protection) Act, 1986.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "humulin",
+      "prompt": "What was the first recombinant medicine?",
+      "answer": "Human insulin (Humulin), made in bacteria by Eli Lilly and approved in 1982.",
+      "section_key": "medicine"
+    },
+    {
+      "key": "dolly",
+      "prompt": "How was Dolly the sheep cloned?",
+      "answer": "By somatic cell nuclear transfer; born 5 July 1996 at the Roslin Institute, Scotland.",
+      "section_key": "medicine"
+    },
+    {
+      "key": "golden",
+      "prompt": "What is Golden Rice?",
+      "answer": "Rice engineered to make beta-carotene (provitamin A) in the grain.",
+      "section_key": "crops"
+    },
+    {
+      "key": "cartagena",
+      "prompt": "What does the Cartagena Protocol deal with?",
+      "answer": "Biosafety: safe transfer and handling of living modified organisms; adopted 2000, in force 2003.",
+      "section_key": "regulation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "tools",
+      "title": "Tools of recombinant DNA technology",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Stanley Cohen and Herbert Boyer made the first recombinant DNA molecule in **1972–73**. The steps are: isolate DNA, cut it, join the gene to a vector, put it into a host, select the transformed cells and grow them."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Restriction enzymes",
+              "Cut DNA at specific palindromic sites; EcoRI comes from Escherichia coli"
+            ],
+            [
+              "DNA ligase",
+              "Joins fragments ('molecular glue')"
+            ],
+            [
+              "Vectors",
+              "Carry the gene: plasmids, bacteriophages; Agrobacterium tumefaciens Ti plasmid for plants"
+            ],
+            [
+              "PCR",
+              "Amplifies DNA using heat-stable Taq polymerase"
+            ],
+            [
+              "Gel electrophoresis",
+              "Separates DNA fragments by size; DNA moves towards the positive electrode"
+            ],
+            [
+              "Gene gun; micro-injection",
+              "Direct delivery of DNA into cells"
+            ],
+            [
+              "Bioreactor",
+              "Large-scale culture of the engineered cells"
+            ],
+            [
+              "CRISPR-Cas9",
+              "Edits a chosen site in the genome without necessarily adding foreign DNA"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "crops",
+      "title": "Agriculture",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Product",
+            "Trait",
+            "Status or note"
+          ],
+          "rows": [
+            [
+              "Bt cotton",
+              "cry genes from Bacillus thuringiensis kill bollworms",
+              "Approved in India in 2002; Bollgard II in 2006"
+            ],
+            [
+              "Bt brinjal",
+              "Resistance to fruit and shoot borer",
+              "Moratorium since February 2010; grown in Bangladesh"
+            ],
+            [
+              "GM mustard DMH-11",
+              "Hybrid using barnase-barstar genes; herbicide tolerance marker",
+              "GEAC recommended environmental release in October 2022; matter before the Supreme Court"
+            ],
+            [
+              "Golden Rice",
+              "Beta-carotene",
+              "Approved for cultivation in the Philippines in 2021; later halted by a court there"
+            ],
+            [
+              "Flavr Savr tomato",
+              "Delayed ripening",
+              "First GM food sold, United States, 1994"
+            ],
+            [
+              "RNA interference",
+              "Silences a pest's gene",
+              "Tobacco resistant to the nematode Meloidogyne incognita"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Genome editing",
+              "text": "India exempted SDN-1 and SDN-2 genome-edited plants, which carry no foreign DNA, from GM biosafety rules in March 2022."
+            },
+            {
+              "label": "Biofortification",
+              "text": "Raising nutrient content by breeding or engineering: zinc wheat, iron pearl millet."
+            },
+            {
+              "label": "Biofertilisers and biopesticides",
+              "text": "Rhizobium, Azotobacter; Bt sprays, Trichoderma."
+            },
+            {
+              "label": "Tissue culture",
+              "text": "Whole plants from a few cells (totipotency); gives virus-free banana and sugarcane."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "medicine",
+      "title": "Medicine and industry",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Recombinant proteins",
+              "text": "Insulin, growth hormone, hepatitis B vaccine, clotting factors, interferons."
+            },
+            {
+              "label": "Gene therapy",
+              "text": "Replacing or correcting a faulty gene; first used in 1990 for adenosine deaminase deficiency."
+            },
+            {
+              "label": "Monoclonal antibodies",
+              "text": "Identical antibodies from one clone; used in cancer and autoimmune disease."
+            },
+            {
+              "label": "CAR-T cell therapy",
+              "text": "A patient's T cells are engineered to attack cancer; India's first, NexCAR19, was approved in 2023."
+            },
+            {
+              "label": "Stem cells",
+              "text": "Unspecialised cells that can become many cell types; embryonic, adult and induced pluripotent (Shinya Yamanaka, Nobel 2012)."
+            },
+            {
+              "label": "Cloning",
+              "text": "Dolly (1996) was the first mammal cloned from an adult cell."
+            },
+            {
+              "label": "Mitochondrial replacement",
+              "text": "'Three-parent baby' technique to avoid inherited mitochondrial disease."
+            },
+            {
+              "label": "Bioremediation",
+              "text": "Microbes clean pollutants: 'Oilzapper' for oil spills; Ananda Chakrabarty's oil-eating Pseudomonas led to the first patent on a living organism (United States, 1980)."
+            },
+            {
+              "label": "Biofuels",
+              "text": "First generation from food crops; second from residues; third from algae."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regulation",
+      "title": "Regulation and treaties",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument or body",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Rules, 1989 (under the Environment (Protection) Act, 1986)",
+              "Govern all GM organisms in India"
+            ],
+            [
+              "GEAC",
+              "Environment Ministry; appraises large-scale use and environmental release"
+            ],
+            [
+              "Review Committee on Genetic Manipulation",
+              "Department of Biotechnology; oversees research and confined trials"
+            ],
+            [
+              "FSSAI",
+              "Regulates GM food under the Food Safety and Standards Act, 2006"
+            ],
+            [
+              "Cartagena Protocol",
+              "Biosafety protocol to the Convention on Biological Diversity; 2000; in force 2003"
+            ],
+            [
+              "Nagoya Protocol",
+              "Access and benefit-sharing for genetic resources; 2010; in force 2014"
+            ],
+            [
+              "Biological Diversity Act, 2002",
+              "Counters biopiracy; neem, turmeric and basmati patent disputes are the standard cases"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gm-mustard",
+              "claim": "Status of GM mustard DMH-11",
+              "value": "Supreme Court split verdict, 23 July 2024; Centre asked to frame a national GM policy; no final ruling reported",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Supreme Court of India; Ministry of Environment, Forest and Climate Change"
+            },
+            {
+              "key": "ge-rice",
+              "claim": "Genome-edited rice varieties released in India",
+              "value": "Two, announced 4 May 2025: DRR Dhan 100 (Kamala) and Pusa DST Rice 1; described as the first in the world",
+              "as_of": "2025-05-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Council of Agricultural Research",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2126802"
+            },
+            {
+              "key": "bioe3",
+              "claim": "BioE3 Policy",
+              "value": "Biotechnology for Economy, Environment and Employment; approved by the Cabinet in August 2024",
+              "as_of": "2024-08-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Biotechnology"
+            },
+            {
+              "key": "birsa",
+              "claim": "BIRSA 101",
+              "value": "First indigenous CRISPR gene therapy candidate for sickle cell disease; announced November 2025; early trials",
+              "as_of": "2025-11-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "CSIR-Institute of Genomics and Integrative Biology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Bt brinjal is cultivated commercially in India. (2) The GEAC functions under the Ministry of Agriculture. (3) Bt cotton carries a gene from a bacterium. How many are correct?",
+          "steps": [
+            "Statement 1: Bt brinjal has been under a moratorium since 2010. Wrong.",
+            "Statement 2: the GEAC is under the Environment Ministry. Wrong; the ministry is the usual trap.",
+            "Statement 3: the cry gene comes from Bacillus thuringiensis. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Transgenic (GM) organism",
+            "definition": "Carries a gene inserted from another species, such as Bt cotton."
+          },
+          "b": {
+            "term": "Genome-edited organism",
+            "definition": "Its own DNA is altered at a chosen site, often with no foreign gene left behind."
+          },
+          "difference": "Foreign gene added versus native gene edited.",
+          "test": "A cry gene from a bacterium means transgenic; SDN-1 or CRISPR tweak means edited.",
+          "common_error": "Assuming genome-edited rice needs the same GEAC clearance as Bt cotton."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on GM crop approvals in India; 'Bt brinjal and GM mustard are grown commercially' is the trap."
+            },
+            {
+              "angle": "Pair-matching of tool and role: restriction enzyme-cutting, ligase-joining, PCR-amplifying, electrophoresis-separating."
+            },
+            {
+              "angle": "Statement on regulators: GEAC under the Environment Ministry against a placement under Agriculture or Science and Technology."
+            },
+            {
+              "angle": "Pair-matching of treaty and subject: Cartagena-biosafety, Nagoya-benefit sharing, Kyoto-greenhouse gases; the trap swaps Cartagena and Nagoya."
+            },
+            {
+              "angle": "Assertion-reason: Bt cotton resists bollworms (A) because the Bt toxin is activated in the alkaline gut of the insect (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

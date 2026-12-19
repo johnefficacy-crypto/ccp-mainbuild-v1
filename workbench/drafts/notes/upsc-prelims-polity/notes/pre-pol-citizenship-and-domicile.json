@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-citizenship-and-domicile",
+  "title": "Citizenship and domicile: Articles 5 to 11 and the 1955 Act",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "796be476-da1a-4b24-bae6-a6bd5eb01591",
+    "microtopic_name": "Citizenship and domicile"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part II, Articles 5 to 11",
+    "Citizenship Act, 1955 (as amended in 1986, 2003, 2015 and 2019)",
+    "Citizenship (Amendment) Rules, 2024",
+    "In re Section 6A of the Citizenship Act, 1955 (Supreme Court, 2024)"
+  ],
+  "one_line": "Part II (Articles 5 to 11) fixed who was a citizen on 26 January 1950; everything since is governed by the Citizenship Act, 1955, which gives five ways to acquire and three to lose citizenship.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "part",
+      "prompt": "Which Part and Articles deal with citizenship?",
+      "answer": "Part II, Articles 5 to 11. They cover only citizenship at commencement; Article 11 leaves the rest to Parliament.",
+      "section_key": "articles"
+    },
+    {
+      "key": "five-ways",
+      "prompt": "Name the five modes of acquiring citizenship under the 1955 Act.",
+      "answer": "Birth, descent, registration, naturalisation and incorporation of territory.",
+      "section_key": "act"
+    },
+    {
+      "key": "three-ways",
+      "prompt": "Name the three modes of losing citizenship.",
+      "answer": "Renunciation, termination (on voluntarily acquiring another citizenship) and deprivation by the Central Government.",
+      "section_key": "act"
+    },
+    {
+      "key": "birth-cutoffs",
+      "prompt": "What are the two cut-off dates for citizenship by birth?",
+      "answer": "1 July 1987 and 3 December 2004.",
+      "section_key": "act"
+    },
+    {
+      "key": "caa",
+      "prompt": "What did the Citizenship (Amendment) Act, 2019 change?",
+      "answer": "Six communities from Afghanistan, Bangladesh and Pakistan who entered by 31 December 2014 are not illegal migrants; residence for naturalisation cut from 11 years to 5.",
+      "section_key": "act"
+    },
+    {
+      "key": "oci",
+      "prompt": "Is an Overseas Citizen of India a dual citizen?",
+      "answer": "No. Article 9 bars dual citizenship; an OCI cardholder cannot vote, hold constitutional office or normally hold government employment.",
+      "section_key": "oci"
+    },
+    {
+      "key": "s6a",
+      "prompt": "What cut-off does Section 6A fix for Assam?",
+      "answer": "25 March 1971; the Supreme Court upheld Section 6A in October 2024.",
+      "section_key": "act"
+    }
+  ],
+  "sections": [
+    {
+      "key": "articles",
+      "title": "Part II: citizenship at commencement",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Who is covered"
+          ],
+          "rows": [
+            [
+              "5",
+              "Persons **domiciled** in India who were born in India, or had a parent born in India, or had been ordinarily resident for five years before commencement"
+            ],
+            [
+              "6",
+              "Migrants **from Pakistan**: those who came before **19 July 1948** and were ordinarily resident; those who came on or after it, if registered after six months' residence"
+            ],
+            [
+              "7",
+              "Persons who migrated **to Pakistan** after **1 March 1947** are not citizens, unless they returned under a resettlement permit"
+            ],
+            [
+              "8",
+              "Persons of Indian origin **residing abroad**, registered by an Indian diplomatic or consular office"
+            ],
+            [
+              "9",
+              "No citizenship for a person who **voluntarily acquires** the citizenship of a foreign State"
+            ],
+            [
+              "10",
+              "Continuance of citizenship, subject to law made by Parliament"
+            ],
+            [
+              "11",
+              "Parliament may regulate acquisition and termination of citizenship by law"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India has **single citizenship**: there is no State citizenship. Citizenship is a **Union List** subject (entry 17)."
+        }
+      ]
+    },
+    {
+      "key": "act",
+      "title": "Citizenship Act, 1955",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mode",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Birth",
+              "Born **26 Jan 1950 to 30 Jun 1987**: citizen whatever the parents' nationality. Born **1 Jul 1987 to 2 Dec 2004**: one parent must be a citizen. Born **on or after 3 Dec 2004**: both parents citizens, or one a citizen and the other not an illegal migrant"
+            ],
+            [
+              "Descent",
+              "Born outside India to an Indian parent; since 3 Dec 2004 the birth must be registered at a consulate within one year"
+            ],
+            [
+              "Registration",
+              "Persons of Indian origin, spouses of citizens and others in the listed classes, usually after seven years' residence"
+            ],
+            [
+              "Naturalisation",
+              "Twelve years in all: the twelve months before applying and eleven of the fourteen years before that"
+            ],
+            [
+              "Incorporation of territory",
+              "The Government specifies who becomes a citizen"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Renunciation",
+              "text": "A voluntary declaration by a citizen of full age."
+            },
+            {
+              "label": "Termination",
+              "text": "Automatic when a citizen voluntarily acquires another country's citizenship."
+            },
+            {
+              "label": "Deprivation",
+              "text": "By Central Government order, for fraud, disloyalty, trading with the enemy, or seven years' continuous residence abroad."
+            },
+            {
+              "label": "2019 amendment",
+              "text": "Hindus, Sikhs, Buddhists, Jains, Parsis and Christians from Afghanistan, Bangladesh and Pakistan who entered on or before **31 December 2014**: residence requirement **5 years**. Not applicable to Sixth Schedule tribal areas or Inner Line Permit areas. Rules notified on **11 March 2024**."
+            },
+            {
+              "label": "Section 6A",
+              "text": "Assam Accord provision: those who came from Bangladesh between 1 January 1966 and 25 March 1971 register as citizens; upheld 4 to 1 in October 2024."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "caa-rules",
+              "claim": "Citizenship (Amendment) Rules under the 2019 Act",
+              "value": "Notified 11 March 2024; challenges to the Act pending in the Supreme Court",
+              "as_of": "2024-03-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs; Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "oci",
+      "title": "Overseas Citizens and citizens-only rights",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "OCI scheme",
+              "Introduced by the 2005 amendment; the Person of Indian Origin card was merged into it in **2015**"
+            ],
+            [
+              "What an OCI gets",
+              "Multiple-entry lifelong visa; parity with non-resident Indians in most economic and educational matters, except buying agricultural land"
+            ],
+            [
+              "What an OCI does not get",
+              "Vote, membership of a legislature, constitutional posts, equality in public employment under Article 16"
+            ],
+            [
+              "Rights of citizens only",
+              "Articles **15, 16, 19, 29 and 30**"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "domicile",
+      "title": "Domicile",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Article 5 uses **domicile**, meaning permanent home with intent to stay; it is wider than residence."
+            },
+            {
+              "text": "There is **one domicile, of India**; *Pradeep Jain v. Union of India* (1984) rejected the idea of State domicile for constitutional purposes."
+            },
+            {
+              "text": "Article **16(2)** bars discrimination in public employment on ground of residence, but Article **16(3)** lets **Parliament alone** prescribe a residence requirement for a class of State posts."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on citizenship takes up the debates around the 2019 Act and the National Register of Citizens; this note holds the provisions."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A child born in India in 1995 to foreign parents is a citizen by birth. (2) Parliament can make any provision on citizenship regardless of Articles 5 to 10. (3) A person who has acquired citizenship by naturalisation can be deprived of it. How many are correct?",
+          "steps": [
+            "Statement 1: 1995 falls between 1 July 1987 and 3 December 2004, when one parent had to be a citizen. Wrong.",
+            "Statement 2: Article 11 says nothing in Part II derogates from Parliament's power. Correct.",
+            "Statement 3: deprivation applies to citizens by registration and naturalisation. Correct.",
+            "Two statements stand."
+          ],
+          "answer": "Only two statements are correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Termination",
+            "definition": "Automatic loss when a citizen voluntarily takes another country's citizenship."
+          },
+          "b": {
+            "term": "Deprivation",
+            "definition": "Loss by Central Government order for fraud, disloyalty or similar grounds."
+          },
+          "difference": "One operates by law, the other by order.",
+          "test": "Ask whether an order of the Government is needed.",
+          "common_error": "Saying a citizen by birth can be deprived of citizenship under Section 10."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Part II: 'the Constitution lays down a permanent law of citizenship' is false; it covers only 26 January 1950 and leaves the rest to Parliament."
+            },
+            {
+              "angle": "Date-based statements on citizenship by birth: the setter moves a birth year across 1987 or 2004; check the parents' status for that period."
+            },
+            {
+              "angle": "Pair-matching of Articles 6, 7 and 8 with migrants from Pakistan, migrants to Pakistan and persons abroad; 6 and 7 are exchanged."
+            },
+            {
+              "angle": "Assertion-reason on OCI: 'OCI is dual citizenship' is false because Article 9 and Section 9 of the Act end citizenship on acquiring another."
+            },
+            {
+              "angle": "Statement set on the 2019 Act: the usual false items are the cut-off (31 December 2014), the three countries, and a claim that it applies in Sixth Schedule areas."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

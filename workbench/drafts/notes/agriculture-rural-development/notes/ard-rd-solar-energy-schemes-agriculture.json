@@ -1,0 +1,262 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-solar-energy-schemes-agriculture",
+  "title": "Solar energy in agriculture: PM-KUSUM components, subsidy pattern and finance",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "76e7c1f9-6f93-4f8c-ae26-09979acb986f",
+    "microtopic_name": "Solar energy schemes in agriculture"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "PM-KUSUM Guidelines, Ministry of New and Renewable Energy (2019, as amended 2020 and 2024)",
+    "Lok Sabha and Rajya Sabha replies of the Ministry of New and Renewable Energy, 2026",
+    "RBI Master Directions on Priority Sector Lending (2020; revised 2025)",
+    "PM Surya Ghar: Muft Bijli Yojana guidelines, MNRE (2024)"
+  ],
+  "one_line": "PM-KUSUM (2019, MNRE) has three components: A, 10,000 MW of small solar plants; B, 14 lakh standalone solar pumps; C, 35 lakh grid pumps solarised; subsidy pattern 30:30:40 (Centre, state, farmer).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was PM-KUSUM approved and which ministry runs it?",
+      "answer": "Approved by the Cabinet Committee on Economic Affairs on 19 February 2019; Ministry of New and Renewable Energy.",
+      "section_key": "context"
+    },
+    {
+      "key": "comp-a",
+      "prompt": "What is Component A of PM-KUSUM?",
+      "answer": "10,000 MW of decentralised grid-connected solar plants of 500 kW to 2 MW each, on barren or fallow land near substations; DISCOMs buy the power.",
+      "section_key": "components"
+    },
+    {
+      "key": "comp-b",
+      "prompt": "What is Component B?",
+      "answer": "Standalone (off-grid) solar agriculture pumps, subsidised up to 7.5 HP, replacing diesel pumps; target 14 lakh.",
+      "section_key": "components"
+    },
+    {
+      "key": "comp-c",
+      "prompt": "What is Component C?",
+      "answer": "Solarisation of 35 lakh grid-connected agriculture pumps, through individual pump solarisation or feeder level solarisation.",
+      "section_key": "components"
+    },
+    {
+      "key": "subsidy",
+      "prompt": "What is the cost-sharing for a solar pump under Component B?",
+      "answer": "Centre 30%, state 30%, farmer 40% (up to 30% as bank loan, 10% upfront). In North-Eastern, hill and island areas the Centre gives 50%.",
+      "section_key": "subsidy"
+    },
+    {
+      "key": "target",
+      "prompt": "What is PM-KUSUM's total solar capacity target and Central support?",
+      "answer": "34,800 MW with Central financial support of ₹34,422 crore.",
+      "section_key": "context"
+    },
+    {
+      "key": "psl",
+      "prompt": "How are PM-KUSUM loans treated under priority sector lending?",
+      "answer": "Loans to farmers for solar pumps, solarising grid-connected pumps and solar plants on barren or fallow land count as agriculture under priority sector.",
+      "section_key": "finance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why solar in agriculture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Irrigation pumps run either on subsidised grid power, which burdens distribution companies (DISCOMs), or on diesel, which is costly for the farmer. The **Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan (PM-KUSUM)**, approved on **19 February 2019** and run by the **Ministry of New and Renewable Energy (MNRE)**, tackles both: daytime solar power for pumps, lower diesel use, and extra income for farmers who sell surplus power. The scheme targets **34,800 MW** of solar capacity with Central support of **₹34,422 crore**."
+        }
+      ]
+    },
+    {
+      "key": "components",
+      "title": "The three components",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "What it funds",
+            "Target",
+            "Central support"
+          ],
+          "rows": [
+            [
+              "A",
+              "Grid-connected ground or stilt-mounted solar plants of **500 kW to 2 MW** on barren, fallow or cultivable land, within 5 km of a substation; set up by farmers, co-operatives, panchayats, FPOs or developers",
+              "10,000 MW",
+              "No capital subsidy; procurement-based incentive to DISCOM of 40 paise per unit or ₹6.6 lakh per MW a year, for five years"
+            ],
+            [
+              "B",
+              "Standalone off-grid solar pumps, replacing diesel pumps where the grid is absent",
+              "14 lakh pumps",
+              "30% of benchmark cost (50% in North-Eastern, hill and island areas), for capacity up to 7.5 HP"
+            ],
+            [
+              "C",
+              "Solarisation of grid-connected pumps: **individual pump solarisation (IPS)** or **feeder level solarisation (FLS)**",
+              "35 lakh pumps",
+              "IPS: 30% (50% in special areas). FLS: 30% of plant cost, up to ₹1.05 crore per MW"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Component A",
+              "text": "The DISCOM signs a 25-year power purchase agreement at a tariff fixed by the state regulator. A farmer can lease land to a developer and earn rent."
+            },
+            {
+              "label": "Component C",
+              "text": "Under IPS the farmer uses solar power for irrigation and sells the surplus to the DISCOM. Under FLS, added in 2020, one solar plant feeds an agricultural feeder, so farmers need not own panels."
+            },
+            {
+              "label": "Land use",
+              "text": "Stilt-mounted panels allow crops underneath (**agrivoltaics**)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Component B",
+            "definition": "Off-grid standalone solar pump for a farmer with no grid connection; replaces a diesel pump."
+          },
+          "b": {
+            "term": "Component C",
+            "definition": "Solar power for a pump that already has a grid connection; surplus goes to the DISCOM."
+          },
+          "difference": "B is off-grid and replaces diesel; C is grid-connected and can export surplus.",
+          "test": "'Diesel replacement' or 'off-grid' points to B; 'feeder', 'surplus sale' or 'grid-connected' points to C.",
+          "common_error": "Saying Component A gives farmers a 30% capital subsidy; A carries only an incentive to DISCOMs."
+        }
+      ]
+    },
+    {
+      "key": "subsidy",
+      "title": "Who pays for a pump",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For Components B and C (IPS) the benchmark cost is shared **30:30:40**: Central financial assistance 30%, state subsidy at least 30%, farmer 40%, of which up to 30% can be a bank loan so that the farmer pays only **10% upfront**. In North-Eastern states, hill states and Union Territories and island territories the Centre pays **50%**, leaving the farmer 20%."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The benchmark cost of a 5 HP standalone solar pump is ₹3,00,000. Split the cost for a farmer in a plains state, and for one in a North-Eastern state.",
+          "steps": [
+            "Plains: Centre 30% = ₹90,000; state 30% = ₹90,000; farmer 40% = ₹1,20,000.",
+            "Of the farmer's ₹1,20,000, a bank loan can cover up to 30% of cost = ₹90,000, so the upfront payment is 10% = ₹30,000.",
+            "North-Eastern state: Centre 50% = ₹1,50,000; state 30% = ₹90,000; farmer 20% = ₹60,000.",
+            "A pump above 7.5 HP still gets Central assistance only as for 7.5 HP."
+          ],
+          "answer": "Plains farmer: ₹1,20,000 (₹30,000 upfront, ₹90,000 loan). North-Eastern farmer: ₹60,000."
+        }
+      ]
+    },
+    {
+      "key": "progress",
+      "title": "Progress and timeline",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Launched with a 2022 deadline, the scheme was expanded in 2020 (feeder level solarisation, higher targets) and extended to **31 March 2026**; pumps were delivered far faster than Component A plants, which were held back by land, grid and financing problems. A further extension and a redesigned second phase were under consideration in 2026."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "kusum-b",
+              "claim": "Component B standalone solar pumps",
+              "value": "13,07,190 sanctioned; 11,68,667 installed",
+              "as_of": "2026-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "kusum-overall",
+              "claim": "PM-KUSUM solar capacity installed and farmers benefited, all components",
+              "value": "Over 10,200 MW; over 21 lakh farmers",
+              "as_of": "2026-03-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "kusum-deadline",
+              "claim": "PM-KUSUM completion deadline",
+              "value": "Extended from 31 March 2026; reported as 31 March 2027",
+              "as_of": "2026-08-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of New and Renewable Energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "title": "Finance, NABARD and related schemes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Priority sector",
+              "text": "Since RBI's 2020 revision, loans to farmers for **solar pumps**, **solarisation of grid-connected pumps** and **solar power plants on barren or fallow land** are agriculture loans under priority sector."
+            },
+            {
+              "label": "Agriculture Infrastructure Fund",
+              "text": "From August 2024, Component A projects can also draw on the **Agriculture Infrastructure Fund** interest subvention."
+            },
+            {
+              "label": "NABARD",
+              "text": "Refinances banks, especially RRBs and co-operative banks, for the farmer's share. Before PM-KUSUM, MNRE's capital subsidy for solar pumping sets (2014) was routed through NABARD with a bank loan."
+            },
+            {
+              "label": "PM Surya Ghar",
+              "text": "**PM Surya Ghar: Muft Bijli Yojana** (February 2024, ₹75,021 crore) subsidises rooftop solar for **1 crore** households: ₹30,000 per kW up to 2 kW and ₹18,000 for the third kW, capped at **₹78,000**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Implementing ministry of PM-KUSUM: New and Renewable Energy (distractors: Agriculture, Power, Jal Shakti)."
+            },
+            {
+              "angle": "Plant size under Component A: 500 kW to 2 MW (distractors: up to 7.5 HP, which is the pump limit; 10 MW)."
+            },
+            {
+              "angle": "Central assistance for a standalone pump in a plains state: 30% (distractors: 50%, 40%, 60%)."
+            },
+            {
+              "angle": "Component adding feeder level solarisation: C (distractors: A, B)."
+            },
+            {
+              "angle": "Farmer's minimum upfront share for a pump in plains: 10%, with up to 30% as loan (distractors: 40%, 20%)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

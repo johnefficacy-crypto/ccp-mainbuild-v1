@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-aud-s144-prohibited-non-audit-services",
+  "title": "s.144 prohibited non-audit services",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. X — Audit & Auditors",
+    "topic_id": "2833bdf1-1ddf-4d0e-9f66-e540702c80da",
+    "microtopic_id": "4ef6fa96-f770-4055-a47c-b6167761fdfa",
+    "microtopic_name": "s.144 prohibited non-audit services"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 141(3)(i), 144, 147",
+    "Companies (Audit and Auditors) Rules, 2014"
+  ],
+  "one_line": "Section 144 bars a company's auditor from rendering eight specified non-audit services, directly or indirectly, to the company, its holding company or its subsidiary.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "list",
+      "prompt": "Name five services prohibited by s.144.",
+      "answer": "Accounting and book-keeping; internal audit; design and implementation of financial information systems; actuarial; investment advisory; investment banking; outsourced financial services; management services.",
+      "section_key": "list"
+    },
+    {
+      "key": "whom",
+      "prompt": "To which entities does the bar extend?",
+      "answer": "The company, its holding company and its subsidiary company.",
+      "section_key": "list"
+    },
+    {
+      "key": "indirect",
+      "prompt": "What does 'directly or indirectly' cover for an individual auditor?",
+      "answer": "Services by the auditor himself, his relative, a connected person, or an entity he significantly influences or whose name or brand he uses.",
+      "section_key": "indirect"
+    },
+    {
+      "key": "firm",
+      "prompt": "What does it cover for an audit firm?",
+      "answer": "Services by the firm, its partners, its parent, subsidiary or associate entity, or an entity in which the firm or a partner has significant influence.",
+      "section_key": "indirect"
+    },
+    {
+      "key": "approve",
+      "prompt": "Who approves the other services an auditor provides?",
+      "answer": "The Board of Directors or the audit committee.",
+      "section_key": "list"
+    },
+    {
+      "key": "disq",
+      "prompt": "What is the effect of rendering a s.144 service?",
+      "answer": "Disqualification from being auditor under s.141(3)(i).",
+      "section_key": "effect"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the punishment under s.147 for an auditor's contravention?",
+      "answer": "Fine of ₹25,000 to ₹5 lakh or four times remuneration, whichever is less; more if wilful.",
+      "section_key": "effect"
+    }
+  ],
+  "sections": [
+    {
+      "key": "list",
+      "title": "The section",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'An auditor appointed under this Act shall provide to the company **only such other services as are approved by the Board of Directors or the audit committee**, as the case may be, but which **shall not include any of the following services** (whether such services are rendered **directly or indirectly** to the **company or its holding company or subsidiary company**), namely':"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Prohibited service"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "**Accounting and book keeping** services"
+            ],
+            [
+              "(b)",
+              "**Internal audit**"
+            ],
+            [
+              "(c)",
+              "**Design and implementation of any financial information system**"
+            ],
+            [
+              "(d)",
+              "**Actuarial** services"
+            ],
+            [
+              "(e)",
+              "**Investment advisory** services"
+            ],
+            [
+              "(f)",
+              "**Investment banking** services"
+            ],
+            [
+              "(g)",
+              "Rendering of **outsourced financial services**"
+            ],
+            [
+              "(h)",
+              "**Management** services"
+            ],
+            [
+              "(i)",
+              "Any **other kind of services as may be prescribed** (none prescribed so far)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The principle is that an auditor must not **audit his own work**, act as **management**, or have a **financial interest** in the client's decisions. Each listed service creates a self-review, management-participation or advocacy threat to independence."
+        }
+      ]
+    },
+    {
+      "key": "indirect",
+      "title": "'Directly or indirectly'",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Auditor is",
+            "Covers services rendered by"
+          ],
+          "rows": [
+            [
+              "An individual",
+              "Himself; his **relative**; any other person **connected or associated** with him; any entity in which he has **significant influence or control**, or whose **name, trade mark or brand** he uses"
+            ],
+            [
+              "A firm",
+              "Itself; its **partners**; its **parent, subsidiary or associate entity**; any entity in which the firm or any partner has **significant influence or control**, or whose **name, trade mark or brand** is used by the firm or any partner"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "So a prohibited service cannot be routed through a sister consulting entity, a network firm sharing the brand, or a relative's practice."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "K & Co LLP audits H Ltd. Assess: (a) K Advisory Pvt Ltd, which uses the 'K' brand, implements H Ltd's new ERP general ledger; (b) a partner's wife, a chartered accountant, maintains the books of H Ltd's subsidiary; (c) K & Co conducts the tax audit of H Ltd under the Income-tax Act with audit committee approval; (d) K & Co values H Ltd's gratuity liability; (e) K & Co advises H Ltd's holding company on which mutual funds to buy.",
+          "steps": [
+            "(a) Design and implementation of a financial information system, rendered indirectly through an entity using the firm's brand: prohibited.",
+            "(b) Book-keeping for a subsidiary by a partner's relative: prohibited.",
+            "(c) Tax audit is not on the list; with approval it is permitted.",
+            "(d) Actuarial service: prohibited.",
+            "(e) Investment advisory service to the holding company: prohibited."
+          ],
+          "answer": "Only (c) is permitted. The others would disqualify the firm under s.141(3)(i)."
+        }
+      ]
+    },
+    {
+      "key": "effect",
+      "title": "Consequences",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "s.141(3)(i)",
+              "A person who, directly or indirectly, renders any s.144 service to the company, its holding or subsidiary is **not eligible** to be its auditor; if already appointed, he **vacates office** (s.141(4))"
+            ],
+            [
+              "s.147(2)",
+              "Auditor contravening ss.139, 144 or 145: fine of **₹25,000 to ₹5 lakh or four times the remuneration, whichever is less**"
+            ],
+            [
+              "s.147(2), proviso",
+              "If done **knowingly or wilfully** with intent to deceive: imprisonment up to **one year** and fine of **₹50,000 to ₹25 lakh or eight times the remuneration, whichever is less**"
+            ],
+            [
+              "s.147(3)",
+              "On conviction: **refund remuneration** to the company and pay **damages** to the company, statutory bodies, members and creditors for loss from incorrect or misleading statements in the audit report"
+            ],
+            [
+              "Transition",
+              "An auditor performing non-audit services on commencement of the Act had to comply before the close of the first financial year after commencement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Service",
+            "Status"
+          ],
+          "rows": [
+            [
+              "Statutory audit, limited review, tax audit",
+              "Permitted"
+            ],
+            [
+              "Certification required by law or regulators",
+              "Permitted"
+            ],
+            [
+              "Tax representation and advice",
+              "Permitted with approval; not on the list"
+            ],
+            [
+              "Internal audit of the same company",
+              "Prohibited"
+            ],
+            [
+              "Preparing the accounts that he audits",
+              "Prohibited"
+            ],
+            [
+              "Running the client's payroll or treasury as outsourcing",
+              "Prohibited"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Internal audit",
+            "definition": "Continuous review for management; cannot be done by the statutory auditor."
+          },
+          "b": {
+            "term": "Statutory audit",
+            "definition": "Independent opinion for members on the financial statements."
+          },
+          "difference": "The statutory auditor relies on, but cannot perform, internal audit.",
+          "test": "Section 138 internal auditor may be a chartered accountant, cost accountant or other professional.",
+          "common_error": "Saying the statutory auditor may be internal auditor with Board approval."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Management services",
+            "definition": "Taking decisions or running functions for the client: prohibited."
+          },
+          "b": {
+            "term": "Management letter",
+            "definition": "The auditor's report to management on control weaknesses: part of the audit."
+          },
+          "difference": "Doing management's job versus reporting to management.",
+          "test": "Advice incidental to the audit is not a management service.",
+          "common_error": "Treating audit recommendations as a prohibited service."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the bar extend to an associate or fellow subsidiary of the company?",
+              "a": "The section names the company, its holding company and its subsidiary. Associates and fellow subsidiaries are not named, though ICAI's ethical standards and SEBI's rules on fees and independence may still restrict such work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "An auditor cannot render accounting and book-keeping services to the auditee company."
+            },
+            {
+              "angle": "Internal audit by the statutory auditor is prohibited."
+            },
+            {
+              "angle": "Actuarial, investment advisory and investment banking services are prohibited."
+            },
+            {
+              "angle": "The bar covers the holding and subsidiary companies."
+            },
+            {
+              "angle": "Other services need approval of the Board or audit committee."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

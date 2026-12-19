@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-data-protection-and-digital-governance",
+  "title": "Data protection and digital governance: the DPDP Act, privacy and India's digital public infrastructure",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "e5a97b06-21bf-48f8-97cc-ff70ec70164d",
+    "microtopic_name": "Data protection and digital governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Digital Personal Data Protection Act, 2023 and Digital Personal Data Protection Rules, 2025",
+    "Justice K. S. Puttaswamy (Retd) v. Union of India (2017) and (2018)",
+    "Report of the Justice B. N. Srikrishna Committee (2018)",
+    "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016"
+  ],
+  "one_line": "Privacy is a fundamental right under Article 21 (Puttaswamy, 2017); the Digital Personal Data Protection Act, 2023 rests on consent, a Data Protection Board and penalties of up to ₹250 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "putta",
+      "prompt": "What did the Puttaswamy judgment of 24 August 2017 hold?",
+      "answer": "A nine-judge bench held unanimously that privacy is a fundamental right, intrinsic to Article 21 and Part III.",
+      "section_key": "privacy"
+    },
+    {
+      "key": "assent",
+      "prompt": "When did the DPDP Act receive assent?",
+      "answer": "11 August 2023.",
+      "section_key": "act"
+    },
+    {
+      "key": "fiduciary",
+      "prompt": "Who is a 'data fiduciary'?",
+      "answer": "The person who decides the purpose and means of processing personal data; the individual is the 'data principal'.",
+      "section_key": "act"
+    },
+    {
+      "key": "child",
+      "prompt": "Who is a child under the DPDP Act?",
+      "answer": "A person below 18; verifiable consent of the parent is needed, and tracking or targeted advertising is barred.",
+      "section_key": "act"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the maximum penalty under the DPDP Act?",
+      "answer": "₹250 crore, for failure to take reasonable security safeguards against a data breach.",
+      "section_key": "act"
+    },
+    {
+      "key": "gdpr",
+      "prompt": "When did the EU's GDPR take effect?",
+      "answer": "25 May 2018.",
+      "section_key": "compare"
+    },
+    {
+      "key": "upi",
+      "prompt": "Which body operates UPI, and when was it launched?",
+      "answer": "National Payments Corporation of India; 2016.",
+      "section_key": "dpi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "privacy",
+      "title": "From privacy right to statute",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Step"
+          ],
+          "rows": [
+            [
+              "24 August 2017",
+              "Puttaswamy: privacy a fundamental right; limits must pass legality, legitimate aim and proportionality"
+            ],
+            [
+              "July 2018",
+              "Justice B. N. Srikrishna Committee report and draft Bill"
+            ],
+            [
+              "26 September 2018",
+              "Aadhaar judgment upholds the Aadhaar Act with restrictions; private entities cannot demand Aadhaar under Section 57"
+            ],
+            [
+              "December 2019",
+              "Personal Data Protection Bill introduced; withdrawn in August 2022"
+            ],
+            [
+              "11 August 2023",
+              "Digital Personal Data Protection Act receives assent"
+            ],
+            [
+              "14 November 2025",
+              "DPDP Rules notified; phased commencement"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "act",
+      "title": "The DPDP Act, 2023",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Scope",
+              "definition": "Digital personal data processed in India, and processing abroad if it relates to offering goods or services in India. Non-digital and purely personal or domestic data are outside."
+            },
+            {
+              "term": "Data principal",
+              "definition": "The individual to whom the data relates."
+            },
+            {
+              "term": "Data fiduciary",
+              "definition": "Decides purpose and means; a **significant data fiduciary**, notified by the Centre, must appoint a data protection officer and auditor."
+            },
+            {
+              "term": "Consent manager",
+              "definition": "A registered entity through which a person gives, reviews and withdraws consent."
+            },
+            {
+              "term": "Grounds of processing",
+              "definition": "Free, specific, informed consent, or listed 'legitimate uses' such as State benefits, medical emergencies and employment."
+            },
+            {
+              "term": "Data Protection Board of India",
+              "definition": "Adjudicates breaches and imposes penalties; appeals lie to the Telecom Disputes Settlement and Appellate Tribunal."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rights",
+              "text": "Access, correction and erasure, grievance redressal, and nomination of another person to act on death or incapacity."
+            },
+            {
+              "label": "Duties",
+              "text": "A data principal must not file false complaints; penalty up to ₹10,000."
+            },
+            {
+              "label": "Cross-border transfer",
+              "text": "Allowed to any country except those the Centre restricts by notification (a negative list)."
+            },
+            {
+              "label": "Exemptions",
+              "text": "Section 17 lets the Centre exempt State instrumentalities on grounds such as security and public order."
+            },
+            {
+              "label": "RTI",
+              "text": "Section 8(1)(j) of the Right to Information Act is amended to exempt personal information without the earlier public-interest proviso."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Two readings exist. The Government's position is that the exemptions are needed for security, investigation and welfare delivery and are bounded by Puttaswamy's proportionality test. Critics, including the Editors Guild of India and right-to-information campaigners, argue that the exemptions are broad, the Board is appointed by the Centre and the RTI change narrows disclosure."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dpdp-rules",
+              "claim": "DPDP Rules, 2025",
+              "value": "Notified 14 November 2025; phased over 18 months, with full compliance due by about May 2027",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Electronics and Information Technology",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2190655"
+            },
+            {
+              "key": "dpb-status",
+              "claim": "Data Protection Board of India",
+              "value": "Established by notification; chairperson and members not reported as appointed by November 2026",
+              "as_of": "2026-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "DPDP Act and GDPR",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "DPDP Act, 2023",
+            "EU GDPR (2018)"
+          ],
+          "rows": [
+            [
+              "Data covered",
+              "Digital personal data",
+              "All personal data, with special categories"
+            ],
+            [
+              "Age of consent",
+              "18",
+              "16 (States may lower to 13)"
+            ],
+            [
+              "Maximum penalty",
+              "₹250 crore",
+              "€20 million or 4% of global turnover"
+            ],
+            [
+              "Cross-border",
+              "Negative list",
+              "Adequacy decisions and safeguards"
+            ],
+            [
+              "Regulator",
+              "Data Protection Board",
+              "Independent authority in each State"
+            ],
+            [
+              "Right to data portability",
+              "Not provided",
+              "Provided"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dpi",
+      "title": "Digital public infrastructure",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Layer or platform",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Aadhaar",
+              "First number issued September 2010; Act 2016",
+              "12-digit identity; UIDAI is a statutory authority"
+            ],
+            [
+              "UPI",
+              "2016",
+              "Real-time inter-bank payments; NPCI"
+            ],
+            [
+              "DigiLocker",
+              "2015",
+              "Documents issued in it are legally on par with originals"
+            ],
+            [
+              "Account Aggregator",
+              "2021",
+              "Consent-based sharing of financial data; RBI-licensed"
+            ],
+            [
+              "ONDC",
+              "2022",
+              "Open network for digital commerce"
+            ],
+            [
+              "UMANG; GeM; CoWIN; DIKSHA",
+              "2016–2021",
+              "Services app; government procurement; vaccination; school education"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The identity, payments and data-sharing layers together are called **India Stack**. **Digital India** was launched on 1 July 2015."
+            },
+            {
+              "text": "The G20 New Delhi Leaders' Declaration (2023) adopted a framework for digital public infrastructure."
+            },
+            {
+              "text": "Intermediaries are governed by the IT (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021; payment system data must be stored in India under an RBI direction of April 2018."
+            },
+            {
+              "text": "The Promotion and Regulation of Online Gaming Act, 2025 bans online money games and promotes e-sports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the DPDP Act, 2023: (1) It applies to personal data held only in paper files. (2) A child is a person below 18. (3) Appeals from the Data Protection Board lie to the TDSAT. How many are correct?",
+          "steps": [
+            "Statement 1: the Act covers digital personal data, including data digitised later; paper-only records are outside. Wrong.",
+            "Statement 2: correct.",
+            "Statement 3: correct.",
+            "Two statements stand."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Data principal",
+            "definition": "The individual whose personal data is being processed; holds the rights."
+          },
+          "b": {
+            "term": "Data fiduciary",
+            "definition": "The entity that decides why and how the data is processed; bears the obligations."
+          },
+          "difference": "The principal owns the data; the fiduciary uses it.",
+          "test": "A bank customer is the principal; the bank is the fiduciary.",
+          "common_error": "Reading 'principal' as the main company handling data."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the DPDP Act; the traps are 'age of consent is 16', 'covers offline data' and 'appeals lie to the High Court directly'."
+            },
+            {
+              "angle": "Statement on Puttaswamy: bench strength (nine, unanimous) and the article (21); the trap says five judges or Article 19 alone."
+            },
+            {
+              "angle": "Chronological ordering: Aadhaar Act (2016), Puttaswamy (2017), Srikrishna report (2018), DPDP Act (2023), DPDP Rules (2025)."
+            },
+            {
+              "angle": "Pair-matching of platform and operator: UPI-NPCI, Aadhaar-UIDAI, Account Aggregator-RBI licence; the trap gives UPI to the RBI."
+            },
+            {
+              "angle": "Assertion-reason: the DPDP Act uses a negative list for transfers (A), so data may flow to any country not specifically restricted (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

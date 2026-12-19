@@ -1,0 +1,366 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-ah-cattle-buffalo-breeds",
+  "title": "Cattle and buffalo breeds: milch, draught and dual-purpose classes",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Animal Husbandry, Dairy and Poultry",
+    "topic_id": "76edb8ff-9aa4-4630-87eb-f3c94f09df98",
+    "microtopic_id": "82ddc866-0fc6-4c1c-9233-b40b3a1b0c58",
+    "microtopic_name": "Cattle breeds"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR-National Bureau of Animal Genetic Resources: registered breeds of India (Breed Registration Committee, 7 August 2026)",
+    "ICAR Handbook of Animal Husbandry",
+    "20th Livestock Census 2019, All India Report (Department of Animal Husbandry and Dairying)"
+  ],
+  "one_line": "Indian cattle are grouped as milch (Sahiwal, Gir, Red Sindhi), draught (Amritmahal, Hallikar, Kangayam) and dual-purpose (Hariana, Ongole, Tharparkar, Kankrej); Murrah is the leading buffalo breed.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "milch",
+      "prompt": "Name the main indigenous milch breeds of cattle.",
+      "answer": "Sahiwal, Gir, Red Sindhi and Rathi; Sahiwal is regarded as the best indigenous dairy breed.",
+      "section_key": "indigenous"
+    },
+    {
+      "key": "dual",
+      "prompt": "Which indigenous cattle breeds are dual-purpose?",
+      "answer": "Hariana, Ongole, Tharparkar, Kankrej, Deoni and Krishna Valley: cows give fair milk and bullocks are good draught animals.",
+      "section_key": "indigenous"
+    },
+    {
+      "key": "draught",
+      "prompt": "Name four draught breeds and their state.",
+      "answer": "Amritmahal and Hallikar (Karnataka), Kangayam (Tamil Nadu), Khillari (Maharashtra); Nagori (Rajasthan) is another.",
+      "section_key": "indigenous"
+    },
+    {
+      "key": "hf-jersey",
+      "prompt": "How do Holstein Friesian and Jersey differ in milk?",
+      "answer": "Holstein Friesian (Netherlands) gives the highest yield with the lowest fat, about 3.5%; Jersey (Jersey Island) gives less milk with about 5% fat.",
+      "section_key": "exotic"
+    },
+    {
+      "key": "murrah",
+      "prompt": "Where is the home tract of the Murrah buffalo?",
+      "answer": "Rohtak, Hisar and Jind in Haryana, and Delhi; it is the highest-yielding buffalo breed, with tightly curled horns.",
+      "section_key": "buffalo"
+    },
+    {
+      "key": "bhadawari",
+      "prompt": "Which buffalo breed has the highest milk fat?",
+      "answer": "Bhadawari (Agra and Etawah in Uttar Pradesh, Bhind and Morena in Madhya Pradesh), with fat often above 8%.",
+      "section_key": "buffalo"
+    },
+    {
+      "key": "nbagr",
+      "prompt": "Which body registers livestock breeds, and how many are registered?",
+      "answer": "ICAR-NBAGR, Karnal; 262 breeds (258 indigenous and 4 synthetic) after the August 2026 round.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where breeds fit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indian humped cattle are **zebu** (*Bos indicus*); European humpless cattle are **taurine** (*Bos taurus*); the water buffalo is *Bubalus bubalis*. Zebu breeds tolerate heat, ticks and poor fodder but yield less milk. A **breed** is a group with common origin and fixed characters; animals that fit no breed are **non-descript**, and they are the majority of India's cattle. Breeds are classed by use, and questions pair a breed with its class, home tract or one distinguishing fact. Crossbred strains such as Karan Fries are covered in the note on animal breeding methods."
+        }
+      ]
+    },
+    {
+      "key": "indigenous",
+      "title": "Indigenous cattle breeds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Breed",
+            "Home tract",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Milch",
+              "Sahiwal",
+              "Montgomery (now in Pakistan); Punjab, Haryana",
+              "Best indigenous dairy breed; reddish dun, loose skin"
+            ],
+            [
+              "Milch",
+              "Gir",
+              "Gir forests, Kathiawar, Gujarat",
+              "Domed forehead, long curled ears; exported to Brazil"
+            ],
+            [
+              "Milch",
+              "Red Sindhi",
+              "Sindh (Karachi, Hyderabad in Pakistan)",
+              "Compact red animal; used in crossbreeding (Jersind)"
+            ],
+            [
+              "Milch",
+              "Rathi",
+              "Bikaner and Ganganagar, Rajasthan",
+              "Dairy breed of the arid zone"
+            ],
+            [
+              "Dual",
+              "Hariana",
+              "Rohtak, Hisar, Jind, Haryana",
+              "Most widespread dual-purpose breed of north India"
+            ],
+            [
+              "Dual",
+              "Tharparkar",
+              "Thar desert: Jodhpur, Jaisalmer, Kutch",
+              "White or grey; also called White Sindhi; drought hardy"
+            ],
+            [
+              "Dual",
+              "Kankrej",
+              "Banaskantha and Kutch, Gujarat",
+              "Heaviest Indian breed; lyre-shaped horns; 'sawai chal' gait"
+            ],
+            [
+              "Dual",
+              "Ongole",
+              "Prakasam, Guntur and Nellore, Andhra Pradesh",
+              "Large, white; exported to the Americas (Brahman cattle)"
+            ],
+            [
+              "Draught",
+              "Amritmahal",
+              "Chikkamagaluru and Chitradurga, Karnataka",
+              "Famous for endurance; long sharp horns"
+            ],
+            [
+              "Draught",
+              "Hallikar",
+              "Mysuru, Tumakuru, Hassan, Karnataka",
+              "Parent of most south Indian draught breeds"
+            ],
+            [
+              "Draught",
+              "Kangayam",
+              "Erode and Tiruppur, Tamil Nadu",
+              "Strong, medium-sized grey breed"
+            ],
+            [
+              "Draught",
+              "Khillari",
+              "Solapur, Satara, Sangli, Maharashtra",
+              "Fast draught animal"
+            ],
+            [
+              "Dwarf",
+              "Vechur and Punganur",
+              "Kerala; Chittoor, Andhra Pradesh",
+              "Among the smallest cattle breeds in the world"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "exotic",
+      "title": "Exotic dairy breeds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Breed",
+            "Origin",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Holstein Friesian",
+              "Netherlands",
+              "Largest dairy breed; black and white; highest milk yield, lowest fat (about 3.5%)"
+            ],
+            [
+              "Jersey",
+              "Jersey Island (English Channel)",
+              "Smallest exotic dairy breed; fat about 5%; suits hills and small farms"
+            ],
+            [
+              "Brown Swiss",
+              "Switzerland",
+              "Hardy; parent of Karan Swiss and Sunandini"
+            ],
+            [
+              "Guernsey",
+              "Guernsey Island",
+              "Golden-yellow milk, rich in carotene"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In its home tract a Holstein Friesian cow gives 6,000 kg of milk at 3.5% fat in a lactation, and a Jersey gives 4,500 kg at 5.0% fat. Which gives more milk fat?",
+          "steps": [
+            "Fat yield = milk yield × fat percentage.",
+            "Holstein Friesian: 6,000 × 3.5% = 210 kg of fat.",
+            "Jersey: 4,500 × 5.0% = 225 kg of fat.",
+            "Where milk is paid for on fat, the Jersey earns more from less milk and less feed."
+          ],
+          "answer": "The Jersey: 225 kg of fat against 210 kg, despite 1,500 kg less milk."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Holstein Friesian",
+            "definition": "Large black-and-white Dutch breed; highest milk volume, lowest fat; needs good fodder and a cool climate."
+          },
+          "b": {
+            "term": "Jersey",
+            "definition": "Small fawn breed from Jersey Island; lower volume, about 5% fat; tolerates heat and poor feed better."
+          },
+          "difference": "Holstein Friesian leads on volume; Jersey leads on fat percentage and adaptability.",
+          "test": "'Highest yield' or 'irrigated plains' points to Holstein Friesian; 'highest fat' or 'hilly areas' points to Jersey.",
+          "common_error": "Marking Jersey as the highest-yielding exotic breed because it is the most common crossbreeding sire in hill states."
+        }
+      ]
+    },
+    {
+      "key": "buffalo",
+      "title": "Buffalo breeds",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India holds more than half of the world's buffaloes, and buffaloes give close to half of India's milk. Indian dairy buffaloes are the **riverine** type (50 chromosomes); the **swamp** type of the north-east and South-East Asia (48 chromosomes) is a draught animal."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Breed",
+            "Home tract",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Murrah",
+              "Rohtak, Hisar, Jind (Haryana), Delhi",
+              "Highest yielder; jet black; tightly curled horns; used for grading up everywhere"
+            ],
+            [
+              "Nili-Ravi",
+              "Sutlej and Ravi valleys, Punjab",
+              "Wall eyes; white markings on forehead, face, legs and tail ('panch kalyani')"
+            ],
+            [
+              "Surti",
+              "Kheda and Vadodara, Gujarat",
+              "Sickle-shaped horns; two white collars on the chest"
+            ],
+            [
+              "Jaffarabadi",
+              "Gir forests, Gujarat",
+              "Heaviest buffalo breed; drooping horns"
+            ],
+            [
+              "Bhadawari",
+              "Agra, Etawah (UP); Bhind, Morena (MP)",
+              "Copper-coloured; highest fat, often above 8%"
+            ],
+            [
+              "Toda",
+              "Nilgiri hills, Tamil Nadu",
+              "Kept by the Toda tribe; semi-wild"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers and institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Population",
+              "text": "The **20th Livestock Census (2019)** counted **193.46 million cattle** and **109.85 million buffaloes**. Exotic and crossbred cattle were 51.36 million and rising; indigenous and non-descript cattle were 142.11 million and falling. West Bengal had the most cattle and Uttar Pradesh the most buffaloes."
+            },
+            {
+              "label": "Registration",
+              "text": "**ICAR-NBAGR, Karnal** registers breeds through its Breed Registration Committee. Registered breeds are notified in the Gazette, which gives them legal recognition."
+            },
+            {
+              "label": "Economic point",
+              "text": "Breed choice decides the loan size and repayment in a dairy project: banks finance crossbred cows and graded Murrah buffaloes against expected yield, and NABARD's unit costs for dairy animals vary by breed and state."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "breeds-registered",
+              "claim": "Registered animal breeds in India",
+              "value": "262 (258 indigenous, 4 synthetic) after 16 additions",
+              "as_of": "2026-08-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-National Bureau of Animal Genetic Resources"
+            },
+            {
+              "key": "breeds-species",
+              "claim": "Registered indigenous breeds by species at the January 2025 round (total then 230)",
+              "value": "Cattle 54, buffalo 21, goat 41, sheep 46, chicken 20",
+              "as_of": "2025-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-National Bureau of Animal Genetic Resources"
+            },
+            {
+              "key": "bovine-census",
+              "claim": "Cattle and buffalo population, 20th Livestock Census",
+              "value": "Cattle 193.46 million; buffalo 109.85 million",
+              "as_of": "2019-10-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Animal Husbandry and Dairying"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Odd one out by class: Sahiwal, Gir, Red Sindhi (milch) with Amritmahal (draught) slipped in."
+            },
+            {
+              "angle": "Home tract of Murrah: Rohtak and Hisar, Haryana (distractors: Mehsana, Kheda, Nagpur)."
+            },
+            {
+              "angle": "Heaviest Indian cattle breed: Kankrej; heaviest buffalo breed: Jaffarabadi (options swap them)."
+            },
+            {
+              "angle": "Exotic breed with the highest fat percentage: Jersey (distractors: Holstein Friesian, Brown Swiss, Ayrshire)."
+            },
+            {
+              "angle": "Breed registering authority: ICAR-NBAGR, Karnal (distractors: NDRI Karnal, IVRI Izatnagar, NDDB Anand)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

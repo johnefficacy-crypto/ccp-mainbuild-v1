@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-geoengineering",
+  "title": "Geoengineering: solar radiation management and carbon dioxide removal",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "9a41122b-247f-4aae-a0fd-ad55ddfcdfb8",
+    "microtopic_name": "Geoengineering"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IPCC Sixth Assessment Report (AR6), 2021-2023, Working Group I Chapter 4 and Working Group III Chapter 12 and cross-working-group box on solar radiation modification",
+    "Convention on Biological Diversity, decision X/33 (2010)",
+    "London Protocol, resolution LP.4(8) (2013) on marine geoengineering",
+    "UN Environment Programme, One Atmosphere: An Independent Expert Review on Solar Radiation Modification (2023)"
+  ],
+  "one_line": "Geoengineering is deliberate large-scale intervention in the climate: solar radiation management reflects sunlight without lowering carbon dioxide, while carbon dioxide removal takes the gas out of the air.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "two",
+      "prompt": "What are the two families of geoengineering?",
+      "answer": "Solar radiation management (or modification) and carbon dioxide removal.",
+      "section_key": "basics"
+    },
+    {
+      "key": "sai",
+      "prompt": "What is stratospheric aerosol injection?",
+      "answer": "Releasing reflective particles such as sulphates into the stratosphere to scatter sunlight, imitating a large volcanic eruption.",
+      "section_key": "srm"
+    },
+    {
+      "key": "mcb",
+      "prompt": "What is marine cloud brightening?",
+      "answer": "Spraying fine sea-salt particles into low marine clouds to make them whiter and more reflective.",
+      "section_key": "srm"
+    },
+    {
+      "key": "shock",
+      "prompt": "What is termination shock?",
+      "answer": "The rapid warming that would follow if solar radiation management were stopped suddenly while greenhouse gases remained high.",
+      "section_key": "risks"
+    },
+    {
+      "key": "acid",
+      "prompt": "Why does solar radiation management not solve ocean acidification?",
+      "answer": "It lowers temperature but leaves carbon dioxide in the air, which continues to dissolve in sea water.",
+      "section_key": "risks"
+    },
+    {
+      "key": "cbd",
+      "prompt": "What did the CBD decide on geoengineering in 2010?",
+      "answer": "Decision X/33 asks that no climate-related geoengineering affecting biodiversity take place until there is an adequate scientific basis, except small-scale research.",
+      "section_key": "governance"
+    },
+    {
+      "key": "lohafex",
+      "prompt": "What was LOHAFEX?",
+      "answer": "An Indo-German ocean iron fertilisation experiment in the Southern Ocean in 2009; it showed limited carbon export.",
+      "section_key": "cdr"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Definition and families",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Geoengineering, or climate engineering, is the deliberate, large-scale manipulation of the planetary environment to counteract human-caused climate change. It is discussed as a supplement to, not a substitute for, cutting emissions."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Family",
+            "Acts on",
+            "Speed",
+            "Effect on carbon dioxide"
+          ],
+          "rows": [
+            [
+              "**Solar radiation management (SRM)**",
+              "Incoming sunlight or outgoing heat",
+              "Fast: months to a few years",
+              "None"
+            ],
+            [
+              "**Carbon dioxide removal (CDR)**",
+              "The cause: carbon dioxide in the air",
+              "Slow: decades",
+              "Lowers it"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The IPCC treats many CDR methods as part of mitigation, since reaching net zero requires some removals to balance residual emissions; SRM is not part of its mitigation pathways."
+        }
+      ]
+    },
+    {
+      "key": "srm",
+      "title": "Solar radiation management",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Idea",
+            "Concern"
+          ],
+          "rows": [
+            [
+              "**Stratospheric aerosol injection**",
+              "Aircraft or balloons release sulphur dioxide or calcium carbonate at about 20 km",
+              "May delay ozone recovery; alters rainfall, including monsoons; whitens the sky"
+            ],
+            [
+              "**Marine cloud brightening**",
+              "Ships spray sea salt into low clouds",
+              "Regional effects on weather are uncertain"
+            ],
+            [
+              "**Cirrus cloud thinning**",
+              "Seeding high ice clouds so that more heat escapes to space",
+              "Poorly understood; could warm if overdone"
+            ],
+            [
+              "**Space reflectors**",
+              "Mirrors or shades between the earth and the sun",
+              "Extreme cost"
+            ],
+            [
+              "**Surface albedo modification**",
+              "White roofs, reflective crops, covering glaciers",
+              "Small, local effect"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The natural analogue is the eruption of **Mount Pinatubo** in 1991, whose sulphate aerosols cooled the planet by about half a degree Celsius for a year or two."
+        }
+      ]
+    },
+    {
+      "key": "cdr",
+      "title": "Carbon dioxide removal",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Idea",
+            "Concern"
+          ],
+          "rows": [
+            [
+              "Afforestation and reforestation",
+              "Trees take up carbon",
+              "Land competition; fire; not permanent"
+            ],
+            [
+              "**Bioenergy with carbon capture and storage**",
+              "Burn biomass, store the emissions",
+              "Land, water and fertiliser demand"
+            ],
+            [
+              "**Direct air capture**",
+              "Chemical capture from ambient air",
+              "High energy use and cost"
+            ],
+            [
+              "**Enhanced weathering**",
+              "Spread crushed silicate rock on soils or coasts",
+              "Mining impact; slow"
+            ],
+            [
+              "**Ocean iron fertilisation**",
+              "Add iron to stimulate phytoplankton blooms",
+              "Little carbon reaches the deep sea; may cause oxygen-poor zones"
+            ],
+            [
+              "**Ocean alkalinity enhancement**",
+              "Add alkaline minerals so that sea water absorbs more carbon dioxide",
+              "Ecological effects unknown"
+            ],
+            [
+              "Biochar; soil carbon",
+              "Stable carbon added to or built up in soil",
+              "Limited scale"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The note on carbon sinks and sequestration covers capture and storage technology in detail."
+        }
+      ]
+    },
+    {
+      "key": "risks",
+      "title": "Risks of solar radiation management",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Does not treat the cause",
+              "text": "Carbon dioxide keeps accumulating; ocean acidification continues."
+            },
+            {
+              "label": "Termination shock",
+              "text": "Stopping abruptly would bring back the suppressed warming within a few years."
+            },
+            {
+              "label": "Uneven regional effects",
+              "text": "Models indicate changes in monsoon rainfall and droughts in some regions even if the global mean temperature is held down."
+            },
+            {
+              "label": "Ozone",
+              "text": "Sulphate particles provide surfaces for ozone-destroying reactions."
+            },
+            {
+              "label": "Moral hazard",
+              "text": "The prospect of a quick fix may weaken the will to cut emissions."
+            },
+            {
+              "label": "Governance",
+              "text": "One country or company could act alone and affect all others; there is no agreed way to decide the global 'thermostat' or settle liability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "governance",
+      "title": "Governance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "Position"
+          ],
+          "rows": [
+            [
+              "**CBD decision X/33**",
+              "2010",
+              "De facto moratorium on geoengineering that may affect biodiversity, with an exception for small-scale scientific research; non-binding"
+            ],
+            [
+              "**London Protocol amendment**",
+              "2013",
+              "Regulates marine geoengineering; ocean fertilisation allowed only as legitimate scientific research; amendment not yet in force"
+            ],
+            [
+              "ENMOD Convention",
+              "1977",
+              "Prohibits hostile or military use of environmental modification"
+            ],
+            [
+              "UN Environment Assembly",
+              "2024",
+              "A proposal for an expert group on solar radiation modification was withdrawn for lack of consensus"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Positions",
+              "text": "Many scientists who signed a 2022 open letter seek an international non-use agreement on solar geoengineering; others, including authors of reports for UNEP and national academies, argue for transparent research so that decisions are informed."
+            },
+            {
+              "label": "Not geoengineering",
+              "text": "**Cloud seeding** with silver iodide or salt to induce local rain or clear fog is weather modification: local, short-lived and not aimed at global climate. India's CAIPEEX experiments studied it over the rain-shadow of the Western Ghats."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mexico-ban",
+              "claim": "National restriction on solar geoengineering experiments",
+              "value": "Mexico announced a ban on such experiments in its territory in January 2023",
+              "as_of": "2023-01-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Government of Mexico"
+            },
+            {
+              "key": "delhi-seeding",
+              "claim": "Cloud-seeding trials over Delhi",
+              "value": "Trial sorties were flown in October 2025 with IIT Kanpur; results reported as inconclusive",
+              "as_of": "2025-10-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Government of NCT of Delhi; IIT Kanpur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Stratospheric aerosol injection reduces the concentration of carbon dioxide in the atmosphere. (2) Ocean iron fertilisation is a carbon dioxide removal technique. (3) Cloud seeding to induce rainfall is a form of solar radiation management. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: it reflects sunlight and leaves carbon dioxide untouched. Wrong.",
+            "Statement 2: it aims to draw carbon into the ocean through plankton growth. Correct.",
+            "Statement 3: cloud seeding is local weather modification, not climate intervention. Wrong.",
+            "Count: one. Classifying each technique into the right family is the whole question."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Solar radiation management",
+            "definition": "Reflects sunlight; quick; does not change greenhouse gas levels."
+          },
+          "b": {
+            "term": "Carbon dioxide removal",
+            "definition": "Removes the gas; slow; addresses the cause and acidification."
+          },
+          "difference": "Masking the symptom versus removing the cause.",
+          "test": "Aerosols, mirrors and cloud whitening are SRM; trees, capture and weathering are CDR.",
+          "common_error": "Placing marine cloud brightening under carbon removal because it happens at sea."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set sorting techniques into SRM and CDR; marine cloud brightening and ocean fertilisation are exchanged."
+            },
+            {
+              "angle": "Statement set on risks of SRM: acidification continues, termination shock, monsoon effects. The trap says SRM reverses acidification."
+            },
+            {
+              "angle": "Assertion-reason: stratospheric aerosol injection is modelled on volcanic eruptions because sulphate aerosols from Pinatubo cooled the earth."
+            },
+            {
+              "angle": "Statement set on governance: CBD decision X/33 and the London Protocol; the trap calls the CBD decision legally binding."
+            },
+            {
+              "angle": "Statement set separating cloud seeding from geoengineering."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

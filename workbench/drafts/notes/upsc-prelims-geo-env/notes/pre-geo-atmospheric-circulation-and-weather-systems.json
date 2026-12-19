@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-atmospheric-circulation-and-weather-systems",
+  "title": "Weather systems: air masses, fronts, cyclones, jet streams and ENSO",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "87041523-91f5-4bee-ab8b-efd9c53fdae9",
+    "microtopic_name": "Atmospheric circulation and weather systems"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 10 (Atmospheric Circulation and Weather Systems)",
+    "India Meteorological Department, monsoon and cyclone FAQs and terminology",
+    "World Meteorological Organization, tropical cyclone naming and El Nino/La Nina updates"
+  ],
+  "one_line": "Tropical cyclones need warm seas above 27 degrees Celsius and Coriolis force and have no fronts; temperate cyclones form along fronts and travel west to east.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sst",
+      "prompt": "What sea-surface temperature does a tropical cyclone need?",
+      "answer": "Above 27 degrees Celsius, over a large sea area, with Coriolis force and weak vertical wind shear.",
+      "section_key": "cyclones"
+    },
+    {
+      "key": "eye",
+      "prompt": "Where are the strongest winds of a tropical cyclone?",
+      "answer": "In the eye wall surrounding the calm eye.",
+      "section_key": "cyclones"
+    },
+    {
+      "key": "names",
+      "prompt": "What are tropical cyclones called in different oceans?",
+      "answer": "Cyclones in the Indian Ocean, hurricanes in the Atlantic, typhoons in the western Pacific, willy-willies off Western Australia.",
+      "section_key": "cyclones"
+    },
+    {
+      "key": "occluded",
+      "prompt": "What is an occluded front?",
+      "answer": "The front formed when a cold front overtakes a warm front and lifts the warm air completely off the ground.",
+      "section_key": "fronts"
+    },
+    {
+      "key": "elnino",
+      "prompt": "What is El Nino?",
+      "answer": "Abnormal warming of the central and eastern equatorial Pacific off Peru; often, not always, linked with a weak Indian monsoon.",
+      "section_key": "enso"
+    },
+    {
+      "key": "iod",
+      "prompt": "What is a positive Indian Ocean Dipole?",
+      "answer": "The western Indian Ocean warmer than the eastern; generally favourable to the Indian monsoon.",
+      "section_key": "enso"
+    },
+    {
+      "key": "jets",
+      "prompt": "Which jet stream appears over peninsular India in summer?",
+      "answer": "The tropical easterly jet, during the south-west monsoon.",
+      "section_key": "enso"
+    }
+  ],
+  "sections": [
+    {
+      "key": "fronts",
+      "title": "Air masses and fronts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **air mass** is a large body of air with uniform temperature and moisture, acquired over a source region: warm tropical and subtropical oceans, the subtropical hot deserts, the cold high-latitude oceans, the snow-covered continents of high latitudes, and the permanently ice-covered Arctic and Antarctica."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Front",
+            "What happens",
+            "Weather"
+          ],
+          "rows": [
+            [
+              "**Cold front**",
+              "Cold air advances and undercuts warm air",
+              "Steep slope; cumulonimbus, short heavy showers, sharp fall in temperature"
+            ],
+            [
+              "**Warm front**",
+              "Warm air advances and rides over cold air",
+              "Gentle slope; layered cloud, long steady rain"
+            ],
+            [
+              "**Stationary front**",
+              "Neither air mass moves",
+              "Persistent cloud"
+            ],
+            [
+              "**Occluded front**",
+              "Cold front overtakes the warm front",
+              "Warm air lifted off the ground; the cyclone begins to die"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fronts occur in the **middle latitudes**; there are none in the tropics, where air is uniformly warm."
+        }
+      ]
+    },
+    {
+      "key": "cyclones",
+      "title": "Tropical and extra-tropical cyclones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Tropical cyclone",
+            "Extra-tropical (temperate) cyclone"
+          ],
+          "rows": [
+            [
+              "Origin",
+              "Over warm tropical seas only",
+              "Over land or sea, along the polar front"
+            ],
+            [
+              "Fronts",
+              "None",
+              "Clear warm and cold fronts"
+            ],
+            [
+              "Size",
+              "Smaller",
+              "Much larger area"
+            ],
+            [
+              "Wind",
+              "Far more violent; calm **eye** at the centre",
+              "Weaker; no eye"
+            ],
+            [
+              "Movement",
+              "East to west with the trades, then recurving",
+              "West to east with the westerlies"
+            ],
+            [
+              "Energy",
+              "Latent heat of condensation",
+              "Contrast between air masses"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conditions for a tropical cyclone",
+              "text": "Sea surface above **27 degrees Celsius**; Coriolis force (so none within about 5 degrees of the Equator); small variation in vertical wind speed; a pre-existing weak low; and upper-level divergence."
+            },
+            {
+              "label": "Decay",
+              "text": "It weakens after landfall because the moisture supply is cut off."
+            },
+            {
+              "label": "India",
+              "text": "The Bay of Bengal produces more cyclones than the Arabian Sea; peaks are May and October to November."
+            },
+            {
+              "label": "Tornado",
+              "text": "A violent, narrow funnel descending from a thunderstorm cloud; most frequent in the United States; over the sea it is a waterspout."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scale",
+      "title": "IMD classification and naming",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "imd-cs",
+              "claim": "Wind speed for a 'cyclonic storm' on the IMD scale",
+              "value": "62 to 88 km an hour; depression 31 to 49; deep depression 50 to 61",
+              "as_of": "2020-04-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "imd-sucs",
+              "claim": "Wind speed for a 'super cyclonic storm'",
+              "value": "222 km an hour and above; severe 89 to 117; very severe 118 to 166; extremely severe 167 to 221",
+              "as_of": "2020-04-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "cyc-names",
+              "claim": "Naming of North Indian Ocean cyclones",
+              "value": "13 member countries of the WMO/ESCAP panel; list of 169 names released in 2020; RSMC New Delhi assigns them",
+              "as_of": "2020-04-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "India Meteorological Department"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "enso",
+      "title": "Jet streams, ENSO and related oscillations",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Jet stream",
+              "definition": "Narrow band of fast upper-tropospheric westerlies. The subtropical westerly jet steers western disturbances into north India in winter; the polar front jet lies poleward of it."
+            },
+            {
+              "term": "Tropical easterly jet",
+              "definition": "Summer jet over peninsular India, tied to the heating of the Tibetan Plateau."
+            },
+            {
+              "term": "Walker circulation",
+              "definition": "East-west cell over the equatorial Pacific: air rises over the warm west and sinks over the cool east."
+            },
+            {
+              "term": "El Nino",
+              "definition": "Weakened trades; warm water spreads east; upwelling off Peru stops; drought risk in India, Indonesia and Australia."
+            },
+            {
+              "term": "La Nina",
+              "definition": "Stronger trades; cooler eastern Pacific; usually good monsoon rain in India."
+            },
+            {
+              "term": "Southern Oscillation",
+              "definition": "See-saw of pressure between Tahiti and Darwin; with El Nino it forms ENSO."
+            },
+            {
+              "term": "Indian Ocean Dipole",
+              "definition": "Difference in sea temperature between the western and eastern Indian Ocean; positive when the west is warmer."
+            },
+            {
+              "term": "Madden-Julian Oscillation",
+              "definition": "Eastward-moving pulse of cloud and rain near the Equator, recurring in 30 to 60 days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Tropical cyclones do not form close to the Equator. (2) Temperate cyclones move from east to west. (3) A positive Indian Ocean Dipole is generally unfavourable to the Indian monsoon. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Coriolis force is too weak within about 5 degrees. Correct.",
+            "Statement 2: they travel west to east with the westerlies. Wrong.",
+            "Statement 3: a positive phase, with a warm western Indian Ocean, usually helps the monsoon. Wrong.",
+            "Count: one. Sign conventions (positive or negative IOD, El Nino or La Nina) are where the examiner reverses a fact."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "El Nino",
+            "definition": "Warm phase: eastern equatorial Pacific warmer than normal; trades weak."
+          },
+          "b": {
+            "term": "La Nina",
+            "definition": "Cool phase: eastern equatorial Pacific colder than normal; trades strong."
+          },
+          "difference": "Opposite temperature anomalies in the same part of the Pacific.",
+          "test": "Warm water off Peru and poor fish catch mean El Nino.",
+          "common_error": "Stating that every El Nino year is a drought year in India."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on conditions for tropical cyclones; the trap adds 'strong vertical wind shear' as a requirement."
+            },
+            {
+              "angle": "Pair-matching: local name with region (typhoon-China Sea, hurricane-Caribbean, willy-willy-Australia)."
+            },
+            {
+              "angle": "Assertion-reason: cyclones weaken on landfall because the supply of moisture and latent heat stops."
+            },
+            {
+              "angle": "Statement set comparing tropical and temperate cyclones: fronts, direction of movement and area covered."
+            },
+            {
+              "angle": "Statement set on El Nino, La Nina and IOD and their usual effect on Indian rainfall; the trap states the link as invariable."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

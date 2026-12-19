@@ -1,0 +1,244 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-npv-irr-conflict-capital-rationing",
+  "title": "NPV versus IRR conflict and capital rationing",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "53fd80de-08ec-485d-98a8-a48f055a2ead",
+    "microtopic_name": "NPV vs IRR conflict and capital rationing"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice"
+  ],
+  "one_line": "NPV and IRR can rank mutually exclusive projects differently when size, timing or life differs; follow NPV. Under capital rationing, rank divisible projects by PI and pick the indivisible combination with the highest total NPV.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "when",
+      "prompt": "When can NPV and IRR give conflicting rankings?",
+      "answer": "For mutually exclusive projects that differ in size, in timing of cash flows or in life.",
+      "section_key": "conflict"
+    },
+    {
+      "key": "why",
+      "prompt": "What is the root cause of the conflict?",
+      "answer": "Different reinvestment assumptions: NPV assumes reinvestment at the cost of capital, IRR at the project's own IRR.",
+      "section_key": "conflict"
+    },
+    {
+      "key": "which",
+      "prompt": "Which method should be followed in a conflict?",
+      "answer": "NPV, because it maximises shareholder wealth.",
+      "section_key": "conflict"
+    },
+    {
+      "key": "fisher",
+      "prompt": "What is the Fisher intersection (crossover) rate?",
+      "answer": "The discount rate at which two projects have equal NPV; it is the IRR of their incremental cash flows.",
+      "section_key": "conflict"
+    },
+    {
+      "key": "multiple",
+      "prompt": "When can a project have more than one IRR?",
+      "answer": "When its cash flows change sign more than once (non-conventional cash flows).",
+      "section_key": "conflict"
+    },
+    {
+      "key": "rationing",
+      "prompt": "What is capital rationing?",
+      "answer": "A limit on investment funds that prevents a firm from taking all positive-NPV projects.",
+      "section_key": "rationing"
+    },
+    {
+      "key": "divisible",
+      "prompt": "How are divisible projects selected under rationing?",
+      "answer": "Rank by profitability index and accept in that order until the budget is used.",
+      "section_key": "rationing"
+    }
+  ],
+  "sections": [
+    {
+      "key": "conflict",
+      "title": "Why the methods disagree",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "For an independent, conventional project NPV and IRR always give the same accept or reject answer. The conflict arises only in **ranking mutually exclusive projects**, where taking one rules out the other."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Cause",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Size (scale) disparity",
+              "A small project can have a higher IRR but a lower NPV than a large one"
+            ],
+            [
+              "Time disparity",
+              "A project with early cash flows has the higher IRR; one with later, larger flows may have the higher NPV at a low discount rate"
+            ],
+            [
+              "Life disparity",
+              "A short project shows a high IRR; a long project adds more value in total"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reinvestment assumption",
+              "text": "IRR assumes intermediate cash flows are reinvested at the IRR; NPV assumes the **cost of capital**. The latter is realistic, since that is the return the firm can generally earn on new funds."
+            },
+            {
+              "label": "Fisher's intersection",
+              "text": "Plot each project's NPV against the discount rate. The profiles cross at the **crossover rate**, which is the IRR of the **incremental cash flows** (one project minus the other). Below it the rankings conflict; above it they agree."
+            },
+            {
+              "label": "Incremental approach",
+              "text": "If the IRR of the incremental investment exceeds the cost of capital, choose the larger project: the same answer as NPV."
+            },
+            {
+              "label": "Multiple IRRs",
+              "text": "Cash flows that change sign more than once (for example a mine with closing costs) can give several IRRs or none. By Descartes' rule, the number of positive IRRs cannot exceed the number of sign changes."
+            },
+            {
+              "label": "Verdict",
+              "text": "Use **NPV**. It measures wealth created in rupees, is additive across projects and has one answer. MIRR is the fallback if a rate is wanted."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lives",
+      "title": "Unequal lives",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Equivalent annual annuity",
+          "latex": "EAA = \\frac{NPV}{PVIFA_{k,n}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "When mutually exclusive projects have different lives and will be repeated, compare them over a common horizon. Either repeat each to the lowest common multiple of lives (**replacement chain**), or convert each NPV into an **equivalent annual annuity** and choose the higher. A three-year project with NPV ₹24,870 at 10% has EAA = 24,870 ÷ 2.487 = ₹10,000 a year."
+        }
+      ]
+    },
+    {
+      "key": "rationing",
+      "title": "Capital rationing",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Hard rationing",
+              "definition": "Imposed from outside: lenders and markets will not supply more funds."
+            },
+            {
+              "term": "Soft rationing",
+              "definition": "Imposed by management: budget ceilings on divisions, reluctance to dilute control or borrow."
+            },
+            {
+              "term": "Divisible projects",
+              "definition": "Any fraction can be undertaken. Rank by **profitability index** (or NPV per rupee of outlay) and fill the budget from the top."
+            },
+            {
+              "term": "Indivisible projects",
+              "definition": "All or nothing. List the feasible combinations within the budget and choose the one with the **highest total NPV**; PI ranking can mislead."
+            },
+            {
+              "term": "Single and multi-period",
+              "definition": "If funds are limited in several years, linear or integer programming is used."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Profitability index",
+          "latex": "PI = \\frac{PV \\text{ of inflows}}{\\text{Initial outlay}} = 1 + \\frac{NPV}{\\text{Outlay}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm has ₹4,50,000 to invest. Projects: A (outlay ₹2,00,000, NPV ₹60,000), B (₹3,00,000, ₹75,000), C (₹1,50,000, ₹30,000), D (₹2,50,000, ₹40,000). Select projects if they are (a) divisible, (b) indivisible.",
+          "steps": [
+            "PI: A = 1.30; B = 1.25; C = 1.20; D = 1.16. Ranking: A, B, C, D.",
+            "(a) Divisible: take A in full (₹2,00,000). Remaining ₹2,50,000 buys 250 ÷ 300 = 5/6 of B. NPV = 60,000 + 5/6 × 75,000 = 60,000 + 62,500 = ₹1,22,500.",
+            "(b) Indivisible: feasible pairs within ₹4,50,000 are A + C (₹3,50,000; NPV ₹90,000), A + D (₹4,50,000; NPV ₹1,00,000) and B + C (₹4,50,000; NPV ₹1,05,000). A + B needs ₹5,00,000 and is not feasible.",
+            "Choose B + C with NPV ₹1,05,000, even though A has the highest PI."
+          ],
+          "answer": "(a) A plus five-sixths of B: NPV ₹1,22,500. (b) B and C: NPV ₹1,05,000."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Ranking criteria",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mutually exclusive projects",
+            "definition": "Accepting one rules out the others; they must be ranked, and NPV decides."
+          },
+          "b": {
+            "term": "Capital rationing",
+            "definition": "Projects are independent but funds are short; choose the set that maximises total NPV."
+          },
+          "difference": "One is a choice among alternatives for the same job; the other is a budget limit across different jobs.",
+          "test": "'Only one can be chosen' means mutual exclusivity; 'funds limited to' means rationing.",
+          "common_error": "Ranking indivisible projects by PI alone. The best affordable combination by total NPV may exclude the top-PI project."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does capital rationing maximise shareholder wealth?",
+              "a": "No. It leaves positive-NPV projects undone. Within the limit, the selection rule only makes the best of a constraint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Method to follow when NPV and IRR rankings conflict: NPV."
+            },
+            {
+              "angle": "Rate at which two projects have equal NPV: Fisher's crossover rate."
+            },
+            {
+              "angle": "Cause of multiple IRRs: non-conventional cash flows (more than one sign change)."
+            },
+            {
+              "angle": "Selection rule for divisible projects under rationing: rank by profitability index."
+            },
+            {
+              "angle": "Tool for comparing projects with unequal lives: equivalent annual annuity."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

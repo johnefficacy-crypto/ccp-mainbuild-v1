@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-manufacturing-industries",
+  "title": "Manufacturing industries: location factors, steel plants and industrial regions",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "c8d9194d-d8e8-4a9a-8a69-e190f12b511d",
+    "microtopic_name": "Manufacturing industries"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 6 (Manufacturing Industries)",
+    "NCERT Class X, Contemporary India II, Chapter 6 (Manufacturing Industries)",
+    "Ministry of Steel, annual report"
+  ],
+  "one_line": "Weight-losing raw materials pull industries to their source; India's integrated steel plants cluster on the Chotanagpur plateau, with Visakhapatnam the first port-based plant.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "tisco",
+      "prompt": "When and where was India's first modern integrated steel plant set up?",
+      "answer": "Tata Iron and Steel Company at Jamshedpur (Sakchi), 1907, near the Subarnarekha and Kharkai rivers.",
+      "section_key": "steel"
+    },
+    {
+      "key": "collab",
+      "prompt": "Which countries helped build Rourkela, Bhilai and Durgapur?",
+      "answer": "Germany (Rourkela), the Soviet Union (Bhilai) and the United Kingdom (Durgapur), all in the Second Five Year Plan.",
+      "section_key": "steel"
+    },
+    {
+      "key": "vizag",
+      "prompt": "Which was India's first port-based steel plant?",
+      "answer": "Visakhapatnam Steel Plant, Andhra Pradesh.",
+      "section_key": "steel"
+    },
+    {
+      "key": "cotton-mill",
+      "prompt": "Where was India's first successful modern cotton mill set up?",
+      "answer": "In Mumbai, in 1854.",
+      "section_key": "others"
+    },
+    {
+      "key": "jute-mill",
+      "prompt": "Where was the first jute mill set up?",
+      "answer": "At Rishra, near Kolkata, in 1855.",
+      "section_key": "others"
+    },
+    {
+      "key": "sugar-south",
+      "prompt": "Why is the sugar industry shifting to southern and western India?",
+      "answer": "Cane there has higher sucrose content, the cooler climate gives a longer crushing season, and cooperatives are stronger.",
+      "section_key": "others"
+    },
+    {
+      "key": "footloose",
+      "prompt": "What is a footloose industry?",
+      "answer": "One not tied to any raw material source; it depends on component parts and can locate almost anywhere.",
+      "section_key": "location"
+    }
+  ],
+  "sections": [
+    {
+      "key": "location",
+      "title": "Factors of location",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Raw materials",
+              "text": "Industries using **weight-losing** materials (sugar, iron and steel, pulp, copper smelting) locate near the source; iron and steel sit near coalfields or ore, or at ports."
+            },
+            {
+              "label": "Power",
+              "text": "Aluminium and synthetic nitrogen plants locate near cheap electricity: Renukoot, Korba, Hirakud, Angul."
+            },
+            {
+              "label": "Market",
+              "text": "Heavy machinery, petroleum refining and cotton textiles (a non-weight-losing material) favour markets."
+            },
+            {
+              "label": "Transport and labour",
+              "text": "Ports and rail junctions; skilled labour for electronics and glass."
+            },
+            {
+              "label": "History and policy",
+              "text": "Mumbai, Kolkata and Chennai grew as colonial port cities; public-sector plants were placed in backward areas such as Bhilai and Rourkela."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Classification by ownership",
+              "definition": "Public, private, joint and cooperative sectors."
+            },
+            {
+              "term": "By raw material",
+              "definition": "Agro-based, mineral-based, forest-based, chemical-based."
+            },
+            {
+              "term": "By output",
+              "definition": "Basic (key) industries supply other industries; consumer industries supply households."
+            },
+            {
+              "term": "Agglomeration economies",
+              "definition": "Savings gained when linked industries cluster together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "steel",
+      "title": "Iron and steel",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Iron ore, coking coal and limestone are needed in roughly the ratio **4 : 2 : 1**, with manganese to harden the steel. All three are bulky, so plants seek the least-cost point between them."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Plant",
+            "State",
+            "Origin",
+            "Inputs and site"
+          ],
+          "rows": [
+            [
+              "**TISCO, Jamshedpur**",
+              "Jharkhand",
+              "1907, private",
+              "Ore from Noamundi and Badampahar; coal from Jharia; water from the Subarnarekha and Kharkai"
+            ],
+            [
+              "**IISCO, Burnpur**",
+              "West Bengal",
+              "Hirapur, Kulti and Burnpur works; taken over 1972",
+              "Damodar valley coal; ore from Singhbhum"
+            ],
+            [
+              "**Visvesvaraya, Bhadravati**",
+              "Karnataka",
+              "Mysore Iron and Steel Works",
+              "Ore from Kemmangundi (Baba Budan hills); Bhadra river; first used charcoal, later hydro-electricity"
+            ],
+            [
+              "**Rourkela**",
+              "Odisha",
+              "1959, German collaboration",
+              "Ore from Sundergarh and Kendujhar; power from Hirakud; water from the Koel and Sankh"
+            ],
+            [
+              "**Bhilai**",
+              "Chhattisgarh",
+              "1959, Soviet collaboration",
+              "Ore from Dalli-Rajhara; coal from Korba and Kargali; Tandula dam"
+            ],
+            [
+              "**Durgapur**",
+              "West Bengal",
+              "1962, British collaboration",
+              "Raniganj and Jharia coal; ore from Noamundi; Damodar Valley Corporation power"
+            ],
+            [
+              "**Bokaro**",
+              "Jharkhand",
+              "1964, Soviet collaboration",
+              "Planned on transport-cost minimisation with Rourkela"
+            ],
+            [
+              "**Visakhapatnam**",
+              "Andhra Pradesh",
+              "Commissioned 1992",
+              "Port-based"
+            ],
+            [
+              "Vijayanagar; Salem",
+              "Karnataka; Tamil Nadu",
+              "Fourth Plan onwards",
+              "Hosapete ore; Salem makes stainless steel"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "steel-rank",
+              "claim": "India's rank in world crude steel production",
+              "value": "Second, after China, since 2018",
+              "as_of": "2025-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "World Steel Association"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other industries and regions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Industry",
+            "Centres",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**Cotton textiles**",
+              "Mumbai, Ahmedabad, Coimbatore, Kanpur, Solapur",
+              "Ahmedabad is the 'Manchester of India'; Tamil Nadu has the most mills; handloom, powerloom and mill sectors"
+            ],
+            [
+              "**Jute**",
+              "Hugli basin, West Bengal",
+              "Partition left the mills in India and most jute land in East Pakistan"
+            ],
+            [
+              "**Sugar**",
+              "Uttar Pradesh, Maharashtra, Karnataka, Tamil Nadu",
+              "Seasonal; cane loses sucrose within a day of cutting"
+            ],
+            [
+              "**Petrochemicals**",
+              "Mumbai, Jamnagar, Vadodara, Hazira, Haldia",
+              "Jamnagar has the largest refinery complex"
+            ],
+            [
+              "**Knowledge-based**",
+              "Bengaluru, Hyderabad, Pune, Chennai, Gurugram",
+              "Software technology parks"
+            ],
+            [
+              "**Aluminium**",
+              "Renukoot, Korba, Angul, Hirakud",
+              "Power-intensive"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Eight major industrial regions** (NCERT): Mumbai-Pune, Hugli, Bengaluru-Tamil Nadu, Gujarat, Chotanagpur, Visakhapatnam-Guntur, Gurugram-Delhi-Meerut and Kollam-Thiruvananthapuram. Abroad, classic heavy-industry regions are the **Ruhr** (Germany), the **Great Lakes-Pittsburgh** belt (USA), Donbas (Ukraine) and Osaka-Kobe (Japan); many are now called rust belts."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of steel plant and collaborating country: (1) Bhilai - Soviet Union. (2) Rourkela - United Kingdom. (3) Durgapur - Germany. (4) Bokaro - Soviet Union. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Bhilai was built with Soviet help. Correct.",
+            "Pair 2: Rourkela was the German collaboration. Wrong.",
+            "Pair 3: Durgapur was the British collaboration. Wrong; pairs 2 and 3 are exchanged.",
+            "Pair 4: Bokaro, the later plant, also had Soviet help. Correct.",
+            "Count: two. Remember two Soviet plants (Bhilai, Bokaro) and the swap follows."
+          ],
+          "answer": "Only two pairs (1 and 4)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Weight-losing industry",
+            "definition": "Finished product much lighter than raw material; locates near the source. Sugar, steel."
+          },
+          "b": {
+            "term": "Footloose industry",
+            "definition": "Uses light components, not bulk raw material; locates freely. Electronics."
+          },
+          "difference": "Tied to raw material versus free of it.",
+          "test": "Ask whether transporting the input costs more than transporting the output.",
+          "common_error": "Calling cotton textiles a weight-losing industry; raw cotton loses almost no weight."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of steel plants with collaborating country, State or source of ore; Rourkela and Durgapur are swapped."
+            },
+            {
+              "angle": "Chronological ordering: Jamshedpur (1907), Bhadravati, Rourkela and Bhilai (1959), Durgapur (1962), Bokaro (1964), Visakhapatnam (1992)."
+            },
+            {
+              "angle": "Assertion-reason: sugar mills are located close to cane fields because cane is bulky and loses sucrose in transit."
+            },
+            {
+              "angle": "Statement set on location factors: aluminium near power, steel near coal or ports, refineries near markets or ports."
+            },
+            {
+              "angle": "Map-based: identify an industrial region from its cities (Hugli, Chotanagpur, Visakhapatnam-Guntur)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

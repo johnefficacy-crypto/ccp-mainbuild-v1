@@ -1,0 +1,541 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-misc-world-currencies",
+  "title": "World currencies",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Miscellaneous",
+    "topic_id": "343ffe9a-9415-4efe-bb5d-d23f38e739b9",
+    "microtopic_id": "84b7579d-e136-4a6a-8b3f-d134e267ff39",
+    "microtopic_name": "World currencies"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "International Monetary Fund, SDR factsheet",
+    "European Central Bank, euro area pages",
+    "ISO 4217 currency codes",
+    "Manorama Yearbook"
+  ],
+  "one_line": "Currency questions pair a country with its money: yen for Japan, yuan for China, taka for Bangladesh, ngultrum for Bhutan; the euro is shared by 21 countries and five currencies form the SDR basket.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "bhutan",
+      "prompt": "What is Bhutan's currency?",
+      "answer": "The ngultrum, pegged at par to the Indian rupee.",
+      "section_key": "asia"
+    },
+    {
+      "key": "bangla",
+      "prompt": "What are the currencies of Bangladesh and Myanmar?",
+      "answer": "Taka and kyat.",
+      "section_key": "asia"
+    },
+    {
+      "key": "euro",
+      "prompt": "How many countries use the euro?",
+      "answer": "21 EU members, after Bulgaria joined on 1 January 2026.",
+      "section_key": "europe"
+    },
+    {
+      "key": "sdr",
+      "prompt": "Which currencies make up the SDR basket?",
+      "answer": "US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
+      "section_key": "terms"
+    },
+    {
+      "key": "kuwait",
+      "prompt": "Which is the highest-valued currency unit?",
+      "answer": "The Kuwaiti dinar.",
+      "section_key": "asia"
+    },
+    {
+      "key": "rand",
+      "prompt": "Which countries use the rand and the real?",
+      "answer": "South Africa and Brazil.",
+      "section_key": "world"
+    },
+    {
+      "key": "swiss",
+      "prompt": "What is Switzerland's currency?",
+      "answer": "The Swiss franc; Switzerland does not use the euro.",
+      "section_key": "europe"
+    }
+  ],
+  "sections": [
+    {
+      "key": "asia",
+      "title": "Asia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Currency"
+          ],
+          "rows": [
+            [
+              "India; Pakistan; Sri Lanka; Nepal",
+              "Rupee (each its own)"
+            ],
+            [
+              "Bangladesh",
+              "Taka"
+            ],
+            [
+              "Bhutan",
+              "Ngultrum"
+            ],
+            [
+              "Maldives",
+              "Rufiyaa"
+            ],
+            [
+              "Afghanistan",
+              "Afghani"
+            ],
+            [
+              "Myanmar",
+              "Kyat"
+            ],
+            [
+              "China",
+              "Renminbi (unit: yuan)"
+            ],
+            [
+              "Japan",
+              "Yen"
+            ],
+            [
+              "South Korea; North Korea",
+              "Won"
+            ],
+            [
+              "Mongolia",
+              "Tugrik"
+            ],
+            [
+              "Thailand",
+              "Baht"
+            ],
+            [
+              "Indonesia",
+              "Rupiah"
+            ],
+            [
+              "Malaysia",
+              "Ringgit"
+            ],
+            [
+              "Vietnam",
+              "Dong"
+            ],
+            [
+              "Cambodia",
+              "Riel"
+            ],
+            [
+              "Laos",
+              "Kip"
+            ],
+            [
+              "Philippines",
+              "Peso"
+            ],
+            [
+              "Singapore; Brunei",
+              "Dollar"
+            ],
+            [
+              "Saudi Arabia; Qatar; Oman",
+              "Riyal; riyal; rial"
+            ],
+            [
+              "United Arab Emirates",
+              "Dirham"
+            ],
+            [
+              "Kuwait; Bahrain; Iraq; Jordan",
+              "Dinar"
+            ],
+            [
+              "Iran",
+              "Rial"
+            ],
+            [
+              "Israel",
+              "New shekel"
+            ],
+            [
+              "Türkiye",
+              "Lira"
+            ],
+            [
+              "Kazakhstan",
+              "Tenge"
+            ],
+            [
+              "Uzbekistan",
+              "Som"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Indian rupee is legal tender in **Bhutan** and widely accepted in **Nepal**."
+            },
+            {
+              "text": "Other 'rupee' countries: **Mauritius** and **Seychelles**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "europe",
+      "title": "Europe",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Currency"
+          ],
+          "rows": [
+            [
+              "Euro area (21)",
+              "Euro: Germany, France, Italy, Spain and others; Croatia joined in 2023, Bulgaria in 2026"
+            ],
+            [
+              "United Kingdom",
+              "Pound sterling"
+            ],
+            [
+              "Switzerland",
+              "Swiss franc"
+            ],
+            [
+              "Russia; Belarus",
+              "Rouble"
+            ],
+            [
+              "Sweden; Norway; Denmark",
+              "Krona; krone; krone"
+            ],
+            [
+              "Poland",
+              "Zloty"
+            ],
+            [
+              "Hungary",
+              "Forint"
+            ],
+            [
+              "Czech Republic",
+              "Koruna"
+            ],
+            [
+              "Romania",
+              "Leu"
+            ],
+            [
+              "Ukraine",
+              "Hryvnia"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The euro was introduced in **1999** (notes and coins in 2002) and is managed by the **European Central Bank, Frankfurt**."
+            },
+            {
+              "text": "EU members outside the euro include Denmark, Sweden, Poland, Hungary, the Czech Republic and Romania."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Africa, the Americas and Oceania",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Currency"
+          ],
+          "rows": [
+            [
+              "United States",
+              "Dollar"
+            ],
+            [
+              "Canada; Australia; New Zealand",
+              "Dollar (each its own)"
+            ],
+            [
+              "Mexico; Argentina; Chile; Colombia",
+              "Peso"
+            ],
+            [
+              "Brazil",
+              "Real"
+            ],
+            [
+              "Peru",
+              "Sol"
+            ],
+            [
+              "Venezuela",
+              "Bolívar"
+            ],
+            [
+              "South Africa",
+              "Rand"
+            ],
+            [
+              "Egypt",
+              "Pound"
+            ],
+            [
+              "Nigeria",
+              "Naira"
+            ],
+            [
+              "Kenya; Tanzania; Uganda",
+              "Shilling"
+            ],
+            [
+              "Ghana",
+              "Cedi"
+            ],
+            [
+              "Ethiopia",
+              "Birr"
+            ],
+            [
+              "Morocco",
+              "Dirham"
+            ],
+            [
+              "Zambia",
+              "Kwacha"
+            ],
+            [
+              "West and Central African unions",
+              "CFA franc"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dollarised economies",
+              "text": "Ecuador, El Salvador and Panama use the US dollar."
+            },
+            {
+              "label": "Bitcoin",
+              "text": "El Salvador made it legal tender in 2021, the first country to do so."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Currency terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Reserve currency",
+              "definition": "Held by central banks in their reserves; chiefly the US dollar."
+            },
+            {
+              "term": "Hard currency",
+              "definition": "Stable and widely accepted, such as the dollar, euro, yen."
+            },
+            {
+              "term": "Special Drawing Right",
+              "definition": "IMF reserve asset valued on five currencies; the renminbi joined in 2016."
+            },
+            {
+              "term": "Peg",
+              "definition": "Fixing a currency's value to another."
+            },
+            {
+              "term": "Devaluation",
+              "definition": "Official lowering of a fixed rate."
+            },
+            {
+              "term": "Depreciation",
+              "definition": "Market-driven fall in a floating rate."
+            },
+            {
+              "term": "Convertibility",
+              "definition": "Freedom to exchange into foreign currency."
+            },
+            {
+              "term": "Legal tender",
+              "definition": "Money that must be accepted in settlement of a debt."
+            },
+            {
+              "term": "Fiat money",
+              "definition": "Money by government order, not backed by a commodity."
+            },
+            {
+              "term": "CBDC",
+              "definition": "Central bank digital currency: e-rupee (pilot 2022), e-CNY, Sand Dollar of the Bahamas."
+            },
+            {
+              "term": "ISO 4217 codes",
+              "definition": "INR, USD, EUR, GBP, JPY, CNY, CHF, AED."
+            },
+            {
+              "term": "Petrodollar",
+              "definition": "Dollars earned from oil exports."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Central bank",
+            "Country"
+          ],
+          "rows": [
+            [
+              "Federal Reserve",
+              "United States"
+            ],
+            [
+              "Bank of England",
+              "United Kingdom"
+            ],
+            [
+              "European Central Bank",
+              "Euro area"
+            ],
+            [
+              "People's Bank of China",
+              "China"
+            ],
+            [
+              "Bank of Japan",
+              "Japan"
+            ],
+            [
+              "Bundesbank",
+              "Germany"
+            ],
+            [
+              "State Bank of Pakistan",
+              "Pakistan"
+            ],
+            [
+              "Nepal Rastra Bank",
+              "Nepal"
+            ],
+            [
+              "Royal Monetary Authority",
+              "Bhutan"
+            ],
+            [
+              "Bangladesh Bank",
+              "Bangladesh"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Give the currency: (a) Vietnam; (b) Thailand; (c) Poland; (d) Nigeria; (e) Israel; (f) Kazakhstan; (g) Indonesia; (h) Ethiopia. Then say which of these use the euro: Switzerland, Croatia, Sweden, Bulgaria.",
+          "steps": [
+            "(a) Dong.",
+            "(b) Baht.",
+            "(c) Zloty.",
+            "(d) Naira.",
+            "(e) New shekel.",
+            "(f) Tenge.",
+            "(g) Rupiah.",
+            "(h) Birr.",
+            "Croatia and Bulgaria."
+          ],
+          "answer": "Dong; baht; zloty; naira; shekel; tenge; rupiah; birr. Croatia and Bulgaria."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Renminbi",
+            "definition": "Name of China's currency."
+          },
+          "b": {
+            "term": "Yuan",
+            "definition": "Its unit of account."
+          },
+          "difference": "Like 'sterling' and 'pound'.",
+          "test": "The code CNY uses 'yuan'.",
+          "common_error": "Treating them as two currencies."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Devaluation",
+            "definition": "Government act under a fixed rate."
+          },
+          "b": {
+            "term": "Depreciation",
+            "definition": "Market outcome under a floating rate."
+          },
+          "difference": "Decision versus market movement.",
+          "test": "India devalued in 1949, 1966 and 1991.",
+          "common_error": "Saying the rupee was 'devalued' by a market fall."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the euro used by every EU member?",
+              "a": "No. Of 27 members, 21 use it. Some non-EU states, such as Montenegro and Kosovo, use it without being in the euro area."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Japan's currency is the yen."
+            },
+            {
+              "angle": "Bangladesh's currency is the taka."
+            },
+            {
+              "angle": "Bhutan's currency is the ngultrum."
+            },
+            {
+              "angle": "South Africa's currency is the rand."
+            },
+            {
+              "angle": "The SDR basket has five currencies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

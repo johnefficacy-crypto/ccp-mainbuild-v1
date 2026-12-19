@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-co-schedule-iii-balance-sheet-heads",
+  "title": "Schedule III: Balance Sheet heads and sub-heads",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Company Final Accounts & Presentation",
+    "topic_id": "7234a7d5-4074-415c-ae41-fd5fbb552021",
+    "microtopic_id": "20d46b1a-d0d4-4211-8d9c-829a9e68c15f",
+    "microtopic_name": "Schedule III — Balance Sheet heads and sub-heads"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Schedule III (as amended with effect from 1 April 2021)",
+    "Companies Act, 2013, Section 129",
+    "ICAI, Guidance Note on Division I of Schedule III to the Companies Act, 2013"
+  ],
+  "one_line": "Schedule III, Division I sets a vertical balance sheet: equity and liabilities (shareholders' funds, share application money pending allotment, non-current and current liabilities) and assets (non-current and current).",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "divisions",
+      "prompt": "What are the three divisions of Schedule III?",
+      "answer": "Division I for companies following AS; Division II for Ind AS companies; Division III for NBFCs following Ind AS.",
+      "section_key": "structure"
+    },
+    {
+      "key": "funds",
+      "prompt": "What are the sub-heads of shareholders' funds?",
+      "answer": "Share capital, reserves and surplus, and money received against share warrants.",
+      "section_key": "equity"
+    },
+    {
+      "key": "ncl",
+      "prompt": "What are the sub-heads of non-current liabilities?",
+      "answer": "Long-term borrowings, deferred tax liabilities (net), other long-term liabilities and long-term provisions.",
+      "section_key": "equity"
+    },
+    {
+      "key": "cl",
+      "prompt": "What are the sub-heads of current liabilities?",
+      "answer": "Short-term borrowings, trade payables, other current liabilities and short-term provisions.",
+      "section_key": "equity"
+    },
+    {
+      "key": "ca",
+      "prompt": "What are the sub-heads of current assets?",
+      "answer": "Current investments, inventories, trade receivables, cash and cash equivalents, short-term loans and advances, other current assets.",
+      "section_key": "assets"
+    },
+    {
+      "key": "cycle",
+      "prompt": "What operating cycle is assumed if it cannot be identified?",
+      "answer": "Twelve months.",
+      "section_key": "current"
+    },
+    {
+      "key": "maturities",
+      "prompt": "Where are current maturities of long-term borrowings shown?",
+      "answer": "Under short-term borrowings (since the 2021 amendment).",
+      "section_key": "equity"
+    }
+  ],
+  "sections": [
+    {
+      "key": "structure",
+      "title": "Structure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 129** requires financial statements to give a **true and fair view**, comply with accounting standards and be in the form of **Schedule III**. The balance sheet is **vertical**, with one column for the current year and one for the previous year, and details in **notes**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Division",
+            "Applies to"
+          ],
+          "rows": [
+            [
+              "I",
+              "Companies following Accounting Standards (AS)"
+            ],
+            [
+              "II",
+              "Companies following Ind AS (other than NBFCs)"
+            ],
+            [
+              "III",
+              "NBFCs following Ind AS"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Banking, insurance and electricity companies follow the formats under their own Acts. The rest of this note is **Division I**."
+        }
+      ]
+    },
+    {
+      "key": "equity",
+      "title": "I. Equity and liabilities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Sub-heads"
+          ],
+          "rows": [
+            [
+              "(1) Shareholders' funds",
+              "(a) Share capital; (b) Reserves and surplus; (c) Money received against share warrants"
+            ],
+            [
+              "(2) Share application money pending allotment",
+              "—"
+            ],
+            [
+              "(3) Non-current liabilities",
+              "(a) Long-term borrowings; (b) Deferred tax liabilities (net); (c) Other long-term liabilities; (d) Long-term provisions"
+            ],
+            [
+              "(4) Current liabilities",
+              "(a) Short-term borrowings; (b) Trade payables: dues of micro and small enterprises, and dues of others; (c) Other current liabilities; (d) Short-term provisions"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Shown under"
+          ],
+          "rows": [
+            [
+              "Securities premium, capital reserve, capital redemption reserve, debenture redemption reserve, general reserve, surplus in profit and loss",
+              "Reserves and surplus"
+            ],
+            [
+              "Debit balance of profit and loss",
+              "Negative figure under surplus"
+            ],
+            [
+              "Debentures, term loans, public deposits repayable after 12 months",
+              "Long-term borrowings"
+            ],
+            [
+              "Current maturities of long-term borrowings",
+              "Short-term borrowings"
+            ],
+            [
+              "Bank overdraft, cash credit, loans repayable on demand",
+              "Short-term borrowings"
+            ],
+            [
+              "Interest accrued, unpaid dividends, calls in advance, advances from customers, statutory dues",
+              "Other current liabilities"
+            ],
+            [
+              "Provision for employee benefits",
+              "Long-term or short-term provisions"
+            ],
+            [
+              "Bills payable, sundry creditors for goods and services",
+              "Trade payables"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assets",
+      "title": "II. Assets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Sub-heads"
+          ],
+          "rows": [
+            [
+              "(1) Non-current assets",
+              "(a) Property, plant and equipment and intangible assets: (i) property, plant and equipment, (ii) intangible assets, (iii) capital work-in-progress, (iv) intangible assets under development; (b) Non-current investments; (c) Deferred tax assets (net); (d) Long-term loans and advances; (e) Other non-current assets"
+            ],
+            [
+              "(2) Current assets",
+              "(a) Current investments; (b) Inventories; (c) Trade receivables; (d) Cash and cash equivalents; (e) Short-term loans and advances; (f) Other current assets"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Shown under"
+          ],
+          "rows": [
+            [
+              "Goodwill, patents, trademarks, software",
+              "Intangible assets"
+            ],
+            [
+              "Capital advances, security deposits (long-term)",
+              "Long-term loans and advances"
+            ],
+            [
+              "Raw materials, work-in-progress, finished goods, stock-in-trade, stores and spares, loose tools",
+              "Inventories"
+            ],
+            [
+              "Bills receivable, sundry debtors",
+              "Trade receivables"
+            ],
+            [
+              "Prepaid expenses, advance tax, interest accrued on investments",
+              "Short-term loans and advances or other current assets"
+            ],
+            [
+              "Bank deposits with more than 12 months' maturity",
+              "Other non-current assets"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "current",
+      "title": "Current and non-current",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Current asset",
+              "text": "Expected to be realised, sold or consumed in the normal **operating cycle**; held primarily for trading; expected to be realised within **twelve months** after the reporting date; or cash and cash equivalents not restricted for twelve months."
+            },
+            {
+              "label": "Current liability",
+              "text": "Expected to be settled in the normal operating cycle; held primarily for trading; due within twelve months; or the company has no unconditional right to defer settlement for twelve months."
+            },
+            {
+              "label": "Operating cycle",
+              "text": "Time between acquiring assets for processing and their realisation in cash; if it cannot be identified, **twelve months**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company has a term loan of ₹50 lakh, of which ₹10 lakh is repayable within 12 months; trade creditors ₹8 lakh; a fixed deposit of ₹6 lakh maturing in 18 months; and securities premium of ₹12 lakh. Place each item.",
+          "steps": [
+            "Term loan: ₹40 lakh under long-term borrowings; ₹10 lakh (current maturity) under short-term borrowings.",
+            "Trade creditors: trade payables, split between MSME and others.",
+            "Fixed deposit: other non-current assets.",
+            "Securities premium: reserves and surplus."
+          ],
+          "answer": "Non-current liabilities ₹40 lakh; current liabilities ₹18 lakh; non-current assets ₹6 lakh; shareholders' funds ₹12 lakh."
+        }
+      ]
+    },
+    {
+      "key": "amend",
+      "title": "2021 amendments and general instructions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rounding",
+              "text": "Mandatory by size of **total income**: below ₹100 crore to the nearest hundreds, thousands, lakhs or millions; ₹100 crore or more to the nearest lakhs, millions or crores."
+            },
+            {
+              "label": "Ageing schedules",
+              "text": "For trade receivables, trade payables, capital work-in-progress and intangible assets under development."
+            },
+            {
+              "label": "Promoters' shareholding",
+              "text": "Shares held by promoters and the percentage change during the year."
+            },
+            {
+              "label": "Ratios",
+              "text": "Eleven specified ratios, with explanations for changes above 25%."
+            },
+            {
+              "label": "Other",
+              "text": "Title deeds not in the company's name, benami property, wilful defaulter status, struck-off company dealings, crypto currency, CSR and undisclosed income."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Trade payables",
+            "definition": "Amounts due for goods bought or services received in the normal course of business."
+          },
+          "b": {
+            "term": "Other current liabilities",
+            "definition": "Other dues: interest accrued, unpaid dividends, statutory dues, advances received."
+          },
+          "difference": "Whether the dues arise from buying goods and services for the business.",
+          "test": "A creditor for a machine is not a trade payable.",
+          "common_error": "Showing calls in advance under share capital."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does Schedule III override accounting standards?",
+              "a": "No. If an accounting standard or the Act requires a different treatment or disclosure, that requirement prevails and Schedule III stands modified accordingly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Securities premium is shown under reserves and surplus."
+            },
+            {
+              "angle": "Current maturities of long-term debt: short-term borrowings."
+            },
+            {
+              "angle": "Capital work-in-progress is under property, plant and equipment and intangible assets."
+            },
+            {
+              "angle": "Division II of Schedule III applies to Ind AS companies."
+            },
+            {
+              "angle": "Default operating cycle: twelve months."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-market-monopoly",
+  "title": "Monopoly",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Market Structures",
+    "topic_id": "267f706a-560e-42c5-96ad-5aa5f24ced76",
+    "microtopic_id": "01e31a7c-88dc-4f9f-9bd4-5e31dc600b54",
+    "microtopic_name": "Monopoly"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)",
+    "Lerner, A. (1934), 'The Concept of Monopoly and the Measurement of Monopoly Power', Review of Economic Studies"
+  ],
+  "one_line": "A single seller with no close substitutes and barriers to entry sets output where MR equals MC and charges a price above marginal cost, creating a deadweight loss.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "features",
+      "prompt": "What are the defining features of monopoly?",
+      "answer": "A single seller, no close substitutes, and barriers to entry; the firm is the industry and a price maker.",
+      "section_key": "features"
+    },
+    {
+      "key": "rule",
+      "prompt": "What is the monopolist's equilibrium condition?",
+      "answer": "MR = MC, with price read off the demand curve; so P > MR = MC.",
+      "section_key": "equilibrium"
+    },
+    {
+      "key": "elastic",
+      "prompt": "On which part of the demand curve does a monopolist operate?",
+      "answer": "The elastic part, where marginal revenue is positive.",
+      "section_key": "equilibrium"
+    },
+    {
+      "key": "lerner",
+      "prompt": "What is the Lerner index?",
+      "answer": "(P − MC) ÷ P, which equals 1 ÷ elasticity of demand; it measures monopoly power.",
+      "section_key": "power"
+    },
+    {
+      "key": "supply",
+      "prompt": "Does a monopolist have a supply curve?",
+      "answer": "No. There is no unique relation between price and quantity supplied.",
+      "section_key": "equilibrium"
+    },
+    {
+      "key": "first-degree",
+      "prompt": "What is first-degree price discrimination?",
+      "answer": "Charging each buyer the maximum they are willing to pay, capturing all consumer surplus.",
+      "section_key": "discrimination"
+    },
+    {
+      "key": "third-degree",
+      "prompt": "In third-degree discrimination, which market gets the higher price?",
+      "answer": "The market with the less elastic demand.",
+      "section_key": "discrimination"
+    }
+  ],
+  "sections": [
+    {
+      "key": "features",
+      "title": "Features and sources",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Single seller",
+              "text": "One firm supplies the whole market, so the **firm is the industry**."
+            },
+            {
+              "label": "No close substitutes",
+              "text": "Cross elasticity of demand with other goods is very low."
+            },
+            {
+              "label": "Barriers to entry",
+              "text": "New firms cannot enter, so supernormal profit can persist in the long run."
+            },
+            {
+              "label": "Price maker",
+              "text": "The firm faces the downward-sloping market demand curve. It can choose price or quantity, not both."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Source of monopoly",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Legal barriers",
+              "Patents, copyrights, exclusive government licences"
+            ],
+            [
+              "Natural monopoly",
+              "Economies of scale so large that one firm supplies the market at lowest cost: electricity transmission, railways"
+            ],
+            [
+              "Control of a key resource",
+              "Ownership of a mineral deposit"
+            ],
+            [
+              "Network effects and mergers",
+              "A platform whose value grows with users; consolidation of rivals"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "equilibrium",
+      "title": "Price and output",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Because the demand curve slopes downward, selling one more unit requires a lower price on all units, so **MR lies below AR**. For a straight-line demand curve, MR has the **same intercept and twice the slope**."
+        },
+        {
+          "type": "formula",
+          "label": "Equilibrium",
+          "latex": "MR = MC,\\qquad P = AR > MR = MC"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Demand is P = 100 − 2Q and total cost is TC = 20Q. Find the monopoly price, output and profit, and compare with the competitive outcome.",
+          "steps": [
+            "TR = 100Q − 2Q², so MR = 100 − 4Q. MC = 20.",
+            "MR = MC: 100 − 4Q = 20, so Q = 20 and P = 100 − 40 = 60.",
+            "Profit = (60 − 20) × 20 = 800.",
+            "Competition: P = MC = 20, so Q = 40.",
+            "Deadweight loss = ½ × (60 − 20) × (40 − 20) = 400."
+          ],
+          "answer": "Monopoly: P = 60, Q = 20, profit 800. Competition: P = 20, Q = 40. Deadweight loss 400."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Elastic region",
+              "text": "Since MC is positive, MR must be positive at equilibrium, so the monopolist always operates where demand is **elastic**."
+            },
+            {
+              "label": "No supply curve",
+              "text": "The same quantity can be sold at different prices depending on demand, so there is **no supply curve** under monopoly."
+            },
+            {
+              "label": "Profit is not guaranteed",
+              "text": "A monopolist can make a loss in the short run if demand is weak; in the long run it can keep supernormal profit because entry is blocked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "power",
+      "title": "Measuring monopoly power",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Lerner index",
+          "latex": "L = \\frac{P - MC}{P} = \\frac{1}{e_d}"
+        },
+        {
+          "type": "paragraph",
+          "text": "The index is 0 under perfect competition and approaches 1 as market power grows. In the example, L = (60 − 20) ÷ 60 = 0.67. Monopoly causes **allocative inefficiency** (P > MC), a **deadweight loss**, and often **X-inefficiency** from weak cost discipline. Policy responses are competition law, price regulation of natural monopolies and public ownership."
+        }
+      ]
+    },
+    {
+      "key": "discrimination",
+      "title": "Price discrimination",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Price discrimination** means selling the same product at different prices for reasons not related to cost. It needs **market power**, **separable markets** with **different elasticities**, and **no resale** between buyers."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Degree (Pigou)",
+            "How it works",
+            "Example"
+          ],
+          "rows": [
+            [
+              "First",
+              "Each buyer pays their maximum willingness to pay; all consumer surplus goes to the seller",
+              "Bargaining, auctions"
+            ],
+            [
+              "Second",
+              "Price depends on quantity bought or the version chosen",
+              "Bulk discounts, block tariffs for electricity"
+            ],
+            [
+              "Third",
+              "Different prices for different groups",
+              "Student discounts, peak and off-peak fares, dumping"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Third-degree rule",
+          "latex": "MR_1 = MR_2 = MC \\;\\Rightarrow\\; P_1\\left(1 - \\frac{1}{e_1}\\right) = P_2\\left(1 - \\frac{1}{e_2}\\right)"
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Monopoly",
+            "definition": "MR is below price; P > MC; supernormal profit can persist."
+          },
+          "b": {
+            "term": "Perfect competition",
+            "definition": "MR equals price; P = MC; only normal profit in the long run."
+          },
+          "difference": "A monopolist restricts output to hold price above marginal cost.",
+          "test": "Is the firm's demand curve downward-sloping? Then MR < P.",
+          "common_error": "Setting P = MC for a monopolist."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A monopolist's MR curve lies below its AR curve."
+            },
+            {
+              "angle": "A profit-maximising monopolist never produces on the inelastic part of the demand curve."
+            },
+            {
+              "angle": "The Lerner index equals the reciprocal of the price elasticity of demand."
+            },
+            {
+              "angle": "In third-degree discrimination, the higher price is charged in the market with less elastic demand."
+            },
+            {
+              "angle": "Under monopoly there is no supply curve."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

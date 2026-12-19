@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-directive-principles-and-fundamental-duties",
+  "title": "Directive Principles (Part IV) and Fundamental Duties (Part IVA)",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "05a42bff-7b96-4847-896a-b18711d64ae0",
+    "microtopic_name": "Directive Principles and Fundamental Duties"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part IV (Articles 36 to 51) and Part IVA (Article 51A)",
+    "Minerva Mills v. Union of India (1980)",
+    "Swaran Singh Committee report, 1976",
+    "NCERT Class XI, Indian Constitution at Work, chapter 2"
+  ],
+  "one_line": "Directive Principles (Articles 36 to 51) are non-justiciable yet fundamental in governance; the eleven Fundamental Duties in Article 51A bind citizens only and are likewise not enforceable by writ.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art37",
+      "prompt": "What does Article 37 say about Directive Principles?",
+      "answer": "They are not enforceable by any court but are fundamental in the governance of the country, and the State has a duty to apply them in making laws.",
+      "section_key": "dpsp"
+    },
+    {
+      "key": "added-42",
+      "prompt": "Which Directive Principles did the 42nd Amendment add?",
+      "answer": "Articles 39A (free legal aid), 43A (workers' participation), 48A (environment), and the clause on children's healthy development in Article 39(f).",
+      "section_key": "changes"
+    },
+    {
+      "key": "ucc",
+      "prompt": "Which Article speaks of a uniform civil code?",
+      "answer": "Article 44.",
+      "section_key": "dpsp"
+    },
+    {
+      "key": "art50",
+      "prompt": "Which Article requires separation of the judiciary from the executive?",
+      "answer": "Article 50, in the public services of the State.",
+      "section_key": "dpsp"
+    },
+    {
+      "key": "duties-count",
+      "prompt": "How many Fundamental Duties are there and which amendments added them?",
+      "answer": "Eleven: ten by the 42nd Amendment, 1976; the eleventh by the 86th Amendment, 2002.",
+      "section_key": "duties"
+    },
+    {
+      "key": "swaran",
+      "prompt": "Which committee recommended Fundamental Duties?",
+      "answer": "The Swaran Singh Committee, 1976; the idea is drawn from the Soviet Constitution.",
+      "section_key": "duties"
+    },
+    {
+      "key": "minerva",
+      "prompt": "What did Minerva Mills say about Parts III and IV?",
+      "answer": "The Constitution rests on the balance between them; giving absolute primacy to either disturbs the basic structure.",
+      "section_key": "changes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "dpsp",
+      "title": "Directive Principles, Article by Article",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Directive"
+          ],
+          "rows": [
+            [
+              "38",
+              "Social order for welfare of the people; minimise inequalities in income, status, facilities and opportunities"
+            ],
+            [
+              "39",
+              "(a) adequate livelihood; (b) ownership and control of material resources for the common good; (c) no concentration of wealth; (d) equal pay for equal work for men and women; (e) health of workers and children; (f) healthy development of children"
+            ],
+            [
+              "39A",
+              "Equal justice and free legal aid"
+            ],
+            [
+              "40",
+              "Organise village panchayats"
+            ],
+            [
+              "41",
+              "Right to work, education and public assistance in unemployment, old age, sickness and disablement"
+            ],
+            [
+              "42",
+              "Just and humane conditions of work; maternity relief"
+            ],
+            [
+              "43",
+              "Living wage; cottage industries"
+            ],
+            [
+              "43A",
+              "Workers' participation in management"
+            ],
+            [
+              "43B",
+              "Promotion of co-operative societies"
+            ],
+            [
+              "44",
+              "Uniform civil code"
+            ],
+            [
+              "45",
+              "Early childhood care and education for children below six"
+            ],
+            [
+              "46",
+              "Educational and economic interests of Scheduled Castes, Scheduled Tribes and weaker sections"
+            ],
+            [
+              "47",
+              "Nutrition, standard of living, public health; prohibition of intoxicating drinks and drugs"
+            ],
+            [
+              "48",
+              "Agriculture and animal husbandry on scientific lines; prohibit slaughter of cows, calves and other milch and draught cattle"
+            ],
+            [
+              "48A",
+              "Protect environment, forests and wildlife"
+            ],
+            [
+              "49",
+              "Protect monuments of national importance"
+            ],
+            [
+              "50",
+              "Separate judiciary from executive"
+            ],
+            [
+              "51",
+              "International peace and security; respect for international law; arbitration"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Borrowed from the **Irish Constitution**; Ambedkar likened them to the **Instrument of Instructions** under the 1935 Act. Textbooks group them as **socialist** (38, 39, 39A, 41, 42, 43, 43A, 47), **Gandhian** (40, 43, 43B, 46, 47, 48) and **liberal-intellectual** (44, 45, 48, 48A, 49, 50, 51). Directives outside Part IV: Articles **335, 350A and 351**."
+        }
+      ]
+    },
+    {
+      "key": "changes",
+      "title": "Amendments and conflict with Fundamental Rights",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Change or case",
+            "Point"
+          ],
+          "rows": [
+            [
+              "1951",
+              "*Champakam Dorairajan*",
+              "Fundamental Rights prevail over Directive Principles"
+            ],
+            [
+              "1971",
+              "25th Amendment",
+              "Article 31C: laws under Article 39(b), (c) immune from Articles 14, 19"
+            ],
+            [
+              "1976",
+              "42nd Amendment",
+              "Added 39A, 43A, 48A and 39(f); extended 31C to all Directives"
+            ],
+            [
+              "1978",
+              "44th Amendment",
+              "Added Article 38(2) on minimising inequalities"
+            ],
+            [
+              "1980",
+              "*Minerva Mills*",
+              "Harmony and balance between Parts III and IV is a basic feature"
+            ],
+            [
+              "2002",
+              "86th Amendment",
+              "Rewrote Article 45; elementary education moved to Article 21A"
+            ],
+            [
+              "2011",
+              "97th Amendment",
+              "Added Article 43B"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "duties",
+      "title": "Fundamental Duties: Article 51A",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Duty"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Abide by the Constitution; respect the National Flag and National Anthem"
+            ],
+            [
+              "(b)",
+              "Cherish the ideals of the freedom struggle"
+            ],
+            [
+              "(c)",
+              "Uphold the sovereignty, unity and integrity of India"
+            ],
+            [
+              "(d)",
+              "Defend the country and render national service when called"
+            ],
+            [
+              "(e)",
+              "Promote harmony and brotherhood; renounce practices derogatory to the dignity of women"
+            ],
+            [
+              "(f)",
+              "Preserve the heritage of our composite culture"
+            ],
+            [
+              "(g)",
+              "Protect the natural environment and have compassion for living creatures"
+            ],
+            [
+              "(h)",
+              "Develop scientific temper, humanism and the spirit of inquiry and reform"
+            ],
+            [
+              "(i)",
+              "Safeguard public property and abjure violence"
+            ],
+            [
+              "(j)",
+              "Strive towards excellence in all spheres"
+            ],
+            [
+              "(k)",
+              "Parent or guardian to provide education to a child between 6 and 14"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Apply to **citizens only**; **non-justiciable**, though Parliament may enforce them by law and courts use them to uphold laws."
+            },
+            {
+              "text": "The Swaran Singh Committee suggested eight duties; the amendment listed ten. Its proposals for a duty to pay taxes and for penalties were **not** accepted."
+            },
+            {
+              "text": "**Not** Fundamental Duties: voting, paying taxes, family planning."
+            },
+            {
+              "text": "The Justice **Verma Committee (1999)** listed laws that already enforce some duties, such as the Prevention of Insults to National Honour Act, 1971."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which of the following are Directive Principles? (1) Securing a uniform civil code. (2) Free and compulsory education for children of 6 to 14. (3) Protecting monuments of national importance. (4) Developing the scientific temper.",
+          "steps": [
+            "Item 1: Article 44. A Directive.",
+            "Item 2: this was Article 45 until 2002; it is now a Fundamental Right under Article 21A. Not a Directive.",
+            "Item 3: Article 49. A Directive.",
+            "Item 4: Article 51A(h). A Fundamental Duty.",
+            "The setter has mixed three Parts; sort each item by Part before counting."
+          ],
+          "answer": "1 and 3 only."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 48A",
+            "definition": "A Directive to the State to protect environment, forests and wildlife."
+          },
+          "b": {
+            "term": "Article 51A(g)",
+            "definition": "A duty of every citizen to protect the natural environment."
+          },
+          "difference": "One binds the State, the other the citizen.",
+          "test": "Look at who is addressed: 'the State shall' or 'every citizen'.",
+          "common_error": "Calling environmental protection only a Fundamental Duty."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of these is a Directive / Duty / Right': one item from each Part on the same theme (education, environment, legal aid); sort by Part."
+            },
+            {
+              "angle": "Statement set on amendments: which Directives were added by the 42nd, 44th, 86th and 97th; Article 43B is wrongly given to the 42nd."
+            },
+            {
+              "angle": "Pair-matching of classification: uniform civil code as 'Gandhian' is the trap; it is liberal-intellectual, as is separation of the judiciary."
+            },
+            {
+              "angle": "Assertion-reason: Directives are non-justiciable, yet a law implementing Article 39(b) or (c) is protected by Article 31C."
+            },
+            {
+              "angle": "Statement set on duties: 'apply to all persons', 'enforceable by writ' and 'include paying taxes' are false."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

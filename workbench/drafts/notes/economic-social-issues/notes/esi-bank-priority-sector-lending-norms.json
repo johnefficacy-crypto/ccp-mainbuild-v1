@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-priority-sector-lending-norms",
+  "title": "Priority sector lending norms",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "a9454c10-00ae-4e32-82b2-0b5bca9ca1d4",
+    "microtopic_name": "Priority sector lending norms"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Directions: Priority Sector Lending (Targets and Classification), 2025 (effective 1 April 2025)",
+    "RBI circular on Priority Sector Lending Certificates (7 April 2016)",
+    "Report of the Internal Working Group to Revisit Priority Sector Guidelines (2015)"
+  ],
+  "one_line": "Commercial banks must lend 40% of adjusted net bank credit to the priority sector: 18% to agriculture (10% to small and marginal farmers), 7.5% to micro enterprises and 12% to weaker sections.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "overall",
+      "prompt": "What is the overall priority sector target for domestic commercial banks?",
+      "answer": "40% of adjusted net bank credit (ANBC) or credit equivalent of off-balance sheet exposure, whichever is higher.",
+      "section_key": "targets"
+    },
+    {
+      "key": "agri",
+      "prompt": "What are the agriculture targets?",
+      "answer": "18% of ANBC, of which 10% to small and marginal farmers.",
+      "section_key": "targets"
+    },
+    {
+      "key": "micro-weak",
+      "prompt": "What are the sub-targets for micro enterprises and weaker sections?",
+      "answer": "7.5% and 12% of ANBC.",
+      "section_key": "targets"
+    },
+    {
+      "key": "others",
+      "prompt": "What are the overall targets for RRBs, small finance banks and urban cooperative banks?",
+      "answer": "RRBs 75%; small finance banks 60%; urban cooperative banks 60%.",
+      "section_key": "targets"
+    },
+    {
+      "key": "categories",
+      "prompt": "Which are the eight priority sector categories?",
+      "answer": "Agriculture, MSME, export credit, education, housing, social infrastructure, renewable energy and others.",
+      "section_key": "categories"
+    },
+    {
+      "key": "pslc",
+      "prompt": "What are the four types of Priority Sector Lending Certificate?",
+      "answer": "PSLC-Agriculture, PSLC-Small and Marginal Farmers, PSLC-Micro Enterprises and PSLC-General.",
+      "section_key": "pslc"
+    },
+    {
+      "key": "shortfall",
+      "prompt": "What happens to a bank that misses its target?",
+      "answer": "It deposits the shortfall in RIDF and other funds with NABARD, NHB, SIDBI and MUDRA at below-market rates.",
+      "section_key": "pslc"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Purpose and history",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Priority sector lending (PSL) directs a fixed share of bank credit to sectors that are important for employment and equity but would otherwise get too little: farming, small business, housing for the poor, education and exports. The idea dates from the National Credit Council of 1968; the list was formalised in **1972**, a target of 33.3% was set in 1974 and raised to **40%** in 1980 (to be met by 1985). The current rules are the **Master Directions of 2025**, effective **1 April 2025**."
+        }
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "Targets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Lender",
+            "Total",
+            "Agriculture",
+            "Micro enterprises",
+            "Weaker sections"
+          ],
+          "rows": [
+            [
+              "Domestic commercial banks; foreign banks with 20 or more branches",
+              "40%",
+              "18% (small and marginal farmers 10%)",
+              "7.5%",
+              "12%"
+            ],
+            [
+              "Foreign banks with fewer than 20 branches",
+              "40% (up to 32% may be export credit)",
+              "Not applicable",
+              "Not applicable",
+              "Not applicable"
+            ],
+            [
+              "Regional Rural Banks",
+              "75%",
+              "18% (small and marginal farmers 10%)",
+              "7.5%",
+              "15%"
+            ],
+            [
+              "Small finance banks",
+              "60% (from 2025-26; earlier 75%)",
+              "18% (10%)",
+              "7.5%",
+              "12%"
+            ],
+            [
+              "Urban cooperative banks",
+              "60%",
+              "No separate target",
+              "7.5%",
+              "12%"
+            ]
+          ],
+          "caption": "Percentages of ANBC or credit equivalent of off-balance sheet exposure, whichever is higher."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "ANBC",
+              "definition": "Adjusted net bank credit: net bank credit plus specified investments, less items such as bills rediscounted with RBI and eligible long-term infrastructure bonds."
+            },
+            {
+              "term": "Weaker sections",
+              "definition": "Small and marginal farmers, artisans, SC and ST borrowers, self-help groups, distressed farmers indebted to moneylenders, minorities, persons with disabilities, and women up to a set limit."
+            },
+            {
+              "term": "District weights",
+              "definition": "Incremental priority credit gets a weight of 125% in districts with low per capita priority credit and 90% in districts with high per capita credit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "categories",
+      "title": "Categories and limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Key limit under the 2025 Directions"
+          ],
+          "rows": [
+            [
+              "Agriculture",
+              "Farm credit, agriculture infrastructure and ancillary activities; loans against warehouse receipts within set limits"
+            ],
+            [
+              "Micro, small and medium enterprises",
+              "All bank loans to MSMEs as defined in law"
+            ],
+            [
+              "Export credit",
+              "Incremental export credit up to 2% of ANBC for domestic banks, within a per-borrower limit"
+            ],
+            [
+              "Education",
+              "Up to ₹25 lakh per student, including vocational courses"
+            ],
+            [
+              "Housing",
+              "₹50 lakh, ₹45 lakh or ₹35 lakh by size of centre, with ceilings on dwelling cost"
+            ],
+            [
+              "Social infrastructure",
+              "Schools, drinking water, sanitation; health care facilities in tier II to tier VI centres"
+            ],
+            [
+              "Renewable energy",
+              "Up to ₹35 crore per borrower; ₹10 lakh for individual households"
+            ],
+            [
+              "Others",
+              "Small loans to weaker sections, self-help groups and start-ups within limits"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pslc",
+      "title": "Meeting the target",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Direct lending",
+              "text": "The normal route."
+            },
+            {
+              "label": "Priority Sector Lending Certificates",
+              "text": "Since **April 2016**: a bank with surplus priority lending sells certificates on RBI's e-Kuber platform to a bank with a deficit. Only the **fulfilment** is traded; the loans and their risk stay with the seller. Four types, sold in lots of ₹25 lakh, all expiring on **31 March**."
+            },
+            {
+              "label": "Other routes",
+              "text": "Co-lending with NBFCs, on-lending to NBFCs and microfinance institutions within limits, securitisation and direct assignment, and inter-bank participation certificates."
+            },
+            {
+              "label": "Shortfall",
+              "text": "Allocated to the **Rural Infrastructure Development Fund** and similar funds with NABARD, NHB, SIDBI and MUDRA; the interest paid is linked to the Bank Rate and falls as the shortfall rises. Shortfall is assessed on the average of quarterly achievement."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A domestic bank has ANBC of ₹1,00,000 crore. Its priority sector loans are ₹37,000 crore, of which agriculture is ₹16,500 crore. What are the shortfalls, and what can it do before 31 March?",
+          "steps": [
+            "Overall target = 40% = ₹40,000 crore; shortfall = 40,000 − 37,000 = ₹3,000 crore.",
+            "Agriculture target = 18% = ₹18,000 crore; shortfall = 18,000 − 16,500 = ₹1,500 crore.",
+            "Buying PSLC-Agriculture of ₹1,500 crore closes the agriculture gap and counts toward the overall target too.",
+            "A further ₹1,500 crore of PSLC-General (or any other PSLC) closes the overall gap."
+          ],
+          "answer": "Shortfalls of ₹3,000 crore overall and ₹1,500 crore in agriculture; buy ₹1,500 crore PSLC-Agriculture and ₹1,500 crore of other PSLCs, or the amounts go to RIDF-type funds."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PSLC",
+            "definition": "Tradable certificate transferring only priority sector achievement; no loan or risk moves."
+          },
+          "b": {
+            "term": "Inter-bank participation certificate",
+            "definition": "Transfer of a share in the underlying loans, with risk sharing, for 91 to 180 days."
+          },
+          "difference": "PSLC trades compliance; an IBPC trades the asset.",
+          "test": "If the loan stays on the seller's books, it is a PSLC.",
+          "common_error": "Giving the small finance bank target as 75% after 2025-26."
+        }
+      ]
+    },
+    {
+      "key": "debate",
+      "title": "Debate",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "For",
+              "text": "Credit reaches small borrowers and backward districts; supports food security and jobs."
+            },
+            {
+              "label": "Against",
+              "text": "Pre-empts bank resources, may raise NPAs and lower profitability; the Narasimham Committee (1991) wanted it cut to 10% of credit for a redefined priority sector. Agriculture shows the highest gross NPA ratio among sectors."
+            },
+            {
+              "label": "Direction of reform",
+              "text": "Wider definitions (renewable energy, health, start-ups), tradable certificates and district weights rather than lower targets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Overall PSL target for domestic commercial banks: 40% of ANBC (distractors: 33%, 45%, 75%)."
+            },
+            {
+              "angle": "Sub-target for micro enterprises: 7.5%; weaker sections: 12%."
+            },
+            {
+              "angle": "PSL target for RRBs: 75%."
+            },
+            {
+              "angle": "PSLCs are traded on: RBI's e-Kuber platform; they expire on 31 March."
+            },
+            {
+              "angle": "Education loan limit under PSL: ₹25 lakh."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

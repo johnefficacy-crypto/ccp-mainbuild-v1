@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-env-natural-energy-resources",
+  "title": "Natural and energy resources: renewable and non-renewable",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "People, Development and Environment",
+    "topic_id": "27ea200a-ce4a-48a5-91c0-3f472eaa16ab",
+    "microtopic_id": "7e8295c5-5c2e-4c12-94e6-4db0df6a96cd",
+    "microtopic_name": "Natural and energy resources"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IX People, Development and Environment (National Testing Agency)",
+    "Ministry of New and Renewable Energy, physical progress pages; Central Electricity Authority installed capacity reports",
+    "Forest Survey of India, India State of Forest Report 2023",
+    "India's Updated First Nationally Determined Contribution under the Paris Agreement (August 2022); India's NDC 2031–2035 (submitted 24 April 2026)"
+  ],
+  "one_line": "Resources are renewable (solar, wind, hydro, biomass, geothermal, tidal) or non-renewable (coal, oil, gas, uranium); India targets 500 GW non-fossil capacity by 2030 and net zero by 2070.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "classify",
+      "prompt": "Classify resources by renewability.",
+      "answer": "Renewable: solar, wind, water, biomass. Non-renewable: fossil fuels and minerals. Forests and soil are renewable only if used within regeneration rates.",
+      "section_key": "types"
+    },
+    {
+      "key": "bhadla",
+      "prompt": "Where is the Bhadla solar park?",
+      "answer": "Jodhpur district, Rajasthan; one of the largest operational solar parks in the world.",
+      "section_key": "energy"
+    },
+    {
+      "key": "muppandal",
+      "prompt": "Where is a major wind farm cluster in India?",
+      "answer": "Muppandal, Kanyakumari district, Tamil Nadu.",
+      "section_key": "energy"
+    },
+    {
+      "key": "geothermal",
+      "prompt": "Name an Indian geothermal site.",
+      "answer": "Puga valley in Ladakh; also Manikaran (Himachal Pradesh).",
+      "section_key": "energy"
+    },
+    {
+      "key": "nuclear",
+      "prompt": "What are the three stages of India's nuclear programme?",
+      "answer": "Pressurised heavy water reactors (natural uranium), fast breeder reactors (plutonium), thorium-based reactors; Homi Bhabha's plan.",
+      "section_key": "energy"
+    },
+    {
+      "key": "forest",
+      "prompt": "What share of India's area is forest cover (ISFR 2023)?",
+      "answer": "21.76%; forest and tree cover together 25.17%.",
+      "section_key": "resources"
+    },
+    {
+      "key": "netzero",
+      "prompt": "When does India aim to reach net-zero emissions?",
+      "answer": "By 2070, announced at COP26 in Glasgow (2021).",
+      "section_key": "energy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Classifying resources",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types"
+          ],
+          "rows": [
+            [
+              "Renewability",
+              "**Renewable** (solar, wind, water, biomass); **non-renewable** (coal, petroleum, natural gas, uranium, minerals)"
+            ],
+            [
+              "Origin",
+              "**Biotic** (forests, fish, livestock) and **abiotic** (minerals, water, land)"
+            ],
+            [
+              "Distribution",
+              "**Ubiquitous** (air) and **localised** (minerals)"
+            ],
+            [
+              "Energy use",
+              "**Conventional** (coal, oil, large hydro, firewood) and **non-conventional** (solar, wind, tidal, geothermal, biogas)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The geography-environment prelims notes on renewable energy and on mineral and energy resources give site lists and capacity detail; this note classifies resources and sets out the targets NET asks. The **resource curse** describes countries rich in minerals but poor in growth; **sustainable yield** means harvesting no faster than regeneration."
+        }
+      ]
+    },
+    {
+      "key": "energy",
+      "title": "Energy sources",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Indian facts"
+          ],
+          "rows": [
+            [
+              "**Solar**",
+              "National Solar Mission (2010) under NAPCC; Bhadla solar park, Rajasthan; International Solar Alliance (2015), headquartered in Gurugram"
+            ],
+            [
+              "**Hybrid parks**",
+              "Khavda renewable energy park in Kutch, Gujarat, combines solar and wind on a very large scale"
+            ],
+            [
+              "**Wind**",
+              "Strong in Tamil Nadu, Gujarat, Karnataka; Muppandal cluster"
+            ],
+            [
+              "**Hydro**",
+              "Small hydro (up to 25 MW) is under MNRE; large hydro was declared renewable in March 2019 but is often listed separately in capacity tables"
+            ],
+            [
+              "**Biomass and biogas**",
+              "Crop residue, bagasse co-generation, gobar gas"
+            ],
+            [
+              "**Geothermal**",
+              "Puga valley (Ladakh), Manikaran (Himachal Pradesh)"
+            ],
+            [
+              "**Tidal**",
+              "Potential in the Gulf of Khambhat, Gulf of Kutch and Sundarbans"
+            ],
+            [
+              "**Nuclear**",
+              "Three-stage plan; India holds large thorium reserves in monazite sands of Kerala and Odisha"
+            ],
+            [
+              "**Coal**",
+              "Largest source of electricity; Gondwana coalfields of the Damodar valley"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nonfossil-target",
+              "claim": "Non-fossil capacity target",
+              "value": "500 GW of installed non-fossil capacity by 2030",
+              "as_of": "2021-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "nonfossil-share",
+              "claim": "Non-fossil share of installed power capacity",
+              "value": "Over 54% (300.5 GW of about 552 GW) on 31 July 2026; 50% was first crossed in June 2025",
+              "as_of": "2026-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "net-zero",
+              "claim": "Net-zero target year",
+              "value": "2070",
+              "as_of": "2021-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-01",
+              "institution": "Government of India (COP26 statement)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "resources",
+      "title": "Land, forest, water and soil",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forests",
+              "text": "**ISFR 2023**: forest cover **21.76%** and forest plus tree cover **25.17%** of geographical area; National Forest Policy 1988 goal is **33%**."
+            },
+            {
+              "label": "Water",
+              "text": "India has about 18% of the world's population and about 4% of its freshwater resources; agriculture is the largest user."
+            },
+            {
+              "label": "Soil",
+              "text": "Erosion by water and wind, salinity, waterlogging; conservation by contour ploughing, terracing, shelter belts."
+            },
+            {
+              "label": "Minerals",
+              "text": "Concentrated in the Chota Nagpur plateau, Odisha and the Dharwar belt of Karnataka; finite and non-renewable, so recycling and substitution matter."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "isfr-2023",
+              "claim": "Forest cover and forest plus tree cover (ISFR 2023)",
+              "value": "21.76% and 25.17% of geographical area",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Forest Survey of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A State plans 1,000 MW of new capacity: (a) 30 MW nuclear share, (b) 600 MW solar, (c) 300 MW coal, (d) 70 MW bagasse co-generation. How much is renewable and how much non-fossil?",
+          "steps": [
+            "(a) Nuclear: non-fossil but not renewable.",
+            "(b) Solar 600 MW: renewable.",
+            "(c) Coal 300 MW: fossil.",
+            "(d) Bagasse 70 MW: renewable (biomass).",
+            "Renewable = 600 + 70; non-fossil = 670 + 30."
+          ],
+          "answer": "670 MW renewable; 700 MW non-fossil."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Renewable energy",
+            "definition": "Sources naturally replenished on a human time-scale: solar, wind, small hydro, biomass."
+          },
+          "b": {
+            "term": "Non-fossil energy",
+            "definition": "All sources other than fossil fuels: renewables plus large hydro and nuclear."
+          },
+          "difference": "Non-fossil is the wider category.",
+          "test": "Nuclear and large hydro are non-fossil but not renewable in Indian targets.",
+          "common_error": "Treating the 50% non-fossil goal as a renewables-only goal."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is solar growing fastest?",
+              "a": "Module prices have fallen steeply, land-based parks and rooftop schemes scale quickly, and solar suits India's high insolation. Its weakness is intermittency, which storage, grid flexibility and hybrid wind-solar parks address."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match energy site with State: Bhadla–Rajasthan, Muppandal–Tamil Nadu, Puga–Ladakh."
+            },
+            {
+              "angle": "Statement set: 'nuclear power is renewable' is false; it is non-fossil."
+            },
+            {
+              "angle": "Match target with year: 500 GW non-fossil–2030, net zero–2070."
+            },
+            {
+              "angle": "Arrange stages of the nuclear programme in order: PHWR, fast breeder, thorium."
+            },
+            {
+              "angle": "Assertion–reason: forests are renewable only when harvest stays within regeneration."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

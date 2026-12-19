@@ -133,6 +133,23 @@ class _Query:
         self.filters.append((key, "in", list(vals)))
         return self
 
+    def contains(self, key, val):
+        self.filters.append((key, "cs", val))
+        return self
+
+    @classmethod
+    def _json_contains(cls, cell, val):
+        """PostgreSQL jsonb ``@>`` semantics for dicts/lists/scalars."""
+        if isinstance(val, dict):
+            return isinstance(cell, dict) and all(
+                k in cell and cls._json_contains(cell[k], v) for k, v in val.items()
+            )
+        if isinstance(val, list):
+            return isinstance(cell, list) and all(
+                any(cls._json_contains(c, v) for c in cell) for v in val
+            )
+        return cell == val
+
     def order(self, key, desc=False, **kwargs):
         self._order_key = key
         self._desc = desc
@@ -284,6 +301,8 @@ class _Query:
                 return False
             if op == "in" and cell not in val:
                 return False
+            if op == "cs" and not self._json_contains(cell, val):
+                return False
             if op == "not_in" and cell in val:
                 return False
         return True
@@ -388,6 +407,8 @@ class SBStub:
         params = params or {}
         if name in _EXAM_INTEL_AGGREGATES:
             return _RpcCall(self._exam_intel_aggregate(name, params.get("p_exam_id")))
+        if name == "exam_intel_console_aggregate":
+            return _RpcCall(self._exam_intel_console_aggregate(params.get("p_exam_ids") or []))
         # Emulate the atomic counter RPCs by performing the same UPDATE.
         if name == "community_inc_thread_reply_count":
             return _RpcCall(self._inc("community_threads", params.get("p_thread_id"), "reply_count", params.get("p_delta", 0), floor_at_zero=True))
@@ -401,6 +422,8 @@ class SBStub:
             return _RpcCall(self._inc("community_resources", params.get("p_resource_id"), "report_count", params.get("p_delta", 0), floor_at_zero=True))
         if name == "apply_mock_mastery_delta":
             return _RpcCall(self._apply_mock_mastery_delta(params))
+        if name == "apply_mock_review_mastery_delta":
+            return _RpcCall(self._apply_mock_review_mastery_delta(params))
         if name == "claim_mock_mastery_retry":
             return _RpcCall(self._claim_mock_mastery_retry(params))
         if name == "complete_mock_mastery_retry":
@@ -434,6 +457,16 @@ class SBStub:
         if name == "submit_calc_gym_session":
             return _RpcCall(self._submit_calc_gym_session(params))
         return _RpcCall(None)
+
+    def _exam_intel_console_aggregate(self, exam_ids: list[str]) -> list[dict[str, Any]]:
+        """Migration 331's console aggregate, emulated by the Python path it
+        replaces (test_ei_perf_2_console_aggregate_integration proves the SQL
+        returns the same on real Postgres)."""
+        from app.exam_intelligence import work_queue  # noqa: PLC0415
+
+        ids = sorted({i for i in exam_ids if i})
+        agg = work_queue._aggregate_in_python(self, [{"id": i} for i in ids], include_details=False)
+        return [{"exam_id": i, **agg[i]} for i in ids]
 
     def _exam_intel_aggregate(self, name: str, exam_id: Any) -> Any:
         """Migration 326's summary aggregates, emulated by the Python helpers
@@ -716,6 +749,9 @@ class SBStub:
             "section_locks_enabled": bool(
                 p_template_snapshot.get("section_locks_enabled", False)
             ),
+            # MOCK-FIX-3 (migration 342) column defaults.
+            "current_block_index": 0,
+            "block_state": None,
         }
         new_responses = [
             {
@@ -741,123 +777,118 @@ class SBStub:
 
         return [{"blueprint_id": bp_id, "attempt_id": attempt_id}]
 
-    def _ensure_mock_correction_draft(self, params: dict[str, Any]) -> dict[str, Any] | None:
-        """Emulate ensure_mock_correction_draft RPC (migration 182).
+    # ── mock correction drafts (migration 182, re-keyed per user by 334) ─────
+    #
+    # CORR-1 / migration 334: one OPEN (drafted) correction per user × category
+    # × topic. A conflicting draft is not inserted again: its source question
+    # ids are unioned and this mock's evidence {mock_test_id, source_questions}
+    # replaces/appends in metadata.evidence (last 10).
 
-        Ownership + source_type guard (D2): raises if the mock is not owned by
-        p_user_id or is not a platform_attempt.  Idempotent: inserts only when
-        no drafted row with the same (mock_test_id, user_id, category, topic)
-        exists; otherwise returns the existing row.
-        """
-        mock_test_id = params.get("p_mock_test_id")
-        user_id = params.get("p_user_id")
-        category = params.get("p_category")
-        topic = params.get("p_topic") or None
-        title = params.get("p_title") or ""
-        source_questions = params.get("p_source_questions") or []
+    @staticmethod
+    def _corr_union(a: Any, b: Any) -> list:
+        return sorted({*(a or []), *(b or [])})
 
-        mock_rows = [
-            r for r in self.db.get("mock_tests", [])
-            if r.get("id") == mock_test_id
-            and r.get("user_id") == user_id
-            and r.get("source_type") == "platform_attempt"
-        ]
-        if not mock_rows:
-            raise RuntimeError("platform_attempt mock not found for user")
+    @staticmethod
+    def _corr_append_evidence(metadata: Any, mock_test_id: Any, src_qs: Any) -> dict:
+        meta = dict(metadata or {})
+        ev = [e for e in (meta.get("evidence") or []) if str(e.get("mock_test_id")) != str(mock_test_id)]
+        ev.append({"mock_test_id": mock_test_id, "source_questions": list(src_qs or []), "at": None})
+        meta["evidence"] = ev[-10:]
+        return meta
 
-        store = self.db.setdefault("mock_correction_tasks", [])
-
-        for row in store:
+    def _corr_open_row(self, user_id: Any, category: Any, topic: Any) -> dict[str, Any] | None:
+        for row in self.db.get("mock_correction_tasks", []):
             if (
-                row.get("mock_test_id") == mock_test_id
-                and row.get("user_id") == user_id
+                row.get("user_id") == user_id
                 and row.get("category") == category
                 and row.get("state") == "drafted"
                 and (row.get("topic") or None) == topic
             ):
                 return row
+        return None
 
-        new_row: dict[str, Any] = {
-            "id": str(uuid.uuid4()),
-            "mock_test_id": mock_test_id,
-            "user_id": user_id,
-            "category": category,
-            "topic": topic,
-            "title": title,
-            "source_questions": source_questions,
-            "state": "drafted",
-            "study_task_id": None,
-            "created_at": None,
-            "applied_at": None,
-        }
-        store.append(new_row)
-        return new_row
+    def _corr_upsert(self, mock_test_id: Any, user_id: Any, d: dict[str, Any], *, manual: bool) -> None:
+        cat = d.get("category")
+        topic = d.get("topic") or None
+        title = d.get("title") or ""
+        src_qs = d.get("source_questions") or []
+        row = self._corr_open_row(user_id, cat, topic)
+        if row is None:
+            self.db.setdefault("mock_correction_tasks", []).append({
+                "id": str(uuid.uuid4()),
+                "mock_test_id": mock_test_id,
+                "user_id": user_id,
+                "category": cat,
+                "topic": topic,
+                "title": title,
+                "source_questions": list(src_qs),
+                "state": "drafted",
+                "study_task_id": None,
+                "created_at": None,
+                "applied_at": None,
+                "metadata": self._corr_append_evidence({}, mock_test_id, src_qs),
+                "updated_at": None,
+            })
+            return
+        if manual and row.get("mock_test_id") == mock_test_id:
+            row["title"] = title
+            row["source_questions"] = list(src_qs)
+        else:
+            row["source_questions"] = self._corr_union(row.get("source_questions"), src_qs)
+        row["metadata"] = self._corr_append_evidence(row.get("metadata"), mock_test_id, src_qs)
 
-    def _ensure_mock_correction_drafts(self, params: dict[str, Any]) -> list[dict[str, Any]]:
-        """Emulate ensure_mock_correction_drafts RPC (migration 182).
+    def _corr_touched(self, mock_test_id: Any, user_id: Any) -> list[dict[str, Any]]:
+        return [
+            r for r in self.db.get("mock_correction_tasks", [])
+            if r.get("user_id") == user_id
+            and r.get("state") == "drafted"
+            and (
+                r.get("mock_test_id") == mock_test_id
+                or any(str(e.get("mock_test_id")) == str(mock_test_id)
+                       for e in ((r.get("metadata") or {}).get("evidence") or []))
+            )
+        ]
 
-        Atomic bulk upsert (D1 fix): all drafts are processed in one call.
-        Ownership + source_type guard (D2): raises if mock is not owned by
-        p_user_id or is not a platform_attempt.  ON CONFLICT DO NOTHING per key.
-        """
-        mock_test_id = params.get("p_mock_test_id")
-        user_id = params.get("p_user_id")
-        drafts: list[dict[str, Any]] = params.get("p_drafts") or []
-
-        mock_rows = [
-            r for r in self.db.get("mock_tests", [])
-            if r.get("id") == mock_test_id
+    def _corr_platform_mock_or_raise(self, mock_test_id: Any, user_id: Any) -> None:
+        if not any(
+            r.get("id") == mock_test_id
             and r.get("user_id") == user_id
             and r.get("source_type") == "platform_attempt"
-        ]
-        if not mock_rows:
+            for r in self.db.get("mock_tests", [])
+        ):
             raise RuntimeError("platform_attempt mock not found for user")
 
-        store = self.db.setdefault("mock_correction_tasks", [])
+    def _ensure_mock_correction_draft(self, params: dict[str, Any]) -> dict[str, Any] | None:
+        """Emulate ensure_mock_correction_draft (182 guard, 334 per-user merge)."""
+        mock_test_id = params.get("p_mock_test_id")
+        user_id = params.get("p_user_id")
+        self._corr_platform_mock_or_raise(mock_test_id, user_id)
+        d = {
+            "category": params.get("p_category"),
+            "topic": params.get("p_topic") or None,
+            "title": params.get("p_title") or "",
+            "source_questions": params.get("p_source_questions") or [],
+        }
+        self._corr_upsert(mock_test_id, user_id, d, manual=False)
+        return self._corr_open_row(user_id, d["category"], d["topic"])
 
-        for d in drafts:
-            cat = d.get("category")
-            topic = d.get("topic") or None
-            title = d.get("title") or ""
-            src_qs = d.get("source_questions") or []
-
-            existing = any(
-                row.get("mock_test_id") == mock_test_id
-                and row.get("user_id") == user_id
-                and row.get("category") == cat
-                and row.get("state") == "drafted"
-                and (row.get("topic") or None) == topic
-                for row in store
-            )
-            if not existing:
-                store.append({
-                    "id": str(uuid.uuid4()),
-                    "mock_test_id": mock_test_id,
-                    "user_id": user_id,
-                    "category": cat,
-                    "topic": topic,
-                    "title": title,
-                    "source_questions": src_qs,
-                    "state": "drafted",
-                    "study_task_id": None,
-                    "created_at": None,
-                    "applied_at": None,
-                })
-
-        return [
-            r for r in store
-            if r.get("mock_test_id") == mock_test_id
-            and r.get("user_id") == user_id
-            and r.get("state") == "drafted"
-        ]
+    def _ensure_mock_correction_drafts(self, params: dict[str, Any]) -> list[dict[str, Any]]:
+        """Emulate ensure_mock_correction_drafts (182 guard, 334 per-user merge).
+        Returns the open drafts this mock created or added evidence to."""
+        mock_test_id = params.get("p_mock_test_id")
+        user_id = params.get("p_user_id")
+        self._corr_platform_mock_or_raise(mock_test_id, user_id)
+        for d in params.get("p_drafts") or []:
+            self._corr_upsert(mock_test_id, user_id, d, manual=False)
+        return self._corr_touched(mock_test_id, user_id)
 
     def _replace_manual_mock_correction_drafts(self, params: dict[str, Any]) -> list[dict[str, Any]]:
-        """Emulate replace_manual_mock_correction_drafts RPC (migration 182).
+        """Emulate replace_manual_mock_correction_drafts (182 + 334).
 
-        Single atomic replacement: upsert desired drafted rows, delete obsolete
-        drafted rows (preserving applied/dismissed), update review_state.
-        Mirrors the PL/pgSQL transaction: raises on mock-not-found or
-        platform_attempt; empty p_drafts deletes all and sets 'reviewed'.
+        Own open drafts keep replace semantics; a key whose open draft belongs to
+        another mock gets this mock's evidence merged in. Obsolete keys: own
+        drafts deleted, this mock's evidence stripped from others' drafts.
+        Applied/dismissed rows are never touched.
         """
         mock_test_id = params.get("p_mock_test_id")
         user_id = params.get("p_user_id")
@@ -869,86 +900,32 @@ class SBStub:
         ]
         if not mock_rows:
             raise RuntimeError("mock not found")
-
         mock = mock_rows[0]
         if mock.get("source_type") == "platform_attempt":
             raise RuntimeError("PLATFORM_ATTEMPT_MANUAL_CORRECTION_FORBIDDEN")
 
-        store = self.db.setdefault("mock_correction_tasks", [])
-
-        if not drafts:
-            self.db["mock_correction_tasks"] = [
-                r for r in store
-                if not (
-                    r.get("mock_test_id") == mock_test_id
-                    and r.get("user_id") == user_id
-                    and r.get("state") == "drafted"
-                )
-            ]
-            mock["review_state"] = "reviewed"
-            return []
-
-        # UPSERT: update existing drafted rows or insert new ones.
+        self.db.setdefault("mock_correction_tasks", [])
         for d in drafts:
-            cat = d.get("category")
-            topic = d.get("topic") or None
-            title = d.get("title") or ""
-            src_qs = d.get("source_questions") or []
+            self._corr_upsert(mock_test_id, user_id, d, manual=True)
 
-            existing = None
-            for row in self.db.get("mock_correction_tasks", []):
-                if (
-                    row.get("mock_test_id") == mock_test_id
-                    and row.get("user_id") == user_id
-                    and row.get("state") == "drafted"
-                    and row.get("category") == cat
-                    and (row.get("topic") or None) == topic
-                ):
-                    existing = row
-                    break
-
-            if existing is not None:
-                existing["state"] = "drafted"
-                existing["title"] = title
-                existing["source_questions"] = src_qs
-            else:
-                self.db["mock_correction_tasks"].append({
-                    "id": str(uuid.uuid4()),
-                    "mock_test_id": mock_test_id,
-                    "user_id": user_id,
-                    "category": cat,
-                    "topic": topic,
-                    "title": title,
-                    "source_questions": src_qs,
-                    "state": "drafted",
-                    "study_task_id": None,
-                    "created_at": None,
-                    "applied_at": None,
-                })
-
-        # DELETE obsolete drafted rows not in the desired set.
-        desired_keys = {
-            (d.get("category"), d.get("topic") or None)
-            for d in drafts
-        }
-        self.db["mock_correction_tasks"] = [
-            r for r in self.db["mock_correction_tasks"]
-            if not (
-                r.get("mock_test_id") == mock_test_id
-                and r.get("user_id") == user_id
+        desired_keys = {(d.get("category"), d.get("topic") or None) for d in drafts}
+        kept: list[dict[str, Any]] = []
+        for r in self.db["mock_correction_tasks"]:
+            obsolete = (
+                r.get("user_id") == user_id
                 and r.get("state") == "drafted"
                 and (r.get("category"), r.get("topic") or None) not in desired_keys
             )
-        ]
+            if obsolete and r.get("mock_test_id") == mock_test_id:
+                continue
+            if obsolete and r.get("metadata"):
+                ev = r["metadata"].get("evidence") or []
+                r["metadata"]["evidence"] = [e for e in ev if str(e.get("mock_test_id")) != str(mock_test_id)]
+            kept.append(r)
+        self.db["mock_correction_tasks"] = kept
 
-        mock["review_state"] = "correction_drafted"
-
-        return [
-            r for r in self.db.get("mock_correction_tasks", [])
-            if r.get("mock_test_id") == mock_test_id
-            and r.get("user_id") == user_id
-            and r.get("state") == "drafted"
-        ]
+        mock["review_state"] = "correction_drafted" if drafts else "reviewed"
+        return self._corr_touched(mock_test_id, user_id) if drafts else []
 
     def _update_pyq_question_review_atomic(self, params: dict[str, Any]) -> dict[str, Any] | None:
         """Emulate the atomic question-review cascade RPC (migration 151)."""
@@ -1442,6 +1419,42 @@ class SBStub:
         audit.append({
             "id": str(_uuid.uuid4()), "user_id": user_id, "topic_id": topic_id, "attempt_id": attempt_id,
             "before_mastery_db": current, "after_mastery_db": new_value, "delta_applied_db": delta_db, "reason": reason,
+        })
+        return {"applied": True, "before": current, "after": new_value, "delta": delta_db}
+
+    def _apply_mock_review_mastery_delta(self, params: dict[str, Any]) -> dict[str, Any]:
+        """Emulate apply_mock_review_mastery_delta (migration 339): the attempt
+        RPC keyed on (user, topic, mock_test) instead of (user, topic, attempt)."""
+        import uuid as _uuid
+
+        user_id = params.get("p_user_id")
+        topic_id = params.get("p_topic_id")
+        mock_test_id = params.get("p_mock_test_id")
+        delta_db = float(params.get("p_delta_db") or 0)
+        reason = params.get("p_reason") or "mock_review"
+
+        audit = self.db.setdefault("user_topic_mastery_audit", [])
+        for r in audit:
+            if r.get("user_id") == user_id and r.get("topic_id") == topic_id and r.get("mock_test_id") == mock_test_id:
+                return {"applied": False, "reason": "already_applied"}
+
+        mastery = self.db.setdefault("user_topic_mastery", [])
+        row = None
+        for r in mastery:
+            if r.get("user_id") == user_id and r.get("topic_id") == topic_id and not r.get("exam_id") and not r.get("exam_phase_id"):
+                row = r
+                break
+        current = float(row.get("mastery_score")) if row is not None and row.get("mastery_score") is not None else 50.0
+        new_value = max(0.0, min(100.0, current + delta_db))
+        if row is None:
+            mastery.append({"id": str(_uuid.uuid4()), "user_id": user_id, "topic_id": topic_id, "mastery_score": new_value})
+        else:
+            row["mastery_score"] = new_value
+
+        audit.append({
+            "id": str(_uuid.uuid4()), "user_id": user_id, "topic_id": topic_id, "attempt_id": None,
+            "mock_test_id": mock_test_id, "before_mastery_db": current, "after_mastery_db": new_value,
+            "delta_applied_db": delta_db, "reason": reason,
         })
         return {"applied": True, "before": current, "after": new_value, "delta": delta_db}
 

@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-indas-indas21-translation-non-monetary-items",
+  "title": "Ind AS 21: translation of non-monetary items",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ind AS",
+    "topic_id": "bd5cee3f-558e-4a90-ac16-085b402e1425",
+    "microtopic_id": "ac8f41f0-78d6-46d6-9938-57b5778ecab9",
+    "microtopic_name": "Ind AS 21 — translation of non-monetary items"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ind AS 21, The Effects of Changes in Foreign Exchange Rates",
+    "Companies (Indian Accounting Standards) Rules, 2015 (as amended)",
+    "ICAI Study Material, Financial Reporting (Final)"
+  ],
+  "one_line": "Under Ind AS 21, non-monetary items at historical cost stay at the transaction-date rate; those at fair value use the rate when fair value was measured, the exchange effect following the gain or loss.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "functional",
+      "prompt": "Define functional currency.",
+      "answer": "The currency of the primary economic environment in which the entity operates.",
+      "section_key": "currency"
+    },
+    {
+      "key": "monetary",
+      "prompt": "What is a monetary item?",
+      "answer": "Units of currency held, and assets and liabilities to be received or paid in a fixed or determinable number of units of currency.",
+      "section_key": "items"
+    },
+    {
+      "key": "hist",
+      "prompt": "At what rate is a non-monetary item at historical cost translated?",
+      "answer": "The exchange rate at the date of the transaction.",
+      "section_key": "rules"
+    },
+    {
+      "key": "fv",
+      "prompt": "At what rate is a non-monetary item at fair value translated?",
+      "answer": "The rate at the date when the fair value was measured.",
+      "section_key": "rules"
+    },
+    {
+      "key": "oci",
+      "prompt": "Where does the exchange component go when the gain on a non-monetary item is in OCI?",
+      "answer": "Also in OCI.",
+      "section_key": "rules"
+    },
+    {
+      "key": "advance",
+      "prompt": "Which date fixes the rate when an advance is paid in foreign currency?",
+      "answer": "The date the non-monetary prepayment asset or deferred income liability was first recognised (Appendix B).",
+      "section_key": "rules"
+    },
+    {
+      "key": "examples",
+      "prompt": "Give three non-monetary items.",
+      "answer": "Property, plant and equipment, inventories, prepaid expenses, goodwill, equity investments.",
+      "section_key": "items"
+    }
+  ],
+  "sections": [
+    {
+      "key": "currency",
+      "title": "Functional and presentation currency",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Ind AS 21** introduces **functional currency**: the currency of the **primary economic environment** in which the entity operates, normally the one in which it mainly generates and spends cash. A **foreign currency** is any other currency. The **presentation currency** is the one in which the financial statements are presented."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Primary indicators",
+              "text": "The currency that mainly influences sales prices, and the currency that mainly influences labour, material and other costs."
+            },
+            {
+              "label": "Secondary indicators",
+              "text": "The currency in which financing is raised and in which operating receipts are retained."
+            },
+            {
+              "label": "Change",
+              "text": "Applied prospectively from the date of change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "items",
+      "title": "Monetary and non-monetary items",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Monetary items",
+            "Non-monetary items"
+          ],
+          "rows": [
+            [
+              "Cash and bank balances",
+              "Property, plant and equipment"
+            ],
+            [
+              "Trade receivables and payables",
+              "Inventories"
+            ],
+            [
+              "Loans and borrowings",
+              "Intangible assets and goodwill"
+            ],
+            [
+              "Provisions to be settled in cash",
+              "Prepaid expenses; advances paid or received for goods and services"
+            ],
+            [
+              "Lease liabilities",
+              "Right-of-use assets"
+            ],
+            [
+              "Dividends payable in cash",
+              "Investments in equity instruments"
+            ],
+            [
+              "Deferred tax (treated as monetary)",
+              "Provisions to be settled by delivering a non-monetary asset"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The essential feature of a monetary item is a **right to receive or obligation to deliver a fixed or determinable number of units of currency**."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Translation rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item at the reporting date",
+            "Rate",
+            "Exchange difference"
+          ],
+          "rows": [
+            [
+              "Monetary items",
+              "Closing rate",
+              "Profit or loss"
+            ],
+            [
+              "Non-monetary items at **historical cost**",
+              "Rate at the **date of the transaction**",
+              "None arises"
+            ],
+            [
+              "Non-monetary items at **fair value**",
+              "Rate at the date **fair value was measured**",
+              "Follows the gain or loss on the item"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gain in OCI",
+              "text": "If a gain or loss on a non-monetary item is recognised in **OCI** (revaluation of PPE; equity instruments at fair value through OCI), the exchange component is also in OCI."
+            },
+            {
+              "label": "Gain in profit or loss",
+              "text": "If the gain or loss is in **profit or loss** (investments at fair value through profit or loss), the exchange component is in profit or loss."
+            },
+            {
+              "label": "Two-amount comparisons",
+              "text": "For inventory (lower of cost and NRV) or an asset tested for impairment, compare cost at the historical rate with NRV or recoverable amount at the closing rate; a loss may arise in the functional currency though none exists in the foreign currency, or the reverse."
+            },
+            {
+              "label": "Advance consideration (Appendix B)",
+              "text": "Where a foreign currency advance is paid or received, the transaction date for the related asset, expense or income is the date the **non-monetary prepayment or deferred income** was first recognised."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An Indian company buys a machine for US$50,000 on 1 January when US$1 = ₹84, payable on 30 June. At 31 March the rate is ₹86. Ignore depreciation. How are the machine and the payable reported?",
+          "steps": [
+            "Machine (non-monetary, historical cost): 50,000 × 84 = ₹42,00,000; not retranslated.",
+            "Payable (monetary): 50,000 × 86 = ₹43,00,000.",
+            "Exchange loss of ₹1,00,000 in profit or loss."
+          ],
+          "answer": "Machine ₹42,00,000; payable ₹43,00,000; loss ₹1,00,000."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Imported inventory cost US$10,000 when the rate was ₹84. At year end its net realisable value is US$9,800 and the closing rate is ₹87. Is a write-down needed?",
+          "steps": [
+            "Cost = 10,000 × 84 = ₹8,40,000.",
+            "NRV = 9,800 × 87 = ₹8,52,600.",
+            "NRV in rupees exceeds cost."
+          ],
+          "answer": "No write-down, although NRV in dollars is below cost."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An equity investment classified at fair value through OCI cost US$20,000 at ₹82 and has a fair value of US$22,000 at year end, when the rate is ₹86. Find the amount recognised and where.",
+          "steps": [
+            "Cost = ₹16,40,000; year-end value = 22,000 × 86 = ₹18,92,000.",
+            "Total gain = ₹2,52,000, including the exchange effect."
+          ],
+          "answer": "The whole ₹2,52,000 is recognised in OCI."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Foreign operations and comparison",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Foreign operations",
+              "text": "Assets and liabilities at the closing rate, income and expenses at transaction-date (or average) rates; differences in OCI, accumulated in equity and **reclassified to profit or loss on disposal**."
+            },
+            {
+              "label": "Net investment",
+              "text": "Exchange differences on a monetary item forming part of the net investment in a foreign operation go to OCI in the consolidated statements."
+            },
+            {
+              "label": "Hyperinflation",
+              "text": "Ind AS 29 applies first."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "AS 11",
+            "Ind AS 21"
+          ],
+          "rows": [
+            [
+              "Basis",
+              "Reporting currency",
+              "Functional currency"
+            ],
+            [
+              "Foreign operations",
+              "Integral and non-integral",
+              "No such classification; functional currency decides"
+            ],
+            [
+              "Long-term monetary item differences",
+              "Option to capitalise or defer (paragraphs 46, 46A)",
+              "No option, except continuation under Ind AS 101"
+            ],
+            [
+              "Forward contracts",
+              "Covered",
+              "Covered by Ind AS 109"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Monetary item",
+            "definition": "To be settled in a fixed or determinable amount of currency; retranslated at each closing rate."
+          },
+          "b": {
+            "term": "Non-monetary item",
+            "definition": "No such right or obligation; kept at the historical rate unless carried at fair value."
+          },
+          "difference": "Fixed currency amount or not.",
+          "test": "An advance for goods is non-monetary; a loan is monetary.",
+          "common_error": "Retranslating an advance paid to a supplier at the closing rate."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is no exchange difference recognised on a machine bought in dollars?",
+              "a": "Because once recorded, it is a rupee asset of the entity; its cost is fixed at the date of purchase. Only the amount still owed in dollars changes with the exchange rate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Non-monetary items at historical cost: rate at the date of the transaction."
+            },
+            {
+              "angle": "Non-monetary items at fair value: rate when fair value was measured."
+            },
+            {
+              "angle": "Inventories and PPE are non-monetary items."
+            },
+            {
+              "angle": "Functional currency is the currency of the primary economic environment."
+            },
+            {
+              "angle": "Advance paid for goods is a non-monetary item."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

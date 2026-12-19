@@ -1,0 +1,69 @@
+/*
+ * Reasoning boards (IPL-8). Same tokens as the practice shell; hairline rules,
+ * no colour of its own beyond the verdict tokens, no motion.
+ */
+.bd-panel { display: flex; flex-direction: column; gap: 12px; padding: 14px 16px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); }
+.bd-statements { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+.bd-row, .bd-tray, .bd-chip-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; list-style: none; margin: 0; padding: 0; }
+.bd-chip {
+  font-family: var(--font-heading); font-size: 14px; min-width: 36px; padding: 6px 10px; border: 1px solid var(--color-divider);
+  border-radius: var(--radius-md); background: transparent; color: var(--color-text); cursor: pointer;
+}
+.bd-chip[aria-pressed="true"] { border-color: var(--color-accent); box-shadow: inset 0 0 0 1px var(--color-accent); }
+.bd-chip--static { cursor: default; }
+.bd-chip:focus-visible, .bd-seat:focus-visible, .bd-cell:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+.bd-table { position: relative; width: 100%; max-width: 420px; aspect-ratio: 1 / 1; margin: 8px auto; }
+.bd-table--linear_one_side { aspect-ratio: 4 / 1; max-width: 100%; }
+.bd-table--linear_two_side { aspect-ratio: 3 / 1; max-width: 100%; }
+.bd-table--circle::before { content: ""; position: absolute; inset: 22%; border: 1px solid var(--color-divider); border-radius: 50%; }
+.bd-table--square::before { content: ""; position: absolute; inset: 22%; border: 1px solid var(--color-divider); }
+.bd-seat-wrap { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.bd-seat {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; width: 52px; height: 52px;
+  border: 1px dashed var(--color-divider); border-radius: 50%; background: var(--color-surface, transparent); cursor: pointer; color: var(--color-text);
+}
+.bd-seat--filled { border-style: solid; }
+.bd-seat-num { font-size: 10px; color: var(--color-neutral-700); font-variant-numeric: tabular-nums; }
+.bd-seat-name { font-family: var(--font-heading); font-weight: 600; font-size: 14px; }
+.bd-facing { font-size: 12px; }
+.bd-truth { font-size: 11px; color: var(--ps-ok); }
+
+.bd-grid { display: flex; flex-wrap: wrap; gap: 16px; }
+.bd-grid-table { border-collapse: collapse; font-size: 14px; }
+.bd-grid-table caption { text-align: left; padding-bottom: 4px; }
+.bd-grid-table th, .bd-grid-table td { border: 1px solid var(--color-divider); padding: 4px 8px; text-align: center; }
+.bd-grid-table th[scope="row"] { text-align: left; font-weight: 600; }
+.bd-cell { width: 32px; height: 28px; border: 0; background: transparent; cursor: pointer; font-size: 16px; color: var(--color-text); }
+.bd-cell--yes { color: var(--ps-ok); }
+.bd-cell--no { color: var(--ps-bad); }
+.bd-cell--truth { box-shadow: inset 0 0 0 2px var(--ps-ok); }
+.bd-input { width: 100%; min-width: 60px; font: inherit; padding: 2px 4px; border: 1px solid var(--color-divider); border-radius: 4px; }
+
+.bd-venn { width: 100%; max-width: 260px; }
+.bd-venn-circle { fill: none; stroke: var(--color-text); stroke-width: 1; }
+.bd-venn text { font-size: 12px; fill: var(--color-text); }
+.bd-venn-mark--empty { fill: var(--color-neutral-700); }
+.bd-venn-mark--occupied { fill: var(--color-accent); }
+.bd-regions { margin: 0; padding-left: 20px; font-size: 13px; }
+.bd-tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.bd-tabs [aria-selected="true"] { border-color: var(--color-accent); }
+.bd-conclusions { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.bd-conclusion { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 14px; }
+.bd-radio { display: inline-flex; gap: 4px; align-items: center; font-size: 13px; }
+.bd-verdict { font-weight: 600; color: var(--ps-ok); }
+.bd-verdict--off { color: var(--ps-bad); }
+.bd-reveal { margin: 0; font-size: 14px; }
+.bd-chain-line { font-family: var(--font-heading); font-size: 16px; }
+
+.bd-tree { display: flex; flex-direction: column; gap: 8px; }
+.bd-tree-row { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.bd-links { margin: 0; padding-left: 20px; font-size: 13px; }
+
+.bd-plot { width: 100%; max-width: 260px; border: 1px solid var(--color-divider); }
+.bd-plot-grid { stroke: var(--color-divider); stroke-width: 0.5; }
+.bd-plot-path { fill: none; stroke: var(--color-accent); stroke-width: 2; }
+.bd-plot-start { fill: var(--color-text); }
+.bd-plot-here { fill: var(--color-accent); }
+.bd-plot-n { font-size: 10px; fill: var(--color-neutral-700); }
+.bd-done { color: var(--color-neutral-700); }

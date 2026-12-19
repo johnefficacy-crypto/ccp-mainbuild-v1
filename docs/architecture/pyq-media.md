@@ -81,9 +81,9 @@ patch to a media type allowed; `other` still 422; DB guard rejection → 422).
   and left for a dedicated slice.
 - **Bulk importer** (`pyq_bulk_import.py`) media/advanced-type support — still
   fixed A–D MCQ; media stimuli come through the single-row CMS path above.
-- Wiring the media fields (`asset_url`, `alt_text`) through the mock projection /
-  attempt snapshot — that surface is owned by the PR-4 projection work; this
-  slice lands the canonical model, authoring, and renderer only.
+- ~~Wiring the media fields through the attempt snapshot~~ — landed by MEDIA-1:
+  the snapshot freezes a reference and the learner gets a signed, owner-scoped
+  URL. See "Media stimuli (MEDIA-1)" in `subject-practice-framework.md`.
 - Advanced answer runtimes (MSQ, integer/numeric input, descriptive) and their
   scorers — these depend on the mock runtime/scoring surface and are sequenced
   separately.

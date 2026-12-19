@@ -1,0 +1,6 @@
+{
+  "detail": {
+    "code": "plan_drift",
+    "message": "The live sections changed since the check; run the check again and read the new plan before committing."
+  }
+}

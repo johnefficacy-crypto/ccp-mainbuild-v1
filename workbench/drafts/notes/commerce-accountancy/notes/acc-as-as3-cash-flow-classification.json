@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-as-as3-cash-flow-classification",
+  "title": "AS 3: cash flow classification",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Standards (AS)",
+    "topic_id": "860a4427-fa07-4e99-bb78-70a837ece661",
+    "microtopic_id": "29113dfe-5091-4e5a-a635-737ad71bb894",
+    "microtopic_name": "AS 3 — cash flow classification"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 3 (Revised), Cash Flow Statements",
+    "Companies (Accounting Standards) Rules, 2021",
+    "Companies Act, 2013, Section 2(40)",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "AS 3 classifies cash flows as operating, investing or financing. For non-financial enterprises, interest and dividends received are investing, and interest and dividends paid are financing; taxes are normally operating.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "Name the three classes of cash flows.",
+      "answer": "Operating, investing and financing activities.",
+      "section_key": "three"
+    },
+    {
+      "key": "int-paid",
+      "prompt": "How is interest paid classified for a non-financial enterprise?",
+      "answer": "Financing activity.",
+      "section_key": "special"
+    },
+    {
+      "key": "int-rec",
+      "prompt": "How are interest and dividends received classified for a non-financial enterprise?",
+      "answer": "Investing activities.",
+      "section_key": "special"
+    },
+    {
+      "key": "financial",
+      "prompt": "How are interest paid and received classified for a financial enterprise?",
+      "answer": "Operating activities.",
+      "section_key": "special"
+    },
+    {
+      "key": "tax",
+      "prompt": "How are income taxes classified?",
+      "answer": "Operating, unless specifically identifiable with investing or financing activities.",
+      "section_key": "special"
+    },
+    {
+      "key": "methods",
+      "prompt": "Which two methods report operating cash flows?",
+      "answer": "Direct method and indirect method.",
+      "section_key": "methods"
+    },
+    {
+      "key": "exempt",
+      "prompt": "Which companies need not prepare a cash flow statement?",
+      "answer": "One person companies, small companies and dormant companies (Section 2(40)); private start-ups by exemption.",
+      "section_key": "three"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three",
+      "title": "The three activities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Activity",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Operating",
+              "Principal revenue-producing activities, and others that are not investing or financing",
+              "Receipts from customers; payments to suppliers and employees; royalties, fees, commission; income tax"
+            ],
+            [
+              "Investing",
+              "Acquisition and disposal of long-term assets and investments not included in cash equivalents",
+              "Purchase and sale of property, plant and equipment; purchase and sale of shares and debentures of other entities; loans given and recovered; interest and dividends received"
+            ],
+            [
+              "Financing",
+              "Changes in the size and composition of owners' capital and borrowings",
+              "Proceeds of share and debenture issues; loans raised and repaid; buy-back; interest and dividends paid"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Under **Section 2(40)** of the Companies Act, 2013, financial statements include a cash flow statement, except for a **one person company, small company and dormant company**; private companies that are start-ups have also been exempted by notification."
+        }
+      ]
+    },
+    {
+      "key": "special",
+      "title": "Items that are often asked",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Non-financial enterprise",
+            "Financial enterprise"
+          ],
+          "rows": [
+            [
+              "Interest paid",
+              "Financing",
+              "Operating"
+            ],
+            [
+              "Interest received",
+              "Investing",
+              "Operating"
+            ],
+            [
+              "Dividends received",
+              "Investing",
+              "Operating"
+            ],
+            [
+              "Dividends paid",
+              "Financing",
+              "Financing"
+            ],
+            [
+              "Income tax paid",
+              "Operating, unless specifically identified with investing or financing",
+              "Same"
+            ],
+            [
+              "Purchase of securities held for dealing or trading",
+              "Operating",
+              "Operating"
+            ],
+            [
+              "Extraordinary items",
+              "Classified by nature and disclosed separately",
+              "Same"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Non-cash transactions",
+              "text": "Excluded from the statement and disclosed elsewhere: issue of shares for assets, conversion of debentures into shares, bonus issue."
+            },
+            {
+              "label": "Foreign currency",
+              "text": "Cash flows are translated at the rate on the date of the cash flow; the effect of exchange rate changes on cash held is shown separately in the reconciliation."
+            },
+            {
+              "label": "Net basis",
+              "text": "Allowed for cash flows on behalf of customers and for items with quick turnover, large amounts and short maturities."
+            },
+            {
+              "label": "Subsidiaries",
+              "text": "Cash flows from acquiring or disposing of subsidiaries are shown separately as investing activities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Direct and indirect methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "How operating cash flow is shown"
+          ],
+          "rows": [
+            [
+              "Direct",
+              "Major classes of gross cash receipts and gross cash payments"
+            ],
+            [
+              "Indirect",
+              "Net profit before tax adjusted for non-cash items, non-operating items and changes in working capital"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Net profit before tax ₹5,00,000 after charging depreciation ₹80,000 and interest expense ₹40,000, and crediting dividend income ₹20,000 and profit on sale of plant ₹30,000. Debtors rose by ₹60,000, stock fell by ₹25,000 and creditors rose by ₹35,000. Tax paid ₹1,10,000. Find cash from operating activities.",
+          "steps": [
+            "Profit before tax 5,00,000 + depreciation 80,000 + interest 40,000 − dividend 20,000 − profit on sale 30,000 = ₹5,70,000.",
+            "Working capital: −60,000 + 25,000 + 35,000 = nil. Cash generated from operations = ₹5,70,000.",
+            "Less tax paid 1,10,000."
+          ],
+          "answer": "Net cash from operating activities = ₹4,60,000. Interest paid goes to financing; dividend received and the sale proceeds of plant go to investing."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Direct method",
+            "definition": "Shows gross receipts and payments from operations."
+          },
+          "b": {
+            "term": "Indirect method",
+            "definition": "Starts with profit and adjusts it to cash."
+          },
+          "difference": "Only the presentation of operating activities differs.",
+          "test": "Investing and financing sections are identical under both.",
+          "common_error": "Thinking the two methods give different totals."
+        }
+      ]
+    },
+    {
+      "key": "points",
+      "title": "Further points",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cash",
+              "text": "Cash on hand and demand deposits with banks."
+            },
+            {
+              "label": "Cash equivalents",
+              "text": "Short-term, highly liquid investments, readily convertible into known amounts of cash and subject to insignificant risk of change in value; normally a maturity of three months or less from acquisition."
+            },
+            {
+              "label": "Reconciliation",
+              "text": "The components of cash and cash equivalents are disclosed and reconciled with the balance sheet."
+            },
+            {
+              "label": "Restricted balances",
+              "text": "Cash held but not available for use is disclosed with management's commentary."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "AS 3",
+            "Ind AS 7"
+          ],
+          "rows": [
+            [
+              "Bank overdraft repayable on demand",
+              "Financing (borrowing)",
+              "Part of cash equivalents if integral to cash management"
+            ],
+            [
+              "Extraordinary items",
+              "Shown separately",
+              "No such concept"
+            ],
+            [
+              "Changes in financing liabilities",
+              "Not required",
+              "Reconciliation disclosure required"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is interest paid a financing flow when it reduces profit?",
+              "a": "Because it is the cost of obtaining finance. AS 3 groups it with the borrowings it relates to, so that operating cash flow shows what the business generates before financing costs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Interest paid by a manufacturing company: financing activity."
+            },
+            {
+              "angle": "Dividend received by a non-financial company: investing activity."
+            },
+            {
+              "angle": "Purchase of machinery: investing activity."
+            },
+            {
+              "angle": "Issue of shares for cash: financing activity."
+            },
+            {
+              "angle": "Conversion of debentures into shares is a non-cash transaction and excluded."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

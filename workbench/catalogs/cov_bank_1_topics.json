@@ -1,0 +1,176 @@
+{
+ "ticket": "COV-BANK-1",
+ "reason": "COV-BANK-1: banking syllabus coverage on the paper's section (operator decision)",
+ "metadata_source": "operator decision COV-BANK-1 (handouts unreachable)",
+ "notes": [
+  "Operator decision B1, not a cited syllabus: the official IBPS/SBI/RBI topic handouts were unreachable.",
+  "Same topic-level set on shared parents for all 7 exams; rule values are expanded against live top-level topics (scripts/cov_ssc_1.py RULE_KEYS).",
+  "Descriptive pair (Essay Writing, Letter and Report Writing) only for IBPS PO and SBI PO.",
+  "Current-events lines are left to the current-affairs module (D6). Runbook: docs/runbooks/cov-bank-1.md",
+  "COV-BANK-1-FIX1: Financial Awareness excludes 'General Knowledge & Current Events' (D6); GK adds International Relations."
+ ],
+ "review_notes": "COV-BANK-1 2026-12-16",
+ "reject_notes": {},
+ "subjects": {
+  "quantitative-aptitude": "55555555-5555-5555-5555-555555555551",
+  "english-language": "55555555-5555-5555-5555-555555555552",
+  "general-intelligence-reasoning": "55555555-5555-5555-5555-555555555553",
+  "general-knowledge": "cf18392b-3ee8-4046-b6bf-8a0b415bf209",
+  "banking": "eefc39fd-868d-48a6-8fb3-265ed57999d8",
+  "financial-awareness": "05ab8348-18b5-4758-adb2-02c7b1be19a9",
+  "computer-knowledge": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+ },
+ "topic_sets": {
+  "qa": {
+   "all_top_level": true,
+   "except": [
+    "Trigonometry"
+   ]
+  },
+  "reasoning": [
+   "Puzzles",
+   "Seating Arrangement",
+   "Inequalities",
+   "Syllogism",
+   "Coding-Decoding",
+   "Blood Relation",
+   "Direction and Distance",
+   "Order and Ranking",
+   "Input-Output",
+   "Series",
+   "Critical Reasoning"
+  ],
+  "english-objective": {
+   "all_top_level": true,
+   "exclude_descriptive": true,
+   "except": [
+    "Workplace and Interpersonal Communication"
+   ]
+  },
+  "english-objective-and-descriptive": {
+   "names": [
+    "Essay Writing",
+    "Letter and Report Writing"
+   ],
+   "all_top_level": true,
+   "exclude_descriptive": true,
+   "except": [
+    "Workplace and Interpersonal Communication"
+   ]
+  },
+  "gk": {
+   "names": [
+    "Indian Economy",
+    "Indian Polity and Constitution",
+    "Geography",
+    "International Relations"
+   ],
+   "name_contains": [
+    "Static",
+    "Miscellaneous"
+   ]
+  },
+  "all": {
+   "all_top_level": true
+  },
+  "fa": {
+   "all_top_level": true,
+   "except": [
+    "General Knowledge & Current Events"
+   ]
+  }
+ },
+ "exams": [
+  {
+   "slug": "ibps-po",
+   "label": "IBPS PO 2026",
+   "topics": {
+    "quantitative-aptitude": "qa",
+    "general-intelligence-reasoning": "reasoning",
+    "english-language": "english-objective-and-descriptive",
+    "general-knowledge": "gk",
+    "banking": "all",
+    "financial-awareness": "fa",
+    "computer-knowledge": "all"
+   }
+  },
+  {
+   "slug": "national-ibps-clerk",
+   "label": "IBPS Clerk 2026",
+   "topics": {
+    "quantitative-aptitude": "qa",
+    "general-intelligence-reasoning": "reasoning",
+    "english-language": "english-objective",
+    "general-knowledge": "gk",
+    "banking": "all",
+    "financial-awareness": "fa",
+    "computer-knowledge": "all"
+   }
+  },
+  {
+   "slug": "national-ibps-rrb-office-assistant",
+   "label": "IBPS RRB Office Assistant 2026",
+   "topics": {
+    "quantitative-aptitude": "qa",
+    "general-intelligence-reasoning": "reasoning",
+    "english-language": "english-objective",
+    "general-knowledge": "gk",
+    "banking": "all",
+    "financial-awareness": "fa",
+    "computer-knowledge": "all"
+   }
+  },
+  {
+   "slug": "national-ibps-rrb-officer-scale-i-ii-iii",
+   "label": "IBPS RRB Officer Scale I/II/III 2026",
+   "topics": {
+    "quantitative-aptitude": "qa",
+    "general-intelligence-reasoning": "reasoning",
+    "english-language": "english-objective",
+    "general-knowledge": "gk",
+    "banking": "all",
+    "financial-awareness": "fa",
+    "computer-knowledge": "all"
+   }
+  },
+  {
+   "slug": "national-rbi-assistant",
+   "label": "RBI Assistant 2025",
+   "topics": {
+    "quantitative-aptitude": "qa",
+    "general-intelligence-reasoning": "reasoning",
+    "english-language": "english-objective",
+    "general-knowledge": "gk",
+    "banking": "all",
+    "financial-awareness": "fa",
+    "computer-knowledge": "all"
+   }
+  },
+  {
+   "slug": "national-sbi-clerk-junior-associate",
+   "label": "SBI Clerk (Junior Associate) 2026",
+   "topics": {
+    "quantitative-aptitude": "qa",
+    "general-intelligence-reasoning": "reasoning",
+    "english-language": "english-objective",
+    "general-knowledge": "gk",
+    "banking": "all",
+    "financial-awareness": "fa",
+    "computer-knowledge": "all"
+   }
+  },
+  {
+   "slug": "sbi-po",
+   "label": "SBI PO 2026",
+   "topics": {
+    "quantitative-aptitude": "qa",
+    "general-intelligence-reasoning": "reasoning",
+    "english-language": "english-objective-and-descriptive",
+    "general-knowledge": "gk",
+    "banking": "all",
+    "financial-awareness": "fa",
+    "computer-knowledge": "all"
+   }
+  }
+ ]
+}

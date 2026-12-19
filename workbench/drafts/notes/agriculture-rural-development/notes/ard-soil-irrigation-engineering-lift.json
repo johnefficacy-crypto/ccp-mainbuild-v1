@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-irrigation-engineering-lift",
+  "title": "Irrigation engineering: duty and delta, canal works, pumps and lift irrigation",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "16cf2f4b-67c1-442c-b92f-badde3dd5f22",
+    "microtopic_name": "Irrigation engineering and lift irrigation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Michael, A.M., Irrigation: Theory and Practice (Vikas Publishing)",
+    "Garg, S.K., Irrigation Engineering and Hydraulic Structures (Khanna Publishers)",
+    "Central Water Commission: Guidelines for Preparation of Detailed Project Reports of Irrigation and Multipurpose Projects",
+    "NABARD: Rural Infrastructure Development Fund, list of eligible activities"
+  ],
+  "one_line": "Delta in metres equals 8.64 times the base period in days divided by duty in hectares per cumec; lift irrigation raises water by pumps where gravity flow cannot command the land.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "duty",
+      "prompt": "Define duty of water.",
+      "answer": "The area, in hectares, that one cubic metre per second (cumec) of water flowing continuously through the base period can irrigate.",
+      "section_key": "duty-delta"
+    },
+    {
+      "key": "delta",
+      "prompt": "Define delta of a crop.",
+      "answer": "The total depth of water, in centimetres or metres, a crop needs over its base period.",
+      "section_key": "duty-delta"
+    },
+    {
+      "key": "relation",
+      "prompt": "State the relation between duty, delta and base period.",
+      "answer": "Delta (m) = 8.64 × base period (days) ÷ duty (hectares per cumec).",
+      "section_key": "duty-delta"
+    },
+    {
+      "key": "weir-barrage",
+      "prompt": "How does a barrage differ from a weir?",
+      "answer": "A weir ponds water mainly by a raised solid crest; a barrage has a low crest and ponds water by gates across its full width.",
+      "section_key": "canal-works"
+    },
+    {
+      "key": "aqueduct",
+      "prompt": "In which cross-drainage work does the canal pass over the drain?",
+      "answer": "An aqueduct (siphon aqueduct if the drain flows under pressure); in a super passage the drain passes over the canal.",
+      "section_key": "canal-works"
+    },
+    {
+      "key": "whp",
+      "prompt": "How is water horsepower of a pump computed?",
+      "answer": "Discharge in litres per second × total head in metres ÷ 76; brake horsepower = water horsepower ÷ pump efficiency.",
+      "section_key": "lift"
+    },
+    {
+      "key": "centrifugal",
+      "prompt": "Which pump is most common for shallow wells and what limits it?",
+      "answer": "The centrifugal pump; its practical suction lift is about 6–7 metres, so deep water needs turbine or submersible pumps.",
+      "section_key": "lift"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Flow and lift",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Irrigation water reaches fields in two ways. In **flow (gravity) irrigation** the source lies higher than the land, and canals carry water by slope. In **lift irrigation** the source (a well, river, canal or tank) lies lower, and water is raised by human, animal or mechanical power. Engineering questions in the NABARD paper test definitions, the duty–delta relation, names of canal structures and pump arithmetic. Field application methods (border, furrow, drip, sprinkler) are in the note on irrigation methods; project size classes are in the note on irrigation projects and command area classification."
+        }
+      ]
+    },
+    {
+      "key": "duty-delta",
+      "title": "Duty, delta and base period",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Base period (B)",
+              "definition": "Days from the first watering at sowing to the last watering before harvest."
+            },
+            {
+              "term": "Crop period",
+              "definition": "Days from sowing to harvest; slightly longer than the base period."
+            },
+            {
+              "term": "Delta (Δ)",
+              "definition": "Total depth of water the crop needs over the base period."
+            },
+            {
+              "term": "Duty (D)",
+              "definition": "Hectares irrigated per cumec of continuous flow over the base period. Duty is highest at the field and falls towards the canal head because of conveyance losses."
+            },
+            {
+              "term": "Kor watering",
+              "definition": "The first watering after the crop has grown a few centimetres; it needs the largest depth (kor depth) and fixes canal capacity."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Duty–delta relation",
+          "latex": "\\Delta\\,(\\text{m}) = \\frac{8.64 \\times B\\,(\\text{days})}{D\\,(\\text{ha/cumec})}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Typical delta (cm)"
+          ],
+          "rows": [
+            [
+              "Rice",
+              "120"
+            ],
+            [
+              "Sugarcane",
+              "120 or more"
+            ],
+            [
+              "Wheat",
+              "40"
+            ],
+            [
+              "Cotton",
+              "50"
+            ],
+            [
+              "Maize",
+              "25–45"
+            ]
+          ],
+          "caption": "Textbook values; actual need varies with soil and climate"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A wheat crop has a base period of 120 days and the duty at the field is 1,800 hectares per cumec. Find the delta. What area can a distributary carrying 2 cumec irrigate?",
+          "steps": [
+            "Delta = 8.64 × B ÷ D = 8.64 × 120 ÷ 1,800.",
+            "= 1,036.8 ÷ 1,800 = 0.576 m, or 57.6 cm.",
+            "Area = duty × discharge = 1,800 × 2 = 3,600 hectares."
+          ],
+          "answer": "Delta is 57.6 cm; 2 cumec irrigates 3,600 hectares."
+        }
+      ]
+    },
+    {
+      "key": "canal-works",
+      "title": "Canal systems and structures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Headworks",
+              "text": "**Storage headworks** are dams that hold water for later use; **diversion headworks** (weir or barrage) raise the river level and turn water into the canal."
+            },
+            {
+              "label": "Hierarchy",
+              "text": "Main canal, branch canal, distributary (major and minor), then the farmer-maintained **water course** or field channel that starts at the outlet."
+            },
+            {
+              "label": "Alignment",
+              "text": "**Ridge (watershed) canal** runs along the ridge and irrigates both sides; **contour canal** follows a contour and irrigates one side; **side-slope canal** runs at right angles to the contours."
+            },
+            {
+              "label": "Supply",
+              "text": "**Perennial** canals run all year from a storage or barrage; **inundation** canals run only when the river is in flood."
+            },
+            {
+              "label": "Cross-drainage works",
+              "text": "**Aqueduct**: canal over drain. **Super passage**: drain over canal. **Siphon aqueduct** and **canal siphon**: the lower stream flows under pressure. **Level crossing**: both meet at the same level."
+            },
+            {
+              "label": "Design theories",
+              "text": "**Kennedy's critical velocity theory** and **Lacey's regime theory** are used to design unlined canals in alluvial soil that neither silt nor scour."
+            },
+            {
+              "label": "Lining",
+              "text": "Concrete, brick or plastic lining cuts seepage, which can take a third or more of the water in unlined alluvial canals, and checks waterlogging."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Weir",
+            "definition": "Solid masonry or concrete wall across a river; ponding mainly by the raised crest, sometimes with shutters on top."
+          },
+          "b": {
+            "term": "Barrage",
+            "definition": "Low-crest structure with gates across the whole width; ponding and flood passage are controlled by the gates."
+          },
+          "difference": "A weir ponds by its crest; a barrage ponds by gates and gives better flood and silt control.",
+          "test": "'Gate-controlled' or 'better silt control, costlier' describes a barrage.",
+          "common_error": "Calling both storage works; both are diversion headworks, unlike a dam."
+        }
+      ]
+    },
+    {
+      "key": "lift",
+      "title": "Lift irrigation, wells and pumps",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device or pump",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Swing basket, don, Archimedean screw",
+              "Manual lifts for heads up to about 1.5 m"
+            ],
+            [
+              "Counterpoise lift (dhenkli, picottah), rope-and-bucket (charsa, mote), Persian wheel (rahat)",
+              "Traditional manual or bullock lifts from open wells"
+            ],
+            [
+              "Centrifugal pump",
+              "Most common; shallow wells, rivers and canals; suction lift up to about 6–7 m"
+            ],
+            [
+              "Turbine and submersible pumps",
+              "Deep tube wells where water lies below suction reach"
+            ],
+            [
+              "Propeller (axial flow) and mixed flow pumps",
+              "Large discharge at low head: drainage and lift from canals"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wells",
+              "text": "**Open (dug) wells** tap shallow unconfined aquifers; **tube wells** (shallow or deep) tap deeper strata; an **artesian well** flows on its own from a confined aquifer under pressure."
+            },
+            {
+              "label": "Pump power",
+              "text": "**Water horsepower = discharge (litres per second) × head (m) ÷ 76**. A pump lifting 19 litres per second through 20 m needs 5 water horsepower; at 50% efficiency the brake horsepower is 10."
+            },
+            {
+              "label": "Lift schemes",
+              "text": "Community or State lift schemes pump from rivers and canals to higher command areas. Telangana's **Kaleshwaram** project on the Godavari, inaugurated in **June 2019**, is a multi-stage lift scheme."
+            },
+            {
+              "label": "Economic point",
+              "text": "Lift irrigation has a recurring energy cost that flow irrigation lacks, so viability depends on power tariff, head and crop value; solar pumps (see the note on solar energy schemes in agriculture) cut the running cost."
+            },
+            {
+              "label": "NABARD",
+              "text": "Minor and medium irrigation and lift irrigation projects of State governments are eligible under **RIDF**; bank loans for dug wells, tube wells and pump sets qualify for investment-credit refinance, and NABARD's unit costs guide banks in appraising them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Numerical on delta = 8.64 B ÷ D (distractors use 864 or forget to convert metres to centimetres)."
+            },
+            {
+              "angle": "Canal over drain: aqueduct; drain over canal: super passage (the two are swapped as distractors)."
+            },
+            {
+              "angle": "Canal irrigating both sides: ridge or watershed canal (distractors: contour canal, side-slope canal)."
+            },
+            {
+              "angle": "Pump for deep tube wells: submersible or turbine (distractor: centrifugal, limited by suction lift)."
+            },
+            {
+              "angle": "Regime theory for alluvial canals: Lacey (distractors: Kennedy for critical velocity, Darcy, Manning)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

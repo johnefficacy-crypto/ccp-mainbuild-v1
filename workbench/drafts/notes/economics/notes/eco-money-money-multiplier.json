@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-money-money-multiplier",
+  "title": "Money multiplier",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Money & Banking",
+    "topic_id": "d1a300c4-6388-4204-b1b6-352a9a9dcf2e",
+    "microtopic_id": "0f8dda0c-7fa0-428e-8a1a-15054c2c30f3",
+    "microtopic_name": "Money multiplier"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Report of the Working Group on Money Supply: Analytics and Methodology of Compilation (1998)",
+    "Standard texts (Mishkin, The Economics of Money, Banking and Financial Markets; Dornbusch, Fischer and Startz, Macroeconomics)"
+  ],
+  "one_line": "The money multiplier is the ratio of broad money to reserve money: m = (1 + c) ÷ (c + r), so it falls when the public holds more currency or banks hold more reserves.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define the money multiplier.",
+      "answer": "The ratio of the money supply (M3) to reserve money (M0).",
+      "section_key": "definition"
+    },
+    {
+      "key": "formula",
+      "prompt": "Give the formula with currency and reserve ratios.",
+      "answer": "m = (1 + c) ÷ (c + r), where c is the currency–deposit ratio and r the reserve–deposit ratio.",
+      "section_key": "formula"
+    },
+    {
+      "key": "simple",
+      "prompt": "What is the simple deposit multiplier?",
+      "answer": "1 ÷ r: the maximum deposits created per rupee of reserves when no currency leaks out.",
+      "section_key": "formula"
+    },
+    {
+      "key": "m0",
+      "prompt": "What is reserve money (M0)?",
+      "answer": "Currency in circulation + bankers' deposits with RBI + other deposits with RBI; also called high-powered money.",
+      "section_key": "definition"
+    },
+    {
+      "key": "crr-up",
+      "prompt": "What happens to the multiplier when CRR is raised?",
+      "answer": "It falls, because the reserve ratio rises.",
+      "section_key": "determinants"
+    },
+    {
+      "key": "currency-up",
+      "prompt": "What happens when the public holds more currency relative to deposits?",
+      "answer": "The multiplier falls, because currency leaks out of the banking system.",
+      "section_key": "determinants"
+    },
+    {
+      "key": "india",
+      "prompt": "Roughly how large is India's M3 multiplier?",
+      "answer": "Between 5 and 6 in recent years.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "High-powered money and the multiplier",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Reserve money (M0)**, also called **high-powered money** or the **monetary base**, is the money created by the central bank. Banks build a larger volume of deposits on it through lending. The **money multiplier** measures how much larger."
+        },
+        {
+          "type": "formula",
+          "label": "Definition",
+          "latex": "m = \\frac{M}{H},\\qquad M = m \\times H"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "H (M0)",
+              "definition": "Currency in circulation + bankers' deposits with RBI + 'other' deposits with RBI."
+            },
+            {
+              "term": "M",
+              "definition": "The money supply; in India the multiplier is usually computed for broad money, M3."
+            },
+            {
+              "term": "Sources of M0",
+              "definition": "RBI's net credit to government, its credit to banks and the commercial sector, and its net foreign exchange assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "formula",
+      "title": "Deriving the formula",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Let C be currency held by the public, D deposits and R bank reserves. Then M = C + D and H = C + R. Dividing through by D:"
+        },
+        {
+          "type": "formula",
+          "label": "Money multiplier",
+          "latex": "m = \\frac{C + D}{C + R} = \\frac{1 + c}{c + r},\\qquad c = \\frac{C}{D},\\quad r = \\frac{R}{D}"
+        },
+        {
+          "type": "formula",
+          "label": "Simple deposit multiplier (no currency leakage)",
+          "latex": "m = \\frac{1}{r}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The currency–deposit ratio is 0.20 and the reserve–deposit ratio is 0.05. Find the multiplier. If reserve money is ₹40 lakh crore, what is the money supply? What if RBI raises the reserve ratio to 0.10?",
+          "steps": [
+            "m = (1 + 0.20) ÷ (0.20 + 0.05) = 1.20 ÷ 0.25 = 4.8.",
+            "M = 4.8 × 40 = ₹192 lakh crore.",
+            "With r = 0.10: m = 1.20 ÷ 0.30 = 4; M = ₹160 lakh crore."
+          ],
+          "answer": "Multiplier 4.8 and money supply ₹192 lakh crore; a higher reserve ratio cuts the multiplier to 4 and money supply to ₹160 lakh crore."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "With a reserve ratio of 10% and no currency drain, how much can the banking system lend in total out of a fresh deposit of ₹1,000?",
+          "steps": [
+            "Deposit multiplier = 1 ÷ 0.10 = 10.",
+            "Total deposits = 10 × 1,000 = ₹10,000.",
+            "New loans = 10,000 − 1,000."
+          ],
+          "answer": "Total deposits ₹10,000, of which ₹9,000 are created by lending."
+        }
+      ]
+    },
+    {
+      "key": "determinants",
+      "title": "What changes the multiplier",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Change",
+            "Effect on multiplier",
+            "Why"
+          ],
+          "rows": [
+            [
+              "CRR raised",
+              "Falls",
+              "Banks must hold more reserves per rupee of deposits"
+            ],
+            [
+              "Banks hold more excess reserves",
+              "Falls",
+              "Less is lent out; common when banks are risk-averse"
+            ],
+            [
+              "Public holds more currency (c rises)",
+              "Falls",
+              "Currency outside banks cannot support deposit creation"
+            ],
+            [
+              "Spread of banking and digital payments",
+              "Rises",
+              "People hold deposits instead of cash, so c falls"
+            ],
+            [
+              "Shift from demand to time deposits",
+              "Rises for M3",
+              "Time deposits add to broad money"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Money multiplier",
+            "definition": "Ratio of money supply to reserve money; about deposit creation by banks."
+          },
+          "b": {
+            "term": "Investment (Keynesian) multiplier",
+            "definition": "Ratio of the change in income to the change in autonomous spending; 1 ÷ (1 − MPC)."
+          },
+          "difference": "One multiplies money; the other multiplies income.",
+          "test": "Does the formula use a reserve ratio or the MPC?",
+          "common_error": "Using 1 ÷ MPS to answer a money-supply question."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Size",
+              "text": "India's broad money multiplier (M3 ÷ M0) has been **between 5 and 6** in recent years; it rose as CRR was cut from 15% in the early 1990s to low single digits."
+            },
+            {
+              "label": "Episodes",
+              "text": "It dipped after demonetisation in 2016 distorted currency holdings, and it rises when CRR is cut, as with the cut from 4% to 3% in late 2025."
+            },
+            {
+              "label": "Who controls what",
+              "text": "RBI controls reserve money and the required reserve ratio; the public decides the currency ratio; banks decide excess reserves. So RBI influences, but does not fix, the money supply."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "crr",
+              "claim": "Cash Reserve Ratio",
+              "value": "3% of NDTL",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does a higher multiplier mean RBI has lost control of money?",
+              "a": "No. It means each rupee of reserve money supports more deposits. RBI can still steer the money supply by changing reserve money or the reserve ratio, but modern policy targets the interest rate, not the money stock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Money multiplier = M3 ÷ M0 (broad money ÷ reserve money)."
+            },
+            {
+              "angle": "An increase in CRR reduces the money multiplier."
+            },
+            {
+              "angle": "A rise in the currency–deposit ratio reduces the money multiplier."
+            },
+            {
+              "angle": "With a 20% reserve ratio and no leakages, the deposit multiplier is 5."
+            },
+            {
+              "angle": "High-powered money is another name for reserve money (M0)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

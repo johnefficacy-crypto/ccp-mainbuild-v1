@@ -1,0 +1,289 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-pros-s39-minimum-application-money",
+  "title": "s.39 minimum application money",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. III — Prospectus & Allotment of Securities",
+    "topic_id": "d95f9620-df5f-4190-9fd3-21f7bd716501",
+    "microtopic_id": "8ba25aca-2ae9-4173-bdf8-516e21723828",
+    "microtopic_name": "s.39 minimum application money"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 39, 40",
+    "Companies (Prospectus and Allotment of Securities) Rules, 2014, rules 11 and 12",
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018"
+  ],
+  "one_line": "Under s.39 no allotment may be made on a public offer unless the minimum subscription is received, and application money must be at least 5% of the nominal amount or such amount as SEBI specifies.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "What is the minimum amount payable on application under s.39(2)?",
+      "answer": "Not less than 5% of the nominal amount of the security, or such other percentage or amount as SEBI may specify.",
+      "section_key": "rule"
+    },
+    {
+      "key": "minsub",
+      "prompt": "When may a company allot securities offered to the public?",
+      "answer": "Only when the minimum amount stated in the prospectus has been subscribed and the sums payable on application received.",
+      "section_key": "rule"
+    },
+    {
+      "key": "thirty",
+      "prompt": "Within what period must the minimum subscription be received?",
+      "answer": "Within 30 days from the date of issue of the prospectus, or such other period as SEBI specifies.",
+      "section_key": "rule"
+    },
+    {
+      "key": "refund",
+      "prompt": "If it is not received, within what time must money be returned?",
+      "answer": "Within 15 days from the closure of the issue; thereafter directors in default repay with interest at 15% a year.",
+      "section_key": "refund"
+    },
+    {
+      "key": "pas3",
+      "prompt": "Which return follows allotment, and when?",
+      "answer": "Return of allotment in Form PAS-3, within 30 days of allotment.",
+      "section_key": "refund"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty for default under s.39(5)?",
+      "answer": "On the company and each officer in default: ₹1,000 for each day of default or ₹1 lakh, whichever is less.",
+      "section_key": "refund"
+    },
+    {
+      "key": "sebi",
+      "prompt": "What do SEBI's regulations require as minimum subscription and application money?",
+      "answer": "At least 90% of the offer through the offer document; application money not less than 25% of the issue price.",
+      "section_key": "sebi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 39",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "39(1)",
+              "**No allotment** of any securities offered to the public for subscription shall be made unless the amount stated in the prospectus as the **minimum amount has been subscribed** and the **sums payable on application** for that amount have been paid to and received by the company, by cheque or other instrument"
+            ],
+            [
+              "39(2)",
+              "The amount payable on application on every security shall **not be less than five per cent of the nominal amount** of the security, or **such other percentage or amount as may be specified by SEBI** by regulations"
+            ],
+            [
+              "39(3)",
+              "If the stated minimum amount is not subscribed and the application money not received within **thirty days from the date of issue of the prospectus**, or such other period as SEBI specifies, the amount received shall be **returned** within the prescribed time and manner"
+            ],
+            [
+              "39(4)",
+              "A company having share capital that makes any allotment shall file a **return of allotment** with the Registrar"
+            ],
+            [
+              "39(5)",
+              "Default under sub-section (3) or (4): the company and its officer in default are liable to a penalty of **₹1,000 for each day** of default or **₹1 lakh, whichever is less**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **minimum subscription** protects investors: a company that cannot raise enough to carry out the stated objects should not keep anyone's money. It also protects creditors against a company starting business under-capitalised."
+        }
+      ]
+    },
+    {
+      "key": "refund",
+      "title": "Refund and return of allotment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Refund period (rule 11)",
+              "text": "Application money is repaid within **15 days from the closure of the issue**."
+            },
+            {
+              "label": "Interest on delay",
+              "text": "If not repaid in that time, the **directors who are officers in default** are **jointly and severally liable** to repay it with **interest at 15% per annum**."
+            },
+            {
+              "label": "Mode",
+              "text": "Credited only to the bank account from which the subscription was remitted."
+            },
+            {
+              "label": "Return of allotment (rule 12)",
+              "text": "Form **PAS-3** within **30 days** of allotment, with the list of allottees; for shares issued for consideration other than cash, the contract and a registered valuer's report are attached; for bonus shares, the resolution."
+            },
+            {
+              "label": "Separate account (s.40(3))",
+              "text": "All application money on a public offer is kept in a **separate bank account in a scheduled bank** and used only for adjustment against allotment where the securities are permitted to be dealt in on the stock exchange, or for repayment."
+            },
+            {
+              "label": "Listing application (s.40(1))",
+              "text": "Before a public offer, the company must apply to one or more recognised stock exchanges and obtain permission; the prospectus names them."
+            },
+            {
+              "label": "Commission (s.40(6))",
+              "text": "A company may pay underwriting commission subject to the prescribed conditions."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company issues a prospectus on 1 March offering 50,00,000 shares of ₹10 at ₹40. The prospectus states a minimum subscription of 90% of the issue. Application money is ₹12 per share. The issue closes on 10 March with valid applications for 43,00,000 shares. (a) Is the application money adequate? (b) May the company allot? (c) What follows?",
+          "steps": [
+            "(a) Section 39(2): 5% of nominal ₹10 = ₹0.50. SEBI: 25% of issue price ₹40 = ₹10. ₹12 meets both.",
+            "(b) Minimum subscription = 90% × 50,00,000 = 45,00,000 shares. Received 43,00,000: short.",
+            "(c) No allotment. Refund within 15 days from closure, that is by 25 March, to the applicants' own bank accounts.",
+            "After 25 March, directors in default are jointly and severally liable with interest at 15% a year; penalty under s.39(5) also applies."
+          ],
+          "answer": "Application money is adequate, but the minimum subscription failed: no allotment, and refund by 25 March."
+        }
+      ]
+    },
+    {
+      "key": "sebi",
+      "title": "SEBI's requirements for listed issues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Companies Act",
+            "SEBI ICDR Regulations"
+          ],
+          "rows": [
+            [
+              "Application money",
+              "At least 5% of nominal value",
+              "Not less than **25% of the issue price**; in practice the full amount is blocked through ASBA"
+            ],
+            [
+              "Minimum subscription",
+              "Amount stated in the prospectus",
+              "At least **90% of the offer** through the offer document (not applicable to an offer for sale)"
+            ],
+            [
+              "Period to receive it",
+              "30 days from issue of prospectus",
+              "By the closure of the issue"
+            ],
+            [
+              "Refund on failure",
+              "15 days from closure; then 15% interest",
+              "Unblocking or refund within the SEBI timeline, with 15% interest on delay"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**ASBA** (application supported by blocked amount) keeps the money in the investor's own account under a lien until allotment, so refunds are replaced by unblocking."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Related rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Private placement (s.42)",
+              "Allot within 60 days; else refund within 15 days; then 12% interest; PAS-3 within 15 days"
+            ],
+            [
+              "Public offer (s.39)",
+              "Minimum subscription within 30 days; else refund within 15 days of closure; then 15% interest; PAS-3 within 30 days"
+            ],
+            [
+              "Calls on shares (Table F)",
+              "No call to exceed one-fourth of nominal value or be payable within one month of the last call, unless articles differ"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Minimum subscription",
+            "definition": "The least amount that must be subscribed before any allotment."
+          },
+          "b": {
+            "term": "Minimum application money",
+            "definition": "The least amount payable per security with the application."
+          },
+          "difference": "One is a floor for the whole issue; the other a floor per security.",
+          "test": "'90% of the issue' is minimum subscription; '5% of nominal value' is application money.",
+          "common_error": "Stating that minimum subscription is 5% of the issue."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Interest at 15%",
+            "definition": "On delayed refund where a public offer fails minimum subscription."
+          },
+          "b": {
+            "term": "Interest at 12%",
+            "definition": "On delayed refund where private placement securities are not allotted in 60 days."
+          },
+          "difference": "Public offer: 15%. Private placement: 12%.",
+          "test": "Both refunds are due within 15 days.",
+          "common_error": "Interchanging the two rates."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does s.39 apply to a private placement or rights issue?",
+              "a": "No. It governs securities 'offered to the public for subscription'. Private placements follow s.42, which has its own 60-day allotment rule, and rights issues follow s.62."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Application money shall not be less than 5% of the nominal amount of the security."
+            },
+            {
+              "angle": "No allotment unless the minimum subscription stated in the prospectus is received."
+            },
+            {
+              "angle": "Minimum subscription to be received within 30 days of issue of the prospectus."
+            },
+            {
+              "angle": "Refund within 15 days of closure; thereafter interest at 15% per annum."
+            },
+            {
+              "angle": "Return of allotment is filed in Form PAS-3."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

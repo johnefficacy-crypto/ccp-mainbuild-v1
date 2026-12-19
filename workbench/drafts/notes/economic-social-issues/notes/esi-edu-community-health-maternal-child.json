@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-community-health-maternal-child",
+  "title": "Community health workers and maternal-child health programmes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "311bedc8-f9af-49ae-bc73-316190ebc302",
+    "microtopic_name": "Community health workers and maternal-child health programmes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Health Mission Framework for Implementation; ASHA guidelines",
+    "Pradhan Mantri Matru Vandana Yojana guidelines under Mission Shakti (2022)",
+    "Sample Registration System special bulletin on maternal mortality 2021-23; SRS Statistical Report 2023",
+    "National Family Health Survey-5 (2019-21)"
+  ],
+  "one_line": "ASHAs, ANMs and Anganwadi workers deliver maternal and child health at village level through schemes such as Janani Suraksha Yojana (2005), PMMVY (₹5,000 for the first child) and Mission Indradhanush (2014).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "asha",
+      "prompt": "What is an ASHA and under which mission was she introduced?",
+      "answer": "Accredited Social Health Activist: a woman community volunteer, about one per 1,000 population, introduced under the National Rural Health Mission in 2005.",
+      "section_key": "workers"
+    },
+    {
+      "key": "aaa",
+      "prompt": "Who are the 'three As' of village health?",
+      "answer": "ASHA, ANM (auxiliary nurse midwife) and the Anganwadi worker.",
+      "section_key": "workers"
+    },
+    {
+      "key": "jsy",
+      "prompt": "What is Janani Suraksha Yojana?",
+      "answer": "A 2005 conditional cash transfer for institutional delivery: ₹1,400 to rural mothers in low-performing States.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "pmmvy",
+      "prompt": "What does PMMVY pay?",
+      "answer": "₹5,000 in two instalments for the first child, and ₹6,000 in one instalment for a second child if a girl.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "mi",
+      "prompt": "When was Mission Indradhanush launched and what is its aim?",
+      "answer": "December 2014; full immunisation of children under two and pregnant women against vaccine-preventable diseases.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "mmr",
+      "prompt": "What is India's maternal mortality ratio?",
+      "answer": "88 per lakh live births in 2021-23 (Sample Registration System); the SDG target is below 70 by 2030.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "pmsma",
+      "prompt": "On which day each month is free antenatal care assured under PMSMA?",
+      "answer": "The 9th of every month.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "workers",
+      "title": "The frontline",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Worker",
+            "Programme",
+            "Role"
+          ],
+          "rows": [
+            [
+              "ASHA",
+              "National Health Mission (2005)",
+              "Honorary volunteer from the village; mobilises women for antenatal care, institutional delivery and immunisation; home-based newborn care; depot holder for basic medicines; paid task-based incentives"
+            ],
+            [
+              "ANM",
+              "Health department, at the sub-centre",
+              "Trained nurse-midwife: antenatal check-ups, immunisation, deliveries, family planning"
+            ],
+            [
+              "Anganwadi worker",
+              "Integrated Child Development Services (1975)",
+              "Supplementary nutrition, growth monitoring, pre-school education at the Anganwadi centre"
+            ],
+            [
+              "Community Health Officer",
+              "Ayushman Arogya Mandir",
+              "Mid-level provider leading the sub-centre team"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "About ten lakh ASHAs work across the country; they received the WHO Director-General's Global Health Leaders Award in 2022. They meet mothers together on the monthly **Village Health, Sanitation and Nutrition Day**. Their demands are for fixed wages and employee status."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Indicators",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mmr",
+              "claim": "Maternal mortality ratio, 2021-23 (Sample Registration System)",
+              "value": "88 per 1,00,000 live births; 130 in 2014-16",
+              "as_of": "2025-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General of India"
+            },
+            {
+              "key": "imr",
+              "claim": "Infant mortality rate, 2023 (Sample Registration System)",
+              "value": "25 per 1,000 live births",
+              "as_of": "2025-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General of India"
+            },
+            {
+              "key": "inst-births",
+              "claim": "Institutional births (NFHS-5, 2019-21)",
+              "value": "88.6%; 78.9% in NFHS-4",
+              "as_of": "2022-05-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Maternal mortality ratio",
+          "latex": "MMR = \\frac{\\text{Maternal deaths in a period}}{\\text{Live births in the period}} \\times 100{,}000"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A State records 440 maternal deaths and 5,50,000 live births in a year. Compute the maternal mortality ratio and compare with the SDG target.",
+          "steps": [
+            "MMR = 440 / 5,50,000 × 1,00,000.",
+            "= 80 per lakh live births.",
+            "SDG target 3.1 is below 70."
+          ],
+          "answer": "80 per lakh live births; the State must cut maternal deaths by a further one-eighth or more to get below 70."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Maternal mortality ratio",
+            "definition": "Maternal deaths per 1,00,000 live births; measures the risk of each pregnancy."
+          },
+          "b": {
+            "term": "Maternal mortality rate",
+            "definition": "Maternal deaths per 1,00,000 women of reproductive age; also reflects how often women are pregnant."
+          },
+          "difference": "The denominator differs: live births versus women aged 15 to 49.",
+          "test": "The SDG and the SRS headline use the ratio.",
+          "common_error": "Quoting the ratio per 1,000 live births, which is the convention for infant mortality."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Maternal and child health schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Benefit"
+          ],
+          "rows": [
+            [
+              "Janani Suraksha Yojana",
+              "2005",
+              "Cash for institutional delivery: ₹1,400 rural and ₹1,000 urban in low-performing States; ASHA incentive"
+            ],
+            [
+              "Janani Shishu Suraksha Karyakram",
+              "2011",
+              "Free delivery including caesarean, drugs, diagnostics, diet, blood and transport; free care for sick infants"
+            ],
+            [
+              "Rashtriya Bal Swasthya Karyakram",
+              "2013",
+              "Screening of children up to 18 for the '4 Ds': defects at birth, diseases, deficiencies, developmental delays"
+            ],
+            [
+              "Mission Indradhanush",
+              "December 2014",
+              "Catch-up immunisation; Intensified rounds since 2017; U-WIN portal for digital records"
+            ],
+            [
+              "Pradhan Mantri Surakshit Matritva Abhiyan",
+              "2016",
+              "Assured antenatal check-up by a doctor on the 9th of each month"
+            ],
+            [
+              "Pradhan Mantri Matru Vandana Yojana",
+              "2017",
+              "Maternity benefit: ₹5,000 (first child), ₹6,000 (second child if a girl); women and child ministry"
+            ],
+            [
+              "LaQshya",
+              "2017",
+              "Quality of labour rooms and maternity operation theatres"
+            ],
+            [
+              "Anaemia Mukt Bharat",
+              "2018",
+              "Six target groups, six interventions, six institutional mechanisms"
+            ],
+            [
+              "SUMAN",
+              "2019",
+              "Surakshit Matritva Aashwasan: assured, respectful, zero-cost maternity services"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Universal Immunisation Programme (1985) now gives free vaccines against twelve diseases. The thread through all these schemes is the **continuum of care** over the 'first 1,000 days' from conception to the child's second birthday."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gains",
+              "text": "Institutional deliveries have risen from under 40% in 2005-06 to about 89%; maternal and infant mortality have fallen faster than the world average."
+            },
+            {
+              "label": "Gaps",
+              "text": "Anaemia among women rose to 57% in NFHS-5; quality of care in facilities is uneven; wide inter-State gaps persist between southern States and Madhya Pradesh, Uttar Pradesh and Assam."
+            },
+            {
+              "label": "SDG 3 targets for 2030",
+              "text": "Maternal mortality ratio below 70, neonatal mortality at most 12 and under-five mortality at most 25 per 1,000 live births."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Population norm for one ASHA: about 1,000 (distractors: 500, 5,000)."
+            },
+            {
+              "angle": "PMMVY amount for the first child: ₹5,000 (distractors: ₹6,000, ₹1,400)."
+            },
+            {
+              "angle": "Scheme with the 9th-of-the-month antenatal check-up: PMSMA."
+            },
+            {
+              "angle": "Latest maternal mortality ratio: 88 (2021-23); SDG target: below 70."
+            },
+            {
+              "angle": "Scheme guaranteeing free delivery and transport: Janani Shishu Suraksha Karyakram (distractor: JSY, which gives cash)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

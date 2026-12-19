@@ -1,0 +1,272 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-inflation-demand-pull",
+  "title": "Demand-pull inflation",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Inflation & Business Cycles",
+    "topic_id": "94e6b2d7-c1e4-413d-a045-224294ce7443",
+    "microtopic_id": "aabe4710-ba4f-4a0c-b36c-59d33753882b",
+    "microtopic_name": "Demand-pull inflation"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)",
+    "Keynes (1940), How to Pay for the War (the inflationary gap)",
+    "Friedman (1963), Inflation: Causes and Consequences"
+  ],
+  "one_line": "Demand-pull inflation occurs when aggregate demand outruns the economy's capacity to produce: 'too much money chasing too few goods', with prices rising as output nears full employment.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is demand-pull inflation?",
+      "answer": "A sustained rise in prices caused by aggregate demand exceeding aggregate supply at full employment.",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "gap",
+      "prompt": "What is the inflationary gap?",
+      "answer": "The excess of planned aggregate expenditure over output at full employment.",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "monetarist",
+      "prompt": "What is the monetarist explanation?",
+      "answer": "Money supply growing faster than real output; 'inflation is always and everywhere a monetary phenomenon' (Friedman).",
+      "section_key": "causes"
+    },
+    {
+      "key": "keynesian",
+      "prompt": "What is the Keynesian explanation?",
+      "answer": "Excess real spending (consumption, investment, government, exports) beyond full-employment output.",
+      "section_key": "causes"
+    },
+    {
+      "key": "output",
+      "prompt": "What happens to output under demand-pull inflation?",
+      "answer": "It rises until full employment; beyond that only prices rise.",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "cure",
+      "prompt": "What policies control demand-pull inflation?",
+      "answer": "Tight monetary policy (higher rates, CRR) and tight fiscal policy (lower spending, higher taxes).",
+      "section_key": "policy"
+    },
+    {
+      "key": "deficit",
+      "prompt": "How can a fiscal deficit cause demand-pull inflation?",
+      "answer": "If financed by borrowing from the central bank, it raises the money supply and demand.",
+      "section_key": "causes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "mechanism",
+      "title": "Mechanism",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Demand-pull inflation** arises when **aggregate demand (AD) grows faster than aggregate supply**. The AD curve shifts right. While there is spare capacity, output rises with only a small rise in prices. As the economy approaches **full employment**, supply cannot respond and the extra demand shows up mainly as **higher prices**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Inflationary gap",
+              "definition": "Keynes's term: the amount by which planned spending exceeds the value of output at full employment."
+            },
+            {
+              "term": "Bottleneck inflation",
+              "definition": "Prices begin rising before full employment because some sectors hit capacity first."
+            },
+            {
+              "term": "True inflation",
+              "definition": "In Keynes's usage, the rise in prices after full employment, when output can no longer increase."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Full-employment output is ₹1,000 crore. At that output, planned consumption is ₹750 crore, investment ₹180 crore and government spending ₹120 crore. Find the inflationary gap. If MPC is 0.75, by how much must autonomous spending fall?",
+          "steps": [
+            "Planned spending = 750 + 180 + 120 = 1,050.",
+            "Inflationary gap = 1,050 − 1,000 = 50.",
+            "The gap is measured at full employment, so autonomous spending must fall by the gap itself."
+          ],
+          "answer": "Inflationary gap ₹50 crore; autonomous spending must fall by ₹50 crore (with a multiplier of 4, equilibrium money income would otherwise be ₹200 crore higher)."
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Causes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source of excess demand",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Money supply growth",
+              "Monetisation of fiscal deficits; rapid bank credit growth"
+            ],
+            [
+              "Government spending",
+              "Deficit-financed expenditure, subsidies, pay revisions"
+            ],
+            [
+              "Private consumption",
+              "Rising incomes, tax cuts, easy consumer credit, wealth effects"
+            ],
+            [
+              "Investment boom",
+              "Optimism, low interest rates"
+            ],
+            [
+              "Exports and inflows",
+              "Export surge; foreign capital and remittances raising domestic liquidity"
+            ],
+            [
+              "Black money and population",
+              "Unaccounted spending; rising demand from population growth"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Monetarists** trace all sustained inflation to money growth above the growth of real output, using the quantity theory (MV = PT). **Keynesians** stress excess real expenditure from any source. The two views agree that sustained demand-pull inflation needs monetary accommodation."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Policy",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "Monetary",
+              "Raise the repo rate, raise CRR, sell securities through open market operations, restrict credit to overheated sectors"
+            ],
+            [
+              "Fiscal",
+              "Cut government spending, raise taxes, reduce the deficit, encourage saving"
+            ],
+            [
+              "Other",
+              "Raise supply through imports; in extreme cases demonetisation or currency reform"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Demand-pull inflation",
+            "definition": "Too much spending for the available output; output and employment are high."
+          },
+          "b": {
+            "term": "Cost-push inflation",
+            "definition": "Rising costs reduce supply; output and employment fall."
+          },
+          "difference": "Demand-pull raises output with prices; cost-push lowers output.",
+          "test": "Check unemployment: falling means demand-pull, rising means cost-push.",
+          "common_error": "Prescribing the same demand restraint for both."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Framework",
+              "text": "RBI must keep CPI inflation at **4% within a band of ±2%**. When demand pressure pushes inflation up, the Monetary Policy Committee raises the repo rate."
+            },
+            {
+              "label": "Diagnosis",
+              "text": "Demand-pull pressure shows in **core inflation**, strong credit growth, a positive output gap and a widening current account deficit."
+            },
+            {
+              "label": "Fiscal side",
+              "text": "Since 1997 the Government no longer finances deficits automatically through ad hoc treasury bills, and RBI has not bought government debt in the primary market since April 2006, which limits monetisation."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpi-inflation",
+              "claim": "All-India CPI inflation, year-on-year (base 2024 = 100), October 2026",
+              "value": "6.09% (5.54% in September 2026); food inflation 8.94%",
+              "as_of": "2026-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-15",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)"
+            },
+            {
+              "key": "inflation-target",
+              "claim": "Inflation target under the RBI Act",
+              "value": "CPI inflation of 4% with a band of ±2%, for 1 April 2026 to 31 March 2031",
+              "as_of": "2026-03-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2031-03-31",
+              "institution": "Government of India, in consultation with RBI"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is moderate demand-pull inflation always bad?",
+              "a": "No. Mild inflation that accompanies rising output and employment is tolerated, and many economists think a low positive rate helps wages and prices adjust. The concern is inflation that is high, volatile or above target."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Too much money chasing too few goods' describes demand-pull inflation."
+            },
+            {
+              "angle": "The inflationary gap is measured at the full-employment level of output."
+            },
+            {
+              "angle": "Deficit financing leads to demand-pull inflation."
+            },
+            {
+              "angle": "'Inflation is always and everywhere a monetary phenomenon': Milton Friedman."
+            },
+            {
+              "angle": "A rise in CRR is a measure to control demand-pull inflation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

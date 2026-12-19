@@ -150,6 +150,9 @@ def _user_scopes(profile: dict[str, Any]) -> list[str]:
     gender = _normalize_text(profile.get("gender"))
     if gender in {"female", "woman", "women"}:
         scopes.append("women")
+    # ELIG-FIX-3: third gender candidates' own rows (e.g. a relaxed minimum mark).
+    if schema2.gender(profile) == "transgender":
+        scopes.append("transgender")
     # ``all`` is always a fallback.
     scopes.append("all")
     return scopes

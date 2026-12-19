@@ -1,0 +1,435 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-global-summits-declarations-and-compacts",
+  "title": "Global summits, declarations and compacts: landmark conferences and their outcomes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "9287d12d-472f-48c4-8b53-30ae06729a8a",
+    "microtopic_name": "Global summits, declarations and compacts"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations, outcome documents: Rio Declaration (1992), 2030 Agenda (2015), Pact for the Future (2024)",
+    "UNFCCC, decisions of the Conference of the Parties",
+    "Global Compact for Safe, Orderly and Regular Migration (2018); Global Compact on Refugees (2018)",
+    "Convention on Biological Diversity, Kunming-Montreal Global Biodiversity Framework (2022)"
+  ],
+  "one_line": "Outcomes are tied to place and year: Rio 1992 gave Agenda 21; 2015 gave the Sendai Framework, Addis Ababa Agenda, SDGs and Paris Agreement; 2024 gave the Pact for the Future.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rio92",
+      "prompt": "What came out of the Rio Earth Summit of 1992?",
+      "answer": "The Rio Declaration, Agenda 21, the Forest Principles, and the UNFCCC and Biodiversity Convention opened for signature.",
+      "section_key": "env"
+    },
+    {
+      "key": "y2015",
+      "prompt": "Name the four global frameworks adopted in 2015.",
+      "answer": "Sendai Framework (March), Addis Ababa Action Agenda (July), 2030 Agenda with 17 SDGs (September), Paris Agreement (December).",
+      "section_key": "dev"
+    },
+    {
+      "key": "stock72",
+      "prompt": "Which conference led to the creation of UNEP?",
+      "answer": "The UN Conference on the Human Environment, Stockholm, June 1972; World Environment Day (5 June) marks its opening.",
+      "section_key": "env"
+    },
+    {
+      "key": "gbf",
+      "prompt": "What is the '30 by 30' target?",
+      "answer": "Conserve 30% of land and sea by 2030, under the Kunming-Montreal Global Biodiversity Framework of December 2022.",
+      "section_key": "env"
+    },
+    {
+      "key": "pact",
+      "prompt": "What are the two annexes to the Pact for the Future (2024)?",
+      "answer": "The Global Digital Compact and the Declaration on Future Generations.",
+      "section_key": "dev"
+    },
+    {
+      "key": "ncqg",
+      "prompt": "What climate finance goal did COP29 at Baku set?",
+      "answer": "At least USD 300 billion a year by 2035 from developed countries, within a wider aim of USD 1.3 trillion.",
+      "section_key": "climate"
+    },
+    {
+      "key": "ungc",
+      "prompt": "What is the UN Global Compact?",
+      "answer": "A voluntary corporate sustainability initiative (2000) built on ten principles covering human rights, labour, environment and anti-corruption.",
+      "section_key": "dev"
+    }
+  ],
+  "sections": [
+    {
+      "key": "env",
+      "title": "Environment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Meeting",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "1972",
+              "Stockholm Conference",
+              "Stockholm Declaration; UNEP"
+            ],
+            [
+              "1987",
+              "Brundtland Commission report",
+              "'Our Common Future'; definition of sustainable development"
+            ],
+            [
+              "1992",
+              "Rio Earth Summit (UNCED)",
+              "Rio Declaration; Agenda 21; UNFCCC; CBD; led to the Desertification Convention (1994)"
+            ],
+            [
+              "2002",
+              "Johannesburg (Rio+10)",
+              "World Summit on Sustainable Development; Plan of Implementation"
+            ],
+            [
+              "2012",
+              "Rio+20",
+              "'The Future We Want'; process leading to the SDGs; High-level Political Forum"
+            ],
+            [
+              "2022",
+              "CBD COP15, Montreal",
+              "Kunming-Montreal Global Biodiversity Framework: 23 targets for 2030"
+            ],
+            [
+              "2022",
+              "Stockholm+50",
+              "Commemorative meeting"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Prelims environment notes cover the conventions themselves; this note fixes the meeting, the year and the document."
+        }
+      ]
+    },
+    {
+      "key": "climate",
+      "title": "Climate conferences",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "COP",
+            "Year; place",
+            "Headline outcome"
+          ],
+          "rows": [
+            [
+              "COP3",
+              "1997; Kyoto",
+              "Kyoto Protocol: binding targets for developed countries; in force 2005"
+            ],
+            [
+              "COP15",
+              "2009; Copenhagen",
+              "Copenhagen Accord; USD 100 billion a year pledge by 2020"
+            ],
+            [
+              "COP21",
+              "2015; Paris",
+              "Paris Agreement: well below 2 °C, pursue 1.5 °C; nationally determined contributions"
+            ],
+            [
+              "COP26",
+              "2021; Glasgow",
+              "Glasgow Climate Pact: 'phase down' of unabated coal; India's Panchamrit pledges"
+            ],
+            [
+              "COP27",
+              "2022; Sharm el-Sheikh",
+              "Loss and damage fund agreed"
+            ],
+            [
+              "COP28",
+              "2023; Dubai",
+              "First global stocktake; 'transitioning away from fossil fuels'; tripling renewables by 2030"
+            ],
+            [
+              "COP29",
+              "2024; Baku",
+              "New collective quantified goal on finance; Article 6 carbon market rules"
+            ],
+            [
+              "COP30",
+              "2025; Belém",
+              "Held in the Amazon; call to triple adaptation finance by 2035"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cop31",
+              "claim": "COP31",
+              "value": "Antalya, Türkiye, November 2026, with Australia leading negotiations; reported to have ended without a cover decision",
+              "as_of": "2026-11-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "UNFCCC"
+            },
+            {
+              "key": "cop32",
+              "claim": "COP32 host",
+              "value": "Addis Ababa, Ethiopia, November 2027",
+              "as_of": "2026-11-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UNFCCC"
+            },
+            {
+              "key": "cbd-cop17",
+              "claim": "CBD COP17",
+              "value": "Yerevan, Armenia, October 2026",
+              "as_of": "2026-10-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Convention on Biological Diversity"
+            },
+            {
+              "key": "unccd-cop17",
+              "claim": "UNCCD COP17",
+              "value": "Ulaanbaatar, Mongolia, August 2026",
+              "as_of": "2026-08-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "UN Convention to Combat Desertification"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dev",
+      "title": "Development, finance and governance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Meeting or document",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "1944",
+              "Bretton Woods",
+              "IMF and World Bank"
+            ],
+            [
+              "1955",
+              "Bandung Conference",
+              "Afro-Asian solidarity; forerunner of non-alignment"
+            ],
+            [
+              "1978",
+              "Alma-Ata",
+              "Primary health care; 'Health for All'"
+            ],
+            [
+              "1994",
+              "Marrakesh Agreement",
+              "World Trade Organization from 1995"
+            ],
+            [
+              "1994; 1995",
+              "Cairo population conference; Beijing women's conference",
+              "Programme of Action; Beijing Declaration and Platform for Action"
+            ],
+            [
+              "2000",
+              "Millennium Summit",
+              "Eight Millennium Development Goals for 2015"
+            ],
+            [
+              "2001",
+              "Doha Declaration",
+              "TRIPS flexibilities for public health"
+            ],
+            [
+              "2015",
+              "Sendai; Addis Ababa; New York",
+              "Disaster risk reduction 2015–2030; financing for development; 2030 Agenda"
+            ],
+            [
+              "2018",
+              "Marrakesh; New York",
+              "Global Compact for Migration; Global Compact on Refugees; both non-binding"
+            ],
+            [
+              "2023",
+              "G20, New Delhi",
+              "Leaders' Declaration adopted by consensus; African Union admitted"
+            ],
+            [
+              "September 2024",
+              "Summit of the Future, New York",
+              "Pact for the Future"
+            ],
+            [
+              "July 2025",
+              "Fourth Financing for Development Conference, Seville",
+              "'Sevilla Commitment'"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A **declaration** states political intent and is usually not binding; a **convention** or **protocol** is a treaty; a **compact** in UN usage is a non-binding framework."
+            },
+            {
+              "text": "The Sendai Framework has seven targets and four priorities; it succeeded the Hyogo Framework (2005–2015)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tech",
+      "title": "Technology and security",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Meeting",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "2023",
+              "AI Safety Summit, Bletchley Park",
+              "Bletchley Declaration"
+            ],
+            [
+              "2025",
+              "AI Action Summit, Paris",
+              "Statement on inclusive and sustainable AI"
+            ],
+            [
+              "2025",
+              "UN Ocean Conference, Nice",
+              "Nice Ocean Action Plan"
+            ],
+            [
+              "2025",
+              "Second World Summit for Social Development, Doha",
+              "Doha Political Declaration"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ai-2026",
+              "claim": "AI Impact Summit",
+              "value": "New Delhi, February 2026; New Delhi Declaration on AI Impact",
+              "as_of": "2026-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "nato-2026",
+              "claim": "NATO summit, 2026",
+              "value": "Ankara, 7–8 July 2026",
+              "as_of": "2026-07-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "North Atlantic Treaty Organization"
+            },
+            {
+              "key": "g20-2025",
+              "claim": "G20 summit, 2025",
+              "value": "Johannesburg, 22–23 November 2025, the first in Africa; leaders' declaration adopted",
+              "as_of": "2025-11-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "G20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Arrange in chronological order: (1) Paris Agreement (2) Agenda 21 (3) Kunming-Montreal Framework (4) Kyoto Protocol.",
+          "steps": [
+            "Agenda 21 came from Rio, 1992.",
+            "Kyoto Protocol: 1997.",
+            "Paris Agreement: 2015.",
+            "Kunming-Montreal Framework: 2022.",
+            "Fix the first and last and only one option usually survives."
+          ],
+          "answer": "2, 4, 1, 3."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Global Compact for Migration",
+            "definition": "2018, Marrakesh; covers all migrants; 23 objectives; non-binding."
+          },
+          "b": {
+            "term": "Global Compact on Refugees",
+            "definition": "2018, General Assembly; covers refugees; burden- and responsibility-sharing; non-binding."
+          },
+          "difference": "One covers migrants generally; the other only refugees.",
+          "test": "The UNHCR-led Global Refugee Forum follows up the refugee compact.",
+          "common_error": "Calling either compact a treaty with binding quotas."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of document and conference: Agenda 21-Rio 1992, 'The Future We Want'-Rio+20, Sendai Framework-2015, Bletchley Declaration-2023."
+            },
+            {
+              "angle": "Chronological ordering of climate COPs or of the 2015 frameworks by month."
+            },
+            {
+              "angle": "Statement set on legal status: 'the Global Compact for Migration is legally binding' is the trap."
+            },
+            {
+              "angle": "Pair-matching of COP and outcome: COP27-loss and damage fund, COP28-global stocktake, COP29-finance goal; the trap swaps COP27 and COP28."
+            },
+            {
+              "angle": "Statement on Stockholm 1972 against Rio 1992: which created UNEP and which produced the UNFCCC."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

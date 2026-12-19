@@ -1,0 +1,288 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-tuckman-stages-of-group-development",
+  "title": "Tuckman's stages of group development",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "d6492134-a657-4e78-9188-0b580d090053",
+    "microtopic_name": "Tuckman's stages of group development"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Tuckman, B.W. (1965), 'Developmental Sequence in Small Groups', Psychological Bulletin",
+    "Tuckman and Jensen (1977), 'Stages of Small-Group Development Revisited', Group and Organization Studies",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Tuckman described groups as developing through forming, storming, norming and performing, with adjourning added later; conflict in the storming stage is normal and has to be worked through before the group becomes productive.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "List the five stages in order.",
+      "answer": "Forming, storming, norming, performing, adjourning.",
+      "section_key": "stages"
+    },
+    {
+      "key": "year",
+      "prompt": "When did Tuckman propose the model?",
+      "answer": "1965 (four stages); adjourning was added in 1977 with Mary Ann Jensen.",
+      "section_key": "stages"
+    },
+    {
+      "key": "storming",
+      "prompt": "What characterises the storming stage?",
+      "answer": "Intragroup conflict over control, roles and leadership.",
+      "section_key": "stages"
+    },
+    {
+      "key": "norming",
+      "prompt": "What happens in norming?",
+      "answer": "Close relationships develop, cohesiveness grows and common norms are agreed.",
+      "section_key": "stages"
+    },
+    {
+      "key": "performing",
+      "prompt": "What characterises performing?",
+      "answer": "The structure is fully functional and accepted; energy goes into the task.",
+      "section_key": "stages"
+    },
+    {
+      "key": "adjourn",
+      "prompt": "For which groups does adjourning apply?",
+      "answer": "Temporary groups: task forces, project teams, committees.",
+      "section_key": "stages"
+    },
+    {
+      "key": "alt",
+      "prompt": "Which model describes temporary groups with deadlines?",
+      "answer": "The punctuated-equilibrium model (Gersick).",
+      "section_key": "assess"
+    }
+  ],
+  "sections": [
+    {
+      "key": "stages",
+      "title": "The five stages",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Bruce Tuckman** (1965) reviewed studies of small groups and found a common sequence of **four stages**. In **1977**, with **Mary Ann Jensen**, he added a fifth, **adjourning** (some call it mourning)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What happens",
+            "Typical behaviour",
+            "Leader's role"
+          ],
+          "rows": [
+            [
+              "Forming",
+              "Uncertainty about purpose, structure and leadership; members 'test the waters'",
+              "Polite, cautious, dependent on the leader; little real work",
+              "Direct: clarify purpose, roles and rules"
+            ],
+            [
+              "Storming",
+              "**Intragroup conflict**: members accept the group but resist its constraints; struggle over who controls it",
+              "Disagreement, cliques, challenges to the leader, frustration",
+              "Coach: surface and resolve conflict; keep focus on goals"
+            ],
+            [
+              "Norming",
+              "Close relationships and **cohesiveness** develop; a common set of expectations (norms) is assimilated",
+              "Cooperation, trust, 'we' feeling; agreed ways of working",
+              "Support: facilitate; step back"
+            ],
+            [
+              "Performing",
+              "The structure is **fully functional and accepted**; energy moves from knowing each other to doing the task",
+              "High productivity, flexibility, self-management",
+              "Delegate; monitor lightly"
+            ],
+            [
+              "Adjourning",
+              "The group prepares to disband; wrapping up replaces task performance",
+              "Pride in achievement; sadness at loss of camaraderie",
+              "Recognise contributions; capture lessons"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For permanent work groups, performing is the last stage; **adjourning** applies to **temporary** groups."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A bank forms an eight-member cross-functional team to launch a new mobile app in six months. Month 1: members introduce themselves and wait for the project head's instructions. Month 2: IT and marketing clash over features; two members question the head's plan. Month 3: the team agrees a decision rule, a weekly rhythm and who owns what. Months 4–5: work proceeds fast; members cover for one another. Month 6: launch, a review meeting and reassignment. Name the stages and the head's best response at each.",
+          "steps": [
+            "Month 1: forming: give clear goals, roles and ground rules.",
+            "Month 2: storming: do not suppress the conflict; bring it into the open, focus on the user and the deadline, settle roles.",
+            "Month 3: norming: confirm the agreed norms; encourage shared ownership.",
+            "Months 4–5: performing: delegate, remove obstacles, avoid micromanaging.",
+            "Month 6: adjourning: celebrate, document lessons, help members move on."
+          ],
+          "answer": "The clash in month 2 was a normal stage, not a failure. Teams that skip or bury it often return to it later."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Stages that are confused",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Storming",
+            "definition": "Conflict and competition; low trust; roles contested."
+          },
+          "b": {
+            "term": "Norming",
+            "definition": "Agreement and cohesion; norms accepted; roles clear."
+          },
+          "difference": "Conflict versus consensus.",
+          "test": "'Who decides?' is asked in storming and answered in norming.",
+          "common_error": "Placing norming before storming."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Norming",
+            "definition": "The group settles how it will work."
+          },
+          "b": {
+            "term": "Performing",
+            "definition": "The group works at full effectiveness."
+          },
+          "difference": "Agreeing the rules versus getting results.",
+          "test": "Cohesion appears in norming; output peaks in performing.",
+          "common_error": "Treating a friendly group as necessarily a productive one."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Group norms",
+              "Acceptable standards of behaviour shared by members: performance, appearance, social arrangement, resource allocation"
+            ],
+            [
+              "Cohesiveness",
+              "The degree to which members are attracted to each other and motivated to stay"
+            ],
+            [
+              "Groupthink (Janis)",
+              "Pressure for conformity prevents critical appraisal of alternatives"
+            ],
+            [
+              "Social loafing",
+              "Individuals exert less effort in a group than alone"
+            ],
+            [
+              "Group and team",
+              "A team has complementary skills, mutual accountability and positive synergy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assess",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strengths",
+            "Limitations"
+          ],
+          "rows": [
+            [
+              "Simple and memorable; widely used in team building",
+              "Groups do not always proceed in this order; stages overlap and groups regress"
+            ],
+            [
+              "Normalises conflict as a stage",
+              "Assumes groups become more effective with each stage, which is not always so: moderate conflict can help performance"
+            ],
+            [
+              "Guides the leader's changing role",
+              "Ignores organisational context: rules, resources, roles given from outside"
+            ],
+            [
+              "Applicable to most small groups",
+              "Based mainly on therapy and training groups; gives no time scale"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Connie Gersick's punctuated-equilibrium model** describes **temporary groups with deadlines**: the first meeting sets the direction; a period of **inertia** follows; a **transition** occurs almost exactly at the **midpoint** of the allotted time; a second phase of inertia follows; and the last meeting is marked by a burst of activity."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Use for managers",
+              "text": "Diagnose the stage; adapt leadership from directing to delegating (compare Hersey–Blanchard); set norms early; expect a dip in the storming stage."
+            },
+            {
+              "label": "When membership changes",
+              "text": "A new member or leader can send the group back to forming or storming."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is storming avoidable?",
+              "a": "It can be shortened by clear goals, roles and ground rules at the start, but some contest over ideas and influence is natural. A group that never disagrees may be avoiding issues, which risks groupthink."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Forming, storming, norming, performing, adjourning: Bruce Tuckman."
+            },
+            {
+              "angle": "Intragroup conflict is characteristic of the storming stage."
+            },
+            {
+              "angle": "Cohesiveness and common norms develop in the norming stage."
+            },
+            {
+              "angle": "The group is fully functional in the performing stage."
+            },
+            {
+              "angle": "Adjourning was added in 1977 and applies to temporary groups."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

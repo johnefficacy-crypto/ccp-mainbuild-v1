@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-role-mintzberg-informational-roles",
+  "title": "Mintzberg informational roles: monitor, disseminator, spokesperson",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Managerial Roles",
+    "topic_id": "1e9a8ce8-ff22-45f3-8cf1-b37f8f788d21",
+    "microtopic_id": "abf5bb02-a95c-415c-b96d-3fe7872b9adc",
+    "microtopic_name": "Mintzberg informational roles — monitor, disseminator, spokesperson"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mintzberg, H. (1973), The Nature of Managerial Work",
+    "Mintzberg, H. (1975), 'The Manager's Job: Folklore and Fact', Harvard Business Review",
+    "Robbins and Coulter, Management"
+  ],
+  "one_line": "Mintzberg found ten managerial roles in three groups. The informational roles are monitor (receiving information), disseminator (passing it inside the unit) and spokesperson (transmitting it outside).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ten",
+      "prompt": "How many managerial roles did Mintzberg identify?",
+      "answer": "Ten, in three groups: interpersonal, informational and decisional.",
+      "section_key": "ten"
+    },
+    {
+      "key": "info",
+      "prompt": "Name the three informational roles.",
+      "answer": "Monitor, disseminator and spokesperson.",
+      "section_key": "informational"
+    },
+    {
+      "key": "monitor",
+      "prompt": "What does the monitor do?",
+      "answer": "Seeks and receives information from inside and outside to understand the organisation and its environment.",
+      "section_key": "informational"
+    },
+    {
+      "key": "disseminator",
+      "prompt": "What does the disseminator do?",
+      "answer": "Transmits information received from outsiders or subordinates to members of the organisation.",
+      "section_key": "informational"
+    },
+    {
+      "key": "spokesperson",
+      "prompt": "What does the spokesperson do?",
+      "answer": "Transmits information about the organisation's plans, policies and results to outsiders.",
+      "section_key": "informational"
+    },
+    {
+      "key": "inter",
+      "prompt": "Name the three interpersonal roles.",
+      "answer": "Figurehead, leader and liaison.",
+      "section_key": "ten"
+    },
+    {
+      "key": "dec",
+      "prompt": "Name the four decisional roles.",
+      "answer": "Entrepreneur, disturbance handler, resource allocator and negotiator.",
+      "section_key": "ten"
+    }
+  ],
+  "sections": [
+    {
+      "key": "ten",
+      "title": "The ten roles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Henry Mintzberg** observed five chief executives at work and reported in ***The Nature of Managerial Work*** (**1973**) that managers do not spend their days on orderly planning and controlling. Their work is **brief, varied and fragmented**, done mostly through **verbal contact**. He described what managers actually do as **ten roles**, a role being an organised set of behaviours belonging to a position."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Role",
+            "What the manager does"
+          ],
+          "rows": [
+            [
+              "Interpersonal",
+              "Figurehead",
+              "Symbolic head: signs documents, receives visitors, attends ceremonies"
+            ],
+            [
+              "Interpersonal",
+              "Leader",
+              "Hires, trains, motivates and directs subordinates"
+            ],
+            [
+              "Interpersonal",
+              "Liaison",
+              "Maintains a network of contacts outside the vertical chain of command"
+            ],
+            [
+              "Informational",
+              "Monitor",
+              "Scans for and receives information"
+            ],
+            [
+              "Informational",
+              "Disseminator",
+              "Passes information to subordinates"
+            ],
+            [
+              "Informational",
+              "Spokesperson",
+              "Speaks for the unit to outsiders"
+            ],
+            [
+              "Decisional",
+              "Entrepreneur",
+              "Initiates change and improvement projects"
+            ],
+            [
+              "Decisional",
+              "Disturbance handler",
+              "Responds to crises and conflicts"
+            ],
+            [
+              "Decisional",
+              "Resource allocator",
+              "Decides who gets money, people, time"
+            ],
+            [
+              "Decisional",
+              "Negotiator",
+              "Represents the organisation in major negotiations"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The roles follow from one another: **formal authority** gives status, which leads to **interpersonal** relations; these give access to **information**; and information enables **decisions**."
+        }
+      ]
+    },
+    {
+      "key": "informational",
+      "title": "The informational roles",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "By virtue of interpersonal contacts, the manager becomes the **nerve centre** of the unit: he may not know everything, but he typically knows more than any subordinate."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Role",
+            "Direction of information",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Monitor",
+              "**Into** the manager: from inside and outside",
+              "Reading reports and trade journals, touring the plant, talking to customers, hearing gossip"
+            ],
+            [
+              "Disseminator",
+              "From the manager **to insiders**",
+              "Briefing staff on a new regulation, forwarding mail, holding review meetings"
+            ],
+            [
+              "Spokesperson",
+              "From the manager **to outsiders**",
+              "Addressing shareholders or the press, reporting to the board, lobbying government, speaking to suppliers"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Factual and value information",
+              "text": "The disseminator passes on facts and also interpretations: what senior management wants."
+            },
+            {
+              "label": "Soft information",
+              "text": "Monitors rely heavily on verbal, current information: rumour, hearsay and speculation often arrive before any report."
+            },
+            {
+              "label": "Two audiences of the spokesperson",
+              "text": "Influential people who control the unit (the board, a superior) and the public outside the organisation."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A branch manager of a bank, in one morning: (a) reads an RBI circular on KYC and the regional office's performance sheet; (b) explains the circular to officers at the daily huddle; (c) addresses a traders' association about the bank's new MSME loan scheme; (d) cuts the ribbon at a customer's shop opening; (e) moves two clerks to the loan desk for the week. Classify each.",
+          "steps": [
+            "(a) Monitor.",
+            "(b) Disseminator.",
+            "(c) Spokesperson.",
+            "(d) Figurehead (interpersonal).",
+            "(e) Resource allocator (decisional)."
+          ],
+          "answer": "Three informational roles, one interpersonal and one decisional role in a single morning."
+        }
+      ]
+    },
+    {
+      "key": "confused",
+      "title": "Roles that are confused",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Disseminator",
+            "definition": "Passes information to people inside the manager's own unit."
+          },
+          "b": {
+            "term": "Spokesperson",
+            "definition": "Passes information to people outside it."
+          },
+          "difference": "The audience: insiders or outsiders.",
+          "test": "Briefing staff: disseminator. Briefing the press: spokesperson.",
+          "common_error": "Calling an internal circular a spokesperson activity."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Liaison",
+            "definition": "An interpersonal role: building and keeping outside contacts."
+          },
+          "b": {
+            "term": "Monitor",
+            "definition": "An informational role: gathering information, often through those contacts."
+          },
+          "difference": "Building the network versus using it for information.",
+          "test": "Lunch with a peer in another firm is liaison; what is learned there feeds the monitor role.",
+          "common_error": "Classifying liaison as an informational role."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Figurehead",
+            "definition": "Represents the unit in ceremonial and legal duties."
+          },
+          "b": {
+            "term": "Spokesperson",
+            "definition": "Communicates substantive information about the unit."
+          },
+          "difference": "Symbol versus message.",
+          "test": "Handing out awards: figurehead. Announcing results: spokesperson.",
+          "common_error": "Treating every public appearance as spokesperson."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Significance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Descriptive",
+              "text": "Mintzberg describes what managers do; Fayol's functions say what managers should do. The two are complementary: the roles are how the functions are carried out."
+            },
+            {
+              "label": "Emphasis varies",
+              "text": "By level and function: top managers spend more time as figurehead, liaison, spokesperson and negotiator; supervisors as leader. Sales managers stress interpersonal roles; staff managers informational ones."
+            },
+            {
+              "label": "Integrated whole",
+              "text": "The ten roles form a gestalt; none can be removed without affecting the rest."
+            },
+            {
+              "label": "Training",
+              "text": "Managers can assess which roles they neglect."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do Mintzberg's findings mean Fayol was wrong?",
+              "a": "No. Planning and controlling still happen, but in snatches, inside brief conversations and decisions. Most actions in Mintzberg's roles can be classified under the classical functions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Informational roles: monitor, disseminator, spokesperson."
+            },
+            {
+              "angle": "Interpersonal roles: figurehead, leader, liaison."
+            },
+            {
+              "angle": "Decisional roles: entrepreneur, disturbance handler, resource allocator, negotiator."
+            },
+            {
+              "angle": "Transmitting information to outsiders: spokesperson."
+            },
+            {
+              "angle": "The ten managerial roles were given by Henry Mintzberg."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

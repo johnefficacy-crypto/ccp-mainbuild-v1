@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-res-steps-of-research",
+  "title": "Steps of research: problem to report",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Research Aptitude",
+    "topic_id": "5f392a7b-2f4f-4348-8c2f-a9c174dd1079",
+    "microtopic_id": "49015ec3-f269-404f-941a-de2434b3b6f1",
+    "microtopic_name": "Steps of Research"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit II Research Aptitude (National Testing Agency)",
+    "C.R. Kothari and Gaurav Garg, Research Methodology: Methods and Techniques",
+    "F.N. Kerlinger, Foundations of Behavioral Research",
+    "S.S. Stevens, 'On the Theory of Scales of Measurement', Science (1946)"
+  ],
+  "one_line": "Research moves from problem, literature review and hypothesis to design, sampling, data collection, analysis, interpretation and report; a Type I error rejects a true null hypothesis.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "What is the first step of research?",
+      "answer": "Identifying and formulating the research problem.",
+      "section_key": "steps"
+    },
+    {
+      "key": "null",
+      "prompt": "What does the null hypothesis state?",
+      "answer": "There is no relationship or difference between the variables; it is the hypothesis statistically tested.",
+      "section_key": "hypothesis"
+    },
+    {
+      "key": "type1",
+      "prompt": "What is a Type I error?",
+      "answer": "Rejecting a null hypothesis that is true; its probability is the significance level, alpha.",
+      "section_key": "hypothesis"
+    },
+    {
+      "key": "type2",
+      "prompt": "What is a Type II error?",
+      "answer": "Accepting (failing to reject) a null hypothesis that is false; its probability is beta.",
+      "section_key": "hypothesis"
+    },
+    {
+      "key": "stevens",
+      "prompt": "Name Stevens' four levels of measurement.",
+      "answer": "Nominal, ordinal, interval and ratio (1946); only ratio has a true zero.",
+      "section_key": "variables"
+    },
+    {
+      "key": "snowball",
+      "prompt": "Which sampling suits hidden populations?",
+      "answer": "Snowball sampling: each respondent refers others; a non-probability method.",
+      "section_key": "sampling"
+    },
+    {
+      "key": "stratified",
+      "prompt": "What is stratified random sampling?",
+      "answer": "Population is divided into homogeneous strata and a random sample is drawn from each.",
+      "section_key": "sampling"
+    }
+  ],
+  "sections": [
+    {
+      "key": "steps",
+      "title": "The sequence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "1. Identify the problem",
+              "Area of interest narrowed to a researchable question"
+            ],
+            [
+              "2. Review literature",
+              "Find what is known, gaps, methods used"
+            ],
+            [
+              "3. Formulate hypothesis",
+              "Testable statement of expected relationship"
+            ],
+            [
+              "4. Research design",
+              "Plan: method, variables, controls"
+            ],
+            [
+              "5. Sampling",
+              "Choose the units to study"
+            ],
+            [
+              "6. Tools and data collection",
+              "Questionnaire, interview, observation, tests, scales"
+            ],
+            [
+              "7. Analysis",
+              "Statistical or thematic"
+            ],
+            [
+              "8. Interpretation and generalisation",
+              "Meaning of findings against hypothesis and theory"
+            ],
+            [
+              "9. Report",
+              "Thesis, article, presentation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Variables are made measurable through **operational definitions** (for example, 'achievement' as the score on a stated test). A good problem is **researchable, significant, novel, feasible** in time and cost, and **ethically** acceptable. The literature review comes **before** the hypothesis because the hypothesis must rest on what is already known."
+        }
+      ]
+    },
+    {
+      "key": "hypothesis",
+      "title": "Hypothesis",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hypothesis",
+              "text": "A tentative, testable statement about the relation between two or more variables."
+            },
+            {
+              "label": "Null (H0)",
+              "text": "No relationship or difference; the one tested statistically."
+            },
+            {
+              "label": "Alternative (H1)",
+              "text": "There is a relationship; **directional** (one-tailed) or **non-directional** (two-tailed)."
+            },
+            {
+              "label": "Not needed",
+              "text": "Exploratory and many qualitative studies work with research questions instead."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Decision",
+            "H0 true",
+            "H0 false"
+          ],
+          "rows": [
+            [
+              "Reject H0",
+              "**Type I error** (alpha)",
+              "Correct decision (power = 1 − beta)"
+            ],
+            [
+              "Do not reject H0",
+              "Correct decision",
+              "**Type II error** (beta)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "variables",
+      "title": "Variables and measurement",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Independent variable",
+              "definition": "The presumed cause, manipulated or selected by the researcher."
+            },
+            {
+              "term": "Dependent variable",
+              "definition": "The presumed effect, measured."
+            },
+            {
+              "term": "Moderator",
+              "definition": "Changes the strength or direction of the relation."
+            },
+            {
+              "term": "Intervening (mediator)",
+              "definition": "Explains how the cause works; not directly observed."
+            },
+            {
+              "term": "Extraneous",
+              "definition": "An outside variable that must be controlled."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Scale (Stevens, 1946)",
+            "Property",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Nominal**",
+              "Categories only",
+              "Gender, religion, roll number"
+            ],
+            [
+              "**Ordinal**",
+              "Rank order",
+              "Class rank, Likert ratings"
+            ],
+            [
+              "**Interval**",
+              "Equal intervals, no true zero",
+              "Temperature in °C, IQ score"
+            ],
+            [
+              "**Ratio**",
+              "Equal intervals and **true zero**",
+              "Height, income, age"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sampling",
+      "title": "Sampling and tools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Probability sampling",
+            "Non-probability sampling"
+          ],
+          "rows": [
+            [
+              "Simple random (lottery, random numbers)",
+              "Convenience (accidental)"
+            ],
+            [
+              "Systematic (every kth unit)",
+              "Purposive (judgmental)"
+            ],
+            [
+              "Stratified (random within strata)",
+              "Quota (fixed numbers per category)"
+            ],
+            [
+              "Cluster (whole groups chosen)",
+              "Snowball (referral)"
+            ],
+            [
+              "Multi-stage",
+              "Self-selection (volunteer)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tools",
+              "text": "Questionnaire (self-administered), schedule (filled by enumerator), interview, observation (participant or non-participant), rating scales."
+            },
+            {
+              "label": "Attitude scales",
+              "text": "**Likert** (1932, summated); **Thurstone** (1928, equal-appearing intervals); **Guttman** (cumulative); **semantic differential** (Osgood, 1957, bipolar adjectives)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A researcher wants 400 students from a university with 4,000 students in four faculties of 1,600, 1,200, 800 and 400, keeping each faculty's share. How many per faculty?",
+          "steps": [
+            "Sampling fraction = 400 ÷ 4,000 = 1/10.",
+            "Apply to each faculty: 160, 120, 80, 40.",
+            "Draw each faculty's quota at random."
+          ],
+          "answer": "160, 120, 80 and 40: proportionate stratified random sampling."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Type I error",
+            "definition": "Rejecting a true null hypothesis; probability alpha, the significance level."
+          },
+          "b": {
+            "term": "Type II error",
+            "definition": "Failing to reject a false null hypothesis; probability beta."
+          },
+          "difference": "False positive versus false negative.",
+          "test": "Ask whether H0 was actually true and what was decided.",
+          "common_error": "Thinking a lower alpha reduces both errors; it raises beta."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a hypothesis ever proved?",
+              "a": "No. Data can only reject or fail to reject the null hypothesis at a chosen significance level (commonly 0.05 or 0.01). Failing to reject does not prove the null true; it means the evidence was insufficient."
+            },
+            {
+              "q": "What is the difference between a questionnaire and a schedule?",
+              "a": "A questionnaire is filled in by the respondent; a schedule is a form filled in by the enumerator who asks the questions face to face. Schedules suit respondents who cannot read, and give higher response rates at higher cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Arrange research steps in sequence; distractor puts hypothesis before review of literature."
+            },
+            {
+              "angle": "Match scale with example: temperature in °C–interval, income–ratio."
+            },
+            {
+              "angle": "Classify sampling: quota and snowball are non-probability; cluster is probability."
+            },
+            {
+              "angle": "Statement set on errors: Type I is rejecting a true null hypothesis."
+            },
+            {
+              "angle": "Match scale with originator: Likert–summated, Thurstone–equal-appearing intervals, Osgood–semantic differential."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

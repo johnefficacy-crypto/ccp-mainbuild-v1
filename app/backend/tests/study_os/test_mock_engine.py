@@ -194,7 +194,7 @@ def test_ac3_expired_attempt_shows_zero_time():
             "id": f"resp-{q['id']}",
             "attempt_id": attempt_id,
             "question_id": q["id"],
-            "question_snapshot": svc._question_snapshot({**q, "options": []}),
+            "question_snapshot": svc._question_snapshot({**q, "options": []}, marks_per_correct=1.0, marks_per_wrong=0.25),
             "selected_option_id": None,
             "is_marked_for_review": False,
             "is_visited": False,

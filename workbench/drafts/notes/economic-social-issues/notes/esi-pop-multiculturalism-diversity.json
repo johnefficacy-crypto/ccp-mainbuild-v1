@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-multiculturalism-diversity",
+  "title": "Multiculturalism and diversity in India",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "8d4ec341-9a21-4ff4-86bb-1785004d3e64",
+    "microtopic_name": "Multiculturalism and diversity"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Preamble and Articles 14 to 16, 25 to 30, 343 to 351",
+    "Census of India 2011: religion and language tables",
+    "S. R. Bommai v. Union of India (1994)",
+    "Report of the States Reorganisation Commission (1955)"
+  ],
+  "one_line": "Multiculturalism is the public recognition and accommodation of cultural differences; India practises it through secularism, linguistic States, 22 scheduled languages and minority rights under Articles 25 to 30.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is multiculturalism?",
+      "answer": "A policy and ideal that recognises and accommodates distinct cultural groups within one political community, instead of requiring assimilation.",
+      "section_key": "concept"
+    },
+    {
+      "key": "religion",
+      "prompt": "What were the shares of major religions in Census 2011?",
+      "answer": "Hindu 79.8%, Muslim 14.2%, Christian 2.3%, Sikh 1.7%, Buddhist 0.7%, Jain 0.4%.",
+      "section_key": "facts"
+    },
+    {
+      "key": "langs",
+      "prompt": "How many languages are in the Eighth Schedule and how many did Census 2011 list?",
+      "answer": "22 scheduled languages; the census listed 121 languages spoken by 10,000 or more people.",
+      "section_key": "facts"
+    },
+    {
+      "key": "a29-30",
+      "prompt": "What do Articles 29 and 30 protect?",
+      "answer": "The right of any section to conserve its language, script and culture, and the right of minorities to establish and administer educational institutions.",
+      "section_key": "constitution"
+    },
+    {
+      "key": "bommai",
+      "prompt": "What did S. R. Bommai (1994) hold on secularism?",
+      "answer": "Secularism is part of the basic structure of the Constitution.",
+      "section_key": "constitution"
+    },
+    {
+      "key": "src",
+      "prompt": "When were States reorganised on linguistic lines?",
+      "answer": "1956, under the States Reorganisation Act, following the Fazl Ali Commission.",
+      "section_key": "constitution"
+    },
+    {
+      "key": "minorities",
+      "prompt": "Which communities are notified as national minorities?",
+      "answer": "Muslims, Christians, Sikhs, Buddhists, Parsis and Jains (Jains added in 2014).",
+      "section_key": "facts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "The concept",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Diversity** is a fact: a society has many religions, languages, castes, tribes and regions. **Multiculturalism** is a response to that fact: the State recognises cultural communities and adjusts laws and institutions so that minorities can maintain their identity while taking full part in public life. It developed as a doctrine in Canada and Australia in the 1970s and is associated with theorists such as Will Kymlicka and Bhikhu Parekh."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Image",
+            "Idea"
+          ],
+          "rows": [
+            [
+              "Assimilation",
+              "'Melting pot'",
+              "Minorities adopt the dominant culture; differences fade"
+            ],
+            [
+              "Multiculturalism",
+              "'Salad bowl' or mosaic",
+              "Groups keep their distinct cultures within a shared framework of citizenship"
+            ],
+            [
+              "Pluralism",
+              "Many centres",
+              "Diverse groups coexist and share power; the wider term"
+            ],
+            [
+              "Interculturalism",
+              "Dialogue",
+              "Stress on interaction between cultures, not only coexistence"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Assimilation",
+            "definition": "Minorities are expected to merge into the majority culture."
+          },
+          "b": {
+            "term": "Multiculturalism",
+            "definition": "Minorities are recognised and accommodated as distinct groups."
+          },
+          "difference": "One seeks sameness; the other protects difference.",
+          "test": "Personal laws and minority-run schools are multicultural policies.",
+          "common_error": "Using 'diversity' and 'multiculturalism' as synonyms: one is a fact, the other a policy."
+        }
+      ]
+    },
+    {
+      "key": "facts",
+      "title": "India's diversity in numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "religion-2011",
+              "claim": "Population by religion, Census 2011",
+              "value": "Hindu 79.8%; Muslim 14.2%; Christian 2.3%; Sikh 1.7%; Buddhist 0.7%; Jain 0.4%",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            },
+            {
+              "key": "language-2011",
+              "claim": "Languages, Census 2011",
+              "value": "121 languages with 10,000 or more speakers; 22 scheduled; Hindi the mother tongue of 43.6%",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Language",
+              "text": "Returns of over 19,500 mother tongues were grouped into 121 languages; four major families (Indo-Aryan, Dravidian, Austro-Asiatic, Tibeto-Burman). Eleven languages have classical status after five were added in October 2024."
+            },
+            {
+              "label": "Tribe and caste",
+              "text": "Over 700 notified Scheduled Tribes (8.6% of population) and about 1,100 Scheduled Castes (16.6%)."
+            },
+            {
+              "label": "Minorities",
+              "text": "Six communities notified under the National Commission for Minorities Act, 1992; linguistic minorities are defined State by State."
+            },
+            {
+              "label": "Region",
+              "text": "Wide differences in income, urbanisation and demography between States."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A simple index of diversity is 1 minus the sum of squared population shares (the chance that two people picked at random belong to different groups). Compute it for religion using the 2011 shares: 0.798, 0.142, 0.023, 0.017, 0.007, 0.004 and others 0.009.",
+          "steps": [
+            "Squares: 0.6368, 0.0202, 0.0005, 0.0003, 0.00005, 0.00002, 0.00008.",
+            "Sum = 0.6579.",
+            "Index = 1 − 0.6579 = 0.342."
+          ],
+          "answer": "About 0.34: two Indians chosen at random have roughly a one-in-three chance of belonging to different religions. The same index for language is far higher, which is why language is India's deepest diversity."
+        }
+      ]
+    },
+    {
+      "key": "constitution",
+      "title": "Constitutional accommodation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Equality and non-discrimination",
+              "Articles 14, 15, 16; abolition of untouchability, Article 17"
+            ],
+            [
+              "Religion",
+              "Articles 25 to 28: freedom of conscience and religion, management of religious affairs, no religious instruction in State institutions; 'secular' in the Preamble (42nd Amendment)"
+            ],
+            [
+              "Culture and education",
+              "Article 29 (conserve language, script, culture); Article 30 (minority educational institutions)"
+            ],
+            [
+              "Language",
+              "Articles 343 to 351: Hindi in Devanagari as official language of the Union with English continuing; States choose their official languages; Article 350A on mother-tongue instruction; Article 350B, Special Officer for Linguistic Minorities; Eighth Schedule"
+            ],
+            [
+              "Territory",
+              "Linguistic reorganisation of States (1956); special provisions for States in Articles 371 to 371J"
+            ],
+            [
+              "Tribes",
+              "Fifth and Sixth Schedules; Article 342; National Commission for Scheduled Tribes"
+            ],
+            [
+              "Duty",
+              "Article 51A(e) and (f): promote harmony and value the composite culture"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indian secularism",
+              "text": "Not a wall of separation but **principled distance**: equal respect for all religions, with the State free to intervene for reform, as in temple entry or personal law."
+            },
+            {
+              "label": "Federalism",
+              "text": "Linguistic States gave major language groups a home, which most scholars credit for containing separatism."
+            },
+            {
+              "label": "Group rights",
+              "text": "Separate personal laws, reservations and minority institutions are group-differentiated rights; a uniform civil code remains a Directive Principle (Article 44)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "Why it matters for the economy and for institutions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "Diverse societies have wider skills, networks and markets; inclusive workplaces draw on a larger talent pool; migration between States matches labour to jobs."
+            },
+            {
+              "label": "Costs when mismanaged",
+              "text": "Discrimination in hiring, housing and credit wastes talent; communal or ethnic violence deters investment and destroys assets."
+            },
+            {
+              "label": "Public services",
+              "text": "Banks and regulators serve customers in many languages: forms, grievance channels and financial literacy material are required in regional languages; the Reserve Bank's own workforce policies include reservation and equal-opportunity provisions."
+            },
+            {
+              "label": "Evidence",
+              "text": "Socio-economic outcomes differ across social and religious groups, as the Sachar Committee (2006) documented for Muslims."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "challenges",
+      "title": "Challenges and responses",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Communalism",
+              "text": "Political mobilisation of religious identity against others."
+            },
+            {
+              "label": "Regionalism and linguistic chauvinism",
+              "text": "Demands for new States, sons-of-the-soil policies, disputes over Hindi."
+            },
+            {
+              "label": "Casteism",
+              "text": "Persistent discrimination despite legal equality."
+            },
+            {
+              "label": "Tension within multiculturalism",
+              "text": "Protecting group customs can conflict with individual rights, especially of women, as in the debates over personal law."
+            },
+            {
+              "label": "Responses",
+              "text": "The National Integration Council (1961), the three-language formula, Ek Bharat Shreshtha Bharat (2015) pairing of States, National Foundation for Communal Harmony, and constitutional commissions for minorities, Scheduled Castes and Scheduled Tribes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Salad bowl' describes: multiculturalism; 'melting pot': assimilation."
+            },
+            {
+              "angle": "Number of scheduled languages: 22."
+            },
+            {
+              "angle": "Articles protecting minorities' cultural and educational rights: 29 and 30."
+            },
+            {
+              "angle": "Case holding secularism part of the basic structure: S. R. Bommai, 1994."
+            },
+            {
+              "angle": "Year of linguistic reorganisation of States: 1956."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

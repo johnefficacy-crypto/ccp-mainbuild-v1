@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-ov-direct-vs-indirect-costs",
+  "title": "Direct vs indirect costs",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Overview of Cost & Management Accounting",
+    "topic_id": "2c138ddd-ab02-4eb2-9cd7-3ebc8be561a4",
+    "microtopic_id": "962bf11d-354a-46f9-b143-7b877f1dd115",
+    "microtopic_name": "Direct vs indirect costs"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "ICMAI, Cost Accounting Standards (CAS 1 to CAS 24), CAS 1 and CAS 3 (Overheads)"
+  ],
+  "one_line": "A direct cost can be traced wholly and economically to one cost object; an indirect cost is shared and reaches cost objects through allocation, apportionment and absorption.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "direct",
+      "prompt": "Define a direct cost.",
+      "answer": "A cost that can be identified with, and traced economically to, a particular cost object.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "indirect",
+      "prompt": "Define an indirect cost.",
+      "answer": "A cost that cannot be traced to one cost object and is shared by several: an overhead.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "depends",
+      "prompt": "On what does the classification depend?",
+      "answer": "On the cost object chosen: a supervisor's salary is direct to the department but indirect to a product.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "alloc",
+      "prompt": "Distinguish allocation and apportionment.",
+      "answer": "Allocation charges a whole item to one cost centre; apportionment splits a shared item between centres on a fair basis.",
+      "section_key": "overheads"
+    },
+    {
+      "key": "absorb",
+      "prompt": "What is absorption?",
+      "answer": "Charging the overheads of a production cost centre to units of output through a rate.",
+      "section_key": "overheads"
+    },
+    {
+      "key": "small",
+      "prompt": "Why are nails or thread treated as indirect material?",
+      "answer": "Tracing them is not worth the cost: materiality.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "expenses",
+      "prompt": "Give two examples of direct expenses.",
+      "answer": "Royalty per unit, hire of special plant for a job, design cost for a specific order.",
+      "section_key": "elements"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The test is **traceability**. If a cost can be **identified with a single cost object and it is economical to do so**, it is direct. If it is incurred for several cost objects together, it is indirect. The classification is **relative to the cost object**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Cost",
+            "Cost object: a product",
+            "Cost object: the machining department"
+          ],
+          "rows": [
+            [
+              "Steel used in the product",
+              "Direct",
+              "Direct"
+            ],
+            [
+              "Machine operator's wages",
+              "Direct",
+              "Direct"
+            ],
+            [
+              "Department supervisor's salary",
+              "Indirect",
+              "Direct"
+            ],
+            [
+              "Factory rent",
+              "Indirect",
+              "Indirect (apportioned)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "elements",
+      "title": "Elements of cost",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Direct",
+            "Indirect (overhead)"
+          ],
+          "rows": [
+            [
+              "Material",
+              "Timber in furniture, cloth in garments, primary packing",
+              "Lubricants, cotton waste, small tools, glue, nails"
+            ],
+            [
+              "Labour",
+              "Wages of machine operators, assemblers",
+              "Wages of supervisors, storekeepers, cleaners, watchmen"
+            ],
+            [
+              "Expenses",
+              "Royalty per unit, hire of special equipment, job-specific design",
+              "Rent, insurance, power, depreciation, repairs"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Overhead by function",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Factory (production)",
+              "Factory rent, power, depreciation of plant, indirect wages"
+            ],
+            [
+              "Administration",
+              "Office salaries, audit fees, legal charges"
+            ],
+            [
+              "Selling",
+              "Advertising, salesmen's salaries and commission"
+            ],
+            [
+              "Distribution",
+              "Packing for transit, carriage outwards, warehouse rent"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "overheads",
+      "title": "How indirect costs reach the product",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Allocation",
+              "Charge the whole item to one cost centre",
+              "Depreciation of a machine to its department"
+            ],
+            [
+              "Apportionment",
+              "Share a common item on an equitable basis",
+              "Rent by floor area; canteen by number of employees"
+            ],
+            [
+              "Re-apportionment (secondary distribution)",
+              "Share service department costs among production departments",
+              "Maintenance by machine hours"
+            ],
+            [
+              "Absorption",
+              "Charge production department overhead to units",
+              "Rate per machine hour or labour hour"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Factory rent is ₹90,000. Department A occupies 3,000 sq ft and Department B 1,500 sq ft. Department A works 6,000 machine hours, and its other overheads are ₹1,20,000. A job takes 20 machine hours in A. Find the overhead charged to the job in A.",
+          "steps": [
+            "Rent to A = 90,000 × 3,000 ÷ 4,500 = ₹60,000.",
+            "A's total overhead = 1,20,000 + 60,000 = ₹1,80,000.",
+            "Rate = 1,80,000 ÷ 6,000 = ₹30 per machine hour.",
+            "Job charge = 20 × 30 = ₹600."
+          ],
+          "answer": "₹600 of Department A's overhead is absorbed by the job."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Allocation",
+            "definition": "A whole item of cost charged to one cost centre."
+          },
+          "b": {
+            "term": "Apportionment",
+            "definition": "A common cost divided among several cost centres on a suitable basis."
+          },
+          "difference": "Allocation needs no basis; apportionment does.",
+          "test": "Is the cost incurred for one centre only? Then allocate.",
+          "common_error": "Calling the charge to products 'allocation'; that is absorption."
+        }
+      ]
+    },
+    {
+      "key": "points",
+      "title": "Points to remember",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Materiality",
+              "text": "Small-value direct items are treated as indirect for convenience."
+            },
+            {
+              "label": "Overtime premium",
+              "text": "Normally an overhead; direct if worked at a customer's request for a specific job."
+            },
+            {
+              "label": "Idle time",
+              "text": "Normal idle time is overhead (or built into the wage rate); abnormal idle time goes to costing profit and loss."
+            },
+            {
+              "label": "Direct does not mean variable",
+              "text": "Direct costs are usually variable, but a supervisor dedicated to one product is direct and fixed."
+            },
+            {
+              "label": "Activity-based costing",
+              "text": "Reduces arbitrary apportionment by tracing overheads through cost drivers."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can the same cost be direct in one firm and indirect in another?",
+              "a": "Yes. Power is indirect in most factories, but where each machine has its own meter it can be traced directly to the cost centre."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A cost that cannot be traced to a single cost object is an indirect cost."
+            },
+            {
+              "angle": "Royalty paid per unit produced is a direct expense."
+            },
+            {
+              "angle": "Factory rent is apportioned on the basis of floor area."
+            },
+            {
+              "angle": "Wages of a storekeeper are indirect labour."
+            },
+            {
+              "angle": "Charging overheads to cost units is absorption."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

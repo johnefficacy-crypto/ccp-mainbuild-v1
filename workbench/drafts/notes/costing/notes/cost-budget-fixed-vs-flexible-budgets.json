@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-budget-fixed-vs-flexible-budgets",
+  "title": "Fixed vs flexible budgets",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "ea14557c-d684-4ba3-aa2c-4173869a3a32",
+    "microtopic_name": "Fixed vs flexible budgets"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "A fixed budget is set for one level of activity and does not change; a flexible budget recalculates the allowance for the actual level by separating fixed, variable and semi-variable costs, giving fair comparisons.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "fixed",
+      "prompt": "Define a fixed budget.",
+      "answer": "A budget designed to remain unchanged irrespective of the level of activity actually attained.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "flexible",
+      "prompt": "Define a flexible budget.",
+      "answer": "A budget that, by recognising cost behaviour, is designed to change with the level of activity attained.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "need",
+      "prompt": "What is needed to prepare a flexible budget?",
+      "answer": "Classification of costs into fixed, variable and semi-variable.",
+      "section_key": "prepare"
+    },
+    {
+      "key": "compare",
+      "prompt": "With which budget should actual costs be compared for control?",
+      "answer": "The flexible budget at the actual level of activity.",
+      "section_key": "control"
+    },
+    {
+      "key": "volume",
+      "prompt": "What does the difference between the fixed and the flexed budget show?",
+      "answer": "The volume (activity) variance.",
+      "section_key": "control"
+    },
+    {
+      "key": "when",
+      "prompt": "When is a fixed budget suitable?",
+      "answer": "When activity is stable and predictable, or for fixed and discretionary costs.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "unit",
+      "prompt": "How do variable and fixed costs appear across activity levels in a flexible budget?",
+      "answer": "Variable costs change in total and are constant per unit; fixed costs are constant in total and fall per unit.",
+      "section_key": "prepare"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Fixed budget",
+            "Flexible budget"
+          ],
+          "rows": [
+            [
+              "Activity level",
+              "One level only",
+              "Several levels, or any level"
+            ],
+            [
+              "Changes with output",
+              "No",
+              "Yes"
+            ],
+            [
+              "Cost classification",
+              "Not required",
+              "Fixed, variable and semi-variable must be separated"
+            ],
+            [
+              "Comparison with actual",
+              "Unfair if activity differs",
+              "Like with like"
+            ],
+            [
+              "Usefulness for control",
+              "Limited",
+              "High"
+            ],
+            [
+              "Suitable for",
+              "Stable conditions; short periods",
+              "Seasonal or uncertain demand; new businesses"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A fixed budget is also called a **static** budget. A flexible budget is sometimes called a **variable** or **sliding-scale** budget."
+        }
+      ]
+    },
+    {
+      "key": "prepare",
+      "title": "Preparing a flexible budget",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Choose the measure of activity: units, machine hours, labour hours"
+            ],
+            [
+              "2",
+              "Classify each cost as fixed, variable or semi-variable"
+            ],
+            [
+              "3",
+              "Split semi-variable costs into their two parts"
+            ],
+            [
+              "4",
+              "Compute the allowance: fixed cost + variable rate × activity"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Budget cost allowance",
+          "latex": "\\text{Allowance} = \\text{Fixed cost} + (\\text{Variable cost per unit} \\times \\text{Actual activity})"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "At 60% capacity (6,000 units): materials ₹1,20,000; labour ₹60,000; variable overhead ₹30,000; semi-variable overhead ₹50,000 (40% fixed); fixed overhead ₹80,000. Prepare the budget for 80% capacity.",
+          "steps": [
+            "Units at 80% = 8,000.",
+            "Materials = 20 × 8,000 = ₹1,60,000; labour = 10 × 8,000 = ₹80,000; variable overhead = 5 × 8,000 = ₹40,000.",
+            "Semi-variable: fixed part 20,000; variable part 30,000 ÷ 6,000 = ₹5 a unit; at 8,000 units = 20,000 + 40,000 = ₹60,000.",
+            "Fixed overhead = ₹80,000.",
+            "Total = 1,60,000 + 80,000 + 40,000 + 60,000 + 80,000 = ₹4,20,000."
+          ],
+          "answer": "Budgeted cost at 80% is ₹4,20,000, or ₹52.50 a unit, against ₹3,40,000 (₹56.67 a unit) at 60%."
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Control with a flexible budget",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "The fixed budget for 8,000 units is ₹3,80,000: variable costs ₹35 a unit and fixed costs ₹1,00,000. Actual output is 10,000 units and actual cost ₹4,45,000. Evaluate performance.",
+          "steps": [
+            "Against the fixed budget: 3,80,000 − 4,45,000 = ₹65,000 adverse.",
+            "Flexed budget for 10,000 units = 35 × 10,000 + 1,00,000 = ₹4,50,000.",
+            "Against the flexed budget: 4,50,000 − 4,45,000 = ₹5,000 favourable."
+          ],
+          "answer": "The apparent overspend of ₹65,000 is due entirely to higher output; on a like-for-like basis costs were ₹5,000 under budget."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Comparison",
+            "Shows"
+          ],
+          "rows": [
+            [
+              "Fixed budget v. flexed budget",
+              "Volume variance: effect of a different activity level"
+            ],
+            [
+              "Flexed budget v. actual",
+              "Expenditure and efficiency variances: what managers can control"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fixed budget",
+            "definition": "One activity level; not adjusted afterwards."
+          },
+          "b": {
+            "term": "Flexible budget",
+            "definition": "Adjusted to the activity actually achieved."
+          },
+          "difference": "Only the flexible budget separates volume effects from cost control.",
+          "test": "Was the allowance recalculated for actual output?",
+          "common_error": "Judging a manager by comparing actual cost with the original budget."
+        }
+      ]
+    },
+    {
+      "key": "points",
+      "title": "Points to remember",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fixed costs",
+              "text": "Stay the same within the relevant range; they may step up at higher levels."
+            },
+            {
+              "label": "Several levels",
+              "text": "Budgets are often tabulated at, say, 60%, 80% and 100% of capacity."
+            },
+            {
+              "label": "Per-unit view",
+              "text": "Total cost per unit falls as activity rises because fixed cost is spread wider."
+            },
+            {
+              "label": "Profit",
+              "text": "Add sales at each level to show budgeted profit at each."
+            },
+            {
+              "label": "Not a new target",
+              "text": "The flexed budget is a yardstick for evaluation; the original budget remains the plan."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a flexible budget the same as a revised budget?",
+              "a": "No. A revised budget replaces the plan because conditions have changed. A flexible budget restates the allowance for the actual activity so that performance can be judged fairly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A budget that changes with the level of activity is a flexible budget."
+            },
+            {
+              "angle": "A fixed budget is prepared for a single level of activity."
+            },
+            {
+              "angle": "Flexible budgeting requires classification of costs by behaviour."
+            },
+            {
+              "angle": "For cost control, actuals are compared with the flexed budget."
+            },
+            {
+              "angle": "Fixed costs remain the same in total at all levels in a flexible budget."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

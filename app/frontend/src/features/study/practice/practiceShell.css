@@ -1,0 +1,172 @@
+/*
+ * Shared practice shell (IPL-3). No colours of its own: it reads the tenant's
+ * design tokens (--color-*, --font-heading, --radius-md) and two verdict
+ * tokens the tenant maps onto its existing palette:
+ *   --ps-ok / --ps-ok-tint / --ps-bad / --ps-bad-tint
+ * (English drills: .ed-root maps them to its --ed-ok / --ed-bad tokens.)
+ * Serious, exam-grade chrome: hairline rules, no motion beyond the progress bar.
+ */
+.ps-shell { container-type: inline-size; display: flex; flex-direction: column; gap: 16px; }
+
+.ps-kicker { font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-neutral-700); }
+.ps-num { font-variant-numeric: tabular-nums; }
+.ps-hint { font-size: 13px; color: var(--color-neutral-700); }
+.ps-sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+.ps-top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.ps-progress { height: 1px; background: var(--color-divider); position: relative; }
+.ps-progress > div { position: absolute; left: 0; top: -1px; height: 3px; background: var(--color-accent); transition: width 0.3s; }
+
+.ps-btn {
+  display: inline-flex; align-items: center; gap: 8px; font-family: var(--font-heading); font-weight: 600;
+  font-size: 15px; padding: 10px 16px; border-radius: var(--radius-md); cursor: pointer;
+  color: var(--color-text); border: 1px solid var(--color-divider); background: transparent;
+}
+.ps-btn:hover { background: color-mix(in srgb, var(--color-text) 7%, transparent); }
+.ps-btn--primary { color: var(--color-accent-700); border-color: var(--color-accent); }
+.ps-btn--primary:hover { background: color-mix(in srgb, var(--color-accent) 12%, transparent); }
+.ps-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.ps-row { display: flex; gap: 10px; }
+.ps-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; }
+
+/* Unit: one question, or a set under one stimulus. Narrow: stimulus above. */
+.ps-unit { display: flex; flex-direction: column; gap: 16px; }
+.ps-questions { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.ps-question {
+  border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: clamp(18px, 3.4vw, 30px);
+  background: var(--color-neutral-100); display: flex; flex-direction: column; gap: 12px;
+}
+.ps-stimulus {
+  border: 1px solid var(--color-divider); border-radius: var(--radius-md); padding: 16px 18px;
+  background: var(--color-bg); max-height: 50vh; overflow: auto;
+}
+.ps-stimulus:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+/* The wrapped QuestionStimuli ships utility classes for the mock player; read
+   them in this tenant's type instead. */
+.ps-stimulus .question-stimuli figure { background: transparent; border: 0; padding: 0; margin: 8px 0 0; }
+.ps-stimulus .question-stimuli figcaption { display: none; }
+.ps-stimulus .question-stimuli .text-sm { font-size: 15.5px; line-height: 1.7; color: var(--color-text); }
+
+/* Wide: the stimulus sits beside its questions and stays in view. */
+@container (min-width: 760px) {
+  .ps-unit--stimulus {
+    display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 20px; align-items: start;
+  }
+  .ps-unit--stimulus .ps-stimulus { position: sticky; top: 16px; max-height: calc(100vh - 32px); }
+}
+
+/* Check */
+.ps-checkbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.ps-note { margin: 0; padding: 10px 12px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); font-size: 14px; width: 100%; }
+.ps-note--bad { border-color: var(--ps-bad); }
+.ps-verdict {
+  padding: 14px 16px; border-radius: var(--radius-md); border: 1px solid var(--ps-bad);
+  background: var(--ps-bad-tint); display: flex; flex-direction: column; gap: 8px;
+}
+.ps-verdict[data-verdict="correct"] { border-color: var(--ps-ok); background: var(--ps-ok-tint); }
+.ps-verdict-head { display: flex; align-items: center; gap: 12px; }
+.ps-verdict-icon {
+  width: 26px; height: 26px; border-radius: 50%; border: 1px solid currentColor; display: grid; place-items: center;
+  font-family: var(--font-heading); font-weight: 600; flex: none;
+}
+.ps-verdict-title { font-family: var(--font-heading); font-weight: 600; font-size: 19px; line-height: 1.2; }
+.ps-verdict .ps-verdict-head { color: var(--ps-bad); }
+.ps-verdict[data-verdict="correct"] .ps-verdict-head { color: var(--ps-ok); }
+.ps-explanation { font-size: 15px; line-height: 1.6; }
+.ps-trap { margin: 0; font-size: 14.5px; line-height: 1.55; }
+.ps-trap-insights { display: grid; gap: 4px; font-size: 14.5px; line-height: 1.55; }
+.ps-trap-insights ul { margin: 0; padding-left: 18px; list-style: disc; }
+
+/* Reorder (IPL-h) */
+.ps-reorder-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ps-reorder-row {
+  display: flex; align-items: center; gap: 14px; padding: 14px 16px; border-radius: var(--radius-md);
+  border: 1px solid var(--color-divider); background: var(--color-bg); cursor: grab; user-select: none;
+  transition: background 0.15s, border-color 0.15s; width: 100%; text-align: left; color: var(--color-text);
+}
+.ps-reorder-row[data-state="selected"],
+.ps-reorder-row[data-state="over"],
+.ps-reorder-row[data-state="grabbed"] { border-color: var(--color-accent); background: var(--color-accent-100); }
+.ps-reorder-row[data-state="grabbed"] { box-shadow: inset 3px 0 0 var(--color-accent); }
+.ps-reorder-row[data-state="dragging"] { opacity: 0.45; }
+.ps-reorder-row[aria-disabled="true"] { cursor: default; }
+.ps-reorder-pos { font-size: 12px; color: var(--color-neutral-600); width: 14px; font-variant-numeric: tabular-nums; }
+.ps-reorder-body { flex: 1; min-width: 0; display: flex; align-items: center; gap: 14px; }
+.ps-reorder-grip { color: var(--color-neutral-400); font-size: 18px; letter-spacing: -2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ps-progress > div,
+  .ps-reorder-row { transition: none; }
+}
+
+/* ── Interaction primitives (IPL-5) ───────────────────────────────────── */
+.ps-btn--sm { font-size: 13px; padding: 5px 10px; }
+.ps-link {
+  background: none; border: 0; padding: 0 0 0 8px; cursor: pointer; font: inherit; font-size: 13px;
+  color: var(--color-accent-700); text-decoration: underline; text-underline-offset: 2px;
+}
+.ps-link:focus-visible, .ps-token:focus-visible, .ps-elim-opt:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
+
+/* Token select: the sentence as tappable parts. */
+.ps-tokens { display: flex; flex-direction: column; gap: 8px; }
+.ps-token-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: baseline; }
+.ps-token {
+  font: inherit; font-size: 17px; line-height: 1.5; padding: 4px 9px; cursor: pointer; color: var(--color-text);
+  background: transparent; border: 1px solid transparent; border-bottom-color: var(--color-divider); border-radius: 4px;
+}
+.ps-token:hover { background: color-mix(in srgb, var(--color-text) 6%, transparent); }
+.ps-token--none { margin-left: 8px; font-size: 14px; border-color: var(--color-divider); font-family: var(--font-heading); }
+.ps-token--selected { border-color: var(--color-accent); background: color-mix(in srgb, var(--color-accent) 12%, transparent); }
+.ps-token--answer { border-color: var(--ps-ok); background: var(--ps-ok-tint); }
+.ps-token--wrong { border-color: var(--ps-bad); background: var(--ps-bad-tint); text-decoration: line-through; }
+.ps-token[aria-disabled="true"] { cursor: default; }
+
+/* Text entry */
+.ps-text { display: flex; flex-direction: column; gap: 6px; max-width: 420px; }
+.ps-text-input {
+  font: inherit; font-size: 17px; padding: 10px 12px; border-radius: var(--radius-md); color: var(--color-text);
+  border: 1px solid var(--color-divider); background: var(--color-bg);
+}
+.ps-text-input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+.ps-text-input--ok { border-color: var(--ps-ok); }
+.ps-text-input--bad { border-color: var(--ps-bad); }
+.ps-text-reveal { margin: 0; font-size: 15px; }
+
+/* Reasoned elimination */
+.ps-elim { display: flex; flex-direction: column; gap: 8px; }
+.ps-elim-row {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 8px 10px;
+  border: 1px solid var(--color-divider); border-radius: var(--radius-md); background: var(--color-bg);
+}
+.ps-elim-row--selected { border-color: var(--color-accent); background: color-mix(in srgb, var(--color-accent) 10%, transparent); }
+.ps-elim-row--answer { border-color: var(--ps-ok); background: var(--ps-ok-tint); }
+.ps-elim-row--wrong { border-color: var(--ps-bad); background: var(--ps-bad-tint); }
+.ps-elim-opt {
+  flex: 1 1 260px; display: flex; align-items: center; gap: 10px; text-align: left; font: inherit; font-size: 16px;
+  line-height: 1.4; color: var(--color-text); background: transparent; border: 0; padding: 4px 2px; cursor: pointer;
+}
+.ps-elim-opt:disabled { cursor: default; }
+.ps-elim-key { font-family: var(--font-heading); font-weight: 600; min-width: 28px; }
+.ps-elim-row--out .ps-elim-opt { opacity: 0.5; text-decoration: line-through; text-decoration-thickness: 1px; }
+.ps-elim-pick { font: inherit; font-size: 13px; padding: 4px 6px; border-radius: 4px; border: 1px solid var(--color-divider); }
+.ps-elim-mine { font-size: 13px; color: var(--color-neutral-700); }
+.ps-elim-reviewed { flex-basis: 100%; font-size: 13.5px; }
+.ps-elim-reviewed--match { color: var(--ps-ok); }
+
+/* Evidence pin */
+.ps-pin { display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.ps-pin-text { font-size: 15.5px; line-height: 1.7; white-space: pre-wrap; color: var(--color-text); }
+.ps-pin-mark { background: transparent; color: inherit; padding: 0; }
+.ps-pin-mark--mine { background: color-mix(in srgb, var(--color-accent) 22%, transparent); }
+.ps-pin-mark--reviewed { text-decoration: underline; text-decoration-color: var(--ps-ok); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.ps-pin-bar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.ps-pin-list { margin: 0; padding-left: 18px; font-size: 14px; display: flex; flex-direction: column; gap: 4px; }
+
+/* IPL-6: hint ladder */
+.ps-hints { display: flex; flex-direction: column; gap: 8px; }
+.ps-hint-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.ps-hint-item { padding: 10px 12px; border: 1px solid var(--color-divider); border-radius: var(--radius-md); }
+.ps-hint-text { margin-top: 4px; font-size: 14px; }

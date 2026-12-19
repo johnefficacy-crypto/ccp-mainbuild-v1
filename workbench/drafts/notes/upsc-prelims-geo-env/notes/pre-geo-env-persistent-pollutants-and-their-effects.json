@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-persistent-pollutants-and-their-effects",
+  "title": "Persistent organic pollutants and the Stockholm Convention",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "50c227c7-107c-44c0-9348-6d42a6ceb531",
+    "microtopic_name": "Persistent pollutants and their effects"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Stockholm Convention on Persistent Organic Pollutants, 2001 (Annexes A, B and C)",
+    "Regulation of Persistent Organic Pollutants Rules, 2018 (under the Environment (Protection) Act, 1986)",
+    "UN Environment Programme, POPs Review Committee decisions",
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (biomagnification of DDT)"
+  ],
+  "one_line": "Persistent organic pollutants resist breakdown, dissolve in fat, magnify up food chains and travel far; the Stockholm Convention (2001) began with a 'dirty dozen' and keeps adding chemicals.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "props",
+      "prompt": "What four properties define a persistent organic pollutant?",
+      "answer": "Persistence, bioaccumulation in fatty tissue, potential for long-range transport, and toxicity.",
+      "section_key": "basics"
+    },
+    {
+      "key": "dozen",
+      "prompt": "How is the original 'dirty dozen' divided?",
+      "answer": "Nine pesticides (including aldrin, chlordane, DDT, dieldrin, endrin, heptachlor), industrial PCBs, and two by-products, dioxins and furans.",
+      "section_key": "list"
+    },
+    {
+      "key": "annexes",
+      "prompt": "What do Annexes A, B and C of the Convention require?",
+      "answer": "A: elimination. B: restriction (DDT for disease-vector control is here). C: reduction of unintentional releases such as dioxins and furans.",
+      "section_key": "convention"
+    },
+    {
+      "key": "ddt",
+      "prompt": "Why is DDT still used in India?",
+      "answer": "Under the Convention's acceptable-purpose exemption for disease-vector control, mainly against malaria and kala-azar; farm use is banned.",
+      "section_key": "convention"
+    },
+    {
+      "key": "endosulfan",
+      "prompt": "Where did endosulfan cause a health disaster in India?",
+      "answer": "In Kasaragod district, Kerala, where it was sprayed from the air on cashew plantations; the Supreme Court banned it in 2011.",
+      "section_key": "list"
+    },
+    {
+      "key": "pfas",
+      "prompt": "What are PFAS?",
+      "answer": "Per- and polyfluoroalkyl substances, 'forever chemicals' used in non-stick coatings, water-repellent textiles and firefighting foam; PFOS and PFOA are listed POPs.",
+      "section_key": "list"
+    },
+    {
+      "key": "grasshopper",
+      "prompt": "What is the grasshopper effect?",
+      "answer": "Repeated evaporation in warm regions and condensation in cold ones, which carries POPs towards the poles.",
+      "section_key": "basics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "What makes a pollutant 'persistent'",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Persistence",
+              "definition": "Resists chemical, biological and photolytic breakdown; half-lives of years to decades in soil and sediment."
+            },
+            {
+              "term": "Bioaccumulation",
+              "definition": "Fat-soluble and poorly excreted, so it builds up in fatty tissue and in breast milk."
+            },
+            {
+              "term": "Biomagnification",
+              "definition": "Concentration multiplies at each trophic level; top predators and humans carry the highest loads."
+            },
+            {
+              "term": "Long-range transport",
+              "definition": "Semi-volatile compounds hop poleward by the **grasshopper effect** (global distillation); POPs are found in Arctic animals far from any source."
+            },
+            {
+              "term": "Toxicity",
+              "definition": "Cancer, damage to the nervous and immune systems, reproductive disorders, and **endocrine disruption** (interference with hormones)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rachel Carson's *Silent Spring* (1962) drew attention to DDT, which thins the eggshells of birds of prey by upsetting calcium metabolism."
+        }
+      ]
+    },
+    {
+      "key": "list",
+      "title": "The chemicals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Chemicals",
+            "Source or use"
+          ],
+          "rows": [
+            [
+              "**Pesticides (original nine)**",
+              "Aldrin, chlordane, DDT, dieldrin, endrin, heptachlor, hexachlorobenzene, mirex, toxaphene",
+              "Organochlorine insecticides and a fungicide"
+            ],
+            [
+              "**Industrial chemical**",
+              "Polychlorinated biphenyls (PCBs)",
+              "Coolant and insulating oil in transformers and capacitors"
+            ],
+            [
+              "**Unintentional by-products**",
+              "Dioxins and furans",
+              "Burning of chlorinated waste and PVC, paper bleaching with chlorine, metal smelting"
+            ],
+            [
+              "Later pesticides",
+              "Lindane, endosulfan, chlordecone, dicofol, pentachlorophenol",
+              "Listed from 2009 onwards; endosulfan in 2011"
+            ],
+            [
+              "Flame retardants",
+              "Polybrominated diphenyl ethers, hexabromocyclododecane",
+              "Foams, electronics, textiles"
+            ],
+            [
+              "**Fluorinated compounds**",
+              "PFOS (2009), PFOA (2019), PFHxS (2022)",
+              "Stain- and water-repellents, firefighting foam"
+            ],
+            [
+              "Others",
+              "Short-chain chlorinated paraffins; the plastic additives UV-328 and Dechlorane Plus (2023)",
+              "Metalworking fluids; plastics"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dioxin episodes",
+              "text": "Seveso, Italy (1976); 'Agent Orange' defoliant in the Vietnam war."
+            },
+            {
+              "label": "PCB episode",
+              "text": "Yusho rice-oil poisoning, Japan (1968)."
+            },
+            {
+              "label": "Not POPs",
+              "text": "Heavy metals such as mercury and lead are persistent but inorganic; they are handled under other instruments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "convention",
+      "title": "Stockholm Convention",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Adopted; in force",
+              "22 May 2001 at Stockholm; 17 May 2004"
+            ],
+            [
+              "India",
+              "Ratified in January 2006; new listings apply to India only when it accepts each amendment"
+            ],
+            [
+              "Annex A",
+              "Elimination of production and use, with specific time-limited exemptions"
+            ],
+            [
+              "Annex B",
+              "Restriction: **DDT** for disease-vector control under WHO guidance; PFOS for limited uses"
+            ],
+            [
+              "Annex C",
+              "Parties must reduce unintentional releases using best available techniques"
+            ],
+            [
+              "Review",
+              "The POPs Review Committee screens nominated chemicals against the four criteria"
+            ],
+            [
+              "Finance",
+              "Global Environment Facility is the interim financial mechanism"
+            ],
+            [
+              "Sister treaties",
+              "Basel (hazardous waste) and Rotterdam (prior informed consent); the three share a secretariat at Geneva"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India's **Regulation of Persistent Organic Pollutants Rules, 2018** prohibit the manufacture, trade, use, import and export of seven listed POPs, including chlordecone, hexabromobiphenyl and certain brominated diphenyl ethers. Polychlorinated biphenyls are being phased out of electrical equipment under separate rules."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pops-2025",
+              "claim": "Chemicals added at the 2025 conference of the parties",
+              "value": "Chlorpyrifos, medium-chain chlorinated paraffins and long-chain perfluorocarboxylic acids, with exemptions",
+              "as_of": "2025-05-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Stockholm Convention Secretariat"
+            },
+            {
+              "key": "pops-india",
+              "claim": "POPs prohibited under India's 2018 Rules",
+              "value": "Seven chemicals; later Convention listings need separate acceptance by India",
+              "as_of": "2018-03-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Persistent organic pollutants are highly soluble in water and are quickly excreted. (2) The Stockholm Convention permits the use of DDT for disease-vector control. (3) Dioxins are manufactured commercially for use as pesticides. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: POPs are fat-soluble and poorly excreted; that is why they accumulate. Wrong.",
+            "Statement 2: DDT is in Annex B with that acceptable purpose. Correct.",
+            "Statement 3: dioxins are unintended by-products of combustion and chlorine chemistry. Wrong.",
+            "Count: one. The property statement is reversed; the dioxin statement confuses a by-product with a product."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Annex A listing",
+            "definition": "Production and use to be eliminated, subject to registered exemptions."
+          },
+          "b": {
+            "term": "Annex B listing",
+            "definition": "Production and use restricted to stated acceptable purposes."
+          },
+          "difference": "Elimination versus continued restricted use.",
+          "test": "DDT and PFOS are the Annex B examples.",
+          "common_error": "Saying the Convention bans DDT outright."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the properties of POPs; the trap calls them water-soluble or short-lived."
+            },
+            {
+              "angle": "Statement set: which of the listed substances are POPs under the Convention (DDT, endosulfan, PCBs, dioxins) with mercury or lead as the distractor."
+            },
+            {
+              "angle": "Pair-matching: convention with subject and city (Stockholm-POPs, Basel-waste, Rotterdam-prior informed consent, Minamata-mercury)."
+            },
+            {
+              "angle": "Assertion-reason: POPs are found in Arctic wildlife because they evaporate in warm regions and condense in cold ones."
+            },
+            {
+              "angle": "Statement set on India: ratification, the 2018 Rules, DDT use, the endosulfan ban."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

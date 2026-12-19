@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-fis-functions-of-financial-institutions",
+  "title": "Functions of financial institutions and of commercial banks",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Structure & Functions of Financial Institutions",
+    "topic_id": "6788adfe-fc50-48c0-9a5a-7fbf0fab0c65",
+    "microtopic_id": "c52d49bf-ea8c-4820-8592-8626ce94b18c",
+    "microtopic_name": "Functions of financial institutions"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Banking Regulation Act, 1949, Sections 5(b) and 6 (forms of business)",
+    "RBI Master Direction on Interest Rate on Deposits, 2016",
+    "RBI Master Circular on Loans and Advances – Statutory and Other Restrictions",
+    "RBI Report on Trend and Progress of Banking in India"
+  ],
+  "one_line": "Financial institutions mobilise savings, allocate credit, run payments, manage risk and provide liquidity; a commercial bank's primary functions are accepting deposits and lending, its secondary ones agency and utility services.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "Name five functions of a financial system.",
+      "answer": "Mobilising savings, allocating capital, payments, risk management and liquidity (also price discovery and monitoring).",
+      "section_key": "general"
+    },
+    {
+      "key": "primary",
+      "prompt": "What are a commercial bank's primary functions?",
+      "answer": "Accepting deposits and lending money.",
+      "section_key": "bank"
+    },
+    {
+      "key": "demand",
+      "prompt": "Which deposits are demand deposits?",
+      "answer": "Current and savings accounts, repayable on demand.",
+      "section_key": "bank"
+    },
+    {
+      "key": "time",
+      "prompt": "Which deposits are time deposits?",
+      "answer": "Fixed and recurring deposits, repayable after a fixed term.",
+      "section_key": "bank"
+    },
+    {
+      "key": "agency",
+      "prompt": "Give two agency functions of a bank.",
+      "answer": "Collecting cheques and dividends, paying bills and premiums, acting as trustee or executor.",
+      "section_key": "bank"
+    },
+    {
+      "key": "utility",
+      "prompt": "Give two utility functions of a bank.",
+      "answer": "Safe deposit lockers, letters of credit, bank guarantees and foreign exchange services.",
+      "section_key": "bank"
+    },
+    {
+      "key": "s6",
+      "prompt": "Which section of the BR Act lists the business a bank may do?",
+      "answer": "Section 6.",
+      "section_key": "bank"
+    }
+  ],
+  "sections": [
+    {
+      "key": "general",
+      "title": "Functions of the financial system",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "How institutions perform it"
+          ],
+          "rows": [
+            [
+              "**Mobilising savings**",
+              "Deposits, insurance premiums, pension contributions and fund units gather small savings"
+            ],
+            [
+              "**Allocating capital**",
+              "Lenders and investors screen projects and fund the better ones"
+            ],
+            [
+              "**Payments**",
+              "Banks and payment systems settle transactions"
+            ],
+            [
+              "**Risk management**",
+              "Insurance pools risk; derivatives and diversification spread it"
+            ],
+            [
+              "**Liquidity**",
+              "Deposits and traded securities can be turned into cash quickly"
+            ],
+            [
+              "**Price discovery and information**",
+              "Markets set interest rates and asset prices; institutions produce credit information"
+            ],
+            [
+              "**Monitoring**",
+              "Lenders and investors watch how borrowers use funds"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Which institution does what",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Main function"
+          ],
+          "rows": [
+            [
+              "Commercial banks",
+              "Deposits, loans, payments"
+            ],
+            [
+              "NBFCs",
+              "Credit to segments banks reach less: vehicles, gold, microfinance"
+            ],
+            [
+              "DFIs",
+              "Long-term and sector-specific finance, refinance"
+            ],
+            [
+              "Insurers",
+              "Risk pooling; long-term investment of premiums"
+            ],
+            [
+              "Mutual funds",
+              "Pooled investment in securities"
+            ],
+            [
+              "Pension funds",
+              "Long-term retirement savings"
+            ],
+            [
+              "Stock exchanges and depositories",
+              "Trading platforms and electronic holding of securities"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bank",
+      "title": "Functions of a commercial bank",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 5(b)** of the BR Act defines banking as accepting deposits for lending or investment, repayable on demand or otherwise and withdrawable by cheque, draft or order. **Section 6** lists the other business a bank may do."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Functions"
+          ],
+          "rows": [
+            [
+              "**Primary: deposits**",
+              "**Demand**: current and savings accounts. **Time**: fixed and recurring deposits"
+            ],
+            [
+              "**Primary: lending**",
+              "Term loans, cash credit, overdraft, bill discounting, loans against securities"
+            ],
+            [
+              "**Secondary: agency**",
+              "Collecting cheques, dividends and interest; paying bills, premiums and taxes; buying and selling securities for customers; acting as trustee, executor or attorney"
+            ],
+            [
+              "**Secondary: utility**",
+              "Safe deposit lockers; letters of credit; bank guarantees; foreign exchange; traveller's and gift cards; distribution of insurance and mutual funds"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Credit creation",
+              "text": "Because loans return to the system as deposits, banks together create deposits many times their reserves; reserve ratios such as CRR limit this."
+            },
+            {
+              "label": "Deposit rates",
+              "text": "Banks set their own deposit rates: savings deposit rates were the last to be freed, on **25 October 2011**. Interest on savings accounts is calculated on the daily balance."
+            },
+            {
+              "label": "Not allowed",
+              "text": "**Section 8** bars banks from trading in goods, except in connection with realising security; **Section 9** limits holding of non-banking assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Sort these services of a bank: (a) a recurring deposit, (b) cash credit to a trader, (c) a locker, (d) collecting a dividend warrant, (e) a letter of credit.",
+          "steps": [
+            "(a) Recurring deposit: primary function, time deposit.",
+            "(b) Cash credit: primary function, lending.",
+            "(c) Locker: secondary, utility function.",
+            "(d) Collecting a dividend: secondary, agency function.",
+            "(e) Letter of credit: secondary, utility function."
+          ],
+          "answer": "(a) and (b) primary; (c) and (e) utility; (d) agency."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Agency function",
+            "definition": "Bank acts on the customer's instructions as an agent, such as collecting cheques."
+          },
+          "b": {
+            "term": "Utility function",
+            "definition": "Bank offers a general service for a fee, such as lockers or guarantees."
+          },
+          "difference": "Agency acts for the customer; utility serves anyone.",
+          "test": "Ask whether the bank acts on the customer's behalf.",
+          "common_error": "Classing lockers as an agency function."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does the definition of banking mention cheques?",
+              "a": "Withdrawal by cheque, draft or order is what makes a deposit part of the payment system. NBFCs may take term deposits but cannot let customers draw cheques on them, which is one reason they are not banks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Primary functions of a bank: accepting deposits and lending (distractor: issuing currency)."
+            },
+            {
+              "angle": "Which is a demand deposit: savings account (distractors: fixed deposit, recurring deposit)."
+            },
+            {
+              "angle": "Which is an agency function: collecting cheques; which is utility: locker."
+            },
+            {
+              "angle": "Section 6 of the BR Act: forms of business; Section 8: bar on trading in goods."
+            },
+            {
+              "angle": "Which is not a function of a commercial bank: issuing currency notes (RBI)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

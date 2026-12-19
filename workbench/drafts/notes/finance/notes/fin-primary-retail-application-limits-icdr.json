@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-primary-retail-application-limits-icdr",
+  "title": "Retail application limits under the ICDR Regulations",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Primary Issuance",
+    "topic_id": "8cbbe54f-002c-4037-96c3-f935d11f41a8",
+    "microtopic_id": "fac7bc30-f104-43f4-87c1-d4abe817ab11",
+    "microtopic_name": "Retail application limits under ICDR"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018: Regulations 2(1)(vv), 32, 33, 49 and Schedule XIII",
+    "SEBI circular on revised non-institutional investor allocation, effective 1 April 2022",
+    "SEBI (ICDR) (Amendment) Regulations, 2025 (SME issues)"
+  ],
+  "one_line": "A retail individual investor is one who applies for securities worth not more than ₹2 lakh; above that the applicant is a non-institutional investor and loses cut-off bidding and the retail quota.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rii",
+      "prompt": "Who is a retail individual investor under ICDR?",
+      "answer": "An individual who applies or bids for specified securities for a value of not more than ₹2 lakh.",
+      "section_key": "limits"
+    },
+    {
+      "key": "lot",
+      "prompt": "What is the minimum application value in a main-board IPO?",
+      "answer": "Between ₹10,000 and ₹15,000.",
+      "section_key": "limits"
+    },
+    {
+      "key": "nii-split",
+      "prompt": "How is the non-institutional portion divided?",
+      "answer": "One-third for applications above ₹2 lakh up to ₹10 lakh; two-thirds for applications above ₹10 lakh.",
+      "section_key": "limits"
+    },
+    {
+      "key": "discount",
+      "prompt": "What is the maximum discount to retail investors?",
+      "answer": "10% of the price at which shares are offered to other categories.",
+      "section_key": "rights"
+    },
+    {
+      "key": "cutoff",
+      "prompt": "Which investors may bid at the cut-off price?",
+      "answer": "Retail individual investors (and eligible employees and shareholders within the ₹2 lakh limit).",
+      "section_key": "rights"
+    },
+    {
+      "key": "employee",
+      "prompt": "What is the application limit in the employee reservation portion?",
+      "answer": "₹2 lakh, extendable to ₹5 lakh if the portion is undersubscribed.",
+      "section_key": "limits"
+    },
+    {
+      "key": "sme",
+      "prompt": "What is the minimum application in an SME IPO after the 2025 amendment?",
+      "answer": "Two lots, with the application value above ₹2 lakh.",
+      "section_key": "sme"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Why the category matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The ICDR Regulations divide a public issue among three classes: **qualified institutional buyers (QIBs)**, **non-institutional investors (NIIs)** and **retail individual investors (RIIs)**. The class decides the reserved quota, the basis of allotment, the right to bid at cut-off and to withdraw. For an individual, the class depends on one number: the **value of the application**. The companion note on the IPO process sets out the quotas under Regulation 6(1) and 6(2)."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "The value limits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Application value",
+            "Quota under Regulation 6(1)"
+          ],
+          "rows": [
+            [
+              "Retail individual investor",
+              "Not more than ₹2 lakh",
+              "Not less than 35%"
+            ],
+            [
+              "Non-institutional investor, small",
+              "More than ₹2 lakh, up to ₹10 lakh",
+              "One-third of the NII portion (NII portion not less than 15%)"
+            ],
+            [
+              "Non-institutional investor, large",
+              "More than ₹10 lakh",
+              "Two-thirds of the NII portion"
+            ],
+            [
+              "Eligible employee (reservation)",
+              "Up to ₹2 lakh; up to ₹5 lakh if the portion is undersubscribed",
+              "Reservation up to 5% of post-issue capital"
+            ],
+            [
+              "Existing shareholder (reservation)",
+              "Up to ₹2 lakh for retail treatment",
+              "Reservation up to 10% of the issue size"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Minimum application",
+              "text": "The bid lot is set so that the minimum application is **₹10,000 to ₹15,000**."
+            },
+            {
+              "label": "One application per PAN",
+              "text": "Multiple applications by the same person in a category are rejected."
+            },
+            {
+              "label": "Payment",
+              "text": "ASBA is compulsory. Individuals applying for up to **₹5 lakh** through intermediaries use UPI to block the amount."
+            },
+            {
+              "label": "Value test",
+              "text": "The ₹2 lakh test uses the bid amount, that is the price bid multiplied by the shares applied for. A retail discount, if any, is applied afterwards."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rii-limit",
+              "claim": "Maximum application value for a retail individual investor",
+              "value": "₹2 lakh",
+              "as_of": "2010-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            },
+            {
+              "key": "upi-ipo",
+              "claim": "UPI limit for IPO applications by individuals",
+              "value": "₹5 lakh per application",
+              "as_of": "2022-05-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India; NPCI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rights",
+      "title": "What a retail applicant gets",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Retail individual investor",
+            "NII and QIB"
+          ],
+          "rows": [
+            [
+              "Bid at cut-off price",
+              "Allowed",
+              "Not allowed; must state a price"
+            ],
+            [
+              "Withdraw or lower the bid",
+              "Allowed until the issue closes",
+              "Not allowed; may only revise upward"
+            ],
+            [
+              "Basis of allotment",
+              "Each applicant gets at least one lot if shares permit; the rest by draw of lots",
+              "NII: at least the minimum NII lot, then proportionate; QIB: proportionate"
+            ],
+            [
+              "Discount",
+              "Up to 10% of the issue price, if the issuer offers it",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An IPO has a price band of ₹200 to ₹210 and a bid lot of 70 shares. What is the largest application an individual can make as a retail investor? What happens with one more lot?",
+          "steps": [
+            "Value of one lot at the cap = 70 × ₹210 = ₹14,700, within the ₹10,000 to ₹15,000 range.",
+            "Maximum lots within ₹2 lakh = 2,00,000 ÷ 14,700 = 13.6, so 13 lots.",
+            "13 lots = 910 shares, worth ₹1,91,100: retail category, may bid at cut-off.",
+            "14 lots = 980 shares, worth ₹2,05,800: above ₹2 lakh, so the applicant is a non-institutional investor in the ₹2 lakh to ₹10 lakh sub-category."
+          ],
+          "answer": "13 lots (₹1,91,100) is the retail maximum; a 14th lot moves the applicant to the NII category."
+        }
+      ]
+    },
+    {
+      "key": "sme",
+      "title": "SME issues are different",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On the SME platforms the lot size was long about ₹1 lakh. After a surge of speculative retail interest, the **ICDR amendment of 2025** set the minimum application at **two lots with a value above ₹2 lakh**. An individual applying in an SME IPO is therefore never a 'retail individual investor' in the ICDR sense; the small-investor quota there is for individuals applying for the minimum size."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sme-min",
+              "claim": "Minimum application size in an SME IPO",
+              "value": "Two lots, value above ₹2 lakh",
+              "as_of": "2025-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Retail individual investor",
+            "definition": "Individual applying for up to ₹2 lakh; may bid at cut-off and withdraw; allotted by lot."
+          },
+          "b": {
+            "term": "Non-institutional investor",
+            "definition": "Any non-QIB applying for more than ₹2 lakh, including individuals and companies; cannot withdraw."
+          },
+          "difference": "The ₹2 lakh application value is the line; the person's wealth is irrelevant.",
+          "test": "Compute bid price × shares. Above ₹2,00,000 means NII, even by ₹1.",
+          "common_error": "Treating a high-net-worth individual who applies for ₹1.5 lakh as NII. That application is retail."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Upper limit of a retail application: ₹2 lakh (distractors: ₹1 lakh, ₹5 lakh, ₹10 lakh)."
+            },
+            {
+              "angle": "Maximum retail discount: 10%."
+            },
+            {
+              "angle": "Category allowed to bid at cut-off: retail individual investors."
+            },
+            {
+              "angle": "Small NII sub-category: above ₹2 lakh up to ₹10 lakh, with one-third of the NII portion."
+            },
+            {
+              "angle": "Minimum application value on the main board: ₹10,000 to ₹15,000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

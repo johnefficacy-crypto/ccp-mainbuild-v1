@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-peasant-tribal-and-labour-movements",
+  "title": "Peasant, tribal and labour movements under colonial rule",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "69b0ea72-cbd3-4936-81c0-3aa90ea17775",
+    "microtopic_name": "Peasant, tribal and labour movements"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VIII, Our Pasts III (Tribals, Dikus and the Vision of a Golden Age)",
+    "Bipan Chandra and others, India's Struggle for Independence",
+    "A.R. Desai (ed.), Peasant Struggles in India",
+    "Trade Unions Act, 1926; Chotanagpur Tenancy Act, 1908"
+  ],
+  "one_line": "Colonial revenue, forest and plantation policies provoked tribal risings such as the Santhal Hul (1855-56) and Munda Ulgulan (1899-1900), peasant revolts from Indigo (1859-60) to Tebhaga (1946), and organised labour under AITUC from 1920.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "santhal",
+      "prompt": "Who led the Santhal rebellion and where?",
+      "answer": "Sidhu and Kanhu, in the Damin-i-Koh of the Rajmahal hills, 1855-56.",
+      "section_key": "tribal"
+    },
+    {
+      "key": "birsa",
+      "prompt": "What was the Ulgulan?",
+      "answer": "The 'great tumult' of the Mundas under Birsa Munda, 1899-1900, in Chotanagpur.",
+      "section_key": "tribal"
+    },
+    {
+      "key": "indigo",
+      "prompt": "Which play portrayed the Indigo revolt?",
+      "answer": "Neel Darpan by Dinabandhu Mitra; the revolt began in Nadia in 1859 under Digambar and Bishnu Biswas.",
+      "section_key": "peasant"
+    },
+    {
+      "key": "aiks",
+      "prompt": "When was the All India Kisan Sabha founded?",
+      "answer": "April 1936 at Lucknow; Swami Sahajanand Saraswati president, N.G. Ranga general secretary.",
+      "section_key": "peasant"
+    },
+    {
+      "key": "tebhaga",
+      "prompt": "What did the Tebhaga movement demand?",
+      "answer": "Two-thirds of the crop for sharecroppers (bargadars) instead of half; Bengal, 1946-47.",
+      "section_key": "peasant"
+    },
+    {
+      "key": "aituc",
+      "prompt": "When was AITUC founded and who presided?",
+      "answer": "31 October 1920 at Bombay; Lala Lajpat Rai was the first president.",
+      "section_key": "labour"
+    },
+    {
+      "key": "rampa",
+      "prompt": "Who led the Rampa rebellion of 1922-24?",
+      "answer": "Alluri Sitarama Raju, in the Godavari agency of Andhra.",
+      "section_key": "tribal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three colonial changes lay behind rural unrest: high cash revenue and new landlord rights; the entry of outsiders (**dikus**: moneylenders, traders, contractors) into tribal areas; and forest laws (Forest Acts of 1865 and 1878) that restricted shifting cultivation and grazing. Movements before 1857 were local and often led by chiefs or religious figures; after 1918 peasants linked with the national movement."
+        }
+      ]
+    },
+    {
+      "key": "tribal",
+      "title": "Tribal movements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Movement",
+            "Year",
+            "Region",
+            "Leader or fact"
+          ],
+          "rows": [
+            [
+              "Paika rebellion",
+              "1817",
+              "Khurda, Odisha",
+              "Bakshi Jagabandhu"
+            ],
+            [
+              "Ahom revolt",
+              "1828",
+              "Assam",
+              "Gomdhar Konwar"
+            ],
+            [
+              "Khasi rising",
+              "1829-33",
+              "Meghalaya",
+              "U Tirot Sing"
+            ],
+            [
+              "Kol rising",
+              "1831-32",
+              "Chotanagpur",
+              "Buddho Bhagat"
+            ],
+            [
+              "Khond risings",
+              "1837-56",
+              "Odisha hills",
+              "Chakra Bisoi; against the ban on meriah sacrifice"
+            ],
+            [
+              "Santhal Hul",
+              "1855-56",
+              "Rajmahal hills",
+              "Sidhu, Kanhu; led to Santhal Pargana"
+            ],
+            [
+              "Munda Ulgulan",
+              "1899-1900",
+              "Ranchi",
+              "Birsa Munda; Chotanagpur Tenancy Act 1908 protected khuntkatti rights"
+            ],
+            [
+              "Tana Bhagat",
+              "1914",
+              "Chotanagpur",
+              "Jatra Bhagat; Oraons; later joined Gandhian programmes"
+            ],
+            [
+              "Rampa",
+              "1879; 1922-24",
+              "Godavari agency",
+              "Alluri Sitarama Raju"
+            ],
+            [
+              "Heraka movement",
+              "1930s",
+              "Manipur, Naga hills",
+              "Jadonang; Rani Gaidinliu"
+            ],
+            [
+              "Bhil risings",
+              "1818-31; 1913",
+              "Western India",
+              "Govind Guru at Mangarh (1913)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "peasant",
+      "title": "Peasant movements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Movement",
+            "Year",
+            "Region",
+            "Issue and outcome"
+          ],
+          "rows": [
+            [
+              "Sanyasi-Fakir",
+              "1763-1800",
+              "Bengal",
+              "After the famine; setting of Anandamath"
+            ],
+            [
+              "Faraizi; Titu Mir",
+              "1830s-50s",
+              "East Bengal",
+              "Haji Shariatullah, Dudu Miyan; tenants against landlords"
+            ],
+            [
+              "Indigo revolt",
+              "1859-60",
+              "Bengal",
+              "Forced indigo; Indigo Commission 1860"
+            ],
+            [
+              "Pabna",
+              "1873-76",
+              "East Bengal",
+              "Agrarian leagues against rent rises; Bengal Tenancy Act 1885"
+            ],
+            [
+              "Deccan riots",
+              "1875",
+              "Poona, Ahmadnagar",
+              "Against moneylenders; Relief Act 1879"
+            ],
+            [
+              "Awadh Kisan Sabha",
+              "1920",
+              "Uttar Pradesh",
+              "Baba Ramchandra"
+            ],
+            [
+              "Eka",
+              "1921-22",
+              "Hardoi, Sitapur",
+              "Madari Pasi"
+            ],
+            [
+              "Moplah",
+              "1921",
+              "Malabar",
+              "Tenants against landlords; took a communal turn"
+            ],
+            [
+              "Bardoli",
+              "1928",
+              "Gujarat",
+              "Revenue rise withdrawn; Patel called 'Sardar'"
+            ],
+            [
+              "Tebhaga",
+              "1946-47",
+              "Bengal",
+              "Floud Commission share demanded"
+            ],
+            [
+              "Telangana",
+              "1946-51",
+              "Hyderabad State",
+              "Against vetti (forced labour) and landlords"
+            ],
+            [
+              "Punnapra-Vayalar",
+              "1946",
+              "Travancore",
+              "Against the Diwan's plan for an independent Travancore"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "labour",
+      "title": "Labour",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1881",
+              "First Factory Act: no child under 7; children 7-12 limited to nine hours"
+            ],
+            [
+              "1890",
+              "Bombay Mill-Hands' Association by N.M. Lokhande"
+            ],
+            [
+              "1891",
+              "Second Factory Act: weekly holiday; women's hours limited"
+            ],
+            [
+              "1918",
+              "Madras Labour Union by B.P. Wadia; Ahmedabad strike led by Gandhi"
+            ],
+            [
+              "1920",
+              "AITUC; Dewan Chaman Lall first general secretary"
+            ],
+            [
+              "1926",
+              "Trade Unions Act: registration and legal protection"
+            ],
+            [
+              "1929",
+              "Trade Disputes Act; Meerut Conspiracy Case against 31 labour leaders; AITUC split (N.M. Joshi's group left)"
+            ],
+            [
+              "1947",
+              "INTUC formed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Tebhaga movement - Bengal. 2. Eka movement - Maharashtra. 3. Ulgulan - Santhals. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Tebhaga was in Bengal. Correct.",
+            "Pair 2: Eka was in Awadh (Hardoi, Barabanki, Sitapur). Wrong.",
+            "Pair 3: Ulgulan was the Munda movement; the Santhal rising is the Hul. Wrong.",
+            "One pair is right."
+          ],
+          "answer": "Only one pair."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Santhal Hul",
+            "definition": "1855-56 rising of Santhals under Sidhu and Kanhu against moneylenders, zamindars and officials."
+          },
+          "b": {
+            "term": "Munda Ulgulan",
+            "definition": "1899-1900 movement of Mundas under Birsa for Munda raj and restoration of khuntkatti land."
+          },
+          "difference": "Different tribes, regions and half a century apart.",
+          "test": "Damin-i-Koh signals Santhals; Ranchi and Birsa signal Mundas.",
+          "common_error": "Crediting the Chotanagpur Tenancy Act to the Santhal rising."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of movement and region or leader; Eka, Pabna, Rampa and Tana Bhagat are the favourites."
+            },
+            {
+              "angle": "Statement set on the Indigo revolt; the trap says the intelligentsia was indifferent (it supported the ryots)."
+            },
+            {
+              "angle": "Chronological ordering of Santhal Hul, Indigo revolt, Deccan riots and Munda Ulgulan."
+            },
+            {
+              "angle": "Assertion-reason: tribal risings targeted dikus because outsiders had taken land through debt and contract."
+            },
+            {
+              "angle": "Organisation and year: AITUC 1920, Trade Unions Act 1926, All India Kisan Sabha 1936."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

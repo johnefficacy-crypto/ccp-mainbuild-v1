@@ -1,0 +1,382 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-eco-biofuel-and-renewable-energy-projects",
+  "title": "Biofuel and renewable energy projects",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Economy",
+    "topic_id": "40066b89-bcfd-4ffc-8a68-73158a678dc9",
+    "microtopic_id": "490f959e-d694-4077-a153-8758afe6a0a6",
+    "microtopic_name": "Biofuel and renewable energy projects"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of New and Renewable Energy; Ministry of Petroleum and Natural Gas",
+    "National Policy on Biofuels, 2018 (amended 2022)",
+    "Press Information Bureau releases of the concerned Ministries",
+    "International Solar Alliance"
+  ],
+  "one_line": "India targets 500 GW of non-fossil power capacity by 2030 and net zero by 2070; the biofuel policy set 20% ethanol blending in petrol, and missions cover solar, green hydrogen and compressed biogas.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "e20",
+      "prompt": "What is E20?",
+      "answer": "Petrol blended with 20% ethanol; the target year was advanced from 2030 to 2025–26.",
+      "section_key": "biofuel"
+    },
+    {
+      "key": "gba",
+      "prompt": "When was the Global Biofuels Alliance launched?",
+      "answer": "September 2023, at the G20 summit in New Delhi, led by India, the United States and Brazil.",
+      "section_key": "biofuel"
+    },
+    {
+      "key": "isa",
+      "prompt": "What is the International Solar Alliance?",
+      "answer": "A treaty body launched by India and France in 2015; headquarters at Gurugram.",
+      "section_key": "solar"
+    },
+    {
+      "key": "targets",
+      "prompt": "State India's 2030 and 2070 energy pledges.",
+      "answer": "500 GW of non-fossil capacity and 50% of power capacity from non-fossil sources by 2030; net zero by 2070.",
+      "section_key": "targets"
+    },
+    {
+      "key": "h2",
+      "prompt": "What is the target of the National Green Hydrogen Mission?",
+      "answer": "5 million tonnes of green hydrogen a year by 2030; outlay ₹19,744 crore; approved January 2023.",
+      "section_key": "solar"
+    },
+    {
+      "key": "bhadla",
+      "prompt": "Where is Bhadla Solar Park?",
+      "answer": "Jodhpur district, Rajasthan.",
+      "section_key": "solar"
+    },
+    {
+      "key": "gen",
+      "prompt": "What are second-generation biofuels made from?",
+      "answer": "Non-food biomass such as crop residue, bagasse and bamboo.",
+      "section_key": "biofuel"
+    }
+  ],
+  "sections": [
+    {
+      "key": "targets",
+      "title": "Targets",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Panchamrit** (COP26, Glasgow, 2021): 500 GW non-fossil capacity by 2030; 50% of energy requirement from renewables by 2030; cut projected emissions by one billion tonnes by 2030; cut emissions intensity of GDP by 45% from 2005 levels by 2030; **net zero by 2070**."
+            },
+            {
+              "text": "Updated nationally determined contribution (2022): 45% lower emissions intensity and **50% cumulative installed power capacity from non-fossil sources** by 2030."
+            },
+            {
+              "text": "India crossed the 50% non-fossil share of installed capacity in **2025**, five years early."
+            },
+            {
+              "text": "**National Solar Mission** (2010) is one of the eight missions of the National Action Plan on Climate Change (2008)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Ministry of New and Renewable Energy",
+              "Nodal ministry"
+            ],
+            [
+              "SECI",
+              "Solar Energy Corporation of India: auctions"
+            ],
+            [
+              "IREDA",
+              "Lends to renewable projects"
+            ],
+            [
+              "Bureau of Energy Efficiency",
+              "Star labels; PAT scheme; carbon market"
+            ],
+            [
+              "Central Electricity Authority",
+              "Planning and data"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "biofuel",
+      "title": "Biofuels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Generation",
+            "Feedstock",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "First",
+              "Food crops: sugarcane juice, molasses, maize, damaged grain",
+              "Ethanol, biodiesel from edible oil"
+            ],
+            [
+              "Second",
+              "Non-food biomass: straw, bagasse, bamboo, used cooking oil",
+              "Cellulosic (2G) ethanol"
+            ],
+            [
+              "Third",
+              "Algae",
+              "Algal biodiesel"
+            ],
+            [
+              "Fourth",
+              "Engineered crops and microbes; carbon capture",
+              "Under research"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Policy or project",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "National Policy on Biofuels",
+              "2018; amended 2022 to advance **E20 to ethanol supply year 2025–26** and allow more feedstocks"
+            ],
+            [
+              "Ethanol Blended Petrol programme",
+              "10% reached in 2022; 20% reached in 2025"
+            ],
+            [
+              "PM JI-VAN Yojana",
+              "2019; viability gap funding for 2G ethanol plants"
+            ],
+            [
+              "2G ethanol plant, Panipat",
+              "Indian Oil; dedicated August 2022; uses rice straw"
+            ],
+            [
+              "Bamboo biorefinery, Numaligarh (Assam)",
+              "Ethanol from bamboo"
+            ],
+            [
+              "SATAT",
+              "2018; compressed biogas"
+            ],
+            [
+              "GOBARdhan",
+              "Bio-CNG from dung and waste"
+            ],
+            [
+              "RUCO",
+              "Repurpose Used Cooking Oil into biodiesel (FSSAI)"
+            ],
+            [
+              "**Global Biofuels Alliance**",
+              "Launched 9 September 2023"
+            ],
+            [
+              "Sustainable aviation fuel",
+              "Blending targets for international flights from 2027"
+            ],
+            [
+              "World Biofuel Day",
+              "10 August"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "solar",
+      "title": "Solar, wind and hydrogen",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Project or mission",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Bhadla Solar Park",
+              "Rajasthan; among the world's largest"
+            ],
+            [
+              "Pavagada Solar Park",
+              "Tumakuru, Karnataka"
+            ],
+            [
+              "Kurnool; Rewa Ultra Mega Solar",
+              "Andhra Pradesh; Madhya Pradesh"
+            ],
+            [
+              "Khavda Renewable Energy Park",
+              "Kutch, Gujarat; 30 GW solar–wind hybrid under construction"
+            ],
+            [
+              "Modhera",
+              "Gujarat; India's first round-the-clock solar-powered village (2022)"
+            ],
+            [
+              "Floating solar",
+              "Omkareshwar (Madhya Pradesh); Ramagundam (Telangana)"
+            ],
+            [
+              "Wind",
+              "Gujarat and Tamil Nadu lead; Muppandal wind farm"
+            ],
+            [
+              "**International Solar Alliance**",
+              "2015, at COP21 Paris; Gurugram; 'One Sun, One World, One Grid'"
+            ],
+            [
+              "PM-KUSUM; PM Surya Ghar",
+              "Solar pumps; rooftop solar"
+            ],
+            [
+              "PLI for solar modules",
+              "High-efficiency module manufacturing"
+            ],
+            [
+              "**National Green Hydrogen Mission**",
+              "January 2023; ₹19,744 crore; SIGHT programme for electrolysers"
+            ],
+            [
+              "Nuclear",
+              "Target of 100 GW by 2047; Nuclear Energy Mission for small modular reactors (Budget 2025–26)"
+            ],
+            [
+              "Green Energy Corridor",
+              "Transmission for renewable power"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Hydrogen colour",
+            "Made from"
+          ],
+          "rows": [
+            [
+              "Grey",
+              "Natural gas, with emissions"
+            ],
+            [
+              "Blue",
+              "Natural gas with carbon capture"
+            ],
+            [
+              "Green",
+              "Electrolysis of water using renewable power"
+            ],
+            [
+              "Pink",
+              "Electrolysis using nuclear power"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "(a) A litre of E20 petrol contains how much ethanol? (b) An oil company blends 800 crore litres of petrol with ethanol to make E20: about how much ethanol is needed for the final blend? (c) Classify: ethanol from rice straw; ethanol from sugarcane juice; hydrogen from solar-powered electrolysis; hydrogen from natural gas.",
+          "steps": [
+            "(a) 20% of a litre = 200 ml.",
+            "(b) If petrol is 80% of the blend, blend = 800 ÷ 0.8 = 1,000 crore litres; ethanol = 200 crore litres.",
+            "(c) Second-generation; first-generation; green hydrogen; grey hydrogen."
+          ],
+          "answer": "200 ml; 200 crore litres; 2G, 1G, green, grey."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Renewable energy",
+            "definition": "Sources that replenish: solar, wind, small hydro, biomass."
+          },
+          "b": {
+            "term": "Non-fossil energy",
+            "definition": "Renewables plus large hydro and nuclear."
+          },
+          "difference": "The 500 GW target is for non-fossil capacity.",
+          "test": "Nuclear is non-fossil but not renewable.",
+          "common_error": "Saying the target is 500 GW of solar."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Installed capacity",
+            "definition": "Maximum output a plant can give, in GW."
+          },
+          "b": {
+            "term": "Generation",
+            "definition": "Energy actually produced, in units (kWh)."
+          },
+          "difference": "Capacity versus output.",
+          "test": "Solar and wind have low capacity utilisation, so their share in generation is below their share in capacity.",
+          "common_error": "Reading 50% of capacity as 50% of electricity."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does ethanol blending matter?",
+              "a": "It cuts crude oil imports, gives sugar mills and farmers another market, and lowers tailpipe emissions; the concerns are water use, food-versus-fuel trade-offs and lower mileage in older engines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "India's net zero target year is 2070."
+            },
+            {
+              "angle": "500 GW of non-fossil capacity is targeted by 2030."
+            },
+            {
+              "angle": "The International Solar Alliance is headquartered at Gurugram."
+            },
+            {
+              "angle": "The Global Biofuels Alliance was launched in 2023."
+            },
+            {
+              "angle": "Green hydrogen is made by electrolysis using renewable power."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

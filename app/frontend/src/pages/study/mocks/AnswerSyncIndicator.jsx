@@ -55,6 +55,15 @@ export default function AnswerSyncIndicator({ entry, onRetry }) {
     );
   }
 
+  // MOCK-FIX-3: the timing block closed before this change reached the server.
+  if (state === SYNC.CLOSED) {
+    return (
+      <div data-testid="attempt-sync-status" data-state="closed" style={{ ...styles.wrap, ...styles.saving }}>
+        Time up for this part — last saved answer kept
+      </div>
+    );
+  }
+
   // failed
   const detail = entry?.error?.message || "Save failed.";
   return (

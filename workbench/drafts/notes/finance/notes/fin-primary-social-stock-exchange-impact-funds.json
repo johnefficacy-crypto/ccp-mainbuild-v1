@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-primary-social-stock-exchange-impact-funds",
+  "title": "Social Stock Exchange and Social Impact Funds",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Primary Issuance",
+    "topic_id": "8cbbe54f-002c-4037-96c3-f935d11f41a8",
+    "microtopic_id": "069fdcf6-30e5-4be7-9ef2-6ae4f9631ca6",
+    "microtopic_name": "Social Stock Exchange and Social Impact Funds"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (ICDR) Regulations, 2018: Chapter X-A (Social Stock Exchange), inserted July 2022",
+    "Ministry of Finance notification of 15 July 2022 declaring Zero Coupon Zero Principal instruments as securities under the SCRA",
+    "SEBI (Alternative Investment Funds) Regulations, 2012: provisions on Social Impact Funds",
+    "SEBI circular, Framework on Social Stock Exchange, 19 September 2022, as amended"
+  ],
+  "one_line": "The Social Stock Exchange is a segment of existing exchanges where registered not-for-profits raise funds through Zero Coupon Zero Principal instruments; Social Impact Funds are Category I AIFs with a ₹5 crore corpus.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "budget",
+      "prompt": "When was the Social Stock Exchange first announced?",
+      "answer": "In the Union Budget 2019-20; SEBI notified the framework in July 2022.",
+      "section_key": "what"
+    },
+    {
+      "key": "segment",
+      "prompt": "Is the SSE a separate exchange?",
+      "answer": "No. It is a separate segment of an existing recognised stock exchange such as NSE or BSE.",
+      "section_key": "what"
+    },
+    {
+      "key": "zczp",
+      "prompt": "What is a ZCZP instrument?",
+      "answer": "A Zero Coupon Zero Principal instrument: it pays no interest and returns no principal; it is a listed record of a donation.",
+      "section_key": "instruments"
+    },
+    {
+      "key": "test",
+      "prompt": "What share of activity must serve the social objective?",
+      "answer": "At least 67% of revenue, expenditure or beneficiaries over the preceding three years must relate to eligible activities for target populations.",
+      "section_key": "who"
+    },
+    {
+      "key": "sif-corpus",
+      "prompt": "What is the minimum corpus of a Social Impact Fund?",
+      "answer": "₹5 crore, against ₹20 crore for other AIFs.",
+      "section_key": "funds"
+    },
+    {
+      "key": "sif-ticket",
+      "prompt": "What is the minimum investment by an individual in a Social Impact Fund?",
+      "answer": "₹2 lakh, against ₹1 crore for other AIFs.",
+      "section_key": "funds"
+    },
+    {
+      "key": "report",
+      "prompt": "What must every social enterprise on the SSE file annually?",
+      "answer": "An annual impact report, audited by a social auditor, within 90 days of the end of the financial year.",
+      "section_key": "who"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What the SSE is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Social Stock Exchange (SSE)** was announced in the **Union Budget 2019-20** as a platform for social enterprises to raise capital under SEBI's regulation. A working group under **Ishaat Hussain** and a technical group under **Harsh Kumar Bhanwala** designed it. SEBI notified the framework in **July 2022** by adding **Chapter X-A** to the ICDR Regulations and amending the LODR and AIF Regulations. The SSE is not a new exchange: it is a **separate segment** on existing exchanges. Retail investors may invest only in securities of for-profit social enterprises on the main board; the ZCZP segment is open to all donors."
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who can use it",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Social enterprise",
+              "definition": "An entity with **primacy of social intent**. It may be a not-for-profit organisation (NPO) or a for-profit social enterprise (FPE)."
+            },
+            {
+              "term": "Eligible activities",
+              "definition": "A list of 16 broad activities, among them eradicating hunger and poverty, healthcare, education, gender equality, environmental sustainability and rural development."
+            },
+            {
+              "term": "67% test",
+              "definition": "At least **67%** of the entity's revenue, expenditure or customer base, averaged over three years, must relate to eligible activities for underserved populations."
+            },
+            {
+              "term": "NPO registration",
+              "definition": "An NPO must first **register** on the SSE. Registration needs a legal form such as a trust, society or Section 8 company, a track record of three years and minimum annual spending and funding levels."
+            },
+            {
+              "term": "Not eligible",
+              "definition": "Corporate foundations, political or religious organisations, professional or trade associations, and infrastructure and housing companies other than affordable housing."
+            },
+            {
+              "term": "Social auditor",
+              "definition": "A firm or institution with qualified staff that audits the impact report; a new class of professional created for the SSE."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Every listed or registered social enterprise files an **annual impact report** within **90 days** of the financial year-end."
+        }
+      ]
+    },
+    {
+      "key": "instruments",
+      "title": "How money is raised",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Entity",
+            "Instruments"
+          ],
+          "rows": [
+            [
+              "Not-for-profit organisation",
+              "Zero Coupon Zero Principal (ZCZP) instruments; donations through mutual fund schemes; Social Impact Fund units; development impact bonds"
+            ],
+            [
+              "For-profit social enterprise",
+              "Equity shares on the main board, SME platform or Innovators Growth Platform; debt securities; Social Impact Fund investment"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ZCZP",
+              "text": "Declared a 'security' under the Securities Contracts (Regulation) Act in **July 2022**. It carries no coupon and repays nothing at maturity. It is issued for a specific project with a stated tenure."
+            },
+            {
+              "label": "Issue size",
+              "text": "The minimum issue size of ZCZP was cut from ₹1 crore to **₹50 lakh**."
+            },
+            {
+              "label": "Application size",
+              "text": "The minimum application was cut from ₹2 lakh to ₹10,000 and then to **₹1,000**, so that small donors can take part."
+            },
+            {
+              "label": "Minimum subscription",
+              "text": "**75%** of the funds proposed to be raised."
+            },
+            {
+              "label": "First listing",
+              "text": "SGBS Unnati Foundation listed ZCZP instruments on the NSE's SSE segment in December 2023."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "zczp-app",
+              "claim": "Minimum application size for ZCZP instruments",
+              "value": "₹1,000",
+              "as_of": "2024-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            },
+            {
+              "key": "zczp-issue",
+              "claim": "Minimum issue size for ZCZP instruments",
+              "value": "₹50 lakh",
+              "as_of": "2023-12-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "funds",
+      "title": "Social Impact Funds",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **Social Impact Fund** (called a Social Venture Fund before 2022) is a **Category I Alternative Investment Fund** that invests in social enterprises and may accept muted returns."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Social Impact Fund",
+            "Other AIFs"
+          ],
+          "rows": [
+            [
+              "Minimum corpus",
+              "₹5 crore",
+              "₹20 crore"
+            ],
+            [
+              "Minimum investment by an investor",
+              "₹2 lakh for a fund investing only in NPOs registered on the SSE",
+              "₹1 crore"
+            ],
+            [
+              "Units",
+              "May issue 'social units' on which investors give up returns",
+              "Ordinary units"
+            ],
+            [
+              "Grants",
+              "May receive and give grants",
+              "Not applicable"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An NPO registered on the SSE wants ₹80 lakh for a school project through ZCZP. It receives applications for ₹56 lakh. Is the issue valid, and what does a donor of ₹5,000 receive at maturity?",
+          "steps": [
+            "Issue size check: ₹80 lakh is above the ₹50 lakh minimum.",
+            "Minimum subscription = 75% × ₹80 lakh = ₹60 lakh.",
+            "Subscription received is ₹56 lakh, below ₹60 lakh, so the issue fails and money is refunded.",
+            "Had it succeeded, the donor would get the ZCZP in a demat account and nothing at maturity: no coupon, no principal."
+          ],
+          "answer": "The issue fails for want of 75% subscription; a ZCZP holder receives only the impact report, never cash."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ZCZP instrument",
+            "definition": "A listed donation receipt issued by an NPO; no interest, no repayment."
+          },
+          "b": {
+            "term": "Zero coupon bond",
+            "definition": "A debt security issued at a discount and redeemed at face value."
+          },
+          "difference": "A zero coupon bond repays principal; a ZCZP repays nothing.",
+          "test": "If the issuer is a not-for-profit on the SSE, it is a ZCZP.",
+          "common_error": "Calling the SSE a third stock exchange. It is a segment of NSE and BSE."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The SSE is: a segment of existing stock exchanges (distractor: a new exchange under SEBI)."
+            },
+            {
+              "angle": "Instrument through which NPOs raise funds: ZCZP (distractors: NCD, commercial paper)."
+            },
+            {
+              "angle": "Minimum corpus of a Social Impact Fund: ₹5 crore (distractor: ₹20 crore)."
+            },
+            {
+              "angle": "Social-intent threshold: 67% of activities."
+            },
+            {
+              "angle": "AIF category of a Social Impact Fund: Category I."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

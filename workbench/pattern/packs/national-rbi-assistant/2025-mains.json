@@ -1,0 +1,290 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-rbi-assistant",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "0e1d3bd66ed6e212eeea1c835ff8aa0ff25da97677ae80a50fe9862be9e46ce2",
+    "document_kind": "notification",
+    "title": "RBI Recruitment for the Post of Assistant - Panel Year 2025 - Advertisement",
+    "manifest_path": "workbench/eligibility/sources/national-rbi-assistant/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-rbi-assistant/2025.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "mains",
+      "answer_mode": "objective",
+      "total_questions": 200,
+      "total_marks": 200,
+      "duration_mins": 135,
+      "negative_marking": {
+        "form": "fraction",
+        "value": "1/4"
+      },
+      "sections": [
+        {
+          "section_label": "Test of Reasoning",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "Test of English Language",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Test of Numerical Ability",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        },
+        {
+          "section_label": "Test of General Awareness",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 25,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            },
+            {
+              "subject_id": "eefc39fd-868d-48a6-8fb3-265ed57999d8"
+            },
+            {
+              "subject_id": "05ab8348-18b5-4758-adb2-02c7b1be19a9"
+            }
+          ]
+        },
+        {
+          "section_label": "Test of Computer Knowledge",
+          "sort_order": 5,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 20,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.total_questions",
+      "claim_value": 200,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Total 200 200 135 minutes"
+    },
+    {
+      "field_path": "phases.0.total_marks",
+      "claim_value": 200,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Total 200 200 135 minutes"
+    },
+    {
+      "field_path": "phases.0.duration_mins",
+      "claim_value": 135,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "Total 200 200 135 minutes"
+    },
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1/4th marks will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1. Test of Reasoning 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1. Test of Reasoning 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 30,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1. Test of Reasoning 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1/4th marks will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "2. Test of English Language 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "2. Test of English Language 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 30,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "2. Test of English Language 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1/4th marks will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "3. Test of Numerical Ability 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "3. Test of Numerical Ability 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 30,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "3. Test of Numerical Ability 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1/4th marks will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "4. Test of General Awareness 40 40 25 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "4. Test of General Awareness 40 40 25 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 25,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "4. Test of General Awareness 40 40 25 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1/4th marks will be deducted for each wrong answer."
+    },
+    {
+      "field_path": "phases.0.sections.4.question_count",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "5. Test of Computer Knowledge 40 40 20 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 40,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "5. Test of Computer Knowledge 40 40 20 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.duration_mins",
+      "claim_value": 20,
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "5. Test of Computer Knowledge 40 40 20 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 6,
+      "page_end": 6,
+      "quote": "1/4th marks will be deducted for each wrong answer."
+    }
+  ]
+}

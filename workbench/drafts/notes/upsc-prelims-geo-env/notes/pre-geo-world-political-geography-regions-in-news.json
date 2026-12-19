@@ -1,0 +1,385 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-world-political-geography-regions-in-news",
+  "title": "World political geography and regions in the news",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "ef2163b5-bdc8-403b-a01e-d8cb279b69df",
+    "microtopic_name": "World political geography and regions in news"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Oxford School Atlas; Survey of India physical and political maps",
+    "United Nations, list of member States and UN geoscheme",
+    "Ministry of External Affairs, country briefs",
+    "Antarctic Treaty, 1959; Arctic Council, observer list"
+  ],
+  "one_line": "A place-in-news question is a map question: know the region's member countries, the neighbours and coastline of the country named, and the nearest sea, river or strait.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "central-asia",
+      "prompt": "Name the five Central Asian republics.",
+      "answer": "Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan and Uzbekistan; all are landlocked, and Uzbekistan is doubly landlocked.",
+      "section_key": "regions"
+    },
+    {
+      "key": "horn",
+      "prompt": "Which countries form the Horn of Africa?",
+      "answer": "Somalia, Ethiopia, Eritrea and Djibouti.",
+      "section_key": "regions"
+    },
+    {
+      "key": "baltic",
+      "prompt": "Name the Baltic States from north to south.",
+      "answer": "Estonia, Latvia, Lithuania.",
+      "section_key": "regions"
+    },
+    {
+      "key": "ukraine",
+      "prompt": "Which countries border Ukraine?",
+      "answer": "Russia, Belarus, Poland, Slovakia, Hungary, Romania and Moldova.",
+      "section_key": "neighbours"
+    },
+    {
+      "key": "gaza",
+      "prompt": "Which countries border the Gaza Strip?",
+      "answer": "Israel and Egypt; its west coast is on the Mediterranean Sea.",
+      "section_key": "neighbours"
+    },
+    {
+      "key": "ssudan",
+      "prompt": "Which is the newest member of the United Nations?",
+      "answer": "South Sudan, admitted in 2011 as the 193rd member.",
+      "section_key": "regions"
+    },
+    {
+      "key": "stations",
+      "prompt": "Name India's research stations in Antarctica and the Arctic.",
+      "answer": "Maitri and Bharati in Antarctica (Dakshin Gangotri is decommissioned); Himadri at Ny-Alesund, Svalbard, in the Arctic.",
+      "section_key": "poles"
+    }
+  ],
+  "sections": [
+    {
+      "key": "regions",
+      "title": "Regional groupings by geography",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Region",
+            "Countries"
+          ],
+          "rows": [
+            [
+              "**Central Asia**",
+              "Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan"
+            ],
+            [
+              "**Caucasus**",
+              "Georgia, Armenia, Azerbaijan"
+            ],
+            [
+              "**Levant**",
+              "Syria, Lebanon, Israel, Palestine, Jordan"
+            ],
+            [
+              "**Maghreb**",
+              "Morocco, Algeria, Tunisia, Libya, Mauritania"
+            ],
+            [
+              "**Sahel**",
+              "Belt south of the Sahara: Senegal, Mauritania, Mali, Burkina Faso, Niger, Chad, Sudan"
+            ],
+            [
+              "**Horn of Africa**",
+              "Somalia, Ethiopia, Eritrea, Djibouti"
+            ],
+            [
+              "**Baltic States**",
+              "Estonia, Latvia, Lithuania"
+            ],
+            [
+              "**Balkans**",
+              "Albania, Bosnia and Herzegovina, Bulgaria, Croatia, Greece, Kosovo, Montenegro, North Macedonia, Romania, Serbia, Slovenia"
+            ],
+            [
+              "**Scandinavia; Benelux**",
+              "Norway, Sweden, Denmark; Belgium, Netherlands, Luxembourg"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Landlocked",
+              "text": "Asia: Afghanistan, Nepal, Bhutan, Laos, Mongolia and the Central Asian five. South America: Bolivia and Paraguay. Europe's doubly landlocked State is Liechtenstein."
+            },
+            {
+              "label": "Changed names",
+              "text": "Turkiye (2022), Eswatini (2018, formerly Swaziland), North Macedonia (2019), Czechia."
+            },
+            {
+              "label": "New capitals",
+              "text": "Nusantara in East Kalimantan is being built to replace Jakarta; Naypyidaw (Myanmar); Astana (Kazakhstan)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "neighbours",
+      "title": "Countries often in the news",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country or territory",
+            "Neighbours",
+            "Locating fact"
+          ],
+          "rows": [
+            [
+              "**Ukraine**",
+              "Russia, Belarus, Poland, Slovakia, Hungary, Romania, Moldova",
+              "Black Sea and Sea of Azov; Dnieper; Donbas is Donetsk and Luhansk; Crimea"
+            ],
+            [
+              "**Israel**",
+              "Lebanon, Syria, Jordan, Egypt",
+              "Mediterranean; Gulf of Aqaba; Dead Sea"
+            ],
+            [
+              "**Gaza Strip; West Bank**",
+              "Israel, Egypt; Israel, Jordan",
+              "Rafah crossing to Egypt; Jordan River"
+            ],
+            [
+              "**Syria**",
+              "Turkey, Iraq, Jordan, Israel, Lebanon",
+              "Euphrates; Mediterranean coast"
+            ],
+            [
+              "**Afghanistan**",
+              "Pakistan, Iran, Turkmenistan, Uzbekistan, Tajikistan, China",
+              "Wakhan Corridor reaches China"
+            ],
+            [
+              "**Yemen**",
+              "Saudi Arabia, Oman",
+              "Bab-el-Mandeb; Socotra island"
+            ],
+            [
+              "**Sudan**",
+              "Egypt, Libya, Chad, Central African Republic, South Sudan, Ethiopia, Eritrea",
+              "Red Sea; Darfur in the west; Nile confluence at Khartoum"
+            ],
+            [
+              "**DR Congo (east)**",
+              "Rwanda, Burundi, Uganda, Tanzania across Lake Tanganyika",
+              "Goma on Lake Kivu; North and South Kivu"
+            ],
+            [
+              "**Armenia; Azerbaijan**",
+              "Each other, Georgia, Iran, Turkey; Azerbaijan also Russia",
+              "Nakhchivan exclave; Syunik (Zangezur) corridor; Caspian coast for Azerbaijan"
+            ],
+            [
+              "**Taiwan**",
+              "No land neighbours",
+              "Taiwan Strait to the west; Luzon Strait to the south"
+            ],
+            [
+              "**Greenland**",
+              "None",
+              "Autonomous territory of Denmark; capital Nuuk; mostly within the Arctic Circle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "poles",
+      "title": "Polar regions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Antarctica",
+              "text": "Governed by the **Antarctic Treaty** (1959, in force 1961): peaceful use, freedom of research, territorial claims frozen. India's stations: Dakshin Gangotri (1983), **Maitri** (1989), **Bharati** (2012)."
+            },
+            {
+              "label": "Arctic",
+              "text": "The **Arctic Council** has eight members: Canada, Denmark, Finland, Iceland, Norway, Russia, Sweden, United States. India has been an observer since 2013; its station **Himadri** (2008) is in Svalbard, Norway."
+            },
+            {
+              "label": "Routes",
+              "text": "The Northern Sea Route runs along Russia's Arctic coast; the Northwest Passage through the Canadian archipelago."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "recent",
+      "title": "Developments to check",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "These are current affairs. Each item below carries its date; later events may overtake it."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nato",
+              "claim": "Membership of NATO",
+              "value": "32, after Finland (April 2023) and Sweden (March 2024)",
+              "as_of": "2024-03-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "North Atlantic Treaty Organization"
+            },
+            {
+              "key": "brics",
+              "claim": "Full members of BRICS",
+              "value": "11: the original five plus Egypt, Ethiopia, Iran, UAE, Saudi Arabia and Indonesia (joined January 2025)",
+              "as_of": "2025-01-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "BRICS presidency statements"
+            },
+            {
+              "key": "asean",
+              "claim": "Membership of ASEAN",
+              "value": "11, after Timor-Leste was admitted in October 2025",
+              "as_of": "2025-10-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ASEAN Secretariat"
+            },
+            {
+              "key": "euro",
+              "claim": "Countries using the euro",
+              "value": "21, after Bulgaria joined on 1 January 2026",
+              "as_of": "2026-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "European Central Bank"
+            },
+            {
+              "key": "chagos",
+              "claim": "Chagos Archipelago",
+              "value": "UK-Mauritius treaty signed May 2025: sovereignty to Mauritius, Diego Garcia base leased back for 99 years",
+              "as_of": "2025-05-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Governments of the United Kingdom and Mauritius"
+            },
+            {
+              "key": "syria",
+              "claim": "Syria",
+              "value": "Assad government fell on 8 December 2024; a transitional administration followed",
+              "as_of": "2024-12-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "United Nations"
+            },
+            {
+              "key": "caucasus",
+              "claim": "Armenia-Azerbaijan",
+              "value": "Joint declaration and initialled peace text in Washington, August 2025, with a transit route through Armenia's Syunik",
+              "as_of": "2025-08-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Governments of Armenia and Azerbaijan"
+            },
+            {
+              "key": "gaza-truce",
+              "claim": "Gaza",
+              "value": "Ceasefire from October 2025; UNSC Resolution 2803 backed a stabilisation force; pilot entry cleared in November 2026",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "United Nations"
+            },
+            {
+              "key": "ukraine-war",
+              "claim": "Russia-Ukraine war",
+              "value": "Began 24 February 2022; no ceasefire or peace agreement by December 2026, though US-brokered talks continue",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "United Nations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) All five Central Asian republics are landlocked. (2) The Gaza Strip shares a border with Jordan. (3) Sudan has a coastline on the Red Sea. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: none of the five reaches the open ocean; the Caspian is an inland sea. Correct.",
+            "Statement 2: Gaza borders Israel and Egypt; it is the West Bank that borders Jordan. Wrong.",
+            "Statement 3: Port Sudan lies on the Red Sea. Correct.",
+            "Count: two. Gaza and the West Bank are exchanged in such statements."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gaza Strip",
+            "definition": "Coastal territory on the Mediterranean; borders Israel and Egypt."
+          },
+          "b": {
+            "term": "West Bank",
+            "definition": "Landlocked territory west of the Jordan River; borders Israel and Jordan."
+          },
+          "difference": "One has a sea coast and an Egyptian border; the other is landlocked beside Jordan.",
+          "test": "Rafah and the Mediterranean mean Gaza; Jericho, Ramallah or the Jordan River mean the West Bank.",
+          "common_error": "Placing the Rafah crossing in the West Bank."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set: which countries border a State in the news. The trap adds a near neighbour that does not touch it (Lithuania for Ukraine, Iraq for Israel)."
+            },
+            {
+              "angle": "Pair-matching: place in news with country (Goma-DR Congo, Darfur-Sudan, Donbas-Ukraine, Socotra-Yemen, Nuuk-Greenland)."
+            },
+            {
+              "angle": "Map-based: arrange countries north to south or west to east (Baltic States; Sahel countries)."
+            },
+            {
+              "angle": "Statement set on groupings: Arctic Council members, landlocked countries, a region's membership."
+            },
+            {
+              "angle": "Statement set on India's polar stations; the trap places Himadri in Antarctica."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

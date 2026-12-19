@@ -57,6 +57,7 @@ from __future__ import annotations
 
 import logging
 
+from app.study_os.marking import is_descriptive, resolve_section_marking
 from app.exam_intelligence.diagnostics import (
     _fetch_all,
     assemble_mock_readiness_report,
@@ -68,6 +69,10 @@ logger = logging.getLogger("career_copilot.study_os.mock_blueprint")
 # A-PR1 only builds the exam-realistic blueprint. 'personalized' (the other
 # value allowed by the migration-174 source CHECK) is A-PR5 and out of scope.
 _EXAM_REALISTIC = "exam_realistic"
+# ADAPT-1: the adaptive mock's blueprint source (already allowed by the
+# migration-174/231 source CHECK). Only the adaptive start path passes it.
+PERSONALIZED = "personalized"
+_SUPPORTED_SOURCES = (_EXAM_REALISTIC, PERSONALIZED)
 
 # Section verdict the diagnostic emits for a too-shallow base MCQ pool. Indexed
 # (not redefined) here so the per-section shortfall list mirrors exactly what
@@ -104,8 +109,24 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
     extra_by_id = {r.get("id"): r for r in extra_rows}
 
     sections = []
+    excluded_descriptive = []
     for s in structure.get("sections") or []:
+        # MOCK-FIX-1: a descriptive section is never part of a generated MCQ mock.
+        if is_descriptive(s.get("answer_mode")):
+            excluded_descriptive.append(
+                {"section_id": s.get("section_id"), "section_label": s.get("section_label")}
+            )
+            continue
         extra = extra_by_id.get(s.get("section_id"), {})
+        # Per-question marks resolved from the live pattern — the SAME resolver
+        # the readiness verdict gates on, so a ready phase always freezes these.
+        marking = resolve_section_marking(s)
+        # Structural gaps for THIS mock: a section ``marks`` resolved from the
+        # phase totals is not a gap (mirrors readiness_verdict).
+        missing = [
+            f for f in (s.get("missing") or [])
+            if f != "marks" or marking["marks_per_correct"] is None
+        ]
         sections.append(
             {
                 "section_id": s.get("section_id"),
@@ -114,14 +135,22 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
                 "section_label": s.get("section_label"),
                 "question_count": s.get("question_count"),
                 "marks": s.get("marks"),
-                "negative_marking": extra.get("negative_marking"),
+                "negative_marking": s.get("negative_marking", extra.get("negative_marking")),
+                "answer_mode": s.get("answer_mode"),
+                "marks_per_question_varies": s.get("marks_per_question_varies") is True,
+                "marks_per_correct": marking["marks_per_correct"],
+                "marks_per_wrong": marking["marks_per_wrong"],
+                "marking_reasons": marking["reasons"],
                 "duration_mins": s.get("duration_mins"),
                 "duration_source": s.get("duration_source"),
+                # PAPER-TIME-1: only on papered sections (others unchanged).
+                **({"paper_label": s.get("paper_label"), "paper_duration_mins": s.get("paper_duration_mins")}
+                   if s.get("paper_label") is not None else {}),
                 "weightage_percent": extra.get("weightage_percent"),
                 "difficulty_level": extra.get("difficulty_level"),
                 "sort_order": extra.get("sort_order"),
-                "structure_complete": s.get("complete"),
-                "missing": s.get("missing"),
+                "structure_complete": not missing,
+                "missing": missing,
             }
         )
     sections.sort(key=lambda r: (r.get("sort_order") if r.get("sort_order") is not None else 0))
@@ -134,8 +163,13 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
         # docstring. A human canary-prep gate owns that judgement.
         "authored_structure_scope": True,
         "authored_section_count": structure.get("section_count", 0),
-        "sections_missing_structure": structure.get("sections_missing_structure", 0),
+        # Objective sections of this mock with a structural gap (descriptive
+        # sections and phase-resolved marks excluded — the same view the verdict
+        # takes). The raw authored count is kept alongside.
+        "sections_missing_structure": sum(1 for s in sections if s["missing"]),
+        "authored_sections_missing_structure": structure.get("sections_missing_structure", 0),
         "sections": sections,
+        "excluded_descriptive_sections": excluded_descriptive,
     }
 
 
@@ -198,6 +232,20 @@ def _section_shortfall(verdict_sections: list, envelope_sections: list, *, min_p
     return out
 
 
+def _section_reasons(verdict_sections: list) -> list:
+    """``[{section_id, section_label, verdict, reasons}]`` for non-ready sections."""
+    return [
+        {
+            "section_id": vs.get("section_id"),
+            "section_label": vs.get("section_label"),
+            "verdict": vs.get("verdict"),
+            "reasons": list(vs.get("reasons") or []),
+        }
+        for vs in verdict_sections or []
+        if vs.get("verdict") not in ("ready", "structural_only")
+    ]
+
+
 def build_blueprint_payload(
     sb,
     *,
@@ -215,7 +263,8 @@ def build_blueprint_payload(
     Inputs:
       * exam_id / exam_phase_id — the phase to blueprint.
       * user_id — carried for A-PR3's later persist; A-PR1 writes it NOWHERE.
-      * source — must be 'exam_realistic' (personalized is A-PR5).
+      * source — 'exam_realistic', or 'personalized' for the ADAPT-1 adaptive
+        mock (same envelope and verdict; the personalisation is in selection).
       * selectable_statuses / verified_status / min_per_section /
         min_locked_coverage — threshold/vocabulary PARAMETERS, no defaults.
 
@@ -232,11 +281,10 @@ def build_blueprint_payload(
       * blocked / no_sections → verdict + reason; envelope absent (no sections)
         or partial (structure present but incomplete).
     """
-    if source != _EXAM_REALISTIC:
-        # A-PR1 is the exam-realistic service only. 'personalized' is A-PR5.
+    if source not in _SUPPORTED_SOURCES:
         raise ValueError(
             f"mock_blueprint.build_blueprint_payload only supports "
-            f"source='{_EXAM_REALISTIC}' (got {source!r}); personalized is A-PR5"
+            f"source in {list(_SUPPORTED_SOURCES)} (got {source!r})"
         )
 
     # Hard-validate the readiness inputs up front so a SKIPPED verdict can never
@@ -359,6 +407,9 @@ def build_blueprint_payload(
         },
         # Convenience view for the envelope (absent/partial for blocked).
         "structural_envelope": envelope if has_sections else None,
+        # Per-section reasons for every non-ready section (MOCK-FIX-1): the
+        # marking / answer-mode codes surface here and on the 409.
+        "section_reasons": _section_reasons(verdict.get("sections")),
         # Per-section shortfall is meaningful for thin_bank.
         "section_shortfall": _section_shortfall(
             verdict.get("sections"),

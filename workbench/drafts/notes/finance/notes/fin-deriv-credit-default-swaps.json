@@ -1,0 +1,254 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-deriv-credit-default-swaps",
+  "title": "Credit default swaps",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Derivatives",
+    "topic_id": "65def375-15b3-4a02-93d1-c01ee2852237",
+    "microtopic_id": "2e28f6c8-b8c9-44da-b67a-1055d1906c27",
+    "microtopic_name": "Credit default swaps"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Reserve Bank of India (Credit Derivatives) Directions, 2022 (effective 9 May 2022)",
+    "SEBI circular on participation of mutual funds in credit default swaps, 20 September 2024",
+    "ISDA Credit Derivatives Definitions"
+  ],
+  "one_line": "In a credit default swap the protection buyer pays a periodic premium and the seller pays the loss on a reference bond if a credit event occurs; Indian retail users may buy only to hedge.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "parties",
+      "prompt": "Who are the two parties to a CDS?",
+      "answer": "The protection buyer, who pays the premium, and the protection seller, who pays if a credit event occurs.",
+      "section_key": "what"
+    },
+    {
+      "key": "events",
+      "prompt": "What are the main credit events?",
+      "answer": "Bankruptcy, failure to pay and restructuring.",
+      "section_key": "what"
+    },
+    {
+      "key": "payout",
+      "prompt": "How is the payout on default computed?",
+      "answer": "Notional amount multiplied by (1 − recovery rate).",
+      "section_key": "value"
+    },
+    {
+      "key": "directions",
+      "prompt": "Which directions govern CDS in India?",
+      "answer": "RBI (Credit Derivatives) Directions, 2022, effective 9 May 2022.",
+      "section_key": "india"
+    },
+    {
+      "key": "retail",
+      "prompt": "For what purpose can a retail user buy CDS protection?",
+      "answer": "Only to hedge an underlying credit exposure it holds.",
+      "section_key": "india"
+    },
+    {
+      "key": "mm",
+      "prompt": "Which NBFCs may act as CDS market-makers?",
+      "answer": "NBFCs, including primary dealers and housing finance companies, with net owned funds of at least ₹500 crore.",
+      "section_key": "india"
+    },
+    {
+      "key": "settle",
+      "prompt": "What are the three ways a CDS can be settled?",
+      "answer": "Physical delivery of the bond, cash settlement, or an auction-determined price.",
+      "section_key": "what"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What a CDS is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **credit default swap (CDS)** transfers the credit risk of a borrower, the **reference entity**, from one party to another without transferring the bond or loan itself. The **protection buyer** pays a periodic premium, the **CDS spread**, on a notional amount. If a **credit event** occurs, the **protection seller** compensates the buyer for the loss and the contract ends. If none occurs, the seller keeps the premiums."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Reference obligation",
+              "definition": "The bond or loan of the reference entity against which default and recovery are judged."
+            },
+            {
+              "term": "Credit events",
+              "definition": "Bankruptcy, failure to pay, and restructuring; ISDA definitions also list obligation acceleration, obligation default and repudiation or moratorium."
+            },
+            {
+              "term": "Physical settlement",
+              "definition": "The buyer delivers the defaulted bond and receives its full face value."
+            },
+            {
+              "term": "Cash settlement",
+              "definition": "The seller pays face value minus the bond's post-default market price."
+            },
+            {
+              "term": "Auction settlement",
+              "definition": "A market auction fixes one final price for all contracts on that entity."
+            },
+            {
+              "term": "Single-name and index CDS",
+              "definition": "Protection on one entity, or on a basket of entities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value",
+      "title": "Premium and payout",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Periodic premium",
+          "latex": "\\text{Premium} = N \\times s \\times \\frac{d}{360}"
+        },
+        {
+          "type": "formula",
+          "label": "Payout on a credit event",
+          "latex": "\\text{Payout} = N \\times (1 - R)"
+        },
+        {
+          "type": "formula",
+          "label": "Rule-of-thumb spread",
+          "latex": "s \\approx PD \\times (1 - R)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Here N is the notional, s the annual spread, d the days in the period, R the recovery rate and PD the annual probability of default. A wider spread means the market sees a higher chance of default or a lower recovery; CDS spreads are therefore read as a live measure of credit risk."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A mutual fund holds ₹50 crore of a company's bonds and buys five-year CDS protection at a spread of 150 basis points. In year three the company defaults and the bonds are valued at 40% of face value. What did the fund pay each year, and what does it receive?",
+          "steps": [
+            "Annual premium = ₹50 crore × 1.50% = ₹75 lakh, paid in quarterly instalments.",
+            "Recovery rate = 40%, so loss given default = 60%.",
+            "Payout from the protection seller = ₹50 crore × (1 − 0.40) = ₹30 crore.",
+            "The fund still holds bonds worth ₹20 crore, so its total position is back to ₹50 crore; premiums stop after the credit event."
+          ],
+          "answer": "Premium ₹75 lakh a year; payout ₹30 crore on default."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "The Indian framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "History",
+              "text": "RBI first allowed CDS on corporate bonds in **2011**. The market stayed thin, and RBI replaced the rules with the **Credit Derivatives Directions, 2022**, effective **9 May 2022**."
+            },
+            {
+              "label": "Product",
+              "text": "Only **single-name CDS** on resident entities. Reference obligations include commercial paper, certificates of deposit, non-convertible debentures and rated rupee corporate bonds, and unrated bonds of infrastructure special purpose vehicles. CDS on asset-backed or structured obligations is not allowed."
+            },
+            {
+              "label": "Market-makers",
+              "text": "Scheduled commercial banks (not small finance, payments, local area or regional rural banks); NBFCs including standalone primary dealers and housing finance companies with net owned funds of at least **₹500 crore**; and Exim Bank, NABARD, NHB and SIDBI."
+            },
+            {
+              "label": "Users",
+              "text": "**Retail users** may buy protection only to **hedge** an exposure they hold. **Non-retail users**, such as insurers, pension funds, mutual funds, AIFs and FPIs, may also take positions without an underlying, within their own regulator's rules."
+            },
+            {
+              "label": "Mutual funds",
+              "text": "SEBI in **September 2024** allowed mutual funds to **sell** as well as buy CDS protection, subject to exposure limits."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "Trades are reported to the CCIL trade repository; a determinations committee of market participants rules on credit events."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "title": "Uses and dangers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Use",
+            "How"
+          ],
+          "rows": [
+            [
+              "Hedging",
+              "A bondholder removes default risk while keeping the bond"
+            ],
+            [
+              "Freeing credit lines",
+              "A bank lays off exposure to a large borrower without selling the loan"
+            ],
+            [
+              "Taking a view",
+              "A non-retail user buys protection expecting spreads to widen"
+            ],
+            [
+              "Price discovery",
+              "Spreads signal credit quality faster than ratings"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The buyer takes on **counterparty risk**: the seller may fail just when many defaults occur, as AIG nearly did in 2008. A hedged lender may also monitor the borrower less carefully."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Credit default swap",
+            "definition": "Tradable contract paying on a defined credit event; the buyer need not own the bond or prove loss."
+          },
+          "b": {
+            "term": "Financial guarantee",
+            "definition": "Guarantor pays the lender's actual loss on a specific debt it holds; not traded."
+          },
+          "difference": "A CDS pays on an event and can be traded; a guarantee indemnifies an actual holder.",
+          "test": "If the protection buyer may have no underlying exposure, it is a CDS.",
+          "common_error": "Saying the protection seller pays the full notional. It pays notional less recovery."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Party that pays the periodic premium: protection buyer."
+            },
+            {
+              "angle": "Payout if recovery is 40%: 60% of the notional."
+            },
+            {
+              "angle": "Regulator of the CDS market in India: RBI (distractors: SEBI, IRDAI)."
+            },
+            {
+              "angle": "Purpose for which retail users may buy CDS: hedging only."
+            },
+            {
+              "angle": "Minimum net owned funds for an NBFC to be a CDS market-maker: ₹500 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ni-real-nominal-gdp-deflator",
+  "title": "Real vs nominal income; GDP deflator",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "National Income",
+    "topic_id": "15359774-ac2d-4f9f-9295-944957341b6c",
+    "microtopic_id": "67d37b2c-817d-44d9-ae33-a795612fc581",
+    "microtopic_name": "Real vs nominal income; GDP deflator"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, National Accounts Statistics; press note on the new series of national accounts (base 2022-23), 27 February 2026",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)",
+    "MoSPI, new CPI series (base 2024 = 100)"
+  ],
+  "one_line": "Nominal GDP values output at current prices and real GDP at base-year prices; their ratio, the GDP deflator, is the broadest price index because it covers everything produced in the economy.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "nominal",
+      "prompt": "What is nominal GDP?",
+      "answer": "GDP valued at current-year prices.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "real",
+      "prompt": "What is real GDP?",
+      "answer": "GDP valued at constant base-year prices; it changes only when quantities change.",
+      "section_key": "definitions"
+    },
+    {
+      "key": "deflator",
+      "prompt": "Give the formula for the GDP deflator.",
+      "answer": "(Nominal GDP ÷ Real GDP) × 100.",
+      "section_key": "deflator"
+    },
+    {
+      "key": "base",
+      "prompt": "What is the value of the deflator in the base year?",
+      "answer": "100, because nominal and real GDP are equal.",
+      "section_key": "deflator"
+    },
+    {
+      "key": "growth",
+      "prompt": "How are nominal growth, real growth and inflation related?",
+      "answer": "Nominal growth ≈ real growth + inflation (deflator).",
+      "section_key": "deflator"
+    },
+    {
+      "key": "coverage",
+      "prompt": "How does the GDP deflator differ from the CPI in coverage?",
+      "answer": "The deflator covers all domestically produced goods and services; the CPI covers a fixed consumer basket, including imports.",
+      "section_key": "vs-cpi"
+    },
+    {
+      "key": "index-type",
+      "prompt": "Which index-number formula does each use?",
+      "answer": "The deflator is a Paasche (current-weighted) index; CPI and WPI are Laspeyres (base-weighted) indices.",
+      "section_key": "vs-cpi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definitions",
+      "title": "Nominal and real",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Nominal GDP** (GDP at current prices) values this year's output at **this year's prices**. It rises when either output or prices rise. **Real GDP** (GDP at constant prices) values this year's output at **base-year prices**, so it changes only with the **volume** of production. Growth rates quoted for the economy are of real GDP."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An economy produces only rice and cloth. In the base year: 100 kg of rice at ₹20 and 50 m of cloth at ₹40. This year: 110 kg at ₹25 and 60 m at ₹50. Find nominal GDP, real GDP and real growth.",
+          "steps": [
+            "Base-year GDP = 100 × 20 + 50 × 40 = 4,000.",
+            "Nominal GDP this year = 110 × 25 + 60 × 50 = 5,750.",
+            "Real GDP this year = 110 × 20 + 60 × 40 = 4,600.",
+            "Real growth = (4,600 − 4,000) ÷ 4,000."
+          ],
+          "answer": "Nominal GDP 5,750; real GDP 4,600; real growth 15%."
+        }
+      ]
+    },
+    {
+      "key": "deflator",
+      "title": "The GDP deflator",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "GDP deflator",
+          "latex": "\\text{GDP deflator} = \\frac{\\text{Nominal GDP}}{\\text{Real GDP}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using the example, find the GDP deflator and the implied inflation since the base year.",
+          "steps": [
+            "Deflator = 5,750 ÷ 4,600 × 100 = 125.",
+            "Base-year deflator = 100."
+          ],
+          "answer": "Deflator 125: prices of domestic output are 25% above the base year."
+        },
+        {
+          "type": "formula",
+          "label": "Growth rule",
+          "latex": "\\text{Nominal GDP growth} \\approx \\text{Real GDP growth} + \\text{Inflation (deflator)}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Implicit price deflator",
+              "text": "It is not built from a price survey; it is **implied** by the two GDP series."
+            },
+            {
+              "label": "Deflating",
+              "text": "Real value = nominal value ÷ price index × 100. The same idea converts nominal wages to real wages."
+            },
+            {
+              "label": "Check on the example",
+              "text": "Nominal growth 43.75% = (1.15 × 1.25) − 1; the additive rule is only an approximation for small changes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vs-cpi",
+      "title": "Deflator versus CPI and WPI",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "GDP deflator",
+            "CPI",
+            "WPI"
+          ],
+          "rows": [
+            [
+              "Coverage",
+              "All goods and services produced domestically",
+              "Fixed basket of consumer goods and services",
+              "Goods at the wholesale stage; no services"
+            ],
+            [
+              "Imports",
+              "Excluded",
+              "Included if consumed",
+              "Included"
+            ],
+            [
+              "Weights",
+              "Current-year quantities (Paasche)",
+              "Base-year basket (Laspeyres)",
+              "Base-year basket (Laspeyres)"
+            ],
+            [
+              "Frequency",
+              "Quarterly, with GDP",
+              "Monthly",
+              "Monthly"
+            ],
+            [
+              "Use",
+              "Converting nominal to real GDP",
+              "RBI's inflation target",
+              "Deflating some nominal series; contracts"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Because its weights change every year, the deflator reflects changes in what the economy produces. A Laspeyres index tends to **overstate** the rise in the cost of living (it ignores substitution away from costlier goods); a Paasche index tends to **understate** it."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "GDP deflator",
+            "definition": "Price index of everything produced in the country; current-year weights."
+          },
+          "b": {
+            "term": "Consumer price index",
+            "definition": "Price index of a fixed basket bought by households; base-year weights."
+          },
+          "difference": "The deflator covers production; the CPI covers consumption.",
+          "test": "A rise in the price of imported crude oil shows up in the CPI directly but not in the deflator.",
+          "common_error": "Saying RBI targets the GDP deflator."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Base years",
+              "text": "Real GDP is now measured at **2022-23 prices** (new series, February 2026). The CPI moved to **base 2024 = 100** in 2026, and RBI's inflation target of 4% ± 2% is defined on CPI."
+            },
+            {
+              "label": "Real income per person",
+              "text": "Real per capita NNI, at constant prices, tracks living standards."
+            },
+            {
+              "label": "Why the gap matters",
+              "text": "When WPI inflation is far below CPI inflation, the deflator (which leans on WPI for many sectors) can be low, making real growth look higher than it feels."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gdp-base-year",
+              "claim": "Base year of India's national accounts",
+              "value": "2022-23 (new series released 27 February 2026; earlier base 2011-12)",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)",
+              "source_url": "https://www.pib.gov.in/FaqDetails.aspx?NoteId=157582"
+            },
+            {
+              "key": "nominal-real-2025-26",
+              "claim": "GDP growth in 2025-26 (Second Advance Estimates, 2022-23 series)",
+              "value": "Real 7.6%; nominal 8.6%",
+              "as_of": "2026-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-01",
+              "institution": "Ministry of Statistics and Programme Implementation (MoSPI)"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If nominal GDP grows 8.6% and real GDP 7.6%, what is deflator inflation?",
+              "a": "About 1%: nominal growth less real growth. More exactly, 1.086 ÷ 1.076 − 1 = 0.93%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "GDP deflator = nominal GDP ÷ real GDP × 100."
+            },
+            {
+              "angle": "In the base year, nominal GDP equals real GDP."
+            },
+            {
+              "angle": "The GDP deflator is a Paasche index; the CPI is a Laspeyres index."
+            },
+            {
+              "angle": "Economic growth is measured by the change in real GDP."
+            },
+            {
+              "angle": "The GDP deflator excludes the prices of imported goods."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-micro-law-of-demand-exceptions",
+  "title": "Law of demand and exceptional demand",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Microeconomics — Demand, Supply & Elasticity",
+    "topic_id": "55472e64-6148-43f7-b37d-f9c88da22ebe",
+    "microtopic_id": "93b328ed-90df-4dc1-8976-d6fa576781c5",
+    "microtopic_name": "Law of demand and exceptional demand"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)",
+    "Marshall, Principles of Economics, Book III (law of demand; the Giffen paradox)"
+  ],
+  "one_line": "Other things equal, quantity demanded falls as price rises; Giffen and Veblen goods and price expectations are the classic exceptions where the demand curve slopes upward.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "law",
+      "prompt": "State the law of demand.",
+      "answer": "Other things remaining the same, the quantity demanded of a good falls when its price rises and rises when its price falls.",
+      "section_key": "law"
+    },
+    {
+      "key": "ceteris",
+      "prompt": "Which factors are held constant under the law of demand?",
+      "answer": "Income, prices of related goods, tastes, expectations and the number of buyers.",
+      "section_key": "law"
+    },
+    {
+      "key": "two-effects",
+      "prompt": "Which two effects explain the downward slope?",
+      "answer": "The substitution effect and the income effect of a price change.",
+      "section_key": "why-slope"
+    },
+    {
+      "key": "giffen",
+      "prompt": "What is a Giffen good?",
+      "answer": "A strongly inferior good with few substitutes that takes a large share of income; its negative income effect outweighs the substitution effect, so demand rises with price.",
+      "section_key": "exceptions"
+    },
+    {
+      "key": "veblen",
+      "prompt": "What is a Veblen good?",
+      "answer": "A status good bought because it is expensive; demand rises with price over some range.",
+      "section_key": "exceptions"
+    },
+    {
+      "key": "movement-shift",
+      "prompt": "What causes a movement along a demand curve, and what shifts it?",
+      "answer": "A change in the good's own price causes a movement; a change in any other determinant shifts the curve.",
+      "section_key": "movement-shift"
+    },
+    {
+      "key": "inferior-vs-giffen",
+      "prompt": "Is every inferior good a Giffen good?",
+      "answer": "No. All Giffen goods are inferior, but most inferior goods still obey the law of demand.",
+      "section_key": "exceptions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "The law",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Demand** is the quantity of a good that buyers are willing and able to buy at each price in a given period. The **law of demand** says that, **ceteris paribus** (other things remaining the same), quantity demanded and price move in **opposite directions**. The demand curve therefore slopes **downward from left to right**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Held constant",
+              "text": "Consumer income, prices of substitutes and complements, tastes, expectations about future prices, and the number of buyers."
+            },
+            {
+              "label": "Demand function",
+              "text": "A common linear form is Qd = a − bP, where b > 0 is the slope and a is demand at a zero price."
+            },
+            {
+              "label": "Individual and market",
+              "text": "Market demand is the horizontal sum of individual demand curves at each price."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "why-slope",
+      "title": "Why the curve slopes downward",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Reason",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Substitution effect",
+              "When a good's price falls it becomes cheaper relative to substitutes, so buyers switch towards it. This effect always works against the price change"
+            ],
+            [
+              "Income effect",
+              "A lower price raises real income. For a normal good the buyer purchases more; for an inferior good, less"
+            ],
+            [
+              "Diminishing marginal utility",
+              "Each extra unit gives less satisfaction, so a consumer buys more only at a lower price (Marshall)"
+            ],
+            [
+              "New buyers",
+              "A lower price brings in buyers who could not afford the good before"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "For a **normal good** both effects push the same way, so demand must rise when price falls. For an **inferior good** they pull in opposite directions, but the substitution effect is usually larger, so the law still holds."
+        }
+      ]
+    },
+    {
+      "key": "exceptions",
+      "title": "Exceptional demand",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Exception",
+            "Why demand rises with price"
+          ],
+          "rows": [
+            [
+              "Giffen goods",
+              "A strongly inferior staple with no close substitute takes most of a poor household's budget. A price rise makes the household poorer, so it cuts costlier foods and buys more of the staple. Named after Sir Robert Giffen; the textbook case is bread or potatoes"
+            ],
+            [
+              "Veblen (status) goods",
+              "Buyers value the good for its high price as a signal of wealth: luxury watches, designer goods. Named after Thorstein Veblen's 'conspicuous consumption'"
+            ],
+            [
+              "Price expectations",
+              "If buyers expect prices to rise further, they buy more now despite the higher price; common in shares, gold and property"
+            ],
+            [
+              "Quality judged by price",
+              "When buyers cannot judge quality, they may treat a higher price as a sign of better quality"
+            ],
+            [
+              "Necessities and emergencies",
+              "Demand for essentials such as salt or life-saving medicine barely responds to price; this is very inelastic demand rather than a true exception"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Inferior good",
+            "definition": "Demand falls as income rises; it normally still obeys the law of demand."
+          },
+          "b": {
+            "term": "Giffen good",
+            "definition": "An inferior good whose income effect outweighs the substitution effect, so demand rises with price."
+          },
+          "difference": "Every Giffen good is inferior; few inferior goods are Giffen.",
+          "test": "Does demand rise when the price rises? Only then is it Giffen.",
+          "common_error": "Calling any cheap staple a Giffen good."
+        }
+      ]
+    },
+    {
+      "key": "movement-shift",
+      "title": "Movement along the curve versus a shift",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extension and contraction",
+              "text": "A change in the good's **own price** moves the buyer **along** the same demand curve: extension when price falls, contraction when it rises."
+            },
+            {
+              "label": "Increase and decrease",
+              "text": "A change in **any other factor** shifts the **whole curve**: right for an increase in demand, left for a decrease."
+            },
+            {
+              "label": "Shift factors",
+              "text": "Higher income (normal goods), a rise in a substitute's price, a fall in a complement's price, a favourable change in tastes, more buyers."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The price of tea rises from ₹400 to ₹500 a kg. Sales of tea fall from 100 kg to 80 kg, and sales of coffee rise from 60 kg to 75 kg at an unchanged coffee price. Classify each change.",
+          "steps": [
+            "Tea: its own price changed, so the fall from 100 to 80 kg is a movement along tea's demand curve (a contraction).",
+            "Coffee: its own price did not change; a substitute's price rose, so coffee's demand curve shifted to the right."
+          ],
+          "answer": "Tea: contraction of demand. Coffee: increase in demand."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the law of demand say demand falls when price rises?",
+              "a": "Strictly, quantity demanded falls. 'Demand' means the whole schedule, which changes only when a non-price factor changes. Exam options often turn on this wording."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A Giffen good is one for which the income effect is negative and larger than the substitution effect."
+            },
+            {
+              "angle": "Conspicuous consumption is associated with Veblen (distractors: Giffen, Marshall, Engel)."
+            },
+            {
+              "angle": "A rise in the price of a substitute shifts the demand curve to the right; it is not a movement along it."
+            },
+            {
+              "angle": "All Giffen goods are inferior goods, but not the reverse."
+            },
+            {
+              "angle": "The substitution effect of a price fall is always positive for the quantity demanded."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

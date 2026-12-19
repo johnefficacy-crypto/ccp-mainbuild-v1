@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-multidimensional-intelligence",
+  "title": "Multi-dimensional intelligence: Gardner, Sternberg and Guilford",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "48538c90-69d7-4959-89b7-69558dbfd152",
+    "microtopic_name": "Multi-Dimensional Intelligence"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "H. Gardner, Frames of Mind (1983); Intelligence Reframed (1999)",
+    "R. J. Sternberg, Beyond IQ (1985)",
+    "J. P. Guilford, The Nature of Human Intelligence (1967)"
+  ],
+  "one_line": "Gardner names eight intelligences, Sternberg three (analytical, creative, practical) and Guilford a cube of operations, contents and products; all reject a single general score.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "gardner-n",
+      "prompt": "How many intelligences does Gardner list today?",
+      "answer": "Eight: seven in Frames of Mind (1983) plus naturalist, added in 1999.",
+      "section_key": "gardner"
+    },
+    {
+      "key": "naturalist",
+      "prompt": "Which intelligence was added later?",
+      "answer": "Naturalist: recognising and classifying plants, animals and natural patterns.",
+      "section_key": "gardner"
+    },
+    {
+      "key": "intra",
+      "prompt": "What is intrapersonal intelligence?",
+      "answer": "Understanding oneself: one's feelings, strengths and goals.",
+      "section_key": "gardner"
+    },
+    {
+      "key": "sternberg",
+      "prompt": "Name Sternberg's three intelligences.",
+      "answer": "Analytical (componential), creative (experiential) and practical (contextual).",
+      "section_key": "others"
+    },
+    {
+      "key": "guilford",
+      "prompt": "What are the three dimensions of Guilford's model?",
+      "answer": "Operations, contents and products; originally 5 × 4 × 6 = 120 abilities.",
+      "section_key": "others"
+    },
+    {
+      "key": "divergent",
+      "prompt": "Which Guilford operation underlies creativity?",
+      "answer": "Divergent production (divergent thinking).",
+      "section_key": "others"
+    },
+    {
+      "key": "ei",
+      "prompt": "Who popularised emotional intelligence?",
+      "answer": "Daniel Goleman (1995), building on Salovey and Mayer (1990).",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "gardner",
+      "title": "Gardner's multiple intelligences",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Howard Gardner**'s **Frames of Mind (1983)** proposed seven relatively independent intelligences; he added the **naturalist** in **1999** (Intelligence Reframed). He has discussed an existential intelligence but not added it."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Intelligence",
+            "Core ability",
+            "Classroom route"
+          ],
+          "rows": [
+            [
+              "Linguistic",
+              "Words, reading, writing",
+              "Stories, debate, journals"
+            ],
+            [
+              "Logical-mathematical",
+              "Reasoning, numbers, patterns",
+              "Puzzles, experiments"
+            ],
+            [
+              "Spatial",
+              "Visualising, mental images",
+              "Maps, diagrams, models"
+            ],
+            [
+              "Bodily-kinaesthetic",
+              "Body control, handling objects",
+              "Role play, hands-on work"
+            ],
+            [
+              "Musical",
+              "Rhythm, pitch, melody",
+              "Songs, rhymes, beats"
+            ],
+            [
+              "Interpersonal",
+              "Understanding others",
+              "Group work, peer teaching"
+            ],
+            [
+              "Intrapersonal",
+              "Understanding oneself",
+              "Reflection, goal setting"
+            ],
+            [
+              "Naturalist",
+              "Classifying nature",
+              "Field trips, collections"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Sternberg, Guilford and emotional intelligence",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Components"
+          ],
+          "rows": [
+            [
+              "Sternberg triarchic (1985)",
+              "Analytical (componential), creative (experiential), practical (contextual)"
+            ],
+            [
+              "Guilford structure of intellect (1967)",
+              "Operations × contents × products; 120 abilities, later revised to 150 and 180"
+            ],
+            [
+              "Thurstone (1938)",
+              "Seven primary mental abilities, such as verbal comprehension and number"
+            ],
+            [
+              "Emotional intelligence",
+              "Salovey and Mayer (1990); popularised by Goleman (1995)"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Convergent thinking",
+            "definition": "Narrowing to the single correct answer to a well-defined problem."
+          },
+          "b": {
+            "term": "Divergent thinking",
+            "definition": "Generating many varied, original answers to an open problem."
+          },
+          "difference": "Convergent finds one answer; divergent produces many.",
+          "test": "Does the question have one right answer? Then convergent.",
+          "common_error": "Treating divergent thinking as the same as intelligence measured by IQ."
+        }
+      ]
+    },
+    {
+      "key": "implications",
+      "title": "Classroom implications",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Plan multiple entry points to the same concept: a story, a diagram, a model, a song."
+            },
+            {
+              "text": "Assess through varied products (poster, play, model, written answer), not only pen-and-paper tests."
+            },
+            {
+              "text": "Use intelligences to teach content, not to label children as 'musical' or 'logical' learners."
+            },
+            {
+              "text": "Value practical and creative intelligence alongside analytical."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A teacher wants every child in Class 4 to understand the water cycle. How does multiple intelligences theory guide her?",
+          "steps": [
+            "Linguistic: a story of a raindrop's journey.",
+            "Spatial: a labelled diagram; bodily: children act out evaporation and condensation.",
+            "Naturalist: observe a puddle drying; interpersonal: groups explain to each other."
+          ],
+          "answer": "Teach the same concept through several intelligences so each child has an entry point."
+        }
+      ]
+    },
+    {
+      "key": "misread",
+      "title": "Common misreadings",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Multiple intelligences are not learning styles; Gardner himself rejects that equation."
+            },
+            {
+              "text": "The theory does not say every child is gifted in every area, or that IQ is useless; it says intelligence is plural."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is there a test for each of Gardner's intelligences?",
+              "a": "Gardner did not build a standard test battery; he argued intelligences are best seen in meaningful activities and products, not short pencil-and-paper items."
+            },
+            {
+              "q": "How does Sternberg's practical intelligence show in school?",
+              "a": "In applying ideas to real situations: managing pocket money, planning a class trip, solving a problem in the school garden."
+            },
+            {
+              "q": "What criteria did Gardner use to count something as an intelligence?",
+              "a": "Among others: a distinct developmental history, isolation by brain damage, existence of prodigies and savants, and a symbol system of its own."
+            },
+            {
+              "q": "Is emotional intelligence part of Gardner's list?",
+              "a": "Not by that name; it overlaps with his interpersonal and intrapersonal intelligences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Unitary versus multiple views",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unitary or general view",
+            "Multiple view"
+          ],
+          "rows": [
+            [
+              "One general ability (Spearman's g)",
+              "Several relatively independent abilities"
+            ],
+            [
+              "Measured by IQ tests",
+              "Seen in varied real tasks and products"
+            ],
+            [
+              "Ranks children on one scale",
+              "Profiles each child's strengths"
+            ],
+            [
+              "Teaching through one mode",
+              "Teaching through many modes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "CTET does not ask you to reject g; it asks you to recognise that **classroom practice should draw on and assess many abilities**, and that a child weak on a written test may be strong in another intelligence."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Count of Gardner's intelligences: eight; distractors seven or nine."
+            },
+            {
+              "angle": "Match activity to intelligence: classifying leaves is naturalist; distractor spatial."
+            },
+            {
+              "angle": "Sternberg's 'practical' intelligence is the contextual sub-theory."
+            },
+            {
+              "angle": "Guilford's divergent production links to creativity."
+            },
+            {
+              "angle": "Scenario: best practice offers multiple ways to learn and show learning; trap labels children by type."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

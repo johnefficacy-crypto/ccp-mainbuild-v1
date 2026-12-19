@@ -1,0 +1,266 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-tribal-residential-education",
+  "title": "Tribal residential education: Eklavya Model Residential Schools",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "c5dad17a-4e02-4d2e-9dc2-2734e2313497",
+    "microtopic_name": "Tribal residential education"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Eklavya Model Residential Schools guidelines (Ministry of Tribal Affairs, 2020)",
+    "Constitution of India, Article 275(1)",
+    "National Education Society for Tribal Students: annual report",
+    "Union Budget 2023-24 speech (recruitment for EMRS)"
+  ],
+  "one_line": "Eklavya Model Residential Schools give free residential schooling in Classes 6 to 12 to tribal children; the target is 740 schools, one in every block with at least 50% ST population and 20,000 tribal persons.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "start",
+      "prompt": "When did the EMRS scheme begin and how was it first funded?",
+      "answer": "1997-98, from grants under Article 275(1) of the Constitution.",
+      "section_key": "emrs"
+    },
+    {
+      "key": "criteria",
+      "prompt": "Which blocks qualify for an EMRS after the 2018-19 revamp?",
+      "answer": "Every block with 50% or more Scheduled Tribe population and at least 20,000 tribal persons (Census 2011).",
+      "section_key": "emrs"
+    },
+    {
+      "key": "target",
+      "prompt": "How many EMRS are to be set up?",
+      "answer": "740.",
+      "section_key": "emrs"
+    },
+    {
+      "key": "classes",
+      "prompt": "Which classes and how many students does an EMRS have?",
+      "answer": "Classes 6 to 12; 480 students, with equal seats for boys and girls.",
+      "section_key": "emrs"
+    },
+    {
+      "key": "nests",
+      "prompt": "Which body runs the schools?",
+      "answer": "The National Education Society for Tribal Students, an autonomous body under the Ministry of Tribal Affairs set up in 2019.",
+      "section_key": "emrs"
+    },
+    {
+      "key": "recruit",
+      "prompt": "What recruitment did Budget 2023-24 announce?",
+      "answer": "38,800 teachers and support staff over three years for the 740 schools serving 3.5 lakh tribal students.",
+      "section_key": "emrs"
+    },
+    {
+      "key": "literacy",
+      "prompt": "What was the Scheduled Tribe literacy rate in Census 2011?",
+      "answer": "59.0%, about 14 percentage points below the rate for the population as a whole.",
+      "section_key": "gap"
+    }
+  ],
+  "sections": [
+    {
+      "key": "gap",
+      "title": "The education gap",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Scheduled Tribes are 8.6% of India's population (Census 2011) and live largely in hilly, forested and remote blocks where schools are far apart, teachers are scarce and the home language differs from the school language. Enrolment falls steeply after the elementary stage. Residential schools answer the problems of distance and continuity together: they place a good school, with hostel, food and teachers, inside the tribal block."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "st-literacy",
+              "claim": "Scheduled Tribe literacy rate, Census 2011",
+              "value": "59.0% (male 68.5%, female 49.4%)",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "emrs",
+      "title": "Eklavya Model Residential Schools",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "**1997-98**, funded from grants under **Article 275(1)** to States for tribal welfare."
+            },
+            {
+              "label": "Revamp",
+              "text": "From **2018-19** a separate Central Sector Scheme: an EMRS in **every block with 50% or more ST population and at least 20,000 tribal persons**, to be on par with Navodaya Vidyalayas."
+            },
+            {
+              "label": "Target",
+              "text": "**740 schools**, including those sanctioned earlier."
+            },
+            {
+              "label": "School",
+              "text": "Co-educational, **Classes 6 to 12**, **480 students** (60 in each of Classes 6 to 10 and 90 in each of Classes 11 and 12), free board, lodging, uniforms and books; affiliated to CBSE; up to 10% of seats may go to non-ST students such as children of staff or of families affected by extremism."
+            },
+            {
+              "label": "Management",
+              "text": "**National Education Society for Tribal Students (NESTS)**, set up in 2019, with State societies."
+            },
+            {
+              "label": "Costs",
+              "text": "Construction cost of about ₹38 crore a school in plains and ₹48 crore in hilly and north-eastern areas; recurring cost of about ₹1.09 lakh per student a year."
+            },
+            {
+              "label": "Staff",
+              "text": "Budget 2023-24: **38,800** teachers and support staff to be recruited centrally in three years."
+            },
+            {
+              "label": "Variants",
+              "text": "Eklavya Model Day Boarding Schools where tribal population is dense but land is short; Centres of Excellence for Sports attached to selected schools."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Check the scheme's arithmetic: with 740 schools of 480 students each, how many students are served, and what is the annual recurring cost at ₹1.09 lakh a student? Does a block with 62,000 people of whom 28,000 are tribal qualify?",
+          "steps": [
+            "Students = 740 × 480 = 3,55,200, about 3.5 lakh.",
+            "Recurring cost = 3,55,200 × ₹1.09 lakh = about ₹3,872 crore a year.",
+            "The block has 28,000 tribal persons, above 20,000; ST share = 28,000 / 62,000 = 45.2%, below 50%."
+          ],
+          "answer": "About 3.5 lakh students at roughly ₹3,870 crore a year; the block does not qualify because the ST share is under 50%."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other tribal education measures",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Agency",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Ashram schools",
+              "State Governments, with Central aid for construction",
+              "Residential schools in tribal sub-plan areas, mostly primary and middle level"
+            ],
+            [
+              "Hostels for ST girls and boys",
+              "Ministry of Tribal Affairs",
+              "Construction grants to States"
+            ],
+            [
+              "Pre-matric and post-matric scholarships",
+              "Ministry of Tribal Affairs",
+              "For ST students in Classes 9 and 10 and beyond"
+            ],
+            [
+              "National Fellowship and National Overseas Scholarship",
+              "Ministry of Tribal Affairs",
+              "Research and study abroad"
+            ],
+            [
+              "PM-JANMAN (2023)",
+              "Ministry of Tribal Affairs with eight other ministries",
+              "For particularly vulnerable tribal groups: includes 500 hostels"
+            ],
+            [
+              "Dharti Aaba Janjatiya Gram Utkarsh Abhiyan (2024)",
+              "17 ministries",
+              "Saturation of services in about 63,000 tribal villages, including 1,000 hostels"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 2020 education policy adds teaching in the home language in early grades and recruitment of local tribal teachers, both relevant to dropout."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Three residential systems",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Eklavya Model Residential School",
+            "definition": "Central schools for ST children in tribal blocks, Classes 6 to 12, under the tribal affairs ministry."
+          },
+          "b": {
+            "term": "Jawahar Navodaya Vidyalaya",
+            "definition": "Central schools for talented rural children of all groups, one per district, under the education ministry."
+          },
+          "difference": "EMRS targets tribal blocks; Navodaya targets districts and selects by an entrance test.",
+          "test": "A block-level criterion of 50% ST and 20,000 tribal persons identifies EMRS.",
+          "common_error": "Saying EMRS are run by the education ministry or by State tribal departments."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Progress",
+              "text": "A majority of the 740 schools have been sanctioned and several hundred are functional; many still run from temporary buildings."
+            },
+            {
+              "label": "Concerns",
+              "text": "Teacher vacancies and reliance on contract staff, language barriers for centrally recruited teachers, safety and health in hostels, and the risk of cultural distance from the community."
+            },
+            {
+              "label": "What works",
+              "text": "Stable staff, bridge courses on entry, local-language support in early classes and close parent contact."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classes covered by EMRS: 6 to 12; capacity: 480 students."
+            },
+            {
+              "angle": "Block criteria for an EMRS: 50% or more ST population and at least 20,000 tribal persons."
+            },
+            {
+              "angle": "Target number of EMRS: 740."
+            },
+            {
+              "angle": "Body managing EMRS: National Education Society for Tribal Students."
+            },
+            {
+              "angle": "Constitutional article under which EMRS were first funded: 275(1)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

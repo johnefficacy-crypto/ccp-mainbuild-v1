@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-fema-penalties-enforcement-compounding",
+  "title": "FEMA: penalties, enforcement and compounding (Sections 13 to 15)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange Management Act, 1999",
+    "topic_id": "5a9c1bc2-5643-4418-a4b4-695533d30165",
+    "microtopic_id": "65913356-9c67-438a-87af-9f7459093824",
+    "microtopic_name": "FEMA — penalties, enforcement and compounding (s.13 to s.15)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management Act, 1999, Sections 13, 14, 14A, 15, 36, 37 and 37A",
+    "Foreign Exchange (Compounding Proceedings) Rules, 2024 (notified 12 September 2024)",
+    "RBI Master Direction: Compounding of Contraventions under FEMA, 1999"
+  ],
+  "one_line": "A FEMA contravention attracts a penalty of up to thrice the sum involved, or ₹2 lakh if unquantifiable, plus ₹5,000 a day; it can instead be compounded within 180 days under Section 15.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s13",
+      "prompt": "What is the penalty under Section 13(1) where the sum is quantifiable?",
+      "answer": "Up to thrice the sum involved in the contravention.",
+      "section_key": "penalty"
+    },
+    {
+      "key": "unquantified",
+      "prompt": "What is the penalty where the amount is not quantifiable?",
+      "answer": "Up to ₹2 lakh.",
+      "section_key": "penalty"
+    },
+    {
+      "key": "daily",
+      "prompt": "What is the further penalty for a continuing contravention?",
+      "answer": "Up to ₹5,000 for every day after the first day during which the contravention continues.",
+      "section_key": "penalty"
+    },
+    {
+      "key": "s14",
+      "prompt": "What happens if the penalty is not paid within 90 days of the notice?",
+      "answer": "Civil imprisonment: up to three years if the demand exceeds ₹1 crore, otherwise up to six months (Section 14).",
+      "section_key": "enforcement"
+    },
+    {
+      "key": "s15",
+      "prompt": "Within what time must a compounding application be disposed of?",
+      "answer": "180 days from the date of receipt of the application (Section 15).",
+      "section_key": "compounding"
+    },
+    {
+      "key": "who-compounds",
+      "prompt": "Who compounds contraventions?",
+      "answer": "RBI for all contraventions except Section 3(a); the Directorate of Enforcement for Section 3(a), which covers unauthorised dealing such as hawala.",
+      "section_key": "compounding"
+    },
+    {
+      "key": "rules-2024",
+      "prompt": "Which rules now govern compounding, and what is the fee?",
+      "answer": "The Foreign Exchange (Compounding Proceedings) Rules, 2024, replacing the 2000 Rules; application fee ₹10,000, up from ₹5,000.",
+      "section_key": "compounding"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three possible outcomes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A person who contravenes FEMA, or any rule, regulation, direction or condition of authorisation under it, faces one of three outcomes: a **penalty** imposed by an Adjudicating Authority under **Section 13**; **compounding** on his own application under **Section 15**; or, only for large undisclosed foreign assets, **prosecution** under Section 13(1C). The inquiry and appeal process is in the note on adjudication and appeals."
+        }
+      ]
+    },
+    {
+      "key": "penalty",
+      "title": "Penalties (Section 13)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Case",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "13(1)",
+              "Sum involved is **quantifiable**",
+              "Penalty up to **thrice the sum involved**"
+            ],
+            [
+              "13(1)",
+              "Sum is **not quantifiable**",
+              "Penalty up to **₹2 lakh**"
+            ],
+            [
+              "13(1)",
+              "Contravention **continues**",
+              "Further penalty up to **₹5,000 per day** after the first day"
+            ],
+            [
+              "13(1A)",
+              "Foreign exchange, foreign security or immovable property outside India above the prescribed threshold, held in contravention of **Section 4**",
+              "Penalty up to **three times** the sum involved and **confiscation of equivalent value in India**"
+            ],
+            [
+              "13(1C)",
+              "The same case, on prosecution",
+              "**Imprisonment up to five years** and fine, in addition to the penalty"
+            ],
+            [
+              "13(2)",
+              "Any contravention",
+              "Confiscation of the currency, security or property involved; direction to bring back foreign holdings to India"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Sections 13(1A) to 13(1D) were added by the **Finance Act, 2015**. Prosecution needs the Adjudicating Authority to record reasons and recommend it, and a court takes cognisance only on a written complaint by an officer **not below Assistant Director**."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A resident company makes an overseas remittance of ₹40 lakh without the approval the regulations require, and leaves it unregularised for 30 days after the first day. What is the maximum penalty under Section 13(1)?",
+          "steps": [
+            "Sum involved is quantifiable: 3 × ₹40 lakh = ₹1.2 crore.",
+            "Continuing contravention: 30 days × ₹5,000 = ₹1.5 lakh.",
+            "Total: ₹1.2 crore + ₹1.5 lakh."
+          ],
+          "answer": "Up to ₹1,21,50,000. If the amount could not be quantified, the cap would be ₹2 lakh plus the daily penalty."
+        }
+      ]
+    },
+    {
+      "key": "enforcement",
+      "title": "Enforcement and recovery",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Directorate of Enforcement",
+              "text": "Established under **Section 36**. Under **Section 37** the Director and officers **not below Assistant Director** investigate contraventions, with powers like those of income-tax authorities."
+            },
+            {
+              "label": "Section 14",
+              "text": "If the penalty is not paid within **90 days** of service of the notice, the person is liable to **civil imprisonment**: up to **three years** where the demand exceeds **₹1 crore**, up to **six months** otherwise, after a show-cause notice."
+            },
+            {
+              "label": "Section 14A",
+              "text": "Arrears of penalty can be recovered through income-tax recovery officers, using the recovery procedure of the Income-tax Act."
+            },
+            {
+              "label": "Section 37A",
+              "text": "Where foreign assets are suspected to be held in contravention of Section 4, the Authorised Officer may **seize equivalent assets in India**. The order goes to the Competent Authority within **30 days**, and it must confirm or set aside the seizure within **180 days**."
+            },
+            {
+              "label": "Companies",
+              "text": "Under **Section 42**, every person in charge of the company's business at the time is also liable, unless he proves lack of knowledge or due diligence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compounding",
+      "title": "Compounding (Section 15)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Compounding is a **voluntary** process: the person admits the contravention, applies, and pays a sum fixed by the compounding authority. Under **Section 15(1)** the application must be disposed of within **180 days** of receipt. Under **Section 15(2)**, once a contravention is compounded, **no proceeding** can be started or continued against that person for it."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who compounds",
+              "text": "**RBI** officers for all contraventions except **Section 3(a)**; officers of the **Directorate of Enforcement** for Section 3(a), which bars dealing in foreign exchange with anyone other than an authorised person."
+            },
+            {
+              "label": "Rules",
+              "text": "The **Foreign Exchange (Compounding Proceedings) Rules, 2024**, notified on **12 September 2024**, replaced the 2000 Rules and raised the monetary limits of RBI's compounding officers."
+            },
+            {
+              "label": "Payment",
+              "text": "The compounded sum must be paid within **15 days** of the order; otherwise the contravention is treated as not compounded."
+            },
+            {
+              "label": "Not compoundable",
+              "text": "Cases with a money-laundering, terror-financing or national-security angle, and cases where the Adjudicating Authority has already passed a penalty order."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "RBI officer",
+            "Sum involved (2024 Rules)",
+            "Earlier (2000 Rules)"
+          ],
+          "rows": [
+            [
+              "Assistant General Manager",
+              "Up to ₹60 lakh",
+              "Up to ₹10 lakh"
+            ],
+            [
+              "Deputy General Manager",
+              "Above ₹60 lakh, below ₹2.5 crore",
+              "₹10 lakh to ₹40 lakh"
+            ],
+            [
+              "General Manager",
+              "₹2.5 crore and above, below ₹5 crore",
+              "₹40 lakh to ₹1 crore"
+            ],
+            [
+              "Chief General Manager",
+              "₹5 crore and above",
+              "₹1 crore and above"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "compounding-limits",
+              "claim": "Monetary limits of RBI compounding officers",
+              "value": "AGM up to ₹60 lakh; DGM below ₹2.5 crore; GM below ₹5 crore; CGM ₹5 crore and above",
+              "as_of": "2024-09-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance / Reserve Bank of India"
+            },
+            {
+              "key": "compounding-fee",
+              "claim": "Compounding application fee",
+              "value": "₹10,000 (₹5,000 under the 2000 Rules)",
+              "as_of": "2024-09-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Adjudication",
+            "definition": "Department-driven inquiry on a complaint; ends in a penalty order that can be appealed."
+          },
+          "b": {
+            "term": "Compounding",
+            "definition": "Applicant-driven admission and payment; ends all proceedings for that contravention."
+          },
+          "difference": "Adjudication is contested; compounding is voluntary and final.",
+          "test": "Did the person apply and admit the contravention? Then compounding.",
+          "common_error": "Saying the Enforcement Directorate compounds all contraventions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum penalty under Section 13(1): thrice the sum involved (distractors: twice, five times)."
+            },
+            {
+              "angle": "Penalty where the amount is not quantifiable: ₹2 lakh (distractors: ₹1 lakh, ₹5 lakh)."
+            },
+            {
+              "angle": "Daily penalty for continuing contravention: ₹5,000 (distractors: ₹2,000, ₹10,000)."
+            },
+            {
+              "angle": "Time to dispose of a compounding application: 180 days (distractors: 90 days, one year)."
+            },
+            {
+              "angle": "Period after which unpaid penalty leads to civil imprisonment: 90 days (distractors: 45, 180 days)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

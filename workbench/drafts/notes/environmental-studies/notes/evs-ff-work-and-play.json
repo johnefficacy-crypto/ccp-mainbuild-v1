@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-ff-work-and-play",
+  "title": "Family and Friends: work and play",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Family and Friends",
+    "topic_id": "c47228c6-72d2-4d36-b10f-51955ecf01dc",
+    "microtopic_id": "960afe18-84b8-4f16-899a-7fe3e73448a7",
+    "microtopic_name": "Work and Play"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, as amended in 2016; Right of Children to Free and Compulsory Education Act, 2009"
+  ],
+  "one_line": "All work deserves dignity, including unpaid home work; children have a right to school and play, and the law bars child labour below 14 years.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "unpaid",
+      "prompt": "Give an example of unpaid work children list.",
+      "answer": "Cooking, cleaning, fetching water and caring for the sick or elders at home.",
+      "section_key": "work"
+    },
+    {
+      "key": "clab",
+      "prompt": "Up to what age is employing a child barred under the 2016 amendment?",
+      "answer": "Below 14 years, in any occupation; a child may help a family enterprise after school hours. Adolescents of 14–18 may not work in hazardous occupations.",
+      "section_key": "rights"
+    },
+    {
+      "key": "rte",
+      "prompt": "What does the RTE Act, 2009 guarantee?",
+      "answer": "Free and compulsory elementary education to every child aged 6–14, under Article 21A.",
+      "section_key": "rights"
+    },
+    {
+      "key": "kabaddi",
+      "prompt": "What must a kabaddi raider do while in the opponents' half?",
+      "answer": "Hold the breath and chant 'kabaddi' continuously while trying to touch opponents and return.",
+      "section_key": "play"
+    },
+    {
+      "key": "migrate",
+      "prompt": "Why do families in Class V 'On the Move Again' migrate each year?",
+      "answer": "To work in sugarcane fields for months, so children miss school.",
+      "section_key": "work"
+    },
+    {
+      "key": "scav",
+      "prompt": "Which Act bans employing people as manual scavengers?",
+      "answer": "The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013.",
+      "section_key": "work"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where work and play sit in the theme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Work and Play** completes **Family and Friends**: who does which work at home and outside, how work is valued, and the games children play. NCERT uses it to question gender roles, to show the dignity of all work, and to raise children's rights to school and play."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "Children list every task done at home in a day and who does it (see the EVS pedagogy note 'Activities')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "work",
+      "title": "Work and its dignity",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Paid and unpaid",
+              "text": "Home work such as cooking, cleaning and care is unpaid but is work. Class III 'Work We Do' asks who does it."
+            },
+            {
+              "label": "Gender",
+              "text": "Chores are not 'girls' work' or 'boys' work'; textbooks show both doing each."
+            },
+            {
+              "label": "Dignity",
+              "text": "Class V 'Who Will Do This Work?' tells how Gandhiji cleaned latrines himself at his ashram. The **2013 Act** bans employing anyone as a manual scavenger."
+            },
+            {
+              "label": "Migration",
+              "text": "Class V 'On the Move Again': families go to sugarcane fields for months; children's schooling breaks."
+            },
+            {
+              "label": "In class",
+              "text": "Role-play of different workers, followed by discussion on who is respected and why."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rights",
+      "title": "Children's rights to school and play",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Article 21A and RTE Act, 2009",
+              "Free and compulsory education for ages **6–14**"
+            ],
+            [
+              "Child and Adolescent Labour Act (as amended **2016**)",
+              "No child **below 14** employed in any occupation; family enterprise only after school hours"
+            ],
+            [
+              "Same Act",
+              "Adolescents **14–18** barred from hazardous occupations"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "A story of a working child leads into what the child is missing; avoid labelling any pupil's family."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "play",
+      "title": "Games we play",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Traditional games",
+              "text": "Gilli-danda, kho-kho, kabaddi, pithoo (lagori), hopscotch, marbles; many need no equipment."
+            },
+            {
+              "label": "Kabaddi",
+              "text": "Class IV 'Hu Tu Tu, Hu Tu Tu'. A raider enters the other half on one breath, chanting 'kabaddi', touches players and returns. It has been an **Asian Games** sport since **1990**."
+            },
+            {
+              "label": "Kho-kho",
+              "text": "A chasing game: chasers sit in a row facing alternate directions; the active chaser gives 'kho' by touching a sitting player."
+            },
+            {
+              "label": "Rules",
+              "text": "Games teach rules, fairness and teamwork; children can make and change rules by agreement."
+            },
+            {
+              "label": "Inclusion",
+              "text": "Class IV 'Chuskit Goes to School' shows classmates in Ladakh helping a girl who uses a wheelchair reach school."
+            },
+            {
+              "label": "In class",
+              "text": "Children teach each other a game from home and write its rules."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "kho-world-cup",
+              "claim": "First Kho Kho World Cup",
+              "value": "Held in New Delhi in January 2025; India won both the men's and women's titles",
+              "as_of": "2025-01-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Kho Kho Federation of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Meena, 12, works in a roadside eatery during school hours. Her brother, 16, helps in a fireworks unit. Apply the law.",
+          "steps": [
+            "Meena is below 14: employment in any occupation is barred.",
+            "She also has a right to school under the RTE Act (6–14).",
+            "Her brother is 14–18; fireworks is hazardous work, so barred too."
+          ],
+          "answer": "Both are unlawfully employed; Meena must be in school."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Two things learners mix up",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Child",
+            "definition": "Under the Child Labour Act, a person below 14 years."
+          },
+          "b": {
+            "term": "Adolescent",
+            "definition": "Under the same Act as amended in 2016, a person aged 14 to 18 years."
+          },
+          "difference": "Below 14 versus 14 to 18.",
+          "test": "Under 14: no employment at all. 14–18: no hazardous work.",
+          "common_error": "Treating all under-18 work as totally banned."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "Link rights to the children's own day: hours at school, at work, at play."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Scenario: a girl says only mothers cook; the right option asks the class who cooks at home, avoiding a lecture."
+            },
+            {
+              "angle": "Child labour age: below 14 for all work, 14–18 for hazardous work; distractors give 12 or 16."
+            },
+            {
+              "angle": "RTE age band 6–14 and Article 21A; distractors give 5–15 or Article 45."
+            },
+            {
+              "angle": "Kabaddi rules and the Asian Games link; distractor calls kabaddi an Olympic sport."
+            },
+            {
+              "angle": "Purpose of teaching games in EVS: cooperation, rules and inclusion, not winning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-recent-central-legislation-and-statutory-penalties",
+  "title": "Recent central legislation and statutory penalties",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "85494d30-76ae-44b5-a20d-e7689645f374",
+    "microtopic_name": "Recent central legislation and statutory penalties"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Press Information Bureau releases; Gazette of India",
+    "India Code (legislative.gov.in), texts of the Acts cited",
+    "PRS Legislative Research, Bill summaries"
+  ],
+  "one_line": "Recent central laws include the three criminal codes in force from 1 July 2024, the Digital Personal Data Protection Act, 2023, the women's reservation amendment and the Income-tax Act, 2025.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "bns",
+      "prompt": "Which laws replaced the IPC, CrPC and Evidence Act, and from when?",
+      "answer": "Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam; from 1 July 2024.",
+      "section_key": "criminal"
+    },
+    {
+      "key": "dpdp",
+      "prompt": "What is the maximum penalty under the DPDP Act, 2023?",
+      "answer": "₹250 crore, for failure to take reasonable security safeguards against a data breach.",
+      "section_key": "penalties"
+    },
+    {
+      "key": "women",
+      "prompt": "What does the 106th Constitutional Amendment provide?",
+      "answer": "One-third reservation for women in the Lok Sabha and State Assemblies, after the next census and delimitation.",
+      "section_key": "recent"
+    },
+    {
+      "key": "exam",
+      "prompt": "What does the Public Examinations Act, 2024 punish?",
+      "answer": "Unfair means in public examinations: 3 to 5 years' imprisonment and fine up to ₹10 lakh; more for organised crime.",
+      "section_key": "penalties"
+    },
+    {
+      "key": "rti",
+      "prompt": "What is the penalty on an information officer under the RTI Act?",
+      "answer": "₹250 a day, up to ₹25,000.",
+      "section_key": "penalties"
+    },
+    {
+      "key": "it",
+      "prompt": "From when does the Income-tax Act, 2025 apply?",
+      "answer": "1 April 2026, replacing the Income-tax Act, 1961.",
+      "section_key": "recent"
+    },
+    {
+      "key": "jan",
+      "prompt": "What did the Jan Vishwas Act, 2023 do?",
+      "answer": "Decriminalised 183 provisions in 42 central Acts, replacing many jail terms with monetary penalties.",
+      "section_key": "recent"
+    }
+  ],
+  "sections": [
+    {
+      "key": "criminal",
+      "title": "The new criminal laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "New law",
+            "Replaces",
+            "Sections"
+          ],
+          "rows": [
+            [
+              "**Bharatiya Nyaya Sanhita, 2023**",
+              "Indian Penal Code, 1860",
+              "358 (IPC had 511)"
+            ],
+            [
+              "**Bharatiya Nagarik Suraksha Sanhita, 2023**",
+              "Code of Criminal Procedure, 1973",
+              "531 (CrPC had 484)"
+            ],
+            [
+              "**Bharatiya Sakshya Adhiniyam, 2023**",
+              "Indian Evidence Act, 1872",
+              "170 (earlier 167)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "In force from **1 July 2024**."
+            },
+            {
+              "text": "New in the Sanhita: **community service** as a punishment; offences of organised crime, terrorist act, mob lynching and 'acts endangering sovereignty' in place of sedition; snatching as a distinct offence."
+            },
+            {
+              "text": "Procedure: **Zero FIR** and e-FIR; forensic visit mandatory for offences punishable with seven years or more; timelines for charge and judgment; trial in absentia of proclaimed offenders."
+            },
+            {
+              "text": "Evidence: electronic records treated as primary evidence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "recent",
+      "title": "Other recent laws",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Act",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "Constitution (106th Amendment) Act (Nari Shakti Vandan Adhiniyam)",
+              "2023",
+              "One-third seats for women in the Lok Sabha, State Assemblies and Delhi Assembly"
+            ],
+            [
+              "**Digital Personal Data Protection Act**",
+              "2023",
+              "Consent-based processing; Data Protection Board of India; rights of data principals; duties of data fiduciaries"
+            ],
+            [
+              "Telecommunications Act",
+              "2023",
+              "Replaces the Indian Telegraph Act, 1885"
+            ],
+            [
+              "**Jan Vishwas (Amendment of Provisions) Act**",
+              "2023",
+              "Decriminalisation of minor offences"
+            ],
+            [
+              "Mediation Act",
+              "2023",
+              "Pre-litigation mediation; Mediation Council of India"
+            ],
+            [
+              "Anusandhan National Research Foundation Act",
+              "2023",
+              "Research funding body"
+            ],
+            [
+              "Press and Registration of Periodicals Act",
+              "2023",
+              "Replaces the 1867 Act"
+            ],
+            [
+              "**Public Examinations (Prevention of Unfair Means) Act**",
+              "2024",
+              "Cheating and paper leaks in central examinations"
+            ],
+            [
+              "Banking Laws (Amendment) Act",
+              "2025",
+              "Up to four nominees for a bank account; 'substantial interest' threshold raised to ₹2 crore"
+            ],
+            [
+              "Waqf (Amendment) Act",
+              "2025",
+              "Changes to administration of waqf property"
+            ],
+            [
+              "Immigration and Foreigners Act",
+              "2025",
+              "Consolidates four older laws"
+            ],
+            [
+              "Promotion and Regulation of Online Gaming Act",
+              "2025",
+              "Bans online money games; promotes e-sports"
+            ],
+            [
+              "**Income-tax Act**",
+              "2025",
+              "Simplified law; 'tax year'; effective 1 April 2026"
+            ],
+            [
+              "Labour Codes",
+              "2019–20",
+              "Wages; Industrial Relations; Social Security; Occupational Safety: brought into force in November 2025"
+            ],
+            [
+              "Citizenship (Amendment) Act",
+              "2019; rules 2024",
+              "Path to citizenship for specified communities from three neighbouring countries"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Check the current status of rules and commencement dates before quoting any of these in an answer: several were notified in stages."
+        }
+      ]
+    },
+    {
+      "key": "penalties",
+      "title": "Statutory penalties often asked",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Default",
+            "Penalty"
+          ],
+          "rows": [
+            [
+              "DPDP Act, 2023",
+              "Failure to take security safeguards",
+              "Up to **₹250 crore**"
+            ],
+            [
+              "DPDP Act, 2023",
+              "Failure to notify a breach; breach of obligations on children's data",
+              "Up to **₹200 crore**"
+            ],
+            [
+              "Public Examinations Act, 2024",
+              "Unfair means",
+              "**3 to 5 years** and fine up to **₹10 lakh**; organised crime: **5 to 10 years** and fine of at least **₹1 crore**; service providers up to ₹1 crore"
+            ],
+            [
+              "RTI Act, 2005",
+              "Information not given in time, or false information",
+              "**₹250 a day**, maximum **₹25,000**, on the public information officer"
+            ],
+            [
+              "Consumer Protection Act, 2019",
+              "Misleading advertisement",
+              "Up to **₹10 lakh**; up to **₹50 lakh** for repeat; endorsers may be barred for one to three years"
+            ],
+            [
+              "Prevention of Money Laundering Act, 2002",
+              "Money laundering",
+              "Rigorous imprisonment of 3 to 7 years (up to 10 for narcotics cases) and fine"
+            ],
+            [
+              "FEMA, 1999",
+              "Contravention",
+              "Up to three times the sum involved; a civil law"
+            ],
+            [
+              "Online Gaming Act, 2025",
+              "Offering money games",
+              "Up to three years and fine up to ₹1 crore"
+            ],
+            [
+              "Competition Act (2023 amendment)",
+              "Anti-competitive conduct",
+              "Up to 10% of global turnover"
+            ],
+            [
+              "Motor Vehicles (Amendment) Act, 2019",
+              "Drunken driving",
+              "₹10,000 and/or imprisonment"
+            ],
+            [
+              "Prohibition of Benami Property Transactions Act",
+              "Benami transaction",
+              "1 to 7 years and fine up to 25% of fair market value"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dpdp-status",
+              "claim": "Status of the Digital Personal Data Protection framework",
+              "value": "Act passed August 2023; rules notified in November 2025, with obligations phased in",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "(a) A public information officer delays a reply by 120 days without cause: what is the maximum penalty? (b) A company fails to protect customers' data, causing a breach: what is the ceiling? (c) Which law applies to an offence of theft committed on 10 July 2024? (d) A coaching centre leaks a recruitment paper as part of an organised racket: what punishment applies?",
+          "steps": [
+            "(a) ₹250 × 120 = ₹30,000, but capped at ₹25,000.",
+            "(b) Up to ₹250 crore under the DPDP Act.",
+            "(c) The Bharatiya Nyaya Sanhita, since the offence is after 1 July 2024; procedure under the Bharatiya Nagarik Suraksha Sanhita.",
+            "(d) Five to ten years' imprisonment and a fine of not less than ₹1 crore."
+          ],
+          "answer": "₹25,000; ₹250 crore; the new Sanhitas; 5 to 10 years and at least ₹1 crore."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Penalty",
+            "definition": "Civil monetary sanction imposed by an authority."
+          },
+          "b": {
+            "term": "Fine",
+            "definition": "Monetary punishment imposed by a criminal court."
+          },
+          "difference": "Decriminalised defaults carry penalties; offences carry fines.",
+          "test": "The Jan Vishwas Act converted many fines into penalties.",
+          "common_error": "Using the two words interchangeably."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Act",
+            "definition": "Passed by Parliament and assented to by the President."
+          },
+          "b": {
+            "term": "Rules",
+            "definition": "Made by the Government under the Act to carry it out."
+          },
+          "difference": "Parent law versus delegated legislation.",
+          "test": "An Act may be passed long before its rules take effect.",
+          "common_error": "Assuming an Act is in force on the date it is passed."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is sedition still an offence?",
+              "a": "Section 124A of the IPC has no direct equivalent. The Bharatiya Nyaya Sanhita instead punishes acts endangering the sovereignty, unity and integrity of India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The new criminal laws came into force on 1 July 2024."
+            },
+            {
+              "angle": "The Bharatiya Nyaya Sanhita replaced the Indian Penal Code."
+            },
+            {
+              "angle": "Maximum penalty under the DPDP Act is ₹250 crore."
+            },
+            {
+              "angle": "RTI penalty is ₹250 a day up to ₹25,000."
+            },
+            {
+              "angle": "The 106th Amendment reserves one-third of seats for women."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

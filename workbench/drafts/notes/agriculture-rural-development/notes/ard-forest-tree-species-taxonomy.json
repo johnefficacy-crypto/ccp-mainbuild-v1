@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-forest-tree-species-taxonomy",
+  "title": "Forest tree species: botanical names, families and uses",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Forestry and Agroforestry",
+    "topic_id": "767be086-f874-4f9c-aa31-881f10bbbe17",
+    "microtopic_id": "a5154d87-b77f-45c1-a83d-3182ea0b1eb0",
+    "microtopic_name": "Forest tree species and taxonomy"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "H. G. Champion and S. K. Seth, A Revised Survey of the Forest Types of India (1968)",
+    "Forest Research Institute, Dehradun: Troup's Silviculture of Indian Trees",
+    "Indian Forest Act, 1927 (as amended in 2017 on bamboo)"
+  ],
+  "one_line": "Know the binomials: teak is Tectona grandis, sal Shorea robusta, shisham Dalbergia sissoo, sandalwood Santalum album; conifers are softwoods, broad-leaved trees hardwoods, and bamboo is a grass.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "teak",
+      "prompt": "What is the botanical name and family of teak?",
+      "answer": "Tectona grandis; family Lamiaceae (earlier placed in Verbenaceae).",
+      "section_key": "timber"
+    },
+    {
+      "key": "sal",
+      "prompt": "What is the botanical name and family of sal?",
+      "answer": "Shorea robusta; family Dipterocarpaceae.",
+      "section_key": "timber"
+    },
+    {
+      "key": "sandal",
+      "prompt": "What is special about the sandalwood tree?",
+      "answer": "Santalum album is a partial (hemi) root parasite; its scented heartwood yields sandalwood oil.",
+      "section_key": "timber"
+    },
+    {
+      "key": "red-sanders",
+      "prompt": "Where does red sanders grow naturally?",
+      "answer": "Pterocarpus santalinus is endemic to the southern Eastern Ghats, mainly the Seshachalam hills of Andhra Pradesh.",
+      "section_key": "timber"
+    },
+    {
+      "key": "champion-seth",
+      "prompt": "How many forest type groups does the Champion and Seth classification have?",
+      "answer": "16 type groups under 6 major groups (1968); tropical dry deciduous is the largest, followed by tropical moist deciduous.",
+      "section_key": "context"
+    },
+    {
+      "key": "softwood",
+      "prompt": "What separates softwood from hardwood?",
+      "answer": "Softwood comes from conifers (gymnosperms: pine, deodar, fir); hardwood from broad-leaved angiosperms (teak, sal). It is botanical, not actual hardness.",
+      "section_key": "taxonomy"
+    },
+    {
+      "key": "tendu-khair",
+      "prompt": "Which trees give bidi wrapper leaves and katha?",
+      "answer": "Tendu (Diospyros melanoxylon) gives bidi leaves; khair (Acacia catechu) heartwood gives katha and cutch.",
+      "section_key": "ntfp"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Forest types in brief",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Champion and Seth (1968)** classify India's forests into **6 major groups** and **16 type groups**. **Tropical dry deciduous** forest is the most extensive, followed by **tropical moist deciduous**; together they hold most of India's teak and sal. Teak dominates the peninsula and central India; sal the sub-Himalayan belt and the east-central plateau; conifers the Himalaya. Questions test the botanical name, family, natural home and chief use of each species."
+        }
+      ]
+    },
+    {
+      "key": "taxonomy",
+      "title": "Naming and classification",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plants are named by **binomial nomenclature**, introduced by **Carl Linnaeus** (*Species Plantarum*, 1753): a **genus** name with a capital letter and a **species** epithet in lower case, both in italics, as in *Tectona grandis*. The ranks run kingdom, division, class, order, **family**, genus, species. **Dendrology** is the study of trees."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Softwood",
+            "definition": "Wood of conifers (gymnosperms) such as pine, deodar and fir; no vessels (non-porous)."
+          },
+          "b": {
+            "term": "Hardwood",
+            "definition": "Wood of broad-leaved angiosperm trees such as teak, sal and shisham; has vessels (porous)."
+          },
+          "difference": "Botanical origin: softwood from gymnosperms, hardwood from angiosperms.",
+          "test": "Needle leaves and cones mean softwood, even if the wood is hard.",
+          "common_error": "Classing light, soft semal or poplar wood as softwood; both are hardwoods."
+        }
+      ]
+    },
+    {
+      "key": "timber",
+      "title": "Major timber trees",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Common name",
+            "Botanical name",
+            "Family",
+            "Home and use"
+          ],
+          "rows": [
+            [
+              "Teak",
+              "Tectona grandis",
+              "Lamiaceae",
+              "Peninsular and central India; premier furniture and ship timber"
+            ],
+            [
+              "Sal",
+              "Shorea robusta",
+              "Dipterocarpaceae",
+              "Sub-Himalayan belt, Jharkhand, Odisha, Chhattisgarh; construction, sleepers; seed fat"
+            ],
+            [
+              "Shisham (sissoo)",
+              "Dalbergia sissoo",
+              "Fabaceae",
+              "Riverine tracts of north India; furniture"
+            ],
+            [
+              "Indian rosewood",
+              "Dalbergia latifolia",
+              "Fabaceae",
+              "Western Ghats; decorative timber"
+            ],
+            [
+              "Deodar",
+              "Cedrus deodara",
+              "Pinaceae",
+              "Western Himalaya; strongest Indian conifer timber"
+            ],
+            [
+              "Chir pine",
+              "Pinus roxburghii",
+              "Pinaceae",
+              "Lower Himalaya; resin for rosin and turpentine"
+            ],
+            [
+              "Sandalwood",
+              "Santalum album",
+              "Santalaceae",
+              "Karnataka and Tamil Nadu; hemi-root parasite; scented heartwood"
+            ],
+            [
+              "Red sanders",
+              "Pterocarpus santalinus",
+              "Fabaceae",
+              "Seshachalam hills, Andhra Pradesh; endemic; red heartwood"
+            ],
+            [
+              "Neem",
+              "Azadirachta indica",
+              "Meliaceae",
+              "Dry tracts; azadirachtin; neem-coated urea"
+            ],
+            [
+              "Babul",
+              "Acacia nilotica",
+              "Fabaceae",
+              "Plains; fuel, tannin, gum"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fast",
+      "title": "Fast-growing farm and plantation species",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Common name",
+            "Botanical name",
+            "Rotation and use"
+          ],
+          "rows": [
+            [
+              "Poplar",
+              "Populus deltoides",
+              "6–8 years; plywood and matchwood; north-west plains"
+            ],
+            [
+              "Eucalyptus (Mysore gum)",
+              "Eucalyptus tereticornis",
+              "Clonal crops 4–7 years; pulp and poles; family Myrtaceae"
+            ],
+            [
+              "Casuarina",
+              "Casuarina equisetifolia",
+              "4–6 years; poles, fuel, pulp; coastal sands; fixes nitrogen (Frankia)"
+            ],
+            [
+              "Subabul",
+              "Leucaena leucocephala",
+              "Short rotation; pulp, fodder; fixes nitrogen"
+            ],
+            [
+              "Semal (silk cotton)",
+              "Bombax ceiba",
+              "Matchwood and plywood"
+            ],
+            [
+              "Willow",
+              "Salix alba",
+              "Kashmir; cricket bats"
+            ],
+            [
+              "Bamboo",
+              "Dendrocalamus strictus; Bambusa bambos",
+              "A **grass** (family Poaceae); paper, construction, handicrafts"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Since the **2017 amendment** to the Indian Forest Act, bamboo grown outside forests is not a 'tree', so it can be cut and moved without a transit permit. NABARD-refinanced farm forestry rests on poplar, eucalyptus, casuarina and bamboo because their short rotations match bank loan tenures; see the note on agroforestry systems."
+        }
+      ]
+    },
+    {
+      "key": "ntfp",
+      "title": "Trees valued for non-timber produce",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tree",
+            "Botanical name",
+            "Produce"
+          ],
+          "rows": [
+            [
+              "Tendu",
+              "Diospyros melanoxylon",
+              "Leaves for wrapping bidis; a nationalised produce in several States"
+            ],
+            [
+              "Khair",
+              "Acacia catechu",
+              "Katha and cutch from heartwood"
+            ],
+            [
+              "Mahua",
+              "Madhuca longifolia",
+              "Edible flowers, liquor; seed oil"
+            ],
+            [
+              "Palas",
+              "Butea monosperma",
+              "Host of the lac insect; 'flame of the forest'"
+            ],
+            [
+              "Kusum",
+              "Schleichera oleosa",
+              "Best lac host (kusmi lac); seed oil"
+            ],
+            [
+              "Arjun and asan",
+              "Terminalia arjuna; Terminalia tomentosa",
+              "Food plants of the tasar silkworm"
+            ],
+            [
+              "Mulberry",
+              "Morus alba",
+              "Leaves feed the mulberry silkworm; wood for sports goods"
+            ],
+            [
+              "Khejri",
+              "Prosopis cineraria",
+              "Fodder and pods in the Thar; State tree of Rajasthan"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The banyan (*Ficus benghalensis*) is India's national tree. Lac and tasar are covered here only as tree products; sericulture and lac culture are separate allied activities."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: matching a list",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match: (a) Dalbergia sissoo, (b) Santalum album, (c) Cedrus deodara, (d) Diospyros melanoxylon with (1) softwood of the Himalaya, (2) bidi leaf, (3) root parasite, (4) riverine furniture timber.",
+          "steps": [
+            "Dalbergia sissoo is shisham, a riverine furniture timber of north India: (a)–(4).",
+            "Santalum album is sandalwood, a hemi-root parasite: (b)–(3).",
+            "Cedrus deodara is deodar, a conifer and therefore a softwood: (c)–(1).",
+            "Diospyros melanoxylon is tendu, whose leaves wrap bidis: (d)–(2)."
+          ],
+          "answer": "a–4, b–3, c–1, d–2."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Botanical name of sal: Shorea robusta (distractors: Tectona grandis, Dalbergia sissoo, Terminalia arjuna)."
+            },
+            {
+              "angle": "Bamboo belongs to the family: Poaceae, the grasses (distractors: Fabaceae, Arecaceae)."
+            },
+            {
+              "angle": "Katha is obtained from: khair, Acacia catechu (distractors: babul, tendu)."
+            },
+            {
+              "angle": "Tree that is a partial root parasite: sandalwood."
+            },
+            {
+              "angle": "Most extensive forest type group in India: tropical dry deciduous (distractors: tropical wet evergreen, montane temperate)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-climate-and-ocean-atmosphere-phenomena",
+  "title": "Climate and ocean-atmosphere phenomena",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "93787b38-00f2-449d-945d-5770e4a0c553",
+    "microtopic_name": "Climate and ocean-atmosphere phenomena"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Geography textbooks, Classes VI to XII (The Earth Our Habitat; Contemporary India; Fundamentals of Physical Geography; India: Physical Environment)",
+    "India Meteorological Department, monsoon and cyclone FAQs",
+    "World Meteorological Organization, El Niño/La Niña updates"
+  ],
+  "one_line": "El Niño warms the eastern equatorial Pacific and usually weakens the Indian monsoon; La Niña cools it and strengthens the monsoon. The Indian Ocean Dipole and ocean currents also shape climate.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "elnino",
+      "prompt": "What is El Niño?",
+      "answer": "Abnormal warming of surface waters in the central and eastern equatorial Pacific, with weakened trade winds.",
+      "section_key": "enso"
+    },
+    {
+      "key": "lanina",
+      "prompt": "What is La Niña?",
+      "answer": "Abnormal cooling of the same waters, with stronger trade winds.",
+      "section_key": "enso"
+    },
+    {
+      "key": "monsoon",
+      "prompt": "How do they usually affect the Indian monsoon?",
+      "answer": "El Niño tends to weaken it; La Niña tends to strengthen it.",
+      "section_key": "enso"
+    },
+    {
+      "key": "iod",
+      "prompt": "What is a positive Indian Ocean Dipole?",
+      "answer": "Warmer water in the western Indian Ocean than in the east; it favours the Indian monsoon.",
+      "section_key": "enso"
+    },
+    {
+      "key": "names",
+      "prompt": "What are tropical cyclones called in different regions?",
+      "answer": "Hurricanes in the Atlantic, typhoons in the western Pacific, cyclones in the Indian Ocean, willy-willies in Australia.",
+      "section_key": "storms"
+    },
+    {
+      "key": "gulf",
+      "prompt": "Name a warm current and a cold current.",
+      "answer": "Warm: Gulf Stream, Kuroshio. Cold: Labrador, Humboldt (Peru).",
+      "section_key": "currents"
+    },
+    {
+      "key": "wd",
+      "prompt": "What are western disturbances?",
+      "answer": "Extra-tropical storms from the Mediterranean that bring winter rain and snow to north-west India.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "enso",
+      "title": "ENSO and the Indian Ocean Dipole",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "El Niño",
+            "La Niña"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "'The Christ child': appears near Christmas off Peru",
+              "'The little girl'"
+            ],
+            [
+              "Sea surface",
+              "**Warmer** than normal in the central and eastern Pacific",
+              "**Cooler** than normal"
+            ],
+            [
+              "Trade winds",
+              "Weaken",
+              "Strengthen"
+            ],
+            [
+              "Peru and Ecuador",
+              "Heavy rain; fish catch collapses as upwelling stops",
+              "Dry; rich fishing"
+            ],
+            [
+              "Australia and Indonesia",
+              "Drought, bushfires",
+              "Floods"
+            ],
+            [
+              "Indian monsoon",
+              "Often **below normal**",
+              "Often **above normal**"
+            ],
+            [
+              "Global temperature",
+              "Pushes it up",
+              "Pulls it down"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**ENSO** is the El Niño–Southern Oscillation: the ocean part is El Niño and La Niña; the atmospheric part is the **Southern Oscillation**, a see-saw of pressure between Tahiti and Darwin."
+            },
+            {
+              "text": "The **Walker circulation** is the east–west air circulation over the equatorial Pacific that weakens in El Niño."
+            },
+            {
+              "text": "An episode recurs every **two to seven years** and lasts about nine to twelve months."
+            },
+            {
+              "text": "The **Indian Ocean Dipole (IOD)** is the difference in sea surface temperature between the western and eastern Indian Ocean. **Positive IOD**: west warmer: good for the monsoon and can offset El Niño. **Negative IOD**: east warmer: unfavourable."
+            },
+            {
+              "text": "The **Madden–Julian Oscillation** is an eastward-moving pulse of cloud and rain near the Equator, recurring every 30 to 60 days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "The Indian monsoon",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "South-west monsoon",
+              "June to September; about 75% of India's annual rain; onset over Kerala around 1 June; Arabian Sea and Bay of Bengal branches"
+            ],
+            [
+              "North-east (retreating) monsoon",
+              "October to December; main rains for Tamil Nadu and coastal Andhra Pradesh"
+            ],
+            [
+              "ITCZ",
+              "Inter-Tropical Convergence Zone; its northward shift over the Ganga plain as the monsoon trough draws in moist winds"
+            ],
+            [
+              "Jet streams",
+              "Fast upper-air westerly winds; the tropical easterly jet and the Somali jet aid the monsoon"
+            ],
+            [
+              "Western disturbances",
+              "Winter rain in Punjab, Haryana and the hills; good for wheat"
+            ],
+            [
+              "Pre-monsoon showers",
+              "Mango showers (Kerala, Karnataka); Kalbaisakhi or Nor'westers (West Bengal, Assam); Loo: hot dry wind of the northern plains"
+            ],
+            [
+              "Wettest and driest",
+              "Mawsynram (Meghalaya); Jaisalmer and Leh"
+            ],
+            [
+              "Long period average",
+              "IMD's benchmark for all-India seasonal rain; 'normal' is 96% to 104% of it"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "storms",
+      "title": "Winds and storms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Name",
+            "Region"
+          ],
+          "rows": [
+            [
+              "Hurricane",
+              "Atlantic and eastern Pacific"
+            ],
+            [
+              "Typhoon",
+              "Western Pacific"
+            ],
+            [
+              "Cyclone",
+              "Indian Ocean"
+            ],
+            [
+              "Willy-willy",
+              "Australia"
+            ],
+            [
+              "Tornado (twister)",
+              "Land; United States"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Wind belt or local wind",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Trade winds",
+              "From sub-tropical highs to the Equator; north-east and south-east"
+            ],
+            [
+              "Westerlies",
+              "Between 30° and 60°; 'roaring forties' in the south"
+            ],
+            [
+              "Polar easterlies",
+              "From the poles"
+            ],
+            [
+              "Doldrums; horse latitudes",
+              "Calm belts at the Equator and near 30°"
+            ],
+            [
+              "Chinook; Foehn",
+              "Warm dry winds down the Rockies; the Alps"
+            ],
+            [
+              "Mistral; Bora",
+              "Cold winds in France; the Adriatic"
+            ],
+            [
+              "Sirocco; Harmattan",
+              "Hot Saharan winds to Europe; to West Africa"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coriolis force",
+              "text": "Deflects winds to the right in the northern hemisphere and to the left in the southern; cyclones spin anticlockwise in the north."
+            },
+            {
+              "label": "Naming",
+              "text": "Cyclones in the north Indian Ocean are named from a list given by thirteen countries and maintained by IMD's regional centre in New Delhi."
+            },
+            {
+              "label": "Eye",
+              "text": "The calm centre of a cyclone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "currents",
+      "title": "Ocean currents",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Warm currents",
+            "Cold currents"
+          ],
+          "rows": [
+            [
+              "Gulf Stream and North Atlantic Drift (keep western Europe mild)",
+              "Labrador (meets the Gulf Stream off Newfoundland: fog and rich fishing)"
+            ],
+            [
+              "Kuroshio (Japan)",
+              "Oyashio (Japan)"
+            ],
+            [
+              "Brazil",
+              "Humboldt or Peru"
+            ],
+            [
+              "Agulhas, Mozambique",
+              "Benguela"
+            ],
+            [
+              "East Australian",
+              "California; Canary; West Australian"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rule of thumb",
+              "text": "Warm currents flow from the Equator on the **western** sides of oceans; cold currents flow towards the Equator on the **eastern** sides."
+            },
+            {
+              "label": "Deserts",
+              "text": "Cold currents lie beside coastal deserts: Atacama (Humboldt), Namib (Benguela)."
+            },
+            {
+              "label": "Thermohaline circulation",
+              "text": "The global 'conveyor belt' driven by temperature and salinity; the Atlantic part is the AMOC."
+            },
+            {
+              "label": "Indian Ocean",
+              "text": "Currents in its northern part reverse with the monsoon."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a given year the eastern equatorial Pacific is 1.5 °C warmer than normal, and the western Indian Ocean is also warmer than its east. (a) Name the two conditions. (b) What does each imply for India's monsoon? (c) What would be expected off Peru and in eastern Australia?",
+          "steps": [
+            "(a) El Niño; positive Indian Ocean Dipole.",
+            "(b) El Niño tends to suppress the monsoon; a positive IOD tends to support it, so the deficit may be reduced.",
+            "(c) Peru: heavy rain and poor fish catch. Eastern Australia: drought and fire risk."
+          ],
+          "answer": "El Niño with a positive IOD: a weaker monsoon, partly offset."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Weather",
+            "definition": "State of the atmosphere at a place over a short time."
+          },
+          "b": {
+            "term": "Climate",
+            "definition": "Average weather over about thirty years."
+          },
+          "difference": "Short term versus long term.",
+          "test": "A hot day is weather; a hot desert is climate.",
+          "common_error": "Using a cold week to judge climate change."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cyclone",
+            "definition": "Low-pressure centre; winds spiral inward; cloud and rain."
+          },
+          "b": {
+            "term": "Anticyclone",
+            "definition": "High-pressure centre; winds spiral outward; clear skies."
+          },
+          "difference": "Low versus high pressure.",
+          "test": "Opposite rotation in each hemisphere.",
+          "common_error": "Saying anticyclones bring storms."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does every El Niño cause drought in India?",
+              "a": "No. Most Indian droughts have come in El Niño years, but not every El Niño year is a drought year; a positive Indian Ocean Dipole and the timing of the event can soften the effect."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "El Niño is the warming of the eastern Pacific."
+            },
+            {
+              "angle": "La Niña generally favours the Indian monsoon."
+            },
+            {
+              "angle": "Tropical cyclones are called typhoons in the western Pacific."
+            },
+            {
+              "angle": "The Gulf Stream is a warm current."
+            },
+            {
+              "angle": "Western disturbances bring winter rain to north-west India."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

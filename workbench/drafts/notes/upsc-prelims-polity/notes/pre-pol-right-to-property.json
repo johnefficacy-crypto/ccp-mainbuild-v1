@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-right-to-property",
+  "title": "Right to property: from Article 31 to Article 300A",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "7125cf43-14da-4d26-afd2-99ba4482bb6d",
+    "microtopic_name": "Right to Property"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 31A, 31B, 31C and 300A",
+    "Constitution (Forty-fourth Amendment) Act, 1978",
+    "Property Owners Association v. State of Maharashtra (2024)",
+    "Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013"
+  ],
+  "one_line": "The 44th Amendment, 1978 deleted Articles 19(1)(f) and 31 and placed property in Article 300A, a constitutional right enforceable in High Courts but no longer a Fundamental Right.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "removed",
+      "prompt": "Which amendment removed property from Part III and when did it take effect?",
+      "answer": "The 44th Amendment, 1978; the change took effect on 20 June 1979.",
+      "section_key": "history"
+    },
+    {
+      "key": "art300a",
+      "prompt": "What does Article 300A say?",
+      "answer": "No person shall be deprived of his property save by authority of law. It sits in Part XII.",
+      "section_key": "now"
+    },
+    {
+      "key": "remedy",
+      "prompt": "Where can Article 300A be enforced?",
+      "answer": "In a High Court under Article 226; not directly in the Supreme Court under Article 32.",
+      "section_key": "now"
+    },
+    {
+      "key": "first",
+      "prompt": "What did the 1st Amendment, 1951 add on property?",
+      "answer": "Articles 31A and 31B and the Ninth Schedule, to protect land-reform laws.",
+      "section_key": "history"
+    },
+    {
+      "key": "amount",
+      "prompt": "Which amendment replaced 'compensation' with 'amount'?",
+      "answer": "The 25th Amendment, 1971, which also inserted Article 31C.",
+      "section_key": "history"
+    },
+    {
+      "key": "art31c",
+      "prompt": "What does Article 31C protect?",
+      "answer": "Laws giving effect to Article 39(b) and (c) from challenge under Articles 14 and 19.",
+      "section_key": "now"
+    },
+    {
+      "key": "poa",
+      "prompt": "What did the nine-judge Bench hold in 2024 on Article 39(b)?",
+      "answer": "Not every privately owned resource is a 'material resource of the community'; it depends on the resource and its public character.",
+      "section_key": "now"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "How the right was cut down",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In 1950 property was protected twice: **Article 19(1)(f)** (to acquire, hold and dispose of property) and **Article 31** (no deprivation except by law; acquisition only for a public purpose and with compensation). Zamindari abolition and nationalisation led to a long contest between Parliament and the courts."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "1951",
+              "1st Amendment",
+              "Articles 31A, 31B and the Ninth Schedule"
+            ],
+            [
+              "1954",
+              "*Bela Banerjee*",
+              "Compensation means a just equivalent"
+            ],
+            [
+              "1955",
+              "4th Amendment",
+              "Adequacy of compensation not justiciable"
+            ],
+            [
+              "1964",
+              "17th Amendment",
+              "Widened 'estate' in Article 31A; more Acts in the Ninth Schedule"
+            ],
+            [
+              "1970",
+              "*R. C. Cooper* (bank nationalisation)",
+              "Compensation must be an equivalent in money"
+            ],
+            [
+              "1971",
+              "25th Amendment",
+              "'Amount' replaces 'compensation'; Article 31C inserted"
+            ],
+            [
+              "1973",
+              "*Kesavananda Bharati*",
+              "Upheld the first part of Article 31C; struck down the bar on judicial review"
+            ],
+            [
+              "1976",
+              "42nd Amendment",
+              "Extended Article 31C to all Directive Principles"
+            ],
+            [
+              "1978",
+              "44th Amendment",
+              "Deleted Articles 19(1)(f) and 31; inserted Article 300A"
+            ],
+            [
+              "1980",
+              "*Minerva Mills*",
+              "Struck down the 42nd Amendment's extension of Article 31C"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "now",
+      "title": "The position today",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Article 300A",
+              "No deprivation of property save by authority of law: an executive order alone will not do"
+            ],
+            [
+              "Article 31A",
+              "Saves laws on acquisition of estates and similar matters from Articles 14 and 19; land within the ceiling under personal cultivation must be paid for at **market value**"
+            ],
+            [
+              "Article 31B",
+              "Validates Acts placed in the Ninth Schedule"
+            ],
+            [
+              "Article 31C",
+              "Protects laws implementing Article 39(b) and (c)"
+            ],
+            [
+              "Article 30(1A)",
+              "Acquisition of a minority educational institution's property must not restrict the right under Article 30"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Property is a **constitutional and legal right**, and the Supreme Court has called it a **human right** (*Vidya Devi*, 2020)."
+            },
+            {
+              "text": "It is **not part of the basic structure** (*Jilubhai Nanbhai Khachar*, 1995)."
+            },
+            {
+              "text": "Remedy lies under **Article 226**; a writ under Article 32 is not available for Article 300A alone."
+            },
+            {
+              "text": "*K. T. Plantation* (2011): a law under Article 300A must serve a public purpose and cannot offer illusory compensation."
+            },
+            {
+              "text": "*Kolkata Municipal Corporation v. Bimal Kumar Shah* (2024): notice, hearing, a reasoned decision, public purpose, fair compensation, efficient process and conclusion are procedural rights within Article 300A."
+            },
+            {
+              "text": "*Property Owners Association* (2024, nine judges): Article 39(b) does not cover all private property; Article 31C as upheld in *Kesavananda* remains in force."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acquisition",
+      "title": "Land acquisition law",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "2013 Act"
+          ],
+          "rows": [
+            [
+              "Replaced",
+              "Land Acquisition Act, 1894; in force from 1 January 2014"
+            ],
+            [
+              "Compensation",
+              "Up to **four times** market value in rural areas and **twice** in urban areas"
+            ],
+            [
+              "Consent",
+              "**80 per cent** of affected families for private projects; **70 per cent** for public-private partnerships; none for government projects"
+            ],
+            [
+              "Social impact assessment",
+              "Required before acquisition, with exemptions for urgency"
+            ],
+            [
+              "List",
+              "Acquisition and requisitioning of property is **Concurrent List** entry 42"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Eminent domain** is the State's power to take private property for public use; in India it now rests on Article 300A and statute. The Mains notes on land reforms (GS3) discuss outcomes; this note keeps to the constitutional trail."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The right to property is a legal right available to any person. (2) A State government can acquire private land by an executive order if it pays compensation. (3) A person deprived of property in breach of Article 300A can move the Supreme Court under Article 32. How many are correct?",
+          "steps": [
+            "Statement 1: Article 300A says 'no person', so it is not confined to citizens, and it is a constitutional legal right. Correct.",
+            "Statement 2: 'authority of law' means a statute; executive fiat is not enough, whatever is paid. Wrong.",
+            "Statement 3: Article 32 is for Fundamental Rights; Article 300A is outside Part III. The route is Article 226. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 31B",
+            "definition": "Shields specific Acts listed in the Ninth Schedule from challenge under Part III."
+          },
+          "b": {
+            "term": "Article 31C",
+            "definition": "Shields any law implementing Article 39(b) or (c) from Articles 14 and 19."
+          },
+          "difference": "A list of named Acts versus a class of laws.",
+          "test": "If the Ninth Schedule is mentioned, it is 31B.",
+          "common_error": "Saying the 44th Amendment repealed Articles 31A, 31B and 31C along with Article 31."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on status: 'Fundamental Right', 'only for citizens' and 'part of the basic structure' are the false labels; 'constitutional right under Part XII' is the true one."
+            },
+            {
+              "angle": "Chronological ordering of amendments: 1st (1951), 4th (1955), 17th (1964), 25th (1971), 44th (1978)."
+            },
+            {
+              "angle": "Pair-matching: Article 31A with estates, 31B with the Ninth Schedule, 31C with Article 39(b) and (c), 300A with 'authority of law'."
+            },
+            {
+              "angle": "Assertion-reason: Article 19 originally had seven freedoms and now has six because 19(1)(f) was omitted in 1978."
+            },
+            {
+              "angle": "Statement set on the 2013 Act: the consent figures (80 and 70 per cent) and compensation multiples (four and two) are exchanged."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

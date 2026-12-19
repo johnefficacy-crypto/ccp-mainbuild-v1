@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-inclusion-priority-sector-lending-microfinance",
+  "title": "Priority sector lending and microfinance",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial Inclusion & Technology",
+    "topic_id": "e0f205f1-850e-4a41-9caf-63a70301e567",
+    "microtopic_id": "39c359f9-b85b-4c3e-9a0b-e67ed39d8c4c",
+    "microtopic_name": "Priority sector lending and microfinance"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Directions, Priority Sector Lending (Targets and Classification), 2025 (effective 1 April 2025)",
+    "RBI Master Direction, Regulatory Framework for Microfinance Loans, 2022 (effective 1 April 2022)",
+    "RBI circular on Priority Sector Lending Certificates, 7 April 2016"
+  ],
+  "one_line": "Commercial banks must lend 40% of adjusted net bank credit to priority sectors, including 18% to agriculture; a microfinance loan is a collateral-free loan to a household earning up to ₹3 lakh a year.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "overall",
+      "prompt": "What is the overall PSL target for domestic commercial banks?",
+      "answer": "40% of adjusted net bank credit or credit equivalent of off-balance-sheet exposure, whichever is higher.",
+      "section_key": "targets"
+    },
+    {
+      "key": "agri",
+      "prompt": "What are the agriculture and small-farmer sub-targets?",
+      "answer": "18% for agriculture, within which 10% for small and marginal farmers.",
+      "section_key": "targets"
+    },
+    {
+      "key": "micro",
+      "prompt": "What is the sub-target for micro enterprises and for weaker sections?",
+      "answer": "7.5% for micro enterprises; 12% for weaker sections.",
+      "section_key": "targets"
+    },
+    {
+      "key": "categories",
+      "prompt": "How many categories count as priority sector?",
+      "answer": "Eight: agriculture, MSME, export credit, education, housing, social infrastructure, renewable energy and others.",
+      "section_key": "targets"
+    },
+    {
+      "key": "shortfall",
+      "prompt": "What happens to a PSL shortfall?",
+      "answer": "The bank must deposit it in the Rural Infrastructure Development Fund with NABARD or similar funds, at below-market interest.",
+      "section_key": "meet"
+    },
+    {
+      "key": "mfi-def",
+      "prompt": "What is a microfinance loan under the 2022 framework?",
+      "answer": "A collateral-free loan to a household with annual income up to ₹3 lakh.",
+      "section_key": "mfi"
+    },
+    {
+      "key": "foir",
+      "prompt": "What repayment cap applies to microfinance borrowers?",
+      "answer": "All loan repayments together must not exceed 50% of monthly household income.",
+      "section_key": "mfi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "why",
+      "title": "Purpose",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Priority sector lending (PSL)** directs a fixed share of bank credit to sectors that matter for employment and equity but may not get enough credit on purely commercial terms. The idea dates from the late 1960s; targets were fixed in the 1970s. The rules now sit in RBI's **Master Directions on PSL, 2025**, effective **1 April 2025**. The economic-social-issues and agriculture notes cover PSL from the policy and rural credit side; this note gives the working numbers."
+        }
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "Targets and categories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Bank group",
+            "Overall target",
+            "Sub-targets"
+          ],
+          "rows": [
+            [
+              "Domestic commercial banks; foreign banks with 20 or more branches",
+              "40% of ANBC or CEOBE, whichever is higher",
+              "Agriculture 18% (small and marginal farmers 10%); micro enterprises 7.5%; weaker sections 12%"
+            ],
+            [
+              "Foreign banks with fewer than 20 branches",
+              "40%",
+              "Up to 32% may be export credit; at least 8% to other priority sectors"
+            ],
+            [
+              "Regional Rural Banks",
+              "75%",
+              "Agriculture 18%; micro enterprises 7.5%; weaker sections 15%"
+            ],
+            [
+              "Small finance banks",
+              "60% from 2025-26 (75% earlier)",
+              "As for commercial banks within the first 40%"
+            ],
+            [
+              "Urban co-operative banks",
+              "60%",
+              "Micro enterprises 7.5%; weaker sections 12%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Limit under the 2025 Directions"
+          ],
+          "rows": [
+            [
+              "Agriculture",
+              "Farm credit, agriculture infrastructure and ancillary activities"
+            ],
+            [
+              "MSME",
+              "All bank loans to micro, small and medium enterprises as defined in the MSMED Act"
+            ],
+            [
+              "Export credit",
+              "Incremental credit up to 2% of ANBC, within ₹40 crore a borrower, for domestic banks"
+            ],
+            [
+              "Education",
+              "Loans up to ₹25 lakh"
+            ],
+            [
+              "Housing",
+              "Up to ₹50 lakh, ₹45 lakh or ₹35 lakh by population of the centre, with caps on dwelling cost"
+            ],
+            [
+              "Social infrastructure",
+              "Schools, health care, drinking water and sanitation within set limits"
+            ],
+            [
+              "Renewable energy",
+              "Up to ₹35 crore a borrower; ₹10 lakh for households"
+            ],
+            [
+              "Others",
+              "Small loans to weaker sections, self-help groups, start-ups within limits"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "psl-housing",
+              "claim": "Maximum housing loan eligible as PSL in centres with population of 50 lakh and above",
+              "value": "₹50 lakh",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "psl-sfb",
+              "claim": "PSL target for small finance banks",
+              "value": "60% of ANBC",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "meet",
+      "title": "Meeting the target",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shortfall",
+              "text": "A bank that misses a target is allotted an equal contribution to the **Rural Infrastructure Development Fund (RIDF)** with NABARD or to funds with SIDBI, NHB and MUDRA. These pay interest below market rates, which is the penalty."
+            },
+            {
+              "label": "PSL Certificates",
+              "text": "Since **April 2016** a bank with surplus PSL can sell its over-achievement to a bank with a deficit on RBI's e-Kuber platform. There are four kinds: **Agriculture, Small and Marginal Farmers, Micro Enterprises and General**. Only the fulfilment is traded; the loans and the risk stay with the seller. Certificates expire on 31 March."
+            },
+            {
+              "label": "Co-lending and on-lending",
+              "text": "Loans made jointly with NBFCs, or bank credit to NBFCs and MFIs for on-lending to priority sectors, count within limits."
+            },
+            {
+              "label": "District weights",
+              "text": "To correct regional gaps, incremental PSL in districts with low credit flow is weighted at **125%** and in districts with high credit flow at **90%**."
+            },
+            {
+              "label": "Monitoring",
+              "text": "Achievement is measured as the average of four quarters."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank has ANBC of ₹1,00,000 crore. Its priority sector loans are ₹37,500 crore, of which agriculture is ₹19,000 crore. It buys PSLC-General of ₹1,500 crore. What is the remaining shortfall and where does it go?",
+          "steps": [
+            "Overall target = 40% × ₹1,00,000 crore = ₹40,000 crore.",
+            "Achievement = own loans ₹37,500 crore + PSLCs ₹1,500 crore = ₹39,000 crore.",
+            "Shortfall = ₹40,000 crore − ₹39,000 crore = ₹1,000 crore.",
+            "Agriculture target = 18% = ₹18,000 crore; achieved ₹19,000 crore. No shortfall there, and the surplus ₹1,000 crore could be sold as PSLC-Agriculture.",
+            "The ₹1,000 crore overall shortfall is called by RBI as a deposit into RIDF or similar funds."
+          ],
+          "answer": "Shortfall ₹1,000 crore, to be placed in RIDF or similar funds."
+        }
+      ]
+    },
+    {
+      "key": "mfi",
+      "title": "Microfinance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Under the **2022 framework**, a microfinance loan is a **collateral-free** loan to a household with **annual income up to ₹3 lakh**, whatever the purpose or the lender. It applies to banks, small finance banks and NBFCs alike."
+            },
+            {
+              "label": "Repayment cap",
+              "text": "Monthly repayments on all the household's loans may not exceed **50% of monthly household income**."
+            },
+            {
+              "label": "Pricing",
+              "text": "The earlier margin and interest caps on NBFC-MFIs were removed. Each lender has a board-approved pricing policy; rates must not be usurious and are disclosed in a standard fact sheet."
+            },
+            {
+              "label": "No pre-payment penalty",
+              "text": "And no collateral, lien on deposits or coercive recovery."
+            },
+            {
+              "label": "NBFC-MFI",
+              "text": "Must hold at least **60%** of total assets in microfinance loans (75% before June 2025)."
+            },
+            {
+              "label": "History",
+              "text": "The SHG-Bank Linkage Programme began in 1992 under NABARD. The **Malegam Committee (2011)** followed the Andhra Pradesh crisis of 2010 and led to the NBFC-MFI category. MFIN and Sa-Dhan are self-regulatory organisations."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Priority sector loan",
+            "definition": "A bank loan in one of eight notified categories; counts towards the 40% target."
+          },
+          "b": {
+            "term": "Microfinance loan",
+            "definition": "A collateral-free loan to a household earning up to ₹3 lakh a year, by any regulated lender."
+          },
+          "difference": "PSL is defined by sector and target; microfinance by the borrower's income and absence of collateral.",
+          "test": "An income ceiling in the stem means microfinance; a percentage of ANBC means PSL.",
+          "common_error": "Saying PSLCs transfer the loans. Only the PSL fulfilment is transferred."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Overall PSL target for domestic commercial banks: 40% of ANBC."
+            },
+            {
+              "angle": "Agriculture sub-target: 18%; small and marginal farmers: 10%."
+            },
+            {
+              "angle": "PSL target for Regional Rural Banks: 75%."
+            },
+            {
+              "angle": "Household income ceiling for a microfinance loan: ₹3 lakh a year."
+            },
+            {
+              "angle": "Fund that receives a bank's PSL shortfall: RIDF with NABARD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

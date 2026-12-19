@@ -1,0 +1,309 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-vedic-age",
+  "title": "Vedic age: early and later Vedic society, polity and texts",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "4af21078-e111-4375-8976-d6538d1e26ed",
+    "microtopic_name": "Vedic age"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VI, Our Pasts I",
+    "R.S. Sharma, India's Ancient Past",
+    "Rigveda, Mandalas III, VII and X; Shatapatha Brahmana",
+    "Upinder Singh, A History of Ancient and Early Medieval India"
+  ],
+  "one_line": "The early Vedic people (about 1500-1000 BCE) were pastoral and tribal in the Sapta Sindhu; the later Vedic age (1000-600 BCE) saw iron, agriculture, territorial kingdoms and a rigid varna order in the Ganga-Yamuna doab.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rig",
+      "prompt": "How is the Rigveda arranged?",
+      "answer": "1,028 hymns in 10 mandalas; II to VII are the oldest 'family books'; I and X are the latest.",
+      "section_key": "texts"
+    },
+    {
+      "key": "purusha",
+      "prompt": "Where does the first reference to the four varnas occur?",
+      "answer": "The Purusha Sukta in the tenth mandala of the Rigveda.",
+      "section_key": "texts"
+    },
+    {
+      "key": "tenkings",
+      "prompt": "On which river was the Battle of Ten Kings fought, and who won?",
+      "answer": "On the Parushni (Ravi); Sudas of the Bharata tribe won.",
+      "section_key": "early"
+    },
+    {
+      "key": "gods",
+      "prompt": "Which deity has the most Rigvedic hymns?",
+      "answer": "Indra (Purandara, breaker of forts), with about 250; Agni is second with about 200.",
+      "section_key": "early"
+    },
+    {
+      "key": "ratnin",
+      "prompt": "Who were the ratnins?",
+      "answer": "The twelve 'jewel-bearers', high functionaries whose houses the king visited in the Rajasuya, in the later Vedic age.",
+      "section_key": "later"
+    },
+    {
+      "key": "vedanga",
+      "prompt": "Name the six Vedangas.",
+      "answer": "Shiksha (phonetics), Kalpa (ritual), Vyakarana (grammar), Nirukta (etymology), Chhandas (metre), Jyotisha (astronomy).",
+      "section_key": "texts"
+    },
+    {
+      "key": "motto",
+      "prompt": "From which text is 'Satyameva Jayate' taken?",
+      "answer": "The Mundaka Upanishad.",
+      "section_key": "texts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Vedic age is known mainly from the four Vedas and their attached texts. It falls into the **early or Rigvedic period (about 1500-1000 BCE)**, centred on the **Sapta Sindhu** (Indus and its tributaries, and the Sarasvati), and the **later Vedic period (about 1000-600 BCE)**, centred on the **Kuru-Panchala** region of the upper Ganga-Yamuna doab and linked with **Painted Grey Ware** and iron."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rigvedic name",
+            "Modern river"
+          ],
+          "rows": [
+            [
+              "Sindhu",
+              "Indus"
+            ],
+            [
+              "Vitasta",
+              "Jhelum"
+            ],
+            [
+              "Asikni",
+              "Chenab"
+            ],
+            [
+              "Parushni",
+              "Ravi"
+            ],
+            [
+              "Vipas",
+              "Beas"
+            ],
+            [
+              "Shutudri",
+              "Sutlej"
+            ],
+            [
+              "Kubha",
+              "Kabul"
+            ],
+            [
+              "Gomati",
+              "Gomal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "early",
+      "title": "Early Vedic society",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Economy",
+              "text": "Pastoral; cattle are wealth. **Gavishti** ('search for cows') means war; the cow is aghnya. Barley (yava) is the grain; iron is not known."
+            },
+            {
+              "label": "Polity",
+              "text": "Tribe (jana) under a **rajan** helped by the purohita and senani. Assemblies: **sabha**, **samiti**, **vidatha** (oldest) and gana. **Bali** was a voluntary offering; no standing army or regular tax."
+            },
+            {
+              "label": "Society",
+              "text": "Kin-based; varna distinctions weak; women such as Lopamudra, Ghosha and Apala composed hymns and attended assemblies."
+            },
+            {
+              "label": "Religion",
+              "text": "Nature gods: **Indra** (war, rain), **Agni** (fire, intermediary), **Varuna** (upholder of rita, cosmic order), Soma (ninth mandala), Ushas, Aditi. Worship by prayer and sacrifice, without temples or images."
+            },
+            {
+              "label": "Event",
+              "text": "**Dasharajna**, the Battle of Ten Kings, on the Parushni: Sudas of the Bharatas defeated a confederacy; described in the seventh mandala."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "later",
+      "title": "Later Vedic changes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Early Vedic",
+            "Later Vedic"
+          ],
+          "rows": [
+            [
+              "Region",
+              "Sapta Sindhu",
+              "Kuru-Panchala, then Kosala and Videha"
+            ],
+            [
+              "Economy",
+              "Pastoral; barley",
+              "Agriculture; rice (vrihi), wheat; iron (shyama ayas)"
+            ],
+            [
+              "Polity",
+              "Tribal chief; sabha and samiti strong",
+              "Territorial kingdom (janapada); assemblies decline; vidatha disappears"
+            ],
+            [
+              "Rituals",
+              "Simple sacrifices",
+              "Rajasuya (consecration), Ashvamedha (horse sacrifice), Vajapeya (chariot race)"
+            ],
+            [
+              "Revenue",
+              "Voluntary bali",
+              "Bali and bhaga collected; sangrihitri (treasurer), bhagadugha (collector)"
+            ],
+            [
+              "Gods",
+              "Indra, Agni, Varuna",
+              "Prajapati supreme; Vishnu and Rudra rise"
+            ],
+            [
+              "Society",
+              "Flexible",
+              "Four varnas rigid; gotra appears; women lose access to assemblies"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Shatapatha Brahmana** tells of Videha Madhava carrying fire eastward to the Sadanira (Gandak), a memory of expansion. The first three **ashramas** appear in later Vedic texts; all four are listed in the Jabala Upanishad."
+        }
+      ]
+    },
+    {
+      "key": "texts",
+      "title": "Vedic literature",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Veda",
+            "Content",
+            "Brahmana",
+            "Upaveda"
+          ],
+          "rows": [
+            [
+              "Rigveda",
+              "Hymns; Gayatri mantra (mandala III, to Savitri)",
+              "Aitareya, Kaushitaki",
+              "Ayurveda"
+            ],
+            [
+              "Samaveda",
+              "Chants; source of Indian music",
+              "Tandya, Jaiminiya",
+              "Gandharvaveda"
+            ],
+            [
+              "Yajurveda",
+              "Sacrificial formulae; Shukla and Krishna recensions",
+              "Shatapatha, Taittiriya",
+              "Dhanurveda"
+            ],
+            [
+              "Atharvaveda",
+              "Charms, spells, medicine",
+              "Gopatha",
+              "Shilpaveda"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each Veda has four layers: **Samhita**, **Brahmana** (ritual prose), **Aranyaka** (forest texts) and **Upanishad** (philosophy; Vedanta). The six **Vedangas** are aids to study. Shruti ('heard') covers the Vedic corpus; smriti ('remembered') covers the epics, Puranas and Dharmashastras."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. The Purusha Sukta occurs in the Atharvaveda. 2. Sabha and samiti are mentioned in the Rigveda. 3. Iron was widely used in the early Vedic period. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: the Purusha Sukta is in the tenth mandala of the Rigveda. Wrong.",
+            "Statement 2: both assemblies are Rigvedic. Correct.",
+            "Statement 3: iron belongs to the later Vedic period, after about 1000 BCE. Wrong.",
+            "One statement survives."
+          ],
+          "answer": "Only one."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sabha",
+            "definition": "Smaller Vedic assembly of elders; later tends to become the king's court and council."
+          },
+          "b": {
+            "term": "Samiti",
+            "definition": "Larger assembly of the tribe; said to discuss policy and approve the choice of the rajan."
+          },
+          "difference": "Sabha is select; samiti is the general tribal assembly.",
+          "test": "The Atharvaveda calls both 'daughters of Prajapati'; vidatha is the oldest of the assemblies.",
+          "common_error": "Saying the assemblies gained power in the later Vedic period; they declined as kingship grew."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set contrasting early and later Vedic life; the trap moves iron, rice or rigid varna into the Rigvedic period."
+            },
+            {
+              "angle": "Pair-matching of Rigvedic river names with modern rivers; Asikni-Chenab and Parushni-Ravi are the pairs usually swapped."
+            },
+            {
+              "angle": "Assertion-reason: Indra is called Purandara because early Vedic tribes were often at war; both hold."
+            },
+            {
+              "angle": "Chronological ordering of Rigveda Samhita, Brahmanas, Upanishads and Vedangas."
+            },
+            {
+              "angle": "Source question: which Upanishad gives the national motto (Mundaka), or which Brahmana has the Videha Madhava story (Shatapatha)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-inflation-measurement-price-indices",
+  "title": "Inflation measurement: CPI, WPI and the other price indices",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "3f10cf99-c7c6-4b9a-b589-e015a8719703",
+    "microtopic_name": "Inflation measurement and price indices"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, Consumer Price Index: changes in the revised series (base 2024 = 100)",
+    "Office of the Economic Adviser, DPIIT: WPI base 2011-12",
+    "Reserve Bank of India Act, 1934, Chapter IIIF",
+    "Report of the Expert Committee to Revise and Strengthen the Monetary Policy Framework (2014)"
+  ],
+  "one_line": "Headline inflation is the year-on-year change in the all-India CPI (Combined) compiled by the National Statistics Office; a new CPI series with base 2024 replaced the 2012 series in February 2026.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "headline",
+      "prompt": "Which index is used for the inflation target?",
+      "answer": "The year-on-year change in the all-India Consumer Price Index (Combined).",
+      "section_key": "cpi"
+    },
+    {
+      "key": "cpi-who",
+      "prompt": "Who compiles the CPI (Combined) and when is it released?",
+      "answer": "The National Statistics Office, on the 12th of every month.",
+      "section_key": "cpi"
+    },
+    {
+      "key": "wpi-who",
+      "prompt": "Who compiles the WPI and what is its base year?",
+      "answer": "The Office of the Economic Adviser, DPIIT; base 2011-12.",
+      "section_key": "wpi"
+    },
+    {
+      "key": "wpi-weights",
+      "prompt": "What are the weights of the WPI's major groups?",
+      "answer": "Manufactured products 64.23%, primary articles 22.62%, fuel and power 13.15%.",
+      "section_key": "wpi"
+    },
+    {
+      "key": "services",
+      "prompt": "Does the WPI include services?",
+      "answer": "No; it covers only goods at the wholesale or producer stage and excludes indirect taxes.",
+      "section_key": "wpi"
+    },
+    {
+      "key": "core",
+      "prompt": "What is core inflation?",
+      "answer": "CPI inflation excluding food and fuel, which are volatile and supply-driven.",
+      "section_key": "cpi"
+    },
+    {
+      "key": "labour",
+      "prompt": "Which CPIs does the Labour Bureau compile?",
+      "answer": "CPI for Industrial Workers (base 2016), used for dearness allowance, and CPIs for agricultural and rural labourers.",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What is being measured",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Inflation is a sustained rise in the general price level, measured as the percentage change in a **price index** over the same month a year earlier. India publishes several indices because different users need different baskets: consumers, producers, workers whose wages are indexed, and farm labourers. Since 2014 monetary policy has used the **CPI (Combined)**, following the Urjit Patel Committee, because it reflects the cost of living including services. Theories of demand-pull and cost-push inflation are in the economics notes."
+        }
+      ]
+    },
+    {
+      "key": "cpi",
+      "title": "Consumer Price Index (Combined)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Compiler",
+              "text": "**National Statistics Office**; released on the **12th** of each month for the previous month, with rural, urban and combined indices for States."
+            },
+            {
+              "label": "Old series",
+              "text": "Base **2012 = 100**, with weights from the 2011-12 consumption survey: food and beverages 45.86%, miscellaneous (services) 28.32%, housing 10.07%, fuel and light 6.84%, clothing and footwear 6.53%, pan, tobacco and intoxicants 2.38%."
+            },
+            {
+              "label": "New series",
+              "text": "Base **2024 = 100**, introduced in **February 2026** with weights from the Household Consumption Expenditure Survey 2023-24. The weight of **food falls substantially** and that of services rises; coverage of markets and items is wider, online prices are included, and classification follows the international COICOP 2018."
+            },
+            {
+              "label": "Sub-measures",
+              "text": "**Consumer Food Price Index** for food alone; **core inflation** excludes food and fuel."
+            },
+            {
+              "label": "Target",
+              "text": "4% with a band of 2% to 6%, set by the Central Government in consultation with RBI; see the monetary policy note."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpi-series",
+              "claim": "Current CPI series",
+              "value": "Base 2024 = 100, released from February 2026; replaces base 2012",
+              "as_of": "2026-02-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Statistics Office"
+            },
+            {
+              "key": "cpi-low",
+              "claim": "Lowest CPI inflation in the 2012 series",
+              "value": "0.25% in October 2025",
+              "as_of": "2025-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "National Statistics Office",
+              "unit": "per cent"
+            },
+            {
+              "key": "cpi-fy25",
+              "claim": "Average CPI inflation, 2024-25",
+              "value": "4.6%",
+              "as_of": "2025-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Statistics Office",
+              "unit": "per cent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wpi",
+      "title": "Wholesale Price Index",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Compiler",
+              "text": "**Office of the Economic Adviser, DPIIT**; released around the 14th of each month."
+            },
+            {
+              "label": "Base",
+              "text": "**2011-12 = 100**; 697 items."
+            },
+            {
+              "label": "Weights",
+              "text": "**Manufactured products 64.23%**, **primary articles 22.62%**, **fuel and power 13.15%**."
+            },
+            {
+              "label": "Features",
+              "text": "Goods only, at the first point of bulk sale; **excludes indirect taxes**; no services. It was the headline measure until 2014."
+            },
+            {
+              "label": "Use",
+              "text": "Deflator for parts of national accounts and the IIP; escalation clauses in contracts."
+            },
+            {
+              "label": "Divergence",
+              "text": "Because fuel and metals weigh more in the WPI and food and services more in the CPI, the two can diverge sharply, as in 2022 when WPI inflation exceeded 15% while CPI inflation was near 7%."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CPI",
+            "definition": "Retail prices of goods and services bought by households, including taxes; food has the largest weight."
+          },
+          "b": {
+            "term": "WPI",
+            "definition": "Wholesale prices of goods only, excluding taxes; manufactured products have the largest weight."
+          },
+          "difference": "CPI measures the cost of living; WPI measures producer-level goods prices.",
+          "test": "If the index includes education, health or house rent, it is the CPI.",
+          "common_error": "Saying the Reserve Bank targets WPI inflation."
+        }
+      ]
+    },
+    {
+      "key": "calc",
+      "title": "Calculating inflation",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Year-on-year inflation",
+          "latex": "\\pi_t = \\frac{I_t - I_{t-12}}{I_{t-12}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An index stands at 190.0 in March of one year and 197.6 in March of the next. Find the inflation rate. If food (weight 40%) rose 6% and non-food rose 2.67%, check that the weighted average matches.",
+          "steps": [
+            "Inflation = (197.6 − 190.0) / 190.0 × 100 = 4.0%.",
+            "Food contribution = 0.40 × 6 = 2.4 points.",
+            "Non-food contribution = 0.60 × 2.67 = 1.6 points.",
+            "Total = 2.4 + 1.6 = 4.0%."
+          ],
+          "answer": "4.0%; food alone contributes 2.4 of the 4 points, showing how a large food weight makes headline inflation track food prices."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Base effect",
+              "definition": "A high or low index a year earlier pushes the current year-on-year rate down or up even if prices are unchanged this month."
+            },
+            {
+              "term": "Headline and core",
+              "definition": "Headline covers the whole basket; core strips out food and fuel."
+            },
+            {
+              "term": "GDP deflator",
+              "definition": "Nominal GDP divided by real GDP; the widest price measure, available only quarterly."
+            },
+            {
+              "term": "Disinflation and deflation",
+              "definition": "A falling inflation rate, and a fall in the price level itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Compiler",
+            "Base",
+            "Use"
+          ],
+          "rows": [
+            [
+              "CPI for Industrial Workers",
+              "Labour Bureau",
+              "2016",
+              "Dearness allowance of government and organised-sector employees"
+            ],
+            [
+              "CPI for Agricultural Labourers and Rural Labourers",
+              "Labour Bureau",
+              "2019",
+              "Revision of minimum wages in agriculture; MGNREGA wage indexation"
+            ],
+            [
+              "Consumer Food Price Index",
+              "National Statistics Office",
+              "Same as CPI",
+              "Food inflation"
+            ],
+            [
+              "Housing price indices",
+              "RBI and NHB",
+              "Various",
+              "Residential property prices"
+            ],
+            [
+              "Inflation Expectations Survey of Households",
+              "RBI",
+              "Bi-monthly survey",
+              "Households' perceived and expected inflation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Index used for inflation targeting: CPI (Combined) (distractors: WPI, CPI-IW, GDP deflator)."
+            },
+            {
+              "angle": "Compiler of the WPI: Office of the Economic Adviser, DPIIT."
+            },
+            {
+              "angle": "Group with the highest weight in the WPI: manufactured products, 64.23%."
+            },
+            {
+              "angle": "Base year of the new CPI series: 2024 (earlier 2012)."
+            },
+            {
+              "angle": "Index used to fix dearness allowance: CPI for Industrial Workers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

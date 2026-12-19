@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-proc-staffing-vs-organising",
+  "title": "Staffing vs organising",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Management Processes",
+    "topic_id": "b7e5a0c8-8b9a-4807-8a08-49b803751574",
+    "microtopic_id": "21deac38-f77c-4230-a9ee-3c1dc6a66fd2",
+    "microtopic_name": "Staffing vs organising"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "NCERT, Business Studies, Class XII, Part I",
+    "L.M. Prasad, Principles and Practice of Management"
+  ],
+  "one_line": "Organising creates the structure of jobs and relationships; staffing fills those jobs with competent people and keeps them filled through recruitment, selection, training, appraisal and compensation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "staffing",
+      "prompt": "Define staffing.",
+      "answer": "Filling, and keeping filled, positions in the organisation structure (Koontz and O'Donnell).",
+      "section_key": "staffing"
+    },
+    {
+      "key": "organising",
+      "prompt": "What does organising produce?",
+      "answer": "An intentional structure of roles: jobs, departments, authority and reporting relationships.",
+      "section_key": "compare"
+    },
+    {
+      "key": "order",
+      "prompt": "Which comes first, organising or staffing?",
+      "answer": "Organising: positions must be created before they can be filled.",
+      "section_key": "compare"
+    },
+    {
+      "key": "steps",
+      "prompt": "List the steps in staffing.",
+      "answer": "Manpower planning, recruitment, selection, placement and orientation, training and development, performance appraisal, promotion and career planning, compensation.",
+      "section_key": "staffing"
+    },
+    {
+      "key": "recruit",
+      "prompt": "Distinguish recruitment and selection.",
+      "answer": "Recruitment attracts a pool of candidates (positive); selection chooses the most suitable and rejects the rest (negative).",
+      "section_key": "staffing"
+    },
+    {
+      "key": "who",
+      "prompt": "Who performs the staffing function?",
+      "answer": "Every manager; the HR department assists as a staff specialist.",
+      "section_key": "staffing"
+    },
+    {
+      "key": "hrm",
+      "prompt": "How is staffing related to human resource management?",
+      "answer": "Staffing is a managerial function; HRM is the broader specialised field that includes it.",
+      "section_key": "hrm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "staffing",
+      "title": "Staffing",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Koontz and O'Donnell**: staffing involves '**filling, and keeping filled, the positions** in the organisation structure' by identifying workforce requirements, taking stock of the people available, and recruiting, selecting, placing, promoting, appraising, compensating and training. It concerns the **human element**: the right person in the right job at the right time."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Content"
+          ],
+          "rows": [
+            [
+              "1. Estimating manpower requirements",
+              "Workload analysis and workforce analysis: how many, of what kind"
+            ],
+            [
+              "2. Recruitment",
+              "Searching for candidates and stimulating them to apply; internal and external sources"
+            ],
+            [
+              "3. Selection",
+              "Tests, interviews, reference and medical checks; choosing the best"
+            ],
+            [
+              "4. Placement and orientation",
+              "Putting the person on the job; introduction to colleagues and rules"
+            ],
+            [
+              "5. Training and development",
+              "Improving skills for the present job and growth for the future"
+            ],
+            [
+              "6. Performance appraisal",
+              "Evaluating performance against standards"
+            ],
+            [
+              "7. Promotion and career planning",
+              "Movement to higher positions"
+            ],
+            [
+              "8. Compensation",
+              "Pay, incentives and benefits"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A function of **every manager**, at all levels."
+            },
+            {
+              "text": "A **continuous** activity: people leave, retire and are promoted."
+            },
+            {
+              "text": "Deals with people, so it is the most delicate function."
+            },
+            {
+              "text": "Supported by the human resource department, which gives specialist advice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Organising",
+            "Staffing"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "Creating the structure of roles and relationships",
+              "Filling the roles with people"
+            ],
+            [
+              "Focus",
+              "Jobs, authority, departments",
+              "People: their selection, growth and pay"
+            ],
+            [
+              "Output",
+              "Organisation structure and chart",
+              "A competent, satisfied workforce"
+            ],
+            [
+              "Sequence",
+              "Follows planning",
+              "Follows organising"
+            ],
+            [
+              "Main steps",
+              "Division of work, departmentalisation, assignment, reporting relationships",
+              "Manpower planning, recruitment, selection, training, appraisal, compensation"
+            ],
+            [
+              "Deals with",
+              "Positions",
+              "Position-holders"
+            ],
+            [
+              "Principle",
+              "Unity of command, span of control",
+              "Right person for the right job"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Organising answers '**what positions are needed and how do they relate?**' Staffing answers '**who will occupy them?**' An excellent structure staffed with unsuitable people fails; so do able people in a confused structure. Early writers treated staffing as part of organising; it is now a **separate function** because of the importance of people and the growth of personnel management."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A hospital adds a 20-bed cardiac unit. Separate the organising decisions from the staffing decisions.",
+          "steps": [
+            "Organising: create the unit under the medical director; define positions (unit head, two cardiologists, eight nurses, two technicians); decide that nurses report to the nursing superintendent for discipline and to the unit head for clinical work; delegate purchase authority up to a limit.",
+            "Staffing: estimate numbers per shift; advertise and interview cardiologists; select nurses with critical-care training; orient them; arrange training on the new equipment; fix pay and appraisal."
+          ],
+          "answer": "Positions and reporting lines are organising; finding, preparing and paying the people is staffing."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Organising",
+            "definition": "Designs the boxes on the chart."
+          },
+          "b": {
+            "term": "Staffing",
+            "definition": "Puts names in the boxes and keeps them capable."
+          },
+          "difference": "Structure versus people.",
+          "test": "A vacancy is created by organising and filled by staffing.",
+          "common_error": "Listing recruitment as a step in organising."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Recruitment, selection and training",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Recruitment",
+            "Selection"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "Searching for and attracting candidates",
+              "Choosing the most suitable"
+            ],
+            [
+              "Nature",
+              "Positive: encourages many to apply",
+              "Negative: rejects the unsuitable"
+            ],
+            [
+              "Sequence",
+              "First",
+              "After recruitment"
+            ],
+            [
+              "Contract",
+              "No contract of service",
+              "Leads to a contract"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Source of recruitment",
+            "Examples",
+            "Merit"
+          ],
+          "rows": [
+            [
+              "Internal",
+              "Transfers, promotions",
+              "Motivates staff; cheaper; known performance"
+            ],
+            [
+              "External",
+              "Advertisements, campus recruitment, employment exchanges, placement agencies, web portals, employee referrals",
+              "Fresh talent; wider choice"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Training",
+            "definition": "Job-oriented; improves skill for the present job; short-term."
+          },
+          "b": {
+            "term": "Development",
+            "definition": "Career-oriented; overall growth of the person; long-term."
+          },
+          "difference": "Skill for a job versus growth of a person.",
+          "test": "Machine operation: training. A leadership programme: development.",
+          "common_error": "Using the terms as identical."
+        }
+      ]
+    },
+    {
+      "key": "hrm",
+      "title": "Staffing and human resource management",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Staffing",
+              "text": "A function performed by all managers."
+            },
+            {
+              "label": "Human resource management",
+              "text": "A wider specialised field: human resource planning, industrial relations, welfare, grievance handling, legal compliance, in addition to staffing activities."
+            },
+            {
+              "label": "Line and staff",
+              "text": "The line manager decides whom to appoint to his team; the HR department advises, administers tests and keeps records."
+            },
+            {
+              "label": "Importance of staffing",
+              "text": "Competent personnel, higher performance, continuous survival and growth through succession planning, optimum use of human resources, better job satisfaction and morale."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can staffing be done before organising?",
+              "a": "Not sensibly. Without defined jobs there is no basis for deciding how many people, with what skills, are needed. In a running organisation the two interact, since available talent can influence how jobs are designed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Staffing is 'filling and keeping filled the positions in the organisation structure'."
+            },
+            {
+              "angle": "Staffing follows organising."
+            },
+            {
+              "angle": "Recruitment is a positive process; selection is negative."
+            },
+            {
+              "angle": "Estimating manpower requirements is the first step in staffing."
+            },
+            {
+              "angle": "Organising creates the structure; staffing provides the people."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

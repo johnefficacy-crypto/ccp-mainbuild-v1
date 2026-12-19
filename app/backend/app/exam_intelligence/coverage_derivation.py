@@ -358,6 +358,39 @@ def _existing_coverage_rows(
     return rows
 
 
+def _topics_locked_on_a_phase(
+    sb: Any, exam_id: str, topic_ids: list[str]
+) -> set[str] | None:
+    """COV-RESECT-1 R5 — topics of *exam_id* holding a ``locked`` coverage row on
+    any phase (``exam_phase_id IS NOT NULL``, any cycle). An exam-wide
+    derivation treats these as covered and proposes no exam-wide row for them.
+    Returns ``None`` on read failure.
+    """
+    if not topic_ids:
+        return set()
+    found: set[str] = set()
+    for chunk in [topic_ids[i : i + _BATCH] for i in range(0, len(topic_ids), _BATCH)]:
+
+        def _page(from_n: int, to_n: int, c: list[str] = chunk) -> Any:
+            return (
+                sb.table("exam_topic_coverage")
+                .select("id, topic_id, exam_phase_id", count="exact")
+                .eq("exam_id", exam_id)
+                .in_("topic_id", c)
+                .eq("reviewer_status", "locked")
+                .not_.is_("exam_phase_id", None)
+                .order("id")
+                .range(from_n, to_n)
+                .execute()
+            )
+
+        batch = _paginate(_page, table="exam_topic_coverage", operation="select_locked_on_phase")
+        if batch is None:
+            return None
+        found.update(str(r["topic_id"]) for r in batch if r.get("topic_id") and r.get("exam_phase_id"))
+    return found
+
+
 def _sections_by_subject(
     sb: Any, exam_phase_id: str
 ) -> dict[str, list[str]] | None:
@@ -784,6 +817,7 @@ def derive_topic_coverage(
             "deltas": list[dict],     # proposed-vs-current comparisons (PD-4b)
             "triage": list[dict],     # model_generated rows flagged (topic_id, row_id)
             "stale_reconciled": int,  # P1-3: derivation-owned rows flagged stale=true
+            "covered_on_phase": int,  # R5: exam-wide only — topics locked on a phase, no row proposed
             "stale_rows": list[dict],  # (topic_id, row_id) flagged this run
             "dry_run": bool,
             "proposed": list[dict],   # dry-run only: rows a live run would write
@@ -827,6 +861,7 @@ def derive_topic_coverage(
         "triage": [],
         "stale_reconciled": 0,
         "stale_rows": [],
+        "covered_on_phase": 0,
         "dry_run": dry_run,
         "proposed": [],
     }
@@ -895,12 +930,22 @@ def derive_topic_coverage(
         r["topic_id"]: r for r in existing_rows if r.get("topic_id")
     }
 
+    # ── 4a. R5: exam-wide derivation — a topic already locked on a phase is
+    # covered. Phase-scoped derivation is unchanged (never reads this).
+    locked_on_phase: set[str] = set()
+    if not exam_phase_id:
+        found = _topics_locked_on_a_phase(sb, exam_id, topic_ids)
+        if found is None:
+            return {**zero, "read_error": True}
+        locked_on_phase = found
+
     # ── 4b. Section attribution (§5.3) — two reads for the whole run ──────
     section_by_topic = _resolve_section_ids(sb, exam_phase_id, topic_ids)
     if section_by_topic is None:
         return {**zero, "read_error": True}
 
     written = updated = skipped = triaged = no_row = errors = 0
+    covered_on_phase = 0
     deltas: list[dict[str, Any]] = []
     triage: list[dict[str, Any]] = []
     proposed_rows: list[dict[str, Any]] = []
@@ -928,9 +973,13 @@ def derive_topic_coverage(
         if proposed is None:
             no_row += 1
             continue
-        proposed_rows.append(proposed)
 
         existing = existing_by_topic.get(tid)
+        if existing is None and tid in locked_on_phase:
+            # R5: covered on a phase — an exam-wide draft would duplicate it.
+            covered_on_phase += 1
+            continue
+        proposed_rows.append(proposed)
 
         if existing is None:
             # No row at this scope/topic yet — safe to insert a fresh
@@ -1141,6 +1190,7 @@ def derive_topic_coverage(
         "triage": triage,
         "stale_reconciled": stale_reconciled,
         "stale_rows": stale_rows,
+        "covered_on_phase": covered_on_phase,
         "dry_run": dry_run,
         "proposed": proposed_rows,
     }

@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-kcc-agricultural-credit",
+  "title": "Kisan Credit Card and agricultural credit",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "37a6c1ba-a15d-4d85-baff-09ffe944f42e",
+    "microtopic_name": "Kisan Credit Card and agricultural credit"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Circular on Kisan Credit Card Scheme",
+    "Modified Interest Subvention Scheme, RBI circular for 2025-26",
+    "RBI circular of 6 December 2024 on collateral-free agricultural loans",
+    "NABARD All India Rural Financial Inclusion Survey (NAFIS) 2021-22"
+  ],
+  "one_line": "The Kisan Credit Card (1998) gives farmers a revolving crop loan limit; loans up to ₹3 lakh carry 7% interest and an effective 4% on prompt repayment, and collateral-free credit goes up to ₹2 lakh.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "start",
+      "prompt": "When was the Kisan Credit Card introduced and on whose model?",
+      "answer": "1998, on a model scheme prepared by NABARD following the R. V. Gupta Committee.",
+      "section_key": "kcc"
+    },
+    {
+      "key": "rate",
+      "prompt": "What interest does a farmer pay on a KCC crop loan up to ₹3 lakh?",
+      "answer": "7% a year; 4% if repaid on time, because of a 3% prompt repayment incentive.",
+      "section_key": "miss"
+    },
+    {
+      "key": "subvention",
+      "prompt": "What interest subvention do lenders receive under MISS?",
+      "answer": "1.5% a year on short-term loans up to ₹3 lakh.",
+      "section_key": "miss"
+    },
+    {
+      "key": "collateral",
+      "prompt": "Up to what amount are agricultural loans collateral-free?",
+      "answer": "₹2 lakh per borrower from 1 January 2025 (earlier ₹1.6 lakh).",
+      "section_key": "kcc"
+    },
+    {
+      "key": "validity",
+      "prompt": "For how long is a KCC limit valid?",
+      "answer": "Five years, with annual review and a 10% yearly increase in the limit built in.",
+      "section_key": "kcc"
+    },
+    {
+      "key": "allied",
+      "prompt": "Since when does KCC cover animal husbandry and fisheries?",
+      "answer": "2018-19 (Budget announcement), implemented from February 2019, for working capital.",
+      "section_key": "kcc"
+    },
+    {
+      "key": "count",
+      "prompt": "How many operative KCC accounts are there?",
+      "answer": "About 7.72 crore with outstanding credit of about ₹10.2 lakh crore.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Agricultural credit in outline",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Farm credit is classed by term: **short-term** (crop loans, up to 12 to 18 months), **medium-term** and **long-term** (investment in wells, machinery, orchards). Institutional lenders are commercial banks, which supply the bulk, regional rural banks and cooperatives; the Government sets an annual **ground-level credit target** and banks must lend **18%** of adjusted net bank credit to agriculture under priority sector rules. Non-institutional sources (moneylenders, traders, relatives) still serve many small and tenant farmers at high rates. The Kisan Credit Card is the main channel for short-term institutional credit."
+        }
+      ]
+    },
+    {
+      "key": "kcc",
+      "title": "Kisan Credit Card",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "**1998**; revised in 2004 to include term credit and in 2012 (T. M. Bhasin working group) into the present form."
+            },
+            {
+              "label": "Who",
+              "text": "Owner cultivators, tenant farmers, oral lessees, sharecroppers, self-help groups and joint liability groups of farmers; since **2019** also animal husbandry and fisheries farmers for working capital."
+            },
+            {
+              "label": "Purposes",
+              "text": "Cultivation, post-harvest expenses, marketing loan, household consumption, maintenance of farm assets, and investment credit."
+            },
+            {
+              "label": "Limit",
+              "text": "First-year short-term limit = scale of finance × area + 10% for post-harvest and consumption + 20% for maintenance of farm assets + insurance premium. It rises **10% each year**; the five-year limit is sanctioned at the start."
+            },
+            {
+              "label": "Validity and form",
+              "text": "**Five years**; a revolving cash credit with any number of drawals and repayments, operated through a **RuPay Kisan card**."
+            },
+            {
+              "label": "Security",
+              "text": "No collateral up to **₹2 lakh** (raised from ₹1.6 lakh from 1 January 2025); no processing fee on loans up to ₹3 lakh."
+            },
+            {
+              "label": "Issuers",
+              "text": "Commercial banks, RRBs, small finance banks and cooperatives."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "First-year short-term KCC limit",
+          "latex": "L_1 = (S \\times A)\\,(1 + 0.10 + 0.20) + \\text{insurance premium}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer grows paddy on 2 hectares. The district scale of finance is ₹60,000 a hectare and insurance premium is ₹2,400. Find the first-year short-term limit and the limit for the second year.",
+          "steps": [
+            "Crop component = 60,000 × 2 = ₹1,20,000.",
+            "Post-harvest and consumption at 10% = ₹12,000; farm asset maintenance at 20% = ₹24,000.",
+            "First-year limit = 1,20,000 + 12,000 + 24,000 + 2,400 = ₹1,58,400.",
+            "Second year = first-year limit plus 10% = 1,58,400 × 1.10 = ₹1,74,240."
+          ],
+          "answer": "₹1,58,400 in the first year and ₹1,74,240 in the second; both are within the ₹2 lakh collateral-free ceiling."
+        }
+      ]
+    },
+    {
+      "key": "miss",
+      "title": "Modified Interest Subvention Scheme",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Rate"
+          ],
+          "rows": [
+            [
+              "Lending rate to farmer on short-term loans up to ₹3 lakh",
+              "7% a year"
+            ],
+            [
+              "Interest subvention paid to lending institution",
+              "1.5% a year"
+            ],
+            [
+              "Prompt repayment incentive to farmer",
+              "3% a year"
+            ],
+            [
+              "Effective rate for a farmer who repays on time",
+              "4% a year"
+            ],
+            [
+              "Sub-limit for animal husbandry and fisheries alone",
+              "₹2 lakh"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The scheme is a Central Sector Scheme implemented through RBI and NABARD. Budget **2025-26** announced raising the loan limit under the scheme from ₹3 lakh to **₹5 lakh**. Post-harvest loans against negotiable warehouse receipts get the same benefit for six months for small and marginal farmers with a KCC."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Interest subvention",
+            "definition": "1.5% paid by the Government to the bank so that it can lend at 7%."
+          },
+          "b": {
+            "term": "Prompt repayment incentive",
+            "definition": "3% given to the farmer who repays on or before the due date."
+          },
+          "difference": "Subvention goes to the lender; the incentive goes to the borrower.",
+          "test": "The 4% effective rate needs timely repayment within one year.",
+          "common_error": "Saying all KCC borrowers pay 4%."
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "kcc-accounts",
+              "claim": "Operative Kisan Credit Card accounts and outstanding credit (Government statement, March 2026)",
+              "value": "About 7.72 crore accounts; about ₹10.2 lakh crore outstanding",
+              "as_of": "2026-03-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "glc-2023-24",
+              "claim": "Agricultural credit flow, 2023-24",
+              "value": "₹25.49 lakh crore",
+              "as_of": "2024-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "nafis",
+              "claim": "Average monthly income of rural households, NAFIS 2021-22",
+              "value": "₹12,698; 57% of rural households were agricultural",
+              "as_of": "2024-10-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "NABARD"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Ground-level agricultural credit has exceeded its annual target every year for more than a decade. Concerns are regional concentration in the south, a falling share of long-term investment credit, exclusion of tenant farmers, and periodic loan waivers that weaken repayment culture."
+        }
+      ]
+    },
+    {
+      "key": "allied",
+      "title": "Related measures",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kisan Rin Portal",
+              "text": "2023: single view of KCC accounts and subvention claims."
+            },
+            {
+              "label": "Ghar-Ghar KCC Abhiyaan",
+              "text": "Saturation drive to cover all PM-KISAN beneficiaries."
+            },
+            {
+              "label": "Priority sector",
+              "text": "Agriculture 18% of adjusted net bank credit, with 10% for small and marginal farmers."
+            },
+            {
+              "label": "Joint liability groups",
+              "text": "NABARD-promoted groups of four to ten tenant farmers who borrow on mutual guarantee."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year KCC was introduced: 1998 (distractors: 1995, 2004)."
+            },
+            {
+              "angle": "Effective interest on prompt repayment: 4% (7% minus 3%)."
+            },
+            {
+              "angle": "Collateral-free limit for agricultural loans: ₹2 lakh from 1 January 2025 (distractors: ₹1 lakh, ₹1.6 lakh, ₹3 lakh)."
+            },
+            {
+              "angle": "Validity of a KCC: five years."
+            },
+            {
+              "angle": "Annual increase built into the KCC limit: 10%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

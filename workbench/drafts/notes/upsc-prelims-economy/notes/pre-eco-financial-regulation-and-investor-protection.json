@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-financial-regulation-and-investor-protection",
+  "title": "Financial regulators and investor protection",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "8f03c3e9-d885-45fa-b2e4-aeebe1422591",
+    "microtopic_name": "Financial regulation and investor protection"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Deposit Insurance and Credit Guarantee Corporation Act, 1961 (amended 2021)",
+    "Securities and Exchange Board of India Act, 1992; IRDA Act, 1999; PFRDA Act, 2013; IFSCA Act, 2019",
+    "Reserve Bank - Integrated Ombudsman Scheme, 2021",
+    "Banning of Unregulated Deposit Schemes Act, 2019"
+  ],
+  "one_line": "India has sectoral financial regulators (RBI, SEBI, IRDAI, PFRDA, IFSCA) coordinated by the FSDC under the Finance Minister; bank deposits are insured up to ₹5 lakh by DICGC.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "fsdc",
+      "prompt": "Who chairs the FSDC?",
+      "answer": "The Union Finance Minister; its sub-committee is chaired by the RBI Governor. It was set up in December 2010.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "dicgc",
+      "prompt": "What is the deposit insurance cover?",
+      "answer": "₹5 lakh per depositor per bank, covering principal and interest, since 4 February 2020.",
+      "section_key": "protect"
+    },
+    {
+      "key": "days",
+      "prompt": "How fast must DICGC pay when a bank is put under restrictions?",
+      "answer": "Within 90 days, under the 2021 amendment.",
+      "section_key": "protect"
+    },
+    {
+      "key": "irdai",
+      "prompt": "When was IRDAI set up and where is it based?",
+      "answer": "Under the IRDA Act, 1999 (functional from 2000); headquartered in Hyderabad.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "ifsca",
+      "prompt": "What does IFSCA regulate?",
+      "answer": "All financial services in International Financial Services Centres, at present GIFT City, Gandhinagar; set up in 2020.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "scores",
+      "prompt": "What is SCORES?",
+      "answer": "SEBI's online complaints redress system for investors, launched in 2011.",
+      "section_key": "protect"
+    },
+    {
+      "key": "iepf",
+      "prompt": "What goes into the Investor Education and Protection Fund?",
+      "answer": "Dividends and shares unclaimed for seven years, among other amounts, under section 125 of the Companies Act, 2013.",
+      "section_key": "protect"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "A sectoral model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India regulates finance by sector: one regulator each for banking, securities, insurance and pensions, instead of a single super-regulator. The **Financial Sector Legislative Reforms Commission** (Justice **B.N. Srikrishna**, report 2013) proposed a unified code and fewer agencies; its consumer-protection ideas were adopted in part. Coordination and financial stability are handled by the **Financial Stability and Development Council**."
+        }
+      ]
+    },
+    {
+      "key": "regulators",
+      "title": "The regulators",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Statute and year",
+            "Remit"
+          ],
+          "rows": [
+            [
+              "**RBI**",
+              "RBI Act, 1934",
+              "Banks, NBFCs, payment systems, forex, money and government securities markets"
+            ],
+            [
+              "**SEBI**",
+              "SEBI Act, 1992",
+              "Stock exchanges, brokers, mutual funds, listed companies' disclosures, commodity derivatives"
+            ],
+            [
+              "**IRDAI**",
+              "IRDA Act, 1999; Hyderabad",
+              "Insurers and intermediaries"
+            ],
+            [
+              "**PFRDA**",
+              "PFRDA Act, 2013 (interim body 2003)",
+              "National Pension System and Atal Pension Yojana"
+            ],
+            [
+              "**IFSCA**",
+              "IFSCA Act, 2019; functional 2020",
+              "Unified regulator in IFSCs: banking, capital market, insurance, funds"
+            ],
+            [
+              "**IBBI**",
+              "Insolvency and Bankruptcy Code, 2016",
+              "Insolvency professionals and processes"
+            ],
+            [
+              "NABARD; NHB; SIDBI",
+              "1982; 1988; 1990",
+              "Supervise or refinance rural credit, housing finance, small industry"
+            ],
+            [
+              "Ministry of Corporate Affairs",
+              "Companies Act, 2013",
+              "Company law, Nidhis, Serious Fraud Investigation Office"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**FSDC** (2010): Finance Minister in the chair; members include the heads of the RBI, SEBI, IRDAI, PFRDA, IFSCA and IBBI and finance ministry secretaries. It is **not statutory**."
+            },
+            {
+              "text": "**Securities Appellate Tribunal** hears appeals against SEBI, IRDAI and PFRDA orders."
+            },
+            {
+              "text": "The Forward Markets Commission merged into SEBI in 2015."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sebi-chair",
+              "claim": "Chairperson of SEBI",
+              "value": "Tuhin Kanta Pandey, since 1 March 2025, for a three-year term",
+              "as_of": "2025-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "protect",
+      "title": "Protection for savers and investors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mechanism",
+            "What it gives"
+          ],
+          "rows": [
+            [
+              "**DICGC**",
+              "Wholly owned RBI subsidiary under the 1961 Act; insures deposits in commercial, regional rural, local area and cooperative banks up to **₹5 lakh**; banks pay the premium"
+            ],
+            [
+              "RBI Integrated Ombudsman, 2021",
+              "'One Nation, One Ombudsman' for complaints against banks, NBFCs, payment operators and credit information companies; free of cost"
+            ],
+            [
+              "SEBI **SCORES** and SMART ODR",
+              "Online complaint filing; online conciliation and arbitration"
+            ],
+            [
+              "Investor Protection Funds",
+              "Exchange-level funds compensating clients of defaulting brokers"
+            ],
+            [
+              "**IEPF**",
+              "Unclaimed dividends, matured deposits and shares after seven years; run by the IEPF Authority under the Corporate Affairs Ministry"
+            ],
+            [
+              "Insurance Ombudsman; Bima Bharosa",
+              "Policyholder grievances"
+            ],
+            [
+              "Depositor Education and Awareness Fund",
+              "RBI fund for bank deposits unclaimed for ten years; UDGAM portal to search them"
+            ],
+            [
+              "Consumer Protection Act, 2019",
+              "Financial services count as 'service'; consumer commissions can award compensation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ponzi and unregulated schemes",
+              "text": "The **Banning of Unregulated Deposit Schemes Act, 2019** bans deposit-taking outside the listed regulated schemes; the Prize Chits and Money Circulation Schemes (Banning) Act, 1978 bans money-circulation schemes."
+            },
+            {
+              "label": "Collective investment schemes",
+              "text": "Pooled schemes of ₹100 crore or more are deemed CIS and need SEBI registration."
+            },
+            {
+              "label": "Not insured by DICGC",
+              "text": "Deposits of governments and foreign governments, inter-bank deposits, deposits with NBFCs and primary cooperative societies."
+            },
+            {
+              "label": "Premium",
+              "text": "A risk-based premium framework for deposit insurance applies from 1 April 2026; earlier a flat 12 paise per ₹100."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending change: Securities Markets Code, 2025",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025** was introduced in Parliament on **18 December 2025**; the Standing Committee reported on it on **23 July 2026**. It would replace the **SEBI Act, 1992**, the **Securities Contracts (Regulation) Act, 1956** and the **Depositories Act, 1996** with one law. It is **not enacted** as of December 2026, so the section numbers in this note are still the law. If it is enacted, the rules will be renumbered; check which law is in force on your exam date."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India / Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The FSDC is chaired by the Governor of the RBI. (2) DICGC insures deposits held with NBFCs. (3) The deposit insurance limit of ₹5 lakh includes both principal and interest. How many are correct?",
+          "steps": [
+            "Statement 1: the Finance Minister chairs it; the Governor chairs the sub-committee. Incorrect.",
+            "Statement 2: only banks, including cooperative banks, are insured. Incorrect.",
+            "Statement 3: the cap applies to principal plus interest, per depositor per bank. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IRDAI",
+            "definition": "Insurance regulator; Hyderabad; 1999 Act."
+          },
+          "b": {
+            "term": "PFRDA",
+            "definition": "Pension regulator; New Delhi; 2013 Act; runs NPS and APY."
+          },
+          "difference": "Insurance versus pensions.",
+          "test": "National Pension System questions point to PFRDA.",
+          "common_error": "Assuming EPFO is regulated by PFRDA; it is under the Labour Ministry."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching regulator to headquarters or statute: IRDAI with Hyderabad, IFSCA with GIFT City, PFRDA with the 2013 Act."
+            },
+            {
+              "angle": "Statement set on DICGC: RBI subsidiary, ₹5 lakh, per depositor per bank, premium paid by banks. Trap: 'premium is paid by depositors'."
+            },
+            {
+              "angle": "Statement set on FSDC: non-statutory, Finance Minister chairs. Trap: 'established under the RBI Act'."
+            },
+            {
+              "angle": "'Which of the following are covered by deposit insurance?' Savings, current, fixed and recurring deposits are; inter-bank and government deposits are not."
+            },
+            {
+              "angle": "Chronological ordering of regulators: RBI (1935), SEBI (1992), IRDAI (1999), PFRDA Act (2013), IFSCA (2020)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

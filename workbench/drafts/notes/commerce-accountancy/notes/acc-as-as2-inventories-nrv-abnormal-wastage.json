@@ -1,0 +1,314 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-as-as2-inventories-nrv-abnormal-wastage",
+  "title": "AS 2: inventories, NRV, abnormal wastage",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Standards (AS)",
+    "topic_id": "860a4427-fa07-4e99-bb78-70a837ece661",
+    "microtopic_id": "22f081a2-6718-436e-ac55-594bcf98fb5a",
+    "microtopic_name": "AS 2 — inventories, NRV, abnormal wastage"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 2 (Revised), Valuation of Inventories",
+    "Companies (Accounting Standards) Rules, 2021",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "AS 2 values inventories at the lower of cost and net realisable value; cost covers purchase, conversion and other costs of bringing stock to its present location and condition, and excludes abnormal wastage.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rule",
+      "prompt": "State the measurement rule of AS 2.",
+      "answer": "Inventories are valued at the lower of cost and net realisable value.",
+      "section_key": "rule"
+    },
+    {
+      "key": "nrv",
+      "prompt": "Define net realisable value.",
+      "answer": "Estimated selling price in the ordinary course of business less estimated costs of completion and costs necessary to make the sale.",
+      "section_key": "nrv"
+    },
+    {
+      "key": "cost",
+      "prompt": "What does cost of inventories comprise?",
+      "answer": "Costs of purchase, costs of conversion and other costs incurred in bringing the inventories to their present location and condition.",
+      "section_key": "cost"
+    },
+    {
+      "key": "excluded",
+      "prompt": "Name four costs excluded from inventory cost.",
+      "answer": "Abnormal wastage, storage costs (unless necessary in production), administrative overheads and selling and distribution costs.",
+      "section_key": "cost"
+    },
+    {
+      "key": "formula",
+      "prompt": "Which cost formulas are permitted?",
+      "answer": "FIFO or weighted average; specific identification for items not ordinarily interchangeable. LIFO is not permitted.",
+      "section_key": "cost"
+    },
+    {
+      "key": "fixed",
+      "prompt": "On what basis are fixed production overheads allocated?",
+      "answer": "Normal capacity; unallocated overheads are expensed.",
+      "section_key": "cost"
+    },
+    {
+      "key": "raw",
+      "prompt": "When are raw materials written down below cost?",
+      "answer": "Only when the finished goods in which they will be used are expected to sell below cost; replacement cost may then be the best measure of NRV.",
+      "section_key": "nrv"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Scope and the basic rule",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Inventories** are assets (a) held for sale in the ordinary course of business, (b) in the process of production for such sale, or (c) in the form of materials or supplies to be consumed in production or in rendering services. They are measured at the **lower of cost and net realisable value (NRV)**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "AS 2 does not apply to",
+            "Covered by"
+          ],
+          "rows": [
+            [
+              "Work in progress under construction contracts",
+              "AS 7"
+            ],
+            [
+              "Work in progress of service providers",
+              "—"
+            ],
+            [
+              "Shares, debentures and other financial instruments held as stock-in-trade",
+              "AS 13"
+            ],
+            [
+              "Producers' inventories of livestock, agricultural and forest products, mineral oils, ores and gases, measured at NRV by established practice",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Spare parts, servicing equipment and stand-by equipment that meet the definition of property, plant and equipment are accounted for under **AS 10**; otherwise they are inventory."
+        }
+      ]
+    },
+    {
+      "key": "cost",
+      "title": "Cost",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Includes",
+            "Excludes"
+          ],
+          "rows": [
+            [
+              "Cost of purchase",
+              "Purchase price, non-refundable duties and taxes, freight inwards, other directly attributable costs",
+              "Trade discounts, rebates, duty drawbacks, refundable taxes (such as GST input credit)"
+            ],
+            [
+              "Cost of conversion",
+              "Direct labour; variable production overheads on actual production; fixed production overheads on **normal capacity**",
+              "Unallocated fixed overhead from low production: expensed"
+            ],
+            [
+              "Other costs",
+              "Only those that bring inventory to its present location and condition, such as design for a specific customer",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Abnormal wastage",
+              "text": "Abnormal amounts of wasted materials, labour or other production costs are **expensed in the period**."
+            },
+            {
+              "label": "Storage costs",
+              "text": "Excluded, unless necessary in the production process before a further stage, as in maturing wine or timber."
+            },
+            {
+              "label": "Administrative overheads",
+              "text": "Excluded if they do not contribute to bringing inventory to its present location and condition."
+            },
+            {
+              "label": "Selling and distribution costs",
+              "text": "Excluded."
+            },
+            {
+              "label": "Interest",
+              "text": "Usually excluded; AS 16 allows capitalisation only for inventories that take a substantial period to get ready for sale."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Cost formula",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Specific identification",
+              "Items not ordinarily interchangeable; goods produced for specific projects"
+            ],
+            [
+              "FIFO or weighted average",
+              "Interchangeable items"
+            ],
+            [
+              "Standard cost or retail method",
+              "Allowed for convenience if results approximate cost"
+            ],
+            [
+              "LIFO, base stock",
+              "Not permitted"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A factory's normal capacity is 10,000 units; fixed production overhead is ₹5,00,000. Actual production is 8,000 units, of which 1,000 are in closing stock. Material and labour cost ₹150 a unit. Abnormal wastage of material costing ₹30,000 occurred. Value the closing stock.",
+          "steps": [
+            "Fixed overhead rate = 5,00,000 ÷ 10,000 = ₹50 a unit (normal capacity).",
+            "Cost per unit = 150 + 50 = ₹200.",
+            "Closing stock = 1,000 × 200 = ₹2,00,000.",
+            "Unallocated fixed overhead = 5,00,000 − 8,000 × 50 = ₹1,00,000: expensed.",
+            "Abnormal wastage ₹30,000: expensed."
+          ],
+          "answer": "Closing stock ₹2,00,000. Using actual production would have given ₹62.50 a unit and overstated stock."
+        }
+      ]
+    },
+    {
+      "key": "nrv",
+      "title": "Net realisable value",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Net realisable value",
+          "latex": "\\text{NRV} = \\text{Estimated selling price} - \\text{Costs of completion} - \\text{Costs necessary to make the sale}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Item by item",
+              "text": "The comparison of cost and NRV is made item by item, or for groups of similar or related items; not on total stock."
+            },
+            {
+              "label": "Firm sales contracts",
+              "text": "NRV of stock held for a firm contract is based on the contract price."
+            },
+            {
+              "label": "Raw materials",
+              "text": "Not written down if the finished product will sell at or above cost. If it will not, materials are written down, and **replacement cost** may be the best measure of their NRV."
+            },
+            {
+              "label": "Reassessment",
+              "text": "NRV is assessed at each balance sheet date; events after the date that confirm conditions at the date are considered."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Stock: Item A cost ₹1,00,000, NRV ₹1,20,000; Item B cost ₹80,000, NRV ₹70,000; Item C cost ₹60,000, NRV ₹55,000. Value the stock.",
+          "steps": [
+            "A: lower is cost ₹1,00,000.",
+            "B: lower is NRV ₹70,000.",
+            "C: lower is NRV ₹55,000.",
+            "Total = ₹2,25,000."
+          ],
+          "answer": "₹2,25,000 item by item. On a global basis it would be ₹2,40,000 (cost) against ₹2,45,000 (NRV), which AS 2 does not allow."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Net realisable value",
+            "definition": "Entity-specific: what the business expects to realise on sale, net of costs."
+          },
+          "b": {
+            "term": "Fair value / replacement cost",
+            "definition": "Market-based: price to buy or exchange the item today."
+          },
+          "difference": "NRV looks at the firm's own selling outcome.",
+          "test": "Replacement cost is used only as a proxy for raw materials.",
+          "common_error": "Valuing finished goods at replacement cost."
+        }
+      ]
+    },
+    {
+      "key": "disclosure",
+      "title": "Disclosure and Ind AS 2",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disclose",
+              "text": "Accounting policies including the cost formula; total carrying amount and its classification (raw materials and components, work in progress, finished goods, stock-in-trade, stores and spares, loose tools)."
+            },
+            {
+              "label": "Ind AS 2 differences",
+              "text": "Requires the same cost formula for inventories of similar nature and use; deals with reversal of write-downs; excludes biological assets; requires disclosure of inventories recognised as expense."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is normal wastage part of inventory cost?",
+              "a": "Yes. Normal loss is an expected cost of production and is absorbed by good units. Only abnormal wastage is kept out and expensed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Inventories are valued at lower of cost and net realisable value."
+            },
+            {
+              "angle": "Abnormal wastage is excluded from the cost of inventories."
+            },
+            {
+              "angle": "LIFO is not permitted under AS 2."
+            },
+            {
+              "angle": "Fixed production overheads are allocated on normal capacity."
+            },
+            {
+              "angle": "Selling and distribution costs are excluded from inventory cost."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

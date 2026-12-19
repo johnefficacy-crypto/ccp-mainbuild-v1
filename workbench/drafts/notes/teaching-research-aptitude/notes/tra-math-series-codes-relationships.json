@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-math-series-codes-relationships",
+  "title": "Number series, letter series, codes and relationships",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Mathematical Reasoning and Aptitude",
+    "topic_id": "80642451-2c57-4333-a502-9bc077bdba95",
+    "microtopic_id": "6bb51ff3-310e-4193-af8e-566f1728a27d",
+    "microtopic_name": "Number series, Letter series, Codes and Relationships"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit VI Mathematical Reasoning and Aptitude (National Testing Agency)",
+    "NCERT Mathematics textbooks, Classes VIII to XI (comparing quantities, ratio, sequences and series, mathematical reasoning)",
+    "R.S. Aggarwal, A Modern Approach to Verbal and Non-Verbal Reasoning"
+  ],
+  "one_line": "Series hide a rule (differences, ratios, squares, primes, alternation); coding shifts or renumbers letters; relationship questions need a family tree drawn from the speaker's view.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "first-diff",
+      "prompt": "What is the first check for a number series?",
+      "answer": "Take successive differences; if they are constant the series is arithmetic, otherwise check second differences.",
+      "section_key": "number"
+    },
+    {
+      "key": "ratio",
+      "prompt": "What if differences grow fast?",
+      "answer": "Check ratios (geometric series), squares, cubes or a mixed rule such as ×2 + 1.",
+      "section_key": "number"
+    },
+    {
+      "key": "alternate",
+      "prompt": "How do you spot two interleaved series?",
+      "answer": "Odd-position and even-position terms follow separate rules; test them apart.",
+      "section_key": "number"
+    },
+    {
+      "key": "ejoty",
+      "prompt": "Give the EJOTY aid for letter positions.",
+      "answer": "E = 5, J = 10, O = 15, T = 20, Y = 25.",
+      "section_key": "letter"
+    },
+    {
+      "key": "opposite",
+      "prompt": "How do you find a letter's opposite in the alphabet?",
+      "answer": "Opposite position = 27 − position; A ↔ Z, M ↔ N.",
+      "section_key": "letter"
+    },
+    {
+      "key": "tree",
+      "prompt": "What is the first step in a blood-relation problem?",
+      "answer": "Draw a family tree with generations, marking gender and the speaker's position.",
+      "section_key": "relations"
+    },
+    {
+      "key": "only",
+      "prompt": "What does 'only son of my grandfather' usually mean?",
+      "answer": "The speaker's father (if the speaker is the grandchild through that son).",
+      "section_key": "relations"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What is tested",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This is a **concept note**: it sets out the patterns and the method. Practice sets live in Interactive Practice. NET typically asks one or two questions each on number or letter series, coding–decoding and blood relations."
+        }
+      ]
+    },
+    {
+      "key": "number",
+      "title": "Number series",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Pattern",
+            "Example",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Constant difference",
+              "7, 12, 17, 22, …",
+              "+5"
+            ],
+            [
+              "Changing difference",
+              "2, 3, 5, 8, 12, …",
+              "+1, +2, +3, +4"
+            ],
+            [
+              "Ratio",
+              "3, 6, 12, 24, …",
+              "×2"
+            ],
+            [
+              "Mixed operation",
+              "2, 5, 11, 23, …",
+              "×2 + 1"
+            ],
+            [
+              "Squares or cubes",
+              "1, 4, 9, 16 … ; 1, 8, 27, 64 …",
+              "n², n³"
+            ],
+            [
+              "Near squares",
+              "3, 8, 15, 24, …",
+              "n² − 1"
+            ],
+            [
+              "Primes",
+              "2, 3, 5, 7, 11, 13, …",
+              "Consecutive primes"
+            ],
+            [
+              "Fibonacci type",
+              "1, 1, 2, 3, 5, 8, …",
+              "Sum of previous two"
+            ],
+            [
+              "Alternating",
+              "1, 10, 3, 20, 5, 30, …",
+              "Odd terms +2; even terms +10"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method",
+              "text": "(1) Differences; (2) second differences; (3) ratios; (4) squares, cubes, primes; (5) alternate terms; (6) mixed operations."
+            },
+            {
+              "label": "Wrong term",
+              "text": "Find the rule from most terms, then locate the one that breaks it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "letter",
+      "title": "Letter series and coding",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Letter",
+            "A",
+            "E",
+            "J",
+            "O",
+            "T",
+            "Y"
+          ],
+          "rows": [
+            [
+              "Position",
+              "1",
+              "5",
+              "10",
+              "15",
+              "20",
+              "25"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Letter series",
+              "text": "Convert letters to positions and treat as a number series; groups like AZ, BY, CX use opposite pairs."
+            },
+            {
+              "label": "Shift coding",
+              "text": "Each letter moved by a fixed number: CAT → DBU (+1)."
+            },
+            {
+              "label": "Reverse or opposite coding",
+              "text": "Letters replaced by opposites: CAT → XZG (27 − n)."
+            },
+            {
+              "label": "Position coding",
+              "text": "Letters replaced by numbers: CAT → 3-1-20."
+            },
+            {
+              "label": "Word-substitution coding",
+              "text": "'Sky' is called 'sea'… then 'where do fish live?' answers by the code word."
+            },
+            {
+              "label": "Mixed-language coding",
+              "text": "Compare sentences sharing words to isolate each word's code."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "relations",
+      "title": "Blood relations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method",
+              "text": "Start from the person named last in the statement; draw generations as levels; mark male (square or +) and female (circle or −); use horizontal lines for siblings and double lines for spouses."
+            },
+            {
+              "label": "Key equivalences",
+              "text": "Father's or mother's brother: uncle. Brother's or sister's son: nephew. Only son of one's grandfather (paternal): father. Mother's mother's only daughter: mother."
+            },
+            {
+              "label": "Coded relations",
+              "text": "A + B means A is the father of B, and so on: decode symbol by symbol, then draw the tree."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Pointing to a woman, Rahul says, 'She is the daughter of the only son of my grandfather.' How is she related to Rahul?",
+          "steps": [
+            "'Only son of my grandfather' is Rahul's father (Rahul has no paternal uncle).",
+            "Daughter of Rahul's father: a daughter of his parents.",
+            "So she is Rahul's sister."
+          ],
+          "answer": "She is Rahul's sister."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Paternal relation",
+            "definition": "Through the father: father's brother is paternal uncle (chacha)."
+          },
+          "b": {
+            "term": "Maternal relation",
+            "definition": "Through the mother: mother's brother is maternal uncle (mama)."
+          },
+          "difference": "Father's side versus mother's side.",
+          "test": "Trace the link from the speaker upward before naming the relative.",
+          "common_error": "Assuming 'grandfather' means paternal when the statement does not say so."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a series have more than one valid rule?",
+              "a": "In principle yes, but NET options are built so only one simple rule fits all given terms and one option. If two rules fit, prefer the simpler one and check it against every term."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Find the next term of a mixed-operation series; distractors follow only the difference rule."
+            },
+            {
+              "angle": "Find the wrong term in a series; it is usually near the middle."
+            },
+            {
+              "angle": "Code a word given another word's code; check whether the shift is constant or alternating."
+            },
+            {
+              "angle": "Blood relation via pointing statement; trap is an unstated gender."
+            },
+            {
+              "angle": "Letter series with skips (A, C, F, J, O: +2, +3, +4, +5)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

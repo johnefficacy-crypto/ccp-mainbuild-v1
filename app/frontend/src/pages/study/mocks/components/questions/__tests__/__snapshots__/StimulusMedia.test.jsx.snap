@@ -1,0 +1,49 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`text stimuli render as before and fetch nothing 1`] = `
+<div
+  class="question-stimuli"
+  data-testid="question-stimuli"
+>
+  <figure
+    class="mb-3 rounded border border-gray-200 bg-gray-50 px-3 py-2"
+    data-testid="question-stimulus-0"
+    dir="auto"
+  >
+    <figcaption
+      class="text-xs font-medium uppercase tracking-wide text-gray-500"
+    >
+      Passage
+    </figcaption>
+    <div
+      class="mt-1 text-sm text-gray-800"
+    >
+      <span
+        dir="auto"
+      >
+        Read the following passage.
+      </span>
+    </div>
+  </figure>
+  <figure
+    class="mb-3 rounded border border-gray-200 bg-gray-50 px-3 py-2"
+    data-testid="question-stimulus-1"
+    dir="auto"
+  >
+    <figcaption
+      class="text-xs font-medium uppercase tracking-wide text-gray-500"
+    >
+      Table
+    </figcaption>
+    <div
+      class="mt-1 text-sm text-gray-800"
+    >
+      <span
+        dir="auto"
+      >
+        Year | Exports
+      </span>
+    </div>
+  </figure>
+</div>
+`;

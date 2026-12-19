@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-econ-renewable-energy-efficiency",
+  "title": "Renewable energy targets and energy efficiency schemes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Indian Economy, Public Finance and Industry",
+    "topic_id": "15be6605-b40a-4ba6-b8c8-e0f55c882851",
+    "microtopic_id": "f225f3a4-7ad0-42d8-9ab0-acfbf821f304",
+    "microtopic_name": "Renewable energy targets and efficiency schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India's Updated Nationally Determined Contribution (August 2022)",
+    "Energy Conservation Act, 2001, as amended in 2022",
+    "National Green Hydrogen Mission (Cabinet decision of 4 January 2023)",
+    "Central Electricity Authority, installed capacity reports"
+  ],
+  "one_line": "India targets 500 GW of non-fossil power capacity by 2030 and net zero by 2070; half of installed capacity became non-fossil in 2025, five years early.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "gw",
+      "prompt": "What is India's 2030 capacity target?",
+      "answer": "500 GW of non-fossil fuel based electricity capacity.",
+      "section_key": "targets"
+    },
+    {
+      "key": "ndc",
+      "prompt": "What are the two quantified NDC targets for 2030?",
+      "answer": "About 50% of installed electric capacity from non-fossil sources, and a 45% cut in emissions intensity of GDP from 2005 levels.",
+      "section_key": "targets"
+    },
+    {
+      "key": "netzero",
+      "prompt": "What is India's net zero year?",
+      "answer": "2070, announced at COP26 in Glasgow in 2021.",
+      "section_key": "targets"
+    },
+    {
+      "key": "bee",
+      "prompt": "Under which Act was the Bureau of Energy Efficiency set up?",
+      "answer": "The Energy Conservation Act, 2001; the Bureau began on 1 March 2002 under the Ministry of Power.",
+      "section_key": "efficiency"
+    },
+    {
+      "key": "pat",
+      "prompt": "What is the PAT scheme?",
+      "answer": "Perform, Achieve and Trade: energy-saving targets for large energy-intensive industries, with tradable energy saving certificates.",
+      "section_key": "efficiency"
+    },
+    {
+      "key": "ujala",
+      "prompt": "When was UJALA launched?",
+      "answer": "5 January 2015: LED bulbs for households at low price, implemented by Energy Efficiency Services Limited.",
+      "section_key": "efficiency"
+    },
+    {
+      "key": "ngh",
+      "prompt": "What are the outlay and target of the National Green Hydrogen Mission?",
+      "answer": "₹19,744 crore; at least 5 million tonnes of green hydrogen production capacity a year by 2030.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "targets",
+      "title": "Targets",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "At COP26 (Glasgow, November 2021) India announced five commitments, the **Panchamrit**; two were written into the **updated Nationally Determined Contribution** of August 2022."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Commitment",
+            "Target year",
+            "In the NDC?"
+          ],
+          "rows": [
+            [
+              "500 GW of non-fossil electricity capacity",
+              "2030",
+              "No (domestic target)"
+            ],
+            [
+              "About 50% of cumulative installed electric capacity from non-fossil sources",
+              "2030",
+              "Yes"
+            ],
+            [
+              "Reduce emissions intensity of GDP by 45% from 2005 levels",
+              "2030",
+              "Yes"
+            ],
+            [
+              "Reduce projected carbon emissions by one billion tonnes",
+              "2030",
+              "No"
+            ],
+            [
+              "Net zero emissions",
+              "2070",
+              "Long-term strategy"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nonfossil-share",
+              "claim": "Share of non-fossil sources in installed power capacity",
+              "value": "Crossed 50% in mid-2025, five years ahead of the 2030 NDC target",
+              "as_of": "2025-07-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "capacity-2025",
+              "claim": "Installed power capacity, late 2025",
+              "value": "Total above 500 GW; non-fossil about 255 GW, of which solar about 130 GW and wind about 53 GW",
+              "as_of": "2025-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Central Electricity Authority"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "'Non-fossil' includes solar, wind, small and large hydro, biomass and nuclear. **Capacity** is not the same as **generation**: because solar and wind run for fewer hours, coal still supplies about 70% of electricity generated."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Supply-side schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "National Solar Mission",
+              "2010",
+              "Target raised from 20 GW to 100 GW of solar by 2022"
+            ],
+            [
+              "Solar parks and ultra mega solar projects",
+              "2014",
+              "Plug-and-play parks with shared infrastructure"
+            ],
+            [
+              "Green Energy Corridor",
+              "2015",
+              "Transmission for renewable-rich States"
+            ],
+            [
+              "PM-KUSUM",
+              "2019",
+              "Solar pumps and small plants for farmers"
+            ],
+            [
+              "PLI for high-efficiency solar modules",
+              "2021",
+              "₹24,000 crore in two tranches"
+            ],
+            [
+              "National Green Hydrogen Mission",
+              "2023",
+              "₹19,744 crore; 5 million tonnes a year by 2030; SIGHT incentives for electrolysers and hydrogen production"
+            ],
+            [
+              "PM Surya Ghar: Muft Bijli Yojana",
+              "2024",
+              "₹75,021 crore; rooftop solar for one crore households; subsidy up to ₹78,000"
+            ],
+            [
+              "Offshore wind viability gap funding",
+              "2024",
+              "₹7,453 crore for 1 GW off Gujarat and Tamil Nadu"
+            ],
+            [
+              "Nuclear Energy Mission",
+              "2025",
+              "₹20,000 crore for small modular reactors; goal of 100 GW nuclear by 2047"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Obligations",
+              "text": "Renewable purchase and consumption obligations require distribution companies and large consumers to source a rising share from renewables."
+            },
+            {
+              "label": "Bidding",
+              "text": "Tariff-based competitive bidding through SECI and other agencies; inter-State transmission charges waived for renewable projects for a period."
+            },
+            {
+              "label": "International",
+              "text": "The **International Solar Alliance**, launched at COP21 in 2015 and headquartered in Gurugram; the Global Biofuels Alliance (2023)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "efficiency",
+      "title": "Energy efficiency",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The cheapest unit of energy is the one not used. Efficiency policy rests on the **Energy Conservation Act, 2001**, which created the **Bureau of Energy Efficiency (BEE)**, and on the **National Mission for Enhanced Energy Efficiency** under the climate action plan."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PAT",
+              "text": "**Perform, Achieve and Trade** (2012): designated consumers in sectors such as thermal power, steel, cement, aluminium, fertiliser and refineries get specific energy consumption targets in three-year cycles; over-achievers earn **Energy Saving Certificates** that under-achievers buy on power exchanges."
+            },
+            {
+              "label": "Standards and Labelling",
+              "text": "Star ratings of 1 to 5 for appliances such as air conditioners, refrigerators and fans; mandatory for many."
+            },
+            {
+              "label": "UJALA",
+              "text": "**5 January 2015**: over 36 crore LED bulbs distributed by **Energy Efficiency Services Limited**, with the Street Lighting National Programme alongside."
+            },
+            {
+              "label": "Buildings",
+              "text": "Energy Conservation Building Code for commercial buildings and Eco Niwas Samhita for homes."
+            },
+            {
+              "label": "2022 amendment",
+              "text": "Empowered the Centre to set up a **carbon credit trading scheme**, mandate minimum use of non-fossil energy, and extend the building code to large residential buildings."
+            },
+            {
+              "label": "Carbon Credit Trading Scheme, 2023",
+              "text": "A compliance market with emissions-intensity targets for obligated sectors, replacing PAT in stages, and a voluntary offset market."
+            },
+            {
+              "label": "Mission LiFE",
+              "text": "Lifestyle for Environment: behavioural change, launched in October 2022."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A cement plant has a baseline specific energy consumption of 0.100 tonne of oil equivalent (toe) per tonne and a PAT target of 0.095. It achieves 0.092 on output of 20 lakh tonnes. How many Energy Saving Certificates does it earn (1 certificate = 1 toe)?",
+          "steps": [
+            "Over-achievement = 0.095 − 0.092 = 0.003 toe per tonne.",
+            "Total saving beyond target = 0.003 × 20,00,000 = 6,000 toe.",
+            "Certificates = 6,000."
+          ],
+          "answer": "6,000 certificates, which it can sell to a plant that missed its target."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Renewable energy",
+            "definition": "Supply side: generating power from solar, wind, hydro and biomass instead of fossil fuel."
+          },
+          "b": {
+            "term": "Energy efficiency",
+            "definition": "Demand side: getting the same output or service from less energy."
+          },
+          "difference": "One changes the source; the other reduces the need.",
+          "test": "PAT, star labels and UJALA are efficiency; solar parks and KUSUM are renewable supply.",
+          "common_error": "Counting large hydro and nuclear as 'renewable' in every context; the 500 GW target is 'non-fossil', which includes both."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Intermittency",
+              "text": "Solar and wind need storage and flexible grids; battery storage viability gap funding and pumped hydro are the response."
+            },
+            {
+              "label": "Distribution companies",
+              "text": "Weak finances delay payments and power purchase agreements."
+            },
+            {
+              "label": "Land and transmission",
+              "text": "Evacuation infrastructure lags capacity in Rajasthan and Gujarat."
+            },
+            {
+              "label": "Manufacturing dependence",
+              "text": "Solar cells, wafers and battery materials are largely imported; the approved list of models and manufacturers and PLI aim to localise."
+            },
+            {
+              "label": "Just transition",
+              "text": "Coal regions in Jharkhand, Chhattisgarh and Odisha depend on mining jobs and revenue."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Non-fossil capacity target for 2030: 500 GW (distractors: 175 GW, 450 GW)."
+            },
+            {
+              "angle": "Net zero year: 2070."
+            },
+            {
+              "angle": "Scheme that trades Energy Saving Certificates: PAT."
+            },
+            {
+              "angle": "Headquarters of the International Solar Alliance: Gurugram."
+            },
+            {
+              "angle": "Green hydrogen target for 2030: 5 million tonnes a year; outlay ₹19,744 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

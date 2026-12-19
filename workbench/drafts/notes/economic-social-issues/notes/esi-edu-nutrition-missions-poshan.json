@@ -1,0 +1,293 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-nutrition-missions-poshan",
+  "title": "Nutrition missions: POSHAN Abhiyaan, Poshan 2.0 and PM POSHAN",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "a019a036-4990-494f-ba26-4d7d73152c85",
+    "microtopic_name": "Nutrition missions and POSHAN"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mission Saksham Anganwadi and Poshan 2.0 guidelines (Ministry of Women and Child Development, 2022)",
+    "National Food Security Act, 2013, Sections 4 to 6 and Schedule II",
+    "PM POSHAN scheme guidelines (Ministry of Education, 2021)",
+    "Global Hunger Index 2025"
+  ],
+  "one_line": "POSHAN Abhiyaan (8 March 2018) and its successor Mission Saksham Anganwadi and Poshan 2.0 target stunting, wasting and anaemia through Anganwadis; PM POSHAN gives school meals of 450 and 700 kilocalories.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When and where was POSHAN Abhiyaan launched?",
+      "answer": "8 March 2018 at Jhunjhunu, Rajasthan.",
+      "section_key": "poshan"
+    },
+    {
+      "key": "targets",
+      "prompt": "What annual reduction targets did POSHAN Abhiyaan set?",
+      "answer": "Stunting, undernutrition and low birth weight by 2% a year each; anaemia by 3% a year.",
+      "section_key": "poshan"
+    },
+    {
+      "key": "p2",
+      "prompt": "Which schemes were merged into Mission Poshan 2.0?",
+      "answer": "Anganwadi Services (ICDS), POSHAN Abhiyaan, the Scheme for Adolescent Girls and the National Creche Scheme.",
+      "section_key": "poshan"
+    },
+    {
+      "key": "icds",
+      "prompt": "When did the Integrated Child Development Services begin?",
+      "answer": "2 October 1975.",
+      "section_key": "icds"
+    },
+    {
+      "key": "norms",
+      "prompt": "What supplementary nutrition does the Food Security Act prescribe for a child of 6 months to 6 years?",
+      "answer": "500 kilocalories and 12 to 15 grams of protein a day; 800 kilocalories for a severely malnourished child.",
+      "section_key": "icds"
+    },
+    {
+      "key": "pmposhan",
+      "prompt": "What are the calorie norms of PM POSHAN school meals?",
+      "answer": "450 kilocalories and 12 g protein at primary level; 700 kilocalories and 20 g protein at upper primary level.",
+      "section_key": "school"
+    },
+    {
+      "key": "tracker",
+      "prompt": "What is the Poshan Tracker?",
+      "answer": "A mobile application through which Anganwadi workers record beneficiaries, growth measurements and service delivery in real time.",
+      "section_key": "poshan"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Undernutrition in India is persistent rather than a matter of food shortage: more than a third of children under five are stunted and over half of women are anaemic (NFHS-5), despite record foodgrain output. The causes are layered: maternal undernutrition and early pregnancy, poor infant feeding, infection from unsafe water and sanitation, low diet diversity, and poverty. Policy therefore works through a **life-cycle approach** from pregnancy to adolescence and through **convergence** of ministries. Supplementary nutrition is a legal entitlement under the National Food Security Act, 2013."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ghi-2025",
+              "claim": "India in the Global Hunger Index 2025",
+              "value": "Rank 102 of 123 countries; score 25.8, 'serious'",
+              "as_of": "2025-10-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Concern Worldwide and Welthungerhilfe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "icds",
+      "title": "ICDS and the Anganwadi",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Start",
+              "text": "**2 October 1975**; now 'Anganwadi Services' under the Ministry of Women and Child Development; about 14 lakh centres."
+            },
+            {
+              "label": "Six services",
+              "text": "Supplementary nutrition, pre-school non-formal education, nutrition and health education, immunisation, health check-up and referral; the last three with the health department."
+            },
+            {
+              "label": "Beneficiaries",
+              "text": "Children up to six years, pregnant women and lactating mothers; adolescent girls of 14 to 18 in aspirational districts and the north-east."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Beneficiary",
+            "Energy",
+            "Protein",
+            "Form"
+          ],
+          "rows": [
+            [
+              "Children 6 months to 3 years",
+              "500 kcal",
+              "12 to 15 g",
+              "Take-home ration"
+            ],
+            [
+              "Children 3 to 6 years",
+              "500 kcal",
+              "12 to 15 g",
+              "Morning snack and hot cooked meal"
+            ],
+            [
+              "Severely malnourished children, 6 months to 6 years",
+              "800 kcal",
+              "20 to 25 g",
+              "Take-home ration"
+            ],
+            [
+              "Pregnant women and lactating mothers",
+              "600 kcal",
+              "18 to 20 g",
+              "Take-home ration"
+            ]
+          ],
+          "caption": "Schedule II, National Food Security Act, 2013."
+        }
+      ]
+    },
+    {
+      "key": "poshan",
+      "title": "POSHAN Abhiyaan and Poshan 2.0",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "POSHAN Abhiyaan",
+              "text": "Prime Minister's Overarching Scheme for Holistic Nourishment, launched **8 March 2018**. Targets: reduce stunting, undernutrition and low birth weight by **2%** a year and anaemia among children, women and adolescent girls by **3%** a year."
+            },
+            {
+              "label": "Pillars",
+              "text": "Technology (the **Poshan Tracker**), convergence across ministries, behaviour change through a **Jan Andolan**, and capacity building."
+            },
+            {
+              "label": "Jan Andolan",
+              "text": "**Poshan Maah** every September and **Poshan Pakhwada** in March."
+            },
+            {
+              "label": "Mission Saksham Anganwadi and Poshan 2.0",
+              "text": "Announced in Budget 2021-22 as an integrated programme for 2021-22 to 2025-26. Adds diet diversity, fortified rice and millets, **Poshan Vatikas** (nutri-gardens), and upgrading of two lakh Anganwadis as 'Saksham Anganwadis' with better infrastructure."
+            },
+            {
+              "label": "Poshan Bhi Padhai Bhi",
+              "text": "2023: early childhood education at Anganwadis, in line with the 2020 education policy."
+            },
+            {
+              "label": "Related",
+              "text": "Pradhan Mantri Matru Vandana Yojana (maternity benefit) and Anaemia Mukt Bharat."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A district has 38% of children under five stunted. If it achieves the POSHAN Abhiyaan target of a 2 percentage point reduction each year, what will the level be after four years, and how many of its 1,50,000 children under five would no longer be stunted?",
+          "steps": [
+            "Reduction over four years = 4 × 2 = 8 percentage points.",
+            "Level after four years = 38 − 8 = 30%.",
+            "Stunted children now = 38% of 1,50,000 = 57,000; after four years = 30% = 45,000.",
+            "Difference = 12,000 children."
+          ],
+          "answer": "30%; about 12,000 fewer stunted children, assuming the same child population."
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "PM POSHAN",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Name",
+              "text": "Pradhan Mantri Poshan Shakti Nirman, approved September 2021 for 2021-22 to 2025-26; the renamed **Mid-Day Meal Scheme** (national programme since 15 August 1995; cooked meals universal after a 2001 Supreme Court order). Ministry of Education."
+            },
+            {
+              "label": "Coverage",
+              "text": "Children in **Bal Vatika and Classes 1 to 8** of government and aided schools: about 11.8 crore children in 11.2 lakh schools."
+            },
+            {
+              "label": "Norms",
+              "text": "Primary: **450 kcal and 12 g protein**; upper primary: **700 kcal and 20 g protein**; foodgrain of 100 g and 150 g a child a day supplied free by the Centre."
+            },
+            {
+              "label": "Features",
+              "text": "Tithi Bhojan (community-sponsored meals), school nutrition gardens, social audit, and supplementary items in aspirational districts and districts with high anaemia."
+            },
+            {
+              "label": "Funding",
+              "text": "Centrally Sponsored; cooking cost shared 60:40."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "POSHAN Abhiyaan",
+            "definition": "Nutrition mission of the women and child ministry delivered through Anganwadis for children under six and mothers."
+          },
+          "b": {
+            "term": "PM POSHAN",
+            "definition": "School meal scheme of the education ministry for Bal Vatika and Classes 1 to 8."
+          },
+          "difference": "One works through Anganwadis before school age; the other through schools.",
+          "test": "A hot cooked meal in a school is PM POSHAN; take-home ration is Anganwadi Services.",
+          "common_error": "Attributing the 450 and 700 kilocalorie norms to POSHAN Abhiyaan."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Progress",
+              "text": "Stunting fell from 38.4% to 35.5% between NFHS-4 and NFHS-5, slower than the 2 points a year targeted."
+            },
+            {
+              "label": "Concerns",
+              "text": "Anaemia rose; Anganwadi workers are honorary and overloaded; data from the Poshan Tracker and from surveys differ; take-home ration quality varies."
+            },
+            {
+              "label": "Hunger index",
+              "text": "The Government disputes the Global Hunger Index method, which uses undernourishment, child stunting, child wasting and child mortality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch of POSHAN Abhiyaan: 8 March 2018, Jhunjhunu."
+            },
+            {
+              "angle": "Annual anaemia reduction target: 3% (stunting: 2%)."
+            },
+            {
+              "angle": "Ministry running PM POSHAN: Education (distractor: Women and Child Development)."
+            },
+            {
+              "angle": "Calorie norm for upper primary school meals: 700 kcal."
+            },
+            {
+              "angle": "Month observed as Poshan Maah: September."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

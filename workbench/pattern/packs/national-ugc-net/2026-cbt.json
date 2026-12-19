@@ -1,0 +1,71 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ugc-net",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "UGC NET 2026 (II)"
+  },
+  "source": {
+    "pdf_sha256": "4c535ef8c8e6f0b00408ee5ff4602c85549c471a0e3cf00cd1facf2054501e36",
+    "document_kind": "notification",
+    "title": "UGC-NET December 2026 - Information Bulletin",
+    "manifest_path": "workbench/eligibility/sources/national-ugc-net/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ugc-net/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "cbt",
+      "answer_mode": "objective",
+      "negative_marking": {
+        "form": "none"
+      },
+      "sections": [
+        {
+          "section_label": "Paper I: General Paper on Teaching and Research Aptitude",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 50,
+          "marks": 100,
+          "negative_marking": {
+            "form": "none"
+          },
+          "subjects": [
+            {
+              "subject_slug": "teaching-research-aptitude"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.negative_marking",
+      "claim_value": "none",
+      "page_start": 44,
+      "page_end": 44,
+      "quote": "There is no negative marking for incorrect response."
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 50,
+      "page_start": 44,
+      "page_end": 44,
+      "quote": "I 100 50 It will primarily be designed to test reasoning ability"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 100,
+      "page_start": 44,
+      "page_end": 44,
+      "quote": "I 100 50 It will primarily be designed to test reasoning ability"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "none",
+      "page_start": 44,
+      "page_end": 44,
+      "quote": "There is no negative marking for incorrect response."
+    }
+  ]
+}

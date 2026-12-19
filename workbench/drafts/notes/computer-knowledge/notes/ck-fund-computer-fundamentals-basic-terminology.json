@@ -1,0 +1,431 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-fund-computer-fundamentals-basic-terminology",
+  "title": "Computer fundamentals and basic terminology",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Computer Fundamentals and Evolution",
+    "topic_id": "12f99a63-79ff-4a62-a057-92d79ff890db",
+    "microtopic_id": "7c539976-00b4-46cc-9529-2fcd2924c493",
+    "microtopic_name": "Computer fundamentals and basic terminology"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "A computer is an electronic device that accepts data, processes it under stored instructions and gives output; its work follows the input, process, output and storage cycle.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ipo",
+      "prompt": "State the basic cycle of computer operation.",
+      "answer": "Input, processing, output, and storage (IPOS).",
+      "section_key": "basics"
+    },
+    {
+      "key": "cpu",
+      "prompt": "Name the three parts of the CPU.",
+      "answer": "Arithmetic logic unit, control unit and memory unit (registers and primary memory).",
+      "section_key": "parts"
+    },
+    {
+      "key": "bit",
+      "prompt": "How many bits make a nibble and a byte?",
+      "answer": "A nibble is 4 bits; a byte is 8 bits.",
+      "section_key": "units"
+    },
+    {
+      "key": "gigo",
+      "prompt": "Expand GIGO.",
+      "answer": "Garbage in, garbage out: wrong input gives wrong output.",
+      "section_key": "basics"
+    },
+    {
+      "key": "hw",
+      "prompt": "Distinguish hardware and software.",
+      "answer": "Hardware is the physical equipment; software is the set of programs that tells it what to do.",
+      "section_key": "parts"
+    },
+    {
+      "key": "firmware",
+      "prompt": "What is firmware?",
+      "answer": "Software permanently stored in hardware, such as the BIOS in ROM.",
+      "section_key": "parts"
+    },
+    {
+      "key": "data",
+      "prompt": "Distinguish data and information.",
+      "answer": "Data are raw facts; information is processed data that has meaning.",
+      "section_key": "basics"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "What a computer is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The word comes from 'compute', to calculate. A **computer** is an **electronic device** that **accepts data (input), processes it according to a stored set of instructions (program), produces results (output) and stores them** for later use. It works only on instructions given to it: it has **no intelligence of its own** (no IQ), hence **GIGO: garbage in, garbage out**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Characteristic",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Speed",
+              "Millions to billions of instructions per second; measured in MIPS, and clock speed in hertz"
+            ],
+            [
+              "Accuracy",
+              "Errors come from wrong data or programs, not from the machine"
+            ],
+            [
+              "Diligence",
+              "No fatigue or loss of concentration"
+            ],
+            [
+              "Versatility",
+              "Can do many kinds of tasks"
+            ],
+            [
+              "Storage",
+              "Large capacity; quick retrieval"
+            ],
+            [
+              "Automation",
+              "Runs a stored program without intervention"
+            ],
+            [
+              "No IQ, no feelings",
+              "Cannot decide on its own"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Data",
+              "definition": "Raw, unorganised facts and figures."
+            },
+            {
+              "term": "Information",
+              "definition": "Data processed into a meaningful form."
+            },
+            {
+              "term": "Program",
+              "definition": "A sequence of instructions to perform a task."
+            },
+            {
+              "term": "Instruction",
+              "definition": "A command given to the computer."
+            },
+            {
+              "term": "Stored program concept",
+              "definition": "Instructions and data are kept in the same memory (John von Neumann)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "parts",
+      "title": "Components",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unit",
+            "Function",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Input unit",
+              "Feeds data and instructions; converts them to binary",
+              "Keyboard, mouse, scanner"
+            ],
+            [
+              "Central processing unit (CPU)",
+              "The 'brain': executes instructions",
+              "Microprocessor"
+            ],
+            [
+              "Arithmetic logic unit (ALU)",
+              "Arithmetic (+, −, ×, ÷) and logical (AND, OR, NOT, comparisons) operations",
+              "Part of the CPU"
+            ],
+            [
+              "Control unit (CU)",
+              "Directs and coordinates all units; fetches and decodes instructions; does no processing itself",
+              "Part of the CPU"
+            ],
+            [
+              "Memory unit",
+              "Holds data, instructions and results",
+              "RAM, ROM; hard disk as secondary storage"
+            ],
+            [
+              "Output unit",
+              "Presents results in human-readable form",
+              "Monitor, printer, speaker"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Hardware",
+              "Physical, tangible parts"
+            ],
+            [
+              "Software",
+              "Programs: system software (operating system, utilities, language translators) and application software (word processor, payroll)"
+            ],
+            [
+              "Firmware",
+              "Software embedded in hardware, such as BIOS"
+            ],
+            [
+              "Liveware (humanware)",
+              "The people who use computers"
+            ],
+            [
+              "Peripheral",
+              "A device connected to the CPU: input, output or storage"
+            ],
+            [
+              "Motherboard",
+              "The main circuit board holding the CPU, memory and expansion slots"
+            ],
+            [
+              "Bus",
+              "A set of wires carrying data, addresses or control signals"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "units",
+      "title": "Units and classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unit",
+            "Size"
+          ],
+          "rows": [
+            [
+              "Bit (binary digit)",
+              "0 or 1: the smallest unit"
+            ],
+            [
+              "Nibble",
+              "4 bits"
+            ],
+            [
+              "Byte",
+              "8 bits: one character"
+            ],
+            [
+              "Kilobyte (KB)",
+              "1,024 bytes"
+            ],
+            [
+              "Megabyte (MB)",
+              "1,024 KB"
+            ],
+            [
+              "Gigabyte (GB)",
+              "1,024 MB"
+            ],
+            [
+              "Terabyte (TB)",
+              "1,024 GB"
+            ],
+            [
+              "Petabyte (PB)",
+              "1,024 TB"
+            ],
+            [
+              "Exabyte, zettabyte, yottabyte",
+              "Each 1,024 times the previous"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types"
+          ],
+          "rows": [
+            [
+              "Working principle",
+              "Analog (continuous quantities: speedometer); digital (discrete 0s and 1s); hybrid (both: ECG machine, petrol pump)"
+            ],
+            [
+              "Size and power",
+              "Microcomputer (desktop, laptop, tablet, smartphone); minicomputer; mainframe; supercomputer"
+            ],
+            [
+              "Purpose",
+              "General purpose; special purpose"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A text file has 2,048 characters, each stored in one byte. Express its size in bits, bytes and kilobytes. How many such files fit in 1 MB?",
+          "steps": [
+            "Bytes = 2,048.",
+            "Bits = 2,048 × 8 = 16,384.",
+            "Kilobytes = 2,048 ÷ 1,024 = 2 KB.",
+            "1 MB = 1,024 KB; files = 1,024 ÷ 2 = 512."
+          ],
+          "answer": "16,384 bits; 2,048 bytes; 2 KB; 512 files in 1 MB."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hardware",
+            "definition": "Physical parts that can be touched."
+          },
+          "b": {
+            "term": "Software",
+            "definition": "Instructions that make hardware work."
+          },
+          "difference": "Tangible versus intangible.",
+          "test": "A printer is hardware; its driver is software.",
+          "common_error": "Calling the operating system hardware."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ALU",
+            "definition": "Performs arithmetic and logical operations."
+          },
+          "b": {
+            "term": "Control unit",
+            "definition": "Directs the sequence of operations and data flow."
+          },
+          "difference": "One computes; the other coordinates.",
+          "test": "The control unit does not process data.",
+          "common_error": "Saying the control unit performs calculations."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Data",
+            "definition": "Unprocessed facts: marks of each student."
+          },
+          "b": {
+            "term": "Information",
+            "definition": "Processed result: class average."
+          },
+          "difference": "Input versus output of processing.",
+          "test": "Information supports decisions.",
+          "common_error": "Using the two words as synonyms."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Abbreviation",
+            "Full form"
+          ],
+          "rows": [
+            [
+              "CPU",
+              "Central Processing Unit"
+            ],
+            [
+              "ALU",
+              "Arithmetic Logic Unit"
+            ],
+            [
+              "RAM",
+              "Random Access Memory"
+            ],
+            [
+              "ROM",
+              "Read Only Memory"
+            ],
+            [
+              "BIOS",
+              "Basic Input Output System"
+            ],
+            [
+              "MIPS",
+              "Million Instructions Per Second"
+            ],
+            [
+              "IPO",
+              "Input Process Output"
+            ],
+            [
+              "PC",
+              "Personal Computer"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is 1 KB equal to 1,000 or 1,024 bytes?",
+              "a": "In computer memory, 1 KB is 1,024 bytes (2 to the power 10). Storage makers often use 1,000. Exam questions on memory units expect 1,024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The brain of the computer is the CPU."
+            },
+            {
+              "angle": "A byte consists of 8 bits; a nibble of 4."
+            },
+            {
+              "angle": "Arithmetic and logical operations are done by the ALU."
+            },
+            {
+              "angle": "GIGO stands for garbage in, garbage out."
+            },
+            {
+              "angle": "Processed data is called information."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

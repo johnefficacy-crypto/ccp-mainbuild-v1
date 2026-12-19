@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-just-in-time-pull-systems",
+  "title": "Just-in-Time and pull systems",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "585243ac-4681-4b22-8891-b2fdb8e0253c",
+    "microtopic_name": "Just-in-Time and pull systems"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Ohno, T. (1988), Toyota Production System: Beyond Large-Scale Production",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Just-in-time makes and buys only what is needed, when needed and in the quantity needed; production is pulled by customer demand, not pushed by forecasts, so inventories approach zero.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define just-in-time.",
+      "answer": "A system whose objective is to produce or procure products or components as they are required by a customer or for use, not for stock.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "pull",
+      "prompt": "What is a pull system?",
+      "answer": "Each stage produces only when the next stage signals demand; work is pulled from the customer backwards.",
+      "section_key": "pull"
+    },
+    {
+      "key": "push",
+      "prompt": "What is a push system?",
+      "answer": "Production follows a forecast or schedule and is pushed forward into stock whether or not it is needed.",
+      "section_key": "pull"
+    },
+    {
+      "key": "two",
+      "prompt": "What are the two parts of JIT?",
+      "answer": "JIT purchasing and JIT production.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "pre",
+      "prompt": "Name three prerequisites of JIT.",
+      "answer": "Reliable suppliers, short set-up times, zero defects, stable demand, multi-skilled workers, preventive maintenance.",
+      "section_key": "requirements"
+    },
+    {
+      "key": "backflush",
+      "prompt": "Which costing system suits JIT?",
+      "answer": "Backflush costing.",
+      "section_key": "accounting"
+    },
+    {
+      "key": "zero",
+      "prompt": "What are the 'zeros' JIT aims at?",
+      "answer": "Zero inventory, zero defects, zero breakdowns, zero set-up time, zero lead time.",
+      "section_key": "meaning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Just-in-time (JIT)** is a philosophy developed at **Toyota** under **Taiichi Ohno**. Material arrives just as production needs it, each process makes just what the next one needs, and finished goods are completed just as the customer wants them. Inventory is treated as **waste** that hides problems: late deliveries, breakdowns, defects and long set-ups."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Part",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "JIT purchasing",
+              "Material is delivered by suppliers in small lots, straight to the line, timed to use"
+            ],
+            [
+              "JIT production",
+              "Each stage produces only in response to demand from the stage after it"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Zero or minimum inventories."
+            },
+            {
+              "text": "Zero defects: quality at source."
+            },
+            {
+              "text": "Zero breakdowns."
+            },
+            {
+              "text": "Short set-ups and small lots."
+            },
+            {
+              "text": "Short lead times."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pull",
+      "title": "Push and pull",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Push system",
+            "Pull system"
+          ],
+          "rows": [
+            [
+              "Trigger",
+              "Forecast and production schedule",
+              "Actual consumption downstream"
+            ],
+            [
+              "Direction of information",
+              "From planning to each stage",
+              "From the customer backwards"
+            ],
+            [
+              "Inventory",
+              "Builds up between stages",
+              "Limited by the number of signals (kanbans)"
+            ],
+            [
+              "Typical system",
+              "MRP, MRP II",
+              "JIT with kanban"
+            ],
+            [
+              "Problems",
+              "Hidden by stock",
+              "Exposed at once"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Push",
+            "definition": "Make to forecast and push output to the next stage or to stock."
+          },
+          "b": {
+            "term": "Pull",
+            "definition": "Make only when the next stage or the customer withdraws."
+          },
+          "difference": "Who starts production: the schedule or actual demand.",
+          "test": "A supermarket shelf refilled only as goods are bought is a pull system.",
+          "common_error": "Assuming pull means no planning at all."
+        }
+      ]
+    },
+    {
+      "key": "requirements",
+      "title": "What JIT requires",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Requirement",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Few, reliable suppliers nearby, on long-term contracts",
+              "Frequent small deliveries of certified quality, without inspection"
+            ],
+            [
+              "Short set-up times (SMED)",
+              "Small lots become economic"
+            ],
+            [
+              "Cellular layout and one-piece flow",
+              "No queues between operations"
+            ],
+            [
+              "Total quality control",
+              "No buffer stock to cover defects"
+            ],
+            [
+              "Preventive and productive maintenance",
+              "A breakdown stops the whole line"
+            ],
+            [
+              "Multi-skilled, empowered workers",
+              "Flexibility; authority to stop the line"
+            ],
+            [
+              "Level schedule (heijunka)",
+              "Even demand on upstream stages"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm holds raw material stock averaging ₹60 lakh and carrying cost is 18% a year. Under JIT purchasing, stock falls to ₹10 lakh; material prices rise 0.5% on annual purchases of ₹8 crore and two store staff costing ₹6 lakh a year are released. Evaluate.",
+          "steps": [
+            "Carrying cost saved = 18% × 50 lakh = ₹9 lakh.",
+            "Staff saving = ₹6 lakh.",
+            "Extra purchase cost = 0.5% × 8 crore = ₹4 lakh.",
+            "Net benefit = 9 + 6 − 4 = ₹11 lakh a year."
+          ],
+          "answer": "JIT purchasing gives a net saving of ₹11 lakh a year, before counting quality gains or the risk of stock-outs."
+        }
+      ]
+    },
+    {
+      "key": "accounting",
+      "title": "Effect on costing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Backflush costing",
+              "text": "Costs are not tracked through each stage; they are 'flushed back' to output at standard cost when goods are completed or sold."
+            },
+            {
+              "label": "Fewer cost accounts",
+              "text": "Raw material and work-in-progress are merged into one 'raw and in process' account."
+            },
+            {
+              "label": "More direct costs",
+              "text": "Dedicated cells make maintenance and handling traceable to product lines."
+            },
+            {
+              "label": "EOQ loses relevance",
+              "text": "Ordering and set-up costs are driven towards zero, so the economic lot is very small."
+            },
+            {
+              "label": "Performance measures",
+              "text": "Throughput time, on-time delivery, defect rates and inventory turnover replace labour efficiency and machine utilisation."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "Lower stock and space, shorter lead times, better quality, less obsolescence, faster response."
+            },
+            {
+              "label": "Risks",
+              "text": "Vulnerable to supply disruption, strikes and demand spikes; depends heavily on supplier reliability."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does JIT mean literally zero inventory?",
+              "a": "No. Zero is the direction, not a level reached. The aim is to keep cutting stock so that problems surface and are fixed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "JIT is a pull system."
+            },
+            {
+              "angle": "JIT aims at zero inventory."
+            },
+            {
+              "angle": "Backflush costing is used in a JIT environment."
+            },
+            {
+              "angle": "JIT was developed at Toyota."
+            },
+            {
+              "angle": "MRP is a push system; kanban is a pull system."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

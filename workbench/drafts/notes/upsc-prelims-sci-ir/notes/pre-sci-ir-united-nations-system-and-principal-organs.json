@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-united-nations-system-and-principal-organs",
+  "title": "United Nations system and principal organs: Charter, organs, agencies and India's role",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "f87ee241-ecd1-4344-b690-e70b1bfedba7",
+    "microtopic_name": "United Nations system and principal organs"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (1945) and Statute of the International Court of Justice",
+    "United Nations, 'UN System' chart and Repertory of Practice",
+    "Ministry of External Affairs, annual report and briefs (India and the United Nations)",
+    "General Assembly resolution 377(V), 'Uniting for Peace' (1950)"
+  ],
+  "one_line": "The UN Charter (signed 26 June 1945, in force 24 October 1945) sets up six principal organs; the Security Council has 15 members, five permanent with a veto.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "charter",
+      "prompt": "When was the UN Charter signed, and when did it enter into force?",
+      "answer": "Signed at San Francisco on 26 June 1945; in force 24 October 1945, with 51 original members.",
+      "section_key": "charter"
+    },
+    {
+      "key": "veto",
+      "prompt": "What vote does the Security Council need on substantive matters?",
+      "answer": "Nine of 15 votes, including the concurring votes of the five permanent members (Article 27).",
+      "section_key": "organs"
+    },
+    {
+      "key": "icj",
+      "prompt": "How many judges sit on the ICJ, and for what term?",
+      "answer": "15 judges, nine-year terms, elected by the General Assembly and the Security Council voting separately.",
+      "section_key": "organs"
+    },
+    {
+      "key": "sg",
+      "prompt": "How is the Secretary-General appointed?",
+      "answer": "By the General Assembly on the recommendation of the Security Council (Article 97).",
+      "section_key": "organs"
+    },
+    {
+      "key": "trust",
+      "prompt": "When did the Trusteeship Council suspend operations?",
+      "answer": "1 November 1994, after Palau, the last trust territory, became independent.",
+      "section_key": "organs"
+    },
+    {
+      "key": "india-sc",
+      "prompt": "How many times has India been a non-permanent member of the Security Council?",
+      "answer": "Eight; the latest term was 2021–22.",
+      "section_key": "india"
+    },
+    {
+      "key": "ch7",
+      "prompt": "Which Charter chapter allows enforcement action?",
+      "answer": "Chapter VII (Articles 39–51); Chapter VI covers peaceful settlement of disputes.",
+      "section_key": "charter"
+    }
+  ],
+  "sections": [
+    {
+      "key": "charter",
+      "title": "Charter basics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The name 'United Nations' was first used in the Declaration of 1 January 1942. The Charter has a preamble and **111 articles in 19 chapters**. Membership has grown from 51 to **193**; South Sudan (2011) is the newest member. The Holy See and Palestine are non-member observer States."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Article 2(4)",
+              "Members refrain from the threat or use of force"
+            ],
+            [
+              "Article 2(7)",
+              "No intervention in matters of domestic jurisdiction"
+            ],
+            [
+              "Chapter VI",
+              "Pacific settlement of disputes"
+            ],
+            [
+              "Chapter VII",
+              "Action on threats to peace: sanctions (Article 41), force (Article 42)"
+            ],
+            [
+              "Article 51",
+              "Inherent right of individual or collective self-defence"
+            ],
+            [
+              "Articles 108–109",
+              "Amendment needs two-thirds of the Assembly and ratification by two-thirds of members including all five permanent members"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Six official languages: Arabic, Chinese, English, French, Russian, Spanish. UN Day is 24 October."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "organs",
+      "title": "The six principal organs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Organ",
+            "Composition",
+            "Key points"
+          ],
+          "rows": [
+            [
+              "General Assembly",
+              "All 193 members; one vote each",
+              "Two-thirds majority on 'important questions' such as budget and membership; resolutions are recommendations; session opens each September"
+            ],
+            [
+              "Security Council",
+              "5 permanent (China, France, Russia, United Kingdom, United States) + 10 elected for two years",
+              "Decisions bind all members (Article 25); five seats elected each year; no immediate re-election"
+            ],
+            [
+              "Economic and Social Council",
+              "54 members, three-year terms",
+              "Coordinates specialised agencies and functional commissions"
+            ],
+            [
+              "Trusteeship Council",
+              "The permanent five",
+              "Suspended since 1994"
+            ],
+            [
+              "International Court of Justice",
+              "15 judges",
+              "The Hague; the only principal organ outside New York; hears States only; also gives advisory opinions"
+            ],
+            [
+              "Secretariat",
+              "Secretary-General and staff",
+              "Five-year term by convention, renewable"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Elected Council seats by region: five for Africa and Asia, one for Eastern Europe, two for Latin America and the Caribbean, two for Western Europe and others."
+            },
+            {
+              "text": "The Council was enlarged from 11 to 15 in 1965, the only expansion so far."
+            },
+            {
+              "text": "Under **'Uniting for Peace'** (1950) the Assembly may recommend collective measures when a veto blocks the Council."
+            },
+            {
+              "text": "Past Secretaries-General: Trygve Lie (Norway), Dag Hammarskjöld (Sweden), U Thant (Burma), Kurt Waldheim (Austria), Javier Pérez de Cuéllar (Peru), Boutros Boutros-Ghali (Egypt), Kofi Annan (Ghana), Ban Ki-moon (South Korea), António Guterres (Portugal)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "family",
+      "title": "The UN family",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Bodies (headquarters)"
+          ],
+          "rows": [
+            [
+              "Specialised agencies (15)",
+              "ILO, WHO, WIPO, WMO, ITU (Geneva); FAO, IFAD (Rome); UNESCO (Paris); IMF, World Bank Group (Washington); IMO (London); ICAO (Montreal); UPU (Bern); UNIDO (Vienna); UN Tourism (Madrid)"
+            ],
+            [
+              "Funds and programmes",
+              "UNDP, UNICEF, UNFPA, UN Women (New York); UNEP, UN-Habitat (Nairobi); WFP (Rome); UNHCR (Geneva)"
+            ],
+            [
+              "Related organisations",
+              "IAEA (Vienna); WTO (Geneva); IOM (Geneva); OPCW (The Hague)"
+            ],
+            [
+              "Subsidiary bodies",
+              "Human Rights Council (47 members, Geneva, since 2006); Peacebuilding Commission; International Law Commission"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Specialised agencies are autonomous bodies linked to the UN by agreements under Articles 57 and 63. The WTO and IAEA are not specialised agencies. The regular budget comes from assessed contributions; the United States pays the ceiling rate of 22%."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India and the UN",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India signed the Charter in 1945 and is an original member."
+            },
+            {
+              "text": "Non-permanent Council terms: 1950–51, 1967–68, 1972–73, 1977–78, 1984–85, 1991–92, 2011–12 and 2021–22; India has announced its candidature for 2028–29."
+            },
+            {
+              "text": "With Brazil, Germany and Japan it forms the **G4**, which seeks permanent seats; the 'Uniting for Consensus' group led by Italy and Pakistan opposes new permanent seats."
+            },
+            {
+              "text": "**Vijaya Lakshmi Pandit** was the first woman President of the General Assembly (1953)."
+            },
+            {
+              "text": "India is among the largest cumulative contributors of peacekeepers and sent the first all-women formed police unit, to Liberia in 2007."
+            },
+            {
+              "text": "International Day of Yoga (21 June) was adopted on an Indian initiative."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sg-status",
+              "claim": "UN Secretary-General",
+              "value": "António Guterres; second term ends 31 December 2026; successor not appointed as of early December 2026",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "United Nations"
+            },
+            {
+              "key": "pga81",
+              "claim": "President of the General Assembly, 81st session",
+              "value": "Khalilur Rahman of Bangladesh, elected 2 June 2026",
+              "as_of": "2026-06-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "United Nations"
+            },
+            {
+              "key": "unsc-2027",
+              "claim": "Members elected to the Security Council for 2027–28",
+              "value": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe",
+              "as_of": "2026-06-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "United Nations"
+            },
+            {
+              "key": "icj-president",
+              "claim": "President of the International Court of Justice",
+              "value": "Judge Yuji Iwasawa of Japan, since March 2025",
+              "as_of": "2025-03-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "International Court of Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The ICJ can hear a case brought by an individual against a State. (2) A non-permanent member of the Security Council is elected for two years. (3) General Assembly resolutions are binding on all members. How many are correct?",
+          "steps": [
+            "Statement 1: only States may be parties before the ICJ (Article 34 of its Statute). Wrong.",
+            "Statement 2: correct; five are elected each year.",
+            "Statement 3: they are recommendations, except on budget and internal matters. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Specialised agency",
+            "definition": "Autonomous organisation with its own members and budget, linked to the UN by agreement: WHO, ILO, FAO."
+          },
+          "b": {
+            "term": "Fund or programme",
+            "definition": "Created by the General Assembly, reports to it and relies on voluntary funds: UNICEF, UNDP, UNEP."
+          },
+          "difference": "Agencies are autonomous by treaty; programmes are Assembly creations.",
+          "test": "If it has its own constitution and assembly of members, it is a specialised agency.",
+          "common_error": "Listing UNICEF, UNEP or the WTO as specialised agencies."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Security Council; 'ten non-permanent members are elected for three years' and 'any nine votes pass a substantive resolution' are the traps."
+            },
+            {
+              "angle": "Pair-matching of agency and headquarters: FAO-Rome, UNESCO-Paris, IMO-London, UNEP-Nairobi, ICAO-Montreal; the trap puts UNEP in Geneva."
+            },
+            {
+              "angle": "'Which of the following are specialised agencies of the UN?' with the WTO, IAEA or UNICEF planted."
+            },
+            {
+              "angle": "Assertion-reason: the ICJ is at The Hague (A) although it is a principal organ (R); both true but R does not explain A."
+            },
+            {
+              "angle": "Chronological ordering: Atlantic Charter (1941), Declaration by United Nations (1942), San Francisco (1945), Council enlargement (1965)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

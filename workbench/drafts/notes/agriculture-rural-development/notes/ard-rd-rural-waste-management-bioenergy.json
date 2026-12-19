@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-rural-waste-management-bioenergy",
+  "title": "Rural waste to energy: biogas, GOBARdhan, SATAT and compressed biogas",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "8e1188ee-6b95-4ef3-889a-02c6a00cde57",
+    "microtopic_name": "Rural waste management and bioenergy"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SBM-G Phase II Operational Guidelines and GOBARdhan Framework, Department of Drinking Water and Sanitation",
+    "SATAT initiative and CBG Blending Obligation, Ministry of Petroleum and Natural Gas (2018; November 2023)",
+    "Union Cabinet decision of 6 August 2026 on the GOBARdhan scheme for compressed biogas",
+    "National Bioenergy Programme guidelines, Ministry of New and Renewable Energy (2022)"
+  ],
+  "one_line": "GOBARdhan (2018) turns cattle dung and farm waste into biogas and manure; SATAT (2018) targets 5,000 compressed biogas plants; CBG blending in CNG and PNG is mandatory from FY 2025-26, rising to 5%.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "gobardhan-full",
+      "prompt": "What does GOBARdhan stand for and when did it start?",
+      "answer": "Galvanizing Organic Bio-Agro Resources Dhan; announced in Budget 2018-19 and started in 2018 under Swachh Bharat Mission (Grameen).",
+      "section_key": "gobardhan"
+    },
+    {
+      "key": "satat",
+      "prompt": "What is SATAT and its target?",
+      "answer": "Sustainable Alternative Towards Affordable Transportation, launched 1 October 2018 by the petroleum ministry: 5,000 CBG plants producing 15 million tonnes a year.",
+      "section_key": "cbg"
+    },
+    {
+      "key": "cbo",
+      "prompt": "What is the CBG Blending Obligation schedule?",
+      "answer": "Voluntary until FY 2024-25; then mandatory at 1% in 2025-26, 3% in 2026-27, 4% in 2027-28 and 5% from 2028-29, of CNG and domestic PNG consumption.",
+      "section_key": "cbg"
+    },
+    {
+      "key": "methane",
+      "prompt": "How much methane do biogas and CBG contain?",
+      "answer": "Raw biogas about 55% to 65% methane; compressed biogas is purified to over 90% methane and compressed to about 250 bar.",
+      "section_key": "biogas"
+    },
+    {
+      "key": "fom",
+      "prompt": "What is the Market Development Assistance for fermented organic manure?",
+      "answer": "₹1,500 per tonne for FOM, liquid FOM and phosphate-rich organic manure from GOBARdhan plants, for 2023-24 to 2025-26.",
+      "section_key": "gobardhan"
+    },
+    {
+      "key": "sbm-funds",
+      "prompt": "How much does SBM-G Phase II give for GOBARdhan and for plastic waste units?",
+      "answer": "Up to ₹50 lakh per district for GOBARdhan projects and up to ₹16 lakh per block for a plastic waste management unit.",
+      "section_key": "waste"
+    },
+    {
+      "key": "psl-cbg",
+      "prompt": "How are CBG plant loans treated under priority sector lending?",
+      "answer": "As agriculture infrastructure under priority sector, within an aggregate sanctioned limit of ₹100 crore per borrower from the banking system.",
+      "section_key": "nabard"
+    }
+  ],
+  "sections": [
+    {
+      "key": "waste",
+      "title": "Rural waste and how SBM-G Phase II handles it",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Once villages became open-defecation free, **Swachh Bharat Mission (Grameen) Phase II** shifted to **solid and liquid waste management**. Rural waste is mostly biodegradable (dung, crop residue, kitchen waste) and can yield gas and manure. Stubble is covered in the note on crop residue and by-products."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Waste stream",
+            "Treatment",
+            "SBM-G Phase II support"
+          ],
+          "rows": [
+            [
+              "Biodegradable solid waste",
+              "Household and community composting; biogas",
+              "Up to ₹60 per capita (villages up to 5,000 people); ₹45 above that"
+            ],
+            [
+              "Dung and organic waste at scale",
+              "GOBARdhan biogas or CBG plant",
+              "Up to ₹50 lakh per district"
+            ],
+            [
+              "Plastic waste",
+              "Collection, segregation and a block-level plastic waste management unit",
+              "Up to ₹16 lakh per block"
+            ],
+            [
+              "Greywater",
+              "Soak pits, waste stabilisation ponds",
+              "Up to ₹280 per capita (up to 5,000 people); ₹660 above that"
+            ],
+            [
+              "Faecal sludge",
+              "Twin-pit retrofitting, co-treatment, treatment plants",
+              "Up to ₹230 per capita"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "biogas",
+      "title": "Biogas basics",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Biogas",
+              "definition": "Gas from **anaerobic digestion** of organic matter: about **55% to 65% methane**, 30% to 40% carbon dioxide and traces of hydrogen sulphide."
+            },
+            {
+              "term": "Compressed biogas (CBG)",
+              "definition": "Biogas purified to **over 90% methane** and compressed to about 250 bar; interchangeable with CNG as vehicle fuel and piped gas."
+            },
+            {
+              "term": "Bio-slurry",
+              "definition": "The digested residue; sold as **fermented organic manure (FOM)** or liquid FOM, both notified under the Fertiliser Control Order."
+            },
+            {
+              "term": "Plant designs",
+              "definition": "**KVIC** floating-drum, **Janata** fixed-dome and **Deenbandhu** fixed-dome (the cheapest family-size model)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A household has 4 cattle, each giving 10 kg of fresh dung a day. Using the rule of thumb of 0.04 cubic metre of biogas per kg of dung and 1 cubic metre of biogas = 0.43 kg of LPG, what plant size and LPG saving follow?",
+          "steps": [
+            "Dung available: 4 x 10 = 40 kg a day.",
+            "Gas: 40 x 0.04 = 1.6 cubic metres a day, so a 2 cubic metre family-size plant fits.",
+            "LPG equivalent: 1.6 x 0.43 = 0.69 kg a day, about 20.6 kg a month.",
+            "A domestic cylinder holds 14.2 kg: 20.6 / 14.2 = about 1.45 cylinders."
+          ],
+          "answer": "A 2 cubic metre plant, replacing roughly one and a half LPG cylinders a month, with slurry as manure."
+        }
+      ]
+    },
+    {
+      "key": "gobardhan",
+      "title": "GOBARdhan",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**GOBARdhan** was announced in **Budget 2018-19** and started in 2018 as part of SBM-G under the **Department of Drinking Water and Sanitation, Ministry of Jal Shakti**. A **unified registration portal** opened in 2023, and Budget 2023-24 announced **500 new waste-to-wealth plants** (200 CBG plants, including 75 urban, and 300 community or cluster plants) with ₹10,000 crore of investment."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Manure support",
+              "text": "**Market Development Assistance of ₹1,500 per tonne** for FOM, liquid FOM and phosphate-rich organic manure, 2023-24 to 2025-26, paid through the Department of Fertilisers."
+            },
+            {
+              "label": "2026 scheme",
+              "text": "On **6 August 2026** the Union Cabinet approved a ten-year **GOBARdhan scheme for CBG** with **₹23,731 crore**, FY 2026-27 to 2035-36, under the Ministry of Petroleum and Natural Gas. It covers offtake assurance, pricing, capital assistance, pipelines and credit guarantee."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gobardhan-2026",
+              "claim": "GOBARdhan scheme for CBG: outlay and period",
+              "value": "₹23,731 crore; FY 2026-27 to FY 2035-36",
+              "as_of": "2026-08-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Petroleum and Natural Gas"
+            },
+            {
+              "key": "cbg-plants",
+              "claim": "CBG and Bio-CNG plants on the GOBARdhan portal",
+              "value": "1,929 registered; 217 commissioned",
+              "as_of": "2026-08-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Drinking Water and Sanitation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cbg",
+      "title": "SATAT, blending and other bioenergy programmes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "SATAT",
+              "text": "**Sustainable Alternative Towards Affordable Transportation**, launched **1 October 2018** by the Ministry of Petroleum and Natural Gas. Oil marketing companies buy CBG from private plants at an assured price. Target: **5,000 plants, 15 million tonnes** of CBG a year."
+            },
+            {
+              "label": "Blending obligation",
+              "text": "The **CBG Blending Obligation**, announced in November 2023, applies to CNG (transport) and PNG (domestic). Mandatory from **FY 2025-26 at 1%**, **3%** in 2026-27, **4%** in 2027-28 and **5%** from 2028-29."
+            },
+            {
+              "label": "National Bioenergy Programme",
+              "text": "Ministry of New and Renewable Energy, November 2022: Waste to Energy, Biomass and Biogas sub-programmes."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cbo-rate",
+              "claim": "CBG Blending Obligation for FY 2026-27",
+              "value": "3% of CNG and domestic PNG consumption (1% in 2025-26; 5% from 2028-29)",
+              "as_of": "2023-11-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Ministry of Petroleum and Natural Gas"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Biogas",
+            "definition": "Raw gas from a digester, about 55% to 65% methane, burnt on site for cooking or power."
+          },
+          "b": {
+            "term": "Compressed biogas",
+            "definition": "Biogas purified to over 90% methane and compressed, sold as a CNG substitute."
+          },
+          "difference": "CBG is upgraded and compressed biogas; it can be transported and used in vehicles.",
+          "test": "'SATAT', 'blending' or 'vehicle fuel' points to CBG; 'family-size plant' or 'cooking' points to biogas.",
+          "common_error": "Giving the methane content of CBG as 60%, which is the figure for raw biogas."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "Finance and NABARD's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Priority sector",
+              "text": "Since RBI's 2020 revision, loans for **CBG plants** count as agriculture infrastructure under priority sector, within an aggregate limit of **₹100 crore** per borrower."
+            },
+            {
+              "label": "NABARD",
+              "text": "Refinances banks for biogas and CBG projects and can fund state sanitation and waste projects under RIDF."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Nodal department for GOBARdhan: Drinking Water and Sanitation, Ministry of Jal Shakti (distractors: MNRE, Agriculture, Petroleum)."
+            },
+            {
+              "angle": "SATAT target: 5,000 CBG plants and 15 million tonnes (distractors: 500 plants, which is the Budget 2023-24 GOBARdhan figure)."
+            },
+            {
+              "angle": "CBG Blending Obligation in FY 2026-27: 3% (distractors: 1%, 5%, 20%)."
+            },
+            {
+              "angle": "Methane in raw biogas: 55% to 65% (distractors: over 90%, which is CBG; 30% to 40%, which is carbon dioxide)."
+            },
+            {
+              "angle": "Market Development Assistance for fermented organic manure: ₹1,500 per tonne (distractors: ₹500, ₹5,000)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

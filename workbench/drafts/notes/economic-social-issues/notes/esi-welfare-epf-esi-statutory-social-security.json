@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-epf-esi-statutory-social-security",
+  "title": "Employees' provident fund, ESI and statutory social security",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "ad865cb6-a145-45e4-b368-f6aa999f9b6c",
+    "microtopic_name": "Employees' provident fund, ESI and statutory social security"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Employees' Provident Funds and Miscellaneous Provisions Act, 1952; EPF, EPS (1995) and EDLI (1976) schemes",
+    "Employees' State Insurance Act, 1948",
+    "Payment of Gratuity Act, 1972",
+    "Code on Social Security, 2020"
+  ],
+  "one_line": "EPF (20 or more employees) takes 12% each from employee and employer on wages up to ₹15,000; ESI (10 or more) takes 0.75% and 3.25% on wages up to ₹21,000.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "epf-rate",
+      "prompt": "What are the EPF contribution rates?",
+      "answer": "12% of basic wages and dearness allowance from the employee and 12% from the employer.",
+      "section_key": "epf"
+    },
+    {
+      "key": "split",
+      "prompt": "How is the employer's 12% split?",
+      "answer": "8.33% to the Employees' Pension Scheme (on wages up to ₹15,000) and 3.67% to the provident fund.",
+      "section_key": "epf"
+    },
+    {
+      "key": "epf-ceiling",
+      "prompt": "What is the EPF wage ceiling and coverage threshold?",
+      "answer": "₹15,000 a month; establishments with 20 or more employees.",
+      "section_key": "epf"
+    },
+    {
+      "key": "esi-rate",
+      "prompt": "What are the ESI contribution rates?",
+      "answer": "Employee 0.75% and employer 3.25% of wages, 4% in all, since 1 July 2019.",
+      "section_key": "esi"
+    },
+    {
+      "key": "esi-ceiling",
+      "prompt": "What is the ESI wage ceiling?",
+      "answer": "₹21,000 a month (₹25,000 for persons with disabilities); establishments with 10 or more employees.",
+      "section_key": "esi"
+    },
+    {
+      "key": "gratuity",
+      "prompt": "When is gratuity payable and what is its ceiling?",
+      "answer": "After five years of continuous service, at 15 days' wages for each completed year; maximum ₹20 lakh.",
+      "section_key": "others"
+    },
+    {
+      "key": "eps-min",
+      "prompt": "What is the minimum pension under EPS, 1995?",
+      "answer": "₹1,000 a month, after at least ten years of contributory service.",
+      "section_key": "epf"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Statutory social security",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Social security in India has two tiers. **Statutory** schemes for the organised sector are financed by contributions of employers and employees under law: provident fund, pension, health and maternity insurance, gratuity and employment injury compensation. **Welfare** schemes for the unorganised majority are financed mainly by the budget. This note covers the first tier, administered by two bodies under the Ministry of Labour and Employment: the **Employees' Provident Fund Organisation (EPFO)** and the **Employees' State Insurance Corporation (ESIC)**. The nine parent laws are consolidated in the **Code on Social Security, 2020**."
+        }
+      ]
+    },
+    {
+      "key": "epf",
+      "title": "Employees' Provident Fund",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law and body",
+              "text": "EPF and Miscellaneous Provisions Act, **1952**; EPFO, governed by a tripartite Central Board of Trustees chaired by the Labour Minister."
+            },
+            {
+              "label": "Coverage",
+              "text": "Establishments with **20 or more** employees in notified industries; mandatory for employees with wages up to **₹15,000** a month."
+            },
+            {
+              "label": "Three schemes",
+              "text": "**Employees' Provident Fund Scheme, 1952** (savings with interest); **Employees' Pension Scheme, 1995** (monthly pension); **Employees' Deposit Linked Insurance Scheme, 1976** (life cover up to ₹7 lakh)."
+            },
+            {
+              "label": "Contributions",
+              "text": "Employee **12%**; employer **12%**, of which **8.33%** goes to the pension scheme (on wages up to ₹15,000) and **3.67%** to the provident fund; employer also pays 0.5% for insurance and administrative charges; the Central Government adds 1.16% to the pension scheme."
+            },
+            {
+              "label": "Interest",
+              "text": "Declared each year by the Board and ratified by the finance ministry; **8.25%** for 2023-24 and 2024-25."
+            },
+            {
+              "label": "Portability",
+              "text": "**Universal Account Number** links a member's accounts across employers."
+            },
+            {
+              "label": "Pension",
+              "text": "Eligible after **10 years** of service at age 58; minimum **₹1,000** a month."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An employee's basic wage plus dearness allowance is ₹15,000 a month. Show the monthly contributions to each account.",
+          "steps": [
+            "Employee's share to EPF = 12% of 15,000 = ₹1,800.",
+            "Employer's share to EPS = 8.33% of 15,000 = ₹1,250 (rounded).",
+            "Employer's share to EPF = 12% − 8.33% = 3.67% of 15,000 = ₹550.",
+            "Total into the provident fund account = 1,800 + 550 = ₹2,350; into pension = ₹1,250."
+          ],
+          "answer": "₹2,350 a month accumulates in the provident fund and ₹1,250 goes to the pension scheme; the employer separately pays insurance and administrative charges."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "epf-interest",
+              "claim": "EPF interest rate",
+              "value": "8.25% for 2024-25 (same as 2023-24)",
+              "as_of": "2025-05-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Employees' Provident Fund Organisation",
+              "unit": "per cent"
+            },
+            {
+              "key": "epf-ceiling",
+              "claim": "EPF wage ceiling for mandatory coverage",
+              "value": "₹15,000 a month (since 1 September 2014)",
+              "as_of": "2014-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Labour and Employment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "esi",
+      "title": "Employees' State Insurance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law and body",
+              "text": "ESI Act, **1948**; ESIC; the first scheme began at Kanpur and Delhi in 1952."
+            },
+            {
+              "label": "Coverage",
+              "text": "Factories and notified establishments with **10 or more** employees; employees earning up to **₹21,000** a month."
+            },
+            {
+              "label": "Contributions",
+              "text": "Employee **0.75%**, employer **3.25%** of wages (reduced from 1.75% and 4.75% on 1 July 2019); employees earning up to ₹176 a day pay nothing."
+            },
+            {
+              "label": "Benefits",
+              "text": "Full **medical care** for the insured person and family from day one; **sickness benefit** at 70% of wages for up to 91 days a year; **maternity benefit** at full wages for 26 weeks; **disablement** and **dependants' benefit** for employment injury; funeral expenses; unemployment allowance under the Atal Beemit Vyakti Kalyan Yojana."
+            },
+            {
+              "label": "Delivery",
+              "text": "ESI hospitals and dispensaries, largely run by States; coverage is being extended to all districts."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "EPF",
+            "definition": "Retirement savings and pension fund run by EPFO; 20 or more employees; 12% plus 12%."
+          },
+          "b": {
+            "term": "ESI",
+            "definition": "Health, sickness, maternity and injury insurance run by ESIC; 10 or more employees; 0.75% plus 3.25%."
+          },
+          "difference": "EPF is for old age; ESI is for health and contingencies during working life.",
+          "test": "A 'wage ceiling of ₹21,000' is ESI; '₹15,000' is EPF.",
+          "common_error": "Quoting the pre-2019 ESI rates of 1.75% and 4.75%."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other statutory benefits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Benefit",
+            "Key terms"
+          ],
+          "rows": [
+            [
+              "Payment of Gratuity Act, 1972",
+              "Lump sum on retirement, resignation or death",
+              "Establishments with 10 or more employees; five years' service (not needed on death or disablement); 15 days' wages per year (15/26 of monthly wage); ceiling ₹20 lakh"
+            ],
+            [
+              "Employees' Compensation Act, 1923",
+              "Compensation by employer for injury or death arising out of employment",
+              "For workers not covered by ESI"
+            ],
+            [
+              "Maternity Benefit Act, 1961",
+              "26 weeks' paid leave",
+              "Employer-funded where ESI does not apply"
+            ],
+            [
+              "Unorganised Workers' Social Security Act, 2008",
+              "Framework for welfare schemes",
+              "Basis of e-Shram registration"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Code on Social Security, 2020",
+              "text": "Merges these laws; adds gig and platform workers; allows gratuity for fixed-term employees after one year; in force from November 2025."
+            },
+            {
+              "label": "Government employees",
+              "text": "National Pension System for those joining from 2004; from **1 April 2025** Central employees can opt for the **Unified Pension Scheme**, which assures 50% of average basic pay of the last 12 months after 25 years of service and a minimum of ₹10,000 a month after ten years."
+            },
+            {
+              "label": "Employment-linked incentive",
+              "text": "A 2025 scheme pays part of the first month's wage to new EPFO entrants and incentives to employers for additional jobs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coverage",
+              "text": "Only about a tenth of the workforce is covered by these statutory schemes."
+            },
+            {
+              "label": "Ceilings",
+              "text": "The ₹15,000 and ₹21,000 ceilings have not kept pace with wages; revision has been under discussion."
+            },
+            {
+              "label": "Pension adequacy",
+              "text": "The ₹1,000 minimum pension is low; a 2022 Supreme Court ruling allowed eligible members to opt for pension on higher wages."
+            },
+            {
+              "label": "Service quality",
+              "text": "Claim settlement delays and uneven ESI hospital quality; EPFO is moving to automated claims and wider withdrawal options."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "EPF coverage threshold and wage ceiling: 20 employees; ₹15,000."
+            },
+            {
+              "angle": "Employer's contribution diverted to the pension scheme: 8.33%."
+            },
+            {
+              "angle": "ESI contribution rates: 0.75% employee, 3.25% employer."
+            },
+            {
+              "angle": "ESI wage ceiling: ₹21,000."
+            },
+            {
+              "angle": "Maximum gratuity: ₹20 lakh; minimum service: five years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

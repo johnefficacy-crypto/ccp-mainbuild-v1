@@ -1,0 +1,316 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-mf-active-vs-passive-strategies",
+  "title": "Active versus passive investment strategies",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Mutual Funds & Pooled Vehicles",
+    "topic_id": "9ad4bd0b-8718-46cb-9841-b5b31042f723",
+    "microtopic_id": "8a030c8d-9bd6-4018-915b-ba862c670467",
+    "microtopic_name": "Active vs passive investment strategies"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI Master Circular for Mutual Funds (index funds and ETFs: tracking error and tracking difference norms)",
+    "SEBI circular on the Mutual Funds Lite framework for passively managed schemes, 31 December 2024",
+    "Fama, Efficient Capital Markets: A Review of Theory and Empirical Work, Journal of Finance, 1970"
+  ],
+  "one_line": "An active fund tries to beat its benchmark through security selection and charges more; a passive fund replicates an index at low cost and is judged by its tracking error.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "active",
+      "prompt": "What does an active fund manager try to do?",
+      "answer": "Outperform a benchmark index through stock selection and market timing: generate alpha.",
+      "section_key": "two"
+    },
+    {
+      "key": "passive",
+      "prompt": "What does a passive fund do?",
+      "answer": "Holds the securities of an index in the same weights to match its return; no stock picking.",
+      "section_key": "two"
+    },
+    {
+      "key": "te",
+      "prompt": "What is tracking error?",
+      "answer": "The annualised standard deviation of the difference between the fund's daily returns and the index's.",
+      "section_key": "measure"
+    },
+    {
+      "key": "te-cap",
+      "prompt": "What is SEBI's tracking error ceiling for equity index funds and ETFs?",
+      "answer": "2%, measured on one-year daily rolling data.",
+      "section_key": "measure"
+    },
+    {
+      "key": "td",
+      "prompt": "What is tracking difference?",
+      "answer": "The simple difference between the fund's return and the index return over a period.",
+      "section_key": "measure"
+    },
+    {
+      "key": "emh",
+      "prompt": "Which theory supports passive investing?",
+      "answer": "The efficient market hypothesis: prices already reflect available information, so consistent outperformance is unlikely.",
+      "section_key": "why"
+    },
+    {
+      "key": "ir",
+      "prompt": "What does the information ratio measure?",
+      "answer": "Active return over the benchmark per unit of tracking error.",
+      "section_key": "measure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "two",
+      "title": "The two approaches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Active",
+            "Passive"
+          ],
+          "rows": [
+            [
+              "Aim",
+              "Beat the benchmark",
+              "Match the benchmark"
+            ],
+            [
+              "Method",
+              "Research, stock selection, sector and cash calls",
+              "Full replication or sampling of an index"
+            ],
+            [
+              "Cost",
+              "Higher expense ratio; more trading cost",
+              "Low expense ratio; little trading"
+            ],
+            [
+              "Manager risk",
+              "Returns depend on the manager's skill",
+              "None; only index risk"
+            ],
+            [
+              "Portfolio turnover",
+              "High",
+              "Low; changes only when the index changes"
+            ],
+            [
+              "Performance yardstick",
+              "Alpha, information ratio",
+              "Tracking error, tracking difference"
+            ],
+            [
+              "Products",
+              "Diversified equity funds, credit risk funds, portfolio management services",
+              "Index funds, exchange-traded funds, target maturity debt funds"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Benchmark",
+              "definition": "The index against which a scheme is measured. SEBI requires equity schemes to use the **total return index** variant, which includes dividends."
+            },
+            {
+              "term": "Alpha",
+              "definition": "Return above what the benchmark, adjusted for risk, would have given."
+            },
+            {
+              "term": "Smart beta (factor) funds",
+              "definition": "Rule-based funds that track an index built on a factor such as value, momentum, quality or low volatility. Passive in execution, active in design."
+            },
+            {
+              "term": "Closet indexing",
+              "definition": "An active fund that hugs its benchmark while charging active fees."
+            },
+            {
+              "term": "Active share",
+              "definition": "The fraction of a portfolio that differs from its benchmark."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "why",
+      "title": "The case for each",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Efficient market hypothesis",
+              "text": "Fama's three forms. **Weak**: prices reflect past prices, so technical analysis fails. **Semi-strong**: prices reflect all public information, so fundamental analysis fails. **Strong**: prices reflect even private information. If markets are efficient, low cost is the only dependable edge."
+            },
+            {
+              "label": "Arithmetic of active management",
+              "text": "Before costs, the average actively managed rupee earns the market return. After costs it must earn less than a low-cost index fund (Sharpe, 1991)."
+            },
+            {
+              "label": "Evidence",
+              "text": "Scorecards such as SPIVA show that a majority of large-cap active funds underperform their index over long periods; the record is better in mid- and small-cap segments, where information is scarcer."
+            },
+            {
+              "label": "For active",
+              "text": "Less efficient segments reward research; a manager can hold cash or avoid overvalued stocks; an index forces the investor to hold whatever is in it."
+            },
+            {
+              "label": "Core and satellite",
+              "text": "Many investors hold a passive core with active satellites."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "measure",
+      "title": "Measuring a passive fund",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Tracking difference",
+          "latex": "TD = R_{fund} - R_{index}"
+        },
+        {
+          "type": "formula",
+          "label": "Tracking error",
+          "latex": "TE = \\sigma (R_{fund} - R_{index}) \\times \\sqrt{252}"
+        },
+        {
+          "type": "formula",
+          "label": "Information ratio",
+          "latex": "IR = \\frac{R_p - R_b}{TE}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sources of tracking error",
+              "text": "Expenses, cash held for redemptions, delay in investing inflows, dividend timing, index rebalancing, and securities that cannot be bought in exact weights."
+            },
+            {
+              "label": "SEBI norms",
+              "text": "For equity index funds and ETFs, tracking error over one year must not exceed **2%**. Funds must disclose tracking error and tracking difference; debt index funds and ETFs have limits on annualised tracking difference."
+            },
+            {
+              "label": "Replication",
+              "text": "An index fund must invest at least 95% of its assets in the securities of its index."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Over a year an index returns 12.0%. Index fund A returns 11.7% with a standard deviation of daily return differences of 0.02%. Active fund B returns 14.0% against the same index, with a tracking error of 5%. Evaluate both.",
+          "steps": [
+            "Fund A: tracking difference = 11.7 − 12.0 = −0.30%, close to its expense ratio.",
+            "Fund A: tracking error = 0.02% × √252 = 0.02% × 15.87 = 0.32%, well within SEBI's 2% ceiling.",
+            "Fund B: active return = 14.0 − 12.0 = 2.0%.",
+            "Fund B: information ratio = 2.0 ÷ 5.0 = 0.40.",
+            "A does its job of tracking. B has outperformed this year, but an information ratio of 0.40 needs to persist over several years before it shows skill and not luck."
+          ],
+          "answer": "A: TD −0.30%, TE 0.32%. B: active return 2%, IR 0.40."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Regulatory setting",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Expense ceilings",
+              "text": "Index funds and ETFs have a far lower total expense ratio ceiling than active equity schemes; see the note on TER limits and ETFs."
+            },
+            {
+              "label": "MF Lite",
+              "text": "From **16 March 2025** SEBI's **Mutual Funds Lite** framework gives lighter entry and compliance rules to fund houses that run only passive schemes."
+            },
+            {
+              "label": "Institutional use",
+              "text": "The Employees' Provident Fund Organisation invests its equity allocation through ETFs, and the government has used CPSE and Bharat ETFs for disinvestment."
+            },
+            {
+              "label": "Debt passives",
+              "text": "Target maturity funds and Bharat Bond ETFs hold bonds of an index to a fixed maturity date."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mf-lite",
+              "claim": "Mutual Funds Lite framework for passive-only fund houses",
+              "value": "In force from 16 March 2025",
+              "as_of": "2025-03-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            },
+            {
+              "key": "te-ceiling",
+              "claim": "Tracking error ceiling for equity index funds and ETFs",
+              "value": "2% (one-year rolling)",
+              "as_of": "2022-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Tracking error",
+            "definition": "Volatility of the fund's return differences from the index; a measure of consistency."
+          },
+          "b": {
+            "term": "Tracking difference",
+            "definition": "The actual gap in return between the fund and the index over a period."
+          },
+          "difference": "Tracking error is a standard deviation; tracking difference is a simple subtraction.",
+          "test": "'Annualised standard deviation' means tracking error; 'underperformed the index by 0.3%' is tracking difference.",
+          "common_error": "Judging an index fund by its alpha. A good index fund has none."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Strategy that aims only to replicate an index: passive."
+            },
+            {
+              "angle": "Yardstick for an index fund: tracking error (distractors: alpha, Sharpe ratio)."
+            },
+            {
+              "angle": "SEBI ceiling on tracking error of equity index funds and ETFs: 2%."
+            },
+            {
+              "angle": "Form of market efficiency in which fundamental analysis cannot earn excess returns: semi-strong."
+            },
+            {
+              "angle": "Active return divided by tracking error: information ratio."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

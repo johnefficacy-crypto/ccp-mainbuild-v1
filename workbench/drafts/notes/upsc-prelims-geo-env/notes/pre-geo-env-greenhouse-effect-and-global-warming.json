@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-greenhouse-effect-and-global-warming",
+  "title": "Greenhouse effect and global warming",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "98ad1c9d-e1be-46d2-a1b2-0646cda1ffff",
+    "microtopic_name": "Greenhouse effect and global warming"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IPCC Sixth Assessment Report (AR6), 2021-2023, Working Group I (The Physical Science Basis) and Synthesis Report",
+    "World Meteorological Organization, Greenhouse Gas Bulletin",
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (greenhouse effect and global warming)",
+    "UN Environment Programme, Emissions Gap Report"
+  ],
+  "one_line": "Greenhouse gases let short-wave sunlight in and trap long-wave heat; without them the earth would average about minus 18 degrees Celsius; methane and nitrous oxide warm far more per tonne than carbon dioxide.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "natural",
+      "prompt": "What would the earth's average temperature be without the greenhouse effect?",
+      "answer": "About minus 18 degrees Celsius, against the actual average of about 15.",
+      "section_key": "mechanism"
+    },
+    {
+      "key": "kyoto-gases",
+      "prompt": "Which gases are in the Kyoto basket?",
+      "answer": "Carbon dioxide, methane, nitrous oxide, hydrofluorocarbons, perfluorocarbons and sulphur hexafluoride; nitrogen trifluoride was added later.",
+      "section_key": "gases"
+    },
+    {
+      "key": "gwp",
+      "prompt": "What is global warming potential?",
+      "answer": "Heat trapped by one tonne of a gas over a set period, usually 100 years, relative to one tonne of carbon dioxide.",
+      "section_key": "gases"
+    },
+    {
+      "key": "methane",
+      "prompt": "Name the main sources of methane.",
+      "answer": "Wetlands, rice paddies, enteric fermentation in cattle, landfills, and leaks from coal, oil and gas operations.",
+      "section_key": "gases"
+    },
+    {
+      "key": "vapour",
+      "prompt": "Which is the most abundant greenhouse gas?",
+      "answer": "Water vapour; it acts as a feedback, not a driver, since its amount depends on temperature.",
+      "section_key": "gases"
+    },
+    {
+      "key": "black",
+      "prompt": "Is black carbon a greenhouse gas?",
+      "answer": "No; it is soot, a short-lived particulate that absorbs sunlight and darkens snow and ice.",
+      "section_key": "gases"
+    },
+    {
+      "key": "permafrost",
+      "prompt": "Why is thawing permafrost a positive feedback?",
+      "answer": "It releases stored carbon dioxide and methane, which cause further warming.",
+      "section_key": "effects"
+    }
+  ],
+  "sections": [
+    {
+      "key": "mechanism",
+      "title": "How the greenhouse effect works",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Sunlight arrives mainly as short-wave radiation, which the atmosphere lets through. The warmed surface radiates long-wave (infrared) energy; greenhouse gases absorb much of it and re-emit it in all directions, including back to the surface. This natural effect keeps the planet habitable. **Global warming** is the enhancement of the effect by gases added through human activity; the term **radiative forcing** measures the change in energy balance caused by each agent. The geography note on solar radiation sets out the heat budget."
+        }
+      ]
+    },
+    {
+      "key": "gases",
+      "title": "The gases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Gas",
+            "Main human sources",
+            "GWP over 100 years (AR6)",
+            "Lifetime"
+          ],
+          "rows": [
+            [
+              "**Carbon dioxide**",
+              "Fossil fuels, cement, deforestation",
+              "1",
+              "A part persists for centuries or longer"
+            ],
+            [
+              "**Methane**",
+              "Livestock, paddy, landfills, fossil-fuel leaks",
+              "About 27 to 30",
+              "About 12 years"
+            ],
+            [
+              "**Nitrous oxide**",
+              "Nitrogen fertiliser, manure, biomass burning",
+              "About 273",
+              "About 110 years"
+            ],
+            [
+              "**Hydrofluorocarbons**",
+              "Refrigeration and air-conditioning",
+              "Hundreds to several thousand",
+              "Years to decades"
+            ],
+            [
+              "**Perfluorocarbons**",
+              "Aluminium smelting, electronics",
+              "Several thousand",
+              "Thousands of years"
+            ],
+            [
+              "**Sulphur hexafluoride**",
+              "Electrical switchgear",
+              "About 25,000",
+              "About 3,200 years"
+            ],
+            [
+              "**Nitrogen trifluoride**",
+              "Semiconductor and display manufacture",
+              "About 17,000",
+              "Centuries"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Water vapour",
+              "text": "Most abundant greenhouse gas; not controlled by treaties."
+            },
+            {
+              "label": "Tropospheric ozone",
+              "text": "A greenhouse gas and pollutant formed from other emissions."
+            },
+            {
+              "label": "CFCs",
+              "text": "Powerful greenhouse gases, but controlled under the Montreal Protocol, not the Kyoto basket."
+            },
+            {
+              "label": "Not greenhouse gases",
+              "text": "Nitrogen, oxygen and argon; carbon monoxide and sulphur dioxide act only indirectly. Sulphate aerosols cool by reflecting sunlight."
+            },
+            {
+              "label": "NCERT shares",
+              "text": "Relative contribution to warming: carbon dioxide 60%, methane 20%, CFCs 14%, nitrous oxide 6%."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wmo-co2",
+              "claim": "Globally averaged carbon dioxide concentration in 2024",
+              "value": "About 424 parts per million, roughly 152% of the pre-industrial level",
+              "as_of": "2025-10-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Meteorological Organization, Greenhouse Gas Bulletin"
+            },
+            {
+              "key": "egr-total",
+              "claim": "Global greenhouse gas emissions in 2023",
+              "value": "About 57 gigatonnes of CO2 equivalent, a record",
+              "as_of": "2024-10-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Environment Programme, Emissions Gap Report 2024"
+            },
+            {
+              "key": "emitters",
+              "claim": "Largest emitters of greenhouse gases",
+              "value": "China, United States, India; India's per-capita emissions are well below the world average",
+              "as_of": "2024-10-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Environment Programme, Emissions Gap Report 2024"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "effects",
+      "title": "Effects and feedbacks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Effect",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Rising temperature",
+              "About 1.1 degrees Celsius above 1850-1900 in 2011-2020 (IPCC AR6); land warms faster than ocean; the Arctic fastest"
+            ],
+            [
+              "Sea-level rise",
+              "Thermal expansion of sea water and melting of glaciers and ice sheets"
+            ],
+            [
+              "Cryosphere",
+              "Retreat of Himalayan glaciers; glacial lake outburst floods; thawing permafrost"
+            ],
+            [
+              "Extremes",
+              "More frequent heat waves and heavy rainfall; stronger tropical cyclones"
+            ],
+            [
+              "Oceans",
+              "Warming, deoxygenation and acidification; coral bleaching"
+            ],
+            [
+              "Ecosystems",
+              "Species shift poleward and upslope; altered flowering and migration"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Ice-albedo feedback",
+              "definition": "Melting ice exposes darker surface, which absorbs more heat and melts more ice."
+            },
+            {
+              "term": "Permafrost feedback",
+              "definition": "Thaw releases carbon dioxide and methane."
+            },
+            {
+              "term": "Carbon budget",
+              "definition": "Total carbon dioxide that can still be emitted while keeping warming under a chosen limit."
+            },
+            {
+              "term": "Tipping point",
+              "definition": "Threshold beyond which a system shifts abruptly or irreversibly, such as loss of an ice sheet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "response",
+      "title": "Responses in brief",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mitigation",
+              "text": "Cutting emissions or enhancing sinks: renewable energy, efficiency, forests."
+            },
+            {
+              "label": "Adaptation",
+              "text": "Adjusting to actual or expected change: heat action plans, sea walls, resilient crops."
+            },
+            {
+              "label": "Global Methane Pledge",
+              "text": "Launched in 2021 to cut methane emissions 30% below 2020 levels by 2030; India has not joined, citing the place of rice and livestock in small farmers' livelihoods."
+            },
+            {
+              "label": "Treaties",
+              "text": "UNFCCC, Kyoto Protocol and Paris Agreement are covered in the note on climate treaties."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Methane has a higher global warming potential than carbon dioxide over 100 years. (2) Black carbon is one of the six greenhouse gases of the Kyoto Protocol. (3) Water vapour is a greenhouse gas. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: about 27 to 30 times, tonne for tonne. Correct.",
+            "Statement 2: black carbon is a particulate, not a gas, and is not in the basket. Wrong.",
+            "Statement 3: it is the most abundant one. Correct.",
+            "Count: two. 'Which of these are greenhouse gases' sets rely on intruders: black carbon, carbon monoxide, sulphur dioxide, nitrogen."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Greenhouse effect",
+            "definition": "Natural trapping of outgoing heat by gases; makes the earth habitable."
+          },
+          "b": {
+            "term": "Global warming",
+            "definition": "Rise in average temperature because human emissions strengthen that effect."
+          },
+          "difference": "A natural process versus its human-caused intensification.",
+          "test": "If the statement says life would be impossible without it, it means the greenhouse effect.",
+          "common_error": "Describing the greenhouse effect itself as harmful."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set: which listed gases are greenhouse gases or in the Kyoto basket; CFCs, carbon monoxide and black carbon are the usual intruders."
+            },
+            {
+              "angle": "Ordering gases by global warming potential: carbon dioxide, methane, nitrous oxide, sulphur hexafluoride."
+            },
+            {
+              "angle": "Pair-matching: gas with source (methane-paddy and cattle, nitrous oxide-fertiliser, sulphur hexafluoride-switchgear, PFCs-aluminium)."
+            },
+            {
+              "angle": "Assertion-reason: melting Arctic ice accelerates warming because open water has a lower albedo than ice."
+            },
+            {
+              "angle": "Statement set on emitters: total against per-capita emissions for India, China and the United States."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

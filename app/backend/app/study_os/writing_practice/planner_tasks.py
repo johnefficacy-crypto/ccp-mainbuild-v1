@@ -119,7 +119,7 @@ def resolve_writing_eligible_topic_ids(
     def _query() -> list[dict[str, Any]]:
         q = (
             supabase.table("writing_prompts")
-            .select("id,exercise_type,topic_id")
+            .select("id,exercise_type,topic_id,metadata")
             .eq("reviewer_status", "verified")
             .eq("is_active", True)
             .eq("subject_id", subject_id)
@@ -145,6 +145,9 @@ def resolve_writing_eligible_topic_ids(
         (str(r["id"]), str(r["topic_id"]))
         for r in rows
         if r.get("exercise_type") == WRITING_EXERCISE_TYPE and r.get("topic_id")
+        # EWP-SW-3: a learner-text system prompt is not task material.
+        and not (isinstance(r.get("metadata"), dict)
+                 and r["metadata"].get("source") == "learner_text")
     ]
     if not ready:
         return set()

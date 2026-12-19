@@ -1,0 +1,309 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-climate-change-emission-reports",
+  "title": "Climate change and agriculture: India's emissions, NDC targets and key reports",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "ee02793f-50fe-4ef5-a734-389c7906da0b",
+    "microtopic_name": "Climate change and emission reports"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India: Fourth Biennial Update Report to the UNFCCC (submitted 30 December 2024)",
+    "India's Nationally Determined Contribution 2031–2035 (Cabinet approval 25 March 2026; UNFCCC registry)",
+    "India's Updated First NDC (August 2022) and National Action Plan on Climate Change (2008)",
+    "NABARD: climate change funds page (Adaptation Fund, NAFCC, Green Climate Fund)"
+  ],
+  "one_line": "Agriculture gave 13.72% of India's 2020 greenhouse gas emissions (BUR-4), over half from enteric fermentation; India's 2035 NDC targets a 47% cut in emission intensity; NABARD channels national and global climate funds.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "agri-share",
+      "prompt": "What share of India's greenhouse gas emissions came from agriculture in 2020, per BUR-4?",
+      "answer": "13.72% (about 406 million tonnes of CO2 equivalent), the second-largest sector after energy at 75.66%.",
+      "section_key": "inventory"
+    },
+    {
+      "key": "enteric",
+      "prompt": "Which is the largest source within India's agricultural emissions?",
+      "answer": "Enteric fermentation in livestock, about 54.8%; then agricultural soils and rice cultivation.",
+      "section_key": "inventory"
+    },
+    {
+      "key": "ndc-2030",
+      "prompt": "What are the three quantified targets of India's updated NDC for 2030?",
+      "answer": "45% cut in emission intensity of GDP from 2005; about 50% non-fossil electric capacity; additional carbon sink of 2.5–3 billion tonnes CO2 equivalent.",
+      "section_key": "targets"
+    },
+    {
+      "key": "ndc-2035",
+      "prompt": "What does India's NDC for 2031–35 target on intensity and non-fossil capacity?",
+      "answer": "47% cut in emission intensity of GDP from 2005 and about 60% non-fossil electric power capacity, both by 2035.",
+      "section_key": "targets"
+    },
+    {
+      "key": "net-zero",
+      "prompt": "By which year has India pledged net zero emissions?",
+      "answer": "2070, announced at COP26, Glasgow, in November 2021.",
+      "section_key": "targets"
+    },
+    {
+      "key": "nabard-nie",
+      "prompt": "For which climate funds is NABARD the national implementing or direct access entity?",
+      "answer": "National Implementing Entity for the Adaptation Fund and NAFCC; Direct Access Entity for the Green Climate Fund.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "gap-report",
+      "prompt": "Which body publishes the Emissions Gap Report?",
+      "answer": "The United Nations Environment Programme (UNEP), every year before the COP.",
+      "section_key": "institutions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Agriculture as victim and source",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agriculture both suffers from climate change (heat stress at wheat grain-filling, erratic monsoon, more droughts and floods) and adds to it through **methane (CH4)** and **nitrous oxide (N2O)**. Over 100 years one tonne of methane warms about **28 times** and nitrous oxide about **265 times** as much as carbon dioxide (IPCC Fifth Assessment values). The global framework is the **UNFCCC (1992)**, the **Kyoto Protocol (1997)** and the **Paris Agreement (2015)**, which aims to hold warming well below **2°C** and pursue **1.5°C**. The note on agro-meteorology covers monsoon measurement; climate-smart practices are in the agronomy note."
+        }
+      ]
+    },
+    {
+      "key": "inventory",
+      "title": "India's emission inventory (BUR-4)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's **Fourth Biennial Update Report** went to the UNFCCC on **30 December 2024** with the inventory for **2020**. Total emissions were about **2,959 million tonnes CO2 equivalent** excluding land use, land-use change and forestry (LULUCF) and **2,437 million tonnes** net of it, **7.93% lower than 2019**. The emission intensity of GDP fell **36%** between 2005 and 2020."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Sector (2020)",
+            "Share of emissions",
+            "Main gas or source"
+          ],
+          "rows": [
+            [
+              "Energy",
+              "75.66%",
+              "CO2 from coal, oil and gas"
+            ],
+            [
+              "Agriculture",
+              "13.72%",
+              "CH4 and N2O"
+            ],
+            [
+              "Industrial processes and product use",
+              "8.06%",
+              "Cement, metals, chemicals"
+            ],
+            [
+              "Waste",
+              "2.56%",
+              "CH4 from solid waste and waste water"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Enteric fermentation",
+              "text": "About **54.8%** of agricultural emissions: methane from rumen digestion in cattle and buffalo."
+            },
+            {
+              "label": "Agricultural soils",
+              "text": "About **23%**: nitrous oxide from nitrogen fertiliser and manure."
+            },
+            {
+              "label": "Rice cultivation",
+              "text": "About **16.7%**: methane from flooded, anaerobic paddy fields."
+            },
+            {
+              "label": "Manure management and residue burning",
+              "text": "The small remainder; manure management about **3.2%**."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Using BUR-4, find the tonnage of agricultural emissions that came from enteric fermentation in 2020.",
+          "steps": [
+            "Agricultural emissions = 406 million tonnes CO2 equivalent.",
+            "Enteric fermentation share = 54.84%.",
+            "406 × 0.5484 = 222.7 million tonnes."
+          ],
+          "answer": "About 223 million tonnes CO2 equivalent, roughly 7.5% of India's total emissions."
+        }
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "India's commitments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Commitment",
+            "Target",
+            "Year"
+          ],
+          "rows": [
+            [
+              "Updated first NDC (August 2022)",
+              "45% cut in emission intensity of GDP from 2005; about 50% non-fossil electric capacity; 2.5–3 billion tonnes additional carbon sink",
+              "2030"
+            ],
+            [
+              "NDC for 2031–35 (Cabinet, 25 March 2026)",
+              "47% cut in emission intensity from 2005; about 60% non-fossil electric capacity; larger forest and tree carbon sink",
+              "2035"
+            ],
+            [
+              "Net zero (Panchamrit, COP26)",
+              "Net zero emissions",
+              "2070"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Agriculture carries **no sectoral emission-cut target** in India's NDCs; it is treated mainly as an adaptation sector. India has also not signed the **Global Methane Pledge** (2021), which seeks a 30% cut in methane by 2030."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bur4-agri",
+              "claim": "Agriculture's share of India's GHG emissions (excluding LULUCF), inventory year 2020",
+              "value": "13.72%, about 406 million tonnes CO2 equivalent",
+              "as_of": "2024-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            },
+            {
+              "key": "ndc-2035",
+              "claim": "India's NDC for 2031–35: headline targets",
+              "value": "47% cut in emission intensity of GDP from 2005; about 60% non-fossil electric capacity by 2035",
+              "as_of": "2026-03-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Missions, funds and reports",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NAPCC",
+              "text": "National Action Plan on Climate Change, **2008**, with eight missions; the **National Mission for Sustainable Agriculture** is the farm mission."
+            },
+            {
+              "label": "NICRA",
+              "text": "National Innovations in Climate Resilient Agriculture, an **ICAR** network project since **2011** for resilient varieties, technology demonstration and district contingency plans."
+            },
+            {
+              "label": "NABARD",
+              "text": "**National Implementing Entity** for the UN **Adaptation Fund** (accredited 2012) and for the **National Adaptation Fund for Climate Change** (set up 2015-16), and **Direct Access Entity** for the **Green Climate Fund**."
+            },
+            {
+              "label": "Mitigation on farm",
+              "text": "Alternate wetting and drying and direct-seeded rice cut paddy methane; neem-coated and nano urea cut nitrous oxide; feed supplements such as ICAR's **Harit Dhara** cut enteric methane."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Report",
+            "Published by"
+          ],
+          "rows": [
+            [
+              "Assessment Reports (AR6 synthesis, 2023)",
+              "IPCC, set up in 1988 by WMO and UNEP"
+            ],
+            [
+              "Emissions Gap Report; Adaptation Gap Report",
+              "UNEP"
+            ],
+            [
+              "State of the Global Climate",
+              "World Meteorological Organization"
+            ],
+            [
+              "Global Climate Risk Index",
+              "Germanwatch"
+            ],
+            [
+              "Climate Change Performance Index",
+              "Germanwatch, NewClimate Institute and Climate Action Network"
+            ],
+            [
+              "Biennial Update Report; National Communication",
+              "Each developing country party, to the UNFCCC"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Biennial Update Report",
+            "definition": "Inventory and mitigation update that developing countries filed under the UNFCCC; India filed four, the last in December 2024."
+          },
+          "b": {
+            "term": "Biennial Transparency Report",
+            "definition": "Report all parties file every two years under the Paris Agreement's Enhanced Transparency Framework."
+          },
+          "difference": "BUR is the older UNFCCC format for developing countries; BTR is the common Paris format replacing it.",
+          "test": "If the question says 'Enhanced Transparency Framework' or 'Paris Agreement', answer BTR.",
+          "common_error": "Saying BUR-4 reports 2024 emissions; it was submitted in 2024 but covers 2020."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agriculture's share of India's emissions in BUR-4: 13.72% (distractors: 8.06%, 2.56%, 75.66%)."
+            },
+            {
+              "angle": "Largest agricultural source: enteric fermentation (distractors: rice cultivation, residue burning, fertiliser use)."
+            },
+            {
+              "angle": "Gas from flooded paddy: methane; gas from nitrogen fertiliser: nitrous oxide."
+            },
+            {
+              "angle": "Report and publisher matching: Emissions Gap Report by UNEP (distractors: IPCC, WMO, Germanwatch)."
+            },
+            {
+              "angle": "NABARD's role: National Implementing Entity for the Adaptation Fund and NAFCC, Direct Access Entity for the Green Climate Fund."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-research-extension-system",
+  "title": "Agricultural research and extension system: NARS, KVK, ATMA and ACABC",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "400ce5b9-7934-4bda-bfb3-8501d9b20684",
+    "microtopic_name": "Agricultural research and extension system"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Annual Report, Agricultural Extension Division",
+    "Guidelines: Support to State Extension Programmes for Extension Reforms (ATMA), Ministry of Agriculture and Farmers Welfare",
+    "Agri-Clinics and Agri-Business Centres Scheme guidelines (MANAGE / NABARD)"
+  ],
+  "one_line": "Research comes from ICAR and the agricultural universities; it reaches farmers through 731 Krishi Vigyan Kendras, district-level ATMA, Kisan Call Centres and agri-clinics, whose subsidy NABARD channels.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "first-kvk",
+      "prompt": "Where and when was the first Krishi Vigyan Kendra set up?",
+      "answer": "At Puducherry in 1974, under Tamil Nadu Agricultural University, on the Mohan Singh Mehta Committee's recommendation.",
+      "section_key": "kvk"
+    },
+    {
+      "key": "kvk-fund",
+      "prompt": "Who funds Krishi Vigyan Kendras and who monitors them?",
+      "answer": "ICAR funds them fully; 11 Agricultural Technology Application Research Institutes (ATARIs) monitor them.",
+      "section_key": "kvk"
+    },
+    {
+      "key": "cdp",
+      "prompt": "When did the Community Development Programme begin?",
+      "answer": "On 2 October 1952; the National Extension Service followed in 1953.",
+      "section_key": "history"
+    },
+    {
+      "key": "tv",
+      "prompt": "What is the Training and Visit system and when did it start?",
+      "answer": "A World Bank-aided extension system designed by Daniel Benor, started in 1974, built on fortnightly visits by village extension workers to contact farmers.",
+      "section_key": "history"
+    },
+    {
+      "key": "atma",
+      "prompt": "What is ATMA and at what level does it work?",
+      "answer": "The Agricultural Technology Management Agency, a registered society at district level that pools extension across departments; piloted from 1998, scaled up in 2005-06.",
+      "section_key": "atma"
+    },
+    {
+      "key": "kcc-no",
+      "prompt": "What is the Kisan Call Centre number and launch date?",
+      "answer": "1800-180-1551, toll-free, launched on 21 January 2004.",
+      "section_key": "atma"
+    },
+    {
+      "key": "acabc",
+      "prompt": "What subsidy does the agri-clinics scheme give and who routes it?",
+      "answer": "36% of project cost (44% for women, SC/ST and north-eastern and hill candidates), back-ended, routed through NABARD.",
+      "section_key": "nabard"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Research to farmer: the chain",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **National Agricultural Research System (NARS)** is ICAR's institutes plus the agricultural universities. It generates technology; the **extension system** carries it to farms. Extension is a State function, delivered by State agriculture departments, with central support through ICAR's Krishi Vigyan Kendras and the Ministry's extension reforms scheme. See the note on agricultural education and institutions for ICAR's structure, and the note on extension teaching methods for demonstrations and adoption theory."
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "How extension evolved",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Programme",
+            "Point"
+          ],
+          "rows": [
+            [
+              "1920-21",
+              "Sriniketan (Tagore), Marthandam (Spencer Hatch), Gurgaon (F. L. Brayne)",
+              "Pre-independence rural reconstruction experiments"
+            ],
+            [
+              "1948",
+              "Etawah Pilot Project (Albert Mayer); Nilokheri (S. K. Dey)",
+              "Forerunners of community development"
+            ],
+            [
+              "1952",
+              "Community Development Programme",
+              "Launched 2 October 1952; block as unit"
+            ],
+            [
+              "1953",
+              "National Extension Service",
+              "Extension staff for every block"
+            ],
+            [
+              "1960-61",
+              "Intensive Agricultural District Programme",
+              "Package programme in selected districts"
+            ],
+            [
+              "1964-65",
+              "National Demonstrations",
+              "Scientists demonstrate on farmers' fields"
+            ],
+            [
+              "1966-67",
+              "High Yielding Varieties Programme",
+              "Start of the Green Revolution"
+            ],
+            [
+              "1974",
+              "Training and Visit system; first KVK",
+              "T&V by Daniel Benor with World Bank aid"
+            ],
+            [
+              "1979",
+              "Lab to Land Programme",
+              "ICAR golden jubilee"
+            ],
+            [
+              "1998",
+              "National Agricultural Technology Project",
+              "Piloted ATMA in 28 districts of seven States"
+            ],
+            [
+              "2014-15",
+              "National Mission on Agricultural Extension and Technology",
+              "Sub-missions on extension, seed, mechanisation, plant protection"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "kvk",
+      "title": "Krishi Vigyan Kendra",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What",
+              "text": "A district-level farm science centre. Mandate: **technology assessment and demonstration for application and capacity development**."
+            },
+            {
+              "label": "Activities",
+              "text": "**On-farm testing** of new technology under local conditions, **front-line demonstrations** of proven technology, training of farmers and extension staff, and supply of quality seed and planting material."
+            },
+            {
+              "label": "Origin",
+              "text": "Recommended by the **Mohan Singh Mehta Committee**; first KVK at **Puducherry, 1974**."
+            },
+            {
+              "label": "Funding and hosts",
+              "text": "**100% ICAR-funded**; hosted by agricultural universities, ICAR institutes, State governments and NGOs."
+            },
+            {
+              "label": "Monitoring",
+              "text": "**11 ATARIs** supervise KVKs zone-wise."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "kvk-count",
+              "claim": "Krishi Vigyan Kendras in the country",
+              "value": "731",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR"
+            },
+            {
+              "key": "atari-count",
+              "claim": "Agricultural Technology Application Research Institutes",
+              "value": "11",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-13",
+              "institution": "ICAR"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Related ICAR programmes: **Mera Gaon Mera Gaurav** (2015; scientists adopt villages), **ARYA** (Attracting and Retaining Youth in Agriculture, 2015) and **Farmer FIRST** (2016)."
+        }
+      ]
+    },
+    {
+      "key": "atma",
+      "title": "ATMA and ICT-based extension",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ATMA",
+              "text": "The **Agricultural Technology Management Agency** is a registered society at **district** level, bringing agriculture, animal husbandry, horticulture, fisheries, KVK and farmers' representatives on one platform. Each district prepares a **Strategic Research and Extension Plan (SREP)**."
+            },
+            {
+              "label": "Scheme",
+              "text": "'Support to State Extension Programmes for Extension Reforms', scaled up in **2005-06**; Centre and States share costs. Below the district sit the Block Technology Team and Farmer Advisory Committees; **Farmer Friends** link villages to the block."
+            },
+            {
+              "label": "Kisan Call Centre",
+              "text": "Launched **21 January 2004**; toll-free **1800-180-1551**; answers in local languages."
+            },
+            {
+              "label": "Mass media",
+              "text": "**DD Kisan**, a 24-hour farm channel, started on **26 May 2015**; the mKisan SMS portal dates from 2013."
+            },
+            {
+              "label": "Recent",
+              "text": "The **Viksit Krishi Sankalp Abhiyan** (29 May to 12 June 2025) sent teams of scientists to villages before kharif."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "KVK",
+            "definition": "ICAR-funded district farm science centre that tests and demonstrates technology and trains farmers."
+          },
+          "b": {
+            "term": "ATMA",
+            "definition": "District society of the State government that plans and coordinates extension across line departments."
+          },
+          "difference": "KVK is a technical institution; ATMA is a coordinating and funding mechanism.",
+          "test": "'On-farm testing' or 'front-line demonstration' points to KVK; 'SREP' or 'Farmer Friend' points to ATMA.",
+          "common_error": "Saying ATMA is run by ICAR, or that KVKs are State-funded."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "Agri-clinics and NABARD's role",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Agri-Clinics and Agri-Business Centres (ACABC)** scheme, launched in **2002**, trains agriculture graduates to offer paid advisory, input and service outlets. **MANAGE**, Hyderabad, runs the training through nodal institutes; banks give the loan; **NABARD** releases the back-ended subsidy to the banks. NABARD also supports technology transfer through its **Farm Sector Promotion Fund** and has promoted **Farmers' Clubs** since 1982 (begun as Vikas Volunteer Vahini)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A woman agriculture graduate sets up an agri-clinic with a project cost of ₹20 lakh after ACABC training. What subsidy is available, and how does she receive it?",
+          "steps": [
+            "Individual project ceiling for subsidy is ₹20 lakh, so the full cost qualifies.",
+            "Women fall in the higher-rate category: 44% (others: 36%).",
+            "Subsidy = 44% of ₹20 lakh = ₹8.8 lakh.",
+            "It is back-ended: NABARD releases it to the lending bank, which holds it against the loan and adjusts it at the end."
+          ],
+          "answer": "₹8.8 lakh, credit-linked and back-ended through NABARD; a general-category man would get ₹7.2 lakh."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "acabc-subsidy",
+              "claim": "ACABC subsidy rate and individual project ceiling",
+              "value": "36% (44% for women, SC/ST, north-eastern and hill States); individual project up to ₹20 lakh, group ₹100 lakh",
+              "as_of": "2018-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Agriculture and Farmers Welfare / NABARD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "First KVK: Puducherry, 1974 (distractors: Pantnagar, Karnal, Ludhiana)."
+            },
+            {
+              "angle": "Committee that recommended KVKs: Mohan Singh Mehta (distractors: Balwant Rai Mehta, Ashok Mehta)."
+            },
+            {
+              "angle": "T&V system: Daniel Benor, 1974, World Bank (distractors: Albert Mayer, S. K. Dey)."
+            },
+            {
+              "angle": "Level at which ATMA works: district (distractors: block, State, village)."
+            },
+            {
+              "angle": "Subsidy under ACABC for women: 44%, routed by NABARD (distractors: 25%, 33.33%, 36%)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

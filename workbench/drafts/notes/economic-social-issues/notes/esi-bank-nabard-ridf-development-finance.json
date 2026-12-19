@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-nabard-ridf-development-finance",
+  "title": "NABARD and the Rural Infrastructure Development Fund",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "a4080599-f494-4ece-9642-8c11fa396d1a",
+    "microtopic_name": "NABARD, RIDF and development finance"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Bank for Agriculture and Rural Development Act, 1981, as amended in 2018",
+    "Report of the Committee to Review Arrangements for Institutional Credit for Agriculture and Rural Development (CRAFICARD, 1981)",
+    "NABARD Annual Report 2025-26",
+    "RBI Master Directions on Priority Sector Lending, 2025"
+  ],
+  "one_line": "NABARD (12 July 1982) refinances and supervises rural lenders; its Rural Infrastructure Development Fund, begun in 1995-96 from banks' priority sector shortfall, lends to States at Bank Rate minus 1.5 percentage points.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "date",
+      "prompt": "When was NABARD established?",
+      "answer": "12 July 1982, under the NABARD Act, 1981.",
+      "section_key": "origin"
+    },
+    {
+      "key": "committee",
+      "prompt": "Which committee recommended NABARD?",
+      "answer": "CRAFICARD, chaired by B. Sivaraman.",
+      "section_key": "origin"
+    },
+    {
+      "key": "owner",
+      "prompt": "Who owns NABARD?",
+      "answer": "The Government of India, wholly; RBI's remaining stake was transferred, and the 2018 amendment raised authorised capital to ₹30,000 crore.",
+      "section_key": "origin"
+    },
+    {
+      "key": "ridf-start",
+      "prompt": "When was RIDF set up and with what first corpus?",
+      "answer": "1995-96, with ₹2,000 crore (Tranche I).",
+      "section_key": "ridf"
+    },
+    {
+      "key": "ridf-source",
+      "prompt": "Where does RIDF money come from?",
+      "answer": "Deposits by scheduled commercial banks that fall short of their priority sector lending targets.",
+      "section_key": "ridf"
+    },
+    {
+      "key": "ridf-rate",
+      "prompt": "At what rate does NABARD lend to States from RIDF?",
+      "answer": "Bank Rate minus 1.5 percentage points: 4.75% with the Bank Rate at 6.25%.",
+      "section_key": "ridf"
+    },
+    {
+      "key": "nida",
+      "prompt": "What is NIDA?",
+      "answer": "NABARD Infrastructure Development Assistance (2010-11): direct loans to States and State entities for rural infrastructure outside RIDF, from market resources.",
+      "section_key": "ridf"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin and constitution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before 1982 rural credit was looked after by three bodies: the Agricultural Credit Department and the Rural Planning and Credit Cell of the Reserve Bank, and the Agricultural Refinance and Development Corporation. The **CRAFICARD** committee under **B. Sivaraman** (report 1981) recommended one apex institution. Parliament passed the NABARD Act in 1981 and the bank began on **12 July 1982**, taking over all three. Headquarters are in Mumbai. It is an **All India Financial Institution** regulated by RBI, and since the **2018 amendment** is wholly owned by the Central Government, with authorised capital of **₹30,000 crore** and a mandate extended to enterprises up to medium size."
+        }
+      ]
+    },
+    {
+      "key": "functions",
+      "title": "Functions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "What NABARD does"
+          ],
+          "rows": [
+            [
+              "Refinance",
+              "Short-term refinance to State cooperative banks and RRBs for crop loans; long-term refinance to all rural lenders for investment credit"
+            ],
+            [
+              "Direct finance",
+              "Loans to State Governments (RIDF, NIDA), to cooperatives, federations and food parks"
+            ],
+            [
+              "Supervision",
+              "Inspects State cooperative banks, district central cooperative banks and RRBs under Section 35(6) of the Banking Regulation Act"
+            ],
+            [
+              "Planning",
+              "Potential Linked Credit Plans for every district; State Focus Papers"
+            ],
+            [
+              "Development",
+              "SHG-Bank Linkage (1992), joint liability groups, farmer producer organisations, watershed and tribal development funds, financial inclusion fund"
+            ],
+            [
+              "Agency",
+              "National Implementing Entity for climate funds; implements interest subvention for cooperatives and RRBs"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Subsidiaries",
+              "text": "NABFINS (microfinance), NABKISAN (agri-enterprise lending), NABSAMRUDDHI (non-farm lending), NABCONS (consultancy), NABVENTURES (venture fund), NABFOUNDATION, and NABSanrakshan (credit guarantee trustee)."
+            },
+            {
+              "label": "Survey",
+              "text": "NABARD All India Rural Financial Inclusion Survey (NAFIS)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ridf",
+      "title": "Rural Infrastructure Development Fund",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Start",
+              "text": "**1995-96**, Tranche I of **₹2,000 crore**; a new tranche is announced in each Union Budget."
+            },
+            {
+              "label": "Source",
+              "text": "Scheduled commercial banks that miss priority sector targets deposit the shortfall with NABARD; the rate paid to banks is below Bank Rate and falls as the shortfall rises."
+            },
+            {
+              "label": "Borrowers",
+              "text": "**State Governments** and Union Territories; State-owned corporations with a government guarantee."
+            },
+            {
+              "label": "Purposes",
+              "text": "About 39 activities in three groups: agriculture and related (irrigation, soil conservation, flood protection), social sector (drinking water, schools, health centres, sanitation), and rural connectivity (roads and bridges)."
+            },
+            {
+              "label": "Terms",
+              "text": "Interest at **Bank Rate minus 1.5 percentage points**; repayment in seven years including two years' grace; loan covers 80% to 95% of project cost depending on sector and State."
+            },
+            {
+              "label": "Related funds",
+              "text": "Long Term Irrigation Fund, Micro Irrigation Fund, Warehouse Infrastructure Fund, Food Processing Fund, Fisheries and Animal Husbandry infrastructure funds, and Rural Infrastructure Assistance to State Governments."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "RIDF lending rate",
+          "latex": "r_{RIDF} = \\text{Bank Rate} - 1.5\\%"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "With the Bank Rate at 6.25%, a State borrows ₹200 crore from RIDF for rural roads costing ₹250 crore. What is the interest rate, the first year's interest, and the share of project cost financed?",
+          "steps": [
+            "Rate = 6.25% − 1.5% = 4.75%.",
+            "First-year interest = 4.75% of ₹200 crore = ₹9.5 crore.",
+            "Share financed = 200 / 250 = 80%; the State funds the remaining ₹50 crore."
+          ],
+          "answer": "4.75%; ₹9.5 crore in the first year; 80% of project cost."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bank-rate",
+              "claim": "Bank Rate, used to price RIDF loans",
+              "value": "6.25%",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "unit": "per cent"
+            },
+            {
+              "key": "nabard-capital",
+              "claim": "Authorised capital of NABARD after the 2018 amendment",
+              "value": "₹30,000 crore",
+              "as_of": "2018-01-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Government of India"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RIDF",
+            "definition": "Loans to States financed by banks' priority sector shortfall deposits, at a concessional rate."
+          },
+          "b": {
+            "term": "NIDA",
+            "definition": "Loans to States and State-owned entities financed by NABARD's market borrowings, at market-linked rates."
+          },
+          "difference": "RIDF is cheap and rationed by annual corpus; NIDA is flexible and also funds off-budget entities.",
+          "test": "If the money comes from priority sector shortfall, it is RIDF.",
+          "common_error": "Saying RIDF lends to farmers or private firms."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Role today",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Strengths",
+              "text": "Stable long-term funds for rural roads, irrigation and warehouses; a planning and supervisory presence in every district; incubator of the self-help group movement."
+            },
+            {
+              "label": "Concerns",
+              "text": "RIDF rewards banks for missing priority sector targets with a safe deposit; the cooperative credit structure NABARD refinances remains weak; growing direct lending blurs its apex role."
+            },
+            {
+              "label": "Recent emphasis",
+              "text": "Computerisation of primary agricultural credit societies, farmer producer organisations, climate finance and rural infrastructure beyond agriculture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NABARD established on: 12 July 1982 (distractors: 1 April 1935, 2 October 1975)."
+            },
+            {
+              "angle": "Committee that recommended NABARD: B. Sivaraman (CRAFICARD)."
+            },
+            {
+              "angle": "Borrowers under RIDF: State Governments (distractors: farmers, banks)."
+            },
+            {
+              "angle": "RIDF lending rate: Bank Rate minus 1.5 percentage points."
+            },
+            {
+              "angle": "First RIDF tranche: 1995-96, ₹2,000 crore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

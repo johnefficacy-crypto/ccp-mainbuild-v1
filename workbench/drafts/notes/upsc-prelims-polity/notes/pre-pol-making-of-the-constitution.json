@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-making-of-the-constitution",
+  "title": "Making of the Constitution: Constituent Assembly and its committees",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "7110e9d8-f86c-4a73-ab97-fdf622665b8e",
+    "microtopic_name": "Making of the Constitution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constituent Assembly Debates (Lok Sabha Secretariat)",
+    "Cabinet Mission Plan, 1946; Indian Independence Act, 1947",
+    "NCERT Class XI, Indian Constitution at Work, chapter 1",
+    "Government of India Act, 1935"
+  ],
+  "one_line": "The Constituent Assembly, formed under the Cabinet Mission Plan of 1946, took 2 years, 11 months and 18 days and adopted the Constitution on 26 November 1949.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "strength",
+      "prompt": "What was the Assembly's strength under the Cabinet Mission Plan, and after Partition?",
+      "answer": "389 seats: 296 for British India and 93 for the princely states. After Partition, 299.",
+      "section_key": "assembly"
+    },
+    {
+      "key": "first-meeting",
+      "prompt": "When did the Assembly first meet and who presided?",
+      "answer": "9 December 1946; Sachchidananda Sinha was temporary President. Rajendra Prasad was elected President on 11 December 1946.",
+      "section_key": "assembly"
+    },
+    {
+      "key": "objectives",
+      "prompt": "Who moved the Objectives Resolution and when was it adopted?",
+      "answer": "Jawaharlal Nehru moved it on 13 December 1946; the Assembly adopted it on 22 January 1947.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "drafting",
+      "prompt": "When was the Drafting Committee set up and how many members did it have?",
+      "answer": "29 August 1947; seven members, with B. R. Ambedkar as Chairman.",
+      "section_key": "committees"
+    },
+    {
+      "key": "adopted",
+      "prompt": "Which two dates mark adoption and commencement?",
+      "answer": "Adopted on 26 November 1949; came into force on 26 January 1950.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "original-size",
+      "prompt": "What was the size of the original Constitution?",
+      "answer": "A Preamble, 395 Articles in 22 Parts, and 8 Schedules.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "adviser",
+      "prompt": "Who was the Constitutional Adviser to the Assembly?",
+      "answer": "B. N. Rau; he prepared the first draft and was not a member of the Assembly.",
+      "section_key": "committees"
+    }
+  ],
+  "sections": [
+    {
+      "key": "assembly",
+      "title": "How the Assembly was formed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "M. N. Roy put forward the idea of a Constituent Assembly in **1934**; the Congress made it an official demand in **1935**; the British accepted it in principle in the **August Offer of 1940**. The Assembly finally came from the **Cabinet Mission Plan, 1946** (Pethick-Lawrence, Stafford Cripps, A. V. Alexander)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Total strength",
+              "**389**: 296 British India (292 from eleven Governors' provinces, 4 from Chief Commissioners' provinces) and 93 princely states"
+            ],
+            [
+              "Basis of seats",
+              "Roughly one seat per **ten lakh** population"
+            ],
+            [
+              "Method",
+              "Provincial members **indirectly elected** by provincial assemblies, by proportional representation with single transferable vote; princely-state members **nominated** by rulers"
+            ],
+            [
+              "Communities",
+              "Seats in each province split among **General, Muslim and Sikh** groups"
+            ],
+            [
+              "After Partition",
+              "Strength fell to **299**; the Indian Independence Act, 1947 made the Assembly a fully sovereign body and also the Dominion legislature"
+            ],
+            [
+              "Two roles",
+              "As constitution-maker it sat under **Rajendra Prasad**; as legislature under **G. V. Mavalankar**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Assembly was therefore **not directly elected** on adult franchise; the electorate behind the 1946 provincial assemblies was limited by property, tax and education qualifications."
+        }
+      ]
+    },
+    {
+      "key": "timeline",
+      "title": "Dates to fix",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Event"
+          ],
+          "rows": [
+            [
+              "9 Dec 1946",
+              "First meeting; the Muslim League stayed away"
+            ],
+            [
+              "11 Dec 1946",
+              "Rajendra Prasad elected President; H. C. Mookerjee Vice-President"
+            ],
+            [
+              "13 Dec 1946",
+              "Nehru moves the Objectives Resolution"
+            ],
+            [
+              "22 Jan 1947",
+              "Objectives Resolution adopted; later the basis of the Preamble"
+            ],
+            [
+              "22 Jul 1947",
+              "National Flag adopted"
+            ],
+            [
+              "29 Aug 1947",
+              "Drafting Committee appointed"
+            ],
+            [
+              "26 Nov 1949",
+              "Constitution adopted, enacted and given; citizenship, elections and provisional Parliament provisions took effect at once"
+            ],
+            [
+              "24 Jan 1950",
+              "Last sitting: members signed; national anthem and national song adopted; Rajendra Prasad elected first President"
+            ],
+            [
+              "26 Jan 1950",
+              "Commencement; date chosen to recall the Purna Swaraj day of 1930"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**11 sessions** over **2 years, 11 months and 18 days**."
+            },
+            {
+              "text": "Original text: **395 Articles, 22 Parts, 8 Schedules**."
+            },
+            {
+              "text": "Articles **5 to 9, 60, 324, 366, 367, 379, 380, 388, 391, 392 and 393** came into force on 26 November 1949 itself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "committees",
+      "title": "Committees and their chairmen",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Committee",
+            "Chairman"
+          ],
+          "rows": [
+            [
+              "Drafting Committee",
+              "B. R. Ambedkar"
+            ],
+            [
+              "Union Powers; Union Constitution; States (negotiating) Committee",
+              "Jawaharlal Nehru"
+            ],
+            [
+              "Provincial Constitution Committee",
+              "Vallabhbhai Patel"
+            ],
+            [
+              "Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas",
+              "Vallabhbhai Patel"
+            ],
+            [
+              "Fundamental Rights Sub-Committee",
+              "J. B. Kripalani"
+            ],
+            [
+              "Minorities Sub-Committee",
+              "H. C. Mookerjee"
+            ],
+            [
+              "Rules of Procedure; Steering Committee",
+              "Rajendra Prasad"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Drafting Committee (7):** B. R. Ambedkar, N. Gopalaswami Ayyangar, Alladi Krishnaswami Ayyar, K. M. Munshi, Syed Mohammad Saadullah, N. Madhava Rau (replaced B. L. Mitter) and T. T. Krishnamachari (replaced D. P. Khaitan, who died in 1948). **B. N. Rau** was Constitutional Adviser."
+        }
+      ]
+    },
+    {
+      "key": "acts",
+      "title": "The colonial Acts behind it",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Act",
+            "What it gave"
+          ],
+          "rows": [
+            [
+              "Regulating Act, 1773",
+              "Governor-General of Bengal; Supreme Court at Calcutta (1774)"
+            ],
+            [
+              "Charter Act, 1833",
+              "Governor-General of India; legislative centralisation"
+            ],
+            [
+              "Indian Councils Act, 1909",
+              "Separate electorates for Muslims (Morley-Minto)"
+            ],
+            [
+              "Government of India Act, 1919",
+              "Dyarchy in the provinces; bicameral central legislature"
+            ],
+            [
+              "Government of India Act, 1935",
+              "Provincial autonomy, three lists, Federal Court; the largest single source of the Constitution"
+            ],
+            [
+              "Indian Independence Act, 1947",
+              "Two dominions; Assembly made sovereign"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on historical evolution of the Constitution covers the debates; this note holds the dates and names."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Constituent Assembly was elected on the basis of universal adult franchise. (2) The Drafting Committee was chaired by the President of the Assembly. (3) The Objectives Resolution was moved by Jawaharlal Nehru. How many are correct?",
+          "steps": [
+            "Statement 1: members were elected indirectly by provincial assemblies chosen on a restricted franchise; princely states nominated. Wrong.",
+            "Statement 2: the Assembly's President was Rajendra Prasad; the Drafting Committee's Chairman was Ambedkar. Wrong.",
+            "Statement 3: moved on 13 December 1946 by Nehru. Correct.",
+            "Count the correct ones: only statement 3."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "26 November 1949",
+            "definition": "Date of adoption, written in the Preamble; observed as Constitution Day since 2015."
+          },
+          "b": {
+            "term": "26 January 1950",
+            "definition": "Date of commencement, when India became a Republic."
+          },
+          "difference": "Adoption versus coming into force.",
+          "test": "If the question quotes the Preamble's date, it is 26 November 1949.",
+          "common_error": "Saying the whole Constitution came into force on 26 November 1949."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on composition: 'directly elected', 'adult franchise' and 'all princely states joined from the start' are the usual false statements; the Assembly was partly elected indirectly and partly nominated."
+            },
+            {
+              "angle": "Pair-matching of committees and chairmen: the trap pairs the Fundamental Rights Sub-Committee with Patel (he chaired the parent Advisory Committee; Kripalani chaired the sub-committee)."
+            },
+            {
+              "angle": "Chronological ordering: first meeting (9 Dec 1946), Objectives Resolution moved (13 Dec 1946), flag adopted (22 Jul 1947), Drafting Committee (29 Aug 1947), adoption (26 Nov 1949)."
+            },
+            {
+              "angle": "Assertion-reason: 'The Assembly was a sovereign body' because of the Indian Independence Act, 1947, not because of the Cabinet Mission Plan, which had limited it."
+            },
+            {
+              "angle": "Source-matching of colonial Acts: dyarchy belongs to 1919 (provinces); the 1935 Act abolished it in provinces and proposed it at the Centre. Swapping the two is the standard trap."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

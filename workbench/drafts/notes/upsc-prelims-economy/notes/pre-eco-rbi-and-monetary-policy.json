@@ -1,0 +1,297 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-rbi-and-monetary-policy",
+  "title": "RBI and monetary policy: MPC, policy rates and tools",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "f5ad1028-8843-46a9-a884-4b896581d7dc",
+    "microtopic_name": "Money and banking: RBI and monetary policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934, sections 17, 42 and Chapter IIIF (45Z to 45ZO)",
+    "Banking Regulation Act, 1949, section 24",
+    "RBI, Monetary Policy Statement, 4 December 2026",
+    "NCERT Class XII, Introductory Macroeconomics, chapter 3"
+  ],
+  "one_line": "A six-member Monetary Policy Committee fixes the repo rate to keep CPI inflation at 4% within 2-6%; the RBI then uses reserve ratios and liquidity tools to make that rate effective.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "est",
+      "prompt": "When was the RBI set up and nationalised?",
+      "answer": "Set up on 1 April 1935 under the RBI Act, 1934 on the Hilton Young Commission's advice; nationalised on 1 January 1949.",
+      "section_key": "context"
+    },
+    {
+      "key": "mpc",
+      "prompt": "Who sits on the MPC?",
+      "answer": "Six members: the Governor (chair), the Deputy Governor for monetary policy, one RBI officer, and three Government appointees with four-year terms.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "casting",
+      "prompt": "Who has the casting vote in the MPC?",
+      "answer": "The Governor, in case of a tie; each member otherwise has one vote. Quorum is four.",
+      "section_key": "mpc"
+    },
+    {
+      "key": "repo",
+      "prompt": "What is the repo rate?",
+      "answer": "The rate at which the RBI lends overnight to banks against government securities under the liquidity adjustment facility.",
+      "section_key": "tools"
+    },
+    {
+      "key": "crr-slr",
+      "prompt": "Under which laws are CRR and SLR prescribed?",
+      "answer": "CRR under section 42 of the RBI Act; SLR under section 24 of the Banking Regulation Act.",
+      "section_key": "tools"
+    },
+    {
+      "key": "bank-rate",
+      "prompt": "What is the Bank Rate now aligned to?",
+      "answer": "The MSF rate; it is used mainly to compute penalties on shortfalls in reserve requirements.",
+      "section_key": "tools"
+    },
+    {
+      "key": "qual",
+      "prompt": "Name three qualitative tools of credit control.",
+      "answer": "Margin requirements, moral suasion and credit rationing (selective credit controls).",
+      "section_key": "tools"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The central bank",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Reserve Bank of India** began on **1 April 1935** under the **RBI Act, 1934**, following the **Hilton Young Commission (1926)**; its central office moved from Calcutta to Bombay in 1937 and it was **nationalised on 1 January 1949**. Sir Osborne Smith was the first Governor and **C.D. Deshmukh** the first Indian Governor. It issues currency, is banker to the Government and to banks, lender of last resort, manager of foreign exchange (FEMA, 1999), regulator of banks, NBFCs and payment systems, and manager of public debt."
+        }
+      ]
+    },
+    {
+      "key": "mpc",
+      "title": "Monetary Policy Committee",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Legal basis",
+              "Section 45ZB, RBI Act, inserted by the Finance Act, 2016"
+            ],
+            [
+              "Members",
+              "Governor (ex officio chair); Deputy Governor in charge of monetary policy; one RBI officer nominated by the Central Board; three persons appointed by the Central Government"
+            ],
+            [
+              "Term of external members",
+              "Four years; not eligible for reappointment"
+            ],
+            [
+              "Meetings",
+              "At least four a year; quorum four; decisions by majority; Governor has a second (casting) vote in a tie"
+            ],
+            [
+              "Transparency",
+              "Resolution published after each meeting; minutes on the 14th day; Monetary Policy Report every six months"
+            ],
+            [
+              "Target",
+              "Set by the Central Government in consultation with the RBI (section 45ZA): 4% ± 2%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The MPC decides only the **policy repo rate**. CRR, SLR, open market operations and regulatory measures are decided by the RBI. The inflation-measurement note covers the target and the definition of failure."
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "What it is",
+            "Effect of an increase"
+          ],
+          "rows": [
+            [
+              "**Repo rate**",
+              "RBI lends to banks against government securities",
+              "Costlier funds; tighter"
+            ],
+            [
+              "**Standing Deposit Facility (SDF)**",
+              "Banks park funds with the RBI without collateral; floor of the corridor since April 2022",
+              "Tighter"
+            ],
+            [
+              "**Marginal Standing Facility (MSF)**",
+              "Overnight borrowing above repo, dipping into SLR securities; ceiling of the corridor",
+              "Tighter"
+            ],
+            [
+              "**Bank Rate**",
+              "Rate for rediscounting bills (section 49); now equal to MSF",
+              "Tighter"
+            ],
+            [
+              "**CRR**",
+              "Share of net demand and time liabilities kept as cash with the RBI; earns no interest",
+              "Less lendable money"
+            ],
+            [
+              "**SLR**",
+              "Share of NDTL kept in cash, gold or approved securities with the bank itself",
+              "Less lendable money"
+            ],
+            [
+              "**Open market operations**",
+              "RBI buys or sells government securities",
+              "Sales absorb liquidity"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Quantitative tools",
+              "text": "Affect the total volume of credit: all of the above."
+            },
+            {
+              "label": "Qualitative tools",
+              "text": "Direct credit to or away from sectors: margin requirements, credit rationing, moral suasion, direct action, consumer credit regulation."
+            },
+            {
+              "label": "Stances",
+              "text": "Accommodative (ready to cut), neutral (either way), calibrated tightening or withdrawal of accommodation (cuts ruled out)."
+            },
+            {
+              "label": "Transmission",
+              "text": "Loan benchmarks in order: PLR, BPLR (2003), Base Rate (2010), MCLR (2016), **External Benchmark Lending Rate** (October 2019) for retail and MSME floating loans."
+            },
+            {
+              "label": "Operating target",
+              "text": "The weighted average call rate, steered towards the repo rate."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "policy-rates",
+              "claim": "Policy rates after the December 2026 review",
+              "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%; repo was 5.25% from December 2025 until the 2026 increases",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "reserve-ratios",
+              "claim": "Reserve ratios",
+              "value": "CRR 3.00%; SLR 18.00% of net demand and time liabilities",
+              "as_of": "2025-11-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "governor",
+              "claim": "Governor of the RBI",
+              "value": "Sanjay Malhotra, 26th Governor, since 11 December 2024",
+              "as_of": "2024-12-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "next-mpc",
+              "claim": "Next MPC meeting",
+              "value": "3-5 February 2027",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The MPC decides the cash reserve ratio. (2) The Governor of the RBI has a casting vote in the MPC. (3) An increase in the SLR reduces the funds banks can lend. How many are correct?",
+          "steps": [
+            "Statement 1: the MPC's mandate is the policy repo rate; CRR is set by the RBI under section 42. Incorrect.",
+            "Statement 2: section 45ZI gives a second vote in a tie. Correct.",
+            "Statement 3: more of each deposit is locked in approved securities. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CRR",
+            "definition": "Cash balance kept with the RBI; no interest; RBI Act section 42."
+          },
+          "b": {
+            "term": "SLR",
+            "definition": "Liquid assets kept by the bank itself as cash, gold or approved securities; Banking Regulation Act section 24."
+          },
+          "difference": "CRR sits with the RBI as cash; SLR stays with the bank in earning assets.",
+          "test": "Ask where the asset is held and whether it earns a return.",
+          "common_error": "Saying SLR is deposited with the RBI."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the MPC: three external members appointed by the Central Government (not the RBI), four-year term, no reappointment. Trap: 'chaired by the Finance Minister'."
+            },
+            {
+              "angle": "'If the RBI wants to pursue an expansionary policy, which of the following would it not do?' Raising the SLR or selling securities are contractionary (asked in this form)."
+            },
+            {
+              "angle": "Pair-matching tool to law: CRR with RBI Act, SLR with Banking Regulation Act, MPC with the Finance Act, 2016 amendment."
+            },
+            {
+              "angle": "Assertion-reason: a repo cut may not lower loan rates at once, because transmission depends on banks' cost of deposits and liquidity."
+            },
+            {
+              "angle": "Chronological ordering of benchmarks: BPLR, Base Rate, MCLR, EBLR. Trap: placing MCLR before Base Rate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

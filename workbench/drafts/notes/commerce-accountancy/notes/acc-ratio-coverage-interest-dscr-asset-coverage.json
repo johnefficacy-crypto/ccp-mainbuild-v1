@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-ratio-coverage-interest-dscr-asset-coverage",
+  "title": "Coverage ratios: interest, DSCR, asset coverage",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ratio Analysis",
+    "topic_id": "06626996-1baa-4333-990c-0abece287c9a",
+    "microtopic_id": "500ed241-df0d-4f73-8472-409748326e55",
+    "microtopic_name": "Coverage ratios — interest, DSCR, asset coverage"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Financial Management (Intermediate), chapter on Ratio Analysis",
+    "Standard texts (Khan and Jain, Financial Management; Pandey, Financial Management)",
+    "Companies Act, 2013, Schedule III (ratio disclosures, effective 1 April 2021)",
+    "SEBI (Issue and Listing of Non-Convertible Securities) Regulations, 2021"
+  ],
+  "one_line": "Coverage ratios compare the earnings or assets available with the fixed claims on them: interest coverage is EBIT over interest, DSCR is cash earnings over interest plus principal, and asset coverage relates assets to debt.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "icr",
+      "prompt": "Give the interest coverage ratio formula.",
+      "answer": "Earnings before interest and tax (EBIT) ÷ interest charges.",
+      "section_key": "icr"
+    },
+    {
+      "key": "dscr",
+      "prompt": "Give the DSCR formula.",
+      "answer": "Earnings available for debt service ÷ (interest + principal instalments).",
+      "section_key": "dscr"
+    },
+    {
+      "key": "eads",
+      "prompt": "How are earnings available for debt service computed?",
+      "answer": "Net profit after tax + non-cash charges such as depreciation + interest on debt.",
+      "section_key": "dscr"
+    },
+    {
+      "key": "norm",
+      "prompt": "What DSCR do lenders usually look for?",
+      "answer": "About 1.5 to 2; below 1 means cash earnings cannot service the debt.",
+      "section_key": "dscr"
+    },
+    {
+      "key": "pref",
+      "prompt": "Give the preference dividend coverage ratio.",
+      "answer": "Profit after tax ÷ preference dividend.",
+      "section_key": "others"
+    },
+    {
+      "key": "acr",
+      "prompt": "Give the asset coverage ratio.",
+      "answer": "(Total assets − intangible assets − current liabilities excluding short-term debt) ÷ total debt.",
+      "section_key": "asset"
+    },
+    {
+      "key": "times",
+      "prompt": "What is interest coverage also called?",
+      "answer": "Times interest earned ratio.",
+      "section_key": "icr"
+    }
+  ],
+  "sections": [
+    {
+      "key": "icr",
+      "title": "Interest coverage ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Interest coverage (times interest earned)",
+          "latex": "\\frac{\\text{EBIT}}{\\text{Interest charges}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "It shows **how many times** the interest bill is covered by operating profit, and so how far profit can fall before interest is at risk. **EBIT** is used because interest is paid out of pre-tax earnings. A ratio of **6 to 7** is regarded as comfortable; below **1.5** signals strain. Some analysts use EBITDA in the numerator."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Profit after tax is ₹3,00,000; tax ₹1,00,000; interest on debentures ₹80,000; interest on bank loan ₹20,000. Compute interest coverage.",
+          "steps": [
+            "EBIT = 3,00,000 + 1,00,000 + 1,00,000 = ₹5,00,000.",
+            "Interest = ₹1,00,000."
+          ],
+          "answer": "Interest coverage = 5 times: EBIT could fall by 80% before interest is uncovered."
+        }
+      ]
+    },
+    {
+      "key": "dscr",
+      "title": "Debt service coverage ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "DSCR",
+          "latex": "\\frac{\\text{Net profit after tax} + \\text{Depreciation and other non-cash charges} + \\text{Interest}}{\\text{Interest} + \\text{Principal repayments}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Interest coverage ignores **principal repayment**. The **debt service coverage ratio (DSCR)** tests whether **cash earnings** cover the whole debt service: interest plus instalments. It is the main ratio in term-loan appraisal by banks. Lenders look for **1.5 to 2**; a ratio below 1 means the borrower must find other funds to pay."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Net profit after tax ₹4,00,000; depreciation ₹1,50,000; interest on term loan ₹1,00,000; loan instalment due in the year ₹2,25,000. Compute DSCR.",
+          "steps": [
+            "Earnings available = 4,00,000 + 1,50,000 + 1,00,000 = ₹6,50,000.",
+            "Debt service = 1,00,000 + 2,25,000 = ₹3,25,000."
+          ],
+          "answer": "DSCR = 2.0: cash earnings are twice the year's debt service."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Schedule III",
+              "text": "Earnings available for debt service = net profit after taxes + non-cash operating expenses (depreciation, amortisation) + interest + other adjustments such as loss on sale of fixed assets; debt service = interest and lease payments + principal repayments."
+            },
+            {
+              "label": "Average DSCR",
+              "text": "For project loans, computed over the whole repayment period as well as year by year."
+            },
+            {
+              "label": "Pre-tax variant",
+              "text": "Some texts divide the instalment by (1 − tax rate), since principal is repaid from after-tax profit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asset",
+      "title": "Asset coverage ratio",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Asset coverage ratio",
+          "latex": "\\frac{\\text{Total assets} - \\text{Intangible assets} - (\\text{Current liabilities} - \\text{Short-term debt})}{\\text{Total debt}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "It asks how many times **debt is covered by tangible assets** after meeting non-debt current liabilities: what lenders could fall back on if earnings fail. For listed debt securities, SEBI's regulations require issuers to maintain **security cover** as stated in the offer document and trust deed (commonly at least 100%), certified periodically."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Total assets ₹50 crore, including goodwill ₹4 crore. Current liabilities ₹12 crore, of which short-term borrowings ₹5 crore. Long-term debt ₹15 crore. Compute asset coverage.",
+          "steps": [
+            "Non-debt current liabilities = 12 − 5 = ₹7 crore.",
+            "Tangible assets available = 50 − 4 − 7 = ₹39 crore.",
+            "Total debt = 15 + 5 = ₹20 crore."
+          ],
+          "answer": "Asset coverage = 39 ÷ 20 = 1.95 times."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other coverage ratios",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ratio",
+            "Formula",
+            "Who uses it"
+          ],
+          "rows": [
+            [
+              "Preference dividend coverage",
+              "Profit after tax ÷ preference dividend",
+              "Preference shareholders"
+            ],
+            [
+              "Equity dividend coverage",
+              "(Profit after tax − preference dividend) ÷ equity dividend",
+              "Equity shareholders"
+            ],
+            [
+              "Fixed charges coverage",
+              "(EBIT + lease payments) ÷ (interest + lease payments)",
+              "Lenders, where leases are significant"
+            ],
+            [
+              "Total coverage",
+              "EBIT ÷ (interest + preference dividend ÷ (1 − t) + instalments ÷ (1 − t))",
+              "Analysts"
+            ],
+            [
+              "Cash interest coverage",
+              "EBITDA ÷ interest",
+              "Lenders"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Profit after tax is ₹6,00,000. Preference dividend is ₹60,000 and equity dividend ₹1,80,000. Compute the two dividend covers.",
+          "steps": [
+            "Preference dividend cover = 6,00,000 ÷ 60,000 = 10 times.",
+            "Equity dividend cover = (6,00,000 − 60,000) ÷ 1,80,000 = 3 times."
+          ],
+          "answer": "Preference dividend is covered 10 times; equity dividend 3 times (a payout ratio of one-third)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Interest coverage ratio",
+            "definition": "Profit against interest only; uses EBIT."
+          },
+          "b": {
+            "term": "Debt service coverage ratio",
+            "definition": "Cash earnings against interest and principal; adds back depreciation."
+          },
+          "difference": "DSCR includes repayment of principal.",
+          "test": "A term lender relies on DSCR; a debenture holder on interest cover.",
+          "common_error": "Leaving depreciation out of DSCR's numerator."
+        }
+      ]
+    },
+    {
+      "key": "interpret",
+      "title": "Reading coverage ratios",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Higher is safer",
+              "text": "But a very high cover may mean debt is under-used."
+            },
+            {
+              "label": "Volatility",
+              "text": "A cyclical business needs more cover than a utility."
+            },
+            {
+              "label": "Trend",
+              "text": "A falling cover with a rising debt-equity ratio is a warning."
+            },
+            {
+              "label": "Leverage and coverage",
+              "text": "Debt-equity shows the stock of debt; coverage shows the capacity to service it. Read them together."
+            },
+            {
+              "label": "Limits",
+              "text": "Profit is not cash; working capital changes and capital expenditure can leave less cash than DSCR suggests."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is interest added back in the DSCR numerator when it is also in the denominator?",
+              "a": "Because net profit is after charging interest. Adding it back gives the earnings available before debt service, which are then compared with the full debt service."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Interest coverage ratio = EBIT ÷ interest."
+            },
+            {
+              "angle": "DSCR = earnings available for debt service ÷ (interest + instalments)."
+            },
+            {
+              "angle": "Depreciation is added back in computing DSCR."
+            },
+            {
+              "angle": "Interest coverage is also called times interest earned."
+            },
+            {
+              "angle": "A DSCR below 1 means cash earnings are insufficient to service debt."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

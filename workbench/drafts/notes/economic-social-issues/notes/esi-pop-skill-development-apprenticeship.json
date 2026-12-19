@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-skill-development-apprenticeship",
+  "title": "Skill development and apprenticeship",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "a8e79dbb-62c4-424f-83dd-56dbf319e539",
+    "microtopic_name": "Skill development and apprenticeship"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Policy for Skill Development and Entrepreneurship, 2015",
+    "Apprentices Act, 1961, as amended in 2014; Apprenticeship Rules",
+    "Union Cabinet decision of February 2025 on the restructured Skill India Programme",
+    "Pradhan Mantri Kaushal Vikas Yojana 4.0 guidelines"
+  ],
+  "one_line": "Skill India (15 July 2015) works through PMKVY for short-term training and the National Apprenticeship Promotion Scheme, under which the Government shares 25% of an apprentice's stipend up to ₹1,500 a month.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "mission",
+      "prompt": "When was the Skill India Mission launched?",
+      "answer": "15 July 2015, World Youth Skills Day.",
+      "section_key": "framework"
+    },
+    {
+      "key": "ministry",
+      "prompt": "When was the Ministry of Skill Development and Entrepreneurship created?",
+      "answer": "November 2014.",
+      "section_key": "framework"
+    },
+    {
+      "key": "pmkvy",
+      "prompt": "What are the components of PMKVY?",
+      "answer": "Short-term training, recognition of prior learning and special projects; now in its fourth phase.",
+      "section_key": "schemes"
+    },
+    {
+      "key": "naps",
+      "prompt": "What support does the apprenticeship promotion scheme give?",
+      "answer": "25% of the prescribed stipend, up to ₹1,500 a month per apprentice, paid by direct benefit transfer.",
+      "section_key": "apprentice"
+    },
+    {
+      "key": "band",
+      "prompt": "What share of its workforce must an establishment engage as apprentices?",
+      "answer": "Between 2.5% and 15% of total strength, mandatory for establishments with 30 or more workers.",
+      "section_key": "apprentice"
+    },
+    {
+      "key": "nsdc",
+      "prompt": "What is the NSDC?",
+      "answer": "The National Skill Development Corporation (2008), a public-private partnership with 49% Government and 51% private equity that funds and coordinates training partners.",
+      "section_key": "framework"
+    },
+    {
+      "key": "ncvet",
+      "prompt": "Which body regulates vocational education and training?",
+      "answer": "The National Council for Vocational Education and Training, notified in 2018, which subsumed the NCVT and the NSDA.",
+      "section_key": "framework"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The skills problem",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India adds millions to its working-age population each year, yet only a small fraction of the workforce, under 5% by survey counts, has had **formal vocational training**, against half or more in East Asian and European economies. Employers report shortages of job-ready workers while graduates remain unemployed. Skill policy therefore has three aims: scale, quality and relevance of training; recognition of skills learnt informally; and a bridge between education and work through apprenticeship."
+        }
+      ]
+    },
+    {
+      "key": "framework",
+      "title": "Institutional framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Ministry of Skill Development and Entrepreneurship (2014)",
+              "Nodal ministry; National Policy for Skill Development and Entrepreneurship, 2015"
+            ],
+            [
+              "Directorate General of Training",
+              "Industrial Training Institutes, Craftsmen Training Scheme, apprenticeship for designated trades"
+            ],
+            [
+              "National Skill Development Corporation (2008)",
+              "Not-for-profit public-private partnership; funds training partners; runs the Skill India Digital Hub"
+            ],
+            [
+              "Sector Skill Councils",
+              "Industry-led bodies that write occupational standards and assess trainees"
+            ],
+            [
+              "National Council for Vocational Education and Training",
+              "Regulator; recognises awarding and assessment bodies; maintains the National Skills Qualifications Framework"
+            ],
+            [
+              "State Skill Development Missions",
+              "Implementation in States"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Skills Qualifications Framework",
+              "text": "2013: organises qualifications in levels by knowledge, skills and aptitude, allowing movement between vocational and general education."
+            },
+            {
+              "label": "National Credit Framework",
+              "text": "2023: one credit system across school, higher and vocational education."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Pradhan Mantri Kaushal Vikas Yojana (PMKVY)",
+              "2015; 4.0 from 2022",
+              "Free short-term training with certification; recognition of prior learning; special projects; new-age courses such as AI, drones and robotics in 4.0"
+            ],
+            [
+              "Jan Shikshan Sansthan",
+              "1967; with the skill ministry since 2018",
+              "Community vocational training for non-literates and school dropouts"
+            ],
+            [
+              "Skill India Programme",
+              "February 2025",
+              "Central Sector umbrella merging PMKVY 4.0, the apprenticeship promotion scheme and Jan Shikshan Sansthan; ₹8,800 crore up to 2025-26"
+            ],
+            [
+              "SANKALP and STRIVE",
+              "2017-18",
+              "World Bank-supported programmes for State skill institutions and Industrial Training Institutes"
+            ],
+            [
+              "DDU-GKY and RSETIs",
+              "2014; 2009",
+              "Rural development ministry's placement-linked and self-employment training"
+            ],
+            [
+              "PM Vishwakarma",
+              "2023",
+              "Skilling, toolkits and credit for traditional artisans"
+            ],
+            [
+              "PM Internship Scheme",
+              "2024 pilot",
+              "One-year internships in top companies"
+            ],
+            [
+              "ITI upgradation in hub-and-spoke model",
+              "2025",
+              "1,000 government Industrial Training Institutes modernised with industry, co-financed by multilateral banks"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "skill-india-outlay",
+              "claim": "Restructured Skill India Programme outlay (to 2025-26)",
+              "value": "₹8,800 crore",
+              "as_of": "2025-02-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Skill Development and Entrepreneurship"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apprentice",
+      "title": "Apprenticeship",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "**Apprentices Act, 1961**; amended in **2014** to replace trade-wise ratios with a band and to add optional trades."
+            },
+            {
+              "label": "Obligation",
+              "text": "Establishments with **30 or more** workers must engage apprentices equal to **2.5% to 15%** of total strength including contract staff; those with 4 to 29 may do so; fewer than 4 cannot."
+            },
+            {
+              "label": "Categories",
+              "text": "Trade apprentices, graduate and technician apprentices, technician (vocational) apprentices and optional-trade apprentices."
+            },
+            {
+              "label": "Stipend",
+              "text": "Minimum monthly stipend prescribed by rules according to qualification, rising in the second and third years."
+            },
+            {
+              "label": "National Apprenticeship Promotion Scheme",
+              "text": "**August 2016**; second phase from 2022-23: the Government pays **25% of the stipend, up to ₹1,500 a month**, straight to the apprentice's account."
+            },
+            {
+              "label": "National Apprenticeship Training Scheme",
+              "text": "For graduates and diploma holders, run by the education ministry through Boards of Apprenticeship Training; half the stipend is reimbursed."
+            },
+            {
+              "label": "Status of apprentice",
+              "text": "A trainee, not a worker: labour laws on wages and provident fund do not apply, but safety and compensation provisions do."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm has 400 workers including contract staff. How many apprentices must it engage at the least and may it engage at the most? If it pays a stipend of ₹9,000 a month, what does the Government contribute per apprentice?",
+          "steps": [
+            "Minimum = 2.5% of 400 = 10 apprentices.",
+            "Maximum = 15% of 400 = 60 apprentices.",
+            "Government share = 25% of 9,000 = ₹2,250, but capped at ₹1,500 a month.",
+            "The firm bears 9,000 − 1,500 = ₹7,500."
+          ],
+          "answer": "Between 10 and 60 apprentices; the Government pays ₹1,500 a month for each and the firm ₹7,500."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Short-term skill training",
+            "definition": "Classroom-based courses of a few hundred hours with certification, as under PMKVY."
+          },
+          "b": {
+            "term": "Apprenticeship",
+            "definition": "On-the-job training in an establishment for six months to three years with a stipend, under the Apprentices Act."
+          },
+          "difference": "PMKVY trains before the job; apprenticeship trains on the job.",
+          "test": "A stipend shared by the Government points to apprenticeship.",
+          "common_error": "Treating apprentices as employees entitled to minimum wages."
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Outcomes",
+              "text": "Placement after short courses has been modest; quality of training partners varies."
+            },
+            {
+              "label": "Industry role",
+              "text": "Apprentices remain a tiny share of the workforce compared with Germany's dual system."
+            },
+            {
+              "label": "Aspirations",
+              "text": "Vocational education is seen as second best; the 2020 education policy integrates it from Grade 6."
+            },
+            {
+              "label": "Women and mobility",
+              "text": "Low participation of women; migration support is weak."
+            },
+            {
+              "label": "New demand",
+              "text": "Green jobs, electronics, care work and artificial intelligence need new curricula."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of the Skill India Mission: 15 July 2015."
+            },
+            {
+              "angle": "Apprentice engagement band: 2.5% to 15% of strength; mandatory at 30 workers."
+            },
+            {
+              "angle": "Government share of apprentice stipend: 25%, up to ₹1,500 a month."
+            },
+            {
+              "angle": "Regulator of vocational education: NCVET (distractors: NSDC, AICTE)."
+            },
+            {
+              "angle": "Equity structure of NSDC: 49% Government, 51% private."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

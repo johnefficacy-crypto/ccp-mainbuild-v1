@@ -1,0 +1,471 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-off-ms-powerpoint-views-and-slide-show-controls",
+  "title": "MS PowerPoint views and slide show controls",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Office Productivity Software",
+    "topic_id": "01ecba9b-396c-482c-8121-d970ae144f85",
+    "microtopic_id": "dac662b7-4adc-428f-acf4-16a33f3741c2",
+    "microtopic_name": "MS PowerPoint views and slide show controls"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Microsoft Support documentation for PowerPoint (views; slide show shortcuts)",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "PowerPoint has Normal, Outline, Slide Sorter, Notes Page and Reading views for building a presentation and Slide Show view for delivering it; F5 starts the show, Shift + F5 from the current slide.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "f5",
+      "prompt": "Which key starts the slide show from the beginning?",
+      "answer": "F5.",
+      "section_key": "show"
+    },
+    {
+      "key": "shiftf5",
+      "prompt": "Which shortcut starts the show from the current slide?",
+      "answer": "Shift + F5.",
+      "section_key": "show"
+    },
+    {
+      "key": "sorter",
+      "prompt": "Which view shows thumbnails of all slides for rearranging?",
+      "answer": "Slide Sorter view.",
+      "section_key": "views"
+    },
+    {
+      "key": "ext",
+      "prompt": "What is the default extension of a PowerPoint file?",
+      "answer": ".pptx; a show file is .ppsx.",
+      "section_key": "basics"
+    },
+    {
+      "key": "ctrlm",
+      "prompt": "Which shortcut inserts a new slide?",
+      "answer": "Ctrl + M.",
+      "section_key": "basics"
+    },
+    {
+      "key": "master",
+      "prompt": "What is the Slide Master?",
+      "answer": "The top slide in a hierarchy that stores the theme and layouts applied to all slides.",
+      "section_key": "views"
+    },
+    {
+      "key": "trans",
+      "prompt": "Distinguish transition and animation.",
+      "answer": "A transition is the effect between slides; an animation is the effect on objects within a slide.",
+      "section_key": "effects"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Basics",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Microsoft PowerPoint** is the **presentation** program of Office. It was created by **Robert Gaskins and Dennis Austin** at Forethought (as 'Presenter'), released in **1987** and bought by Microsoft the same year. A presentation is a set of **slides**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "File extensions",
+              "**.pptx** presentation; **.ppsx** show (opens directly in slide show); **.potx** template; .pptm macro-enabled"
+            ],
+            [
+              "Default first slide",
+              "**Title Slide** layout"
+            ],
+            [
+              "Slide size",
+              "Widescreen **16:9** by default (since PowerPoint 2013); Standard 4:3"
+            ],
+            [
+              "Placeholder",
+              "A dotted box holding a title, text, picture, chart or table"
+            ],
+            [
+              "Layout",
+              "Arrangement of placeholders: Title Slide, Title and Content, Two Content, Blank and others"
+            ],
+            [
+              "Theme",
+              "A coordinated set of colours, fonts and effects (Design tab)"
+            ],
+            [
+              "New slide",
+              "**Ctrl + M**"
+            ],
+            [
+              "Duplicate slide",
+              "Ctrl + D"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tab",
+            "Holds"
+          ],
+          "rows": [
+            [
+              "Home",
+              "Slides, font, paragraph, drawing"
+            ],
+            [
+              "Insert",
+              "Pictures, shapes, charts, SmartArt, video, audio, text box, header and footer"
+            ],
+            [
+              "Design",
+              "Themes, variants, slide size, background"
+            ],
+            [
+              "Transitions",
+              "Effects between slides; timing"
+            ],
+            [
+              "Animations",
+              "Effects on objects; Animation Pane"
+            ],
+            [
+              "Slide Show",
+              "Start, set up, rehearse timings, record"
+            ],
+            [
+              "Review",
+              "Spelling, comments"
+            ],
+            [
+              "View",
+              "Presentation and master views, zoom"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "views",
+      "title": "Views",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "View",
+            "Shows",
+            "Use"
+          ],
+          "rows": [
+            [
+              "**Normal**",
+              "Slide pane, thumbnails pane and notes pane",
+              "Default; creating and editing slides"
+            ],
+            [
+              "**Outline**",
+              "Text of all slides as an outline",
+              "Writing and reorganising content"
+            ],
+            [
+              "**Slide Sorter**",
+              "**Thumbnails of all slides** in a grid",
+              "**Rearranging**, deleting, applying transitions"
+            ],
+            [
+              "**Notes Page**",
+              "One slide with its **speaker notes** below",
+              "Preparing and printing notes"
+            ],
+            [
+              "**Reading**",
+              "The show inside the PowerPoint window",
+              "Reviewing without full screen"
+            ],
+            [
+              "**Slide Show**",
+              "Slides **full screen**",
+              "Delivering the presentation"
+            ],
+            [
+              "**Presenter View**",
+              "On the presenter's screen: current slide, next slide, notes, timer; the audience sees only the slide",
+              "Presenting with two displays"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Master view",
+            "Controls"
+          ],
+          "rows": [
+            [
+              "**Slide Master**",
+              "Theme, fonts, logo and layouts for all slides"
+            ],
+            [
+              "Handout Master",
+              "Layout of printed handouts: 1, 2, 3, 4, 6 or 9 slides per page"
+            ],
+            [
+              "Notes Master",
+              "Layout of notes pages"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "show",
+      "title": "Slide show controls",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Key",
+            "Action during or for the show"
+          ],
+          "rows": [
+            [
+              "**F5**",
+              "Start from the **first slide**"
+            ],
+            [
+              "**Shift + F5**",
+              "Start from the **current slide**"
+            ],
+            [
+              "Alt + F5",
+              "Start in Presenter View"
+            ],
+            [
+              "N, Enter, Space, Right or Down arrow, Page Down, mouse click",
+              "**Next** slide or animation"
+            ],
+            [
+              "P, Backspace, Left or Up arrow, Page Up",
+              "**Previous** slide or animation"
+            ],
+            [
+              "Number + Enter",
+              "**Go to that slide** number"
+            ],
+            [
+              "Home / End",
+              "First / last slide"
+            ],
+            [
+              "**B** or period",
+              "**Black** screen (press again to return)"
+            ],
+            [
+              "**W** or comma",
+              "**White** screen"
+            ],
+            [
+              "**Esc**",
+              "**End** the show"
+            ],
+            [
+              "Ctrl + P",
+              "Pen pointer"
+            ],
+            [
+              "Ctrl + I",
+              "Highlighter"
+            ],
+            [
+              "Ctrl + L",
+              "Laser pointer"
+            ],
+            [
+              "E",
+              "Erase on-screen annotations"
+            ],
+            [
+              "Ctrl + A",
+              "Arrow pointer"
+            ],
+            [
+              "Ctrl + H",
+              "Hide pointer"
+            ],
+            [
+              "G or −",
+              "Zoom out to see all slides"
+            ],
+            [
+              "S",
+              "Stop or restart an automatic show"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rehearse Timings",
+              "text": "Records how long each slide is shown, for self-running shows."
+            },
+            {
+              "label": "Custom Slide Show",
+              "text": "Shows a chosen subset of slides."
+            },
+            {
+              "label": "Hide Slide",
+              "text": "Keeps a slide in the file but skips it in the show."
+            },
+            {
+              "label": "Set Up Slide Show",
+              "text": "Presented by a speaker (full screen), browsed by an individual (window), or browsed at a **kiosk** (loops until Esc)."
+            },
+            {
+              "label": "Action buttons and hyperlinks",
+              "text": "Jump to another slide, file or web page."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "effects",
+      "title": "Transitions and animations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Transition",
+            "Animation"
+          ],
+          "rows": [
+            [
+              "Applies to",
+              "The **change from one slide to the next**",
+              "**Objects on a slide**: text, pictures, charts"
+            ],
+            [
+              "Tab",
+              "Transitions",
+              "Animations"
+            ],
+            [
+              "Examples",
+              "Fade, Push, Wipe, Morph",
+              "Entrance, emphasis, exit, motion paths"
+            ],
+            [
+              "Timing",
+              "On mouse click or after a set time",
+              "On click, with previous, after previous"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A trainer has 30 slides. She wants to: (a) reorder slides 12 to 15; (b) add reminders only she can see while presenting; (c) make every slide carry the bank's logo without pasting it 30 times; (d) begin the show from slide 9 after a break; (e) blank the screen during discussion; (f) jump to slide 22; (g) print three slides per page with lines for notes.",
+          "steps": [
+            "(a) Slide Sorter view: drag the thumbnails.",
+            "(b) Type them in the Notes pane and use Presenter View.",
+            "(c) Put the logo on the Slide Master.",
+            "(d) Select slide 9 and press Shift + F5.",
+            "(e) Press B (black) or W (white).",
+            "(f) Type 22 and press Enter.",
+            "(g) Print → Handouts → 3 Slides."
+          ],
+          "answer": "Slide Sorter; notes with Presenter View; Slide Master; Shift+F5; B or W; 22 Enter; three-slide handout."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Slide Sorter view",
+            "definition": "All slides as thumbnails, for arranging."
+          },
+          "b": {
+            "term": "Normal view",
+            "definition": "One slide at a time, for editing."
+          },
+          "difference": "Organise versus edit.",
+          "test": "Slide content cannot be edited in Slide Sorter view.",
+          "common_error": "Saying text is edited in Slide Sorter view."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "F5",
+            "definition": "Starts the show at slide 1."
+          },
+          "b": {
+            "term": "Shift + F5",
+            "definition": "Starts the show at the selected slide."
+          },
+          "difference": "From the beginning versus from here.",
+          "test": "Esc ends either.",
+          "common_error": "Interchanging the two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": ".pptx",
+            "definition": "Opens in editing mode."
+          },
+          "b": {
+            "term": ".ppsx",
+            "definition": "Opens straight into the slide show."
+          },
+          "difference": "Edit versus show.",
+          "test": "The content is the same.",
+          "common_error": "Saying a .ppsx file cannot be edited at all."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which views were in older versions?",
+              "a": "PowerPoint 2003 and earlier listed Normal, Slide Sorter, Notes Page and Slide Show. Outline was a tab within Normal view; Reading view came in 2010. Older question papers reflect that list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "F5 starts the slide show from the beginning."
+            },
+            {
+              "angle": "Shift + F5 starts it from the current slide."
+            },
+            {
+              "angle": "Slide Sorter view shows thumbnails of all slides."
+            },
+            {
+              "angle": "Ctrl + M inserts a new slide."
+            },
+            {
+              "angle": "Transitions apply between slides; animations to objects."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

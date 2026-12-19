@@ -1,6 +1,7 @@
 import React from "react";
 import { render, screen, fireEvent, waitFor, within } from "@testing-library/react";
 import "@testing-library/jest-dom";
+import { MemoryRouter } from "react-router-dom";
 
 import EssaySpineScreen from "./EssaySpineScreen";
 import ToastProvider from "../../../shared/ui/ToastProvider";
@@ -75,9 +76,13 @@ function serve(items, { themes = THEMES } = {}) {
 
 function renderScreen(props = {}) {
   return render(
-    <ToastProvider>
-      <EssaySpineScreen themeId={THEME} {...props} />
-    </ToastProvider>,
+    // EWP-SW-3: blocks carry a "Polish in Sentence Workshop" link that
+    // navigates, so the screen renders inside a router as it does in the app.
+    <MemoryRouter>
+      <ToastProvider>
+        <EssaySpineScreen themeId={THEME} {...props} />
+      </ToastProvider>
+    </MemoryRouter>,
   );
 }
 
@@ -367,4 +372,14 @@ test("every active theme stays reachable, including ones with no blocks yet", as
 
   // And the wasteful 500-row scan of every block the aspirant owns is gone.
   expect(api.get.mock.calls.some(([url]) => String(url).includes("limit=500"))).toBe(false);
+});
+
+
+test("EWP-SW-3: each spine block offers Polish in Sentence Workshop", async () => {
+  serve([block()]);
+  renderScreen();
+  await screen.findByTestId("essay-spine-slots");
+  expect(screen.getByTestId("spine-slot-hook-polish")).toHaveTextContent(
+    "Polish in Sentence Workshop",
+  );
 });

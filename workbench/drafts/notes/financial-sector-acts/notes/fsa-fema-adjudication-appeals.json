@@ -1,0 +1,270 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-fema-adjudication-appeals",
+  "title": "FEMA: adjudication and appeals (Sections 16 to 19, 34 and 35)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange Management Act, 1999",
+    "topic_id": "5a9c1bc2-5643-4418-a4b4-695533d30165",
+    "microtopic_id": "6c1dadba-b3ff-4e36-a195-2522621406b2",
+    "microtopic_name": "FEMA — adjudication and appeals"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management Act, 1999, Sections 16 to 19, 34 and 35",
+    "Foreign Exchange Management (Adjudication Proceedings and Appeal) Rules, 2000",
+    "Finance Act, 2017 (merger of the Appellate Tribunal for Foreign Exchange)"
+  ],
+  "one_line": "FEMA contraventions are adjudicated under Section 16; appeals lie within 45 days to the Special Director (Appeals) or the Appellate Tribunal, then to the High Court within 60 days on a question of law.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s16",
+      "prompt": "Who adjudicates contraventions under FEMA?",
+      "answer": "Adjudicating Authorities: officers of the Central Government appointed under Section 16(1) to hold inquiries for imposing penalties under Section 13.",
+      "section_key": "adjudication"
+    },
+    {
+      "key": "complaint",
+      "prompt": "How does an adjudication begin?",
+      "answer": "Only on a written complaint by an officer authorised by the Central Government (Section 16(3)).",
+      "section_key": "adjudication"
+    },
+    {
+      "key": "one-year",
+      "prompt": "What is the target time for disposing of a complaint?",
+      "answer": "One year from the date of receipt of the complaint; reasons must be recorded if it takes longer (Section 16(6)).",
+      "section_key": "adjudication"
+    },
+    {
+      "key": "s17",
+      "prompt": "Which appeals go to the Special Director (Appeals)?",
+      "answer": "Appeals against orders of Adjudicating Authorities who are Assistant Directors or Deputy Directors of Enforcement, within 45 days (Section 17).",
+      "section_key": "appeals"
+    },
+    {
+      "key": "tribunal",
+      "prompt": "Which body is the Appellate Tribunal under FEMA today?",
+      "answer": "The Appellate Tribunal constituted under the Smugglers and Foreign Exchange Manipulators (Forfeiture of Property) Act, 1976, since 26 May 2017.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "deposit",
+      "prompt": "What must an appellant deposit when appealing a penalty to the Appellate Tribunal?",
+      "answer": "The amount of the penalty, unless the Tribunal dispenses with it for undue hardship, on conditions.",
+      "section_key": "appeals"
+    },
+    {
+      "key": "s35",
+      "prompt": "What is the further appeal from the Appellate Tribunal?",
+      "answer": "To the High Court within 60 days, on a question of law; the High Court may allow up to 60 more days.",
+      "section_key": "appeals"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where this sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Chapter V of FEMA (**Sections 16 to 35**) sets up a self-contained route for deciding contraventions: an inquiry by an **Adjudicating Authority**, a first appeal to the **Special Director (Appeals)** or the **Appellate Tribunal**, and a final appeal to the **High Court**. Penalties themselves, and the alternative of compounding, are in the note on Sections 13 to 15. The Reserve Bank of India does not adjudicate; that is done by officers of the Central Government, in practice of the **Directorate of Enforcement**."
+        }
+      ]
+    },
+    {
+      "key": "adjudication",
+      "title": "Adjudication (Section 16)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Who",
+              "The Central Government appoints as many officers as it thinks fit as **Adjudicating Authorities**, each with a specified jurisdiction",
+              "16(1), 16(2)"
+            ],
+            [
+              "Trigger",
+              "Inquiry only on a **complaint in writing** by an officer authorised by the Central Government",
+              "16(3)"
+            ],
+            [
+              "Hearing",
+              "The person must get a **reasonable opportunity of being heard**; he may appear in person or through a **legal practitioner or chartered accountant**",
+              "16(1), 16(4)"
+            ],
+            [
+              "Security",
+              "If the person is likely to abscond or evade payment, the Authority may require a **bond or guarantee**",
+              "16(1) proviso"
+            ],
+            [
+              "Powers",
+              "Powers of a **civil court**; proceedings are deemed judicial proceedings",
+              "16(5)"
+            ],
+            [
+              "Time",
+              "Endeavour to dispose of the complaint within **one year** of receipt; if not, record reasons",
+              "16(6)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appeals",
+      "title": "Appeals (Sections 17, 19 and 35)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Appeal to",
+            "Against",
+            "Time limit",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "**Special Director (Appeals)**",
+              "Orders of an Adjudicating Authority who is an **Assistant Director or Deputy Director** of Enforcement",
+              "**45 days** from receipt of the order",
+              "17"
+            ],
+            [
+              "**Appellate Tribunal**",
+              "Orders of other Adjudicating Authorities, and orders of the Special Director (Appeals)",
+              "**45 days** from receipt of the order",
+              "19"
+            ],
+            [
+              "**High Court**",
+              "Any decision or order of the Appellate Tribunal, on a **question of law**",
+              "**60 days** from communication; up to **60 days** more for sufficient cause",
+              "35"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who can appeal to the Tribunal",
+              "text": "The **Central Government** or any person aggrieved."
+            },
+            {
+              "label": "Pre-deposit",
+              "text": "A person appealing against a penalty must **deposit the penalty amount** with the notified authority when filing. The Tribunal may **dispense with the deposit** where it would cause **undue hardship**, on conditions that safeguard realisation of the penalty."
+            },
+            {
+              "label": "Disposal",
+              "text": "The Tribunal is to try to dispose of an appeal within **180 days**."
+            },
+            {
+              "label": "Which High Court",
+              "text": "The one within whose jurisdiction the aggrieved party ordinarily resides, carries on business or personally works for gain; where the Central Government is the appellant, that of the respondent."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**The Tribunal.** Section 18 originally created a separate Appellate Tribunal for Foreign Exchange. The **Finance Act, 2017** merged it, from **26 May 2017**, into the Appellate Tribunal constituted under the **Smugglers and Foreign Exchange Manipulators (Forfeiture of Property) Act, 1976**. The same tribunal hears appeals under the Prevention of Money-laundering Act, 2002."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Deputy Director of Enforcement, acting as Adjudicating Authority, imposes a penalty of ₹6 lakh. The person receives the order on 1 June. Where does the appeal lie, and by when?",
+          "steps": [
+            "Rank of the authority: Deputy Director, so the first appeal lies to the Special Director (Appeals) under Section 17, not directly to the Tribunal.",
+            "Time: 45 days from 1 June. June has 29 days left, plus 16 days of July: 16 July.",
+            "Next: against the Special Director's order, an appeal to the Appellate Tribunal within 45 days, with deposit of the ₹6 lakh penalty unless dispensed with.",
+            "Last: the High Court within 60 days of the Tribunal's order, only on a question of law."
+          ],
+          "answer": "To the Special Director (Appeals), by 16 July."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Special Director (Appeals)",
+            "definition": "First appeal from orders of Assistant Director or Deputy Director rank adjudicators. Section 17."
+          },
+          "b": {
+            "term": "Appellate Tribunal",
+            "definition": "Appeal from higher-rank adjudicators and from the Special Director (Appeals). Section 19."
+          },
+          "difference": "The rank of the officer who passed the order decides the forum.",
+          "test": "Order by an Assistant or Deputy Director? Then Section 17 first.",
+          "common_error": "Sending every adjudication order straight to the Appellate Tribunal."
+        }
+      ]
+    },
+    {
+      "key": "bar",
+      "title": "Civil courts and related forums",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 34",
+              "text": "**No civil court** has jurisdiction over any matter that an Adjudicating Authority, the Special Director (Appeals) or the Appellate Tribunal is empowered to decide, and no injunction lies against action under the Act."
+            },
+            {
+              "label": "Section 37A",
+              "text": "An order of the Competent Authority on seizure of assets in India equivalent to foreign assets held in contravention of Section 4 is also appealable to the Appellate Tribunal."
+            },
+            {
+              "label": "Recovery",
+              "text": "If the penalty is not paid within **90 days** of the notice of demand, Section 14 allows civil imprisonment; see the penalties note."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can facts be reopened before the High Court?",
+              "a": "No. Section 35 allows an appeal only on a question of law arising out of the Tribunal's order. The Tribunal is the last forum on facts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Time limit to appeal to the Special Director (Appeals) or the Appellate Tribunal: 45 days (distractors: 30, 60, 90 days)."
+            },
+            {
+              "angle": "Appeal from the Appellate Tribunal: High Court within 60 days on a question of law (distractor: Supreme Court)."
+            },
+            {
+              "angle": "Target for the Adjudicating Authority to dispose of a complaint: one year (distractors: 180 days, six months)."
+            },
+            {
+              "angle": "Target for the Appellate Tribunal to dispose of an appeal: 180 days."
+            },
+            {
+              "angle": "Who adjudicates FEMA contraventions: Adjudicating Authority appointed by the Central Government (distractor: RBI)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

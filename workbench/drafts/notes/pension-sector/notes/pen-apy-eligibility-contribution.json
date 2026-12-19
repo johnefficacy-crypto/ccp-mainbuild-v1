@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pen-apy-eligibility-contribution",
+  "title": "Atal Pension Yojana: eligibility and contribution",
+  "subject": "pension-sector",
+  "topic_ref": {
+    "topic_name": "Atal Pension Yojana",
+    "topic_id": "1c6d99e9-42a7-4281-84a3-de733ef0a2cc",
+    "microtopic_id": "93fc5e89-4d60-4670-bb0d-7237768ab820",
+    "microtopic_name": "APY eligibility and contribution"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Finance (DFS) notification of Atal Pension Yojana, 2015, and Gazette notification of 10 August 2022 (income-tax payer exclusion)",
+    "PFRDA: APY scheme details and FAQs",
+    "PFRDA Act, 2013, Section 20 (APY is administered by PFRDA under the NPS architecture)"
+  ],
+  "one_line": "APY is open to Indian citizens aged 18 to 40 with a bank or post office savings account who are not income-tax payers; contributions run by auto-debit until age 60.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "age",
+      "prompt": "What is the entry age band for APY?",
+      "answer": "18 to 40 years.",
+      "section_key": "eligibility"
+    },
+    {
+      "key": "taxpayer",
+      "prompt": "From what date are income-tax payers barred from joining APY?",
+      "answer": "1 October 2022.",
+      "section_key": "eligibility"
+    },
+    {
+      "key": "min-period",
+      "prompt": "What is the minimum contribution period under APY?",
+      "answer": "20 years (join at 40, contribute until 60).",
+      "section_key": "contribution"
+    },
+    {
+      "key": "launch",
+      "prompt": "When was APY launched and when did it become operational?",
+      "answer": "Launched 9 May 2015; operational from 1 June 2015.",
+      "section_key": "context"
+    },
+    {
+      "key": "co-contribution",
+      "prompt": "What was the government co-contribution under APY?",
+      "answer": "50% of the subscriber's contribution or ₹1,000 a year, whichever is lower, for five years (2015-16 to 2019-20), for eligible early joiners.",
+      "section_key": "co-contribution"
+    },
+    {
+      "key": "frequency",
+      "prompt": "At what frequencies can APY contributions be paid?",
+      "answer": "Monthly, quarterly or half-yearly, by auto-debit from the savings account.",
+      "section_key": "contribution"
+    },
+    {
+      "key": "exit",
+      "prompt": "When is exit before 60 allowed with full benefits?",
+      "answer": "Only on death or terminal illness; voluntary exit returns own contributions with net actual returns.",
+      "section_key": "exit"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What APY is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Atal Pension Yojana (APY) is the Government of India's **guaranteed** pension scheme for workers in the **unorganised sector**. It was announced in the Union Budget 2015-16, launched on **9 May 2015** and became operational on **1 June 2015**, replacing the Swavalamban (NPS Lite) scheme for new entrants. It is administered by **PFRDA** through the NPS architecture: banks and post offices act as APY service providers, the CRA keeps the records, and the money is managed by the pension funds that manage government-sector NPS money. The Union Cabinet has approved continuation of the scheme up to **2030-31**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "apy-continuation",
+              "claim": "Period up to which continuation of APY is approved",
+              "value": "FY 2030-31",
+              "as_of": "2026-01-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Union Cabinet / Department of Financial Services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eligibility",
+      "title": "Who can join",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Citizenship",
+              "text": "Any citizen of India."
+            },
+            {
+              "label": "Age",
+              "text": "**18 to 40 years** at entry."
+            },
+            {
+              "label": "Account",
+              "text": "A savings account with a bank or post office; Aadhaar and mobile number are sought for identification and communication."
+            },
+            {
+              "label": "Income-tax payers",
+              "text": "From **1 October 2022**, a person who is or has been an income-tax payer cannot join. An account opened on or after that date by a taxpayer is closed and the accumulated amount refunded."
+            },
+            {
+              "label": "One account",
+              "text": "A person can hold only one APY account."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "APY is not restricted by occupation. A member of EPF or NPS can also join; what statutory social-security membership affected was only the government co-contribution."
+        }
+      ]
+    },
+    {
+      "key": "contribution",
+      "title": "How contributions work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The subscriber picks a pension of **₹1,000, ₹2,000, ₹3,000, ₹4,000 or ₹5,000** a month. The contribution is fixed by the **pension chosen and the age at entry**: the earlier the entry, the lower the instalment. The contribution period is from entry until **age 60**, so the minimum is **20 years** (entry at 40) and the maximum 42 years (entry at 18)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Entry age",
+            "Years of contribution",
+            "Monthly contribution for ₹1,000 pension",
+            "Monthly contribution for ₹5,000 pension"
+          ],
+          "rows": [
+            [
+              "18",
+              "42",
+              "₹42",
+              "₹210"
+            ],
+            [
+              "40",
+              "20",
+              "₹291",
+              "₹1,454"
+            ]
+          ],
+          "caption": "The two ends of the APY contribution chart"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mode",
+              "text": "Auto-debit from the savings account, **monthly, quarterly or half-yearly**."
+            },
+            {
+              "label": "Changing the pension",
+              "text": "The subscriber can move to a higher or lower pension slab **once in a financial year**; the instalment is recomputed."
+            },
+            {
+              "label": "Default",
+              "text": "If the account lacks balance, overdue interest is charged on the delayed instalment. Prolonged default leads to the account being frozen, deactivated and finally closed."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "apy-contribution-18-1000",
+              "claim": "Monthly contribution, entry age 18, ₹1,000 pension",
+              "value": "₹42",
+              "as_of": "2015-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "PFRDA"
+            },
+            {
+              "key": "apy-contribution-40-5000",
+              "claim": "Monthly contribution, entry age 40, ₹5,000 pension",
+              "value": "₹1,454",
+              "as_of": "2015-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "PFRDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "co-contribution",
+      "title": "Government co-contribution (closed)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To seed the scheme the Central Government co-contributed **50% of the subscriber's contribution or ₹1,000 a year, whichever was lower**, for **five years, 2015-16 to 2019-20**. It was available only to subscribers who joined in the initial window ending **31 March 2016**, were **not members of any statutory social-security scheme** (EPF, for example) and were **not income-tax payers**. It is not available to anyone joining now."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Ravi joined APY in August 2015 at 30, was eligible for the co-contribution, and paid ₹116 a month for a ₹1,000 pension. What did the government add each year?",
+          "steps": [
+            "Ravi's annual contribution = ₹116 x 12 = ₹1,392.",
+            "50% of ₹1,392 = ₹696.",
+            "Cap is ₹1,000 a year; ₹696 is lower, so ₹696 applies.",
+            "It was credited for the five years 2015-16 to 2019-20."
+          ],
+          "answer": "₹696 a year, for five years."
+        }
+      ]
+    },
+    {
+      "key": "exit",
+      "title": "Exit rules",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "At 60",
+              "text": "The pension starts; the subscriber applies to the bank."
+            },
+            {
+              "label": "Death before 60",
+              "text": "The spouse may **continue the account** in the subscriber's name for the remaining period, or close it and take the accumulated amount."
+            },
+            {
+              "label": "Terminal illness",
+              "text": "Exit is allowed with the accumulated amount."
+            },
+            {
+              "label": "Voluntary exit before 60",
+              "text": "The subscriber gets back **own contributions with the net actual returns earned**, after account maintenance charges. The government co-contribution and the returns on it are **not** refunded."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "APY",
+            "definition": "Guaranteed monthly pension of ₹1,000 to ₹5,000 from 60; entry age 18 to 40; government guarantees the pension."
+          },
+          "b": {
+            "term": "NPS All Citizen",
+            "definition": "Market-linked corpus with no guaranteed pension; entry age 18 to 70; subscriber bears investment risk."
+          },
+          "difference": "APY is a defined benefit backed by government; NPS is defined contribution.",
+          "test": "Is the pension amount fixed in advance? Then APY.",
+          "common_error": "Treating APY as a market-linked scheme because PFRDA and the NPS pension funds run it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Entry age for APY: 18 to 40 (distractors 18 to 50, 18 to 60, 21 to 40)."
+            },
+            {
+              "angle": "Minimum contribution period: 20 years."
+            },
+            {
+              "angle": "Income-tax payers excluded from 1 October 2022."
+            },
+            {
+              "angle": "Co-contribution: 50% or ₹1,000 a year, whichever lower, for 5 years, 2015-16 to 2019-20."
+            },
+            {
+              "angle": "APY is administered by PFRDA (not IRDAI, not the Labour Ministry) and launched on 9 May 2015."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

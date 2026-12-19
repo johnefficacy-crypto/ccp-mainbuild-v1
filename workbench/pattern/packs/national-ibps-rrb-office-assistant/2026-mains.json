@@ -1,0 +1,279 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ibps-rrb-office-assistant",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "ae98e1b38b87281940c6ecdfad643f5c73d2656ad7881751253e8730247e269e",
+    "document_kind": "notification",
+    "title": "IBPS CRP RRBs-XV - Notification (Revised)",
+    "manifest_path": "workbench/eligibility/sources/national-ibps-rrb-office-assistant/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ibps-rrb-office-assistant/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "mains",
+      "answer_mode": "objective",
+      "total_questions": 200,
+      "total_marks": 200,
+      "duration_mins": 120,
+      "sections": [
+        {
+          "section_label": "Reasoning",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 50,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        },
+        {
+          "section_label": "Computer Knowledge",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 20,
+          "duration_mins": 15,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "0f2ac69b-bd39-422e-bb0d-a81ac4ad3057"
+            }
+          ]
+        },
+        {
+          "section_label": "General Awareness",
+          "sort_order": 3,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 15,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "cf18392b-3ee8-4046-b6bf-8a0b415bf209"
+            },
+            {
+              "subject_id": "eefc39fd-868d-48a6-8fb3-265ed57999d8"
+            },
+            {
+              "subject_id": "05ab8348-18b5-4758-adb2-02c7b1be19a9"
+            }
+          ]
+        },
+        {
+          "section_label": "English Language",
+          "sort_order": 4,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 40,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            }
+          ]
+        },
+        {
+          "section_label": "Numerical Ability",
+          "sort_order": 5,
+          "answer_mode": "objective",
+          "question_count": 40,
+          "marks": 50,
+          "duration_mins": 30,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/4"
+          },
+          "subjects": [
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.total_questions",
+      "claim_value": 200,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "Total 200 200 120 minutes"
+    },
+    {
+      "field_path": "phases.0.total_marks",
+      "claim_value": 200,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "Total 200 200 120 minutes"
+    },
+    {
+      "field_path": "phases.0.duration_mins",
+      "claim_value": 120,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "Total 200 200 120 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 40,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "1 Reasoning * 40 50 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 50,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "1 Reasoning * 40 50 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 30,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "1 Reasoning * 40 50 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "one fourth or 0.25 of the marks assigned to that question will be deducted as penalty"
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 40,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "2 Computer Knowledge * 40 20 15 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 20,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "2 Computer Knowledge * 40 20 15 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 15,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "2 Computer Knowledge * 40 20 15 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "one fourth or 0.25 of the marks assigned to that question will be deducted as penalty"
+    },
+    {
+      "field_path": "phases.0.sections.2.question_count",
+      "claim_value": 40,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "3 General Awareness * 40 40 15 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.marks",
+      "claim_value": 40,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "3 General Awareness * 40 40 15 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.duration_mins",
+      "claim_value": 15,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "3 General Awareness * 40 40 15 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.2.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "one fourth or 0.25 of the marks assigned to that question will be deducted as penalty"
+    },
+    {
+      "field_path": "phases.0.sections.3.question_count",
+      "claim_value": 40,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "English Language English 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.marks",
+      "claim_value": 40,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "English Language English 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.duration_mins",
+      "claim_value": 30,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "English Language English 40 40 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.3.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "one fourth or 0.25 of the marks assigned to that question will be deducted as penalty"
+    },
+    {
+      "field_path": "phases.0.sections.4.question_count",
+      "claim_value": 40,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "5 Numerical Ability * 40 50 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.marks",
+      "claim_value": 50,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "5 Numerical Ability * 40 50 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.duration_mins",
+      "claim_value": 30,
+      "page_start": 22,
+      "page_end": 22,
+      "quote": "5 Numerical Ability * 40 50 30 minutes"
+    },
+    {
+      "field_path": "phases.0.sections.4.negative_marking",
+      "claim_value": "1/4",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "one fourth or 0.25 of the marks assigned to that question will be deducted as penalty"
+    }
+  ]
+}

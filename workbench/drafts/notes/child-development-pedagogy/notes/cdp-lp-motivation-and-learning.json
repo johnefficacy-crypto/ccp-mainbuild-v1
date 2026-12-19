@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lp-motivation-and-learning",
+  "title": "Motivation and learning",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Learning and Pedagogy",
+    "topic_id": "59a8c088-5cca-41e6-ab67-f3aca469afdf",
+    "microtopic_id": "7707c58c-b6f7-46ec-b735-5c9b9b50f676",
+    "microtopic_name": "Motivation and learning"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "A. H. Maslow, A Theory of Human Motivation, Psychological Review (1943)",
+    "E. L. Deci and R. M. Ryan, self-determination theory (1985)",
+    "B. Weiner, attribution theory (1970s–1980s)"
+  ],
+  "one_line": "Intrinsic motivation, driven by interest, curiosity and a sense of competence, sustains learning best; CTET favours it over rewards, punishments and competition.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "intrinsic",
+      "prompt": "What is intrinsic motivation?",
+      "answer": "Doing an activity for its own interest, enjoyment or challenge.",
+      "section_key": "types"
+    },
+    {
+      "key": "extrinsic",
+      "prompt": "What is extrinsic motivation?",
+      "answer": "Doing an activity for an external outcome such as marks, prizes, praise or avoiding punishment.",
+      "section_key": "types"
+    },
+    {
+      "key": "maslow",
+      "prompt": "List Maslow's hierarchy from the base.",
+      "answer": "Physiological, safety, love and belonging, esteem, self-actualisation.",
+      "section_key": "theories"
+    },
+    {
+      "key": "sdt",
+      "prompt": "What three needs does self-determination theory name?",
+      "answer": "Autonomy, competence and relatedness (Deci and Ryan).",
+      "section_key": "theories"
+    },
+    {
+      "key": "weiner",
+      "prompt": "What are Weiner's three dimensions of attribution?",
+      "answer": "Locus (internal or external), stability and controllability.",
+      "section_key": "theories"
+    },
+    {
+      "key": "mindset",
+      "prompt": "What is a growth mindset?",
+      "answer": "Belief that ability grows with effort and strategies (Carol Dweck).",
+      "section_key": "theories"
+    },
+    {
+      "key": "over",
+      "prompt": "What is the overjustification effect?",
+      "answer": "External rewards for an already enjoyable task can reduce intrinsic motivation.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Intrinsic and extrinsic motivation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Motivation** is the process that starts, directs and sustains behaviour towards a goal. Motivation affects attention, effort, persistence and the depth of learning."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Intrinsic motivation",
+            "definition": "Engaging in a task for its own interest, curiosity or satisfaction."
+          },
+          "b": {
+            "term": "Extrinsic motivation",
+            "definition": "Engaging in a task for rewards, grades, praise or to avoid punishment."
+          },
+          "difference": "Intrinsic comes from the task; extrinsic from outside it.",
+          "test": "Would the child continue without any reward? Then intrinsic.",
+          "common_error": "Assuming prizes and stars are the best way to motivate learning."
+        },
+        {
+          "type": "paragraph",
+          "text": "Rewarding an already enjoyable activity can reduce interest: the **overjustification effect**. Praise that is specific and about effort supports motivation; generic or controlling rewards can undermine it."
+        }
+      ]
+    },
+    {
+      "key": "theories",
+      "title": "Theories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Thinker",
+            "Key idea"
+          ],
+          "rows": [
+            [
+              "Hierarchy of needs",
+              "A. H. Maslow (1943)",
+              "Lower needs (food, safety, belonging) must be met before esteem and self-actualisation"
+            ],
+            [
+              "Achievement motivation",
+              "D. McClelland",
+              "Need for achievement, affiliation and power"
+            ],
+            [
+              "Attribution theory",
+              "B. Weiner",
+              "How we explain success or failure: locus, stability, controllability"
+            ],
+            [
+              "Self-determination theory",
+              "E. L. Deci and R. M. Ryan (1985)",
+              "Autonomy, competence, relatedness feed intrinsic motivation"
+            ],
+            [
+              "Mindset",
+              "C. Dweck",
+              "Growth mindset (ability can grow) vs fixed mindset"
+            ],
+            [
+              "Reinforcement",
+              "B. F. Skinner",
+              "Behaviour strengthened by its consequences"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A child who attributes failure to **effort** (internal, unstable, controllable) keeps trying; one who blames **ability** (internal, stable, uncontrollable) may give up, a pattern called **learned helplessness** (Seligman)."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "Motivating learners",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Arouse curiosity with puzzles, stories, surprising demonstrations."
+            },
+            {
+              "text": "Connect tasks to children's lives and goals."
+            },
+            {
+              "text": "Set tasks of optimal challenge so children succeed with effort."
+            },
+            {
+              "text": "Give choice (autonomy) and responsibility."
+            },
+            {
+              "text": "Use specific feedback that praises effort and strategy, not ability."
+            },
+            {
+              "text": "Build belonging: a safe class where every child is valued."
+            },
+            {
+              "text": "Avoid competition that humiliates; prefer cooperation and self-comparison."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Learned helplessness",
+              "definition": "Giving up because one believes outcomes are beyond one's control."
+            },
+            {
+              "term": "Self-efficacy",
+              "definition": "Belief in one's ability to succeed at a task (Bandura)."
+            },
+            {
+              "term": "Level of aspiration",
+              "definition": "The standard a person expects to reach in a task."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 6 child who failed two maths tests says, 'I'm just stupid at maths.' What is the best response?",
+          "steps": [
+            "The child attributes failure to fixed ability: a risk of learned helplessness.",
+            "Help the child attribute results to strategy and effort, which can change.",
+            "Give a task the child can succeed at with effort, then praise the strategy used."
+          ],
+          "answer": "Re-train attributions towards effort and strategy and build success experiences."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are rewards always bad?",
+              "a": "No. They can start engagement in a dull but necessary task; the aim is to move towards interest and self-regulation, not to depend on rewards."
+            },
+            {
+              "q": "Why does a hungry child not learn well?",
+              "a": "In Maslow's terms, physiological needs come first; this is one rationale for school meals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "maslow-table",
+      "title": "Maslow's needs in school",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Need",
+            "School example"
+          ],
+          "rows": [
+            [
+              "Physiological",
+              "Mid-day meal, drinking water, rest"
+            ],
+            [
+              "Safety",
+              "No bullying or punishment; predictable routines"
+            ],
+            [
+              "Love and belonging",
+              "Friendship, a teacher who knows the child's name"
+            ],
+            [
+              "Esteem",
+              "Recognition of effort and achievement"
+            ],
+            [
+              "Self-actualisation",
+              "Projects that let a child pursue a passion"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Maslow placed the first four as **deficiency needs** and self-actualisation as a **growth need**. A child who is hungry, frightened or friendless cannot be expected to give full attention to fractions; meeting basic needs is part of teaching."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best motivation: intrinsic, through interest and challenge; distractors prizes, punishment, comparison."
+            },
+            {
+              "angle": "Order Maslow's needs; distractor puts esteem before belonging."
+            },
+            {
+              "angle": "Attribution: effort is internal, unstable, controllable."
+            },
+            {
+              "angle": "Scenario of a child saying 'I'm stupid': right option builds growth mindset; trap 'tell him to work harder or be punished'."
+            },
+            {
+              "angle": "Self-determination theory: autonomy, competence, relatedness."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

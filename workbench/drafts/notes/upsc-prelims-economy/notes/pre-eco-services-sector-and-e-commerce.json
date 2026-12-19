@@ -1,0 +1,323 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-services-sector-and-e-commerce",
+  "title": "Services sector and e-commerce: GATS modes, rules and platforms",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "cb6b1afa-b744-469c-8c44-f7556b14ae31",
+    "microtopic_name": "Services sector and e-commerce"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Economic Survey 2025-26, Ministry of Finance, chapter on services",
+    "DPIIT, Press Note 2 (2018 Series) on FDI in e-commerce",
+    "Consumer Protection Act, 2019 and Consumer Protection (E-Commerce) Rules, 2020",
+    "WTO General Agreement on Trade in Services"
+  ],
+  "one_line": "Services produce over half of India's gross value added but under a third of jobs; FDI is allowed in marketplace e-commerce, not in the inventory model, and ONDC is an open network, not a platform.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What is the services sector's share in India's GVA?",
+      "answer": "A little over half, the largest of the three sectors, while employing under a third of workers.",
+      "section_key": "sector"
+    },
+    {
+      "key": "modes",
+      "prompt": "What are the four GATS modes of supply?",
+      "answer": "Cross-border supply; consumption abroad; commercial presence; movement of natural persons.",
+      "section_key": "gats"
+    },
+    {
+      "key": "mode4",
+      "prompt": "Which mode covers an Indian engineer working on a project in the US?",
+      "answer": "Mode 4, movement of natural persons.",
+      "section_key": "gats"
+    },
+    {
+      "key": "market",
+      "prompt": "What is the marketplace model?",
+      "answer": "The platform connects buyers and sellers and does not own the inventory; 100% FDI is allowed automatically.",
+      "section_key": "ecom"
+    },
+    {
+      "key": "ondc",
+      "prompt": "What is ONDC?",
+      "answer": "Open Network for Digital Commerce: a not-for-profit company promoted by DPIIT that sets open protocols so any buyer app can reach any seller app.",
+      "section_key": "ecom"
+    },
+    {
+      "key": "gem",
+      "prompt": "What is GeM?",
+      "answer": "Government e-Marketplace (9 August 2016): the online portal for procurement of goods and services by government buyers.",
+      "section_key": "ecom"
+    },
+    {
+      "key": "dpdp",
+      "prompt": "Which law governs digital personal data?",
+      "answer": "The Digital Personal Data Protection Act, 2023, with a Data Protection Board; rules were notified in November 2025.",
+      "section_key": "rules"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sector",
+      "title": "The services sector",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **tertiary sector** covers trade, hotels, transport, storage and communication; financial, real estate and professional services; and public administration, defence and other services. India moved from agriculture to services without first building a large factory sector, a path often called **services-led growth**. Knowledge-based services are sometimes called the **quaternary** sector."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Services account for the largest share of **FDI inflows** and yield a **trade surplus** that offsets part of the goods deficit."
+            },
+            {
+              "text": "**Software and business services** dominate exports; **global capability centres** of multinational firms are a growing segment."
+            },
+            {
+              "text": "The **Services PMI** is a monthly private survey; a reading above 50 shows expansion."
+            },
+            {
+              "text": "**Baumol's cost disease**: wages rise in services where productivity grows slowly, pushing up their relative price."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "services-gva",
+              "claim": "Share of services in gross value added",
+              "value": "About 55% in recent years (2011-12 series); check the share in the 2022-23 series",
+              "as_of": "2026-01-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Economic Survey; NSO"
+            },
+            {
+              "key": "services-exports",
+              "claim": "India's services exports",
+              "value": "About US$387.5 billion in 2024-25; check 2025-26",
+              "as_of": "2025-06-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gats",
+      "title": "Trade in services",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mode",
+            "Name",
+            "Example"
+          ],
+          "rows": [
+            [
+              "1",
+              "Cross-border supply",
+              "A call centre in India serving clients abroad; tele-medicine"
+            ],
+            [
+              "2",
+              "Consumption abroad",
+              "A foreign patient treated in an Indian hospital; an Indian student in the UK"
+            ],
+            [
+              "3",
+              "Commercial presence",
+              "A foreign bank opening a branch in India"
+            ],
+            [
+              "4",
+              "Movement of natural persons",
+              "Indian software engineers working temporarily in the US"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "India has an offensive interest in **Mode 1 and Mode 4** and seeks easier visas and recognition of qualifications in trade agreements."
+            },
+            {
+              "text": "The WTO moratorium on customs duties on **electronic transmissions**, in place since 1998, lapsed in March 2026 after MC14."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ecom",
+      "title": "E-commerce models and platforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "B2B, B2C, C2C, D2C, G2C",
+              "Who sells to whom: business, consumer, direct-to-consumer brand, government"
+            ],
+            [
+              "**Marketplace model**",
+              "Platform only facilitates sales by independent sellers"
+            ],
+            [
+              "**Inventory model**",
+              "Platform owns the goods it sells"
+            ],
+            [
+              "Quick commerce",
+              "Delivery in minutes from neighbourhood 'dark stores'"
+            ],
+            [
+              "**ONDC**",
+              "Open, interoperable network on an open protocol; set up 2021 as a section 8 company"
+            ],
+            [
+              "**GeM**",
+              "Public procurement portal run by a government-owned company under the Commerce Ministry"
+            ],
+            [
+              "Dark patterns",
+              "Deceptive interface designs such as false urgency or basket sneaking; 13 types listed in 2023 guidelines"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "FDI rules",
+              "text": "100% automatic in B2B and in marketplace B2C; **no FDI in inventory-based B2C**. Press Note 2 of 2018: a marketplace cannot own inventory, sell products of firms in which it holds equity, mandate exclusivity, or influence prices."
+            },
+            {
+              "label": "Tax",
+              "text": "E-commerce operators collect tax at source under GST; the 2% equalisation levy on foreign e-commerce operators was withdrawn in August 2024."
+            },
+            {
+              "label": "Competition",
+              "text": "The Competition Commission of India examines self-preferencing and deep discounting; a Digital Competition Bill was drafted in 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Consumer and data rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Key points"
+          ],
+          "rows": [
+            [
+              "Consumer Protection Act, 2019",
+              "Central Consumer Protection Authority; product liability; e-commerce included; e-filing of complaints"
+            ],
+            [
+              "Consumer Protection (E-Commerce) Rules, 2020",
+              "Display country of origin; name a grievance officer; no price manipulation; no cancellation charges unless the platform bears similar charges"
+            ],
+            [
+              "Information Technology Act, 2000",
+              "Section 79 'safe harbour' for intermediaries, subject to due diligence"
+            ],
+            [
+              "**Digital Personal Data Protection Act, 2023**",
+              "Consent-based processing; duties of data fiduciaries; Data Protection Board; penalties up to ₹250 crore"
+            ],
+            [
+              "Legal Metrology (Packaged Commodities) Rules",
+              "Mandatory declarations on online listings"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Gig and platform workers are defined in the **Code on Social Security, 2020**; the employment note covers them."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) A foreign university opening a campus in India is Mode 2 supply of services. (2) FDI is permitted in the marketplace model of e-commerce. (3) ONDC is an e-commerce application owned by the Government. How many are correct?",
+          "steps": [
+            "Statement 1: establishing a presence in the consuming country is Mode 3. Incorrect.",
+            "Statement 2: up to 100% on the automatic route. Correct.",
+            "Statement 3: ONDC is a network protocol run by a not-for-profit company; it is neither an app nor a platform. Incorrect.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mode 2",
+            "definition": "The consumer travels to the supplier's country."
+          },
+          "b": {
+            "term": "Mode 4",
+            "definition": "The supplier, a natural person, travels to the consumer's country."
+          },
+          "difference": "Who crosses the border: the consumer or the service provider.",
+          "test": "Tourism and study abroad are Mode 2; an on-site engineer is Mode 4.",
+          "common_error": "Classing medical tourism as Mode 4."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching mode to example: BPO with Mode 1, tourism with Mode 2, foreign bank branch with Mode 3, on-site professional with Mode 4."
+            },
+            {
+              "angle": "Statement set on e-commerce FDI: marketplace yes, inventory no; platform cannot influence prices. Trap: '100% FDI in inventory model through the government route'."
+            },
+            {
+              "angle": "Statement set on GeM: mandatory for central government buyers, covers services too. Trap: 'only for MSME sellers'."
+            },
+            {
+              "angle": "Assertion-reason: India's current account deficit is smaller than its goods deficit, because of a surplus in services trade."
+            },
+            {
+              "angle": "Statement set on ONDC: open protocol, interoperable, unbundles buyer and seller apps. Trap: 'ONDC is a super-app competing with private marketplaces'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-self-help-groups-day-nrlm",
+  "title": "Self-help groups, the SHG-Bank Linkage Programme and DAY-NRLM",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "f0597006-e1c9-45ef-983f-3dad314f7f17",
+    "microtopic_name": "Self-help groups and DAY-NRLM"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NABARD, Status of Microfinance in India 2023-24",
+    "RBI Master Circular on DAY-NRLM (2025-26)",
+    "DAY-NRLM Framework for Implementation, Ministry of Rural Development",
+    "RBI (Regulatory Framework for Microfinance Loans) Directions, 2022"
+  ],
+  "one_line": "NABARD's SHG-Bank Linkage Programme began in 1992 with 500 groups; DAY-NRLM (2011, Ministry of Rural Development) has mobilised over 10 crore women into about 94 lakh SHGs.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "pilot",
+      "prompt": "When and how did the SHG-Bank Linkage Programme start?",
+      "answer": "As a NABARD pilot in February 1992 to link 500 SHGs with banks, following RBI's 1991 advice to banks.",
+      "section_key": "shg"
+    },
+    {
+      "key": "size",
+      "prompt": "How many members does an SHG have, and how many a Joint Liability Group?",
+      "answer": "An SHG has 10 to 20 members; a JLG has 4 to 10.",
+      "section_key": "shg"
+    },
+    {
+      "key": "panchasutra",
+      "prompt": "What are the Panchasutra of a good SHG?",
+      "answer": "Regular meetings, regular savings, regular internal lending, timely repayment and up-to-date books of accounts.",
+      "section_key": "shg"
+    },
+    {
+      "key": "nrlm-launch",
+      "prompt": "When was NRLM launched and what did it replace?",
+      "answer": "June 2011 by the Ministry of Rural Development, restructuring SGSY (1999); renamed DAY-NRLM in 2015-16.",
+      "section_key": "nrlm"
+    },
+    {
+      "key": "collateral",
+      "prompt": "Up to what amount are bank loans to SHGs collateral-free under DAY-NRLM?",
+      "answer": "Up to ₹20 lakh: no collateral and no margin up to ₹10 lakh; ₹10 lakh to ₹20 lakh is collateral-free with credit guarantee cover.",
+      "section_key": "credit"
+    },
+    {
+      "key": "first-dose",
+      "prompt": "What is the first dose of bank credit to a DAY-NRLM SHG?",
+      "answer": "Six times the existing corpus or ₹1.5 lakh, whichever is higher.",
+      "section_key": "credit"
+    },
+    {
+      "key": "lakhpati",
+      "prompt": "Who is a Lakhpati Didi?",
+      "answer": "An SHG member whose household earns at least ₹1 lakh a year, sustained across seasons or business cycles.",
+      "section_key": "nrlm"
+    }
+  ],
+  "sections": [
+    {
+      "key": "shg",
+      "title": "What an SHG is, and the bank linkage model",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **self-help group** is an informal, usually unregistered group of **10 to 20** people from similar backgrounds, mostly women, who save small sums regularly and lend to each other from the pooled savings. After about six months of the **Panchasutra** (regular meetings, regular savings, regular internal lending, timely repayment, up-to-date books), a bank grades the group and lends to it without collateral."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NABARD pilot",
+              "text": "In **February 1992** NABARD launched a pilot to link **500 SHGs** with banks. In **1996** RBI told banks to treat SHG lending as normal business under priority sector."
+            },
+            {
+              "label": "Savings first",
+              "text": "The **SHG-Bank Linkage Programme (SHG-BLP)** is savings-led: the group opens a savings account first and borrows as a group later."
+            },
+            {
+              "label": "JLG",
+              "text": "A **Joint Liability Group** has **4 to 10** members, typically tenant farmers or micro-entrepreneurs, who borrow against mutual guarantee without a savings requirement."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "shg-savings",
+              "claim": "SHGs with savings accounts in banks and their savings",
+              "value": "144.22 lakh SHGs covering 17.75 crore households; savings ₹65,089 crore",
+              "as_of": "2024-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "NABARD"
+            },
+            {
+              "key": "shg-loans",
+              "claim": "Bank credit to SHGs: disbursed in 2023-24 and outstanding",
+              "value": "₹2.09 lakh crore disbursed to 54.82 lakh SHGs; ₹2.59 lakh crore outstanding with 77.4 lakh SHGs",
+              "as_of": "2024-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "NABARD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nrlm",
+      "title": "DAY-NRLM",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **National Rural Livelihoods Mission (Aajeevika)** was launched in **June 2011** by the **Ministry of Rural Development**, restructuring SGSY, and renamed **Deendayal Antyodaya Yojana - NRLM** in 2015-16. It aims to bring at least one woman from every rural poor household into an SHG and to federate the groups: **SHG, Village Organisation, Cluster Level Federation**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Community funds",
+              "text": "A **Revolving Fund** of ₹20,000 to ₹30,000 per SHG and a **Community Investment Fund** of up to ₹2.5 lakh per SHG, routed through federations, add to the corpus against which banks lend."
+            },
+            {
+              "label": "Sub-schemes",
+              "text": "Mahila Kisan Sashaktikaran Pariyojana, Start-up Village Entrepreneurship Programme, DDU-GKY and RSETIs."
+            },
+            {
+              "label": "Lakhpati Didi",
+              "text": "Announced on 15 August 2023 with a target of 2 crore, raised to **3 crore** in the Interim Budget 2024. The Government now aims at **6 crore**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nrlm-shgs",
+              "claim": "Women mobilised into SHGs under DAY-NRLM",
+              "value": "About 10.13 crore members in 94.40 lakh SHGs",
+              "as_of": "2026-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "lakhpati-count",
+              "claim": "Lakhpati Didis",
+              "value": "3.76 crore against the original target of 3 crore; new goal 6 crore",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "credit",
+      "title": "Bank credit norms for SHGs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "RBI's annual **Master Circular on DAY-NRLM** sets the norms. Loans go to the group and count as priority sector advances to weaker sections."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Dose",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "First",
+              "6 times the existing corpus or ₹1.5 lakh, whichever is higher"
+            ],
+            [
+              "Second",
+              "8 times the corpus or ₹3 lakh, whichever is higher"
+            ],
+            [
+              "Third",
+              "At least ₹6 lakh, based on the group's micro credit plan"
+            ]
+          ],
+          "caption": "Corpus = own savings, revolving fund, community investment fund and interest earned"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Collateral",
+              "text": "**No collateral and no margin up to ₹10 lakh**. From ₹10 lakh to **₹20 lakh** the loan is still collateral-free and is covered by the Credit Guarantee Fund for Micro Units."
+            },
+            {
+              "label": "Interest subvention",
+              "text": "Women SHGs under DAY-NRLM get loans up to **₹3 lakh at 7%** a year, with a concessional rate also on ₹3 lakh to ₹5 lakh."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An SHG has savings of ₹28,000, a revolving fund of ₹20,000 and ₹2,000 of interest earned. What first-dose bank loan can it get? What if its corpus were only ₹20,000?",
+          "steps": [
+            "Corpus: 28,000 + 20,000 + 2,000 = ₹50,000.",
+            "Six times the corpus: 6 x 50,000 = ₹3,00,000.",
+            "Compare with the ₹1.5 lakh floor: ₹3 lakh is higher, so ₹3 lakh applies.",
+            "With a corpus of ₹20,000: 6 x 20,000 = ₹1.2 lakh, below the floor, so ₹1.5 lakh applies."
+          ],
+          "answer": "₹3 lakh; with a ₹20,000 corpus, ₹1.5 lakh."
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who regulates, who supervises, and NABARD's role",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Entity",
+            "Status",
+            "Regulator and supervisor"
+          ],
+          "rows": [
+            [
+              "SHG, JLG",
+              "Informal borrower groups, not financial institutions",
+              "None; they are customers of banks"
+            ],
+            [
+              "Commercial banks, small finance banks lending to SHGs",
+              "Banks",
+              "RBI regulates and supervises"
+            ],
+            [
+              "Regional Rural Banks, state and district co-operative banks",
+              "Banks",
+              "RBI regulates; NABARD supervises"
+            ],
+            [
+              "NBFC-MFIs",
+              "Non-banking financial companies",
+              "RBI regulates and supervises under the RBI Act, 1934"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "RBI's **2022 microfinance directions** define a microfinance loan as a collateral-free loan to a household with annual income up to **₹3 lakh**, with repayments capped at **50%** of monthly income, whichever regulated entity lends. **NABARD is not a regulator of SHGs or MFIs**. It promotes and refinances: grants to self-help promoting institutions, refinance to banks, the **E-Shakti** digitisation of SHG records (2015) and the annual Status of Microfinance in India report."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "SHG",
+            "definition": "10 to 20 members; saves first, lends internally, then borrows from a bank as a group."
+          },
+          "b": {
+            "term": "JLG",
+            "definition": "4 to 10 members; no savings requirement; members borrow against mutual guarantee for an activity."
+          },
+          "difference": "SHG is savings-led with internal lending; JLG is credit-led with mutual guarantee.",
+          "test": "'Panchasutra', 'corpus' or 'federation' points to SHG; 'tenant farmers' and 'mutual guarantee' point to JLG.",
+          "common_error": "Calling NABARD the regulator of SHGs; it promotes and refinances, RBI regulates the lenders."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year of the SHG-BLP pilot and number of SHGs: 1992, 500 (distractors: 1982, 1996; 5,000)."
+            },
+            {
+              "angle": "Ministry for DAY-NRLM: Rural Development (distractors: Women and Child Development, Finance, NABARD)."
+            },
+            {
+              "angle": "Collateral-free limit for SHG loans: ₹20 lakh (distractors: ₹10 lakh, the older limit; ₹3 lakh; ₹1.6 lakh)."
+            },
+            {
+              "angle": "Supervisor of RRBs and rural co-operative banks: NABARD; regulator: RBI (distractor: NABARD regulates)."
+            },
+            {
+              "angle": "Income test for a Lakhpati Didi: household income of ₹1 lakh a year (distractors: ₹1 lakh a month, individual income)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

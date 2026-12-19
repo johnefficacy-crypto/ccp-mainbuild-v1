@@ -1,0 +1,279 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-debt-rbi-retail-direct",
+  "title": "RBI Retail Direct",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Debt Market & Bond Analytics",
+    "topic_id": "5f1b95e4-f930-43a4-aafb-f39206249166",
+    "microtopic_id": "89bb1536-fd50-4ef9-aa73-a28cf8923927",
+    "microtopic_name": "RBI Retail Direct"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI notification, RBI Retail Direct Scheme, 12 July 2021 (launched 12 November 2021)",
+    "RBI Retail Direct FAQs and portal terms",
+    "RBI press release on the Retail Direct mobile app, 28 May 2024"
+  ],
+  "one_line": "RBI Retail Direct, launched on 12 November 2021, lets individuals open a free Retail Direct Gilt account with RBI and buy government securities in auctions and on NDS-OM without an intermediary.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was the RBI Retail Direct Scheme launched?",
+      "answer": "12 November 2021, by the Prime Minister, along with the Integrated Ombudsman Scheme.",
+      "section_key": "what"
+    },
+    {
+      "key": "account",
+      "prompt": "What account does an investor open under the scheme?",
+      "answer": "A Retail Direct Gilt (RDG) account with the Reserve Bank of India.",
+      "section_key": "what"
+    },
+    {
+      "key": "fee",
+      "prompt": "What does RBI charge for opening and maintaining an RDG account?",
+      "answer": "Nothing; no fee is charged for bidding either.",
+      "section_key": "what"
+    },
+    {
+      "key": "products",
+      "prompt": "Which securities can be bought?",
+      "answer": "Central government dated securities, Treasury bills, State Government Securities, Sovereign Gold Bonds and Floating Rate Savings Bonds.",
+      "section_key": "invest"
+    },
+    {
+      "key": "ncb",
+      "prompt": "How does a retail investor bid in a primary auction?",
+      "answer": "Non-competitively: no price is quoted and allotment is at the weighted average price of the auction.",
+      "section_key": "invest"
+    },
+    {
+      "key": "min",
+      "prompt": "What is the minimum bid in government securities?",
+      "answer": "₹10,000 face value, in multiples of ₹10,000.",
+      "section_key": "invest"
+    },
+    {
+      "key": "secondary",
+      "prompt": "Where do Retail Direct investors trade in the secondary market?",
+      "answer": "On NDS-OM, in the odd-lot and request-for-quote segments.",
+      "section_key": "invest"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What the scheme is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before 2021 an individual who wanted a government security had to go through a bank, a primary dealer or a gilt mutual fund, and usually paid for it. The **RBI Retail Direct Scheme** gives individuals the same direct access to the sovereign's debt office that institutions have. It was notified in July 2021 and launched on **12 November 2021**. A mobile app followed on **28 May 2024**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Account",
+              "text": "The investor opens a **Retail Direct Gilt (RDG) account** with RBI's Public Debt Office through an online portal. It can be single or joint."
+            },
+            {
+              "label": "Cost",
+              "text": "No charge for opening or maintaining the account or for bidding in auctions. Payment gateway charges, if any, are borne by the investor."
+            },
+            {
+              "label": "Eligibility",
+              "text": "A resident individual with a rupee savings bank account in India, PAN, an officially valid KYC document, an email address and a mobile number. Non-resident retail investors eligible under FEMA can also register."
+            },
+            {
+              "label": "Onboarding",
+              "text": "Online, with video or Aadhaar-based KYC; the savings account is linked for payments and receipts."
+            },
+            {
+              "label": "Services",
+              "text": "Nomination, statements, gifting of securities, and pledge or lien for loans against the holdings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "invest",
+      "title": "What can be bought and how",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "How it works",
+            "Key numbers"
+          ],
+          "rows": [
+            [
+              "Primary: dated G-secs and SDLs",
+              "Non-competitive bid in the weekly auction; allotment at the weighted average price",
+              "Minimum ₹10,000; maximum ₹2 crore per security per auction"
+            ],
+            [
+              "Primary: Treasury bills",
+              "Non-competitive bid in the Wednesday auction",
+              "Minimum ₹10,000, multiples of ₹10,000"
+            ],
+            [
+              "Sovereign Gold Bonds",
+              "Subscription during an issue window, when the government announces one",
+              "Minimum one gram"
+            ],
+            [
+              "Floating Rate Savings Bonds",
+              "Subscription on tap",
+              "Minimum ₹1,000"
+            ],
+            [
+              "Secondary market",
+              "Buy and sell on NDS-OM through the odd-lot and request-for-quote segments",
+              "Settlement on T+1 through CCIL"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Payment",
+              "text": "By net banking or UPI from the linked account. Funds are debited or blocked at the time of bidding."
+            },
+            {
+              "label": "Receipts",
+              "text": "Coupons and redemption proceeds are credited to the linked bank account on the due dates."
+            },
+            {
+              "label": "Systematic investing",
+              "text": "Investors can set up automatic bidding in Treasury bill auctions, with reinvestment of maturity proceeds."
+            },
+            {
+              "label": "Tax",
+              "text": "Interest is taxable at the investor's slab rate; no tax is deducted at source on government securities."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rd-ncb-max",
+              "claim": "Maximum non-competitive bid by a retail investor in a G-sec auction",
+              "value": "₹2 crore per security per auction",
+              "as_of": "2021-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "rd-app",
+              "claim": "Retail Direct mobile app",
+              "value": "Launched 28 May 2024 for Android and iOS",
+              "as_of": "2024-05-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "A first purchase",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An investor bids non-competitively for ₹50,000 face value of a 7.10% security in Friday's reissue auction. The weighted average price is ₹101.20 and accrued interest is ₹1.45 per ₹100. What does she pay, when, and what does she receive each half-year?",
+          "steps": [
+            "Allotment is at the weighted average price: ₹101.20 per ₹100 face value.",
+            "Principal cost = 50,000 × 101.20 ÷ 100 = ₹50,600.",
+            "Accrued interest = 50,000 × 1.45 ÷ 100 = ₹725.",
+            "Total payable = ₹51,325, settled on the next working day (Monday).",
+            "Half-yearly coupon = 50,000 × 7.10% ÷ 2 = ₹1,775, credited to her bank account; ₹50,000 is repaid at maturity."
+          ],
+          "answer": "She pays ₹51,325 and receives ₹1,775 every six months."
+        }
+      ]
+    },
+    {
+      "key": "limits",
+      "title": "What it does not do",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "It does not remove **price risk**: if yields rise, the market value falls, though holding to maturity returns the face value."
+            },
+            {
+              "text": "Secondary market liquidity for small lots is thin, so selling before maturity may mean accepting a lower price."
+            },
+            {
+              "text": "It gives no tax advantage over buying the same security elsewhere."
+            },
+            {
+              "text": "It is for government securities only; corporate bonds are bought through stock exchanges and online bond platforms regulated by SEBI."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "RDG account",
+            "definition": "Gilt account opened directly with RBI by an individual under Retail Direct; free of charge."
+          },
+          "b": {
+            "term": "Demat account",
+            "definition": "Account with a SEBI-registered depository participant holding shares, bonds and also government securities."
+          },
+          "difference": "RDG is with RBI and holds only government securities; demat is with NSDL or CDSL through a participant.",
+          "test": "'Directly with RBI' and 'no intermediary' mean RDG.",
+          "common_error": "Saying retail investors quote a yield in the auction. They bid non-competitively."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is there a complaint mechanism?",
+              "a": "Yes. Grievances are raised on the portal and handled by RBI's Public Debt Office; the scheme was launched alongside the Reserve Bank Integrated Ombudsman Scheme, 2021, which covers regulated entities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of RBI Retail Direct: 12 November 2021."
+            },
+            {
+              "angle": "Account opened under the scheme: Retail Direct Gilt account with RBI (distractors: demat account, CSGL account)."
+            },
+            {
+              "angle": "Fee for opening and maintaining the account: nil."
+            },
+            {
+              "angle": "Basis of allotment to retail bidders: weighted average price of the auction."
+            },
+            {
+              "angle": "Secondary market platform available to RDG holders: NDS-OM."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

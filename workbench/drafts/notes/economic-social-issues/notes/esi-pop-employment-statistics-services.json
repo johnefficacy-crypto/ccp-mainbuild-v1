@@ -1,0 +1,320 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-employment-statistics-services",
+  "title": "Employment statistics and employment services",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "67d73193-b913-40c4-9e29-eb8eeb39653f",
+    "microtopic_name": "Employment statistics and employment services"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Periodic Labour Force Survey Annual Report, July 2023 to June 2024 (MoSPI)",
+    "MoSPI note on the revamped PLFS design (2025)",
+    "e-Shram portal guidelines (Ministry of Labour and Employment)",
+    "National Career Service project guidelines"
+  ],
+  "one_line": "The Periodic Labour Force Survey is the official source on employment: in 2023-24 labour force participation was 60.1%, the worker population ratio 58.2% and unemployment 3.2% (ages 15 and above).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "plfs",
+      "prompt": "When did the PLFS begin and who conducts it?",
+      "answer": "April 2017; the National Statistics Office (MoSPI).",
+      "section_key": "survey"
+    },
+    {
+      "key": "lfpr",
+      "prompt": "What were LFPR, WPR and UR in PLFS 2023-24 (usual status, 15+)?",
+      "answer": "60.1%, 58.2% and 3.2%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "flfpr",
+      "prompt": "What was the female labour force participation rate in 2023-24?",
+      "answer": "41.7%, up from 23.3% in 2017-18.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "ur",
+      "prompt": "How is the unemployment rate defined?",
+      "answer": "Unemployed persons as a percentage of the labour force (not of the population).",
+      "section_key": "concepts"
+    },
+    {
+      "key": "cws",
+      "prompt": "What is current weekly status?",
+      "answer": "Activity status on the basis of a reference period of the last seven days; a person who worked at least one hour on any day is employed.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "eshram",
+      "prompt": "What is e-Shram?",
+      "answer": "The national database of unorganised workers launched on 26 August 2021; each registrant gets a 12-digit Universal Account Number.",
+      "section_key": "services"
+    },
+    {
+      "key": "ncs",
+      "prompt": "What is the National Career Service?",
+      "answer": "A portal launched on 20 July 2015 that modernises employment exchanges: job matching, career counselling and job fairs.",
+      "section_key": "services"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Concepts",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Labour force",
+              "definition": "Persons working or seeking and available for work."
+            },
+            {
+              "term": "Labour force participation rate (LFPR)",
+              "definition": "Labour force as a percentage of the population (of a given age group)."
+            },
+            {
+              "term": "Worker population ratio (WPR)",
+              "definition": "Employed persons as a percentage of the population."
+            },
+            {
+              "term": "Unemployment rate (UR)",
+              "definition": "Unemployed as a percentage of the **labour force**."
+            },
+            {
+              "term": "Usual status (principal and subsidiary)",
+              "definition": "Activity over the last 365 days; gives the long-run picture."
+            },
+            {
+              "term": "Current weekly status (CWS)",
+              "definition": "Activity in the last 7 days; captures seasonal and short-term unemployment, so the rate is higher."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Unemployment rate",
+          "latex": "UR = \\frac{\\text{Unemployed}}{\\text{Employed} + \\text{Unemployed}} \\times 100"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a town of 10,000 persons aged 15 and above, 5,700 are working and 300 are seeking work. Compute LFPR, WPR and UR.",
+          "steps": [
+            "Labour force = 5,700 + 300 = 6,000.",
+            "LFPR = 6,000 / 10,000 = 60%.",
+            "WPR = 5,700 / 10,000 = 57%.",
+            "UR = 300 / 6,000 = 5%."
+          ],
+          "answer": "LFPR 60%, WPR 57%, UR 5%. Note that UR is 5%, not 3%, because the denominator is the labour force."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "LFPR",
+            "definition": "Share of the population that is working or looking for work."
+          },
+          "b": {
+            "term": "WPR",
+            "definition": "Share of the population that is actually working."
+          },
+          "difference": "The difference between them, relative to LFPR, is the unemployment rate.",
+          "test": "WPR can rise with no fall in unemployment if more people enter the labour force and find work.",
+          "common_error": "Computing the unemployment rate on total population."
+        }
+      ]
+    },
+    {
+      "key": "survey",
+      "title": "The Periodic Labour Force Survey",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "History",
+              "text": "Replaced the five-yearly NSS employment-unemployment surveys (last in 2011-12) from **April 2017**; annual reports cover July to June."
+            },
+            {
+              "label": "Design till 2024",
+              "text": "Annual estimates for rural and urban areas in usual status and CWS; quarterly estimates for urban areas only."
+            },
+            {
+              "label": "Revamp from January 2025",
+              "text": "**Monthly** all-India estimates of LFPR, WPR and UR in CWS; **quarterly** estimates for rural and urban areas; annual results on a **calendar-year** basis; a larger sample."
+            },
+            {
+              "label": "Other sources",
+              "text": "EPFO, ESIC and NPS payroll data (formal jobs); Annual Survey of Unincorporated Sector Enterprises; RBI's KLEMS database; the Labour Bureau's establishment surveys; private CMIE surveys, whose definitions differ."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "PLFS 2023-24",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator (usual status, age 15+)",
+            "2017-18",
+            "2023-24"
+          ],
+          "rows": [
+            [
+              "Labour force participation rate",
+              "49.8%",
+              "60.1%"
+            ],
+            [
+              "Worker population ratio",
+              "46.8%",
+              "58.2%"
+            ],
+            [
+              "Unemployment rate",
+              "6.0%",
+              "3.2%"
+            ],
+            [
+              "Female LFPR",
+              "23.3%",
+              "41.7%"
+            ],
+            [
+              "Youth (15 to 29) unemployment rate",
+              "17.8%",
+              "10.2%"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "plfs-2023-24",
+              "claim": "PLFS 2023-24 headline rates (usual status, age 15 and above)",
+              "value": "LFPR 60.1%; WPR 58.2%; UR 3.2%; female LFPR 41.7%",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            },
+            {
+              "key": "plfs-status",
+              "claim": "Workers by status in employment, PLFS 2023-24",
+              "value": "Self-employed 58.4%; regular wage or salaried 21.7%; casual labour 19.8%",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The rise in women's participation is mostly in **rural self-employment**, including unpaid helpers in household enterprises, which is why analysts look at job quality as well as rates. Unemployment is highest among educated youth."
+        }
+      ]
+    },
+    {
+      "key": "services",
+      "title": "Employment services and databases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Initiative",
+            "Year",
+            "Function"
+          ],
+          "rows": [
+            [
+              "Employment exchanges",
+              "1959 Act on compulsory notification of vacancies",
+              "Registration and placement; run by States"
+            ],
+            [
+              "National Career Service",
+              "2015",
+              "Portal linking job seekers, employers, counsellors and training providers; Model Career Centres"
+            ],
+            [
+              "e-Shram",
+              "2021",
+              "Database of unorganised workers, seeded with Aadhaar; over 30 crore registered; accident cover on registration; 'one-stop solution' linking welfare schemes"
+            ],
+            [
+              "Shram Suvidha Portal",
+              "2014",
+              "Single window for labour law compliance and inspections"
+            ],
+            [
+              "EPFO Universal Account Number",
+              "2014",
+              "Portable provident fund identity"
+            ],
+            [
+              "PM Viksit Bharat Rozgar Yojana",
+              "2025",
+              "Employment-linked incentive: up to ₹15,000 for first-time employees and support to employers for new jobs, with an outlay of about ₹1 lakh crore"
+            ],
+            [
+              "MGNREGA and its successor law",
+              "2005 onwards",
+              "Legal guarantee of unskilled wage work in rural areas"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gig and platform workers",
+              "text": "Recognised in the Code on Social Security, 2020; NITI Aayog estimated 77 lakh such workers in 2020-21, rising to 2.35 crore by 2029-30; they can register on e-Shram and were brought under Ayushman Bharat in 2025."
+            },
+            {
+              "label": "Types of unemployment in India",
+              "text": "Disguised (agriculture), seasonal, structural and educated unemployment; open unemployment is low because the poor cannot afford to stay idle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Agency conducting the PLFS: National Statistics Office."
+            },
+            {
+              "angle": "Unemployment rate, PLFS 2023-24: 3.2% (distractors: 6.0%, 4.1%)."
+            },
+            {
+              "angle": "Female LFPR in 2023-24: 41.7%."
+            },
+            {
+              "angle": "Denominator of the unemployment rate: labour force."
+            },
+            {
+              "angle": "Launch date of e-Shram: 26 August 2021; digits in its account number: 12."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

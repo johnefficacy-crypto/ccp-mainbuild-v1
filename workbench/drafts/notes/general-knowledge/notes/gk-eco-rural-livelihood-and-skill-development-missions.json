@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-eco-rural-livelihood-and-skill-development-missions",
+  "title": "Rural livelihood and skill development missions",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Economy",
+    "topic_id": "40066b89-bcfd-4ffc-8a68-73158a678dc9",
+    "microtopic_id": "8e53cf4a-dc66-423f-93ff-03ac5b513e55",
+    "microtopic_name": "Rural livelihood and skill development missions"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Rural Development, annual report and scheme guidelines",
+    "Ministry of Skill Development and Entrepreneurship, annual report",
+    "Press Information Bureau releases of the concerned Ministries",
+    "Economic Survey and Union Budget documents, Ministry of Finance"
+  ],
+  "one_line": "Rural livelihoods rest on guaranteed wage employment, the self-help group mission DAY-NRLM and housing under PMAY-G; skilling runs through Skill India: PMKVY, DDU-GKY, apprenticeships and PM Vishwakarma.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "nrega",
+      "prompt": "What did MGNREGA guarantee?",
+      "answer": "At least 100 days of wage employment a year to every rural household whose adults volunteer for unskilled manual work.",
+      "section_key": "wage"
+    },
+    {
+      "key": "nrlm",
+      "prompt": "What is DAY-NRLM?",
+      "answer": "The National Rural Livelihoods Mission (Aajeevika), launched 2011, organising rural poor women into self-help groups.",
+      "section_key": "livelihood"
+    },
+    {
+      "key": "ddugky",
+      "prompt": "Whom does DDU-GKY serve?",
+      "answer": "Rural poor youth aged 15 to 35, through placement-linked skill training.",
+      "section_key": "skill"
+    },
+    {
+      "key": "pmkvy",
+      "prompt": "Which ministry runs PMKVY, and when was Skill India launched?",
+      "answer": "Ministry of Skill Development and Entrepreneurship; 15 July 2015.",
+      "section_key": "skill"
+    },
+    {
+      "key": "vishwa",
+      "prompt": "What does PM Vishwakarma offer?",
+      "answer": "Recognition, training, toolkit support and collateral-free loans at 5% to artisans in 18 traditional trades; launched 17 September 2023.",
+      "section_key": "skill"
+    },
+    {
+      "key": "pmayg",
+      "prompt": "What assistance does PMAY-G give?",
+      "answer": "₹1.20 lakh per house in plains and ₹1.30 lakh in hilly and difficult areas.",
+      "section_key": "livelihood"
+    },
+    {
+      "key": "lakhpati",
+      "prompt": "Who is a 'Lakhpati Didi'?",
+      "answer": "A self-help group member earning at least ₹1 lakh a year.",
+      "section_key": "livelihood"
+    }
+  ],
+  "sections": [
+    {
+      "key": "wage",
+      "title": "Wage employment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**MGNREGA** (Act of 2005; in force from 2 February 2006): legal guarantee of **100 days** of unskilled work per rural household; work within **15 days** of demand or an unemployment allowance; at least **one-third women** beneficiaries; wage-to-material ratio **60:40**; **social audit** by the gram sabha; wages paid into bank accounts."
+            },
+            {
+              "text": "Works: water conservation, land development, rural connectivity, plantations; gram panchayats execute at least half."
+            },
+            {
+              "text": "Predecessors: Food for Work, Jawahar Rozgar Yojana, Sampoorna Grameen Rozgar Yojana."
+            },
+            {
+              "text": "In December 2025 Parliament passed a successor law, the **Viksit Bharat–Guarantee for Rozgar and Ajeevika Mission (Gramin) Act**, raising the guarantee to **125 days** and changing the funding pattern."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rural-job-law",
+              "claim": "Statutory rural employment guarantee",
+              "value": "125 days a year under the VB–G RAM G Act, 2025, replacing MGNREGA's 100 days; cost shared by Centre and States",
+              "as_of": "2025-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "livelihood",
+      "title": "Livelihood and housing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "**DAY-NRLM**",
+              "2011",
+              "Restructured from SGSY (1999); self-help groups, federations, bank linkage; about ten crore women"
+            ],
+            [
+              "Lakhpati Didi",
+              "2023",
+              "Target of three crore women earning ₹1 lakh a year"
+            ],
+            [
+              "Start-up Village Entrepreneurship Programme",
+              "2016",
+              "Rural micro-enterprises"
+            ],
+            [
+              "Mahila Kisan Sashaktikaran Pariyojana",
+              "2011",
+              "Women farmers"
+            ],
+            [
+              "RSETIs",
+              "—",
+              "Bank-run Rural Self Employment Training Institutes"
+            ],
+            [
+              "**PMAY-Gramin**",
+              "2016",
+              "Replaced Indira Awaas Yojana; pucca house with toilet; extended to two crore more houses up to 2028–29"
+            ],
+            [
+              "PMEGP",
+              "2008",
+              "Credit-linked subsidy for micro-enterprises; KVIC"
+            ],
+            [
+              "Saansad Adarsh Gram Yojana",
+              "2014",
+              "MPs adopt villages"
+            ],
+            [
+              "Shyama Prasad Mukherji Rurban Mission",
+              "2016",
+              "Clusters of villages with urban amenities"
+            ],
+            [
+              "PM-JANMAN",
+              "2023",
+              "Particularly vulnerable tribal groups"
+            ],
+            [
+              "National Social Assistance Programme",
+              "1995",
+              "Pensions for the old, widows and disabled"
+            ],
+            [
+              "DAY-NULM",
+              "2013",
+              "Urban counterpart of NRLM"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "skill",
+      "title": "Skill development",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme or body",
+            "Year",
+            "Essence"
+          ],
+          "rows": [
+            [
+              "Ministry of Skill Development and Entrepreneurship",
+              "2014",
+              "—"
+            ],
+            [
+              "**Skill India Mission**",
+              "15 July 2015",
+              "World Youth Skills Day"
+            ],
+            [
+              "**PMKVY**",
+              "2015",
+              "Short-term training, recognition of prior learning; PMKVY 4.0 from 2022"
+            ],
+            [
+              "**DDU-GKY**",
+              "2014",
+              "Under the Ministry of Rural Development; minimum 70% placement"
+            ],
+            [
+              "National Skill Development Corporation",
+              "2008",
+              "Public–private company funding training partners"
+            ],
+            [
+              "National Apprenticeship Promotion Scheme",
+              "2016",
+              "Stipend support to employers"
+            ],
+            [
+              "Jan Shikshan Sansthan",
+              "—",
+              "Vocational skills for non-literates and school dropouts"
+            ],
+            [
+              "SANKALP; STRIVE",
+              "2018; 2017",
+              "World Bank-aided: district skill systems; ITI upgrading"
+            ],
+            [
+              "**PM Vishwakarma**",
+              "2023",
+              "18 trades; loans of ₹1 lakh and then ₹2 lakh at 5%; MSME Ministry"
+            ],
+            [
+              "PM Internship Scheme",
+              "2024",
+              "Internships in top companies with a monthly stipend"
+            ],
+            [
+              "Skill India Digital Hub",
+              "2023",
+              "Online platform"
+            ],
+            [
+              "National Skills Qualifications Framework",
+              "2013",
+              "Levels of competency"
+            ],
+            [
+              "Industrial Training Institutes",
+              "—",
+              "Under the Directorate General of Training"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Match the person to the scheme: (a) a 22-year-old from a poor rural family wanting a placement-linked course; (b) a village carpenter wanting tools and a cheap loan; (c) a rural household seeking unskilled work near the village; (d) ten women wanting to save and borrow together; (e) a kutcha-house family in a hill State; (f) an unemployed urban youth wanting a short certified course.",
+          "steps": [
+            "(a) DDU-GKY.",
+            "(b) PM Vishwakarma.",
+            "(c) The rural employment guarantee.",
+            "(d) A self-help group under DAY-NRLM.",
+            "(e) PMAY-G: ₹1.30 lakh.",
+            "(f) PMKVY."
+          ],
+          "answer": "DDU-GKY; PM Vishwakarma; employment guarantee; NRLM; PMAY-G; PMKVY."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Wage employment",
+            "definition": "Work provided for a daily wage: the employment guarantee."
+          },
+          "b": {
+            "term": "Self-employment",
+            "definition": "Own enterprise through credit and skills: NRLM, PMEGP."
+          },
+          "difference": "Job on public works versus own business.",
+          "test": "SGSY was self-employment; SGRY was wage employment.",
+          "common_error": "Calling NRLM a wage scheme."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMKVY",
+            "definition": "Skill Ministry; urban and rural; short courses."
+          },
+          "b": {
+            "term": "DDU-GKY",
+            "definition": "Rural Development Ministry; rural poor youth; placement mandatory."
+          },
+          "difference": "Different ministries and target groups.",
+          "test": "Both are part of Skill India.",
+          "common_error": "Placing DDU-GKY under the Skill Ministry."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Was the employment guarantee a scheme or a right?",
+              "a": "A statutory right. Unlike ordinary schemes, the law obliges the State to provide work on demand or pay an allowance, which is why it is described as demand-driven."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "MGNREGA guaranteed 100 days of wage employment."
+            },
+            {
+              "angle": "DAY-NRLM organises rural women into self-help groups."
+            },
+            {
+              "angle": "Skill India was launched on 15 July 2015."
+            },
+            {
+              "angle": "PM Vishwakarma covers 18 traditional trades."
+            },
+            {
+              "angle": "PMAY-G replaced Indira Awaas Yojana."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

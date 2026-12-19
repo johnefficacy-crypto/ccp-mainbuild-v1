@@ -29,13 +29,20 @@ the operator live-canary smoke (a separate post-merge step).
 from __future__ import annotations
 
 import logging
+import uuid
 from datetime import datetime, timedelta, timezone
 
-from app.study_os.sequence_order import METADATA_KEY as SEQUENCE_METADATA_KEY
-from app.study_os.mock_blueprint_selection import build_blueprint_with_selection
-from app.study_os.mock_engine import _question_snapshot
-from app.utils.safe import safe_required
 from app.common.pagination import paginate
+from app.db.utils import execute_or_raise
+from app.exam_intelligence.diagnostics import section_subject_ids
+from app.study_os import adaptive_signals, mock_exposure, mock_modes
+from app.study_os.mock_blueprint import PERSONALIZED
+from app.study_os.mock_blueprint_selection import build_blueprint_with_selection
+from app.study_os import stimulus_media
+from app.study_os.mock_engine import _question_snapshot
+from app.study_os.interaction_meta import METADATA_KEY as INTERACTION_METADATA_KEY
+from app.study_os.sequence_order import METADATA_KEY as SEQUENCE_METADATA_KEY
+from app.utils.safe import safe_required
 
 logger = logging.getLogger("career_copilot.study_os.generated_mock_attempt")
 
@@ -49,9 +56,10 @@ _VERIFIED_STATUS = "verified"
 _MIN_PER_SECTION = 30
 _MIN_LOCKED_COVERAGE = 1
 
-# Generated attempts get a 24h window (mirrors start_attempt's expires_at idea;
-# the value is computed server-side and passed to the RPC as p_expires_at).
-_ATTEMPT_TTL = timedelta(hours=24)
+# MOCK-FIX-2: a generated attempt's window is its pattern time limit
+# (study_os.mock_modes.time_limit), computed server-side per mode and passed to
+# the RPC as p_expires_at. The 24h TTL is gone; the auto-submit sweeper closes
+# the attempt at expires_at exactly as before.
 
 # max ids per IN() filter (PostgREST URL-length ceiling) — the repo-wide bound
 # (`exam_intelligence._BATCH` and friends). An unchunked `.in_()` over a whole
@@ -62,12 +70,11 @@ _ID_BATCH = 250
 # one response.
 _PAGE = 1000
 
-# Fallbacks when a section's authored marks/negative_marking are absent. Marks are
-# section-bound for generated attempts (each section carries total marks +
-# negative_marking); per-question marks are derived from them and frozen into the
-# question_snapshot, exactly like template attempts freeze template-level marks.
-_DEFAULT_MARKS_PER_CORRECT = 1.0
-_DEFAULT_MARKS_PER_WRONG = 0.25
+# MOCK-FIX-1: there are NO marking defaults. Per-question marks come from the
+# live pattern (study_os.marking.resolve_section_marking, carried on each envelope
+# section); the readiness gate refuses a phase whose marking does not resolve, so
+# a ready payload always carries both values. They are frozen into every
+# question_snapshot and into the snapshot's per-section entry.
 
 
 def _chunks(items: list, n: int) -> list[list]:
@@ -86,18 +93,6 @@ def _read_paged(build, *, op: str) -> list[dict] | None:
         operation=op,
     )
     return walk.rows if walk.complete else None
-
-
-def _parse_negative_marking(value) -> float:
-    """Per-question wrong-answer penalty (absolute) from an authored value.
-
-    Authored ``negative_marking`` is stored as a signed string (e.g. '-0.50').
-    Coerce to a non-negative float; fall back to the default on absence/garbage.
-    """
-    try:
-        return abs(float(value))
-    except (TypeError, ValueError):
-        return _DEFAULT_MARKS_PER_WRONG
 
 
 def _load_paper_source_types(sb, paper_ids: list) -> dict[str, str]:
@@ -216,8 +211,14 @@ def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
     stim_by_q: dict[str, list[dict]] = {}
     for s in (stim_data or []):
         stim_by_q.setdefault(s["mock_question_id"], []).append(s)
-    seq_by_pyq = _load_sequence_records(sb, [r.get("pyq_question_id") for r in q_rows])
+    pyq_meta = _load_pyq_metadata(sb, [r.get("pyq_question_id") for r in q_rows])
+    seq_by_pyq = _metadata_records(pyq_meta, SEQUENCE_METADATA_KEY)
+    interaction_by_pyq = _metadata_records(pyq_meta, INTERACTION_METADATA_KEY)
     paper_source = _load_paper_source_types(sb, [r.get("pyq_paper_id") for r in q_rows])
+    # MEDIA-1: one batched, fail-soft read attaches a media reference to each
+    # stimulus whose source row is a verified image/chart/diagram. Every freeze
+    # through this loader (generated mock, paper replay, practice) inherits it.
+    stimulus_media.attach(sb, [{"stimuli": rows} for rows in stim_by_q.values()])
     return {
         r["id"]: {
             **r,
@@ -230,19 +231,21 @@ def _load_questions(sb, question_ids: list[str]) -> dict[str, dict]:
             # Reviewed ordering answer (pyq_questions.metadata.correct_order), for
             # _question_snapshot to validate and freeze. Absent → plain MCQ.
             "pyq_sequence_record": seq_by_pyq.get(str(r.get("pyq_question_id"))),
+            # IPL-4: the source PYQ's metadata.interaction, used only when the
+            # bank row carries none and only by launches that freeze interaction.
+            "pyq_interaction_record": interaction_by_pyq.get(str(r.get("pyq_question_id"))),
         }
         for r in q_rows
     }
 
 
-def _load_sequence_records(sb, pyq_question_ids: list) -> dict[str, dict]:
-    """``pyq_question_id -> metadata.correct_order`` for projected rows that carry one.
+def _load_pyq_metadata(sb, pyq_question_ids: list) -> dict[str, dict]:
+    """``pyq_question_id -> metadata`` for the projected rows' source PYQs.
 
-    FAIL-SOFT by design, unlike the reads above: the record only upgrades a
-    parajumble from MCQ to a drag-to-order layout, and grading never depends on
-    it (the learner's arrangement is submitted as the option naming that order,
-    scored by ``correct_option_id``). A read failure therefore degrades every
-    question to MCQ rather than aborting the freeze.
+    FAIL-SOFT by design, unlike the reads above: the records read from it only
+    upgrade a question from MCQ to a richer layout (a drag-to-order parajumble,
+    an IPL-4 interaction), and grading never depends on them. A read failure
+    therefore degrades every question to MCQ rather than aborting the freeze.
     """
     ids = sorted({str(i) for i in pyq_question_ids if i})
     out: dict[str, dict] = {}
@@ -257,13 +260,26 @@ def _load_sequence_records(sb, pyq_question_ids: list) -> dict[str, dict]:
             allow_empty=True,
         )
         if rows is None:
-            logger.warning("sequence records unavailable; ordering PYQs freeze as MCQ")
+            logger.warning("PYQ metadata unavailable; ordering and interactive PYQs freeze as MCQ")
             return {}
         for row in rows:
-            rec = (row.get("metadata") or {}).get(SEQUENCE_METADATA_KEY) if isinstance(row.get("metadata"), dict) else None
-            if isinstance(rec, dict):
-                out[str(row["id"])] = rec
+            if isinstance(row.get("metadata"), dict):
+                out[str(row["id"])] = row["metadata"]
     return out
+
+
+def _metadata_records(meta_by_pyq: dict[str, dict], key: str) -> dict[str, dict]:
+    """The object stored under ``metadata[key]`` for each PYQ that has one."""
+    return {
+        pid: meta[key]
+        for pid, meta in meta_by_pyq.items()
+        if isinstance(meta.get(key), dict)
+    }
+
+
+def _load_sequence_records(sb, pyq_question_ids: list) -> dict[str, dict]:
+    """``pyq_question_id -> metadata.correct_order`` for projected rows that carry one."""
+    return _metadata_records(_load_pyq_metadata(sb, pyq_question_ids), SEQUENCE_METADATA_KEY)
 
 
 def _build_attempt_payload(
@@ -300,13 +316,18 @@ def _build_attempt_payload(
         cursor += count
 
         meta = section_meta.get(sel.get("section_id"), {})
-        authored_count = int(sel.get("question_count") or len(sec_ids) or 0)
-        sec_marks = meta.get("marks")
-        if sec_marks is not None and authored_count > 0:
-            per_q_correct = float(sec_marks) / authored_count
-        else:
-            per_q_correct = _DEFAULT_MARKS_PER_CORRECT
-        per_q_wrong = _parse_negative_marking(meta.get("negative_marking"))
+        per_q_correct = meta.get("marks_per_correct")
+        per_q_wrong = meta.get("marks_per_wrong")
+        if per_q_correct is None or per_q_wrong is None:
+            # Unreachable behind the readiness gate; fail closed, never default.
+            raise RuntimeError(
+                "generated attempt freeze aborted: section "
+                f"{sel.get('section_label')!r} has unresolved marking "
+                f"({meta.get('marking_reasons') or 'marks not resolved'})"
+            )
+        section_name = sel.get("section_label") or meta.get("section_label") or "General"
+        # TIER-1: ids the selector drew from the other tier to fill a short section.
+        tier_fallback = {str(i) for i in (sel.get("tier_fallback_ids") or [])}
 
         section_ids_loaded: list[str] = []
         for qid in sec_ids:
@@ -321,11 +342,15 @@ def _build_attempt_payload(
                 q,
                 marks_per_correct=per_q_correct,
                 marks_per_wrong=per_q_wrong,
+                section_index=idx,
+                section_name=section_name,
             )
             # MCQ integrity: a scoreable single-option item needs both options and
             # a correct_option_id frozen, or the scorer cannot mark it.
             if not snapshot.get("options") or not snapshot.get("correct_option_id"):
                 bad_snapshot_ids.append(qid)
+            if str(qid) in tier_fallback:
+                snapshot["tier_fallback"] = True
             response_rows.append(
                 {
                     "question_id": qid,
@@ -382,15 +407,159 @@ def _build_attempt_payload(
         "sections": snapshot_sections,
         "interface_mode": "simple",
         "allow_switching": True,
-        # negative_marking governs the scoring path; per-question marks are frozen
-        # per question_snapshot above. Section locks are off for generated attempts.
+        # negative_marking governs the scoring path; the resolved per-question
+        # marks are frozen per question_snapshot and per section above (a 0
+        # penalty deducts nothing). No phase-level default exists, so none is
+        # written here. Section locks are off for generated attempts.
         "negative_marking": True,
-        "marks_per_correct": _DEFAULT_MARKS_PER_CORRECT,
-        "marks_per_wrong": _DEFAULT_MARKS_PER_WRONG,
         "total_questions": len(ordered_ids),
         "section_locks_enabled": False,
     }
     return template_snapshot, response_rows, ordered_ids
+
+
+def _phase_timing(sb, exam_phase_id: str) -> dict:
+    """``{duration_mins, section_timing, locks_available}`` for one phase.
+
+    ``select("*")`` on purpose (MOCK-FIX-3): ``section_timing`` exists only once
+    migration 342 is applied, and the same migration adds the attempt columns
+    that hold block runtime state. Its presence is therefore the switch for
+    locked timing blocks — code deployed ahead of the migration keeps every
+    generated attempt unlocked instead of failing the read.
+    """
+    rows = execute_or_raise(
+        "exam_phases.select_timing",
+        lambda: sb.table("exam_phases")
+        .select("*")
+        .eq("id", exam_phase_id)
+        .execute()
+        .data
+        or [],
+    )
+    row = rows[0] if rows else {}
+    return {
+        "duration_mins": row.get("duration_mins"),
+        "section_timing": row.get("section_timing"),
+        "locks_available": "section_timing" in row,
+    }
+
+
+def _freeze_block_plan(plan: dict, snapshot_sections: list[dict]) -> dict:
+    """The block plan as frozen into ``template_snapshot.timing_blocks``: each
+    block's section ids resolved to the attempt's frozen ``section_index`` (D5).
+    Blocks whose sections froze no question are dropped and the rest renumbered;
+    a plan left with fewer than two blocks is unlocked."""
+    index_by_id = {
+        s.get("section_id"): int(s.get("section_index") or 0)
+        for s in snapshot_sections
+        if s.get("question_ids")
+    }
+    blocks = []
+    for b in plan.get("blocks") or []:
+        idxs = [index_by_id[sid] for sid in b.get("section_ids") or [] if sid in index_by_id]
+        if not idxs:
+            continue
+        blocks.append({**b, "block_index": len(blocks), "section_indexes": idxs})
+    locked = bool(plan.get("locked")) and len(blocks) > 1
+    if not locked and len(blocks) > 1:
+        blocks = [{
+            "block_index": 0,
+            "kind": mock_modes.BLOCK_PHASE,
+            "label": "Whole test",
+            "section_ids": [sid for b in blocks for sid in b["section_ids"]],
+            "section_indexes": [i for b in blocks for i in b["section_indexes"]],
+            "duration_sec": sum(int(b.get("duration_sec") or 0) for b in blocks),
+        }]
+    return {
+        "locked": locked,
+        "reason": plan.get("reason"),
+        "section_timing": plan.get("section_timing"),
+        "blocks": blocks,
+    }
+
+
+def _exam_is_retired(sb, exam_id: str) -> bool:
+    """``exams.is_active = false`` hides an exam from aspirants (Retire ≠ Archive):
+    no generated mock is offered or started for it. An exam row that is absent
+    or carries no flag is not treated as retired."""
+    rows = execute_or_raise(
+        "exams.select_is_active",
+        lambda: sb.table("exams").select("id, is_active").eq("id", exam_id).execute().data or [],
+    )
+    return bool(rows) and rows[0].get("is_active") is False
+
+
+def _validate_topic_ids(sb, section: dict, topic_ids: list[str]) -> None:
+    """Every topic id must be a topic of the section's mapped subjects (→ 422)."""
+    mapped = set(section_subject_ids(sb, [section]).get(section.get("section_id")) or [])
+    rows = execute_or_raise(
+        "topics.select_for_topic_mock",
+        lambda: sb.table("topics").select("id, subject_id").in_("id", topic_ids).execute().data
+        or [],
+    )
+    subject_by_topic = {str(r.get("id")): r.get("subject_id") for r in rows}
+    outside = [t for t in topic_ids if subject_by_topic.get(str(t)) not in mapped]
+    if outside:
+        raise mock_modes.ModeRequestInvalid(
+            "topic_ids must belong to the section's subjects "
+            f"({len(outside)} do not)"
+        )
+
+
+# ADAPT-1 non-ready reasons (409 / options), learner wording in the FE.
+REASON_ADAPTIVE_COLD_START = "adaptive_cold_start"
+REASON_ADAPTIVE_NO_ELIGIBLE_SECTION = "adaptive_no_eligible_section"
+_ADAPTIVE_MESSAGES = {
+    REASON_ADAPTIVE_NO_ELIGIBLE_SECTION: "Not enough questions per topic for this exam yet",
+}
+
+
+def adaptive_message(reason: str, answers_needed: int = 0) -> str:
+    if reason == REASON_ADAPTIVE_COLD_START:
+        return f"Answer {answers_needed} more questions on this exam (a Short mock is a good start)"
+    return _ADAPTIVE_MESSAGES.get(reason, "")
+
+
+def _adaptive_not_offered(reason: str, *, answers_needed: int = 0) -> dict:
+    """A refused adaptive start: nothing selected or written (→ 409)."""
+    return {
+        "outcome": "blocked",
+        "mode": mock_modes.MODE_ADAPTIVE,
+        "reasons": [reason],
+        "answers_needed": answers_needed,
+        "message": adaptive_message(reason, answers_needed),
+        "sections": [],
+        "section_reasons": [],
+        "section_shortfall": [],
+        "time_reasons": [],
+    }
+
+
+def _adaptive_plan(sb, selector_sections: list[dict], signals) -> list[dict]:
+    """``template_snapshot.adaptive_plan``: one record per targeted section.
+
+    Topic names come from the roadmap; any it does not name are read in one
+    batch from ``topics`` (fail-open: a missing name stays None).
+    """
+    plan = []
+    for sel in selector_sections:
+        rec = dict(sel.get("adaptive") or {"eligible": False, "topics": []})
+        rec["section_id"] = sel.get("section_id")
+        rec["section_label"] = sel.get("section_label")
+        plan.append(rec)
+    missing = sorted({t["topic_id"] for p in plan for t in p.get("topics") or [] if not t.get("topic_name")})
+    if missing:
+        try:
+            rows = sb.table("topics").select("id, name").in_("id", missing).execute().data or []
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("adaptive plan topic names unavailable: %s", exc)
+            rows = []
+        names = {str(r.get("id")): r.get("name") for r in rows}
+        for p in plan:
+            for t in p.get("topics") or []:
+                if not t.get("topic_name"):
+                    t["topic_name"] = names.get(str(t["topic_id"]))
+    return plan
 
 
 def persist_and_start(
@@ -400,19 +569,83 @@ def persist_and_start(
     exam_id: str,
     exam_phase_id: str,
     source: str = "exam_realistic",
+    mode: str = mock_modes.MODE_FULL,
+    section_id: str | None = None,
+    topic_ids: list[str] | None = None,
+    question_count: int | None = None,
 ) -> dict:
     """Build a generated blueprint and atomically start an attempt from it.
 
+    ``mode`` (MOCK-FIX-2): ``full`` (every objective section at its pattern
+    count), ``short`` (D2-M2 25% split) or ``topic`` (one objective
+    ``section_id``, ``question_count`` 10/20/30, optional ``topic_ids``). Request
+    fields that do not fit the phase raise ``mock_modes.ModeRequestInvalid``
+    (a ``ValueError`` → 422) before anything is selected.
+
     Returns a dict carrying ``outcome``:
       * ready    → {outcome:'ready', blueprint_id, attempt_id, question_count,
-        expires_at, selector_snapshot}.
-      * non-ready (thin_bank / blocked) → {outcome, readiness, section_shortfall,
-        thresholds} and performs ZERO writes (the endpoint maps this to 409).
+        expires_at, time_limit_mins, mode, selector_snapshot}.
+      * non-ready (thin_bank / blocked) → {outcome, mode, readiness,
+        section_shortfall, thresholds, section_reasons, sections} and performs
+        ZERO writes (the endpoint maps this to 409). ``sections`` is
+        ``[{section_id, target, usable, reasons}]`` per targeted section.
 
     Raises RuntimeError if the readiness was 'ready' but the atomic RPC write
     failed (the transaction rolled back, so nothing was persisted).
     """
-    # 1. Assemble the blueprint with SERVER-SIDE thresholds. Non-mutating.
+    if mode not in mock_modes.MODES:
+        raise mock_modes.ModeRequestInvalid(f"unknown mode {mode!r}")
+    if _exam_is_retired(sb, exam_id):
+        raise mock_modes.ModeRequestInvalid("this exam is retired; no generated mock can start")
+    # ADAPT-1: the adaptive mock is the only 'personalized' blueprint; the
+    # source is set here, never taken from the caller for any other mode.
+    if mode == mock_modes.MODE_ADAPTIVE:
+        source = PERSONALIZED
+    elif source == PERSONALIZED:
+        raise mock_modes.ModeRequestInvalid("source 'personalized' is only the adaptive mock")
+    topic_ids = [str(t) for t in (topic_ids or [])] if mode == mock_modes.MODE_TOPIC else []
+    if len(topic_ids) > mock_modes.MAX_TOPIC_IDS:
+        raise mock_modes.ModeRequestInvalid(
+            f"at most {mock_modes.MAX_TOPIC_IDS} topic_ids are allowed"
+        )
+    if len(set(topic_ids)) != len(topic_ids):
+        raise mock_modes.ModeRequestInvalid("topic_ids must not repeat")
+
+    objective: dict = {}
+
+    def _targets_for(sections: list[dict]) -> dict:
+        objective["sections"] = list(sections)
+        targets = mock_modes.section_targets(
+            mode, sections, section_id=section_id, question_count=question_count
+        )
+        if topic_ids:
+            (sid,) = targets
+            _validate_topic_ids(
+                sb, next(s for s in sections if s.get("section_id") == sid), topic_ids
+            )
+        return targets
+
+    # EXPO-1: the blueprint id is minted HERE (not by the RPC) so it can seed the
+    # question order before selection. A blueprint backs exactly one attempt
+    # (the RPC returns the existing in_progress attempt for a reused id), so it
+    # is the attempt's seed: same id → same selection. The seen-set (every
+    # submitted answer across generated / template mocks and PYQ practice) is
+    # read once per start and drives the exposure-cooldown rung.
+    blueprint_id = str(uuid.uuid4())
+    seen = mock_exposure.load_seen_set(sb, user_id)
+
+    # ADAPT-1: the aspirant's signals, read once. A5 cold start → not offered
+    # (nothing selected, nothing written; the caller is pointed at the short mock).
+    signals = None
+    if mode == mock_modes.MODE_ADAPTIVE:
+        signals = adaptive_signals.load_signals(sb, user_id, exam_id)
+        if signals.cold_start:
+            return _adaptive_not_offered(
+                REASON_ADAPTIVE_COLD_START, answers_needed=signals.answers_needed,
+            )
+
+    # 1. Assemble the blueprint with SERVER-SIDE thresholds. Non-mutating. The
+    #    full mock keeps the authored counts (no targets callback).
     payload = build_blueprint_with_selection(
         sb,
         exam_id=exam_id,
@@ -423,16 +656,125 @@ def persist_and_start(
         verified_status=_VERIFIED_STATUS,
         min_per_section=_MIN_PER_SECTION,
         min_locked_coverage=_MIN_LOCKED_COVERAGE,
+        targets_for=None if mode == mock_modes.MODE_FULL else _targets_for,
+        topic_ids=topic_ids or None,
+        seen=seen,
+        seed=blueprint_id,
+        adaptive=signals,
     )
+    objective_sections = objective.get("sections")
+    if objective_sections is None:
+        objective_sections = list(payload.get("section_snapshot") or [])
+    selector_sections = (payload.get("selector_snapshot") or {}).get("sections") or []
+    targets = {s.get("section_id"): int(s.get("question_count") or 0) for s in selector_sections}
 
-    outcome = payload.get("outcome")
+    # 2. Time limit (C) and per-mode readiness (E).
+    has_excluded = bool(
+        (payload.get("structural_envelope") or {}).get("excluded_descriptive_sections")
+    )
+    phase_timing = _phase_timing(sb, exam_phase_id)
+    timing = (
+        mock_modes.time_limit(
+            mode, objective_sections, targets,
+            phase_duration_mins=phase_timing["duration_mins"],
+            has_excluded_sections=has_excluded,
+        )
+        if targets
+        else {"time_limit_mins": None, "section_time_mins": {}, "reasons": []}
+    )
+    verdict_by_section = {
+        vs.get("section_id"): vs
+        for vs in ((payload.get("readiness_snapshot") or {}).get("verdict") or {}).get("sections") or []
+    }
+    statuses = []
+    for sel in selector_sections:
+        status = mock_modes.section_status(
+            verdict_by_section.get(sel.get("section_id")),
+            mode=mode,
+            target=sel.get("question_count"),
+            same_tier=sel.get("eligible_pool_count"),
+            other_tier=sel.get("other_tier_pool_count", 0),
+            selected=sel.get("selected_count"),
+        )
+        status["section_id"] = sel.get("section_id")
+        status["section_label"] = sel.get("section_label")
+        statuses.append(status)
+    outcome = (
+        mock_modes.outcome_for(statuses, timing["reasons"])
+        if selector_sections
+        else payload.get("outcome")
+    )
+    section_list = [
+        {k: st[k] for k in ("section_id", "target", "usable", "reasons")} for st in statuses
+    ]
+    # The verdict this attempt starts (or is refused) on. Persisted with the
+    # blueprint's readiness_snapshot next to the full-pattern verdict, which for
+    # a short / topic mock is context only (its ≥30/section floor does not apply).
+    readiness = dict(payload.get("readiness_snapshot") or {})
+    readiness["mode"] = {
+        "mode": mode,
+        "outcome": outcome,
+        "sections": section_list,
+        "time_limit_mins": timing["time_limit_mins"],
+        "time_reasons": timing["reasons"],
+    }
+    payload["readiness_snapshot"] = readiness
+    if mode == mock_modes.MODE_FULL:
+        section_shortfall = payload.get("section_shortfall") or []
+    else:
+        # The mode's own shortfall: target vs the usable pool / selection.
+        by_id = {s.get("section_id"): s for s in selector_sections}
+        section_shortfall = [
+            {
+                "section_id": st["section_id"],
+                "section_label": st["section_label"],
+                "target": st["target"],
+                "usable": st["usable"],
+                "selected_count": by_id.get(st["section_id"], {}).get("selected_count", 0),
+                "shortfall": max(
+                    0, st["target"] - by_id.get(st["section_id"], {}).get("selected_count", 0)
+                ),
+                "reasons": st["reasons"],
+            }
+            for st in statuses
+            if st["target"] > by_id.get(st["section_id"], {}).get("selected_count", 0)
+        ]
+
+    adaptive_plan = None
+    if signals is not None:
+        adaptive_plan = _adaptive_plan(sb, selector_sections, signals)
+        if outcome == "ready" and not any(p["eligible"] for p in adaptive_plan):
+            return _adaptive_not_offered(REASON_ADAPTIVE_NO_ELIGIBLE_SECTION)
+
     if outcome != "ready":
         # READY-GATE: start nothing, write nothing. Surface the verdict.
         return {
             "outcome": outcome,
-            "readiness": payload.get("readiness_snapshot"),
-            "section_shortfall": payload.get("section_shortfall") or [],
+            "mode": mode,
+            # readiness_snapshot.mode is this mode's verdict; .verdict / .summary
+            # are the full-pattern diagnostic it was derived from.
+            "readiness": readiness,
+            "section_shortfall": section_shortfall,
             "thresholds": payload.get("thresholds"),
+            # MOCK-FIX-1: per-section reason codes (marking / answer mode /
+            # coverage / pool) for every section that is not ready.
+            "section_reasons": (
+                payload.get("section_reasons") or []
+                if mode == mock_modes.MODE_FULL
+                else [
+                    {
+                        "section_id": st["section_id"],
+                        "section_label": st["section_label"],
+                        "verdict": "blocked" if mock_modes.outcome_for([st], []) == "blocked" else "thin_bank",
+                        "reasons": st["reasons"],
+                    }
+                    for st in statuses
+                    if st["reasons"]
+                ]
+            ),
+            # MOCK-FIX-2: every targeted section's target vs usable pool.
+            "sections": section_list,
+            "time_reasons": timing["reasons"],
         }
 
     # 2. Load the selected questions + options and freeze the attempt payload.
@@ -441,9 +783,51 @@ def persist_and_start(
     template_snapshot, response_rows, ordered_ids = _build_attempt_payload(
         payload, questions_by_id, exam_id=exam_id, exam_phase_id=exam_phase_id
     )
+    # G. The mode, its per-section targets, the time limit and the topic filter.
+    time_limit_mins = timing["time_limit_mins"]
+    mode_record = {
+        "mode": mode,
+        "section_targets": {str(k): v for k, v in targets.items()},
+        "time_limit_mins": time_limit_mins,
+        "topic_filter": (
+            {"section_id": section_id, "topic_ids": topic_ids}
+            if mode == mock_modes.MODE_TOPIC
+            else None
+        ),
+    }
+    if adaptive_plan is not None:
+        # ADAPT-1: per section, the topics picked and why (A6 chips).
+        mode_record["adaptive_plan"] = adaptive_plan
+    template_snapshot.update(mode_record)
+    cooldown_by_section = {
+        s.get("section_id"): {
+            "cooldown_excluded": s.get("cooldown_excluded", 0),
+            "cooldown_refill": s.get("cooldown_refill", 0),
+        }
+        for s in selector_sections
+    }
+    for sec in template_snapshot.get("sections") or []:
+        sec["target"] = targets.get(sec.get("section_id"))
+        sec["time_limit_mins"] = timing["section_time_mins"].get(sec.get("section_id"))
+        # EXPO-1: rows held back by the exposure cooldown / drawn back to fill.
+        sec.update(cooldown_by_section.get(sec.get("section_id"), {}))
+    # MOCK-FIX-3: the timing-block plan, frozen next to the D5 question snapshot
+    # and never recomputed during the attempt. Its blocks add up to the time
+    # limit, so expires_at (start + limit) is start + the sum of block times.
+    template_snapshot["timing_blocks"] = _freeze_block_plan(
+        mock_modes.timing_blocks(
+            mode, objective_sections, targets, timing,
+            section_timing=phase_timing["section_timing"],
+            locks_available=phase_timing["locks_available"],
+        ),
+        template_snapshot.get("sections") or [],
+    )
+    if isinstance(payload.get("template_snapshot"), dict):
+        payload["template_snapshot"].update(mode_record)
 
     # 3. The blueprint content columns the RPC persists into mock_generated_blueprints.
     blueprint_for_rpc = {
+        "id": blueprint_id,
         "source": payload.get("source"),
         "template_snapshot": payload.get("template_snapshot"),
         "section_snapshot": payload.get("section_snapshot"),
@@ -452,7 +836,7 @@ def persist_and_start(
         "readiness_snapshot": payload.get("readiness_snapshot"),
     }
 
-    expires_at = (datetime.now(timezone.utc) + _ATTEMPT_TTL).isoformat()
+    expires_at = (datetime.now(timezone.utc) + timedelta(minutes=time_limit_mins)).isoformat()
 
     # 4. THE ONLY WRITE — one atomic transaction. safe_required surfaces failure
     #    as None (logged), and we RAISE so a partial/rolled-back write never looks
@@ -485,8 +869,322 @@ def persist_and_start(
         "blueprint_id": row.get("blueprint_id"),
         "attempt_id": row.get("attempt_id"),
         "question_count": len(ordered_ids),
-        # Surfaced to the caller: the 24h blueprint validity window (server-set)
+        # Surfaced to the caller: the pattern time limit (server-set, MOCK-FIX-2)
         # and the honest per-section selector snapshot (eligible/selected/relaxed).
         "expires_at": expires_at,
+        "time_limit_mins": time_limit_mins,
+        "mode": mode,
         "selector_snapshot": payload.get("selector_snapshot"),
     }
+
+
+# ── F. Mode options (read-only) ─────────────────────────────────────────────
+
+
+def _coverage_by_phase(rows: list[dict]) -> dict:
+    """``{phase_id: {"by_section": {section_id|"<null>": {status: n}}}}`` — the
+    shape ``diagnostics.locked_coverage_count`` gives for one phase, built from
+    ONE exam-wide read."""
+    from collections import defaultdict
+
+    from app.exam_intelligence.diagnostics import _NULL_BUCKET
+
+    out: dict = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))
+    for r in rows:
+        sid = r.get("section_id")
+        status = r.get("reviewer_status")
+        out[r.get("exam_phase_id")][_NULL_BUCKET if sid is None else sid][
+            _NULL_BUCKET if status is None else status
+        ] += 1
+    return {
+        pid: {"by_section": {sid: dict(c) for sid, c in secs.items()}}
+        for pid, secs in out.items()
+    }
+
+
+def _pool_counts(vs: dict | None) -> tuple[int, int]:
+    """(same_tier, other_tier) for one verdict section (TIER-1 keys when the
+    exam has other-tier rows, else ``base_pool`` is the same-tier pool)."""
+    vs = vs or {}
+    if "same_tier" in vs:
+        return int(vs.get("same_tier") or 0), int(vs.get("other_tier") or 0)
+    return int(vs.get("base_pool") or 0), 0
+
+
+def _mode_option(mode, objective, verdict_by_section, *, phase_duration_mins, has_excluded):
+    targets = mock_modes.section_targets(mode, objective)
+    statuses = []
+    for s in objective:
+        same, other = _pool_counts(verdict_by_section.get(s.get("section_id")))
+        st = mock_modes.section_status(
+            verdict_by_section.get(s.get("section_id")),
+            mode=mode, target=targets.get(s.get("section_id"), 0),
+            same_tier=same, other_tier=other,
+        )
+        st["section_id"] = s.get("section_id")
+        st["section_label"] = s.get("section_label")
+        statuses.append(st)
+    timing = mock_modes.time_limit(
+        mode, objective, targets,
+        phase_duration_mins=phase_duration_mins, has_excluded_sections=has_excluded,
+    ) if objective else {"time_limit_mins": None, "section_time_mins": {}, "reasons": []}
+    outcome = mock_modes.outcome_for(statuses, timing["reasons"])
+    reasons: list[str] = []
+    for r in [r for st in statuses for r in st["reasons"]] + timing["reasons"]:
+        if r not in reasons:
+            reasons.append(r)
+    if not objective:
+        reasons = ["no_objective_sections"]
+    return {
+        "ready": outcome == "ready",
+        "question_count": sum(targets.values()),
+        "time_limit_mins": timing["time_limit_mins"],
+        "reasons": reasons,
+        "sections": statuses,
+    }
+
+
+def _adaptive_option(short_option: dict, *, signals, section_pools: dict) -> dict:
+    """ADAPT-1 S5: offered when the short mock is ready, the user has answered
+    ≥ ADAPT_COLD_START_MIN_ANSWERED questions on the exam and ≥ 1 section passes
+    A10. Otherwise ``ready`` is False with one plain reason."""
+    from app.study_os import adaptive_mix
+
+    opt = dict(short_option)
+    opt["sections"] = [dict(s) for s in short_option.get("sections") or []]
+    opt["answers_needed"] = signals.answers_needed if signals is not None else adaptive_signals.ADAPT_COLD_START_MIN_ANSWERED
+    opt["message"] = ""
+    if not short_option.get("ready"):
+        return opt
+    reason = None
+    if signals is None or signals.cold_start:
+        reason = REASON_ADAPTIVE_COLD_START
+    else:
+        for st in opt["sections"]:
+            st["adaptable"] = adaptive_mix.section_eligibility(
+                section_pools.get(st.get("section_id")) or [], signals
+            )["eligible"]
+        if not any(st.get("adaptable") for st in opt["sections"]):
+            reason = REASON_ADAPTIVE_NO_ELIGIBLE_SECTION
+    if reason:
+        opt["ready"] = False
+        opt["reasons"] = [reason]
+        opt["message"] = adaptive_message(reason, opt["answers_needed"])
+    return opt
+
+
+def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
+    """Per phase of the exam's current cycle, which generated-mock modes can
+    start and with what size / time (MOCK-FIX-2, F). READ-ONLY.
+
+    Uses the same server-side thresholds, readiness verdict, targets and timing
+    as ``persist_and_start``, so a ready card starts (barring a source-mix
+    minimum or a topic narrowing that the pool cannot cover — both surface as
+    the start's 409). Every table is read a constant number of times,
+    independent of the number of phases and sections (no per-section loops).
+    """
+    from app.exam_intelligence.diagnostics import (
+        _fetch_all,
+        readiness_verdict,
+        section_structure_completeness,
+        selectable_mcq_depth,
+        usable_pool,
+    )
+    from app.exam_intelligence.work_queue import select_current_cycle
+    from app.study_os.marking import is_descriptive
+
+    def is_descriptive_section(s: dict) -> bool:
+        return is_descriptive(s.get("answer_mode"))
+
+    cycles = execute_or_raise(
+        "exam_cycles.select_for_mock_options",
+        lambda: _fetch_all(
+            lambda: sb.table("exam_cycles").select("id, exam_id, status, year").eq("exam_id", exam_id)
+        ),
+    )
+    cycle = select_current_cycle(cycles)
+    phase_rows = execute_or_raise(
+        "exam_phases.select_for_mock_options",
+        lambda: _fetch_all(
+            lambda: sb.table("exam_phases")
+            .select("id, exam_id, exam_cycle_id, phase_name, phase_order, duration_mins")
+            .eq("exam_id", exam_id)
+        ),
+    )
+    if cycle is not None:
+        phase_rows = [p for p in phase_rows if p.get("exam_cycle_id") == cycle.get("id")]
+    phase_rows.sort(key=lambda p: (p.get("phase_order") if p.get("phase_order") is not None else 0, str(p.get("id"))))
+    out = {
+        "exam_id": exam_id,
+        "cycle_id": (cycle or {}).get("id"),
+        "phases": [],
+    }
+    if _exam_is_retired(sb, exam_id):
+        # Retire ≠ Archive: a retired exam offers no mocks at all.
+        out["retired"] = True
+        return out
+    if not phase_rows:
+        return out
+    phase_ids = [p["id"] for p in phase_rows]
+
+    structure = execute_or_raise(
+        "section_structure_completeness",
+        lambda: section_structure_completeness(sb, exam_id),
+    )
+    all_sections = [s for s in structure.get("sections") or [] if s.get("exam_phase_id") in phase_ids]
+    order_rows = execute_or_raise(
+        "exam_phase_sections.select_sort_order",
+        lambda: _fetch_all(
+            lambda: sb.table("exam_phase_sections").select("id, sort_order").in_("exam_phase_id", phase_ids)
+        ),
+    )
+    sort_order = {r.get("id"): r.get("sort_order") for r in order_rows}
+    mcq_depth = execute_or_raise(
+        "selectable_mcq_depth",
+        lambda: selectable_mcq_depth(sb, exam_id, _SELECTABLE_STATUSES),
+    )
+    coverage_rows = execute_or_raise(
+        "exam_topic_coverage.select_for_mock_options",
+        lambda: _fetch_all(
+            lambda: sb.table("exam_topic_coverage")
+            .select("id, exam_phase_id, section_id, reviewer_status")
+            .eq("exam_id", exam_id)
+        ),
+    )
+    coverage = _coverage_by_phase(coverage_rows)
+    subjects = section_subject_ids(sb, all_sections) if all_sections else {}
+    subject_ids = sorted({str(sid) for ids in subjects.values() for sid in ids if sid})
+    topic_rows = (
+        execute_or_raise(
+            "topics.select_for_mock_options",
+            lambda: _fetch_all(
+                lambda: sb.table("topics")
+                .select("id, subject_id, name, level, is_active")
+                .in_("subject_id", subject_ids)
+                .eq("level", "microtopic")
+                .eq("is_active", True)
+            ),
+        )
+        if subject_ids
+        else []
+    )
+    topics_by_subject: dict = {}
+    for t in sorted(topic_rows, key=lambda r: (str(r.get("name") or ""), str(r.get("id")))):
+        topics_by_subject.setdefault(str(t.get("subject_id")), []).append(
+            {"id": t.get("id"), "name": t.get("name")}
+        )
+
+    # ADAPT-1: the user's signals (no roadmap: options only needs the answered
+    # count, and topic nodes are the bank's top-level topic_id since migration
+    # 270) and the exam's selection pool — each read at most once, lazily, and
+    # only when some phase's short mock is ready.
+    cache: dict = {}
+
+    def _signals():
+        if "signals" not in cache:
+            cache["signals"] = (
+                adaptive_signals.load_signals(sb, user_id, exam_id, with_roadmap=False)
+                if user_id else None
+            )
+        return cache["signals"]
+
+    def _pools(objective_sections: list[dict]) -> dict:
+        sig = _signals()
+        if sig is None or sig.cold_start:
+            return {}
+        if "pool" not in cache:
+            from app.exam_intelligence.authored_scope import is_other_tier_row
+            from app.study_os.mock_blueprint_selection import _exam_base_pool
+
+            pool = _exam_base_pool(
+                sb, exam_id=exam_id, selectable_statuses=_SELECTABLE_STATUSES,
+                now_iso=datetime.now(timezone.utc).isoformat(),
+            )
+            cache["pool"] = [r for r in pool if not is_other_tier_row(r)]
+        return {
+            s.get("section_id"): [
+                r for r in cache["pool"]
+                if r.get("subject_id") in set(subjects.get(s.get("section_id")) or [s.get("subject_id")])
+            ]
+            for s in objective_sections
+        }
+
+    adaptive_state = {"signals": _signals, "pools": _pools}
+
+    for ph in phase_rows:
+        pid = ph["id"]
+        sections = [s for s in all_sections if s.get("exam_phase_id") == pid]
+        has_excluded = any(is_descriptive_section(s) for s in sections)
+        objective = sorted(
+            [s for s in sections if not is_descriptive_section(s)],
+            key=lambda s: (sort_order.get(s.get("section_id")) if sort_order.get(s.get("section_id")) is not None else 0),
+        )
+        verdict = readiness_verdict(
+            {"exam_id": exam_id, "exam_phase_id": pid, "sections": sections},
+            mcq_depth,
+            coverage.get(pid) or {"by_section": {}},
+            min_per_section=_MIN_PER_SECTION,
+            min_locked_coverage=_MIN_LOCKED_COVERAGE,
+            section_subjects=subjects,
+        )
+        verdict_by_section = {vs.get("section_id"): vs for vs in verdict.get("sections") or []}
+        kw = {"phase_duration_mins": ph.get("duration_mins"), "has_excluded": has_excluded}
+
+        topic_sections = []
+        max_count = max(mock_modes.TOPIC_QUESTION_COUNTS)
+        for s in objective:
+            vs = verdict_by_section.get(s.get("section_id"))
+            same, other = _pool_counts(vs)
+            smallest = min(mock_modes.TOPIC_QUESTION_COUNTS)
+            st = mock_modes.section_status(
+                vs, mode=mock_modes.MODE_TOPIC, target=smallest, same_tier=same, other_tier=other,
+            )
+            tpq = mock_modes.time_per_question(
+                s, objective, phase_duration_mins=kw["phase_duration_mins"],
+                has_excluded_sections=has_excluded,
+            )
+            reasons = list(st["reasons"])
+            if tpq is None:
+                reasons.append(mock_modes.REASON_DURATION_MISSING)
+            subject_ids_s = list(subjects.get(s.get("section_id")) or [s.get("subject_id")])
+            topic_sections.append({
+                "section_id": s.get("section_id"),
+                "label": s.get("section_label"),
+                "subject_ids": subject_ids_s,
+                "usable": usable_pool(same, other, max_count),
+                "time_per_question_secs": mock_modes.time_per_question_secs(tpq),
+                # The exact limit start will use for each size (mock_modes.time_limit).
+                "time_limit_mins_by_count": {
+                    str(n): mock_modes.time_limit(
+                        mock_modes.MODE_TOPIC, objective, {s.get("section_id"): n},
+                        phase_duration_mins=kw["phase_duration_mins"],
+                        has_excluded_sections=has_excluded,
+                    )["time_limit_mins"]
+                    for n in mock_modes.TOPIC_QUESTION_COUNTS
+                },
+                "question_counts": [
+                    n for n in mock_modes.TOPIC_QUESTION_COUNTS if usable_pool(same, other, n) >= n
+                ],
+                "ready": not reasons,
+                "reasons": reasons,
+                "topics": [t for sid in subject_ids_s for t in topics_by_subject.get(str(sid), [])],
+            })
+
+        short_option = _mode_option(mock_modes.MODE_SHORT, objective, verdict_by_section, **kw)
+        short_ready = bool(short_option.get("ready"))
+        adaptive_option = _adaptive_option(
+            _mode_option(mock_modes.MODE_ADAPTIVE, objective, verdict_by_section, **kw),
+            signals=adaptive_state["signals"]() if short_ready else None,
+            section_pools=adaptive_state["pools"](objective) if short_ready else {},
+        )
+        out["phases"].append({
+            "phase_id": pid,
+            "phase_name": ph.get("phase_name"),
+            "modes": {
+                mock_modes.MODE_FULL: _mode_option(mock_modes.MODE_FULL, objective, verdict_by_section, **kw),
+                mock_modes.MODE_SHORT: short_option,
+                mock_modes.MODE_ADAPTIVE: adaptive_option,
+            },
+            "topic_sections": topic_sections,
+        })
+    return out

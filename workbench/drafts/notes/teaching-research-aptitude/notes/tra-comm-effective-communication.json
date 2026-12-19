@@ -1,0 +1,275 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-comm-effective-communication",
+  "title": "Effective communication: verbal, non-verbal, inter-cultural, group and classroom",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "0c50429d-2378-434e-b76d-dd7d788f7198",
+    "microtopic_id": "2984b03d-036d-44bd-9d07-b49199b3fbe0",
+    "microtopic_name": "Effective communication"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit IV Communication (National Testing Agency)",
+    "Edward T. Hall, The Silent Language (1959) and The Hidden Dimension (1966)",
+    "Albert Mehrabian, Silent Messages (1971)",
+    "Joseph Luft and Harrington Ingham, 'The Johari Window' (1955)"
+  ],
+  "one_line": "Effective communication follows the 7 Cs, aligns words with non-verbal cues (kinesics, proxemics, paralanguage), adapts to culture and group, and in class depends on questioning and feedback.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "sevenc",
+      "prompt": "List the 7 Cs of communication.",
+      "answer": "Clear, concise, concrete, correct, coherent, complete, courteous.",
+      "section_key": "principles"
+    },
+    {
+      "key": "kinesics",
+      "prompt": "What is kinesics?",
+      "answer": "Study of body movement, gesture and posture as communication; associated with Ray Birdwhistell.",
+      "section_key": "nonverbal"
+    },
+    {
+      "key": "proxemics",
+      "prompt": "What is proxemics, and who coined it?",
+      "answer": "Use of personal space in communication; Edward T. Hall (1963).",
+      "section_key": "nonverbal"
+    },
+    {
+      "key": "zones",
+      "prompt": "What are Hall's four distance zones?",
+      "answer": "Intimate (up to about 45 cm), personal (about 45 cm to 1.2 m), social (1.2 to 3.6 m), public (beyond 3.6 m).",
+      "section_key": "nonverbal"
+    },
+    {
+      "key": "mehrabian",
+      "prompt": "What does Mehrabian's 7-38-55 finding apply to?",
+      "answer": "Only to messages about feelings and attitudes when words and non-verbal cues conflict; not to all communication.",
+      "section_key": "nonverbal"
+    },
+    {
+      "key": "chronemics",
+      "prompt": "What is chronemics?",
+      "answer": "Use of time in communication: punctuality, waiting, pace of speech.",
+      "section_key": "nonverbal"
+    },
+    {
+      "key": "johari",
+      "prompt": "Name the four quadrants of the Johari window.",
+      "answer": "Open (arena), blind, hidden (façade) and unknown (Luft and Ingham, 1955).",
+      "section_key": "group"
+    }
+  ],
+  "sections": [
+    {
+      "key": "principles",
+      "title": "Principles of effective communication",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "The 7 Cs",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Clear",
+              "One idea per sentence; purpose obvious"
+            ],
+            [
+              "Concise",
+              "No unnecessary words"
+            ],
+            [
+              "Concrete",
+              "Specific facts and figures, not vague claims"
+            ],
+            [
+              "Correct",
+              "Accurate facts, grammar and level of language"
+            ],
+            [
+              "Coherent",
+              "Logical flow; points connect"
+            ],
+            [
+              "Complete",
+              "All information the receiver needs"
+            ],
+            [
+              "Courteous",
+              "Respectful and considerate of the receiver"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Know the audience; choose the right channel; use feedback; listen actively (attend, understand, respond, remember); avoid jargon."
+            },
+            {
+              "text": "**Active listening** includes paraphrasing, asking clarifying questions and attending to non-verbal cues."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nonverbal",
+      "title": "Verbal and non-verbal communication",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Non-verbal channel",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Kinesics**",
+              "Body movement, gesture, posture, facial expression",
+              "Nodding, crossed arms"
+            ],
+            [
+              "**Oculesics**",
+              "Eye contact and gaze",
+              "Sweeping the class with the eyes"
+            ],
+            [
+              "**Proxemics** (Hall)",
+              "Use of space",
+              "Teacher moving closer to a student"
+            ],
+            [
+              "**Haptics**",
+              "Touch",
+              "Handshake, pat on the back"
+            ],
+            [
+              "**Chronemics**",
+              "Use of time",
+              "Punctuality, wait time after a question"
+            ],
+            [
+              "**Paralanguage** (vocalics)",
+              "Pitch, tone, volume, pauses, accent",
+              "Sarcastic tone reverses words"
+            ],
+            [
+              "**Artifactics**",
+              "Dress, objects, appearance",
+              "Formal attire at a viva"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mehrabian** (1971) found that when a speaker's words and non-verbal cues **conflict about feelings**, listeners rely on words 7%, tone 38% and face 55%. Mehrabian himself cautioned that the ratio does **not** apply to ordinary content-bearing communication."
+        }
+      ]
+    },
+    {
+      "key": "group",
+      "title": "Inter-cultural, group and classroom communication",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Inter-cultural",
+              "text": "Geert Hofstede's dimensions (individualism–collectivism, power distance and others) and Hall's **high-context** (meaning in setting and relationships, e.g. Japan, India) versus **low-context** (meaning in explicit words, e.g. Germany, USA) cultures."
+            },
+            {
+              "label": "Group",
+              "text": "Bruce Tuckman (1965): forming, storming, norming, performing; adjourning added in 1977."
+            },
+            {
+              "label": "Johari window",
+              "text": "Luft and Ingham (1955): **open, blind, hidden, unknown**; feedback shrinks the blind area and self-disclosure the hidden area."
+            },
+            {
+              "label": "Classroom",
+              "text": "Clear explanation, examples, questioning at different levels, **wait time** of three to five seconds after a question (Mary Budd Rowe), eye contact, voice variation, using student ideas, and checking understanding."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A lecturer asks 'Any doubts?' and moves on after one second of silence. Students later say they were confused. Diagnose and correct.",
+          "steps": [
+            "One second is too short for students to frame a question.",
+            "Rowe's research: increasing wait time to three to five seconds raises the length and number of student responses.",
+            "A closed 'Any doubts?' also invites silence; a specific check ('Why does the curve flatten here?') works better."
+          ],
+          "answer": "Use specific check questions and wait three to five seconds before moving on."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Kinesics",
+            "definition": "Communication through body movement, gestures, posture and facial expression."
+          },
+          "b": {
+            "term": "Proxemics",
+            "definition": "Communication through the use of physical space and distance between people."
+          },
+          "difference": "Body versus space.",
+          "test": "Did the person move a body part or change the distance?",
+          "common_error": "Calling a teacher walking up to a student kinesics."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is non-verbal communication universal?",
+              "a": "Only partly. Basic facial expressions of emotion are widely recognised, but gestures, eye contact norms and comfortable distances vary across cultures. A thumbs-up or direct gaze can be friendly in one culture and rude in another."
+            },
+            {
+              "q": "What makes a group discussion effective?",
+              "a": "A clear purpose, a manageable size (about five to eight), a facilitator who balances participation, rules for turn-taking, and a summary of decisions at the end."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match non-verbal term with meaning: proxemics–space, chronemics–time, haptics–touch, paralanguage–voice."
+            },
+            {
+              "angle": "Statement set on Mehrabian: 'applies to all communication' is false."
+            },
+            {
+              "angle": "Arrange Tuckman's stages in order; distractor puts norming before storming."
+            },
+            {
+              "angle": "Assertion–reason: wait time improves classroom discourse because students need time to think."
+            },
+            {
+              "angle": "Match Johari quadrant with description: blind is known to others, not to self."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

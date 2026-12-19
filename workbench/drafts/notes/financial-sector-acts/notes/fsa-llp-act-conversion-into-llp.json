@@ -1,0 +1,251 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-llp-act-conversion-into-llp",
+  "title": "LLP Act: conversion of a firm or company into an LLP",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Limited Liability Partnership Act, 2008",
+    "topic_id": "e3c82b7c-220b-411f-8859-e6e5888df717",
+    "microtopic_id": "59066c2b-8eca-4784-9969-0a6f61fdd631",
+    "microtopic_name": "LLP Act — conversion into LLP"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Limited Liability Partnership Act, 2008, Sections 55 to 58",
+    "Limited Liability Partnership Act, 2008, Second, Third and Fourth Schedules",
+    "Limited Liability Partnership Rules, 2009, Rules 38 to 40 (Forms 17 and 18)"
+  ],
+  "one_line": "A firm (Section 55), private company (Section 56) or unlisted public company (Section 57) can convert into an LLP only if all its partners or shareholders, and no one else, become the partners.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "routes",
+      "prompt": "Which sections and Schedules govern conversion into an LLP?",
+      "answer": "Section 55 and the Second Schedule (firm); Section 56 and the Third Schedule (private company); Section 57 and the Fourth Schedule (unlisted public company).",
+      "section_key": "routes"
+    },
+    {
+      "key": "all-partners",
+      "prompt": "What is the common eligibility condition for every conversion?",
+      "answer": "The partners of the LLP must comprise all the partners of the firm, or all the shareholders of the company, and no one else.",
+      "section_key": "routes"
+    },
+    {
+      "key": "security",
+      "prompt": "What extra condition applies to a company converting into an LLP?",
+      "answer": "No security interest in its assets may be subsisting or in force at the time of application.",
+      "section_key": "routes"
+    },
+    {
+      "key": "inform",
+      "prompt": "Within what time must the LLP inform the Registrar of Firms or Registrar of Companies of the conversion?",
+      "answer": "Within 15 days of the date of registration (Section 58(1)).",
+      "section_key": "effect"
+    },
+    {
+      "key": "vesting",
+      "prompt": "What happens to the firm's or company's assets and liabilities on conversion?",
+      "answer": "They vest in the LLP without further assurance, act or deed, and the firm or company is deemed dissolved and removed from its register (Section 58(4)).",
+      "section_key": "effect"
+    },
+    {
+      "key": "old-debts",
+      "prompt": "Who is liable for a firm's debts incurred before conversion?",
+      "answer": "Each partner of the firm stays personally liable, jointly and severally with the LLP, and is entitled to be indemnified by the LLP.",
+      "section_key": "after"
+    },
+    {
+      "key": "letterhead",
+      "prompt": "For how long must official correspondence disclose the conversion?",
+      "answer": "For 12 months, starting not later than 14 days after the date of registration.",
+      "section_key": "after"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why a conversion chapter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An existing business can become an LLP without winding up and starting again. **Chapter X (Sections 55 to 58)** of the Limited Liability Partnership Act, 2008 allows three kinds of entity to convert, each under its own Schedule. The business carries on with the same owners; only the legal form changes. A **listed company cannot convert**. The reverse journey, an LLP registering as a company, is not in this Act: it runs under **Section 366 of the Companies Act, 2013**, covered in the Companies Act notes."
+        }
+      ]
+    },
+    {
+      "key": "routes",
+      "title": "Three routes and who is eligible",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "From",
+            "Section",
+            "Schedule",
+            "Eligibility",
+            "Form"
+          ],
+          "rows": [
+            [
+              "Firm under the Indian Partnership Act, 1932",
+              "55",
+              "Second",
+              "The partners of the LLP comprise **all the partners of the firm and no one else**",
+              "Form 17"
+            ],
+            [
+              "Private company",
+              "56",
+              "Third",
+              "(a) **No security interest** in its assets subsisting or in force at the time of application; and (b) the partners of the LLP comprise **all the shareholders and no one else**",
+              "Form 18"
+            ],
+            [
+              "Unlisted public company",
+              "57",
+              "Fourth",
+              "Same two conditions as for a private company",
+              "Form 18"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Statement",
+              "text": "The application is a statement by all the partners or shareholders, with the name and registration number of the firm or company, filed with the incorporation document of the LLP."
+            },
+            {
+              "label": "New partners",
+              "text": "A person who is not a partner or shareholder can join only **after** conversion, under the LLP agreement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "effect",
+      "title": "Registration and its effect (Section 58)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Certificate",
+              "text": "On being satisfied that the Schedule is complied with, the Registrar registers the documents and issues a **certificate of registration**."
+            },
+            {
+              "label": "Intimation",
+              "text": "The LLP must, **within 15 days** of registration, inform the Registrar of Firms or the Registrar of Companies with whom the firm or company was registered."
+            },
+            {
+              "label": "Vesting",
+              "text": "All tangible and intangible property, assets, interests, rights, privileges, liabilities, obligations and the whole undertaking of the firm or company are **transferred to and vest in the LLP without further assurance, act or deed**."
+            },
+            {
+              "label": "Old entity",
+              "text": "The firm or company is **deemed to be dissolved** and is removed from the records of the Registrar of Firms or Registrar of Companies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "after",
+      "title": "What carries over after conversion",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Rule in the Schedules"
+          ],
+          "rows": [
+            [
+              "Pending proceedings",
+              "Proceedings by or against the firm or company continue by or against the LLP; existing judgments, orders and convictions can be enforced by or against it"
+            ],
+            [
+              "Contracts and agreements",
+              "Existing agreements and contracts continue as if the LLP were a party in place of the firm or company"
+            ],
+            [
+              "Firm's old liabilities",
+              "Every partner of the converted **firm** remains **personally liable, jointly and severally with the LLP**, for liabilities incurred before conversion or arising from a contract made before it; a partner who pays is entitled to be **indemnified by the LLP**"
+            ],
+            [
+              "Notice in correspondence",
+              "For **12 months**, beginning not later than **14 days** after registration, every official correspondence must state that the LLP was converted and give the name and registration number of the former firm or company"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Limited liability therefore works **prospectively** for a converted firm: it does not wipe out the unlimited liability the partners carried before conversion."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying the rules",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Firm XYZ has partners X, Y and Z. In March 2026 it borrows ₹10 lakh from a supplier. On 1 July 2026 it is registered as XYZ LLP with the same three partners. The loan is unpaid. Whom can the supplier sue, and who bears the loss finally?",
+          "steps": [
+            "Section 58(4): the loan, a liability of the firm, vests in XYZ LLP on 1 July 2026. The supplier can sue the LLP.",
+            "Second Schedule: X, Y and Z remain personally liable, jointly and severally with the LLP, because the liability was incurred before conversion.",
+            "If Z pays the ₹10 lakh, Z is entitled to be indemnified by the LLP, subject to any agreement to the contrary."
+          ],
+          "answer": "The supplier can sue the LLP and any of X, Y and Z for the full ₹10 lakh; a partner who pays recovers from the LLP."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Firm into LLP",
+            "definition": "Second Schedule; only condition is same partners. Partners stay personally liable for pre-conversion debts."
+          },
+          "b": {
+            "term": "Company into LLP",
+            "definition": "Third or Fourth Schedule; same shareholders and no subsisting security interest. Shareholders had limited liability already."
+          },
+          "difference": "Only a company needs assets free of security interest; only firm partners carry old personal liability.",
+          "test": "A charge on assets blocks a company's conversion. It does not block a firm's.",
+          "common_error": "Believing conversion ends partners' liability for the firm's earlier debts."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Schedule for conversion of a firm: Second (distractors: Third is private company, Fourth is unlisted public company, First is default mutual rights)."
+            },
+            {
+              "angle": "Entity that cannot convert under the Act: a listed company."
+            },
+            {
+              "angle": "Time to inform the Registrar of Firms or Registrar of Companies: 15 days (distractors: 14 days, 30 days)."
+            },
+            {
+              "angle": "Disclosure of conversion in official correspondence: for 12 months, starting within 14 days of registration."
+            },
+            {
+              "angle": "Effect on the old firm or company: deemed dissolved, with assets and liabilities vesting in the LLP without further deed (distractor: wound up by the Tribunal)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

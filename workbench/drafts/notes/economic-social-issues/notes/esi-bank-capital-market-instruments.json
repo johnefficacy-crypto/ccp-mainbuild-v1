@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-capital-market-instruments",
+  "title": "Capital market: instruments, segments and SEBI's regulation",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "6543f906-3a5b-4e9d-9672-3628cc7a032c",
+    "microtopic_name": "Capital market instruments and regulation"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Securities and Exchange Board of India Act, 1992; Securities Contracts (Regulation) Act, 1956; Depositories Act, 1996",
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018",
+    "SEBI Annual Report 2025-26",
+    "Securities Markets Code, 2025 (Bill as introduced)"
+  ],
+  "one_line": "The capital market trades funds for more than one year through equity, debt and hybrid instruments; SEBI regulates it under the SEBI Act 1992, and equity trades settle on T+1 since 27 January 2023.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sebi",
+      "prompt": "When was SEBI set up and when did it become statutory?",
+      "answer": "Set up on 12 April 1988; statutory from 30 January 1992 under the SEBI Act, 1992.",
+      "section_key": "regulation"
+    },
+    {
+      "key": "t1",
+      "prompt": "Since when do Indian equities settle on T+1?",
+      "answer": "27 January 2023 for all scrips; an optional T+0 cycle began on 28 March 2024.",
+      "section_key": "segments"
+    },
+    {
+      "key": "primary",
+      "prompt": "What is the primary market?",
+      "answer": "The market for new issues, where the issuer raises capital through IPOs, follow-on, rights or private placement.",
+      "section_key": "segments"
+    },
+    {
+      "key": "asba",
+      "prompt": "What is ASBA?",
+      "answer": "Application Supported by Blocked Amount: application money stays blocked in the investor's bank account until allotment.",
+      "section_key": "segments"
+    },
+    {
+      "key": "reit",
+      "prompt": "What do REITs and InvITs hold?",
+      "answer": "Income-generating real estate and infrastructure assets respectively; units are listed and at least 90% of net distributable cash flow is paid out.",
+      "section_key": "instruments"
+    },
+    {
+      "key": "sse",
+      "prompt": "What is the Social Stock Exchange?",
+      "answer": "A segment of existing exchanges where non-profit and for-profit social enterprises raise funds, including through zero coupon zero principal instruments.",
+      "section_key": "instruments"
+    },
+    {
+      "key": "smc",
+      "prompt": "What would the Securities Markets Code replace?",
+      "answer": "The SEBI Act 1992, the Securities Contracts (Regulation) Act 1956 and the Depositories Act 1996; it is not yet enacted.",
+      "section_key": "pending-code"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Place in the financial system",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The financial market has two halves. The **money market** deals in funds for up to one year and is regulated mainly by the Reserve Bank. The **capital market** deals in funds for longer periods (shares, bonds and their derivatives) and is regulated by the **Securities and Exchange Board of India (SEBI)**. For the economy the capital market converts household savings into long-term investment, prices risk, and gives firms an alternative to bank loans; for NABARD and RBI aspirants it matters because bond markets fund infrastructure and development institutions."
+        }
+      ]
+    },
+    {
+      "key": "segments",
+      "title": "Segments and plumbing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "What happens",
+            "Key terms"
+          ],
+          "rows": [
+            [
+              "Primary market",
+              "Issuer sells new securities and receives the money",
+              "IPO, follow-on public offer, rights issue, qualified institutions placement, private placement, book building"
+            ],
+            [
+              "Secondary market",
+              "Investors trade existing securities among themselves",
+              "Stock exchanges (BSE, 1875; NSE, 1992), brokers, clearing corporations, depositories (NSDL, CDSL)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Settlement",
+              "text": "**T+1** for all listed equities since **27 January 2023**; an optional **T+0** (same day) cycle for selected scrips since 28 March 2024."
+            },
+            {
+              "label": "ASBA",
+              "text": "Mandatory for public issues; money leaves the account only on allotment. A similar blocked-amount facility through UPI exists for secondary-market trading."
+            },
+            {
+              "label": "Dematerialisation",
+              "text": "Securities are held electronically in depositories under the Depositories Act, 1996."
+            },
+            {
+              "label": "Investor protection",
+              "text": "SCORES complaint system, Investor Protection Funds of exchanges, and the online dispute resolution portal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "instruments",
+      "title": "Instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Instrument",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Ownership",
+              "Equity shares",
+              "Residual claim, voting rights, dividend not assured"
+            ],
+            [
+              "Ownership",
+              "Preference shares",
+              "Fixed dividend and priority over equity; usually no voting right"
+            ],
+            [
+              "Debt",
+              "Debentures and corporate bonds",
+              "Fixed or floating coupon; secured or unsecured; convertible or non-convertible"
+            ],
+            [
+              "Debt",
+              "Government securities (dated)",
+              "Issued by the Centre and States (State Development Loans) through RBI auctions; regulated by RBI"
+            ],
+            [
+              "Debt",
+              "Municipal bonds, green bonds",
+              "Urban local bodies; sovereign green bonds first issued in January 2023"
+            ],
+            [
+              "Pooled",
+              "Mutual funds, exchange traded funds, alternative investment funds",
+              "Collective vehicles regulated by SEBI"
+            ],
+            [
+              "Pooled",
+              "REITs and InvITs",
+              "Listed trusts holding real estate or infrastructure; 90% payout"
+            ],
+            [
+              "Derivatives",
+              "Futures and options on stocks, indices, currencies, commodities, interest rates",
+              "Hedging and price discovery"
+            ],
+            [
+              "Cross-border",
+              "ADRs, GDRs, masala bonds, listings at GIFT City",
+              "Capital from abroad"
+            ],
+            [
+              "Social",
+              "Zero coupon zero principal instruments on the Social Stock Exchange",
+              "Donor funding for non-profits"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A ₹1,000 face value corporate bond pays a 9% annual coupon and trades at ₹900. Find the current yield and say what a fall in market interest rates would do to the price.",
+          "steps": [
+            "Annual coupon = 9% of ₹1,000 = ₹90.",
+            "Current yield = 90 / 900 = 10%.",
+            "Price and yield move inversely: if market yields fall below 10%, buyers pay more for the fixed ₹90, so the price rises."
+          ],
+          "answer": "Current yield is 10%; a fall in interest rates raises the bond's price."
+        }
+      ]
+    },
+    {
+      "key": "regulation",
+      "title": "Regulation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "SEBI",
+              "text": "Set up **12 April 1988**; statutory from **30 January 1992**. Mandate under the Act: protect investors, develop the market and regulate it. The board has a chairman, two members from the finance and corporate affairs ministries, one from RBI and five others, of whom at least three are whole-time."
+            },
+            {
+              "label": "Appeals",
+              "text": "Securities Appellate Tribunal, then the Supreme Court."
+            },
+            {
+              "label": "Other regulators",
+              "text": "RBI for government securities, money market and foreign exchange derivatives; the Ministry of Corporate Affairs for company law; IFSCA for GIFT City."
+            },
+            {
+              "label": "Coordination",
+              "text": "Financial Stability and Development Council, chaired by the Finance Minister."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Capital market",
+            "definition": "Funds for more than one year: shares, bonds, long-dated government securities."
+          },
+          "b": {
+            "term": "Money market",
+            "definition": "Funds for up to one year: Treasury bills, commercial paper, certificates of deposit, call money."
+          },
+          "difference": "Maturity is the dividing line: one year.",
+          "test": "A 364-day Treasury bill is money market; a 5-year G-sec is capital market.",
+          "common_error": "Saying SEBI regulates Treasury bills and call money."
+        }
+      ]
+    },
+    {
+      "key": "pending-code",
+      "title": "Pending change: Securities Markets Code",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Securities Markets Code, 2025**, introduced in Parliament on 18 December 2025, would consolidate and replace the SEBI Act, 1992, the Securities Contracts (Regulation) Act, 1956 and the Depositories Act, 1996. The Standing Committee on Finance reported on it on 23 July 2026. It has **not been enacted**; until it is, the three Acts remain the law and are what examiners test."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "smc-status",
+              "claim": "Status of the Securities Markets Code, 2025",
+              "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Parliament of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year SEBI became statutory: 1992 (distractors: 1988, 1956, 1996)."
+            },
+            {
+              "angle": "Settlement cycle for equities: T+1 since 27 January 2023 (distractors: T+2, T+3)."
+            },
+            {
+              "angle": "Which is a capital market instrument: debenture (distractors: commercial paper, certificate of deposit, Treasury bill)."
+            },
+            {
+              "angle": "Regulator of government securities market: RBI (distractor: SEBI)."
+            },
+            {
+              "angle": "Appeal against a SEBI order lies to: Securities Appellate Tribunal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

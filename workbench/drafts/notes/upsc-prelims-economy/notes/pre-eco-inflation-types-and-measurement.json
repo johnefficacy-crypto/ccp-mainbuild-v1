@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-inflation-types-and-measurement",
+  "title": "Inflation: types, price indices and the 4% target",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "10e4c33b-8f2e-485f-bf8c-dd9187544d33",
+    "microtopic_name": "Inflation — types and measurement"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Statistics and Programme Implementation (NSO) press notes: Consumer Price Index, base 2024=100",
+    "Office of the Economic Adviser, DPIIT: Wholesale Price Index, base 2011-12",
+    "Reserve Bank of India Act, 1934, sections 45ZA and 45ZN",
+    "NCERT Class XII, Introductory Macroeconomics"
+  ],
+  "one_line": "India's headline inflation is the year-on-year change in the all-India CPI (Combined), base 2024, compiled by the NSO; the statutory target is 4% within a 2-6% band.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "target",
+      "prompt": "What is India's inflation target and who sets it?",
+      "answer": "4% CPI inflation with a band of 2% to 6%, set by the Central Government in consultation with the RBI every five years.",
+      "section_key": "target"
+    },
+    {
+      "key": "cpi-who",
+      "prompt": "Who compiles CPI (Combined) and what is its base year?",
+      "answer": "The National Statistics Office, MoSPI; base 2024=100 from February 2026 (earlier 2012).",
+      "section_key": "indices"
+    },
+    {
+      "key": "wpi-who",
+      "prompt": "Who compiles the WPI and what does it leave out?",
+      "answer": "The Office of the Economic Adviser, DPIIT; base 2011-12. It excludes services.",
+      "section_key": "indices"
+    },
+    {
+      "key": "core",
+      "prompt": "What is core inflation?",
+      "answer": "Headline inflation excluding the volatile food and fuel components.",
+      "section_key": "types"
+    },
+    {
+      "key": "stag",
+      "prompt": "Define stagflation.",
+      "answer": "High inflation together with stagnant output and high unemployment.",
+      "section_key": "types"
+    },
+    {
+      "key": "fail",
+      "prompt": "When has the RBI 'failed' to meet the target?",
+      "answer": "When average inflation stays above 6% or below 2% for three consecutive quarters; it must then report to the Government.",
+      "section_key": "target"
+    },
+    {
+      "key": "who-gains",
+      "prompt": "Who gains from unexpected inflation?",
+      "answer": "Borrowers gain and lenders lose, because the real value of fixed repayments falls.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What inflation is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Inflation** is a sustained rise in the general price level, measured as the percentage change in a price index over the same month a year earlier. Indian indices use the **Laspeyres** formula with fixed base-year weights. A fall in the *rate* of inflation is **disinflation**; a fall in the price *level* is **deflation**."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types and terms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Demand-pull",
+              "Aggregate demand outruns supply: more money, higher incomes, large fiscal deficits"
+            ],
+            [
+              "Cost-push",
+              "Costs rise: wages, crude oil, a weaker rupee, supply shocks"
+            ],
+            [
+              "Structural",
+              "Bottlenecks in farm supply, storage and infrastructure; common in developing economies"
+            ],
+            [
+              "Creeping, walking, galloping, hyper",
+              "Rising orders of speed; hyperinflation is usually taken as 50% a month or more"
+            ],
+            [
+              "**Core inflation**",
+              "Headline minus food and fuel; shows underlying demand pressure"
+            ],
+            [
+              "**Stagflation**",
+              "Inflation with stagnation and unemployment"
+            ],
+            [
+              "Reflation",
+              "Deliberate policy to lift prices after deflation"
+            ],
+            [
+              "Skewflation",
+              "Price rise confined to one group of goods, such as food"
+            ],
+            [
+              "Shrinkflation",
+              "Same price, smaller pack"
+            ],
+            [
+              "Base effect",
+              "A low index a year ago makes this year's rate look high, and the reverse"
+            ],
+            [
+              "Inflation tax",
+              "Loss in the real value of money holdings; inflation works like a tax on cash"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Unexpected inflation **helps debtors**, hurts creditors, pensioners and fixed-income earners."
+            },
+            {
+              "text": "The **Phillips curve** shows a short-run trade-off between inflation and unemployment."
+            },
+            {
+              "text": "**Bracket creep**: inflation pushes nominal incomes into higher tax slabs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "The price indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Compiled by",
+            "Base",
+            "Use"
+          ],
+          "rows": [
+            [
+              "**CPI (Combined)**, with rural and urban",
+              "NSO, MoSPI",
+              "2024=100",
+              "Headline inflation; RBI's target variable"
+            ],
+            [
+              "**WPI**",
+              "Office of the Economic Adviser, DPIIT",
+              "2011-12",
+              "Wholesale prices of goods only; deflator for some national accounts"
+            ],
+            [
+              "CPI-IW (industrial workers)",
+              "Labour Bureau",
+              "2016",
+              "Dearness allowance of government employees"
+            ],
+            [
+              "CPI-AL and CPI-RL (agricultural and rural labourers)",
+              "Labour Bureau",
+              "2019",
+              "Revision of rural wages"
+            ],
+            [
+              "GDP deflator",
+              "NSO",
+              "2022-23",
+              "Widest measure; available only quarterly"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "WPI weights",
+              "text": "Manufactured products 64.23%; primary articles 22.62%; fuel and power 13.15%. No services."
+            },
+            {
+              "label": "New CPI",
+              "text": "Uses the Household Consumption Expenditure Survey 2023-24 and the COICOP 2018 classification with 12 divisions; adds online prices, airfares and streaming subscriptions."
+            },
+            {
+              "label": "Why they diverge",
+              "text": "Food weighs far more in CPI; WPI is more sensitive to global commodity and fuel prices."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cpi-food-weight",
+              "claim": "Weight of food and beverages in CPI (Combined)",
+              "value": "36.75% in the 2024 series, down from 45.86% in the 2012 series",
+              "as_of": "2026-02-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NSO, MoSPI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "target",
+      "title": "Inflation targeting",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "The **Finance Act, 2016** amended the RBI Act: section **45ZA** (target set by the Central Government in consultation with the RBI, once in five years) and section **45ZB** (six-member Monetary Policy Committee)."
+            },
+            {
+              "label": "Origin",
+              "text": "The **Urjit Patel Committee (2014)** recommended CPI as the nominal anchor; a Monetary Policy Framework Agreement was signed in February 2015."
+            },
+            {
+              "label": "Failure",
+              "text": "Average inflation outside the band for **three consecutive quarters**; the RBI must report reasons, remedies and a time estimate under section 45ZN."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "target-period",
+              "claim": "Current inflation target and period",
+              "value": "4% with tolerance band 2%-6%, for 1 April 2026 to 31 March 2031 (unchanged for the third five-year period)",
+              "as_of": "2026-03-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Ministry of Finance, Department of Economic Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The WPI in India includes prices of services. (2) CPI (Combined) is compiled by the Labour Bureau. (3) Core inflation excludes food and fuel. How many are correct?",
+          "steps": [
+            "Statement 1: the WPI basket has primary articles, fuel and power, and manufactured products only. Incorrect.",
+            "Statement 2: the Labour Bureau compiles CPI-IW, CPI-AL and CPI-RL; the NSO compiles CPI (Combined). Incorrect.",
+            "Statement 3: that is the standard definition. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Disinflation",
+            "definition": "Inflation rate falls, say from 6% to 3%; prices still rise."
+          },
+          "b": {
+            "term": "Deflation",
+            "definition": "The price level itself falls; the inflation rate is negative."
+          },
+          "difference": "Slower rise versus actual fall in prices.",
+          "test": "Check the sign of the inflation rate: positive but lower is disinflation.",
+          "common_error": "Calling a drop in inflation from 6% to 3% 'deflation'."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching index to agency: CPI (Combined) with NSO, WPI with DPIIT's Economic Adviser, CPI-IW with Labour Bureau. Trap: giving WPI to the NSO."
+            },
+            {
+              "angle": "Statement set on targeting: target set by the Government (not the RBI or the MPC), in consultation with the RBI, every five years. Trap: 'set by the MPC'."
+            },
+            {
+              "angle": "'Which of the following would cause cost-push inflation?' Rise in crude prices and rupee depreciation qualify; a cut in the repo rate is demand-side."
+            },
+            {
+              "angle": "Assertion-reason: inflation benefits debtors because the real value of repayment falls. Both true; reason explains."
+            },
+            {
+              "angle": "Chronological ordering: Urjit Patel Committee (2014), Framework Agreement (2015), RBI Act amendment (2016), first MPC meeting (October 2016)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

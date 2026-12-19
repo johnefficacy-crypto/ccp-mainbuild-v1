@@ -1,0 +1,264 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-pmla-offence-punishment-s3-s4",
+  "title": "PMLA: offence of money laundering and punishment (Sections 3 and 4)",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Prevention of Money-laundering Act, 2002",
+    "topic_id": "32e769f8-1ecb-4aa3-b939-79f419c14005",
+    "microtopic_id": "6afce867-e5cf-4d7b-a2e8-c8d2f70bf3c2",
+    "microtopic_name": "PMLA — offence of money laundering and punishment (s.3, s.4)"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prevention of Money-laundering Act, 2002, Sections 3, 4, 24, 44 and 70",
+    "Finance (No. 2) Act, 2019 (Explanation to Section 3)",
+    "Prevention of Money-laundering (Amendment) Act, 2012",
+    "Vijay Madanlal Choudhary v. Union of India (Supreme Court, 2022)"
+  ],
+  "one_line": "Any process or activity connected with proceeds of crime is money laundering under Section 3; Section 4 punishes it with rigorous imprisonment of 3 to 7 years, up to 10 for narcotics, plus fine.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "in-force",
+      "prompt": "When did the PMLA come into force?",
+      "answer": "1 July 2005. It was enacted in 2002 and received assent in January 2003.",
+      "section_key": "context"
+    },
+    {
+      "key": "s3",
+      "prompt": "What does Section 3 make an offence?",
+      "answer": "Directly or indirectly attempting, knowingly assisting, being a party to or being involved in any process or activity connected with proceeds of crime.",
+      "section_key": "offence"
+    },
+    {
+      "key": "six",
+      "prompt": "Which six activities does the 2019 Explanation list?",
+      "answer": "Concealment, possession, acquisition, use, projecting as untainted property, and claiming as untainted property. Any one is enough.",
+      "section_key": "offence"
+    },
+    {
+      "key": "s4",
+      "prompt": "What is the punishment under Section 4?",
+      "answer": "Rigorous imprisonment of not less than 3 years, up to 7 years, and fine.",
+      "section_key": "punishment"
+    },
+    {
+      "key": "ndps",
+      "prompt": "What is the maximum term when the proceeds come from a narcotics offence?",
+      "answer": "10 years, where the proceeds relate to an offence under paragraph 2 of Part A of the Schedule (NDPS Act).",
+      "section_key": "punishment"
+    },
+    {
+      "key": "fine",
+      "prompt": "Is there a ceiling on the fine under Section 4?",
+      "answer": "No. The ₹5 lakh ceiling was removed by the 2012 amendment, in force from 15 February 2013.",
+      "section_key": "punishment"
+    },
+    {
+      "key": "s24",
+      "prompt": "Who bears the burden of proof under Section 24?",
+      "answer": "The accused. For a person charged under Section 3, the court shall presume the proceeds are involved in money laundering unless the contrary is proved.",
+      "section_key": "proof"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where the offence sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The PMLA was enacted in **2002** and came into force on **1 July 2005**. It does three things: it creates the offence (**Sections 3 and 4**), it lets the State attach and confiscate the property (Sections 5 to 9) and it puts record-keeping duties on reporting entities (Chapter IV). This note covers the offence; the other two have their own notes."
+        }
+      ]
+    },
+    {
+      "key": "offence",
+      "title": "The offence (Section 3)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "What the section requires"
+          ],
+          "rows": [
+            [
+              "Conduct",
+              "Directly or indirectly **attempts to indulge**, **knowingly assists**, **knowingly is a party**, or is **actually involved**"
+            ],
+            [
+              "In what",
+              "Any **process or activity connected with the proceeds of crime**"
+            ],
+            [
+              "Including",
+              "Its concealment, possession, acquisition or use, and projecting or claiming it as untainted property"
+            ],
+            [
+              "Proceeds of crime",
+              "Property derived from criminal activity relating to a **scheduled offence** (Section 2(1)(u)); see the note on scheduled offences"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Finance (No. 2) Act, 2019** added an Explanation with two clarifications."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Any one activity",
+              "text": "A person is guilty if involved in **one or more** of six activities: concealment, possession, acquisition, use, projecting as untainted property, or claiming as untainted property."
+            },
+            {
+              "label": "Continuing offence",
+              "text": "The activity **continues** for as long as the person directly or indirectly **enjoys** the proceeds. The date of the original crime does not close the offence."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Before 2019 some courts read the words \"and projecting\" to mean that projecting the property as clean was essential. **Vijay Madanlal Choudhary (2022)** settled that \"and\" is read as \"or\": mere possession or use of proceeds of crime is laundering."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Scheduled offence",
+            "definition": "The underlying crime listed in the Schedule, such as cheating or corruption, that generates the property."
+          },
+          "b": {
+            "term": "Money-laundering offence",
+            "definition": "The separate offence under Section 3 of dealing with the property that the scheduled crime generated."
+          },
+          "difference": "One produces the proceeds; the other handles them.",
+          "test": "Ask whether the charge is about earning the money or dealing with it afterwards.",
+          "common_error": "Thinking a person must commit the scheduled offence to be guilty of laundering."
+        }
+      ]
+    },
+    {
+      "key": "punishment",
+      "title": "Punishment (Section 4)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Proceeds relate to",
+            "Imprisonment",
+            "Fine"
+          ],
+          "rows": [
+            [
+              "Any scheduled offence",
+              "Rigorous, **not less than 3 years**, up to **7 years**",
+              "Yes, no ceiling"
+            ],
+            [
+              "Offence under paragraph 2 of Part A (NDPS Act)",
+              "Rigorous, not less than 3 years, up to **10 years**",
+              "Yes, no ceiling"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The fine was capped at **₹5 lakh** until the **2012 amendment** (in force 15 February 2013) removed the cap. Imprisonment is **rigorous** and the three-year minimum leaves the court no discretion to go lower."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s4-term",
+              "claim": "Imprisonment for money laundering under Section 4",
+              "value": "3 to 7 years rigorous; up to 10 years for NDPS-linked proceeds; fine without ceiling",
+              "as_of": "2013-02-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Parliament of India (PMLA, 2002)"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A is convicted under Section 3 for using ₹40 lakh obtained by cheating. B is convicted for concealing ₹40 lakh earned from trafficking narcotics. What is the range of imprisonment for each?",
+          "steps": [
+            "Cheating is a scheduled offence under paragraph 1 of Part A (Indian Penal Code offences). The general rule applies to A.",
+            "B's proceeds relate to the NDPS Act, paragraph 2 of Part A, so the proviso to Section 4 applies.",
+            "The amount does not change the range for either; it matters for bail under the Section 45 proviso."
+          ],
+          "answer": "A: 3 to 7 years; B: 3 to 10 years; both rigorous and with fine."
+        }
+      ]
+    },
+    {
+      "key": "proof",
+      "title": "Proof, companies and link to the scheduled offence",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 24",
+              "text": "For a person **charged under Section 3**, the Authority or court **shall presume**, unless the contrary is proved, that the proceeds are involved in money laundering. For any other person it **may presume** so."
+            },
+            {
+              "label": "Section 70",
+              "text": "Where a **company** commits the contravention, every person in charge of and responsible for its business at the time is deemed guilty along with the company, unless they prove lack of knowledge or due diligence. \"Company\" includes a firm or other association."
+            },
+            {
+              "label": "Section 44",
+              "text": "The Special Court tries the laundering offence. Its jurisdiction does not depend on orders in the scheduled offence, and the two trials are **not a joint trial** (Explanation added in 2019)."
+            },
+            {
+              "label": "Dependence",
+              "text": "Vijay Madanlal Choudhary held that if the person is **finally acquitted or discharged** of the scheduled offence, or that case is quashed, there are no proceeds of crime and the laundering case cannot continue."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can someone be convicted of laundering without being accused of the scheduled offence?",
+              "a": "Yes. Section 3 covers anyone who knowingly assists or is involved with the proceeds, such as a relative or accountant who holds or moves the money. The scheduled offence must exist, but it need not be theirs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Minimum and maximum imprisonment under Section 4: 3 and 7 years (distractors: 1 and 5; 2 and 7; 5 and 10)."
+            },
+            {
+              "angle": "Maximum where proceeds relate to the NDPS Act: 10 years."
+            },
+            {
+              "angle": "PMLA came into force on 1 July 2005 (distractors: 2002, 2003)."
+            },
+            {
+              "angle": "The 2019 Explanation makes laundering a continuing offence and any one of six activities sufficient."
+            },
+            {
+              "angle": "Burden of proof on the accused: Section 24 (distractors: Section 45, Section 50)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

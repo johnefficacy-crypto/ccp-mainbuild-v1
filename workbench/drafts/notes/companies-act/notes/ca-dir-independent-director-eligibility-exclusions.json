@@ -1,0 +1,301 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-dir-independent-director-eligibility-exclusions",
+  "title": "Independent director eligibility and exclusions",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XI — Appointment & Qualifications of Directors",
+    "topic_id": "c1ae5cc8-5894-4500-81c9-9f2f07afd238",
+    "microtopic_id": "906206f1-b7c1-4171-96c6-e84f14a30cb0",
+    "microtopic_name": "Independent director eligibility and exclusions"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 149(6)",
+    "Companies (Appointment and Qualification of Directors) Rules, 2014, rule 5",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, regulation 16(1)(b)"
+  ],
+  "one_line": "Section 149(6) defines an independent director by exclusion: no promoter link, no material pecuniary relationship, and no disqualifying tie through relatives, employment, professional firms, shareholding of 2% or non-profit bodies.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "excluded",
+      "prompt": "Which directors can never be independent directors?",
+      "answer": "A managing director, a whole-time director and a nominee director.",
+      "section_key": "tests"
+    },
+    {
+      "key": "promoter",
+      "prompt": "What promoter-related bars apply?",
+      "answer": "He is not and was not a promoter of the company or its holding, subsidiary or associate, and is not related to promoters or directors.",
+      "section_key": "tests"
+    },
+    {
+      "key": "pecuniary",
+      "prompt": "What pecuniary relationship is tolerated?",
+      "answer": "Remuneration as director, or transactions not exceeding 10% of his total income, in the two preceding financial years or the current year.",
+      "section_key": "tests"
+    },
+    {
+      "key": "relative",
+      "prompt": "What security holding by a relative is tolerated?",
+      "answer": "Face value up to ₹50 lakh or 2% of paid-up capital of the company or group, whichever is lower.",
+      "section_key": "relatives"
+    },
+    {
+      "key": "employee",
+      "prompt": "What is the look-back for employment?",
+      "answer": "He must not have been key managerial personnel or an employee in any of the three preceding financial years.",
+      "section_key": "relatives"
+    },
+    {
+      "key": "firm",
+      "prompt": "Which professional firms disqualify?",
+      "answer": "A firm of auditors, company secretaries or cost auditors of the company; a legal or consulting firm with transactions of 10% or more of its gross turnover.",
+      "section_key": "relatives"
+    },
+    {
+      "key": "vote",
+      "prompt": "What voting power disqualifies?",
+      "answer": "Holding, with relatives, 2% or more of the total voting power of the company.",
+      "section_key": "relatives"
+    }
+  ],
+  "sections": [
+    {
+      "key": "tests",
+      "title": "The tests in s.149(6)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'An independent director in relation to a company, means a **director other than a managing director or a whole-time director or a nominee director**':"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Requirement"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Who, in the **opinion of the Board**, is a person of **integrity** and possesses relevant **expertise and experience**"
+            ],
+            [
+              "(b)(i)",
+              "Who **is or was not a promoter** of the company or its holding, subsidiary or associate company"
+            ],
+            [
+              "(b)(ii)",
+              "Who is **not related to promoters or directors** in the company, its holding, subsidiary or associate company"
+            ],
+            [
+              "(c)",
+              "Who has or had **no pecuniary relationship**, **other than remuneration as such director or having transaction not exceeding ten per cent of his total income**, with the company, its holding, subsidiary or associate company, or their promoters or directors, during the **two immediately preceding financial years or during the current financial year**"
+            ],
+            [
+              "(d)",
+              "**None of whose relatives** has the holdings, indebtedness, guarantees or pecuniary transactions set out below"
+            ],
+            [
+              "(e)",
+              "Who, **neither himself nor any of his relatives**, has the employment, professional, shareholding or non-profit connections set out below"
+            ],
+            [
+              "(f)",
+              "Who possesses such **other qualifications** as prescribed (rule 5): appropriate skills, experience and knowledge in finance, law, management, sales, marketing, administration, research, corporate governance, technical operations or related disciplines"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A 'nominee director' is one nominated by a financial institution under a law or agreement, or appointed by any government or other person to represent its interests."
+        }
+      ]
+    },
+    {
+      "key": "relatives",
+      "title": "Clauses (d) and (e) in detail",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Clause (d): none of his relatives",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "(i) Holds any **security of or interest** in the company or group during the two preceding financial years or the current year",
+              "A relative may hold securities of **face value not exceeding ₹50 lakh or 2% of the paid-up capital**, whichever is lower"
+            ],
+            [
+              "(ii) Is **indebted** to the company or group or their promoters or directors",
+              "In excess of the prescribed amount (₹50 lakh), during the two preceding years or the current year"
+            ],
+            [
+              "(iii) Has given a **guarantee or security** for the indebtedness of a third person to the company or group",
+              "For the prescribed amount (₹50 lakh), in the same period"
+            ],
+            [
+              "(iv) Has any other **pecuniary transaction or relationship** with the company or group",
+              "Amounting to **2% or more of its gross turnover or total income**, singly or in combination with (i) to (iii)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause (e): neither he nor a relative",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "(i) Holds or has held the position of **key managerial personnel**, or is or has been an **employee**, of the company or group",
+              "In any of the **three financial years** immediately preceding. For a **relative who is merely an employee**, the restriction does not apply for his employment in the preceding three years"
+            ],
+            [
+              "(ii) Is or has been an employee, proprietor or partner of a **firm of auditors, company secretaries in practice or cost auditors** of the company or group; or of a **legal or consulting firm** with transactions of **10% or more of the gross turnover of such firm**",
+              "In any of the three preceding financial years"
+            ],
+            [
+              "(iii) Holds, **together with his relatives, 2% or more of the total voting power** of the company",
+              "—"
+            ],
+            [
+              "(iv) Is a **chief executive or director of a non-profit organisation** that receives **25% or more of its receipts** from the company, its promoters, directors or group, or that holds **2% or more of the total voting power** of the company",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Applying the tests",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess independence for the Board of P Ltd: (a) Ms A, a retired banker whose only income from P Ltd is sitting fees; (b) Mr B, a partner of P Ltd's statutory audit firm until 18 months ago; (c) Mr C, whose wife holds P Ltd shares of face value ₹8 lakh, being 0.01% of capital; (d) Dr D, director of a charitable trust that gets 40% of its receipts from P Ltd's promoters; (e) Mr E, nominated by a lender bank; (f) Ms F, a lawyer whose firm earned 4% of its turnover from P Ltd last year and who received fees equal to 6% of her income.",
+          "steps": [
+            "(a) Independent: remuneration as director is excluded from pecuniary relationship.",
+            "(b) Not independent: partner of the auditor within the three preceding financial years.",
+            "(c) Independent: relative's holding is within ₹50 lakh and 2%.",
+            "(d) Not independent: non-profit receives 25% or more of receipts from promoters.",
+            "(e) Not independent: nominee director.",
+            "(f) Independent on these facts: firm's transactions below 10% of its turnover; her own transactions below 10% of her income."
+          ],
+          "answer": "Independent: A, C, F. Not independent: B, D, E."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Thresholds side by side",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Test",
+            "Threshold"
+          ],
+          "rows": [
+            [
+              "Own pecuniary transactions",
+              "Not exceeding 10% of his total income"
+            ],
+            [
+              "Relative's security holding",
+              "₹50 lakh face value or 2% of paid-up capital, whichever is lower"
+            ],
+            [
+              "Relative's other transactions",
+              "Less than 2% of the company's gross turnover or total income"
+            ],
+            [
+              "Employment or key managerial position",
+              "Three preceding financial years"
+            ],
+            [
+              "Legal or consulting firm",
+              "10% or more of the firm's gross turnover"
+            ],
+            [
+              "Voting power with relatives",
+              "2% or more"
+            ],
+            [
+              "Non-profit organisation",
+              "25% or more of its receipts, or 2% of voting power"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Auditor's relative: s.141",
+            "definition": "May hold securities of face value up to ₹1 lakh."
+          },
+          "b": {
+            "term": "Independent director's relative",
+            "definition": "May hold up to ₹50 lakh face value or 2% of capital, whichever is lower."
+          },
+          "difference": "One lakh for auditors; fifty lakh for independent directors.",
+          "test": "Both are measured on face value.",
+          "common_error": "Carrying the ₹1 lakh limit into s.149(6)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pecuniary relationship",
+            "definition": "Money dealings with the company, promoters or directors."
+          },
+          "b": {
+            "term": "Remuneration as director",
+            "definition": "Sitting fees and commission; expressly outside 'pecuniary relationship'."
+          },
+          "difference": "Fees for being a director do not impair independence.",
+          "test": "Other dealings are tested against 10% of his income.",
+          "common_error": "Saying any payment from the company disqualifies."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Who decides whether a director is independent?",
+              "a": "The Board forms the opinion on integrity and expertise and takes on record the director's annual declaration under s.149(7) after assessing its veracity. Under the LODR the Board must also state that independent directors fulfil the conditions and are independent of management."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A managing director, whole-time director or nominee director cannot be an independent director."
+            },
+            {
+              "angle": "An independent director must not be a promoter or related to promoters or directors."
+            },
+            {
+              "angle": "No pecuniary relationship beyond director's remuneration or 10% of total income."
+            },
+            {
+              "angle": "Must not have been an employee or key managerial personnel in the three preceding financial years."
+            },
+            {
+              "angle": "Must not hold, with relatives, 2% or more of total voting power."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

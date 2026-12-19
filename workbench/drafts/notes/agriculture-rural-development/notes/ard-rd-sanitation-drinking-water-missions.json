@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-sanitation-drinking-water-missions",
+  "title": "Swachh Bharat Mission (Grameen) and Jal Jeevan Mission: targets and funding",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "5668bede-9b13-4bd9-92fe-4ef7c8bcee7f",
+    "microtopic_name": "Sanitation and drinking water missions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Swachh Bharat Mission (Grameen) Phase II Operational Guidelines, Department of Drinking Water and Sanitation",
+    "Jal Jeevan Mission Operational Guidelines (2019); Union Cabinet decision of March 2026 extending JJM to December 2028",
+    "Fifteenth Finance Commission Report 2021-26 (tied grants to rural local bodies)"
+  ],
+  "one_line": "SBM-G (2 October 2014) made rural India open-defecation free in 2019 and now targets ODF Plus Model villages; Jal Jeevan Mission (15 August 2019) supplies 55 lpcd tap water, extended to December 2028.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sbm-launch",
+      "prompt": "When was SBM-G launched, and which programme did it restructure?",
+      "answer": "2 October 2014, restructuring the Nirmal Bharat Abhiyan (2012), itself the successor of the Total Sanitation Campaign (1999).",
+      "section_key": "sbm"
+    },
+    {
+      "key": "ihhl",
+      "prompt": "What incentive does SBM-G give for an individual household latrine?",
+      "answer": "₹12,000 per toilet, shared 60:40 between Centre and state (90:10 for North-Eastern and Himalayan states).",
+      "section_key": "sbm"
+    },
+    {
+      "key": "odf-plus",
+      "prompt": "What are the three ODF Plus categories?",
+      "answer": "Aspiring (ODF sustained plus solid or liquid waste management), Rising (both) and Model (both, plus visual cleanliness and information displays).",
+      "section_key": "sbm"
+    },
+    {
+      "key": "jjm-launch",
+      "prompt": "When was Jal Jeevan Mission announced and what is its service level?",
+      "answer": "15 August 2019; a functional household tap connection giving 55 litres per capita per day of prescribed quality to every rural household.",
+      "section_key": "jjm"
+    },
+    {
+      "key": "jjm-base",
+      "prompt": "How many rural households had tap water when JJM began?",
+      "answer": "3.23 crore, about 17% of rural households.",
+      "section_key": "jjm"
+    },
+    {
+      "key": "jjm-share",
+      "prompt": "What is the JJM funding pattern?",
+      "answer": "50:50 for most states; 90:10 for North-Eastern and Himalayan states; 100% Central for Union Territories without legislature.",
+      "section_key": "jjm"
+    },
+    {
+      "key": "ffc-tied",
+      "prompt": "What share of Fifteenth Finance Commission rural local body grants is tied to water and sanitation?",
+      "answer": "60% is tied, split equally between sanitation (ODF upkeep) and drinking water, rainwater harvesting and water recycling.",
+      "section_key": "finance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "One department, two missions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rural sanitation and rural drinking water are run by the same body: the **Department of Drinking Water and Sanitation (DDWS)** in the **Ministry of Jal Shakti**, formed in 2019. Both are state subjects delivered through Centrally Sponsored Schemes, planned at **Gram Panchayat** level. Waste-to-energy under GOBARdhan is covered in the note on rural waste management and bioenergy."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "Earlier programmes",
+            "Current mission"
+          ],
+          "rows": [
+            [
+              "Sanitation",
+              "Central Rural Sanitation Programme (1986); Total Sanitation Campaign (1999); Nirmal Bharat Abhiyan (2012)",
+              "Swachh Bharat Mission (Grameen), 2014"
+            ],
+            [
+              "Drinking water",
+              "Accelerated Rural Water Supply Programme (1972); National Rural Drinking Water Programme (2009)",
+              "Jal Jeevan Mission, 2019"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sbm",
+      "title": "Swachh Bharat Mission (Grameen)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phase I",
+              "text": "Launched **2 October 2014**. Over **10 crore** individual household latrines were built and rural India was declared **open-defecation free on 2 October 2019**. Incentive: **₹12,000** per toilet for BPL and identified APL households."
+            },
+            {
+              "label": "Phase II",
+              "text": "Approved in February 2020 for **2020-21 to 2024-25** with about **₹1.40 lakh crore**, pooling SBM-G funds, Finance Commission grants and MGNREGS. Aim: **ODF Plus**, which is sustained ODF status plus solid and liquid waste management."
+            },
+            {
+              "label": "ODF Plus ladder",
+              "text": "**Aspiring**: ODF sustained and either solid or liquid waste management in place. **Rising**: both in place. **Model**: both, plus visual cleanliness and ODF Plus information displays."
+            },
+            {
+              "label": "Community toilets",
+              "text": "Up to **₹3 lakh** per community sanitary complex."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "odf-plus-count",
+              "claim": "ODF Plus villages, of which ODF Plus Model",
+              "value": "5.69 lakh ODF Plus; 5.25 lakh Model",
+              "as_of": "2026-09-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Drinking Water and Sanitation"
+            },
+            {
+              "key": "sbm2-period",
+              "claim": "SBM-G Phase II period",
+              "value": "Approved for 2020-21 to 2024-25; reported as continuing to 2026-27",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Drinking Water and Sanitation"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ODF",
+            "definition": "No open defecation: every household has access to and uses a toilet. Phase I goal, declared 2019."
+          },
+          "b": {
+            "term": "ODF Plus",
+            "definition": "ODF status sustained, with solid and liquid waste managed and the village visibly clean. Phase II goal."
+          },
+          "difference": "ODF is about toilets; ODF Plus adds waste management and visual cleanliness.",
+          "test": "'Aspiring, Rising, Model' or 'greywater' points to ODF Plus; 'IHHL' or '2 October 2019' points to ODF.",
+          "common_error": "Treating Aspiring as 'not yet ODF'; every ODF Plus village is already ODF."
+        }
+      ]
+    },
+    {
+      "key": "jjm",
+      "title": "Jal Jeevan Mission",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Announced on **15 August 2019**, **Jal Jeevan Mission (JJM): Har Ghar Jal** restructured the National Rural Drinking Water Programme. Its promise is a **functional household tap connection (FHTC)** for every rural household delivering **55 litres per capita per day** of water meeting **BIS 10500**, regularly and long term. The original deadline was 2024 with an outlay of **₹3.60 lakh crore** (Central share ₹2.08 lakh crore)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Extension",
+              "text": "Budget 2025-26 announced an extension to 2028. In **March 2026** the Cabinet approved JJM up to **December 2028** with a total outlay of about **₹8.69 lakh crore**, shifting the focus from building assets to service delivery, operation and maintenance."
+            },
+            {
+              "label": "Village institutions",
+              "text": "A **Village Water and Sanitation Committee** or **Pani Samiti** of 10 to 15 members, at least **50% women**, plans and runs the in-village system under a Village Action Plan."
+            },
+            {
+              "label": "Community contribution",
+              "text": "**5%** of in-village infrastructure cost in hilly, forested and North-Eastern areas and villages with over 50% SC or ST population; **10%** elsewhere."
+            },
+            {
+              "label": "Quality",
+              "text": "**Five women** in each village are trained to test water with field test kits."
+            },
+            {
+              "label": "Har Ghar Jal",
+              "text": "A village, district or state is 'Har Ghar Jal' when every household has a tap. **Goa** was the first state certified, in 2022."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A plains village of 240 households (5 persons each) plans a JJM scheme whose in-village infrastructure costs ₹40 lakh. Find the daily water demand and the community contribution.",
+          "steps": [
+            "Population: 240 x 5 = 1,200 persons.",
+            "Demand at 55 lpcd: 1,200 x 55 = 66,000 litres a day.",
+            "Plains village without SC or ST majority: contribution rate 10%.",
+            "Contribution: 10% of ₹40 lakh = ₹4 lakh, in cash, kind or labour."
+          ],
+          "answer": "66,000 litres a day; community contribution ₹4 lakh."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "jjm-coverage",
+              "claim": "Rural households with tap water connection",
+              "value": "About 15.80 crore of 19.36 crore (81.61%); baseline 3.23 crore (17%) in August 2019",
+              "as_of": "2026-03-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Drinking Water and Sanitation"
+            },
+            {
+              "key": "jjm-deadline",
+              "claim": "JJM period and outlay after extension",
+              "value": "Up to December 2028; total outlay about ₹8.69 lakh crore",
+              "as_of": "2026-03-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "finance",
+      "title": "Funding and NABARD's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sharing",
+              "text": "SBM-G: **60:40**, and 90:10 for North-Eastern and Himalayan states. JJM: **50:50**, 90:10 for North-Eastern and Himalayan states, 100% for Union Territories without legislature."
+            },
+            {
+              "label": "Finance Commission",
+              "text": "The **Fifteenth Finance Commission** tied **60%** of its grants to rural local bodies: half to sanitation and ODF upkeep, half to drinking water, rainwater harvesting and water recycling."
+            },
+            {
+              "label": "NABARD",
+              "text": "**Rural drinking water** and **sanitation** are eligible activities under **RIDF**, so states borrow from NABARD for water supply schemes. In 2020-21 NABARD opened a **₹800 crore special refinance facility** for water, sanitation and hygiene (WASH) loans by banks and ran a sanitation literacy campaign."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "JJM service level: 55 lpcd (distractors: 40 lpcd, which was the NRDWP norm; 70; 135, the urban norm)."
+            },
+            {
+              "angle": "Ministry for both missions: Jal Shakti, DDWS (distractors: Rural Development, Housing and Urban Affairs)."
+            },
+            {
+              "angle": "Rural India declared ODF on: 2 October 2019 (distractors: 2 October 2014, 15 August 2019)."
+            },
+            {
+              "angle": "JJM funding in a general-category state: 50:50 (distractors: 60:40, which is SBM-G; 90:10)."
+            },
+            {
+              "angle": "Highest ODF Plus category: Model (distractors: Rising, Aspiring)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

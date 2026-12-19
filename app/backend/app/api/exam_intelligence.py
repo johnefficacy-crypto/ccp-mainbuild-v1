@@ -21,6 +21,7 @@ from app.db.supabase_client import get_supabase_admin
 from app.exam_intelligence.lookup import filter_exams_by_query, list_active_exams
 from app.exam_intelligence import pyq_learner
 from app.study_os.pyq_practice import (
+    PracticeInputError,
     practiceable_rollup_topic_ids,
     practiceable_topic_ids,
 )
@@ -38,9 +39,8 @@ from app.exam_intelligence.status import exam_intelligence_summary, server_timin
 from app.exam_intelligence.trap_drill import (
     build_trap_drill,
     drill_streak,
-    log_drill_attempts,
+    start_trap_drill_practice,
 )
-from app.study_os.trap_drill_shadow import record_trap_drill_shadow
 from app.common.pagination import chunks, paginate
 
 logger = logging.getLogger("career_copilot.api.exam_intelligence")
@@ -895,6 +895,32 @@ def get_pyq_paper_composition(
     return payload
 
 
+def _trap_drill_exam_id(sb: Any, slug: str) -> str | None:
+    try:
+        rows = (
+            sb.table("exams").select("id, slug").eq("slug", slug).limit(1).execute().data
+            or []
+        )
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("trap_drill exam lookup failed for %s: %s", slug, exc)
+        return None
+    return (rows[0] if rows else {}).get("id")
+
+
+def _trap_drill_summary(exam_id: str | None, topic_id: str | None, seed: int | None) -> dict[str, Any]:
+    return {
+        "exam_id": exam_id,
+        "topic_id": topic_id,
+        "verified_only": True,
+        "question_count": 0,
+        "total_pool_size": 0,
+        "trap_annotated_pool_size": 0,
+        "drill_seed": seed,
+        "adaptive": False,
+        "personalised_for_user": False,
+    }
+
+
 @router.get("/exams/{slug}/trap-drill")
 def get_trap_drill(
     slug: str,
@@ -903,125 +929,100 @@ def get_trap_drill(
     seed: int | None = Query(None, ge=1, le=2**31 - 1),
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
-    """Build a short MCQ drill skewed toward verified questions with
-    known trap patterns.
-
-    Returns ``questions=[]`` and pool-size counts when the exam has no
-    verified questions yet, so the UI can render a neutral empty
-    state. When ``seed`` is supplied the same shuffle is reproduced,
-    powering the deep-link contract. The user's attempt history is
-    consulted for adaptive ranking — missed questions float to the
-    top, recently-aced ones sink. ``drill_seed`` is echoed back on
-    every payload so the client can pin it into a sharable URL.
-    """
+    """Summary of the drill a ``/trap-drill/start`` would launch: pool sizes,
+    the pick count and the effective seed. TRAP-1: no questions, options,
+    keys or insights — the drill itself is delivered as a practice attempt
+    and graded by the check route."""
     sb = get_supabase_admin()
-    exam_row = None
+    exam_id = _trap_drill_exam_id(sb, slug)
+    if not exam_id:
+        return _trap_drill_summary(None, topic_id, seed)
     try:
-        rows = (
-            sb.table("exams").select("id, slug").eq("slug", slug).limit(1).execute().data
-            or []
-        )
-        exam_row = rows[0] if rows else None
-    except Exception as exc:  # noqa: BLE001
-        logger.warning("trap_drill exam lookup failed for %s: %s", slug, exc)
-    if not exam_row or not exam_row.get("id"):
-        return {
-            "exam_id": None,
-            "topic_id": topic_id,
-            "verified_only": True,
-            "questions": [],
-            "total_pool_size": 0,
-            "trap_annotated_pool_size": 0,
-            "drill_seed": seed,
-            "adaptive": False,
-            "personalised_for_user": False,
-        }
-    try:
-        return build_trap_drill(
+        drill = build_trap_drill(
             sb,
-            exam_row["id"],
+            exam_id,
             topic_id=topic_id,
             size=size,
             seed=seed,
             user_id=(user or {}).get("id"),
+            projected_only=True,
         )
     except Exception as exc:  # noqa: BLE001
         logger.exception("trap_drill build failed for %s", slug)
-        return {
-            "exam_id": exam_row["id"],
-            "topic_id": topic_id,
-            "verified_only": True,
-            "questions": [],
-            "total_pool_size": 0,
-            "trap_annotated_pool_size": 0,
-            "drill_seed": seed,
-            "adaptive": False,
-            "personalised_for_user": False,
-            "error": str(exc)[:200],
-        }
+        return {**_trap_drill_summary(exam_id, topic_id, seed), "error": str(exc)[:200]}
+    return {
+        "exam_id": drill.get("exam_id"),
+        "topic_id": drill.get("topic_id"),
+        "verified_only": True,
+        "question_count": len(drill.get("questions") or []),
+        "total_pool_size": drill.get("total_pool_size", 0),
+        "trap_annotated_pool_size": drill.get("trap_annotated_pool_size", 0),
+        "drill_seed": drill.get("drill_seed"),
+        "adaptive": drill.get("adaptive", False),
+        "personalised_for_user": drill.get("personalised_for_user", False),
+        **({"adaptive_summary": drill["adaptive_summary"]} if "adaptive_summary" in drill else {}),
+    }
 
 
-class DrillAttempt(BaseModel):
-    question_id: str
-    is_correct: bool
-    option_id: str | None = None
-    topic_id: str | None = None
+class TrapDrillStartBody(BaseModel):
+    topic_id: UUID | None = None
+    size: int = Field(5, ge=1, le=15)
+    seed: int | None = Field(None, ge=1, le=2**31 - 1)
 
 
-class DrillAttemptsBody(BaseModel):
-    drill_seed: int | str | None = None
-    attempts: list[DrillAttempt] = Field(default_factory=list)
-
-
-@router.post("/exams/{slug}/trap-drill/attempts")
-def post_trap_drill_attempts(
+@router.post("/exams/{slug}/trap-drill/start")
+def start_trap_drill(
     slug: str,
-    body: DrillAttemptsBody,
+    body: TrapDrillStartBody,
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
-    """Persist one drill run as a batch of per-question attempts.
-
-    Called from the modal when the drill reaches the summary screen.
-    No-ops cleanly when the body has zero attempts (e.g. the user
-    closed the modal mid-drill without answering anything) so the
-    client can fire-and-forget. Returns the number of rows actually
-    written plus how many were skipped because of bad shape.
-    """
-    sb = get_supabase_admin()
-    exam_row = None
-    try:
-        rows = (
-            sb.table("exams").select("id, slug").eq("slug", slug).limit(1).execute().data
-            or []
-        )
-        exam_row = rows[0] if rows else None
-    except Exception as exc:  # noqa: BLE001
-        logger.warning("trap_drill attempts exam lookup failed for %s: %s", slug, exc)
-    if not exam_row or not exam_row.get("id"):
-        raise HTTPException(status_code=404, detail="Unknown exam slug")
-    if not body.attempts:
-        return {"exam_id": exam_row["id"], "inserted": 0, "skipped": 0}
+    """TRAP-1: start the trap drill as an ``interactive_practice`` attempt in
+    ``practise`` presentation. Selection is the drill's own (annotated-first,
+    adaptive, fallback) over projected questions; open the returned
+    ``attempt_id`` through ``/api/study/mocks/attempts`` and check each answer
+    on the check route. 409 when no projected question qualifies."""
     user_id = (user or {}).get("id")
     if not user_id:
         raise HTTPException(status_code=401, detail="Not authenticated")
-    result = log_drill_attempts(
-        sb,
-        user_id=user_id,
-        exam_id=exam_row["id"],
-        attempts=[a.model_dump() for a in body.attempts],
-        drill_seed=body.drill_seed,
+    sb = get_supabase_admin()
+    exam_id = _trap_drill_exam_id(sb, slug)
+    if not exam_id:
+        raise HTTPException(status_code=404, detail="Unknown exam slug")
+    try:
+        result = start_trap_drill_practice(
+            sb,
+            user_id=user_id,
+            exam_id=exam_id,
+            topic_id=str(body.topic_id) if body.topic_id else None,
+            size=body.size,
+            seed=body.seed,
+        )
+    except PracticeInputError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))
+    except RuntimeError:
+        logger.exception("trap_drill start failed user=%s exam=%s", user_id, exam_id)
+        raise HTTPException(status_code=500, detail="Could not start the trap drill.")
+    if result.get("outcome") == "empty_pool":
+        raise HTTPException(status_code=409, detail="No trap drill is ready for this exam yet.")
+    return {
+        "attempt_id": result.get("attempt_id"),
+        "question_count": result.get("question_count"),
+        "expires_at": result.get("expires_at"),
+        "exam_id": exam_id,
+        "drill_seed": result.get("drill_seed"),
+        "total_pool_size": result.get("total_pool_size"),
+        "trap_annotated_pool_size": result.get("trap_annotated_pool_size"),
+    }
+
+
+@router.post("/exams/{slug}/trap-drill/attempts", status_code=410)
+def post_trap_drill_attempts(slug: str) -> dict[str, Any]:
+    """Retired (TRAP-1). Drill answers are graded and recorded by the server
+    on the practice check route; a client-reported result is not accepted."""
+    raise HTTPException(
+        status_code=410,
+        detail="Trap drill answers are now checked on the server. Start the drill with /trap-drill/start.",
     )
-    # PR-8 (shadow only, gated behind FF_TRAP_DRILL_MASTERY_SHADOW): observe the
-    # would-be mastery/revision for this drill session. Best-effort — never breaks
-    # the drill-logging response, never writes live mastery.
-    if result.get("inserted"):
-        try:
-            record_trap_drill_shadow(
-                sb, user_id=user_id, exam_id=exam_row["id"], drill_seed=body.drill_seed
-            )
-        except Exception as exc:  # noqa: BLE001
-            logger.warning("trap_drill shadow record failed: %s", exc)
-    return {"exam_id": exam_row["id"], **result}
 
 
 @router.get("/exams/{slug}/eligibility-rules")

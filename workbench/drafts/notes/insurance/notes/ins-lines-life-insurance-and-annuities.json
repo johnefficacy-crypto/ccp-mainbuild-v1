@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-lines-life-insurance-and-annuities",
+  "title": "Life insurance and annuities: products and policy mechanics",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Insurance Lines & Products",
+    "topic_id": "fcd3b391-bd43-407a-be25-95f7327ff0af",
+    "microtopic_id": "e3ac9a58-2cb2-4dde-815c-54edb8cbf435",
+    "microtopic_name": "Life insurance and annuities"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938, Sections 38 (assignment), 39 (nomination) and 45",
+    "IRDAI (Insurance Products) Regulations, 2024, and master circular on life insurance products, 2024",
+    "IRDAI Annual Report 2023-24 (penetration and density)"
+  ],
+  "one_line": "Life insurance pays on death (term, whole life) or on survival as well (endowment, money-back, ULIP); an annuity reverses the flow, turning a purchase price into income for life.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "term",
+      "prompt": "What does a term policy pay?",
+      "answer": "The sum assured on death within the term; nothing on survival (pure protection).",
+      "section_key": "products"
+    },
+    {
+      "key": "endowment",
+      "prompt": "What does an endowment policy pay?",
+      "answer": "The sum assured on death within the term or on survival to maturity, usually with bonuses.",
+      "section_key": "products"
+    },
+    {
+      "key": "annuity",
+      "prompt": "What is an immediate annuity?",
+      "answer": "A single purchase price buys income that starts at once and continues for life.",
+      "section_key": "annuities"
+    },
+    {
+      "key": "nomination",
+      "prompt": "Which sections cover assignment and nomination?",
+      "answer": "Section 38 (assignment) and Section 39 (nomination) of the Insurance Act, 1938.",
+      "section_key": "mechanics"
+    },
+    {
+      "key": "paid-up",
+      "prompt": "How is paid-up value computed?",
+      "answer": "Sum assured x premiums paid / premiums payable, plus vested bonuses.",
+      "section_key": "mechanics"
+    },
+    {
+      "key": "penetration",
+      "prompt": "What was India's insurance penetration in 2023-24?",
+      "answer": "3.7% of GDP: life 2.8%, non-life 1.0%.",
+      "section_key": "market"
+    },
+    {
+      "key": "density",
+      "prompt": "What was insurance density in 2023-24?",
+      "answer": "US$ 95 per person: life 70, non-life 25.",
+      "section_key": "market"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two opposite risks",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Life insurance protects dependants against the financial loss of a **premature death**. An annuity protects the person against the opposite risk, **outliving savings**. Insurers hold both risks, and to some degree they offset each other. Both are long-term contracts priced on mortality, interest and expenses (see the note on insurance pricing). NPS exit rules that force the purchase of an annuity are covered in the pension-sector note on NPS exit."
+        }
+      ]
+    },
+    {
+      "key": "products",
+      "title": "Life insurance products",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Product",
+            "Pays on death",
+            "Pays on survival",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Term assurance",
+              "Sum assured",
+              "Nothing",
+              "Cheapest cover; no surrender value in pure term plans"
+            ],
+            [
+              "Whole life",
+              "Sum assured whenever death occurs",
+              "Not applicable",
+              "Cover for life; premiums may be limited to a period"
+            ],
+            [
+              "Endowment",
+              "Sum assured plus bonuses",
+              "Sum assured plus bonuses at maturity",
+              "Savings with cover"
+            ],
+            [
+              "Money-back",
+              "Full sum assured",
+              "Part of sum assured at intervals; balance at maturity",
+              "Periodic survival benefits"
+            ],
+            [
+              "Unit-linked (ULIP)",
+              "Higher of sum assured and fund value (typical)",
+              "Fund value",
+              "Market-linked; five-year lock-in"
+            ],
+            [
+              "Group term",
+              "Sum assured per member",
+              "Nothing",
+              "One master policy; yearly renewable"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Participating (with-profits)",
+              "definition": "Policy shares in surplus through **simple reversionary bonus** (added yearly, paid with the claim) and **terminal bonus**."
+            },
+            {
+              "term": "Rider",
+              "definition": "Add-on cover attached to a base policy: accidental death, critical illness, waiver of premium."
+            },
+            {
+              "term": "Human life value",
+              "definition": "Present value of the income a person would have earned for dependants; a basis for deciding the sum assured."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "annuities",
+      "title": "Annuities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Feature"
+          ],
+          "rows": [
+            [
+              "Immediate annuity",
+              "Lump-sum purchase price; payments begin at once"
+            ],
+            [
+              "Deferred annuity",
+              "Premiums accumulate during a deferment period; payments begin on the vesting date"
+            ],
+            [
+              "Life annuity",
+              "Paid as long as the annuitant lives; stops at death"
+            ],
+            [
+              "Annuity certain and life thereafter",
+              "Guaranteed for 5, 10, 15 or 20 years even if the annuitant dies, and for life thereafter"
+            ],
+            [
+              "Life annuity with return of purchase price",
+              "Income for life; purchase price returned to the nominee on death"
+            ],
+            [
+              "Joint-life, last-survivor annuity",
+              "Continues until the second of two lives (usually spouses) dies"
+            ],
+            [
+              "Increasing annuity",
+              "Payment rises at a fixed rate each year"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **annuity rate** falls as guarantees are added: a plain life annuity pays the most per rupee of purchase price, and return of purchase price the least. Annuity income is taxable. At vesting of a deferred pension plan, part of the corpus may be **commuted** to a lump sum and the rest must buy an annuity."
+        }
+      ]
+    },
+    {
+      "key": "mechanics",
+      "title": "Policy mechanics",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nomination (Section 39)",
+              "text": "The policyholder names who receives the money on death. Since 2015, parents, spouse and children named as nominees are **beneficial nominees** entitled to the proceeds."
+            },
+            {
+              "label": "Assignment (Section 38)",
+              "text": "Transfer of rights in the policy, absolutely or conditionally, for example to a lender. Assignment cancels an existing nomination, except assignment to the insurer for a policy loan."
+            },
+            {
+              "label": "Lapse and revival",
+              "text": "Unpaid premium after the grace period lapses the policy; it can be revived within the period the insurer allows, on paying arrears."
+            },
+            {
+              "label": "Paid-up value",
+              "text": "If premiums stop after the minimum period, cover continues at a reduced sum assured."
+            },
+            {
+              "label": "Surrender value",
+              "text": "Cash paid if the policy is given up early; the higher of guaranteed and special surrender value."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Paid-up value",
+          "latex": "\\text{Paid-up value} = \\text{Sum assured} \\times \\frac{\\text{Number of premiums paid}}{\\text{Number of premiums payable}} + \\text{Vested bonuses}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A 20-year endowment policy for ₹10 lakh with annual premiums is discontinued after 8 premiums. Vested bonuses are ₹1.2 lakh. What is the paid-up value?",
+          "steps": [
+            "Proportion paid = 8 / 20 = 0.4.",
+            "Reduced sum assured = 10 lakh x 0.4 = ₹4 lakh.",
+            "Add vested bonuses of ₹1.2 lakh."
+          ],
+          "answer": "₹5.2 lakh, payable at maturity or earlier death."
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "title": "Size of the market",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "insurance-penetration-2023-24",
+              "claim": "Insurance penetration (premium as % of GDP), 2023-24: total / life / non-life",
+              "value": "3.7% / 2.8% / 1.0%",
+              "as_of": "2024-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "insurance-density-2023-24",
+              "claim": "Insurance density (premium per capita), 2023-24: total / life / non-life",
+              "value": "US$ 95 / 70 / 25",
+              "as_of": "2024-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IRDAI"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Penetration",
+            "definition": "Premium as a percentage of GDP."
+          },
+          "b": {
+            "term": "Density",
+            "definition": "Premium per head of population, in US dollars."
+          },
+          "difference": "Penetration is relative to the economy; density is per person.",
+          "test": "Is the unit per cent or dollars?",
+          "common_error": "Quoting 3.7 as density or 95 as penetration."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Plan with no maturity benefit: term assurance."
+            },
+            {
+              "angle": "Annuity that continues to the spouse: joint-life, last-survivor."
+            },
+            {
+              "angle": "Section 38 is assignment and Section 39 is nomination (often swapped)."
+            },
+            {
+              "angle": "Paid-up value computation from premiums paid and payable."
+            },
+            {
+              "angle": "Penetration 3.7% (life 2.8%, non-life 1.0%) and density US$ 95 for 2023-24."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

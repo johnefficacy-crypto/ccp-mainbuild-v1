@@ -1,0 +1,307 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-irrigation-projects-command-area",
+  "title": "Irrigation projects: major, medium and minor classes and command area terms",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "877cb0e3-c1c7-4158-a635-690eb035a72c",
+    "microtopic_name": "Irrigation projects and command area classification"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Central Water Commission: Guidelines for Preparation of Detailed Project Reports of Irrigation and Multipurpose Projects",
+    "Ministry of Jal Shakti: Command Area Development and Water Management programme guidelines",
+    "Cabinet decision on Modernisation of Command Area Development and Water Management, April 2025",
+    "Constitution of India: Seventh Schedule, State List Entry 17 and Union List Entry 56; Article 262"
+  ],
+  "one_line": "Projects are classed by culturable command area: major above 10,000 hectares, medium 2,000 to 10,000 and minor up to 2,000; command area development closes the gap between potential created and used.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "major",
+      "prompt": "What culturable command area makes an irrigation project 'major'?",
+      "answer": "More than 10,000 hectares.",
+      "section_key": "classes"
+    },
+    {
+      "key": "medium-minor",
+      "prompt": "What are the limits for medium and minor irrigation projects?",
+      "answer": "Medium: above 2,000 and up to 10,000 hectares of culturable command area; minor: 2,000 hectares or less.",
+      "section_key": "classes"
+    },
+    {
+      "key": "cca",
+      "prompt": "Define culturable command area (CCA).",
+      "answer": "Gross command area minus land that cannot be cultivated, such as habitations, roads, ponds and forest.",
+      "section_key": "terms"
+    },
+    {
+      "key": "cadp",
+      "prompt": "When did the Command Area Development Programme begin and why?",
+      "answer": "1974-75, to close the gap between irrigation potential created and potential utilised through on-farm works.",
+      "section_key": "cad"
+    },
+    {
+      "key": "warabandi",
+      "prompt": "What is warabandi?",
+      "answer": "Rotational water supply: each farmer on a water course gets water on a fixed day for a time proportional to the holding.",
+      "section_key": "cad"
+    },
+    {
+      "key": "bcr",
+      "prompt": "What benefit–cost ratio must a major or medium irrigation project show?",
+      "answer": "At least 1.5; 1.0 is accepted for projects in drought-prone areas.",
+      "section_key": "appraisal"
+    },
+    {
+      "key": "state-subject",
+      "prompt": "Under which constitutional entry is irrigation a State subject?",
+      "answer": "Entry 17 of the State List, subject to Entry 56 of the Union List on inter-State rivers.",
+      "section_key": "appraisal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the classification matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The size class of an irrigation project decides who appraises it, how it is funded and where it is counted in statistics. Until **1978-79** projects were classed by **cost**; since then the Planning Commission norm has been **culturable command area (CCA)**. Minor irrigation, mostly wells and tube wells owned by farmers and financed by bank credit, now provides most of India's irrigated area. Coverage numbers are in the note on irrigation coverage and statistics; canal structures and pumps are in the note on irrigation engineering and lift irrigation."
+        }
+      ]
+    },
+    {
+      "key": "classes",
+      "title": "Major, medium and minor",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Culturable command area",
+            "Typical works"
+          ],
+          "rows": [
+            [
+              "Major",
+              "More than 10,000 ha",
+              "Large dams and canal systems, multipurpose river valley projects"
+            ],
+            [
+              "Medium",
+              "More than 2,000 ha and up to 10,000 ha",
+              "Smaller reservoirs and diversion schemes"
+            ],
+            [
+              "Minor",
+              "2,000 ha or less",
+              "Surface: tanks, small diversions, surface lift. Groundwater: dug wells, shallow and deep tube wells"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Ultimate irrigation potential",
+            "Million ha"
+          ],
+          "rows": [
+            [
+              "Major and medium",
+              "58.47"
+            ],
+            [
+              "Minor",
+              "81.43"
+            ],
+            [
+              "Total",
+              "139.90"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Multipurpose project",
+              "text": "Serves irrigation with hydropower, flood control, drinking water or navigation. The **Damodar Valley Corporation (1948)** was the first, modelled on the Tennessee Valley Authority."
+            },
+            {
+              "label": "Examples",
+              "text": "**Bhakra–Nangal** (Sutlej), **Hirakud** (Mahanadi, Odisha), **Nagarjuna Sagar** (Krishna), **Sardar Sarovar** (Narmada, Gujarat), **Tehri** (Bhagirathi, Uttarakhand), **Indira Gandhi Canal** (Rajasthan, from Harike barrage), **Polavaram** (Godavari, Andhra Pradesh, a national project)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Command area terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gross command area (GCA)",
+              "definition": "Total area, bounded by drainage limits, that a canal system can physically command by gravity."
+            },
+            {
+              "term": "Culturable command area (CCA)",
+              "definition": "The cultivable part of the GCA: GCA minus uncultivable land."
+            },
+            {
+              "term": "Intensity of irrigation",
+              "definition": "Percentage of the CCA proposed to be irrigated in a season or a year; the annual figure can exceed 100%."
+            },
+            {
+              "term": "Irrigation potential created (IPC)",
+              "definition": "Area that can be irrigated from the works built so far."
+            },
+            {
+              "term": "Irrigation potential utilised (IPU)",
+              "definition": "Area actually irrigated by farmers; it lags IPC when field channels, land levelling or maintenance are missing."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A canal project has a gross command area of 12,000 ha, of which 15% is uncultivable. Irrigation intensity is 60% in kharif and 45% in rabi. Classify the project and find the area irrigated each season and the annual intensity.",
+          "steps": [
+            "CCA = 12,000 × (1 − 0.15) = 10,200 ha; above 10,000 ha, so it is a major project.",
+            "Kharif area = 10,200 × 0.60 = 6,120 ha.",
+            "Rabi area = 10,200 × 0.45 = 4,590 ha.",
+            "Annual intensity = 60% + 45% = 105%."
+          ],
+          "answer": "Major project; 6,120 ha in kharif and 4,590 ha in rabi; annual irrigation intensity 105%."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Gross command area",
+            "definition": "Whole area a canal can command, including villages, roads, ponds and barren land."
+          },
+          "b": {
+            "term": "Culturable command area",
+            "definition": "Only the cultivable land within the gross command area; the base for project classification."
+          },
+          "difference": "CCA excludes uncultivable land; GCA includes it.",
+          "test": "Classification limits (2,000 and 10,000 ha) always refer to CCA.",
+          "common_error": "Classifying a project on gross command area or on cost, the pre-1978 basis."
+        }
+      ]
+    },
+    {
+      "key": "cad",
+      "title": "Command area development",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Programme",
+              "text": "The **Command Area Development Programme** started in **1974-75**, was renamed **Command Area Development and Water Management (CADWM)** in **2004**, and has run under **Har Khet Ko Pani of PMKSY** since 2015-16."
+            },
+            {
+              "label": "On-farm development",
+              "text": "Field channels and drains, land levelling and shaping, and realignment of field boundaries."
+            },
+            {
+              "label": "Warabandi",
+              "text": "Rotational supply by fixed turns, the practice in north-west India's canal commands."
+            },
+            {
+              "label": "Participatory irrigation management",
+              "text": "Farmers' **Water Users' Associations** take over operation, maintenance and water-charge collection below the outlet."
+            },
+            {
+              "label": "M-CADWM",
+              "text": "Modernisation sub-scheme approved in **April 2025**, **₹1,600 crore** for 2025-26, piloting pressurised piped supply to the farm gate with water accounting."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mcadwm-outlay",
+              "claim": "M-CADWM sub-scheme of PMKSY: outlay for 2025-26",
+              "value": "₹1,600 crore",
+              "as_of": "2025-04-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "appraisal",
+      "title": "Appraisal, law and finance",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution",
+              "text": "Water, including irrigation and canals, is **Entry 17 of the State List**; Parliament regulates inter-State rivers under **Entry 56 of the Union List**, and **Article 262** covers inter-State water disputes."
+            },
+            {
+              "label": "Technical clearance",
+              "text": "The **Central Water Commission** (set up **1945**) examines major and medium projects on inter-State rivers; an Advisory Committee of the Department of Water Resources accords techno-economic acceptance."
+            },
+            {
+              "label": "Viability",
+              "text": "Benefit–cost ratio of at least **1.5**, relaxed to **1.0** for drought-prone areas."
+            },
+            {
+              "label": "Central support",
+              "text": "**AIBP** (1996-97) and the **National Projects** scheme (2008) fund completion of large projects."
+            },
+            {
+              "label": "NABARD",
+              "text": "The **Long Term Irrigation Fund** finances the 99 prioritised AIBP projects; **RIDF** loans to States cover minor and medium irrigation; refinance supports bank lending for farmer-owned minor irrigation."
+            },
+            {
+              "label": "Dam safety",
+              "text": "The **Dam Safety Act, 2021** set up the National Dam Safety Authority."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "CCA limit for a major project: above 10,000 ha (distractors: 2,000 ha, 5,000 ha, 20,000 ha)."
+            },
+            {
+              "angle": "Basis of classification since 1978-79: culturable command area (distractors: cost, gross command area, storage capacity)."
+            },
+            {
+              "angle": "Command Area Development Programme began in 1974-75 (distractors: 1996-97 for AIBP, 2015 for PMKSY)."
+            },
+            {
+              "angle": "Warabandi means rotational distribution of canal water by fixed turns (distractor: land consolidation)."
+            },
+            {
+              "angle": "Project and river matching: Hirakud on the Mahanadi, Nagarjuna Sagar on the Krishna, Tehri on the Bhagirathi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

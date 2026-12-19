@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-eco-environmental-clearance-and-industrial-approvals",
+  "title": "Environmental clearance and industrial approvals",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Economy",
+    "topic_id": "40066b89-bcfd-4ffc-8a68-73158a678dc9",
+    "microtopic_id": "afc33796-d20d-4103-a4d0-f88f8e3e1087",
+    "microtopic_name": "Environmental clearance and industrial approvals"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Environment Impact Assessment Notification, 2006 (under the Environment (Protection) Act, 1986)",
+    "Ministry of Environment, Forest and Climate Change, PARIVESH",
+    "Department for Promotion of Industry and Internal Trade",
+    "National Green Tribunal Act, 2010"
+  ],
+  "one_line": "Projects need environmental clearance under the EIA Notification, 2006, forest and wildlife clearances where land is affected, and pollution-control consents; PARIVESH and the National Single Window System process approvals online.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "eia",
+      "prompt": "Under which law is environmental clearance required?",
+      "answer": "The EIA Notification, 2006, issued under the Environment (Protection) Act, 1986.",
+      "section_key": "ec"
+    },
+    {
+      "key": "ab",
+      "prompt": "Who appraises Category A and Category B projects?",
+      "answer": "Category A: the Central Government (Expert Appraisal Committee). Category B: State authorities (SEIAA and SEAC).",
+      "section_key": "ec"
+    },
+    {
+      "key": "stages",
+      "prompt": "Name the four stages of environmental clearance.",
+      "answer": "Screening, scoping, public consultation and appraisal.",
+      "section_key": "ec"
+    },
+    {
+      "key": "parivesh",
+      "prompt": "What is PARIVESH?",
+      "answer": "The single-window portal for environment, forest, wildlife and coastal clearances.",
+      "section_key": "ec"
+    },
+    {
+      "key": "ngt",
+      "prompt": "When was the National Green Tribunal set up?",
+      "answer": "2010; principal bench in New Delhi.",
+      "section_key": "bodies"
+    },
+    {
+      "key": "licence",
+      "prompt": "Which industries still need an industrial licence?",
+      "answer": "Tobacco products, defence equipment, hazardous chemicals and industrial explosives.",
+      "section_key": "industry"
+    },
+    {
+      "key": "pli",
+      "prompt": "What is the PLI scheme?",
+      "answer": "Production Linked Incentive: incentives on incremental sales in 14 sectors, from 2020.",
+      "section_key": "industry"
+    }
+  ],
+  "sections": [
+    {
+      "key": "ec",
+      "title": "Environmental clearance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Screening",
+              "For Category B: decide B1 (needs an EIA report) or B2 (does not)"
+            ],
+            [
+              "Scoping",
+              "Terms of reference for the EIA study are fixed"
+            ],
+            [
+              "Public consultation",
+              "Public hearing near the site and written responses; some projects are exempt"
+            ],
+            [
+              "Appraisal",
+              "Expert committee examines and recommends grant or rejection"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Projects",
+            "Authority"
+          ],
+          "rows": [
+            [
+              "A",
+              "Large or sensitive projects; those near protected areas or inter-State boundaries",
+              "MoEFCC, on the advice of the **Expert Appraisal Committee**"
+            ],
+            [
+              "B",
+              "Smaller projects",
+              "**State Environment Impact Assessment Authority**, advised by the State Expert Appraisal Committee"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The first EIA notification was issued in **1994**; the present one in **2006**; a 2020 draft was not finalised."
+            },
+            {
+              "text": "**Forest clearance** for diversion of forest land: Van (Sanrakshan Evam Samvardhan) Adhiniyam, 1980, in two stages, with **compensatory afforestation** (CAMPA Act, 2016)."
+            },
+            {
+              "text": "**Wildlife clearance**: Standing Committee of the National Board for Wildlife, for projects in or around protected areas and eco-sensitive zones."
+            },
+            {
+              "text": "**Coastal Regulation Zone** clearance: CRZ Notification, 2019."
+            },
+            {
+              "text": "**Consent to Establish** and **Consent to Operate** from the State Pollution Control Board under the Water Act, 1974 and the Air Act, 1981."
+            },
+            {
+              "text": "Industries are grouped by pollution index: **red, orange, green, white**; white needs no consent."
+            },
+            {
+              "text": "**PARIVESH** (2018) handles the clearances online."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bodies",
+      "title": "Bodies and instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body or instrument",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Central Pollution Control Board",
+              "1974; standards and monitoring"
+            ],
+            [
+              "**National Green Tribunal**",
+              "NGT Act, 2010; principal bench New Delhi; zones at Bhopal, Pune, Kolkata, Chennai; disposes of cases within six months as a goal; appeal to the Supreme Court"
+            ],
+            [
+              "Environment (Protection) Act",
+              "1986; umbrella law"
+            ],
+            [
+              "Public Liability Insurance Act",
+              "1991; relief to victims of hazardous accidents"
+            ],
+            [
+              "Extended Producer Responsibility",
+              "Producers must collect and recycle plastic, e-waste, batteries, tyres"
+            ],
+            [
+              "Green Credit Programme",
+              "2023; credits for voluntary environmental action"
+            ],
+            [
+              "Carbon Credit Trading Scheme",
+              "2023; Indian carbon market under the Energy Conservation Act"
+            ],
+            [
+              "Polluter pays; precautionary principle; public trust",
+              "Principles applied by Indian courts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "industry",
+      "title": "Industrial approvals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Industrial licensing",
+              "Abolished for most industries in 1991; compulsory only for a short list on security, health and safety grounds"
+            ],
+            [
+              "Reserved for the public sector",
+              "Atomic energy and specified railway operations"
+            ],
+            [
+              "DPIIT",
+              "Department for Promotion of Industry and Internal Trade; FDI policy"
+            ],
+            [
+              "FDI routes",
+              "Automatic route (no prior approval) and government route; the Foreign Investment Promotion Board was abolished in 2017"
+            ],
+            [
+              "**National Single Window System**",
+              "2021; one portal for central and State approvals"
+            ],
+            [
+              "Make in India",
+              "25 September 2014"
+            ],
+            [
+              "**PLI scheme**",
+              "2020; 14 sectors; outlay about ₹1.97 lakh crore"
+            ],
+            [
+              "Jan Vishwas Act",
+              "2023; decriminalised 183 provisions in 42 laws"
+            ],
+            [
+              "Business Reforms Action Plan",
+              "DPIIT ranking of States on ease of doing business"
+            ],
+            [
+              "Special Economic Zones",
+              "SEZ Act, 2005"
+            ],
+            [
+              "PM MITRA; National Industrial Corridor Programme",
+              "Textile parks; industrial cities along corridors"
+            ],
+            [
+              "Udyam registration",
+              "For MSMEs; classification by investment and turnover"
+            ],
+            [
+              "Bureau of Indian Standards",
+              "BIS Act, 2016; ISI mark; hallmarking"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A company plans a large thermal power plant on 300 hectares, of which 40 hectares are forest land, 6 km from a wildlife sanctuary. List the approvals needed and the authority for each.",
+          "steps": [
+            "Environmental clearance: Category A; MoEFCC on the Expert Appraisal Committee's advice, after scoping, an EIA study and a public hearing.",
+            "Forest clearance for 40 hectares: Central Government under the 1980 Act, in two stages, with compensatory afforestation.",
+            "Wildlife clearance if the site falls in the sanctuary's eco-sensitive zone: Standing Committee of the National Board for Wildlife.",
+            "Consent to Establish, and later Consent to Operate: State Pollution Control Board.",
+            "Applications go through PARIVESH; other industrial approvals through the National Single Window System."
+          ],
+          "answer": "Four sets of approvals: environmental, forest, wildlife and pollution-control consents."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Environmental clearance",
+            "definition": "Under the EIA Notification; looks at overall environmental impact."
+          },
+          "b": {
+            "term": "Forest clearance",
+            "definition": "Under the forest conservation law; for diverting forest land."
+          },
+          "difference": "Different laws and committees.",
+          "test": "A project may need both.",
+          "common_error": "Treating forest clearance as part of the EIA process."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Consent to Establish",
+            "definition": "Before construction."
+          },
+          "b": {
+            "term": "Consent to Operate",
+            "definition": "Before starting production."
+          },
+          "difference": "Two consents from the State board.",
+          "test": "Both are under the Water and Air Acts.",
+          "common_error": "Saying consents are issued by the NGT."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can the NGT hear any environmental case?",
+              "a": "It hears civil cases under the seven laws in its Schedule, such as the Water, Air, Environment and Forest Conservation Acts. The Wildlife (Protection) Act, 1972 is not in the Schedule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Environmental clearance is governed by the EIA Notification, 2006."
+            },
+            {
+              "angle": "Category A projects are appraised at the central level."
+            },
+            {
+              "angle": "PARIVESH is the single-window clearance portal."
+            },
+            {
+              "angle": "The National Green Tribunal was established in 2010."
+            },
+            {
+              "angle": "The PLI scheme covers 14 sectors."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

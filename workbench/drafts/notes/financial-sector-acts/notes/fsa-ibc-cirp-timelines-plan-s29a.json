@@ -1,0 +1,281 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-ibc-cirp-timelines-plan-s29a",
+  "title": "IBC: CIRP timelines, the resolution plan and Section 29A",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insolvency and Bankruptcy Code, 2016",
+    "topic_id": "65c6b768-c582-43f3-8d70-70bd7271868c",
+    "microtopic_id": "7e1a695a-20db-4d69-86d1-bb9f125770f8",
+    "microtopic_name": "IBC — CIRP timelines, resolution plan and s.29A ineligibility"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insolvency and Bankruptcy Code, 2016, Sections 12, 12A, 29A, 30 to 32A, 240A",
+    "IBBI (Insolvency Resolution Process for Corporate Persons) Regulations, 2016",
+    "Committee of Creditors of Essar Steel v. Satish Kumar Gupta (Supreme Court, 2019)",
+    "Insolvency and Bankruptcy Code (Amendment) Act, 2026"
+  ],
+  "one_line": "CIRP must finish in 180 days, extendable by 90, within an outer limit of 330 days; a plan needs 66% of the committee of creditors and an applicant who clears Section 29A.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s12",
+      "prompt": "What is the time limit for CIRP under Section 12?",
+      "answer": "180 days from admission; one extension of up to 90 days if 66% of the committee of creditors agrees.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "outer-limit",
+      "prompt": "What is the outer limit including litigation time?",
+      "answer": "330 days from the insolvency commencement date, added in 2019; Essar Steel (2019) allows more only in exceptional cases.",
+      "section_key": "timeline"
+    },
+    {
+      "key": "plan-vote",
+      "prompt": "What vote approves a resolution plan under Section 30(4)?",
+      "answer": "Not less than 66% of the voting share of the financial creditors.",
+      "section_key": "plan"
+    },
+    {
+      "key": "oc-floor",
+      "prompt": "What minimum must a plan pay operational creditors?",
+      "answer": "The higher of their liquidation entitlement under Section 53 and what they would get if the plan amount were distributed in the Section 53 order.",
+      "section_key": "plan"
+    },
+    {
+      "key": "s31",
+      "prompt": "Whom does an approved plan bind under Section 31?",
+      "answer": "The debtor, its employees, members, creditors, guarantors and other stakeholders, including governments and local authorities owed statutory dues.",
+      "section_key": "plan"
+    },
+    {
+      "key": "npa-year",
+      "prompt": "When does an NPA make a person ineligible under Section 29A(c)?",
+      "answer": "When the account has been an NPA for at least one year before CIRP commenced, unless all overdue amounts are paid before the plan is submitted.",
+      "section_key": "s29a"
+    },
+    {
+      "key": "msme",
+      "prompt": "Which Section 29A clauses do not apply to MSMEs?",
+      "answer": "Clauses (c) and (h), by virtue of Section 240A, so MSME promoters who are not wilful defaulters can bid.",
+      "section_key": "s29a"
+    }
+  ],
+  "sections": [
+    {
+      "key": "timeline",
+      "title": "The clock (Sections 12 and 12A)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CIRP is time-bound because value falls while a company sits in insolvency. Time runs from the **insolvency commencement date**, the date the NCLT admits the application."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Limit",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Normal period",
+              "**180 days**",
+              "Section 12(1)"
+            ],
+            [
+              "Single extension, on a **66%** vote of the committee of creditors (CoC)",
+              "Up to **90 days**",
+              "Section 12(2), (3)"
+            ],
+            [
+              "Outer limit including extensions and time in legal proceedings",
+              "**330 days**",
+              "Section 12(3) provisos (2019)"
+            ],
+            [
+              "Withdrawal of an admitted application",
+              "Needs **90%** of the CoC",
+              "Section 12A (2018)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In **CoC of Essar Steel v. Satish Kumar Gupta (2019)** the Supreme Court struck down the word 'mandatorily' in the 330-day proviso. The limit is the rule; the NCLT may extend it only in exceptional cases where delay is not the parties' fault."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An application is admitted on 1 April. When do the 180-day, extended and outer limits end?",
+          "steps": [
+            "180 days from 1 April ends on 28 September.",
+            "A 90-day extension, if 66% of the CoC resolves and the NCLT allows it, ends on 27 December (day 270).",
+            "The 330-day outer limit ends on 25 February of the next year (a non-leap year)."
+          ],
+          "answer": "28 September; 27 December with extension; 25 February as the outer limit."
+        }
+      ]
+    },
+    {
+      "key": "plan",
+      "title": "What a plan must contain and how it is approved",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 30(2)",
+              "text": "The plan must pay **insolvency resolution process costs** first; give **operational creditors** at least the higher of their Section 53 liquidation entitlement and their share if the plan amount were distributed in the Section 53 order; give **dissenting financial creditors** at least their liquidation entitlement; provide for management and supervision; and not contravene any law."
+            },
+            {
+              "label": "Section 30(4)",
+              "text": "The CoC approves by **66%** of voting share after weighing feasibility and viability. Its commercial wisdom is not open to review on merits (**K. Sashidhar v. Indian Overseas Bank, 2019**)."
+            },
+            {
+              "label": "Section 31",
+              "text": "The NCLT approves a compliant plan. It then binds everyone, including the **Central and State Governments** and local authorities for statutory dues (2019 amendment). Claims outside the plan are extinguished (**Ghanashyam Mishra, 2021**)."
+            },
+            {
+              "label": "Section 32A",
+              "text": "Added in 2020: the company's liability for offences committed before CIRP ends on plan approval if control passes to an unconnected person."
+            },
+            {
+              "label": "Section 33",
+              "text": "If no plan arrives in time, the NCLT rejects the plan, or the CoC so decides by 66%, the NCLT orders **liquidation**."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "66% vote",
+            "definition": "Approves a resolution plan, an extension of CIRP, or a decision to liquidate."
+          },
+          "b": {
+            "term": "90% vote",
+            "definition": "Needed only to withdraw an admitted application under Section 12A."
+          },
+          "difference": "Withdrawal needs a higher majority than approving the plan itself.",
+          "test": "Is the question about ending CIRP by settlement? Then 90%.",
+          "common_error": "Quoting 75% for plan approval; that was the figure before June 2018."
+        }
+      ]
+    },
+    {
+      "key": "s29a",
+      "title": "Section 29A: who cannot be a resolution applicant",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 29A**, in force from **23 November 2017**, stops defaulting promoters from buying back their companies at a discount. A person is ineligible if that person, or anyone acting jointly or in concert:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clause",
+            "Disqualification"
+          ],
+          "rows": [
+            [
+              "(a)",
+              "Is an undischarged insolvent"
+            ],
+            [
+              "(b)",
+              "Is a **wilful defaulter** under RBI guidelines"
+            ],
+            [
+              "(c)",
+              "Has, or controls a company that has, an account classified as **NPA for one year or more** before CIRP commenced; cured by paying all overdue amounts before submitting the plan"
+            ],
+            [
+              "(d)",
+              "Has been convicted of an offence punishable with **two years or more** under a Twelfth Schedule Act, or **seven years or more** under any law"
+            ],
+            [
+              "(e), (f)",
+              "Is disqualified as a director under the Companies Act, or barred by SEBI from the securities market"
+            ],
+            [
+              "(g)",
+              "Was in management of a debtor where a preferential, undervalued, extortionate or fraudulent transaction took place"
+            ],
+            [
+              "(h)",
+              "Gave a guarantee for a corporate debtor under the Code which was invoked and remains unpaid"
+            ],
+            [
+              "(i), (j)",
+              "Suffers a similar disability abroad, or has a **connected person** covered by (a) to (i)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Section 240A** exempts **MSMEs** from clauses (c) and (h). The same bar applies in liquidation: the liquidator cannot sell assets to a Section 29A person. The Supreme Court upheld the section in **Swiss Ribbons v. Union of India (2019)**. See the FSA note on CIRP initiation for who files, and the note on Section 53 for the liquidation order used in Section 30(2)."
+        }
+      ]
+    },
+    {
+      "key": "changes-2026",
+      "title": "2026 amendment to watch",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "s12a-2026",
+              "claim": "Withdrawal under Section 12A after the 2026 Amendment Act",
+              "value": "Reported from 26 May 2026: only on the RP's application, with 90% CoC approval, before plans are first invited",
+              "as_of": "2026-05-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Corporate Affairs"
+            },
+            {
+              "key": "cirp-limits",
+              "claim": "CIRP time limits under Section 12",
+              "value": "180 days + up to 90 days; 330 days outer limit",
+              "as_of": "2019-08-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Corporate Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Outer limit for CIRP including litigation: 330 days (distractors: 180, 270, 365)."
+            },
+            {
+              "angle": "Vote needed to approve a resolution plan: 66% (distractors: 51%, 75%, 90%)."
+            },
+            {
+              "angle": "Vote needed to withdraw under Section 12A: 90%."
+            },
+            {
+              "angle": "NPA period that triggers Section 29A(c): one year before commencement (distractors: 90 days, two years)."
+            },
+            {
+              "angle": "Section that exempts MSMEs from Section 29A(c) and (h): 240A (distractors: 32A, 12A)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

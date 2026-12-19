@@ -1,5 +1,7 @@
 import React from "react";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { api } from "../../lib/api";
+import TrapDrillLauncher from "./TrapDrillLauncher";
 
 jest.mock("../../lib/api", () => {
   const get = jest.fn();
@@ -7,8 +9,11 @@ jest.mock("../../lib/api", () => {
   return { __esModule: true, api: { get, post } };
 });
 
-import { api } from "../../lib/api";
-import TrapDrillLauncher from "./TrapDrillLauncher";
+jest.mock("../../shared/ui/core", () => {
+  const actual = jest.requireActual("../../shared/ui/core");
+  const toast = { success: jest.fn(), error: jest.fn() };
+  return { ...actual, useToast: () => toast };
+});
 
 const EMPTY_STREAK = {
   current_streak_days: 0,
@@ -17,16 +22,35 @@ const EMPTY_STREAK = {
   total_attempts: 0,
 };
 
-function _routeMock(streak = EMPTY_STREAK, drill = null) {
+const ATTEMPT = {
+  attempt_id: "att-1",
+  status: "in_progress",
+  presentation_mode: "practise",
+  duration_sec: 0,
+  questions: [
+    {
+      question_id: "bq1",
+      question_text: "Consider the following…",
+      options: [
+        { id: "bo1", option_text: "1 only", display_order: 1 },
+        { id: "bo2", option_text: "2 only", display_order: 2 },
+      ],
+      checked: false,
+      time_spent_sec: 0,
+    },
+  ],
+};
+
+function _routeMock(streak = EMPTY_STREAK, seed = 4242) {
   api.get.mockImplementation((path) => {
     if (path.endsWith("/trap-drill/streak")) return Promise.resolve(streak);
-    if (path.includes("/trap-drill")) return Promise.resolve(drill || {
-      verified_only: true,
-      questions: [],
-      total_pool_size: 0,
-      trap_annotated_pool_size: 0,
-      drill_seed: 4242,
-    });
+    if (path === "/api/study/mocks/attempts/att-1") return Promise.resolve(ATTEMPT);
+    return Promise.resolve({});
+  });
+  api.post.mockImplementation((path) => {
+    if (path.endsWith("/trap-drill/start")) {
+      return Promise.resolve({ attempt_id: "att-1", question_count: 1, drill_seed: seed });
+    }
     return Promise.resolve({});
   });
 }
@@ -60,14 +84,18 @@ test("renders launcher card with default size in heading", async () => {
   );
 });
 
-test("clicking Start drill opens the modal and fires the fetch", async () => {
+test("clicking Start drill starts a practice attempt and opens it in the practice shell", async () => {
   _routeMock();
   render(<TrapDrillLauncher examSlug="upsc-cse" topicId="t1" size={3} />);
   fireEvent.click(screen.getByTestId("trap-drill-start"));
-  await waitFor(() => screen.getByTestId("trap-drill-modal"));
-  expect(api.get).toHaveBeenCalledWith(
-    "/api/exam-intelligence/exams/upsc-cse/trap-drill?topic_id=t1&size=3"
+  await waitFor(() => screen.getByTestId("trap-drill-shell"));
+  expect(api.post).toHaveBeenCalledWith(
+    "/api/exam-intelligence/exams/upsc-cse/trap-drill/start",
+    { topic_id: "t1", size: 3, seed: null }
   );
+  expect(api.get).toHaveBeenCalledWith("/api/study/mocks/attempts/att-1");
+  // The shell, not a client-side grader: the question has a Check button.
+  expect(screen.getByTestId("trap-drill-stem")).toHaveTextContent("Consider the following");
 });
 
 test("renders streak badge when current_streak_days > 0", async () => {
@@ -92,17 +120,13 @@ test("topicId in props mentions the scoping in body copy", async () => {
 
 test("?drill_seed=N in URL auto-opens the modal and forwards the seed", async () => {
   window.history.replaceState({}, "", "/?drill_seed=99");
-  _routeMock(EMPTY_STREAK, {
-    verified_only: true,
-    questions: [],
-    total_pool_size: 0,
-    trap_annotated_pool_size: 0,
-    drill_seed: 99,
-  });
+  _routeMock(EMPTY_STREAK, 99);
   render(<TrapDrillLauncher examSlug="upsc-cse" />);
   await waitFor(() => screen.getByTestId("trap-drill-modal"));
-  // The drill fetch should carry the seed forward.
-  expect(api.get).toHaveBeenCalledWith(
-    "/api/exam-intelligence/exams/upsc-cse/trap-drill?size=5&seed=99"
+  await waitFor(() =>
+    expect(api.post).toHaveBeenCalledWith(
+      "/api/exam-intelligence/exams/upsc-cse/trap-drill/start",
+      { topic_id: null, size: 5, seed: 99 }
+    )
   );
 });

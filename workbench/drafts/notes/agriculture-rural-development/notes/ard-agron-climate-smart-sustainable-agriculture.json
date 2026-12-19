@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-climate-smart-sustainable-agriculture",
+  "title": "Climate-smart and sustainable agriculture: CSA pillars, NICRA and NMSA",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "97c43e6e-2a6d-4f0d-8688-b9f715600a61",
+    "microtopic_name": "Climate-smart and sustainable agriculture"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "FAO, Climate-Smart Agriculture: Policies, Practices and Financing (Hague Conference, 2010)",
+    "National Action Plan on Climate Change, 2008; NMSA Operational Guidelines, 2014",
+    "ICAR-CRIDA, NICRA programme documents; India's Fourth Biennial Update Report to the UNFCCC (December 2024)",
+    "NABARD Annual Report 2024-25, climate action chapter"
+  ],
+  "one_line": "Climate-smart agriculture (FAO, 2010) pursues productivity, adaptation and mitigation together; India delivers it through ICAR's NICRA (2011), the National Mission for Sustainable Agriculture and climate funds channelled by NABARD.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pillars",
+      "prompt": "What are the three pillars of climate-smart agriculture?",
+      "answer": "Sustainably raising productivity and incomes; adapting and building resilience to climate change; reducing or removing greenhouse gas emissions where possible.",
+      "section_key": "csa"
+    },
+    {
+      "key": "fao",
+      "prompt": "Who coined climate-smart agriculture, and when?",
+      "answer": "FAO, at the Hague Conference on Agriculture, Food Security and Climate Change in 2010.",
+      "section_key": "csa"
+    },
+    {
+      "key": "nicra",
+      "prompt": "When was NICRA launched and by whom?",
+      "answer": "February 2011, by ICAR; coordinated by ICAR-CRIDA, Hyderabad.",
+      "section_key": "programmes"
+    },
+    {
+      "key": "nmsa",
+      "prompt": "NMSA is one of how many NAPCC missions, and from when is it operational?",
+      "answer": "One of eight missions under the NAPCC (2008); operational from 2014-15.",
+      "section_key": "programmes"
+    },
+    {
+      "key": "ghg-share",
+      "prompt": "What share of India's gross greenhouse gas emissions comes from agriculture?",
+      "answer": "About 13.7% in 2020 (Fourth Biennial Update Report); energy is about 75.7%.",
+      "section_key": "emissions"
+    },
+    {
+      "key": "enteric",
+      "prompt": "Which is the largest source of agricultural emissions in India?",
+      "answer": "Enteric fermentation in livestock (methane), followed by agricultural soils (nitrous oxide) and rice cultivation (methane).",
+      "section_key": "emissions"
+    },
+    {
+      "key": "nabard-nie",
+      "prompt": "What are NABARD's roles in climate finance?",
+      "answer": "National Implementing Entity for the Adaptation Fund and for NAFCC; Direct Access Entity for the Green Climate Fund.",
+      "section_key": "nabard"
+    }
+  ],
+  "sections": [
+    {
+      "key": "csa",
+      "title": "Definitions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Agriculture is both a victim of climate change and a source of emissions. **Climate-smart agriculture (CSA)**, a term introduced by **FAO in 2010**, is an approach that seeks three outcomes together: higher productivity and income, adaptation and resilience, and mitigation. **Sustainable agriculture** is broader: farming that meets present food needs while conserving soil, water and biodiversity for the future, and stays economically viable and socially acceptable."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Adaptation",
+              "definition": "Adjusting practices to actual or expected climate: stress-tolerant varieties, changed sowing dates, water harvesting, insurance."
+            },
+            {
+              "term": "Mitigation",
+              "definition": "Cutting emissions or storing carbon: less flooding of rice, efficient nitrogen use, agroforestry, no residue burning."
+            },
+            {
+              "term": "Resilience",
+              "definition": "Capacity of a farm system to absorb a shock such as drought or flood and recover."
+            },
+            {
+              "term": "Conservation agriculture",
+              "definition": "Minimum soil disturbance, permanent soil cover and crop rotation; the three FAO principles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "emissions",
+      "title": "Agriculture in India's emissions",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's inventory puts agriculture second to energy. Within agriculture the gases are **methane** (from ruminants and flooded rice) and **nitrous oxide** (from fertilised soils); carbon dioxide from farm fuel is counted under energy."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Gas",
+            "Rank within agriculture",
+            "Main response"
+          ],
+          "rows": [
+            [
+              "Enteric fermentation",
+              "Methane",
+              "Largest, over half",
+              "Balanced rations, feed supplements, breed improvement"
+            ],
+            [
+              "Agricultural soils",
+              "Nitrous oxide",
+              "Second",
+              "Neem-coated urea, nano urea, leaf colour chart, soil health card doses"
+            ],
+            [
+              "Rice cultivation",
+              "Methane",
+              "Third",
+              "Alternate wetting and drying, direct seeded rice, System of Rice Intensification"
+            ],
+            [
+              "Manure management",
+              "Methane, nitrous oxide",
+              "Small",
+              "Biogas plants"
+            ],
+            [
+              "Field burning of residues",
+              "Methane, nitrous oxide",
+              "Smallest",
+              "In-situ residue management"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "agri-ghg-share",
+              "claim": "Share of agriculture in India's gross greenhouse gas emissions",
+              "value": "About 13.7% (energy about 75.7%, industrial processes about 8.1%, waste about 2.6%), inventory year 2020",
+              "as_of": "2024-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Environment, Forest and Climate Change (BUR-4)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "See the note on climate change and emission reports for the inventory, the Nationally Determined Contribution and reporting cycles."
+        }
+      ]
+    },
+    {
+      "key": "programmes",
+      "title": "Programmes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NICRA",
+              "text": "National Innovations in Climate Resilient Agriculture (originally National Initiative), launched by **ICAR in February 2011**. Components: strategic research, technology demonstration, capacity building and sponsored research. Demonstrations run through Krishi Vigyan Kendras in **151 climatically vulnerable districts**, building climate-resilient villages with custom hiring centres, seed and fodder banks."
+            },
+            {
+              "label": "NMSA",
+              "text": "National Mission for Sustainable Agriculture, one of the **eight NAPCC missions** (NAPCC released 30 June 2008), operational from **2014-15** under the Department of Agriculture and Farmers Welfare. Original components: Rainfed Area Development, On-Farm Water Management, Soil Health Management, and climate change monitoring and networking. Organic farming schemes and agroforestry were later housed under it."
+            },
+            {
+              "label": "Contingency plans",
+              "text": "ICAR-CRIDA has prepared district agricultural contingency plans for delayed monsoon, drought, flood and heat wave."
+            },
+            {
+              "label": "Varieties",
+              "text": "In August 2024 the Prime Minister released **109 climate-resilient and biofortified varieties of 61 crops**. Examples of stress tolerance: Sahbhagi Dhan (drought), Swarna-Sub1 (submergence)."
+            },
+            {
+              "label": "Carbon markets",
+              "text": "The Carbon Credit Trading Scheme, 2023 and the agriculture ministry's framework for a voluntary carbon market in agriculture (January 2024) allow farmers' groups to earn credits for practices such as alternate wetting and drying."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nicra-districts",
+              "claim": "Districts covered by NICRA technology demonstrations through KVKs",
+              "value": "151 climatically vulnerable districts",
+              "as_of": "2024-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR-CRIDA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "practices",
+      "title": "Practices and what each achieves",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Practice",
+            "Productivity",
+            "Adaptation",
+            "Mitigation"
+          ],
+          "rows": [
+            [
+              "Direct seeded rice",
+              "Saves labour and time",
+              "Needs less water",
+              "Less methane than puddled rice"
+            ],
+            [
+              "Alternate wetting and drying",
+              "Yield maintained",
+              "Saves irrigation water",
+              "Cuts methane from rice fields"
+            ],
+            [
+              "Zero tillage with residue (Happy Seeder)",
+              "Timely wheat sowing",
+              "Mulch buffers heat",
+              "Avoids burning; saves diesel"
+            ],
+            [
+              "Micro-irrigation and fertigation",
+              "Higher yield per drop",
+              "Copes with dry spells",
+              "Less pumping energy and nitrogen loss"
+            ],
+            [
+              "Agroforestry",
+              "Extra income from trees",
+              "Shelter, diversified risk",
+              "Stores carbon"
+            ],
+            [
+              "Laser land levelling",
+              "Uniform crop stand",
+              "Saves water",
+              "Less pumping"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A 2 ha rice farm applies 1,400 mm of irrigation under continuous flooding. Alternate wetting and drying saves 25% of water. How much water is saved per season, in cubic metres?",
+          "steps": [
+            "1 mm of water on 1 ha equals 10 cubic metres.",
+            "Flooded use: 1,400 mm x 10 x 2 ha = 28,000 cubic metres.",
+            "Saving at 25%: 28,000 x 0.25 = 7,000 cubic metres."
+          ],
+          "answer": "7,000 cubic metres per season, with lower methane emission as a co-benefit."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Adaptation",
+            "definition": "Changing practices to reduce damage from climate change, such as drought-tolerant varieties or farm ponds."
+          },
+          "b": {
+            "term": "Mitigation",
+            "definition": "Reducing emissions or increasing carbon sinks, such as alternate wetting and drying or agroforestry."
+          },
+          "difference": "Adaptation manages the impact; mitigation tackles the cause.",
+          "test": "Ask whether the measure lowers greenhouse gases (mitigation) or lowers loss from weather (adaptation).",
+          "common_error": "Calling crop insurance or contingency planning mitigation; both are adaptation."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Adaptation Fund",
+              "text": "NABARD is India's **National Implementing Entity**, accredited in 2012, for the UNFCCC Adaptation Fund."
+            },
+            {
+              "label": "Green Climate Fund",
+              "text": "Accredited as a **Direct Access Entity** in 2015."
+            },
+            {
+              "label": "NAFCC",
+              "text": "National Implementing Entity for the Government's **National Adaptation Fund for Climate Change**, set up in 2015-16 for adaptation projects in vulnerable States."
+            },
+            {
+              "label": "Own programmes",
+              "text": "Climate-proofing of watersheds, the JIVA agro-ecology programme in watershed and tribal development projects, and a Climate Change Fund created from its profits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Three pillars of CSA: productivity, adaptation, mitigation (distractor: profitability, subsidy)."
+            },
+            {
+              "angle": "NICRA: launched 2011 by ICAR; nodal institute CRIDA, Hyderabad (distractors: NABARD, 2008)."
+            },
+            {
+              "angle": "NMSA is a mission under the NAPCC (eight missions, 2008); operational 2014-15."
+            },
+            {
+              "angle": "Largest agricultural emission source in India: enteric fermentation (distractors: rice cultivation, residue burning)."
+            },
+            {
+              "angle": "NABARD is National Implementing Entity for the Adaptation Fund and NAFCC and Direct Access Entity for the GCF."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-lr-structure-of-arguments",
+  "title": "Structure of arguments: propositions, square of opposition, syllogism",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Logical Reasoning",
+    "topic_id": "2d62d4c9-cb38-40ea-855b-7df4f7a5455f",
+    "microtopic_id": "bcc3e4f2-b237-4baa-b89d-64e9dd7a9a22",
+    "microtopic_name": "Understanding the structure of arguments"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit V Logical Reasoning (National Testing Agency)",
+    "Irving M. Copi, Carl Cohen and Kenneth McMahon, Introduction to Logic",
+    "Patrick J. Hurley, A Concise Introduction to Logic"
+  ],
+  "one_line": "Categorical propositions are A, E, I and O; the square of opposition relates them as contradictories, contraries, subcontraries and subalterns; valid syllogisms obey distribution rules.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "aeio",
+      "prompt": "State the four categorical propositions.",
+      "answer": "A: All S are P. E: No S is P. I: Some S are P. O: Some S are not P.",
+      "section_key": "propositions"
+    },
+    {
+      "key": "distrib",
+      "prompt": "Which terms are distributed in A, E, I, O?",
+      "answer": "A: subject only. E: both. I: neither. O: predicate only.",
+      "section_key": "propositions"
+    },
+    {
+      "key": "contradict",
+      "prompt": "Which pairs are contradictories?",
+      "answer": "A and O; E and I. One must be true and the other false.",
+      "section_key": "square"
+    },
+    {
+      "key": "contrary",
+      "prompt": "What is the rule for contraries (A and E)?",
+      "answer": "Both cannot be true together; both can be false.",
+      "section_key": "square"
+    },
+    {
+      "key": "subcontrary",
+      "prompt": "What is the rule for subcontraries (I and O)?",
+      "answer": "Both cannot be false together; both can be true.",
+      "section_key": "square"
+    },
+    {
+      "key": "middle",
+      "prompt": "What is the fallacy when the middle term is never distributed?",
+      "answer": "Fallacy of the undistributed middle.",
+      "section_key": "syllogism"
+    },
+    {
+      "key": "connotation",
+      "prompt": "How do connotation and denotation vary?",
+      "answer": "Inversely: as a term's connotation (intension) increases, its denotation (extension) decreases.",
+      "section_key": "language"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Arguments and their parts",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **argument** is a set of propositions in which one, the **conclusion**, is claimed to follow from the others, the **premises**. Indicator words: premise (since, because, for, given that); conclusion (therefore, hence, thus, so, consequently). The syllabus lists argument forms, categorical propositions, mood and figure, fallacies, uses of language, connotation and denotation, and the classical square of opposition."
+        }
+      ]
+    },
+    {
+      "key": "propositions",
+      "title": "Categorical propositions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Code",
+            "Form",
+            "Quantity, quality",
+            "Distributed terms"
+          ],
+          "rows": [
+            [
+              "**A**",
+              "All S are P",
+              "Universal affirmative",
+              "S only"
+            ],
+            [
+              "**E**",
+              "No S is P",
+              "Universal negative",
+              "S and P"
+            ],
+            [
+              "**I**",
+              "Some S are P",
+              "Particular affirmative",
+              "Neither"
+            ],
+            [
+              "**O**",
+              "Some S are not P",
+              "Particular negative",
+              "P only"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Memory aid: A and I come from Latin **AffIrmo** (I affirm), E and O from **nEgO** (I deny). Universals distribute the subject; negatives distribute the predicate."
+        }
+      ]
+    },
+    {
+      "key": "square",
+      "title": "Classical square of opposition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Relation",
+            "Pair",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "**Contradictory**",
+              "A–O, E–I",
+              "Exactly one is true"
+            ],
+            [
+              "**Contrary**",
+              "A–E",
+              "Cannot both be true; can both be false"
+            ],
+            [
+              "**Subcontrary**",
+              "I–O",
+              "Cannot both be false; can both be true"
+            ],
+            [
+              "**Subalternation**",
+              "A→I, E→O",
+              "If the universal is true, the particular is true; if the particular is false, the universal is false"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Given 'All teachers are graduates' (A) is true, find the truth value of E, I and O on the traditional square.",
+          "steps": [
+            "O is its contradictory: **false**.",
+            "E is its contrary: cannot both be true, so **false**.",
+            "I is its subaltern: **true**."
+          ],
+          "answer": "E false, I true, O false."
+        }
+      ]
+    },
+    {
+      "key": "syllogism",
+      "title": "Categorical syllogism: mood and figure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Terms",
+              "text": "**Major term** (predicate of conclusion), **minor term** (subject of conclusion), **middle term** (in both premises, not in conclusion)."
+            },
+            {
+              "label": "Mood",
+              "text": "The sequence of proposition types: major premise, minor premise, conclusion (for example **AAA**)."
+            },
+            {
+              "label": "Figure",
+              "text": "Position of the middle term. Figure 1: M–P, S–M. Figure 2: P–M, S–M. Figure 3: M–P, M–S. Figure 4: P–M, M–S."
+            },
+            {
+              "label": "Valid forms to know",
+              "text": "Barbara (AAA-1), Celarent (EAE-1), Darii (AII-1), Ferio (EIO-1)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule of validity",
+            "Fallacy if broken"
+          ],
+          "rows": [
+            [
+              "Exactly three terms, used in the same sense",
+              "Four terms"
+            ],
+            [
+              "Middle term distributed at least once",
+              "Undistributed middle"
+            ],
+            [
+              "A term distributed in the conclusion must be distributed in its premise",
+              "Illicit major or illicit minor"
+            ],
+            [
+              "No conclusion from two negative premises",
+              "Exclusive premises"
+            ],
+            [
+              "A negative premise needs a negative conclusion",
+              "Affirmative conclusion from a negative premise"
+            ],
+            [
+              "No conclusion from two particular premises",
+              "—"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "language",
+      "title": "Uses of language; connotation and denotation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Uses of language (Copi)",
+              "text": "**Informative** (true or false statements), **expressive** (feelings), **directive** (commands, requests); also ceremonial and performative uses."
+            },
+            {
+              "label": "Connotation (intension)",
+              "text": "The set of attributes a term implies."
+            },
+            {
+              "label": "Denotation (extension)",
+              "text": "The set of objects the term applies to."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Contrary (A–E)",
+            "definition": "Both cannot be true; both may be false."
+          },
+          "b": {
+            "term": "Subcontrary (I–O)",
+            "definition": "Both cannot be false; both may be true."
+          },
+          "difference": "Universal pair versus particular pair.",
+          "test": "Ask which combination is impossible: both true (contrary) or both false (subcontrary).",
+          "common_error": "Swapping the two rules when a stem gives one proposition as false."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is validity the same as truth?",
+              "a": "No. Validity is about form: if the premises were true, the conclusion would have to be true. A valid argument can have false premises; a sound argument is valid with true premises."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Given one proposition true or false, infer the others on the square; the trap applies the contrary rule to I and O."
+            },
+            {
+              "angle": "Identify mood and figure of a stated syllogism."
+            },
+            {
+              "angle": "Match distribution with proposition: O distributes the predicate only."
+            },
+            {
+              "angle": "Pick the valid conclusion from two premises; the trap is an undistributed middle."
+            },
+            {
+              "angle": "Assertion–reason on connotation and denotation varying inversely."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

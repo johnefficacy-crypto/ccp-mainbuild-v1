@@ -1,0 +1,395 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-tool-organisational-change-and-resistance",
+  "title": "Organisational change and resistance",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Organisational Behaviour & Strategy Tools",
+    "topic_id": "6e3f7a00-c5ac-4078-9dd5-f3ce83541d80",
+    "microtopic_id": "2230aec0-e72f-4ff4-a9a4-c9ddfbc04bc3",
+    "microtopic_name": "Organisational change and resistance"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Lewin, K. (1947), 'Frontiers in Group Dynamics', Human Relations",
+    "Kotter, J.P. (1996), Leading Change",
+    "Kotter and Schlesinger (1979), 'Choosing Strategies for Change', Harvard Business Review",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Organisational change alters structure, technology, people or strategy; people resist it from habit, fear and self-interest. Lewin's three steps and Kotter's eight steps guide it.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "lewin",
+      "prompt": "Name Lewin's three steps of change.",
+      "answer": "Unfreezing, changing (moving) and refreezing.",
+      "section_key": "lewin"
+    },
+    {
+      "key": "force",
+      "prompt": "What is force field analysis?",
+      "answer": "Lewin's view that the status quo is a balance of driving forces and restraining forces.",
+      "section_key": "lewin"
+    },
+    {
+      "key": "kotter",
+      "prompt": "How many steps are in Kotter's change model?",
+      "answer": "Eight, beginning with establishing a sense of urgency.",
+      "section_key": "kotter"
+    },
+    {
+      "key": "individual",
+      "prompt": "Name three individual sources of resistance.",
+      "answer": "Habit, security, economic factors, fear of the unknown, selective information processing.",
+      "section_key": "resistance"
+    },
+    {
+      "key": "org",
+      "prompt": "Name three organisational sources of resistance.",
+      "answer": "Structural inertia, limited focus of change, group inertia, threats to expertise, power relationships and resource allocations.",
+      "section_key": "resistance"
+    },
+    {
+      "key": "six",
+      "prompt": "List Kotter and Schlesinger's six approaches to resistance.",
+      "answer": "Education and communication; participation and involvement; facilitation and support; negotiation and agreement; manipulation and co-optation; explicit and implicit coercion.",
+      "section_key": "overcome"
+    },
+    {
+      "key": "agent",
+      "prompt": "Who is a change agent?",
+      "answer": "A person, internal or external, who acts as a catalyst and takes responsibility for managing change.",
+      "section_key": "change"
+    }
+  ],
+  "sections": [
+    {
+      "key": "change",
+      "title": "Organisational change",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Organisational change** is any alteration in an organisation's **structure, technology, people, strategy or culture**. **Planned change** is intentional and goal-directed; unplanned change is a reaction to events."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Force for change",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "External: technology",
+              "Digital banking, automation, artificial intelligence"
+            ],
+            [
+              "External: competition and markets",
+              "New entrants, mergers, changing customer expectations"
+            ],
+            [
+              "External: economic, legal and political",
+              "Regulation, interest rates, policy shifts"
+            ],
+            [
+              "External: social",
+              "Workforce diversity, demographics"
+            ],
+            [
+              "Internal",
+              "New leadership, poor performance, new strategy, employee expectations, growth"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "What can be changed",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Structure",
+              "Reporting lines, departments, span of control, job redesign"
+            ],
+            [
+              "Technology",
+              "Processes, equipment, systems"
+            ],
+            [
+              "People",
+              "Skills, attitudes, behaviour: through training and OD"
+            ],
+            [
+              "Strategy and culture",
+              "Markets served; shared values"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **change agent** (a manager, an internal specialist or an outside consultant) acts as catalyst. Change may be **incremental** (first-order) or **transformational** (second-order)."
+        }
+      ]
+    },
+    {
+      "key": "resistance",
+      "title": "Why people resist",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Individual sources",
+            "Organisational sources"
+          ],
+          "rows": [
+            [
+              "Habit",
+              "Structural inertia: selection, training and rules reinforce stability"
+            ],
+            [
+              "Security: threat to safety",
+              "Limited focus of change: changing one sub-system is nullified by others"
+            ],
+            [
+              "Economic factors: fear of lower income",
+              "Group inertia: group norms restrain members"
+            ],
+            [
+              "Fear of the unknown",
+              "Threat to expertise of specialised groups"
+            ],
+            [
+              "Selective information processing: hearing only what fits",
+              "Threat to established power relationships"
+            ],
+            [
+              "—",
+              "Threat to established resource allocations"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forms",
+              "text": "Overt and immediate (complaints, slowdown, strike) or implicit and deferred (loss of loyalty, more errors, absenteeism); the second is harder to detect."
+            },
+            {
+              "label": "Not always bad",
+              "text": "Resistance can expose flaws in a proposal and prompt useful debate."
+            },
+            {
+              "label": "Kotter and Schlesinger's four reasons",
+              "text": "Parochial self-interest, misunderstanding and lack of trust, different assessments, low tolerance for change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lewin",
+      "title": "Lewin's model",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Meaning",
+            "Actions"
+          ],
+          "rows": [
+            [
+              "Unfreezing",
+              "Create readiness: overcome the pressures of individual resistance and group conformity",
+              "Show the need; increase driving forces or reduce restraining forces"
+            ],
+            [
+              "Changing (moving)",
+              "Shift to the new state",
+              "New structures, processes, behaviours; training; role models"
+            ],
+            [
+              "Refreezing",
+              "Stabilise the change",
+              "Reinforce through rewards, rules and culture so that people do not slip back"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Force field analysis**: the present state is an **equilibrium** between **driving forces** (pushing for change) and **restraining forces** (holding it back). Change occurs when driving forces are increased, restraining forces reduced, or both; **reducing restraining forces** usually creates less tension."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank plans to replace paper loan files with a digital workflow. Driving forces: faster sanction, regulator's push for audit trails, customer demand. Restraining forces: older officers' unfamiliarity, fear of job loss among clerks, an unreliable network in rural branches. Apply Lewin.",
+          "steps": [
+            "Unfreeze: show turnaround-time data against competitors; assure staff that no jobs will be cut; involve senior officers in designing screens.",
+            "Reduce restraining forces: hands-on training, a help desk, network upgrades before go-live.",
+            "Change: pilot in ten branches, then roll out.",
+            "Refreeze: stop accepting paper files after a cut-off date; include digital turnaround in appraisal; recognise early adopters."
+          ],
+          "answer": "Resistance is addressed by lowering restraining forces before pushing harder, and the new way is locked in by rules and rewards."
+        }
+      ]
+    },
+    {
+      "key": "kotter",
+      "title": "Kotter's eight steps",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action",
+            "Lewin stage"
+          ],
+          "rows": [
+            [
+              "1",
+              "Establish a sense of urgency",
+              "Unfreezing"
+            ],
+            [
+              "2",
+              "Form a powerful guiding coalition",
+              "Unfreezing"
+            ],
+            [
+              "3",
+              "Create a vision",
+              "Unfreezing"
+            ],
+            [
+              "4",
+              "Communicate the vision",
+              "Unfreezing"
+            ],
+            [
+              "5",
+              "Empower others to act on the vision",
+              "Changing"
+            ],
+            [
+              "6",
+              "Plan for and create short-term wins",
+              "Changing"
+            ],
+            [
+              "7",
+              "Consolidate improvements and produce more change",
+              "Changing"
+            ],
+            [
+              "8",
+              "Institutionalise the new approaches (anchor in culture)",
+              "Refreezing"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Other approaches: **action research** (diagnosis, analysis, feedback, action, evaluation) and **organisation development**."
+        }
+      ]
+    },
+    {
+      "key": "overcome",
+      "title": "Overcoming resistance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach (Kotter and Schlesinger)",
+            "Use when",
+            "Drawback"
+          ],
+          "rows": [
+            [
+              "Education and communication",
+              "Resistance comes from lack of information",
+              "Time-consuming"
+            ],
+            [
+              "Participation and involvement",
+              "Resisters have power or needed information",
+              "Slow; may give poor solutions"
+            ],
+            [
+              "Facilitation and support",
+              "Fear and anxiety are the cause",
+              "Costly; may still fail"
+            ],
+            [
+              "Negotiation and agreement",
+              "A powerful group will clearly lose",
+              "Expensive; invites others to bargain"
+            ],
+            [
+              "Manipulation and co-optation",
+              "Other tactics will not work or cost too much",
+              "Backfires if people feel used"
+            ],
+            [
+              "Explicit and implicit coercion",
+              "Speed is essential and initiators have power",
+              "Risky; leaves resentment"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Driving forces",
+            "definition": "Push towards change."
+          },
+          "b": {
+            "term": "Restraining forces",
+            "definition": "Hold the present state in place."
+          },
+          "difference": "Change needs the first to outweigh the second.",
+          "test": "Lowering resistance is usually better than adding pressure.",
+          "common_error": "Relying only on pressure from the top."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is refreezing still relevant when change is continuous?",
+              "a": "Critics say organisations today are in constant motion. The lasting point of the step is that new behaviour must be reinforced by systems and culture, or people revert to old habits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Unfreezing, changing, refreezing: Kurt Lewin."
+            },
+            {
+              "angle": "Force field analysis: driving and restraining forces."
+            },
+            {
+              "angle": "Kotter's model has eight steps, starting with a sense of urgency."
+            },
+            {
+              "angle": "Fear of the unknown is an individual source of resistance."
+            },
+            {
+              "angle": "Education and communication is a method of overcoming resistance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

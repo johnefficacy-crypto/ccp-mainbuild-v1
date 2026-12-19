@@ -7,6 +7,13 @@ def D(v) -> Decimal:
     return Decimal(str(v if v is not None else 0))
 
 
+def _first_set(*values):
+    for v in values:
+        if v is not None:
+            return v
+    return None
+
+
 def compute_scoring(attempt: dict, responses: list[dict], dwell_by_q: dict[str, int]):
     snap = attempt.get("template_snapshot") or {}
     total_q = len(responses)
@@ -15,10 +22,14 @@ def compute_scoring(attempt: dict, responses: list[dict], dwell_by_q: dict[str, 
     sec_map: dict[int, dict] = {}
     for r in responses:
         q = r.get("question_snapshot") or {}
+        # D5: the snapshot's own section (frozen at attempt start). Snapshots
+        # from before MOCK-FIX-1 carry neither field and read "General".
         section_index = int(q.get("section_index") or 0)
         section_name = q.get("section_name") or "General"
-        marks = D(q.get("marks") or snap.get("marks_per_correct") or 1)
-        neg = D(q.get("negative_marks") or snap.get("marks_per_wrong") or 0)
+        # Explicit ``is None``: a frozen 0 (no negative marking) must stay 0, not
+        # fall through to the template-level value (MOCK-FIX-1).
+        marks = D(_first_set(q.get("marks"), snap.get("marks_per_correct"), 1))
+        neg = D(_first_set(q.get("negative_marks"), snap.get("marks_per_wrong"), 0))
         sid = section_index
         sec = sec_map.setdefault(sid, {"section_index": sid, "section_name": section_name, "correct": 0, "wrong": 0, "unattempted": 0, "marks": Decimal("0"), "time_used_sec": 0})
         # Key off the authoritative per-response grade set by the deterministic

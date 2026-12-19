@@ -1,0 +1,475 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-joint-exercises-and-defence-cooperation",
+  "title": "Joint exercises and defence cooperation: exercise names by partner and foundational agreements",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "40bf511c-f48a-4cce-80d5-4c5e517894cb",
+    "microtopic_name": "Joint exercises and defence cooperation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Defence, annual report",
+    "Press Information Bureau, Ministry of Defence releases on bilateral and multilateral exercises",
+    "Ministry of External Affairs, joint statements of 2+2 ministerial dialogues",
+    "SIPRI, Trends in International Arms Transfers"
+  ],
+  "one_line": "Exercises are asked as name-partner-service pairs: Yudh Abhyas (United States, Army), Varuna (France, Navy), Indra (Russia, tri-service), Malabar (Quad navies); India has signed LEMOA, COMCASA and BECA with the United States.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "malabar",
+      "prompt": "Which countries take part in Exercise Malabar?",
+      "answer": "India, the United States, Japan and Australia; it began in 1992 as an India-US naval exercise.",
+      "section_key": "multi"
+    },
+    {
+      "key": "france",
+      "prompt": "Name India's three exercises with France.",
+      "answer": "Varuna (Navy), Garuda (Air Force) and Shakti (Army).",
+      "section_key": "bilateral"
+    },
+    {
+      "key": "simbex",
+      "prompt": "Which is India's longest continuous naval exercise with any country?",
+      "answer": "SIMBEX with Singapore, held since 1994.",
+      "section_key": "bilateral"
+    },
+    {
+      "key": "milan",
+      "prompt": "What is MILAN?",
+      "answer": "A biennial multilateral naval exercise hosted by the Indian Navy since 1995, first at Port Blair, now at Visakhapatnam.",
+      "section_key": "multi"
+    },
+    {
+      "key": "found",
+      "prompt": "Name the foundational defence agreements with the United States.",
+      "answer": "GSOMIA (2002), LEMOA (2016), COMCASA (2018) and BECA (2020).",
+      "section_key": "pacts"
+    },
+    {
+      "key": "twoplus",
+      "prompt": "With which countries does India hold 2+2 ministerial dialogues?",
+      "answer": "The United States, Japan, Australia and Russia.",
+      "section_key": "pacts"
+    },
+    {
+      "key": "tarang",
+      "prompt": "What is Tarang Shakti?",
+      "answer": "The Indian Air Force's first multinational air exercise, held in 2024 at Sulur and Jodhpur.",
+      "section_key": "multi"
+    }
+  ],
+  "sections": [
+    {
+      "key": "bilateral",
+      "title": "Bilateral exercises by partner",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Partner",
+            "Army",
+            "Navy",
+            "Air Force or other"
+          ],
+          "rows": [
+            [
+              "United States",
+              "Yudh Abhyas; Vajra Prahar (special forces)",
+              "—",
+              "Cope India; Tiger Triumph (tri-service, disaster relief)"
+            ],
+            [
+              "Russia",
+              "Indra (tri-service)",
+              "Indra Navy",
+              "Avia Indra"
+            ],
+            [
+              "France",
+              "Shakti",
+              "Varuna",
+              "Garuda"
+            ],
+            [
+              "United Kingdom",
+              "Ajeya Warrior",
+              "Konkan",
+              "Indradhanush"
+            ],
+            [
+              "Japan",
+              "Dharma Guardian",
+              "JIMEX",
+              "Veer Guardian"
+            ],
+            [
+              "Australia",
+              "AUSTRAHIND",
+              "AUSINDEX",
+              "—"
+            ],
+            [
+              "Nepal",
+              "Surya Kiran",
+              "—",
+              "—"
+            ],
+            [
+              "Bangladesh",
+              "Sampriti",
+              "Bongosagar",
+              "—"
+            ],
+            [
+              "Sri Lanka",
+              "Mitra Shakti",
+              "SLINEX",
+              "—"
+            ],
+            [
+              "Maldives",
+              "Ekuverin",
+              "—",
+              "Dosti (coast guards, with Sri Lanka)"
+            ],
+            [
+              "Mongolia; Kazakhstan",
+              "Nomadic Elephant; KAZIND",
+              "—",
+              "—"
+            ],
+            [
+              "Kyrgyzstan; Uzbekistan",
+              "Khanjar; Dustlik",
+              "—",
+              "—"
+            ],
+            [
+              "Oman",
+              "Al Nagah",
+              "Naseem Al Bahr",
+              "Eastern Bridge"
+            ],
+            [
+              "United Arab Emirates",
+              "Desert Cyclone",
+              "Zayed Talwar",
+              "Desert Eagle"
+            ],
+            [
+              "Indonesia",
+              "Garuda Shakti",
+              "Samudra Shakti",
+              "—"
+            ],
+            [
+              "Singapore",
+              "Agni Warrior; Bold Kurukshetra",
+              "SIMBEX",
+              "—"
+            ],
+            [
+              "Thailand; Vietnam; Malaysia",
+              "Maitree; VINBAX; Harimau Shakti",
+              "—",
+              "—"
+            ],
+            [
+              "Egypt",
+              "Cyclone (special forces)",
+              "—",
+              "—"
+            ],
+            [
+              "China",
+              "Hand-in-Hand",
+              "—",
+              "Not held since 2019"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The general-knowledge note on defence forces, exercises and expeditions lists some of the same names; this note adds the service split and the agreements."
+        }
+      ]
+    },
+    {
+      "key": "multi",
+      "title": "Multilateral exercises",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Exercise",
+            "Host or members",
+            "Nature"
+          ],
+          "rows": [
+            [
+              "Malabar",
+              "India, United States, Japan (permanent since 2015), Australia (since 2020)",
+              "Naval"
+            ],
+            [
+              "MILAN",
+              "Indian Navy",
+              "Naval; biennial"
+            ],
+            [
+              "RIMPAC",
+              "United States, off Hawaii",
+              "World's largest maritime exercise; biennial"
+            ],
+            [
+              "Pitch Black",
+              "Australia, Darwin",
+              "Air; biennial"
+            ],
+            [
+              "Red Flag",
+              "United States (Nevada, Alaska)",
+              "Air combat"
+            ],
+            [
+              "Tarang Shakti",
+              "Indian Air Force",
+              "Air; multinational"
+            ],
+            [
+              "Bright Star",
+              "Egypt",
+              "Tri-service; multinational"
+            ],
+            [
+              "Cobra Gold",
+              "Thailand",
+              "Multinational"
+            ],
+            [
+              "IBSAMAR",
+              "India, Brazil, South Africa",
+              "Naval"
+            ],
+            [
+              "AIKEYME",
+              "India with African navies",
+              "First held April 2025 off Tanzania"
+            ],
+            [
+              "La Pérouse",
+              "France-led, Indian Ocean",
+              "Naval"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Domestic exercises: TROPEX (Navy), Vayu Shakti and Gagan Shakti (Air Force), Bharat Shakti (tri-service firepower)."
+            },
+            {
+              "text": "The **Indian Ocean Naval Symposium** (2008) is a forum of littoral navies started by India; it is not an exercise."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pacts",
+      "title": "Agreements and dialogues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agreement",
+            "Year",
+            "What it allows"
+          ],
+          "rows": [
+            [
+              "GSOMIA",
+              "2002",
+              "Protection of shared classified military information"
+            ],
+            [
+              "LEMOA",
+              "2016",
+              "Reciprocal use of bases for refuelling and replenishment"
+            ],
+            [
+              "COMCASA",
+              "2018",
+              "Encrypted communication equipment on US-origin platforms"
+            ],
+            [
+              "BECA",
+              "2020",
+              "Sharing geospatial and satellite data"
+            ],
+            [
+              "Major Defence Partner status",
+              "2016",
+              "Licence treatment close to that of US allies; Strategic Trade Authorisation Tier 1 in 2018"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Logistics pacts",
+              "text": "Also with France, Singapore, South Korea, Australia, Japan and Russia (RELOS)."
+            },
+            {
+              "label": "2+2",
+              "text": "Foreign and defence ministers meet together; first with the United States in September 2018."
+            },
+            {
+              "label": "Arms trade",
+              "text": "SIPRI's 2020–24 data ranked India the second-largest arms importer after Ukraine, with Russia its largest supplier at about 36%."
+            },
+            {
+              "label": "Lines of credit and gifts",
+              "text": "India has supplied patrol vessels, Dornier aircraft and helicopters to Mauritius, Seychelles, Maldives, Sri Lanka and Vietnam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "y2026",
+      "title": "Exercises held in 2026",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Editions and venues change every year; these are the 2026 editions as announced by the services."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "milan-2026",
+              "claim": "MILAN 2026 and International Fleet Review",
+              "value": "Visakhapatnam, 15–25 February 2026; the President reviewed the fleet on 18 February",
+              "as_of": "2026-02-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Navy"
+            },
+            {
+              "key": "malabar-2026",
+              "claim": "Malabar 2026",
+              "value": "Hosted by Japan off Yokosuka, 5–12 November 2026; INS Sahyadri took part",
+              "as_of": "2026-11-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Navy; Japan Maritime Self-Defense Force"
+            },
+            {
+              "key": "yudh-2026",
+              "claim": "Yudh Abhyas 2026 (22nd edition)",
+              "value": "Opened 15 September 2026 at Auli (Uttarakhand), with Mahajan (Rajasthan) as the second venue",
+              "as_of": "2026-09-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Army"
+            },
+            {
+              "key": "austra-2026",
+              "claim": "AUSTRAHIND 2026 (5th edition)",
+              "value": "Thiruvananthapuram, 19 October to 1 November 2026",
+              "as_of": "2026-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Army"
+            },
+            {
+              "key": "varuna-2026",
+              "claim": "Varuna 2026 (24th edition)",
+              "value": "Off Toulon, France, 22–28 September 2026; INS Trishul took part",
+              "as_of": "2026-09-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Navy"
+            },
+            {
+              "key": "tarang-2026",
+              "claim": "Tarang Shakti, second edition",
+              "value": "Jodhpur, 26 September to 12 October 2026",
+              "as_of": "2026-10-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Air Force"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of exercise and partner: (1) Garuda Shakti: France. (2) Surya Kiran: Nepal. (3) Dharma Guardian: Japan. (4) Mitra Shakti: Bangladesh. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Garuda Shakti is with Indonesia; Garuda (air) and Shakti (army) are separate exercises with France. Wrong; the merged name is the trap.",
+            "Pair 2: correct.",
+            "Pair 3: correct.",
+            "Pair 4: Mitra Shakti is with Sri Lanka; Sampriti is with Bangladesh. Wrong."
+          ],
+          "answer": "Only two pairs (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "LEMOA",
+            "definition": "Logistics pact (2016): each side may use the other's bases for fuel, supplies and repair on a reimbursable basis."
+          },
+          "b": {
+            "term": "COMCASA",
+            "definition": "Communications pact (2018): India may receive secure, encrypted US communication gear."
+          },
+          "difference": "LEMOA is about logistics; COMCASA about secure communications.",
+          "test": "Refuelling at Diego Garcia or Djibouti points to LEMOA; data links on P-8I aircraft to COMCASA.",
+          "common_error": "Saying LEMOA lets the United States station troops in India; it does not create bases."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of exercise and partner country, four pairs; Garuda Shakti, Mitra Shakti and Sampriti are the usual mis-set pairs."
+            },
+            {
+              "angle": "Pair-matching of exercise and service: Varuna-Navy, Garuda-Air Force, Shakti-Army, all with France."
+            },
+            {
+              "angle": "Statement set on Malabar: 'a tri-service exercise of the Quad' and 'Australia has taken part since inception' are the traps."
+            },
+            {
+              "angle": "Chronological ordering of agreements: GSOMIA (2002), LEMOA (2016), COMCASA (2018), BECA (2020)."
+            },
+            {
+              "angle": "Statement on 2+2 dialogues: a country such as France or the United Kingdom is added to the ministerial list."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

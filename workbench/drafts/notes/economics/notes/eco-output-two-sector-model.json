@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-output-two-sector-model",
+  "title": "Two-sector model",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Output & Employment Determination",
+    "topic_id": "47b052b4-4f54-4f4d-bd39-063a058cab9c",
+    "microtopic_id": "ce779631-c54b-447b-aeec-db0275554946",
+    "microtopic_name": "Two-sector model"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Keynes, J.M. (1936), The General Theory of Employment, Interest and Money",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Shapiro, Macroeconomic Analysis)"
+  ],
+  "one_line": "With only households and firms, equilibrium income is where planned spending C + I equals output, or equivalently where planned saving equals planned investment: Y = (a + I) ÷ (1 − b).",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "sectors",
+      "prompt": "Which two sectors does the model contain?",
+      "answer": "Households and firms; no government and no foreign trade.",
+      "section_key": "circular-flow"
+    },
+    {
+      "key": "condition1",
+      "prompt": "State the equilibrium condition in the AD–AS approach.",
+      "answer": "Y = C + I: output equals planned expenditure.",
+      "section_key": "equilibrium"
+    },
+    {
+      "key": "condition2",
+      "prompt": "State the equilibrium condition in the saving–investment approach.",
+      "answer": "Planned saving equals planned investment (S = I).",
+      "section_key": "equilibrium"
+    },
+    {
+      "key": "formula",
+      "prompt": "Give equilibrium income for C = a + bY and investment I.",
+      "answer": "Y = (a + I) ÷ (1 − b).",
+      "section_key": "equilibrium"
+    },
+    {
+      "key": "unplanned",
+      "prompt": "What happens when output exceeds planned spending?",
+      "answer": "Unplanned stocks build up, so firms cut output.",
+      "section_key": "adjustment"
+    },
+    {
+      "key": "leakage",
+      "prompt": "What are the leakage and the injection in the two-sector model?",
+      "answer": "Saving is the leakage; investment is the injection.",
+      "section_key": "circular-flow"
+    },
+    {
+      "key": "expost",
+      "prompt": "Are saving and investment always equal?",
+      "answer": "Ex post (realised) they are always equal; ex ante (planned) only in equilibrium.",
+      "section_key": "adjustment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "circular-flow",
+      "title": "The circular flow",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The simplest macro model has two sectors. **Households** own the factors of production and buy consumer goods. **Firms** hire factors and produce. There is no government and no foreign trade, and the price level is fixed."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Real flow",
+              "text": "Factor services go from households to firms; goods and services go from firms to households."
+            },
+            {
+              "label": "Money flow",
+              "text": "Factor incomes (wages, rent, interest, profit) go to households; consumption spending returns to firms."
+            },
+            {
+              "label": "Leakage",
+              "text": "**Saving**: income not spent on consumption leaves the flow."
+            },
+            {
+              "label": "Injection",
+              "text": "**Investment**: spending by firms on capital goods enters the flow, usually financed through the financial market from household saving."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The flow is steady when **injections equal leakages**; it expands when investment exceeds saving and contracts when saving exceeds investment."
+        }
+      ]
+    },
+    {
+      "key": "equilibrium",
+      "title": "Equilibrium income",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "AD–AS (income–expenditure) approach",
+          "latex": "Y = C + I"
+        },
+        {
+          "type": "formula",
+          "label": "Saving–investment approach",
+          "latex": "S = I"
+        },
+        {
+          "type": "paragraph",
+          "text": "The two conditions are the same thing: since Y = C + S, setting Y = C + I gives S = I. With a linear consumption function and autonomous investment:"
+        },
+        {
+          "type": "formula",
+          "label": "Solution",
+          "latex": "C = a + bY \\;\\Rightarrow\\; Y^* = \\frac{a + I}{1 - b}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "C = 50 + 0.8Y and I = 150. Find equilibrium income, consumption and saving. Then find the new equilibrium if investment rises to 200.",
+          "steps": [
+            "Y = 50 + 0.8Y + 150, so 0.2Y = 200 and Y = 1,000.",
+            "C = 50 + 800 = 850; S = 1,000 − 850 = 150 = I.",
+            "With I = 200: 0.2Y = 250, so Y = 1,250.",
+            "Income rose by 250 for a 50 rise in investment: multiplier = 5."
+          ],
+          "answer": "Y = 1,000, C = 850, S = 150. With I = 200, Y = 1,250."
+        },
+        {
+          "type": "paragraph",
+          "text": "On the **Keynesian cross** diagram, equilibrium is where the C + I line cuts the **45° line**. On the saving–investment diagram, it is where the upward-sloping saving line cuts the horizontal investment line."
+        }
+      ]
+    },
+    {
+      "key": "adjustment",
+      "title": "How the economy reaches equilibrium",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "If",
+            "Then",
+            "Firms respond by"
+          ],
+          "rows": [
+            [
+              "Output > planned spending (S > I)",
+              "Unsold goods: unplanned rise in stocks",
+              "Cutting output and employment"
+            ],
+            [
+              "Output < planned spending (S < I)",
+              "Stocks run down unexpectedly",
+              "Raising output and employment"
+            ],
+            [
+              "Output = planned spending (S = I)",
+              "No unplanned change in stocks",
+              "Holding output steady"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In the economy above (equilibrium Y = 1,000), firms produce 1,200. What happens?",
+          "steps": [
+            "Planned spending at Y = 1,200: C = 50 + 960 = 1,010; plus I = 150 gives 1,160.",
+            "Output 1,200 exceeds spending 1,160 by 40.",
+            "Stocks rise by 40 unplanned; planned saving (190) exceeds planned investment (150) by the same 40."
+          ],
+          "answer": "Unplanned inventories of 40 build up, so firms cut output towards 1,000."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ex ante saving and investment",
+            "definition": "Planned amounts; equal only at equilibrium income."
+          },
+          "b": {
+            "term": "Ex post saving and investment",
+            "definition": "Realised amounts, including unplanned stock changes; always equal as an accounting identity."
+          },
+          "difference": "Planned values can differ; realised values cannot.",
+          "test": "Unplanned inventory change makes up the difference.",
+          "common_error": "Saying S = I always holds, so the economy is always in equilibrium."
+        }
+      ]
+    },
+    {
+      "key": "extensions",
+      "title": "Extending the model",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Equilibrium condition",
+            "Leakages = injections"
+          ],
+          "rows": [
+            [
+              "Two-sector",
+              "Y = C + I",
+              "S = I"
+            ],
+            [
+              "Three-sector (adds government)",
+              "Y = C + I + G",
+              "S + T = I + G"
+            ],
+            [
+              "Four-sector (adds foreign trade)",
+              "Y = C + I + G + (X − M)",
+              "S + T + M = I + G + X"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Equilibrium income in this model is **not necessarily full-employment income**. If it falls short, the model points to raising autonomous spending; the size of the response is given by the multiplier."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is investment drawn as a horizontal line?",
+              "a": "Because the simple model treats investment as autonomous: fixed by expectations and the interest rate, not by current income. Making investment depend on income steepens the spending line and enlarges the multiplier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "In a two-sector economy, equilibrium requires planned saving = planned investment."
+            },
+            {
+              "angle": "Given C = a + bY and I, equilibrium Y = (a + I) ÷ (1 − b)."
+            },
+            {
+              "angle": "When planned saving exceeds planned investment, income tends to fall."
+            },
+            {
+              "angle": "Ex post saving always equals ex post investment."
+            },
+            {
+              "angle": "In the four-sector model, S + T + M = I + G + X."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

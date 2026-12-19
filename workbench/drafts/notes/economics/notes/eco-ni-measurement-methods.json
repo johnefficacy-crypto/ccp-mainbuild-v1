@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ni-measurement-methods",
+  "title": "Measurement methods: income, expenditure, product",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "National Income",
+    "topic_id": "15359774-ac2d-4f9f-9295-944957341b6c",
+    "microtopic_id": "73c004a2-00b5-4fc9-8e71-b289c0147752",
+    "microtopic_name": "Measurement methods — income, expenditure, product"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "MoSPI, National Accounts Statistics; press note on the new series of national accounts (base 2022-23), 27 February 2026",
+    "United Nations, System of National Accounts 2008",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)"
+  ],
+  "one_line": "National income can be measured as value added by producers, incomes paid to factors, or final expenditure on output; the three give the same total because they describe one circular flow.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "Name the three methods of measuring national income.",
+      "answer": "Product (value added), income and expenditure methods.",
+      "section_key": "overview"
+    },
+    {
+      "key": "identity",
+      "prompt": "Why do the three methods give the same result?",
+      "answer": "Every rupee of output is someone's expenditure and becomes someone's factor income: the circular flow.",
+      "section_key": "overview"
+    },
+    {
+      "key": "value-added",
+      "prompt": "How is double counting avoided in the product method?",
+      "answer": "By adding only value added (output minus intermediate consumption) or only final goods.",
+      "section_key": "product"
+    },
+    {
+      "key": "income",
+      "prompt": "Which incomes are added in the income method?",
+      "answer": "Compensation of employees, operating surplus (rent, interest, profit) and mixed income of the self-employed.",
+      "section_key": "income"
+    },
+    {
+      "key": "expenditure",
+      "prompt": "State the expenditure identity.",
+      "answer": "GDP = C + I + G + (X − M).",
+      "section_key": "expenditure"
+    },
+    {
+      "key": "transfers",
+      "prompt": "Are transfer payments included in the income method?",
+      "answer": "No; they are not payments for current production.",
+      "section_key": "income"
+    },
+    {
+      "key": "mixed",
+      "prompt": "What is mixed income?",
+      "answer": "Income of the self-employed, where labour and capital income cannot be separated.",
+      "section_key": "income"
+    }
+  ],
+  "sections": [
+    {
+      "key": "overview",
+      "title": "One flow, three views",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Production generates income, income is spent, and spending buys production. This **circular flow** means national income can be measured at three points, and the totals must agree."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Measures",
+            "Result before adjustments"
+          ],
+          "rows": [
+            [
+              "Product (value added)",
+              "What is produced",
+              "GDP at market prices"
+            ],
+            [
+              "Income",
+              "What factors earn",
+              "NDP at factor cost"
+            ],
+            [
+              "Expenditure",
+              "What is spent on final output",
+              "GDP at market prices"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "To compare, convert all three to the same aggregate using NFIA, depreciation and net indirect taxes. In practice small gaps remain and are shown as **discrepancies**."
+        }
+      ]
+    },
+    {
+      "key": "product",
+      "title": "Product or value-added method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Add the **gross value added** of every producing unit in the primary, secondary and tertiary sectors."
+        },
+        {
+          "type": "formula",
+          "label": "Value added",
+          "latex": "GVA = \\text{Value of output} - \\text{Intermediate consumption}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A farmer sells wheat to a miller for ₹100. The miller sells flour to a baker for ₹150. The baker sells bread to consumers for ₹220. The farmer buys no inputs. Find the contribution to GDP.",
+          "steps": [
+            "Farmer: 100 − 0 = 100.",
+            "Miller: 150 − 100 = 50.",
+            "Baker: 220 − 150 = 70.",
+            "Total value added = 100 + 50 + 70."
+          ],
+          "answer": "₹220, which equals the value of the final good. Adding all sales (₹470) would be double counting."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Include",
+              "text": "Production for own consumption, imputed rent of owner-occupied houses, own-account construction."
+            },
+            {
+              "label": "Exclude",
+              "text": "Sale of second-hand goods, intermediate goods, and purely financial transactions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "income",
+      "title": "Income method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Add the factor incomes generated in production within the domestic territory."
+        },
+        {
+          "type": "formula",
+          "label": "Domestic income",
+          "latex": "NDP_{FC} = \\text{Compensation of employees} + \\text{Operating surplus} + \\text{Mixed income}"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Compensation of employees",
+              "definition": "Wages and salaries in cash and kind, plus employers' social security contributions."
+            },
+            {
+              "term": "Operating surplus",
+              "definition": "Rent, interest and profit (dividends, corporate tax and retained earnings)."
+            },
+            {
+              "term": "Mixed income",
+              "definition": "Income of the self-employed: farmers, shopkeepers, professionals."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exclude",
+              "text": "Transfer payments (pensions, gifts, scholarships), windfall gains such as lottery prizes, capital gains, and income from illegal activities."
+            },
+            {
+              "label": "To national income",
+              "text": "Add NFIA to NDP at factor cost to get NNP at factor cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "expenditure",
+      "title": "Expenditure method",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Expenditure identity",
+          "latex": "GDP_{MP} = C + I + G + (X - M)"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Symbol",
+            "Component",
+            "India's term"
+          ],
+          "rows": [
+            [
+              "C",
+              "Household consumption",
+              "Private final consumption expenditure (PFCE)"
+            ],
+            [
+              "G",
+              "Government consumption",
+              "Government final consumption expenditure (GFCE)"
+            ],
+            [
+              "I",
+              "Investment",
+              "Gross capital formation: gross fixed capital formation, change in stocks and valuables"
+            ],
+            [
+              "X − M",
+              "Net exports",
+              "Exports less imports of goods and services"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "C = 600, G = 120, gross fixed capital formation = 250, change in stocks = 20, exports = 180, imports = 210 (₹ crore). Find GDP at market prices.",
+          "steps": [
+            "Investment = 250 + 20 = 270.",
+            "Net exports = 180 − 210 = −30.",
+            "GDP = 600 + 120 + 270 − 30."
+          ],
+          "answer": "₹960 crore."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exclude",
+              "text": "Spending on intermediate goods, second-hand goods, shares and bonds, and government transfer payments."
+            },
+            {
+              "label": "India",
+              "text": "Private consumption is the largest component, a little over half of GDP."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Government final consumption expenditure",
+            "definition": "Government spending on goods and services, such as salaries and supplies; part of GDP."
+          },
+          "b": {
+            "term": "Government transfer payments",
+            "definition": "Pensions, subsidies and interest paid without any current output in return; not part of GDP."
+          },
+          "difference": "Consumption buys output; transfers only redistribute income.",
+          "test": "Did the government receive a good or service in return?",
+          "common_error": "Adding the whole Budget expenditure as G."
+        }
+      ]
+    },
+    {
+      "key": "india-practice",
+      "title": "What India uses",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **product method** for agriculture, mining and manufacturing."
+            },
+            {
+              "text": "The **income method** for much of services, such as public administration and banking."
+            },
+            {
+              "text": "The **expenditure method** for construction in part, and to compile the demand-side GDP."
+            },
+            {
+              "text": "The new 2022-23 series uses more administrative data, including GST records."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which method is best?",
+              "a": "None is best in all cases. The choice depends on data: output data are good for farms and factories, income data for services with salaried workers. Using all three gives a cross-check."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Double counting is avoided by the value-added method."
+            },
+            {
+              "angle": "Operating surplus = rent + interest + profit."
+            },
+            {
+              "angle": "The income method directly yields NDP at factor cost."
+            },
+            {
+              "angle": "Transfer payments and capital gains are excluded from national income."
+            },
+            {
+              "angle": "GDP = C + I + G + (X − M) is the expenditure method."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,399 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-net-email-fields-and-conventions",
+  "title": "Email fields and conventions",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Networking and the Internet",
+    "topic_id": "0fd6aa9b-0283-4402-a081-91bb675f3c2a",
+    "microtopic_id": "86759eb5-dd49-407c-996c-d74e0b84bc56",
+    "microtopic_name": "Email fields and conventions"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)",
+    "Behrouz A. Forouzan, Data Communications and Networking",
+    "RFC 5322 (Internet Message Format)"
+  ],
+  "one_line": "An email address has a username and a domain joined by @; a message has To, Cc, Bcc and Subject fields, a body and attachments, and Bcc recipients are hidden from the others.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "at",
+      "prompt": "What separates the two parts of an email address?",
+      "answer": "The @ symbol: username@domain.",
+      "section_key": "address"
+    },
+    {
+      "key": "cc",
+      "prompt": "Expand Cc and Bcc.",
+      "answer": "Carbon copy; blind carbon copy.",
+      "section_key": "fields"
+    },
+    {
+      "key": "bcc",
+      "prompt": "What is special about Bcc?",
+      "answer": "Its recipients get the message, but other recipients cannot see their addresses.",
+      "section_key": "fields"
+    },
+    {
+      "key": "who",
+      "prompt": "Who sent the first network email?",
+      "answer": "Ray Tomlinson, in 1971; he introduced the @ sign.",
+      "section_key": "address"
+    },
+    {
+      "key": "spam",
+      "prompt": "What is spam?",
+      "answer": "Unsolicited bulk email, also called junk mail.",
+      "section_key": "folders"
+    },
+    {
+      "key": "reply",
+      "prompt": "How does Reply All differ from Reply?",
+      "answer": "Reply goes to the sender only; Reply All goes to the sender and all To and Cc recipients.",
+      "section_key": "actions"
+    },
+    {
+      "key": "attach",
+      "prompt": "What symbol denotes an attachment?",
+      "answer": "A paper clip.",
+      "section_key": "fields"
+    }
+  ],
+  "sections": [
+    {
+      "key": "address",
+      "title": "The email address",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Email (electronic mail)** exchanges messages over a network. **Ray Tomlinson** sent the first network email on ARPANET in **1971** and chose the **@** sign. An address has two parts: **username@domain name**, for example helpdesk@nabard.org."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Parts",
+              "Local part (username) + @ + domain"
+            ],
+            [
+              "No spaces",
+              "Spaces are not allowed"
+            ],
+            [
+              "Case",
+              "Not case-sensitive in practice"
+            ],
+            [
+              "Only one @",
+              "Exactly one in an address"
+            ],
+            [
+              "Unique",
+              "No two users can have the same address"
+            ],
+            [
+              "Allowed characters",
+              "Letters, digits, dot, underscore, hyphen"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Webmail",
+              "text": "Email used through a browser: Gmail (2004), Outlook.com (formerly Hotmail, 1996, co-founded by Sabeer Bhatia), Yahoo Mail."
+            },
+            {
+              "label": "Email client",
+              "text": "Software installed on a device: Microsoft Outlook, Mozilla Thunderbird, Apple Mail."
+            },
+            {
+              "label": "Protocols",
+              "text": "SMTP to send; POP3 or IMAP to receive; MIME to carry attachments and non-text content."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fields",
+      "title": "Parts of a message",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Field",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "**From**",
+              "Sender's address"
+            ],
+            [
+              "**To**",
+              "Main recipients; visible to all"
+            ],
+            [
+              "**Cc** (carbon copy)",
+              "People kept informed; visible to all"
+            ],
+            [
+              "**Bcc** (blind carbon copy)",
+              "Recipients hidden from everyone else; they are not included when others click Reply All"
+            ],
+            [
+              "**Subject**",
+              "A short title of the message"
+            ],
+            [
+              "**Body**",
+              "The message text"
+            ],
+            [
+              "**Attachment**",
+              "A file sent with the message; shown by a **paper clip** icon; size limits apply (25 MB in Gmail)"
+            ],
+            [
+              "**Signature**",
+              "Text added automatically at the end: name, designation, contact"
+            ],
+            [
+              "Date and time",
+              "Added automatically"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **header** holds From, To, Cc, Bcc, Subject and date; the **body** holds the content."
+        }
+      ]
+    },
+    {
+      "key": "actions",
+      "title": "Actions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Action",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Compose",
+              "Write a new message"
+            ],
+            [
+              "Send",
+              "Dispatch it"
+            ],
+            [
+              "Reply",
+              "Answer the **sender only**"
+            ],
+            [
+              "Reply All",
+              "Answer the sender and **all To and Cc recipients**"
+            ],
+            [
+              "Forward",
+              "Send a received message, with its attachments, to someone else"
+            ],
+            [
+              "Save as draft",
+              "Keep an unfinished message"
+            ],
+            [
+              "Delete / archive",
+              "Move to Trash / remove from the inbox but keep"
+            ],
+            [
+              "Mark as spam",
+              "Send to the junk folder and train the filter"
+            ],
+            [
+              "Star or flag",
+              "Mark as important"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A manager emails a circular with To: all branch heads (40 people), Cc: the regional head, Bcc: the audit cell. (a) Who can see the audit cell's address? (b) A branch head clicks Reply All: who receives it? (c) The regional head clicks Reply: who receives it? (d) A branch head forwards it to his staff: do they get the attachment?",
+          "steps": [
+            "(a) Only the sender and the audit cell itself.",
+            "(b) The manager, the other 39 branch heads and the regional head; not the audit cell.",
+            "(c) Only the manager.",
+            "(d) Yes: forwarding includes attachments; replying usually does not."
+          ],
+          "answer": "Bcc stays hidden; Reply All reaches To and Cc; Reply reaches the sender; Forward carries the attachment."
+        }
+      ]
+    },
+    {
+      "key": "folders",
+      "title": "Folders and etiquette",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Folder",
+            "Holds"
+          ],
+          "rows": [
+            [
+              "Inbox",
+              "Received mail"
+            ],
+            [
+              "Sent (Sent Items)",
+              "Mail already sent"
+            ],
+            [
+              "Outbox",
+              "Mail waiting to be sent"
+            ],
+            [
+              "Drafts",
+              "Unfinished mail"
+            ],
+            [
+              "Spam (Junk)",
+              "Suspected unsolicited mail"
+            ],
+            [
+              "Trash (Deleted Items)",
+              "Deleted mail, cleared after a period"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Spam",
+              "Unsolicited bulk email"
+            ],
+            [
+              "Phishing",
+              "Fraudulent mail posing as a trusted source to steal credentials"
+            ],
+            [
+              "Email spoofing",
+              "Forging the sender's address"
+            ],
+            [
+              "Mailing list",
+              "A group address reaching many recipients"
+            ],
+            [
+              "Bounce",
+              "A message returned as undeliverable"
+            ],
+            [
+              "Netiquette",
+              "Etiquette on the net: clear subject, no ALL CAPS (reads as shouting), brief text, care with Reply All"
+            ],
+            [
+              "Emoticon",
+              "A symbol expressing emotion"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cc",
+            "definition": "Copy to people kept informed; their addresses are visible."
+          },
+          "b": {
+            "term": "Bcc",
+            "definition": "Copy to people whose addresses are hidden from other recipients."
+          },
+          "difference": "Visible versus hidden.",
+          "test": "Use Bcc for bulk mailing to protect privacy.",
+          "common_error": "Saying Bcc recipients cannot read the message."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Outbox",
+            "definition": "Messages queued but not yet sent."
+          },
+          "b": {
+            "term": "Sent Items",
+            "definition": "Messages that have gone."
+          },
+          "difference": "Waiting versus delivered to the server.",
+          "test": "A message stuck in the Outbox has not left.",
+          "common_error": "Treating the two as the same folder."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Reply",
+            "definition": "To the sender alone."
+          },
+          "b": {
+            "term": "Forward",
+            "definition": "To a new recipient, with the original content and attachments."
+          },
+          "difference": "Back to the source versus on to someone else.",
+          "test": "Subject gets 'Re:' for reply and 'Fwd:' for forward.",
+          "common_error": "Assuming Reply sends attachments back."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a Bcc recipient reply to everyone?",
+              "a": "A Bcc recipient who clicks Reply All reaches the sender and the visible To and Cc recipients, which reveals that he was copied. Other Bcc recipients remain unknown to him."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Bcc stands for blind carbon copy."
+            },
+            {
+              "angle": "An email address has the form username@domain."
+            },
+            {
+              "angle": "Unsolicited bulk email is called spam."
+            },
+            {
+              "angle": "Unsent, saved messages are kept in Drafts."
+            },
+            {
+              "angle": "Attachments are shown by a paper clip icon."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

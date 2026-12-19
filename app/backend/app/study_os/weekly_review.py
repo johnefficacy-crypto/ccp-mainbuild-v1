@@ -17,6 +17,8 @@ import logging
 from datetime import date, datetime, timedelta, timezone
 from typing import Any, Callable, Iterable
 
+from app.study_os.mock_trend_mode import MODE_FULL, only_mode
+
 logger = logging.getLogger("career_copilot.study_os.weekly_review")
 
 
@@ -193,25 +195,27 @@ def _mock_score_rows(rows: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
 def _mock_trend_history(
     supabase: Any, user_id: str, week_end: date, weeks: int = 6
 ) -> list[dict[str, Any]]:
-    """The last N scored mocks' percentages, oldest first — for the headline trend.
+    """The last N scored FULL mocks' percentages, oldest first — for the headline trend.
 
-    Unscored mocks are excluded (see ``_mock_score_rows``). The read over-fetches
-    so that dropping them does not shorten the history below ``weeks``.
+    Unscored mocks are excluded (see ``_mock_score_rows``); so are short and
+    topic mocks (TREND-1, ``mock_trend_mode.effective_mode``). The read
+    over-fetches so that dropping them does not shorten the history below
+    ``weeks``.
     """
     rows = _safe(
         lambda: (
             supabase.table("mock_tests")
-            .select("id, test_name, scored_marks, total_marks, attempted_at")
+            .select("id, test_name, scored_marks, total_marks, attempted_at, mode, mock_attempt_id")
             .eq("user_id", user_id)
             .lte("attempted_at", _isofmt(week_end + timedelta(days=1)))
             .order("attempted_at", desc=True)
-            .limit(weeks * 4)
+            .limit(weeks * 8)
             .execute()
         ),
         default=None,
     )
     items = list(reversed(getattr(rows, "data", None) or []))
-    return _mock_score_rows(items)[-weeks:]
+    return _mock_score_rows(only_mode(supabase, items, MODE_FULL))[-weeks:]
 
 
 def _previous_review(

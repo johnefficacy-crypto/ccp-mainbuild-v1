@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-brd-notice-period-for-a-board-meeting",
+  "title": "Notice period for a Board meeting",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XII — Meetings of Board & its Powers",
+    "topic_id": "e89331ae-0250-4ea7-abe1-fca709304eeb",
+    "microtopic_id": "63e270e0-cf86-4645-b61c-e046660afad2",
+    "microtopic_name": "Notice period for a Board meeting"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), s. 173(3), (4)",
+    "Companies (Meetings of Board and its Powers) Rules, 2014",
+    "Secretarial Standard on Meetings of the Board of Directors (SS-1), ICSI"
+  ],
+  "one_line": "A Board meeting needs not less than seven days' written notice to every director at his registered address; shorter notice is allowed for urgent business if an independent director attends or later ratifies.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "seven",
+      "prompt": "What is the minimum notice for a Board meeting?",
+      "answer": "Not less than seven days' notice in writing.",
+      "section_key": "rule"
+    },
+    {
+      "key": "whom",
+      "prompt": "To whom, and where, is notice given?",
+      "answer": "To every director, at his address registered with the company.",
+      "section_key": "rule"
+    },
+    {
+      "key": "mode",
+      "prompt": "By what modes may notice be sent?",
+      "answer": "By hand delivery, by post or by electronic means.",
+      "section_key": "rule"
+    },
+    {
+      "key": "shorter",
+      "prompt": "When may a meeting be called at shorter notice?",
+      "answer": "To transact urgent business, provided at least one independent director, if any, is present.",
+      "section_key": "shorter"
+    },
+    {
+      "key": "absent",
+      "prompt": "What if no independent director attends such a meeting?",
+      "answer": "Decisions are circulated to all directors and become final only on ratification by at least one independent director, if any.",
+      "section_key": "shorter"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty for failing to give notice?",
+      "answer": "₹25,000 on every officer whose duty it is to give notice.",
+      "section_key": "default"
+    },
+    {
+      "key": "agenda",
+      "prompt": "When must agenda and notes be sent under SS-1?",
+      "answer": "At least seven days before the meeting, unless the articles prescribe longer.",
+      "section_key": "ss1"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 173(3)",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'A meeting of the Board shall be called by giving **not less than seven days' notice in writing to every director at his address registered with the company** and such notice shall be sent by **hand delivery or by post or by electronic means**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Length",
+              "**Not less than seven days**; the articles may require more"
+            ],
+            [
+              "Form",
+              "**In writing**"
+            ],
+            [
+              "To whom",
+              "**Every director**, including those abroad and those who have said they cannot attend; and the original director where an alternate acts"
+            ],
+            [
+              "Address",
+              "The address **registered with the company**; for electronic delivery, the e-mail address given by the director"
+            ],
+            [
+              "Mode",
+              "**Hand delivery, post or electronic means**"
+            ],
+            [
+              "Who gives it",
+              "The company secretary, or where there is none, a director or other authorised person"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 1956 Act (s.286) required notice but fixed no minimum period. The 2013 Act introduced the seven-day rule and the safeguard built around independent directors."
+        }
+      ]
+    },
+    {
+      "key": "shorter",
+      "title": "Shorter notice (proviso to s.173(3))",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Provided that a meeting of the Board may be called at **shorter notice to transact urgent business** subject to the condition that **at least one independent director, if any, shall be present** at the meeting: Provided further that in case of **absence of independent directors** from such a meeting of the Board, **decisions taken at such a meeting shall be circulated to all the directors and shall be final only on ratification thereof by at least one independent director, if any**.'"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Urgent business; an independent director is present",
+              "Meeting and decisions valid"
+            ],
+            [
+              "Urgent business; no independent director present",
+              "Decisions circulated to all directors; **final only on ratification by at least one independent director**"
+            ],
+            [
+              "Company has no independent director (not required to have one)",
+              "'If any': the condition does not arise. SS-1 then requires ratification by a **majority of directors**, unless a majority approved at the meeting itself"
+            ],
+            [
+              "Business not urgent",
+              "Shorter notice is not available"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Z Ltd, an unlisted public company with two independent directors on a Board of seven, needs to approve an urgent bank guarantee. Notice is e-mailed on Monday for a meeting on Wednesday. Five directors attend; neither independent director does. (a) Is the meeting validly called? (b) When is the decision final? (c) What if Z Ltd were a private company with no independent director?",
+          "steps": [
+            "(a) Two days' notice is shorter than seven; permissible only for urgent business. The guarantee qualifies as urgent.",
+            "Quorum: one-third of seven, rounded up, is three; five present: met.",
+            "(b) No independent director was present: the decision must be circulated to all seven directors and is final only when at least one independent director ratifies it.",
+            "(c) With no independent director, the statutory condition does not apply; under SS-1 the decision stands if approved by a majority of directors at the meeting, otherwise on ratification by a majority."
+          ],
+          "answer": "Validly called for urgent business, but the decision is not final until one independent director ratifies."
+        }
+      ]
+    },
+    {
+      "key": "ss1",
+      "title": "Secretarial Standard 1",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "SS-1 requirement"
+          ],
+          "rows": [
+            [
+              "Notice",
+              "In writing to every director; specifies serial number, day, date, time and full address of the venue"
+            ],
+            [
+              "Agenda and notes on agenda",
+              "Sent **at least seven days before** the meeting; unpublished price-sensitive information may be given at shorter notice with consent of a majority of directors, including at least one independent director"
+            ],
+            [
+              "Post",
+              "If notice is sent by speed post or registered post, **two additional days** are added"
+            ],
+            [
+              "Video conferencing",
+              "The notice states the facility is available and gives the information needed to use it; the director intimates his intention to participate electronically"
+            ],
+            [
+              "Items not on the agenda",
+              "Taken up with the permission of the chairperson and consent of a majority of directors present, including at least one independent director"
+            ],
+            [
+              "Proof",
+              "Proof of sending and delivery kept for at least three years"
+            ],
+            [
+              "Adjourned meeting",
+              "Notice to all directors, unless the date was decided at the meeting; at least seven days if adjourned for want of quorum to a day other than the same day next week"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Observance of SS-1 and SS-2 is mandatory under **s.118(10)**."
+        }
+      ]
+    },
+    {
+      "key": "default",
+      "title": "Default and effect",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 173(4)**: 'Every officer of the company whose duty is to give notice under this section and who fails to do so shall be liable to a **penalty of twenty-five thousand rupees**.'"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Validity of proceedings",
+              "text": "Failure to give notice to even one director can make the meeting and its resolutions **invalid**, since every director is entitled to attend and to try to persuade the others."
+            },
+            {
+              "label": "Waiver",
+              "text": "Courts have treated resolutions as valid where all directors attended without objection, but a director cannot generally waive notice in advance."
+            },
+            {
+              "label": "Accidental omission",
+              "text": "The saving in s.101(4) for accidental omission applies to general meetings, not expressly to Board meetings."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Meeting",
+            "Notice period",
+            "Shorter notice"
+          ],
+          "rows": [
+            [
+              "Board meeting: s.173(3)",
+              "Not less than **7 days**",
+              "For urgent business, with an independent director present or ratifying"
+            ],
+            [
+              "General meeting: s.101",
+              "Not less than **21 clear days**",
+              "Annual general meeting: consent of at least 95% of members entitled to vote. Other meetings: majority in number holding at least 95% of paid-up voting capital"
+            ],
+            [
+              "Special notice by members: s.115",
+              "**14 days** before the meeting",
+              "—"
+            ],
+            [
+              "Audit committee (SS-1 applies)",
+              "7 days",
+              "As for the Board"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Seven days",
+            "definition": "Notice for a Board meeting; not expressed as 'clear days' in the Act."
+          },
+          "b": {
+            "term": "Twenty-one clear days",
+            "definition": "Notice for a general meeting; excludes the day of sending and the day of the meeting."
+          },
+          "difference": "Directors: 7. Members: 21 clear.",
+          "test": "SS-1 adds two days for postal delivery to directors.",
+          "common_error": "Stating 21 days for a Board meeting."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Presence of an independent director",
+            "definition": "Makes a short-notice meeting's decisions final at once."
+          },
+          "b": {
+            "term": "Ratification by an independent director",
+            "definition": "Makes them final later, after circulation."
+          },
+          "difference": "Present at the meeting versus approving afterwards.",
+          "test": "One independent director is enough in either case.",
+          "common_error": "Requiring all independent directors to ratify."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is consent of directors needed to call a meeting at shorter notice?",
+              "a": "The Act does not ask for directors' consent, unlike general meetings. The test is urgency of the business, with the independent director's presence or ratification as the safeguard."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Notice of a Board meeting: not less than seven days, in writing."
+            },
+            {
+              "angle": "Notice is sent to every director at his address registered with the company."
+            },
+            {
+              "angle": "Modes: hand delivery, post or electronic means."
+            },
+            {
+              "angle": "Shorter notice for urgent business if at least one independent director is present."
+            },
+            {
+              "angle": "Penalty for failure to give notice: ₹25,000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-cooperatives-cooperative-banks",
+  "title": "Cooperatives and cooperative banks",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "403dd039-d92f-48c0-ad12-a98061fd936b",
+    "microtopic_name": "Cooperatives and cooperative banks"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution (Ninety-seventh Amendment) Act, 2011; Union of India v. Rajendra N. Shah (Supreme Court, 2021)",
+    "Multi-State Co-operative Societies Act, 2002 as amended in 2023",
+    "National Cooperation Policy, 2025 (Ministry of Cooperation)",
+    "RBI Revised Regulatory Framework for Urban Co-operative Banks (July 2022)"
+  ],
+  "one_line": "Rural cooperative credit runs on three tiers (PACS, district central and State cooperative banks); the Ministry of Cooperation (July 2021) and the National Cooperation Policy 2025 lead a revival built on PACS computerisation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ministry",
+      "prompt": "When was the Ministry of Cooperation created?",
+      "answer": "6 July 2021, separated from the agriculture ministry.",
+      "section_key": "policy"
+    },
+    {
+      "key": "amend97",
+      "prompt": "What did the 97th Constitutional Amendment do?",
+      "answer": "Made forming cooperative societies a fundamental right under Article 19(1)(c), added Article 43B and Part IXB.",
+      "section_key": "constitution"
+    },
+    {
+      "key": "tiers",
+      "prompt": "What are the three tiers of short-term rural cooperative credit?",
+      "answer": "Primary agricultural credit societies at village level, district central cooperative banks, and State cooperative banks.",
+      "section_key": "structure"
+    },
+    {
+      "key": "ucb-tiers",
+      "prompt": "How are urban cooperative banks tiered by deposits?",
+      "answer": "Tier 1 up to ₹100 crore; Tier 2 ₹100 to ₹1,000 crore; Tier 3 ₹1,000 to ₹10,000 crore; Tier 4 above ₹10,000 crore.",
+      "section_key": "ucb"
+    },
+    {
+      "key": "pacs",
+      "prompt": "What is the PACS computerisation project?",
+      "answer": "A ₹2,516 crore project approved in June 2022 to put about 63,000 functional PACS on a common ERP software linked to NABARD.",
+      "section_key": "policy"
+    },
+    {
+      "key": "policy",
+      "prompt": "Which policy replaced the National Policy on Cooperatives, 2002?",
+      "answer": "The National Cooperation Policy, 2025, released on 24 July 2025.",
+      "section_key": "policy"
+    },
+    {
+      "key": "supervise",
+      "prompt": "Who supervises State and district central cooperative banks?",
+      "answer": "NABARD inspects them; RBI regulates their banking functions; the State Registrar controls incorporation and management.",
+      "section_key": "structure"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why cooperatives matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A cooperative is a member-owned enterprise run on 'one member, one vote'. India has about 8.5 lakh cooperatives with around 30 crore members, in credit, dairy (Amul), fertiliser (IFFCO, KRIBHCO), sugar, housing and marketing. In credit they reach small borrowers whom commercial banks find costly to serve: primary societies give crop loans at the village itself. Their weaknesses are equally old: political interference, poor governance, low capital and high overdues. The first law was the Cooperative Credit Societies Act, **1904**, widened in 1912."
+        }
+      ]
+    },
+    {
+      "key": "constitution",
+      "title": "Constitutional and legal position",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "State subject",
+              "text": "'Co-operative societies' is Entry 32 of the State List; multi-State societies fall to the Union."
+            },
+            {
+              "label": "97th Amendment, 2011",
+              "text": "Added the right to form cooperative societies to **Article 19(1)(c)**, the Directive Principle in **Article 43B**, and **Part IXB** (Articles 243ZH to 243ZT) on their governance."
+            },
+            {
+              "label": "Supreme Court, 2021",
+              "text": "In Rajendra N. Shah the Court struck down Part IXB so far as it applies to State cooperatives, for want of ratification by States; it survives for multi-State societies."
+            },
+            {
+              "label": "Multi-State Co-operative Societies (Amendment) Act, 2023",
+              "text": "Created a Cooperative Election Authority, a Cooperative Ombudsman and a rehabilitation fund for sick societies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "structure",
+      "title": "Structure of cooperative credit",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Segment",
+            "Tiers",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Short-term rural",
+              "Primary agricultural credit societies (PACS) → district central cooperative banks (DCCBs) → State cooperative banks (StCBs)",
+              "Crop loans and other short-term credit"
+            ],
+            [
+              "Long-term rural",
+              "Primary cooperative agriculture and rural development banks → State cooperative agriculture and rural development banks",
+              "Investment credit for land development, wells, machinery"
+            ],
+            [
+              "Urban",
+              "Urban cooperative banks (UCBs), scheduled and non-scheduled",
+              "Small businesses and salaried people in towns"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "coop-banks-count",
+              "claim": "Rural and urban cooperative banks (RBI, Report on Trend and Progress of Banking 2023-24)",
+              "value": "34 StCBs, 351 DCCBs, about 1,470 urban cooperative banks and about 1.05 lakh PACS",
+              "as_of": "2024-12-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "PACS are **not banks** under the Banking Regulation Act and are outside RBI's purview. StCBs and DCCBs are regulated by RBI, inspected by **NABARD**, and refinanced by NABARD for crop loans. **Dual control**, with the State Registrar over management and RBI over banking, was narrowed by the Banking Regulation (Amendment) Act, 2020."
+        }
+      ]
+    },
+    {
+      "key": "ucb",
+      "title": "Urban cooperative banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tier",
+            "Deposits",
+            "Minimum CRAR"
+          ],
+          "rows": [
+            [
+              "1",
+              "Up to ₹100 crore",
+              "9%"
+            ],
+            [
+              "2",
+              "Above ₹100 crore to ₹1,000 crore",
+              "12%"
+            ],
+            [
+              "3",
+              "Above ₹1,000 crore to ₹10,000 crore",
+              "12%"
+            ],
+            [
+              "4",
+              "Above ₹10,000 crore",
+              "12%"
+            ]
+          ],
+          "caption": "Four-tier framework of July 2022, following the N. S. Vishwanathan Committee."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An urban cooperative bank has deposits of ₹850 crore, risk-weighted assets of ₹600 crore and capital funds of ₹66 crore. Which tier is it in and does it meet the capital norm?",
+          "steps": [
+            "Deposits of ₹850 crore fall between ₹100 crore and ₹1,000 crore: Tier 2.",
+            "Required CRAR for Tier 2 = 12%.",
+            "Actual CRAR = 66 / 600 = 11%."
+          ],
+          "answer": "Tier 2; at 11% it is one percentage point short of the 12% requirement and must raise about ₹6 crore of capital."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Umbrella organisation",
+              "text": "The National Urban Cooperative Finance and Development Corporation, launched in March 2024, gives UCBs liquidity, capital and technology support."
+            },
+            {
+              "label": "Priority sector",
+              "text": "UCBs have a priority sector target of 60% of adjusted net bank credit under the 2025 directions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "The revival agenda since 2021",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ministry of Cooperation",
+              "text": "Created **6 July 2021** with the motto 'Sahakar se Samriddhi'."
+            },
+            {
+              "label": "PACS computerisation",
+              "text": "**June 2022**, ₹2,516 crore, about 63,000 PACS on common software; model bye-laws let PACS run more than 25 activities, including fuel outlets, common service centres, Jan Aushadhi stores and grain storage."
+            },
+            {
+              "label": "New societies",
+              "text": "Plan to set up **2 lakh** new multipurpose PACS, dairy and fishery cooperatives to cover every panchayat."
+            },
+            {
+              "label": "National multi-State societies, 2023",
+              "text": "National Cooperative Exports Limited, National Cooperative Organics Limited, and Bharatiya Beej Sahakari Samiti Limited for seeds."
+            },
+            {
+              "label": "Grain storage",
+              "text": "A decentralised storage plan in the cooperative sector, with godowns at PACS level financed through the Agriculture Infrastructure Fund."
+            },
+            {
+              "label": "National Cooperation Policy, 2025",
+              "text": "Released **24 July 2025**, replacing the 2002 policy; aims to triple the sector's contribution to GDP by 2034."
+            },
+            {
+              "label": "Education",
+              "text": "Tribhuvan Sahkari University at Anand, set up by a 2025 Act. The United Nations marked **2025** as the International Year of Cooperatives."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DCCB or StCB",
+            "definition": "Rural cooperative banks in the three-tier structure; inspected by NABARD."
+          },
+          "b": {
+            "term": "Urban cooperative bank",
+            "definition": "Primary cooperative bank in urban and semi-urban areas; supervised directly by RBI."
+          },
+          "difference": "Rural tiers lend mainly for agriculture through PACS; UCBs lend directly to urban small borrowers.",
+          "test": "If NABARD inspects it, it is a rural cooperative bank.",
+          "common_error": "Calling PACS a bank regulated by RBI."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Ministry of Cooperation formed on: 6 July 2021."
+            },
+            {
+              "angle": "Article that makes forming cooperatives a fundamental right: 19(1)(c) (distractors: 43B, 243ZH)."
+            },
+            {
+              "angle": "Lowest tier of short-term cooperative credit: PACS (distractor: DCCB)."
+            },
+            {
+              "angle": "Tier 4 urban cooperative bank: deposits above ₹10,000 crore."
+            },
+            {
+              "angle": "Policy released in July 2025: National Cooperation Policy, replacing the 2002 policy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

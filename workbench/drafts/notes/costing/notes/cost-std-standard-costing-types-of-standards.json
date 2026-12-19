@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-std-standard-costing-types-of-standards",
+  "title": "Standard costing: types of standards and ideal standard",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "51647430-90d5-410b-b819-858f07b6683c",
+    "microtopic_name": "Standard costing — types of standards and ideal standard"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Standard costing sets predetermined costs for each element and analyses variances from actual; standards may be ideal, attainable, current or basic, and attainable standards are preferred for control and motivation.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "standard",
+      "prompt": "Define standard cost.",
+      "answer": "A predetermined cost of what a unit should cost under specified working conditions.",
+      "section_key": "concept"
+    },
+    {
+      "key": "ideal",
+      "prompt": "What is an ideal standard?",
+      "answer": "A standard attainable only under perfect conditions: no waste, idle time or breakdowns.",
+      "section_key": "types"
+    },
+    {
+      "key": "attainable",
+      "prompt": "What is an attainable (expected) standard?",
+      "answer": "A standard achievable with efficient working, allowing for normal losses and idle time.",
+      "section_key": "types"
+    },
+    {
+      "key": "basic",
+      "prompt": "What is a basic standard?",
+      "answer": "A standard kept unchanged over a long period, used as a base to show trends.",
+      "section_key": "types"
+    },
+    {
+      "key": "current",
+      "prompt": "What is a current standard?",
+      "answer": "A standard set for a short period to reflect current conditions.",
+      "section_key": "types"
+    },
+    {
+      "key": "variance",
+      "prompt": "Define a variance.",
+      "answer": "The difference between standard cost and actual cost; favourable if actual is lower, adverse if higher.",
+      "section_key": "concept"
+    },
+    {
+      "key": "exception",
+      "prompt": "Which management principle does standard costing support?",
+      "answer": "Management by exception.",
+      "section_key": "concept"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "The technique",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standard costing** is a control technique. A **standard cost** is fixed in advance for material, labour and overheads; actual costs are recorded; the **variances** are analysed by cause and reported to the managers responsible."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Set standards for quantity and price of each element"
+            ],
+            [
+              "2",
+              "Record actual cost"
+            ],
+            [
+              "3",
+              "Compute variances"
+            ],
+            [
+              "4",
+              "Analyse causes and fix responsibility"
+            ],
+            [
+              "5",
+              "Take corrective action; revise standards when needed"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Standard cost card",
+              "definition": "Shows the standard quantity and price of each element for one unit."
+            },
+            {
+              "term": "Standard hour",
+              "definition": "The quantity of work achievable at standard performance in one hour: a measure of output."
+            },
+            {
+              "term": "Favourable variance",
+              "definition": "Actual cost below standard (or actual revenue above)."
+            },
+            {
+              "term": "Adverse variance",
+              "definition": "Actual cost above standard."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of standards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Standard",
+            "Basis",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Ideal (theoretical, perfect)",
+              "Maximum efficiency: no wastage, no idle time, no breakdown, best prices",
+              "Always adverse variances; discouraging; useful as a long-term goal"
+            ],
+            [
+              "Attainable (expected, practical)",
+              "Efficient operation with allowance for normal loss, fatigue and machine downtime",
+              "Realistic and motivating; the usual choice for control, stock valuation and budgets"
+            ],
+            [
+              "Current",
+              "Conditions expected in the current, short period",
+              "Kept up to date; includes loose forms based on present performance"
+            ],
+            [
+              "Basic",
+              "Set at a base year and left unchanged",
+              "Shows trends over time; not useful for current control"
+            ],
+            [
+              "Normal",
+              "Average expected over a full trade cycle",
+              "Smooths cyclical swings; hard to estimate"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A product ideally needs 10 kg of material. Normal process loss is 5% of input, and breakdowns and rest allowances add 4% to the ideal labour time of 5 hours. Set the attainable standards.",
+          "steps": [
+            "Material: input needed = 10 ÷ 0.95 = 10.53 kg.",
+            "Labour: 5 × 1.04 = 5.2 hours."
+          ],
+          "answer": "Attainable standard: 10.53 kg and 5.2 hours a unit, against the ideal 10 kg and 5 hours."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ideal standard",
+            "definition": "Assumes perfect conditions; rarely achieved."
+          },
+          "b": {
+            "term": "Attainable standard",
+            "definition": "Assumes efficient working with normal allowances; achievable."
+          },
+          "difference": "The allowance for normal loss and idle time.",
+          "test": "Would a well-run factory hit it most of the time? Then it is attainable.",
+          "common_error": "Using ideal standards for stock valuation."
+        }
+      ]
+    },
+    {
+      "key": "setting",
+      "title": "Setting standards",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Quantity standard from",
+            "Price standard from"
+          ],
+          "rows": [
+            [
+              "Material",
+              "Engineering specifications, bills of material, test runs",
+              "Purchase contracts, market forecasts"
+            ],
+            [
+              "Labour",
+              "Time and motion study",
+              "Wage agreements, grade of labour"
+            ],
+            [
+              "Overheads",
+              "Budgeted hours or output",
+              "Budgeted overhead ÷ budgeted activity"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Who sets them",
+              "text": "A standards committee: production, purchasing, personnel, engineering and the cost accountant."
+            },
+            {
+              "label": "Revision",
+              "text": "Revise when prices, methods or product design change materially; otherwise variances lose meaning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Standard cost, estimated cost and budget",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Standard cost",
+            "Estimated cost"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "What cost should be",
+              "What cost is expected to be"
+            ],
+            [
+              "Basis",
+              "Scientific study",
+              "Past experience"
+            ],
+            [
+              "Use",
+              "Control and efficiency measurement",
+              "Pricing and quotations"
+            ],
+            [
+              "In the accounts",
+              "Usually part of the ledger",
+              "Memorandum only"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Advantages",
+              "text": "Yardstick for performance; management by exception; simpler stock valuation; helps pricing and budgeting; cost consciousness."
+            },
+            {
+              "label": "Limitations",
+              "text": "Costly to set and revise; unsuitable for non-repetitive work; tight standards demotivate; variances arrive after the event."
+            },
+            {
+              "label": "Suitability",
+              "text": "Best in industries with standardised, repetitive output."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which standard should be used for motivation?",
+              "a": "An attainable standard that is demanding but achievable. Ideal standards are seen as unfair and are ignored; loose standards do not stretch performance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A standard attainable only under the most favourable conditions is an ideal standard."
+            },
+            {
+              "angle": "A standard that remains unaltered over a long period is a basic standard."
+            },
+            {
+              "angle": "Standard costing is a technique of cost control."
+            },
+            {
+              "angle": "Variance = standard cost − actual cost."
+            },
+            {
+              "angle": "Standard costing facilitates management by exception."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

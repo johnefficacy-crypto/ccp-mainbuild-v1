@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-lang-remedial-teaching",
+  "title": "Remedial teaching in language",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Language",
+    "topic_id": "67e8dd61-fe67-4dec-8c4d-fe9acc0f463c",
+    "microtopic_id": "4a32cf79-31ca-4f1d-9c93-f504bbc7e97a",
+    "microtopic_name": "Remedial Teaching"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NIPUN Bharat Mission guidelines (Ministry of Education, 2021)",
+    "National Education Policy 2020 (Ministry of Education) (foundational literacy and numeracy)"
+  ],
+  "one_line": "Remedial teaching follows diagnosis: identify each child's specific gap in reading, writing or speaking, then reteach through different methods, small groups and extra practice, without labelling.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "diag",
+      "prompt": "What must come before remedial teaching?",
+      "answer": "Diagnosis of the specific difficulty through observation, diagnostic tests and error analysis.",
+      "section_key": "process"
+    },
+    {
+      "key": "define",
+      "prompt": "What is remedial teaching?",
+      "answer": "Teaching planned to correct identified learning gaps, using different methods from the original lesson.",
+      "section_key": "process"
+    },
+    {
+      "key": "not-repeat",
+      "prompt": "Is remedial teaching just repeating the lesson?",
+      "answer": "No; it uses new approaches, smaller steps and individual attention.",
+      "section_key": "process"
+    },
+    {
+      "key": "reading",
+      "prompt": "Name two remedial strategies for reading difficulty.",
+      "answer": "Phonics and phonemic awareness work; paired reading; graded readers; multisensory methods.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "writing",
+      "prompt": "Name two remedial strategies for writing.",
+      "answer": "Guided writing with sentence frames; dictation of familiar words; process writing with feedback.",
+      "section_key": "strategies"
+    },
+    {
+      "key": "nipun",
+      "prompt": "What is NIPUN Bharat?",
+      "answer": "Mission launched in 2021 for foundational literacy and numeracy for all children by the end of Grade 3.",
+      "section_key": "policy"
+    },
+    {
+      "key": "enrich",
+      "prompt": "How does remedial teaching differ from enrichment?",
+      "answer": "Remedial closes gaps for those behind; enrichment extends learning for those ahead.",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "process",
+      "title": "Diagnosis then remedy",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What the teacher does"
+          ],
+          "rows": [
+            [
+              "Identify",
+              "Notice children who are struggling through observation and assessment"
+            ],
+            [
+              "Diagnose",
+              "Find the exact difficulty: letter–sound, word reading, comprehension, spelling"
+            ],
+            [
+              "Find causes",
+              "Language gap, absence, vision or hearing, learning disability, anxiety"
+            ],
+            [
+              "Plan",
+              "Set small goals and choose different methods"
+            ],
+            [
+              "Teach",
+              "Small groups or one-to-one, multisensory, extra practice"
+            ],
+            [
+              "Review",
+              "Reassess and adjust"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Diagnostic teaching",
+            "definition": "Finding the specific nature and cause of a learning difficulty."
+          },
+          "b": {
+            "term": "Remedial teaching",
+            "definition": "Planned instruction to overcome the diagnosed difficulty."
+          },
+          "difference": "Diagnosis finds the gap; remediation fills it.",
+          "test": "Is the teacher finding out or fixing? Finding is diagnosis.",
+          "common_error": "Starting remedial work without diagnosing the problem."
+        }
+      ]
+    },
+    {
+      "key": "strategies",
+      "title": "Strategies for language difficulties",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Difficulty",
+            "Remedial strategy"
+          ],
+          "rows": [
+            [
+              "Letter–sound confusion",
+              "Phonics games, sound boxes, sand tracing"
+            ],
+            [
+              "Slow word reading",
+              "Paired reading, repeated reading of familiar texts"
+            ],
+            [
+              "Poor comprehension",
+              "Read-aloud with questions, picture support, retelling"
+            ],
+            [
+              "Spelling errors",
+              "Word families, look–say–cover–write–check"
+            ],
+            [
+              "Weak writing",
+              "Sentence frames, guided writing, oral rehearsal before writing"
+            ],
+            [
+              "Low confidence in speaking",
+              "Small-group talk, puppets, songs, no ridicule"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Paired reading",
+              "definition": "A stronger reader and a learner read together, the learner taking over gradually."
+            },
+            {
+              "term": "Graded readers",
+              "definition": "Books levelled by difficulty."
+            },
+            {
+              "term": "Multisensory method",
+              "definition": "Combines seeing, hearing, saying and touching, as in tracing letters while sounding them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy context",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "NEP 2020 calls foundational literacy and numeracy an **urgent national mission**."
+            },
+            {
+              "text": "Remedial and bridge programmes help children who missed learning catch up; peer tutoring and volunteers are encouraged."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nipun-launch",
+              "claim": "NIPUN Bharat Mission launch and goal",
+              "value": "Launched 5 July 2021; goal of foundational literacy and numeracy for every child by end of Grade 3 by 2026–27",
+              "as_of": "2021-07-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "Ministry of Education"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Class 3 child reads 'bat' as 'dat' and 'pig' as 'qig'. What should the teacher do?",
+          "steps": [
+            "Diagnose: the child confuses mirror-image letters b/d and p/q.",
+            "Use multisensory practice: trace letters in sand while saying the sound; use mnemonic pictures.",
+            "Give short daily practice in a small group; monitor progress; refer if it persists with other signs."
+          ],
+          "answer": "Diagnose the reversal, then remediate with multisensory work and monitor."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should remedial children be put in a separate section?",
+              "a": "No. Short, flexible small-group sessions within the school day are preferred over labelling and segregation."
+            },
+            {
+              "q": "Who can help with remediation?",
+              "a": "Peers through paired reading, parents through reading at home, and community volunteers, alongside the teacher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Causes to rule out",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Before remediation, the teacher checks why the child is behind. Many reading problems come from **absence**, **language mismatch**, **poor earlier teaching** or **vision and hearing problems**, not from inability. A smaller number come from **specific learning disabilities** such as dyslexia, which need specialist assessment and longer-term support."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Check attendance and school history."
+            },
+            {
+              "text": "Check eyesight and hearing through the school health programme."
+            },
+            {
+              "text": "Check whether the child understands the language of instruction."
+            },
+            {
+              "text": "Observe for anxiety or emotional distress at home or in school."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How long should remedial support last?",
+              "a": "Until the child reaches the expected level; progress is checked regularly and support is reduced as the child catches up."
+            },
+            {
+              "q": "Does remedial teaching suit only weak students?",
+              "a": "Any child with a specific gap, even a high achiever, can benefit from short targeted support."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Remedial teaching follows diagnosis; trap 'repeat the same lesson'."
+            },
+            {
+              "angle": "Strategy for b/d reversal: multisensory; trap 'write each letter 50 times'."
+            },
+            {
+              "angle": "Remedial vs enrichment: remedial is for gaps."
+            },
+            {
+              "angle": "Best grouping: flexible small groups; trap 'separate weak section'."
+            },
+            {
+              "angle": "NIPUN Bharat targets foundational literacy and numeracy by Grade 3."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

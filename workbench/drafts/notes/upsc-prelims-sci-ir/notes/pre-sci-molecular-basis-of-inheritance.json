@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-molecular-basis-of-inheritance",
+  "title": "Molecular basis of inheritance: DNA, RNA, the genetic code and genome projects",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "a218d1ba-5fc6-4346-a1d9-cd5e40ec2f80",
+    "microtopic_name": "Molecular basis of inheritance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Biology, Class XII, chapters on principles of inheritance and molecular basis of inheritance",
+    "NCERT Science, Class X, chapter on heredity",
+    "National Human Genome Research Institute, Human Genome Project fact sheets",
+    "Department of Biotechnology, GenomeIndia project"
+  ],
+  "one_line": "DNA is a double helix (Watson and Crick, 1953) in which A pairs with T and G with C; information flows DNA to RNA to protein, read in triplet codons, 64 in all.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "helix",
+      "prompt": "Who proposed the double-helix model of DNA, and when?",
+      "answer": "James Watson and Francis Crick, 1953, using X-ray data from Rosalind Franklin and Maurice Wilkins.",
+      "section_key": "dna"
+    },
+    {
+      "key": "pairs",
+      "prompt": "State the base-pairing rule in DNA.",
+      "answer": "Adenine pairs with thymine (two hydrogen bonds); guanine with cytosine (three).",
+      "section_key": "dna"
+    },
+    {
+      "key": "uracil",
+      "prompt": "Which base replaces thymine in RNA?",
+      "answer": "Uracil.",
+      "section_key": "dna"
+    },
+    {
+      "key": "codons",
+      "prompt": "How many codons are there, and how many are stop codons?",
+      "answer": "64; three are stop codons (UAA, UAG, UGA); AUG is the start codon, coding for methionine.",
+      "section_key": "code"
+    },
+    {
+      "key": "semi",
+      "prompt": "How does DNA replicate?",
+      "answer": "Semi-conservatively: each new molecule keeps one old strand (Meselson and Stahl, 1958).",
+      "section_key": "dogma"
+    },
+    {
+      "key": "hgp",
+      "prompt": "When did the Human Genome Project run, and how large is the genome?",
+      "answer": "1990 to 2003; about 3 billion base pairs with roughly 20,000 protein-coding genes.",
+      "section_key": "genome"
+    },
+    {
+      "key": "finger",
+      "prompt": "Who developed DNA fingerprinting?",
+      "answer": "Alec Jeffreys, 1984; in India the technique was established by Lalji Singh at CCMB, Hyderabad.",
+      "section_key": "genome"
+    }
+  ],
+  "sections": [
+    {
+      "key": "mendel",
+      "title": "From Mendel to the gene",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Scientist",
+            "Finding"
+          ],
+          "rows": [
+            [
+              "1866",
+              "Gregor Mendel",
+              "Laws of inheritance from garden pea crosses (dominance, segregation, independent assortment)"
+            ],
+            [
+              "1869",
+              "Friedrich Miescher",
+              "Isolated 'nuclein' (DNA)"
+            ],
+            [
+              "1928",
+              "Frederick Griffith",
+              "Transforming principle in pneumococcus"
+            ],
+            [
+              "1944",
+              "Avery, MacLeod, McCarty",
+              "The transforming principle is DNA"
+            ],
+            [
+              "1952",
+              "Hershey and Chase",
+              "Bacteriophage experiment confirmed DNA as genetic material"
+            ],
+            [
+              "1953",
+              "Watson and Crick",
+              "Double helix"
+            ],
+            [
+              "1958",
+              "Meselson and Stahl",
+              "Semi-conservative replication"
+            ],
+            [
+              "1961–66",
+              "Nirenberg, Khorana and others",
+              "Cracked the genetic code; **Har Gobind Khorana** shared the 1968 Nobel"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A monohybrid cross gives a 3:1 ratio of traits in the second generation; a dihybrid cross gives 9:3:3:1. Sex in humans is set by the father's sperm: XX is female, XY male."
+        }
+      ]
+    },
+    {
+      "key": "dna",
+      "title": "DNA and RNA",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "DNA",
+            "RNA"
+          ],
+          "rows": [
+            [
+              "Sugar",
+              "Deoxyribose",
+              "Ribose"
+            ],
+            [
+              "Bases",
+              "A, T, G, C",
+              "A, **U**, G, C"
+            ],
+            [
+              "Strands",
+              "Double helix, antiparallel",
+              "Usually single"
+            ],
+            [
+              "Role",
+              "Stores hereditary information",
+              "mRNA carries the message; tRNA brings amino acids; rRNA forms ribosomes"
+            ],
+            [
+              "Stability",
+              "More stable",
+              "Less stable; mutates faster (many viruses use it)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A **nucleotide** is a sugar, a phosphate and a nitrogenous base. Purines are adenine and guanine; pyrimidines are cytosine, thymine and uracil."
+            },
+            {
+              "text": "**Chargaff's rule**: in double-stranded DNA the amount of A equals T and G equals C."
+            },
+            {
+              "text": "DNA wraps round histone proteins to form chromatin; a **gene** is a stretch of DNA coding for a product. Mitochondria and chloroplasts have their own DNA; mitochondrial DNA is inherited from the mother."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dogma",
+      "title": "Central dogma",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What happens",
+            "Where"
+          ],
+          "rows": [
+            [
+              "Replication",
+              "DNA copies itself; DNA polymerase",
+              "Nucleus"
+            ],
+            [
+              "Transcription",
+              "DNA is copied into mRNA; RNA polymerase",
+              "Nucleus"
+            ],
+            [
+              "Translation",
+              "Ribosomes read mRNA and build a protein",
+              "Cytoplasm"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Francis Crick's **central dogma** runs DNA → RNA → protein. Retroviruses such as HIV reverse the first step with the enzyme **reverse transcriptase** (RNA to DNA). In eukaryotes, non-coding **introns** are spliced out and coding **exons** joined."
+        }
+      ]
+    },
+    {
+      "key": "code",
+      "title": "The genetic code",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Triplet",
+              "text": "Three bases make a codon; 4³ = **64** codons for 20 amino acids."
+            },
+            {
+              "label": "Degenerate",
+              "text": "Most amino acids have more than one codon."
+            },
+            {
+              "label": "Unambiguous",
+              "text": "One codon specifies only one amino acid."
+            },
+            {
+              "label": "Nearly universal",
+              "text": "The same code works from bacteria to humans; this is why a human gene can be expressed in a bacterium."
+            },
+            {
+              "label": "Start and stop",
+              "text": "AUG starts (methionine); UAA, UAG and UGA stop; so 61 codons code for amino acids."
+            },
+            {
+              "label": "Mutation",
+              "text": "A change in base sequence. A single base change in the beta-globin gene causes sickle cell anaemia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "genome",
+      "title": "Genomes and tools",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Human Genome Project",
+              "text": "1990–2003; about **3 billion** base pairs; under 2% codes for protein; humans differ from one another in about 0.1% of the sequence. A gap-free sequence came in 2022."
+            },
+            {
+              "label": "DNA fingerprinting",
+              "text": "Compares repeat regions (VNTRs or STRs) that vary between persons; used in forensics and paternity cases."
+            },
+            {
+              "label": "PCR",
+              "text": "Polymerase chain reaction (Kary Mullis, 1983) copies a DNA segment millions of times; RT-PCR detects RNA viruses."
+            },
+            {
+              "label": "CRISPR-Cas9",
+              "text": "A guide RNA leads the Cas9 enzyme to cut DNA at a chosen site; Emmanuelle Charpentier and Jennifer Doudna, Chemistry Nobel **2020**."
+            },
+            {
+              "label": "Epigenetics",
+              "text": "Heritable changes in gene activity without change in DNA sequence, such as methylation."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "genome-india",
+              "claim": "GenomeIndia project",
+              "value": "About 10,000 genomes from 83 population groups sequenced; data opened to researchers in January 2025",
+              "as_of": "2025-01-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Biotechnology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) In DNA, adenine pairs with guanine. (2) RNA contains uracil in place of thymine. (3) There are 64 codons, all of which code for amino acids. How many are correct?",
+          "steps": [
+            "Statement 1: adenine pairs with thymine; guanine with cytosine. Wrong.",
+            "Statement 2: correct.",
+            "Statement 3: three of the 64 are stop codons; 61 code for amino acids. Wrong; 'all' is the giveaway.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Transcription",
+            "definition": "Copying a gene's DNA sequence into messenger RNA, by RNA polymerase, in the nucleus."
+          },
+          "b": {
+            "term": "Translation",
+            "definition": "Reading messenger RNA on ribosomes to assemble amino acids into protein, in the cytoplasm."
+          },
+          "difference": "Transcription makes RNA; translation makes protein.",
+          "test": "If ribosomes or tRNA are mentioned, it is translation.",
+          "common_error": "Placing translation inside the nucleus."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on DNA against RNA; 'thymine is found in RNA' or 'DNA has ribose sugar' are the traps."
+            },
+            {
+              "angle": "Pair-matching of scientist and work: Mendel-pea crosses, Watson and Crick-double helix, Khorana-genetic code, Jeffreys-fingerprinting."
+            },
+            {
+              "angle": "Chronological ordering: Mendel (1866), Griffith (1928), Hershey and Chase (1952), double helix (1953), Human Genome Project completed (2003)."
+            },
+            {
+              "angle": "Assertion-reason: a human gene can make human insulin in bacteria (A) because the genetic code is nearly universal (R); both true, R explains A."
+            },
+            {
+              "angle": "Statement on sex determination: 'the mother's gamete decides the sex of the child' is the trap; the sperm carries X or Y."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

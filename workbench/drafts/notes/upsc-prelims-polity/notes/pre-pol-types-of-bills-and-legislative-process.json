@@ -1,0 +1,339 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-types-of-bills-and-legislative-process",
+  "title": "Types of Bills, the legislative process and the Budget",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "8c9499a4-5221-4f79-ac73-e151581dd97c",
+    "microtopic_name": "Types of bills and the legislative process"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 107 to 117, 266 and 267",
+    "Rules of Procedure and Conduct of Business in Lok Sabha",
+    "K. S. Puttaswamy v. Union of India (Aadhaar, 2018); Rojer Mathew v. South Indian Bank (2019)",
+    "NCERT Class XI, Indian Constitution at Work, chapter 5"
+  ],
+  "one_line": "A Money Bill under Article 110 starts only in the Lok Sabha on the President's recommendation; the Rajya Sabha has 14 days and can only recommend, and no joint sitting is possible.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "money-days",
+      "prompt": "How long can the Rajya Sabha hold a Money Bill?",
+      "answer": "Fourteen days; after that the Bill is deemed passed in the form passed by the Lok Sabha.",
+      "section_key": "types"
+    },
+    {
+      "key": "certify",
+      "prompt": "Who decides whether a Bill is a Money Bill?",
+      "answer": "The Speaker of the Lok Sabha; the certificate is final under Article 110(3).",
+      "section_key": "types"
+    },
+    {
+      "key": "fb1",
+      "prompt": "How does a Financial Bill under Article 117(1) differ from a Money Bill?",
+      "answer": "It also starts only in the Lok Sabha on the President's recommendation, but the Rajya Sabha can amend or reject it and a joint sitting is possible.",
+      "section_key": "types"
+    },
+    {
+      "key": "demands",
+      "prompt": "Which House votes on demands for grants?",
+      "answer": "The Lok Sabha alone; the Rajya Sabha may discuss the Budget but cannot vote on demands.",
+      "section_key": "budget"
+    },
+    {
+      "key": "charged",
+      "prompt": "What is 'charged' expenditure?",
+      "answer": "Expenditure charged on the Consolidated Fund of India: it can be discussed but is not voted by Parliament.",
+      "section_key": "budget"
+    },
+    {
+      "key": "contingency",
+      "prompt": "Who holds the Contingency Fund of India?",
+      "answer": "The Finance Secretary, on behalf of the President; set up by law under Article 267.",
+      "section_key": "budget"
+    },
+    {
+      "key": "private",
+      "prompt": "On which day are private members' Bills taken up in the Lok Sabha?",
+      "answer": "Fridays, in the last two and a half hours of the sitting; one month's notice is needed.",
+      "section_key": "stages"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Four kinds of Bill",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Ordinary",
+            "Money (110)",
+            "Financial (117(1))",
+            "Constitution Amendment (368)"
+          ],
+          "rows": [
+            [
+              "Introduced in",
+              "Either House",
+              "Lok Sabha only",
+              "Lok Sabha only",
+              "Either House"
+            ],
+            [
+              "President's recommendation",
+              "No",
+              "Yes",
+              "Yes",
+              "No"
+            ],
+            [
+              "By whom",
+              "Minister or private member",
+              "Minister only",
+              "Minister only",
+              "Minister or private member"
+            ],
+            [
+              "Rajya Sabha",
+              "May amend or reject; six months",
+              "Recommends only; 14 days",
+              "May amend or reject",
+              "Equal powers"
+            ],
+            [
+              "Joint sitting",
+              "Yes",
+              "No",
+              "Yes",
+              "No"
+            ],
+            [
+              "President",
+              "Assent, withhold or return once",
+              "Assent or withhold; cannot return",
+              "As for an ordinary Bill",
+              "Must assent"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Article 110(1)** lists the matters of a Money Bill: imposition, abolition or alteration of a tax; regulation of government borrowing; custody of and payments into or withdrawals from the Consolidated or Contingency Fund; appropriation; declaring expenditure as charged; receipt of money on the Consolidated Fund or Public Account; and matters incidental. A Bill dealing **only** with these is a Money Bill."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A Bill is **not** a Money Bill merely because it provides for fines, licence fees, fees for services, or taxes by a local authority (Article 110(2))."
+            },
+            {
+              "text": "A **Financial Bill under Article 117(3)** involves expenditure from the Consolidated Fund; it may start in either House, but the President's recommendation is needed before either House **considers** it."
+            },
+            {
+              "text": "The Aadhaar judgment (2018) upheld that Act's passage as a Money Bill by majority; *Rojer Mathew* (2019) referred the scope of Article 110 to a larger Bench."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stages",
+      "title": "Stages of an ordinary Bill",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "First reading",
+              "Introduction with leave of the House; publication in the Gazette; no discussion"
+            ],
+            [
+              "Second reading",
+              "General discussion; reference to a select, joint or departmental committee; clause-by-clause consideration and amendments"
+            ],
+            [
+              "Third reading",
+              "Debate confined to accepting or rejecting the Bill as a whole; only verbal amendments"
+            ],
+            [
+              "Second House",
+              "Same three readings; it may pass, amend, reject or sit on the Bill for six months"
+            ],
+            [
+              "Assent",
+              "Article 111"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **public Bill** is introduced by a minister (seven days' notice); a **private member's Bill** by any other member (one month's notice). Fourteen private members' Bills have become law, the last in **1970**."
+        }
+      ]
+    },
+    {
+      "key": "budget",
+      "title": "The Budget",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Term",
+            "Point"
+          ],
+          "rows": [
+            [
+              "112",
+              "Annual financial statement",
+              "The word 'Budget' is not used in the Constitution"
+            ],
+            [
+              "113",
+              "Demands for grants",
+              "Made on the President's recommendation; voted only by the Lok Sabha"
+            ],
+            [
+              "114",
+              "Appropriation Bill",
+              "No withdrawal from the Consolidated Fund without it; no amendment that varies a grant"
+            ],
+            [
+              "115",
+              "Supplementary, additional and excess grants",
+              "Excess grants need the Public Accounts Committee's approval first"
+            ],
+            [
+              "116",
+              "Vote on account; vote of credit; exceptional grant",
+              "Vote on account covers expenditure until the Appropriation Act is passed"
+            ],
+            [
+              "265",
+              "No tax save by authority of law",
+              "The Finance Bill gives effect to tax proposals"
+            ],
+            [
+              "266",
+              "Consolidated Fund and Public Account",
+              "Public Account payments need no appropriation"
+            ],
+            [
+              "267",
+              "Contingency Fund",
+              "Advances for unforeseen expenditure, recouped later"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy cut",
+              "text": "Reduce the demand to ₹1: disapproval of the policy."
+            },
+            {
+              "label": "Economy cut",
+              "text": "Reduce the demand by a specified amount."
+            },
+            {
+              "label": "Token cut",
+              "text": "Reduce the demand by ₹100: to air a specific grievance."
+            },
+            {
+              "label": "Charged items",
+              "text": "Emoluments of the President; salaries of the Chairman, Deputy Chairman, Speaker and Deputy Speaker; salaries of Supreme Court judges; pensions of High Court judges; the CAG; debt charges; sums to satisfy court decrees."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Since **2017** the Railway Budget is merged with the General Budget, which is presented on **1 February**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "contingency-corpus",
+              "claim": "Corpus of the Contingency Fund of India",
+              "value": "₹30,000 crore",
+              "as_of": "2021-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Finance, Budget Division"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about a Money Bill: (1) It can be introduced in the Rajya Sabha with the President's recommendation. (2) If the Rajya Sabha does not return it in 14 days, a joint sitting is called. (3) The President may return it for reconsideration. How many are correct?",
+          "steps": [
+            "Statement 1: Article 109 confines introduction to the Lok Sabha. Wrong.",
+            "Statement 2: after 14 days it is deemed passed by both Houses; Article 108 excludes Money Bills. Wrong.",
+            "Statement 3: Article 111's proviso excludes Money Bills from return. Wrong.",
+            "All three are standard false statements; each takes an ordinary-Bill rule and applies it to a Money Bill."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Vote on account",
+            "definition": "Advance grant for part of a year pending the Budget's passage; routine."
+          },
+          "b": {
+            "term": "Vote of credit",
+            "definition": "Grant for an unexpected demand whose details cannot be stated; a blank cheque."
+          },
+          "difference": "Routine advance versus undefined national need.",
+          "test": "Is the purpose itemised? If yes, vote on account.",
+          "common_error": "Treating an interim Budget and a vote on account as the same thing."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Money Bills: introduction in the Rajya Sabha, joint sitting and return by the President are the three planted errors."
+            },
+            {
+              "angle": "'Which of these is a Money Bill matter': a Bill imposing fines or local taxes is the distractor excluded by Article 110(2)."
+            },
+            {
+              "angle": "Pair-matching of cut motions and amounts: policy (₹1), token (₹100), economy (a stated sum)."
+            },
+            {
+              "angle": "Statement set on funds: 'payments from the Public Account need parliamentary appropriation' is false; the Contingency Fund is 'at the disposal of the President'."
+            },
+            {
+              "angle": "Chronological ordering of the Budget process: presentation, general discussion, committee scrutiny, voting of demands, Appropriation Bill, Finance Bill."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

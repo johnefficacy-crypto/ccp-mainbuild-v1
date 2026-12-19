@@ -1,0 +1,487 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-days-observances-and-commemorations",
+  "title": "Days, observances and commemorations: dates, origins, UN years and decades",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "ca4c910c-cf91-411d-813a-1d1ac0a56a4b",
+    "microtopic_name": "Days, observances and commemorations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations, list of international days, weeks, years and decades",
+    "Press Information Bureau releases and Gazette notifications designating national days",
+    "UN General Assembly resolutions proclaiming international years (2025, 2026, 2027)"
+  ],
+  "one_line": "Observances are asked by date and origin: World Environment Day (5 June) marks the 1972 Stockholm Conference, National Science Day (28 February) the Raman effect, and Constitution Day (26 November) the adoption of 1949.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "wed",
+      "prompt": "What does World Environment Day commemorate?",
+      "answer": "The opening of the Stockholm Conference on 5 June 1972; first observed in 1973.",
+      "section_key": "world"
+    },
+    {
+      "key": "nsd",
+      "prompt": "Why is 28 February National Science Day?",
+      "answer": "C. V. Raman announced the discovery of the Raman effect on 28 February 1928.",
+      "section_key": "india"
+    },
+    {
+      "key": "const",
+      "prompt": "What does 26 November mark?",
+      "answer": "Adoption of the Constitution by the Constituent Assembly in 1949; observed as Constitution Day since 2015.",
+      "section_key": "india"
+    },
+    {
+      "key": "yoga",
+      "prompt": "When was the International Day of Yoga first observed?",
+      "answer": "21 June 2015, after a UN General Assembly resolution of December 2014 moved by India.",
+      "section_key": "world"
+    },
+    {
+      "key": "ozone",
+      "prompt": "Why is 16 September the day for the ozone layer?",
+      "answer": "The Montreal Protocol was signed on 16 September 1987.",
+      "section_key": "world"
+    },
+    {
+      "key": "space",
+      "prompt": "What does National Space Day mark?",
+      "answer": "The Chandrayaan-3 landing on 23 August 2023.",
+      "section_key": "india"
+    },
+    {
+      "key": "millets",
+      "prompt": "Which year was the International Year of Millets?",
+      "answer": "2023, on India's proposal.",
+      "section_key": "years"
+    }
+  ],
+  "sections": [
+    {
+      "key": "world",
+      "title": "International days",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Day",
+            "Note"
+          ],
+          "rows": [
+            [
+              "2 February",
+              "World Wetlands Day",
+              "Ramsar Convention, 1971"
+            ],
+            [
+              "21 February",
+              "International Mother Language Day",
+              "Language Movement in Dhaka, 1952"
+            ],
+            [
+              "8 March",
+              "International Women's Day",
+              "—"
+            ],
+            [
+              "21, 22, 23 March",
+              "Forests; Water; Meteorological Day",
+              "WMO convention in force 1950"
+            ],
+            [
+              "24 March",
+              "World Tuberculosis Day",
+              "Koch announced the bacillus, 1882"
+            ],
+            [
+              "7 April",
+              "World Health Day",
+              "WHO founded 1948"
+            ],
+            [
+              "22 April",
+              "Earth Day",
+              "Since 1970"
+            ],
+            [
+              "3 May",
+              "World Press Freedom Day",
+              "Windhoek Declaration, 1991"
+            ],
+            [
+              "22 May",
+              "International Day for Biological Diversity",
+              "CBD text adopted 1992"
+            ],
+            [
+              "31 May",
+              "World No Tobacco Day",
+              "—"
+            ],
+            [
+              "5 June; 8 June",
+              "World Environment Day; World Oceans Day",
+              "—"
+            ],
+            [
+              "17 June; 20 June",
+              "Desertification and Drought Day; World Refugee Day",
+              "—"
+            ],
+            [
+              "21 June",
+              "International Day of Yoga",
+              "—"
+            ],
+            [
+              "11 July",
+              "World Population Day",
+              "'Day of Five Billion', 1987"
+            ],
+            [
+              "29 July",
+              "International Tiger Day",
+              "St Petersburg summit, 2010"
+            ],
+            [
+              "9 August",
+              "International Day of the World's Indigenous Peoples",
+              "—"
+            ],
+            [
+              "8 September; 16 September",
+              "International Literacy Day; Ozone Day",
+              "—"
+            ],
+            [
+              "2 October",
+              "International Day of Non-Violence",
+              "Gandhi's birthday; adopted 2007"
+            ],
+            [
+              "16 October; 24 October",
+              "World Food Day; United Nations Day",
+              "FAO founded 1945; Charter in force 1945"
+            ],
+            [
+              "1 December; 3 December",
+              "World AIDS Day; Persons with Disabilities",
+              "—"
+            ],
+            [
+              "10 December",
+              "Human Rights Day",
+              "UDHR adopted 1948"
+            ],
+            [
+              "21 December",
+              "World Meditation Day",
+              "Proclaimed 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "National days",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Date",
+            "Day",
+            "Marks"
+          ],
+          "rows": [
+            [
+              "9 January",
+              "Pravasi Bharatiya Divas",
+              "Gandhi's return, 1915"
+            ],
+            [
+              "12 January",
+              "National Youth Day",
+              "Birth of Swami Vivekananda"
+            ],
+            [
+              "23 January",
+              "Parakram Diwas",
+              "Birth of Subhas Chandra Bose"
+            ],
+            [
+              "24 January; 25 January",
+              "National Girl Child Day; National Voters' Day",
+              "Election Commission founded 25 January 1950"
+            ],
+            [
+              "30 January",
+              "Martyrs' Day",
+              "Gandhi's assassination, 1948"
+            ],
+            [
+              "28 February",
+              "National Science Day",
+              "Raman effect"
+            ],
+            [
+              "21 April; 24 April",
+              "Civil Services Day; National Panchayati Raj Day",
+              "73rd Amendment in force, 1993"
+            ],
+            [
+              "11 May",
+              "National Technology Day",
+              "Pokhran-II, 1998"
+            ],
+            [
+              "25 June",
+              "Samvidhan Hatya Diwas",
+              "Proclamation of Emergency, 1975; notified 2024"
+            ],
+            [
+              "1 July",
+              "National Doctors' Day; GST Day",
+              "Dr B. C. Roy; GST rollout 2017"
+            ],
+            [
+              "14 August",
+              "Partition Horrors Remembrance Day",
+              "Since 2021"
+            ],
+            [
+              "23 August; 29 August",
+              "National Space Day; National Sports Day",
+              "Chandrayaan-3; birth of Dhyan Chand"
+            ],
+            [
+              "5 September; 14 September",
+              "Teachers' Day; Hindi Diwas",
+              "Birth of S. Radhakrishnan; Hindi adopted as official language, 1949"
+            ],
+            [
+              "31 October",
+              "Rashtriya Ekta Diwas",
+              "Birth of Sardar Patel"
+            ],
+            [
+              "11 November; 14 November",
+              "National Education Day; Children's Day",
+              "Births of Maulana Azad and Jawaharlal Nehru"
+            ],
+            [
+              "15 November",
+              "Janjatiya Gaurav Divas",
+              "Birth of Birsa Munda"
+            ],
+            [
+              "26 November",
+              "Constitution Day",
+              "—"
+            ],
+            [
+              "22 December; 23 December",
+              "National Mathematics Day; Kisan Diwas",
+              "Births of Ramanujan and Charan Singh"
+            ],
+            [
+              "25 December; 26 December",
+              "Good Governance Day; Veer Bal Diwas",
+              "Birth of A. B. Vajpayee; sons of Guru Gobind Singh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "years",
+      "title": "International years and decades",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "Theme"
+          ],
+          "rows": [
+            [
+              "2023",
+              "International Year of Millets"
+            ],
+            [
+              "2024",
+              "International Year of Camelids"
+            ],
+            [
+              "2025",
+              "Quantum Science and Technology; Cooperatives; Glaciers' Preservation; Peace and Trust"
+            ],
+            [
+              "2026",
+              "International Year of the Woman Farmer; Rangelands and Pastoralists; Volunteers for Sustainable Development"
+            ],
+            [
+              "2027",
+              "International Year of Sustainable and Resilient Tourism"
+            ],
+            [
+              "2019–2028",
+              "Decade of Family Farming"
+            ],
+            [
+              "2021–2030",
+              "Decades of Ocean Science for Sustainable Development; Ecosystem Restoration; Healthy Ageing"
+            ],
+            [
+              "2022–2032",
+              "International Decade of Indigenous Languages"
+            ],
+            [
+              "2025–2034",
+              "Decade of Action for Cryospheric Sciences"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "International days and years are proclaimed by the General Assembly or by a specialised agency such as WHO or UNESCO."
+            },
+            {
+              "text": "From 2025, 21 March is also the World Day for Glaciers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "themes",
+      "title": "Themes of 2026",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Themes change every year and are a current-affairs item; verify each before the examination."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wed-2026",
+              "claim": "World Environment Day 2026",
+              "value": "Host Azerbaijan; focus on climate change",
+              "as_of": "2026-06-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-05",
+              "institution": "UN Environment Programme"
+            },
+            {
+              "key": "whd-2026",
+              "claim": "World Health Day 2026 theme",
+              "value": "'Together for health. Stand with science.'",
+              "as_of": "2026-04-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-07",
+              "institution": "World Health Organization"
+            },
+            {
+              "key": "yoga-2026",
+              "claim": "International Day of Yoga 2026 (12th)",
+              "value": "Theme 'Yoga for Healthy Ageing'",
+              "as_of": "2026-06-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Ayush"
+            },
+            {
+              "key": "nsd-2026",
+              "claim": "National Science Day 2026 theme",
+              "value": "'Women in Science: Catalysing Viksit Bharat'",
+              "as_of": "2026-02-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-28",
+              "institution": "Department of Science and Technology",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2234232"
+            },
+            {
+              "key": "commem",
+              "claim": "Recent national commemorations",
+              "value": "150 years of 'Vande Mataram' from 7 November 2025; 150th birth anniversary of Sardar Patel on 31 October 2025",
+              "as_of": "2025-11-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Culture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: (1) National Technology Day: 11 May. (2) World Wetlands Day: 2 February. (3) National Panchayati Raj Day: 24 January. (4) Ozone Day: 16 October. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Pokhran-II tests of 11 May 1998. Correct.",
+            "Pair 2: Ramsar Convention signed 2 February 1971. Correct.",
+            "Pair 3: it is 24 April; 24 January is National Girl Child Day. Wrong.",
+            "Pair 4: Ozone Day is 16 September; 16 October is World Food Day. Wrong.",
+            "The setter keeps the day number and changes the month."
+          ],
+          "answer": "Only two pairs (1 and 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "National Science Day",
+            "definition": "28 February; marks the discovery of the Raman effect in 1928."
+          },
+          "b": {
+            "term": "National Technology Day",
+            "definition": "11 May; marks the Pokhran-II tests, the Hansa-3 flight and the Trishul test of 1998."
+          },
+          "difference": "Science Day is February and Raman; Technology Day is May and Pokhran.",
+          "test": "A link to a nuclear test or indigenous aircraft means Technology Day.",
+          "common_error": "Tying National Science Day to Raman's birthday; he was born on 7 November."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of day and date with the month altered and the day number kept."
+            },
+            {
+              "angle": "Pair-matching of day and the event it marks: 5 June-Stockholm, 16 September-Montreal Protocol, 10 December-UDHR, 2 February-Ramsar."
+            },
+            {
+              "angle": "Statement on international years: which year was for millets (2023), quantum science (2025) or the woman farmer (2026)."
+            },
+            {
+              "angle": "Statement on origin: International Day of Yoga and International Day of Non-Violence both arose from Indian proposals; the proposing country is changed."
+            },
+            {
+              "angle": "Chronological ordering within the calendar year of four environmental days: Wetlands, Water, Earth, Environment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -49,9 +49,11 @@ CORPUS_DIRS = (CORPUS_DIR, QRE / "out")
 LISTS_DIRS = (LISTS_DIR, QRE / "lists")
 FACTCHECK_CSVS = (FACTCHECK_CSV, QRE / "factcheck" / "QRE-FACTCHECK-GK_results.csv")
 BATCH_PATTERNS = ("REG-CORPUS-*.json", "QRE-*.json")
+# CNT-BANK-1-FIX1: ``<batch>.HELD.json`` holds items set aside as uncertain; they are never imported.
+HELD_SUFFIX = ".HELD.json"
 DEFAULT_OUT = REG / "import"
 #: batch-name prefix -> metadata.corpus_version
-CORPUS_VERSIONS = {"REG-CORPUS-": "v1.1", "QRE-": "v1"}
+CORPUS_VERSIONS = {"REG-CORPUS-": "v1.1", "QRE-": "v1"}  # "QRE-" covers QRE-ENG-RULES (CNT-ENG-1)
 CORPUS_VERSION = CORPUS_VERSIONS["REG-CORPUS-"]
 FACTCHECK_VERDICTS = ("confirmed", "fix_needed", "wrong_key", "unverifiable")
 NOT_FLAGGED = "not_flagged"
@@ -88,7 +90,8 @@ def load_corpus(corpus_dir: "Path | list[Path] | tuple[Path, ...]" = CORPUS_DIRS
     """``{batch: [question, ...]}`` in file order, optionally restricted to ``batches``."""
     found: dict[str, list[dict]] = {}
     for d in _paths(corpus_dir):
-        for path in sorted(p for pattern in BATCH_PATTERNS for p in d.glob(pattern)):
+        for path in sorted(p for pattern in BATCH_PATTERNS for p in d.glob(pattern)
+                           if not p.name.endswith(HELD_SUFFIX)):
             data = json.loads(path.read_text(encoding="utf-8"))
             if data["batch"] in found:
                 raise CorpusError(f"batch {data['batch']} appears twice (again in {path})")
@@ -217,9 +220,13 @@ def to_import_row(
             "content_text": case_text,
         }]
     expl = q["explanation"]
+    tita = is_tita(q)
+    options = [] if tita else q["options"]
     row = {
         "question_text": stem,
-        "correct_option": str(next(i for i, o in enumerate(q["options"]) if o["is_correct"]) + 1),
+        **({} if tita else {
+            "correct_option": str(next(i for i, o in enumerate(options) if o["is_correct"]) + 1),
+        }),
         "difficulty": q["difficulty"],
         "rubric_level": q["rubric_level"],
         "stimulus_group": q.get("stimulus_group"),
@@ -230,7 +237,7 @@ def to_import_row(
             "formula_used": [expl["formula_used"]] if expl.get("formula_used") else [],
             "common_traps": [expl["trap"]],
             "option_rationales": {
-                str(i): o["error"] for i, o in enumerate(q["options"]) if o.get("error")
+                str(i): o["error"] for i, o in enumerate(options) if o.get("error")
             },
         },
         "metadata": {
@@ -240,15 +247,47 @@ def to_import_row(
             "verify_fact": bool(q.get("verify_fact")),
             "factcheck_verdict": factcheck_verdict,
             **({"exam_tier": q["exam_tier"]} if q.get("exam_tier") else {}),
+            # CNT-ENG-1: the rule-card section that teaches this item, copied unchanged;
+            # scripts/link_topic_note_questions.py turns it into a pending card link.
+            **({"source_note": q["source_note"]} if "source_note" in q else {}),
+            # QA-REF-1: a corpus row's own ``metadata`` (e.g. band, stretch) is copied
+            # unchanged after the keys above; a row without one is byte-identical.
+            **_passthrough_metadata(q),
         },
         "source_kind": "authored",
         "subject_id": subject_id,
         "topic_id": topic_id,
         "external_id": q["id"],
     }
-    for i, o in enumerate(q["options"]):
+    if tita:
+        # IMP-NUM-1: a type-in row carries its key, not options.
+        row["question_type"] = "integer"
+        row["numeric_answer"] = dict(q["numeric_answer"])
+        return row
+    for i, o in enumerate(options):
         row[f"option_{i + 1}"] = o["text"]
     return row
+
+
+#: metadata keys the converter itself writes; a corpus row's ``metadata`` may not set them.
+CONVERTER_METADATA_KEYS = frozenset({
+    "corpus_id", "batch", "corpus_version", "verify_fact", "factcheck_verdict", "exam_tier", "source_note",
+})
+
+
+def _passthrough_metadata(q: dict) -> dict:
+    extra = q.get("metadata") or {}
+    if not isinstance(extra, dict):
+        raise CorpusError(f"{q['id']}: metadata must be an object; got {type(extra).__name__}")
+    clash = sorted(set(extra) & CONVERTER_METADATA_KEYS)
+    if clash:
+        raise CorpusError(f"{q['id']}: metadata may not set converter-owned key(s) {clash}")
+    return dict(extra)
+
+
+def is_tita(q: dict) -> bool:
+    """A type-in (TITA) corpus row: ``question_kind`` ``tita`` with a numeric key."""
+    return (q.get("question_kind") or q.get("kind")) == "tita" and q.get("numeric_answer") is not None
 
 
 # ── build ──────────────────────────────────────────────────────────────────────
@@ -317,11 +356,15 @@ def build(
             if err:
                 errors.append(f"{q['id']}: {err}")
                 continue
-            row = to_import_row(
-                q, subject_id=topic["subject_id"], topic_id=topic["id"],
-                split=splits.get(q["id"]), batch=batch,
-                factcheck_verdict=imported_verdict(factcheck.get(q["id"])),
-            )
+            try:
+                row = to_import_row(
+                    q, subject_id=topic["subject_id"], topic_id=topic["id"],
+                    split=splits.get(q["id"]), batch=batch,
+                    factcheck_verdict=imported_verdict(factcheck.get(q["id"])),
+                )
+            except CorpusError as e:
+                errors.append(str(e))
+                continue
             parsed, parse_errors = _parse_row(row, len(rows) + 2)
             if parse_errors:
                 errors.append(f"{q['id']}: importer rejects row: {'; '.join(parse_errors)}")

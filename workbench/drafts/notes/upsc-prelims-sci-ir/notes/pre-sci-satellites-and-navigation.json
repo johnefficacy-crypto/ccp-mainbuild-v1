@@ -1,0 +1,421 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-satellites-and-navigation",
+  "title": "Satellites and navigation: India's satellite families, NavIC, GAGAN and global systems",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "ede5a5e1-d0e7-4faa-9db5-192f0e761124",
+    "microtopic_name": "Satellites and navigation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Space Research Organisation, mission pages and annual report",
+    "ISRO, NavIC signal-in-space interface control documents",
+    "Airports Authority of India, GAGAN",
+    "NASA Jet Propulsion Laboratory, NISAR mission page"
+  ],
+  "one_line": "NavIC is India's regional navigation system, designed for seven satellites covering India and 1,500 km beyond; GAGAN augments GPS for aviation; Aryabhata (19 April 1975) was India's first satellite.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "aryabhata",
+      "prompt": "When was Aryabhata launched, and by whom?",
+      "answer": "19 April 1975, by a Soviet rocket from Kapustin Yar.",
+      "section_key": "history"
+    },
+    {
+      "key": "navic",
+      "prompt": "What is NavIC's coverage and design constellation?",
+      "answer": "India and about 1,500 km around it; seven satellites, three geostationary and four geosynchronous.",
+      "section_key": "navic"
+    },
+    {
+      "key": "gagan",
+      "prompt": "What is GAGAN?",
+      "answer": "GPS Aided GEO Augmented Navigation: a satellite-based augmentation system of ISRO and the Airports Authority of India for aviation.",
+      "section_key": "navic"
+    },
+    {
+      "key": "gnss",
+      "prompt": "Name the four global navigation systems.",
+      "answer": "GPS (United States), GLONASS (Russia), Galileo (European Union) and BeiDou (China).",
+      "section_key": "navic"
+    },
+    {
+      "key": "nisar",
+      "prompt": "What is NISAR?",
+      "answer": "A NASA-ISRO radar satellite with L-band and S-band radars, launched on 30 July 2025; maps the globe every 12 days.",
+      "section_key": "eo"
+    },
+    {
+      "key": "risat",
+      "prompt": "Why can RISAT image at night and through cloud?",
+      "answer": "It carries synthetic aperture radar, an active microwave sensor.",
+      "section_key": "eo"
+    },
+    {
+      "key": "l1",
+      "prompt": "Where is Aditya-L1 placed?",
+      "answer": "In a halo orbit round Sun-Earth Lagrange point 1, about 1.5 million km from Earth; inserted 6 January 2024.",
+      "section_key": "science"
+    }
+  ],
+  "sections": [
+    {
+      "key": "history",
+      "title": "Firsts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Satellite",
+            "Date",
+            "First"
+          ],
+          "rows": [
+            [
+              "Aryabhata",
+              "19 April 1975",
+              "India's first satellite"
+            ],
+            [
+              "Bhaskara-I",
+              "1979",
+              "First experimental remote-sensing satellite"
+            ],
+            [
+              "Rohini RS-1",
+              "18 July 1980",
+              "First placed in orbit by an Indian rocket (SLV-3)"
+            ],
+            [
+              "APPLE",
+              "1981",
+              "First experimental communication satellite"
+            ],
+            [
+              "INSAT-1B",
+              "1983",
+              "First operational INSAT"
+            ],
+            [
+              "IRS-1A",
+              "1988",
+              "First operational remote-sensing satellite"
+            ],
+            [
+              "Kalpana-1",
+              "2002",
+              "Dedicated weather satellite, renamed after Kalpana Chawla"
+            ],
+            [
+              "South Asia Satellite (GSAT-9)",
+              "2017",
+              "For SAARC neighbours other than Pakistan"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "comm",
+      "title": "Communication satellites",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **INSAT/GSAT** family sits in geostationary orbit and serves television, telecom, VSAT networks, tele-education, search and rescue."
+            },
+            {
+              "text": "Frequency bands: **C** (rain-resistant), **Ku** (DTH), **Ka** (high-throughput broadband), S and L (mobile and navigation)."
+            },
+            {
+              "text": "GSAT-11 (about 5,850 kg, launched by Ariane-5 in 2018) is the heaviest ISRO satellite; GSAT-N2 flew on a SpaceX Falcon 9 in November 2024."
+            },
+            {
+              "text": "**CMS-03**, about 4,400 kg, launched on LVM3-M5 on 2 November 2025, is the heaviest communication satellite launched from India."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "eos05",
+              "claim": "EOS-05 (GISAT)",
+              "value": "India's first imaging satellite in geosynchronous orbit; launched on GSLV-F17 on 4 September 2026",
+              "as_of": "2026-09-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Space Research Organisation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "eo",
+      "title": "Earth observation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Series",
+            "Sensor",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Resourcesat",
+              "Optical, multispectral",
+              "Crops, forests, water"
+            ],
+            [
+              "Cartosat",
+              "High-resolution optical; stereo",
+              "Mapping, urban planning"
+            ],
+            [
+              "RISAT; EOS-04",
+              "Synthetic aperture radar",
+              "All-weather, day-night imaging; floods, agriculture"
+            ],
+            [
+              "Oceansat (EOS-06)",
+              "Ocean colour monitor, scatterometer",
+              "Fishing zones, winds"
+            ],
+            [
+              "INSAT-3D, 3DR, 3DS",
+              "Imager and sounder, geostationary",
+              "Weather and cyclones"
+            ],
+            [
+              "NISAR",
+              "Dual-frequency radar: NASA L-band, ISRO S-band",
+              "Ice sheets, earthquakes, biomass, crops"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Passive** sensors record reflected sunlight or emitted heat; **active** sensors such as radar and lidar send their own signal."
+            },
+            {
+              "text": "Most remote-sensing satellites use sun-synchronous polar orbits so that lighting is the same on every pass."
+            },
+            {
+              "text": "**Bhuvan** is ISRO's geoportal; SVAMITVA maps village property with drones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "navic",
+      "title": "Navigation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "System",
+            "Owner",
+            "Coverage",
+            "Satellites"
+          ],
+          "rows": [
+            [
+              "GPS",
+              "United States",
+              "Global",
+              "About 31, at 20,200 km"
+            ],
+            [
+              "GLONASS",
+              "Russia",
+              "Global",
+              "24"
+            ],
+            [
+              "Galileo",
+              "European Union",
+              "Global",
+              "About 24–30"
+            ],
+            [
+              "BeiDou",
+              "China",
+              "Global",
+              "35 or more"
+            ],
+            [
+              "NavIC",
+              "India",
+              "Regional",
+              "Design of 7"
+            ],
+            [
+              "QZSS",
+              "Japan",
+              "Regional",
+              "Augments GPS"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "How it works",
+              "text": "A receiver measures signal travel time from at least **four** satellites to fix position and time; satellites carry atomic clocks."
+            },
+            {
+              "label": "NavIC services",
+              "text": "Standard Positioning Service for all users and an encrypted Restricted Service for authorised users; position accuracy better than 20 m in the primary area."
+            },
+            {
+              "label": "Signals",
+              "text": "L5 and S bands; second-generation NVS satellites add L1, used by most phones, and carry an Indian rubidium clock (NVS-01, May 2023)."
+            },
+            {
+              "label": "Origin",
+              "text": "The system was approved in 2006; denial of GPS data during the Kargil conflict of 1999 is the reason usually cited."
+            },
+            {
+              "label": "GAGAN",
+              "text": "Three geostationary payloads broadcast corrections to GPS; certified for aircraft approach guidance in 2015; covers Indian airspace."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "navic-status",
+              "claim": "NavIC satellites providing navigation service",
+              "value": "Four (IRNSS-1B, IRNSS-1I, NVS-01, NVS-03); NVS-03 declared operational in early December 2026",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Indian Space Research Organisation"
+            },
+            {
+              "key": "nvs02",
+              "claim": "NVS-02",
+              "value": "Launched 29 January 2025; could not be raised to its final orbit and is not used for navigation",
+              "as_of": "2025-02-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Indian Space Research Organisation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "science",
+      "title": "Science satellites",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Satellite",
+            "Launch",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "AstroSat",
+              "28 September 2015",
+              "Multi-wavelength astronomy"
+            ],
+            [
+              "Aditya-L1",
+              "2 September 2023",
+              "Sun: corona, solar wind; seven payloads"
+            ],
+            [
+              "XPoSat",
+              "1 January 2024",
+              "X-ray polarisation of black holes and neutron stars; second such mission after NASA's IXPE"
+            ],
+            [
+              "SpaDeX",
+              "30 December 2024",
+              "Docking demonstration"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Prelims note on space missions covers lunar, planetary and human-spaceflight missions."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about NavIC: (1) It gives global coverage. (2) All its satellites are in geostationary orbit. (3) It offers a restricted encrypted service. How many are correct?",
+          "steps": [
+            "Statement 1: it is regional, India plus about 1,500 km. Wrong.",
+            "Statement 2: three are geostationary and four in inclined geosynchronous orbit. Wrong.",
+            "Statement 3: correct, alongside the open standard service.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NavIC",
+            "definition": "An independent regional navigation constellation owned by India; gives position by itself."
+          },
+          "b": {
+            "term": "GAGAN",
+            "definition": "An augmentation system that corrects GPS signals for aviation; cannot give position without GPS."
+          },
+          "difference": "NavIC is a navigation system; GAGAN only improves GPS.",
+          "test": "Aircraft landing guidance and the Airports Authority point to GAGAN.",
+          "common_error": "Describing GAGAN as India's own GPS."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on NavIC; the traps are 'global coverage', 'all geostationary' and 'operated by the Airports Authority'."
+            },
+            {
+              "angle": "Pair-matching of navigation system and country: Galileo-European Union, BeiDou-China, GLONASS-Russia, QZSS-Japan."
+            },
+            {
+              "angle": "Pair-matching of satellite and purpose: RISAT-radar imaging, Oceansat-ocean colour, INSAT-3DS-weather, Cartosat-mapping."
+            },
+            {
+              "angle": "Chronological ordering: Aryabhata (1975), Rohini (1980), INSAT-1B (1983), IRS-1A (1988), AstroSat (2015)."
+            },
+            {
+              "angle": "Assertion-reason: radar satellites see through cloud (A) because microwaves penetrate cloud and need no sunlight (R); both true, R explains A."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

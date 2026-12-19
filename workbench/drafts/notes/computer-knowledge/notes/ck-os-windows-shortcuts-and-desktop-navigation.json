@@ -1,0 +1,485 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-os-windows-shortcuts-and-desktop-navigation",
+  "title": "Windows shortcuts and desktop navigation",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Operating Systems and File Management",
+    "topic_id": "cc87af89-1910-4c6e-bd1c-81d761d0c1ea",
+    "microtopic_id": "d05341f9-9e76-4d61-8093-3863c80aed6e",
+    "microtopic_name": "Windows shortcuts and desktop navigation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Microsoft Support documentation (Windows keyboard shortcuts; File Explorer)",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "The Windows desktop has icons, a taskbar with the Start button and notification area, and windows with title bars; common shortcuts use the Ctrl, Alt and Windows keys.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "alttab",
+      "prompt": "What does Alt + Tab do?",
+      "answer": "Switches between open windows.",
+      "section_key": "shortcuts"
+    },
+    {
+      "key": "altf4",
+      "prompt": "What does Alt + F4 do?",
+      "answer": "Closes the active window or program.",
+      "section_key": "shortcuts"
+    },
+    {
+      "key": "wind",
+      "prompt": "What does Windows + D do?",
+      "answer": "Shows the desktop by minimising all windows.",
+      "section_key": "winkey"
+    },
+    {
+      "key": "winl",
+      "prompt": "What does Windows + L do?",
+      "answer": "Locks the computer.",
+      "section_key": "winkey"
+    },
+    {
+      "key": "task",
+      "prompt": "Which shortcut opens Task Manager directly?",
+      "answer": "Ctrl + Shift + Esc.",
+      "section_key": "shortcuts"
+    },
+    {
+      "key": "taskbar",
+      "prompt": "Where is the taskbar and what does it hold?",
+      "answer": "At the bottom of the screen: Start button, pinned and running programs, and the notification area with the clock.",
+      "section_key": "desktop"
+    },
+    {
+      "key": "prtsc",
+      "prompt": "What does Print Screen do?",
+      "answer": "Copies an image of the whole screen to the clipboard; Alt + Print Screen copies the active window.",
+      "section_key": "shortcuts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "desktop",
+      "title": "The desktop",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Desktop",
+              "The main screen after login; holds icons and the wallpaper"
+            ],
+            [
+              "Icon",
+              "A small picture representing a file, folder or program"
+            ],
+            [
+              "Taskbar",
+              "The bar, by default at the **bottom**, with the Start button, search, pinned and running apps"
+            ],
+            [
+              "Start menu",
+              "List of programs, settings and power options"
+            ],
+            [
+              "Notification area (system tray)",
+              "Right end of the taskbar: clock, volume, network, battery"
+            ],
+            [
+              "Recycle Bin",
+              "Holds deleted items"
+            ],
+            [
+              "This PC / File Explorer",
+              "Access to drives and files"
+            ],
+            [
+              "Wallpaper",
+              "Desktop background image"
+            ],
+            [
+              "Screen saver",
+              "Moving image shown when the computer is idle"
+            ],
+            [
+              "Control Panel / Settings",
+              "Change system configuration"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Part of a window",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Title bar",
+              "Shows the name; drag it to move the window"
+            ],
+            [
+              "Minimise, Maximise/Restore, Close",
+              "Three buttons at the top right"
+            ],
+            [
+              "Menu bar or ribbon",
+              "Commands"
+            ],
+            [
+              "Scroll bars",
+              "Move through content"
+            ],
+            [
+              "Status bar",
+              "Information at the bottom"
+            ],
+            [
+              "Dialog box",
+              "Window asking for input: OK, Cancel, Apply"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "shortcuts",
+      "title": "General shortcuts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Shortcut",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Ctrl + C / X / V",
+              "Copy / cut / paste"
+            ],
+            [
+              "Ctrl + Z / Y",
+              "Undo / redo"
+            ],
+            [
+              "Ctrl + A",
+              "Select all"
+            ],
+            [
+              "Ctrl + S / O / N / P",
+              "Save / open / new / print"
+            ],
+            [
+              "Ctrl + F",
+              "Find"
+            ],
+            [
+              "Alt + Tab",
+              "**Switch between open windows**"
+            ],
+            [
+              "Alt + F4",
+              "**Close the active window**; on the desktop, opens the shut-down dialog"
+            ],
+            [
+              "Alt + Enter",
+              "Properties of the selected item"
+            ],
+            [
+              "Alt + Space",
+              "Window's control menu"
+            ],
+            [
+              "Ctrl + Esc",
+              "Open the Start menu"
+            ],
+            [
+              "Ctrl + Shift + Esc",
+              "**Task Manager**"
+            ],
+            [
+              "Ctrl + Alt + Del",
+              "Security screen: lock, switch user, sign out, Task Manager"
+            ],
+            [
+              "F1",
+              "Help"
+            ],
+            [
+              "F2",
+              "Rename"
+            ],
+            [
+              "F5",
+              "Refresh"
+            ],
+            [
+              "F11",
+              "Full screen"
+            ],
+            [
+              "Esc",
+              "Cancel"
+            ],
+            [
+              "Print Screen (PrtSc)",
+              "Copy the screen to the clipboard"
+            ],
+            [
+              "Alt + Print Screen",
+              "Copy the active window"
+            ],
+            [
+              "Shift + Delete",
+              "Delete permanently"
+            ],
+            [
+              "Ctrl + Shift + N",
+              "New folder"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "winkey",
+      "title": "Windows-key shortcuts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Shortcut",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Windows",
+              "Open or close the Start menu"
+            ],
+            [
+              "Windows + D",
+              "**Show the desktop**"
+            ],
+            [
+              "Windows + E",
+              "**File Explorer**"
+            ],
+            [
+              "Windows + L",
+              "**Lock** the computer"
+            ],
+            [
+              "Windows + R",
+              "**Run** dialog box"
+            ],
+            [
+              "Windows + I",
+              "Settings"
+            ],
+            [
+              "Windows + S",
+              "Search"
+            ],
+            [
+              "Windows + M",
+              "Minimise all windows"
+            ],
+            [
+              "Windows + Shift + M",
+              "Restore minimised windows"
+            ],
+            [
+              "Windows + Tab",
+              "Task View"
+            ],
+            [
+              "Windows + V",
+              "Clipboard history"
+            ],
+            [
+              "Windows + P",
+              "Project to another display"
+            ],
+            [
+              "Windows + X",
+              "Quick Link (power user) menu"
+            ],
+            [
+              "Windows + A",
+              "Quick settings / action centre"
+            ],
+            [
+              "Windows + . (period)",
+              "Emoji panel"
+            ],
+            [
+              "Windows + Print Screen",
+              "Save a screenshot to Pictures\\Screenshots"
+            ],
+            [
+              "Windows + Shift + S",
+              "Snipping tool: capture part of the screen"
+            ],
+            [
+              "Windows + Arrow keys",
+              "Snap, maximise or minimise the window"
+            ],
+            [
+              "Windows + Pause",
+              "System information"
+            ],
+            [
+              "Windows + Ctrl + D",
+              "New virtual desktop"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Give the shortcut: (a) leave the desk and secure the PC; (b) jump to another open program; (c) a program is not responding and must be ended; (d) see the desktop quickly; (e) open the Run box to type 'cmd'; (f) capture only the active window; (g) close the current program; (h) open File Explorer.",
+          "steps": [
+            "(a) Windows + L.",
+            "(b) Alt + Tab.",
+            "(c) Ctrl + Shift + Esc, then End task.",
+            "(d) Windows + D.",
+            "(e) Windows + R.",
+            "(f) Alt + Print Screen.",
+            "(g) Alt + F4.",
+            "(h) Windows + E."
+          ],
+          "answer": "Win+L; Alt+Tab; Ctrl+Shift+Esc; Win+D; Win+R; Alt+PrtSc; Alt+F4; Win+E."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Alt + Tab",
+            "definition": "Switches between open windows."
+          },
+          "b": {
+            "term": "Alt + F4",
+            "definition": "Closes the active window."
+          },
+          "difference": "Switch versus close.",
+          "test": "Windows + Tab opens Task View instead.",
+          "common_error": "Saying Alt + Tab closes a program."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Windows + D",
+            "definition": "Toggles show desktop; pressing again restores windows."
+          },
+          "b": {
+            "term": "Windows + M",
+            "definition": "Minimises all windows; Windows + Shift + M restores."
+          },
+          "difference": "Toggle versus one-way minimise.",
+          "test": "Both clear the screen.",
+          "common_error": "Treating the two as identical."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ctrl + Alt + Del",
+            "definition": "Opens the security options screen."
+          },
+          "b": {
+            "term": "Ctrl + Shift + Esc",
+            "definition": "Opens Task Manager directly."
+          },
+          "difference": "Menu of options versus Task Manager straight away.",
+          "test": "In old systems Ctrl + Alt + Del restarted the PC.",
+          "common_error": "Saying Ctrl + Alt + Del shuts down immediately."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Command typed in Run",
+            "Opens"
+          ],
+          "rows": [
+            [
+              "cmd",
+              "Command Prompt"
+            ],
+            [
+              "notepad",
+              "Notepad"
+            ],
+            [
+              "calc",
+              "Calculator"
+            ],
+            [
+              "mspaint",
+              "Paint"
+            ],
+            [
+              "control",
+              "Control Panel"
+            ],
+            [
+              "msconfig",
+              "System Configuration"
+            ],
+            [
+              "winword, excel, powerpnt",
+              "Word, Excel, PowerPoint"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What is the difference between minimising and closing a window?",
+              "a": "Minimising hides the window on the taskbar while the program keeps running in memory. Closing ends the program and frees its memory; unsaved work is lost unless saved."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Alt + Tab switches between open windows."
+            },
+            {
+              "angle": "Alt + F4 closes the active window."
+            },
+            {
+              "angle": "Windows + D shows the desktop."
+            },
+            {
+              "angle": "Windows + L locks the computer."
+            },
+            {
+              "angle": "Ctrl + Shift + Esc opens Task Manager."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

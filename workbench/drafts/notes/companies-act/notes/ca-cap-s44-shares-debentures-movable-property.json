@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-cap-s44-shares-debentures-movable-property",
+  "title": "s.44 shares and debentures as movable property",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. IV — Share Capital & Debentures",
+    "topic_id": "67ba0bb2-db97-4daf-b958-16cb2e505d05",
+    "microtopic_id": "c26cce26-114d-45df-9196-76f835d198f3",
+    "microtopic_name": "s.44 shares and debentures as movable property"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 2(84), 44, 45, 46, 56, 58, 72",
+    "Sale of Goods Act, 1930, s. 2(7)"
+  ],
+  "one_line": "Section 44 declares the shares, debentures or other interest of a member in a company to be movable property, transferable in the manner provided by the company's articles.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "s44",
+      "prompt": "What does s.44 provide?",
+      "answer": "The shares or debentures or other interest of any member in a company shall be movable property, transferable in the manner provided by the articles.",
+      "section_key": "rule"
+    },
+    {
+      "key": "share",
+      "prompt": "Define a share.",
+      "answer": "A share in the share capital of a company; it includes stock: s.2(84).",
+      "section_key": "rule"
+    },
+    {
+      "key": "goods",
+      "prompt": "Are shares 'goods'?",
+      "answer": "Yes. The Sale of Goods Act defines goods as every kind of movable property, including stock and shares.",
+      "section_key": "nature"
+    },
+    {
+      "key": "number",
+      "prompt": "What does s.45 require?",
+      "answer": "Every share in a company having share capital shall be distinguished by its distinctive number, except shares held in a depository.",
+      "section_key": "related"
+    },
+    {
+      "key": "free",
+      "prompt": "How transferable are a public company's securities?",
+      "answer": "Freely transferable; a contract between persons on transfer is enforceable as a contract: s.58(2).",
+      "section_key": "transfer"
+    },
+    {
+      "key": "restrict",
+      "prompt": "Which company must restrict the right to transfer its shares?",
+      "answer": "A private company, by its articles: s.2(68).",
+      "section_key": "transfer"
+    },
+    {
+      "key": "nominee",
+      "prompt": "Which section allows nomination for shares?",
+      "answer": "Section 72.",
+      "section_key": "related"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "The section",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 44**: 'The **shares or debentures or other interest of any member** in a company shall be **movable property transferable in the manner provided by the articles** of the company.' Three points follow."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Phrase",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Shares or debentures or other interest",
+              "Covers shares, debentures and any other interest, such as the interest of a member of a guarantee company without share capital"
+            ],
+            [
+              "Movable property",
+              "Not immovable property and not a mere claim to money; can be sold, gifted, pledged, bequeathed and attached"
+            ],
+            [
+              "Transferable in the manner provided by the articles",
+              "The right to transfer is inherent, but the **procedure and any restrictions** come from the articles (and ss.56 and 58)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **share** is 'a share in the share capital of a company and includes stock' (s.2(84)). The classic description is from *Borland's Trustee v. Steel Brothers* (1901): a share is 'the interest of a shareholder in the company **measured by a sum of money**, for the purpose of liability in the first place, and of interest in the second, but also consisting of a series of **mutual covenants** entered into by all the shareholders'."
+        }
+      ]
+    },
+    {
+      "key": "nature",
+      "title": "Consequences of being movable property",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Consequence",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Goods",
+              "Section 2(7) of the Sale of Goods Act, 1930 defines 'goods' as every kind of movable property other than actionable claims and money, and **includes stock and shares**"
+            ],
+            [
+              "A bundle of rights",
+              "The shareholder does not own the company's assets (*Bacha F. Guzdar v. CIT*, 1955); he owns the share, with rights to dividend, vote and surplus on winding up"
+            ],
+            [
+              "Pledge",
+              "Shares can be pledged as security for a loan"
+            ],
+            [
+              "Attachment and sale",
+              "Shares can be attached in execution of a decree"
+            ],
+            [
+              "Succession",
+              "They pass by transmission on death or insolvency"
+            ],
+            [
+              "Gift and will",
+              "They can be gifted or bequeathed"
+            ],
+            [
+              "Stamp duty",
+              "Transfers attract stamp duty under the Indian Stamp Act, collected through depositories and stock exchanges since 1 July 2020"
+            ],
+            [
+              "Lien",
+              "Articles may give the company a first and paramount lien on partly paid shares for calls due"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transfer",
+      "title": "Transferability and the articles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Company",
+            "Position"
+          ],
+          "rows": [
+            [
+              "Public company",
+              "Securities are **freely transferable** (s.58(2)). Any contract or arrangement between two or more persons in respect of transfer is enforceable as a contract"
+            ],
+            [
+              "Private company",
+              "Articles must **restrict the right to transfer** shares (s.2(68)): commonly by pre-emption in favour of existing members or the Board's power to refuse"
+            ],
+            [
+              "Any company",
+              "Transfer is registered only on a proper instrument of transfer (s.56), unless securities are in demat form"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The articles of a private company say that a member wishing to sell must first offer the shares to existing members at fair value. A member sells to an outsider without making the offer; the Board refuses registration. Separately, a creditor attaches a debtor's shares in a listed company. Analyse both by s.44.",
+          "steps": [
+            "Shares are movable property, but transferable 'in the manner provided by the articles'.",
+            "The pre-emption article is a valid restriction on a private company; the transfer breaches it, so the Board may refuse (with notice of refusal under s.58).",
+            "The restriction governs how shares are transferred; it cannot amount to an absolute ban on transfer.",
+            "As movable property, the listed shares can be attached and sold in execution; being a public company's shares they are freely transferable to the purchaser."
+          ],
+          "answer": "Refusal is valid in the first case; attachment is valid in the second. Section 44 gives both the right and its limits."
+        }
+      ]
+    },
+    {
+      "key": "related",
+      "title": "Neighbouring sections",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "45",
+              "Every share shall be distinguished by its **distinctive number**; not applicable to a share held by a person whose name is entered as holder of beneficial interest in the records of a depository"
+            ],
+            [
+              "46",
+              "A **share certificate** under the common seal, if any, or signed by two directors or by a director and the company secretary, is **prima facie evidence of title**"
+            ],
+            [
+              "56",
+              "Transfer and transmission of securities; time for delivery of certificates"
+            ],
+            [
+              "58",
+              "Refusal of registration and appeal to the Tribunal"
+            ],
+            [
+              "72",
+              "A holder of securities may **nominate** a person in whom they vest on his death"
+            ],
+            [
+              "88",
+              "Register of members and of debenture-holders"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Share",
+            "definition": "A unit of ownership in share capital; holder is a member."
+          },
+          "b": {
+            "term": "Debenture",
+            "definition": "An instrument evidencing a debt; holder is a creditor."
+          },
+          "difference": "Both are movable property under s.44, but one is ownership and the other a loan.",
+          "test": "Dividend depends on profits; debenture interest is payable regardless.",
+          "common_error": "Saying debentures are immovable property when secured on land."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Transfer",
+            "definition": "Voluntary act of the holder, by an instrument of transfer."
+          },
+          "b": {
+            "term": "Transmission",
+            "definition": "Passing of title by operation of law on death, insolvency or lunacy."
+          },
+          "difference": "Act of parties versus operation of law.",
+          "test": "Both rest on shares being movable property.",
+          "common_error": "Asking for a transfer deed on transmission."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a share an actionable claim?",
+              "a": "No. Under the Sale of Goods Act shares are goods, which by definition exclude actionable claims. A shareholder's right to a declared dividend is a debt, but the share itself is movable property."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Shares and debentures are movable property: s.44."
+            },
+            {
+              "angle": "They are transferable in the manner provided by the articles."
+            },
+            {
+              "angle": "Each share is distinguished by its distinctive number: s.45."
+            },
+            {
+              "angle": "A share certificate is prima facie evidence of title: s.46."
+            },
+            {
+              "angle": "'Goods' under the Sale of Goods Act includes stock and shares."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

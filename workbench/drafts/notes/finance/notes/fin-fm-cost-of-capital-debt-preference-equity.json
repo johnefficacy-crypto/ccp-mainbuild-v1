@@ -1,0 +1,265 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-fm-cost-of-capital-debt-preference-equity",
+  "title": "Cost of capital: debt, preference and equity",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Financial management",
+    "topic_id": "95013679-d1fe-41e1-94ae-797e23d9c715",
+    "microtopic_id": "fed672fd-8291-4476-b110-cbe9f84b5aa9",
+    "microtopic_name": "Cost of capital — debt, preference and equity"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Intermediate Paper: Financial Management",
+    "I. M. Pandey, Financial Management",
+    "Prasanna Chandra, Financial Management: Theory and Practice"
+  ],
+  "one_line": "Cost of debt is after-tax interest over net proceeds; cost of preference capital is dividend over net proceeds with no tax benefit; cost of equity is dividend yield plus growth, or the CAPM rate.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "kd",
+      "prompt": "What is the after-tax cost of irredeemable debt?",
+      "answer": "Annual interest × (1 − tax rate) ÷ net proceeds.",
+      "section_key": "debt"
+    },
+    {
+      "key": "tax",
+      "prompt": "Why is cost of debt taken after tax?",
+      "answer": "Interest is deductible in computing taxable profit, so the firm bears only interest × (1 − t).",
+      "section_key": "debt"
+    },
+    {
+      "key": "kp",
+      "prompt": "What is the cost of irredeemable preference capital?",
+      "answer": "Preference dividend ÷ net proceeds; no tax adjustment because dividend is paid out of after-tax profit.",
+      "section_key": "pref"
+    },
+    {
+      "key": "ke-growth",
+      "prompt": "What is the cost of equity under the dividend growth model?",
+      "answer": "Expected dividend next year ÷ current price, plus the growth rate.",
+      "section_key": "equity"
+    },
+    {
+      "key": "ke-capm",
+      "prompt": "What is the cost of equity under CAPM?",
+      "answer": "Risk-free rate plus beta times the market risk premium.",
+      "section_key": "equity"
+    },
+    {
+      "key": "kr",
+      "prompt": "What is the cost of retained earnings?",
+      "answer": "The cost of equity: the return shareholders forgo by not receiving the earnings; no flotation cost applies.",
+      "section_key": "equity"
+    },
+    {
+      "key": "order",
+      "prompt": "How do the costs usually rank?",
+      "answer": "Debt is cheapest, then preference, then equity.",
+      "section_key": "equity"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "What cost of capital means",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **cost of capital** is the minimum return a firm must earn on its investments to keep the market value of its shares unchanged. For each source it is the return the suppliers of that capital require, adjusted for tax and issue costs. It is an **opportunity cost** and the hurdle rate for capital budgeting. Always work from **net proceeds**: issue price less flotation costs. **Explicit cost** is the rate that equates the cash raised with the cash paid out later; **implicit cost** is the return forgone on the best alternative use."
+        }
+      ]
+    },
+    {
+      "key": "debt",
+      "title": "Cost of debt",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Irredeemable debt",
+          "latex": "K_d = \\frac{I (1 - t)}{NP}"
+        },
+        {
+          "type": "formula",
+          "label": "Redeemable debt (approximation)",
+          "latex": "K_d = \\frac{I (1 - t) + \\dfrac{RV - NP}{n}}{\\dfrac{RV + NP}{2}}"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Symbols",
+              "text": "I = annual interest; t = tax rate; NP = net proceeds; RV = redemption value; n = years to redemption."
+            },
+            {
+              "label": "Tax shield",
+              "text": "Interest reduces taxable profit, so the effective cost is I(1 − t). A loss-making firm that pays no tax gets no shield."
+            },
+            {
+              "label": "Discount or premium",
+              "text": "The gap between redemption value and net proceeds is spread over the life of the debt."
+            },
+            {
+              "label": "Exact method",
+              "text": "The precise cost is the IRR (yield to maturity) of the after-tax cash flows; the formula above is the usual shortcut."
+            },
+            {
+              "label": "Bank loan",
+              "text": "Cost = interest rate × (1 − t)."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company issues 10% debentures of ₹100 at a 5% discount, with flotation cost of 2% of face value, redeemable at par after 10 years. The tax rate is 30%. Find the cost of debt. Also find the cost of a 12% preference share of ₹100 issued at par with 4% flotation cost, redeemable at par in 10 years.",
+          "steps": [
+            "Net proceeds of debenture = 100 − 5 − 2 = ₹93.",
+            "After-tax interest = 10 × (1 − 0.30) = ₹7. Annual amortisation of discount = (100 − 93) ÷ 10 = ₹0.70.",
+            "Average funds = (100 + 93) ÷ 2 = ₹96.50.",
+            "Kd = (7 + 0.70) ÷ 96.50 = 7.98%.",
+            "Preference share: NP = 100 − 4 = ₹96. Kp = [12 + (100 − 96) ÷ 10] ÷ [(100 + 96) ÷ 2] = 12.40 ÷ 98 = 12.65%."
+          ],
+          "answer": "Cost of debt 7.98%; cost of preference capital 12.65%."
+        }
+      ]
+    },
+    {
+      "key": "pref",
+      "title": "Cost of preference capital",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Irredeemable preference shares",
+          "latex": "K_p = \\frac{PD}{NP}"
+        },
+        {
+          "type": "formula",
+          "label": "Redeemable preference shares",
+          "latex": "K_p = \\frac{PD + \\dfrac{RV - NP}{n}}{\\dfrac{RV + NP}{2}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Preference dividend is an appropriation of profit after tax, so there is **no tax adjustment**. Preference capital therefore costs more than debt at the same nominal rate. It is cheaper than equity because the dividend is fixed and ranks before equity."
+        }
+      ]
+    },
+    {
+      "key": "equity",
+      "title": "Cost of equity and retained earnings",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Dividend price approach",
+          "latex": "K_e = \\frac{D_1}{P_0}"
+        },
+        {
+          "type": "formula",
+          "label": "Dividend growth (Gordon) approach",
+          "latex": "K_e = \\frac{D_1}{P_0} + g"
+        },
+        {
+          "type": "formula",
+          "label": "Earnings price approach",
+          "latex": "K_e = \\frac{E_1}{P_0}"
+        },
+        {
+          "type": "formula",
+          "label": "CAPM approach",
+          "latex": "K_e = R_f + \\beta (R_m - R_f)"
+        },
+        {
+          "type": "formula",
+          "label": "New issue with flotation cost f",
+          "latex": "K_e = \\frac{D_1}{P_0 (1 - f)} + g"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Which to use",
+              "text": "The growth model needs a stable dividend-paying firm; CAPM works for any listed firm with a beta. The realised yield approach uses past returns."
+            },
+            {
+              "label": "Growth rate",
+              "text": "g = retention ratio × return on equity (b × r)."
+            },
+            {
+              "label": "Retained earnings",
+              "text": "Not free. Shareholders could have invested the dividend elsewhere, so the cost is Ke. It is slightly below the cost of new equity because no flotation cost is incurred; some texts also adjust for the shareholders' personal tax."
+            },
+            {
+              "label": "Ranking",
+              "text": "Kd < Kp < Kr < Ke (new issue). Equity bears the residual risk and has no tax shield."
+            },
+            {
+              "label": "Example",
+              "text": "Price ₹100, dividend next year ₹6, growth 8%: Ke = 6% + 8% = 14%. With 5% flotation cost on a new issue: 6 ÷ 95 + 8% = 14.32%."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Tax on debt, none on preference",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cost of debt",
+            "definition": "Interest is tax-deductible; cost is computed after tax: I(1 − t) ÷ NP."
+          },
+          "b": {
+            "term": "Cost of preference capital",
+            "definition": "Dividend is paid from post-tax profit; cost is PD ÷ NP with no tax factor."
+          },
+          "difference": "Only debt carries the (1 − t) adjustment.",
+          "test": "If the instrument pays 'interest', multiply by (1 − t); if 'dividend', do not.",
+          "common_error": "Treating retained earnings as cost-free because no cash is paid."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should book or market values be used for net proceeds?",
+              "a": "For a new issue, the actual net proceeds. For existing capital, current market price, because cost of capital is forward-looking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "After-tax cost of 10% irredeemable debt issued at par with tax at 30%: 7%."
+            },
+            {
+              "angle": "Source with no tax adjustment in its cost: preference capital (and equity)."
+            },
+            {
+              "angle": "Cost of equity if D1 = ₹5, P0 = ₹50 and g = 6%: 16%."
+            },
+            {
+              "angle": "Cost of retained earnings is taken as: the cost of equity."
+            },
+            {
+              "angle": "Cheapest source of long-term finance: debt."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

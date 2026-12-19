@@ -1,0 +1,298 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-cf-cash-equivalents-three-month-test",
+  "title": "Cash and cash equivalents: the three-month test",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Cash Flow & Fund Flow",
+    "topic_id": "ca2c4ce8-2670-4cbb-a09b-3012cb1df8a4",
+    "microtopic_id": "025a36aa-e8da-426c-a9b7-44f678eb17be",
+    "microtopic_name": "Cash and cash equivalents — the three-month test"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "AS 3 (Revised), Cash Flow Statements",
+    "Ind AS 7, Statement of Cash Flows",
+    "Companies Act, 2013, Schedule III (as amended with effect from 1 April 2021)",
+    "ICAI Study Material, Advanced Accounting (Intermediate)"
+  ],
+  "one_line": "Cash equivalents are short-term, highly liquid investments convertible into known amounts of cash with insignificant value risk; an investment normally qualifies only if acquired with three months or less to maturity.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cash",
+      "prompt": "What does 'cash' comprise?",
+      "answer": "Cash on hand and demand deposits with banks.",
+      "section_key": "definition"
+    },
+    {
+      "key": "ce",
+      "prompt": "Define cash equivalents.",
+      "answer": "Short-term, highly liquid investments readily convertible into known amounts of cash and subject to an insignificant risk of changes in value.",
+      "section_key": "definition"
+    },
+    {
+      "key": "three",
+      "prompt": "State the three-month test.",
+      "answer": "Maturity of three months or less from the date of acquisition.",
+      "section_key": "test"
+    },
+    {
+      "key": "from",
+      "prompt": "From which date is the three months counted?",
+      "answer": "The date the entity acquired the investment, not the balance sheet date.",
+      "section_key": "test"
+    },
+    {
+      "key": "equity",
+      "prompt": "Are equity shares cash equivalents?",
+      "answer": "No, unless in substance cash equivalents, such as preference shares near a fixed redemption date.",
+      "section_key": "test"
+    },
+    {
+      "key": "od",
+      "prompt": "How does Ind AS 7 treat a bank overdraft repayable on demand?",
+      "answer": "As a component of cash and cash equivalents if integral to cash management.",
+      "section_key": "overdraft"
+    },
+    {
+      "key": "purpose",
+      "prompt": "For what purpose are cash equivalents held?",
+      "answer": "To meet short-term cash commitments, not for investment.",
+      "section_key": "definition"
+    }
+  ],
+  "sections": [
+    {
+      "key": "definition",
+      "title": "Definition",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Cash",
+              "definition": "Cash on hand and **demand deposits** with banks."
+            },
+            {
+              "term": "Cash equivalents",
+              "definition": "**Short-term, highly liquid** investments that are **readily convertible to known amounts of cash** and subject to an **insignificant risk of changes in value**."
+            },
+            {
+              "term": "Cash flows",
+              "definition": "Inflows and outflows of cash and cash equivalents."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cash equivalents are held **to meet short-term cash commitments**, not for investment or other purposes. Movements **between** items of cash and cash equivalents, such as placing surplus cash in a treasury bill, are part of cash management and are **not cash flows**."
+        }
+      ]
+    },
+    {
+      "key": "test",
+      "title": "The three-month test",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An investment normally qualifies as a cash equivalent only when it has a **short maturity of, say, three months or less from the date of acquisition**. The clock starts on the date the **entity acquired** the instrument."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Cash equivalent?",
+            "Why"
+          ],
+          "rows": [
+            [
+              "91-day treasury bill bought at issue",
+              "Yes",
+              "Three months or less from acquisition"
+            ],
+            [
+              "Bank fixed deposit placed for 60 days",
+              "Yes",
+              "Short maturity, known amount"
+            ],
+            [
+              "One-year fixed deposit with two months left at year end",
+              "No",
+              "Original maturity from acquisition was twelve months"
+            ],
+            [
+              "Three-year government bond bought with two months to maturity",
+              "Yes",
+              "Two months from the date of acquisition"
+            ],
+            [
+              "Commercial paper with 75 days to maturity when bought",
+              "Yes",
+              "Meets the test, if credit risk is insignificant"
+            ],
+            [
+              "Listed equity shares",
+              "No",
+              "Significant risk of change in value; no maturity"
+            ],
+            [
+              "Liquid mutual fund units",
+              "Generally yes if highly liquid with insignificant value risk; judgement needed",
+              "No fixed maturity"
+            ],
+            [
+              "Fixed deposit pledged as margin money",
+              "No: restricted",
+              "Not available for use"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "At 31 March a company holds: cash ₹2 lakh; current account ₹18 lakh; a 90-day deposit of ₹10 lakh made on 15 February; a one-year deposit of ₹20 lakh made on 1 June last, maturing 31 May; treasury bills of ₹5 lakh bought on 1 March maturing 30 April; shares held for trading ₹8 lakh. Find cash and cash equivalents.",
+          "steps": [
+            "Cash 2 + current account 18 = ₹20 lakh.",
+            "90-day deposit: qualifies, ₹10 lakh.",
+            "One-year deposit: original maturity over three months: excluded.",
+            "Treasury bills: two months from acquisition: ₹5 lakh.",
+            "Shares: excluded."
+          ],
+          "answer": "Cash and cash equivalents = ₹35 lakh."
+        }
+      ]
+    },
+    {
+      "key": "overdraft",
+      "title": "Bank overdrafts and borrowings",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Framework",
+            "Bank overdraft repayable on demand"
+          ],
+          "rows": [
+            [
+              "AS 3",
+              "A borrowing: financing activity"
+            ],
+            [
+              "Ind AS 7",
+              "Included in cash and cash equivalents where it forms an **integral part of cash management**; the balance typically swings between positive and overdrawn"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Other bank borrowings, including cash credit and working capital loans that are not integral to cash management, are **financing** under both."
+        }
+      ]
+    },
+    {
+      "key": "schedule3",
+      "title": "Balance sheet presentation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Schedule III: cash and cash equivalents",
+            "Other bank balances (shown separately)"
+          ],
+          "rows": [
+            [
+              "Balances with banks (current accounts)",
+              "Deposits with original maturity over three months and up to twelve months"
+            ],
+            [
+              "Cheques and drafts on hand",
+              "Earmarked balances, such as unpaid dividend accounts"
+            ],
+            [
+              "Cash on hand",
+              "Balances held as margin money or security against borrowings and guarantees"
+            ],
+            [
+              "Deposits with original maturity of three months or less",
+              "Repatriation restrictions disclosed"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deposits over twelve months",
+              "text": "Shown under other non-current assets (or other financial assets)."
+            },
+            {
+              "label": "Reconciliation",
+              "text": "Components in the cash flow statement are reconciled with the balance sheet amounts."
+            },
+            {
+              "label": "Restricted cash",
+              "text": "Significant balances not available for use are disclosed with commentary."
+            },
+            {
+              "label": "Policy",
+              "text": "The policy for determining cash equivalents is disclosed; a change is a change in accounting policy."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Cash equivalent",
+            "definition": "Acquired with three months or less to maturity; known amount; negligible value risk."
+          },
+          "b": {
+            "term": "Short-term investment",
+            "definition": "Held for return; may have longer maturity or price risk."
+          },
+          "difference": "Purpose and risk, tested at acquisition.",
+          "test": "Count the months from purchase, not from the balance sheet date.",
+          "common_error": "Including a long deposit because it matures soon after year end."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why three months?",
+              "a": "It is the standard's rule of thumb for 'short maturity'. Within that period interest rate changes have little effect on value, so the amount of cash to be received is effectively known."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Cash equivalents: maturity of three months or less from the date of acquisition."
+            },
+            {
+              "angle": "Investment in equity shares is not a cash equivalent."
+            },
+            {
+              "angle": "Demand deposits with banks are part of cash."
+            },
+            {
+              "angle": "Under Ind AS 7, an overdraft integral to cash management is a cash equivalent."
+            },
+            {
+              "angle": "Moving cash into a 60-day treasury bill is not a cash flow."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-tax-gst-returns-tcs-ecommerce",
+  "title": "GST returns and TCS by e-commerce operators",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Public Finance & Taxation",
+    "topic_id": "1ff7dd75-d8e9-4bd9-a72d-2be466bad571",
+    "microtopic_id": "d9a02e25-72e3-4938-bfb8-287f7e5b5710",
+    "microtopic_name": "GST returns and TCS by e-commerce operators"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Central Goods and Services Tax Act, 2017: Sections 9(5), 24, 37, 39, 44, 47, 50, 51 and 52",
+    "Central Goods and Services Tax Rules, 2017: Chapter VIII (Returns)",
+    "Notification No. 15/2024-Central Tax (Rate of TCS), effective 10 July 2024"
+  ],
+  "one_line": "A regular taxpayer files GSTR-1 by the 11th and GSTR-3B with payment by the 20th; an e-commerce operator collects 0.5% TCS under Section 52 and files GSTR-8 by the 10th.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "gstr1",
+      "prompt": "What is GSTR-1 and when is it due?",
+      "answer": "Statement of outward supplies; by the 11th of the next month for monthly filers.",
+      "section_key": "returns"
+    },
+    {
+      "key": "gstr3b",
+      "prompt": "What is GSTR-3B and when is it due?",
+      "answer": "Monthly summary return with payment of tax; by the 20th of the next month.",
+      "section_key": "returns"
+    },
+    {
+      "key": "qrmp",
+      "prompt": "Who can opt for the QRMP scheme?",
+      "answer": "Taxpayers with aggregate turnover up to ₹5 crore: quarterly returns with monthly payment.",
+      "section_key": "returns"
+    },
+    {
+      "key": "gstr9",
+      "prompt": "What is GSTR-9 and when is it due?",
+      "answer": "Annual return; by 31 December after the financial year.",
+      "section_key": "returns"
+    },
+    {
+      "key": "tcs-rate",
+      "prompt": "What is the rate of TCS by an e-commerce operator?",
+      "answer": "0.5% of the net value of taxable supplies (0.25% CGST + 0.25% SGST, or 0.5% IGST), from 10 July 2024; 1% earlier.",
+      "section_key": "tcs"
+    },
+    {
+      "key": "gstr8",
+      "prompt": "Which return does an e-commerce operator file for TCS?",
+      "answer": "GSTR-8, by the 10th of the next month.",
+      "section_key": "tcs"
+    },
+    {
+      "key": "reg",
+      "prompt": "Is there a registration threshold for an e-commerce operator required to collect TCS?",
+      "answer": "No. Registration is compulsory under Section 24 whatever the turnover.",
+      "section_key": "tcs"
+    }
+  ],
+  "sections": [
+    {
+      "key": "returns",
+      "title": "The returns",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Filed by",
+            "Content",
+            "Due date"
+          ],
+          "rows": [
+            [
+              "GSTR-1",
+              "Regular taxpayers",
+              "Invoice-wise outward supplies",
+              "11th of the next month; 13th after the quarter under QRMP"
+            ],
+            [
+              "GSTR-2B",
+              "Auto-generated",
+              "Static statement of input tax credit available, from suppliers' GSTR-1",
+              "14th of the next month"
+            ],
+            [
+              "GSTR-3B",
+              "Regular taxpayers",
+              "Summary of outward supplies, credit claimed and tax paid",
+              "20th of the next month; 22nd or 24th after the quarter under QRMP"
+            ],
+            [
+              "CMP-08",
+              "Composition taxpayers",
+              "Quarterly statement with payment",
+              "18th of the month after the quarter"
+            ],
+            [
+              "GSTR-4",
+              "Composition taxpayers",
+              "Annual return",
+              "30 June after the financial year"
+            ],
+            [
+              "GSTR-5 / 5A",
+              "Non-resident taxable persons / online service providers abroad",
+              "Supplies and tax",
+              "13th / 20th of the next month"
+            ],
+            [
+              "GSTR-6",
+              "Input service distributors",
+              "Credit distributed",
+              "13th of the next month"
+            ],
+            [
+              "GSTR-7",
+              "Persons deducting TDS under Section 51",
+              "TDS deducted",
+              "10th of the next month"
+            ],
+            [
+              "GSTR-8",
+              "E-commerce operators",
+              "Supplies made through the operator and TCS collected",
+              "10th of the next month"
+            ],
+            [
+              "GSTR-9 / 9C",
+              "Regular taxpayers",
+              "Annual return / self-certified reconciliation statement",
+              "31 December after the financial year"
+            ],
+            [
+              "GSTR-10",
+              "Persons whose registration is cancelled",
+              "Final return",
+              "Within three months of cancellation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "QRMP",
+              "text": "**Quarterly Return, Monthly Payment**: for aggregate turnover up to **₹5 crore**. Tax is paid monthly by challan; invoices can be uploaded monthly through the Invoice Furnishing Facility."
+            },
+            {
+              "label": "Annual return",
+              "text": "GSTR-9 is optional up to an aggregate turnover of ₹2 crore; GSTR-9C applies above ₹5 crore."
+            },
+            {
+              "label": "How credit flows",
+              "text": "The supplier's GSTR-1 feeds the buyer's GSTR-2B, and the buyer may claim credit in GSTR-3B only to that extent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "late",
+      "title": "Late filing",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Late fee, Section 47",
+              "text": "₹50 a day (₹25 CGST + ₹25 SGST) for GSTR-1 and GSTR-3B, ₹20 a day for nil returns, subject to caps linked to turnover. For the annual return, ₹200 a day subject to a cap based on turnover."
+            },
+            {
+              "label": "Interest, Section 50",
+              "text": "**18%** a year on tax paid late, on the portion paid in cash."
+            },
+            {
+              "label": "Blocking",
+              "text": "GSTR-1 cannot be filed if the previous GSTR-3B is pending; e-way bill generation is blocked after two missed returns."
+            },
+            {
+              "label": "Time bar",
+              "text": "A return cannot be filed after three years from its due date."
+            },
+            {
+              "label": "Cancellation",
+              "text": "Registration may be cancelled for continuous non-filing: six months for regular taxpayers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tcs",
+      "title": "TCS by e-commerce operators",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **electronic commerce operator (ECO)** owns or runs a digital platform through which others sell. The operator handles the buyer's money, so the law makes it a collection point."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 52",
+              "text": "Every ECO, not being an agent, collects **tax collected at source (TCS)** on the **net value of taxable supplies** made through it by other suppliers, where the ECO collects the consideration."
+            },
+            {
+              "label": "Rate",
+              "text": "The Act allows up to 1%. The notified rate was cut from 1% to **0.5%** from **10 July 2024**: 0.25% CGST plus 0.25% SGST within a state, or 0.5% IGST between states."
+            },
+            {
+              "label": "Net value",
+              "text": "Value of taxable supplies made during the month **less** taxable supplies returned. Supplies on which the ECO itself pays tax under Section 9(5) are excluded."
+            },
+            {
+              "label": "Deposit and return",
+              "text": "TCS is paid by the **10th** of the next month with **GSTR-8**; an annual statement follows."
+            },
+            {
+              "label": "Credit to supplier",
+              "text": "The amount appears in the supplier's **electronic cash ledger** and can be used to pay its tax."
+            },
+            {
+              "label": "Registration",
+              "text": "Compulsory for the ECO under **Section 24** regardless of turnover."
+            },
+            {
+              "label": "Section 9(5)",
+              "text": "For notified services the **ECO itself pays the GST** as if it were the supplier: passenger transport by cab or motorcycle, accommodation by unregistered hosts, housekeeping, and **restaurant services** supplied through the platform."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gst-tcs-rate",
+              "claim": "Rate of TCS by e-commerce operators under Section 52",
+              "value": "0.5% of net value of taxable supplies",
+              "as_of": "2024-07-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "CBIC"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a month, sellers make taxable intra-state supplies of ₹12,00,000 through an online marketplace; goods worth ₹2,00,000 are returned. The platform also delivers restaurant food worth ₹3,00,000. Compute the TCS and say how the restaurant supply is treated.",
+          "steps": [
+            "Net value of taxable supplies by sellers = 12,00,000 − 2,00,000 = ₹10,00,000.",
+            "TCS at 0.5% = ₹5,000: ₹2,500 CGST and ₹2,500 SGST.",
+            "The platform pays this by the 10th of next month with GSTR-8; each seller sees its share in its electronic cash ledger.",
+            "Restaurant services are notified under Section 9(5): the platform itself pays GST at 5% on ₹3,00,000 = ₹15,000 and collects no TCS on them."
+          ],
+          "answer": "TCS ₹5,000 on seller supplies; the platform pays ₹15,000 GST itself on restaurant services."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "TCS, TDS and the income-tax look-alike",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Who collects or deducts",
+            "Rate",
+            "Return"
+          ],
+          "rows": [
+            [
+              "GST TCS, Section 52 CGST Act",
+              "E-commerce operator, on sellers' supplies",
+              "0.5%",
+              "GSTR-8"
+            ],
+            [
+              "GST TDS, Section 51 CGST Act",
+              "Government departments and notified bodies, on contracts above ₹2.5 lakh",
+              "2% (1% CGST + 1% SGST, or 2% IGST)",
+              "GSTR-7"
+            ],
+            [
+              "Income-tax TDS on e-commerce participants (Section 194-O of the 1961 Act)",
+              "E-commerce operator, on gross sales of sellers",
+              "0.1% from 1 October 2024 (1% earlier)",
+              "Income-tax TDS statement"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "GSTR-1",
+            "definition": "Statement of outward supplies, invoice by invoice; creates the buyer's credit."
+          },
+          "b": {
+            "term": "GSTR-3B",
+            "definition": "Summary return through which the tax for the period is actually paid."
+          },
+          "difference": "GSTR-1 reports sales; GSTR-3B pays the tax.",
+          "test": "'Details of outward supplies' means GSTR-1; 'payment of tax' means GSTR-3B.",
+          "common_error": "Quoting 1% as the current TCS rate under Section 52. It is 0.5% since July 2024."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Due date of GSTR-3B for monthly filers: 20th of the next month."
+            },
+            {
+              "angle": "Return filed by e-commerce operators for TCS: GSTR-8 (distractors: GSTR-7, GSTR-6)."
+            },
+            {
+              "angle": "Rate of TCS under Section 52: 0.5%."
+            },
+            {
+              "angle": "Turnover limit for the QRMP scheme: ₹5 crore."
+            },
+            {
+              "angle": "Interest on delayed payment of GST: 18% a year."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

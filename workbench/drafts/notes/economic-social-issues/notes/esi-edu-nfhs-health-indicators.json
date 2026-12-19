@@ -1,0 +1,391 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-edu-nfhs-health-indicators",
+  "title": "National Family Health Survey and key health indicators",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Education, Health and Human Development",
+    "topic_id": "c50b020d-1e73-4d5a-9252-30d57c215488",
+    "microtopic_id": "179feef8-e17e-4adc-a782-c7a24a84ead1",
+    "microtopic_name": "National family health surveys and health indicators"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Family Health Survey (NFHS-5), 2019-21: India Report (IIPS and MoHFW, 2022)",
+    "Sample Registration System Statistical Reports (Registrar General of India)",
+    "National Health Policy, 2017"
+  ],
+  "one_line": "NFHS-5 (2019-21) found a total fertility rate of 2.0, below the replacement level of 2.1, with 35.5% of children under five stunted and 57% of women aged 15 to 49 anaemic.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "agency",
+      "prompt": "Which institute is the nodal agency for NFHS?",
+      "answer": "The International Institute for Population Sciences, Mumbai, for the Ministry of Health and Family Welfare.",
+      "section_key": "survey"
+    },
+    {
+      "key": "rounds",
+      "prompt": "When were the five NFHS rounds held?",
+      "answer": "1992-93, 1998-99, 2005-06, 2015-16 and 2019-21.",
+      "section_key": "survey"
+    },
+    {
+      "key": "tfr",
+      "prompt": "What was the TFR in NFHS-5?",
+      "answer": "2.0 children per woman (2.2 in NFHS-4); urban 1.6, rural 2.1.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "sexratio",
+      "prompt": "What sex ratio did NFHS-5 report?",
+      "answer": "1,020 females per 1,000 males in the total population; 929 at birth for the last five years.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "stunt",
+      "prompt": "What share of children under five were stunted, wasted and underweight?",
+      "answer": "Stunted 35.5%, wasted 19.3%, underweight 32.1%.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "anaemia",
+      "prompt": "How prevalent was anaemia in NFHS-5?",
+      "answer": "57.0% of women aged 15 to 49 and 67.1% of children aged 6 to 59 months.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "inst",
+      "prompt": "What share of births were institutional?",
+      "answer": "88.6%, up from 78.9%.",
+      "section_key": "numbers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "survey",
+      "title": "The survey",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **National Family Health Survey (NFHS)** is a large-scale household sample survey on fertility, mortality, family planning, maternal and child health, nutrition, anaemia and, increasingly, non-communicable disease and women's empowerment. It is India's version of the international Demographic and Health Surveys. The **Ministry of Health and Family Welfare** commissions it and the **International Institute for Population Sciences (IIPS), Mumbai** is the nodal agency."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Round",
+            "Period",
+            "Note"
+          ],
+          "rows": [
+            [
+              "NFHS-1",
+              "1992-93",
+              "First round"
+            ],
+            [
+              "NFHS-2",
+              "1998-99",
+              "Added anaemia testing"
+            ],
+            [
+              "NFHS-3",
+              "2005-06",
+              "Added HIV testing and men's interviews"
+            ],
+            [
+              "NFHS-4",
+              "2015-16",
+              "First with district-level estimates"
+            ],
+            [
+              "NFHS-5",
+              "2019-21",
+              "Two phases around the pandemic; about 6.37 lakh households in 707 districts"
+            ],
+            [
+              "NFHS-6",
+              "2023-24",
+              "Fieldwork completed; results awaited at the time of writing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "NFHS-5 headline numbers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Indicator",
+            "NFHS-5 (2019-21)",
+            "NFHS-4 (2015-16)"
+          ],
+          "rows": [
+            [
+              "Total fertility rate",
+              "2.0",
+              "2.2"
+            ],
+            [
+              "Sex ratio of total population (females per 1,000 males)",
+              "1,020",
+              "991"
+            ],
+            [
+              "Sex ratio at birth, last five years",
+              "929",
+              "919"
+            ],
+            [
+              "Institutional births",
+              "88.6%",
+              "78.9%"
+            ],
+            [
+              "Children 12 to 23 months fully vaccinated",
+              "76.4%",
+              "62.0%"
+            ],
+            [
+              "Children under 5 stunted",
+              "35.5%",
+              "38.4%"
+            ],
+            [
+              "Children under 5 wasted",
+              "19.3%",
+              "21.0%"
+            ],
+            [
+              "Children under 5 underweight",
+              "32.1%",
+              "35.8%"
+            ],
+            [
+              "Anaemia, children 6 to 59 months",
+              "67.1%",
+              "58.6%"
+            ],
+            [
+              "Anaemia, women 15 to 49",
+              "57.0%",
+              "53.1%"
+            ],
+            [
+              "Contraceptive prevalence, any method",
+              "66.7%",
+              "53.5%"
+            ],
+            [
+              "Women married before 18 (aged 20 to 24)",
+              "23.3%",
+              "26.8%"
+            ],
+            [
+              "Women with a bank account they use",
+              "78.6%",
+              "53.0%"
+            ],
+            [
+              "Infant mortality rate",
+              "35.2",
+              "40.7"
+            ],
+            [
+              "Under-five mortality rate",
+              "41.9",
+              "49.7"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nfhs5-tfr",
+              "claim": "Total fertility rate, NFHS-5 (2019-21)",
+              "value": "2.0 (replacement level is 2.1); highest in Bihar at about 3.0",
+              "as_of": "2022-05-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "nfhs5-nutrition",
+              "claim": "Child undernutrition, NFHS-5 (2019-21)",
+              "value": "Stunting 35.5%, wasting 19.3%, underweight 32.1%",
+              "as_of": "2022-05-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Two readings need care. The sex ratio of 1,020 is from a sample of households and counts those present; the census, a full count, is the authority for sex ratio. And anaemia **rose** between the two rounds even as other indicators improved."
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Reading the indicators",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Total fertility rate",
+              "definition": "Average number of children a woman would bear over her reproductive life at current age-specific fertility rates. **2.1** is replacement level."
+            },
+            {
+              "term": "Stunting",
+              "definition": "Low height for age: chronic undernutrition."
+            },
+            {
+              "term": "Wasting",
+              "definition": "Low weight for height: acute undernutrition."
+            },
+            {
+              "term": "Underweight",
+              "definition": "Low weight for age: a composite of the two."
+            },
+            {
+              "term": "Infant mortality rate",
+              "definition": "Deaths before age one per 1,000 live births; neonatal mortality counts deaths in the first 28 days."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a village 200 children under five are measured: 70 are too short for their age, 36 are too thin for their height, and 14 are both. How many are stunted, wasted, and affected by at least one, as percentages?",
+          "steps": [
+            "Stunted = 70 / 200 = 35%.",
+            "Wasted = 36 / 200 = 18%.",
+            "At least one = 70 + 36 − 14 = 92 children = 46%."
+          ],
+          "answer": "35% stunted, 18% wasted and 46% affected by at least one form: close to the national pattern in NFHS-5."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Stunting",
+            "definition": "Low height for age; reflects long-term deprivation and repeated infection."
+          },
+          "b": {
+            "term": "Wasting",
+            "definition": "Low weight for height; reflects recent acute food shortage or illness."
+          },
+          "difference": "Stunting is chronic and largely irreversible after age two; wasting is acute and reversible.",
+          "test": "'Height for age' is stunting; 'weight for height' is wasting.",
+          "common_error": "Treating underweight as a third independent condition; it combines the two."
+        }
+      ]
+    },
+    {
+      "key": "sources",
+      "title": "Other health data sources",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Agency",
+            "Gives"
+          ],
+          "rows": [
+            [
+              "Sample Registration System",
+              "Registrar General of India",
+              "Annual birth, death, infant and maternal mortality rates; the official source for IMR and MMR"
+            ],
+            [
+              "Civil Registration System",
+              "Registrar General of India",
+              "Registered births and deaths"
+            ],
+            [
+              "Health Management Information System",
+              "Health ministry",
+              "Facility-level service data"
+            ],
+            [
+              "National Sample Survey health rounds",
+              "National Statistics Office",
+              "Morbidity, hospitalisation, expenditure"
+            ],
+            [
+              "National Health Accounts",
+              "National Health Systems Resource Centre",
+              "Who pays for health: government, households, insurance"
+            ],
+            [
+              "Census",
+              "Registrar General of India",
+              "Population, sex ratio, child sex ratio"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Where NFHS and the Sample Registration System differ, for example on infant mortality (35.2 against 28 for 2020), official targets use the **Sample Registration System**, which is larger and continuous."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy targets",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Health Policy, 2017",
+              "text": "Total fertility rate of 2.1 by 2025 (achieved), life expectancy of 70 by 2025, public health spending of 2.5% of GDP."
+            },
+            {
+              "label": "SDG 3 by 2030",
+              "text": "Maternal mortality ratio below 70, under-five mortality at most 25, neonatal mortality at most 12."
+            },
+            {
+              "label": "Use of NFHS",
+              "text": "District fact sheets guide the Aspirational Districts Programme, POSHAN Abhiyaan and the National Multidimensional Poverty Index of NITI Aayog."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Nodal agency for NFHS: IIPS, Mumbai."
+            },
+            {
+              "angle": "TFR in NFHS-5: 2.0; replacement level: 2.1."
+            },
+            {
+              "angle": "Stunting in NFHS-5: 35.5% (distractors: 19.3%, 32.1%, 38.4%)."
+            },
+            {
+              "angle": "Indicator that worsened between NFHS-4 and NFHS-5: anaemia."
+            },
+            {
+              "angle": "Official source for IMR and MMR: Sample Registration System (distractor: NFHS)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

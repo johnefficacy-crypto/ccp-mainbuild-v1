@@ -1,0 +1,262 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-math-community-mathematics",
+  "title": "Community mathematics",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Mathematics",
+    "topic_id": "f5d613e3-6d6e-451b-93fa-5e30ec74d81f",
+    "microtopic_id": "885010df-3636-4725-a060-496ab7d59351",
+    "microtopic_name": "Community Mathematics"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Mathematics (2006)",
+    "T. Nunes, A. D. Schliemann and D. W. Carraher, Street Mathematics and School Mathematics (1993)"
+  ],
+  "one_line": "Communities use mathematics in markets, farming, crafts, building and games; school mathematics should draw on this knowledge, which children often bring, to make concepts meaningful.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "defn",
+      "prompt": "What is community mathematics?",
+      "answer": "The mathematical knowledge and practices used by people in their daily work and life, outside school.",
+      "section_key": "what"
+    },
+    {
+      "key": "ethno",
+      "prompt": "Who coined 'ethnomathematics'?",
+      "answer": "Ubiratan D'Ambrosio, for mathematics practised by cultural groups.",
+      "section_key": "what"
+    },
+    {
+      "key": "street",
+      "prompt": "What did studies of Brazilian street vendor children show?",
+      "answer": "They calculated accurately in selling but failed similar sums written in school form (Nunes, Schliemann and Carraher).",
+      "section_key": "what"
+    },
+    {
+      "key": "examples",
+      "prompt": "Give three examples of community mathematics in India.",
+      "answer": "Mental calculation by vendors, measurement by carpenters and tailors, symmetry in rangoli and weaving.",
+      "section_key": "examples"
+    },
+    {
+      "key": "local-units",
+      "prompt": "Give examples of local units.",
+      "answer": "Hand-span, cubit, bigha, ser, maund: non-standard or traditional measures.",
+      "section_key": "examples"
+    },
+    {
+      "key": "why",
+      "prompt": "Why use community mathematics in class?",
+      "answer": "It links school maths to life, values children's knowledge and makes concepts meaningful.",
+      "section_key": "class"
+    },
+    {
+      "key": "resource",
+      "prompt": "Who can be a resource person?",
+      "answer": "Parents and community members such as shopkeepers, masons, tailors and farmers.",
+      "section_key": "class"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "What it is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Long before school, children see and do mathematics: counting money, sharing sweets, measuring cloth, estimating distances, playing games with scores. **Community mathematics** is this knowledge embedded in daily life and work. The Brazilian term **ethnomathematics**, from **Ubiratan D'Ambrosio**, describes the mathematics of cultural groups."
+        },
+        {
+          "type": "paragraph",
+          "text": "**Nunes, Schliemann and Carraher**'s studies (Street Mathematics and School Mathematics, 1993) found child street vendors in Brazil calculated correctly in selling, using mental strategies, but failed the same sums set as school exercises. The gap lay in the school form, not in the children's ability."
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Examples",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Community practice",
+            "Mathematics involved"
+          ],
+          "rows": [
+            [
+              "Vegetable vendor",
+              "Mental addition, subtraction, estimation, weights"
+            ],
+            [
+              "Carpenter, mason",
+              "Measurement, angles, area, volume"
+            ],
+            [
+              "Tailor",
+              "Length, symmetry, fractions of cloth"
+            ],
+            [
+              "Farmer",
+              "Area of land, seed ratios, seasons, yield"
+            ],
+            [
+              "Weaver, rangoli artist",
+              "Patterns, symmetry, tessellations"
+            ],
+            [
+              "Games (kho-kho, hopscotch, pachisi)",
+              "Counting, scoring, probability, shapes"
+            ],
+            [
+              "Cooking",
+              "Ratios, measures, time"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Ethnomathematics",
+              "definition": "Mathematics as practised in different cultures and groups."
+            },
+            {
+              "term": "Non-standard units",
+              "definition": "Hand-span, foot, cubit, used before standard units."
+            },
+            {
+              "term": "Traditional units",
+              "definition": "Bigha, ser, maund, gaj: local measures of land, weight and length."
+            },
+            {
+              "term": "Mental mathematics",
+              "definition": "Calculation in the head using flexible strategies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "class",
+      "title": "Using it in class",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Start a topic from children's experience: 'How does your mother measure rice?'"
+            },
+            {
+              "text": "Invite community members: a shopkeeper on money, a mason on measurement."
+            },
+            {
+              "text": "Set projects: survey prices in the local market; measure the school ground with ropes."
+            },
+            {
+              "text": "Compare local and standard units; discuss why standard units were needed."
+            },
+            {
+              "text": "Value children's mental strategies; connect them to written methods."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Community mathematics",
+            "definition": "Mathematics used in daily life and work, often oral and mental."
+          },
+          "b": {
+            "term": "School mathematics",
+            "definition": "Formal, written, symbolic mathematics with standard algorithms."
+          },
+          "difference": "Community maths is contextual and flexible; school maths is general and formal.",
+          "test": "Is the method tied to a real task like selling? Then community maths.",
+          "common_error": "Dismissing children's mental methods as not 'proper' mathematics."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 5 child who helps at a tea stall adds sums mentally but cannot do column addition on paper. What should the teacher do?",
+          "steps": [
+            "Recognise the strong number sense from community practice.",
+            "Ask the child to explain the mental method; share it with the class.",
+            "Link it step by step to the written column method using money or bundles."
+          ],
+          "answer": "Build on the child's community knowledge to teach the formal method."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is community mathematics always correct?",
+              "a": "It is usually efficient for its purpose but may be limited to familiar contexts; school mathematics generalises it."
+            },
+            {
+              "q": "Does this only suit rural schools?",
+              "a": "No. Urban children see metro maps, bills, cricket scores and recipes; every community has mathematics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "project",
+      "title": "A community maths project",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Class 5 visits the weekly market. Groups record prices of five vegetables, interview a vendor about how she weighs and calculates, and compare prices across stalls. Back in class they make a bar graph, find the cheapest stall for a shopping list, and discuss the vendor's mental methods. The project covers **money, weight, data handling, comparison and estimation**, and values the community's knowledge."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How should the teacher handle a parent's different method?",
+              "a": "Welcome it, compare it with the school method, and show that both reach the same answer; different correct methods enrich understanding."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best use of community maths: link school concepts to daily life; trap 'ignore informal methods'."
+            },
+            {
+              "angle": "Resource persons: shopkeepers, masons, tailors."
+            },
+            {
+              "angle": "Child good at mental maths but weak on paper: build on the mental method."
+            },
+            {
+              "angle": "Ethnomathematics: D'Ambrosio."
+            },
+            {
+              "angle": "Local units such as hand-span lead to the need for standard units."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

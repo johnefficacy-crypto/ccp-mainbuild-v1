@@ -1,0 +1,273 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-rectification-of-errors",
+  "title": "Rectification of errors",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "5da19d19-73f7-461d-8a93-1b1d84fd4600",
+    "microtopic_name": "Rectification of errors"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Accounting (Foundation)"
+  ],
+  "one_line": "Errors are corrected by a further entry, not by erasure: one-sided errors through the suspense account, two-sided errors by journal entry, and errors found in a later year through profit and loss adjustment.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "Name the four classes of errors by nature.",
+      "answer": "Errors of omission, commission, principle and compensating errors.",
+      "section_key": "types"
+    },
+    {
+      "key": "principle",
+      "prompt": "What is an error of principle?",
+      "answer": "A breach of accounting principle, such as treating capital expenditure as revenue.",
+      "section_key": "types"
+    },
+    {
+      "key": "tb",
+      "prompt": "Which errors does the trial balance not reveal?",
+      "answer": "Complete omission, errors of principle, compensating errors, errors of original entry and posting to a wrong account on the correct side.",
+      "section_key": "types"
+    },
+    {
+      "key": "suspense",
+      "prompt": "What is a suspense account?",
+      "answer": "A temporary account to which the difference in the trial balance is placed until the errors are found.",
+      "section_key": "suspense"
+    },
+    {
+      "key": "one-sided",
+      "prompt": "How is a one-sided error corrected after the trial balance?",
+      "answer": "Through the suspense account.",
+      "section_key": "suspense"
+    },
+    {
+      "key": "next-year",
+      "prompt": "How are errors in nominal accounts corrected in the next year?",
+      "answer": "Through a Profit and Loss Adjustment account.",
+      "section_key": "next-year"
+    },
+    {
+      "key": "steps",
+      "prompt": "State the three-step method of rectification.",
+      "answer": "Write the wrong entry, write the correct entry, pass the entry that converts the first into the second.",
+      "section_key": "method"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Types of errors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Error",
+            "Meaning",
+            "Affects trial balance?"
+          ],
+          "rows": [
+            [
+              "Omission: complete",
+              "Transaction not recorded at all",
+              "No"
+            ],
+            [
+              "Omission: partial",
+              "One aspect not posted",
+              "Yes"
+            ],
+            [
+              "Commission",
+              "Wrong amount, wrong side, wrong totalling or balancing, wrong account of the same class",
+              "Usually yes; posting to a wrong account on the right side does not"
+            ],
+            [
+              "Principle",
+              "Capital and revenue confused",
+              "No"
+            ],
+            [
+              "Compensating",
+              "Two or more errors cancel one another",
+              "No"
+            ],
+            [
+              "Original entry",
+              "Wrong amount entered in the book of original entry",
+              "No"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "By effect",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "One-sided errors",
+              "Wrong casting of a subsidiary book, wrong posting to one account, wrong balancing"
+            ],
+            [
+              "Two-sided errors",
+              "Complete omission, error of principle, wrong account debited"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "method",
+      "title": "Rectification before the trial balance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**One-sided errors** found before the trial balance are corrected by a **direct note** in the account concerned: 'To undercast of purchases book'. **Two-sided errors** need a **journal entry**. A useful method: (1) the wrong entry made, (2) the correct entry, (3) the rectifying entry."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Wages of ₹8,000 paid for installing a machine were debited to Wages A/c. A credit sale of ₹5,000 to Mohan was debited to Sohan's account. Rectify.",
+          "steps": [
+            "First error (principle). Wrong: Wages A/c debited. Correct: Machinery A/c should be debited. Rectify: Machinery A/c Dr. ₹8,000; To Wages A/c ₹8,000.",
+            "Second error (commission). Wrong: Sohan debited. Correct: Mohan should be debited. Rectify: Mohan A/c Dr. ₹5,000; To Sohan A/c ₹5,000."
+          ],
+          "answer": "Both are two-sided errors corrected by journal entry; neither disturbed the trial balance."
+        }
+      ]
+    },
+    {
+      "key": "suspense",
+      "title": "Rectification after the trial balance: suspense account",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "If the trial balance does not agree, the difference is placed in a **suspense account** so that final accounts can proceed. Each **one-sided error** located afterwards is corrected through it. When all are found, the suspense account closes."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A trial balance shows debits exceeding credits by ₹4,100, and the difference is placed to the credit of Suspense A/c. Errors found: (a) sales book undercast by ₹1,000; (b) ₹1,500 received from Anil posted to the debit of his account; (c) purchases of ₹600 from Bina not posted to her account; (d) discount allowed ₹500 not posted to the discount account. Rectify.",
+          "steps": [
+            "(a) Suspense A/c Dr. 1,000; To Sales A/c 1,000.",
+            "(b) Suspense A/c Dr. 3,000; To Anil 3,000: the wrong debit of 1,500 is cancelled and the correct credit of 1,500 made.",
+            "(c) Suspense A/c Dr. 600; To Bina 600.",
+            "(d) Discount allowed A/c Dr. 500; To Suspense A/c 500.",
+            "Suspense A/c: credit side 4,100 + 500 = 4,600; debit side 1,000 + 3,000 + 600 = 4,600."
+          ],
+          "answer": "The suspense account closes, showing that all errors have been located."
+        },
+        {
+          "type": "paragraph",
+          "text": "To test an opening suspense balance, work out each error's effect on the trial balance: here (a), (b) and (c) left credits short by 4,600 and (d) left debits short by 500, a net excess of debits of ₹4,100."
+        }
+      ]
+    },
+    {
+      "key": "next-year",
+      "title": "Errors found in the next year",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "After final accounts are closed, **nominal accounts** of the earlier year no longer exist. Errors affecting them are corrected through a **Profit and Loss Adjustment account** (prior period items), so that the current year's profit is not distorted. Errors in real and personal accounts are corrected directly."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Last year, furniture bought for ₹20,000 was debited to Purchases A/c. Depreciation on furniture is 10%. Rectify this year.",
+          "steps": [
+            "Furniture A/c Dr. 20,000; To Profit and Loss Adjustment A/c 20,000.",
+            "Depreciation omitted: Profit and Loss Adjustment A/c Dr. 2,000; To Furniture A/c 2,000.",
+            "Balance of ₹18,000 in the adjustment account is transferred to capital (or retained earnings)."
+          ],
+          "answer": "Last year's profit was understated by ₹18,000; furniture stands at ₹18,000."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Error",
+            "Effect on profit"
+          ],
+          "rows": [
+            [
+              "Purchases book overcast",
+              "Profit understated"
+            ],
+            [
+              "Sales book undercast",
+              "Profit understated"
+            ],
+            [
+              "Revenue expense capitalised",
+              "Profit overstated"
+            ],
+            [
+              "Closing stock overvalued",
+              "Profit overstated"
+            ],
+            [
+              "Wrong posting between two personal accounts",
+              "No effect"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Error of commission",
+            "definition": "A clerical mistake: wrong amount, side or account of the same class."
+          },
+          "b": {
+            "term": "Error of principle",
+            "definition": "A mistake of accounting principle: wrong class of account."
+          },
+          "difference": "Clerical versus conceptual.",
+          "test": "Capital versus revenue confusion is always an error of principle.",
+          "common_error": "Expecting an error of principle to show up in the trial balance."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the suspense account shown in the balance sheet?",
+              "a": "Only if errors remain undetected when final accounts are prepared: a debit balance appears on the assets side and a credit balance on the liabilities side, until cleared."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Treating purchase of furniture as purchases is an error of principle."
+            },
+            {
+              "angle": "A transaction not recorded at all is an error of complete omission."
+            },
+            {
+              "angle": "One-sided errors after the trial balance are rectified through suspense account."
+            },
+            {
+              "angle": "Compensating errors do not affect the agreement of the trial balance."
+            },
+            {
+              "angle": "Errors of nominal accounts in the next year go through Profit and Loss Adjustment A/c."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-early-trade-and-urban-centres",
+  "title": "Early trade and urban centres: mahajanapadas, coins, guilds and ports",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "9ef945d6-6176-4099-94e8-8ca04fc4dbed",
+    "microtopic_name": "Early trade and urban centres"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I (Kings, Farmers and Towns)",
+    "R.S. Sharma, India's Ancient Past",
+    "Anguttara Nikaya (list of sixteen mahajanapadas)",
+    "Periplus of the Erythraean Sea; Pliny, Natural History"
+  ],
+  "one_line": "India's second urbanisation began in the sixth century BCE Ganga plain with sixteen mahajanapadas, punch-marked coins and guilds; by the first century CE monsoon sea trade linked Bharuch and Muziris with Rome.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sixteen",
+      "prompt": "Which text lists the sixteen mahajanapadas?",
+      "answer": "The Buddhist Anguttara Nikaya; the Jain Bhagavati Sutra gives a different list.",
+      "section_key": "maha"
+    },
+    {
+      "key": "ashmaka",
+      "prompt": "Which mahajanapada lay south of the Vindhyas?",
+      "answer": "Ashmaka (Assaka), on the Godavari, with its capital at Potana (Potali).",
+      "section_key": "maha"
+    },
+    {
+      "key": "coins",
+      "prompt": "What were the earliest coins of India?",
+      "answer": "Punch-marked coins, mostly silver, from about the sixth century BCE; they carry symbols, not names.",
+      "section_key": "economy"
+    },
+    {
+      "key": "nbpw",
+      "prompt": "Which pottery marks the second urbanisation?",
+      "answer": "Northern Black Polished Ware, a glossy deluxe ware.",
+      "section_key": "economy"
+    },
+    {
+      "key": "routes",
+      "prompt": "Name the two great overland routes of early India.",
+      "answer": "Uttarapatha, from Taxila to Tamralipti, and Dakshinapatha, from the Ganga plain to Pratishthana.",
+      "section_key": "routes"
+    },
+    {
+      "key": "periplus",
+      "prompt": "What is the Periplus of the Erythraean Sea?",
+      "answer": "A first-century CE Greek sailor's guide by an unknown author to Red Sea and Indian ports and goods.",
+      "section_key": "routes"
+    },
+    {
+      "key": "barygaza",
+      "prompt": "What was Barygaza?",
+      "answer": "The Greek name of Bharuch (Bhrigukachchha) at the mouth of the Narmada.",
+      "section_key": "routes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The first urbanisation was Harappan. The **second urbanisation** began about the **sixth century BCE** in the middle Ganga plain, when iron ploughshares, wet-rice cultivation and surplus supported towns, kings, standing armies and long-distance traders. Buddhist texts speak of the **gahapati** (householder-landowner) and the **setthi** (merchant-financier). The sibling Mains note treats urbanisation as a social process; this note keeps to names and places."
+        }
+      ]
+    },
+    {
+      "key": "maha",
+      "title": "The sixteen mahajanapadas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mahajanapada",
+            "Capital",
+            "Present region"
+          ],
+          "rows": [
+            [
+              "Anga",
+              "Champa",
+              "East Bihar"
+            ],
+            [
+              "Magadha",
+              "Rajagriha; later Pataliputra",
+              "South Bihar"
+            ],
+            [
+              "Kashi",
+              "Varanasi",
+              "Uttar Pradesh"
+            ],
+            [
+              "Kosala",
+              "Shravasti",
+              "Awadh"
+            ],
+            [
+              "Vajji (confederacy)",
+              "Vaishali",
+              "North Bihar"
+            ],
+            [
+              "Malla (republic)",
+              "Kushinagar and Pava",
+              "Gorakhpur area"
+            ],
+            [
+              "Chedi",
+              "Shuktimati",
+              "Bundelkhand"
+            ],
+            [
+              "Vatsa",
+              "Kaushambi",
+              "Near Prayagraj"
+            ],
+            [
+              "Kuru",
+              "Indraprastha",
+              "Delhi-Meerut"
+            ],
+            [
+              "Panchala",
+              "Ahichchhatra and Kampilya",
+              "Rohilkhand"
+            ],
+            [
+              "Matsya",
+              "Viratanagara",
+              "Jaipur area"
+            ],
+            [
+              "Shurasena",
+              "Mathura",
+              "Braj"
+            ],
+            [
+              "Ashmaka",
+              "Potana",
+              "Godavari valley"
+            ],
+            [
+              "Avanti",
+              "Ujjain and Mahishmati",
+              "Malwa"
+            ],
+            [
+              "Gandhara",
+              "Taxila",
+              "North-west Pakistan"
+            ],
+            [
+              "Kamboja",
+              "Rajapura",
+              "Kashmir-Hindu Kush"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Most were monarchies; **Vajji and Malla were gana-sanghas** (oligarchic republics). Magadha won out under the Haryankas (**Bimbisara, Ajatashatru**), Shishunagas and Nandas, helped by iron ore, elephants, fertile land and river routes. **Udayin** moved the capital to **Pataliputra** at the Ganga-Son confluence."
+        }
+      ]
+    },
+    {
+      "key": "economy",
+      "title": "Coins, crafts and guilds",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Punch-marked coins",
+              "text": "Silver and some copper pieces stamped with symbols (sun, hill, tree); called **karshapana** or pana; issued first by janapadas, then by the Mauryas."
+            },
+            {
+              "label": "Later coinage",
+              "text": "Indo-Greeks put names and portraits on coins; Kushanas issued gold on the Roman standard; Satavahanas used lead and potin; Yaudheyas and other tribal republics issued copper."
+            },
+            {
+              "label": "Guilds (shreni)",
+              "text": "Associations of artisans or merchants under a **jetthaka**; fixed rules and prices, acted as banks, took deposits and made donations (Nasik and Mathura inscriptions). Jatakas speak of 18 guilds."
+            },
+            {
+              "label": "Pottery",
+              "text": "**Northern Black Polished Ware** marks the towns of 600-200 BCE; Painted Grey Ware precedes it."
+            },
+            {
+              "label": "Votive records",
+              "text": "Donations at Sanchi, Bharhut and Karle name weavers, ivory workers, perfumers and traders, showing urban wealth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "routes",
+      "title": "Routes, ports and overseas trade",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Port or town",
+            "Location",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Tamralipti (Tamluk)",
+              "Bengal coast",
+              "Eastern end of the Uttarapatha; ships to Sri Lanka and South-East Asia"
+            ],
+            [
+              "Barygaza (Bharuch)",
+              "Narmada mouth, Gujarat",
+              "Chief western port in the Periplus"
+            ],
+            [
+              "Sopara and Kalyan",
+              "Konkan",
+              "Satavahana ports"
+            ],
+            [
+              "Muziris (Muchiri)",
+              "Kerala coast",
+              "Pepper; linked to Pattanam excavations"
+            ],
+            [
+              "Arikamedu (Poduke)",
+              "Near Puducherry",
+              "Roman amphorae, Arretine ware, bead-making"
+            ],
+            [
+              "Kaveripattinam (Puhar)",
+              "Kaveri mouth",
+              "Chola port"
+            ],
+            [
+              "Taxila",
+              "North-west",
+              "Junction of the Uttarapatha with routes to Central Asia"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Monsoon sailing",
+              "text": "Greek sailors learnt direct crossing of the Arabian Sea with the south-west monsoon (credited to Hippalus)."
+            },
+            {
+              "label": "Goods",
+              "text": "Exports: pepper, spices, muslin, silk in transit, pearls, ivory, precious stones. Imports: gold and silver coin, wine, coral, glass, tin."
+            },
+            {
+              "label": "Pliny",
+              "text": "Complained in the first century CE that India drained Rome of gold each year."
+            },
+            {
+              "label": "Silk Route",
+              "text": "The Kushanas controlled the stretch through Bactria and Gandhara and profited from tolls."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Vatsa - Kaushambi. 2. Avanti - Shravasti. 3. Anga - Champa. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Kaushambi on the Yamuna was the capital of Vatsa. Correct.",
+            "Pair 2: Avanti's capitals were Ujjain and Mahishmati; Shravasti belonged to Kosala. Wrong.",
+            "Pair 3: Champa was the capital of Anga. Correct.",
+            "Two pairs are right."
+          ],
+          "answer": "Only two pairs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Uttarapatha",
+            "definition": "Northern trunk route from Taxila through Mathura and Pataliputra to Tamralipti."
+          },
+          "b": {
+            "term": "Dakshinapatha",
+            "definition": "Southern route from the Ganga plain through Ujjain to Pratishthana on the Godavari."
+          },
+          "difference": "One runs east-west across the north; the other runs into the Deccan.",
+          "test": "Bharuch joins the Dakshinapatha through Ujjain.",
+          "common_error": "Reading Dakshinapatha only as a region; in trade questions it is a route."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on guilds: banking, donations, own rules; the trap says guilds were state departments run by royal officers."
+            },
+            {
+              "angle": "Pair-matching of mahajanapadas and capitals; Kosala-Shravasti, Vatsa-Kaushambi and Chedi-Shuktimati are the usual swaps."
+            },
+            {
+              "angle": "Assertion-reason: Magadha's success owed much to nearby iron ore and command of river routes."
+            },
+            {
+              "angle": "Chronological ordering of punch-marked coins, Indo-Greek portrait coins, Kushana gold and Gupta dinaras."
+            },
+            {
+              "angle": "Map or location: arrange Barygaza, Sopara, Muziris from north to south, or pick the east-coast port (Arikamedu, Tamralipti)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-fund-generations-of-computers",
+  "title": "Generations of computers and hardware evolution",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Computer Fundamentals and Evolution",
+    "topic_id": "12f99a63-79ff-4a62-a057-92d79ff890db",
+    "microtopic_id": "af832e25-cf5b-42a8-9edd-4d5818c1ef8c",
+    "microtopic_name": "Generations of computers and hardware evolution"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Computers are grouped into five generations by their main electronic component: vacuum tubes, transistors, integrated circuits, microprocessors and, now, artificial intelligence with ULSI.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "first",
+      "prompt": "What was the main component of first-generation computers?",
+      "answer": "Vacuum tubes.",
+      "section_key": "five"
+    },
+    {
+      "key": "second",
+      "prompt": "What replaced vacuum tubes in the second generation?",
+      "answer": "Transistors.",
+      "section_key": "five"
+    },
+    {
+      "key": "third",
+      "prompt": "What marked the third generation?",
+      "answer": "Integrated circuits (ICs).",
+      "section_key": "five"
+    },
+    {
+      "key": "fourth",
+      "prompt": "What marked the fourth generation?",
+      "answer": "The microprocessor, built with VLSI.",
+      "section_key": "five"
+    },
+    {
+      "key": "fifth",
+      "prompt": "What is the fifth generation based on?",
+      "answer": "Artificial intelligence, with ULSI and parallel processing.",
+      "section_key": "five"
+    },
+    {
+      "key": "ic",
+      "prompt": "Who invented the integrated circuit?",
+      "answer": "Jack Kilby (Texas Instruments, 1958) and Robert Noyce (Fairchild, 1959).",
+      "section_key": "hardware"
+    },
+    {
+      "key": "micro",
+      "prompt": "Which was the first microprocessor?",
+      "answer": "Intel 4004, in 1971.",
+      "section_key": "hardware"
+    }
+  ],
+  "sections": [
+    {
+      "key": "five",
+      "title": "The five generations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Generation",
+            "Period (approx.)",
+            "Technology",
+            "Language and software",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "First",
+              "1940 to 1956",
+              "**Vacuum tubes**; magnetic drums for memory",
+              "Machine language; punched cards",
+              "ENIAC, EDVAC, EDSAC, UNIVAC I, IBM 701"
+            ],
+            [
+              "Second",
+              "1956 to 1963",
+              "**Transistors**; magnetic core memory",
+              "Assembly language; early high-level languages (FORTRAN, COBOL); batch processing",
+              "IBM 1401, IBM 7094, CDC 1604, UNIVAC 1108"
+            ],
+            [
+              "Third",
+              "1964 to 1971",
+              "**Integrated circuits** (SSI, MSI)",
+              "High-level languages; operating systems; time-sharing, multiprogramming",
+              "IBM System/360, PDP-8, PDP-11, ICL 2900"
+            ],
+            [
+              "Fourth",
+              "1971 to present",
+              "**Microprocessor**; LSI and **VLSI**; semiconductor memory",
+              "C, C++, databases; GUI; networking; personal computers",
+              "IBM PC, Apple II, Macintosh, CRAY-1"
+            ],
+            [
+              "Fifth",
+              "Present and beyond",
+              "**ULSI**; parallel processing; **artificial intelligence**",
+              "Natural language, expert systems, robotics; Prolog, LISP",
+              "AI systems, PARAM supercomputers, robots"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each generation made computers **smaller, faster, cheaper, more reliable** and less power-hungry. Dates vary slightly between textbooks; the technology of each generation is what is asked."
+        }
+      ]
+    },
+    {
+      "key": "features",
+      "title": "Features of each generation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Generation",
+            "Advantages",
+            "Limitations"
+          ],
+          "rows": [
+            [
+              "First",
+              "Fastest devices of their time",
+              "Huge size; great heat; high power use; frequent failures; machine language only"
+            ],
+            [
+              "Second",
+              "Smaller, faster, cooler, more reliable",
+              "Still needed air-conditioning; costly"
+            ],
+            [
+              "Third",
+              "Much smaller; lower maintenance; keyboards and monitors replaced punched cards",
+              "IC chips hard to maintain; advanced manufacturing needed"
+            ],
+            [
+              "Fourth",
+              "Very small; cheap; portable; little heat",
+              "Complex chip fabrication"
+            ],
+            [
+              "Fifth",
+              "Aims at machines that learn and reason",
+              "Still developing"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Scale of integration",
+            "Components per chip (approx.)"
+          ],
+          "rows": [
+            [
+              "SSI: small scale",
+              "Up to 100"
+            ],
+            [
+              "MSI: medium scale",
+              "100 to 3,000"
+            ],
+            [
+              "LSI: large scale",
+              "3,000 to 1,00,000"
+            ],
+            [
+              "VLSI: very large scale",
+              "1,00,000 to 10 lakh"
+            ],
+            [
+              "ULSI: ultra large scale",
+              "More than 10 lakh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hardware",
+      "title": "Landmarks in hardware",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Landmark"
+          ],
+          "rows": [
+            [
+              "1904",
+              "Vacuum tube diode: John Ambrose Fleming"
+            ],
+            [
+              "1946",
+              "ENIAC: first general-purpose electronic computer; about 18,000 vacuum tubes; J. Presper Eckert and John Mauchly"
+            ],
+            [
+              "1947",
+              "Transistor: John Bardeen, Walter Brattain and William Shockley, Bell Laboratories"
+            ],
+            [
+              "1951",
+              "UNIVAC I: first commercial computer in the United States"
+            ],
+            [
+              "1958 to 1959",
+              "Integrated circuit: Jack Kilby and Robert Noyce"
+            ],
+            [
+              "1965",
+              "Moore's law: transistors on a chip double about every two years (Gordon Moore)"
+            ],
+            [
+              "1971",
+              "Intel 4004: first microprocessor (4-bit); Ted Hoff and team"
+            ],
+            [
+              "1975",
+              "Altair 8800: early personal computer kit"
+            ],
+            [
+              "1981",
+              "IBM PC"
+            ],
+            [
+              "1984",
+              "Apple Macintosh: popularised the graphical user interface"
+            ],
+            [
+              "1991",
+              "PARAM 8000: India's first supercomputer, by C-DAC, Pune"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match each to its generation: (a) a machine programmed in assembly language using transistors; (b) IBM System/360; (c) a laptop with a VLSI microprocessor; (d) ENIAC; (e) an expert system that reasons in natural language.",
+          "steps": [
+            "(a) Second.",
+            "(b) Third: integrated circuits.",
+            "(c) Fourth.",
+            "(d) First: vacuum tubes.",
+            "(e) Fifth: artificial intelligence."
+          ],
+          "answer": "Second; third; fourth; first; fifth."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Vacuum tube",
+            "definition": "Glass tube controlling electron flow; large, hot, fragile."
+          },
+          "b": {
+            "term": "Transistor",
+            "definition": "Solid-state semiconductor switch; small, cool, reliable."
+          },
+          "difference": "First generation versus second.",
+          "test": "The transistor was invented in 1947 at Bell Labs.",
+          "common_error": "Placing transistors in the first generation."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Integrated circuit",
+            "definition": "Many transistors and components on one silicon chip."
+          },
+          "b": {
+            "term": "Microprocessor",
+            "definition": "An entire CPU on one chip."
+          },
+          "difference": "Third generation versus fourth.",
+          "test": "A microprocessor is itself an IC, of VLSI scale.",
+          "common_error": "Saying the third generation used microprocessors."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Generation",
+            "Memory",
+            "Input and output"
+          ],
+          "rows": [
+            [
+              "First",
+              "Magnetic drum",
+              "Punched cards, paper tape"
+            ],
+            [
+              "Second",
+              "Magnetic core; tapes and disks",
+              "Punched cards, printouts"
+            ],
+            [
+              "Third",
+              "Core, then semiconductor",
+              "Keyboard, monitor"
+            ],
+            [
+              "Fourth",
+              "Semiconductor RAM and ROM; hard disks",
+              "Mouse, GUI"
+            ],
+            [
+              "Fifth",
+              "Very large semiconductor memory",
+              "Voice, touch, vision"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which generation are today's computers?",
+              "a": "Mainstream computers still rest on fourth-generation microprocessor technology. The fifth generation describes the shift to artificial intelligence, parallel processing and ULSI, which overlaps with it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "First generation: vacuum tubes."
+            },
+            {
+              "angle": "Second generation: transistors."
+            },
+            {
+              "angle": "Third generation: integrated circuits."
+            },
+            {
+              "angle": "Fourth generation: microprocessors and VLSI."
+            },
+            {
+              "angle": "Fifth generation: artificial intelligence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

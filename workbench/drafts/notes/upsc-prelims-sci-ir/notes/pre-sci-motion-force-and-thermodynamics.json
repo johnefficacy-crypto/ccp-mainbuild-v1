@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-motion-force-and-thermodynamics",
+  "title": "Motion, force and thermodynamics: Newton's laws, gravitation, pressure and heat",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "5b00d743-fa29-4ce8-be7e-b0966a6048a6",
+    "microtopic_name": "Motion, force and thermodynamics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Science, Class IX, chapters on motion, force, gravitation, work and energy",
+    "NCERT Physics, Class XI (Parts I and II), chapters 2 to 12",
+    "NCERT Science, Class VII, chapter on heat"
+  ],
+  "one_line": "Newton's three laws link force to motion, gravitation gives g of about 9.8 m/s² and escape velocity 11.2 km/s, and heat always flows from hot to cold unless work is done.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "inertia",
+      "prompt": "Which law is the law of inertia?",
+      "answer": "Newton's first law: a body stays at rest or in uniform motion unless an external force acts.",
+      "section_key": "newton"
+    },
+    {
+      "key": "escape",
+      "prompt": "What is the escape velocity from Earth's surface?",
+      "answer": "About 11.2 km/s; it does not depend on the mass of the escaping body.",
+      "section_key": "gravity"
+    },
+    {
+      "key": "gmax",
+      "prompt": "Where on Earth's surface is g greatest?",
+      "answer": "At the poles; least at the equator, because of Earth's shape and rotation.",
+      "section_key": "gravity"
+    },
+    {
+      "key": "pascal",
+      "prompt": "State Pascal's law and one use.",
+      "answer": "Pressure applied to an enclosed fluid is transmitted equally in all directions; hydraulic brakes and lifts.",
+      "section_key": "fluids"
+    },
+    {
+      "key": "kelvin",
+      "prompt": "What is absolute zero?",
+      "answer": "0 K, equal to −273.15 °C; the lowest possible temperature.",
+      "section_key": "heat"
+    },
+    {
+      "key": "water4",
+      "prompt": "At what temperature is water densest?",
+      "answer": "4 °C; this is why lakes freeze from the top and aquatic life survives below.",
+      "section_key": "heat"
+    },
+    {
+      "key": "second",
+      "prompt": "What does the second law of thermodynamics say?",
+      "answer": "Heat cannot flow by itself from a colder to a hotter body; entropy of an isolated system never decreases.",
+      "section_key": "thermo"
+    }
+  ],
+  "sections": [
+    {
+      "key": "newton",
+      "title": "Motion and Newton's laws",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Speed is distance per unit time (a scalar); velocity adds direction (a vector). Acceleration is the rate of change of velocity. Scalars include mass, energy, temperature and pressure; vectors include force, momentum, displacement and weight."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Statement",
+            "Everyday case"
+          ],
+          "rows": [
+            [
+              "First (inertia)",
+              "No change of motion without external force",
+              "Passengers lurch forward when a bus brakes; dust leaves a beaten carpet"
+            ],
+            [
+              "Second",
+              "Force = mass × acceleration = rate of change of momentum",
+              "A fielder draws the hands back to lengthen the time of a catch"
+            ],
+            [
+              "Third",
+              "Every action has an equal and opposite reaction, on a different body",
+              "Rocket propulsion; recoil of a gun; swimming"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Momentum",
+              "text": "Mass × velocity; conserved when no external force acts."
+            },
+            {
+              "label": "Friction",
+              "text": "Opposes relative motion; rolling friction is less than sliding, which is less than static. Lubricants and ball bearings reduce it."
+            },
+            {
+              "label": "Work and power",
+              "text": "Work = force × displacement along the force (joule). Power is work per second (watt); 1 horsepower = 746 W."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "gravity",
+      "title": "Gravitation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Universal law",
+              "text": "Force is proportional to the product of masses and inversely to the square of distance; G = 6.67 × 10⁻¹¹ N m² kg⁻²."
+            },
+            {
+              "label": "g",
+              "text": "About **9.8 m/s²**; falls with height and with depth, is zero at Earth's centre, greatest at the poles. On the Moon it is **one-sixth** of Earth's."
+            },
+            {
+              "label": "Mass and weight",
+              "text": "Mass (kg) is constant everywhere; weight (newton) = mg changes with g."
+            },
+            {
+              "label": "Escape velocity",
+              "text": "**11.2 km/s** for Earth; about 2.4 km/s for the Moon, which is why it holds no atmosphere."
+            },
+            {
+              "label": "Orbital velocity",
+              "text": "About 7.9 km/s near Earth's surface. Astronauts feel weightless because they are in continuous free fall, not because gravity is absent."
+            },
+            {
+              "label": "Kepler's laws",
+              "text": "Orbits are ellipses with the Sun at one focus; a planet sweeps equal areas in equal times, so it moves fastest at perihelion; T² is proportional to R³."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fluids",
+      "title": "Pressure and fluids",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "Statement",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Pascal's law",
+              "Pressure in an enclosed fluid is transmitted undiminished",
+              "Hydraulic brakes, lifts and presses"
+            ],
+            [
+              "Archimedes' principle",
+              "Upthrust equals weight of fluid displaced",
+              "Ships float; hydrometer; lactometer"
+            ],
+            [
+              "Bernoulli's principle",
+              "Faster flow means lower pressure",
+              "Aircraft lift; swing of a cricket ball; roofs blown off in storms"
+            ],
+            [
+              "Surface tension",
+              "Liquid surface behaves like a stretched film",
+              "Spherical drops; insects walk on water; detergents lower it"
+            ],
+            [
+              "Capillarity",
+              "Liquid rises in a narrow tube",
+              "Wick of a lamp; water rising in soil; blotting paper"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Atmospheric pressure at sea level is about **1.013 × 10⁵ pascal** (760 mm of mercury); it falls with altitude, so water boils below 100 °C on mountains and a pressure cooker raises the boiling point."
+            },
+            {
+              "text": "Ice floats because it is less dense than water; when floating ice melts, the water level does not change."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "heat",
+      "title": "Heat and temperature",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scale",
+            "Ice point",
+            "Steam point"
+          ],
+          "rows": [
+            [
+              "Celsius",
+              "0",
+              "100"
+            ],
+            [
+              "Fahrenheit",
+              "32",
+              "212"
+            ],
+            [
+              "Kelvin",
+              "273.15",
+              "373.15"
+            ]
+          ],
+          "caption": "C/5 = (F − 32)/9; the two scales read the same at −40°"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Transfer",
+              "text": "Conduction (solids), convection (fluids; sea and land breezes), radiation (no medium; heat from the Sun)."
+            },
+            {
+              "label": "Specific heat",
+              "text": "Water's is very high (4,186 J/kg K), so it moderates coastal climate and is used as a coolant."
+            },
+            {
+              "label": "Latent heat",
+              "text": "Energy absorbed or released at constant temperature during change of state; steam at 100 °C burns more than boiling water."
+            },
+            {
+              "label": "Anomalous expansion",
+              "text": "Water contracts from 0 °C to **4 °C** and expands thereafter."
+            },
+            {
+              "label": "Colour and heat",
+              "text": "Black surfaces absorb and emit best; white reflects. A thermos flask limits all three modes of transfer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thermo",
+      "title": "Laws of thermodynamics",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Zeroth",
+              "Bodies each in thermal equilibrium with a third are in equilibrium with one another; defines temperature"
+            ],
+            [
+              "First",
+              "Energy is conserved: heat supplied = rise in internal energy + work done"
+            ],
+            [
+              "Second",
+              "Heat does not flow unaided from cold to hot; no engine is 100% efficient; entropy increases"
+            ],
+            [
+              "Third",
+              "Absolute zero cannot be reached in a finite number of steps"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A refrigerator or air conditioner is a heat pump: a compressor does work to move heat from cold to hot. Leaving a fridge door open warms the room."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) An astronaut in orbit is weightless because gravity is zero there. (2) Escape velocity depends on the mass of the body being launched. (3) A body weighs more at the poles than at the equator. How many are correct?",
+          "steps": [
+            "Statement 1: gravity at 400 km is still about 90% of the surface value; weightlessness comes from free fall. Wrong.",
+            "Statement 2: escape velocity depends on the planet's mass and radius only. Wrong.",
+            "Statement 3: g is greatest at the poles. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Mass",
+            "definition": "Quantity of matter in a body; scalar; kilogram; same everywhere."
+          },
+          "b": {
+            "term": "Weight",
+            "definition": "Force of gravity on the body; vector; newton; varies with g."
+          },
+          "difference": "Mass is constant; weight changes with location.",
+          "test": "A beam balance compares masses; a spring balance measures weight.",
+          "common_error": "Saying a body's mass becomes one-sixth on the Moon; only its weight does."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on weightlessness and escape velocity; the trap is 'no gravity in orbit'."
+            },
+            {
+              "angle": "Pair-matching of phenomenon and principle: aircraft lift with Bernoulli, hydraulic brake with Pascal, lactometer with Archimedes; the trap swaps Pascal and Bernoulli."
+            },
+            {
+              "angle": "Assertion-reason: lakes freeze from the top (A) because water is densest at 4 °C (R); both true, R explains A."
+            },
+            {
+              "angle": "Application statement: 'a pressure cooker cooks faster because it lowers the boiling point' is the trap; higher pressure raises it."
+            },
+            {
+              "angle": "Statement on the laws of motion: rocket propulsion works in vacuum by the third law and conservation of momentum, not by 'pushing against air'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

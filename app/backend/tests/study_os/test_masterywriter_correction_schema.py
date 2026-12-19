@@ -325,11 +325,12 @@ def test_sweeper_recovers_correction_after_transient_failure(monkeypatch):
                     "source_type": "authored", "marks": 1,
                 },
             }
-            for i in range(3)
+            # CORR-1 attempt floor: 5 answered (all wrong, one topic).
+            for i in range(5)
         ],
         "mock_attempt_response_classification": [
             {"attempt_id": ATTEMPT, "question_id": f"q{i}", "error_type": "concept_gap"}
-            for i in range(3)
+            for i in range(5)
         ],
         "mock_tests": [],
         "mock_correction_tasks": [],

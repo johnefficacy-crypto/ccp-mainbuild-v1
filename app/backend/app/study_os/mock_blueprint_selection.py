@@ -13,23 +13,32 @@ WHAT IT DOES
      selectable set, MCQ only (``_SELECTABLE_QUESTION_TYPES``; 'msq'/'integer'
      are NOT generated-selectable while scoring is single-option — §4a / D1),
      is_current/is_current_based EXCLUDED, e2e_fixture excluded (#683) / NULL
-     provenance retained, not-expired — scoped to the section's subject_id. The
+     provenance retained, not-expired — scoped to the section's subjects
+     (``diagnostics.section_subject_ids``: its exam_phase_section_subjects rows,
+     else its own subject_id — the same subjects the verdict sums). The
      selection pool is therefore EQUAL to the pool the A-PR1 verdict was computed
      over (pinned by the pool-match guard test).
+  1a. TIER-1: for an officer exam the pool also carries foundation-tier
+     authored rows (tagged ``authored_scope.OTHER_TIER_KEY``;
+     ``authored_scope.TIER_FALLBACK``). They are drawn only when the section's
+     same-tier set is smaller than its ``question_count``, and never more than
+     that shortfall; a source-mix policy is applied once to the combined
+     selection. Their ids are recorded per section in ``tier_fallback_ids``.
   2. Fills up to the section's AUTHORED ``question_count`` (the structural target,
      NOT ``min_per_section`` which is the readiness threshold), reusing the
      difficulty-apportionment (largest-remainder) + thin-bucket backfill BEHAVIOR
      from ``mock_engine._criteria_difficulty_targets``.
   3. Applies the relaxation ladder ONLY within the structural envelope, in this
      fixed order: exposure-cooldown → personalization → source-mix →
-     difficulty-mix. Exposure (A-PR4) and personalization (A-PR5) do not exist
-     yet, so they are explicit INERT no-op rungs that slot in later without
-     reordering — they are not faked. Source-mix is enforced ONLY when the
+     difficulty-mix. Exposure cooldown is live when the caller passes the
+     user's seen-set (EXPO-1, ``mock_exposure``); personalization (A-PR5) does
+     not exist yet and stays an explicit INERT no-op rung. Source-mix is enforced ONLY when the
      envelope section carries mix targets (Wave 5); absent targets → no source-mix
      enforcement. Section count, timing, marking, section lock and interface mode
      are NEVER relaxed.
-  4. Deterministic ordering (stable id sort, reused from the selector), so the
-     same envelope yields the same ``question_ids`` across calls — no unseeded
+  4. Deterministic ordering: a stable id sort, or — when the caller passes a
+     ``seed`` (EXPO-1: the attempt's blueprint id) — a shuffle keyed on a stable
+     hash of (seed, id). Same seed → same ``question_ids``; no unseeded
      randomness.
   5. Populates ``selector_snapshot`` honestly (per-section eligible-pool count,
      selected count, shortfall, which rungs relaxed, source_basis) and
@@ -49,14 +58,17 @@ from __future__ import annotations
 
 import logging
 
+from app.exam_intelligence.authored_scope import is_other_tier_row
 from app.exam_intelligence.diagnostics import (
     authored_pool_rows,
     _E2E_FIXTURE_SOURCE_TYPE,
     _SELECTABLE_QUESTION_TYPES,
     _fetch_all,
     _not_expired,
+    section_subject_ids,
     selectable_mcq_depth,  # re-exported for callers/tests that pin pool ≡ readiness
 )
+from app.study_os import mock_exposure
 from app.study_os.mock_blueprint import build_blueprint_payload
 # Reuse the apportionment LOGIC only — NOT the looser criteria pool (see PARKED).
 from app.study_os.mock_engine import _criteria_difficulty_targets
@@ -65,7 +77,8 @@ logger = logging.getLogger("career_copilot.study_os.mock_blueprint_selection")
 
 # Relaxation ladder, fixed order. Each rung may RELAX a soft constraint to reach
 # the structural question_count; the hard envelope (count/timing/marking/lock/
-# interface) is never relaxed. Exposure + personalization are inert until A-PR4/5.
+# interface) is never relaxed. Personalization is inert until A-PR5; exposure
+# cooldown is live when a seen-set is passed (EXPO-1).
 _LADDER = ("exposure_cooldown", "personalization", "source_mix", "difficulty_mix")
 
 # Constraints the ladder must NEVER relax (recorded in selector_snapshot so the
@@ -224,7 +237,7 @@ def _exam_base_pool(sb, *, exam_id: str, selectable_statuses, now_iso: str) -> l
     rows = _fetch_all(
         lambda: sb.table("mock_question_bank")
         .select(
-            "id, exam_id, subject_id, topic_id, difficulty, question_type, "
+            "id, exam_id, subject_id, topic_id, microtopic_id, difficulty, question_type, "
             "reviewer_status, is_current, is_current_based, valid_until, "
             "source_type, source_kind, pyq_question_id"
         )
@@ -235,7 +248,9 @@ def _exam_base_pool(sb, *, exam_id: str, selectable_statuses, now_iso: str) -> l
     )
     # REG-CORPUS-02: multi-exam authored rows (exam_id NULL) whose primary topic
     # carries this exam's topic-exam key. Same predicate as selectable_mcq_depth.
-    rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses)
+    # TIER-1: both tiers are read; other-tier rows come back tagged
+    # (authored_scope.OTHER_TIER_KEY) and only fill a short section.
+    rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses, include_other_tier=True)
 
     # Active-lineage guard: pyq-derived questions are only selectable when a
     # corresponding active projection exists. The invalidation trigger already
@@ -312,56 +327,24 @@ def _apportion_order(rows: list[dict], target: int, mix: dict, key: str, *, defa
     return chosen, relaxed
 
 
-def _select_section(
+def _enforce_source_mix_constraints(
+    chosen_ids: list[str],
     pool: list[dict],
     target: int,
+    source_mix_constraints: dict | None,
+    rungs: list[dict],
     *,
-    source_mix: dict | None,
-    source_mix_constraints: dict | None = None,
-    difficulty_mix: dict | None,
-):
-    """Run the relaxation ladder over one section's eligible pool.
+    limited_ids: set | None = None,
+    limit: int = 0,
+) -> list[str] | None:
+    """Apply a policy's max/min source ratios to ``chosen_ids`` (drawn from
+    ``pool``). Appends constraint rungs to ``rungs``. Returns the adjusted ids,
+    or None when a minimum with ``fallback_policy='block'`` is unmet.
 
-    Returns ``(question_ids, rungs)``. ``rungs`` lists every ladder rung in fixed
-    order with its status + whether it relaxed — so the snapshot reflects exactly
-    what happened, including the inert A-PR4/A-PR5 rungs.
-
-    ``source_mix_constraints`` is ``{source_kind: {"min": float, "max": float,
-    "fallback": str}}`` from ``_resolve_source_mix_policy``. When provided,
-    minimum_ratio is enforced after apportionment: if the selected proportion of
-    a source_kind is below its minimum and fallback_policy is 'block', the
-    section returns no questions and a blocking rung status.
+    ``limited_ids`` / ``limit`` (TIER-1): the max-cap backfill may add at most
+    ``limit`` rows from ``limited_ids`` in total, so a combined same-tier +
+    fallback selection never takes more other-tier rows than the shortfall.
     """
-    rungs: list[dict] = [
-        {"rung": "exposure_cooldown", "status": "inert_a_pr4_not_implemented", "relaxed": False},
-        {"rung": "personalization", "status": "inert_a_pr5_not_implemented", "relaxed": False},
-    ]
-
-    if target <= 0:
-        rungs.append({"rung": "source_mix", "status": "skipped_zero_target", "relaxed": False})
-        rungs.append({"rung": "difficulty_mix", "status": "skipped_zero_target", "relaxed": False})
-        return [], rungs
-
-    candidates = list(pool)  # already deterministically ordered by id
-
-    # ── source-mix rung — only when the envelope carries mix targets (Wave 5) ──
-    if source_mix:
-        candidates, src_relaxed = _apportion_order(candidates, target, source_mix, "source_kind")
-        rungs.append({"rung": "source_mix", "status": "applied", "relaxed": src_relaxed})
-    else:
-        rungs.append({"rung": "source_mix", "status": "not_applicable_no_targets", "relaxed": False})
-
-    # ── difficulty-mix rung — apportion when configured, else straight fill ──
-    if difficulty_mix:
-        ordered, diff_relaxed = _apportion_order(
-            candidates, target, difficulty_mix, "difficulty", default="medium"
-        )
-        chosen_ids = [r["id"] for r in ordered[:target]]
-        rungs.append({"rung": "difficulty_mix", "status": "applied", "relaxed": diff_relaxed})
-    else:
-        chosen_ids = [r["id"] for r in candidates[:target]]
-        rungs.append({"rung": "difficulty_mix", "status": "applied_no_mix", "relaxed": False})
-
     # ── min/max constraint enforcement ────────────────────────────────────────
     if source_mix_constraints and chosen_ids and target > 0:
         pool_by_id = {r["id"]: r for r in pool}
@@ -409,6 +392,12 @@ def _select_section(
                         break
                     if r["id"] in already:
                         continue
+                    if (
+                        limited_ids is not None
+                        and r["id"] in limited_ids
+                        and sum(1 for q in new_chosen if q in limited_ids) >= limit
+                    ):
+                        continue  # TIER-1: never more fallback rows than allowed
                     sk2 = _src(r)
                     if sk2 in active_caps and caps_left.get(sk2, 0) <= 0:
                         continue  # would exceed this source's cap
@@ -465,7 +454,7 @@ def _select_section(
                         "minimum_ratio": min_ratio,
                         "relaxed": False,
                     })
-                    return [], rungs
+                    return None
                 else:
                     logger.warning(
                         "source_mix minimum_ratio not met but fallback=relax_to_available: "
@@ -473,7 +462,211 @@ def _select_section(
                         sk, actual_ratio, min_ratio,
                     )
 
+    return chosen_ids
+
+
+def _ladder_select(candidates: list[dict], target: int, *, source_mix, difficulty_mix, rungs) -> list[str]:
+    """Source-mix + difficulty-mix rungs over ``candidates`` (in their order)."""
+    # ── source-mix rung — only when the envelope carries mix targets (Wave 5) ──
+    if source_mix:
+        candidates, src_relaxed = _apportion_order(candidates, target, source_mix, "source_kind")
+        rungs.append({"rung": "source_mix", "status": "applied", "relaxed": src_relaxed})
+    else:
+        rungs.append({"rung": "source_mix", "status": "not_applicable_no_targets", "relaxed": False})
+
+    # ── difficulty-mix rung — apportion when configured, else straight fill ──
+    if difficulty_mix:
+        ordered, diff_relaxed = _apportion_order(
+            candidates, target, difficulty_mix, "difficulty", default="medium"
+        )
+        rungs.append({"rung": "difficulty_mix", "status": "applied", "relaxed": diff_relaxed})
+        return [r["id"] for r in ordered[:target]]
+    rungs.append({"rung": "difficulty_mix", "status": "applied_no_mix", "relaxed": False})
+    return [r["id"] for r in candidates[:target]]
+
+
+def _select_section(
+    pool: list[dict],
+    target: int,
+    *,
+    source_mix: dict | None,
+    source_mix_constraints: dict | None = None,
+    difficulty_mix: dict | None,
+    seen: dict | None = None,
+    seed: str | None = None,
+    now=None,
+):
+    """Run the relaxation ladder over one section's eligible pool.
+
+    Returns ``(question_ids, rungs)``. ``rungs`` lists every ladder rung in fixed
+    order with its status + whether it relaxed — so the snapshot reflects exactly
+    what happened, including the inert A-PR5 personalization rung.
+
+    ``source_mix_constraints`` is ``{source_kind: {"min": float, "max": float,
+    "fallback": str}}`` from ``_resolve_source_mix_policy``. When provided,
+    minimum_ratio is enforced after apportionment: if the selected proportion of
+    a source_kind is below its minimum and fallback_policy is 'block', the
+    section returns no questions and a blocking rung status.
+
+    EXPO-1: ``seed`` replaces the id order with ``mock_exposure.seeded_order``.
+    ``seen`` (``{question_id: SeenEntry}``) activates the exposure-cooldown rung:
+    the ladder runs over the rows outside their cooldown first; a shortfall is
+    refilled from the cooling rows, oldest answer first (wrong before correct on
+    a tie). The section never gets fewer questions than without a cooldown. The
+    rung records ``cooldown_excluded`` (pool rows held back) and
+    ``cooldown_refill`` (of those, drawn back in).
+    """
+    if seed is not None:
+        pool = mock_exposure.seeded_order(pool, seed)
+
+    if seen is None:
+        cooldown = {"rung": "exposure_cooldown", "status": "inert_a_pr4_not_implemented", "relaxed": False}
+        fresh, cooling = list(pool), []
+    else:
+        from datetime import datetime, timezone
+
+        now = now or datetime.now(timezone.utc)
+        fresh = [r for r in pool if not mock_exposure.is_cooling(seen.get(str(r["id"])), now)]
+        cooling = sorted(
+            (r for r in pool if mock_exposure.is_cooling(seen.get(str(r["id"])), now)),
+            key=lambda r: mock_exposure.refill_key(seen[str(r["id"])], str(r["id"])),
+        )
+        cooldown = {
+            "rung": "exposure_cooldown",
+            "status": "applied",
+            "relaxed": False,
+            "cooldown_excluded": len(cooling),
+            "cooldown_refill": 0,
+        }
+    rungs: list[dict] = [
+        cooldown,
+        {"rung": "personalization", "status": "inert_a_pr5_not_implemented", "relaxed": False},
+    ]
+
+    if target <= 0:
+        rungs.append({"rung": "source_mix", "status": "skipped_zero_target", "relaxed": False})
+        rungs.append({"rung": "difficulty_mix", "status": "skipped_zero_target", "relaxed": False})
+        return [], rungs
+
+    chosen_ids = _ladder_select(
+        fresh, target, source_mix=source_mix, difficulty_mix=difficulty_mix, rungs=rungs
+    )
+    if cooling and len(chosen_ids) < target:
+        refill = [r["id"] for r in cooling[: target - len(chosen_ids)]]
+        chosen_ids = chosen_ids + refill
+        cooldown["cooldown_refill"] = len(refill)
+        cooldown["relaxed"] = True
+
+    # Source-mix caps backfill from the fresh rows before the cooling ones.
+    chosen_ids = _enforce_source_mix_constraints(
+        chosen_ids, fresh + cooling, target, source_mix_constraints, rungs
+    )
+    if chosen_ids is None:
+        return [], rungs
     return chosen_ids, rungs
+
+
+def _not_adaptable(rungs: list[dict], detail: str) -> dict:
+    from app.study_os.adaptive_mix import REASON_SECTION_NOT_ADAPTABLE
+
+    for r in rungs:
+        if r.get("rung") == "personalization":
+            r.update({"status": "not_adaptable", "detail": detail})
+    return {
+        "eligible": False,
+        "reason": REASON_SECTION_NOT_ADAPTABLE,
+        "detail": detail,
+        "topics": [],
+        "exploration_count": 0,
+        "shortfall_filled": 0,
+    }
+
+
+def _select_adaptive_section(
+    pool: list[dict],
+    target: int,
+    *,
+    adaptive,
+    source_mix,
+    source_mix_constraints,
+    difficulty_mix,
+    seen,
+    seed,
+    now,
+):
+    """ADAPT-1 personalization rung for one section → ``(ids, rungs, record)``.
+
+    Without ``adaptive`` this is exactly ``_select_section`` (record None). A
+    section that fails A10 selects exactly as SHORT (same seed, same history)
+    with the rung marked ``not_adaptable``. An eligible section takes the
+    adaptive picks (``adaptive_mix.plan_section``) and fills any shortfall with
+    the SHORT ladder over the rest of the pool (no duplicates); a source-mix
+    policy is applied once to the combined selection.
+    """
+    kw = dict(source_mix=source_mix, difficulty_mix=difficulty_mix, seen=seen, seed=seed, now=now)
+    if adaptive is None:
+        ids, rungs = _select_section(pool, target, source_mix_constraints=source_mix_constraints, **kw)
+        return ids, rungs, None
+
+    from app.study_os import adaptive_mix
+
+    verdict = adaptive_mix.section_eligibility(pool, adaptive)
+    if not verdict["eligible"] or target <= 0:
+        ids, rungs = _select_section(pool, target, source_mix_constraints=source_mix_constraints, **kw)
+        record = _not_adaptable(rungs, "topic_depth" if target > 0 else "zero_target")
+        record.update(topics_in_section=verdict["topics"], topics_deep=verdict["topics_deep"])
+        return ids, rungs, record
+
+    from datetime import datetime, timezone
+
+    now = now or datetime.now(timezone.utc)
+    picked, plan, exploration = adaptive_mix.plan_section(
+        pool, target, signals=adaptive, seen=seen, seed=seed, now=now,
+    )
+    picked_set = set(picked)
+    rest = [r for r in pool if r["id"] not in picked_set]
+    fill_ids, rungs = _select_section(rest, target - len(picked), source_mix_constraints=None, **kw)
+    if seed is not None:
+        ordered_pool = mock_exposure.seeded_order(pool, seed)
+    else:
+        ordered_pool = list(pool)
+    chosen = _enforce_source_mix_constraints(
+        picked + fill_ids, ordered_pool, target, source_mix_constraints, rungs
+    )
+    if chosen is None:
+        return [], rungs, _not_adaptable(rungs, "source_mix_blocked")
+    final = set(chosen)
+    kept = [i for i in picked if i in final]
+    if len(kept) != len(picked):
+        # A source-mix cap trimmed adaptive picks: recount the plan honestly.
+        by_id = {r["id"]: r for r in pool}
+        counts: dict = {}
+        for i in kept:
+            node = adaptive_mix.row_node(by_id[i], adaptive)
+            counts[node] = counts.get(node, 0) + 1
+        plan = [dict(p, count=counts.get(p["topic_id"], 0)) for p in plan if counts.get(p["topic_id"])]
+    for r in rungs:
+        if r.get("rung") == "exposure_cooldown" and seen is not None:
+            r["cooldown_excluded"] = sum(
+                1 for row in pool if mock_exposure.is_cooling(seen.get(str(row["id"])), now)
+            )
+        if r.get("rung") == "personalization":
+            r.update({
+                "status": "applied_adaptive",
+                "relaxed": len(kept) < target,
+                "adaptive_picks": len(kept),
+                "shortfall_filled": len(chosen) - len(kept),
+            })
+    record = {
+        "eligible": True,
+        "topics": plan,
+        "exploration_count": min(exploration, len(kept)),
+        "adaptive_count": len(kept),
+        "shortfall_filled": len(chosen) - len(kept),
+        "topics_in_section": verdict["topics"],
+        "topics_deep": verdict["topics_deep"],
+    }
+    return chosen, rungs, record
 
 
 def build_blueprint_with_selection(
@@ -487,6 +680,11 @@ def build_blueprint_with_selection(
     verified_status,
     min_per_section,
     min_locked_coverage,
+    targets_for=None,
+    topic_ids=None,
+    seen=None,
+    seed: str | None = None,
+    adaptive=None,
 ) -> dict:
     """A-PR1 envelope + A-PR2 section-wise selection, non-mutating.
 
@@ -500,6 +698,25 @@ def build_blueprint_with_selection(
     yields a structured selection shortfall and downgrades a ready phase to
     thin_bank — selection never under-fills and still reports ready. thin_bank /
     blocked outcomes from A-PR1 are preserved.
+
+    MOCK-FIX-2 (modes): ``targets_for`` — called with the phase's objective
+    envelope sections — returns ``{section_id: target}``; only those sections are
+    selected (and kept in ``section_snapshot``), each at its target instead of
+    the authored count. ``topic_ids`` narrows the targeted sections' pool to rows
+    whose ``topic_id`` or ``microtopic_id`` is one of them. Without either, the
+    selection is exactly the full-pattern one. Tier-first + fallback, the
+    difficulty / source-mix ladder and the deterministic ordering are unchanged.
+
+    EXPO-1: ``seed`` (the attempt's pre-minted blueprint id) orders each pool
+    with ``mock_exposure.seeded_order`` — same seed, same selection. ``seen``
+    (``mock_exposure.load_seen_set``) activates the exposure-cooldown rung. Each
+    section records ``cooldown_excluded`` / ``cooldown_refill``. Neither touches
+    the readiness verdict (built above, before selection) or the section counts.
+
+    ADAPT-1: ``adaptive`` (``adaptive_signals.AdaptiveSignals``) fills the
+    personalization rung for each section that does not need the TIER-1
+    fallback and passes A10 (``_select_adaptive_section``); every other section,
+    and every call without ``adaptive``, selects exactly as before.
     """
     from datetime import datetime, timezone
 
@@ -517,7 +734,13 @@ def build_blueprint_with_selection(
     )
 
     sections = payload.get("section_snapshot") or []
-    now_iso = datetime.now(timezone.utc).isoformat()
+    targets = targets_for(sections) if targets_for is not None else None
+    if targets is not None:
+        sections = [s for s in sections if s.get("section_id") in targets]
+        payload["section_snapshot"] = sections
+    topic_filter = {str(t) for t in (topic_ids or [])}
+    now = datetime.now(timezone.utc)
+    now_iso = now.isoformat()
 
     selector_sections: list[dict] = []
     all_question_ids: list[str] = []
@@ -531,12 +754,28 @@ def build_blueprint_with_selection(
         else []
     )
 
+    # TIER-1: tier keys appear in the selector snapshot only when the exam's
+    # pool holds other-tier rows, so every other exam's snapshot is unchanged.
+    report_tiers = any(is_other_tier_row(r) for r in base_pool)
+
+    # The subjects each section draws from: one read of the mapping per phase.
+    subjects_by_section = section_subject_ids(sb, sections) if sections else {}
+
     for sec in sections:
         subject_id = sec.get("subject_id")
         target_raw = sec.get("question_count")
-        target = int(target_raw) if target_raw not in (None, "") else 0
+        pattern_count = int(target_raw) if target_raw not in (None, "") else 0
+        target = int(targets[sec.get("section_id")]) if targets is not None else pattern_count
 
-        eligible = [r for r in base_pool if r.get("subject_id") == subject_id]
+        mapped_subjects = set(subjects_by_section.get(sec.get("section_id")) or [subject_id])
+        eligible = [r for r in base_pool if r.get("subject_id") in mapped_subjects]
+        if topic_filter:
+            # MOCK-FIX-2 topic mock: only the chosen topics / microtopics.
+            eligible = [
+                r for r in eligible
+                if str(r.get("topic_id")) in topic_filter
+                or str(r.get("microtopic_id")) in topic_filter
+            ]
 
         # Resolve source-mix: envelope wins if explicitly set, else DB policy.
         # topic_id is None here because sections are subject-scoped and may span
@@ -561,13 +800,59 @@ def build_blueprint_with_selection(
             )
             mix_source = "db_policy" if resolved_mix else "none"
 
-        chosen_ids, rungs = _select_section(
-            eligible,
-            target,
-            source_mix=resolved_mix,
-            source_mix_constraints=resolved_constraints,
-            difficulty_mix=sec.get("difficulty_mix"),
-        )
+        # TIER-1. Step 1: today's eligible set — exam-owned rows, untiered and
+        # same-tier authored rows. Step 2, only when that set is smaller than the
+        # section's count: fill exactly the shortfall from the other tier's rows
+        # of the same subjects (officer exams only — authored_scope.TIER_FALLBACK),
+        # through the same ladder (difficulty/source mix).
+        same_tier = [r for r in eligible if not is_other_tier_row(r)]
+        other_tier = [r for r in eligible if is_other_tier_row(r)]
+        tier_fallback_ids: list[str] = []
+        if len(same_tier) < target and other_tier:
+            # Source-mix ratios are a property of the whole section, so each
+            # step runs the ladder without them and the policy's caps/minimums
+            # are applied once, to the combined selection.
+            step1_ids, rungs = _select_section(
+                same_tier, target, source_mix=resolved_mix,
+                source_mix_constraints=None, difficulty_mix=sec.get("difficulty_mix"),
+                seen=seen, seed=seed, now=now,
+            )
+            allowed = target - len(same_tier)
+            step2_ids, fallback_rungs = _select_section(
+                other_tier, target - len(step1_ids), source_mix=resolved_mix,
+                source_mix_constraints=None, difficulty_mix=sec.get("difficulty_mix"),
+                seen=seen, seed=seed, now=now,
+            )
+            other_ids = {r["id"] for r in other_tier}
+            combined = _enforce_source_mix_constraints(
+                step1_ids + step2_ids[:allowed], same_tier + other_tier, target,
+                resolved_constraints, rungs, limited_ids=other_ids, limit=allowed,
+            )
+            if combined is None:
+                chosen_ids, status = [], "blocked_min_ratio_unmet"
+            else:
+                chosen_ids = combined
+                tier_fallback_ids = [i for i in chosen_ids if i in other_ids]
+                status = "applied" if tier_fallback_ids else "no_rows"
+            rungs.append({
+                "rung": "tier_fallback",
+                "status": status,
+                "relaxed": bool(tier_fallback_ids),
+                "rungs": fallback_rungs,
+            })
+        else:
+            chosen_ids, rungs, adaptive_record = _select_adaptive_section(
+                same_tier,
+                target,
+                adaptive=adaptive,
+                source_mix=resolved_mix,
+                source_mix_constraints=resolved_constraints,
+                difficulty_mix=sec.get("difficulty_mix"),
+                seen=seen, seed=seed, now=now,
+            )
+            fallback_rungs = []
+        if adaptive is not None and len(same_tier) < target and other_tier:
+            adaptive_record = _not_adaptable(rungs, "tier_fallback")
         selected_count = len(chosen_ids)
         shortfall = max(0, target - selected_count)
         if shortfall > 0:
@@ -586,8 +871,8 @@ def build_blueprint_with_selection(
                 "section_id": sec.get("section_id"),
                 "subject_id": subject_id,
                 "section_label": sec.get("section_label"),
-                "question_count": target,           # authored structural target
-                "eligible_pool_count": len(eligible),  # == readiness base_depth(subject)
+                "question_count": target,           # authored count, or the mode's target
+                "eligible_pool_count": len(same_tier),  # == readiness base_depth(subject)
                 "selected_count": selected_count,
                 "shortfall": shortfall,
                 "relaxed_rungs": relaxed_rungs,
@@ -601,6 +886,19 @@ def build_blueprint_with_selection(
                 "source_mix_policy_meta": policy_meta,
             }
         )
+        if targets is not None:
+            selector_sections[-1]["pattern_question_count"] = pattern_count
+        if adaptive is not None:
+            selector_sections[-1]["adaptive"] = adaptive_record
+        if seen is not None:
+            # EXPO-1: same-tier + fallback-tier rows held back / drawn back.
+            cd = [r for r in rungs + fallback_rungs if r.get("rung") == "exposure_cooldown"]
+            selector_sections[-1]["cooldown_excluded"] = sum(r.get("cooldown_excluded", 0) for r in cd)
+            selector_sections[-1]["cooldown_refill"] = sum(r.get("cooldown_refill", 0) for r in cd)
+        if report_tiers:
+            # TIER-1: other-tier rows available / drawn (fallback only).
+            selector_sections[-1]["other_tier_pool_count"] = len(other_tier)
+            selector_sections[-1]["tier_fallback_ids"] = tier_fallback_ids
         all_question_ids.extend(chosen_ids)
 
     # Fill the two A-PR1 slots.

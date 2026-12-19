@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-cf-limitations-of-fund-flow",
+  "title": "Limitations of fund flow",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Cash Flow & Fund Flow",
+    "topic_id": "ca2c4ce8-2670-4cbb-a09b-3012cb1df8a4",
+    "microtopic_id": "9b08d718-5a40-4ea9-9d9a-8aa95644add5",
+    "microtopic_name": "Limitations of fund flow"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Advanced Accounting (Intermediate)",
+    "Standard texts (Khan and Jain, Management Accounting; Maheshwari, Principles of Management Accounting)"
+  ],
+  "one_line": "A fund flow statement is historical, derived from the balance sheets, blind to changes within working capital and to non-fund transactions; it cannot show the cash position, so the cash flow statement has replaced it.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "historic",
+      "prompt": "Why is a fund flow statement called historical?",
+      "answer": "It analyses what has already happened between two balance sheet dates.",
+      "section_key": "limits"
+    },
+    {
+      "key": "cash",
+      "prompt": "What does it fail to show about liquidity?",
+      "answer": "The cash position: working capital can rise while cash falls.",
+      "section_key": "limits"
+    },
+    {
+      "key": "within",
+      "prompt": "Which changes does it ignore?",
+      "answer": "Changes within current accounts and transactions between non-current accounts.",
+      "section_key": "limits"
+    },
+    {
+      "key": "original",
+      "prompt": "Is it an original statement?",
+      "answer": "No. It rearranges data already in the financial statements.",
+      "section_key": "limits"
+    },
+    {
+      "key": "standard",
+      "prompt": "Is it required by accounting standards?",
+      "answer": "No. AS 3 and Ind AS 7 require a cash flow statement.",
+      "section_key": "status"
+    },
+    {
+      "key": "structural",
+      "prompt": "What kind of changes does it miss?",
+      "answer": "Structural or qualitative changes, such as debtors turning slow or stock becoming obsolete.",
+      "section_key": "limits"
+    },
+    {
+      "key": "use",
+      "prompt": "For what is it still useful?",
+      "answer": "Long-term financial planning and judging how long-term funds were raised and used.",
+      "section_key": "uses"
+    }
+  ],
+  "sections": [
+    {
+      "key": "limits",
+      "title": "Limitations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Limitation",
+            "Explanation"
+          ],
+          "rows": [
+            [
+              "Historical",
+              "Reports past movements; a projected statement is no better than its forecasts"
+            ],
+            [
+              "Not original",
+              "A rearrangement of the balance sheets and profit and loss account; it carries their errors and window dressing"
+            ],
+            [
+              "Ignores cash",
+              "Working capital includes stock and debtors; a firm can show more working capital and still be unable to pay its bills"
+            ],
+            [
+              "Ignores changes within working capital",
+              "A shift from cash into slow stock leaves 'funds' unchanged"
+            ],
+            [
+              "Ignores non-fund transactions",
+              "Fixed assets bought by issuing shares, or conversion of debentures, do not appear, though they are significant"
+            ],
+            [
+              "Not continuous",
+              "Shows net change between two dates, not movements during the year"
+            ],
+            [
+              "Quality of current assets",
+              "Treats ₹1 of doubtful debtors or obsolete stock like ₹1 of cash"
+            ],
+            [
+              "Classification problems",
+              "Treatment of provision for tax, proposed dividend and short-term investments varies, changing the result"
+            ],
+            [
+              "No substitute",
+              "Cannot replace the profit and loss account or balance sheet"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Why it can mislead",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "At the start of the year: cash ₹5,00,000; stock ₹3,00,000; debtors ₹2,00,000; creditors ₹4,00,000. At the end: cash ₹50,000; stock ₹7,00,000; debtors ₹5,50,000; creditors ₹5,00,000. What does a fund flow statement show, and what does it hide?",
+          "steps": [
+            "Opening working capital = 5,00,000 + 3,00,000 + 2,00,000 − 4,00,000 = ₹6,00,000.",
+            "Closing working capital = 50,000 + 7,00,000 + 5,50,000 − 5,00,000 = ₹8,00,000.",
+            "Fund flow: working capital increased by ₹2,00,000.",
+            "Cash fell by ₹4,50,000; stock and debtors rose by ₹7,50,000."
+          ],
+          "answer": "The statement reports an improvement of ₹2,00,000, while cash has almost run out and funds are locked in stock and debtors. A cash flow statement would show the strain."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Working capital",
+            "definition": "Current assets less current liabilities; includes stock and debtors."
+          },
+          "b": {
+            "term": "Cash",
+            "definition": "Money available to pay obligations now."
+          },
+          "difference": "Working capital can be high while cash is low.",
+          "test": "Creditors are paid in cash, not in working capital.",
+          "common_error": "Reading an increase in working capital as improved liquidity."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "What it is still good for",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Long-term planning",
+              "text": "Shows whether long-term sources (equity, long-term loans, retained profit) have financed long-term uses (fixed assets, repayments)."
+            },
+            {
+              "label": "Financing pattern",
+              "text": "Reveals short-term funds being used for long-term purposes, a sign of risk."
+            },
+            {
+              "label": "Working capital management",
+              "text": "Shows the adequacy of and trend in working capital."
+            },
+            {
+              "label": "Lenders",
+              "text": "Term-lending institutions and banks have traditionally asked for projected fund flow statements in loan appraisal."
+            },
+            {
+              "label": "Dividend policy",
+              "text": "Shows whether funds from operations support the dividend."
+            },
+            {
+              "label": "Answers questions",
+              "text": "Why is working capital down despite profit? Where did the proceeds of the share issue go?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Status today",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Period",
+            "Position in India"
+          ],
+          "rows": [
+            [
+              "Before 1997",
+              "AS 3 (1981) dealt with 'Changes in Financial Position', commonly a fund flow statement"
+            ],
+            [
+              "1997",
+              "AS 3 revised as 'Cash Flow Statements'"
+            ],
+            [
+              "Companies Act, 2013",
+              "Section 2(40) makes the cash flow statement part of the financial statements, with exemptions for one person, small and dormant companies"
+            ],
+            [
+              "Now",
+              "Fund flow is an internal management and credit-appraisal tool; it is not a required statement"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Fund flow",
+            "Cash flow"
+          ],
+          "rows": [
+            [
+              "Shows",
+              "Change in working capital",
+              "Change in cash and cash equivalents"
+            ],
+            [
+              "Liquidity signal",
+              "Weak",
+              "Strong"
+            ],
+            [
+              "Useful for",
+              "Long-term analysis",
+              "Short-term analysis"
+            ],
+            [
+              "Mandatory",
+              "No",
+              "Yes, for most companies"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Overcoming the limits",
+              "text": "Read it with the cash flow statement and with ratios such as debtor days and stock turnover."
+            },
+            {
+              "label": "Common limits of both",
+              "text": "Both are historical and both depend on the reliability of the underlying accounts."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If the cash flow statement is better, why study fund flow?",
+              "a": "Because it still answers a different question: how long-term finance was raised and used. Bank credit appraisal and many examinations continue to use it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "A fund flow statement does not reveal the cash position."
+            },
+            {
+              "angle": "It is historical in nature."
+            },
+            {
+              "angle": "It ignores transactions between two non-current accounts."
+            },
+            {
+              "angle": "It is not a substitute for the financial statements."
+            },
+            {
+              "angle": "The cash flow statement, not the fund flow statement, is required by AS 3."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

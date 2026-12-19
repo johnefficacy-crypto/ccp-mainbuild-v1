@@ -48,6 +48,8 @@ def test_snapshot_source_type_is_none_when_the_paper_is_unreadable():
 
 def test_question_snapshot_key_is_additive_for_rows_without_it():
     snap = engine._question_snapshot(
-        {"id": "x", "question_text": "t", "question_type": "mcq", "options": []}
+        {"id": "x", "question_text": "t", "question_type": "mcq", "options": []},
+        marks_per_correct=1.0,
+        marks_per_wrong=0.0,
     )
     assert "pyq_source_type" in snap and snap["pyq_source_type"] is None

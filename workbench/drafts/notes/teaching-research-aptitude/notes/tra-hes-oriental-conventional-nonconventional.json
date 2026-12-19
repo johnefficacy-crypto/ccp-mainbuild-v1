@@ -1,0 +1,295 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-hes-oriental-conventional-nonconventional",
+  "title": "Oriental, conventional and non-conventional learning programmes",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Higher Education System",
+    "topic_id": "ff46bbf7-012d-4ae7-83ca-e78174c0b943",
+    "microtopic_id": "07baf71d-b276-4076-9d1a-59729664b9e4",
+    "microtopic_name": "Oriental, Conventional and Non-conventional learning programmes in India"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit X Higher Education System (National Testing Agency)",
+    "UGC (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020",
+    "Central Sanskrit Universities Act, 2020; Indira Gandhi National Open University Act, 1985",
+    "University Grants Commission Act, 1956"
+  ],
+  "one_line": "Oriental learning (Sanskrit, Pali, Persian, Arabic) runs through Sanskrit universities and madrasas; conventional learning through campus universities and colleges; non-conventional through open, distance and online modes.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "calcutta-madrasa",
+      "prompt": "Who founded the Calcutta Madrasa?",
+      "answer": "Warren Hastings, 1781.",
+      "section_key": "oriental"
+    },
+    {
+      "key": "benares",
+      "prompt": "Who founded the Sanskrit College at Benares?",
+      "answer": "Jonathan Duncan, 1791; it grew into Sampurnanand Sanskrit Vishwavidyalaya.",
+      "section_key": "oriental"
+    },
+    {
+      "key": "csu",
+      "prompt": "Which Act made three Sanskrit deemed universities central universities?",
+      "answer": "The Central Sanskrit Universities Act, 2020.",
+      "section_key": "oriental"
+    },
+    {
+      "key": "first-ou",
+      "prompt": "Which was India's first open university?",
+      "answer": "Andhra Pradesh Open University, 1982, now Dr B.R. Ambedkar Open University, Hyderabad.",
+      "section_key": "nonconventional"
+    },
+    {
+      "key": "ignou",
+      "prompt": "When was IGNOU established?",
+      "answer": "1985, by an Act of Parliament.",
+      "section_key": "nonconventional"
+    },
+    {
+      "key": "s-1857",
+      "prompt": "Which three universities were founded in 1857?",
+      "answer": "Calcutta, Bombay and Madras, on the London University model after Wood's Despatch (1854).",
+      "section_key": "conventional"
+    },
+    {
+      "key": "deemed",
+      "prompt": "Under which section of the UGC Act are deemed universities declared?",
+      "answer": "Section 3.",
+      "section_key": "conventional"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three streams",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The syllabus divides programmes into **oriental** (classical Indian and Islamic learning), **conventional** (campus-based universities and colleges) and **non-conventional** (open, distance and online learning). NEP 2020 asks for all three to be integrated: Indian knowledge systems in mainstream curricula, multidisciplinary campuses and expanded open and online learning."
+        }
+      ]
+    },
+    {
+      "key": "oriental",
+      "title": "Oriental learning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Year",
+            "Founder or basis"
+          ],
+          "rows": [
+            [
+              "**Calcutta Madrasa** (Madrasa Aliya)",
+              "1781",
+              "Warren Hastings"
+            ],
+            [
+              "**Asiatic Society of Bengal**",
+              "1784",
+              "William Jones"
+            ],
+            [
+              "**Sanskrit College, Benares**",
+              "1791",
+              "Jonathan Duncan"
+            ],
+            [
+              "**Sanskrit College, Calcutta**",
+              "1824",
+              "Government of Bengal"
+            ],
+            [
+              "Central Sanskrit University; Shri Lal Bahadur Shastri National Sanskrit University (Delhi); National Sanskrit University (Tirupati)",
+              "2020",
+              "Central Sanskrit Universities Act"
+            ],
+            [
+              "Darul Uloom Deoband",
+              "1866",
+              "Islamic seminary"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Orientalist–Anglicist controversy** ended with **Macaulay's Minute (1835)**, which favoured English education; Wood's Despatch (1854), the 'Magna Carta of English education in India', set up the university system."
+        }
+      ]
+    },
+    {
+      "key": "conventional",
+      "title": "Conventional learning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "Central university",
+              "Act of Parliament"
+            ],
+            [
+              "State university",
+              "State Act"
+            ],
+            [
+              "Private university",
+              "State Act; recognised by UGC"
+            ],
+            [
+              "**Deemed-to-be university**",
+              "Declared by the Centre under **section 3** of the UGC Act"
+            ],
+            [
+              "Institution of National Importance",
+              "Act of Parliament (IITs, AIIMS, NITs, IIMs since 2017)"
+            ],
+            [
+              "Affiliated and autonomous colleges",
+              "Attached to a university; autonomous colleges set their own curriculum and exams"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**1857**: Calcutta, Bombay and Madras universities on the **London University** model."
+            },
+            {
+              "text": "**Hunter Commission** (1882), **Indian Universities Act** (1904, Curzon) and **Sadler (Calcutta University) Commission** (1917–19) shaped colonial universities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nonconventional",
+      "title": "Non-conventional learning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mode",
+            "Feature",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Correspondence",
+              "Printed lessons by post",
+              "Delhi University School of Correspondence Courses (1962)"
+            ],
+            [
+              "**Open university**",
+              "Open admission, flexible pace, self-learning material, study centres",
+              "APOU 1982; **IGNOU 1985**; State open universities"
+            ],
+            [
+              "**Open and distance learning (ODL)**",
+              "Regulated by the UGC Distance Education Bureau",
+              "ODL programmes of conventional universities"
+            ],
+            [
+              "**Online programmes**",
+              "Entire degree online with proctored exams",
+              "UGC 2020 regulations"
+            ],
+            [
+              "MOOCs",
+              "Short online courses, credit transfer",
+              "SWAYAM"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Distance Education Council, set up under the IGNOU Act, regulated distance learning until **2013**, when the function moved to the UGC."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify: (a) a B.A. in Sanskrit at the Central Sanskrit University; (b) a B.Sc. at a State university's campus college; (c) an M.A. from IGNOU with study-centre counselling; (d) an MBA delivered fully online by a NAAC-accredited university.",
+          "steps": [
+            "(a) Classical Indian learning: **oriental**.",
+            "(b) Campus-based: **conventional**.",
+            "(c) Open university: **non-conventional (ODL)**.",
+            "(d) Online degree under UGC's 2020 regulations: **non-conventional (online)**."
+          ],
+          "answer": "Oriental; conventional; non-conventional ODL; non-conventional online."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Open university",
+            "definition": "Created to teach only through open and distance modes, with open admission and flexible pace."
+          },
+          "b": {
+            "term": "Conventional university's ODL",
+            "definition": "A campus university also offering correspondence or ODL programmes."
+          },
+          "difference": "Dedicated open institution versus an extra mode of a campus university.",
+          "test": "Check whether the university has regular campus students.",
+          "common_error": "Calling every distance programme an open university."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does NEP 2020 support oriental learning?",
+              "a": "Yes. It asks for Sanskrit and other classical languages to be offered across schools and universities, for Indian knowledge systems in curricula, and for Sanskrit universities to become large multidisciplinary institutions."
+            },
+            {
+              "q": "Are ODL and online degrees equal to regular degrees?",
+              "a": "UGC regulations treat degrees earned through recognised ODL and online programmes as equivalent to those earned in conventional mode, provided the programme and institution were recognised when the student studied."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match institution with founder and year: Calcutta Madrasa–Hastings 1781, Benares Sanskrit College–Duncan 1791, Asiatic Society–Jones 1784."
+            },
+            {
+              "angle": "Arrange chronologically: Wood's Despatch 1854, first universities 1857, Hunter 1882, Sadler 1917."
+            },
+            {
+              "angle": "Statement set: 'IGNOU was India's first open university' is false; APOU (1982) was."
+            },
+            {
+              "angle": "Match university type with legal basis: deemed–section 3 of the UGC Act."
+            },
+            {
+              "angle": "Assertion–reason: open universities widen access because they relax entry and timing barriers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

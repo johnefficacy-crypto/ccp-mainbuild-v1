@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-capital-vs-revenue-expenditure",
+  "title": "Capital vs revenue expenditure",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "bc9252cc-da4c-4975-bfba-c9d9ec1a914e",
+    "microtopic_name": "Capital vs revenue expenditure"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Accounting (Foundation)",
+    "AS 10 (Revised), Property, Plant and Equipment"
+  ],
+  "one_line": "Capital expenditure buys or improves a long-lived asset and goes to the balance sheet; revenue expenditure maintains earning capacity for the current period and is charged to profit and loss.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "capital",
+      "prompt": "Define capital expenditure.",
+      "answer": "Expenditure that acquires a fixed asset or increases its capacity, efficiency or life; benefit extends beyond one year.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "revenue",
+      "prompt": "Define revenue expenditure.",
+      "answer": "Expenditure whose benefit is used up within the accounting period; incurred to run the business and maintain assets.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "deferred",
+      "prompt": "What is deferred revenue expenditure?",
+      "answer": "Revenue expenditure whose benefit extends over several years, such as heavy advertising; written off over those years.",
+      "section_key": "deferred"
+    },
+    {
+      "key": "install",
+      "prompt": "How are installation and freight on a new machine treated?",
+      "answer": "Capitalised as part of the cost of the machine.",
+      "section_key": "tests"
+    },
+    {
+      "key": "repairs",
+      "prompt": "How are repairs treated?",
+      "answer": "Routine repairs are revenue; overhaul that increases capacity or life is capital.",
+      "section_key": "tests"
+    },
+    {
+      "key": "receipts",
+      "prompt": "Give two capital receipts.",
+      "answer": "Capital introduced, loans raised, sale proceeds of fixed assets.",
+      "section_key": "receipts"
+    },
+    {
+      "key": "error",
+      "prompt": "What is the effect of treating capital expenditure as revenue?",
+      "answer": "Profit and assets are both understated.",
+      "section_key": "error"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Capital expenditure",
+            "Revenue expenditure"
+          ],
+          "rows": [
+            [
+              "Purpose",
+              "Acquire or improve a fixed asset",
+              "Run the business; maintain assets"
+            ],
+            [
+              "Benefit",
+              "More than one accounting period",
+              "Current period"
+            ],
+            [
+              "Nature",
+              "Non-recurring",
+              "Recurring"
+            ],
+            [
+              "Effect",
+              "Increases earning capacity",
+              "Maintains earning capacity"
+            ],
+            [
+              "Treatment",
+              "Shown as an asset; depreciated",
+              "Charged to trading or profit and loss account"
+            ],
+            [
+              "Examples",
+              "Purchase of land, plant, patents; extension of building",
+              "Salaries, rent, repairs, depreciation, cost of goods sold"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The distinction matters because it decides **profit** and the **balance sheet**, and rests on the **matching** concept."
+        }
+      ]
+    },
+    {
+      "key": "tests",
+      "title": "Applying the tests",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Expenditure",
+            "Treatment",
+            "Reason"
+          ],
+          "rows": [
+            [
+              "Freight, installation and trial-run cost of a new machine",
+              "Capital",
+              "Cost of bringing the asset to working condition"
+            ],
+            [
+              "Legal fees and registration on buying land",
+              "Capital",
+              "Part of the cost of the asset"
+            ],
+            [
+              "Overhaul of a second-hand machine before first use",
+              "Capital",
+              "Needed to make it usable"
+            ],
+            [
+              "Replacing a petrol engine with a more efficient one",
+              "Capital",
+              "Improves efficiency"
+            ],
+            [
+              "Annual repairs, repainting",
+              "Revenue",
+              "Maintains the asset"
+            ],
+            [
+              "Interest on loan during construction of an asset",
+              "Capital",
+              "Borrowing cost of a qualifying asset (AS 16)"
+            ],
+            [
+              "Interest after the asset is ready",
+              "Revenue",
+              "Cost of finance"
+            ],
+            [
+              "Compensation to retrenched workers",
+              "Revenue (may be spread)",
+              "No asset acquired"
+            ],
+            [
+              "Wages paid for erection of own plant",
+              "Capital",
+              "Cost of self-constructed asset"
+            ],
+            [
+              "Cost of shifting to more convenient premises",
+              "Revenue",
+              "No new asset or capacity"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm buys a second-hand machine for ₹4,00,000, pays freight ₹20,000, overhaul before use ₹60,000 and installation ₹15,000. After a year it spends ₹12,000 on routine repairs and ₹80,000 on a new attachment that raises output by 20%. Classify, and find the capitalised cost.",
+          "steps": [
+            "At purchase: 4,00,000 + 20,000 + 60,000 + 15,000 = ₹4,95,000, all capital.",
+            "Routine repairs ₹12,000: revenue.",
+            "Attachment ₹80,000: capital, as it increases capacity."
+          ],
+          "answer": "Capitalised cost ₹4,95,000 initially, plus ₹80,000 later; ₹12,000 is charged to profit and loss."
+        }
+      ]
+    },
+    {
+      "key": "deferred",
+      "title": "Deferred revenue expenditure",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Some revenue expenditure is heavy and its benefit lasts **several years**: a large advertising campaign for a new product, or preliminary expenses. Traditionally it was **written off over the years of benefit**, with the unwritten balance carried in the balance sheet."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Current position",
+              "text": "Under **AS 26** (and Ind AS 38), expenditure that does not meet the definition of an asset is **expensed when incurred**; advertising, training, start-up and preliminary expenses cannot be carried forward."
+            },
+            {
+              "label": "Exam usage",
+              "text": "The term remains in textbooks; follow the question."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "receipts",
+      "title": "Capital and revenue receipts, profits and losses",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Capital",
+            "Revenue"
+          ],
+          "rows": [
+            [
+              "Receipts",
+              "Capital from owners, loans, sale of fixed assets",
+              "Sales, commission, interest, rent received"
+            ],
+            [
+              "Profits",
+              "Profit on sale of fixed assets, premium on issue of shares",
+              "Trading profit"
+            ],
+            [
+              "Losses",
+              "Loss on sale of fixed assets, discount on issue of debentures",
+              "Bad debts, loss by theft of stock"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Capital receipts create a liability or reduce an asset; revenue receipts do neither."
+        }
+      ]
+    },
+    {
+      "key": "error",
+      "title": "Effect of wrong classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Error",
+            "Profit",
+            "Assets"
+          ],
+          "rows": [
+            [
+              "Capital expenditure treated as revenue",
+              "Understated",
+              "Understated"
+            ],
+            [
+              "Revenue expenditure treated as capital",
+              "Overstated",
+              "Overstated"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Capital expenditure",
+            "definition": "Creates or improves an asset; benefits future periods."
+          },
+          "b": {
+            "term": "Revenue expenditure",
+            "definition": "Consumed in earning the current period's income."
+          },
+          "difference": "The period of benefit.",
+          "test": "Does it increase capacity, efficiency or life? Then capitalise.",
+          "common_error": "Judging by amount: a large repair bill is still revenue."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the size of the amount decide the classification?",
+              "a": "No. The test is the nature and purpose of the expenditure, not its amount, though very small capital items are often expensed on grounds of materiality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Installation charges of machinery are capital expenditure."
+            },
+            {
+              "angle": "Routine repairs are revenue expenditure."
+            },
+            {
+              "angle": "Heavy advertising for a new product: deferred revenue expenditure."
+            },
+            {
+              "angle": "Sale proceeds of a fixed asset are a capital receipt."
+            },
+            {
+              "angle": "Treating capital expenditure as revenue understates profit."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

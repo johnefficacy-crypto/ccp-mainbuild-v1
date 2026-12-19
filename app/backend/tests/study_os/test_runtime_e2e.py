@@ -21,7 +21,7 @@ from fastapi.testclient import TestClient
 
 from app.api import canonical as canonical_api
 from app.core.auth import get_current_user
-from app.study_os.mastery import recompute_topic_mastery
+from app.study_os.mastery import recompute_topic_error_patterns
 from app.study_os.mocks import create_mock, draft_correction_tasks
 from app.study_os.planner import apply_plan, compute_draft_plan
 from app.study_os.mission_control import build_mission_control
@@ -115,7 +115,11 @@ def _canonical_client(sb: SBStub, user_id: str = "u-1") -> TestClient:
     return TestClient(app, raise_server_exceptions=False)
 
 
-def test_full_runtime_chain_seed_to_changelog():
+def test_full_runtime_chain_seed_to_changelog(monkeypatch):
+    # SPINE-2: a review moves mastery only through MasteryWriter, which writes
+    # live for an allowlisted user.
+    monkeypatch.setenv("FF_MOCK_MASTERY_WRITES", "live")
+    monkeypatch.setenv("FF_MOCK_MASTERY_LIVE_USER_IDS", "u-1")
     sb = SBStub(_seed())
 
     # ── 1. Draft is read-only — no rows written ────────────────────────
@@ -202,15 +206,20 @@ def test_full_runtime_chain_seed_to_changelog():
     )
     assert r.status_code == 200, r.text
 
-    # ── 6. Mastery recomputed from the breakdown ───────────────────────
+    # ── 6. Mastery moved by MasteryWriter from the breakdown ───────────
     mastery_rows = sb.db.get("user_topic_mastery", [])
     assert any(m.get("topic_id") == "t1" for m in mastery_rows), (
         f"mastery must include t1; got {mastery_rows}"
     )
 
-    # Belt-and-suspenders: an explicit recompute is idempotent and keeps t1.
-    recompute_topic_mastery(sb, "u-1")
-    assert any(m.get("topic_id") == "t1" for m in sb.db.get("user_topic_mastery", []))
+    assert any(
+        a.get("topic_id") == "t1" and a.get("mock_test_id") == mock_id
+        for a in sb.db.get("user_topic_mastery_audit", [])
+    )
+
+    # Belt-and-suspenders: an explicit error-pattern recompute is idempotent.
+    recompute_topic_error_patterns(sb, "u-1")
+    assert any(e.get("topic_id") == "t1" for e in sb.db.get("user_topic_error_patterns", []))
 
     # ── 7. Changelog: both the apply and the mock-review regen landed ──
     event_types = [e["event_type"] for e in sb.db["study_adaptation_events"]]

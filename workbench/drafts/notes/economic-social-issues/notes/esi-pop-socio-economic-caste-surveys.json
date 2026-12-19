@@ -1,0 +1,323 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-pop-socio-economic-caste-surveys",
+  "title": "Socio-economic and caste surveys",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Population, Employment and Social Indicators",
+    "topic_id": "b75fbc27-c58a-4a7f-bbda-cb9855220e26",
+    "microtopic_id": "6676d0d0-39e9-465c-a1ee-e9656b7116b1",
+    "microtopic_name": "Socio-economic and caste surveys"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Socio Economic and Caste Census 2011: rural results (Ministry of Rural Development, July 2015)",
+    "Cabinet Committee on Political Affairs decision of 30 April 2025 on caste enumeration",
+    "Bihar Caste-based Survey 2022-23 report",
+    "Report of the Backward Classes Commission (B. P. Mandal, 1980)"
+  ],
+  "one_line": "SECC 2011 ranked rural households by automatic exclusion, automatic inclusion and seven deprivation indicators and is used to target schemes; Census 2027 will enumerate all castes, the first time since 1931.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "secc",
+      "prompt": "Which agencies conducted SECC 2011?",
+      "answer": "The Ministry of Rural Development (rural), the Ministry of Housing and Urban Poverty Alleviation (urban) and the Registrar General (caste).",
+      "section_key": "secc"
+    },
+    {
+      "key": "three",
+      "prompt": "What are the three steps of SECC rural ranking?",
+      "answer": "Automatic exclusion on 14 parameters, automatic inclusion on 5, and grading of the rest on 7 deprivation indicators.",
+      "section_key": "secc"
+    },
+    {
+      "key": "last",
+      "prompt": "When were all castes last enumerated in a census?",
+      "answer": "1931.",
+      "section_key": "caste"
+    },
+    {
+      "key": "decision",
+      "prompt": "What did the Government decide in April 2025?",
+      "answer": "To include caste enumeration in the next population census.",
+      "section_key": "caste"
+    },
+    {
+      "key": "bihar",
+      "prompt": "What did Bihar's 2023 caste survey find?",
+      "answer": "Extremely Backward Classes 36.01% and Other Backward Classes 27.13% (63.1% together); Scheduled Castes 19.65%.",
+      "section_key": "caste"
+    },
+    {
+      "key": "mandal",
+      "prompt": "What share of population did the Mandal Commission estimate as OBC?",
+      "answer": "52%, using 1931 census data; it recommended 27% reservation.",
+      "section_key": "caste"
+    },
+    {
+      "key": "use",
+      "prompt": "Which schemes use SECC data to select beneficiaries?",
+      "answer": "PMAY-Gramin, Ayushman Bharat PM-JAY, Ujjwala, Saubhagya and parts of DAY-NRLM.",
+      "section_key": "secc"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why count beyond the census",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The decennial census records population, literacy, work and, by caste, only the **Scheduled Castes and Scheduled Tribes**. Two needs go beyond it. Welfare schemes need a list of **which households are poor**, with names. And policies on reservation need to know the **size and condition of caste groups** other than SCs and STs, last counted in 1931. Socio-economic and caste surveys address these needs. Unlike the census, whose individual data are confidential under the Census Act, such surveys are meant to produce household-level lists that governments can use."
+        }
+      ]
+    },
+    {
+      "key": "secc",
+      "title": "Socio Economic and Caste Census 2011",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What",
+              "text": "A door-to-door enumeration of every household's socio-economic status and caste, conducted from 2011 on handheld devices; the first paperless exercise of its kind."
+            },
+            {
+              "label": "Predecessors",
+              "text": "Below-poverty-line censuses of 1992, 1997 and 2002; method for rural areas from the N. C. Saxena Committee and for urban areas from the S. R. Hashim Committee."
+            },
+            {
+              "label": "Results",
+              "text": "Rural socio-economic data were released in **July 2015**; the caste data were not, the Government citing errors in the raw returns."
+            },
+            {
+              "label": "Not under the Census Act",
+              "text": "So household information is open for scheme use."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Criteria",
+            "Outcome (rural)"
+          ],
+          "rows": [
+            [
+              "Automatic exclusion (any one of 14)",
+              "Motorised vehicle or fishing boat; mechanised farm equipment; Kisan Credit Card with limit of ₹50,000 or more; a government employee; a registered non-farm enterprise; any member earning over ₹10,000 a month; paying income or professional tax; three or more pucca rooms; refrigerator; landline phone; irrigated land above set sizes",
+              "About 39% of rural households excluded"
+            ],
+            [
+              "Automatic inclusion (any one of 5)",
+              "Households without shelter; destitutes living on alms; manual scavengers; primitive tribal groups; legally released bonded labourers",
+              "Under 1%"
+            ],
+            [
+              "Deprivation indicators (7) for the rest",
+              "One room with kucha walls and roof; no adult member aged 16 to 59; female-headed with no adult male; disabled member and no able-bodied adult; SC or ST household; no literate adult above 25; landless deriving most income from manual casual labour",
+              "Households ranked by number of deprivations"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "secc-rural",
+              "claim": "SECC 2011 rural findings",
+              "value": "17.97 crore rural households; about 48.5% with at least one deprivation; about 30% landless manual labourers",
+              "as_of": "2015-07-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Classify three rural households under SECC: (A) owns a tractor and 3 acres; (B) a widow with two children, no adult male, one kucha room, SC, landless casual labourer, illiterate; (C) a manual scavenger's family.",
+          "steps": [
+            "A: a tractor is mechanised farm equipment: automatically excluded.",
+            "C: manual scavenger: automatically included.",
+            "B: not excluded or automatically included; deprivations are kucha single room, female-headed with no adult male, SC, no literate adult, landless manual labour: five of seven."
+          ],
+          "answer": "A excluded, C included, B ranked high with five deprivations, so it gets priority in schemes such as PMAY-Gramin."
+        }
+      ]
+    },
+    {
+      "key": "caste",
+      "title": "Caste enumeration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1881 to 1931",
+              "Colonial censuses recorded caste"
+            ],
+            [
+              "1941",
+              "Caste collected but not tabulated because of the war"
+            ],
+            [
+              "1951 onwards",
+              "Only Scheduled Castes and Tribes enumerated"
+            ],
+            [
+              "1980",
+              "Mandal Commission estimates OBCs at 52% from 1931 data"
+            ],
+            [
+              "2011",
+              "SECC collects caste; data unpublished"
+            ],
+            [
+              "2017 to 2023",
+              "Rohini Commission examines sub-categorisation of OBCs; report submitted in 2023"
+            ],
+            [
+              "2023",
+              "Bihar publishes its caste survey on 2 October"
+            ],
+            [
+              "2024 to 2025",
+              "Telangana and Karnataka complete State surveys"
+            ],
+            [
+              "30 April 2025",
+              "Centre decides to enumerate caste in the coming census"
+            ],
+            [
+              "2027",
+              "Census with caste enumeration"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bihar-caste",
+              "claim": "Bihar caste survey, 2023: population shares",
+              "value": "EBC 36.01%; OBC 27.13%; SC 19.65%; ST 1.68%; unreserved 15.52%",
+              "as_of": "2023-10-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Government of Bihar"
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal position",
+              "text": "The census is a Union subject; States may conduct 'surveys' for their own policies, as the Patna High Court held in upholding Bihar's exercise."
+            },
+            {
+              "label": "Arguments for",
+              "text": "Evidence-based reservation and welfare; sub-categorisation so that benefits reach the most backward; meeting the courts' demand for quantifiable data."
+            },
+            {
+              "label": "Arguments against",
+              "text": "Hardening of caste identities; pressure to breach the 50% ceiling; the practical difficulty of classifying lakhs of caste names."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Census",
+            "definition": "Decennial count under the Census Act, 1948; individual data confidential; publishes aggregates."
+          },
+          "b": {
+            "term": "SECC or caste survey",
+            "definition": "Administrative enumeration outside the Census Act; household data usable to identify beneficiaries."
+          },
+          "difference": "The census informs; the survey identifies.",
+          "test": "A beneficiary list for a housing scheme comes from SECC, not the census.",
+          "common_error": "Saying SECC 2011 caste data were published."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other socio-economic surveys",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Survey",
+            "Agency",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Household Consumption Expenditure Survey",
+              "National Statistics Office",
+              "Poverty, inequality, CPI weights"
+            ],
+            [
+              "National Family Health Survey",
+              "Health ministry and IIPS",
+              "Health, nutrition, multidimensional poverty"
+            ],
+            [
+              "All India Debt and Investment Survey; Situation Assessment Survey",
+              "National Statistics Office",
+              "Household debt and farm incomes"
+            ],
+            [
+              "Mission Antyodaya survey",
+              "Rural development ministry",
+              "Gram panchayat infrastructure gaps"
+            ],
+            [
+              "NABARD All India Rural Financial Inclusion Survey",
+              "NABARD",
+              "Rural incomes, savings and credit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Year castes were last fully enumerated in a census: 1931."
+            },
+            {
+              "angle": "Number of deprivation indicators in SECC rural: 7 (exclusion parameters: 14; inclusion: 5)."
+            },
+            {
+              "angle": "Commission on sub-categorisation of OBCs: Rohini Commission."
+            },
+            {
+              "angle": "State that published a caste survey in October 2023: Bihar."
+            },
+            {
+              "angle": "OBC share estimated by the Mandal Commission: 52%."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

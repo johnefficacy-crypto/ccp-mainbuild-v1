@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-ff-animals",
+  "title": "Family and Friends: animals around us",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Family and Friends",
+    "topic_id": "c47228c6-72d2-4d36-b10f-51955ecf01dc",
+    "microtopic_id": "a7e21fd0-80b2-48ed-a14a-469af4be6273",
+    "microtopic_name": "Animals"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "CBSE, CTET information bulletin: Paper I syllabus, Environmental Studies content themes"
+  ],
+  "one_line": "Animals differ in senses, ears, beaks, food and social life; Class III–V EVS asks children to observe these links, not memorise classifications.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ears",
+      "prompt": "What link does the Class IV chapter 'Ear to Ear' draw between ears and reproduction?",
+      "answer": "Animals with visible outer ears usually have hair on the body and give birth to young; animals with only ear holes usually lay eggs.",
+      "section_key": "body"
+    },
+    {
+      "key": "herd",
+      "prompt": "Who leads an elephant herd?",
+      "answer": "The oldest female. The herd is mostly females and young; young males leave at about 14–15 years.",
+      "section_key": "social"
+    },
+    {
+      "key": "sloth",
+      "prompt": "Which animal in 'Super Senses' sleeps about 17 hours a day hanging upside down?",
+      "answer": "The sloth.",
+      "section_key": "senses"
+    },
+    {
+      "key": "big-four",
+      "prompt": "Name India's 'big four' venomous snakes.",
+      "answer": "Indian cobra, common krait, Russell's viper and saw-scaled viper.",
+      "section_key": "social"
+    },
+    {
+      "key": "bishnoi",
+      "prompt": "Which community protested at Khejarli in 1730 to save khejri trees?",
+      "answer": "The Bishnoi community of Rajasthan, led by Amrita Devi; 363 people lost their lives.",
+      "section_key": "protect"
+    },
+    {
+      "key": "beak-duck",
+      "prompt": "Why is a duck's beak broad and flat?",
+      "answer": "To strain food from water and mud.",
+      "section_key": "body"
+    },
+    {
+      "key": "wpa",
+      "prompt": "Which Act made catching and keeping wild snakes for shows illegal?",
+      "answer": "The Wildlife Protection Act, 1972.",
+      "section_key": "protect"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where animals sit in the theme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "CTET places **Animals** under the theme **Family and Friends**: animals are part of a child's wider family, as pets, farm animals, street animals and wildlife. NCERT's *Looking Around* treats them through observation: how animals sense, eat, move, live together and depend on people. The level is Classes III–V, so the content is description and comparison, not scientific taxonomy."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "Start from animals children have seen; observation and recording come before naming groups (see the EVS pedagogy note 'Activities')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "senses",
+      "title": "Senses and sleep",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Animal",
+            "What the chapter shows"
+          ],
+          "rows": [
+            [
+              "Ant",
+              "Follows a **smell trail** left by other ants; a line breaks if the trail is wiped"
+            ],
+            [
+              "Dog",
+              "Marks its territory with urine and recognises others by smell"
+            ],
+            [
+              "Silk moth (female)",
+              "Gives off a smell that males detect from far away"
+            ],
+            [
+              "Mosquito",
+              "Finds people by the smell of sweat and body heat"
+            ],
+            [
+              "Eagle and kite",
+              "Spot small prey from great heights"
+            ],
+            [
+              "Owl",
+              "Large front-facing eyes for night hunting; turns its head a long way round"
+            ],
+            [
+              "Sloth",
+              "Sleeps about **17 hours a day**, hanging upside down"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "Children compare their own senses with an animal's; a blindfold smell game works better than a list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "body",
+      "title": "Body features and what they tell us",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Examples",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Hooked beak",
+              "Eagle, kite",
+              "Tear flesh"
+            ],
+            [
+              "Broad flat beak",
+              "Duck",
+              "Strain food from water"
+            ],
+            [
+              "Short strong beak",
+              "Sparrow, parrot",
+              "Crack seeds and nuts"
+            ],
+            [
+              "Long thin beak",
+              "Sunbird",
+              "Suck nectar"
+            ],
+            [
+              "Chisel beak",
+              "Woodpecker",
+              "Bore into bark for insects"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ears",
+              "text": "Visible outer ears go with hair or fur and giving birth (cat, cow, elephant). Ear holes only go with egg-laying (birds, lizards, snakes). The bat has ears and gives birth."
+            },
+            {
+              "label": "Teeth",
+              "text": "Grass-eaters have flat grinding teeth; flesh-eaters have pointed canines."
+            },
+            {
+              "label": "In class",
+              "text": "Children sort pictures by ears and by skin cover, then state the pattern themselves."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "social",
+      "title": "Animals living together and with people",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Elephants",
+              "text": "A herd of females and young led by the **oldest female**; young males leave at **14–15 years**. An elephant eats about **100 kg** of leaves and twigs a day and takes mud baths to keep cool."
+            },
+            {
+              "label": "Bees and ants",
+              "text": "Live in colonies with divided work; Class IV 'Anita and the Honeybees' links bees to honey and income."
+            },
+            {
+              "label": "Snakes",
+              "text": "No outer ears; they sense ground vibrations. Of many Indian snakes, only a few are venomous: the **big four** are the Indian cobra, common krait, Russell's viper and saw-scaled viper. Anti-venom is made from snake venom."
+            },
+            {
+              "label": "Snake charmers",
+              "text": "Kalbelia and other snake-charming communities lost their traditional work once shows with wild snakes became illegal."
+            },
+            {
+              "label": "In class",
+              "text": "A story such as Nandu's day is read aloud and discussed; children list how animals help one another (see 'Discussion')."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Herbivore",
+            "definition": "An animal that eats only plants, such as the cow, goat or elephant."
+          },
+          "b": {
+            "term": "Omnivore",
+            "definition": "An animal that eats both plants and animals, such as the crow, bear or human."
+          },
+          "difference": "Plants only versus both plants and animals.",
+          "test": "Ask whether it ever eats another animal.",
+          "common_error": "Calling the crow a herbivore because it is seen eating grain."
+        }
+      ]
+    },
+    {
+      "key": "protect",
+      "title": "Protecting animals",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bishnoi",
+              "text": "At **Khejarli** (Jodhpur, Rajasthan) in **1730**, **Amrita Devi** and **363** Bishnois gave their lives to stop the felling of khejri trees. Bishnois protect blackbuck and chinkara."
+            },
+            {
+              "label": "Law",
+              "text": "The **Wildlife Protection Act, 1972** protects listed species; hunting and keeping wild animals for shows is an offence."
+            },
+            {
+              "label": "Projects",
+              "text": "**Project Tiger (1973)** and **Project Elephant (1992)** protect the habitat of these animals, not only the animals."
+            },
+            {
+              "label": "Related notes",
+              "text": "The UPSC Prelims note 'Indian fauna and endemic species' and the general-knowledge note 'Biodiversity and wildlife conservation' cover Red List categories and protected areas."
+            },
+            {
+              "label": "In class",
+              "text": "A field visit to a nearby park or a newspaper clipping on a wildlife story builds concern before facts."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tiger-count",
+              "claim": "India's tiger population, mean estimate of the All India Tiger Estimation 2022",
+              "value": "3,682 tigers (range 3,167–3,925), about three-quarters of the world's wild tigers",
+              "as_of": "2023-07-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-17",
+              "institution": "National Tiger Conservation Authority and Wildlife Institute of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class IV child says: 'A hen has no ears, so it cannot hear.' Use the 'Ear to Ear' pattern to respond.",
+          "steps": [
+            "Point out that the hen has ear holes on the sides of its head, hidden by feathers.",
+            "Ask the child to list animals with visible ears: they have hair and give birth.",
+            "List animals with ear holes only: they lay eggs.",
+            "Conclude that hearing does not need an outer ear."
+          ],
+          "answer": "The hen hears through ear holes; outer ears are not needed to hear."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Scenario: a child fears a lizard; the right option has the teacher let children observe and discuss, not lecture on harmlessness."
+            },
+            {
+              "angle": "Elephant herd leader: the oldest female; distractors are the biggest male or the youngest female."
+            },
+            {
+              "angle": "Ear holes versus outer ears: egg-laying versus giving birth; the bat is the usual exception asked."
+            },
+            {
+              "angle": "Beak-to-food matching: duck strains water, woodpecker drills bark; distractor swaps sunbird and sparrow."
+            },
+            {
+              "angle": "Khejarli 1730 and Amrita Devi Bishnoi; distractors are the Chipko movement (1973) and Appiko (Karnataka)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,387 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-artificial-intelligence-and-machine-learning",
+  "title": "Artificial intelligence and machine learning: terms, milestones and India's AI policy",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "5858c30e-210b-42f7-8865-e9f37e3dd77b",
+    "microtopic_name": "Artificial intelligence and machine learning"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NITI Aayog, National Strategy for Artificial Intelligence (2018)",
+    "Ministry of Electronics and Information Technology, annual report and policy documents (IndiaAI Mission; India AI Governance Guidelines, 2025)",
+    "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+    "UNESCO, Recommendation on the Ethics of Artificial Intelligence (2021)"
+  ],
+  "one_line": "Machine learning is the branch of AI in which systems learn patterns from data; deep learning uses many-layered neural networks, and large language models are built on the transformer architecture of 2017.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "coined",
+      "prompt": "Who coined the term 'artificial intelligence', and when?",
+      "answer": "John McCarthy, at the Dartmouth workshop of 1956.",
+      "section_key": "milestones"
+    },
+    {
+      "key": "turing",
+      "prompt": "What is the Turing test?",
+      "answer": "Alan Turing's 1950 test: a machine passes if a human judge cannot tell its replies from a person's.",
+      "section_key": "milestones"
+    },
+    {
+      "key": "types",
+      "prompt": "Name the three main types of machine learning.",
+      "answer": "Supervised (labelled data), unsupervised (unlabelled data) and reinforcement learning (reward and penalty).",
+      "section_key": "terms"
+    },
+    {
+      "key": "llm",
+      "prompt": "What is a large language model?",
+      "answer": "A deep-learning model trained on vast text to predict the next token; built on the transformer architecture.",
+      "section_key": "terms"
+    },
+    {
+      "key": "halluc",
+      "prompt": "What is 'hallucination' in generative AI?",
+      "answer": "Confident output that is false or unsupported by the training data or source.",
+      "section_key": "terms"
+    },
+    {
+      "key": "mission",
+      "prompt": "What is the outlay of the IndiaAI Mission?",
+      "answer": "₹10,372 crore over five years, approved by the Cabinet in March 2024.",
+      "section_key": "india"
+    },
+    {
+      "key": "euact",
+      "prompt": "How does the EU AI Act classify AI systems?",
+      "answer": "By risk: unacceptable (banned), high, limited (transparency duties) and minimal.",
+      "section_key": "global"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Core terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Artificial intelligence",
+              "definition": "Machines doing tasks that normally need human intelligence: perception, language, reasoning, decision-making."
+            },
+            {
+              "term": "Machine learning",
+              "definition": "Algorithms that improve from data without being explicitly programmed for each case."
+            },
+            {
+              "term": "Deep learning",
+              "definition": "Machine learning with artificial neural networks of many layers; needs large data and graphics processing units (GPUs)."
+            },
+            {
+              "term": "Generative AI",
+              "definition": "Models that produce new text, images, audio, video or code."
+            },
+            {
+              "term": "Large language model",
+              "definition": "A generative model for text; examples are the GPT, Gemini, Claude and Llama families."
+            },
+            {
+              "term": "Token",
+              "definition": "The unit of text a model reads and writes, roughly a word-piece."
+            },
+            {
+              "term": "Training and inference",
+              "definition": "Training fits the model's parameters to data; inference is using the trained model."
+            },
+            {
+              "term": "Natural language processing; computer vision",
+              "definition": "Machine handling of human language; of images and video."
+            },
+            {
+              "term": "Artificial general intelligence",
+              "definition": "A hypothetical system matching humans across most tasks; today's systems are 'narrow'."
+            },
+            {
+              "term": "Deepfake",
+              "definition": "Synthetic audio or video that convincingly imitates a real person."
+            },
+            {
+              "term": "Edge AI",
+              "definition": "Running models on the device itself, not in a data centre."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Learning type",
+            "Data",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Supervised",
+              "Labelled",
+              "Spam filters; loan default prediction"
+            ],
+            [
+              "Unsupervised",
+              "Unlabelled; finds clusters",
+              "Customer segmentation"
+            ],
+            [
+              "Reinforcement",
+              "Learns by reward and penalty",
+              "Game-playing; robotics"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "milestones",
+      "title": "Milestones",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1950",
+              "Alan Turing's paper proposing the imitation game"
+            ],
+            [
+              "1956",
+              "Dartmouth workshop; the term 'artificial intelligence'"
+            ],
+            [
+              "1997",
+              "IBM Deep Blue beats chess champion Garry Kasparov"
+            ],
+            [
+              "2011",
+              "IBM Watson wins the quiz show Jeopardy!"
+            ],
+            [
+              "2016",
+              "DeepMind's AlphaGo beats Lee Sedol at Go"
+            ],
+            [
+              "2017",
+              "Transformer architecture ('Attention Is All You Need')"
+            ],
+            [
+              "2020–21",
+              "AlphaFold predicts protein structures"
+            ],
+            [
+              "November 2022",
+              "ChatGPT released"
+            ],
+            [
+              "2024",
+              "Physics Nobel to John Hopfield and Geoffrey Hinton (neural networks); Chemistry Nobel to Demis Hassabis, John Jumper (AlphaFold) and David Baker"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India's AI policy",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Strategy, 2018",
+              "text": "NITI Aayog's '#AIforAll'; priority sectors: healthcare, agriculture, education, smart cities, smart mobility."
+            },
+            {
+              "label": "IndiaAI Mission, 2024",
+              "text": "Seven pillars: compute capacity, innovation centre (foundation models), datasets platform (AIKosh), application development, FutureSkills, startup financing, and safe and trusted AI."
+            },
+            {
+              "label": "Bhashini",
+              "text": "National language translation mission; AI translation across Indian languages."
+            },
+            {
+              "label": "GPAI",
+              "text": "Global Partnership on Artificial Intelligence; India a founding member (2020) and lead chair for 2024."
+            },
+            {
+              "label": "Regulation",
+              "text": "No dedicated AI statute; the IT Act, 2000, the IT Rules, 2021 and the DPDP Act, 2023 apply. The India AI Governance Guidelines of November 2025 set out principles and do not propose a separate law."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "indiaai-outlay",
+              "claim": "IndiaAI Mission outlay",
+              "value": "₹10,372 crore over five years",
+              "as_of": "2024-03-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "ai-summit-2026",
+              "claim": "India AI Impact Summit",
+              "value": "New Delhi, 16–20 February 2026; New Delhi Declaration on AI Impact endorsed by about 88 countries and bodies",
+              "as_of": "2026-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2231208"
+            },
+            {
+              "key": "ai-compute",
+              "claim": "GPUs made available under the IndiaAI compute pillar",
+              "value": "Over 38,000",
+              "as_of": "2026-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "global",
+      "title": "Global governance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument or forum",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "OECD AI Principles",
+              "2019",
+              "First inter-governmental standard; adopted by the G20 the same year"
+            ],
+            [
+              "UNESCO Recommendation on the Ethics of AI",
+              "2021",
+              "Adopted by all 193 member States"
+            ],
+            [
+              "AI Safety Summit, Bletchley Park (United Kingdom)",
+              "November 2023",
+              "Bletchley Declaration"
+            ],
+            [
+              "Seoul summit",
+              "May 2024",
+              "Follow-up on safety"
+            ],
+            [
+              "EU AI Act",
+              "In force 1 August 2024",
+              "First comprehensive AI law; risk-based; applies in phases"
+            ],
+            [
+              "Global Digital Compact",
+              "September 2024",
+              "Annexed to the UN Pact for the Future"
+            ],
+            [
+              "AI Action Summit, Paris",
+              "February 2025",
+              "Co-chaired by France and India"
+            ],
+            [
+              "AI Impact Summit, New Delhi",
+              "February 2026",
+              "First of the series held in the Global South"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) All machine learning is deep learning. (2) Reinforcement learning needs a labelled data set. (3) The EU AI Act regulates AI systems according to risk. How many are correct?",
+          "steps": [
+            "Statement 1: reversed; deep learning is a subset of machine learning. Wrong.",
+            "Statement 2: reinforcement learning learns from rewards; labelled data is the mark of supervised learning. Wrong.",
+            "Statement 3: four risk tiers. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Machine learning",
+            "definition": "Any method by which a system learns patterns from data, including simple statistical models."
+          },
+          "b": {
+            "term": "Deep learning",
+            "definition": "The subset using many-layered neural networks; behind image recognition and language models."
+          },
+          "difference": "Deep learning is a subset of machine learning.",
+          "test": "Think of nested circles: AI contains machine learning, which contains deep learning.",
+          "common_error": "Treating the three terms as synonyms or reversing the nesting."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the IndiaAI Mission a law?",
+              "a": "No. It is a Cabinet-approved programme with a budget. India has not enacted an AI-specific statute."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the nesting of AI, machine learning and deep learning; the reversed subset is the trap."
+            },
+            {
+              "angle": "Pair-matching of term and meaning: hallucination, deepfake, token, inference; 'inference: training a model on data' is the wrong pair."
+            },
+            {
+              "angle": "Chronological ordering: Turing test (1950), Dartmouth (1956), Deep Blue (1997), AlphaGo (2016), ChatGPT (2022)."
+            },
+            {
+              "angle": "Pair-matching of summit and venue: Bletchley Park 2023, Seoul 2024, Paris 2025, New Delhi 2026; the trap swaps Paris and Seoul."
+            },
+            {
+              "angle": "Statement on Indian policy: 'the IndiaAI Mission is implemented by NITI Aayog' is the trap; the Ministry of Electronics and Information Technology runs it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-comm-steps-in-communication-process",
+  "title": "Steps in the communication process",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "428cf324-6bf9-4ac9-a1e4-b90bc9b4e019",
+    "microtopic_id": "29ff5136-1138-4fef-bc46-9501d0b655ff",
+    "microtopic_name": "Steps in the communication process"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Shannon and Weaver (1949), The Mathematical Theory of Communication",
+    "Berlo, D. (1960), The Process of Communication",
+    "Robbins and Judge, Organizational Behavior",
+    "NCERT, Business Studies, Class XII"
+  ],
+  "one_line": "Communication runs from a sender who encodes a message, through a channel, to a receiver who decodes it and gives feedback; noise can distort it at any stage.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "elements",
+      "prompt": "List the elements of the communication process.",
+      "answer": "Sender, message, encoding, channel, receiver, decoding, feedback and noise.",
+      "section_key": "process"
+    },
+    {
+      "key": "encoding",
+      "prompt": "What is encoding?",
+      "answer": "Converting an idea into symbols: words, gestures, pictures.",
+      "section_key": "process"
+    },
+    {
+      "key": "decoding",
+      "prompt": "What is decoding?",
+      "answer": "The receiver's interpretation of the symbols into meaning.",
+      "section_key": "process"
+    },
+    {
+      "key": "feedback",
+      "prompt": "What does feedback do?",
+      "answer": "It tells the sender whether the message was received and understood; it makes communication two-way.",
+      "section_key": "process"
+    },
+    {
+      "key": "noise",
+      "prompt": "What is noise?",
+      "answer": "Anything that distorts or interferes with the message: physical, semantic or psychological.",
+      "section_key": "noise"
+    },
+    {
+      "key": "first",
+      "prompt": "What is the first step in the process?",
+      "answer": "The sender conceives an idea (ideation).",
+      "section_key": "process"
+    },
+    {
+      "key": "smcr",
+      "prompt": "What does Berlo's SMCR stand for?",
+      "answer": "Source, Message, Channel, Receiver.",
+      "section_key": "models"
+    }
+  ],
+  "sections": [
+    {
+      "key": "process",
+      "title": "The process step by step",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Communication** (from the Latin *communis*, common) is the **transfer and understanding of meaning** between people. It is complete only when the receiver understands the message as the sender intended."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Element",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "1",
+              "Sender (source, communicator)",
+              "Conceives an idea or need to communicate: **ideation**"
+            ],
+            [
+              "2",
+              "Encoding",
+              "Puts the idea into symbols: words, figures, gestures, pictures"
+            ],
+            [
+              "3",
+              "Message",
+              "The encoded content: what is to be conveyed"
+            ],
+            [
+              "4",
+              "Channel (medium)",
+              "The route by which the message travels: face-to-face talk, letter, e-mail, telephone"
+            ],
+            [
+              "5",
+              "Receiver",
+              "The person for whom the message is meant"
+            ],
+            [
+              "6",
+              "Decoding",
+              "The receiver converts the symbols back into meaning"
+            ],
+            [
+              "7",
+              "Feedback",
+              "The receiver's response, which shows whether the message was understood"
+            ],
+            [
+              "Throughout",
+              "Noise",
+              "Any disturbance that distorts the message"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The steps form a **loop**: with feedback, the receiver becomes the sender. Without feedback, communication is **one-way** and the sender cannot know whether understanding was achieved."
+        }
+      ]
+    },
+    {
+      "key": "noise",
+      "title": "Noise",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type of noise",
+            "Examples",
+            "Stage affected"
+          ],
+          "rows": [
+            [
+              "Physical",
+              "Poor telephone line, loud machinery, illegible writing, network failure",
+              "Channel"
+            ],
+            [
+              "Semantic",
+              "Jargon, ambiguous words, faulty translation",
+              "Encoding and decoding"
+            ],
+            [
+              "Psychological",
+              "Prejudice, inattention, stress, distrust of the sender",
+              "Decoding"
+            ],
+            [
+              "Organisational",
+              "Too many levels, information overload, status differences",
+              "Channel"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A regional manager e-mails: 'Ensure all dormant accounts are reviewed ASAP as per the revised SOP.' One branch reviews accounts inactive for one year, another for two years; a third does nothing for a fortnight. No one replies to the e-mail. Trace the failure through the process.",
+          "steps": [
+            "Encoding: 'dormant' and 'ASAP' are not defined; 'revised SOP' assumes the receiver has it: semantic noise.",
+            "Channel: a one-way e-mail for an instruction that needed clarification.",
+            "Decoding: each branch interpreted the terms from its own experience.",
+            "Feedback: none was sought or given, so the sender did not learn of the misunderstanding.",
+            "Fix: define terms and deadline, attach the SOP, ask for a confirming reply or hold a short call."
+          ],
+          "answer": "The message was sent but not communicated. The failure lay in encoding and in the absence of feedback."
+        }
+      ]
+    },
+    {
+      "key": "models",
+      "title": "Models of the process",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Features"
+          ],
+          "rows": [
+            [
+              "Aristotle",
+              "Speaker, speech, audience: persuasion"
+            ],
+            [
+              "Lasswell (1948)",
+              "Who says what, in which channel, to whom, with what effect"
+            ],
+            [
+              "Shannon and Weaver (1949)",
+              "Source, transmitter (encoder), channel, receiver (decoder), destination; introduced **noise**; linear"
+            ],
+            [
+              "Berlo's SMCR (1960)",
+              "Source, message, channel, receiver, each with its own factors: skills, attitudes, knowledge, culture"
+            ],
+            [
+              "Schramm (1954)",
+              "Circular: both parties encode and decode; shared 'field of experience'"
+            ],
+            [
+              "Transactional model",
+              "Sending and receiving happen simultaneously; context matters"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "One-way communication",
+            "definition": "Sender to receiver without feedback: faster, orderly, less accurate."
+          },
+          "b": {
+            "term": "Two-way communication",
+            "definition": "Includes feedback: slower, but more accurate and more satisfying to the receiver."
+          },
+          "difference": "Presence of feedback.",
+          "test": "A circular is one-way; a meeting is two-way.",
+          "common_error": "Assuming a message sent is a message understood."
+        }
+      ]
+    },
+    {
+      "key": "effective",
+      "title": "Making each step work",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What the communicator should do"
+          ],
+          "rows": [
+            [
+              "Ideation",
+              "Be clear about the purpose before speaking or writing"
+            ],
+            [
+              "Encoding",
+              "Use words and symbols the receiver knows; be concise and concrete"
+            ],
+            [
+              "Channel",
+              "Choose a medium that suits the message: rich media for complex or sensitive matters"
+            ],
+            [
+              "Decoding",
+              "Consider the receiver's knowledge, mood and background"
+            ],
+            [
+              "Feedback",
+              "Ask questions, invite replies, watch non-verbal cues, follow up"
+            ],
+            [
+              "Noise",
+              "Remove distractions; avoid overload; build trust"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "The seven Cs",
+              "text": "Clear, concise, concrete, correct, coherent, complete, courteous."
+            },
+            {
+              "label": "Listening",
+              "text": "Active listening is the receiver's half of the process."
+            },
+            {
+              "label": "Importance",
+              "text": "Communication is the basis of coordination, decision-making, motivation and control; managers spend most of their time communicating."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Encoding",
+            "definition": "Done by the sender: idea into symbols."
+          },
+          "b": {
+            "term": "Decoding",
+            "definition": "Done by the receiver: symbols into meaning."
+          },
+          "difference": "Opposite operations at the two ends.",
+          "test": "Choosing words is encoding; interpreting them is decoding.",
+          "common_error": "Placing decoding before the channel."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is feedback always verbal?",
+              "a": "No. A nod, a puzzled look, silence, or the action taken are all feedback. In written communication, a reply or the result itself serves as feedback."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The sequence: sender, encoding, channel, receiver, decoding, feedback."
+            },
+            {
+              "angle": "Converting an idea into words or symbols is encoding."
+            },
+            {
+              "angle": "Feedback makes communication a two-way process."
+            },
+            {
+              "angle": "Noise is any interference that distorts the message."
+            },
+            {
+              "angle": "The Shannon–Weaver model introduced the concept of noise."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sci-aims-and-objectives",
+  "title": "Aims and objectives of teaching natural science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Science",
+    "topic_id": "9a1cc163-1dc3-42f9-8bfd-bd9013582a30",
+    "microtopic_id": "7ae634ee-7405-481e-8268-1f1c64a08c8c",
+    "microtopic_name": "Natural Science/Aims & objectives"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Science (2006)",
+    "Constitution of India, Article 51A(h)"
+  ],
+  "one_line": "Science teaching aims to build understanding of concepts, process skills, scientific temper (Article 51A(h)), curiosity and creativity, and concern for life and environment; NCF 2005 judges a science curriculum by six validities.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "validities",
+      "prompt": "Name NCF 2005's six criteria of validity for a science curriculum.",
+      "answer": "Cognitive, content, process, historical, environmental and ethical validity.",
+      "section_key": "validity"
+    },
+    {
+      "key": "cognitive-v",
+      "prompt": "What is cognitive validity?",
+      "answer": "Content, process, language and activities suit the learner's age and cognitive level.",
+      "section_key": "validity"
+    },
+    {
+      "key": "process-v",
+      "prompt": "What is process validity?",
+      "answer": "The curriculum engages learners in acquiring the methods and processes that generate scientific knowledge.",
+      "section_key": "validity"
+    },
+    {
+      "key": "temper",
+      "prompt": "Which constitutional duty relates to science teaching?",
+      "answer": "Article 51A(h): to develop the scientific temper, humanism and the spirit of inquiry and reform.",
+      "section_key": "aims"
+    },
+    {
+      "key": "upper",
+      "prompt": "What is the focus of science at the upper primary stage?",
+      "answer": "Learning principles through familiar experiences, hands-on work, simple technology and more about environment and health.",
+      "section_key": "aims"
+    },
+    {
+      "key": "objective",
+      "prompt": "How does an aim differ from an objective?",
+      "answer": "An aim is broad and long-term; an objective is specific, short-term and measurable.",
+      "section_key": "objectives"
+    },
+    {
+      "key": "historical-v",
+      "prompt": "What is historical validity?",
+      "answer": "Science is taught with a historical perspective, showing how concepts evolved over time.",
+      "section_key": "validity"
+    }
+  ],
+  "sections": [
+    {
+      "key": "aims",
+      "title": "Aims of science teaching",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **NCF 2005 position paper on teaching of science** lists aims for school science. Learners should:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "know the facts and principles of science and its applications, consistent with the stage of cognitive development;"
+            },
+            {
+              "text": "acquire the skills and understand the methods and processes that lead to generation and validation of scientific knowledge;"
+            },
+            {
+              "text": "develop a historical and developmental perspective of science;"
+            },
+            {
+              "text": "relate science education to environment, local and global, and appreciate issues at the interface of science, technology and society;"
+            },
+            {
+              "text": "acquire the requisite theoretical knowledge and practical technological skills to enter the world of work;"
+            },
+            {
+              "text": "nurture natural curiosity, aesthetic sense and creativity in science and technology;"
+            },
+            {
+              "text": "imbibe values of honesty, integrity, cooperation, concern for life and preservation of the environment; and"
+            },
+            {
+              "text": "cultivate scientific temper: objectivity, critical thinking and freedom from fear and prejudice."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Article 51A(h)** of the Constitution makes it a fundamental duty to develop **the scientific temper, humanism and the spirit of inquiry and reform**."
+        }
+      ]
+    },
+    {
+      "key": "validity",
+      "title": "Six validities (NCF 2005)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Validity",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Cognitive",
+              "Age-appropriate content, process, language and activities"
+            ],
+            [
+              "Content",
+              "Significant and scientifically correct content"
+            ],
+            [
+              "Process",
+              "Engages learners in the methods that generate scientific knowledge"
+            ],
+            [
+              "Historical",
+              "Shows how concepts evolved; science as a social enterprise"
+            ],
+            [
+              "Environmental",
+              "Places science in the learner's environment, local and global"
+            ],
+            [
+              "Ethical",
+              "Promotes honesty, objectivity, cooperation and concern for life"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "objectives",
+      "title": "Aims and objectives",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Aim",
+            "definition": "A broad, long-term goal of science education, such as developing scientific temper."
+          },
+          "b": {
+            "term": "Objective",
+            "definition": "A specific, short-term, measurable outcome of a lesson."
+          },
+          "difference": "Aims are general and distant; objectives are specific and testable.",
+          "test": "Can it be checked at the end of one lesson? Then it is an objective.",
+          "common_error": "Writing 'develop scientific temper' as a lesson objective."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Domain",
+            "Sample objective (Class 7, 'Acids and bases')"
+          ],
+          "rows": [
+            [
+              "Cognitive",
+              "The child classifies common substances as acidic, basic or neutral using an indicator"
+            ],
+            [
+              "Psychomotor",
+              "The child prepares turmeric indicator paper"
+            ],
+            [
+              "Affective",
+              "The child shows interest in testing household substances safely"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A lesson that serves these aims does more than transmit facts. On **acids and bases**, children test kitchen substances with turmeric and china rose indicators, record results, discuss why lemon and soap behave differently, read a little about how indicators were found, and think about soil acidity on farms. That one lesson touches cognitive, process, historical, environmental and ethical validity."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Which lesson objective is correctly written for Class 6?",
+          "steps": [
+            "(a) To develop a love for science.",
+            "(b) The child will be able to separate a mixture of sand and salt using dissolution, filtration and evaporation.",
+            "(a) is an aim: broad and not measurable in one lesson.",
+            "(b) is specific, observable and measurable."
+          ],
+          "answer": "(b) is an objective; (a) is an aim."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is ethical validity part of science?",
+              "a": "Science involves honesty with data, cooperation and choices that affect people and nature; these values are taught alongside content."
+            },
+            {
+              "q": "What does environmental validity mean for a city school?",
+              "a": "Linking science to the city environment: water supply, air quality, waste, transport and health."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Six validities of NCF 2005; identify one from a description."
+            },
+            {
+              "angle": "Article 51A(h): scientific temper; distractor Article 21A."
+            },
+            {
+              "angle": "Aim vs objective: objective is specific and measurable."
+            },
+            {
+              "angle": "Main aim at upper primary: principles through familiar experiences and hands-on work."
+            },
+            {
+              "angle": "Process validity: engaging learners in scientific methods."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-cvp-target-profit-sales",
+  "title": "Target-profit sales",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Basics of Cost Control & Analysis",
+    "topic_id": "d5063ae4-d13e-40b6-bcca-8e601ab852e8",
+    "microtopic_id": "2da39435-a7a7-4a85-a58e-27a7e0f85191",
+    "microtopic_name": "Target-profit sales"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Sales for a desired profit equal fixed cost plus that profit, divided by contribution per unit (units) or the P/V ratio (value); an after-tax target is first grossed up.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "units",
+      "prompt": "Give the formula for units needed to earn a target profit.",
+      "answer": "(Fixed cost + target profit) ÷ contribution per unit.",
+      "section_key": "formulae"
+    },
+    {
+      "key": "value",
+      "prompt": "Give the formula for sales value needed.",
+      "answer": "(Fixed cost + target profit) ÷ P/V ratio.",
+      "section_key": "formulae"
+    },
+    {
+      "key": "tax",
+      "prompt": "How is an after-tax profit target handled?",
+      "answer": "Convert to pre-tax profit: after-tax profit ÷ (1 − tax rate).",
+      "section_key": "tax"
+    },
+    {
+      "key": "pct",
+      "prompt": "How is a target of x% profit on sales handled?",
+      "answer": "Units = fixed cost ÷ (contribution per unit − x% of selling price).",
+      "section_key": "percent"
+    },
+    {
+      "key": "perunit",
+      "prompt": "How is a target profit per unit handled?",
+      "answer": "Units = fixed cost ÷ (contribution per unit − profit per unit).",
+      "section_key": "percent"
+    },
+    {
+      "key": "capacity",
+      "prompt": "What must be checked after computing required sales?",
+      "answer": "That the volume is within capacity and market demand.",
+      "section_key": "formulae"
+    },
+    {
+      "key": "bep",
+      "prompt": "How does the formula relate to the BEP formula?",
+      "answer": "It is the BEP formula with target profit added to fixed cost; at zero profit it gives the BEP.",
+      "section_key": "formulae"
+    }
+  ],
+  "sections": [
+    {
+      "key": "formulae",
+      "title": "Basic formulae",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Required sales in units",
+          "latex": "Q = \\frac{F + P}{S - V}"
+        },
+        {
+          "type": "formula",
+          "label": "Required sales in value",
+          "latex": "\\text{Sales} = \\frac{F + P}{\\text{P/V ratio}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Contribution must cover **fixed cost and the desired profit**. The target profit is treated like an extra fixed cost."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Selling price ₹100; variable cost ₹60; fixed cost ₹2,00,000. Find the sales needed for a profit of ₹1,00,000.",
+          "steps": [
+            "Contribution per unit = ₹40; P/V ratio = 40%.",
+            "Units = (2,00,000 + 1,00,000) ÷ 40 = 7,500.",
+            "Value = 3,00,000 ÷ 0.40 = ₹7,50,000."
+          ],
+          "answer": "7,500 units, or ₹7,50,000 of sales. The answer must then be checked against capacity and demand."
+        }
+      ]
+    },
+    {
+      "key": "tax",
+      "title": "Target profit after tax",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Pre-tax profit",
+          "latex": "\\text{Profit before tax} = \\frac{\\text{Profit after tax}}{1 - t}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "With the same data, the firm wants a profit after tax of ₹84,000; the tax rate is 30%.",
+          "steps": [
+            "Pre-tax profit = 84,000 ÷ 0.70 = ₹1,20,000.",
+            "Units = (2,00,000 + 1,20,000) ÷ 40 = 8,000.",
+            "Check: contribution 3,20,000 − fixed 2,00,000 = 1,20,000; tax 36,000; after tax 84,000."
+          ],
+          "answer": "8,000 units, ₹8,00,000 of sales."
+        }
+      ]
+    },
+    {
+      "key": "percent",
+      "title": "Profit as a percentage or per unit",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "When the target is a **rate** (profit per unit, or a percentage of sales or of cost), profit itself depends on volume. Deduct the profit per unit from the contribution per unit."
+        },
+        {
+          "type": "formula",
+          "label": "Target profit per unit",
+          "latex": "Q = \\frac{F}{(S - V) - p}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Same data. Find the units needed for (a) profit of 10% on sales; (b) profit of ₹15 per unit; (c) profit of 25% on total cost.",
+          "steps": [
+            "(a) Profit per unit = 10% × 100 = ₹10; units = 2,00,000 ÷ (40 − 10) = 6,667.",
+            "(b) Units = 2,00,000 ÷ (40 − 15) = 8,000.",
+            "(c) 25% on cost = 20% on sales = ₹20 per unit; units = 2,00,000 ÷ (40 − 20) = 10,000."
+          ],
+          "answer": "(a) 6,667 units; (b) 8,000 units; (c) 10,000 units."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Profit expressed on cost",
+            "Equivalent on sales"
+          ],
+          "rows": [
+            [
+              "25% on cost",
+              "20% on sales"
+            ],
+            [
+              "33⅓% on cost",
+              "25% on sales"
+            ],
+            [
+              "20% on cost",
+              "16⅔% on sales"
+            ],
+            [
+              "50% on cost",
+              "33⅓% on sales"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "changes",
+      "title": "With changes in price or cost",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Fixed cost is to rise by ₹40,000 for advertising and the price is to be cut by 5%. Current sales are 8,000 units at ₹100, variable cost ₹60, fixed cost ₹2,00,000. What volume maintains the present profit?",
+          "steps": [
+            "Present profit = 8,000 × 40 − 2,00,000 = ₹1,20,000.",
+            "New price = ₹95; new contribution = ₹35.",
+            "New fixed cost = ₹2,40,000.",
+            "Units = (2,40,000 + 1,20,000) ÷ 35 = 10,286."
+          ],
+          "answer": "10,286 units are needed, 29% more than at present: the campaign must raise volume by that much to pay for itself."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Multi-product firms",
+              "text": "Use the weighted average contribution per unit or composite P/V ratio for the planned sales mix."
+            },
+            {
+              "label": "Return on capital target",
+              "text": "Target profit = required rate × capital employed; then apply the formula."
+            },
+            {
+              "label": "Required price",
+              "text": "Rearranged: price = variable cost + (fixed cost + target profit) ÷ units."
+            },
+            {
+              "label": "Step fixed costs",
+              "text": "If the answer falls in a higher step, recompute with the higher fixed cost."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Break-even sales",
+            "definition": "Sales at which profit is nil: F ÷ P/V ratio."
+          },
+          "b": {
+            "term": "Target-profit sales",
+            "definition": "Sales that give the desired profit: (F + P) ÷ P/V ratio."
+          },
+          "difference": "The numerator includes the desired profit.",
+          "test": "Set the target profit to zero and the two agree.",
+          "common_error": "Adding an after-tax target without grossing it up."
+        }
+      ]
+    },
+    {
+      "key": "check",
+      "title": "Checking the answer",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Check",
+            "Why"
+          ],
+          "rows": [
+            [
+              "Recompute profit from the answer",
+              "Catches arithmetic slips"
+            ],
+            [
+              "Compare with capacity",
+              "A volume above capacity is not achievable without more fixed cost"
+            ],
+            [
+              "Compare with demand",
+              "The market may not absorb the volume at that price"
+            ],
+            [
+              "Round up units",
+              "A fraction of a unit cannot be sold; rounding down misses the target"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does a percentage-of-sales target change the denominator and not the numerator?",
+              "a": "Because the profit is no longer a fixed amount. Each unit must contribute its share of profit first, so only the remaining contribution is available to recover fixed cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Required units = (fixed cost + desired profit) ÷ contribution per unit."
+            },
+            {
+              "angle": "Required sales value = (fixed cost + desired profit) ÷ P/V ratio."
+            },
+            {
+              "angle": "After-tax target ÷ (1 − tax rate) gives the pre-tax profit."
+            },
+            {
+              "angle": "25% profit on cost equals 20% on sales."
+            },
+            {
+              "angle": "For profit per unit p: units = fixed cost ÷ (contribution per unit − p)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

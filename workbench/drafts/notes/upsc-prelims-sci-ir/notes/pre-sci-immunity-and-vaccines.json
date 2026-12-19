@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-immunity-and-vaccines",
+  "title": "Immunity and vaccines: the immune system, vaccine platforms and India's immunisation programme",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "a4d2c72a-9cac-4f2e-8f95-35f5ac8b8bd8",
+    "microtopic_name": "Immunity and vaccines"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Biology, Class XII, chapter on human health and disease",
+    "Ministry of Health and Family Welfare, annual report and programme pages (Universal Immunisation Programme)",
+    "WHO, immunisation fact sheets and position papers",
+    "Nobel Prize outreach, press releases for Physiology or Medicine"
+  ],
+  "one_line": "Innate immunity is inborn and non-specific, acquired immunity is specific with memory; vaccines train the acquired system, and India's Universal Immunisation Programme covers 12 vaccine-preventable diseases free of cost.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "jenner",
+      "prompt": "Who developed the first vaccine?",
+      "answer": "Edward Jenner, 1796, against smallpox using cowpox material.",
+      "section_key": "vaccines"
+    },
+    {
+      "key": "bcell",
+      "prompt": "Which cells produce antibodies?",
+      "answer": "B lymphocytes (as plasma cells); this is humoral immunity. T lymphocytes give cell-mediated immunity.",
+      "section_key": "system"
+    },
+    {
+      "key": "igg",
+      "prompt": "Which antibody crosses the placenta, and which is in colostrum?",
+      "answer": "IgG crosses the placenta; IgA is abundant in colostrum.",
+      "section_key": "system"
+    },
+    {
+      "key": "passive",
+      "prompt": "Give two examples of passive immunity.",
+      "answer": "Antibodies passed from mother to baby; anti-venom or anti-rabies serum.",
+      "section_key": "system"
+    },
+    {
+      "key": "dna",
+      "prompt": "Which was the world's first DNA vaccine approved for humans?",
+      "answer": "ZyCoV-D (Zydus Cadila, India), given emergency approval in August 2021.",
+      "section_key": "vaccines"
+    },
+    {
+      "key": "polio",
+      "prompt": "When was India certified polio-free?",
+      "answer": "27 March 2014; the last wild case was in Howrah, West Bengal, on 13 January 2011.",
+      "section_key": "uip"
+    },
+    {
+      "key": "uip",
+      "prompt": "When did the Universal Immunisation Programme begin?",
+      "answer": "1985, succeeding the Expanded Programme on Immunisation of 1978.",
+      "section_key": "uip"
+    }
+  ],
+  "sections": [
+    {
+      "key": "system",
+      "title": "The immune system",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Features",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Innate",
+              "Present from birth; non-specific; no memory",
+              "Skin, mucus, stomach acid, tears (lysozyme), phagocytes, fever, inflammation, interferons"
+            ],
+            [
+              "Acquired (adaptive)",
+              "Specific; has memory; faster second response",
+              "B and T lymphocytes"
+            ],
+            [
+              "Active",
+              "Body makes its own antibodies; slow, long-lasting",
+              "Infection; vaccination"
+            ],
+            [
+              "Passive",
+              "Ready-made antibodies given; immediate, short-lived",
+              "Mother's IgG and colostrum; anti-venom; anti-tetanus serum"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lymphoid organs",
+              "text": "Primary: bone marrow (B cells mature) and thymus (T cells mature). Secondary: spleen, lymph nodes, tonsils, Peyer's patches."
+            },
+            {
+              "label": "Antibodies",
+              "text": "Y-shaped proteins of two heavy and two light chains. IgG is the most abundant and crosses the placenta; IgM appears first; IgA is in secretions; IgE drives allergy."
+            },
+            {
+              "label": "T cells",
+              "text": "Helper T (CD4) cells direct the response and are the target of HIV; killer T (CD8) cells destroy infected cells; regulatory T cells restrain the response."
+            },
+            {
+              "label": "Allergy",
+              "text": "Over-reaction to harmless antigens; mast cells release histamine."
+            },
+            {
+              "label": "Autoimmunity",
+              "text": "The system attacks self: rheumatoid arthritis, type 1 diabetes, multiple sclerosis, lupus."
+            },
+            {
+              "label": "Transplants",
+              "text": "Rejected by cell-mediated immunity unless tissue-matched; immunosuppressants such as cyclosporin are needed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vaccines",
+      "title": "Vaccine platforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Platform",
+            "How it works",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Live attenuated",
+              "Weakened organism",
+              "BCG, oral polio, measles-rubella, rotavirus, yellow fever"
+            ],
+            [
+              "Inactivated (killed)",
+              "Killed whole organism",
+              "Injectable polio (IPV), rabies, hepatitis A, Covaxin"
+            ],
+            [
+              "Toxoid",
+              "Inactivated toxin",
+              "Tetanus, diphtheria"
+            ],
+            [
+              "Subunit or recombinant",
+              "A protein of the pathogen",
+              "Hepatitis B, HPV, Corbevax"
+            ],
+            [
+              "Conjugate",
+              "Sugar coat linked to a carrier protein",
+              "Hib, pneumococcal, typhoid conjugate"
+            ],
+            [
+              "Viral vector",
+              "Harmless virus carries the gene",
+              "Covishield, Sputnik V"
+            ],
+            [
+              "mRNA",
+              "Cells read mRNA and make the antigen",
+              "Pfizer-BioNTech, Moderna, Gemcovac"
+            ],
+            [
+              "DNA",
+              "Plasmid DNA carries the gene",
+              "ZyCoV-D"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Louis Pasteur made the rabies vaccine in 1885; the word vaccine comes from vacca, cow."
+            },
+            {
+              "text": "**Herd immunity**: when enough people are immune, chains of transmission break and the unvaccinated are indirectly protected."
+            },
+            {
+              "text": "An **adjuvant** (often an aluminium salt) strengthens the response. The cold chain keeps most vaccines at 2–8 °C."
+            },
+            {
+              "text": "Katalin Karikó and Drew Weissman received the **2023** Medicine Nobel for the nucleoside modifications behind mRNA vaccines; the **2025** prize went to Mary Brunkow, Fred Ramsdell and Shimon Sakaguchi for peripheral immune tolerance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "uip",
+      "title": "India's immunisation programme",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Milestone",
+            "Year"
+          ],
+          "rows": [
+            [
+              "Expanded Programme on Immunisation",
+              "1978"
+            ],
+            [
+              "Universal Immunisation Programme",
+              "1985"
+            ],
+            [
+              "Pulse Polio campaign",
+              "1995"
+            ],
+            [
+              "Last wild polio case (Howrah)",
+              "13 January 2011"
+            ],
+            [
+              "Polio-free certification (WHO South-East Asia Region)",
+              "27 March 2014"
+            ],
+            [
+              "Mission Indradhanush",
+              "December 2014; Intensified version 2017"
+            ],
+            [
+              "Maternal and neonatal tetanus eliminated",
+              "2015"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The programme protects against **12 diseases**: tuberculosis, diphtheria, pertussis, tetanus, polio, hepatitis B, Haemophilus influenzae type b disease, measles, rubella, rotavirus diarrhoea, pneumococcal pneumonia and, in endemic districts, Japanese encephalitis. Smallpox is the only human disease eradicated worldwide (declared 1980)."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "uip-diseases",
+              "claim": "Diseases covered by the Universal Immunisation Programme",
+              "value": "12 (Japanese encephalitis only in endemic districts)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "hpv-campaign",
+              "claim": "Nationwide HPV vaccination campaign",
+              "value": "Launched 28 February 2026 at Ajmer; single dose for 14-year-old girls, against cervical cancer",
+              "as_of": "2026-02-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2233906"
+            },
+            {
+              "key": "uwin",
+              "claim": "U-WIN digital immunisation platform",
+              "value": "Registers every pregnant woman and child; over 11 crore children registered by February 2026",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "mr-target",
+              "claim": "Measles and rubella elimination target",
+              "value": "2026; WHO assessments in 2026 indicated it would be missed",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Health and Family Welfare; WHO"
+            },
+            {
+              "key": "nobel-med-2026",
+              "claim": "Nobel Prize in Physiology or Medicine, 2026",
+              "value": "Karl Deisseroth, Peter Hegemann and Georg Nagel, for optogenetics",
+              "as_of": "2026-10-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Nobel Assembly at Karolinska Institutet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Vaccination gives passive immunity. (2) Oral polio vaccine contains live attenuated virus. (3) Antibodies are produced by T lymphocytes. How many are correct?",
+          "steps": [
+            "Statement 1: the body makes its own antibodies after a vaccine, so it is active immunity. Wrong.",
+            "Statement 2: Sabin's oral vaccine is live attenuated; Salk's injectable vaccine is killed. Correct.",
+            "Statement 3: B lymphocytes make antibodies. Wrong.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Active immunity",
+            "definition": "The body's own response to an antigen; slow to build; lasts years; has memory."
+          },
+          "b": {
+            "term": "Passive immunity",
+            "definition": "Ready-made antibodies from outside; acts at once; lasts weeks; no memory."
+          },
+          "difference": "Own antibodies with memory versus borrowed antibodies without.",
+          "test": "Vaccine or infection: active. Serum, anti-venom, mother's milk: passive.",
+          "common_error": "Calling anti-rabies serum a vaccine; the serum is passive, the vaccine active."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set mixing active and passive immunity; 'colostrum gives the infant active immunity' is the trap."
+            },
+            {
+              "angle": "Pair-matching of vaccine and platform: BCG-live, Covaxin-inactivated, Covishield-viral vector, ZyCoV-D-DNA; the trap swaps Covaxin and Covishield."
+            },
+            {
+              "angle": "Assertion-reason: HIV weakens immunity (A) because it destroys helper T cells (R); both true, R explains A."
+            },
+            {
+              "angle": "Chronological ordering: smallpox eradication (1980), UIP (1985), Pulse Polio (1995), polio-free certification (2014), Mission Indradhanush (December 2014)."
+            },
+            {
+              "angle": "Statement on UIP coverage: a vaccine not in the programme (for example dengue or typhoid nationally) is slipped into the list."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

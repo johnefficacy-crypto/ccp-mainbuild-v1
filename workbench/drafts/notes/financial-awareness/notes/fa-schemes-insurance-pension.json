@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fa-schemes-insurance-pension",
+  "title": "Jan Suraksha and other insurance and pension schemes",
+  "subject": "financial-awareness",
+  "topic_ref": {
+    "topic_name": "Central Government Schemes in the Financial Sector",
+    "topic_id": "c0ec6d75-0495-4bdd-b47e-1f0cb7f5f6e3",
+    "microtopic_id": "06786998-4834-4197-b8ac-20b6cd4f6991",
+    "microtopic_name": "Insurance and pension schemes"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Financial Services: PMJJBY and PMSBY rules, premium revision effective 1 June 2022",
+    "PFRDA: Atal Pension Yojana scheme details",
+    "National Health Authority: Ayushman Bharat PM-JAY guidelines"
+  ],
+  "one_line": "PMJJBY gives ₹2 lakh life cover for ₹436 a year (ages 18 to 50); PMSBY gives ₹2 lakh accident cover for ₹20 a year (18 to 70); APY guarantees ₹1,000 to ₹5,000 pension.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pmjjby",
+      "prompt": "What does PMJJBY provide and at what premium?",
+      "answer": "₹2 lakh on death from any cause; ₹436 a year.",
+      "section_key": "jan-suraksha"
+    },
+    {
+      "key": "pmsby",
+      "prompt": "What does PMSBY provide and at what premium?",
+      "answer": "₹2 lakh for accidental death or total disability, ₹1 lakh for partial disability; ₹20 a year.",
+      "section_key": "jan-suraksha"
+    },
+    {
+      "key": "ages",
+      "prompt": "What are the entry ages for PMJJBY and PMSBY?",
+      "answer": "PMJJBY 18 to 50 (cover up to 55); PMSBY 18 to 70.",
+      "section_key": "jan-suraksha"
+    },
+    {
+      "key": "launch",
+      "prompt": "When were PMJJBY, PMSBY and APY launched?",
+      "answer": "9 May 2015, at Kolkata.",
+      "section_key": "context"
+    },
+    {
+      "key": "period",
+      "prompt": "What is the cover period for PMJJBY and PMSBY?",
+      "answer": "1 June to 31 May, renewed yearly by auto-debit.",
+      "section_key": "jan-suraksha"
+    },
+    {
+      "key": "pmjay",
+      "prompt": "What cover does Ayushman Bharat PM-JAY give?",
+      "answer": "₹5 lakh per family per year for secondary and tertiary hospitalisation.",
+      "section_key": "health"
+    },
+    {
+      "key": "pmsym",
+      "prompt": "What pension does PM-SYM give?",
+      "answer": "₹3,000 a month from age 60.",
+      "section_key": "pension"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Social security through the bank account",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "On **9 May 2015** the Prime Minister launched three **Jan Suraksha** schemes at Kolkata: **PMJJBY** (life), **PMSBY** (accident) and **APY** (pension). All three work the same way: any savings-account holder in the age band enrols through the bank or post office, and the premium or contribution is **auto-debited**. They were designed to follow PMJDY. APY is covered fully in the pension-sector notes; crop insurance in the insurance note on agricultural insurance. This note is the comparison sheet."
+        }
+      ]
+    },
+    {
+      "key": "jan-suraksha",
+      "title": "PMJJBY and PMSBY",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "PMJJBY",
+            "PMSBY"
+          ],
+          "rows": [
+            [
+              "Type",
+              "One-year renewable term life cover",
+              "One-year renewable accident cover"
+            ],
+            [
+              "Benefit",
+              "₹2 lakh on death from any cause",
+              "₹2 lakh on accidental death or total permanent disability; ₹1 lakh on partial permanent disability"
+            ],
+            [
+              "Entry age",
+              "18 to 50; cover continues to 55 if enrolled earlier",
+              "18 to 70"
+            ],
+            [
+              "Annual premium",
+              "₹436 (₹330 until 31 May 2022)",
+              "₹20 (₹12 until 31 May 2022)"
+            ],
+            [
+              "Cover period",
+              "1 June to 31 May",
+              "1 June to 31 May"
+            ],
+            [
+              "Offered by",
+              "LIC and other life insurers, through banks and post offices",
+              "Public-sector and other general insurers, through banks and post offices"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A person may join each scheme through **one account only**. Under PMJJBY, death from causes other than accident is not covered during the first **30 days** after enrolment."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmjjby-premium",
+              "claim": "Annual premium under PMJJBY",
+              "value": "₹436",
+              "as_of": "2022-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "pmsby-premium",
+              "claim": "Annual premium under PMSBY",
+              "value": "₹20",
+              "as_of": "2022-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A couple, aged 35 and 32, each enrol in PMJJBY and PMSBY. What is the household's annual outgo and the maximum payable if one of them dies in a road accident?",
+          "steps": [
+            "Premium per person = 436 + 20 = ₹456.",
+            "For two persons = ₹912 a year.",
+            "Accidental death triggers both schemes: ₹2 lakh (PMJJBY, death from any cause) + ₹2 lakh (PMSBY)."
+          ],
+          "answer": "₹912 a year; ₹4 lakh to the nominee."
+        }
+      ]
+    },
+    {
+      "key": "pension",
+      "title": "Pension schemes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Entry age",
+            "Benefit",
+            "Contribution"
+          ],
+          "rows": [
+            [
+              "Atal Pension Yojana",
+              "18 to 40; not for income-tax payers since 1 October 2022",
+              "Guaranteed ₹1,000 to ₹5,000 a month from 60",
+              "By age and slab: ₹42 to ₹1,454 a month"
+            ],
+            [
+              "PM Shram Yogi Maan-dhan",
+              "18 to 40; unorganised workers earning up to ₹15,000",
+              "₹3,000 a month from 60",
+              "₹55 to ₹200 a month, matched by the Centre"
+            ],
+            [
+              "PM Kisan Maan-dhan",
+              "18 to 40; small and marginal farmers",
+              "₹3,000 a month from 60",
+              "₹55 to ₹200 a month, matched by the Centre"
+            ],
+            [
+              "Indira Gandhi National Old Age Pension",
+              "60 and above, BPL",
+              "Central share ₹200 a month; ₹500 from 80",
+              "None"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**PM Vaya Vandana Yojana**, an LIC-run assured-return pension for senior citizens, closed to new subscriptions on 31 March 2023."
+        }
+      ]
+    },
+    {
+      "key": "health",
+      "title": "Health and crop cover",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ayushman Bharat PM-JAY",
+              "text": "Launched **23 September 2018**: **₹5 lakh per family per year** for hospitalisation, cashless, at empanelled hospitals, for families identified from socio-economic census data. Since **October 2024** every citizen aged **70 and above** is covered regardless of income, with a separate ₹5 lakh top-up for the seniors of already-covered families."
+            },
+            {
+              "label": "PM Fasal Bima Yojana",
+              "text": "Crop insurance with farmer premium capped at 2% (kharif), 1.5% (rabi) and 5% (commercial and horticultural crops)."
+            },
+            {
+              "label": "Employees' State Insurance",
+              "text": "Contributory health and cash benefits for organised-sector workers earning up to ₹21,000 a month."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmjay-cover",
+              "claim": "Annual hospitalisation cover per family under AB PM-JAY",
+              "value": "₹5 lakh",
+              "as_of": "2018-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Health Authority"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "PMJJBY against PMSBY",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PMJJBY",
+            "definition": "Life cover: ₹2 lakh on death from any cause; ages 18 to 50; ₹436 a year."
+          },
+          "b": {
+            "term": "PMSBY",
+            "definition": "Accident cover: ₹2 lakh on accidental death or disability; ages 18 to 70; ₹20 a year."
+          },
+          "difference": "Cause of death covered, age band and premium all differ.",
+          "test": "Is the premium ₹20 and the upper age 70? Then PMSBY.",
+          "common_error": "Quoting the old premiums of ₹330 and ₹12, revised from 1 June 2022."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PMJJBY premium ₹436; PMSBY premium ₹20 (old ₹330 and ₹12 as distractors)."
+            },
+            {
+              "angle": "Age bands: PMJJBY 18 to 50; PMSBY 18 to 70; APY 18 to 40."
+            },
+            {
+              "angle": "Partial disability benefit under PMSBY: ₹1 lakh."
+            },
+            {
+              "angle": "Launch of the three Jan Suraksha schemes: 9 May 2015."
+            },
+            {
+              "angle": "PM-JAY cover: ₹5 lakh per family; extension to all aged 70 and above."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,393 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-ir-political-instability-coups-and-transitions",
+  "title": "Political instability, coups and transitions: terms, the Sahel coups and recent changes of government",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "International Relations and World Affairs",
+    "topic_id": "c9020c40-a185-4801-bb5b-d83f94bae8bf",
+    "microtopic_id": "ee6c5c2b-4f64-4b08-b3aa-7fdb0954d281",
+    "microtopic_name": "Political instability, coups and transitions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "African Union, Lomé Declaration (2000) and African Charter on Democracy, Elections and Governance (2007)",
+    "ECOWAS Protocol on Democracy and Good Governance (2001)",
+    "Ministry of External Affairs, annual report, briefs and press releases",
+    "Official election commission results of the countries named"
+  ],
+  "one_line": "A coup is an unconstitutional seizure of power, usually by the military; since 2020 Mali, Guinea, Burkina Faso, Niger and Gabon have had coups, while protests toppled governments in Sri Lanka, Bangladesh and Nepal.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "niger",
+      "prompt": "When was Niger's elected president removed, and by whom?",
+      "answer": "26 July 2023; Mohamed Bazoum was detained by the presidential guard under General Abdourahamane Tiani.",
+      "section_key": "africa"
+    },
+    {
+      "key": "aes",
+      "prompt": "Which States formed the Alliance of Sahel States?",
+      "answer": "Mali, Burkina Faso and Niger, in September 2023; they left ECOWAS in January 2025.",
+      "section_key": "africa"
+    },
+    {
+      "key": "myanmar",
+      "prompt": "Whom did Myanmar's 2021 coup remove?",
+      "answer": "The elected government of the National League for Democracy led by Aung San Suu Kyi, on 1 February 2021.",
+      "section_key": "asia"
+    },
+    {
+      "key": "bd2024",
+      "prompt": "What happened in Bangladesh on 5 August 2024?",
+      "answer": "Prime Minister Sheikh Hasina resigned and left the country after mass protests; Muhammad Yunus led an interim government.",
+      "section_key": "asia"
+    },
+    {
+      "key": "nepal25",
+      "prompt": "Who became Nepal's first woman Prime Minister, and when?",
+      "answer": "Sushila Karki, as interim Prime Minister, on 12 September 2025 after youth-led protests.",
+      "section_key": "asia"
+    },
+    {
+      "key": "lome",
+      "prompt": "How does the African Union respond to a coup?",
+      "answer": "It suspends the member under the Lomé Declaration of 2000 until constitutional order returns.",
+      "section_key": "terms"
+    },
+    {
+      "key": "korea",
+      "prompt": "Why was South Korea's President Yoon removed in 2025?",
+      "answer": "The Constitutional Court upheld his impeachment on 4 April 2025 over the martial-law decree of 3 December 2024.",
+      "section_key": "asia"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Coup d'état",
+              "definition": "Sudden, illegal removal of a government by a small group, usually the armed forces."
+            },
+            {
+              "term": "Junta",
+              "definition": "A military council ruling after a coup."
+            },
+            {
+              "term": "Interim or caretaker government",
+              "definition": "A temporary administration that holds office until an election."
+            },
+            {
+              "term": "Snap election",
+              "definition": "An election called earlier than due."
+            },
+            {
+              "term": "Hung parliament",
+              "definition": "No party has a majority."
+            },
+            {
+              "term": "Vote of no confidence",
+              "definition": "Removal of a government by the legislature in a parliamentary system."
+            },
+            {
+              "term": "Impeachment",
+              "definition": "Removal of a president or other official by a legal process laid down in the constitution."
+            },
+            {
+              "term": "Cohabitation",
+              "definition": "In France, a president and a prime minister from opposing camps."
+            },
+            {
+              "term": "Unconstitutional change of government",
+              "definition": "The African Union's term for coups, mercenary interventions and refusal to hand over power after losing an election."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Regional bodies react first: the African Union and ECOWAS suspend members; the Commonwealth has suspended Pakistan, Fiji, Nigeria and Zimbabwe at different times. India's practice is to deal with whoever is in effective control while calling for restoration of democratic processes, without formal 'recognition' of governments."
+        }
+      ]
+    },
+    {
+      "key": "africa",
+      "title": "Africa's coups since 2020",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Date",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "Mali",
+              "August 2020; May 2021",
+              "Colonel (later General) Assimi Goïta"
+            ],
+            [
+              "Chad",
+              "April 2021",
+              "Mahamat Déby took over on his father's death; elected 2024"
+            ],
+            [
+              "Guinea",
+              "September 2021",
+              "Mamady Doumbouya removed Alpha Condé"
+            ],
+            [
+              "Sudan",
+              "October 2021",
+              "General Burhan dissolved the civilian-military transition"
+            ],
+            [
+              "Burkina Faso",
+              "January and September 2022",
+              "Captain Ibrahim Traoré"
+            ],
+            [
+              "Niger",
+              "July 2023",
+              "General Tiani"
+            ],
+            [
+              "Gabon",
+              "August 2023",
+              "General Brice Oligui Nguema ended the Bongo family's rule; elected president in April 2025"
+            ],
+            [
+              "Madagascar",
+              "October 2025",
+              "Army unit took power after youth protests; Colonel Michael Randrianirina sworn in"
+            ],
+            [
+              "Guinea-Bissau",
+              "November 2025",
+              "Military seized power days after an election"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The belt of States from Guinea to Sudan is often called the 'coup belt'. French forces left Mali, Burkina Faso and Niger; the three turned to Russia for security help."
+            },
+            {
+              "text": "All three Sahel States are landlocked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "Asia",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Country",
+            "Event"
+          ],
+          "rows": [
+            [
+              "Myanmar",
+              "Coup of February 2021; state of emergency; elections held in phases from December 2025"
+            ],
+            [
+              "Afghanistan",
+              "Taliban entered Kabul on 15 August 2021; no State has been admitted to the UN seat on its behalf; Russia recognised the Taliban government in July 2025"
+            ],
+            [
+              "Sri Lanka",
+              "'Aragalaya' protests; President Gotabaya Rajapaksa resigned in July 2022; Anura Kumara Dissanayake elected in September 2024"
+            ],
+            [
+              "Pakistan",
+              "Imran Khan removed by a no-confidence vote in April 2022; coups earlier in 1958, 1977 and 1999"
+            ],
+            [
+              "Bangladesh",
+              "Hasina government fell in August 2024"
+            ],
+            [
+              "South Korea",
+              "Martial law declared and withdrawn in December 2024; Lee Jae-myung elected June 2025"
+            ],
+            [
+              "Syria",
+              "Assad government fell in December 2024"
+            ],
+            [
+              "Nepal",
+              "K. P. Sharma Oli resigned in September 2025 after protests over a social-media ban and corruption"
+            ],
+            [
+              "Thailand",
+              "Coups in 2006 and 2014; prime ministers removed by the Constitutional Court in 2024 and 2025"
+            ],
+            [
+              "Japan",
+              "Sanae Takaichi became the first woman Prime Minister in October 2025"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "y2026",
+      "title": "Changes of 2026",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Each entry carries its date."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ven-2026",
+              "claim": "Venezuela",
+              "value": "US forces captured Nicolás Maduro on 3 January 2026; Delcy Rodríguez sworn in as interim president on 5 January",
+              "as_of": "2026-01-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            },
+            {
+              "key": "bd-2026",
+              "claim": "Bangladesh",
+              "value": "Election of 12 February 2026: BNP alliance won over two-thirds of seats; Tarique Rahman sworn in on 17 February",
+              "as_of": "2026-02-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Election Commission of Bangladesh"
+            },
+            {
+              "key": "np-2026",
+              "claim": "Nepal",
+              "value": "Election of 5 March 2026: Rastriya Swatantra Party won 182 of 275 seats; Balendra Shah Prime Minister from 27 March",
+              "as_of": "2026-03-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Election Commission of Nepal"
+            },
+            {
+              "key": "hu-2026",
+              "claim": "Hungary",
+              "value": "Péter Magyar's Tisza won 141 of 199 seats on 12 April 2026, ending Viktor Orbán's 16 years in office",
+              "as_of": "2026-04-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Election Office of Hungary"
+            },
+            {
+              "key": "iran-leader",
+              "claim": "Iran",
+              "value": "Mojtaba Khamenei named Supreme Leader on 8 March 2026, after Ali Khamenei was killed on 28 February",
+              "as_of": "2026-03-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            },
+            {
+              "key": "latam-2026",
+              "claim": "Latin American presidential elections",
+              "value": "Peru: Keiko Fujimori (run-off 7 June); Colombia: Abelardo de la Espriella (June); Brazil: Lula re-elected (25 October)",
+              "as_of": "2026-10-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National electoral authorities"
+            },
+            {
+              "key": "us-midterm",
+              "claim": "United States mid-term elections",
+              "value": "3 November 2026: Democrats won both the House and the Senate, ending Republican control of Congress",
+              "as_of": "2026-11-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Press reports; United Nations briefings"
+            },
+            {
+              "key": "asia-2026",
+              "claim": "Japan and Thailand",
+              "value": "Both voted on 8 February 2026: LDP won two-thirds of seats under Takaichi; Anutin's Bhumjaithai came first in Thailand",
+              "as_of": "2026-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National electoral authorities"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs of country and the year of its most recent military coup: (1) Niger: 2023. (2) Myanmar: 2021. (3) Gabon: 2020. (4) Mali: 2023. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: July 2023. Correct.",
+            "Pair 2: February 2021. Correct.",
+            "Pair 3: Gabon's coup was in August 2023. Wrong.",
+            "Pair 4: Mali's were in 2020 and 2021. Wrong.",
+            "Remember the pairing 'Niger and Gabon, 2023'."
+          ],
+          "answer": "Only two pairs (1 and 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Coup d'état",
+            "definition": "Seizure of power outside the constitution, typically by soldiers."
+          },
+          "b": {
+            "term": "Impeachment or no-confidence vote",
+            "definition": "Removal of a leader through a procedure the constitution itself provides."
+          },
+          "difference": "One breaks the constitution; the other uses it.",
+          "test": "South Korea 2025 and Pakistan 2022 were constitutional removals; Niger 2023 was a coup.",
+          "common_error": "Calling every abrupt change of government a coup."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Which of the following countries have had military coups since 2020?' with Senegal, Ghana or Kenya planted."
+            },
+            {
+              "angle": "Pair-matching of leader and country: Goïta-Mali, Traoré-Burkina Faso, Tiani-Niger, Doumbouya-Guinea."
+            },
+            {
+              "angle": "Map question: which Alliance of Sahel States members are landlocked (all three) and which border Algeria (Mali, Niger)."
+            },
+            {
+              "angle": "Statement set on Bangladesh, Sri Lanka and Nepal: dates and whether the change was by protest, election or court."
+            },
+            {
+              "angle": "Chronological ordering: Myanmar coup (2021), Sri Lanka crisis (2022), Niger coup (2023), Bangladesh (2024), Nepal (2025)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

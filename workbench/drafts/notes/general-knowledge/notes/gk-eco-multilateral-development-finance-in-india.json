@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-eco-multilateral-development-finance-in-india",
+  "title": "Multilateral development finance in India",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Economy",
+    "topic_id": "40066b89-bcfd-4ffc-8a68-73158a678dc9",
+    "microtopic_id": "763871ee-abfc-483e-99ee-6e7d77de05d0",
+    "microtopic_name": "Multilateral development finance in India"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Economic Affairs, Ministry of Finance (external assistance)",
+    "World Bank; Asian Development Bank; AIIB; New Development Bank: institutional pages",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "India borrows for development from the World Bank Group, the Asian Development Bank, the Asian Infrastructure Investment Bank and the New Development Bank, and is a founding member of all four.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "wb",
+      "prompt": "Name the five institutions of the World Bank Group.",
+      "answer": "IBRD, IDA, IFC, MIGA and ICSID.",
+      "section_key": "wb"
+    },
+    {
+      "key": "icsid",
+      "prompt": "Of which World Bank Group body is India not a member?",
+      "answer": "ICSID.",
+      "section_key": "wb"
+    },
+    {
+      "key": "adb",
+      "prompt": "Where is the Asian Development Bank headquartered?",
+      "answer": "Manila, Philippines; established 1966.",
+      "section_key": "regional"
+    },
+    {
+      "key": "aiib",
+      "prompt": "Where is the AIIB headquartered, and what is India's position?",
+      "answer": "Beijing; India is the second largest shareholder and its largest borrower.",
+      "section_key": "regional"
+    },
+    {
+      "key": "ndb",
+      "prompt": "Where is the New Development Bank headquartered, and who was its first president?",
+      "answer": "Shanghai; K.V. Kamath of India.",
+      "section_key": "regional"
+    },
+    {
+      "key": "ida",
+      "prompt": "What does IDA do?",
+      "answer": "Gives concessional loans and grants to the poorest countries; the 'soft loan window'.",
+      "section_key": "wb"
+    },
+    {
+      "key": "bw",
+      "prompt": "Which institutions were born at Bretton Woods in 1944?",
+      "answer": "The IMF and the IBRD (World Bank).",
+      "section_key": "wb"
+    }
+  ],
+  "sections": [
+    {
+      "key": "wb",
+      "title": "World Bank Group and IMF",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Year",
+            "Function"
+          ],
+          "rows": [
+            [
+              "**IBRD** (International Bank for Reconstruction and Development)",
+              "1944",
+              "Loans to middle-income and creditworthy low-income countries"
+            ],
+            [
+              "**IDA** (International Development Association)",
+              "1960",
+              "Interest-free credits and grants to the poorest countries"
+            ],
+            [
+              "**IFC** (International Finance Corporation)",
+              "1956",
+              "Lends to and invests in the **private sector**"
+            ],
+            [
+              "**MIGA** (Multilateral Investment Guarantee Agency)",
+              "1988",
+              "Political risk insurance for investors"
+            ],
+            [
+              "**ICSID**",
+              "1966",
+              "Settlement of investment disputes"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Headquarters: **Washington, DC**. 'World Bank' strictly means **IBRD and IDA**."
+            },
+            {
+              "text": "India is a founding member of the IBRD, IDA and IFC and a member of MIGA; it is **not a member of ICSID**."
+            },
+            {
+              "text": "India **graduated from IDA** borrowing in 2014 and is now also a donor to IDA."
+            },
+            {
+              "text": "The World Bank's President is by convention an American; the IMF's Managing Director a European."
+            },
+            {
+              "text": "Reports: *World Development Report*, *Global Economic Prospects*."
+            },
+            {
+              "text": "The **IMF** (Washington, 1944) gives balance-of-payments support and surveillance, not project loans; India's Finance Minister is its Governor, and the RBI Governor is the alternate. India last borrowed from the IMF in 1991–93."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "World Bank-aided programmes in India (examples)",
+            "Area"
+          ],
+          "rows": [
+            [
+              "National Rural Livelihoods Project",
+              "Self-help groups"
+            ],
+            [
+              "Atal Bhujal Yojana",
+              "Groundwater management; half the outlay is a World Bank loan"
+            ],
+            [
+              "PMGSY rural roads",
+              "Connectivity"
+            ],
+            [
+              "Dam Rehabilitation and Improvement Project",
+              "Dam safety"
+            ],
+            [
+              "STARS; RAMP",
+              "School education; MSME performance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regional",
+      "title": "Regional and new banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Bank",
+            "Founded",
+            "Headquarters",
+            "India"
+          ],
+          "rows": [
+            [
+              "**Asian Development Bank**",
+              "1966",
+              "Manila",
+              "Founding member; fourth largest shareholder; Japan and the United States are the largest; the President has always been Japanese"
+            ],
+            [
+              "**Asian Infrastructure Investment Bank**",
+              "2016 (agreement 2015)",
+              "Beijing",
+              "Founding member; second largest shareholder after China; largest borrower"
+            ],
+            [
+              "**New Development Bank**",
+              "2015 (Fortaleza Declaration, 2014)",
+              "Shanghai",
+              "Set up by BRICS with equal shares for the five founders; regional office in GIFT City"
+            ],
+            [
+              "IFAD",
+              "1977",
+              "Rome",
+              "Rural poverty and smallholder farming"
+            ],
+            [
+              "European Investment Bank; KfW; AFD",
+              "—",
+              "Luxembourg; Frankfurt; Paris",
+              "European lenders to metro rail and clean energy"
+            ],
+            [
+              "JICA (bilateral)",
+              "—",
+              "Tokyo",
+              "Japan's agency; largest bilateral lender to India: Delhi Metro, Mumbai–Ahmedabad high-speed rail, freight corridor"
+            ],
+            [
+              "Green Climate Fund",
+              "2010",
+              "Songdo, South Korea",
+              "NABARD and SIDBI are accredited entities"
+            ],
+            [
+              "Global Environment Facility",
+              "1991",
+              "Washington, DC",
+              "Grants for environment projects"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mdb-heads",
+              "claim": "Heads of the main multilateral lenders",
+              "value": "World Bank: Ajay Banga; IMF: Kristalina Georgieva; ADB: Masato Kanda; NDB: Dilma Rousseff; AIIB: Zou Jiayi",
+              "as_of": "2026-01-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-30",
+              "institution": "Institutional websites"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how",
+      "title": "How external assistance works",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The **Department of Economic Affairs** (Ministry of Finance) is the nodal agency; loans to the Centre are sovereign loans."
+            },
+            {
+              "text": "States borrow through the Centre: external loans are passed on 'back-to-back', and count within the State's borrowing ceiling under **Article 293**."
+            },
+            {
+              "text": "Loans are **concessional or near-market**, long-tenor, tied to projects or to policy reforms (programme loans)."
+            },
+            {
+              "text": "Multilateral development banks also lend directly to the private sector: IFC, ADB's private sector operations, AIIB."
+            },
+            {
+              "text": "The Delhi–Meerut **RRTS** was co-financed by ADB, AIIB and NDB."
+            },
+            {
+              "text": "**NABARD** is the national implementing entity for the Adaptation Fund and the Green Climate Fund."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Which institution fits? (a) A grant-like credit to a least-developed African country; (b) an equity investment in an Indian private renewable energy company; (c) insurance to a foreign investor against expropriation; (d) a loan from a Shanghai-based bank owned by emerging economies for a State road project; (e) emergency foreign exchange for a country facing a currency crisis; (f) a Manila-based bank's loan for a metro line.",
+          "steps": [
+            "(a) IDA.",
+            "(b) IFC.",
+            "(c) MIGA.",
+            "(d) New Development Bank.",
+            "(e) IMF.",
+            "(f) Asian Development Bank."
+          ],
+          "answer": "IDA; IFC; MIGA; NDB; IMF; ADB."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "World Bank",
+            "definition": "Long-term development and project finance."
+          },
+          "b": {
+            "term": "IMF",
+            "definition": "Short-term balance-of-payments support and macroeconomic surveillance."
+          },
+          "difference": "Development versus stability.",
+          "test": "Both were created at Bretton Woods and sit in Washington.",
+          "common_error": "Saying the IMF finances dams and roads."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "ADB",
+            "definition": "Led by Japan and the United States; Manila; 1966."
+          },
+          "b": {
+            "term": "AIIB",
+            "definition": "Led by China; Beijing; 2016."
+          },
+          "difference": "Different leading shareholders and eras.",
+          "test": "India is a founder of both.",
+          "common_error": "Placing the AIIB in Shanghai, which is the NDB's seat."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does India still receive concessional aid?",
+              "a": "Very little. As a lower-middle-income country it borrows mostly on IBRD and ordinary ADB terms; concessional finance now comes mainly from Japan's JICA and from climate funds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The World Bank is headquartered in Washington, DC."
+            },
+            {
+              "angle": "IDA is the soft loan window of the World Bank Group."
+            },
+            {
+              "angle": "The Asian Development Bank is based in Manila."
+            },
+            {
+              "angle": "The New Development Bank is the BRICS bank, based in Shanghai."
+            },
+            {
+              "angle": "India is not a member of ICSID."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

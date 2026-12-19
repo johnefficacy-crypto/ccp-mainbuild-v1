@@ -1,0 +1,247 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ins-foundations-principles-of-insurance",
+  "title": "Principles of insurance: the seven tests of a valid claim",
+  "subject": "insurance",
+  "topic_ref": {
+    "topic_name": "Foundations of Insurance",
+    "topic_id": "031d5ef4-a916-4526-acc9-2361a538d545",
+    "microtopic_id": "5aad7b00-f39f-4f1e-8616-2737d2774da6",
+    "microtopic_name": "Principles of insurance"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938, Section 45 (policy not to be questioned after three years)",
+    "Marine Insurance Act, 1963 (insurable interest, subrogation, contribution)",
+    "Indian Contract Act, 1872, Section 30 (wagering agreements void)"
+  ],
+  "one_line": "Insurance rests on utmost good faith, insurable interest, indemnity, subrogation, contribution, proximate cause and loss minimisation; indemnity and its corollaries do not apply to life insurance.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ubf",
+      "prompt": "What does utmost good faith require?",
+      "answer": "Both parties must disclose all material facts, whether asked or not.",
+      "section_key": "principles"
+    },
+    {
+      "key": "ii-life",
+      "prompt": "When must insurable interest exist in life insurance?",
+      "answer": "At the time the policy is taken.",
+      "section_key": "interest"
+    },
+    {
+      "key": "ii-marine",
+      "prompt": "When must insurable interest exist in marine insurance?",
+      "answer": "At the time of the loss.",
+      "section_key": "interest"
+    },
+    {
+      "key": "ii-fire",
+      "prompt": "When must insurable interest exist in fire insurance?",
+      "answer": "Both when the policy is taken and at the time of loss.",
+      "section_key": "interest"
+    },
+    {
+      "key": "indemnity",
+      "prompt": "Which contracts are not contracts of indemnity?",
+      "answer": "Life insurance and personal accident insurance; they pay an agreed sum.",
+      "section_key": "principles"
+    },
+    {
+      "key": "s45",
+      "prompt": "After how long can a life policy not be questioned on any ground?",
+      "answer": "Three years from issue, commencement of risk, revival or rider date, whichever is later (Section 45).",
+      "section_key": "principles"
+    },
+    {
+      "key": "average",
+      "prompt": "What does the average clause do?",
+      "answer": "In under-insurance, the claim is reduced in the ratio of sum insured to actual value.",
+      "section_key": "applied"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why principles matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An insurance policy is a contract, so offer, acceptance, consideration, capacity and lawful object apply. It is also a special contract: the insurer prices a risk it cannot inspect fully, and the insured could profit from a loss. The **principles of insurance** are the rules courts and insurers use to keep the contract fair and to separate insurance from a **wager**, which is void under **Section 30 of the Indian Contract Act, 1872**."
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "The seven principles",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Utmost good faith (uberrimae fidei)",
+              "definition": "Each party must disclose every **material fact**, one that would influence a prudent insurer in accepting or pricing the risk. Traced to Carter v. Boehm (1766). Under **Section 45 of the Insurance Act**, a life policy cannot be called in question on any ground after **three years**."
+            },
+            {
+              "term": "Insurable interest",
+              "definition": "The insured must stand to suffer a financial loss if the event happens. Without it the contract is a wager."
+            },
+            {
+              "term": "Indemnity",
+              "definition": "The insured is restored to the financial position just before the loss, no better and no worse. Applies to property, marine and liability insurance; **not** to life or personal accident."
+            },
+            {
+              "term": "Subrogation",
+              "definition": "After paying the claim, the insurer steps into the insured's shoes and may recover from the third party responsible. A corollary of indemnity."
+            },
+            {
+              "term": "Contribution",
+              "definition": "Where the same risk is insured with two or more insurers, each bears a rateable share; the insured cannot recover more than the loss. A corollary of indemnity."
+            },
+            {
+              "term": "Proximate cause (causa proxima)",
+              "definition": "The insurer is liable only if the dominant, effective cause of the loss is an insured peril, not merely the last event in time."
+            },
+            {
+              "term": "Loss minimisation (mitigation)",
+              "definition": "The insured must act as a prudent uninsured person would to limit the loss."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "interest",
+      "title": "When insurable interest must exist",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "At inception",
+            "At time of loss"
+          ],
+          "rows": [
+            [
+              "Life",
+              "Required",
+              "Not required"
+            ],
+            [
+              "Fire and other property",
+              "Required",
+              "Required"
+            ],
+            [
+              "Marine",
+              "Not required",
+              "Required"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A person has unlimited insurable interest in his or her own life; spouses have it in each other; an employer in a key employee and a creditor in a debtor to the extent of the financial stake. In marine insurance a buyer may insure cargo before acquiring it, which is why interest is tested at the time of loss."
+        }
+      ]
+    },
+    {
+      "key": "applied",
+      "title": "Applying indemnity: average and contribution",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two calculations follow from indemnity. Under the **average clause**, an insured who under-insures is treated as his or her own insurer for the shortfall:"
+        },
+        {
+          "type": "formula",
+          "label": "Claim under the average clause",
+          "latex": "\\text{Claim} = \\text{Loss} \\times \\frac{\\text{Sum insured}}{\\text{Actual value of property}}"
+        },
+        {
+          "type": "paragraph",
+          "text": "Under **contribution**, each insurer pays in proportion to its sum insured:"
+        },
+        {
+          "type": "formula",
+          "label": "Rateable proportion",
+          "latex": "\\text{Share of insurer A} = \\text{Loss} \\times \\frac{\\text{Sum insured with A}}{\\text{Total sum insured with all insurers}}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Stock worth ₹50 lakh is insured against fire for ₹40 lakh in total: ₹30 lakh with insurer A and ₹10 lakh with insurer B. Fire destroys stock worth ₹20 lakh. What does each insurer pay?",
+          "steps": [
+            "Under-insurance: sum insured ₹40 lakh against value ₹50 lakh, so average applies.",
+            "Total claim = 20 x 40 / 50 = ₹16 lakh; the insured bears ₹4 lakh.",
+            "A's share = 16 x 30 / 40 = ₹12 lakh.",
+            "B's share = 16 x 10 / 40 = ₹4 lakh."
+          ],
+          "answer": "A pays ₹12 lakh and B pays ₹4 lakh; the insured bears ₹4 lakh."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Subrogation against contribution",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Subrogation",
+            "definition": "Insurer's right, after paying, to recover from the third party who caused the loss."
+          },
+          "b": {
+            "term": "Contribution",
+            "definition": "Insurer's right to recover a rateable share from other insurers covering the same risk."
+          },
+          "difference": "Subrogation runs against the wrongdoer; contribution against co-insurers.",
+          "test": "Is the recovery from a negligent third party or from another insurer?",
+          "common_error": "Applying either to a life policy; a life claim is paid in full under every policy held."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is life insurance not a contract of indemnity?",
+              "a": "A human life cannot be valued, so the insurer pays the agreed sum assured. That is also why subrogation and contribution do not apply and why insurable interest is needed only at inception."
+            },
+            {
+              "q": "Is insurance a contingent contract?",
+              "a": "Yes for indemnity insurance: payment depends on an uncertain event. Life insurance pays on an event certain to occur at an uncertain time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Principle that prevents profit from a loss: indemnity (distractor: insurable interest)."
+            },
+            {
+              "angle": "Insurable interest timing: life at inception, marine at loss, fire at both."
+            },
+            {
+              "angle": "Uberrimae fidei means utmost good faith; caveat emptor is the contrasting sale-of-goods rule."
+            },
+            {
+              "angle": "Principles not applicable to life insurance: indemnity, subrogation, contribution."
+            },
+            {
+              "angle": "Under-insurance and the average clause: compute the reduced claim."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

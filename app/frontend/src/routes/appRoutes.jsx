@@ -2,6 +2,7 @@ import React, {lazy } from "react";
 import { Navigate, Route } from "react-router-dom";
 import RouteErrorBoundary from "../components/RouteErrorBoundary";
 import { ProtectedRoute } from "../lib/ProtectedRoute";
+import { PAYMENTS_ENABLED } from "../shared/config/env";
 
 const CommunityScreen = lazy(() => import("../features/community/CommunityScreen"));
 const StudyGroupsScreen = lazy(() => import("../features/community/StudyGroupsScreen"));
@@ -57,6 +58,7 @@ const AttemptShellRouter = lazy(() => import("../pages/study/mocks/AttemptShellR
 const MockResult = lazy(() => import("../pages/study/mocks/MockResult"));
 const MockReview = lazy(() => import("../pages/study/mocks/MockReview"));
 const EssaySpine = lazy(() => import("../pages/study/EssaySpine"));
+const TopicPage = lazy(() => import("../pages/study/TopicPage"));
 
 export const appRouteElements = (
   <>
@@ -142,6 +144,11 @@ export const appRouteElements = (
             mounted UNDER StudyShell and inside RouteErrorBoundary, ABSENT from
             the sidebar (no-new-surface rule). Entered from the Learning hub. */}
         <Route path="english-drills" element={<EnglishDrills />} />
+        {/* Topic page (NOTES-3, N4-a): one topic's state, practice launch and
+            Learn view. Mounted UNDER StudyShell and inside RouteErrorBoundary,
+            ABSENT from the sidebar (no-new-surface rule). Entered from the
+            subject hub tree and the syllabus roadmap "Study" links. */}
+        <Route path="topics/:topicId" element={<TopicPage />} />
         {/* Backward-compatible alias: the former Error Lab route redirects to
             the canonical Improvement Lab route so existing links keep working. */}
         <Route path="error-lab" element={<Navigate to="/app/study/improvement-lab" replace />} />
@@ -178,7 +185,8 @@ export const appRouteElements = (
       <Route path="/app/ai" element={<AIChat />} />
       <Route path="/app/notifications" element={<Notifications />} />
       <Route path="/app/notifications/preferences" element={<NotificationPreferences />} />
-      <Route path="/app/pricing" element={<Pricing />} />
+      {/* MONEY-1: no plan can be bought while payments are off. */}
+      <Route path="/app/pricing" element={PAYMENTS_ENABLED ? <Pricing /> : <Navigate to="/app/today" replace />} />
     </Route>
     </Route>
   </>

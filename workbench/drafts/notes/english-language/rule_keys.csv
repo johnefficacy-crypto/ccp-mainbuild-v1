@@ -1,0 +1,28 @@
+card_code,section_key,rule_one_line,microtopic_name,typical_error_signal
+eng-rule-articles,art-a-an-sound,"a before a consonant sound, an before a vowel sound; pronunciation decides.",Preposition and article errors,an + useful/union/European; a + hour/honest/MLA
+eng-rule-articles,art-the-identified,"the for unique things, second mention and nouns made specific by what follows.",Preposition and article errors,"a/zero article before 'sun', a second mention or 'the X that …'"
+eng-rule-articles,art-the-superlative,"the before superlatives, ordinals, only and same.",Preposition and article errors,'first woman' or 'most reliable' without the; 'the most of'
+eng-rule-articles,art-geography,"the before rivers, seas, ranges and island groups; none before single lakes, peaks and most countries.",Preposition and article errors,Godavari/Himalayas without the; 'the Lake Pichola'
+eng-rule-articles,art-newspapers-instruments,the before newspapers and instruments you play; no article before games.,Preposition and article errors,"'plays tabla', 'the cricket', 'reads Indian Express'"
+eng-rule-articles,art-institutions,"the before names built from common nouns: the Supreme Court, the Reserve Bank of India.",Preposition and article errors,'Supreme Court'/'Constitution' without the; 'the NABARD'
+eng-rule-articles,art-zero-meals-games-languages,"No article before meals, games and languages used in general.",Preposition and article errors,"'the lunch', 'the chess', 'the Telugu'"
+eng-rule-articles,art-zero-general,No article before abstract or uncountable nouns used in general; never a/an.,Preposition and article errors,"'an advice', 'an equipment', 'the patience is'"
+eng-rule-articles,art-zero-institution-purpose,school/hospital/prison/bed without the for their purpose; the for the building.,Preposition and article errors,'go to the bed'; visitor 'went to prison'
+eng-rule-quantifiers,qnt-few,few = hardly any; a few = some; the few = all of a small number (countable).,"Quantifiers (few, little, much, many, some, any)",'a few' before a negative result; 'a few … he had'
+eng-rule-quantifiers,qnt-little,little = hardly any; a little = some; the little = all of a small amount (uncountable).,"Quantifiers (few, little, much, many, some, any)","'a little hope, so worried'; 'add little salt'"
+eng-rule-quantifiers,qnt-much-many,"many with countable plurals, much with uncountables; many a + singular verb.","Quantifiers (few, little, much, many, some, any)","'much complaints', 'many a candidate have'"
+eng-rule-quantifiers,qnt-some-any,"some in affirmatives and offers; any in negatives, questions and 'no matter which'.","Quantifiers (few, little, much, many, some, any)","'did not get some', 'without some', 'give me any'"
+eng-rule-quantifiers,qnt-each-every,each for two or more one by one; every for three or more; both singular.,"Quantifiers (few, little, much, many, some, any)","'every wrist', 'each of the officers have', 'every of'"
+eng-rule-quantifiers,qnt-less-fewer,"fewer with countable plurals, less with uncountables and single amounts.","Quantifiers (few, little, much, many, some, any)","'less accidents', 'fewer water', 'less than 200 farmers'"
+eng-rule-quantifiers,qnt-number-of,a number of + plural verb; the number of + singular verb.,"Quantifiers (few, little, much, many, some, any)","'a number of … was', 'the number of … have'"
+eng-rule-quantifiers,qnt-lot-of,a lot of/lots of: verb agrees with the noun after of; informal register.,"Quantifiers (few, little, much, many, some, any)","'a lot of money were', 'a great deal of volunteers'"
+eng-rule-prepositions,prp-at-on-in-time,"at for clock times, on for days and dates, in for months, years and longer periods.",Preposition and phrasal completion,"'on 9.30', 'in 4 March', 'on next Monday'"
+eng-rule-prepositions,prp-since-for,"since + starting point, for + length of time; perfect tense for actions continuing to now.",Preposition and phrasal completion,"'since six years', 'from Monday' with a perfect"
+eng-rule-prepositions,prp-by-till-until,"by = not later than; till/until = up to, with the action continuing.",Preposition and phrasal completion,'till Friday' for a deadline; 'open by ten'
+eng-rule-prepositions,prp-in-at-on-place,"in for enclosed spaces and large areas, at for points, on for surfaces and lines.",Preposition and phrasal completion,"'at Lucknow', 'in the notice board', 'in a bus'"
+eng-rule-prepositions,prp-into-onto,into/onto after verbs of movement; in/on for position; arrive in/at.,Preposition and phrasal completion,"'jumped in the river', 'arrived into Delhi'"
+eng-rule-prepositions,prp-between-among,between for two or one-to-one; among for a group; between you and me.,Preposition and phrasal completion,"'among the two', 'between the workers', 'you and I'"
+eng-rule-prepositions,prp-beside-besides,beside = next to; besides = in addition to.,Preposition and phrasal completion,"'besides the window', 'beside English'"
+eng-rule-prepositions,prp-fixed-verbs,comprise and discuss take no preposition; prefer … to; congratulate … on.,Preposition and phrasal completion,"'comprises of', 'discussed about', 'prefer … than'"
+eng-rule-prepositions,prp-fixed-adj-noun,"-ior comparatives take to; afraid of, demand for, interested in.",Preposition and phrasal completion,"'superior than', 'demand of', 'afraid from'"
+eng-rule-prepositions,prp-no-preposition,"enter, reach, attack and resemble take a direct object.",Preposition and phrasal completion,"'entered into the hall', 'reached at', 'resembles with'"

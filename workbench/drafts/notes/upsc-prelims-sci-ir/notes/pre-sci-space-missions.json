@@ -1,0 +1,390 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-space-missions",
+  "title": "Space missions: Chandrayaan, Mangalyaan, Gaganyaan and landmark world missions",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "15936c3d-59e5-45de-8658-162a6d11c3aa",
+    "microtopic_name": "Space missions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Space Research Organisation, mission pages and annual report",
+    "NASA, Artemis programme and mission pages",
+    "Department of Space, Parliament replies on Gaganyaan and future missions",
+    "Artemis Accords (2020)"
+  ],
+  "one_line": "Chandrayaan-3 soft-landed near the lunar south pole on 23 August 2023, making India the fourth country to land on the Moon and the first near its south pole; 23 August is National Space Day.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ch3",
+      "prompt": "When and where did Chandrayaan-3 land?",
+      "answer": "23 August 2023, at about 69° south; the site is named Shiv Shakti Point.",
+      "section_key": "moon"
+    },
+    {
+      "key": "ch1",
+      "prompt": "What was Chandrayaan-1's main finding?",
+      "answer": "Evidence of water molecules on the Moon (2008–09), with NASA's Moon Mineralogy Mapper on board.",
+      "section_key": "moon"
+    },
+    {
+      "key": "mom",
+      "prompt": "What records did the Mars Orbiter Mission set?",
+      "answer": "Entered Mars orbit on 24 September 2014; first Asian mission to do so and the first by any agency on a maiden attempt.",
+      "section_key": "planets"
+    },
+    {
+      "key": "sharma",
+      "prompt": "Who was the first Indian in space?",
+      "answer": "Rakesh Sharma, April 1984, on Soyuz T-11 to Salyut 7.",
+      "section_key": "human"
+    },
+    {
+      "key": "shukla",
+      "prompt": "Who was the first Indian to visit the International Space Station?",
+      "answer": "Shubhanshu Shukla, on Axiom Mission 4, 25 June to 15 July 2025.",
+      "section_key": "human"
+    },
+    {
+      "key": "gagan",
+      "prompt": "What is the Gaganyaan plan?",
+      "answer": "Three crew to a 400 km orbit for up to three days, returning to a sea landing; launched on human-rated LVM3.",
+      "section_key": "human"
+    },
+    {
+      "key": "apollo",
+      "prompt": "When did humans first land on the Moon?",
+      "answer": "20 July 1969, Apollo 11: Neil Armstrong and Buzz Aldrin.",
+      "section_key": "world"
+    }
+  ],
+  "sections": [
+    {
+      "key": "moon",
+      "title": "Chandrayaan series",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Launch; vehicle",
+            "Outcome"
+          ],
+          "rows": [
+            [
+              "Chandrayaan-1",
+              "22 October 2008; PSLV-C11",
+              "Orbiter; Moon Impact Probe struck near the south pole on 14 November 2008; found water molecules; lost contact August 2009"
+            ],
+            [
+              "Chandrayaan-2",
+              "22 July 2019; GSLV Mk III",
+              "Orbiter still working; Vikram lander crashed on 7 September 2019"
+            ],
+            [
+              "Chandrayaan-3",
+              "14 July 2023; LVM3-M4",
+              "Vikram lander and Pragyan rover operated for one lunar day; found sulphur in south-polar soil; measured near-surface temperature"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Countries that have soft-landed on the Moon: Soviet Union, United States, China, India, Japan (SLIM, January 2024)."
+            },
+            {
+              "text": "The south polar region interests agencies because permanently shadowed craters may hold water ice."
+            },
+            {
+              "text": "Chandrayaan-2's crash site is Tiranga Point; Chandrayaan-1's impact point is Jawahar Point."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "planets",
+      "title": "Sun, Mars and beyond",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Date",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Mars Orbiter Mission (Mangalyaan)",
+              "Launched 5 November 2013 on PSLV-C25",
+              "Cost about ₹450 crore; designed for six months, worked till 2022"
+            ],
+            [
+              "Aditya-L1",
+              "Launched 2 September 2023",
+              "First Indian solar observatory; at L1 since 6 January 2024"
+            ],
+            [
+              "Venus Orbiter Mission",
+              "Approved September 2024",
+              "To study Venus's atmosphere and surface"
+            ],
+            [
+              "Chandrayaan-4",
+              "Approved September 2024",
+              "Lunar sample return using two LVM3 launches and docking"
+            ],
+            [
+              "Chandrayaan-5 (LUPEX)",
+              "With Japan's JAXA",
+              "Lander from ISRO, rover from JAXA; polar water"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "future-dates",
+              "claim": "Target dates for approved missions",
+              "value": "Venus Orbiter March 2028; Chandrayaan-4 about 2027–28; Chandrayaan-5 2028–29",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Space"
+            },
+            {
+              "key": "bas",
+              "claim": "Bharatiya Antariksh Station",
+              "value": "First module targeted for 2028; full station by 2035; Indian landing on the Moon by 2040",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Space"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "human",
+      "title": "Human spaceflight",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gaganyaan",
+              "text": "Approved 2018. Test Vehicle flight TV-D1 proved the crew escape system on 21 October 2023. Uncrewed flights carrying the humanoid **Vyommitra** precede the crewed one."
+            },
+            {
+              "label": "Astronaut-designates",
+              "text": "Group Captains Prasanth Balakrishnan Nair, Ajit Krishnan, Angad Pratap and Shubhanshu Shukla, named in February 2024."
+            },
+            {
+              "label": "Axiom-4",
+              "text": "Shukla flew as mission pilot on a SpaceX Crew Dragon; about 18 days on the station."
+            },
+            {
+              "label": "Indian-origin astronauts",
+              "text": "Kalpana Chawla (died in the Columbia accident, 1 February 2003) and Sunita Williams flew for NASA."
+            },
+            {
+              "label": "Stations",
+              "text": "International Space Station: first module 1998, continuously crewed since November 2000, planned retirement around 2030. China's Tiangong has been complete since 2022."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gaganyaan-g1",
+              "claim": "Gaganyaan first uncrewed orbital flight (G1)",
+              "value": "Not yet flown as of mid-December 2026; first crewed flight officially targeted for 2027",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Indian Space Research Organisation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Landmark world missions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mission",
+            "Agency; year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Sputnik 1",
+              "Soviet Union; 4 October 1957",
+              "First artificial satellite"
+            ],
+            [
+              "Vostok 1",
+              "Soviet Union; 12 April 1961",
+              "Yuri Gagarin, first human in space"
+            ],
+            [
+              "Apollo 11",
+              "NASA; July 1969",
+              "First crewed lunar landing"
+            ],
+            [
+              "Voyager 1",
+              "NASA; 1977",
+              "Farthest human-made object; in interstellar space since 2012"
+            ],
+            [
+              "Chang'e-4; Chang'e-6",
+              "China; 2019; 2024",
+              "First landing on the far side; first far-side samples"
+            ],
+            [
+              "Parker Solar Probe",
+              "NASA; 2018",
+              "Closest approach to the Sun, December 2024"
+            ],
+            [
+              "Perseverance",
+              "NASA; landed February 2021",
+              "Mars rover with the Ingenuity helicopter; Jezero crater"
+            ],
+            [
+              "DART",
+              "NASA; 2022",
+              "Changed the orbit of asteroid moonlet Dimorphos"
+            ],
+            [
+              "OSIRIS-REx",
+              "NASA; 2023",
+              "Returned samples from asteroid Bennu"
+            ],
+            [
+              "Europa Clipper; JUICE",
+              "NASA 2024; ESA 2023",
+              "Icy moons of Jupiter"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Artemis** is NASA's programme to return humans to the Moon. Artemis I (2022) was uncrewed. India signed the **Artemis Accords** in June 2023."
+            },
+            {
+              "text": "The Outer Space Treaty of 1967 bars national appropriation of celestial bodies and weapons of mass destruction in orbit; India is a party."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "artemis2",
+              "claim": "Artemis II",
+              "value": "Crewed lunar fly-by, launched 1 April 2026, splashdown 10 April 2026; four astronauts",
+              "as_of": "2026-04-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NASA"
+            },
+            {
+              "key": "artemis3",
+              "claim": "Artemis III plan",
+              "value": "Re-planned as a 2027 docking test in Earth orbit; first landing moved to Artemis IV, 2028",
+              "as_of": "2026-10-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "NASA"
+            },
+            {
+              "key": "tianwen2",
+              "claim": "China's Tianwen-2",
+              "value": "Collected samples from asteroid Kamo'oalewa in December 2026; return due late 2027",
+              "as_of": "2026-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "China National Space Administration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Chandrayaan-2's orbiter failed along with its lander. (2) India is the first country to soft-land near the lunar south pole. (3) The Mars Orbiter Mission was launched on a GSLV. How many are correct?",
+          "steps": [
+            "Statement 1: only the lander was lost; the orbiter still works. Wrong.",
+            "Statement 2: correct, with Chandrayaan-3.",
+            "Statement 3: it flew on PSLV-C25. Wrong; the vehicle is a favourite trap.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 2)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chandrayaan-2",
+            "definition": "2019; orbiter, lander and rover; orbiter succeeded, landing failed."
+          },
+          "b": {
+            "term": "Chandrayaan-3",
+            "definition": "2023; lander and rover with a propulsion module, no orbiter; landing succeeded."
+          },
+          "difference": "Chandrayaan-3 carried no orbiter and landed safely.",
+          "test": "Shiv Shakti Point belongs to Chandrayaan-3; Tiranga Point to Chandrayaan-2.",
+          "common_error": "Saying Chandrayaan-3 found water on the Moon; that was Chandrayaan-1."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Chandrayaan missions; findings and outcomes are moved between Chandrayaan-1, 2 and 3."
+            },
+            {
+              "angle": "Pair-matching of mission and target: Aditya-L1-Sun, XPoSat-X-ray sources, Mangalyaan-Mars, Parker-Sun, Europa Clipper-Jupiter's moon."
+            },
+            {
+              "angle": "Chronological ordering: Chandrayaan-1 (2008), Mangalyaan (2013), Chandrayaan-2 (2019), Chandrayaan-3 and Aditya-L1 (2023)."
+            },
+            {
+              "angle": "Statement on firsts: 'India was the first to land on the far side of the Moon' is the trap; that was China's Chang'e-4."
+            },
+            {
+              "angle": "Statement on human spaceflight: Rakesh Sharma (1984, Soviet craft) against Shubhanshu Shukla (2025, first Indian on the ISS)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

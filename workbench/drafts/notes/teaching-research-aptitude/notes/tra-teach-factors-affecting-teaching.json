@@ -1,0 +1,259 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-teach-factors-affecting-teaching",
+  "title": "Factors affecting teaching",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Teaching Aptitude",
+    "topic_id": "8e658a20-2b38-43e2-8c3d-285cb5c2ffbc",
+    "microtopic_id": "3a2b9e03-1a6f-4119-b5f7-32cfda6b8460",
+    "microtopic_name": "Factors affecting teaching"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit I Teaching Aptitude (National Testing Agency)",
+    "Ned A. Flanders, Analyzing Teaching Behavior (1970)",
+    "R. Rosenthal and L. Jacobson, Pygmalion in the Classroom (1968)",
+    "S.K. Mangal, Essentials of Educational Technology; J.C. Aggarwal, Principles, Methods and Techniques of Teaching"
+  ],
+  "one_line": "Teaching outcomes depend on six factor groups named in the syllabus: teacher, learner, support material, instructional facilities, learning environment and institution; Flanders' ten categories measure classroom interaction.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "six",
+      "prompt": "Name the six factor groups affecting teaching in the syllabus.",
+      "answer": "Teacher, learner, support material, instructional facilities, learning environment and institution.",
+      "section_key": "factors"
+    },
+    {
+      "key": "fiacs",
+      "prompt": "How many categories does the Flanders system have?",
+      "answer": "Ten: seven teacher talk, two student talk, one silence or confusion.",
+      "section_key": "interaction"
+    },
+    {
+      "key": "interval",
+      "prompt": "At what interval are Flanders observations recorded?",
+      "answer": "Every three seconds, giving a matrix of category pairs.",
+      "section_key": "interaction"
+    },
+    {
+      "key": "indirect",
+      "prompt": "Which Flanders categories are indirect teacher influence?",
+      "answer": "1 accepts feelings, 2 praises or encourages, 3 accepts or uses student ideas, 4 asks questions.",
+      "section_key": "interaction"
+    },
+    {
+      "key": "pygmalion",
+      "prompt": "What is the Pygmalion effect?",
+      "answer": "Higher teacher expectations raise student performance; Rosenthal and Jacobson, 1968.",
+      "section_key": "factors"
+    },
+    {
+      "key": "hawthorne",
+      "prompt": "What is the Hawthorne effect?",
+      "answer": "People change behaviour because they know they are being observed; from Western Electric studies (1924 to 1932).",
+      "section_key": "factors"
+    },
+    {
+      "key": "climate",
+      "prompt": "Which classroom climate suits higher learning best?",
+      "answer": "Democratic: shared decisions, open questioning, teacher as facilitator.",
+      "section_key": "factors"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the factors matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Learning is the product of many interacting variables, not of the teacher alone. NTA frames this unit as six groups of factors; questions ask which factor a given example belongs to and which is the most decisive (usually the **teacher** for teaching and the **learner's motivation** for learning)."
+        }
+      ]
+    },
+    {
+      "key": "factors",
+      "title": "The six factor groups",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Factor",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**Teacher**",
+              "Subject mastery, communication, personality, attitude, expectations, training, reflective practice"
+            ],
+            [
+              "**Learner**",
+              "Motivation, readiness, intelligence, prior knowledge, health, socio-economic background, self-concept"
+            ],
+            [
+              "**Support material**",
+              "Textbooks, e-content, audio-visual aids, study material, question banks"
+            ],
+            [
+              "**Instructional facilities**",
+              "Classrooms, laboratories, library, projectors, internet, ICT tools"
+            ],
+            [
+              "**Learning environment**",
+              "Class size, seating, light, ventilation, noise, emotional climate, peer culture"
+            ],
+            [
+              "**Institution**",
+              "Policies, leadership, workload, autonomy, academic calendar, evaluation system, resources"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Classroom climate",
+              "text": "Kurt Lewin, Lippitt and White (1939): **authoritarian, democratic, laissez-faire** leadership; democratic climate gives the best sustained work."
+            },
+            {
+              "label": "Expectancy",
+              "text": "**Pygmalion effect**: high expectations raise performance; the reverse is the **golem effect**."
+            },
+            {
+              "label": "Observation",
+              "text": "**Hawthorne effect**: being studied changes behaviour, a threat to classroom research."
+            },
+            {
+              "label": "Teacher behaviour",
+              "text": "David G. Ryans (1960) rated teachers on three pairs: warm versus aloof, responsible and businesslike versus careless, stimulating versus dull."
+            },
+            {
+              "label": "Institutional support",
+              "text": "Academic autonomy, a fair workload, regular faculty development (induction, refresher and orientation programmes), a working library and a supportive head of department shape what a teacher can do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "interaction",
+      "title": "Measuring classroom interaction: Flanders",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Ned **Flanders' Interaction Analysis Category System (FIACS)** codes verbal interaction every **3 seconds** into **10 categories**, then builds a 10 × 10 matrix to show whether the teacher is direct or indirect."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Group",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "1 to 4",
+              "Teacher talk, **indirect**",
+              "Accepts feelings; praises or encourages; accepts or uses student ideas; asks questions"
+            ],
+            [
+              "5 to 7",
+              "Teacher talk, **direct**",
+              "Lectures; gives directions; criticises or justifies authority"
+            ],
+            [
+              "8",
+              "Student talk",
+              "Response to teacher"
+            ],
+            [
+              "9",
+              "Student talk",
+              "Initiation by student"
+            ],
+            [
+              "10",
+              "—",
+              "Silence or confusion"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a 30-minute class an observer records 600 tallies: 420 in categories 1 to 7, 150 in 8 and 9, 30 in 10. What share of the time was teacher talk, and what does it suggest?",
+          "steps": [
+            "Teacher talk = categories 1 to 7 = 420.",
+            "Share = 420 ÷ 600 = 0.70 = **70%**.",
+            "Student talk = 150 ÷ 600 = 25%; silence 5%.",
+            "Teacher talk dominating at about two-thirds or more is the pattern Flanders reported as typical, sometimes called the rule of two-thirds."
+          ],
+          "answer": "Teacher talk 70%: a teacher-dominated class; more category 3 and 4 behaviour would raise student talk."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pygmalion effect",
+            "definition": "Performance rises because the teacher expects it to rise."
+          },
+          "b": {
+            "term": "Hawthorne effect",
+            "definition": "Performance changes because people know they are being observed."
+          },
+          "difference": "Expectation versus observation.",
+          "test": "Ask what caused the change: belief about ability or awareness of study.",
+          "common_error": "Using Hawthorne for teacher-expectation scenarios."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which factor matters most?",
+              "a": "NTA keys usually name the teacher as the most decisive factor in teaching and the learner's motivation as the most decisive in learning. Support material and facilities help only when the teacher uses them with purpose."
+            },
+            {
+              "q": "Is class size a learner factor?",
+              "a": "No. Class size belongs to the learning environment (or institution, if it is a policy). Learner factors are attributes of the student such as motivation and readiness."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Classify examples into factor groups: 'poor ventilation' is environment, 'low motivation' is learner."
+            },
+            {
+              "angle": "Flanders: count of categories (10) and which are indirect (1 to 4); distractors place questioning under direct talk."
+            },
+            {
+              "angle": "Assertion–reason: democratic climate improves learning because it encourages participation."
+            },
+            {
+              "angle": "Match effect with researcher: Pygmalion–Rosenthal and Jacobson; climate study–Lewin, Lippitt and White."
+            },
+            {
+              "angle": "Statement set: 'the most important factor in teaching effectiveness is the teacher' is usually marked correct."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

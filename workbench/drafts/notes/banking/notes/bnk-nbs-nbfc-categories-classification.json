@@ -1,0 +1,280 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-nbs-nbfc-categories-classification",
+  "title": "NBFC categories and classification",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Non-Banking System",
+    "topic_id": "17c9e81a-fd60-4769-9c48-5f3caaf659b0",
+    "microtopic_id": "91288b32-bdf0-4648-a531-95dc54757cac",
+    "microtopic_name": "NBFC categories and classification"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934, Chapter IIIB (Sections 45H to 45QB)",
+    "RBI Scale Based Regulation: A Revised Regulatory Framework for NBFCs, 22 October 2021, and Master Direction – NBFC – Scale Based Regulation, 19 October 2023",
+    "RBI circular on harmonisation of NBFC categories (NBFC-ICC), 22 February 2019",
+    "RBI Master Directions for NBFC-P2P (2017), NBFC-AA (2016) and Core Investment Companies (2016)"
+  ],
+  "one_line": "NBFCs are classified three ways: by liabilities (deposit-taking or not), by activity (such as ICC, MFI, IFC, CIC, P2P, Account Aggregator) and, since 2022, by layer under scale-based regulation.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "icc",
+      "prompt": "Which three categories were merged into NBFC-ICC in 2019?",
+      "answer": "Asset Finance Companies, Loan Companies and Investment Companies.",
+      "section_key": "activity"
+    },
+    {
+      "key": "mfi",
+      "prompt": "What qualifying-asset share must an NBFC-MFI hold?",
+      "answer": "60% of total assets in microfinance loans (75% before 2025).",
+      "section_key": "activity"
+    },
+    {
+      "key": "ifc",
+      "prompt": "What share of assets must an NBFC-IFC deploy in infrastructure loans?",
+      "answer": "At least 75% of total assets.",
+      "section_key": "activity"
+    },
+    {
+      "key": "cic",
+      "prompt": "What must a Core Investment Company hold in group companies?",
+      "answer": "At least 90% of net assets in group companies, of which at least 60% in equity.",
+      "section_key": "activity"
+    },
+    {
+      "key": "p2p",
+      "prompt": "What is the cap on a lender's exposure across all P2P platforms?",
+      "answer": "₹50 lakh; a borrower may borrow at most ₹10 lakh across all platforms.",
+      "section_key": "activity"
+    },
+    {
+      "key": "aa",
+      "prompt": "What does an NBFC-Account Aggregator do?",
+      "answer": "Moves a customer's financial data between institutions with the customer's consent; it cannot store or use the data.",
+      "section_key": "activity"
+    },
+    {
+      "key": "liab",
+      "prompt": "What are the two classes of NBFC by liabilities?",
+      "answer": "Deposit-taking (NBFC-D) and non-deposit-taking (NBFC-ND).",
+      "section_key": "three"
+    }
+  ],
+  "sections": [
+    {
+      "key": "three",
+      "title": "Three ways to classify",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Classes"
+          ],
+          "rows": [
+            [
+              "Liabilities",
+              "**NBFC-D** (deposit-taking) and **NBFC-ND** (non-deposit-taking)"
+            ],
+            [
+              "Activity",
+              "ICC, MFI, IFC, IDF, CIC, Factor, P2P, AA, MGC, HFC, SPD, NOFHC"
+            ],
+            [
+              "Size and risk (since 1 October 2022)",
+              "Base, Middle, Upper and Top layers under scale-based regulation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Before 2022, non-deposit NBFCs with assets of ₹500 crore or more were 'systemically important' (NBFC-ND-SI). That label was replaced by the layers, covered in the scale-based regulation note of this subject."
+        }
+      ]
+    },
+    {
+      "key": "activity",
+      "title": "Activity-based categories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "What it does",
+            "Key test"
+          ],
+          "rows": [
+            [
+              "**NBFC-ICC** (Investment and Credit Company)",
+              "General lending and investment; vehicle, gold and consumer loans",
+              "Merged AFC, LC and IC from **February 2019**"
+            ],
+            [
+              "**NBFC-MFI**",
+              "Collateral-free loans to low-income households",
+              "**60%** qualifying assets; household income up to ₹3 lakh"
+            ],
+            [
+              "**NBFC-IFC**",
+              "Infrastructure lending",
+              "**75%** of assets in infrastructure loans; NOF ₹300 crore"
+            ],
+            [
+              "**IDF-NBFC**",
+              "Refinances infrastructure projects",
+              "Raises long-term funds through bonds"
+            ],
+            [
+              "**CIC**",
+              "Holding company of a group",
+              "**90%** of net assets in group companies; **60%** in equity"
+            ],
+            [
+              "**NBFC-Factor**",
+              "Buys receivables",
+              "At least **50%** of assets and income from factoring"
+            ],
+            [
+              "**NBFC-P2P**",
+              "Online platform matching lenders and borrowers; does not lend itself",
+              "Lender cap ₹50 lakh; borrower cap ₹10 lakh across platforms"
+            ],
+            [
+              "**NBFC-AA**",
+              "Consent-based data sharing",
+              "Cannot read, store or sell data"
+            ],
+            [
+              "**HFC**",
+              "Housing loans",
+              "**60%** of assets in housing finance"
+            ],
+            [
+              "**SPD**",
+              "Standalone primary dealer in government securities",
+              "Underwrites G-sec auctions"
+            ],
+            [
+              "**MGC**",
+              "Mortgage guarantee company",
+              "Guarantees home loans"
+            ],
+            [
+              "**NOFHC**",
+              "Holds a bank and group financial companies",
+              "Non-operative holding company"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mfi-qa",
+              "claim": "Qualifying assets requirement for NBFC-MFIs",
+              "value": "60% of total assets (reduced from 75%)",
+              "as_of": "2025-06-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "nof-icc",
+              "claim": "Minimum net owned fund for NBFC-ICC, MFI and Factor",
+              "value": "₹10 crore by 31 March 2027 (₹5 crore by 31 March 2025)",
+              "as_of": "2022-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Classify each: (a) a gold-loan company, (b) a company that lends only to power projects with 80% of assets in such loans, (c) a holding company with 92% of net assets in group firms, (d) an app that matches individual lenders with borrowers.",
+          "steps": [
+            "(a) General lending, so **NBFC-ICC**.",
+            "(b) More than 75% of assets in infrastructure loans, so **NBFC-IFC** (if it meets NOF).",
+            "(c) 92% in group companies passes the 90% test, so **CIC** (registration needed only if assets are ₹100 crore or more and it uses public funds).",
+            "(d) A platform, not a lender, so **NBFC-P2P**."
+          ],
+          "answer": "ICC, IFC, CIC and P2P."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NBFC-IFC",
+            "definition": "Lends to infrastructure; at least 75% of assets in infrastructure loans."
+          },
+          "b": {
+            "term": "IDF-NBFC",
+            "definition": "Refinances existing infrastructure loans using long-term bond money."
+          },
+          "difference": "IFC lends first; IDF refinances later.",
+          "test": "Ask whether the project is new or already operating.",
+          "common_error": "Treating the two as one category."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a mutual fund or insurer an NBFC?",
+              "a": "No. They are financial companies, but SEBI and IRDAI regulate them, and the RBI exempts them from NBFC registration. The same applies to stock brokers and merchant bankers."
+            },
+            {
+              "q": "Which categories are run by Government companies?",
+              "a": "Several large IFCs are Government companies: **Power Finance Corporation**, **REC Ltd** and **IREDA** are NBFC-IFCs, and **IIFCL** is an NBFC as well. They follow the same RBI rules as private NBFCs of their category, with some time-bound relaxations."
+            },
+            {
+              "q": "Can an NBFC change its category?",
+              "a": "Yes, with RBI approval, if its assets and income now meet the other category's test. For example, an NBFC-ICC whose microfinance loans cross the qualifying-asset share must register as an NBFC-MFI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Merged into NBFC-ICC in 2019: AFC, LC, IC (distractors: MFI, IFC)."
+            },
+            {
+              "angle": "Which NBFC does not lend: P2P platform and Account Aggregator."
+            },
+            {
+              "angle": "CIC test: 90% of net assets in group companies."
+            },
+            {
+              "angle": "IFC: 75% of assets in infrastructure loans (distractors: 50%, 60%)."
+            },
+            {
+              "angle": "Abbreviation: NOFHC = Non-Operative Financial Holding Company."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

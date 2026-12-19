@@ -1,0 +1,391 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-ifi-imf-quota-sdr-facilities",
+  "title": "International Monetary Fund: quota, SDR, facilities",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "International Financial Institutions",
+    "topic_id": "bdd3a6b6-b866-495f-bd58-7e7f38246f1b",
+    "microtopic_id": "ebff9225-240b-4f49-8716-356e97765194",
+    "microtopic_name": "International Monetary Fund — quota, SDR, facilities"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IMF, Articles of Agreement",
+    "IMF factsheets: IMF Quotas; Special Drawing Rights; IMF Lending",
+    "IMF Board of Governors Resolution on the Sixteenth General Review of Quotas (15 December 2023)"
+  ],
+  "one_line": "The IMF lends to members with balance of payments problems; each member's quota fixes its subscription, votes and borrowing access, and the SDR is the Fund's reserve asset and unit of account.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "founded",
+      "prompt": "When and where was the IMF conceived?",
+      "answer": "At the Bretton Woods conference, July 1944; it came into existence on 27 December 1945 and began operations in 1947.",
+      "section_key": "basics"
+    },
+    {
+      "key": "quota",
+      "prompt": "What does a member's quota determine?",
+      "answer": "Its subscription, its voting power, its access to IMF financing and its share of SDR allocations.",
+      "section_key": "quota"
+    },
+    {
+      "key": "formula",
+      "prompt": "What are the quota formula variables and weights?",
+      "answer": "GDP 50%, openness 30%, economic variability 15%, international reserves 5%.",
+      "section_key": "quota"
+    },
+    {
+      "key": "sdr",
+      "prompt": "What is the SDR?",
+      "answer": "An international reserve asset created by the IMF in 1969; its value is based on a basket of five currencies.",
+      "section_key": "sdr"
+    },
+    {
+      "key": "basket",
+      "prompt": "Which currencies are in the SDR basket?",
+      "answer": "US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
+      "section_key": "sdr"
+    },
+    {
+      "key": "majority",
+      "prompt": "What majority is needed for major IMF decisions?",
+      "answer": "85% of total voting power, which gives the United States a veto.",
+      "section_key": "quota"
+    },
+    {
+      "key": "eff",
+      "prompt": "Which facility addresses medium-term structural BoP problems?",
+      "answer": "The Extended Fund Facility (EFF).",
+      "section_key": "facilities"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "Basics",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Conceived at **Bretton Woods, New Hampshire, in July 1944** with the World Bank; Articles of Agreement in force **27 December 1945**; operations began **1 March 1947**."
+            },
+            {
+              "label": "Headquarters",
+              "text": "Washington, D.C."
+            },
+            {
+              "label": "Members",
+              "text": "**191** countries; **India is a founder member**."
+            },
+            {
+              "label": "Purposes",
+              "text": "International monetary cooperation, exchange rate stability, balanced growth of trade, a multilateral system of payments, and temporary financing for members with balance of payments difficulties."
+            },
+            {
+              "label": "Three functions",
+              "text": "**Surveillance** (Article IV consultations), **lending**, and **capacity development** (technical assistance and training)."
+            },
+            {
+              "label": "Governance",
+              "text": "Board of Governors (one governor per member, usually the finance minister or central bank governor); the **IMFC** advises it; a 25-member **Executive Board** runs daily business, chaired by the **Managing Director**."
+            },
+            {
+              "label": "Reports",
+              "text": "World Economic Outlook, Global Financial Stability Report, Fiscal Monitor, External Sector Report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "quota",
+      "title": "Quotas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **quota** is a member's capital subscription, denominated in SDRs and broadly reflecting its relative size in the world economy."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Quota determines",
+            "How"
+          ],
+          "rows": [
+            [
+              "Subscription",
+              "Up to 25% paid in SDRs or widely accepted currencies (the **reserve tranche**); the rest in the member's own currency"
+            ],
+            [
+              "Voting power",
+              "Basic votes (equal for all) plus one vote per SDR 100,000 of quota"
+            ],
+            [
+              "Access to financing",
+              "Borrowing limits are set as multiples of quota"
+            ],
+            [
+              "SDR allocations",
+              "Distributed in proportion to quotas"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Quota formula variable",
+            "Weight"
+          ],
+          "rows": [
+            [
+              "GDP (blend: 60% at market exchange rates, 40% at PPP)",
+              "50%"
+            ],
+            [
+              "Openness",
+              "30%"
+            ],
+            [
+              "Economic variability",
+              "15%"
+            ],
+            [
+              "International reserves",
+              "5%"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reviews",
+              "text": "General Reviews of Quotas are held at least every five years; changes need an **85% majority**."
+            },
+            {
+              "label": "14th Review (2010, effective 2016)",
+              "text": "Doubled quotas and shifted over 6% of shares to emerging economies; India, China, Brazil and Russia entered the top ten."
+            },
+            {
+              "label": "16th Review (concluded 15 December 2023)",
+              "text": "A **50% increase** for all members in proportion to existing quotas, so shares are unchanged; realignment was left to the 17th Review."
+            },
+            {
+              "label": "Largest quotas",
+              "text": "United States (about 17.4%, with about 16.5% of votes), Japan, China, Germany; **India is eighth**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "india-quota",
+              "claim": "India's IMF quota",
+              "value": "SDR 13,114.4 million: 2.75% of total quotas, 2.63% of votes; eighth largest",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-31",
+              "institution": "International Monetary Fund"
+            },
+            {
+              "key": "grq16",
+              "claim": "16th General Review of Quotas",
+              "value": "50% equiproportional increase approved 15 December 2023; total quotas to rise from SDR 476 billion to SDR 715.7 billion",
+              "as_of": "2023-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-31",
+              "institution": "International Monetary Fund"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A member's quota is SDR 4,000 million. How much is its reserve tranche subscription, and what is its normal annual access if the limit is 200% of quota?",
+          "steps": [
+            "Reserve asset portion = 25% × 4,000 = SDR 1,000 million.",
+            "Annual access = 200% × 4,000 = SDR 8,000 million."
+          ],
+          "answer": "SDR 1,000 million paid in reserve assets; up to SDR 8,000 million a year under a 200% access limit."
+        }
+      ]
+    },
+    {
+      "key": "sdr",
+      "title": "Special Drawing Rights",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What it is",
+              "text": "An **international reserve asset** created in **1969** to supplement gold and the dollar. It is not a currency but a **potential claim on the freely usable currencies** of members; often called 'paper gold'."
+            },
+            {
+              "label": "Unit of account",
+              "text": "The IMF keeps its accounts in SDRs."
+            },
+            {
+              "label": "Valuation",
+              "text": "Until 1973 one SDR equalled 0.888671 grams of gold, the same as one dollar; since then it is valued by a **basket of currencies**, reviewed every five years."
+            },
+            {
+              "label": "Allocations",
+              "text": "The largest ever, **SDR 456.5 billion (about US$650 billion)**, was made in August 2021; cumulative allocations are SDR 660.7 billion."
+            },
+            {
+              "label": "Interest",
+              "text": "The SDR interest rate is a weighted average of short-term rates on the basket currencies."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Currency",
+            "Weight from 1 August 2022"
+          ],
+          "rows": [
+            [
+              "US dollar",
+              "43.38%"
+            ],
+            [
+              "Euro",
+              "29.31%"
+            ],
+            [
+              "Chinese renminbi",
+              "12.28%"
+            ],
+            [
+              "Japanese yen",
+              "7.59%"
+            ],
+            [
+              "Pound sterling",
+              "7.44%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **renminbi** joined the basket on **1 October 2016**."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Quota",
+            "definition": "A member's capital subscription to the IMF; fixes votes and borrowing access."
+          },
+          "b": {
+            "term": "SDR",
+            "definition": "A reserve asset the IMF allocates to members; also its unit of account."
+          },
+          "difference": "Quota is what a member puts in; SDRs are what the IMF creates and allocates.",
+          "test": "Quotas are denominated in SDRs, which is why the two are confused.",
+          "common_error": "Calling the SDR a currency."
+        }
+      ]
+    },
+    {
+      "key": "facilities",
+      "title": "Lending facilities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Facility",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Stand-By Arrangement (SBA)",
+              "Short-term balance of payments problems; the workhorse since 1952"
+            ],
+            [
+              "Extended Fund Facility (EFF)",
+              "Medium-term structural problems; longer repayment"
+            ],
+            [
+              "Flexible Credit Line (FCL); Precautionary and Liquidity Line (PLL); Short-term Liquidity Line (SLL)",
+              "Precautionary lines for members with strong or sound policies"
+            ],
+            [
+              "Rapid Financing Instrument (RFI)",
+              "Emergency financing without a full programme"
+            ],
+            [
+              "Extended Credit Facility, Standby Credit Facility, Rapid Credit Facility",
+              "Concessional lending to low-income countries from the Poverty Reduction and Growth Trust"
+            ],
+            [
+              "Resilience and Sustainability Trust (2022)",
+              "Long-term financing for climate and pandemic preparedness"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conditionality",
+              "text": "Loans are disbursed in tranches against agreed policy measures."
+            },
+            {
+              "label": "Resources",
+              "text": "Quotas first; then the New Arrangements to Borrow and bilateral borrowing agreements."
+            },
+            {
+              "label": "India",
+              "text": "Borrowed in 1981 (an EFF) and in **1991** during its balance of payments crisis; accepted **Article VIII** (current account convertibility) in **August 1994**; now a creditor through the Financial Transactions Plan."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "How does the IMF differ from the World Bank?",
+              "a": "The IMF deals with macroeconomic and balance of payments stability and lends to governments for short- to medium-term adjustment. The World Bank finances long-term development projects and policy reforms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "SDRs are issued by the IMF."
+            },
+            {
+              "angle": "The SDR basket has five currencies; the renminbi was added in 2016."
+            },
+            {
+              "angle": "A member's voting power in the IMF depends on its quota."
+            },
+            {
+              "angle": "The largest weight in the quota formula is GDP (50%)."
+            },
+            {
+              "angle": "The IMF was established following the Bretton Woods Conference of 1944."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

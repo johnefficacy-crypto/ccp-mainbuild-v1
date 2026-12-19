@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-deforestation-and-afforestation",
+  "title": "Deforestation and afforestation: causes, movements and programmes",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "4ab9045f-0e0a-491d-a57c-252cf06d9b3e",
+    "microtopic_name": "Deforestation and afforestation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (deforestation; people's participation)",
+    "National Forest Policy, 1988; Compensatory Afforestation Fund Act, 2016",
+    "United Nations Convention to Combat Desertification, 1994; Bonn Challenge",
+    "FAO, Global Forest Resources Assessment 2025"
+  ],
+  "one_line": "Deforestation releases carbon and erodes soil; India answers with Joint Forest Management, compensatory afforestation and a pledge to restore 26 million hectares of degraded land by 2030.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "chipko",
+      "prompt": "Where and when did the Chipko movement begin?",
+      "answer": "In 1973-74 in Chamoli district of the Garhwal Himalaya; villagers, led by women, hugged trees to stop felling.",
+      "section_key": "movements"
+    },
+    {
+      "key": "bishnoi",
+      "prompt": "What happened at Khejarli in 1730?",
+      "answer": "Amrita Devi and 362 other Bishnois gave their lives protecting khejri trees from the Jodhpur ruler's men.",
+      "section_key": "movements"
+    },
+    {
+      "key": "jfm",
+      "prompt": "What is Joint Forest Management?",
+      "answer": "A partnership, begun in 1990 under the 1988 forest policy, in which village communities protect forests and share produce such as fuelwood, fruit and a part of the timber.",
+      "section_key": "programmes"
+    },
+    {
+      "key": "bonn",
+      "prompt": "What is India's land-restoration pledge?",
+      "answer": "To restore 26 million hectares of degraded land by 2030, raised from 21 million at UNCCD COP14 in New Delhi, 2019.",
+      "section_key": "global"
+    },
+    {
+      "key": "sink",
+      "prompt": "What is India's forest-related NDC target?",
+      "answer": "An additional carbon sink of 2.5 to 3 billion tonnes of CO2 equivalent through added forest and tree cover by 2030.",
+      "section_key": "global"
+    },
+    {
+      "key": "jhum",
+      "prompt": "How does shifting cultivation cause deforestation?",
+      "answer": "Forest is cut and burnt, cropped for a few years and left to recover; with shorter fallow cycles the forest no longer regenerates.",
+      "section_key": "causes"
+    },
+    {
+      "key": "miyawaki",
+      "prompt": "What is the Miyawaki method?",
+      "answer": "Dense planting of many native species on small plots to create fast-growing miniature forests, devised by the Japanese botanist Akira Miyawaki.",
+      "section_key": "programmes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "causes",
+      "title": "Causes and consequences",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cause",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Conversion to agriculture",
+              "The largest cause worldwide; commercial crops such as soya, oil palm and cattle pasture in the tropics"
+            ],
+            [
+              "**Slash-and-burn (jhum)**",
+              "Traditional in north-east India; damaging once the fallow period shortens"
+            ],
+            [
+              "Timber and fuelwood",
+              "Commercial logging; household dependence on firewood"
+            ],
+            [
+              "Mining, dams, roads, urban growth",
+              "Diversion of forest land and fragmentation"
+            ],
+            [
+              "Forest fires and overgrazing",
+              "Prevent regeneration"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Carbon",
+              "text": "Trees store carbon; clearing and burning them raises atmospheric carbon dioxide."
+            },
+            {
+              "label": "Biodiversity",
+              "text": "Habitat loss and fragmentation, the leading cause of extinction."
+            },
+            {
+              "label": "Soil and water",
+              "text": "Erosion, landslides and siltation of reservoirs; a disturbed hydrological cycle, with more run-off and less recharge."
+            },
+            {
+              "label": "Desertification",
+              "text": "In dry regions, loss of cover degrades land to desert-like conditions."
+            },
+            {
+              "label": "Definitions",
+              "text": "**Reforestation** restores a forest that once existed; **afforestation** plants trees where there was no forest in recent times."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "movements",
+      "title": "People's movements",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Movement",
+            "Place and year",
+            "Fact"
+          ],
+          "rows": [
+            [
+              "**Bishnoi sacrifice**",
+              "Khejarli, near Jodhpur, 1730",
+              "Amrita Devi; the Union government's wildlife protection award carries her name"
+            ],
+            [
+              "**Chipko**",
+              "Chamoli, Uttarakhand, 1973-74",
+              "Gaura Devi of Reni village; Chandi Prasad Bhatt; Sunderlal Bahuguna"
+            ],
+            [
+              "**Silent Valley**",
+              "Palakkad, Kerala, 1970s-80s",
+              "Stopped a hydro-electric dam on the Kunthipuzha; national park declared"
+            ],
+            [
+              "**Appiko**",
+              "Uttara Kannada, Karnataka, 1983",
+              "Southern counterpart of Chipko; Pandurang Hegde"
+            ],
+            [
+              "**Jungle Bachao Andolan**",
+              "Singhbhum region, 1980s",
+              "Opposed replacing natural sal forest with teak plantations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "programmes",
+      "title": "Indian programmes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Programme",
+            "Year",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Social forestry",
+              "1976 onwards",
+              "Trees on village commons, farm boundaries, roadsides"
+            ],
+            [
+              "**Joint Forest Management**",
+              "1990",
+              "Village forest committees with forest departments; pioneered at Arabari, West Bengal"
+            ],
+            [
+              "National Afforestation Programme",
+              "2000",
+              "Regeneration of degraded forests through JFM committees"
+            ],
+            [
+              "**Green India Mission**",
+              "Under the National Action Plan on Climate Change",
+              "Increase forest and tree cover and improve the quality of existing cover"
+            ],
+            [
+              "**Compensatory Afforestation Fund Act**",
+              "2016",
+              "Statutory funds from money paid for diverted forest land (CAMPA)"
+            ],
+            [
+              "Nagar Van Yojana",
+              "2020",
+              "Urban forests"
+            ],
+            [
+              "**Green Credit Programme**",
+              "2023",
+              "Tradable credits for voluntary actions such as plantation on degraded land; rules made under the Environment (Protection) Act"
+            ],
+            [
+              "Ek Ped Maa Ke Naam",
+              "June 2024",
+              "Mass plantation campaign"
+            ],
+            [
+              "Aravalli Green Wall",
+              "2023",
+              "Green belt around the Aravalli range"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Compensatory plantations do not replace a natural forest at once: a monoculture stores less carbon and shelters far fewer species than an old-growth stand. That difference between tree cover and forest is examined in the geography note on natural vegetation."
+        }
+      ]
+    },
+    {
+      "key": "global",
+      "title": "Global commitments",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "UNCCD",
+              "text": "The UN Convention to Combat Desertification (adopted 1994, in force 1996) is one of the three Rio conventions; its goal is **land degradation neutrality** by 2030. COP14 was held in New Delhi in 2019 and COP16 in Riyadh in 2024."
+            },
+            {
+              "label": "Bonn Challenge",
+              "text": "Launched in 2011 to bring 350 million hectares of degraded and deforested land under restoration by 2030."
+            },
+            {
+              "label": "REDD+",
+              "text": "UNFCCC mechanism that rewards developing countries for reducing emissions from deforestation and forest degradation and for conserving and enhancing forest carbon; its rules are the Warsaw Framework, 2013."
+            },
+            {
+              "label": "Glasgow Leaders' Declaration, 2021",
+              "text": "Over 140 countries pledged to halt and reverse forest loss by 2030; India did not sign, citing the link drawn with trade."
+            },
+            {
+              "label": "Great Green Wall",
+              "text": "African Union initiative, 2007, to restore land across the Sahel."
+            },
+            {
+              "label": "UN Decade on Ecosystem Restoration",
+              "text": "2021 to 2030."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fra-2025",
+              "claim": "India in the FAO Global Forest Resources Assessment 2025",
+              "value": "Ninth in total forest area and third in annual net gain of forest area",
+              "as_of": "2025-10-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Food and Agriculture Organization"
+            },
+            {
+              "key": "degraded",
+              "claim": "Land undergoing degradation in India",
+              "value": "About 97.85 million hectares, 29.7% of the geographical area (2018-19)",
+              "as_of": "2021-06-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Space Applications Centre, ISRO, Desertification and Land Degradation Atlas"
+            },
+            {
+              "key": "restore-pledge",
+              "claim": "India's restoration pledge",
+              "value": "26 million hectares of degraded land by 2030",
+              "as_of": "2019-09-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Chipko movement began in Karnataka. (2) Under Joint Forest Management, local communities share forest produce in return for protecting forests. (3) The Bonn Challenge relates to restoration of degraded and deforested land. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Chipko began in the Garhwal Himalaya; the Karnataka movement is Appiko. Wrong.",
+            "Statement 2: that exchange is the basis of the 1990 programme. Correct.",
+            "Statement 3: its target is 350 million hectares by 2030. Correct.",
+            "Count: two. Chipko and Appiko are exchanged; so are UNCCD and UNFCCC in statements about land degradation."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Afforestation",
+            "definition": "Planting trees on land that has not been forest in recent times."
+          },
+          "b": {
+            "term": "Reforestation",
+            "definition": "Re-establishing forest on land that was recently forest."
+          },
+          "difference": "Whether a forest stood there before.",
+          "test": "Compensatory planting on non-forest land is afforestation.",
+          "common_error": "Assuming either one restores the biodiversity of a natural forest quickly."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching: movement with State and leader (Chipko-Uttarakhand, Appiko-Karnataka, Silent Valley-Kerala, Bishnoi-Rajasthan)."
+            },
+            {
+              "angle": "Statement set on Joint Forest Management, social forestry and CAMPA; the trap says JFM transfers ownership of forest land to villages."
+            },
+            {
+              "angle": "Statement set on India's targets: 26 million hectares, 2.5 to 3 billion tonnes of carbon sink, 33% cover. The numbers are exchanged."
+            },
+            {
+              "angle": "Pair-matching: initiative with body (Bonn Challenge-Germany and IUCN, REDD+-UNFCCC, land degradation neutrality-UNCCD, Great Green Wall-African Union)."
+            },
+            {
+              "angle": "Assertion-reason: deforestation in hills increases floods in the plains because run-off and siltation rise."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

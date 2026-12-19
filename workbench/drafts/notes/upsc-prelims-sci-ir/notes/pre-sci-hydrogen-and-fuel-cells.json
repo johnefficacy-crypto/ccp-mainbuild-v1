@@ -1,0 +1,380 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-hydrogen-and-fuel-cells",
+  "title": "Hydrogen and fuel cells: hydrogen colours, electrolysers and the National Green Hydrogen Mission",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "de8ab3b1-b68c-4a58-9083-55a1eb325737",
+    "microtopic_name": "Hydrogen and fuel cells"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of New and Renewable Energy, National Green Hydrogen Mission document (2023)",
+    "Ministry of New and Renewable Energy, Green Hydrogen Standard for India (August 2023)",
+    "NCERT Chemistry, Class XI (hydrogen) and Class XII (electrochemistry: fuel cells)",
+    "International Energy Agency, Global Hydrogen Review"
+  ],
+  "one_line": "Green hydrogen is made by splitting water with renewable electricity; the National Green Hydrogen Mission (January 2023) targets 5 million tonnes a year by 2030 with an outlay of ₹19,744 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "green",
+      "prompt": "What makes hydrogen 'green'?",
+      "answer": "Production by electrolysis of water using renewable electricity (or from biomass), with very low emissions.",
+      "section_key": "colours"
+    },
+    {
+      "key": "grey",
+      "prompt": "How is most hydrogen produced today?",
+      "answer": "By steam methane reforming of natural gas ('grey' hydrogen), which releases carbon dioxide.",
+      "section_key": "colours"
+    },
+    {
+      "key": "standard",
+      "prompt": "What is India's emission threshold for green hydrogen?",
+      "answer": "Not more than 2 kg of carbon dioxide equivalent per kg of hydrogen, averaged over 12 months.",
+      "section_key": "mission"
+    },
+    {
+      "key": "target",
+      "prompt": "What is the 2030 production target of the Green Hydrogen Mission?",
+      "answer": "At least 5 million metric tonnes a year, with about 125 GW of added renewable capacity.",
+      "section_key": "mission"
+    },
+    {
+      "key": "sight",
+      "prompt": "What is the SIGHT programme?",
+      "answer": "Strategic Interventions for Green Hydrogen Transition: ₹17,490 crore of incentives for electrolyser manufacture and hydrogen production.",
+      "section_key": "mission"
+    },
+    {
+      "key": "fuelcell",
+      "prompt": "What does a hydrogen fuel cell emit?",
+      "answer": "Only water and heat; it combines hydrogen and oxygen electrochemically, without combustion.",
+      "section_key": "cell"
+    },
+    {
+      "key": "liquid",
+      "prompt": "At what temperature does hydrogen liquefy?",
+      "answer": "About −253 °C (20 K).",
+      "section_key": "props"
+    }
+  ],
+  "sections": [
+    {
+      "key": "props",
+      "title": "Hydrogen as a fuel",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The lightest and most abundant element; on Earth it is almost always bound in water or hydrocarbons, so it is an **energy carrier**, not a primary source."
+            },
+            {
+              "text": "Energy per kilogram is about **120 MJ**, nearly three times petrol; energy per litre is very low, so it must be compressed or liquefied."
+            },
+            {
+              "text": "Burning or reacting it gives water; no carbon dioxide at the point of use."
+            },
+            {
+              "text": "It is flammable over a wide range of concentrations and can embrittle steel, so pipelines and tanks need special materials."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Storage or carrier",
+            "How"
+          ],
+          "rows": [
+            [
+              "Compressed gas",
+              "350 or 700 bar tanks; used in vehicles"
+            ],
+            [
+              "Liquid hydrogen",
+              "Cooled to −253 °C; rocket fuel"
+            ],
+            [
+              "Green ammonia",
+              "Hydrogen combined with nitrogen; easier to ship; also a fertiliser feedstock"
+            ],
+            [
+              "Green methanol",
+              "Hydrogen with captured carbon dioxide; shipping fuel"
+            ],
+            [
+              "Metal hydrides; liquid organic carriers",
+              "Hydrogen absorbed in solids or bound to oils"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "colours",
+      "title": "The colour code",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Colour",
+            "Source and process",
+            "Emissions"
+          ],
+          "rows": [
+            [
+              "Grey",
+              "Natural gas; steam methane reforming",
+              "High"
+            ],
+            [
+              "Blue",
+              "As grey, with carbon capture and storage",
+              "Lower"
+            ],
+            [
+              "Brown; black",
+              "Lignite; bituminous coal, by gasification",
+              "Highest"
+            ],
+            [
+              "Green",
+              "Water electrolysis with renewable power",
+              "Near zero"
+            ],
+            [
+              "Pink",
+              "Electrolysis with nuclear power",
+              "Near zero"
+            ],
+            [
+              "Yellow",
+              "Electrolysis with solar or grid power (usage varies)",
+              "Depends on grid"
+            ],
+            [
+              "Turquoise",
+              "Methane pyrolysis; solid carbon by-product",
+              "Low"
+            ],
+            [
+              "White (gold)",
+              "Naturally occurring geological hydrogen",
+              "—"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Electrolysers",
+              "text": "Alkaline (mature, cheapest), proton exchange membrane or PEM (compact, follows variable power), solid oxide (high temperature, efficient) and anion exchange membrane (emerging)."
+            },
+            {
+              "label": "Current uses",
+              "text": "Oil refining, ammonia for fertiliser, methanol; steel-making by direct reduction is the major new use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cell",
+      "title": "Fuel cells",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fuel cell is an electrochemical device: hydrogen is split at the anode into protons and electrons; electrons flow through the external circuit; at the cathode they combine with oxygen to form water. William Grove demonstrated the principle in **1839**. Because no heat engine is involved, efficiency is higher than in combustion."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Electrolyte",
+            "Use"
+          ],
+          "rows": [
+            [
+              "PEMFC",
+              "Polymer membrane; about 80 °C",
+              "Cars, buses, trains"
+            ],
+            [
+              "SOFC",
+              "Ceramic oxide; 600–1,000 °C",
+              "Stationary power; can use natural gas"
+            ],
+            [
+              "Alkaline",
+              "Potassium hydroxide",
+              "Apollo and Space Shuttle missions"
+            ],
+            [
+              "Phosphoric acid; molten carbonate",
+              "—",
+              "Stationary power"
+            ],
+            [
+              "Direct methanol",
+              "Polymer membrane",
+              "Portable devices"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "A fuel-cell electric vehicle carries hydrogen in tanks and a small battery; it refuels in minutes. A hydrogen internal-combustion engine burns hydrogen and still emits nitrogen oxides."
+            },
+            {
+              "text": "ISRO flew a polymer-electrolyte fuel cell power system on the POEM-3 platform in January 2024."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mission",
+      "title": "National Green Hydrogen Mission",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Announced; approved",
+              "15 August 2021; Cabinet approval 4 January 2023"
+            ],
+            [
+              "Outlay",
+              "₹19,744 crore, of which SIGHT ₹17,490 crore"
+            ],
+            [
+              "2030 outcomes",
+              "5 MMT a year of green hydrogen; about 125 GW renewable addition; ₹8 lakh crore investment; about 50 MMT of carbon dioxide avoided annually"
+            ],
+            [
+              "Nodal ministry",
+              "New and Renewable Energy"
+            ],
+            [
+              "Green Hydrogen Standard",
+              "August 2023; 2 kg CO₂ equivalent per kg; Bureau of Energy Efficiency is the nodal body for certification"
+            ],
+            [
+              "Hubs",
+              "Ports of Deendayal (Kandla), Paradip and V. O. Chidambaranar (Thoothukudi) identified as green hydrogen hubs"
+            ],
+            [
+              "Pilots",
+              "Steel, shipping and mobility; hydrogen buses at Leh; a hydrogen fuel-cell vessel built by Cochin Shipyard"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nghm-progress",
+              "claim": "Green hydrogen capacity under the Mission",
+              "value": "About 8,000 tonnes a year commissioned by February 2026; 8.62 lakh tonnes a year of production awarded",
+              "as_of": "2026-02-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of New and Renewable Energy",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2244663"
+            },
+            {
+              "key": "h2-train",
+              "claim": "India's first hydrogen-powered train",
+              "value": "Flagged off 17 July 2026 on the Jind–Sonipat section, Haryana (about 89 km)",
+              "as_of": "2026-07-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Railways"
+            },
+            {
+              "key": "nghm-outlay",
+              "claim": "National Green Hydrogen Mission outlay and 2030 target",
+              "value": "₹19,744 crore; at least 5 MMT a year",
+              "as_of": "2023-01-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of New and Renewable Energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Blue hydrogen is produced by electrolysis using nuclear power. (2) A hydrogen fuel cell generates electricity by burning hydrogen. (3) Hydrogen has a higher energy content per kilogram than petrol. How many are correct?",
+          "steps": [
+            "Statement 1: that is pink hydrogen; blue is natural gas with carbon capture. Wrong.",
+            "Statement 2: a fuel cell is electrochemical, with no flame. Wrong.",
+            "Statement 3: about three times. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fuel cell",
+            "definition": "Converts fuel supplied from outside into electricity continuously; does not store energy itself."
+          },
+          "b": {
+            "term": "Battery",
+            "definition": "Stores a fixed amount of chemical energy inside; must be recharged or replaced."
+          },
+          "difference": "A fuel cell runs while fuelled; a battery runs down.",
+          "test": "A tank and refuelling means a fuel cell; plug-in charging means a battery.",
+          "common_error": "Calling a fuel cell a kind of rechargeable battery."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of hydrogen colour and source: grey-natural gas, blue-with carbon capture, green-renewable electrolysis, pink-nuclear; the trap swaps blue and pink."
+            },
+            {
+              "angle": "Statement set on fuel cells: 'emits carbon dioxide at the tailpipe' and 'produces alternating current directly' are the traps; it gives water and direct current."
+            },
+            {
+              "angle": "Statement on the Mission: nodal ministry (New and Renewable Energy, not Petroleum), outlay and the 5 MMT target."
+            },
+            {
+              "angle": "Assertion-reason: hydrogen is stored at 700 bar in vehicles (A) because its energy density by volume is very low (R); both true, R explains A."
+            },
+            {
+              "angle": "'Which of the following are potential uses of green hydrogen?' with steel, fertiliser, refining and shipping all correct."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-secondary-clearing-corporations-settlement",
+  "title": "Clearing corporations and settlement",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Secondary & Infrastructure",
+    "topic_id": "0aee0e4f-e8fd-48e1-beca-f21df2f20766",
+    "microtopic_id": "b3d81d2c-a6e7-40d0-84dc-eea66c22bee7",
+    "microtopic_name": "Clearing corporations and settlement"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Stock Exchanges and Clearing Corporations) Regulations, 2018",
+    "SEBI circulars on the Core Settlement Guarantee Fund (27 August 2014), T+1 settlement (7 September 2021) and optional T+0 settlement (21 March 2024 and 10 December 2024)",
+    "SEBI circular on interoperability among clearing corporations, 27 November 2018"
+  ],
+  "one_line": "A clearing corporation becomes buyer to every seller and seller to every buyer by novation and guarantees settlement; Indian equities settle on T+1, with optional T+0 for select stocks.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "novation",
+      "prompt": "What is novation?",
+      "answer": "The clearing corporation steps between the two parties and becomes the legal counterparty to each trade.",
+      "section_key": "role"
+    },
+    {
+      "key": "t1",
+      "prompt": "When did India complete the move to T+1 settlement in equities?",
+      "answer": "27 January 2023, after a phased shift beginning 25 February 2022.",
+      "section_key": "cycle"
+    },
+    {
+      "key": "t0",
+      "prompt": "When did optional T+0 settlement begin?",
+      "answer": "28 March 2024, as a beta for 25 scrips; later widened to the top 500 scrips by market capitalisation.",
+      "section_key": "cycle"
+    },
+    {
+      "key": "sgf",
+      "prompt": "Who contributes to the Core Settlement Guarantee Fund?",
+      "answer": "The clearing corporation at least 50%, the exchange at least 25%, and clearing members not more than 25%.",
+      "section_key": "risk"
+    },
+    {
+      "key": "interop",
+      "prompt": "Since when can a broker choose its clearing corporation?",
+      "answer": "June 2019, when interoperability among clearing corporations took effect.",
+      "section_key": "role"
+    },
+    {
+      "key": "ccil",
+      "prompt": "Which clearing corporation is regulated by the RBI?",
+      "answer": "The Clearing Corporation of India Ltd, for government securities, money market and forex.",
+      "section_key": "role"
+    },
+    {
+      "key": "netting",
+      "prompt": "What is multilateral netting?",
+      "answer": "Offsetting each member's buy and sell obligations across all counterparties into one net position per security and one for funds.",
+      "section_key": "role"
+    }
+  ],
+  "sections": [
+    {
+      "key": "role",
+      "title": "What a clearing corporation does",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Trading matches a buyer with a seller. **Clearing** works out what each member owes and is owed. **Settlement** is the actual exchange of securities for funds. A **clearing corporation (CC)** does the middle step and guarantees the last one."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Novation",
+              "definition": "The original contract between buyer and seller is replaced by two contracts, each with the CC. The CC is the **central counterparty (CCP)**, so a member's default does not hurt the other side."
+            },
+            {
+              "term": "Multilateral netting",
+              "definition": "Each member's purchases and sales in a security across all counterparties are netted to one deliver or receive position, and all money flows to one pay-in or pay-out."
+            },
+            {
+              "term": "Clearing member",
+              "definition": "The entity that settles with the CC: a trading-cum-clearing member, a professional clearing member or a custodian."
+            },
+            {
+              "term": "Interoperability",
+              "definition": "Since **June 2019** trades done on any exchange can be cleared through the CC the member chooses, which lets margins be netted across exchanges."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Clearing corporation",
+            "Segment",
+            "Regulator"
+          ],
+          "rows": [
+            [
+              "NSE Clearing Ltd (formerly NSCCL)",
+              "NSE equity, derivatives, debt",
+              "SEBI"
+            ],
+            [
+              "Indian Clearing Corporation Ltd",
+              "BSE segments",
+              "SEBI"
+            ],
+            [
+              "MCX Clearing Corporation; National Commodity Clearing",
+              "Commodity derivatives",
+              "SEBI"
+            ],
+            [
+              "AMC Repo Clearing Ltd",
+              "Corporate bond repo (limited purpose)",
+              "SEBI"
+            ],
+            [
+              "Clearing Corporation of India Ltd (CCIL)",
+              "Government securities, repo, forex, rupee derivatives",
+              "RBI"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cycle",
+      "title": "Settlement cycle",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "From",
+            "Cycle"
+          ],
+          "rows": [
+            [
+              "Before 2001",
+              "Weekly account-period settlement with carry-forward (badla)"
+            ],
+            [
+              "2001",
+              "Rolling settlement, T+5"
+            ],
+            [
+              "1 April 2002",
+              "T+3"
+            ],
+            [
+              "1 April 2003",
+              "T+2"
+            ],
+            [
+              "25 February 2022 to 27 January 2023",
+              "T+1, phased in by market capitalisation, smallest stocks first"
+            ],
+            [
+              "28 March 2024",
+              "Optional T+0 (same day), beta for 25 scrips"
+            ],
+            [
+              "31 January 2025 onwards",
+              "Optional T+0 widened in tranches to the top 500 scrips"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In **rolling settlement** every trading day is a separate settlement: trades of day T settle on T+1. If a seller fails to deliver, the CC holds an **auction** to buy the shares; if that fails, the trade is **closed out** in cash. Securities are now paid out **directly to the client's demat account** rather than through the broker's pool account."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "t0-scope",
+              "claim": "Scope of optional T+0 settlement",
+              "value": "Top 500 scrips by market capitalisation, phased from 31 January 2025",
+              "as_of": "2025-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "title": "How the guarantee is backed",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Margins",
+              "text": "Upfront initial margins, mark-to-market margins and extreme-loss margins from every member; see the note on margining."
+            },
+            {
+              "label": "Core Settlement Guarantee Fund",
+              "text": "A separate fund for each segment. Minimum required corpus is funded at least **50% by the CC**, at least **25% by the stock exchange** and at most **25% by clearing members**."
+            },
+            {
+              "label": "Default waterfall",
+              "text": "The defaulter's margins and contribution are used first, then insurance, the CC's own resources, the Core SGF and finally capped contributions of non-defaulting members."
+            },
+            {
+              "label": "Stress tests",
+              "text": "Daily stress tests size the fund; liquidity lines cover the gap between default and recovery."
+            },
+            {
+              "label": "Governance",
+              "text": "Under the 2018 Regulations a CC needs minimum net worth of ₹100 crore, and recognised stock exchanges must hold at least 51% of its equity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Netting in practice",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "On day T a broker's clients buy 5,000 shares of X at ₹200 and sell 3,000 shares of X at ₹202; they also sell 1,000 shares of Y at ₹500. What does the broker settle with the clearing corporation on T+1?",
+          "steps": [
+            "Security X: bought 5,000, sold 3,000. Net receive 2,000 shares of X.",
+            "Security Y: sold 1,000. Net deliver 1,000 shares of Y.",
+            "Funds payable for purchases = 5,000 × ₹200 = ₹10,00,000.",
+            "Funds receivable for sales = 3,000 × ₹202 + 1,000 × ₹500 = ₹6,06,000 + ₹5,00,000 = ₹11,06,000.",
+            "Net funds = ₹11,06,000 − ₹10,00,000 = ₹1,06,000 receivable."
+          ],
+          "answer": "Deliver 1,000 Y, receive 2,000 X and receive ₹1,06,000 net: three movements instead of settling 9,000 shares trade by trade."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Clearing",
+            "definition": "Determining each member's net obligations and guaranteeing them; done by the clearing corporation."
+          },
+          "b": {
+            "term": "Settlement",
+            "definition": "Actual transfer of securities through depositories and funds through clearing banks."
+          },
+          "difference": "Clearing computes and guarantees; settlement moves the securities and money.",
+          "test": "Novation, netting and margins belong to clearing; pay-in, pay-out and demat credit belong to settlement.",
+          "common_error": "Saying the stock exchange or the depository guarantees trades. The clearing corporation does."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Entity that guarantees settlement of exchange trades: clearing corporation (distractors: exchange, depository, SEBI)."
+            },
+            {
+              "angle": "Current settlement cycle for equities: T+1 (distractors: T+2, T+3)."
+            },
+            {
+              "angle": "Minimum contribution of the clearing corporation to the Core SGF: 50%."
+            },
+            {
+              "angle": "Regulator of CCIL: RBI (distractor: SEBI)."
+            },
+            {
+              "angle": "Date full T+1 settlement was achieved: 27 January 2023."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ugc-net",
+  "cycle_year": 2026,
+  "official_url": "https://cdnbbsr.s3waas.gov.in/s301eee509ee2f68dc6014898c309e86bf/uploads/2026/10/202610161905649093.pdf",
+  "pdf_filename": "ugc-net-2026-ii.pdf",
+  "pdf_sha256": "4c535ef8c8e6f0b00408ee5ff4602c85549c471a0e3cf00cd1facf2054501e36",
+  "page_count": 126,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-07",
+  "server_text_path": "workbench/eligibility/sources/national-ugc-net/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

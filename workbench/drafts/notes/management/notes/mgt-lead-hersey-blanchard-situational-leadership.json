@@ -1,0 +1,353 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-lead-hersey-blanchard-situational-leadership",
+  "title": "Hersey–Blanchard situational leadership",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Leadership",
+    "topic_id": "9e85a56e-a1c2-4fbd-9ae4-653cbe462a65",
+    "microtopic_id": "66dc2fd4-86f0-4ef5-a5cb-beb282194223",
+    "microtopic_name": "Hersey–Blanchard situational leadership"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Hersey and Blanchard (1969), 'Life Cycle Theory of Leadership', Training and Development Journal",
+    "Hersey, Blanchard and Johnson, Management of Organizational Behavior",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Hersey and Blanchard's situational leadership matches four styles (telling, selling, participating, delegating) to the readiness of followers, moving from high direction to full delegation as ability and willingness grow.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "factor",
+      "prompt": "On which contingency factor does the theory focus?",
+      "answer": "The readiness (maturity) of followers.",
+      "section_key": "idea"
+    },
+    {
+      "key": "readiness",
+      "prompt": "Define readiness.",
+      "answer": "The extent to which followers have the ability and the willingness to accomplish a specific task.",
+      "section_key": "readiness"
+    },
+    {
+      "key": "four",
+      "prompt": "Name the four styles.",
+      "answer": "Telling (S1), selling (S2), participating (S3) and delegating (S4).",
+      "section_key": "styles"
+    },
+    {
+      "key": "s1",
+      "prompt": "Which style suits followers who are unable and unwilling?",
+      "answer": "Telling: high task, low relationship.",
+      "section_key": "match"
+    },
+    {
+      "key": "s4",
+      "prompt": "Which style suits followers who are able and willing?",
+      "answer": "Delegating: low task, low relationship.",
+      "section_key": "match"
+    },
+    {
+      "key": "s3",
+      "prompt": "Which style suits followers who are able but unwilling?",
+      "answer": "Participating: low task, high relationship.",
+      "section_key": "match"
+    },
+    {
+      "key": "old",
+      "prompt": "What was the theory first called?",
+      "answer": "The life cycle theory of leadership.",
+      "section_key": "idea"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Paul Hersey and Kenneth Blanchard** (1969) first called it the **life cycle theory of leadership**: as a parent moves from control to freedom as a child matures, so should a leader. The theory, now **Situational Leadership**, says effective leadership depends on choosing the style that fits the **followers' readiness**. It focuses on followers because **they accept or reject the leader**. Unlike Fiedler, it assumes leaders **can and should change style**."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Task behaviour",
+              "definition": "The extent to which the leader spells out duties: what, how, when, where."
+            },
+            {
+              "term": "Relationship behaviour",
+              "definition": "The extent of two-way communication, listening, support and encouragement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "readiness",
+      "title": "Follower readiness",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Ability",
+            "Willingness (confidence, commitment)",
+            "Description"
+          ],
+          "rows": [
+            [
+              "R1",
+              "Unable",
+              "Unwilling or insecure",
+              "Low readiness"
+            ],
+            [
+              "R2",
+              "Unable",
+              "Willing or confident",
+              "Low to moderate"
+            ],
+            [
+              "R3",
+              "Able",
+              "Unwilling or insecure",
+              "Moderate to high"
+            ],
+            [
+              "R4",
+              "Able",
+              "Willing and confident",
+              "High readiness"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Readiness is **task-specific**: an officer may be R4 at credit appraisal and R1 at handling a new software system."
+        }
+      ]
+    },
+    {
+      "key": "styles",
+      "title": "The four styles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Style",
+            "Task behaviour",
+            "Relationship behaviour",
+            "What the leader does"
+          ],
+          "rows": [
+            [
+              "S1 Telling (directing)",
+              "High",
+              "Low",
+              "Gives specific instructions and supervises closely"
+            ],
+            [
+              "S2 Selling (coaching)",
+              "High",
+              "High",
+              "Explains decisions, gives direction and support, invites questions"
+            ],
+            [
+              "S3 Participating (supporting)",
+              "Low",
+              "High",
+              "Shares ideas; decides jointly; encourages"
+            ],
+            [
+              "S4 Delegating",
+              "Low",
+              "Low",
+              "Turns over responsibility for decisions and implementation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Plotted on a grid, the styles form a **bell-shaped curve** from S1 (bottom right) up through S2 and S3 to S4 (bottom left)."
+        }
+      ]
+    },
+    {
+      "key": "match",
+      "title": "Matching style to readiness",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Readiness",
+            "Followers are",
+            "Style",
+            "Why"
+          ],
+          "rows": [
+            [
+              "R1",
+              "Unable and unwilling",
+              "S1 Telling",
+              "They need clear, specific direction"
+            ],
+            [
+              "R2",
+              "Unable but willing",
+              "S2 Selling",
+              "High task makes up for lack of ability; high relationship gains buy-in"
+            ],
+            [
+              "R3",
+              "Able but unwilling or insecure",
+              "S3 Participating",
+              "They know the job; they need support and involvement"
+            ],
+            [
+              "R4",
+              "Able and willing",
+              "S4 Delegating",
+              "They need little of either"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank recruits a management trainee. Trace the right style over her first two years.",
+          "steps": [
+            "Month 1: no knowledge of procedures, anxious (R1). Manager gives step-by-step instructions and checks work (S1).",
+            "Months 3–6: keen but still learning (R2). Manager explains the reasons behind rules, coaches and encourages (S2).",
+            "Year 1: competent at appraisal but hesitant to sign off loans alone (R3). Manager discusses cases with her and lets her decide (S3).",
+            "Year 2: handles a portfolio independently (R4). Manager delegates and reviews results periodically (S4)."
+          ],
+          "answer": "Telling → selling → participating → delegating, as readiness rises from R1 to R4. If she is moved to forex, where she is new, the manager moves back towards S1 for that task."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Mismatch",
+            "Result"
+          ],
+          "rows": [
+            [
+              "Delegating to R1 followers",
+              "Confusion, errors, anxiety"
+            ],
+            [
+              "Telling R4 followers",
+              "Resentment, loss of initiative; over-supervision"
+            ],
+            [
+              "Participating with R1 followers",
+              "Discussion without the knowledge to decide"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strengths",
+            "Criticisms"
+          ],
+          "rows": [
+            [
+              "Simple, intuitive, widely used in management training",
+              "Research support is limited and inconsistent"
+            ],
+            [
+              "Recognises that followers differ and develop",
+              "Readiness is hard to measure; combining ability and willingness in one scale is questioned"
+            ],
+            [
+              "Tells the leader what to do",
+              "Ignores other situational factors: task, time pressure, organisation"
+            ],
+            [
+              "Emphasises flexibility",
+              "Assumes leaders can switch style at will"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Blanchard's later version, **Situational Leadership II**, renames the styles directing, coaching, supporting and delegating, and describes followers by **development level** (D1 to D4: competence and commitment)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Selling (S2)",
+            "definition": "Leader still decides, but explains and persuades; high task, high relationship."
+          },
+          "b": {
+            "term": "Participating (S3)",
+            "definition": "Leader and followers decide together; low task, high relationship."
+          },
+          "difference": "Who makes the decision.",
+          "test": "If the follower can do the job, drop the direction and keep the support.",
+          "common_error": "Using S3 for followers who are willing but unable."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Hersey–Blanchard",
+            "definition": "Contingency variable: follower readiness; style is adaptable."
+          },
+          "b": {
+            "term": "Fiedler",
+            "definition": "Contingency variable: situational control; style is fixed."
+          },
+          "difference": "Followers versus situation; flexible versus fixed.",
+          "test": "Four styles S1 to S4 point to Hersey–Blanchard.",
+          "common_error": "Mixing up the eight octants with the four readiness levels."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is delegating the 'best' style?",
+              "a": "It is the right style only for able and willing followers. The best style is whichever matches the follower's readiness for the task in hand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Situational leadership: Hersey and Blanchard."
+            },
+            {
+              "angle": "Four styles: telling, selling, participating, delegating."
+            },
+            {
+              "angle": "Unable and unwilling followers: telling."
+            },
+            {
+              "angle": "Able and willing followers: delegating."
+            },
+            {
+              "angle": "The theory focuses on followers' readiness (maturity)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

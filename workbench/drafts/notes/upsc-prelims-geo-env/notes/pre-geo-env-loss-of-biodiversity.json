@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-loss-of-biodiversity",
+  "title": "Loss of biodiversity: patterns, causes and the global response",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "59cdec61-f355-4c4a-8007-445bd2d74927",
+    "microtopic_name": "Loss of biodiversity"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII Biology, Unit X (Ecology), Chapter on Biodiversity and Conservation",
+    "Convention on Biological Diversity, 1992; Kunming-Montreal Global Biodiversity Framework (Decision 15/4, December 2022)",
+    "IPBES Global Assessment Report on Biodiversity and Ecosystem Services, 2019",
+    "IUCN Red List of Threatened Species"
+  ],
+  "one_line": "The 'evil quartet' of habitat loss, over-exploitation, alien invasion and co-extinction drives biodiversity loss; the Kunming-Montreal Framework (2022) sets 23 targets for 2030, including protecting 30% of land and sea.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "quartet",
+      "prompt": "What is the 'evil quartet'?",
+      "answer": "The four major causes of biodiversity loss: habitat loss and fragmentation, over-exploitation, alien species invasions and co-extinctions.",
+      "section_key": "causes"
+    },
+    {
+      "key": "levels",
+      "prompt": "What are the three levels of biodiversity?",
+      "answer": "Genetic diversity, species diversity and ecological (ecosystem) diversity.",
+      "section_key": "patterns"
+    },
+    {
+      "key": "rivet",
+      "prompt": "Who proposed the rivet popper hypothesis?",
+      "answer": "Paul Ehrlich; species are like rivets in an aeroplane, and losing key ones endangers the whole ecosystem.",
+      "section_key": "patterns"
+    },
+    {
+      "key": "perch",
+      "prompt": "What did the Nile perch do in Lake Victoria?",
+      "answer": "Introduced into the lake, it led to the extinction of more than 200 species of cichlid fish.",
+      "section_key": "causes"
+    },
+    {
+      "key": "gbf",
+      "prompt": "What is the '30 by 30' target?",
+      "answer": "Target 3 of the Kunming-Montreal Framework: conserve at least 30% of land, inland waters and seas by 2030.",
+      "section_key": "response"
+    },
+    {
+      "key": "exsitu",
+      "prompt": "Give examples of ex situ conservation.",
+      "answer": "Zoological parks, botanical gardens, seed banks, cryopreservation of gametes and tissue culture.",
+      "section_key": "response"
+    },
+    {
+      "key": "amphibian",
+      "prompt": "Which vertebrate group has the highest share of threatened species?",
+      "answer": "Amphibians.",
+      "section_key": "extinction"
+    }
+  ],
+  "sections": [
+    {
+      "key": "patterns",
+      "title": "Biodiversity and its patterns",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The term biodiversity was popularised by the sociobiologist **Edward Wilson**. It is studied at three levels: genetic, species and ecosystem."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Alpha, beta and gamma diversity",
+              "definition": "Diversity within one community, between communities, and across a whole landscape (Whittaker)."
+            },
+            {
+              "term": "Latitudinal gradient",
+              "definition": "Species richness generally falls from the Equator to the poles; the tropics have had long, stable and productive conditions."
+            },
+            {
+              "term": "Species-area relationship",
+              "definition": "Alexander von Humboldt observed that richness rises with explored area up to a limit; on a log scale the relation is a straight line."
+            },
+            {
+              "term": "Rivet popper hypothesis",
+              "definition": "Loss of a few species may not matter, but loss of key ones on the 'wings' threatens flight."
+            },
+            {
+              "term": "Stability",
+              "definition": "David Tilman's long-term plots showed that plots with more species varied less in biomass from year to year."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India has only **2.4%** of the world's land area but about **8.1%** of its species diversity, which makes it one of the megadiversity countries."
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Causes of loss",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cause",
+            "How it works",
+            "NCERT example"
+          ],
+          "rows": [
+            [
+              "**Habitat loss and fragmentation**",
+              "The most important cause; large-ranging mammals and migratory birds suffer most from fragmentation",
+              "Tropical rainforest reduced from 14% to 6% of land; Amazon cleared for soya and beef cattle"
+            ],
+            [
+              "**Over-exploitation**",
+              "Harvest beyond the capacity to recover",
+              "Steller's sea cow and passenger pigeon; marine fish stocks"
+            ],
+            [
+              "**Alien species invasions**",
+              "Introduced species out-compete or prey on natives",
+              "Nile perch in Lake Victoria; Parthenium, Lantana, water hyacinth; African catfish in Indian rivers"
+            ],
+            [
+              "**Co-extinctions**",
+              "A dependent species dies out with its partner",
+              "Host fish and its parasites; plant and its pollinator"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pollution and climate change now add to the four; the IPBES assessment of 2019 ranks changes in land and sea use first, then direct exploitation, climate change, pollution and invasive alien species."
+        }
+      ]
+    },
+    {
+      "key": "extinction",
+      "title": "Extinction record",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Recent extinctions",
+              "text": "The IUCN Red List (2004) documented 784 extinctions in 500 years, including the dodo, quagga, thylacine, Steller's sea cow and three subspecies of tiger (Bali, Javan, Caspian)."
+            },
+            {
+              "label": "Sixth extinction",
+              "text": "Five mass extinctions preceded humans; current rates are estimated at 100 to 1,000 times the background rate, and human activity is the cause."
+            },
+            {
+              "label": "Most threatened groups",
+              "text": "Amphibians are the most threatened vertebrate class; among plants, cycads and gymnosperms rank high."
+            },
+            {
+              "label": "Consequences",
+              "text": "Lower plant production, less resistance to drought and other disturbance, and greater variability in ecosystem processes."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ipbes-1m",
+              "claim": "Species threatened with extinction (IPBES estimate)",
+              "value": "About 1 million animal and plant species, many within decades",
+              "as_of": "2019-05-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "IPBES Global Assessment"
+            },
+            {
+              "key": "lpr-2024",
+              "claim": "Average decline in monitored wildlife populations, 1970-2020",
+              "value": "73% (Living Planet Index)",
+              "as_of": "2024-10-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "WWF and Zoological Society of London, Living Planet Report 2024"
+            },
+            {
+              "key": "redlist",
+              "claim": "Species assessed as threatened on the IUCN Red List",
+              "value": "More than 47,000 of the species assessed",
+              "as_of": "2025-03-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "International Union for Conservation of Nature"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "response",
+      "title": "Conservation response",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "**In situ**",
+              "Protection in the natural habitat",
+              "National parks, sanctuaries, biosphere reserves, sacred groves, hotspots"
+            ],
+            [
+              "**Ex situ**",
+              "Protection outside the habitat",
+              "Zoos, botanical gardens, seed banks, cryopreservation, in-vitro culture"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sacred groves",
+              "text": "Khasi and Jaintia hills of Meghalaya, Aravalli hills of Rajasthan, Western Ghats of Karnataka and Maharashtra, and the Sarguja, Chanda and Bastar areas."
+            },
+            {
+              "label": "Convention on Biological Diversity",
+              "text": "Opened at the Rio Earth Summit, 1992; three objectives: conservation, sustainable use, and fair and equitable sharing of benefits from genetic resources. Protocols: Cartagena (biosafety, 2000) and Nagoya (access and benefit-sharing, 2010)."
+            },
+            {
+              "label": "Kunming-Montreal Framework",
+              "text": "Adopted at COP15 in December 2022, replacing the Aichi Targets: **4 goals for 2050 and 23 targets for 2030**, including 30 by 30, restoration of 30% of degraded ecosystems, and mobilising 200 billion US dollars a year."
+            },
+            {
+              "label": "COP16",
+              "text": "Held at Cali, Colombia, in 2024 and concluded at Rome in February 2025; it set up the Cali Fund for sharing benefits from digital sequence information."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cbd-cop17",
+              "claim": "Seventeenth Conference of the Parties to the CBD",
+              "value": "Scheduled for Yerevan, Armenia, in 2026; outcome needs checking",
+              "as_of": "2025-02-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Secretariat of the Convention on Biological Diversity"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Habitat loss and fragmentation is regarded as the most important cause of biodiversity loss. (2) Botanical gardens are an example of in situ conservation. (3) The Kunming-Montreal Framework aims to conserve 30% of land and sea areas by 2030. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: it heads the evil quartet. Correct.",
+            "Statement 2: botanical gardens hold plants outside their habitat; ex situ. Wrong.",
+            "Statement 3: this is Target 3. Correct.",
+            "Count: two. In situ and ex situ examples are mixed in every such set; sacred groves are in situ, seed banks ex situ."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "In situ conservation",
+            "definition": "Protecting species within their natural ecosystem."
+          },
+          "b": {
+            "term": "Ex situ conservation",
+            "definition": "Protecting species away from their natural habitat, under human care."
+          },
+          "difference": "On site versus off site.",
+          "test": "If the animal or plant has been moved, it is ex situ.",
+          "common_error": "Listing zoos or gene banks under in situ methods."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the evil quartet with one invented cause; or pair-matching of each cause with its example."
+            },
+            {
+              "angle": "Pair-matching: invasive species with impact (Nile perch-cichlids, water hyacinth-water bodies, Lantana-forest undergrowth)."
+            },
+            {
+              "angle": "Statement set on the Kunming-Montreal Framework: number of goals and targets, 30 by 30, finance. The trap says the targets are legally binding."
+            },
+            {
+              "angle": "Chronological ordering: CBD (1992), Cartagena (2000), Nagoya and Aichi (2010), Kunming-Montreal (2022)."
+            },
+            {
+              "angle": "Assertion-reason: tropical regions have more species because they escaped repeated glaciation and receive more solar energy."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

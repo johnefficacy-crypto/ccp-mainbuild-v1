@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-net-network-topologies",
+  "title": "Network topologies",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Networking and the Internet",
+    "topic_id": "0fd6aa9b-0283-4402-a081-91bb675f3c2a",
+    "microtopic_id": "76e93455-6950-4881-9bcb-4552928a42b9",
+    "microtopic_name": "Network topologies"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Behrouz A. Forouzan, Data Communications and Networking",
+    "Andrew S. Tanenbaum, Computer Networks",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "Topology is the arrangement of nodes and links in a network: bus, star, ring, mesh, tree and hybrid; star is the most common in LANs and mesh the most reliable.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "bus",
+      "prompt": "What is a bus topology?",
+      "answer": "All nodes share one backbone cable, with terminators at both ends.",
+      "section_key": "types"
+    },
+    {
+      "key": "star",
+      "prompt": "What is a star topology?",
+      "answer": "Every node connects to a central hub or switch.",
+      "section_key": "types"
+    },
+    {
+      "key": "ring",
+      "prompt": "How does data travel in a ring topology?",
+      "answer": "In one direction around a closed loop, passed from node to node, often using a token.",
+      "section_key": "types"
+    },
+    {
+      "key": "mesh",
+      "prompt": "How many links does a full mesh of n nodes need?",
+      "answer": "n(n − 1) ÷ 2.",
+      "section_key": "types"
+    },
+    {
+      "key": "tree",
+      "prompt": "What is a tree topology?",
+      "answer": "A hierarchy of star networks connected to a bus backbone.",
+      "section_key": "types"
+    },
+    {
+      "key": "reliable",
+      "prompt": "Which topology is the most reliable?",
+      "answer": "Mesh, because of redundant paths.",
+      "section_key": "choose"
+    },
+    {
+      "key": "fail",
+      "prompt": "What happens in a star network if the hub fails?",
+      "answer": "The whole network goes down.",
+      "section_key": "choose"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "The topologies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Topology",
+            "Layout",
+            "Advantages",
+            "Disadvantages"
+          ],
+          "rows": [
+            [
+              "**Bus**",
+              "All nodes on a **single backbone cable**; **terminators** at both ends",
+              "Cheap; least cable; easy to install",
+              "Backbone failure stops the network; collisions; slow with many nodes; hard to troubleshoot"
+            ],
+            [
+              "**Star**",
+              "Each node linked to a **central hub or switch**",
+              "Easy to install, manage and troubleshoot; one node's failure does not affect others",
+              "**Hub is a single point of failure**; more cable"
+            ],
+            [
+              "**Ring**",
+              "Nodes in a **closed loop**; data moves in one direction; **token passing**",
+              "No collisions; equal access",
+              "One node or cable failure can break the ring; adding nodes disrupts it"
+            ],
+            [
+              "**Mesh**",
+              "Every node connected to **every other** node (full mesh)",
+              "**Most reliable**; dedicated links; secure",
+              "Costliest; most cable and ports"
+            ],
+            [
+              "**Tree** (hierarchical)",
+              "Star networks connected along a bus backbone",
+              "Scalable; easy to expand",
+              "Backbone failure affects the network; more cabling"
+            ],
+            [
+              "**Hybrid**",
+              "Combination of two or more topologies",
+              "Flexible",
+              "Complex and costly"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Links in a full mesh",
+          "latex": "L = \\frac{n(n-1)}{2}"
+        },
+        {
+          "type": "formula",
+          "label": "Ports per node in a full mesh",
+          "latex": "P = n - 1"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Physical topology** is the actual cabling; **logical topology** is the path the signals follow. A network can be a physical star but a logical bus or ring."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Calculations",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An office has 8 computers. (a) How many cables are needed for a full mesh, a star and a ring? (b) How many ports does each computer need in the mesh? (c) Two more computers are added: how many extra mesh links?",
+          "steps": [
+            "(a) Mesh: 8 × 7 ÷ 2 = 28 links. Star: 8 links to the central switch. Ring: 8 links.",
+            "(b) n − 1 = 7 ports each.",
+            "(c) For 10 nodes: 10 × 9 ÷ 2 = 45 links; extra = 45 − 28 = 17."
+          ],
+          "answer": "28, 8 and 8 links; 7 ports each; 17 extra links for two more nodes."
+        }
+      ]
+    },
+    {
+      "key": "choose",
+      "title": "Choosing a topology",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Need",
+            "Topology"
+          ],
+          "rows": [
+            [
+              "Lowest cost for a small temporary network",
+              "Bus"
+            ],
+            [
+              "Easy fault isolation and management in an office",
+              "Star"
+            ],
+            [
+              "Highest reliability for critical links, such as a bank's data centres",
+              "Mesh"
+            ],
+            [
+              "Large organisation with departments",
+              "Tree or hybrid"
+            ],
+            [
+              "Orderly access without collisions",
+              "Ring (token ring)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Failure",
+            "Bus",
+            "Star",
+            "Ring",
+            "Mesh"
+          ],
+          "rows": [
+            [
+              "One node fails",
+              "Network works",
+              "Network works",
+              "May break the ring",
+              "Network works"
+            ],
+            [
+              "Main cable or central device fails",
+              "Whole network down",
+              "Whole network down",
+              "Ring broken (unless dual ring)",
+              "Traffic rerouted"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Token ring",
+              "text": "IBM's ring network standard (IEEE 802.5); a node may transmit only when it holds the token."
+            },
+            {
+              "label": "FDDI",
+              "text": "Fiber Distributed Data Interface: a dual ring on optical fibre for fault tolerance."
+            },
+            {
+              "label": "Ethernet",
+              "text": "Originally a bus; today a physical star with switches."
+            },
+            {
+              "label": "CSMA/CD",
+              "text": "Carrier Sense Multiple Access with Collision Detection: the access method of classic Ethernet."
+            },
+            {
+              "label": "Point-to-point",
+              "text": "A direct link between two nodes: the simplest topology."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Pairs to distinguish",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Bus topology",
+            "definition": "One shared cable; cheap; a break stops everything."
+          },
+          "b": {
+            "term": "Star topology",
+            "definition": "Central device; a cable break affects one node only."
+          },
+          "difference": "Shared backbone versus central hub.",
+          "test": "Terminators belong to bus; hubs and switches to star.",
+          "common_error": "Saying star uses the least cable."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ring topology",
+            "definition": "Each node connected to exactly two neighbours."
+          },
+          "b": {
+            "term": "Mesh topology",
+            "definition": "Each node connected to all others."
+          },
+          "difference": "Two links per node versus n − 1.",
+          "test": "Mesh survives failures that would break a ring.",
+          "common_error": "Using n(n − 1) ÷ 2 for a ring."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Physical topology",
+            "definition": "How cables and devices are laid out."
+          },
+          "b": {
+            "term": "Logical topology",
+            "definition": "How data actually flows."
+          },
+          "difference": "Layout versus signal path.",
+          "test": "A hub-based star behaves as a logical bus.",
+          "common_error": "Assuming the two are always the same."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which topology does the internet use?",
+              "a": "No single one. It is a hybrid, mostly a partial mesh of routers at the core with star and tree networks at the edges. A partial mesh gives redundancy without the cost of connecting every node to every other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "In a star topology all nodes connect to a central hub or switch."
+            },
+            {
+              "angle": "Bus topology uses a single backbone cable with terminators."
+            },
+            {
+              "angle": "Mesh topology offers the highest reliability."
+            },
+            {
+              "angle": "A full mesh of n nodes needs n(n − 1)/2 links."
+            },
+            {
+              "angle": "Token passing is used in ring topology."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

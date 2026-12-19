@@ -47,7 +47,9 @@ TITLES: dict[str, str] = {
 # Raw error-type / key → canonical category. GROUNDED in the live producers:
 #   * generated question error_type (attempt_analytics/classifier.py RULES):
 #       concept_gap, knowledge_gap, option_trap, calc_error, silly_mistake,
-#       time_pressure_unattempted  (marked_unanswered / "correct" → not an error)
+#       time_pressure_unattempted  (marked_unanswered / "skipped" / "correct" →
+#       not an error; CORR-1: time_pressure_unattempted is only emitted when the
+#       attempt ran out of time, an unanswered question otherwise is "skipped")
 #   * mastery.py _VALID_ERROR_TYPES (migration-033 check):
 #       concept_gap, memory_gap, careless, speed_issue, misread_question,
 #       option_trap, formula_confusion, time_management
@@ -55,7 +57,7 @@ TITLES: dict[str, str] = {
 #       concept, calc, time, misread, guess, memory, careless, option
 # Canonical values map to themselves. Anything absent here is UNKNOWN → None
 # (ignored — never defaulted). "guess"/"marked_unanswered"/"correct"/"unknown"
-# are deliberately left UNKNOWN (no clean category).
+# and "skipped" are deliberately left UNKNOWN (no clean category).
 _ALIASES: dict[str, str] = {
     # concept (incl. knowledge/formula deficiencies)
     "concept_gap": "concept_gap",

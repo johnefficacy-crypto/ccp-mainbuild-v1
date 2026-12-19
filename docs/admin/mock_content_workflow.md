@@ -269,3 +269,43 @@ at attempt-creation time into the frozen `question_snapshot`.
 
 This allows the same question to be used in templates with different marking schemes
 without duplication.
+
+### Marking without defaults (MOCK-FIX-1)
+
+No path falls back to a default penalty any more.
+
+- **Template mocks.** `marks_per_correct` and `marks_per_wrong` are read with explicit
+  `is None` checks, so an authored `0` means no deduction. A template with either value
+  missing refuses to start (404, after the active-attempt 409 check). Per-section
+  template marks (`mock_template_sections.marks_per_*`) are still not used; marking is
+  template-level.
+- **Generated (exam-realistic) mocks.** Marks come from the live exam pattern
+  (`study_os/marking.py`):
+  - Marks per question: the section's `marks ÷ question_count`, else the phase's
+    `total_marks ÷ total_questions`.
+  - Penalty: the section's `negative_marking`, else the phase's. The stored value is a
+    signed per-question string (`"-0.5000"`); legacy fractions (`"1/4"`) are scaled by
+    the marks per question.
+  - Sections whose `metadata.answer_mode` is `descriptive` are excluded.
+
+  A phase is not ready (409, with `detail.section_reasons`) for any of these reasons:
+
+  | Reason | Meaning |
+  |---|---|
+  | `no_objective_sections` | Every section is descriptive |
+  | `mixed_section_unsupported` | A section's own answer mode is `mixed` |
+  | `marks_missing` | Neither the section nor the phase gives marks per question |
+  | `negative_marking_missing` | Neither the section nor the phase gives a penalty |
+  | `marks_per_question_varies` | The section's marks vary per question, so it has no single penalty |
+  | `negative_marking_invalid` | The penalty value cannot be parsed |
+
+- **PYQ / current-affairs practice.** No negative marking (unchanged).
+
+Every frozen `question_snapshot` also carries `section_index` / `section_name`, which
+the result and analytics section breakdown read:
+
+- Template mocks: from the template's sections.
+- Generated mocks: the pattern's section label.
+- PYQ practice: the question's subject, in order of first appearance.
+
+Snapshots created before MOCK-FIX-1 read "General".

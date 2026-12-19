@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-union-budget-and-the-budget-process",
+  "title": "Union Budget: constitutional articles, funds and stages",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "b2f1e8ea-7618-49b1-8d6c-c0674850ab25",
+    "microtopic_name": "Union Budget and the budget process"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Articles 110-117, 265-267",
+    "Rules of Procedure and Conduct of Business in Lok Sabha (financial business)",
+    "Union Budget 2026-27 documents (Budget at a Glance; Medium-term Fiscal Policy Statement)",
+    "NCERT Class XII, Introductory Macroeconomics, chapter 5 (Government Budget and the Economy)"
+  ],
+  "one_line": "The Budget is the 'annual financial statement' of Article 112; demands for grants are voted only by the Lok Sabha, and no money leaves the Consolidated Fund without an Appropriation Act.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "a112",
+      "prompt": "What does the Constitution call the Budget?",
+      "answer": "The 'annual financial statement', under Article 112; the word 'budget' does not appear.",
+      "section_key": "articles"
+    },
+    {
+      "key": "a114",
+      "prompt": "Which article requires an Appropriation Bill?",
+      "answer": "Article 114: no withdrawal from the Consolidated Fund of India except under appropriation made by law.",
+      "section_key": "articles"
+    },
+    {
+      "key": "voa",
+      "prompt": "What is a vote on account?",
+      "answer": "An advance grant under Article 116 to meet expenditure for part of the year until the full Budget is passed.",
+      "section_key": "articles"
+    },
+    {
+      "key": "cuts",
+      "prompt": "Name the three cut motions and their amounts.",
+      "answer": "Policy cut: reduce the demand to ₹1. Economy cut: reduce by a specified amount. Token cut: reduce by ₹100.",
+      "section_key": "stages"
+    },
+    {
+      "key": "cfi",
+      "prompt": "Who holds the Contingency Fund of India?",
+      "answer": "The Finance Secretary on behalf of the President; corpus ₹30,000 crore since 2021 (Article 267).",
+      "section_key": "funds"
+    },
+    {
+      "key": "date",
+      "prompt": "Since when is the Budget presented on 1 February?",
+      "answer": "Since 2017, when the Railway Budget was also merged with the General Budget.",
+      "section_key": "context"
+    },
+    {
+      "key": "charged",
+      "prompt": "Is charged expenditure voted by Parliament?",
+      "answer": "No. It can be discussed but is not submitted to the vote of the Lok Sabha.",
+      "section_key": "articles"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "History and calendar",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**James Wilson** presented India's first budget on **7 April 1860**; **R.K. Shanmukham Chetty** presented independent India's first on **26 November 1947**. The **Budget Division, Department of Economic Affairs** prepares it. Since **2017** it is presented on **1 February** (earlier the last working day of February), the separate **Railway Budget** (separated in 1924 on the Acworth Committee's advice) is merged, and the Plan/non-Plan split is gone. The financial year runs 1 April to 31 March."
+        }
+      ]
+    },
+    {
+      "key": "articles",
+      "title": "The constitutional frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "110",
+              "Definition of a Money Bill; the Speaker's certificate is final"
+            ],
+            [
+              "112",
+              "Annual financial statement: estimated receipts and expenditure, with charged and voted expenditure shown separately"
+            ],
+            [
+              "113",
+              "Demands for grants: made only on the President's recommendation; voted only by the Lok Sabha, which may assent, refuse or reduce"
+            ],
+            [
+              "114",
+              "Appropriation Bill; no amendment that varies the amount or destination of a grant"
+            ],
+            [
+              "115",
+              "Supplementary, additional and excess grants"
+            ],
+            [
+              "116",
+              "Vote on account, vote of credit, exceptional grant"
+            ],
+            [
+              "117",
+              "Financial Bills"
+            ],
+            [
+              "265",
+              "No tax without the authority of law"
+            ],
+            [
+              "266, 267",
+              "Consolidated Fund and Public Account; Contingency Fund"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Charged expenditure",
+              "text": "Salaries and allowances of the President, the Chairman and Deputy Chairman of the Rajya Sabha, the Speaker and Deputy Speaker, Supreme Court judges and the CAG; pensions of High Court judges; debt charges; court decrees."
+            },
+            {
+              "label": "Rajya Sabha",
+              "text": "Discusses the Budget but cannot vote on demands; on a Money Bill it can only recommend changes within 14 days."
+            },
+            {
+              "label": "Finance Bill",
+              "text": "Gives effect to tax proposals; is a Money Bill; must be enacted within 75 days of introduction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "funds",
+      "title": "The three funds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fund",
+            "Article",
+            "What goes in",
+            "Withdrawal"
+          ],
+          "rows": [
+            [
+              "**Consolidated Fund of India**",
+              "266(1)",
+              "All revenues, loans raised, loan repayments received",
+              "Only by an Appropriation Act"
+            ],
+            [
+              "**Public Account of India**",
+              "266(2)",
+              "Provident funds, small savings, deposits: money the Government holds as banker",
+              "By executive action; no parliamentary vote"
+            ],
+            [
+              "**Contingency Fund of India**",
+              "267",
+              "Fixed corpus set by law (Contingency Fund of India Act, 1950)",
+              "By the executive for unforeseen spending; recouped after Parliament approves"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "contingency-corpus",
+              "claim": "Corpus of the Contingency Fund of India",
+              "value": "₹30,000 crore (raised from ₹500 crore by the Finance Act, 2021)",
+              "as_of": "2021-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-15",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stages",
+      "title": "Stages in Parliament",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "1. Presentation",
+              "Finance Minister's speech in the Lok Sabha; papers laid in the Rajya Sabha"
+            ],
+            [
+              "2. General discussion",
+              "Both Houses; no voting, no cut motions"
+            ],
+            [
+              "3. Committee scrutiny",
+              "Houses adjourn for about three weeks; 24 department-related standing committees examine demands"
+            ],
+            [
+              "4. Voting on demands",
+              "Lok Sabha only; **cut motions** moved; on the last day remaining demands are put to vote together (**guillotine**)"
+            ],
+            [
+              "5. Appropriation Bill",
+              "Authorises withdrawal for voted and charged expenditure"
+            ],
+            [
+              "6. Finance Bill",
+              "Tax proposals passed"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Receipts",
+              "text": "Revenue receipts (tax and non-tax) and capital receipts (borrowings, recovery of loans, disinvestment)."
+            },
+            {
+              "label": "Expenditure",
+              "text": "Revenue expenditure creates no asset (salaries, interest, subsidies); capital expenditure creates assets or reduces liabilities."
+            },
+            {
+              "label": "Budgeting styles",
+              "text": "Performance budgeting (1968, on the Administrative Reforms Commission's advice); zero-based budgeting (justify every item afresh); outcome budget and gender budget (both from 2005-06)."
+            },
+            {
+              "label": "Documents",
+              "text": "Annual Financial Statement, Demands for Grants, Finance Bill, the FRBM statements, Receipt and Expenditure Budgets, Budget at a Glance. The Economic Survey is tabled a day earlier and is not a Budget document."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "budget-2026",
+              "claim": "Union Budget 2026-27 headline numbers",
+              "value": "Total expenditure ₹53.5 lakh crore; capital expenditure ₹12.2 lakh crore; fiscal deficit 4.3% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) The Rajya Sabha can reduce a demand for grant. (2) Expenditure charged on the Consolidated Fund can be discussed in Parliament. (3) Money can be withdrawn from the Public Account without an Appropriation Act. How many are correct?",
+          "steps": [
+            "Statement 1: voting on demands is the exclusive power of the Lok Sabha (Article 113). Incorrect.",
+            "Statement 2: charged items are non-votable but open to discussion. Correct.",
+            "Statement 3: Public Account payments are banking transactions made by executive action. Correct.",
+            "Count: two."
+          ],
+          "answer": "Two statements are correct (2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Vote on account",
+            "definition": "Advance for regular expenditure for a few months; passed every year as routine."
+          },
+          "b": {
+            "term": "Interim budget",
+            "definition": "Full statement of receipts and expenditure presented by an outgoing government before elections."
+          },
+          "difference": "A vote on account covers only expenditure; an interim budget has both sides.",
+          "test": "If tax estimates are included, it is an interim budget.",
+          "common_error": "Using the two terms as synonyms."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching article to subject: 112 with annual financial statement, 114 with Appropriation Bill, 116 with vote on account, 267 with Contingency Fund."
+            },
+            {
+              "angle": "Statement set on the Rajya Sabha's powers: discusses, cannot vote on demands, cannot reject a Money Bill. Trap: 'may amend the Finance Bill'."
+            },
+            {
+              "angle": "Statement set on cut motions: policy ₹1, token ₹100, economy a specified sum. Trap: swapping policy and token cuts."
+            },
+            {
+              "angle": "'Which of the following is/are charged on the Consolidated Fund of India?' CAG's salary and debt charges are; salaries of ministers are not."
+            },
+            {
+              "angle": "Chronological ordering of stages: presentation, general discussion, committee scrutiny, voting on demands, Appropriation Bill, Finance Bill."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

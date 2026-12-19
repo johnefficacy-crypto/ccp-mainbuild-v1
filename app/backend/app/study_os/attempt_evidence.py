@@ -31,6 +31,7 @@ from app.study_os.mastery_engine.schemas import (
     AttemptTopicAnalytics,
     DerivedAttemptAnalytics,
 )
+from app.study_os.response_shape import response_answered
 
 # ── attempt sources ──────────────────────────────────────────────────────────
 SOURCE_MOCK = "mock"
@@ -51,6 +52,34 @@ TRUST_BY_SOURCE: dict[str, str] = {
 # synthetic attempt id (DerivedAttemptAnalytics.attempt_id is a UUID; trap drills
 # have no single attempt row).
 _TRAP_DRILL_NS = uuid.UUID("6f3d1e2a-0000-4000-8000-000000000007")
+
+
+# ── IPL-f: what counts toward mastery ────────────────────────────────────────
+# The ONE rule every mock-attempt evidence builder applies (this loader, which
+# the mastery writer's live / shadow / retry paths all read, and the admin
+# derivation preview in attempt_derivation). Change it here or nowhere.
+LEARN_PRESENTATION_MODE = "learn"
+
+# Response columns are read with "*": ``assisted`` arrives with migration 345,
+# and naming it would fail every mastery read on a database where 345 has not
+# yet been applied. A row without the column counts, as every row did before.
+MOCK_RESPONSE_COLUMNS = "*"
+
+
+def mastery_counted_responses(attempt: dict | None, responses: list[dict]) -> list[dict]:
+    """The response rows of a mock attempt that may become mastery evidence.
+
+    IPL-f (locked):
+      * an attempt frozen with ``presentation_mode == "learn"`` produces none;
+      * a row with ``assisted = true`` (a hint was used before its answer was
+        checked; server-written, IPL-g) is excluded;
+      * every other row is returned unchanged and in order, so timed practice,
+        mocks and every pre-IPL attempt read byte-identically.
+    """
+    snapshot = (attempt or {}).get("template_snapshot") or {}
+    if snapshot.get("presentation_mode") == LEARN_PRESENTATION_MODE:
+        return []
+    return [r for r in responses if r.get("assisted") is not True]
 
 
 def _aggregate_topics(questions: list[AttemptQuestionAnalytics]) -> list[AttemptTopicAnalytics]:
@@ -81,24 +110,32 @@ def load_mock_attempt_evidence(sb: Any, attempt_id: str) -> DerivedAttemptAnalyt
     """Normalize a mock / generated / PYQ-practice attempt into the evidence
     contract. Reads the frozen ``question_snapshot`` and the authoritative
     ``mock_attempt_response_classification`` error types. Returns None if the
-    attempt does not exist.
+    attempt does not exist. Learn attempts and assisted rows are left out
+    (``mastery_counted_responses``, IPL-f).
 
     This is the exact logic MasteryWriter used inline; it now lives here so mock
     and direct-PYQ attempts share one normalization surface.
     """
     attempt_rows = (
-        sb.table("mock_attempts").select("id,user_id").eq("id", attempt_id).limit(1).execute().data or []
+        sb.table("mock_attempts")
+        .select("id,user_id,template_snapshot")
+        .eq("id", attempt_id)
+        .limit(1)
+        .execute()
+        .data
+        or []
     )
     if not attempt_rows:
         return None
     attempt = attempt_rows[0]
-    responses = (
+    responses = mastery_counted_responses(
+        attempt,
         sb.table("mock_attempt_responses")
-        .select("question_id,selected_option_id,is_correct,time_spent_sec,question_snapshot")
+        .select(MOCK_RESPONSE_COLUMNS)
         .eq("attempt_id", attempt_id)
         .execute()
         .data
-        or []
+        or [],
     )
     # error_type is authoritative ONLY from mock_attempt_response_classification
     # (keyed (attempt_id, question_id)); a missing classification stays None —
@@ -127,8 +164,8 @@ def load_mock_attempt_evidence(sb: Any, attempt_id: str) -> DerivedAttemptAnalyt
                 topic_id=topic_id,
                 microtopic_id=q.get("microtopic_id"),
                 is_correct=bool(r.get("is_correct")),
-                # answered iff selected_option_id is not null.
-                attempted=r.get("selected_option_id") is not None,
+                # ANS-SHAPE-1: answered iff the row carries any answer shape.
+                attempted=response_answered(r),
                 difficulty=q.get("difficulty") or "medium",
                 source_type=q.get("source_type") or "authored",
                 pyq_year=q.get("pyq_year"),

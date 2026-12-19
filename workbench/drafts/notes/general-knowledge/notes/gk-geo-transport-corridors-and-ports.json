@@ -1,0 +1,426 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-transport-corridors-and-ports",
+  "title": "Transport corridors and ports",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "ba519e51-98c4-4db7-b2da-a2e4b2835dba",
+    "microtopic_name": "Transport corridors and ports"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Ports, Shipping and Waterways; Ministry of Road Transport and Highways; Ministry of Railways annual reports",
+    "NCERT Geography textbooks, Classes X to XII (Contemporary India II; India: People and Economy)",
+    "India Year Book (Publications Division, Government of India)"
+  ],
+  "one_line": "India has twelve major ports under the Central Government and a network of national highways, freight corridors and waterways; NH 44 is the longest highway and Mundra the largest private port.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "twelve",
+      "prompt": "How many major ports does India have, and who controls them?",
+      "answer": "Twelve functioning major ports, under the Central Government; other ports are under States.",
+      "section_key": "ports"
+    },
+    {
+      "key": "nh44",
+      "prompt": "Which is the longest national highway?",
+      "answer": "NH 44, from Srinagar to Kanyakumari, about 4,112 km.",
+      "section_key": "roads"
+    },
+    {
+      "key": "gq",
+      "prompt": "What does the Golden Quadrilateral connect?",
+      "answer": "Delhi, Mumbai, Chennai and Kolkata.",
+      "section_key": "roads"
+    },
+    {
+      "key": "nw1",
+      "prompt": "Which is National Waterway 1?",
+      "answer": "The Ganga–Bhagirathi–Hooghly system from Prayagraj to Haldia, 1,620 km.",
+      "section_key": "water"
+    },
+    {
+      "key": "dfc",
+      "prompt": "Name the two dedicated freight corridors.",
+      "answer": "Eastern (Ludhiana to Sonnagar/Dankuni) and Western (Dadri to JNPT, Mumbai).",
+      "section_key": "rail"
+    },
+    {
+      "key": "kandla",
+      "prompt": "Which major port is a tidal port in the Gulf of Kutch?",
+      "answer": "Deendayal Port (Kandla), Gujarat.",
+      "section_key": "ports"
+    },
+    {
+      "key": "chabahar",
+      "prompt": "Which Iranian port has India developed?",
+      "answer": "Chabahar (Shahid Beheshti terminal).",
+      "section_key": "abroad"
+    }
+  ],
+  "sections": [
+    {
+      "key": "ports",
+      "title": "Ports",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Major port",
+            "State",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Deendayal (Kandla)",
+              "Gujarat",
+              "Tidal port; developed after Karachi was lost in 1947"
+            ],
+            [
+              "Mumbai",
+              "Maharashtra",
+              "Natural harbour"
+            ],
+            [
+              "Jawaharlal Nehru Port (Nhava Sheva)",
+              "Maharashtra",
+              "Largest container port among major ports"
+            ],
+            [
+              "Mormugao",
+              "Goa",
+              "Iron ore exports"
+            ],
+            [
+              "New Mangalore",
+              "Karnataka",
+              "Kudremukh ore"
+            ],
+            [
+              "Cochin",
+              "Kerala",
+              "Natural harbour; 'Queen of the Arabian Sea'"
+            ],
+            [
+              "V.O. Chidambaranar (Tuticorin)",
+              "Tamil Nadu",
+              "—"
+            ],
+            [
+              "Chennai",
+              "Tamil Nadu",
+              "Oldest artificial harbour on the east coast"
+            ],
+            [
+              "Kamarajar (Ennore)",
+              "Tamil Nadu",
+              "First corporatised major port"
+            ],
+            [
+              "Visakhapatnam",
+              "Andhra Pradesh",
+              "Deepest landlocked natural port"
+            ],
+            [
+              "Paradip",
+              "Odisha",
+              "—"
+            ],
+            [
+              "Syama Prasad Mookerjee (Kolkata–Haldia)",
+              "West Bengal",
+              "Riverine port on the Hooghly"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Vadhavan** in Maharashtra, approved in 2024, is to be the thirteenth major port. Port Blair was notified as a major port earlier."
+            },
+            {
+              "text": "**Mundra** (Gujarat, Adani) is the largest private and largest commercial port by cargo."
+            },
+            {
+              "text": "**Vizhinjam** (Kerala) is India's first deep-water transhipment port, commissioned in 2025."
+            },
+            {
+              "text": "The west coast has more natural harbours."
+            },
+            {
+              "text": "**Sagarmala** (2015) is the port-led development programme; the Major Port Authorities Act, 2021 replaced the Major Port Trusts Act, 1963."
+            },
+            {
+              "text": "The world's busiest container port is Shanghai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "roads",
+      "title": "Roads",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Network",
+              "Second largest road network in the world"
+            ],
+            [
+              "National highways",
+              "About 2% of road length, carrying about 40% of traffic; NHAI (1988)"
+            ],
+            [
+              "**NH 44**",
+              "Srinagar to Kanyakumari; longest; the North–South corridor"
+            ],
+            [
+              "NH 27",
+              "Porbandar to Silchar; East–West corridor"
+            ],
+            [
+              "**Golden Quadrilateral**",
+              "Delhi–Mumbai–Chennai–Kolkata; 5,846 km; launched 2001"
+            ],
+            [
+              "Bharatmala Pariyojana",
+              "2017; economic corridors, border and coastal roads"
+            ],
+            [
+              "Delhi–Mumbai Expressway",
+              "About 1,350 km; India's longest expressway"
+            ],
+            [
+              "Border Roads Organisation",
+              "1960; roads in border areas; Atal Tunnel (Rohtang), Sela Tunnel"
+            ],
+            [
+              "Pradhan Mantri Gram Sadak Yojana",
+              "2000; rural connectivity"
+            ],
+            [
+              "Grand Trunk Road",
+              "Sher Shah Suri; Kolkata to Peshawar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rail",
+      "title": "Railways and air",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "First train",
+              "16 April 1853, Bombay (Bori Bunder) to Thane, 34 km"
+            ],
+            [
+              "Zones",
+              "Seventeen, plus Metro Railway Kolkata; an eighteenth, South Coast Railway (Visakhapatnam), has been created"
+            ],
+            [
+              "Gauges",
+              "Broad (1,676 mm), metre (1,000 mm), narrow"
+            ],
+            [
+              "**Dedicated Freight Corridors**",
+              "Eastern: Ludhiana to Sonnagar (planned to Dankuni). Western: Dadri to JNPT"
+            ],
+            [
+              "Konkan Railway",
+              "Roha to Mangaluru; 1998"
+            ],
+            [
+              "High-speed rail",
+              "Mumbai–Ahmedabad, with Japan's Shinkansen technology"
+            ],
+            [
+              "Vande Bharat",
+              "Semi-high-speed trainsets made at ICF, Chennai; first run February 2019"
+            ],
+            [
+              "Longest platform",
+              "Hubballi (Karnataka)"
+            ],
+            [
+              "Kavach",
+              "Indigenous automatic train protection system"
+            ],
+            [
+              "Airports",
+              "Busiest: Indira Gandhi International, Delhi. UDAN (2016) is the regional connectivity scheme"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "water",
+      "title": "Waterways and corridors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Waterway",
+            "Stretch"
+          ],
+          "rows": [
+            [
+              "**NW 1**",
+              "Prayagraj–Haldia on the Ganga–Bhagirathi–Hooghly; 1,620 km; longest"
+            ],
+            [
+              "NW 2",
+              "Sadiya–Dhubri on the Brahmaputra; 891 km"
+            ],
+            [
+              "NW 3",
+              "West Coast Canal, Kollam–Kottapuram (extended to Kozhikode), Kerala"
+            ],
+            [
+              "NW 4",
+              "Kakinada–Puducherry canals with the Godavari and Krishna"
+            ],
+            [
+              "NW 5",
+              "Brahmani and Mahanadi delta with the East Coast Canal"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **National Waterways Act, 2016** declared **111** national waterways; the **Inland Waterways Authority of India** (1986) is at Noida."
+        }
+      ]
+    },
+    {
+      "key": "abroad",
+      "title": "International corridors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Corridor or port",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "**Chabahar**",
+              "Iran; India's route to Afghanistan and Central Asia bypassing Pakistan; ten-year agreement signed in May 2024"
+            ],
+            [
+              "International North–South Transport Corridor",
+              "India–Iran–Russia; multimodal; 7,200 km"
+            ],
+            [
+              "India–Middle East–Europe Economic Corridor",
+              "Announced at the G20 summit, September 2023"
+            ],
+            [
+              "Kaladan Multi-Modal Transit Transport Project",
+              "Kolkata to Sittwe (Myanmar) to Mizoram"
+            ],
+            [
+              "India–Myanmar–Thailand Trilateral Highway",
+              "Moreh to Mae Sot"
+            ],
+            [
+              "Sittwe; Mongla and Chattogram",
+              "Myanmar; Bangladesh: access for the north-east"
+            ],
+            [
+              "Suez Canal; Panama Canal",
+              "Mediterranean–Red Sea (1869); Atlantic–Pacific (1914)"
+            ],
+            [
+              "Belt and Road Initiative; CPEC",
+              "China's programme; India objects to the corridor through Pakistan-occupied Kashmir"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Identify: (a) the major port on a river; (b) the major port in a State with no other major port, exporting iron ore; (c) the highway corridor from Porbandar to Silchar; (d) the waterway on the Brahmaputra; (e) the freight corridor serving Mumbai's container port; (f) the port India uses to reach Afghanistan without crossing Pakistan.",
+          "steps": [
+            "(a) Kolkata (Syama Prasad Mookerjee Port).",
+            "(b) Mormugao, Goa.",
+            "(c) East–West corridor, NH 27.",
+            "(d) National Waterway 2.",
+            "(e) Western Dedicated Freight Corridor.",
+            "(f) Chabahar."
+          ],
+          "answer": "Kolkata; Mormugao; NH 27; NW 2; Western DFC; Chabahar."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Major port",
+            "definition": "Under the Central Government; Major Port Authorities Act, 2021."
+          },
+          "b": {
+            "term": "Non-major port",
+            "definition": "Under State governments or maritime boards."
+          },
+          "difference": "Central versus State control.",
+          "test": "Mundra is the biggest port but is a non-major port.",
+          "common_error": "Calling Mundra a major port."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which State has the longest coastline?",
+              "a": "Gujarat among the States; the Andaman and Nicobar Islands have a longer coastline among all States and Union Territories."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "India has twelve major ports."
+            },
+            {
+              "angle": "NH 44 is the longest national highway."
+            },
+            {
+              "angle": "National Waterway 1 is on the Ganga."
+            },
+            {
+              "angle": "Kandla is a tidal port in Gujarat."
+            },
+            {
+              "angle": "The Golden Quadrilateral links the four metros."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

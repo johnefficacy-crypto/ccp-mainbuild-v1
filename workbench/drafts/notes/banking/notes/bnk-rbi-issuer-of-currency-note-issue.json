@@ -1,0 +1,271 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "bnk-rbi-issuer-of-currency-note-issue",
+  "title": "RBI as issuer of currency: note issue, coins and legal tender",
+  "subject": "banking",
+  "topic_ref": {
+    "topic_name": "Functions of the Reserve Bank of India",
+    "topic_id": "4579b694-0a1e-437d-b85c-4bd7b2da78dd",
+    "microtopic_id": "014c784e-b2ee-421b-af28-002ecfe991b1",
+    "microtopic_name": "Issuer of currency and note issue"
+  },
+  "exams": [
+    "ibps-po",
+    "national-ibps-clerk",
+    "national-ibps-rrb-office-assistant",
+    "national-ibps-rrb-officer-scale-i-ii-iii",
+    "national-rbi-assistant",
+    "national-sbi-clerk-junior-associate",
+    "sbi-po"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Reserve Bank of India Act, 1934 (as amended), Sections 22 to 27 and 33 to 34",
+    "Coinage Act, 2011",
+    "RBI, Department of Currency Management: FAQs on banknotes and coins",
+    "RBI press release on withdrawal of ₹2000 denomination banknotes, 19 May 2023"
+  ],
+  "one_line": "RBI has the sole right to issue bank notes under Section 22 of the RBI Act; the Government of India issues coins and the one-rupee note, which RBI only puts into circulation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sole-right",
+      "prompt": "Which section of the RBI Act gives RBI the sole right to issue bank notes?",
+      "answer": "Section 22.",
+      "section_key": "law"
+    },
+    {
+      "key": "max-denom",
+      "prompt": "What is the highest denomination the RBI Act allows?",
+      "answer": "₹10,000 (Section 24). The highest note ever printed in India was ₹10,000.",
+      "section_key": "law"
+    },
+    {
+      "key": "one-rupee",
+      "prompt": "Who issues the one-rupee note and whose signature does it carry?",
+      "answer": "The Government of India; it is signed by the Finance Secretary, not the RBI Governor.",
+      "section_key": "who"
+    },
+    {
+      "key": "min-reserve",
+      "prompt": "What reserve system backs India's note issue since 1957?",
+      "answer": "Minimum reserve system: at least ₹200 crore of gold and foreign assets, of which gold at least ₹115 crore.",
+      "section_key": "law"
+    },
+    {
+      "key": "presses",
+      "prompt": "Name RBI's note-printing subsidiary and its presses.",
+      "answer": "Bharatiya Reserve Bank Note Mudran Private Limited (BRBNMPL), with presses at Mysuru and Salboni.",
+      "section_key": "who"
+    },
+    {
+      "key": "mints",
+      "prompt": "Where are India's four mints?",
+      "answer": "Mumbai, Hyderabad, Kolkata and Noida, all run by SPMCIL under the Ministry of Finance.",
+      "section_key": "who"
+    },
+    {
+      "key": "demon",
+      "prompt": "Under which section was the November 2016 demonetisation done?",
+      "answer": "Section 26(2) of the RBI Act, by a Government notification of 8 November 2016 on RBI's recommendation.",
+      "section_key": "law"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where note issue sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Issuing currency is the oldest central-bank function. When the RBI opened in **1935** it took over note issue from the Government of India. The **Issue Department** of the RBI (Section 23) handles notes; the **Banking Department** handles every other business. Inside the Bank the **Department of Currency Management** plans how many notes of each denomination are needed, orders them from the presses and sends them out through **currency chests** kept by banks. This note is the exam-awareness view: who issues what, who prints it and the two or three rules a question turns on. The finance note on the RBI Act, 1934 covers the Act section by section."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The legal rules",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "22",
+              "**Sole right** of the RBI to issue bank notes in India"
+            ],
+            [
+              "24",
+              "Denominations specified by the Central Government on the Central Board's recommendation; none above **₹10,000**"
+            ],
+            [
+              "25",
+              "Design, form and material approved by the Central Government after the Central Board's recommendation"
+            ],
+            [
+              "26(1)",
+              "Every RBI note is **legal tender** for payment and is guaranteed by the Central Government"
+            ],
+            [
+              "26(2)",
+              "The Government may, on the Board's recommendation, declare a series of notes no longer legal tender (used for the **2016** demonetisation; the 1946 and 1978 demonetisations were done by separate ordinances)"
+            ],
+            [
+              "33",
+              "Assets backing the notes: gold coin and bullion, foreign securities, rupee coin, Government of India securities and approved bills"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India moved from a **proportional reserve system** (40% of note issue in gold and foreign assets) to the **minimum reserve system** in **1956–57**. The Issue Department must hold at least **₹200 crore** in gold and foreign securities, of which gold must be at least **₹115 crore**; beyond that, notes can be issued against rupee securities."
+        }
+      ]
+    },
+    {
+      "key": "who",
+      "title": "Who issues, prints and distributes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Issued by",
+            "Made at"
+          ],
+          "rows": [
+            [
+              "Bank notes ₹2 and above",
+              "RBI; signed by the **Governor**",
+              "BRBNMPL (Mysuru, Salboni) and SPMCIL (Nashik, Dewas)"
+            ],
+            [
+              "₹1 note",
+              "Government of India; signed by the **Finance Secretary**",
+              "SPMCIL presses"
+            ],
+            [
+              "Coins (all values)",
+              "Government of India under the **Coinage Act, 2011**",
+              "SPMCIL mints at Mumbai, Hyderabad, Kolkata, Noida"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Distribution",
+              "text": "Coins and notes reach the public only through the RBI, from its issue offices and the currency chests and small coin depots kept by banks."
+            },
+            {
+              "label": "Paper and ink",
+              "text": "Bank Note Paper Mill India (Mysuru) makes currency paper; Varnika (Mysuru) makes ink. Both belong to BRBNMPL, alone or jointly with SPMCIL."
+            },
+            {
+              "label": "Clean Note Policy",
+              "text": "RBI withdraws soiled notes and asks banks to give only good-quality notes to the public; soiled and mutilated notes are exchanged under the RBI (Note Refund) Rules, 2009."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "recent",
+      "title": "Recent changes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Demonetisation, 2016",
+              "text": "Old **₹500 and ₹1,000** notes stopped being legal tender from midnight of **8 November 2016**. New ₹2,000 and ₹500 notes of the Mahatma Gandhi (New) Series followed."
+            },
+            {
+              "label": "₹2,000 withdrawal, 2023",
+              "text": "On **19 May 2023** RBI withdrew ₹2,000 notes from circulation under its Clean Note Policy. They **remain legal tender**; this was not demonetisation."
+            },
+            {
+              "label": "Digital rupee",
+              "text": "The Finance Act, 2022 widened 'bank note' in the RBI Act to include the digital form; the e-rupee is covered in the digital payments note."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rs2000",
+              "claim": "Status of ₹2,000 banknotes",
+              "value": "Withdrawn from 19 May 2023; 98.47% returned by 30 April 2026; still legal tender, exchangeable at RBI issue offices",
+              "as_of": "2026-04-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A question lists four statements: (1) RBI issues ₹1 notes; (2) coins are issued by the Government; (3) ₹2,000 notes ceased to be legal tender in 2023; (4) the RBI Act allows notes up to ₹10,000. Which are correct?",
+          "steps": [
+            "(1) Wrong: the ₹1 note is a Government of India note signed by the Finance Secretary.",
+            "(2) Right: coins are issued by the Government under the Coinage Act, 2011.",
+            "(3) Wrong: they were withdrawn from circulation but remain legal tender.",
+            "(4) Right: Section 24 caps denominations at ₹10,000."
+          ],
+          "answer": "Only statements 2 and 4 are correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Withdrawal from circulation",
+            "definition": "RBI stops issuing a note and asks banks to collect it; the note stays legal tender."
+          },
+          "b": {
+            "term": "Demonetisation",
+            "definition": "The Government notifies under Section 26(2) that a series ceases to be legal tender."
+          },
+          "difference": "Only demonetisation ends legal tender status.",
+          "test": "Ask whether a Section 26(2) notification was issued.",
+          "common_error": "Calling the 2023 ₹2,000 withdrawal a demonetisation."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Sole right to issue bank notes: Section 22 (distractors: Sections 17, 21, 42)."
+            },
+            {
+              "angle": "Which is not issued by RBI: coins and the ₹1 note (both Government of India)."
+            },
+            {
+              "angle": "Signature on the ₹1 note: Finance Secretary; on other notes: RBI Governor."
+            },
+            {
+              "angle": "Match press to place: BRBNMPL – Mysuru, Salboni; SPMCIL – Nashik, Dewas."
+            },
+            {
+              "angle": "Minimum reserve: ₹200 crore, gold ₹115 crore (distractors: 40% proportional reserve, ₹85 crore)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

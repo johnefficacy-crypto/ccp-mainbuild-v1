@@ -1,0 +1,462 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-geo-rivers-of-the-world",
+  "title": "Rivers of the world",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "c7f0e071-3a29-4165-8ae9-2e43d2199a86",
+    "microtopic_id": "c8712e3e-a1a8-4b02-9294-7aaafd1ed152",
+    "microtopic_name": "Rivers of the world"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Geography textbooks, Classes VI to XII (The Earth Our Habitat; Contemporary India; Fundamentals of Physical Geography; India: Physical Environment)",
+    "Oxford School Atlas; Survey of India maps",
+    "Encyclopaedia Britannica, entries on major rivers"
+  ],
+  "one_line": "The Nile is the longest river and the Amazon the largest by volume and basin; exam questions turn on length, source, mouth, the countries crossed and the cities on the banks.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "longest",
+      "prompt": "Which is the longest river in the world?",
+      "answer": "The Nile, about 6,650 km, flowing north into the Mediterranean Sea.",
+      "section_key": "major"
+    },
+    {
+      "key": "largest",
+      "prompt": "Which river carries the most water?",
+      "answer": "The Amazon; it also has the largest drainage basin.",
+      "section_key": "major"
+    },
+    {
+      "key": "asia",
+      "prompt": "Which is the longest river in Asia?",
+      "answer": "The Yangtze (Chang Jiang), about 6,300 km.",
+      "section_key": "major"
+    },
+    {
+      "key": "europe",
+      "prompt": "Which is the longest river in Europe?",
+      "answer": "The Volga, which drains into the Caspian Sea.",
+      "section_key": "major"
+    },
+    {
+      "key": "danube",
+      "prompt": "Which river flows through the most countries?",
+      "answer": "The Danube: ten countries and four capitals.",
+      "section_key": "major"
+    },
+    {
+      "key": "congo",
+      "prompt": "Which river crosses the Equator twice?",
+      "answer": "The Congo; it is also the deepest river.",
+      "section_key": "facts"
+    },
+    {
+      "key": "sorrow",
+      "prompt": "Which river is called 'China's Sorrow'?",
+      "answer": "The Huang He (Yellow River), for its floods.",
+      "section_key": "facts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "major",
+      "title": "Major rivers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "River",
+            "Continent",
+            "Length (approx.)",
+            "Mouth",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Nile**",
+              "Africa",
+              "6,650 km",
+              "Mediterranean Sea",
+              "**Longest**; White Nile (Lake Victoria) and Blue Nile (Lake Tana) meet at **Khartoum**; Aswan High Dam; flows north"
+            ],
+            [
+              "**Amazon**",
+              "South America",
+              "6,400 km",
+              "Atlantic Ocean",
+              "**Largest discharge and basin**; rises in the Andes of Peru; flows through Brazil"
+            ],
+            [
+              "**Yangtze**",
+              "Asia",
+              "6,300 km",
+              "East China Sea",
+              "Longest in Asia; **Three Gorges Dam**; Shanghai near its mouth"
+            ],
+            [
+              "**Mississippi–Missouri**",
+              "North America",
+              "6,275 km",
+              "Gulf of Mexico",
+              "Longest system in North America; bird's-foot delta"
+            ],
+            [
+              "Yenisei",
+              "Asia",
+              "5,540 km",
+              "Arctic Ocean",
+              "Siberia"
+            ],
+            [
+              "**Huang He** (Yellow)",
+              "Asia",
+              "5,460 km",
+              "Bohai Sea",
+              "'China's Sorrow'; loess silt"
+            ],
+            [
+              "Ob–Irtysh",
+              "Asia",
+              "5,410 km",
+              "Arctic Ocean",
+              "Siberia"
+            ],
+            [
+              "**Congo** (Zaire)",
+              "Africa",
+              "4,700 km",
+              "Atlantic Ocean",
+              "Second largest discharge; deepest; crosses the Equator twice"
+            ],
+            [
+              "Mekong",
+              "Asia",
+              "4,350 km",
+              "South China Sea",
+              "China, Myanmar, Laos, Thailand, Cambodia, Vietnam"
+            ],
+            [
+              "Niger",
+              "Africa",
+              "4,180 km",
+              "Gulf of Guinea",
+              "West Africa's main river"
+            ],
+            [
+              "Murray–Darling",
+              "Australia",
+              "3,670 km",
+              "Southern Ocean",
+              "Australia's longest system"
+            ],
+            [
+              "**Volga**",
+              "Europe",
+              "3,530 km",
+              "Caspian Sea",
+              "Longest in Europe"
+            ],
+            [
+              "**Danube**",
+              "Europe",
+              "2,850 km",
+              "Black Sea",
+              "Rises in Germany's Black Forest; Vienna, Bratislava, Budapest, Belgrade"
+            ],
+            [
+              "Zambezi",
+              "Africa",
+              "2,570 km",
+              "Indian Ocean",
+              "Victoria Falls; Kariba Dam"
+            ],
+            [
+              "Rhine",
+              "Europe",
+              "1,230 km",
+              "North Sea",
+              "Busiest inland waterway of Europe"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "asia",
+      "title": "Rivers of India's neighbourhood",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "River",
+            "Course"
+          ],
+          "rows": [
+            [
+              "Indus",
+              "Rises near Lake Mansarovar in Tibet; Ladakh; Pakistan; Arabian Sea. Tributaries: Jhelum, Chenab, Ravi, Beas, Sutlej"
+            ],
+            [
+              "Brahmaputra",
+              "**Yarlung Tsangpo** in Tibet; **Siang/Dihang** in Arunachal Pradesh; Brahmaputra in Assam; **Jamuna** in Bangladesh"
+            ],
+            [
+              "Ganga",
+              "Gangotri glacier; called **Padma** in Bangladesh; joins the Jamuna and Meghna to form the world's largest delta, the Sundarbans"
+            ],
+            [
+              "Irrawaddy",
+              "Myanmar's main river; Andaman Sea"
+            ],
+            [
+              "Tigris and Euphrates",
+              "Turkey, Syria, Iraq; join as the Shatt al-Arab; Mesopotamia lay between them; Baghdad is on the Tigris"
+            ],
+            [
+              "Amu Darya and Syr Darya",
+              "Central Asia; once fed the Aral Sea"
+            ],
+            [
+              "Jordan",
+              "Flows into the Dead Sea, the lowest point on land"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "facts",
+      "title": "Cities, falls and lakes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "City",
+            "River"
+          ],
+          "rows": [
+            [
+              "Cairo, Khartoum",
+              "Nile"
+            ],
+            [
+              "London",
+              "Thames"
+            ],
+            [
+              "Paris",
+              "Seine"
+            ],
+            [
+              "Rome",
+              "Tiber"
+            ],
+            [
+              "Vienna, Budapest, Belgrade",
+              "Danube"
+            ],
+            [
+              "Berlin",
+              "Spree"
+            ],
+            [
+              "Moscow",
+              "Moskva"
+            ],
+            [
+              "New York",
+              "Hudson"
+            ],
+            [
+              "Washington, DC",
+              "Potomac"
+            ],
+            [
+              "Baghdad",
+              "Tigris"
+            ],
+            [
+              "Bangkok",
+              "Chao Phraya"
+            ],
+            [
+              "Hanoi",
+              "Red River"
+            ],
+            [
+              "Lahore",
+              "Ravi"
+            ],
+            [
+              "Dhaka",
+              "Buriganga"
+            ],
+            [
+              "Lisbon",
+              "Tagus"
+            ],
+            [
+              "Warsaw",
+              "Vistula"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Record"
+          ],
+          "rows": [
+            [
+              "Angel Falls, Venezuela",
+              "Highest waterfall: 979 m"
+            ],
+            [
+              "Victoria Falls, Zambia–Zimbabwe",
+              "On the Zambezi; 'the smoke that thunders'"
+            ],
+            [
+              "Niagara Falls",
+              "United States–Canada border"
+            ],
+            [
+              "Iguazu Falls",
+              "Argentina–Brazil border"
+            ],
+            [
+              "Caspian Sea",
+              "Largest lake (saline)"
+            ],
+            [
+              "Lake Superior",
+              "Largest freshwater lake by area"
+            ],
+            [
+              "Lake Baikal, Russia",
+              "Deepest and oldest lake; largest freshwater volume"
+            ],
+            [
+              "Lake Titicaca, Peru–Bolivia",
+              "Highest navigable lake"
+            ],
+            [
+              "Lake Victoria",
+              "Largest lake in Africa; source of the White Nile"
+            ],
+            [
+              "Grand Canyon",
+              "Cut by the Colorado River"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Estuary and delta",
+              "text": "The Amazon and the Narmada have estuaries; the Nile, Ganga and Mississippi have deltas."
+            },
+            {
+              "label": "Limpopo",
+              "text": "Crosses the Tropic of Capricorn twice."
+            },
+            {
+              "label": "Largest river island",
+              "text": "Majuli on the Brahmaputra, Assam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Name the river: (a) Khartoum stands where its two branches meet; (b) it passes four national capitals; (c) it is known by three names in three countries and ends in the Bay of Bengal; (d) it flows into an inland sea and is Europe's longest; (e) it carries about a fifth of all river water reaching the oceans; (f) the Three Gorges Dam is built on it.",
+          "steps": [
+            "(a) Nile.",
+            "(b) Danube.",
+            "(c) Brahmaputra: Tsangpo, Brahmaputra, Jamuna.",
+            "(d) Volga.",
+            "(e) Amazon.",
+            "(f) Yangtze."
+          ],
+          "answer": "Nile; Danube; Brahmaputra; Volga; Amazon; Yangtze."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Longest river",
+            "definition": "Nile, by length."
+          },
+          "b": {
+            "term": "Largest river",
+            "definition": "Amazon, by volume of water and basin area."
+          },
+          "difference": "Length versus discharge.",
+          "test": "Some measurements put the Amazon slightly longer; exam keys retain the Nile.",
+          "common_error": "Calling the Amazon the longest."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Delta",
+            "definition": "Fan of sediment where a river meets a sea with weak tides."
+          },
+          "b": {
+            "term": "Estuary",
+            "definition": "Funnel-shaped tidal mouth with no deposits."
+          },
+          "difference": "Deposit versus tidal mouth.",
+          "test": "East-flowing Indian rivers form deltas; the Narmada and Tapi form estuaries.",
+          "common_error": "Saying every river forms a delta."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which river is the longest in India?",
+              "a": "The Ganga, about 2,525 km within India. The Indus and Brahmaputra are longer overall but run mostly outside India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Nile is the longest river in the world."
+            },
+            {
+              "angle": "The Amazon has the largest discharge and basin."
+            },
+            {
+              "angle": "The Volga is the longest river in Europe."
+            },
+            {
+              "angle": "The Danube flows into the Black Sea."
+            },
+            {
+              "angle": "Baghdad is on the Tigris."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

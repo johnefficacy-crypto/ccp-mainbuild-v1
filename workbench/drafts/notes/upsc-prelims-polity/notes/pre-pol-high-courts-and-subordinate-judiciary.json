@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-high-courts-and-subordinate-judiciary",
+  "title": "High Courts and the subordinate judiciary",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "6fa3309d-6d69-41ba-ad3b-d0061a39ed35",
+    "microtopic_name": "High Courts and subordinate judiciary"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part VI, Chapters V and VI (Articles 214 to 237), Articles 323A and 323B",
+    "L. Chandra Kumar v. Union of India (1997)",
+    "All India Judges Association v. Union of India (2025)",
+    "Gram Nyayalayas Act, 2008"
+  ],
+  "one_line": "Articles 214 to 231 deal with High Courts, whose judges retire at 62 and can be transferred by the President; Articles 233 to 237 place district courts under the High Court's control.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "retire",
+      "prompt": "At what age do High Court judges retire?",
+      "answer": "62 years, raised from 60 by the 15th Amendment, 1963.",
+      "section_key": "hc"
+    },
+    {
+      "key": "qualify",
+      "prompt": "Who is qualified to be a High Court judge?",
+      "answer": "A citizen who has held judicial office for ten years or been a High Court advocate for ten years. There is no 'distinguished jurist' route.",
+      "section_key": "hc"
+    },
+    {
+      "key": "transfer",
+      "prompt": "Who transfers a High Court judge?",
+      "answer": "The President, after consulting the Chief Justice of India (Article 222).",
+      "section_key": "hc"
+    },
+    {
+      "key": "oath",
+      "prompt": "Before whom does a High Court judge take oath?",
+      "answer": "The Governor of the State, though the judge is appointed and can be removed only at the Union level.",
+      "section_key": "hc"
+    },
+    {
+      "key": "art227",
+      "prompt": "What does Article 227 give a High Court?",
+      "answer": "Superintendence over all courts and tribunals in its territory, except those under armed-forces law.",
+      "section_key": "hc"
+    },
+    {
+      "key": "district-judge",
+      "prompt": "Who appoints district judges?",
+      "answer": "The Governor, in consultation with the High Court (Article 233).",
+      "section_key": "subordinate"
+    },
+    {
+      "key": "tribunal",
+      "prompt": "How do Articles 323A and 323B differ?",
+      "answer": "323A: administrative tribunals for service matters, by Parliament only. 323B: tribunals for other listed matters, by Parliament or State legislatures.",
+      "section_key": "tribunals"
+    }
+  ],
+  "sections": [
+    {
+      "key": "hc",
+      "title": "High Courts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Establishment",
+              "A High Court for each State (Article 214); Parliament may set up a common High Court (Article 231, 7th Amendment)"
+            ],
+            [
+              "Appointment",
+              "By the President after consulting the Chief Justice of India, the Governor and, for other judges, the High Court's Chief Justice"
+            ],
+            [
+              "Removal",
+              "Same grounds and procedure as a Supreme Court judge (Articles 217, 218)"
+            ],
+            [
+              "Salaries and pensions",
+              "Salaries charged on the **State's** Consolidated Fund; pensions on the Consolidated Fund of **India**"
+            ],
+            [
+              "Additional and acting judges",
+              "Additional judges for up to two years (Article 224); retired judges may be asked to sit (Article 224A)"
+            ],
+            [
+              "After retirement",
+              "May practise only in the Supreme Court and in High Courts other than those where he served"
+            ],
+            [
+              "Court of record",
+              "Article 215"
+            ],
+            [
+              "Writs",
+              "Article 226"
+            ],
+            [
+              "Control over subordinate courts",
+              "Article 235: posting, promotion and leave of judicial officers below district judge"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "High Court",
+            "Also covers"
+          ],
+          "rows": [
+            [
+              "Bombay",
+              "Goa; Dadra and Nagar Haveli and Daman and Diu"
+            ],
+            [
+              "Gauhati",
+              "Nagaland, Mizoram, Arunachal Pradesh"
+            ],
+            [
+              "Punjab and Haryana",
+              "Both States and Chandigarh"
+            ],
+            [
+              "Calcutta",
+              "Andaman and Nicobar Islands"
+            ],
+            [
+              "Madras",
+              "Puducherry"
+            ],
+            [
+              "Kerala",
+              "Lakshadweep"
+            ],
+            [
+              "Jammu and Kashmir and Ladakh",
+              "Both Union Territories"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The High Courts of **Calcutta, Bombay and Madras** were set up in **1862** under the Indian High Courts Act, 1861; Allahabad followed in 1866."
+            },
+            {
+              "text": "**Delhi** has had its own High Court since 1966."
+            },
+            {
+              "text": "The newest is the **Andhra Pradesh High Court** at Amaravati, from 1 January 2019."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hc-count",
+              "claim": "Number of High Courts",
+              "value": "25",
+              "as_of": "2019-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Department of Justice"
+            },
+            {
+              "key": "hc-strength",
+              "claim": "Sanctioned strength of High Court judges",
+              "value": "1,122",
+              "as_of": "2026-02-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Department of Justice"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "subordinate",
+      "title": "Subordinate courts: Articles 233 to 237",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "233",
+              "District judges appointed, posted and promoted by the Governor in consultation with the High Court; a person not already in service needs **seven years** as an advocate and the High Court's recommendation"
+            ],
+            [
+              "234",
+              "Other judicial officers appointed by the Governor under rules made after consulting the State Public Service Commission and the High Court"
+            ],
+            [
+              "235",
+              "Control over district courts and courts below vests in the High Court"
+            ],
+            [
+              "236",
+              "'District judge' includes additional and assistant district and sessions judges, chief presidency magistrate and others"
+            ],
+            [
+              "237",
+              "Governor may apply the chapter to any class of magistrates"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The same officer is **district judge** in civil matters and **sessions judge** in criminal matters."
+            },
+            {
+              "text": "A death sentence passed by a sessions judge needs **confirmation by the High Court**."
+            },
+            {
+              "text": "*All India Judges Association* (May 2025): three years' practice at the Bar restored as a condition for entry as civil judge (junior division)."
+            },
+            {
+              "text": "**Gram Nyayalayas Act, 2008** (in force 2 October 2009): village courts at intermediate panchayat level, presided over by a Nyayadhikari, also sitting as mobile courts."
+            },
+            {
+              "text": "**Family Courts Act, 1984**: family courts in towns with population over ten lakh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tribunals",
+      "title": "Tribunals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Article 323A",
+            "Article 323B"
+          ],
+          "rows": [
+            [
+              "Subject",
+              "Recruitment and service conditions of public servants",
+              "Taxation, foreign exchange, industrial and labour disputes, land reforms, urban ceiling, elections, foodstuffs, rent and tenancy"
+            ],
+            [
+              "Who legislates",
+              "Parliament only",
+              "Parliament and State legislatures, by their competence"
+            ],
+            [
+              "Hierarchy",
+              "One tribunal for the Centre and one for each State or group of States",
+              "A hierarchy of tribunals may be created"
+            ],
+            [
+              "Example",
+              "Central Administrative Tribunal, 1985",
+              "State tax and land tribunals"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Part XIVA came with the **42nd Amendment, 1976**. *L. Chandra Kumar* (1997) held that tribunal decisions are subject to the High Court's writ jurisdiction before a Division Bench, since Articles 32 and 226 are basic structure. Tribunals are **not bound by the Code of Civil Procedure**; they follow natural justice."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on the judiciary and on quasi-judicial bodies discusses pendency and tribunalisation."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A High Court judge is appointed by the Governor. (2) The pension of a High Court judge is charged on the Consolidated Fund of the State. (3) A High Court can issue a writ for a legal right that is not a Fundamental Right. (4) Only Parliament can set up tribunals under Article 323B. How many are correct?",
+          "steps": [
+            "Statement 1: the President appoints; the Governor is consulted and administers the oath. Wrong.",
+            "Statement 2: salaries are on the State's fund, pensions on India's. Wrong.",
+            "Statement 3: Article 226 says 'for any other purpose'. Correct.",
+            "Statement 4: State legislatures may also do so under 323B; the Parliament-only rule is 323A. Wrong."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 226",
+            "definition": "Power to issue writs to any person or authority; judicial review of action."
+          },
+          "b": {
+            "term": "Article 227",
+            "definition": "Power of superintendence over courts and tribunals; keeps them within jurisdiction."
+          },
+          "difference": "Writ power versus supervisory power.",
+          "test": "Is the target a court or tribunal's functioning generally? Then 227.",
+          "common_error": "Saying Article 227 extends to military tribunals."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set comparing Supreme Court and High Court judges: retirement (65, 62), jurist route (only Supreme Court), oath (President, Governor), transfer (only High Court)."
+            },
+            {
+              "angle": "Map or pair-matching of High Courts and territorial jurisdiction: Lakshadweep with Kerala, Andaman and Nicobar with Calcutta, Puducherry with Madras."
+            },
+            {
+              "angle": "Statement set on salaries: 'pension charged on the State fund' is the trap."
+            },
+            {
+              "angle": "Assertion-reason: tribunals cannot replace High Courts, because judicial review under Articles 226 and 227 is basic structure (*L. Chandra Kumar*)."
+            },
+            {
+              "angle": "Statement set on district judges: appointed by the Governor, not the High Court; seven years' practice for direct recruits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

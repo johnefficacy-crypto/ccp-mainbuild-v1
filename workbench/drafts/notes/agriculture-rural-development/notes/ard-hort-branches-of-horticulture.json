@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-branches-of-horticulture",
+  "title": "Branches of horticulture and classification of horticultural crops",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "d5facd8f-8d07-4922-b776-40d8eee61961",
+    "microtopic_name": "Branches of horticulture"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Horticulture (Indian Council of Agricultural Research)",
+    "Department of Agriculture and Farmers Welfare: Third Advance Estimates of horticultural crops 2025-26",
+    "Mission for Integrated Development of Horticulture: operational guidelines"
+  ],
+  "one_line": "Horticulture covers pomology, olericulture, floriculture, plantation crops, spices, medicinal and aromatic plants and post-harvest technology; its crops yield more than foodgrains from far less area.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "root",
+      "prompt": "From which words is 'horticulture' derived?",
+      "answer": "Latin hortus (garden) and cultura (cultivation).",
+      "section_key": "meaning"
+    },
+    {
+      "key": "pomology",
+      "prompt": "What do pomology and olericulture study?",
+      "answer": "Pomology: fruit crops. Olericulture: vegetable crops.",
+      "section_key": "branches"
+    },
+    {
+      "key": "viticulture",
+      "prompt": "What is viticulture?",
+      "answer": "The cultivation of grapes; a specialised part of pomology.",
+      "section_key": "branches"
+    },
+    {
+      "key": "climate",
+      "prompt": "Name two each of temperate, sub-tropical and tropical fruits.",
+      "answer": "Temperate: apple, pear. Sub-tropical: litchi, citrus. Tropical: mango, banana.",
+      "section_key": "classify"
+    },
+    {
+      "key": "solanaceae",
+      "prompt": "Which vegetables belong to Solanaceae?",
+      "answer": "Potato, tomato, brinjal and chilli.",
+      "section_key": "classify"
+    },
+    {
+      "key": "golden",
+      "prompt": "What is the Golden Revolution?",
+      "answer": "The rapid growth of horticulture and honey production, usually dated 1991 to 2003; Nirpakh Tutej is called its father.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "marigowda",
+      "prompt": "Who is called the father of Indian horticulture?",
+      "answer": "Dr M. H. Marigowda.",
+      "section_key": "meaning"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning and place in agriculture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Horticulture** (Latin *hortus*, garden, and *cultura*, cultivation) is the science of growing garden crops: fruits, vegetables, flowers, plantation crops, spices, and medicinal and aromatic plants. It differs from agronomy in that produce is mostly perishable, high in water, used fresh or after light processing, and grown intensively with high value per hectare. **Dr M. H. Marigowda** is regarded as the father of Indian horticulture. The spurt in fruit, vegetable and honey output between **1991 and 2003** is the **Golden Revolution**."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "hort-total",
+              "claim": "Total horticulture production, 2025-26 (Third Advance Estimates)",
+              "value": "386.9 million tonnes from about 29.7 million hectares",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "hort-gva",
+              "claim": "Share of horticulture in agricultural gross value added",
+              "value": "About 33%, as stated in Government releases",
+              "as_of": "2025-08-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Horticulture output has exceeded foodgrain output every year since **2012-13**. Production figures and leading states are in the note on horticulture production statistics."
+        }
+      ]
+    },
+    {
+      "key": "branches",
+      "title": "The branches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Branch",
+            "Deals with",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Pomology",
+              "Fruit crops",
+              "Mango, banana, citrus, apple"
+            ],
+            [
+              "Viticulture",
+              "Grapes (part of pomology)",
+              "Thompson Seedless, wine grapes"
+            ],
+            [
+              "Olericulture",
+              "Vegetable crops",
+              "Potato, onion, tomato, cole crops"
+            ],
+            [
+              "Floriculture",
+              "Flowers and ornamental plants",
+              "Rose, marigold, gerbera"
+            ],
+            [
+              "Landscape gardening and arboriculture",
+              "Design of gardens; care of individual trees",
+              "Lawns, avenue trees"
+            ],
+            [
+              "Plantation crops",
+              "Perennial crops grown on estates and processed before use",
+              "Tea, coffee, rubber, coconut, arecanut, cashew, cocoa"
+            ],
+            [
+              "Spices and condiments",
+              "Crops used to flavour food",
+              "Black pepper, cardamom, turmeric, chilli"
+            ],
+            [
+              "Medicinal and aromatic plants",
+              "Drug-yielding and essential-oil crops",
+              "Isabgol, mint, lemongrass"
+            ],
+            [
+              "Post-harvest technology",
+              "Handling, storage, preservation and processing",
+              "Grading, cold storage, canning"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Related specialisms asked as one-word answers: **silviculture** (forest trees) and **sericulture** (silkworms) are not branches of horticulture; **mushroom cultivation** and **apiculture** (as a pollination support) are funded under horticulture schemes."
+        }
+      ]
+    },
+    {
+      "key": "classify",
+      "title": "How horticultural crops are classified",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Classes and examples"
+          ],
+          "rows": [
+            [
+              "Climate (fruits)",
+              "Temperate: apple, pear, peach, plum, cherry, walnut, almond. Sub-tropical: citrus, litchi, guava, grape, pomegranate, date. Tropical: mango, banana, papaya, pineapple, sapota, jackfruit, cashew."
+            ],
+            [
+              "Leaf habit",
+              "Evergreen: mango, citrus, litchi. Deciduous: apple, pear, peach, grape."
+            ],
+            [
+              "Ripening behaviour",
+              "Climacteric: mango, banana, papaya. Non-climacteric: citrus, grape, pineapple, litchi."
+            ],
+            [
+              "Season (vegetables)",
+              "Cool-season (rabi): cabbage, cauliflower, pea, carrot, radish. Warm-season (kharif and summer): okra, brinjal, cucurbits, tomato."
+            ],
+            [
+              "Family (vegetables)",
+              "Solanaceae: potato, tomato, brinjal, chilli. Cucurbitaceae: gourds, melons, cucumber. Brassicaceae: cabbage, cauliflower, radish. Fabaceae: pea, beans. Alliaceae: onion, garlic. Malvaceae: okra. Apiaceae: carrot, coriander."
+            ],
+            [
+              "Part eaten (vegetables)",
+              "Root: carrot, radish. Tuber: potato. Bulb: onion. Leaf: spinach, cabbage. Flower: cauliflower, broccoli. Fruit: tomato, okra."
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Fruit",
+            "Botanical fruit type",
+            "Edible part"
+          ],
+          "rows": [
+            [
+              "Mango",
+              "Drupe",
+              "Mesocarp"
+            ],
+            [
+              "Banana",
+              "Berry",
+              "Mesocarp and endocarp"
+            ],
+            [
+              "Apple",
+              "Pome",
+              "Fleshy thalamus"
+            ],
+            [
+              "Citrus",
+              "Hesperidium",
+              "Juicy placental hairs"
+            ],
+            [
+              "Pineapple, jackfruit",
+              "Sorosis",
+              "Fleshy axis, bracts and perianth"
+            ],
+            [
+              "Litchi",
+              "Nut",
+              "Aril"
+            ],
+            [
+              "Pomegranate",
+              "Balausta",
+              "Juicy seed coat"
+            ],
+            [
+              "Coconut",
+              "Fibrous drupe",
+              "Endosperm"
+            ],
+            [
+              "Fig",
+              "Syconus",
+              "Fleshy receptacle"
+            ]
+          ],
+          "caption": "Fruit type and edible part: a standing match-the-following item"
+        }
+      ]
+    },
+    {
+      "key": "why",
+      "title": "Why it matters for rural credit",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Income",
+              "text": "Horticulture gives several times the return per hectare of cereals and suits small holdings, so it anchors crop-diversification policy."
+            },
+            {
+              "label": "Perishability",
+              "text": "High post-harvest losses create demand for cold chains, pack-houses and processing, all bankable investments."
+            },
+            {
+              "label": "Gestation",
+              "text": "Orchards and plantations take years to bear; bank term loans carry a repayment holiday until bearing."
+            },
+            {
+              "label": "NABARD",
+              "text": "'Plantation and horticulture' is a separate sector in NABARD's district Potential Linked Credit Plans, with unit costs for each crop fixed at State level; NABARD refinances the term loans."
+            },
+            {
+              "label": "Schemes",
+              "text": "The Mission for Integrated Development of Horticulture (2014-15) is the main Centrally Sponsored Scheme; see the note on horticulture development programmes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Place each crop in its branch and one further class: (a) grape, (b) cauliflower, (c) cardamom, (d) gerbera, (e) coconut.",
+          "steps": [
+            "Grape: pomology (viticulture); sub-tropical, deciduous, non-climacteric fruit.",
+            "Cauliflower: olericulture; cool-season cole crop of Brassicaceae; the edible part is the curd, an immature inflorescence.",
+            "Cardamom: spices; the 'queen of spices', a perennial of the Western Ghats.",
+            "Gerbera: floriculture; a cut flower grown under protected cultivation.",
+            "Coconut: plantation crop; a palm whose edible part is the endosperm."
+          ],
+          "answer": "Branch follows the use of the crop; the second class follows climate, family or plant part."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Pomology",
+            "definition": "Branch of horticulture dealing with the cultivation of fruit crops."
+          },
+          "b": {
+            "term": "Olericulture",
+            "definition": "Branch of horticulture dealing with the cultivation of vegetable crops."
+          },
+          "difference": "Fruits against vegetables; tomato and cucurbits are fruits botanically but vegetables in olericulture.",
+          "test": "Ask how the crop is used: eaten cooked as a vegetable means olericulture.",
+          "common_error": "Reading 'oleri' as oil crops, or placing viticulture under olericulture."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Study of vegetable crops: olericulture (distractors: pomology, floriculture, silviculture)."
+            },
+            {
+              "angle": "Odd one out by climate: apple among mango, banana, papaya (temperate against tropical)."
+            },
+            {
+              "angle": "Fruit type: citrus is a hesperidium, apple a pome, mango a drupe, pineapple a sorosis."
+            },
+            {
+              "angle": "Edible part of litchi: aril (distractors: mesocarp, thalamus, endosperm)."
+            },
+            {
+              "angle": "Family: potato, tomato, brinjal and chilli are Solanaceae (distractor: Cucurbitaceae)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

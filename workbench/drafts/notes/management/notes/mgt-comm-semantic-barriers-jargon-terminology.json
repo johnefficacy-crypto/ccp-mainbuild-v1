@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-comm-semantic-barriers-jargon-terminology",
+  "title": "Semantic barriers: jargon and terminology",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "428cf324-6bf9-4ac9-a1e4-b90bc9b4e019",
+    "microtopic_id": "8003eb93-8b12-4a0b-8d02-30bcc64eb70b",
+    "microtopic_name": "Semantic barriers — jargon and terminology"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Business Studies, Class XII",
+    "Lesikar and Flatley, Basic Business Communication",
+    "Robbins and Judge, Organizational Behavior",
+    "Korzybski, A. (1933), Science and Sanity (general semantics)"
+  ],
+  "one_line": "Semantic barriers arise from problems of language and meaning in encoding and decoding: badly expressed messages, words with several meanings, faulty translation, unclarified assumptions, technical jargon and misread body language.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What are semantic barriers?",
+      "answer": "Obstacles arising from problems in the meaning of words and symbols used in encoding and decoding messages.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "semantics",
+      "prompt": "What is semantics?",
+      "answer": "The branch of linguistics that deals with the meaning of words and sentences.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "six",
+      "prompt": "List the semantic barriers (NCERT).",
+      "answer": "Badly expressed message, symbols with different meanings, faulty translations, unclarified assumptions, technical jargon, body language and gesture decoding.",
+      "section_key": "types"
+    },
+    {
+      "key": "jargon",
+      "prompt": "What is jargon?",
+      "answer": "Specialised or technical language of a group or profession that outsiders may not understand.",
+      "section_key": "jargon"
+    },
+    {
+      "key": "example",
+      "prompt": "Give an example of a word with different meanings.",
+      "answer": "'Value': the value of a rupee, the value of a book, value for money.",
+      "section_key": "types"
+    },
+    {
+      "key": "remedy",
+      "prompt": "State two ways to overcome semantic barriers.",
+      "answer": "Use simple, familiar words suited to the receiver; clarify assumptions; seek feedback.",
+      "section_key": "remedies"
+    },
+    {
+      "key": "bypass",
+      "prompt": "What is bypassing?",
+      "answer": "Sender and receiver miss each other's meaning because they attach different meanings to the same word.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Semantics** is the study of **meaning** in language. **Semantic barriers** are obstacles that arise in the **encoding and decoding** of a message because of the **words, symbols and impressions** used. The message is transmitted, but the receiver attaches a **different meaning** from the one intended. Words do not carry fixed meanings; **meanings are in people**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group of barriers (NCERT)",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Semantic",
+              "Language and meaning"
+            ],
+            [
+              "Psychological",
+              "Premature evaluation, lack of attention, distrust"
+            ],
+            [
+              "Organisational",
+              "Rules, status, complexity of structure"
+            ],
+            [
+              "Personal",
+              "Fear of challenge to authority, lack of incentive"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of semantic barriers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Barrier",
+            "Explanation",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Badly expressed message",
+              "Inadequate vocabulary, wrong words, omission of needed words, poor sentence structure",
+              "'Dispatch pending items soonest' with no list or date"
+            ],
+            [
+              "Symbols with different meanings",
+              "One word has several meanings; the receiver picks the wrong one",
+              "'Value', 'charge', 'right', 'run'; 'table the proposal' means postpone in the US and take up in the UK"
+            ],
+            [
+              "Faulty translations",
+              "A message drafted in one language loses meaning when translated for workers",
+              "English circular rendered loosely into Hindi or a regional language"
+            ],
+            [
+              "Unclarified assumptions",
+              "The sender assumes the receiver knows something he does not",
+              "'Take care of our guest': does it mean transport, stay or meals?"
+            ],
+            [
+              "Technical jargon",
+              "Specialists use terms others do not understand",
+              "A credit officer telling a customer 'your account is SMA-2'"
+            ],
+            [
+              "Body language and gesture decoding",
+              "Gestures do not match the words, or are misread",
+              "Saying 'well done' with a sarcastic tone"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bypassing",
+              "text": "Two people use the same word differently and each assumes he has been understood."
+            },
+            {
+              "label": "Denotation and connotation",
+              "text": "The dictionary meaning versus the feelings a word carries: 'cheap' and 'economical'."
+            },
+            {
+              "label": "Abstraction",
+              "text": "Vague words such as 'soon', 'few', 'reasonable' are filled in differently by each receiver."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "jargon",
+      "title": "Jargon and terminology",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Jargon** is the **specialised vocabulary of a profession, trade or group**. Among insiders it is efficient: it packs a precise meaning into a word. Used with **outsiders** (customers, other departments, new employees) it becomes a **barrier**: they do not understand, feel excluded or guess wrongly."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Field",
+            "Jargon",
+            "Plain form"
+          ],
+          "rows": [
+            [
+              "Banking",
+              "'NPA', 'CASA', 'moratorium', 'lien marked'",
+              "'Loan in default', 'current and savings deposits', 'pause in repayment', 'amount blocked'"
+            ],
+            [
+              "Insurance",
+              "'Rider', 'deductible', 'free-look period'",
+              "'Add-on cover', 'amount you bear first', 'time to return the policy'"
+            ],
+            [
+              "IT",
+              "'Bug', 'sprint', 'deploy'",
+              "'Fault', 'two-week work cycle', 'release'"
+            ],
+            [
+              "Medicine",
+              "'BP', 'stat', 'idiopathic'",
+              "'Blood pressure', 'immediately', 'cause unknown'"
+            ],
+            [
+              "Management",
+              "'Synergy', 'low-hanging fruit', 'bandwidth'",
+              "'Combined benefit', 'easy gains', 'time available'"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A pension fund's customer letter reads: 'Your Tier I corpus will be annuitised to the extent of 40% on superannuation; the balance may be commuted. Please ensure CRA records reflect your updated KYC.' Many subscribers call the helpline. Identify the barrier and rewrite.",
+          "steps": [
+            "Barrier: technical jargon and abbreviations (corpus, annuitised, superannuation, commuted, CRA, KYC), with unclarified assumptions about what the reader knows.",
+            "Rewrite: 'When you retire, at least 40% of the money in your main pension account must be used to buy a monthly pension. You can take the rest as a lump sum. Please check that your identity and address details with us are up to date.'"
+          ],
+          "answer": "The same content in the reader's own words removes the barrier and the helpline calls."
+        }
+      ]
+    },
+    {
+      "key": "remedies",
+      "title": "Overcoming semantic barriers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "How it helps"
+          ],
+          "rows": [
+            [
+              "Know the receiver",
+              "Match vocabulary to education, language and familiarity with the subject"
+            ],
+            [
+              "Use simple, familiar, concrete words",
+              "Fewer chances of a different meaning"
+            ],
+            [
+              "Define or avoid technical terms; expand abbreviations",
+              "Removes jargon barrier"
+            ],
+            [
+              "Clarify assumptions",
+              "State who, what, when, how much"
+            ],
+            [
+              "Use the receiver's language; get translations checked",
+              "Avoids translation loss"
+            ],
+            [
+              "Give examples and illustrations",
+              "Fix the meaning of abstract words"
+            ],
+            [
+              "Ask for feedback: 'tell me what you will do'",
+              "Reveals misunderstanding at once"
+            ],
+            [
+              "Repeat key points through more than one medium",
+              "Redundancy guards against loss"
+            ],
+            [
+              "Keep words and body language consistent",
+              "Avoids mixed signals"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Semantic barrier",
+            "definition": "The words themselves are misunderstood."
+          },
+          "b": {
+            "term": "Psychological barrier",
+            "definition": "The receiver's state of mind distorts or blocks an otherwise clear message."
+          },
+          "difference": "Language versus mind.",
+          "test": "Jargon is semantic; distrust of the sender is psychological.",
+          "common_error": "Classifying inattention as a semantic barrier."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Jargon",
+            "definition": "Technical terms of a profession; legitimate among experts."
+          },
+          "b": {
+            "term": "Slang",
+            "definition": "Informal, colloquial words of a social group."
+          },
+          "difference": "Professional versus casual vocabulary.",
+          "test": "'Amortisation' is jargon; 'bucks' is slang.",
+          "common_error": "Thinking jargon is always bad: it is a barrier only with the wrong audience."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should a specialist never use technical terms?",
+              "a": "Among fellow specialists they save time and add precision. The rule is to adapt to the receiver: with non-specialists, translate or explain each term the first time it appears."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Technical jargon is a semantic barrier."
+            },
+            {
+              "angle": "Faulty translation is a semantic barrier."
+            },
+            {
+              "angle": "Semantic barriers relate to problems in encoding and decoding."
+            },
+            {
+              "angle": "Symbols with different meanings cause semantic barriers."
+            },
+            {
+              "angle": "Unclarified assumptions are a semantic barrier."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

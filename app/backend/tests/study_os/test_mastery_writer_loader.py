@@ -73,6 +73,17 @@ def _classification(qid: str, error_type: str) -> dict:
     return {"attempt_id": ATTEMPT, "question_id": qid, "error_type": error_type}
 
 
+T_PAD = "t-pad"
+
+
+def _floor_pad(n: int = 5) -> tuple[list[dict], list[dict]]:
+    """CORR-1: corrections need >= 5 answered questions in the attempt. Correct
+    answers in a separate topic carry no error evidence, so they draft nothing."""
+    responses = [_response(f"q-pad{i}", T_PAD, selected=f"pad-{i}", is_correct=True) for i in range(n)]
+    classes = [_classification(f"q-pad{i}", "correct") for i in range(n)]
+    return responses, classes
+
+
 # ── 1. attempted is True ONLY for selected_option_id-not-null rows ─────────────
 
 def test_attempted_flag_tracks_selected_option_id():
@@ -147,17 +158,20 @@ def test_error_type_loaded_from_classification_only():
 
 def test_time_pressure_unattempted_no_mastery_but_speed_correction():
     sb = SBStub(_base_db())
+    pad_r, pad_c = _floor_pad()
     sb.db["mock_attempt_responses"] = [
         _response("q-tp", T_FROZEN, selected=None, is_correct=False),
+        *pad_r,
     ]
     sb.db["mock_attempt_response_classification"] = [
         _classification("q-tp", "time_pressure_unattempted"),
+        *pad_c,
     ]
     asyncio.run(mw.MasteryWriter(sb, "live").process_attempt(ATTEMPT))
 
     # No mastery delta for the unattempted topic.
-    assert sb.db["mock_mastery_shadow"] == []
-    assert sb.db["user_topic_mastery_audit"] == []
+    assert all(r["topic_id"] != T_FROZEN for r in sb.db["mock_mastery_shadow"])
+    assert all(r["topic_id"] != T_FROZEN for r in sb.db["user_topic_mastery_audit"])
     # But a speed correction is still drafted for that topic.
     corrections = sb.db["mock_correction_tasks"]
     assert any(c["category"] == "speed_issue" and c["topic"] == T_FROZEN for c in corrections)
@@ -215,14 +229,18 @@ def _base_db_with_mock_test():
 
 
 def test_correction_insert_is_idempotent_via_rpc():
-    """Conflicts are handled inside ensure_mock_correction_drafts (ON CONFLICT DO
-    NOTHING); calling process_attempt twice must not raise and must not duplicate rows."""
+    """Conflicts are handled inside ensure_mock_correction_drafts (ON CONFLICT
+    merges into the open draft, CORR-1); calling process_attempt twice must not
+    raise and must not duplicate rows."""
     db = _base_db_with_mock_test()
+    pad_r, pad_c = _floor_pad()
     db["mock_attempt_responses"] = [
         _response("q-ans", T_ANSWERED, selected="opt-1", is_correct=False),
+        *pad_r,
     ]
     db["mock_attempt_response_classification"] = [
         _classification("q-ans", "concept_gap"),
+        *pad_c,
     ]
     sb = SBStub(db)
     asyncio.run(mw.MasteryWriter(sb, "live").process_attempt(ATTEMPT))
@@ -244,11 +262,14 @@ def test_correction_non_23505_propagates():
             return super().rpc(name, params)
 
     db = _base_db_with_mock_test()
+    pad_r, pad_c = _floor_pad()
     db["mock_attempt_responses"] = [
         _response("q-ans", T_ANSWERED, selected="opt-1", is_correct=False),
+        *pad_r,
     ]
     db["mock_attempt_response_classification"] = [
         _classification("q-ans", "concept_gap"),
+        *pad_c,
     ]
     sb = _NetworkFailSB(db)
     with pytest.raises(RuntimeError, match="connection refused"):

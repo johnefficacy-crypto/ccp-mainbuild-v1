@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-indas-indas16-property-plant-equipment",
+  "title": "Ind AS 16: property, plant and equipment",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ind AS",
+    "topic_id": "bd5cee3f-558e-4a90-ac16-085b402e1425",
+    "microtopic_id": "f711665c-2d94-490d-83c3-92dece0f4800",
+    "microtopic_name": "Ind AS 16 — property, plant and equipment"
+  },
+  "exams": [
+    "pfrda-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ind AS 16, Property, Plant and Equipment",
+    "Companies (Indian Accounting Standards) Rules, 2015 (as amended)",
+    "ICAI Study Material, Financial Reporting (Final)"
+  ],
+  "one_line": "Ind AS 16 measures property, plant and equipment at cost on recognition and then by the cost or revaluation model; revaluation gains go to other comprehensive income, and each significant component is depreciated separately.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "criteria",
+      "prompt": "State the recognition criteria.",
+      "answer": "Probable future economic benefits will flow to the entity and the cost can be measured reliably.",
+      "section_key": "recognition"
+    },
+    {
+      "key": "oci",
+      "prompt": "Where is a revaluation surplus recognised under Ind AS 16?",
+      "answer": "In other comprehensive income, accumulated in equity as revaluation surplus.",
+      "section_key": "after"
+    },
+    {
+      "key": "transfer",
+      "prompt": "How is revaluation surplus realised?",
+      "answer": "Transferred directly to retained earnings on derecognition or as the asset is used; never reclassified to profit or loss.",
+      "section_key": "after"
+    },
+    {
+      "key": "dep-stop",
+      "prompt": "When does depreciation cease?",
+      "answer": "At the earlier of classification as held for sale (Ind AS 105) and derecognition.",
+      "section_key": "depreciation"
+    },
+    {
+      "key": "review",
+      "prompt": "How often are residual value and useful life reviewed?",
+      "answer": "At least at each financial year-end.",
+      "section_key": "depreciation"
+    },
+    {
+      "key": "exchange",
+      "prompt": "How is an asset acquired in exchange measured?",
+      "answer": "At fair value, unless the exchange lacks commercial substance or fair value cannot be measured reliably.",
+      "section_key": "recognition"
+    },
+    {
+      "key": "derecog",
+      "prompt": "Where is the gain or loss on derecognition recognised?",
+      "answer": "In profit or loss; gains are not classified as revenue.",
+      "section_key": "derecognition"
+    }
+  ],
+  "sections": [
+    {
+      "key": "recognition",
+      "title": "Recognition and initial cost",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Property, plant and equipment (PPE)** are tangible items held for use in production or supply, for rental, or for administrative purposes, and expected to be used during **more than one period**. An item is recognised if future economic benefits are **probable** and its cost can be **measured reliably**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element of cost",
+            "Notes"
+          ],
+          "rows": [
+            [
+              "Purchase price",
+              "Including import duties and non-refundable taxes; after trade discounts and rebates"
+            ],
+            [
+              "Directly attributable costs",
+              "Site preparation, delivery, installation, professional fees, testing"
+            ],
+            [
+              "Dismantling and restoration",
+              "Initial estimate of the obligation, measured under Ind AS 37 at present value"
+            ],
+            [
+              "Borrowing costs",
+              "For qualifying assets, under Ind AS 23"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Not capitalised",
+              "text": "Opening a new facility, introducing a new product, relocating, training, administration and general overheads, initial operating losses."
+            },
+            {
+              "label": "Deferred credit",
+              "text": "Cost is the cash price equivalent; the excess is interest."
+            },
+            {
+              "label": "Exchanges",
+              "text": "At fair value, unless there is no commercial substance or fair value is not reliably measurable; then at the carrying amount of the asset given up."
+            },
+            {
+              "label": "Subsequent costs",
+              "text": "Replacement parts and major inspections capitalised if criteria are met; the replaced part is derecognised. Day-to-day servicing is expensed."
+            },
+            {
+              "label": "Government grants",
+              "text": "The carrying amount may be reduced by grants under Ind AS 20."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "after",
+      "title": "Measurement after recognition",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Carrying amount",
+            "Changes"
+          ],
+          "rows": [
+            [
+              "Cost model",
+              "Cost less accumulated depreciation and impairment",
+              "—"
+            ],
+            [
+              "Revaluation model",
+              "Fair value at revaluation date less later depreciation and impairment",
+              "Increase to **other comprehensive income (OCI)**; decrease to profit or loss, after using any surplus for that asset"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Class basis",
+              "text": "The model is chosen for an **entire class**."
+            },
+            {
+              "label": "Regularity",
+              "text": "Revalue often enough that carrying amount does not differ materially from fair value."
+            },
+            {
+              "label": "Reversal",
+              "text": "An increase is recognised in profit or loss to the extent it reverses an earlier decrease recognised there."
+            },
+            {
+              "label": "Realisation",
+              "text": "Revaluation surplus is transferred **directly to retained earnings**, on disposal or as the asset is used (the difference between depreciation on revalued amount and on cost); it is **never recycled** through profit or loss."
+            },
+            {
+              "label": "Accumulated depreciation at revaluation",
+              "text": "Either restated proportionately or eliminated against the gross carrying amount."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A building with a carrying amount of ₹80 lakh (cost ₹100 lakh, accumulated depreciation ₹20 lakh) is revalued to ₹120 lakh; remaining life 20 years. Show the entries and the annual transfer.",
+          "steps": [
+            "Eliminate accumulated depreciation: gross carrying amount becomes ₹80 lakh.",
+            "Increase of ₹40 lakh: debit building, credit OCI (revaluation surplus).",
+            "New depreciation = 120 ÷ 20 = ₹6 lakh; on cost it was 80 ÷ 20 = ₹4 lakh.",
+            "Annual transfer from revaluation surplus to retained earnings = ₹2 lakh."
+          ],
+          "answer": "Surplus ₹40 lakh in OCI; depreciation ₹6 lakh a year; ₹2 lakh a year moved within equity."
+        }
+      ]
+    },
+    {
+      "key": "depreciation",
+      "title": "Depreciation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Component approach",
+              "text": "Each part with a cost significant in relation to the total is depreciated separately: an aircraft's airframe and engines."
+            },
+            {
+              "label": "Start",
+              "text": "When the asset is **available for use**."
+            },
+            {
+              "label": "Stop",
+              "text": "At the earlier of classification as **held for sale** and derecognition. It does not stop when the asset is idle."
+            },
+            {
+              "label": "Method",
+              "text": "Reflects the pattern of consumption of benefits: straight-line, diminishing balance, units of production. A **revenue-based** method is not appropriate."
+            },
+            {
+              "label": "Review",
+              "text": "Residual value, useful life and method reviewed at least each year-end; changes are changes in estimate under Ind AS 8."
+            },
+            {
+              "label": "Residual value",
+              "text": "If it rises to or above carrying amount, depreciation is nil until it falls again."
+            },
+            {
+              "label": "Land and buildings",
+              "text": "Separable; land normally has an unlimited life."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "derecognition",
+      "title": "Derecognition and disclosure",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "When",
+              "text": "On disposal, or when no future economic benefits are expected from use or disposal."
+            },
+            {
+              "label": "Gain or loss",
+              "text": "Net disposal proceeds less carrying amount, in profit or loss; a gain is not revenue."
+            },
+            {
+              "label": "Disclosures",
+              "text": "Measurement bases, depreciation methods and lives, a reconciliation of opening and closing carrying amounts, restrictions on title, capital commitments, and for revalued assets the date, valuer and carrying amount under the cost model."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "AS 10 (Revised)",
+            "Ind AS 16"
+          ],
+          "rows": [
+            [
+              "Revaluation gain",
+              "Directly to revaluation reserve",
+              "Through OCI"
+            ],
+            [
+              "Depreciation ceases on held for sale",
+              "Assets retired from active use are held at lower of carrying amount and NRV",
+              "Ceases; Ind AS 105 applies"
+            ],
+            [
+              "Transition",
+              "—",
+              "Ind AS 101 allows previous GAAP carrying amount as deemed cost"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Other comprehensive income",
+            "definition": "Gains and losses kept out of profit or loss, such as revaluation surplus."
+          },
+          "b": {
+            "term": "Profit or loss",
+            "definition": "Income and expenses of the period, including depreciation and impairment."
+          },
+          "difference": "Revaluation gains bypass profit or loss.",
+          "test": "Revaluation surplus on PPE is never reclassified to profit or loss.",
+          "common_error": "Booking a revaluation gain as income."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Can a company revalue only its land and keep machinery at cost?",
+              "a": "Yes. Land and machinery are different classes. What is not allowed is revaluing some items within one class and not others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Revaluation surplus under Ind AS 16 is recognised in OCI."
+            },
+            {
+              "angle": "Depreciation ceases when the asset is classified as held for sale."
+            },
+            {
+              "angle": "Each significant component is depreciated separately."
+            },
+            {
+              "angle": "Revaluation model is applied to an entire class of PPE."
+            },
+            {
+              "angle": "Revenue-based depreciation is not appropriate."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

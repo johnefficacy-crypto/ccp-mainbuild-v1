@@ -1,0 +1,292 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-agri-watershed-development",
+  "title": "Watershed development: WDC-PMKSY and NABARD's Watershed Development Fund",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Agricultural Economy and Food Policy",
+    "topic_id": "5f172d93-1368-4f14-88aa-87fb9fff3ef9",
+    "microtopic_id": "f760738d-0cb4-465f-9aa4-ebef3fc42346",
+    "microtopic_name": "Watershed development"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Guidelines for New Generation Watershed Development Projects, WDC-PMKSY 2.0 (Department of Land Resources, 2021)",
+    "Common Guidelines for Watershed Development Projects, 2008 (revised 2011)",
+    "NABARD, Watershed Development Fund guidelines and Annual Report 2025-26"
+  ],
+  "one_line": "Watershed development treats rain-fed land from ridge to valley; WDC-PMKSY 2.0 (2021-26) targets 49.5 lakh hectares at ₹22,000 a hectare in plains and ₹28,000 in hills, alongside NABARD's Watershed Development Fund (1999-2000).",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What is a watershed?",
+      "answer": "A geo-hydrological unit of land from which all rainfall drains to a common outlet.",
+      "section_key": "concept"
+    },
+    {
+      "key": "ministry",
+      "prompt": "Which department implements WDC-PMKSY?",
+      "answer": "The Department of Land Resources, Ministry of Rural Development.",
+      "section_key": "wdc"
+    },
+    {
+      "key": "norm",
+      "prompt": "What are the unit cost norms under WDC-PMKSY 2.0?",
+      "answer": "₹22,000 per hectare in plains and ₹28,000 per hectare in hilly and difficult areas.",
+      "section_key": "wdc"
+    },
+    {
+      "key": "target",
+      "prompt": "What are the target and Central outlay of WDC-PMKSY 2.0?",
+      "answer": "49.5 lakh hectares over 2021-26 with a Central share of ₹8,134 crore.",
+      "section_key": "wdc"
+    },
+    {
+      "key": "iwmp",
+      "prompt": "Which programmes were merged to form IWMP in 2009-10?",
+      "answer": "The Drought Prone Areas Programme, the Desert Development Programme and the Integrated Wastelands Development Programme.",
+      "section_key": "history"
+    },
+    {
+      "key": "wdf",
+      "prompt": "When was NABARD's Watershed Development Fund set up and with what corpus?",
+      "answer": "1999-2000, with ₹200 crore contributed equally by NABARD and the Government of India.",
+      "section_key": "nabard"
+    },
+    {
+      "key": "ridge",
+      "prompt": "What is the ridge-to-valley principle?",
+      "answer": "Treatment starts on the upper slopes and proceeds downhill, so that run-off is slowed before it reaches lower structures.",
+      "section_key": "concept"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concept",
+      "title": "Concept",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **watershed** is the area that drains to a single point on a stream. Watershed development treats that whole area as one unit: soil and moisture are conserved where the rain falls, run-off is slowed and stored, and vegetation is restored, so that groundwater recharges and a second crop becomes possible. It is the main development strategy for **rain-fed areas**, which are about half of India's net sown area and grow most of its pulses, oilseeds and millets."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ridge to valley",
+              "text": "Upper catchment first (contour trenches, afforestation), then middle slopes (bunds, gully plugs), then the valley (check dams, percolation tanks, farm ponds)."
+            },
+            {
+              "label": "Participation",
+              "text": "A Watershed Committee of the Gram Sabha plans and executes works; user groups and self-help groups maintain assets; villagers contribute labour or cash."
+            },
+            {
+              "label": "Beyond conservation",
+              "text": "Livelihoods for landless households and production systems such as horticulture and fodder are funded as separate components."
+            },
+            {
+              "label": "Classic cases",
+              "text": "Ralegan Siddhi and Hiware Bazar in Maharashtra; Sukhomajri in Haryana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Evolution of programmes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Step"
+          ],
+          "rows": [
+            [
+              "1973-74",
+              "Drought Prone Areas Programme"
+            ],
+            [
+              "1977-78",
+              "Desert Development Programme"
+            ],
+            [
+              "1989-90",
+              "Integrated Wastelands Development Programme"
+            ],
+            [
+              "1990-91",
+              "National Watershed Development Project for Rainfed Areas (agriculture ministry)"
+            ],
+            [
+              "1994-95",
+              "Hanumantha Rao Committee; common watershed guidelines from 1995"
+            ],
+            [
+              "2003",
+              "Hariyali Guidelines: panchayati raj institutions made implementers"
+            ],
+            [
+              "2006",
+              "Parthasarathy Committee; National Rainfed Area Authority set up"
+            ],
+            [
+              "2008",
+              "Common Guidelines for Watershed Development Projects"
+            ],
+            [
+              "2009-10",
+              "Integrated Watershed Management Programme (IWMP) merges the three area programmes"
+            ],
+            [
+              "2015-16",
+              "IWMP becomes the Watershed Development Component of PMKSY (WDC-PMKSY)"
+            ],
+            [
+              "2021-22",
+              "WDC-PMKSY 2.0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wdc",
+      "title": "WDC-PMKSY 2.0",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agency",
+              "text": "**Department of Land Resources**, Ministry of Rural Development; State Level Nodal Agencies; project implementing agencies at project level."
+            },
+            {
+              "label": "Period and target",
+              "text": "**2021-22 to 2025-26**; **49.5 lakh hectares**; Central share **₹8,134 crore**."
+            },
+            {
+              "label": "Funding",
+              "text": "Centre and State **60:40**; 90:10 for north-eastern and Himalayan States; 100% for Union Territories."
+            },
+            {
+              "label": "Cost norm",
+              "text": "**₹22,000 per hectare** for plains and **₹28,000** for hilly, difficult and left-wing-extremism-affected areas, raised from ₹12,000 and ₹15,000."
+            },
+            {
+              "label": "Project",
+              "text": "Usually about 5,000 hectares, completed in three to five years in preparatory, works and consolidation phases."
+            },
+            {
+              "label": "New features",
+              "text": "Springshed rejuvenation, stress on production systems and economic returns rather than only physical works, and use of geo-tagging and remote sensing for monitoring."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wdc2-target",
+              "claim": "WDC-PMKSY 2.0 target and Central share, 2021-26",
+              "value": "49.5 lakh hectares; ₹8,134 crore",
+              "as_of": "2021-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Land Resources"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A WDC-PMKSY 2.0 project covers 5,000 hectares in a plains district of a general-category State. What is the project cost and the Central share?",
+          "steps": [
+            "Cost = 5,000 ha × ₹22,000 = ₹11 crore.",
+            "Central share at 60% = ₹6.6 crore.",
+            "State share at 40% = ₹4.4 crore."
+          ],
+          "answer": "₹11 crore, of which the Centre provides ₹6.6 crore. In a Himalayan State the same area would cost ₹14 crore with a 90% Central share of ₹12.6 crore."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indo-German Watershed Development Programme",
+              "text": "Started in Maharashtra in **1992** with German (KfW and GIZ) support; introduced the capacity-building phase before full implementation, and voluntary labour (shramdaan) by villagers."
+            },
+            {
+              "label": "Watershed Development Fund",
+              "text": "Set up in **1999-2000** with a corpus of **₹200 crore** (NABARD and Government of India ₹100 crore each); augmented from interest differential on the Rural Infrastructure Development Fund. Supports participatory watershed projects on grant, loan or mixed basis through NGOs and village watershed committees."
+            },
+            {
+              "label": "Later additions",
+              "text": "Climate proofing of completed watersheds, soil restoration projects, and springshed development in the north-eastern and Himalayan States."
+            },
+            {
+              "label": "Related fund",
+              "text": "Tribal Development Fund (wadi model of orchard-based livelihoods)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "A distinction examiners use",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Watershed",
+            "definition": "The catchment that contributes run-off to a point; treated to conserve rain where it falls."
+          },
+          "b": {
+            "term": "Command area",
+            "definition": "The land that can be irrigated from a canal system or reservoir downstream."
+          },
+          "difference": "A watershed lies above the storage; a command area lies below it.",
+          "test": "Rain-fed land and check dams mean watershed work; canal distributaries and field channels mean command area development.",
+          "common_error": "Placing WDC-PMKSY under the Ministry of Jal Shakti; it is with Land Resources."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Department implementing the watershed component of PMKSY: Land Resources, Ministry of Rural Development (distractors: Jal Shakti, Agriculture)."
+            },
+            {
+              "angle": "Cost norm in plains under WDC-PMKSY 2.0: ₹22,000 a hectare (distractors: ₹12,000, ₹15,000, ₹28,000)."
+            },
+            {
+              "angle": "Year IWMP was launched: 2009-10; merged into PMKSY: 2015-16."
+            },
+            {
+              "angle": "Corpus of NABARD's Watershed Development Fund at inception: ₹200 crore."
+            },
+            {
+              "angle": "Guidelines that brought panchayats into watershed implementation: Hariyali, 2003."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

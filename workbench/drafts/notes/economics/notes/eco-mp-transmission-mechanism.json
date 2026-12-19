@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-mp-transmission-mechanism",
+  "title": "Monetary policy transmission mechanism",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Monetary Policy",
+    "topic_id": "0160adef-dd03-4ccc-b435-1912a95604d3",
+    "microtopic_id": "93b13ab8-fb10-433a-a1d5-40fc7acc4428",
+    "microtopic_name": "Monetary policy transmission mechanism"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI, Report of the Expert Committee to Revise and Strengthen the Monetary Policy Framework (2014), chapter on transmission",
+    "RBI, Report of the Internal Study Group to Review the Working of the MCLR System (2017)",
+    "Mishkin (1995), 'Symposium on the Monetary Transmission Mechanism'"
+  ],
+  "one_line": "A repo rate change reaches output and inflation in two stages: first market and bank rates, then spending, through interest rate, credit, exchange rate, asset price and expectations channels, with long lags.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "What is monetary transmission?",
+      "answer": "The process by which changes in the policy rate affect market and bank interest rates and then output and inflation.",
+      "section_key": "stages"
+    },
+    {
+      "key": "channels",
+      "prompt": "Name the five channels of transmission.",
+      "answer": "Interest rate, credit, exchange rate, asset price and expectations channels.",
+      "section_key": "channels"
+    },
+    {
+      "key": "main",
+      "prompt": "Which channel is the strongest in India?",
+      "answer": "The interest rate channel, working mainly through bank lending rates.",
+      "section_key": "channels"
+    },
+    {
+      "key": "lags",
+      "prompt": "How long does policy take to affect inflation in India?",
+      "answer": "Roughly three to four quarters for the peak effect, by RBI's estimates; output responds a little sooner.",
+      "section_key": "stages"
+    },
+    {
+      "key": "ebr",
+      "prompt": "Which benchmark has applied to new floating-rate retail and MSME loans since October 2019?",
+      "answer": "An external benchmark, usually the repo rate.",
+      "section_key": "india"
+    },
+    {
+      "key": "sequence",
+      "prompt": "What was the sequence of lending-rate systems?",
+      "answer": "BPLR (2003), Base Rate (2010), MCLR (2016), external benchmark (2019).",
+      "section_key": "india"
+    },
+    {
+      "key": "impediment",
+      "prompt": "Name two impediments to transmission in India.",
+      "answer": "Fixed-rate deposits that reprice slowly, and administered small savings rates (also NPAs and a large informal sector).",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "stages",
+      "title": "Two stages and the lags",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "From",
+            "To"
+          ],
+          "rows": [
+            [
+              "First",
+              "Policy repo rate",
+              "Call money rate, treasury bill and bond yields, banks' deposit and lending rates"
+            ],
+            [
+              "Second",
+              "Market and bank rates",
+              "Spending by households and firms, then output and inflation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Transmission is neither instant nor complete. Friedman described the lags as **'long and variable'**. RBI's estimates suggest the peak effect on output comes after about two to three quarters and on inflation after about **three to four quarters**. Policy therefore has to be **forward-looking**, acting on forecasts."
+        }
+      ]
+    },
+    {
+      "key": "channels",
+      "title": "The channels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Channel",
+            "How a rate rise works"
+          ],
+          "rows": [
+            [
+              "Interest rate",
+              "Higher lending rates raise the cost of borrowing; investment and purchases of durables and houses fall"
+            ],
+            [
+              "Credit (bank lending and balance sheet)",
+              "Banks have fewer loanable funds and tighten standards; borrowers' net worth and collateral values fall, so they can borrow less"
+            ],
+            [
+              "Exchange rate",
+              "Higher rates attract capital inflows; the rupee appreciates; imports become cheaper and net exports fall"
+            ],
+            [
+              "Asset price",
+              "Share and property prices fall; households feel poorer (wealth effect); firms invest less (Tobin's q)"
+            ],
+            [
+              "Expectations",
+              "A credible signal lowers expected inflation, which moderates wage and price setting"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In India the **interest rate channel** dominates, working through banks because the financial system is **bank-based**. The exchange rate and asset price channels are weaker."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "RBI raises the repo rate by 50 basis points. A bank passes on 40 basis points to a ₹50 lakh floating-rate home loan and 20 basis points to its one-year deposit rate. What is the pass-through, and the extra annual interest on the loan?",
+          "steps": [
+            "Lending pass-through = 40 ÷ 50 = 80%.",
+            "Deposit pass-through = 20 ÷ 50 = 40%.",
+            "Extra interest = 0.40% × 50,00,000 = ₹20,000 a year."
+          ],
+          "answer": "80% pass-through to the loan and 40% to deposits; the borrower pays about ₹20,000 more a year."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Lending-rate benchmarks in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "From",
+            "System",
+            "Basis"
+          ],
+          "rows": [
+            [
+              "1994",
+              "Prime Lending Rate (PLR)",
+              "Rate for the best borrowers"
+            ],
+            [
+              "2003",
+              "Benchmark PLR (BPLR)",
+              "Banks' own benchmark; much lending went below it"
+            ],
+            [
+              "July 2010",
+              "Base Rate",
+              "Floor based on average cost of funds"
+            ],
+            [
+              "April 2016",
+              "Marginal Cost of Funds based Lending Rate (MCLR)",
+              "Marginal cost of new funds; tenor-linked"
+            ],
+            [
+              "October 2019",
+              "External Benchmark-based Lending Rate (EBLR)",
+              "Repo rate, treasury bill yield or another external benchmark; mandatory for new floating-rate retail and MSME loans, with resets at least once in three months"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why the changes",
+              "text": "Internal benchmarks let banks adjust slowly and opaquely; an external benchmark passes policy changes on quickly."
+            },
+            {
+              "label": "Impediments",
+              "text": "Most deposits are at **fixed rates** and reprice only on maturity; **small savings rates** are administered and compete with bank deposits; high **NPAs** make banks hold margins; a large **informal credit** sector is outside the system; MCLR-linked and fixed-rate loans adjust slowly."
+            },
+            {
+              "label": "Liquidity matters",
+              "text": "Transmission is faster when system liquidity is in line with the policy stance: surplus liquidity speeds up rate cuts, tight liquidity speeds up increases."
+            },
+            {
+              "label": "Asymmetry",
+              "text": "Banks tend to raise lending rates faster than they cut them."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "policy-repo",
+              "claim": "Policy repo rate",
+              "value": "6.00%",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-05",
+              "institution": "Reserve Bank of India",
+              "source_url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MCLR",
+            "definition": "Internal benchmark based on the bank's own marginal cost of funds; resets yearly for most loans."
+          },
+          "b": {
+            "term": "External benchmark (EBLR)",
+            "definition": "Linked to the repo rate or another market rate; resets at least quarterly."
+          },
+          "difference": "EBLR moves with policy; MCLR moves with the bank's costs.",
+          "test": "Did the loan rate change within three months of a repo change? It is EBLR-linked.",
+          "common_error": "Assuming all loans reprice at once when the repo rate changes."
+        }
+      ]
+    },
+    {
+      "key": "strengthening",
+      "title": "Strengthening transmission",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Deeper bond and money markets, so firms are less dependent on banks."
+            },
+            {
+              "text": "Market-linked small savings rates."
+            },
+            {
+              "text": "Wider use of floating-rate deposits."
+            },
+            {
+              "text": "Clean bank balance sheets and adequate capital."
+            },
+            {
+              "text": "Clear communication and forward guidance to shape expectations."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does a repo rate cut not lower my fixed-rate loan EMI?",
+              "a": "Because a fixed-rate loan's interest rate is set for its term. Only floating-rate loans linked to a benchmark reprice, and those linked to MCLR do so only on the reset date."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The dominant channel of monetary transmission in India is the interest rate (bank lending) channel."
+            },
+            {
+              "angle": "MCLR replaced the Base Rate system in April 2016."
+            },
+            {
+              "angle": "External benchmark lending became mandatory for new floating-rate retail and MSME loans from October 2019."
+            },
+            {
+              "angle": "The Base Rate system was introduced in July 2010."
+            },
+            {
+              "angle": "Monetary policy affects inflation with a lag of several quarters."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

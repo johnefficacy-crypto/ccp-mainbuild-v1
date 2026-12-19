@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-mot-vroom-expectancy-theory",
+  "title": "Vroom expectancy theory: valence, instrumentality, expectancy",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Motivation & Incentives",
+    "topic_id": "c1278e6c-3509-4cac-a435-8aeb6dde7063",
+    "microtopic_id": "2fe2dab9-4e8f-40b0-98f6-68c19bc64180",
+    "microtopic_name": "Vroom expectancy theory — valence, instrumentality, expectancy"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Vroom, V.H. (1964), Work and Motivation",
+    "Porter and Lawler (1968), Managerial Attitudes and Performance",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Vroom's expectancy theory says motivation is the product of expectancy (effort leads to performance), instrumentality (performance leads to reward) and valence (the reward is valued); if any one is zero, motivation is zero.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "formula",
+      "prompt": "State Vroom's formula.",
+      "answer": "Motivational force = Expectancy × Instrumentality × Valence.",
+      "section_key": "model"
+    },
+    {
+      "key": "expectancy",
+      "prompt": "Define expectancy.",
+      "answer": "The perceived probability that effort will lead to the required performance (effort → performance).",
+      "section_key": "model"
+    },
+    {
+      "key": "instrumentality",
+      "prompt": "Define instrumentality.",
+      "answer": "The perceived probability that performance will lead to a particular outcome or reward (performance → reward).",
+      "section_key": "model"
+    },
+    {
+      "key": "valence",
+      "prompt": "Define valence.",
+      "answer": "The value or attractiveness an individual places on the reward; ranges from −1 to +1.",
+      "section_key": "model"
+    },
+    {
+      "key": "zero",
+      "prompt": "What happens if any one of the three is zero?",
+      "answer": "Motivation is zero, because the relationship is multiplicative.",
+      "section_key": "model"
+    },
+    {
+      "key": "type",
+      "prompt": "Is it a content or a process theory?",
+      "answer": "A process (cognitive) theory.",
+      "section_key": "idea"
+    },
+    {
+      "key": "porter",
+      "prompt": "Who extended Vroom's model?",
+      "answer": "Porter and Lawler (1968), adding ability, role perception and satisfaction.",
+      "section_key": "assessment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Victor Vroom** (***Work and Motivation***, **1964**) offered a **process theory**: it explains **how** people decide to put in effort, not **what** they need. People are **rational**: before acting they weigh the likely outcomes. The strength of the tendency to act in a certain way depends on the **expectation** that the act will be followed by a given outcome and on the **attractiveness** of that outcome. It is also called **VIE theory**."
+        }
+      ]
+    },
+    {
+      "key": "model",
+      "title": "The three variables",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Motivational force",
+          "latex": "MF = E \\times I \\times V"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Variable",
+            "Link",
+            "Question the employee asks",
+            "Range"
+          ],
+          "rows": [
+            [
+              "Expectancy (E)",
+              "Effort → performance",
+              "If I try hard, can I reach the required performance?",
+              "0 to 1"
+            ],
+            [
+              "Instrumentality (I)",
+              "Performance → reward",
+              "If I perform, will I actually get the reward?",
+              "0 to 1 (some texts −1 to +1)"
+            ],
+            [
+              "Valence (V)",
+              "Reward → personal goals",
+              "Do I value this reward?",
+              "−1 to +1"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Multiplicative",
+              "text": "A low value of **any one** variable gives low motivation; a zero gives none."
+            },
+            {
+              "label": "Perceptions matter",
+              "text": "What counts is what the employee **believes**, not the objective facts."
+            },
+            {
+              "label": "Valence is personal",
+              "text": "A promotion with a transfer may be +1 for one person and negative for another."
+            },
+            {
+              "label": "First-level and second-level outcomes",
+              "text": "Performance is a first-level outcome; pay, promotion and recognition are second-level outcomes it leads to."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank announces that officers who mobilise ₹5 crore of deposits in a quarter will be considered for promotion. Officer A believes she has a 0.8 chance of reaching the target, a 0.5 chance that promotion will actually follow, and values promotion at 0.9. Officer B has the same expectancy and instrumentality but does not want promotion because it means a transfer (valence −0.2). Officer C values promotion at 0.9 and trusts the scheme (0.8) but thinks the target is impossible in his rural branch (expectancy 0.1). Compute motivational force.",
+          "steps": [
+            "A: 0.8 × 0.5 × 0.9 = 0.36.",
+            "B: 0.8 × 0.5 × (−0.2) = −0.08.",
+            "C: 0.1 × 0.8 × 0.9 = 0.072."
+          ],
+          "answer": "A is moderately motivated, held back by doubt that reward follows performance. B is not motivated: the reward has negative value. C is barely motivated: he does not believe effort will bring performance."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Implications for managers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "To raise",
+            "Managers should"
+          ],
+          "rows": [
+            [
+              "Expectancy",
+              "Set attainable targets; select and train for ability; provide tools, time and support; clarify roles"
+            ],
+            [
+              "Instrumentality",
+              "Link rewards clearly and visibly to performance; keep promises; make appraisal fair and transparent"
+            ],
+            [
+              "Valence",
+              "Find out what each employee values; offer a choice of rewards (cafeteria benefits)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the example: A needs **trust in the reward system**; B needs a **different reward**; C needs a **fairer target** or more support. One scheme fails three people for three different reasons."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Expectancy",
+            "definition": "Belief that effort leads to performance."
+          },
+          "b": {
+            "term": "Instrumentality",
+            "definition": "Belief that performance leads to reward."
+          },
+          "difference": "Effort–performance link versus performance–reward link.",
+          "test": "'Can I do it?' is expectancy; 'Will I be rewarded?' is instrumentality.",
+          "common_error": "Swapping the two definitions."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment and related theories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strengths",
+            "Criticisms"
+          ],
+          "rows": [
+            [
+              "Recognises individual differences in goals and perceptions",
+              "Complex; hard to measure the three variables"
+            ],
+            [
+              "Explains why the same incentive works for some and not others",
+              "Assumes people calculate rationally before acting"
+            ],
+            [
+              "Stresses the performance–reward link",
+              "Works only where effort–performance and performance–reward links are clearly perceived, which is rare when pay follows seniority"
+            ],
+            [
+              "Supported by a good deal of research",
+              "Of limited help in prescribing specific actions"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Type",
+            "Focus"
+          ],
+          "rows": [
+            [
+              "Maslow, Herzberg, Alderfer, McClelland",
+              "Content",
+              "What motivates: needs"
+            ],
+            [
+              "Vroom's expectancy",
+              "Process",
+              "How choice of effort is made"
+            ],
+            [
+              "Adams's equity",
+              "Process",
+              "Fairness of one's outcome–input ratio compared with others'"
+            ],
+            [
+              "Locke's goal-setting",
+              "Process",
+              "Specific, difficult goals with feedback"
+            ],
+            [
+              "Porter–Lawler model",
+              "Process",
+              "Extends Vroom: effort leads to performance only with ability and clear role perception; performance leads to rewards, and **satisfaction follows performance** if rewards are seen as equitable"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Content theories",
+            "definition": "Identify the needs that energise behaviour."
+          },
+          "b": {
+            "term": "Process theories",
+            "definition": "Explain the thought process by which behaviour is chosen and sustained."
+          },
+          "difference": "What versus how.",
+          "test": "Vroom, Adams and Locke are process theorists.",
+          "common_error": "Listing Vroom with Maslow and Herzberg as a need theory."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why multiply the three variables instead of adding them?",
+              "a": "Because each is necessary. A highly valued reward that the person is sure will never be granted, or a guaranteed reward for a task he believes impossible, produces no effort. Multiplication captures the fact that one zero cancels the rest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Expectancy theory was propounded by Victor Vroom."
+            },
+            {
+              "angle": "Motivation = valence × instrumentality × expectancy."
+            },
+            {
+              "angle": "Valence is the value placed on the reward."
+            },
+            {
+              "angle": "Instrumentality is the performance–reward relationship."
+            },
+            {
+              "angle": "Expectancy theory is a process theory of motivation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

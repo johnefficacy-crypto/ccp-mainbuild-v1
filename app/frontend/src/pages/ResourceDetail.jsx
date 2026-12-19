@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, Star, Check, Lock, ShieldCheck } from "lucide-react";
 import { api, getApiErrorMessage } from "../lib/api";
+import { PAYMENTS_ENABLED } from "../shared/config/env";
 
 function loadRazorpayScript() {
   return new Promise((resolve) => {
@@ -42,6 +43,9 @@ export default function ResourceDetail() {
   }, [refresh]);
 
   const buy = async () => {
+    // MONEY-1: a paid checkout never starts (and Razorpay never loads) while
+    // payments are off. The button is disabled too; this is the backstop.
+    if (!PAYMENTS_ENABLED && Number(r?.price || r?.price_inr || 0) > 0) return;
     setBusy(true);
     setError("");
     try {
@@ -100,6 +104,17 @@ export default function ResourceDetail() {
   const price = Number(r.price || r.price_inr || 0);
   const state = access?.state || "not_enrolled";
   const isFree = price <= 0;
+  const paidLocked = !isFree && !PAYMENTS_ENABLED;
+  const comingSoon = (testId) => (
+    <>
+      <button type="button" className="btn btn-muted w-full mt-4" disabled aria-describedby="paid-coming-soon-hint" data-testid={testId}>
+        Coming soon
+      </button>
+      <div id="paid-coming-soon-hint" className="mt-2 text-xs text-muted-foreground" data-testid="paid-coming-soon-hint">
+        Paid courses open soon.
+      </div>
+    </>
+  );
 
   return (
     <div className="space-y-6" data-testid={`resource-${id}`}>
@@ -181,10 +196,14 @@ export default function ResourceDetail() {
             <button className="btn btn-muted w-full mt-4" disabled data-testid="refund-pending">
               Refund pending ({access?.refund_status})
             </button>
+          ) : state === "refunded" && paidLocked ? (
+            comingSoon("buy-again-btn")
           ) : state === "refunded" ? (
             <button onClick={buy} disabled={busy} className="btn btn-primary w-full mt-4" data-testid="buy-again-btn">
               {busy ? "Loading…" : isFree ? "Enrol free" : `Buy again · ₹${price.toLocaleString()}`}
             </button>
+          ) : paidLocked ? (
+            comingSoon("buy-btn")
           ) : (
             <button onClick={buy} disabled={busy} className="btn btn-primary w-full mt-4" data-testid="buy-btn">
               {busy ? "Loading…" : isFree ? "Enrol free" : `Buy · ₹${price.toLocaleString()}`}

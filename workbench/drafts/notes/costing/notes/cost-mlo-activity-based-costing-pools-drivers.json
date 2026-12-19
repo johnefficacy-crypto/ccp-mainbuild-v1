@@ -1,0 +1,291 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-mlo-activity-based-costing-pools-drivers",
+  "title": "Activity-based costing: cost pools and drivers",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Material, Labour & Overheads",
+    "topic_id": "67cb7ce3-a61f-4d91-87cb-13cefcd02efc",
+    "microtopic_id": "72ee041b-2cf9-49e9-b1b5-3d4f355b33ca",
+    "microtopic_name": "Activity-based costing — cost pools and drivers"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology",
+    "Cooper and Kaplan (1988), 'Measure Costs Right: Make the Right Decisions', Harvard Business Review"
+  ],
+  "one_line": "Activity-based costing collects overheads in pools for each activity and charges them to products by the cost driver that causes the activity, instead of one volume-based rate.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "abc",
+      "prompt": "Define activity-based costing.",
+      "answer": "Costing in which costs are first traced to activities and then to products according to their use of those activities.",
+      "section_key": "idea"
+    },
+    {
+      "key": "pool",
+      "prompt": "What is a cost pool?",
+      "answer": "The total cost collected for one activity, such as machine set-ups.",
+      "section_key": "idea"
+    },
+    {
+      "key": "driver",
+      "prompt": "What is a cost driver?",
+      "answer": "The factor that causes the cost of an activity to change, such as the number of set-ups.",
+      "section_key": "idea"
+    },
+    {
+      "key": "who",
+      "prompt": "Who developed ABC?",
+      "answer": "Robin Cooper and Robert Kaplan, in the 1980s.",
+      "section_key": "idea"
+    },
+    {
+      "key": "levels",
+      "prompt": "Name the four levels of activities.",
+      "answer": "Unit level, batch level, product level and facility level.",
+      "section_key": "levels"
+    },
+    {
+      "key": "distort",
+      "prompt": "How does traditional costing distort product cost?",
+      "answer": "It over-costs high-volume simple products and under-costs low-volume complex ones.",
+      "section_key": "example"
+    },
+    {
+      "key": "abm",
+      "prompt": "What is activity-based management?",
+      "answer": "Using ABC information to manage activities: cut non-value-added work and improve processes.",
+      "section_key": "use"
+    }
+  ],
+  "sections": [
+    {
+      "key": "idea",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Traditional costing absorbs overheads on a **volume base** such as labour or machine hours. But many overheads (set-ups, ordering, inspection, design) depend on **complexity and variety**, not volume. **Activity-based costing (ABC)** holds that **products consume activities and activities consume resources**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Identify the main activities"
+            ],
+            [
+              "2",
+              "Collect the cost of each activity in a **cost pool**"
+            ],
+            [
+              "3",
+              "Choose a **cost driver** for each pool"
+            ],
+            [
+              "4",
+              "Compute the cost driver rate = cost pool ÷ total driver volume"
+            ],
+            [
+              "5",
+              "Charge products according to the drivers they use"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Activity (cost pool)",
+            "Typical cost driver"
+          ],
+          "rows": [
+            [
+              "Machine set-up",
+              "Number of set-ups or production runs"
+            ],
+            [
+              "Purchasing",
+              "Number of purchase orders"
+            ],
+            [
+              "Material handling",
+              "Number of material movements"
+            ],
+            [
+              "Inspection and quality control",
+              "Number of inspections"
+            ],
+            [
+              "Machining",
+              "Machine hours"
+            ],
+            [
+              "Despatch",
+              "Number of customer orders or deliveries"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Overheads of ₹6,00,000 comprise set-ups ₹2,00,000, machining ₹3,00,000 and inspection ₹1,00,000. Product X: 5,000 units, 10 set-ups, 6,000 machine hours, 20 inspections. Product Y: 1,000 units, 30 set-ups, 4,000 machine hours, 80 inspections. Compare overhead per unit under a machine-hour rate and under ABC.",
+          "steps": [
+            "Traditional rate = 6,00,000 ÷ 10,000 hours = ₹60 an hour. X = 3,60,000 (₹72 a unit); Y = 2,40,000 (₹240 a unit).",
+            "ABC rates: set-up 2,00,000 ÷ 40 = ₹5,000; machining 3,00,000 ÷ 10,000 = ₹30; inspection 1,00,000 ÷ 100 = ₹1,000.",
+            "X = 50,000 + 1,80,000 + 20,000 = ₹2,50,000 (₹50 a unit).",
+            "Y = 1,50,000 + 1,20,000 + 80,000 = ₹3,50,000 (₹350 a unit)."
+          ],
+          "answer": "ABC shows the low-volume, complex Product Y costs ₹350 a unit in overhead, not ₹240; the high-volume X was subsidising it."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the usual finding: volume-based rates **over-cost high-volume standard products** and **under-cost low-volume special products**."
+        }
+      ]
+    },
+    {
+      "key": "levels",
+      "title": "Hierarchy of activities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Cost varies with",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Unit level",
+              "Number of units",
+              "Machining, power, direct inputs"
+            ],
+            [
+              "Batch level",
+              "Number of batches",
+              "Set-ups, material ordering, first-item inspection"
+            ],
+            [
+              "Product level (product-sustaining)",
+              "Number of product lines",
+              "Design, engineering changes, product advertising"
+            ],
+            [
+              "Facility level (business-sustaining)",
+              "None of these: supports the whole plant",
+              "Factory rent, security, plant management"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Resource cost driver",
+              "definition": "Measures the resources an activity consumes, such as floor area."
+            },
+            {
+              "term": "Activity cost driver",
+              "definition": "Measures how much of an activity a product uses."
+            },
+            {
+              "term": "Value-added activity",
+              "definition": "One the customer would pay for; non-value-added activities are targets for removal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Uses, merits and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Uses",
+              "text": "More accurate product costs; pricing and product-mix decisions; customer profitability analysis; activity-based budgeting; cost reduction through **activity-based management**."
+            },
+            {
+              "label": "When worthwhile",
+              "text": "Overheads are a large share of cost; products differ widely in volume and complexity; competition makes costing errors expensive."
+            },
+            {
+              "label": "Limits",
+              "text": "Costly and complex to set up; facility-level costs still need arbitrary apportionment; choosing drivers involves judgement."
+            },
+            {
+              "label": "Time-driven ABC",
+              "text": "A simpler version by Kaplan and Anderson: uses the cost per unit of time of capacity and the time each activity takes."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Traditional absorption costing",
+            "definition": "Overheads pooled by department; absorbed by one or two volume bases."
+          },
+          "b": {
+            "term": "Activity-based costing",
+            "definition": "Overheads pooled by activity; absorbed by many drivers, including non-volume ones."
+          },
+          "difference": "Departments and volume versus activities and causes.",
+          "test": "Does the rate use set-ups, orders or inspections? Then it is ABC.",
+          "common_error": "Confusing ABC costing with ABC inventory analysis."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does ABC change total cost?",
+              "a": "No. Total overhead is the same; ABC changes how it is shared among products and shows what drives it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "In ABC, costs are assigned to products on the basis of cost drivers."
+            },
+            {
+              "angle": "Number of set-ups is the driver for set-up cost."
+            },
+            {
+              "angle": "ABC was developed by Cooper and Kaplan."
+            },
+            {
+              "angle": "Factory rent is a facility-level cost."
+            },
+            {
+              "angle": "Traditional costing over-costs high-volume products."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

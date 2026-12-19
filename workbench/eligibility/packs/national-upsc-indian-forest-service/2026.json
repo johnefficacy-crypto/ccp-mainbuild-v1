@@ -1,0 +1,730 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-upsc-indian-forest-service",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "UPSC IFoS 2026",
+    "expected_notification_date": "2026-02-04"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-upsc-indian-forest-service/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-upsc-indian-forest-service/2026.txt",
+    "title": "UPSC Examination Notice No. 06/2026-IFoSE: Indian Forest Service Examination, 2026 (dated 04.02.2026)",
+    "document_kind": "notification"
+  },
+  "streams": [],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(d) a Tibetan refugee who came over to India before 1st January, 1962 with the intention of permanently settling in India",
+      "clause_ref": "Para 3(i)",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan, Tibetan refugees who came before 1 January 1962 and people of Indian origin who migrated from the listed countries to settle permanently. Everyone except Indian citizens needs a Government of India certificate of eligibility before an offer of appointment.",
+      "worked_example": "Pema, General, a subject of Bhutan, may apply; she is appointed only once her certificate of eligibility is issued."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1994-08-02",
+        "born_on_or_before": "2005-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "he must have been born not earlier than 2nd August, 1994 and not later than 1st August, 2005.",
+      "clause_ref": "Para 3(ii)(a)",
+      "explainer": "You must be at least 21 and under 32 on 1 August 2026: born from 2 August 1994 to 1 August 2005, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Arnav, General, born 2 August 1994, is eligible; born 1 August 1994 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(i) upto a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe.",
+      "clause_ref": "Para 3(ii)(b)(i)",
+      "explainer": "SC candidates get 5 extra years on the upper age limit.",
+      "worked_example": "A SC candidate born 2 August 1989 is eligible; one born a day earlier is not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(i) upto a maximum of five years if a candidate belongs to a Scheduled Caste or a Scheduled Tribe.",
+      "clause_ref": "Para 3(ii)(b)(i)",
+      "explainer": "ST candidates get 5 extra years on the upper age limit.",
+      "worked_example": "A ST candidate born 2 August 1989 is eligible; one born a day earlier is not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "upto a maximum of three years in the case of candidates belonging to Other Backward Classes who are eligible to avail of reservation applicable to such candidates.",
+      "clause_ref": "Para 3(ii)(b)(ii)",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years on the upper age limit.",
+      "worked_example": "Arif, OBC, born 2 August 1991, is eligible; born 1 August 1991 he is not."
+    },
+    {
+      "key": "relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "label": "Defence Services personnel disabled in operations and released as a consequence",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "upto a maximum of three years in the case of Defence Services personnel disabled in operations during hostilities with any foreign country or in a disturbed area",
+      "clause_ref": "Para 3(ii)(b)(iii)",
+      "explainer": "Defence Services personnel disabled in operations during hostilities or in a disturbed area, and released as a consequence, get 3 years. This is not checked here; check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, disabled in a disturbed-area operation and released, born 2 August 1991, may apply."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "upto a maximum of five years in the case of ex-servicemen including Commissioned Officers and ECOs/SSCOs who have rendered at least five years Military Service as on 1st August, 2026",
+      "clause_ref": "Para 3(ii)(b)(iv)-(v); Notes III-IV",
+      "explainer": "Ex-servicemen, including commissioned officers and ECOs/SSCOs, with at least five years' military service by 1 August 2026 get 5 years if released on completing the assignment (or due within a year), on a disability attributable to military service, or on invalidment. ECOs/SSCOs whose assignment has been extended beyond five years, with a Ministry of Defence certificate, also qualify; check this yourself.",
+      "worked_example": "Captain Rao (retd.), General, an SSCO released after 6 years on completing his assignment, born 2 August 1989, is within the limit."
+    },
+    {
+      "key": "relax_esm_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Candidates belonging to the Scheduled Castes and the Scheduled Tribes and the Other Backward Classes who are also covered under any other clauses of para 3(ii)(b) above,",
+      "clause_ref": "Para 3(ii)(b)(iv)-(v); Note I",
+      "explainer": "SC ex-servicemen add the 5 ESM years to the SC relaxation (Note I): 10 years in all.",
+      "worked_example": "A SC ex-serviceman with 6 years' service, released on completing the assignment, born 2 August 1984, is within the limit."
+    },
+    {
+      "key": "relax_esm_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Candidates belonging to the Scheduled Castes and the Scheduled Tribes and the Other Backward Classes who are also covered under any other clauses of para 3(ii)(b) above,",
+      "clause_ref": "Para 3(ii)(b)(iv)-(v); Note I",
+      "explainer": "ST ex-servicemen add the 5 ESM years to the ST relaxation (Note I): 10 years in all.",
+      "worked_example": "A ST ex-serviceman with 6 years' service, released on completing the assignment, born 2 August 1984, is within the limit."
+    },
+    {
+      "key": "relax_esm_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term",
+          "medical",
+          "invalidment"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Candidates belonging to the Scheduled Castes and the Scheduled Tribes and the Other Backward Classes who are also covered under any other clauses of para 3(ii)(b) above,",
+      "clause_ref": "Para 3(ii)(b)(iv)-(v); Note I",
+      "explainer": "OBC ex-servicemen add the 5 ESM years to the OBC relaxation (Note I): 8 years in all.",
+      "worked_example": "A OBC ex-serviceman with 6 years' service, released on completing the assignment, born 2 August 1986, is within the limit."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(vi) upto a maximum of ten years in the case of Persons with Benchmark Disabilities viz. (a) low",
+      "clause_ref": "Para 3(ii)(b)(vi)",
+      "explainer": "PwBD candidates with low vision, partial deafness (hard of hearing), or a locomotor disability of the leprosy-cured or acid-attack-victim sub-category get 10 years, cumulative with the SC/ST/OBC relaxation (Note I): 10 years in all for General PwBD candidates.",
+      "worked_example": "A General PwBD candidate with low vision, born 2 August 1984, is within the limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(vi) upto a maximum of ten years in the case of Persons with Benchmark Disabilities viz. (a) low",
+      "clause_ref": "Para 3(ii)(b)(vi)",
+      "explainer": "PwBD candidates with low vision, partial deafness (hard of hearing), or a locomotor disability of the leprosy-cured or acid-attack-victim sub-category get 10 years, cumulative with the SC/ST/OBC relaxation (Note I): 10 years in all for EWS PwBD candidates.",
+      "worked_example": "A EWS PwBD candidate with low vision, born 2 August 1984, is within the limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Candidates belonging to the Scheduled Castes and the Scheduled Tribes and the Other Backward Classes who are also covered under any other clauses of para 3(ii)(b) above,",
+      "clause_ref": "Para 3(ii)(b)(vi); Note I",
+      "explainer": "PwBD candidates with low vision, partial deafness (hard of hearing), or a locomotor disability of the leprosy-cured or acid-attack-victim sub-category get 10 years, cumulative with the SC/ST/OBC relaxation (Note I): 13 years in all for OBC PwBD candidates.",
+      "worked_example": "A OBC PwBD candidate with low vision, born 2 August 1981, is within the limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Candidates belonging to the Scheduled Castes and the Scheduled Tribes and the Other Backward Classes who are also covered under any other clauses of para 3(ii)(b) above,",
+      "clause_ref": "Para 3(ii)(b)(vi); Note I",
+      "explainer": "PwBD candidates with low vision, partial deafness (hard of hearing), or a locomotor disability of the leprosy-cured or acid-attack-victim sub-category get 10 years, cumulative with the SC/ST/OBC relaxation (Note I): 15 years in all for SC PwBD candidates.",
+      "worked_example": "A SC PwBD candidate with low vision, born 2 August 1979, is within the limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "Candidates belonging to the Scheduled Castes and the Scheduled Tribes and the Other Backward Classes who are also covered under any other clauses of para 3(ii)(b) above,",
+      "clause_ref": "Para 3(ii)(b)(vi); Note I",
+      "explainer": "PwBD candidates with low vision, partial deafness (hard of hearing), or a locomotor disability of the leprosy-cured or acid-attack-victim sub-category get 10 years, cumulative with the SC/ST/OBC relaxation (Note I): 15 years in all for ST PwBD candidates.",
+      "worked_example": "A ST PwBD candidate with low vision, born 2 August 1979, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "HH",
+          "LC",
+          "AAV"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "Reservation in vacancies for Indian Forest Service is granted only to (a) Low vision; (b) Hearing Impaired (Partially deaf); and (c) Locomotor Disability",
+      "clause_ref": "Para 3(ii)(b)(vi); Para 8",
+      "explainer": "The Indian Forest Service is identified only for low vision (LV), partially deaf / hard of hearing (HH), and locomotor disability of the leprosy-cured (LC) or acid-attack-victim (AAV) sub-category. Other disabilities get no PwBD age relaxation. You must also meet the functional classification and physical requirements in Para 8; check this yourself.",
+      "worked_example": "Meena, OBC PwBD with low vision, gets the PwBD relaxation; a PwBD candidate with a one-leg locomotor disability does not."
+    },
+    {
+      "key": "qualification_combination",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "animal husbandry"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "veterinary"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "b.v.sc"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "botany"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "chemistry"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "geology"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "mathematics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "physics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "statistics"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "zoology"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "agriculture"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "forestry"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "A candidate must hold a Bachelor's degree with at least one of the subjects namely Animal Husbandry & Veterinary Science, Botany, Chemistry, Geology, Mathematics, Physics, Statistics and Zoology",
+      "clause_ref": "Para 3(iii)",
+      "explainer": "You need a Bachelor's degree with at least one of Animal Husbandry & Veterinary Science, Botany, Chemistry, Geology, Mathematics, Physics, Statistics or Zoology, or a Bachelor's degree in Agriculture, Forestry or Engineering, from a recognised university, or an equivalent qualification. The check reads the degree and subject you entered on your education record: if your degree had one of these subjects but your record names only the degree (for example B.Sc.) or a combination under another name, check this yourself. An equivalent degree needs a university certificate with the Main application.",
+      "worked_example": "Kavya, B.Sc. with Botany, Zoology and Chemistry, may apply; Rohit, B.Tech in Computer Science, may apply; Neha, B.A. in Economics, may not."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "before_phase_3"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "as also the candidates who intend to appear at such a qualifying examination will also be eligible for admission to the written part of Indian Forest Service Examination, 2026.",
+      "clause_ref": "Para 3(iii) Note I",
+      "explainer": "Final-year students and those yet to appear may apply. If you qualify for the Interview/Personality Test, you must produce proof of passing (degree certificate, final mark sheet or provisional certificate) within the time in Rule 4.1.",
+      "worked_example": "Aman, in the final year of B.Sc. (Physics), may apply and must show his final mark sheet before the interview."
+    },
+    {
+      "key": "attempts_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "general",
+      "rule_type": "attempts_max",
+      "value_num": 6,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Every candidate appearing at the Examination, who is otherwise eligible, shall be permitted six attempts at the examination.",
+      "clause_ref": "Para 3(iv)",
+      "explainer": "General candidates are allowed six attempts. Appearing in any paper of the Preliminary Examination as an IFoS candidate counts as an attempt.",
+      "worked_example": "Kriti, General, has used 5 attempts and can apply; with 6 used she cannot."
+    },
+    {
+      "key": "attempts_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "ews",
+      "rule_type": "attempts_max",
+      "value_num": 6,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Every candidate appearing at the Examination, who is otherwise eligible, shall be permitted six attempts at the examination.",
+      "clause_ref": "Para 3(iv)",
+      "explainer": "EWS candidates are allowed six attempts.",
+      "worked_example": "An EWS candidate with 6 attempts used cannot apply."
+    },
+    {
+      "key": "attempts_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "obc",
+      "rule_type": "attempts_max",
+      "value_num": 9,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Provided further that the number of attempts permissible to candidates belonging to Other Backward Classes who are otherwise eligible, shall be nine.",
+      "clause_ref": "Para 3(iv)",
+      "explainer": "OBC candidates are allowed nine attempts.",
+      "worked_example": "An OBC candidate with 8 attempts used can apply; with 9 used, not."
+    },
+    {
+      "key": "attempts_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "sc",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Provided that this restriction on the number of attempts will not apply in the case of Scheduled Caste and Scheduled Tribe candidates who are otherwise eligible.",
+      "clause_ref": "Para 3(iv)",
+      "explainer": "SC candidates have no attempt limit (the age limit still applies).",
+      "worked_example": "An SC candidate who has used 12 attempts can still apply if within the age limit."
+    },
+    {
+      "key": "attempts_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "st",
+      "rule_type": "attempts_max",
+      "value_num": null,
+      "value_text": "unlimited",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Provided that this restriction on the number of attempts will not apply in the case of Scheduled Caste and Scheduled Tribe candidates who are otherwise eligible.",
+      "clause_ref": "Para 3(iv)",
+      "explainer": "ST candidates have no attempt limit (the age limit still applies).",
+      "worked_example": "An ST candidate who has used 12 attempts can still apply if within the age limit."
+    },
+    {
+      "key": "attempts_pwd",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "pwd",
+      "rule_type": "attempts_max",
+      "value_num": 9,
+      "value_text": null,
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "a person with benchmark disability belonging to the General and EWS Category shall be eligible for nine attempts..",
+      "clause_ref": "Para 3(iv)",
+      "explainer": "PwBD candidates of the General or EWS category get nine attempts; PwBD candidates who are OBC get nine and SC/ST have no limit, as for their community. The relaxation is for PwBD candidates eligible for the PwBD reservation; check this yourself.",
+      "worked_example": "A General PwBD candidate with low vision and 8 attempts used can apply."
+    },
+    {
+      "key": "reserved_posts",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 33,
+        "ews": 8,
+        "obc": 21,
+        "sc": 12,
+        "st": 6,
+        "pwbd": 5
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "approximately 80 (12 for SC, 06 for ST, 21 for OBC, 08 for EWS and 33 for UR category).",
+      "clause_ref": "Para 2 and Note (PwBD table)",
+      "explainer": "About 80 vacancies: SC 12, ST 6, OBC 21, EWS 8, General 33. Five PwBD vacancies (3 current, 2 backlog) are kept within them: low vision 1, hearing impaired 1, locomotor 3. The numbers may change.",
+      "worked_example": "Arif, OBC, competes for the 21 OBC vacancies."
+    },
+    {
+      "key": "medical_standard",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "ifos-rules-appendix-iii",
+            "label": "Physical standards in Appendix-III of the Indian Forest Service Examination Rules, 2026 (Gazette of India, 04.02.2026)"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "Candidates must be physically fit according to physical standards for admission to Indian Forest Service Examination, 2026",
+      "clause_ref": "Para 3(V); Appendix-III of the IFoS Rules",
+      "explainer": "You must meet the physical standards in Appendix-III of the IFoS Examination Rules 2026 (Gazette of India, 4 February 2026). The notice prints no height, chest or walking-test figures; check the Rules yourself.",
+      "worked_example": "Ravi, General, recommended after the interview, is appointed only if the medical board finds him fit under Appendix-III."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 3(iii) Notes II-III",
+      "page": 9,
+      "summary": "Equivalent qualifications need a university certificate that the degree is at par, filed with the Main application; the Commission may admit other qualifications in exceptional cases.",
+      "reason": "Equivalence is case by case and discretionary. Stated in the explainer."
+    },
+    {
+      "clause_ref": "Para 3(iii)",
+      "page": 8,
+      "summary": "The degree must be from a university incorporated by a Central or State Act, an institution established by an Act of Parliament, or a deemed university.",
+      "reason": "University recognition is not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 3(ii)(b)(iii)",
+      "page": 7,
+      "summary": "Defence Services personnel disabled in operations and released get 3 years.",
+      "reason": "Disablement in operations is not captured; authored as an advisory 'other' relaxation, never applied automatically."
+    },
+    {
+      "clause_ref": "Para 3(ii) Note V; Para 8",
+      "page": 14,
+      "summary": "PwBD candidates must meet the functional classification and physical requirements (S, ST, W, SE, H, RW, C …) for the service.",
+      "reason": "Functional abilities are not captured; stated in the pwbd_suitability explainer."
+    },
+    {
+      "clause_ref": "Para 3(V)",
+      "page": 9,
+      "summary": "Physical standards are in Appendix-III of the Rules (Gazette, 04.02.2026), not in the notice.",
+      "reason": "No measurable thresholds in the source; authored only as an advisory medical_standard."
+    },
+    {
+      "clause_ref": "Para 9(2)-(3); Para 10",
+      "page": 15,
+      "summary": "OBC (NCL) and EWS certificates must be issued on/after 01.04.2025 and not later than 24.02.2026; certificates must be held by the closing date.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Important information; Para B",
+      "page": 1,
+      "summary": "Candidates must appear and qualify in the Civil Services (Preliminary) Examination 2026 through the common application to reach IFoS (Main).",
+      "reason": "A process step, not an eligibility condition."
+    },
+    {
+      "clause_ref": "Para 11",
+      "page": 15,
+      "summary": "No change of category or PwBD sub-category after applying.",
+      "reason": "An application rule, not eligibility."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 3)",
+    "authored_at": "2026-12-07"
+  }
+}

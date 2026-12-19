@@ -1,0 +1,431 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-music-traditions-and-composers",
+  "title": "Music traditions and composers: Hindustani, Carnatic and folk",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "a4b0c3b7-ea6c-4748-9a96-8cab0fc63c8d",
+    "microtopic_name": "Music traditions and composers"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Centre for Cultural Resources and Training (Ministry of Culture) resource pages",
+    "Sangeet Natak Akademi (Ministry of Culture)",
+    "Sharngadeva, Sangita Ratnakara; Venkatamakhin, Chaturdandi Prakashika",
+    "V.N. Bhatkhande, Hindustani Sangeet Paddhati"
+  ],
+  "one_line": "Indian classical music divides into Hindustani, with dhrupad, khayal and gharanas, and Carnatic, built on the kriti and the 72 melakartas; the Carnatic Trinity of Tyagaraja, Dikshitar and Shyama Shastri were all born at Tiruvarur.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ratnakara",
+      "prompt": "Who wrote the Sangita Ratnakara?",
+      "answer": "Sharngadeva, in the thirteenth century at the Yadava court of Devagiri; it precedes the Hindustani-Carnatic division.",
+      "section_key": "texts"
+    },
+    {
+      "key": "thaat",
+      "prompt": "How many thaats and melakartas are there?",
+      "answer": "Ten thaats in Hindustani music (Bhatkhande); 72 melakartas in Carnatic music (Venkatamakhin).",
+      "section_key": "compare"
+    },
+    {
+      "key": "dhrupad",
+      "prompt": "Which is the oldest surviving form of Hindustani vocal music?",
+      "answer": "Dhrupad, patronised by Man Singh Tomar of Gwalior and sung by Tansen and Swami Haridas.",
+      "section_key": "hindu"
+    },
+    {
+      "key": "trinity",
+      "prompt": "Name the Carnatic Trinity.",
+      "answer": "Tyagaraja, Muthuswami Dikshitar and Shyama Shastri.",
+      "section_key": "carnatic"
+    },
+    {
+      "key": "purandara",
+      "prompt": "Who is called the father of Carnatic music?",
+      "answer": "Purandaradasa, the sixteenth-century Haridasa of Vijayanagara, who systematised the teaching exercises.",
+      "section_key": "carnatic"
+    },
+    {
+      "key": "khusrau",
+      "prompt": "What is Amir Khusrau credited with in music?",
+      "answer": "By tradition, qawwali, tarana and the khayal's beginnings, and the sitar and tabla.",
+      "section_key": "hindu"
+    },
+    {
+      "key": "classes",
+      "prompt": "Name the four classes of instruments in the Natyashastra.",
+      "answer": "Tata (stringed), sushira (wind), avanaddha (membrane drums) and ghana (solid idiophones).",
+      "section_key": "texts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Indian music traces its origin to the chanting of the **Samaveda**. The two classical systems share **raga** (melodic framework) and **tala** (rhythmic cycle) and the seven notes (sa, re, ga, ma, pa, dha, ni). They diverged from about the thirteenth century, the north absorbing Persian and Central Asian influences."
+        }
+      ]
+    },
+    {
+      "key": "texts",
+      "title": "Texts and instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Text",
+            "Author",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Natyashastra",
+              "Bharata",
+              "Shrutis, jatis; instrument classes"
+            ],
+            [
+              "Brihaddeshi",
+              "Matanga",
+              "First to define raga"
+            ],
+            [
+              "Sangita Ratnakara",
+              "Sharngadeva",
+              "264 ragas; common to both systems"
+            ],
+            [
+              "Swaramelakalanidhi",
+              "Ramamatya",
+              "Vijayanagara; early mela classification"
+            ],
+            [
+              "Chaturdandi Prakashika",
+              "Venkatamakhin",
+              "72 melakartas (seventeenth century)"
+            ],
+            [
+              "Raga Darpan",
+              "Faqirullah",
+              "Persian work of Aurangzeb's time"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Instruments"
+          ],
+          "rows": [
+            [
+              "Tata (stringed)",
+              "Veena, sitar, sarod, santoor, sarangi, violin"
+            ],
+            [
+              "Sushira (wind)",
+              "Flute, shehnai, nadaswaram"
+            ],
+            [
+              "Avanaddha (drums)",
+              "Tabla, pakhawaj, mridangam, tavil"
+            ],
+            [
+              "Ghana (solid)",
+              "Ghatam, manjira, jal tarang"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "The two systems compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Hindustani",
+            "Carnatic"
+          ],
+          "rows": [
+            [
+              "Region",
+              "North, west and east India",
+              "The four southern States"
+            ],
+            [
+              "Parent scales",
+              "10 thaats",
+              "72 melakartas"
+            ],
+            [
+              "Emphasis",
+              "Improvisation; slow elaboration of the raga",
+              "Composition (kriti) at the centre, with set-piece improvisation"
+            ],
+            [
+              "Main forms",
+              "Dhrupad, khayal, thumri, tappa, tarana",
+              "Varnam, kriti, ragam-tanam-pallavi, padam, javali, tillana"
+            ],
+            [
+              "Schools",
+              "Gharanas",
+              "No gharanas; lineages of teachers"
+            ],
+            [
+              "Accompaniment",
+              "Tabla, sarangi, harmonium",
+              "Mridangam, violin, ghatam"
+            ],
+            [
+              "Time theory",
+              "Ragas tied to time of day",
+              "Not strictly followed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "hindu",
+      "title": "Hindustani music",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Dhrupad",
+              "Four parts: sthayi, antara, sanchari, abhog; pakhawaj; Dagar family"
+            ],
+            [
+              "Khayal",
+              "'Imagination'; popularised by Sadarang and Adarang at Muhammad Shah's court"
+            ],
+            [
+              "Thumri",
+              "Light classical, romantic; Lucknow and Banaras; Wajid Ali Shah"
+            ],
+            [
+              "Tappa",
+              "From songs of Punjab's camel drivers; Shori Miyan"
+            ],
+            [
+              "Tarana",
+              "Fast, with syllables such as 'tana', 'dere'"
+            ],
+            [
+              "Ghazal; Qawwali",
+              "Couplet poetry; Sufi devotional chorus"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Gharana",
+            "Founder or exponent"
+          ],
+          "rows": [
+            [
+              "Gwalior",
+              "Oldest khayal gharana; Haddu and Hassu Khan"
+            ],
+            [
+              "Agra",
+              "Faiyaz Khan"
+            ],
+            [
+              "Kirana",
+              "Abdul Karim Khan; Bhimsen Joshi, Gangubai Hangal"
+            ],
+            [
+              "Jaipur-Atrauli",
+              "Alladiya Khan; Kishori Amonkar"
+            ],
+            [
+              "Patiala",
+              "Bade Ghulam Ali Khan"
+            ],
+            [
+              "Rampur-Sahaswan",
+              "Inayat Hussain Khan"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Tansen**, one of Akbar's nine jewels, is linked with ragas Miyan ki Todi and Miyan ki Malhar; **Pandit V.D. Paluskar** founded the Gandharva Mahavidyalaya (1901) and **V.N. Bhatkhande** the thaat system and notation."
+        }
+      ]
+    },
+    {
+      "key": "carnatic",
+      "title": "Carnatic music and folk traditions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Composer",
+            "Language",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Purandaradasa",
+              "Kannada",
+              "'Pitamaha'; signature Purandara Vitthala"
+            ],
+            [
+              "Annamacharya",
+              "Telugu",
+              "Sankirtanas on Venkateshvara of Tirupati"
+            ],
+            [
+              "Kshetrayya",
+              "Telugu",
+              "Padams"
+            ],
+            [
+              "Tyagaraja",
+              "Telugu",
+              "Pancharatna kritis; devotion to Rama; aradhana at Tiruvaiyaru"
+            ],
+            [
+              "Muthuswami Dikshitar",
+              "Sanskrit",
+              "Signature 'Guruguha'; Navagraha kritis"
+            ],
+            [
+              "Shyama Shastri",
+              "Telugu",
+              "Swarajatis; devotion to Kamakshi"
+            ],
+            [
+              "Swati Tirunal",
+              "Several",
+              "Ruler of Travancore; both systems"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Folk or regional form",
+            "Region"
+          ],
+          "rows": [
+            [
+              "Baul",
+              "Bengal"
+            ],
+            [
+              "Bhatiali",
+              "Bengal boatmen"
+            ],
+            [
+              "Pandavani",
+              "Chhattisgarh (Teejan Bai)"
+            ],
+            [
+              "Maand",
+              "Rajasthan"
+            ],
+            [
+              "Powada; Abhang",
+              "Maharashtra"
+            ],
+            [
+              "Burrakatha",
+              "Andhra Pradesh"
+            ],
+            [
+              "Villu Pattu",
+              "Tamil Nadu"
+            ],
+            [
+              "Sopana Sangeetham",
+              "Kerala temples"
+            ],
+            [
+              "Rabindra Sangeet",
+              "Bengal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Gharanas are a feature of Carnatic music. 2. Muthuswami Dikshitar composed mainly in Sanskrit. 3. Dhrupad is older than khayal. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: gharanas belong to Hindustani music. Wrong.",
+            "Statement 2: Dikshitar's kritis are in Sanskrit; the other two of the Trinity used Telugu. Correct.",
+            "Statement 3: dhrupad is the older form; khayal rose to dominance in the eighteenth century. Correct.",
+            "Two statements are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Dhrupad",
+            "definition": "Austere, composed form sung with pakhawaj; devotional or heroic texts; little ornament."
+          },
+          "b": {
+            "term": "Khayal",
+            "definition": "Freer, improvised form sung with tabla; allows taans and ornament; now the main concert form."
+          },
+          "difference": "Fixed, grave style versus flexible, ornamented style.",
+          "test": "Pakhawaj goes with dhrupad; tabla with khayal.",
+          "common_error": "Calling Tansen a khayal singer; he was a dhrupadiya."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set comparing the two systems; the trap gives the 72 melakartas to Hindustani or gharanas to Carnatic."
+            },
+            {
+              "angle": "Pair-matching of composer and signature or language: Tyagaraja-Telugu, Dikshitar-Guruguha, Purandaradasa-Kannada, Annamacharya-Tirupati."
+            },
+            {
+              "angle": "Assertion-reason: the Sangita Ratnakara is claimed by both traditions because it was written before they separated."
+            },
+            {
+              "angle": "Classification of instruments into tata, sushira, avanaddha and ghana."
+            },
+            {
+              "angle": "Pair-matching of gharana and exponent, or of folk form and State (Pandavani, Baul, Maand, Villu Pattu)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

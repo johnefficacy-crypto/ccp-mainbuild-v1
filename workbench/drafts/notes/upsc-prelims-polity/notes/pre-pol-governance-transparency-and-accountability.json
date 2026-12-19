@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-governance-transparency-and-accountability",
+  "title": "Governance, transparency and accountability: RTI, charters and the civil service",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "4961002d-8d40-4fc2-a1df-bf161af98c88",
+    "microtopic_name": "Governance, transparency and accountability"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right to Information Act, 2005 (as amended in 2019 and by the Digital Personal Data Protection Act, 2023)",
+    "Constitution of India (as amended), Articles 309 to 312 and 19(1)(a)",
+    "Second Administrative Reforms Commission reports (2006 to 2009)",
+    "Prevention of Corruption Act, 1988 (as amended in 2018)"
+  ],
+  "one_line": "The Right to Information Act, 2005 gives every citizen information from a public authority within 30 days, or 48 hours where life or liberty is at stake, with penalties up to ₹25,000.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "thirty",
+      "prompt": "What are the time limits for a reply under the RTI Act?",
+      "answer": "30 days ordinarily; 48 hours if the information concerns life or liberty; 35 days if sent to an Assistant Public Information Officer.",
+      "section_key": "rti"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What penalty can an Information Commission impose?",
+      "answer": "₹250 a day up to ₹25,000 on the Public Information Officer, and it may recommend disciplinary action (Section 20).",
+      "section_key": "rti"
+    },
+    {
+      "key": "s8",
+      "prompt": "Which section lists exemptions from disclosure?",
+      "answer": "Section 8; Section 8(2) allows disclosure when public interest outweighs the harm.",
+      "section_key": "rti"
+    },
+    {
+      "key": "s24",
+      "prompt": "Are intelligence agencies wholly outside the RTI Act?",
+      "answer": "No. Section 24 exempts the Second Schedule bodies except for allegations of corruption and human rights violations.",
+      "section_key": "rti"
+    },
+    {
+      "key": "art311",
+      "prompt": "What protection does Article 311 give a civil servant?",
+      "answer": "No dismissal by an authority subordinate to the appointing authority, and no dismissal, removal or reduction in rank without an inquiry and a reasonable opportunity to be heard.",
+      "section_key": "services"
+    },
+    {
+      "key": "arc2",
+      "prompt": "Who chaired the Second Administrative Reforms Commission?",
+      "answer": "M. Veerappa Moily; set up in 2005, it gave 15 reports.",
+      "section_key": "tools"
+    },
+    {
+      "key": "charter",
+      "prompt": "Where did the Citizen's Charter idea come from?",
+      "answer": "The United Kingdom, 1991; India adopted it after the 1997 Chief Ministers' Conference.",
+      "section_key": "tools"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rti",
+      "title": "Right to Information Act, 2005",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In force from **12 October 2005**; it replaced the Freedom of Information Act, 2002. The Supreme Court had already read the right to know into **Article 19(1)(a)** (*Raj Narain*, 1975; *S. P. Gupta*, 1981)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "2(h)",
+              "'Public authority': bodies set up by the Constitution, by law or by notification, and bodies owned, controlled or substantially financed by government, including such non-government organisations"
+            ],
+            [
+              "3",
+              "The right belongs to **citizens**"
+            ],
+            [
+              "4",
+              "Public authorities must publish 17 categories of information on their own"
+            ],
+            [
+              "6",
+              "Request in writing or electronically; **no reasons** need be given"
+            ],
+            [
+              "7",
+              "Time limits; information is free if they are missed"
+            ],
+            [
+              "8, 9",
+              "Exemptions: sovereignty and security, court prohibition, privilege of legislatures, trade secrets, fiduciary information, foreign-government confidences, Cabinet papers until the decision is complete, personal information"
+            ],
+            [
+              "11",
+              "Third-party information: notice to the third party"
+            ],
+            [
+              "19",
+              "First appeal within 30 days to a senior officer; second appeal within 90 days to the Information Commission"
+            ],
+            [
+              "22",
+              "The Act overrides the Official Secrets Act, 1923"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Fee under the Central rules is ₹10; persons **below the poverty line** pay nothing."
+            },
+            {
+              "text": "The **2019 amendment** lets the Central Government prescribe the term and salaries of Information Commissioners, earlier fixed by the Act at five years."
+            },
+            {
+              "text": "The **2023 data protection law** replaced Section 8(1)(j), removing the public-interest test for personal information within that clause."
+            },
+            {
+              "text": "*Central Public Information Officer, Supreme Court* (2019): the office of the Chief Justice of India is a public authority."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rti-fee",
+              "claim": "Application fee under the Right to Information Rules, 2012 (Central)",
+              "value": "₹10",
+              "as_of": "2012-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Department of Personnel and Training"
+            },
+            {
+              "key": "rti-8-1-j",
+              "claim": "Amendment of Section 8(1)(j) of the RTI Act by the Digital Personal Data Protection Act, 2023",
+              "value": "Brought into force with the Rules notified in November 2025",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Other accountability tools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Citizen's Charter",
+              "A voluntary statement of service standards, grievance redress and obligations; not legally enforceable"
+            ],
+            [
+              "Sevottam",
+              "Service-delivery excellence model: charter, grievance redress, capability (2006)"
+            ],
+            [
+              "Right to public services laws",
+              "State Acts guaranteeing time-bound services; Madhya Pradesh was first, in 2010"
+            ],
+            [
+              "Social audit",
+              "Audit by the community; mandatory under Section 17 of the MGNREGA, 2005"
+            ],
+            [
+              "CPGRAMS",
+              "Central online public grievance portal"
+            ],
+            [
+              "PRAGATI",
+              "Prime Minister's video platform to review projects and grievances with States (2015)"
+            ],
+            [
+              "Prevention of Corruption Act, 1988",
+              "2018 amendment: giving a bribe is an offence; prior approval needed to investigate decisions taken in official duty (Section 17A)"
+            ],
+            [
+              "Whistle Blowers Protection Act, 2014",
+              "Protects persons disclosing corruption; complaints go to the vigilance commissions"
+            ],
+            [
+              "Mission Karmayogi",
+              "National Programme for Civil Services Capacity Building, 2020; iGOT platform; Capacity Building Commission"
+            ],
+            [
+              "Good Governance Day",
+              "25 December"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**First Administrative Reforms Commission** (1966): chaired by Morarji Desai, then K. Hanumanthaiya; proposed the Lokpal and Lokayukta."
+            },
+            {
+              "text": "**Second Commission** (2005): reports include *Right to Information: Master Key to Good Governance* (1st), *Ethics in Governance* (4th) and *Citizen Centric Administration* (12th)."
+            },
+            {
+              "text": "Eight features of good governance in the UN formulation: participation, rule of law, transparency, responsiveness, consensus orientation, equity and inclusiveness, effectiveness and efficiency, accountability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "services",
+      "title": "Civil services in the Constitution",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "309",
+              "Recruitment and service conditions regulated by law or by rules of the President or Governor"
+            ],
+            [
+              "310",
+              "Civil servants hold office during the **pleasure** of the President or Governor"
+            ],
+            [
+              "311",
+              "Safeguards against arbitrary dismissal; they do not apply on conviction, where an inquiry is not reasonably practicable, or in the interest of State security"
+            ],
+            [
+              "312",
+              "All-India Services: IAS, IPS and Indian Forest Service (1966); a new one needs a Rajya Sabha resolution"
+            ],
+            [
+              "323A",
+              "Administrative tribunals for service disputes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Article 311 covers members of civil services and holders of civil posts, **not defence personnel**. The separate notes on statutory bodies and on constitutional bodies cover the Information Commission, Lokpal, CVC and CAG; the Mains GS2 notes on governance and the GS4 notes on probity take the analysis."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements about the RTI Act: (1) An applicant must state why the information is needed. (2) A foreign national can seek information under it. (3) The Intelligence Bureau need not give any information of any kind. (4) A second appeal lies to the High Court. How many are correct?",
+          "steps": [
+            "Statement 1: Section 6(2) says no reason is required. Wrong.",
+            "Statement 2: Section 3 confines the right to citizens. Wrong.",
+            "Statement 3: Section 24 keeps corruption and human rights allegations within reach. Wrong.",
+            "Statement 4: the second appeal is to the Central or State Information Commission. Wrong."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "First appeal",
+            "definition": "Within 30 days, to an officer senior to the Public Information Officer in the same authority."
+          },
+          "b": {
+            "term": "Second appeal",
+            "definition": "Within 90 days, to the Central or State Information Commission."
+          },
+          "difference": "Internal review versus an independent commission.",
+          "test": "Is the forum inside the same department?",
+          "common_error": "Saying the Information Commission's order can be appealed under the Act; only writ review remains."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the RTI Act: reasons, citizenship, the 30-day and 48-hour limits and the ₹25,000 cap are the points altered."
+            },
+            {
+              "angle": "'Which of these is exempt under Section 8': Cabinet papers before a decision, trade secrets and fiduciary information are; file notings as such are not."
+            },
+            {
+              "angle": "Statement set on Article 311: 'applies to defence personnel' and 'no exceptions' are false."
+            },
+            {
+              "angle": "Pair-matching: Citizen's Charter (voluntary), right to services Acts (statutory, State), social audit (MGNREGA), PRAGATI (project review)."
+            },
+            {
+              "angle": "Assertion-reason: the Citizen's Charter is not justiciable, which is why States enacted service-guarantee laws."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

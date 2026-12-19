@@ -462,3 +462,55 @@ test("dropping a card back where it already is writes nothing", async () => {
   await waitFor(() => expect(cardIdsInColumn("Today")).toEqual(["a", "b"]));
   expect(mockPatch).not.toHaveBeenCalled();
 });
+
+// ── SYL-1 (L5): topic filter from the roadmap's Schedule link ───────────
+
+test("a topic filter narrows every day's task list to that topic", async () => {
+  wireGet(
+    board({
+      "2026-09-13": [card("a", "Percentage"), card("b", "Ratios")],
+      "2026-09-14": [card("c", "Percentage"), card("d", "Profit")],
+    }),
+  );
+  const onClear = jest.fn();
+  // card("b") carries topic_id "topic-b".
+  render(<PlannerBoard topicId="topic-b" onClearTopic={onClear} />);
+  await waitFor(() => expect(screen.getAllByTestId("board-task")).toHaveLength(1));
+  expect(cardIdsInColumn("Today")).toEqual(["b"]);
+  expect(cardIdsInColumn("Tomorrow")).toEqual([]);
+  expect(screen.getByTestId("board-topic-filter")).toBeInTheDocument();
+  fireEvent.click(screen.getByRole("button", { name: "Show all blocks" }));
+  expect(onClear).toHaveBeenCalled();
+});
+
+test("without a topic filter every task shows and no filter note renders", async () => {
+  await renderBoard(board({ "2026-09-13": [card("a", "Percentage"), card("b", "Ratios")] }));
+  expect(screen.getAllByTestId("board-task")).toHaveLength(2);
+  expect(screen.queryByTestId("board-topic-filter")).toBeNull();
+});
+
+test("a keyboard move under a filter writes the full-board position", async () => {
+  mockPatch.mockResolvedValue(card("b", "Ratios", { user: true, date: "2026-09-14" }));
+  const b = card("b", "Ratios");
+  const later = { ...card("e", "Ratios drill"), topic_id: "topic-b" };
+  wireGet(
+    board({
+      "2026-09-13": [b],
+      // Tomorrow: two other-topic cards, then a same-topic card.
+      "2026-09-14": [card("c", "Percentage"), card("d", "Profit"), later],
+    }),
+  );
+  render(<PlannerBoard topicId="topic-b" />);
+  await waitFor(() => expect(screen.getAllByTestId("board-task")).toHaveLength(2));
+  const handle = screen.getByRole("button", { name: "Move Ratios" });
+  fireEvent.click(handle);
+  fireEvent.keyDown(handle, { key: "ArrowRight" });
+  fireEvent.click(screen.getByRole("button", { name: "Drop Ratios" }));
+  // Filtered index 0 on Tomorrow = before card "e" = full index 2.
+  await waitFor(() =>
+    expect(mockPatch).toHaveBeenCalledWith("/api/study/plan/board/tasks/b/placement", {
+      scheduled_date: "2026-09-14",
+      position: 2,
+    }),
+  );
+});

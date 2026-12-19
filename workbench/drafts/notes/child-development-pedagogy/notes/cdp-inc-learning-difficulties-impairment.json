@@ -1,0 +1,283 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-inc-learning-difficulties-impairment",
+  "title": "Children with learning difficulties, impairment and disability",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Concept of Inclusive education and understanding children with special needs",
+    "topic_id": "3614429e-6770-4a9f-8ccb-d145c2616bd3",
+    "microtopic_id": "5c7551ea-b4d7-41dc-ac1c-cb34cfc4bafe",
+    "microtopic_name": "Addressing the needs of children with learning difficulties, impairment etc."
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "Rights of Persons with Disabilities Act, 2016, Sections 2(m), 16, 17, 31 and Schedule",
+    "WHO International Classification of Functioning, Disability and Health (2001)",
+    "National Education Policy 2020 (Ministry of Education)"
+  ],
+  "one_line": "The RPwD Act 2016 recognises 21 disabilities, guarantees free education to children with benchmark disabilities aged 6–18, and requires inclusive education with reasonable accommodation in regular schools.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rpwd-21",
+      "prompt": "How many disabilities does the RPwD Act 2016 list?",
+      "answer": "21, up from 7 in the Persons with Disabilities Act, 1995.",
+      "section_key": "law"
+    },
+    {
+      "key": "benchmark",
+      "prompt": "What is a benchmark disability?",
+      "answer": "A specified disability of at least 40%, certified by a certifying authority.",
+      "section_key": "law"
+    },
+    {
+      "key": "s31",
+      "prompt": "What does Section 31 of the RPwD Act guarantee?",
+      "answer": "Free education for every child with benchmark disability from 6 to 18 years in a neighbourhood or special school of choice.",
+      "section_key": "law"
+    },
+    {
+      "key": "s2m",
+      "prompt": "How does the RPwD Act define inclusive education?",
+      "answer": "Students with and without disability learn together, with teaching and learning adapted to the needs of different students (Section 2(m)).",
+      "section_key": "law"
+    },
+    {
+      "key": "dyslexia",
+      "prompt": "What is dyslexia?",
+      "answer": "A specific learning disability in reading: decoding, word recognition and spelling, despite normal intelligence.",
+      "section_key": "types"
+    },
+    {
+      "key": "dyscalculia",
+      "prompt": "What is dyscalculia?",
+      "answer": "A specific learning disability affecting number sense, calculation and mathematical reasoning.",
+      "section_key": "types"
+    },
+    {
+      "key": "iep",
+      "prompt": "What is an individualised education plan (IEP)?",
+      "answer": "A written plan of goals, support and adaptations for one child, made by teacher, specialist and parents.",
+      "section_key": "practice"
+    }
+  ],
+  "sections": [
+    {
+      "key": "terms",
+      "title": "Impairment, disability, handicap",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Term",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Impairment",
+              "Loss or abnormality of body structure or function",
+              "Damage to the retina"
+            ],
+            [
+              "Disability",
+              "Limitation in activity resulting from impairment and barriers",
+              "Cannot read printed text"
+            ],
+            [
+              "Handicap (older term)",
+              "Social disadvantage resulting from disability",
+              "Excluded from class because no Braille is provided"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Medical model",
+            "definition": "Disability is a problem in the person, to be diagnosed and treated."
+          },
+          "b": {
+            "term": "Social model",
+            "definition": "Disability arises when society's barriers meet a person's impairment; remove the barriers."
+          },
+          "difference": "Medical fixes the child; social fixes the environment.",
+          "test": "Is the solution a ramp, Braille text or a changed method? Then social model.",
+          "common_error": "Assuming inclusion waits until a child is 'cured'."
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "The RPwD Act 2016",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Schedule",
+              "21 specified disabilities (7 in the 1995 Act)"
+            ],
+            [
+              "Section 2(m)",
+              "Defines inclusive education"
+            ],
+            [
+              "Section 2(r)",
+              "Benchmark disability: at least 40% of a specified disability"
+            ],
+            [
+              "Section 16",
+              "Duties of educational institutions: admit without discrimination, make buildings accessible, provide reasonable accommodation, detect specific learning disabilities early"
+            ],
+            [
+              "Section 17",
+              "Government measures: train teachers in sign language and Braille, supply books and aids, surveys every five years"
+            ],
+            [
+              "Section 31",
+              "Free education for children with benchmark disabilities, 6–18 years"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The 21 include blindness, low vision, hearing impairment, locomotor disability, leprosy-cured, dwarfism, acid attack victims, muscular dystrophy, **intellectual disability**, **specific learning disabilities**, **autism spectrum disorder**, mental illness, cerebral palsy, multiple sclerosis, Parkinson's disease, haemophilia, thalassaemia, sickle cell disease, speech and language disability, chronic neurological conditions and multiple disabilities."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Learning disabilities and difficulties",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Condition",
+            "Main area",
+            "Signs a teacher may see"
+          ],
+          "rows": [
+            [
+              "Dyslexia",
+              "Reading",
+              "Letter reversals (b/d), slow decoding, poor spelling"
+            ],
+            [
+              "Dysgraphia",
+              "Writing",
+              "Illegible handwriting, poor spacing, difficulty putting thoughts on paper"
+            ],
+            [
+              "Dyscalculia",
+              "Mathematics",
+              "Weak number sense, confuses symbols, cannot recall facts"
+            ],
+            [
+              "Dyspraxia",
+              "Motor coordination",
+              "Clumsiness, trouble with buttons, scissors"
+            ],
+            [
+              "ADHD",
+              "Attention and activity",
+              "Inattention, impulsivity, restlessness"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A **learning difficulty** is a broad term for any child struggling to learn, often for environmental reasons; a **learning disability** is neurological and persists despite good teaching."
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "title": "Teaching strategies",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Multisensory teaching",
+              "text": "Sand tracing, letter cards, sounds and movement together, useful for dyslexia."
+            },
+            {
+              "label": "Universal Design for Learning",
+              "text": "Plan multiple means of engagement, representation and expression from the start."
+            },
+            {
+              "label": "Reasonable accommodation",
+              "text": "Extra time, a scribe, large print, seating near the board, oral answers."
+            },
+            {
+              "label": "Assistive technology",
+              "text": "Braille, screen readers, hearing aids, Indian Sign Language, talking calculators."
+            },
+            {
+              "label": "Peer support and IEPs",
+              "text": "Buddy systems; written plans reviewed with parents and specialists."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A Class 4 child of average oral ability writes 'dog' as 'bog', reads slowly and avoids reading aloud. What is the best first response?",
+          "steps": [
+            "Signs point to a possible reading disability such as dyslexia, not laziness.",
+            "Avoid making the child read aloud before the class; reduce anxiety.",
+            "Use multisensory phonics, give extra time, and refer for assessment, involving parents."
+          ],
+          "answer": "Recognise a possible specific learning disability, support with multisensory methods and seek assessment."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should children with disabilities be taught in special schools?",
+              "a": "The RPwD Act and NEP 2020 favour inclusion in regular schools with support; special schools remain an option for some, by choice."
+            },
+            {
+              "q": "Who trains special educators in India?",
+              "a": "The Rehabilitation Council of India, set up under the RCI Act, 1992, regulates training of rehabilitation professionals and special educators."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "RPwD lists 21 disabilities; distractor 7 (1995 Act) or 19."
+            },
+            {
+              "angle": "Match disability to area: dysgraphia writing, dyscalculia maths, dyslexia reading."
+            },
+            {
+              "angle": "Benchmark disability is 40% or more."
+            },
+            {
+              "angle": "Scenario of a struggling reader: right option is support and referral; trap 'label as slow' or 'punish carelessness'."
+            },
+            {
+              "angle": "Social model of disability removes barriers; distractor 'treat the child first'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -125,3 +125,39 @@ export function describePlacement(board, taskId) {
     found.index + 1
   } of ${total}.`;
 }
+
+/**
+ * SYL-1 (L5): the board as shown when Arrange is opened for one topic — every
+ * day kept, each day's tasks narrowed to that topic. A view only: writes still
+ * address the full board through `viewIndexToBoardIndex`.
+ */
+export function filterBoardByTopic(board, topicId) {
+  if (!board || !topicId) return board;
+  return {
+    ...board,
+    days: (board.days || []).map((d) => ({
+      ...d,
+      tasks: (d.tasks || []).filter((t) => t.topic_id === topicId),
+    })),
+  };
+}
+
+/**
+ * Translate a gap index in a filtered day into the same gap in the full day.
+ *
+ * The gap before the k-th visible card is the gap before that same card in the
+ * full list; the gap after the last visible card is just after it (or the end
+ * of the day when nothing is visible).
+ */
+export function viewIndexToBoardIndex(board, view, date, viewIndex) {
+  const full = (board?.days || []).find((d) => d.date === date)?.tasks || [];
+  const shown = (view?.days || []).find((d) => d.date === date)?.tasks || [];
+  if (viewIndex == null) return viewIndex;
+  if (viewIndex < shown.length) {
+    const at = full.findIndex((t) => t.id === shown[viewIndex].id);
+    return at === -1 ? full.length : at;
+  }
+  if (shown.length === 0) return full.length;
+  const last = full.findIndex((t) => t.id === shown[shown.length - 1].id);
+  return last === -1 ? full.length : last + 1;
+}

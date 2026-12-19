@@ -1,0 +1,272 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-rurban-cluster-development",
+  "title": "Rurban clusters: Shyama Prasad Mukherji Rurban Mission",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "9c5607da-8834-4331-9fe3-9b3518a0a493",
+    "microtopic_name": "Rurban clusters and rural cluster development"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Shyama Prasad Mukherji Rurban Mission Framework of Implementation (Ministry of Rural Development, 2016)",
+    "Provision of Urban Amenities in Rural Areas (PURA) scheme guidelines (2012)",
+    "Census of India 2011: census towns"
+  ],
+  "one_line": "The Shyama Prasad Mukherji Rurban Mission (21 February 2016) developed 300 clusters of villages with urban-type amenities, with Critical Gap Funding of up to 30% of project cost capped at ₹30 crore per cluster.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When and where was the Rurban Mission launched?",
+      "answer": "21 February 2016 at Kurubhat, Rajnandgaon district, Chhattisgarh.",
+      "section_key": "design"
+    },
+    {
+      "key": "clusters",
+      "prompt": "How many clusters did the Mission cover?",
+      "answer": "300.",
+      "section_key": "design"
+    },
+    {
+      "key": "size",
+      "prompt": "What population defines a Rurban cluster?",
+      "answer": "25,000 to 50,000 in plain and coastal areas; 5,000 to 15,000 in desert, hilly and tribal areas.",
+      "section_key": "design"
+    },
+    {
+      "key": "cgf",
+      "prompt": "What is Critical Gap Funding?",
+      "answer": "Central funding of up to 30% of the cluster's project cost, capped at ₹30 crore (₹15 crore for desert, hilly and tribal clusters).",
+      "section_key": "funding"
+    },
+    {
+      "key": "icap",
+      "prompt": "What is the ICAP?",
+      "answer": "The Integrated Cluster Action Plan, the blueprint listing the cluster's needs, projects and convergence of schemes.",
+      "section_key": "design"
+    },
+    {
+      "key": "pura",
+      "prompt": "Which earlier scheme had the same aim?",
+      "answer": "PURA, Provision of Urban Amenities in Rural Areas, proposed by A. P. J. Abdul Kalam and launched in 2004.",
+      "section_key": "context"
+    },
+    {
+      "key": "components",
+      "prompt": "How many desirable components does a Rurban cluster plan cover?",
+      "answer": "14.",
+      "section_key": "design"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The rural-urban continuum",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many large villages have urban features (dense settlement, non-farm work, markets) without urban services such as piped water, drainage, street lights and planned layouts. Census 2011 found the number of **census towns** had nearly tripled in a decade. Unplanned growth at this rural-urban edge produces neither good villages nor good towns. The idea of bringing 'urban amenities to rural areas' came from President **A. P. J. Abdul Kalam**: the **PURA** scheme (2004, recast on a public-private partnership model in 2012) piloted it with limited success. The **Shyama Prasad Mukherji Rurban Mission (SPMRM)** replaced PURA with a publicly led, convergence-based cluster approach. Its tagline was to preserve 'the soul of the village' while providing city-like facilities."
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Design",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**21 February 2016**; Ministry of Rural Development; approved by the Cabinet in September 2015."
+            },
+            {
+              "label": "Vision",
+              "text": "Develop clusters of villages that retain the essence of rural community life while having facilities seen as urban, creating 'Rurban villages'."
+            },
+            {
+              "label": "Cluster",
+              "text": "Geographically contiguous villages with a population of **25,000 to 50,000** in plains and coastal areas and **5,000 to 15,000** in desert, hilly or tribal areas; **tribal** and **non-tribal** clusters selected by different criteria (for example decadal growth in non-farm work, land values, pilgrim or tourist significance)."
+            },
+            {
+              "label": "Number",
+              "text": "**300 clusters**, taken up in three phases."
+            },
+            {
+              "label": "Plan",
+              "text": "The State prepares an **Integrated Cluster Action Plan (ICAP)** and a spatial plan for each cluster."
+            },
+            {
+              "label": "Components",
+              "text": "**14 desirable components**: skill development linked to economic activities; agro-processing, storage and warehousing; digital literacy; sanitation; piped water supply; solid and liquid waste management; village streets and drains; street lights; fully equipped mobile health units; upgraded schools; inter-village road connectivity; citizen service centres; public transport; LPG connections."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "funding",
+      "title": "Funding",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Convergence first",
+              "text": "About **70%** of a cluster's investment was to come from converging existing Central and State schemes."
+            },
+            {
+              "label": "Critical Gap Funding",
+              "text": "The Mission's own contribution: up to **30%** of project cost, capped at **₹30 crore** per non-tribal cluster and **₹15 crore** per tribal, desert or hilly cluster."
+            },
+            {
+              "label": "Sharing",
+              "text": "Critical Gap Funding shared 60:40 between Centre and State; 90:10 for north-eastern and Himalayan States."
+            },
+            {
+              "label": "Outlay",
+              "text": "About ₹5,142 crore of Central support for the 300 clusters."
+            },
+            {
+              "label": "Period",
+              "text": "The Mission was not continued beyond **March 2022**; works already sanctioned were completed afterwards."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A non-tribal cluster's Integrated Cluster Action Plan totals ₹120 crore. What is the maximum Critical Gap Funding, how much must come from convergence, and what is the Centre's share of the gap funding in a general-category State?",
+          "steps": [
+            "30% of 120 crore = ₹36 crore, but the cap is ₹30 crore.",
+            "Critical Gap Funding = ₹30 crore; convergence and other sources = 120 − 30 = ₹90 crore (75%).",
+            "Centre's share at 60% = ₹18 crore; State's share = ₹12 crore."
+          ],
+          "answer": "₹30 crore of gap funding (Centre ₹18 crore, State ₹12 crore); the remaining ₹90 crore comes from convergence."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "rurban-clusters",
+              "claim": "Shyama Prasad Mukherji Rurban Mission",
+              "value": "300 clusters; gap funding up to ₹30 crore (₹15 crore tribal) per cluster; no new sanctions after March 2022",
+              "as_of": "2022-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "Ministry of Rural Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparisons",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "Unit",
+            "Approach"
+          ],
+          "rows": [
+            [
+              "PURA (2004; 2012)",
+              "Group of villages around a growth centre",
+              "Public-private partnership with a private developer; few projects took off"
+            ],
+            [
+              "Rurban Mission (2016)",
+              "Cluster of 25,000 to 50,000 people",
+              "State-led; convergence plus Critical Gap Funding"
+            ],
+            [
+              "Saansad Adarsh Gram Yojana (2014)",
+              "One gram panchayat adopted by an MP",
+              "No new funds; convergence and personal leadership"
+            ],
+            [
+              "Smart Cities Mission (2015)",
+              "A city",
+              "Area-based development through a Special Purpose Vehicle"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PURA",
+            "definition": "Earlier scheme delivering urban amenities in villages through a private developer under PPP."
+          },
+          "b": {
+            "term": "Rurban Mission",
+            "definition": "Its 2016 successor: government-led cluster development funded mainly by convergence."
+          },
+          "difference": "PURA relied on private partners; Rurban relied on public convergence with gap funding.",
+          "test": "'Critical Gap Funding' and 'ICAP' are Rurban terms.",
+          "common_error": "Calling Rurban clusters new towns; they are groups of existing villages."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rationale",
+              "text": "Planned clusters can absorb rural migrants, generate non-farm jobs and relieve pressure on cities."
+            },
+            {
+              "label": "Results",
+              "text": "Water supply, roads, drains, street lights, markets and skill centres were built in most clusters; economic-activity components moved more slowly than civil works."
+            },
+            {
+              "label": "Weaknesses",
+              "text": "Dependence on convergence meant delays when line departments did not align; spatial planning capacity was thin; clusters cut across panchayats, with no single elected body in charge; funding ended before many plans were complete."
+            },
+            {
+              "label": "Legacy",
+              "text": "The cluster and spatial-planning method informs later rural area planning and the Gram Panchayat Spatial Development Plans promoted by the panchayati raj ministry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date of the Rurban Mission: 21 February 2016."
+            },
+            {
+              "angle": "Number of Rurban clusters: 300."
+            },
+            {
+              "angle": "Cap on Critical Gap Funding for a non-tribal cluster: ₹30 crore (30% of project cost)."
+            },
+            {
+              "angle": "Population of a plains cluster: 25,000 to 50,000."
+            },
+            {
+              "angle": "Predecessor scheme: PURA."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

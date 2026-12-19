@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-micro-price-income-elasticity-demand",
+  "title": "Price and income elasticity of demand",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Microeconomics — Demand, Supply & Elasticity",
+    "topic_id": "55472e64-6148-43f7-b37d-f9c88da22ebe",
+    "microtopic_id": "e9f510cb-ab55-455c-834a-9f8a77620518",
+    "microtopic_name": "Price and income elasticity of demand"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard microeconomics texts (Koutsoyiannis, Modern Microeconomics; Varian, Intermediate Microeconomics)"
+  ],
+  "one_line": "Elasticity measures the percentage response of quantity demanded to a 1% change in price or income; it determines how total revenue moves and classifies goods as normal, inferior, necessity or luxury.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "ped",
+      "prompt": "Define price elasticity of demand.",
+      "answer": "The percentage change in quantity demanded divided by the percentage change in price.",
+      "section_key": "price"
+    },
+    {
+      "key": "revenue",
+      "prompt": "How does total revenue move when price falls and demand is elastic?",
+      "answer": "Total revenue rises; with inelastic demand it falls; with unit elasticity it is unchanged.",
+      "section_key": "revenue"
+    },
+    {
+      "key": "linear",
+      "prompt": "How does elasticity vary along a straight-line demand curve?",
+      "answer": "Above 1 on the upper half, equal to 1 at the midpoint, below 1 on the lower half.",
+      "section_key": "price"
+    },
+    {
+      "key": "yed",
+      "prompt": "What sign does income elasticity have for an inferior good?",
+      "answer": "Negative.",
+      "section_key": "income"
+    },
+    {
+      "key": "luxury",
+      "prompt": "What income elasticity marks a luxury?",
+      "answer": "Greater than 1; a necessity lies between 0 and 1.",
+      "section_key": "income"
+    },
+    {
+      "key": "cross",
+      "prompt": "What sign does cross elasticity have for substitutes and complements?",
+      "answer": "Positive for substitutes, negative for complements.",
+      "section_key": "income"
+    },
+    {
+      "key": "mr",
+      "prompt": "How is marginal revenue related to price elasticity?",
+      "answer": "MR = P(1 − 1/e); MR is zero when elasticity is 1.",
+      "section_key": "revenue"
+    }
+  ],
+  "sections": [
+    {
+      "key": "price",
+      "title": "Price elasticity of demand",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Price elasticity",
+          "latex": "e_p = \\frac{\\%\\ \\text{change in quantity demanded}}{\\%\\ \\text{change in price}} = \\frac{\\Delta Q}{\\Delta P}\\cdot\\frac{P}{Q}"
+        },
+        {
+          "type": "paragraph",
+          "text": "The value is negative because price and quantity move in opposite directions; exams usually quote the **absolute value**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Value",
+            "Name",
+            "Demand curve"
+          ],
+          "rows": [
+            [
+              "0",
+              "Perfectly inelastic",
+              "Vertical"
+            ],
+            [
+              "Between 0 and 1",
+              "Inelastic",
+              "Steep"
+            ],
+            [
+              "1",
+              "Unit elastic",
+              "Rectangular hyperbola"
+            ],
+            [
+              "Greater than 1",
+              "Elastic",
+              "Flat"
+            ],
+            [
+              "Infinite",
+              "Perfectly elastic",
+              "Horizontal"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Arc (midpoint) elasticity",
+          "latex": "e_p = \\frac{Q_2 - Q_1}{(Q_1 + Q_2)/2} \\div \\frac{P_2 - P_1}{(P_1 + P_2)/2}"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Price rises from ₹10 to ₹12 and quantity falls from 100 to 80. Find the arc elasticity.",
+          "steps": [
+            "Change in Q = −20; average Q = 90; percentage = −22.2%.",
+            "Change in P = 2; average P = 11; percentage = 18.2%.",
+            "Elasticity = 22.2 ÷ 18.2."
+          ],
+          "answer": "About 1.22 in absolute value: demand is elastic over this range."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Along a straight line",
+              "text": "On a linear demand curve elasticity is **greater than 1 above the midpoint**, **1 at the midpoint** and **less than 1 below it**, even though the slope is constant. The point formula is lower segment ÷ upper segment."
+            },
+            {
+              "label": "Determinants",
+              "text": "Demand is more elastic when close substitutes exist, the good is a luxury, it takes a large share of income, or the time period is long."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "revenue",
+      "title": "Elasticity and total revenue",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Demand is",
+            "Price falls",
+            "Price rises"
+          ],
+          "rows": [
+            [
+              "Elastic (e > 1)",
+              "Total revenue rises",
+              "Total revenue falls"
+            ],
+            [
+              "Unit elastic (e = 1)",
+              "No change",
+              "No change"
+            ],
+            [
+              "Inelastic (e < 1)",
+              "Total revenue falls",
+              "Total revenue rises"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Marginal revenue",
+          "latex": "MR = P\\left(1 - \\frac{1}{e}\\right)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Marginal revenue is positive when demand is elastic, zero at unit elasticity and negative when demand is inelastic. A profit-maximising monopolist therefore never operates on the inelastic part of its demand curve."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A firm sells 100 units at ₹10. It cuts price to ₹8 and sells 140 units. Is demand elastic?",
+          "steps": [
+            "Revenue before = 1,000; revenue after = 1,120.",
+            "Price fell and revenue rose."
+          ],
+          "answer": "Yes. A price cut that raises total revenue means demand is elastic."
+        }
+      ]
+    },
+    {
+      "key": "income",
+      "title": "Income and cross elasticity",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Income elasticity",
+          "latex": "e_y = \\frac{\\%\\ \\text{change in quantity demanded}}{\\%\\ \\text{change in income}}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Income elasticity",
+            "Type of good"
+          ],
+          "rows": [
+            [
+              "Negative",
+              "Inferior good"
+            ],
+            [
+              "Zero",
+              "Neutral: demand does not depend on income"
+            ],
+            [
+              "Between 0 and 1",
+              "Normal good, necessity"
+            ],
+            [
+              "Greater than 1",
+              "Normal good, luxury"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Engel's law",
+              "text": "As income rises, the **share** of income spent on food falls. Food has an income elasticity below 1."
+            },
+            {
+              "label": "Cross elasticity",
+              "text": "The percentage change in demand for X divided by the percentage change in the price of Y: **positive** for substitutes (tea and coffee), **negative** for complements (cars and petrol), **zero** for unrelated goods."
+            },
+            {
+              "label": "Budget shares",
+              "text": "The income elasticities of all goods, weighted by their budget shares, sum to 1."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Income rises 10%. Demand for coarse grain falls 4% and demand for air travel rises 18%. Classify both.",
+          "steps": [
+            "Coarse grain: −4 ÷ 10 = −0.4.",
+            "Air travel: 18 ÷ 10 = 1.8."
+          ],
+          "answer": "Coarse grain is an inferior good; air travel is a luxury."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Slope of the demand curve",
+            "definition": "The absolute change in quantity for a one-unit change in price; depends on the units used."
+          },
+          "b": {
+            "term": "Elasticity of demand",
+            "definition": "The percentage change in quantity for a 1% change in price; unit-free."
+          },
+          "difference": "Slope is constant on a straight line; elasticity is not.",
+          "test": "Elasticity multiplies the slope term by P/Q.",
+          "common_error": "Assuming a flat-looking curve is elastic everywhere."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Total revenue is at its maximum where elasticity equals 1 (MR = 0)."
+            },
+            {
+              "angle": "Negative income elasticity: inferior good; above 1: luxury."
+            },
+            {
+              "angle": "Positive cross elasticity: substitutes."
+            },
+            {
+              "angle": "Elasticity at the midpoint of a straight-line demand curve is 1."
+            },
+            {
+              "angle": "A rectangular hyperbola demand curve has unit elasticity at every point."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

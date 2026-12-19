@@ -9,11 +9,11 @@ from __future__ import annotations
 import logging
 import os
 from datetime import datetime, timedelta, timezone
-from typing import Any
+from typing import Annotated, Any
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -27,6 +27,7 @@ from app.study_os.mastery_writer import get_mastery_write_flag
 from app.study_os.planner import apply_plan, compute_draft_plan, generate_plan
 from app.study_os import calibration
 from app.study_os import mocks as mocks_service
+from app.study_os.mock_trend_mode import effective_mode, parse_trend_mode
 from app.study_os import plan_by_subject as plan_by_subject_service
 from app.study_os import planner_board as planner_board_service
 from app.study_os import plan_timeline as plan_timeline_service
@@ -34,6 +35,7 @@ from app.study_os import subjects as subjects_service
 from app.study_os import weekly_review as weekly_review_service
 from app.study_os import report_cards as report_cards_service
 from app.study_os import roadmap as roadmap_service
+from app.study_os import topic_page as topic_page_service
 from app.study_os.improvement_lab import build_feed as _build_improvement_lab_feed
 
 logger = logging.getLogger("career_copilot.api.study_os")
@@ -998,10 +1000,17 @@ async def improvement_lab_reasoning(user: dict = Depends(get_current_user)) -> d
 
 
 @router.get("/reports/mock-trend")
-async def reports_mock_trend(days: int = 90, user: dict = Depends(get_current_user)) -> dict[str, Any]:
+async def reports_mock_trend(
+    days: int = 90, mode: str | None = None, user: dict = Depends(get_current_user)
+) -> dict[str, Any]:
+    # TREND-1: one mode per trend (default full); each point carries its mode.
+    try:
+        mode = parse_trend_mode(mode)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
     sb = get_supabase_admin(); user_id = user.get("id")
     rows = (sb.table("mock_attempts")
-              .select("id, submitted_at, score_percentage, total_correct, total_wrong")
+              .select("id, submitted_at, score_percentage, total_correct, total_wrong, template_snapshot")
               .eq("user_id", user_id)
               .eq("status", "submitted")
               .order("submitted_at", desc=False)
@@ -1010,6 +1019,8 @@ async def reports_mock_trend(days: int = 90, user: dict = Depends(get_current_us
               .data or [])
     items = []
     for r in rows:
+        if effective_mode(r) != mode:
+            continue
         total_ans = (r.get("total_correct") or 0) + (r.get("total_wrong") or 0)
         accuracy = round((r.get("total_correct") or 0) / total_ans * 100, 2) if total_ans > 0 else 0.0
         items.append({
@@ -1018,8 +1029,9 @@ async def reports_mock_trend(days: int = 90, user: dict = Depends(get_current_us
             "score_pct": float(r.get("score_percentage") or 0),
             "accuracy_pct": accuracy,
             "time_used_sec": 0,
+            "mode": mode,
         })
-    return {"items": items}
+    return {"items": items, "mode": mode}
 
 @router.get("/reports/mistakes")
 async def reports_mistakes(days: int = 90, user: dict = Depends(get_current_user)) -> dict[str, Any]:
@@ -1201,12 +1213,19 @@ async def reports_plan_timeline(days: int = 90, user: dict = Depends(get_current
 @router.get("/reports/topic-recovery")
 async def reports_topic_recovery(days: int = 90, user: dict = Depends(get_current_user)) -> dict[str, Any]:
     sb = get_supabase_admin(); user_id = user.get("id")
-    rows = (sb.table("user_topic_mastery_audit").select("topic_id, topic_name, created_at, mastery_db").eq("user_id", user_id).order("created_at", desc=False).limit(5000).execute().data or [])
+    # SPINE-1: read the audit table's real columns (at, after_mastery_db — see
+    # migration 144) and resolve names from topics in one batched read.
+    rows = (sb.table("user_topic_mastery_audit").select("topic_id, at, after_mastery_db").eq("user_id", user_id).order("at", desc=False).limit(5000).execute().data or [])
+    topic_ids = sorted({r.get("topic_id") for r in rows if r.get("topic_id")})
+    names: dict[str, Any] = {}
+    if topic_ids:
+        topic_rows = sb.table("topics").select("id, name").in_("id", topic_ids).execute().data or []
+        names = {t.get("id"): t.get("name") for t in topic_rows}
     by = {}
     for r in rows:
         t = r.get("topic_id")
-        o = by.setdefault(t,{"topic_id":t,"name":r.get("topic_name"),"mastery_history":[]})
-        o["mastery_history"].append({"at":r.get("created_at"),"mastery_db":r.get("mastery_db")})
+        o = by.setdefault(t,{"topic_id":t,"name":names.get(t),"mastery_history":[]})
+        o["mastery_history"].append({"at":r.get("at"),"mastery_db":r.get("after_mastery_db")})
     return {"items": list(by.values())}
 
 @router.get("/reports/subject-mastery")
@@ -1256,6 +1275,100 @@ async def progress_roadmap(
     except roadmap_service.RoadmapReadError:
         logger.exception("roadmap read failed for %s / %s", user_id, exam_key)
         raise HTTPException(status_code=503, detail={"reason": "roadmap_read_failed"})
+
+
+def _self_mark_scope_or_raise(supabase: Any, user_id: str, topic_key: str) -> None:
+    try:
+        allowed = roadmap_service.self_mark_in_scope(supabase, user_id, topic_key)
+    except roadmap_service.RoadmapReadError:
+        logger.exception("self-mark scope read failed for %s / %s", user_id, topic_key)
+        raise HTTPException(status_code=503, detail={"reason": "self_mark_failed"})
+    if not allowed:
+        raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
+
+
+@router.put("/roadmap/topics/{topic_id}/self-mark")
+async def put_self_mark(
+    topic_id: UUID,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """SYL-1 — mark a roadmap topic as studied by the user. Idempotent.
+
+    404 unless the topic (or an ancestor) has locked coverage for an exam on the
+    user's active study plans. Writes ``user_topic_self_marks`` only — never
+    mastery.
+    """
+    user_id = user.get("id")
+    supabase = get_supabase_admin()
+    topic_key = str(topic_id)
+    _self_mark_scope_or_raise(supabase, user_id, topic_key)
+    try:
+        roadmap_service.set_self_mark(supabase, user_id, topic_key)
+    except roadmap_service.RoadmapReadError:
+        logger.exception("self-mark write failed for %s / %s", user_id, topic_key)
+        raise HTTPException(status_code=503, detail={"reason": "self_mark_failed"})
+    return {"topic_id": topic_key, "self_marked": True}
+
+
+@router.delete("/roadmap/topics/{topic_id}/self-mark")
+async def delete_self_mark(
+    topic_id: UUID,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """SYL-1 — remove the user's self-mark on a roadmap topic. Idempotent."""
+    user_id = user.get("id")
+    supabase = get_supabase_admin()
+    topic_key = str(topic_id)
+    _self_mark_scope_or_raise(supabase, user_id, topic_key)
+    try:
+        roadmap_service.clear_self_mark(supabase, user_id, topic_key)
+    except roadmap_service.RoadmapReadError:
+        logger.exception("self-mark delete failed for %s / %s", user_id, topic_key)
+        raise HTTPException(status_code=503, detail={"reason": "self_mark_failed"})
+    return {"topic_id": topic_key, "self_marked": False}
+
+
+# ─────────────────────────── Topic page (NOTES-3) ───────────────────────────
+@router.get("/topics/{topic_id}/note")
+async def get_topic_note(
+    topic_id: UUID,
+    view: str | None = None,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """NOTES-3 (N4-i) — one topic's page for the user's target exam (read-only).
+
+    404 unless the topic is in the user's scoped LOCKED coverage universe for
+    the target exam (the roadmap's gate: covered topics, their ancestors and
+    descendants). 409 when the target exam is not planner-ready; 503 on a failed
+    read; 422 for any ``view`` other than ``learn``. Only verified, active
+    topic_note cards are returned (D7); reading never writes.
+    """
+    if view is not None and view not in topic_page_service.VIEWS:
+        raise HTTPException(status_code=422, detail={"reason": "view_not_available"})
+    user_id = user.get("id")
+    supabase = get_supabase_admin()
+    topic_key = str(topic_id)
+
+    from app.study_os.planner import resolve_target_exam_or_none
+
+    exam = resolve_target_exam_or_none(supabase, user_id, surface="topic_page")
+    if not exam or not exam.get("id"):
+        raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
+    exam_key = str(exam["id"])
+    counts = _locked_coverage_counts(supabase, [exam_key])
+    if counts is None:
+        raise HTTPException(status_code=503, detail={"reason": "topic_page_read_failed"})
+    if not _is_planner_ready(exam, counts):
+        raise HTTPException(status_code=409, detail={"reason": "not_planner_ready"})
+
+    try:
+        page = topic_page_service.build_topic_page(supabase, user_id, exam_key, topic_key)
+    except roadmap_service.RoadmapReadError:
+        logger.exception("topic page read failed for %s / %s", user_id, topic_key)
+        raise HTTPException(status_code=503, detail={"reason": "topic_page_read_failed"})
+    if page is None:
+        raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
+    return page
 
 
 # ───────────────────────────── Subjects ─────────────────────────────────────
@@ -1353,6 +1466,14 @@ async def get_topics(
             coverage = [c for c in coverage if c.get("subject_id") == subject_id]
 
         pyq_counts = verified_pyq_topic_counts(supabase, exam_id) or {}
+        # CAT-ENG-3 (CE3-b): authored rows the topic launch would serve, from
+        # the launch's own eligibility + tier rule. One batched read; fails
+        # closed to 0. Additive: no existing field changes.
+        from app.study_os.pyq_practice import authored_topic_counts
+
+        authored_counts = authored_topic_counts(
+            supabase, exam_id=exam_id, topic_ids=[c["topic_id"] for c in coverage]
+        )
         mastery, error_topics = _load_user_signals(supabase, user_id, exam_id)
 
         def _next_action(mast, has_err):
@@ -1390,6 +1511,7 @@ async def get_topics(
                     "next_action": _next_action(mast, has_err),
                     "evidence_count": int(pyq_counts.get(tid, 0)),
                     "trust_status": "locked",
+                    "authored_count": int(authored_counts.get(str(tid), 0)),
                 }
             )
         return {
@@ -1815,26 +1937,44 @@ async def skip_self_assessment(
 # ─────────────────────────────── Mocks ──────────────────────────────────────
 class MockSubjectBreakdownBody(BaseModel):
     subject: str
-    total_questions: int | None = None
-    correct_answers: int | None = None
-    wrong_answers: int | None = None
+    total_questions: int | None = Field(default=None, ge=0)
+    correct_answers: int | None = Field(default=None, ge=0)
+    wrong_answers: int | None = Field(default=None, ge=0)
     marks: float | None = None
     accuracy: float | None = None
 
 
+# MOCK-LOG-1: field types follow the mock_tests column types. total_marks,
+# duration_mins, correct_answers and questions_attempted are ``integer``;
+# scored_marks is ``numeric`` (negative marking leaves fractional scores).
+# Pydantic's int accepts 200 and 200.0 and refuses 200.5 with a 422 — no
+# silent rounding.
 class MockCreateBody(BaseModel):
     name: str
     exam_slug: str | None = None
-    score: float | None = None
-    max_score: float | None = None
-    duration_min: int | None = None
-    attempted: int | None = None
-    correct: int | None = None
+    score: float | None = Field(default=None, ge=0, allow_inf_nan=False)
+    max_score: int | None = Field(default=None, ge=0)
+    duration_min: int | None = Field(default=None, ge=0)
+    attempted: int | None = Field(default=None, ge=0)
+    correct: int | None = Field(default=None, ge=0)
     weak_topics: list[str] = Field(default_factory=list)
-    error_patterns: dict[str, int] = Field(default_factory=dict)
+    error_patterns: dict[str, Annotated[int, Field(ge=0)]] = Field(default_factory=dict)
     subject_breakdown: list[MockSubjectBreakdownBody] = Field(default_factory=list)
     notes: str | None = None
     attempted_at: str | None = None
+
+    @field_validator("weak_topics", mode="before")
+    @classmethod
+    def _clean_weak_topics(cls, value: Any) -> list[str]:
+        return mocks_service.clean_weak_topics(value)
+
+    @model_validator(mode="after")
+    def _check_totals(self) -> "MockCreateBody":
+        if self.score is not None and self.max_score is not None and self.score > self.max_score:
+            raise ValueError("score can't exceed max_score")
+        if self.correct is not None and self.attempted is not None and self.correct > self.attempted:
+            raise ValueError("correct can't exceed attempted")
+        return self
 
 
 class MockReviewStateBody(BaseModel):
@@ -1842,9 +1982,16 @@ class MockReviewStateBody(BaseModel):
 
 
 @router.get("/mocks")
-async def list_mocks(user: dict = Depends(get_current_user)) -> dict[str, Any]:
+async def list_mocks(
+    mode: str | None = None, user: dict = Depends(get_current_user)
+) -> dict[str, Any]:
+    # TREND-1: ``items`` is every mock; ``trend`` is one mode (default full).
+    try:
+        mode = parse_trend_mode(mode)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
     items = mocks_service.list_mocks(get_supabase_admin(), user.get("id"))
-    return {"items": items, "trend": mocks_service.mock_trend(items)}
+    return {"items": items, "trend": mocks_service.mock_trend(items, mode), "trend_mode": mode}
 
 
 @router.post("/mocks")
@@ -1859,6 +2006,11 @@ async def create_mock(
     ]
     try:
         return mocks_service.create_mock(get_supabase_admin(), user.get("id"), payload)
+    except mocks_service.MockValidationError as exc:
+        raise HTTPException(
+            status_code=422,
+            detail={"error": "invalid_mock", "field": exc.field, "detail": exc.message},
+        ) from exc
     except RuntimeError:
         logger.exception("mock insert failed for %s", user.get("id"))
         raise HTTPException(status_code=500, detail="Could not log mock.")
@@ -1919,6 +2071,21 @@ async def draft_correction_tasks(
                 ),
             },
         )
+    return {"items": items}
+
+
+@router.get("/mocks/attempts/{attempt_id}/correction-tasks")
+async def attempt_correction_tasks(
+    attempt_id: str, user: dict = Depends(get_current_user)
+) -> dict[str, Any]:
+    """CORR-1: the open correction drafts this platform attempt created or added
+    evidence to, for the mock result page. Own attempts only (404 otherwise)."""
+    try:
+        items = mocks_service.list_attempt_correction_drafts(
+            get_supabase_admin(), user.get("id"), attempt_id
+        )
+    except LookupError:
+        raise HTTPException(status_code=404, detail="Attempt not found.")
     return {"items": items}
 
 

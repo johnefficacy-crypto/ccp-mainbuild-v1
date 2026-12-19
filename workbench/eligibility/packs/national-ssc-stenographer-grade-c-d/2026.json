@@ -1,0 +1,572 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-stenographer-grade-c-d",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "SSC Stenographer 2026",
+    "expected_notification_date": "2026-04-24"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ssc-stenographer-grade-c-d/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ssc-stenographer-grade-c-d/2026.txt",
+    "title": "SSC Notice: Stenographer Grade 'C' & 'D' Examination, 2026",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "grade-c",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Stenographer Grade 'C' (Group 'B', Non-Gazetted)",
+        "unit": "stream"
+      }
+    },
+    {
+      "stream_key": "grade-d",
+      "availability": "offered",
+      "vacancy_count": null,
+      "create_if_missing": {
+        "name": "Stenographer Grade 'D' (Group 'C')",
+        "unit": "stream"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "4.1.4 a person of Indian origin who has migrated from Pakistan, Myanmar, Sri Lanka",
+      "clause_ref": "Para 4.1-4.3",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan and people of Indian origin who migrated from the listed countries to settle permanently in India, with a Government of India certificate of eligibility. Tibetan refugees are not listed.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window_grade-c",
+      "layer": "cycle",
+      "stream_key": "grade-c",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "5.1.1 Stenographer Grade ‘C’: 18 to 30 years as on 01.08.2026, i.e., candidates born not before 02.08.1996 and not later than 01.08.2008 are eligible to apply.",
+      "clause_ref": "Para 5.1.1",
+      "explainer": "For Stenographer Grade 'C' you must be 18 to 30 on 1 August 2026: born from 2 August 1996 to 1 August 2008, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 1996, is eligible for Grade 'C'; born 1 August 1996 he is not."
+    },
+    {
+      "key": "dob_window_grade-d",
+      "layer": "cycle",
+      "stream_key": "grade-d",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1999-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "5.1.2 Stenographer Grade ‘D’: 18 to 27 years as on 01.08.2026, i.e., Candidates born not before 02.08.1999 and not later than 01.08.2008 are eligible to apply.",
+      "clause_ref": "Para 5.1.2",
+      "explainer": "For Stenographer Grade 'D' you must be 18 to 27 on 1 August 2026: born from 2 August 1999 to 1 August 2008, both days included. The relaxations raise the upper limit.",
+      "worked_example": "Anil, General, born 2 August 1999, is eligible for Grade 'D'; born 1 August 1999 he is not (he can still try Grade 'C')."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 5.2, codes 01-02",
+      "explainer": "SC candidates get 5 extra years on the upper age limit of either grade.",
+      "worked_example": "A SC candidate born 2 August 1991 is within the Grade 'C' limit (30 + 5); born a day earlier, not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 5.2, codes 01-02",
+      "explainer": "ST candidates get 5 extra years on the upper age limit of either grade.",
+      "worked_example": "A ST candidate born 2 August 1994 is within the Grade 'D' limit (27 + 5); born a day earlier, not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "01 SC/ ST 5 years 02 OBC 3 years 03 PwBD (Unreserved/EWS) 10 years",
+      "clause_ref": "Para 5.2, codes 01-02",
+      "explainer": "OBC candidates get 3 extra years on the upper age limit of either grade.",
+      "worked_example": "An OBC candidate born 2 August 1993 is within the Grade 'C' limit (30 + 3); born a day earlier, not."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 10 years for General PwBD candidates. The disability must be one the grade is identified as suitable for.",
+      "worked_example": "A General PwBD candidate born 2 August 1986 is within the Grade 'C' limit; born 2 August 1989, within the Grade 'D' limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 10 years for EWS PwBD candidates. The disability must be one the grade is identified as suitable for.",
+      "worked_example": "A EWS PwBD candidate born 2 August 1986 is within the Grade 'C' limit; born 2 August 1989, within the Grade 'D' limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 13 years for OBC PwBD candidates. The disability must be one the grade is identified as suitable for.",
+      "worked_example": "A OBC PwBD candidate born 2 August 1983 is within the Grade 'C' limit; born 2 August 1986, within the Grade 'D' limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 15 years for SC PwBD candidates. The disability must be one the grade is identified as suitable for.",
+      "worked_example": "A SC PwBD candidate born 2 August 1981 is within the Grade 'C' limit; born 2 August 1984, within the Grade 'D' limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "03 PwBD (Unreserved/EWS) 10 years 04 PwBD (OBC) 13 years 05 PwBD (SC/ ST) 15 years",
+      "clause_ref": "Para 5.2, codes 03-05",
+      "explainer": "PwBD candidates get 10 years (Unreserved/EWS), 13 (OBC) or 15 (SC/ST) in all: 15 years for ST PwBD candidates. The disability must be one the grade is identified as suitable for.",
+      "worked_example": "A ST PwBD candidate born 2 August 1981 is within the Grade 'C' limit; born 2 August 1984, within the Grade 'D' limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "06 Ex-Servicemen (ESM) 03 years after deduction of the military service rendered from the actual age as on 01.08.2026.",
+      "clause_ref": "Para 5.2, code 06; 5.5-5.7",
+      "explainer": "Ex-servicemen deduct their military service from their age on 1 August 2026, then get 3 more years. Work this out from your discharge certificate; check this yourself.",
+      "worked_example": "Suresh, General, 34, who served 10 years: 34 minus 10 is 24, within 27 + 3, so he is within the Grade 'D' limit."
+    },
+    {
+      "key": "relax_defence_disabled",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "label": "defence personnel disabled in operations and released as a consequence (8 years for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "08 Defence Personnel disabled in operation during hostilities with any foreign country",
+      "clause_ref": "Para 5.2, codes 08-09",
+      "explainer": "Defence personnel disabled in operations during hostilities with a foreign country or in a disturbed area, and released as a consequence, get 3 years on top of the category relaxation (8 in all for SC/ST) in either grade. This is not checked here; check this yourself.",
+      "worked_example": "Havildar Singh (retd.), General, disabled in operations, born 2 August 1993, may apply for Grade 'C'."
+    },
+    {
+      "key": "relax_central_govt_grade-d",
+      "layer": "cycle",
+      "stream_key": "grade-d",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 13,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "label": "Central Government civilian employees with 3 years' regular and continuous service (up to 40; 45 for SC/ST)",
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "Permissible relaxation in upper age limit for Group ‘C’ posts only 10 Central Govt. Civilian Employees",
+      "clause_ref": "Para 5.2, codes 10-11",
+      "explainer": "For Grade 'D' (Group 'C') only: Central Government civilian employees with at least 3 years' regular and continuous service on 15 May 2026, the closing date, may be up to 40 (45 for SC/ST). This is not checked here; check this yourself. It does not apply to Grade 'C'.",
+      "worked_example": "Ramesh, OBC, an MTS in a ministry for 5 years, aged 38, may apply for Grade 'D'."
+    },
+    {
+      "key": "relax_widows_grade-d",
+      "layer": "cycle",
+      "stream_key": "grade-d",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 8,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "label": "widows, divorced women and women judicially separated who have not remarried (up to 35; 40 for SC/ST)",
+        "method": "standard",
+        "genders": [
+          "female"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "12 Widows/ Divorced Women/Women judicially separatedand who are not remarried. Up to 35 years of age",
+      "clause_ref": "Para 5.2, codes 12-13",
+      "explainer": "For Grade 'D' (Group 'C') only: widows, divorced women and women judicially separated who have not remarried may be up to 35 (40 for SC/ST). This is not checked here; check this yourself. It does not apply to Grade 'C'.",
+      "worked_example": "Kavita, General, a widow who has not remarried, born 2 August 1991, may apply for Grade 'D'."
+    },
+    {
+      "key": "education_min_level",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "12th",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "8.1 Candidates must have passed 12th standard or equivalent examination from a recognized Board or University as on or before the cut-off date i.e. 01.08.2026.",
+      "clause_ref": "Para 8.1, 8.6",
+      "explainer": "For both grades you must have passed Class 12 (or equivalent) from a recognised board or university. Equivalent qualifications need an equivalence certificate at document verification.",
+      "worked_example": "Pooja, SC, who passed Class 12 in 2025, meets the qualification for both grades."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "8. Essential Educational Qualifications (As on 01.08.2026): 8.1 Candidates must have passed 12th standard",
+      "clause_ref": "Para 8, 8.1",
+      "explainer": "You must have passed Class 12 by 1 August 2026.",
+      "worked_example": "Farhan passed Class 12 in May 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "It is reiterated that the result of required educational qualification must have been declared by the Board by the specified date.",
+      "clause_ref": "Para 8.5",
+      "explainer": "Your Class 12 result must have been declared by 1 August 2026. Mere processing of the result by the board by then is not enough.",
+      "worked_example": "Nisha's Class 12 result is declared on 2 August 2026: she does not meet the qualification."
+    },
+    {
+      "key": "pwbd_suitability_grade-c",
+      "layer": "cycle",
+      "stream_key": "grade-c",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Stenographer Grade ‘C’ S, ST, W, BN, RW, SE, H, C a) B, LV b) D, HH",
+      "clause_ref": "Para 3.3-3.4",
+      "explainer": "Grade 'C' is identified for every benchmark-disability group: blindness and low vision; deaf and hard of hearing; locomotor disabilities (not both arms affected); autism, specific learning disability and mental illness (intellectual disability only in CBIC); and multiple disabilities among these.",
+      "worked_example": "Imran, General PwBD who is deaf, gets the PwBD relaxation for Grade 'C'."
+    },
+    {
+      "key": "pwbd_suitability_grade-d",
+      "layer": "cycle",
+      "stream_key": "grade-d",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "HH",
+          "c",
+          "ASD(M)",
+          "SLD",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "Stenographer Grade ‘D’ S, ST, W, BN, RW, SE, H, C a) B, LV b) HH",
+      "clause_ref": "Para 3.3-3.4",
+      "explainer": "Grade 'D' is identified for blindness and low vision; hard of hearing (not deaf); locomotor disabilities (not both arms affected; both legs affected in CBIC and DoPT only); mild autism, intellectual disability, specific learning disability and mental illness; and multiple disabilities among these. Intellectual disability has no code here; check this yourself.",
+      "worked_example": "Imran, General PwBD who is deaf, gets no PwBD relaxation for Grade 'D'; Asha, hard of hearing, does."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 1",
+      "page": 1,
+      "summary": "Only those candidates who have skills in stenography are eligible to apply.",
+      "reason": "Stenography skill is not a profile field; it is tested at the qualifying Skill Test (Para 15)."
+    },
+    {
+      "clause_ref": "Para 2",
+      "page": 1,
+      "summary": "Approx. 731 tentative vacancies; post-wise and category-wise vacancies will be published later; State/Zone-wise vacancies are not collected.",
+      "reason": "No per-grade breakdown in the notice, so streams carry no vacancy count and no reserved_posts."
+    },
+    {
+      "clause_ref": "Para 3.2; 5.8",
+      "page": 2,
+      "summary": "ESM vacancies are reserved only in Grade 'D'. A matriculate ex-serviceman with 15 years' service is eligible only for Grade 'D' against ESM posts; non-graduate ESM without 15 years are not eligible for any post.",
+      "reason": "Service length and reserved-vacancy allotment are not profile fields; the ESM age relaxation is already conditional (service deduction)."
+    },
+    {
+      "clause_ref": "Para 3.4 and Note",
+      "page": 2,
+      "summary": "Department-specific suitability tables for CBIC, CBDT and DoPT differ from the general table (BL, MDy, ID, ASD), and suitability is subject to any exemption obtained by a user department.",
+      "reason": "A stream has one pwbd_suitability row; the rows take the union across departments (ambiguity 3). MDy, ID, SD and SI have no profile code."
+    },
+    {
+      "clause_ref": "Para 3.6-3.7; 18.3; Annexure-XVI",
+      "page": 4,
+      "summary": "Only men are eligible for Grade 'D' vacancies, if any reported, in the Border Roads Organisation, which also has a Physical Efficiency Test and physical and medical standards.",
+      "reason": "BRO vacancies are not reported in the notice; modelling them as a stream would invent a post (ambiguity 4)."
+    },
+    {
+      "clause_ref": "Para 5.4; 5.6-5.7; 5.9",
+      "page": 6,
+      "summary": "ESM status, re-employment with ESM benefit, release within one year of the closing date; dependants of ESM get no relaxation.",
+      "reason": "Release and re-employment dates are not captured; the ESM relaxation uses service deduction (conditional)."
+    },
+    {
+      "clause_ref": "Para 6.4-6.6",
+      "page": 8,
+      "summary": "Category status is reckoned on the closing date (15-05-2026); OBC non-creamy layer on the closing date; EWS certificate for FY 2026-27.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para 8.2-8.3",
+      "page": 12,
+      "summary": "Open and Distance Learning qualifications count only if approved by the UGC Distance Education Bureau for the relevant period.",
+      "reason": "Recognition of the board/university is not captured."
+    },
+    {
+      "clause_ref": "Para 15",
+      "page": 20,
+      "summary": "Skill Test: one 10-minute dictation at 100 w.p.m. (Grade 'C') or 80 w.p.m. (Grade 'D') in English or Hindi; transcription 40/55 minutes (Grade 'C') and 50/65 minutes (Grade 'D'); Hindi takers must learn English stenography after appointment and vice versa.",
+      "reason": "A qualifying stage after the CBE, not eligibility to apply."
+    },
+    {
+      "clause_ref": "Para 19.14",
+      "page": 26,
+      "summary": "Selected candidates may have to acquire proficiency in the local language of the allotted State/UT/Zone before confirmation.",
+      "reason": "A post-appointment condition, not eligibility to apply (no language_requirement, D21)."
+    },
+    {
+      "clause_ref": "Para 25 (disqualifications)",
+      "page": 29,
+      "summary": "A person who has married someone with a living spouse, or who has a living spouse and marries again, is not eligible unless exempted.",
+      "reason": "Marriage history of this kind is not a profile field."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 4)",
+    "authored_at": "2026-12-07"
+  }
+}

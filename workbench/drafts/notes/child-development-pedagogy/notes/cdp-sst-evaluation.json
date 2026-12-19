@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sst-evaluation",
+  "title": "Evaluation in social science",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Social Studies",
+    "topic_id": "eebc06d7-6cde-4ef5-bffd-5dacec742051",
+    "microtopic_id": "f4a6673c-24d0-4ea6-a2cd-540b1a4ffb00",
+    "microtopic_name": "Evaluation"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT) (Position Paper on Examination Reforms)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Social Sciences (2006)",
+    "B. S. Bloom et al. (1956); L. W. Anderson and D. R. Krathwohl (2001)"
+  ],
+  "one_line": "Social science evaluation should test understanding, analysis and reasoning through open-ended, source-based and map questions, projects and discussion, not recall of dates and names; NCF 2005 also encourages open-book and continuous assessment.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "aim",
+      "prompt": "What should social science evaluation test?",
+      "answer": "Understanding of concepts, ability to analyse, interpret sources and maps, and reason about issues.",
+      "section_key": "principles"
+    },
+    {
+      "key": "recall",
+      "prompt": "What does NCF 2005 criticise in social science tests?",
+      "answer": "Over-reliance on recall of facts, dates and names.",
+      "section_key": "principles"
+    },
+    {
+      "key": "open-book",
+      "prompt": "What is an open-book test?",
+      "answer": "A test where children may use books, so questions assess understanding and application, not memory.",
+      "section_key": "tools"
+    },
+    {
+      "key": "source-based",
+      "prompt": "What is a source-based question?",
+      "answer": "A question built on an extract, picture or map that children must interpret.",
+      "section_key": "tools"
+    },
+    {
+      "key": "open-ended",
+      "prompt": "Give an open-ended social science question.",
+      "answer": "'If you were a farmer facing drought, what would you do and why?'",
+      "section_key": "tools"
+    },
+    {
+      "key": "portfolio",
+      "prompt": "What does a social science portfolio contain?",
+      "answer": "Projects, maps, timelines, reflections and source analyses collected over time.",
+      "section_key": "tools"
+    },
+    {
+      "key": "cce",
+      "prompt": "How does CCE apply to social science?",
+      "answer": "Continuous assessment through discussions, projects, map work and observation, plus periodic tests.",
+      "section_key": "principles"
+    }
+  ],
+  "sections": [
+    {
+      "key": "principles",
+      "title": "Principles",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Understanding over recall",
+              "text": "Ask 'why' and 'how', not only 'when' and 'who'."
+            },
+            {
+              "label": "Higher-order thinking",
+              "text": "Analyse causes, compare perspectives, evaluate decisions."
+            },
+            {
+              "label": "Varied tools",
+              "text": "Written, oral, maps, sources, projects, debates."
+            },
+            {
+              "label": "Continuous",
+              "text": "Part of daily classroom processes (CCE)."
+            },
+            {
+              "label": "Values and attitudes",
+              "text": "Sensitivity, respect for diversity, observed in discussion."
+            },
+            {
+              "label": "Fairness",
+              "text": "Questions free of bias; accept reasoned alternative answers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **NCF 2005 position papers** on social sciences and on examination reforms criticise tests that reward **memorisation** of facts and suggest **open-ended**, **open-book** and **source-based** questions."
+        }
+      ]
+    },
+    {
+      "key": "tools",
+      "title": "Tools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tool",
+            "What it assesses"
+          ],
+          "rows": [
+            [
+              "Open-ended questions",
+              "Reasoning and expression"
+            ],
+            [
+              "Source-based questions",
+              "Interpretation of evidence"
+            ],
+            [
+              "Map work",
+              "Spatial understanding"
+            ],
+            [
+              "Open-book tests",
+              "Application and analysis"
+            ],
+            [
+              "Projects",
+              "Enquiry, cooperation, presentation"
+            ],
+            [
+              "Debates and discussion",
+              "Argument, listening, multiple perspectives"
+            ],
+            [
+              "Portfolios",
+              "Growth over time"
+            ],
+            [
+              "Rubrics",
+              "Clear criteria for open tasks"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Recall question",
+            "definition": "Asks the child to reproduce a fact: 'In which year did…?'"
+          },
+          "b": {
+            "term": "Higher-order question",
+            "definition": "Asks the child to analyse, compare or evaluate: 'Why did…? Was it fair?'"
+          },
+          "difference": "Recall checks memory; higher-order checks understanding.",
+          "test": "Could the child answer it only by memorising the book?",
+          "common_error": "Believing dates and names are the core of social science assessment."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Convert this item for Class 8 into a better one: 'Who was the first Governor-General of Bengal?'",
+          "steps": [
+            "The item tests recall of a name.",
+            "Better: give a short extract from the Regulating Act or a contemporary account and ask what it shows about Company rule and why the British set up this post.",
+            "This tests source interpretation and reasoning."
+          ],
+          "answer": "Replace recall with a source-based, reasoning question."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Open-book examination",
+              "definition": "Test where resources are allowed; questions focus on thinking."
+            },
+            {
+              "term": "Rubric",
+              "definition": "Criteria and levels used to score open responses consistently."
+            },
+            {
+              "term": "Source-based question",
+              "definition": "Item asking children to interpret a text, picture or map."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are facts unimportant?",
+              "a": "Facts matter as evidence, but questions should ask children to use them, not just repeat them."
+            },
+            {
+              "q": "How can open answers be marked fairly?",
+              "a": "With rubrics that set criteria such as use of evidence, reasoning and clarity."
+            },
+            {
+              "q": "Can values be assessed?",
+              "a": "Mainly through observation of discussion and behaviour, recorded descriptively rather than marked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "examples",
+      "title": "Sample items by type",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item type",
+            "Example (Class 7 or 8)"
+          ],
+          "rows": [
+            [
+              "Open-ended",
+              "Why do you think some groups were left out of decision-making in the past? Give two reasons."
+            ],
+            [
+              "Source-based",
+              "Read this extract from a traveller's account. What does it tell you about markets of the time?"
+            ],
+            [
+              "Map-based",
+              "On the outline map, mark three ports and explain why trade grew there."
+            ],
+            [
+              "Data-based",
+              "Study the table of literacy rates. What pattern do you see between men and women?"
+            ],
+            [
+              "Opinion with reasons",
+              "Should every village have a say in building a dam? Give reasons for your view."
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Each item asks children to **use** knowledge: interpret, explain, compare or argue. Answers are judged on **reasoning and evidence** with a rubric, so different well-argued answers can earn full credit."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should spelling of names and places affect marks?",
+              "a": "When the item tests reasoning, minor spelling errors should not decide the score; accuracy can be addressed in feedback."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "More terms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Higher-order question",
+              "definition": "A question requiring analysis, evaluation or creation rather than recall."
+            },
+            {
+              "term": "Formative feedback",
+              "definition": "Comments during learning that tell children how to improve."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Best social science assessment: open-ended or source-based; trap 'dates and names'."
+            },
+            {
+              "angle": "Open-book tests assess application."
+            },
+            {
+              "angle": "NCF 2005 criticises recall-heavy tests."
+            },
+            {
+              "angle": "Rubrics for open answers."
+            },
+            {
+              "angle": "Map and source interpretation as assessment tools."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-proc-primary-functions-of-management",
+  "title": "Primary functions of management",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Management Processes",
+    "topic_id": "b7e5a0c8-8b9a-4807-8a08-49b803751574",
+    "microtopic_id": "a50be932-a146-4925-8a89-bf7342ebfed9",
+    "microtopic_name": "Primary functions of management"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "NCERT, Business Studies, Class XII, Part I",
+    "L.M. Prasad, Principles and Practice of Management",
+    "Gulick, L. (1937), 'Notes on the Theory of Organization'"
+  ],
+  "one_line": "The primary functions of management are planning, organising, staffing, directing and controlling; they form a continuous cycle, with coordination running through all of them.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "List the five primary functions of management.",
+      "answer": "Planning, organising, staffing, directing and controlling.",
+      "section_key": "functions"
+    },
+    {
+      "key": "first",
+      "prompt": "Which function comes first?",
+      "answer": "Planning: it is the primary function on which the others rest.",
+      "section_key": "functions"
+    },
+    {
+      "key": "last",
+      "prompt": "Which function closes the cycle?",
+      "answer": "Controlling, which measures results against plans and feeds the next plan.",
+      "section_key": "cycle"
+    },
+    {
+      "key": "posdcorb",
+      "prompt": "Expand POSDCORB.",
+      "answer": "Planning, Organising, Staffing, Directing, Coordinating, Reporting, Budgeting.",
+      "section_key": "lists"
+    },
+    {
+      "key": "gulick",
+      "prompt": "Who gave POSDCORB?",
+      "answer": "Luther Gulick, in 1937.",
+      "section_key": "lists"
+    },
+    {
+      "key": "directing",
+      "prompt": "Name the four elements of directing.",
+      "answer": "Supervision, motivation, leadership and communication.",
+      "section_key": "functions"
+    },
+    {
+      "key": "coord",
+      "prompt": "Where does coordination fit?",
+      "answer": "It is the essence of management, achieved through every function, not a separate one.",
+      "section_key": "cycle"
+    }
+  ],
+  "sections": [
+    {
+      "key": "functions",
+      "title": "The five functions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "Question it answers",
+            "Main activities"
+          ],
+          "rows": [
+            [
+              "Planning",
+              "What is to be done, how, when and by whom?",
+              "Setting objectives; premises; choosing a course of action; policies, procedures, budgets"
+            ],
+            [
+              "Organising",
+              "Who does what, and who reports to whom?",
+              "Dividing work, grouping into departments, assigning duties, delegating authority"
+            ],
+            [
+              "Staffing",
+              "Who will fill the jobs?",
+              "Manpower planning, recruitment, selection, placement, training, appraisal, compensation"
+            ],
+            [
+              "Directing",
+              "How are people guided to perform?",
+              "Supervision, motivation, leadership, communication"
+            ],
+            [
+              "Controlling",
+              "Are we on course?",
+              "Setting standards, measuring performance, comparing, correcting deviations"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Planning** is the **primary** function: it lays down what the others must achieve. Planning and controlling are called the 'Siamese twins' of management, because control needs a plan to measure against and a plan is of little use without control."
+        }
+      ]
+    },
+    {
+      "key": "lists",
+      "title": "How writers list the functions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Writer",
+            "Functions"
+          ],
+          "rows": [
+            [
+              "Henri Fayol (1916)",
+              "Planning, organising, commanding, coordinating, controlling"
+            ],
+            [
+              "Luther Gulick (1937)",
+              "POSDCORB: planning, organising, staffing, directing, coordinating, reporting, budgeting"
+            ],
+            [
+              "Koontz and O'Donnell",
+              "Planning, organising, staffing, directing, controlling"
+            ],
+            [
+              "George Terry",
+              "Planning, organising, actuating, controlling"
+            ],
+            [
+              "Robbins and Coulter",
+              "Planning, organising, leading, controlling"
+            ],
+            [
+              "Ernest Dale",
+              "Planning, organising, staffing, direction, control, innovation, representation"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Differences are mostly of grouping. 'Commanding', 'actuating', 'leading' and 'directing' describe the same function; reporting and budgeting are parts of controlling and planning."
+        }
+      ]
+    },
+    {
+      "key": "cycle",
+      "title": "A continuous cycle",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The functions are listed in sequence, but in practice a manager performs them **together and continuously**. Control reveals deviations, which lead to new plans, which change the organisation and staffing. This is why management is called a **process**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Interdependent",
+              "text": "Weak planning undermines control; poor staffing defeats good organising."
+            },
+            {
+              "label": "Universal",
+              "text": "Performed by managers at every level, with different emphasis: top managers spend more time planning, supervisors more time directing."
+            },
+            {
+              "label": "Coordination",
+              "text": "Not a separate function but the **essence of management**: each function is an exercise in coordination."
+            },
+            {
+              "label": "Decision-making",
+              "text": "Runs through all functions."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The head of a new bank branch does the following in her first month: (a) sets a deposit target of ₹50 crore for the year; (b) creates retail, credit and operations desks and names a head for each; (c) hires six officers and trains them; (d) holds a weekly briefing and announces an incentive; (e) reviews weekly figures and reassigns two officers to a weak segment. Classify each.",
+          "steps": [
+            "(a) Planning.",
+            "(b) Organising.",
+            "(c) Staffing.",
+            "(d) Directing: communication and motivation.",
+            "(e) Controlling, leading back into organising."
+          ],
+          "answer": "All five functions appear in one month, and (e) shows control feeding back into the earlier functions."
+        }
+      ]
+    },
+    {
+      "key": "levels",
+      "title": "Functions and levels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Emphasis",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Top management",
+              "Planning and organising",
+              "Objectives, policies, structure"
+            ],
+            [
+              "Middle management",
+              "Organising, staffing, coordinating",
+              "Departmental plans, linking top and bottom"
+            ],
+            [
+              "Lower management",
+              "Directing and controlling",
+              "Day-to-day supervision, quality and output"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Operative (business) functions",
+            "Managerial functions"
+          ],
+          "rows": [
+            [
+              "Production, marketing, finance, personnel",
+              "Planning, organising, staffing, directing, controlling"
+            ],
+            [
+              "Differ from firm to firm",
+              "Common to all managers"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Managerial functions",
+            "definition": "What every manager does, whatever the department."
+          },
+          "b": {
+            "term": "Operative functions",
+            "definition": "The business activities being managed: production, marketing, finance."
+          },
+          "difference": "Managing versus the thing managed.",
+          "test": "A marketing manager plans, organises and controls marketing.",
+          "common_error": "Listing marketing or finance as a function of management."
+        },
+        {
+          "type": "paragraph",
+          "text": "A useful test for any managerial activity: ask which question it answers. 'What should we achieve?' is planning; 'who reports to whom?' is organising; 'who will do the job?' is staffing; 'how do I get them to do it?' is directing; 'did it happen as intended?' is controlling."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is staffing part of organising?",
+              "a": "Some early writers treated it so. Koontz and O'Donnell and most current texts list staffing separately, because of the importance of the human element."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Planning is the primary function of management."
+            },
+            {
+              "angle": "POSDCORB was coined by Luther Gulick."
+            },
+            {
+              "angle": "Directing includes supervision, motivation, leadership and communication."
+            },
+            {
+              "angle": "Controlling is the last function in the management process."
+            },
+            {
+              "angle": "Coordination is the essence of management."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

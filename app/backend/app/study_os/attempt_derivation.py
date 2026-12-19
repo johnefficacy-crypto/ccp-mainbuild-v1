@@ -20,7 +20,9 @@ from app.study_os.attempt_classification_readiness import (
     ClassificationReadiness,
     check_classification_readiness,
 )
+from app.study_os.attempt_evidence import MOCK_RESPONSE_COLUMNS, mastery_counted_responses
 from app.study_os.mastery_engine.mastery_delta import derive_mastery_deltas
+from app.study_os.response_shape import response_answered
 from app.study_os.mastery_engine.schemas import (
     AttemptQuestionAnalytics,
     AttemptTopicAnalytics,
@@ -77,7 +79,7 @@ def load_attempt_inputs(supabase: Any, attempt_id: str) -> AttemptInputs | None:
     """Single wider SELECT from mock_attempt_responses; returns None if attempt absent."""
     attempt_rows = (
         supabase.table("mock_attempts")
-        .select("id,user_id")
+        .select("id,user_id,template_snapshot")
         .eq("id", attempt_id)
         .limit(1)
         .execute()
@@ -90,10 +92,7 @@ def load_attempt_inputs(supabase: Any, attempt_id: str) -> AttemptInputs | None:
 
     responses = (
         supabase.table("mock_attempt_responses")
-        .select(
-            "question_id,selected_option_id,is_correct,time_spent_sec,"
-            "question_snapshot,is_marked_for_review,is_visited"
-        )
+        .select(MOCK_RESPONSE_COLUMNS)
         .eq("attempt_id", attempt_id)
         .execute()
         .data
@@ -112,7 +111,8 @@ def load_attempt_inputs(supabase: Any, attempt_id: str) -> AttemptInputs | None:
     # 4-bucket response state — mutually exclusive and exhaustive.
     response_counts = ResponseStateCounts()
     for r in responses:
-        has_selected = r.get("selected_option_id") is not None
+        # ANS-SHAPE-1: "selected" = answered in any shape.
+        has_selected = response_answered(r)
         is_marked = bool(r.get("is_marked_for_review"))
         is_visited_val = bool(r.get("is_visited"))
 
@@ -140,16 +140,18 @@ def load_attempt_inputs(supabase: Any, attempt_id: str) -> AttemptInputs | None:
     error_type_by_qid: dict[str, str | None] = {
         c.get("question_id"): c.get("error_type") for c in classification_rows
     }
+    # IPL-f: the same rule as the mastery loader (learn attempts and assisted
+    # rows count for nothing). response_counts above still describe every row.
     by_topic: dict[tuple[str, str | None], dict[str, Any]] = {}
     questions: list[AttemptQuestionAnalytics] = []
-    for r in responses:
+    for r in mastery_counted_responses(attempt_rows[0], responses):
         q = r.get("question_snapshot") or {}
         topic_id = q.get("topic_id")
         if not topic_id:
             continue
         microtopic_id = q.get("microtopic_id")
         is_correct = bool(r.get("is_correct"))
-        attempted = r.get("selected_option_id") is not None
+        attempted = response_answered(r)
         questions.append(
             AttemptQuestionAnalytics(
                 question_id=r.get("question_id"),

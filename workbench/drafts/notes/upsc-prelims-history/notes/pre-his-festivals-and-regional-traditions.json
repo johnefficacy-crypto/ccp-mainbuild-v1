@@ -1,0 +1,419 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-festivals-and-regional-traditions",
+  "title": "Festivals and regional traditions: harvest, new year, tribal and listed traditions",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "2ccca1e9-7fa0-4f2d-971c-a3c629edc738",
+    "microtopic_name": "Festivals and regional traditions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Centre for Cultural Resources and Training (Ministry of Culture) resource pages",
+    "UNESCO, Representative List of the Intangible Cultural Heritage of Humanity",
+    "Ministry of Culture and Ministry of Tribal Affairs releases (PIB)",
+    "India Year Book (Publications Division): Culture chapter"
+  ],
+  "one_line": "Prelims tests festivals as festival-State-community pairs: harvest festivals of January and April, tribal festivals of the north-east and central India, and the Indian elements on UNESCO's intangible heritage list, sixteen after Deepavali in 2025.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "january",
+      "prompt": "Name the harvest festivals that fall around 13-15 January.",
+      "answer": "Makar Sankranti, Pongal (Tamil Nadu), Lohri (Punjab), Magh or Bhogali Bihu (Assam), Uttarayan (Gujarat).",
+      "section_key": "harvest"
+    },
+    {
+      "key": "newyear",
+      "prompt": "Which regional new years fall in March-April?",
+      "answer": "Ugadi, Gudi Padwa, Navreh, Cheti Chand (March-April); Baisakhi, Vishu, Puthandu, Poila Baisakh, Bohag Bihu (mid-April).",
+      "section_key": "harvest"
+    },
+    {
+      "key": "hornbill",
+      "prompt": "Where and when is the Hornbill Festival held?",
+      "answer": "Kisama heritage village near Kohima, Nagaland, 1-10 December.",
+      "section_key": "tribal"
+    },
+    {
+      "key": "medaram",
+      "prompt": "Which tribal fair is held every two years in Telangana?",
+      "answer": "Sammakka Saralamma Jatara at Medaram, of the Koya tribe.",
+      "section_key": "tribal"
+    },
+    {
+      "key": "kumbh",
+      "prompt": "At which four places is the Kumbh Mela held?",
+      "answer": "Prayagraj, Haridwar, Ujjain and Nashik.",
+      "section_key": "trad"
+    },
+    {
+      "key": "ich",
+      "prompt": "Which Indian elements were first proclaimed by UNESCO as intangible heritage?",
+      "answer": "Kutiyattam, Vedic chanting and Ramlila, placed on the Representative List in 2008.",
+      "section_key": "ich"
+    },
+    {
+      "key": "sarhul",
+      "prompt": "What is Sarhul?",
+      "answer": "The spring festival of the Oraon, Munda and Ho of Jharkhand, marked by worship of the sal tree.",
+      "section_key": "tribal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Most Indian festivals follow the agricultural year or a lunar or solar calendar. The same solar event carries different names by region, which is what questions exploit. Dance forms performed at festivals are in the dance note; fairs with GI-tagged crafts in the crafts note."
+        }
+      ]
+    },
+    {
+      "key": "harvest",
+      "title": "Harvest and new-year festivals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Festival",
+            "State or community",
+            "When",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Pongal",
+              "Tamil Nadu",
+              "Mid-January",
+              "Four days: Bhogi, Thai Pongal, Mattu Pongal, Kaanum Pongal"
+            ],
+            [
+              "Lohri",
+              "Punjab, Haryana",
+              "13 January",
+              "Bonfire"
+            ],
+            [
+              "Magh (Bhogali) Bihu",
+              "Assam",
+              "Mid-January",
+              "Feasting; meji bonfires"
+            ],
+            [
+              "Bohag (Rongali) Bihu",
+              "Assam",
+              "Mid-April",
+              "Assamese new year; Kati Bihu in October"
+            ],
+            [
+              "Baisakhi",
+              "Punjab",
+              "13-14 April",
+              "Rabi harvest; Khalsa founded on this day in 1699"
+            ],
+            [
+              "Vishu; Puthandu",
+              "Kerala; Tamil Nadu",
+              "Mid-April",
+              "New year"
+            ],
+            [
+              "Ugadi; Gudi Padwa",
+              "Andhra Pradesh, Telangana, Karnataka; Maharashtra",
+              "March-April",
+              "Chaitra new year"
+            ],
+            [
+              "Navreh; Cheti Chand",
+              "Kashmiri Pandits; Sindhis",
+              "March-April",
+              "New year"
+            ],
+            [
+              "Onam",
+              "Kerala",
+              "August-September",
+              "Return of Mahabali; pookalam, Vallamkali boat races"
+            ],
+            [
+              "Nuakhai",
+              "Western Odisha",
+              "August-September",
+              "New rice"
+            ],
+            [
+              "Losar",
+              "Ladakh, Sikkim, Arunachal Pradesh",
+              "December-February",
+              "Tibetan Buddhist new year"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tribal",
+      "title": "Tribal and north-eastern festivals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Festival",
+            "State",
+            "Community or note"
+          ],
+          "rows": [
+            [
+              "Hornbill",
+              "Nagaland",
+              "All Naga tribes; State-organised"
+            ],
+            [
+              "Moatsu; Sekrenyi",
+              "Nagaland",
+              "Ao; Angami"
+            ],
+            [
+              "Wangala",
+              "Meghalaya",
+              "Garo harvest; hundred drums"
+            ],
+            [
+              "Nongkrem; Behdienkhlam",
+              "Meghalaya",
+              "Khasi; Jaintia"
+            ],
+            [
+              "Chapchar Kut",
+              "Mizoram",
+              "Spring, after jhum clearing"
+            ],
+            [
+              "Sangai; Lai Haraoba",
+              "Manipur",
+              "Tourism festival; Meitei ritual festival"
+            ],
+            [
+              "Kharchi Puja",
+              "Tripura",
+              "Fourteen deities"
+            ],
+            [
+              "Dree; Nyokum; Solung; Mopin",
+              "Arunachal Pradesh",
+              "Apatani; Nyishi; Adi; Galo"
+            ],
+            [
+              "Me-Dam-Me-Phi; Ambubachi Mela",
+              "Assam",
+              "Ahom ancestor worship; Kamakhya temple"
+            ],
+            [
+              "Losoong; Saga Dawa",
+              "Sikkim",
+              "Sikkimese new year; Buddha's enlightenment"
+            ],
+            [
+              "Hemis",
+              "Ladakh",
+              "Birth of Padmasambhava; masked cham dance"
+            ],
+            [
+              "Sarhul; Karma",
+              "Jharkhand",
+              "Spring; karam tree"
+            ],
+            [
+              "Medaram Jatara; Bathukamma; Bonalu",
+              "Telangana",
+              "Koya; floral festival; Mahakali"
+            ],
+            [
+              "Bhagoria",
+              "Madhya Pradesh",
+              "Bhil and Bhilala, before Holi"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "trad",
+      "title": "Pan-Indian and regional traditions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Kumbh Mela",
+              "text": "Rotates among four sites; a full Kumbh every 12 years at each; Ardh Kumbh every six at Prayagraj and Haridwar. The Nashik and Ujjain fairs are called Simhastha."
+            },
+            {
+              "label": "Rath Yatra",
+              "text": "Puri, Odisha: Jagannath, Balabhadra and Subhadra travel to the Gundicha temple."
+            },
+            {
+              "label": "Durga Puja; Dasara",
+              "text": "Kolkata; Mysuru Dasara and Kullu Dussehra are distinctive State celebrations."
+            },
+            {
+              "label": "Chhath",
+              "text": "Bihar, Jharkhand, eastern Uttar Pradesh: worship of the Sun at river banks."
+            },
+            {
+              "label": "Thrissur Pooram",
+              "text": "Kerala: caparisoned elephants and percussion."
+            },
+            {
+              "label": "Gangaur; Teej; Pushkar fair",
+              "text": "Rajasthan."
+            },
+            {
+              "label": "Raja Parba",
+              "text": "Odisha: three-day festival celebrating womanhood and the first rains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ich",
+      "title": "UNESCO intangible heritage",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Element"
+          ],
+          "rows": [
+            [
+              "2008",
+              "Kutiyattam; Tradition of Vedic chanting; Ramlila"
+            ],
+            [
+              "2009",
+              "Ramman (Garhwal Himalaya)"
+            ],
+            [
+              "2010",
+              "Chhau dance; Kalbelia; Mudiyettu"
+            ],
+            [
+              "2012",
+              "Buddhist chanting of Ladakh"
+            ],
+            [
+              "2013",
+              "Sankirtana of Manipur"
+            ],
+            [
+              "2014",
+              "Brass and copper craft of the Thatheras of Jandiala Guru, Punjab"
+            ],
+            [
+              "2016",
+              "Yoga; Nowruz (multinational listing in which India is included)"
+            ],
+            [
+              "2017",
+              "Kumbh Mela"
+            ],
+            [
+              "2021",
+              "Durga Puja in Kolkata"
+            ],
+            [
+              "2023",
+              "Garba of Gujarat"
+            ],
+            [
+              "2025",
+              "Deepavali"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ich-count",
+              "claim": "Indian elements on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity",
+              "value": "16, the latest being Deepavali, inscribed on 10 December 2025 at the 20th session in New Delhi",
+              "as_of": "2025-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-10",
+              "institution": "UNESCO",
+              "source_url": "https://ich.unesco.org/en/state/india-IN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Wangala - Garo. 2. Chapchar Kut - Manipur. 3. Nuakhai - Odisha. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Wangala is the Garo harvest festival of Meghalaya. Correct.",
+            "Pair 2: Chapchar Kut is Mizoram's spring festival. Wrong.",
+            "Pair 3: Nuakhai is western Odisha's new-rice festival. Correct.",
+            "Two pairs are right."
+          ],
+          "answer": "Only two pairs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Magh Bihu",
+            "definition": "Assam's January harvest festival of feasting, also called Bhogali Bihu."
+          },
+          "b": {
+            "term": "Bohag Bihu",
+            "definition": "Assam's April festival marking the new year and sowing, also called Rongali Bihu."
+          },
+          "difference": "January harvest feast versus April new year.",
+          "test": "Kati (Kongali) Bihu in October is the third, a quiet festival of lamps.",
+          "common_error": "Treating Bihu as one festival, or placing the Bihu dance season in January."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of festival and State or tribe; north-eastern pairs (Dree-Apatani, Nyokum-Nyishi, Moatsu-Ao) are swapped."
+            },
+            {
+              "angle": "Statement set on the Kumbh: four sites, 12-year cycle, UNESCO 2017; the trap adds Varanasi as a site."
+            },
+            {
+              "angle": "Classification: which of the listed are on UNESCO's intangible heritage list; the trap inserts a World Heritage Site or an unlisted festival such as Chhath."
+            },
+            {
+              "angle": "Calendar grouping: which festivals fall in mid-January or mid-April."
+            },
+            {
+              "angle": "Assertion-reason: Baisakhi matters to Sikhs because the Khalsa was founded on that day in 1699."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

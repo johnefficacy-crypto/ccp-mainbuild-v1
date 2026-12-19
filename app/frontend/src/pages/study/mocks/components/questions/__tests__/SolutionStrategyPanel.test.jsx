@@ -1,5 +1,5 @@
 import React from "react";
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import SolutionStrategyPanel from "../shared/SolutionStrategyPanel";
 import QuestionRenderer from "../QuestionRenderer";
 
@@ -125,4 +125,80 @@ test("supports a distinct set-level heading and test id", () => {
   const panel = screen.getByTestId("stimulus-solution-strategy-panel");
   expect(panel).toHaveAttribute("aria-label", "Stimulus solution strategies");
   expect(panel).toHaveTextContent("Set-solving approach");
+});
+
+// IPL-7: `review` must stay byte-identical to main. This snapshot was recorded
+// against main's panel before the `checked` mode was added.
+describe("SolutionStrategyPanel review mode is unchanged (IPL-7)", () => {
+  test("review markup matches main", () => {
+    const { container } = render(
+      <SolutionStrategyPanel
+        mode="review"
+        strategies={[strat({ formula_latex: null }), strat({ id: "s2", key_observation: "only one field", standard_method: null, faster_method: null, worked_example: null, formula_latex: null })]}
+      />,
+    );
+    expect(container.innerHTML).toMatchSnapshot();
+  });
+
+  test.each(["attempt", "preview", "timed", undefined])("mode %p renders nothing", (mode) => {
+    const { container } = render(<SolutionStrategyPanel mode={mode} strategies={[strat()]} />);
+    expect(container.innerHTML).toBe("");
+  });
+});
+
+describe("SolutionStrategyPanel checked mode: method tabs (IPL-7)", () => {
+  const four = strat({ key_observation: "spot the base" }); // standard, faster, key, worked
+
+  test("two or more method fields render as tabs, Standard method selected", () => {
+    render(<SolutionStrategyPanel mode="checked" strategies={[four]} />);
+    const tabs = screen.getAllByRole("tab");
+    expect(tabs.map((t) => t.textContent)).toEqual([
+      "Standard method", "Faster method", "Key observation", "Worked example",
+    ]);
+    expect(tabs[0]).toHaveAttribute("aria-selected", "true");
+    expect(tabs[0]).toHaveAttribute("tabindex", "0");
+    expect(tabs[1]).toHaveAttribute("tabindex", "-1");
+    expect(screen.getByRole("tabpanel")).toHaveTextContent("the long division way");
+    expect(screen.getByRole("tabpanel")).toHaveAttribute("aria-labelledby", tabs[0].id);
+    // Traps are not a method: they stay a plain row.
+    expect(screen.getByTestId("solution-strategy-s1-common_traps")).toHaveTextContent("off-by-base");
+  });
+
+  test("arrow keys move and select, wrapping; Home and End jump", () => {
+    render(<SolutionStrategyPanel mode="checked" strategies={[four]} />);
+    const tabs = () => screen.getAllByRole("tab");
+    tabs()[0].focus();
+    fireEvent.keyDown(tabs()[0], { key: "ArrowRight" });
+    expect(tabs()[1]).toHaveAttribute("aria-selected", "true");
+    expect(tabs()[1]).toHaveFocus();
+    expect(screen.getByRole("tabpanel")).toHaveTextContent("scale to 100");
+    fireEvent.keyDown(tabs()[1], { key: "ArrowLeft" });
+    fireEvent.keyDown(tabs()[0], { key: "ArrowLeft" });
+    expect(tabs()[3]).toHaveAttribute("aria-selected", "true");
+    expect(tabs()[3]).toHaveFocus();
+    fireEvent.keyDown(tabs()[3], { key: "ArrowRight" });
+    expect(tabs()[0]).toHaveFocus();
+    fireEvent.keyDown(tabs()[0], { key: "End" });
+    expect(tabs()[3]).toHaveFocus();
+    fireEvent.keyDown(tabs()[3], { key: "Home" });
+    expect(tabs()[0]).toHaveAttribute("aria-selected", "true");
+  });
+
+  test("defaults to the first present method when there is no Standard method", () => {
+    render(<SolutionStrategyPanel mode="checked" strategies={[strat({ standard_method: null })]} />);
+    expect(screen.getByRole("tab", { name: "Faster method" })).toHaveAttribute("aria-selected", "true");
+  });
+
+  test("a single method field renders plainly, without tabs", () => {
+    const one = strat({ standard_method: null, faster_method: null, worked_example: null, key_observation: "only this" });
+    render(<SolutionStrategyPanel mode="checked" strategies={[one]} />);
+    expect(screen.queryByRole("tablist")).toBeNull();
+    expect(screen.getByText("Key observation")).toBeInTheDocument();
+    expect(screen.getByTestId("solution-strategy-s1-key_observation")).toHaveTextContent("only this");
+  });
+
+  test("review mode never renders tabs", () => {
+    render(<SolutionStrategyPanel mode="review" strategies={[four]} />);
+    expect(screen.queryByRole("tablist")).toBeNull();
+  });
 });

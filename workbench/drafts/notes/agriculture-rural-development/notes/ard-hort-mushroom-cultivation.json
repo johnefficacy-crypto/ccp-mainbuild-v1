@@ -1,0 +1,272 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-hort-mushroom-cultivation",
+  "title": "Mushroom cultivation: species, substrate, spawn and economics",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Horticulture and Plantation Crops",
+    "topic_id": "5b88c755-7ab2-48f1-b827-24da91b45b9d",
+    "microtopic_id": "c6ebe13d-7510-4c1e-95fa-74ea2b14f4e4",
+    "microtopic_name": "Mushroom cultivation"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR-Directorate of Mushroom Research, Solan: technical bulletins and Vision document",
+    "ICAR Handbook of Horticulture: chapter on mushrooms",
+    "NABARD model bankable project on button mushroom cultivation",
+    "Mission for Integrated Development of Horticulture: operational guidelines (mushroom component)"
+  ],
+  "one_line": "White button mushroom (Agaricus bisporus) needs compost, casing and 14–18°C and dominates Indian output; oyster, milky and paddy straw mushrooms grow on straw at higher temperatures; ICAR-DMR is at Solan.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "button",
+      "prompt": "What is the botanical name of white button mushroom and its fruiting temperature?",
+      "answer": "Agaricus bisporus; fruits at about 14–18°C after a spawn run at 22–25°C.",
+      "section_key": "species"
+    },
+    {
+      "key": "dmr",
+      "prompt": "Where is the ICAR-Directorate of Mushroom Research and what is the town called?",
+      "answer": "Solan, Himachal Pradesh, the 'Mushroom City of India'. Set up as a National Research Centre in 1983; a Directorate since 2008.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "spawn",
+      "prompt": "What is spawn?",
+      "answer": "The planting material of mushroom: mycelium of the fungus grown on sterilised cereal grain such as wheat or sorghum.",
+      "section_key": "process"
+    },
+    {
+      "key": "casing",
+      "prompt": "What is casing and which mushrooms need it?",
+      "answer": "A layer of moist, sterilised soil-like material spread over spawn-run compost to induce fruiting; needed by button and milky mushroom, not by oyster.",
+      "section_key": "process"
+    },
+    {
+      "key": "be",
+      "prompt": "How is biological efficiency calculated?",
+      "answer": "Fresh weight of mushrooms harvested divided by dry weight of substrate, multiplied by 100.",
+      "section_key": "apply"
+    },
+    {
+      "key": "milky",
+      "prompt": "Which commercially grown mushroom is indigenous to India?",
+      "answer": "Milky mushroom (Calocybe indica), suited to 30–35°C and grown mainly in southern states.",
+      "section_key": "species"
+    },
+    {
+      "key": "oyster",
+      "prompt": "What is the common name and substrate of Pleurotus?",
+      "answer": "Oyster mushroom or dhingri; grown on pasteurised cereal straw without composting.",
+      "section_key": "species"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "What mushroom growing is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A mushroom is the fleshy **fruiting body of a fungus**. It has no chlorophyll and lives as a **saprophyte** on dead plant matter, so cultivation needs no arable land or sunlight: it is an indoor, vertical activity that turns straw and manure into protein. Schemes class it under horticulture. Mushrooms carry roughly **20–35% protein on a dry-weight basis**, are low in fat, supply B vitamins and are a non-animal source of vitamin D (from ergosterol). For the rural economy the points are income for landless and women's groups, a short crop cycle, and a use for paddy and wheat straw that would otherwise be burnt."
+        }
+      ]
+    },
+    {
+      "key": "species",
+      "title": "Cultivated species",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mushroom",
+            "Botanical name",
+            "Temperature for fruiting",
+            "Substrate",
+            "Note"
+          ],
+          "rows": [
+            [
+              "White button",
+              "Agaricus bisporus",
+              "14–18°C",
+              "Compost of wheat or paddy straw with chicken manure",
+              "Largest share of Indian output; needs casing; seasonal in the northern plains, year-round in controlled units"
+            ],
+            [
+              "Oyster (dhingri)",
+              "Pleurotus spp.",
+              "20–30°C",
+              "Pasteurised straw",
+              "Simplest and cheapest; no compost, no casing"
+            ],
+            [
+              "Paddy straw",
+              "Volvariella volvacea",
+              "30–35°C",
+              "Paddy straw bundles",
+              "Fastest crop; Odisha and coastal states"
+            ],
+            [
+              "Milky",
+              "Calocybe indica",
+              "30–35°C",
+              "Straw, with casing",
+              "Indigenous; long shelf life; Tamil Nadu, Andhra Pradesh"
+            ],
+            [
+              "Shiitake",
+              "Lentinula edodes",
+              "Cool",
+              "Hardwood logs or sawdust",
+              "Medicinal value; small area"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Bihar, Odisha, Maharashtra, Uttar Pradesh, Haryana and Punjab are among the larger producing states; rankings and tonnage should be taken from the current horticulture estimates."
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Steps in button mushroom production",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Composting",
+              "text": "Straw, chicken manure, bran, urea and gypsum are wetted and turned. The **long method** is outdoor composting for about four weeks; the **short method** adds indoor **pasteurisation** in a tunnel and gives higher yields. Finished compost is dark brown, free of ammonia, with pH about **7.2–7.8**."
+            },
+            {
+              "label": "Spawning",
+              "text": "Grain spawn is mixed into compost at about **0.5–0.75%** of compost weight. Mycelium colonises the compost at 22–25°C in two to three weeks (the **spawn run**)."
+            },
+            {
+              "label": "Casing",
+              "text": "A 3–4 cm layer of pasteurised farmyard manure and loam, or coir pith, is laid on top. It holds moisture and triggers fruiting."
+            },
+            {
+              "label": "Cropping",
+              "text": "Temperature is lowered to 14–18°C with fresh air and high humidity. Pinheads appear and mushrooms come in **flushes** over several weeks."
+            },
+            {
+              "label": "Harvest",
+              "text": "Picked at the tight-button stage, before the veil opens, by twisting. Shelf life is short, so produce is sold fresh locally, or canned or dried."
+            }
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Dry bubble and wet bubble",
+              "definition": "Fungal diseases caused by Verticillium fungicola and Mycogone perniciosa."
+            },
+            {
+              "term": "Green mould",
+              "definition": "Trichoderma contamination of compost or spawn."
+            },
+            {
+              "term": "Sciarid and phorid flies",
+              "definition": "The main insect pests of mushroom houses."
+            },
+            {
+              "term": "Spent mushroom substrate",
+              "definition": "Used compost left after cropping; a good organic manure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions and support",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "ICAR-DMR",
+              "text": "Directorate of Mushroom Research, **Solan** (Himachal Pradesh): National Research Centre for Mushroom from **1983**, upgraded to a Directorate in **2008**; coordinates the All India Coordinated Research Project on Mushroom. Solan was declared the 'Mushroom City of India' in 1997."
+            },
+            {
+              "label": "MIDH",
+              "text": "Assistance for spawn-making units, compost-making units and production units, credit-linked for private entrepreneurs."
+            },
+            {
+              "label": "NABARD",
+              "text": "Publishes a model bankable project for button mushroom units; refinances bank term loans; supports mushroom as a livelihood activity for self-help groups, joint liability groups and farmer producer organisations. Bank loans for mushroom units count as agriculture under priority sector lending."
+            },
+            {
+              "label": "Training",
+              "text": "Krishi Vigyan Kendras and State Agricultural Universities supply spawn and training."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A self-help group fills bags with 200 kg of dry paddy straw for oyster mushroom and harvests 160 kg of fresh mushroom. Find the biological efficiency. If spawn is used at 3% of wet substrate and the wetted straw weighs 600 kg, how much spawn is needed?",
+          "steps": [
+            "Biological efficiency = (160 ÷ 200) × 100 = 80%.",
+            "Spawn = 3% of 600 kg = 18 kg.",
+            "The dry weight of substrate goes in the denominator, not the wet weight."
+          ],
+          "answer": "Biological efficiency 80%; spawn needed 18 kg."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Button mushroom",
+            "definition": "Agaricus bisporus; grown on composted straw with a casing layer; fruits at 14–18°C."
+          },
+          "b": {
+            "term": "Oyster mushroom",
+            "definition": "Pleurotus species; grown on pasteurised straw without compost or casing; fruits at 20–30°C."
+          },
+          "difference": "Compost, casing and cool temperature for button; plain straw and warmer conditions for oyster.",
+          "test": "'Casing' or 'compost' in the stem points to button; 'dhingri' or 'straw bags' to oyster.",
+          "common_error": "Saying all mushrooms need casing, or that spawn is a seed."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Location of the Directorate of Mushroom Research: Solan (distractors: Shimla, Pune, Karnal)."
+            },
+            {
+              "angle": "Botanical names: button Agaricus bisporus, oyster Pleurotus, paddy straw Volvariella, milky Calocybe indica."
+            },
+            {
+              "angle": "Mushroom 'seed': spawn (distractors: spore print, casing, compost)."
+            },
+            {
+              "angle": "Mushroom that does not need casing: oyster (distractors: button, milky)."
+            },
+            {
+              "angle": "Biological efficiency formula: fresh yield over dry substrate weight, times 100."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-primary-ipo-process-book-building",
+  "title": "IPO process and book building",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Capital Market — Primary Issuance",
+    "topic_id": "8cbbe54f-002c-4037-96c3-f935d11f41a8",
+    "microtopic_id": "3976cecf-b912-4229-8e77-757f89f96360",
+    "microtopic_name": "IPO process and book building"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018: Regulations 6, 25, 29, 32, 45, 46",
+    "SEBI circular on reduction of listing timeline to T+3, 9 August 2023",
+    "Securities Contracts (Regulation) Rules, 1957: Rule 19(2)(b)"
+  ],
+  "one_line": "In a book-built IPO investors bid within a price band whose cap is at most 120% of the floor; the issue stays open at least three working days and lists on T+3.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "band",
+      "prompt": "What is the limit on the price band in a book-built issue?",
+      "answer": "The cap must not exceed 120% of the floor price, and must be at least 105% of it.",
+      "section_key": "book"
+    },
+    {
+      "key": "open",
+      "prompt": "How long must a public issue stay open?",
+      "answer": "At least three working days and not more than ten, including any extension.",
+      "section_key": "process"
+    },
+    {
+      "key": "t3",
+      "prompt": "Within how many days of issue closure must shares list?",
+      "answer": "Three working days (T+3), mandatory for issues opening on or after 1 December 2023.",
+      "section_key": "process"
+    },
+    {
+      "key": "minsub",
+      "prompt": "What is the minimum subscription for a public issue to succeed?",
+      "answer": "90% of the offer through the offer document.",
+      "section_key": "process"
+    },
+    {
+      "key": "alloc61",
+      "prompt": "What is the allocation under Regulation 6(1)?",
+      "answer": "Not more than 50% to QIBs, not less than 15% to non-institutional investors and not less than 35% to retail individual investors.",
+      "section_key": "book"
+    },
+    {
+      "key": "alloc62",
+      "prompt": "What is the allocation under Regulation 6(2)?",
+      "answer": "At least 75% to QIBs, not more than 15% to non-institutional and not more than 10% to retail investors.",
+      "section_key": "book"
+    },
+    {
+      "key": "asba",
+      "prompt": "What payment mechanism is mandatory for all IPO applicants?",
+      "answer": "ASBA: Application Supported by Blocked Amount; money stays blocked in the applicant's account until allotment.",
+      "section_key": "process"
+    }
+  ],
+  "sections": [
+    {
+      "key": "routes",
+      "title": "Two routes to an IPO",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An unlisted company may make an initial public offer under either limb of **Regulation 6** of the ICDR Regulations. The route decides how the issue is divided among investor classes."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Regulation 6(1): profitability route",
+            "Regulation 6(2): QIB route"
+          ],
+          "rows": [
+            [
+              "Track record",
+              "Net tangible assets of at least ₹3 crore in each of the last three years; average operating profit of at least ₹15 crore over three years; net worth of at least ₹1 crore in each year",
+              "None of these; the issue must be book-built"
+            ],
+            [
+              "QIBs",
+              "Not more than 50%",
+              "Not less than 75%"
+            ],
+            [
+              "Non-institutional investors",
+              "Not less than 15%",
+              "Not more than 15%"
+            ],
+            [
+              "Retail individual investors",
+              "Not less than 35%",
+              "Not more than 10%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Pricing can be **fixed price** (the price is printed in the prospectus) or **book building** (the price is discovered from bids). Almost all main-board issues are book-built."
+        }
+      ]
+    },
+    {
+      "key": "process",
+      "title": "Steps and timelines",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Appointment",
+              "text": "The issuer appoints SEBI-registered merchant bankers (book running lead managers), a registrar, bankers to the issue and, where required, a monitoring agency."
+            },
+            {
+              "label": "Draft offer document",
+              "text": "The **Draft Red Herring Prospectus (DRHP)** is filed with SEBI and the stock exchanges and kept open for public comments for **21 days**. SEBI issues observations."
+            },
+            {
+              "label": "Validity",
+              "text": "The issue must open within **12 months** of SEBI's observations."
+            },
+            {
+              "label": "Red Herring Prospectus",
+              "text": "Filed with the Registrar of Companies; it has every detail except the final price and number of shares."
+            },
+            {
+              "label": "Price band",
+              "text": "Announced at least **two working days** before the issue opens."
+            },
+            {
+              "label": "Bidding",
+              "text": "Open for **3 to 10 working days**. All applicants use **ASBA**; individual applications up to ₹5 lakh go through UPI."
+            },
+            {
+              "label": "Minimum subscription",
+              "text": "**90%** of the offer; otherwise all application money is released. There must be at least 1,000 allottees."
+            },
+            {
+              "label": "Listing",
+              "text": "Allotment and listing within **T+3** working days of closure (T+6 before 2023)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "listing-t3",
+              "claim": "Timeline from issue closure to listing",
+              "value": "T+3 working days",
+              "as_of": "2023-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Securities and Exchange Board of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "book",
+      "title": "How book building discovers the price",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Floor price and cap",
+              "definition": "The lowest and highest prices of the band. The cap cannot exceed **120% of the floor** and must be at least 105% of it."
+            },
+            {
+              "term": "Bid lot",
+              "definition": "The minimum number of shares per application, set so that the minimum application is ₹10,000 to ₹15,000."
+            },
+            {
+              "term": "Cut-off price",
+              "definition": "The final issue price chosen after the book closes. Retail investors may bid 'at cut-off', agreeing to whatever price is fixed."
+            },
+            {
+              "term": "Book",
+              "definition": "The record of bids at each price, displayed on the exchange platforms during bidding."
+            },
+            {
+              "term": "Proportionate allotment",
+              "definition": "QIBs are allotted in proportion to bids. Retail investors each get at least one lot if shares permit; non-institutional investors likewise within two sub-categories."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A price band is ₹95 to ₹100 for 10 lakh shares. Cumulative demand is 32 lakh shares at ₹100, 41 lakh at ₹98 and 55 lakh at ₹95. Is the band valid, what is the likely cut-off, and what does a retail investor who bid ₹96 get?",
+          "steps": [
+            "Band check: cap ÷ floor = 100 ÷ 95 = 105.3%, which is within the 105% to 120% range.",
+            "Demand at the cap (32 lakh) already exceeds the 10 lakh shares on offer, so the issuer can fix the cut-off at ₹100.",
+            "Bids below the cut-off price are rejected, so the ₹96 bid gets no allotment.",
+            "A retail investor who ticked 'cut-off' is treated as bidding at ₹100 and is eligible."
+          ],
+          "answer": "Band is valid; cut-off ₹100; the ₹96 bid fails."
+        }
+      ]
+    },
+    {
+      "key": "float",
+      "title": "Minimum offer to the public",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Post-issue capital at offer price",
+            "Minimum public offer under Rule 19(2)(b)"
+          ],
+          "rows": [
+            [
+              "Up to ₹1,600 crore",
+              "25% of each class of equity"
+            ],
+            [
+              "Above ₹1,600 crore, up to ₹4,000 crore",
+              "Shares worth ₹400 crore"
+            ],
+            [
+              "Above ₹4,000 crore, up to ₹1 lakh crore",
+              "10%"
+            ],
+            [
+              "Above ₹1 lakh crore",
+              "₹5,000 crore plus at least 5%"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Whatever the entry level, public shareholding must reach **25%** within the time allowed by the Rules. SEBI approved further relaxations for very large issuers in 2025; check the current Rule before quoting the top slabs. The financial-sector-acts notes on the SCRA cover listing and minimum public shareholding in law."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Draft Red Herring Prospectus",
+            "definition": "Filed with SEBI for observations and public comments; has no price or issue size in shares."
+          },
+          "b": {
+            "term": "Red Herring Prospectus",
+            "definition": "Filed with the Registrar of Companies before the issue opens; complete except for the final price."
+          },
+          "difference": "DRHP goes to SEBI for review; RHP goes to the RoC and is the document investors bid on.",
+          "test": "'Public comments for 21 days' means DRHP; 'registered with RoC' means RHP or the final prospectus.",
+          "common_error": "Saying SEBI 'approves' the IPO. SEBI issues observations; it does not vouch for the issue."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Maximum width of a price band: cap up to 120% of floor (distractors: 110%, 125%)."
+            },
+            {
+              "angle": "Retail allocation under Regulation 6(1): not less than 35%; under 6(2): not more than 10%."
+            },
+            {
+              "angle": "Minimum subscription: 90% of the offer."
+            },
+            {
+              "angle": "Listing timeline after closure: T+3 working days (distractor: T+6)."
+            },
+            {
+              "angle": "Minimum bidding period: three working days."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

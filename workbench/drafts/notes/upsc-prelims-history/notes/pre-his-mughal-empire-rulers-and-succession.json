@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-mughal-empire-rulers-and-succession",
+  "title": "Mughal empire: rulers, battles and succession, 1526-1857",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "cb50b194-a05d-4d69-8e98-d5a0e121ecfb",
+    "microtopic_name": "Mughal empire — rulers and succession"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part II (Kings and Chronicles)",
+    "NCERT Class VII, Our Pasts II (The Mughal Empire)",
+    "Satish Chandra, History of Medieval India",
+    "Baburnama; Abul Fazl, Akbarnama"
+  ],
+  "one_line": "From Babur's victory at Panipat in 1526 to Bahadur Shah Zafar's exile in 1858, the Mughal line is tested through battles, the Sur interregnum of 1540-55, policies of Akbar and Aurangzeb, and the later Mughals.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "babur",
+      "prompt": "Name Babur's four battles in India with years.",
+      "answer": "Panipat 1526 (Ibrahim Lodi), Khanwa 1527 (Rana Sanga), Chanderi 1528 (Medini Rai), Ghaghra 1529 (Afghans).",
+      "section_key": "early"
+    },
+    {
+      "key": "sur",
+      "prompt": "Which battles cost Humayun his throne?",
+      "answer": "Chausa (1539) and Kannauj or Bilgram (1540), both lost to Sher Shah Sur.",
+      "section_key": "early"
+    },
+    {
+      "key": "jizya",
+      "prompt": "When did Akbar abolish jizya and when was it reimposed?",
+      "answer": "Abolished in 1564; reimposed by Aurangzeb in 1679.",
+      "section_key": "great"
+    },
+    {
+      "key": "mahzar",
+      "prompt": "What was the Mahzar of 1579?",
+      "answer": "A declaration signed by leading ulama making Akbar the arbiter in disputes on Islamic law.",
+      "section_key": "great"
+    },
+    {
+      "key": "roe",
+      "prompt": "Which English envoys came to Jahangir's court?",
+      "answer": "Captain William Hawkins (1608-11) and Sir Thomas Roe (1615-19).",
+      "section_key": "great"
+    },
+    {
+      "key": "samugarh",
+      "prompt": "Which battle decided the war of succession of 1658?",
+      "answer": "Samugarh, where Aurangzeb and Murad defeated Dara Shikoh; Dara lost again at Deorai in 1659.",
+      "section_key": "great"
+    },
+    {
+      "key": "nadir",
+      "prompt": "When did Nadir Shah invade, and in whose reign?",
+      "answer": "1739, defeating Muhammad Shah at Karnal; he carried off the Peacock Throne and the Koh-i-Noor.",
+      "section_key": "later"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Mughals were Timurids on the father's side and descended from Chengiz Khan on the mother's. There was **no fixed law of primogeniture**; every succession risked a war among princes. The sibling note on Mughal administration covers mansab, jagir and revenue."
+        }
+      ]
+    },
+    {
+      "key": "early",
+      "title": "Babur, Humayun and the Surs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ruler",
+            "Reign",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Babur",
+              "1526-30",
+              "Used tulughma tactics and gunpowder artillery at Panipat; memoirs Tuzuk-i-Baburi in Chagatai Turki"
+            ],
+            [
+              "Humayun",
+              "1530-40, 1555-56",
+              "Dinpanah; exile in Persia; regained Delhi in 1555; died after a fall in the Sher Mandal"
+            ],
+            [
+              "Sher Shah Sur",
+              "1540-45",
+              "Silver rupiya and copper dam; land measurement; sarais and the road from Sonargaon to the Indus; Purana Qila; died at Kalinjar"
+            ],
+            [
+              "Akbar",
+              "1556-1605",
+              "Second Panipat (1556) against Hemu; regency of Bairam Khan to 1560"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "great",
+      "title": "Akbar to Aurangzeb",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event"
+          ],
+          "rows": [
+            [
+              "1562-64",
+              "Akbar marries a Kachhwaha princess; pilgrim tax abolished (1563); jizya abolished (1564)"
+            ],
+            [
+              "1568-73",
+              "Chittor (1568), Ranthambhor, Gujarat (1572-73; Buland Darwaza commemorates it)"
+            ],
+            [
+              "1575",
+              "Ibadat Khana at Fatehpur Sikri"
+            ],
+            [
+              "1576",
+              "Haldighati: Man Singh against Rana Pratap"
+            ],
+            [
+              "1579",
+              "Mahzar"
+            ],
+            [
+              "1582",
+              "Tauhid-i-Ilahi (Din-i-Ilahi); Birbal among its few adherents"
+            ],
+            [
+              "1606",
+              "Jahangir; revolt of Khusrau; execution of Guru Arjan"
+            ],
+            [
+              "1611",
+              "Jahangir marries Nur Jahan"
+            ],
+            [
+              "1632-53",
+              "Taj Mahal built by Shah Jahan"
+            ],
+            [
+              "1649",
+              "Kandahar finally lost to Persia"
+            ],
+            [
+              "1658-59",
+              "Dharmat, Samugarh, Khajwa, Deorai: Aurangzeb wins"
+            ],
+            [
+              "1675",
+              "Execution of Guru Tegh Bahadur"
+            ],
+            [
+              "1679",
+              "Jizya reimposed; Rathor war in Marwar"
+            ],
+            [
+              "1686-87",
+              "Bijapur and Golconda annexed"
+            ],
+            [
+              "1707",
+              "Aurangzeb dies at Ahmadnagar; buried at Khuldabad"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Akbar's policy",
+              "text": "**Sulh-i-kul** (peace with all); Rajput alliances; translation bureau (Razmnama, the Persian Mahabharata)."
+            },
+            {
+              "label": "Jahangir",
+              "text": "Chain of justice; Tuzuk-i-Jahangiri; zenith of miniature painting."
+            },
+            {
+              "label": "Aurangzeb",
+              "text": "Longest expansion and the Deccan wars; appointed muhtasibs; forbade music at court."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "later",
+      "title": "Later Mughals",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Emperor",
+            "Reign",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Bahadur Shah I",
+              "1707-12",
+              "Won the succession battle of Jajau; conciliatory towards Rajputs and Marathas"
+            ],
+            [
+              "Jahandar Shah",
+              "1712-13",
+              "Zulfiqar Khan as wazir; ijara (revenue farming) spread"
+            ],
+            [
+              "Farrukhsiyar",
+              "1713-19",
+              "Farman of 1717 to the English Company; made and unmade by the Sayyid brothers"
+            ],
+            [
+              "Muhammad Shah 'Rangila'",
+              "1719-48",
+              "Hyderabad, Awadh and Bengal became autonomous; Nadir Shah (1739)"
+            ],
+            [
+              "Ahmad Shah; Alamgir II",
+              "1748-59",
+              "Abdali's invasions begin"
+            ],
+            [
+              "Shah Alam II",
+              "1759-1806",
+              "Buxar (1764); Diwani to the Company (1765); blinded by Ghulam Qadir (1788)"
+            ],
+            [
+              "Akbar II",
+              "1806-37",
+              "Gave Rammohan Roy the title 'Raja'"
+            ],
+            [
+              "Bahadur Shah II (Zafar)",
+              "1837-57",
+              "Figurehead of 1857; exiled to Rangoon, died 1862"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Arrange in chronological order: 1. Battle of Khanwa. 2. Battle of Chausa. 3. Second Battle of Panipat. 4. Battle of Haldighati.",
+          "steps": [
+            "Khanwa: 1527, Babur against Rana Sanga.",
+            "Chausa: 1539, Humayun against Sher Khan.",
+            "Second Panipat: 1556, Akbar's forces against Hemu.",
+            "Haldighati: 1576.",
+            "The order follows the reigns: Babur, Humayun, Akbar."
+          ],
+          "answer": "1 - 2 - 3 - 4."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Battle of Khanwa",
+            "definition": "1527, near Fatehpur Sikri: Babur defeated Rana Sanga of Mewar and his Rajput-Afghan allies."
+          },
+          "b": {
+            "term": "Battle of Haldighati",
+            "definition": "1576, in Mewar: Akbar's army under Man Singh fought Rana Pratap."
+          },
+          "difference": "Khanwa is Babur against Sanga; Haldighati is Akbar's general against Pratap.",
+          "test": "Fifty years and two generations of Mewar rulers apart.",
+          "common_error": "Saying Akbar personally commanded at Haldighati."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Chronological ordering of battles (Panipat I, Khanwa, Chausa, Panipat II, Haldighati, Samugarh)."
+            },
+            {
+              "angle": "Statement set on Akbar's religious policy; the trap dates the Mahzar after Din-i-Ilahi or says jizya was abolished in 1579."
+            },
+            {
+              "angle": "Pair-matching of later Mughals and events: Farrukhsiyar-1717 farman, Muhammad Shah-Nadir Shah, Shah Alam II-Buxar."
+            },
+            {
+              "angle": "Assertion-reason: Mughal successions were violent because the Timurid custom did not fix primogeniture."
+            },
+            {
+              "angle": "Map or location: Khanwa (Rajasthan), Chausa (Bihar), Samugarh (near Agra), Karnal (Haryana), Khuldabad (Maharashtra)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

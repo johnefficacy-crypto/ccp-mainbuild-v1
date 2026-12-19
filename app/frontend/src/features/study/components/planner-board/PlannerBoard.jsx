@@ -1,4 +1,5 @@
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import PropTypes from "prop-types";
 import { api } from "../../../../lib/api";
 import useApiAction from "../../../../lib/hooks/useApiAction";
 import DayColumn from "./DayColumn";
@@ -7,11 +8,13 @@ import RegeneratePreview from "./RegeneratePreview";
 import {
   applyMove,
   describePlacement,
+  filterBoardByTopic,
   findTask,
   insertCard,
   nextKeyboardPlacement,
   removeTask,
   sameArrangement,
+  viewIndexToBoardIndex,
 } from "./boardModel";
 
 /**
@@ -27,8 +30,12 @@ import {
  * move handle, press Enter or Space to pick it up, arrow keys to choose a day
  * and a position, Enter to drop, Escape to cancel. The pointer path and the
  * keyboard path both end in the same `commitMove`.
+ *
+ * SYL-1 (L5): `topicId` narrows the visible task list to one topic (opened
+ * from the roadmap's Schedule link). Indices shown are in that filtered view;
+ * every write translates them back to the full board first.
  */
-export default function PlannerBoard() {
+export default function PlannerBoard({ topicId = null, onClearTopic }) {
   const [board, setBoard] = useState(null);
   const [candidates, setCandidates] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -47,6 +54,12 @@ export default function PlannerBoard() {
   const [applying, setApplying] = useState(false);
 
   const { run, busy } = useApiAction();
+
+  const view = useMemo(() => filterBoardByTopic(board, topicId), [board, topicId]);
+  const toBoardIndex = useCallback(
+    (date, index) => (topicId ? viewIndexToBoardIndex(board, view, date, index) : index),
+    [board, view, topicId],
+  );
 
   const loadBoard = useCallback(async () => {
     const data = await api.get("/api/study/plan/board");
@@ -174,12 +187,12 @@ export default function PlannerBoard() {
       if (payload.startsWith("topic:")) {
         const topicId = payload.slice("topic:".length);
         const item = candidates.find((c) => c.topic_id === topicId);
-        if (item) commitAdd(item, toDate, toIndex);
+        if (item) commitAdd(item, toDate, toBoardIndex(toDate, toIndex));
         return;
       }
-      commitMove(payload, toDate, toIndex);
+      commitMove(payload, toDate, toBoardIndex(toDate, toIndex));
     },
-    [candidates, commitAdd, commitMove],
+    [candidates, commitAdd, commitMove, toBoardIndex],
   );
 
   const toggleGrab = useCallback(
@@ -194,13 +207,13 @@ export default function PlannerBoard() {
           origin &&
           (placement.date !== origin.date || placement.index !== origin.index)
         ) {
-          commitMove(task.id, placement.date, placement.index);
+          commitMove(task.id, placement.date, toBoardIndex(placement.date, placement.index));
         } else {
           setAnnouncement("Move cancelled.");
         }
         return;
       }
-      const found = findTask(board, task.id);
+      const found = findTask(view, task.id);
       if (!found) return;
       const placement = { date: found.day.date, index: found.index };
       grabOriginRef.current = placement;
@@ -210,7 +223,7 @@ export default function PlannerBoard() {
         `${task.topic || task.title} picked up. Arrow keys to move, Enter to drop, Escape to cancel.`,
       );
     },
-    [board, grabbedId, grabbedPlacement, commitMove],
+    [view, grabbedId, grabbedPlacement, commitMove, toBoardIndex],
   );
 
   const handleCardKeyDown = useCallback(
@@ -223,14 +236,14 @@ export default function PlannerBoard() {
         setAnnouncement("Move cancelled.");
         return;
       }
-      const next = nextKeyboardPlacement(board, grabbedPlacement, event.key);
+      const next = nextKeyboardPlacement(view, grabbedPlacement, event.key);
       if (!next) return;
       event.preventDefault();
       setGrabbedPlacement(next);
-      const day = (board?.days || []).find((d) => d.date === next.date);
+      const day = (view?.days || []).find((d) => d.date === next.date);
       setAnnouncement(`${day ? day.label : next.date}, position ${next.index + 1}.`);
     },
-    [board, grabbedId, grabbedPlacement],
+    [view, grabbedId, grabbedPlacement],
   );
 
   async function previewRegeneration() {
@@ -282,9 +295,9 @@ export default function PlannerBoard() {
     );
   }
 
-  const days = board?.days || [];
+  const days = view?.days || [];
   const today = board?.today;
-  const todayColumn = days.find((d) => d.date === today);
+  const todayColumn = (board?.days || []).find((d) => d.date === today);
   const protectedCount = (todayColumn?.tasks || []).filter((t) => t.placed_by_user)
     .length;
 
@@ -293,6 +306,24 @@ export default function PlannerBoard() {
       <p aria-live="polite" className="sr-only">
         {announcement}
       </p>
+
+      {topicId && (
+        <div
+          className="flex flex-wrap items-center gap-3 rounded-xl border border-sky-200 bg-sky-50 px-4 py-2"
+          data-testid="board-topic-filter"
+        >
+          <p className="text-[12.5px] text-[#2E2218]">Showing blocks for one topic.</p>
+          {onClearTopic && (
+            <button
+              type="button"
+              className="text-[12.5px] font-medium text-sky-800 underline-offset-2 hover:underline"
+              onClick={onClearTopic}
+            >
+              Show all blocks
+            </button>
+          )}
+        </div>
+      )}
 
       <div className="rounded-xl border border-[#E7DECB] bg-[#FBF6EF] px-4 py-3">
         <p className="text-[12.5px] leading-relaxed text-[#2E2218]">
@@ -338,7 +369,8 @@ export default function PlannerBoard() {
               onRemove={commitRemove}
               onDropAt={handleDropAt}
               busy={busy}
-              maxTasks={board?.max_tasks_per_day ?? undefined}
+              // A filtered day shows a subset, so its count is not the day's load.
+              maxTasks={topicId ? undefined : board?.max_tasks_per_day ?? undefined}
             />
           ))}
         </div>
@@ -354,3 +386,8 @@ export default function PlannerBoard() {
     </div>
   );
 }
+
+PlannerBoard.propTypes = {
+  topicId: PropTypes.string,
+  onClearTopic: PropTypes.func,
+};

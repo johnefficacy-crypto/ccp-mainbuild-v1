@@ -12,6 +12,19 @@ from app.study_os.correction_policy import (
 from .schemas import CorrectionEvidence, CorrectionTaskDraft, DerivedAttemptAnalytics, ErrorPatternSignal
 
 
+# CORR-1 — no corrections from thin attempts. Mirrors the SPINE-D1 attempt
+# floor (mastery_writer.MIN_ANSWERED_QUESTIONS_PER_ATTEMPT; a test pins them
+# equal): an attempt with fewer answered questions drafts nothing. Lives here,
+# not in MasteryWriter, so the live write, the redraft recovery path and the
+# admin preview all apply the same floor.
+MIN_ANSWERED_FOR_CORRECTIONS = 5
+
+# Classifier labels for unanswered questions the user chose to leave. They are
+# not errors: never a category (correction_policy ignores them) and never a
+# source question of a correction.
+_NON_ERROR_UNANSWERED = frozenset({"skipped"})
+
+
 def _priority(error_count: int, has_hard: bool) -> int:
     val = 5 - min(error_count, 3) - (1 if has_hard else 0)
     return max(1, min(5, val))
@@ -47,6 +60,10 @@ def derive_correction_tasks(
     speed/misread evidence survives to the policy. ``error_signals`` is still
     accepted for signature compatibility but is no longer the category source.
     """
+    answered = sum(1 for q in analytics.questions if q.attempted)
+    if answered < MIN_ANSWERED_FOR_CORRECTIONS:
+        return []
+
     by_topic = {t.topic_id: t for t in analytics.topics}
     q_by_topic: dict[str, list] = defaultdict(list)
     for q in analytics.questions:
@@ -66,7 +83,11 @@ def derive_correction_tasks(
             if q.error_type and normalize_error_type(q.error_type) is not None:
                 raw_counts[q.error_type] += 1
 
-        related_ids = sorted({q.question_id for q in questions if (not q.is_correct) or q.error_type})
+        related_ids = sorted({
+            q.question_id
+            for q in questions
+            if ((not q.is_correct) or q.error_type) and q.error_type not in _NON_ERROR_UNANSWERED
+        })
         wrong_pyq = any((not q.is_correct and q.source_type == "pyq") for q in questions)
 
         policy_input = CorrectionPolicyInput(

@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-lead-transactional-vs-transformational-burns",
+  "title": "Transactional vs transformational leadership (Burns)",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Leadership",
+    "topic_id": "9e85a56e-a1c2-4fbd-9ae4-653cbe462a65",
+    "microtopic_id": "575399ce-f540-4e33-9f24-06eded66c5ca",
+    "microtopic_name": "Transactional vs transformational leadership (Burns)"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Burns, J.M. (1978), Leadership",
+    "Bass, B.M. (1985), Leadership and Performance Beyond Expectations",
+    "Bass and Avolio, Multifactor Leadership Questionnaire",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Transactional leaders exchange rewards for performance and manage by exception; transformational leaders raise followers' motivation and values through vision, inspiration, intellectual stimulation and individual attention.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "burns",
+      "prompt": "Who introduced the distinction?",
+      "answer": "James MacGregor Burns, in Leadership (1978).",
+      "section_key": "origin"
+    },
+    {
+      "key": "bass",
+      "prompt": "Who developed it into a measurable model?",
+      "answer": "Bernard Bass (1985), with Bruce Avolio.",
+      "section_key": "origin"
+    },
+    {
+      "key": "four-i",
+      "prompt": "Name the four I's of transformational leadership.",
+      "answer": "Idealised influence, inspirational motivation, intellectual stimulation and individualised consideration.",
+      "section_key": "transformational"
+    },
+    {
+      "key": "trans",
+      "prompt": "Name the components of transactional leadership.",
+      "answer": "Contingent reward and management by exception (active and passive).",
+      "section_key": "transactional"
+    },
+    {
+      "key": "aug",
+      "prompt": "What is the augmentation effect?",
+      "answer": "Transformational leadership builds on transactional leadership to produce performance beyond expectations.",
+      "section_key": "compare"
+    },
+    {
+      "key": "lf",
+      "prompt": "Which style is the least effective in the full range model?",
+      "answer": "Laissez-faire: the avoidance of leadership.",
+      "section_key": "transactional"
+    },
+    {
+      "key": "exchange",
+      "prompt": "On what is transactional leadership based?",
+      "answer": "An exchange: rewards for effort and compliance.",
+      "section_key": "transactional"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**James MacGregor Burns**, a political scientist, wrote in ***Leadership*** (**1978**) of **transactional** leaders, who lead by exchange, and **transforming** leaders, who 'raise one another to higher levels of motivation and morality'. He saw the two as opposite ends. **Bernard Bass** (**1985**) applied the idea to organisations, called it **transformational** leadership, and argued that the two are **complementary**, not opposite: the best leaders use both."
+        }
+      ]
+    },
+    {
+      "key": "transactional",
+      "title": "Transactional leadership",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The leader **guides followers towards established goals by clarifying role and task requirements** and exchanging rewards for results. It appeals to followers' **self-interest** and works within the existing culture."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "Leader's behaviour"
+          ],
+          "rows": [
+            [
+              "Contingent reward",
+              "Contracts exchange of rewards for effort; promises rewards for good performance; recognises accomplishments"
+            ],
+            [
+              "Management by exception (active)",
+              "Watches for deviations from rules and standards; takes corrective action"
+            ],
+            [
+              "Management by exception (passive)",
+              "Intervenes only if standards are not met"
+            ],
+            [
+              "Laissez-faire",
+              "Abdicates responsibility; avoids decisions (non-leadership)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "transformational",
+      "title": "Transformational leadership",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The leader **inspires followers to transcend their self-interest** for the good of the organisation and can have an extraordinary effect on them. It appeals to **higher-order needs and values** and changes the culture."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "The four I's",
+            "Leader's behaviour"
+          ],
+          "rows": [
+            [
+              "Idealised influence (charisma)",
+              "Provides vision and a sense of mission; instils pride; gains respect and trust; acts as a role model"
+            ],
+            [
+              "Inspirational motivation",
+              "Communicates high expectations; uses symbols to focus effort; expresses important purposes simply"
+            ],
+            [
+              "Intellectual stimulation",
+              "Promotes intelligence, rationality and careful problem-solving; challenges assumptions"
+            ],
+            [
+              "Individualised consideration",
+              "Gives personal attention; treats each employee individually; coaches and advises"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Research links transformational leadership with lower turnover, higher productivity, greater satisfaction and more creativity. It works best where the leader is close to followers and in times of change."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Transactional",
+            "Transformational"
+          ],
+          "rows": [
+            [
+              "Basis of influence",
+              "Exchange: reward and punishment",
+              "Vision, values, inspiration"
+            ],
+            [
+              "Appeals to",
+              "Self-interest; lower-order needs",
+              "Higher ideals; higher-order needs"
+            ],
+            [
+              "Orientation",
+              "Maintains the status quo",
+              "Changes the status quo"
+            ],
+            [
+              "Time frame",
+              "Short-term goals",
+              "Long-term vision"
+            ],
+            [
+              "Follower response",
+              "Compliance; expected performance",
+              "Commitment; performance beyond expectations"
+            ],
+            [
+              "Culture",
+              "Works within it",
+              "Reshapes it"
+            ],
+            [
+              "Nature",
+              "Responsive, managerial",
+              "Proactive, visionary"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Full range of leadership model**: from least to most effective and active: laissez-faire → management by exception (passive) → management by exception (active) → contingent reward → the four I's. **Augmentation effect**: transformational leadership **adds to** transactional leadership; it does not replace it."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A sales head says: 'Hit 110% of target and you get a 20% bonus; miss it and we review your territory.' Her successor says: 'We are going to make this region the one every customer names first for service; tell me what is stopping you,' and spends time coaching each officer, while keeping the bonus plan. Classify each and state the likely effect.",
+          "steps": [
+            "First: contingent reward and management by exception: transactional. Result: targets met, little beyond.",
+            "Second: vision (idealised influence, inspirational motivation), asking for ideas (intellectual stimulation), coaching (individualised consideration): transformational, built on a retained reward system.",
+            "Likely effect: commitment and discretionary effort in addition to target achievement."
+          ],
+          "answer": "The successor illustrates the augmentation effect: transformational behaviour on a transactional base."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Related ideas and assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Charismatic leadership (House; Conger and Kanungo)",
+              "Vision, risk-taking, sensitivity to followers, unconventional behaviour; overlaps with idealised influence"
+            ],
+            [
+              "Authentic leadership",
+              "Leaders who know and act on their values openly"
+            ],
+            [
+              "Servant leadership (Greenleaf)",
+              "The leader serves followers' growth first"
+            ],
+            [
+              "Pseudo-transformational leadership",
+              "Uses the same tools for self-serving ends"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Criticism",
+              "text": "The four I's overlap and are hard to separate; the approach can glorify the leader; charisma can be misused; evidence is mostly from questionnaires."
+            },
+            {
+              "label": "Can it be taught?",
+              "text": "Studies suggest managers can be trained in transformational behaviours."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Transactional leadership",
+            "definition": "Leads by exchange: 'do this and you will get that'."
+          },
+          "b": {
+            "term": "Transformational leadership",
+            "definition": "Leads by changing what followers want and believe."
+          },
+          "difference": "Exchange versus elevation.",
+          "test": "A bonus scheme is transactional; a shared vision is transformational.",
+          "common_error": "Treating the two as mutually exclusive."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Did Burns and Bass agree?",
+              "a": "Not entirely. Burns saw the two styles as opposite ends of one continuum and stressed moral elevation. Bass treated them as separate dimensions that a leader can show together, and measured them with a questionnaire."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Transactional and transformational leadership: James MacGregor Burns (1978)."
+            },
+            {
+              "angle": "Four I's: idealised influence, inspirational motivation, intellectual stimulation, individualised consideration."
+            },
+            {
+              "angle": "Contingent reward is a component of transactional leadership."
+            },
+            {
+              "angle": "Transformational leaders inspire followers to transcend self-interest."
+            },
+            {
+              "angle": "Bass extended Burns's work."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

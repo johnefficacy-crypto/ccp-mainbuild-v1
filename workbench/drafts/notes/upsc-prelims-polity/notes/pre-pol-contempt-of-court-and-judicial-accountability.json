@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-contempt-of-court-and-judicial-accountability",
+  "title": "Contempt of court and judicial accountability",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "b0e9c565-803b-46e0-a963-a918a302c609",
+    "microtopic_name": "Contempt of court and judicial accountability"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Articles 121, 124(4), 129, 142, 211, 215 and 217",
+    "Contempt of Courts Act, 1971 (as amended in 2006)",
+    "Judges (Inquiry) Act, 1968",
+    "Central Public Information Officer, Supreme Court v. Subhash Chandra Agarwal (2019)"
+  ],
+  "one_line": "Articles 129 and 215 make the Supreme Court and High Courts courts of record with power to punish contempt; the 1971 Act defines civil and criminal contempt and caps punishment at six months.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "articles",
+      "prompt": "Which Articles give the power to punish contempt?",
+      "answer": "Article 129 for the Supreme Court and Article 215 for High Courts, as courts of record; Article 142(2) adds to it.",
+      "section_key": "law"
+    },
+    {
+      "key": "civil",
+      "prompt": "What is civil contempt?",
+      "answer": "Wilful disobedience of a judgment, decree, order or writ, or wilful breach of an undertaking given to a court.",
+      "section_key": "law"
+    },
+    {
+      "key": "criminal",
+      "prompt": "What is criminal contempt?",
+      "answer": "Publication or an act that scandalises or lowers the court's authority, prejudices judicial proceedings, or obstructs the administration of justice.",
+      "section_key": "law"
+    },
+    {
+      "key": "punish",
+      "prompt": "What is the maximum punishment under the 1971 Act?",
+      "answer": "Simple imprisonment up to six months, or a fine up to ₹2,000, or both; an apology may discharge it.",
+      "section_key": "law"
+    },
+    {
+      "key": "truth",
+      "prompt": "When did truth become a defence?",
+      "answer": "By the 2006 amendment to Section 13: if it is in the public interest and invoked in good faith.",
+      "section_key": "law"
+    },
+    {
+      "key": "consent",
+      "prompt": "Whose consent does a private person need to move a criminal contempt petition?",
+      "answer": "The Attorney General's (or Solicitor General's) in the Supreme Court; the Advocate General's in a High Court.",
+      "section_key": "law"
+    },
+    {
+      "key": "inquiry",
+      "prompt": "How many members must sign a notice for removal of a judge?",
+      "answer": "100 members of the Lok Sabha or 50 of the Rajya Sabha, under the Judges (Inquiry) Act, 1968.",
+      "section_key": "removal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "law",
+      "title": "Contempt of court",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Contempt of court' is **not defined in the Constitution**. It is a ground for restricting speech under **Article 19(2)**. The Contempt of Courts Act, 1971 followed the **H. N. Sanyal Committee** (1963)."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "1971 Act rule"
+          ],
+          "rows": [
+            [
+              "Two kinds",
+              "Civil (Section 2(b)) and criminal (Section 2(c))"
+            ],
+            [
+              "Not contempt",
+              "Innocent publication; fair and accurate report of a judicial proceeding; fair criticism of a judicial act after the case is decided; a good-faith complaint against a presiding officer to the High Court"
+            ],
+            [
+              "Subordinate courts",
+              "The High Court punishes contempt of courts below it (Section 10)"
+            ],
+            [
+              "Who can start criminal contempt",
+              "The court on its own motion; the law officer; or any person with the law officer's written consent (Section 15)"
+            ],
+            [
+              "Limitation",
+              "One year from the date of the alleged contempt (Section 20)"
+            ],
+            [
+              "Judges",
+              "A judge can also be held in contempt of his own court (Section 16)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Case",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "*E. M. S. Namboodiripad*",
+              "1970",
+              "A Chief Minister convicted for remarks on the judiciary"
+            ],
+            [
+              "*Supreme Court Bar Association v. Union of India*",
+              "1998",
+              "The Court cannot suspend an advocate's licence as contempt punishment; that is for the Bar Council"
+            ],
+            [
+              "*In re Arundhati Roy*",
+              "2002",
+              "Conviction for scandalising the court"
+            ],
+            [
+              "*In re C. S. Karnan*",
+              "2017",
+              "A sitting High Court judge sentenced to six months"
+            ],
+            [
+              "*In re Prashant Bhushan*",
+              "2020",
+              "Conviction for two tweets; fine of ₹1"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The power under Articles 129 and 215 is **constitutional**; the Act regulates procedure and punishment but cannot take the power away."
+            },
+            {
+              "text": "The **Law Commission's 274th Report (2018)** advised against confining contempt to civil contempt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "removal",
+      "title": "Removal of judges",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "Grounds",
+              "Proved misbehaviour or incapacity (Articles 124(4), 217, 218)"
+            ],
+            [
+              "Notice",
+              "Signed by 100 Lok Sabha or 50 Rajya Sabha members, given to the Speaker or Chairman, who may admit or refuse it"
+            ],
+            [
+              "Inquiry",
+              "Three-member committee: a Supreme Court judge, a High Court Chief Justice and a distinguished jurist"
+            ],
+            [
+              "Vote",
+              "Each House: majority of total membership and two-thirds of members present and voting, in the same session"
+            ],
+            [
+              "Order",
+              "The President removes the judge"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The word '**impeachment**' is used in the Constitution only for the President; for judges the text says 'removal'."
+            },
+            {
+              "text": "The motion **does not lapse** on dissolution of the Lok Sabha."
+            },
+            {
+              "text": "No judge has been removed. Justice **V. Ramaswami**: motion failed in the Lok Sabha (1993). Justice **Soumitra Sen**: motion passed by the Rajya Sabha (2011); he resigned before the Lok Sabha voted."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "varma-motion",
+              "claim": "Removal proceedings against Justice Yashwant Varma (High Court judge)",
+              "value": "Motion admitted in the Lok Sabha and a three-member inquiry committee formed in August 2025; outcome to be checked",
+              "as_of": "2025-08-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "accountability",
+      "title": "Other accountability devices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device",
+            "Point"
+          ],
+          "rows": [
+            [
+              "In-house procedure",
+              "Adopted by the Supreme Court in 1999, after *C. Ravichandran Iyer* (1995): the Chief Justice of India may order a peer inquiry into complaints against a judge"
+            ],
+            [
+              "Restatement of Values of Judicial Life",
+              "Sixteen-point code adopted by the full Court in 1997"
+            ],
+            [
+              "Bangalore Principles of Judicial Conduct",
+              "2002; independence, impartiality, integrity, propriety, equality, competence and diligence"
+            ],
+            [
+              "Right to Information",
+              "The 2019 Constitution Bench held the office of the Chief Justice of India to be a public authority under the 2005 Act"
+            ],
+            [
+              "Declaration of assets",
+              "Full Court resolution of 1 April 2025 to place judges' asset statements on the Court's website"
+            ],
+            [
+              "Bar on discussion",
+              "Articles 121 and 211: no discussion of a judge's conduct in Parliament or a State legislature except on a removal motion"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on the judiciary weighs independence against accountability; this note holds the law and the instances."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Contempt of court is defined in Article 129. (2) Under the 1971 Act, truth can never be pleaded as a defence. (3) A High Court can punish contempt of a district court. (4) A private citizen can file a criminal contempt petition in the Supreme Court without anyone's consent. How many are correct?",
+          "steps": [
+            "Statement 1: Article 129 gives the power; the definition is in the 1971 Act. Wrong.",
+            "Statement 2: since 2006 truth is a defence when in public interest and bona fide. Wrong.",
+            "Statement 3: Section 10 of the Act. Correct.",
+            "Statement 4: Section 15 requires the Attorney General's or Solicitor General's written consent. Wrong."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Civil contempt",
+            "definition": "Wilful disobedience of a court's order or breach of an undertaking."
+          },
+          "b": {
+            "term": "Criminal contempt",
+            "definition": "Scandalising the court or interfering with proceedings or the administration of justice."
+          },
+          "difference": "Disobeying an order versus attacking the court or its process.",
+          "test": "Was there a specific order directed to the person?",
+          "common_error": "Calling non-payment under a decree criminal contempt."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the 1971 Act: the limits (six months, ₹2,000, one year) and the 2006 truth defence are altered."
+            },
+            {
+              "angle": "Assertion-reason: Parliament cannot abolish the Supreme Court's contempt power by repealing the Act, because Article 129 is its source."
+            },
+            {
+              "angle": "Statement set on removal: 'impeachment' wording, the 100 and 50 signatures, and whether the Speaker may refuse to admit the notice (he may)."
+            },
+            {
+              "angle": "Pair-matching of judges and outcomes: Ramaswami (failed in the Lok Sabha), Soumitra Sen (resigned after the Rajya Sabha vote)."
+            },
+            {
+              "angle": "'Which of these is a restriction ground in Article 19(2)': contempt of court is; 'respect for the judiciary' is not."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

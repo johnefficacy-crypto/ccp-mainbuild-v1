@@ -1,0 +1,308 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-tax-frbm-act-targets-fiscal-rules",
+  "title": "FRBM Act targets and fiscal rules",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Public Finance & Taxation",
+    "topic_id": "1ff7dd75-d8e9-4bd9-a72d-2be466bad571",
+    "microtopic_id": "b949d516-56c7-4bd0-ab45-ef6d16dd2c84",
+    "microtopic_name": "FRBM Act targets and fiscal rules"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Fiscal Responsibility and Budget Management Act, 2003, as amended by the Finance Acts of 2012, 2015 and 2018",
+    "FRBM Rules, 2004",
+    "Report of the FRBM Review Committee (Chair: N. K. Singh), January 2017",
+    "Union Budget 2025-26 and 2026-27: Medium-term Fiscal Policy cum Fiscal Policy Strategy Statement"
+  ],
+  "one_line": "The FRBM Act, 2003, as amended in 2018, targets a fiscal deficit of 3% of GDP and central debt of 40%, with a 0.5-point escape clause; from 2026-27 the Centre follows a debt-to-GDP path.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "force",
+      "prompt": "When did the FRBM Act come into force?",
+      "answer": "5 July 2004; it was enacted in August 2003.",
+      "section_key": "act"
+    },
+    {
+      "key": "fd",
+      "prompt": "What fiscal deficit target does the amended Act set?",
+      "answer": "3% of GDP.",
+      "section_key": "targets"
+    },
+    {
+      "key": "debt",
+      "prompt": "What debt targets did the 2018 amendment set?",
+      "answer": "General government debt of 60% of GDP and central government debt of 40%.",
+      "section_key": "targets"
+    },
+    {
+      "key": "escape",
+      "prompt": "How far can the fiscal deficit deviate under the escape clause?",
+      "answer": "Up to 0.5 percentage point of GDP from the target in a year.",
+      "section_key": "escape"
+    },
+    {
+      "key": "rbi",
+      "prompt": "What did the Act bar RBI from doing from 1 April 2006?",
+      "answer": "Subscribing to primary issues of central government securities, except in specified circumstances.",
+      "section_key": "act"
+    },
+    {
+      "key": "committee",
+      "prompt": "Which committee reviewed the FRBM framework in 2016-17?",
+      "answer": "The N. K. Singh Committee.",
+      "section_key": "targets"
+    },
+    {
+      "key": "anchor",
+      "prompt": "What is the Centre's fiscal anchor from 2026-27?",
+      "answer": "Central government debt of about 50% of GDP, plus or minus one point, by 31 March 2031.",
+      "section_key": "now"
+    }
+  ],
+  "sections": [
+    {
+      "key": "act",
+      "title": "The Act",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Through the 1980s and 1990s the Centre ran large deficits, partly financed by RBI. The **Fiscal Responsibility and Budget Management (FRBM) Act, 2003** made fiscal discipline a legal obligation. It was enacted in **August 2003** and came into force on **5 July 2004**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Aim",
+              "text": "Inter-generational equity in fiscal management and long-term macroeconomic stability, by limiting deficits and debt and improving transparency."
+            },
+            {
+              "label": "Original targets",
+              "text": "Eliminate the **revenue deficit** and cut the **fiscal deficit to 3% of GDP** by March 2008 (later 2009). The 2008 global crisis interrupted this."
+            },
+            {
+              "label": "No monetisation",
+              "text": "From **1 April 2006** RBI may not subscribe to **primary issues** of central government securities. It may still buy in the secondary market and give Ways and Means Advances."
+            },
+            {
+              "label": "Statements with the Budget",
+              "text": "Medium-term Fiscal Policy Statement, Fiscal Policy Strategy Statement, Macro-economic Framework Statement, and (from 2012) the Medium-term Expenditure Framework Statement."
+            },
+            {
+              "label": "Reviews",
+              "text": "The Finance Minister reviews receipts and expenditure periodically and reports deviations to Parliament; the CAG may be asked to review compliance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "targets",
+      "title": "How the targets changed",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Change"
+          ],
+          "rows": [
+            [
+              "2004",
+              "Revenue deficit to nil and fiscal deficit to 3% by 2008"
+            ],
+            [
+              "2012",
+              "'Effective revenue deficit' introduced: revenue deficit less grants for creating capital assets; Medium-term Expenditure Framework added"
+            ],
+            [
+              "2015",
+              "Target dates deferred"
+            ],
+            [
+              "2017",
+              "N. K. Singh Committee: use debt as the main anchor (60% general government, 40% Centre, 20% states), fiscal deficit 2.5% by 2022-23, an independent fiscal council, a defined escape clause"
+            ],
+            [
+              "2018",
+              "Act amended: fiscal deficit 3% by 31 March 2021; central debt 40% and general government debt 60% by 2024-25; revenue deficit targets dropped; escape clause written into the Act"
+            ],
+            [
+              "2021",
+              "After the pandemic, a glide path announced: fiscal deficit below 4.5% of GDP by 2025-26"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The fiscal council recommended by the Committee has not been set up. For the states, Finance Commissions and state FRBM laws set a normal borrowing ceiling of 3% of GSDP."
+        }
+      ]
+    },
+    {
+      "key": "escape",
+      "title": "The escape clause",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Section 4(2) of the amended Act lets the Centre exceed the annual fiscal deficit target by **not more than 0.5 percentage point of GDP** on these grounds:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "National security or an act of war."
+            },
+            {
+              "text": "National calamity."
+            },
+            {
+              "text": "Collapse of agriculture severely affecting farm output and incomes."
+            },
+            {
+              "text": "Structural reforms in the economy with unanticipated fiscal implications."
+            },
+            {
+              "text": "A fall in real output growth of a quarter by at least **three percentage points** below the average of the previous four quarters."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Government must lay a statement in Parliament explaining the deviation and the path of return. When the clause is invoked, RBI may subscribe to primary issues of government securities. A **buoyancy clause** works the other way: if quarterly real growth is three points above the average, the deficit must be cut by at least 0.25 percentage point. The clause was invoked in 2019-20 and 2020-21."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Suppose the legislated fiscal deficit target is 3.0% of GDP and nominal GDP is ₹360 lakh crore. A severe drought leads the Government to invoke the escape clause. What is the highest permissible deficit in rupees, and what extra borrowing does the clause allow?",
+          "steps": [
+            "Target deficit = 3.0% × 360 = ₹10.8 lakh crore.",
+            "Maximum deviation = 0.5 percentage point of GDP = 0.5% × 360 = ₹1.8 lakh crore.",
+            "Highest permissible deficit = 3.5% of GDP = ₹12.6 lakh crore.",
+            "The ground is 'collapse of agriculture'. A statement must be laid before both Houses.",
+            "A deficit of 4.2% would be outside the clause and would need an amendment or a new glide path, as happened in 2020-21."
+          ],
+          "answer": "Up to 3.5% of GDP: ₹12.6 lakh crore, of which ₹1.8 lakh crore is the escape-clause room."
+        }
+      ]
+    },
+    {
+      "key": "now",
+      "title": "Where things stand",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Glide path met",
+              "text": "The Centre brought the fiscal deficit down from 9.2% of GDP in 2020-21 to 4.4% in 2025-26 (revised estimate), meeting its 'below 4.5%' commitment."
+            },
+            {
+              "label": "Debt anchor",
+              "text": "The Budget for 2025-26 announced that from **2026-27** the Centre will keep the fiscal deficit each year at a level that puts **central government debt on a declining path to about 50% of GDP, plus or minus one percentage point, by 31 March 2031**."
+            },
+            {
+              "label": "Why debt",
+              "text": "Debt is the stock that determines interest costs and sustainability; a debt anchor gives flexibility to respond to shocks year to year."
+            },
+            {
+              "label": "Statutory gap",
+              "text": "The Act's 3% and 40% figures remain in the statute; the operative path is in the fiscal policy statements."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fd-2627",
+              "claim": "Centre's fiscal deficit, 2026-27 budget estimate",
+              "value": "4.3% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "debt-2627",
+              "claim": "Central government debt, 2026-27 budget estimate",
+              "value": "About 55.6% of GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            },
+            {
+              "key": "debt-anchor",
+              "claim": "Medium-term debt anchor",
+              "value": "50% of GDP, plus or minus 1 point, by 31 March 2031",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "Two revenue deficits",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Revenue deficit",
+            "definition": "Revenue expenditure minus revenue receipts."
+          },
+          "b": {
+            "term": "Effective revenue deficit",
+            "definition": "Revenue deficit minus grants to states and bodies for creating capital assets."
+          },
+          "difference": "The effective measure removes grants that finance asset creation though booked as revenue spending.",
+          "test": "'Grants for creation of capital assets' in the stem means effective revenue deficit.",
+          "common_error": "Saying the FRBM Act bars RBI from buying government securities at all. It bars primary subscription only."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the FRBM Act bind the states?",
+              "a": "No. It applies to the Centre. Each state has its own fiscal responsibility law, and the Centre controls state borrowing under Article 293."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Fiscal deficit target in the amended FRBM Act: 3% of GDP."
+            },
+            {
+              "angle": "Maximum deviation under the escape clause: 0.5 percentage point of GDP."
+            },
+            {
+              "angle": "Committee that recommended a debt anchor and a fiscal council: N. K. Singh Committee."
+            },
+            {
+              "angle": "Date from which RBI was barred from primary subscription: 1 April 2006."
+            },
+            {
+              "angle": "Central government debt target in the 2018 amendment: 40% of GDP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

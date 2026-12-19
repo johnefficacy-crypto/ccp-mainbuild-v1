@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-rural-land-records-property-rights",
+  "title": "Rural land records and property rights: DILRMP and SVAMITVA",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Rural Development and Panchayati Raj",
+    "topic_id": "e4f2a9fd-1e67-439e-be9b-6a1023bed02f",
+    "microtopic_id": "a8897de4-e7e9-4db4-9883-f4daba7a9c31",
+    "microtopic_name": "Rural land records and property rights"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Digital India Land Records Modernization Programme guidelines (Department of Land Resources)",
+    "SVAMITVA scheme framework (Ministry of Panchayati Raj, 2020-21)",
+    "NITI Aayog, Model Act and Rules on Conclusive Land Titling (2020)",
+    "Registration Act, 1908"
+  ],
+  "one_line": "DILRMP digitises records of rights and cadastral maps and assigns a 14-digit Bhu-Aadhaar to each parcel; SVAMITVA (24 April 2020) maps village inhabited areas by drone and issues property cards.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dilrmp",
+      "prompt": "What is DILRMP and who runs it?",
+      "answer": "The Digital India Land Records Modernization Programme, a Central Sector Scheme of the Department of Land Resources, restructured in 2016 from the 2008 programme.",
+      "section_key": "dilrmp"
+    },
+    {
+      "key": "ulpin",
+      "prompt": "What is ULPIN?",
+      "answer": "The Unique Land Parcel Identification Number or Bhu-Aadhaar: a 14-digit alphanumeric identity for each land parcel based on its geo-coordinates.",
+      "section_key": "dilrmp"
+    },
+    {
+      "key": "svamitva",
+      "prompt": "When was SVAMITVA launched and by which ministry?",
+      "answer": "24 April 2020 (National Panchayati Raj Day) by the Ministry of Panchayati Raj; rolled out nationally from 24 April 2021.",
+      "section_key": "svamitva"
+    },
+    {
+      "key": "abadi",
+      "prompt": "Which land does SVAMITVA survey?",
+      "answer": "Inhabited (abadi) areas of villages, using drones, with the Survey of India as technology partner.",
+      "section_key": "svamitva"
+    },
+    {
+      "key": "title",
+      "prompt": "What kind of title does India's system give?",
+      "answer": "Presumptive title: records and registered deeds are evidence of ownership but are not guaranteed by the State.",
+      "section_key": "concepts"
+    },
+    {
+      "key": "subject",
+      "prompt": "In which list is land?",
+      "answer": "The State List: Entry 18 (land) and Entry 45 (land revenue).",
+      "section_key": "concepts"
+    },
+    {
+      "key": "naksha",
+      "prompt": "What is NAKSHA?",
+      "answer": "A 2025 pilot of the Department of Land Resources for geospatial survey of urban land in about 150 towns.",
+      "section_key": "dilrmp"
+    }
+  ],
+  "sections": [
+    {
+      "key": "concepts",
+      "title": "Why land records matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Land is the main asset of rural households, the usual collateral for credit and the basis of eligibility for schemes such as PM-KISAN. Yet records are often out of date, maps do not match the ground, and a large share of civil litigation is over land. Land is a **State subject**, so each State has its own revenue laws and record formats."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Record of rights",
+              "definition": "The textual record of who holds a parcel and in what capacity (called jamabandi, khatauni, pahani or RTC in different States)."
+            },
+            {
+              "term": "Cadastral map",
+              "definition": "The village map showing the boundaries of each parcel."
+            },
+            {
+              "term": "Mutation",
+              "definition": "Updating the record of rights after sale, inheritance or partition."
+            },
+            {
+              "term": "Presumptive title",
+              "definition": "The present system: a registered sale deed records a transaction, not ownership; the record is presumed correct until disproved."
+            },
+            {
+              "term": "Conclusive title",
+              "definition": "The Torrens system: the State guarantees the title in the register and indemnifies losses."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Registration",
+            "definition": "Recording a transaction deed with the sub-registrar under the Registration Act, 1908."
+          },
+          "b": {
+            "term": "Mutation",
+            "definition": "Changing the owner's name in the revenue record of rights after the transaction."
+          },
+          "difference": "Registration records the deal; mutation updates the record. Neither alone gives guaranteed title.",
+          "test": "A buyer who registers but does not mutate remains absent from the record of rights.",
+          "common_error": "Saying Indian land records give conclusive, State-guaranteed title."
+        }
+      ]
+    },
+    {
+      "key": "dilrmp",
+      "title": "Digital India Land Records Modernization Programme",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "History",
+              "text": "The National Land Records Modernization Programme (**2008**) merged two older schemes; revamped as **DILRMP** in **2016** as a **Central Sector Scheme** with full Central funding; extended to 2025-26."
+            },
+            {
+              "label": "Components",
+              "text": "Computerisation of records of rights; digitisation of cadastral maps; survey and re-survey; computerisation of registration; integration of registration with land records; modern record rooms."
+            },
+            {
+              "label": "Bhu-Aadhaar",
+              "text": "**ULPIN**: a **14-digit** alphanumeric number for every parcel generated from the coordinates of its vertices, introduced from 2021."
+            },
+            {
+              "label": "One Nation One Registration",
+              "text": "The **National Generic Document Registration System**, common software for sub-registrar offices."
+            },
+            {
+              "label": "Other links",
+              "text": "Records linked with courts, banks and Aadhaar where States permit; transliteration of records into scheduled languages."
+            },
+            {
+              "label": "Urban",
+              "text": "**NAKSHA** pilot (2025) for surveying urban land with aerial and ground methods."
+            },
+            {
+              "label": "Reform agenda",
+              "text": "Budget 2024-25 listed Bhu-Aadhaar for all rural land, digitised maps, survey of sub-divisions and a land registry linked to farmer registries as reforms to be completed with States, backed by incentives."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dilrmp-status",
+              "claim": "DILRMP progress on computerisation of records of rights",
+              "value": "Completed in about 95% of villages",
+              "as_of": "2024-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Land Resources"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "svamitva",
+      "title": "SVAMITVA",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Name",
+              "text": "Survey of Villages and Mapping with Improvised Technology in Village Areas."
+            },
+            {
+              "label": "Launch",
+              "text": "Pilot on **24 April 2020** in nine States; nationwide from **24 April 2021**; Central Sector Scheme of the **Ministry of Panchayati Raj**."
+            },
+            {
+              "label": "What it does",
+              "text": "**Drone survey** of the inhabited area of every village, by the **Survey of India**, to produce accurate maps and issue **property cards** (record of rights) to house owners. These areas were mostly unsurveyed because they yielded no land revenue."
+            },
+            {
+              "label": "Network",
+              "text": "Continuously Operating Reference Stations give centimetre-level positioning for all later surveys."
+            },
+            {
+              "label": "Benefits",
+              "text": "Property usable as **collateral** for bank loans; fewer disputes; basis for property tax, which strengthens gram panchayat finances; better village planning."
+            },
+            {
+              "label": "Scale",
+              "text": "Target of about 3.4 lakh villages; over 3 lakh surveyed; more than two crore property cards prepared, including 65 lakh distributed at one event in January 2025."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "svamitva-progress",
+              "claim": "SVAMITVA progress",
+              "value": "Drone survey in over 3.1 lakh villages; over 2.2 crore property cards prepared",
+              "as_of": "2025-01-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Panchayati Raj"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "After SVAMITVA a villager holds a property card for a house valued at ₹12 lakh. A bank lends up to 60% of value against residential property in rural areas. How much can he borrow, and what does a gram panchayat with 800 such houses collect if it levies property tax of 0.1% of value on an average value of ₹8 lakh?",
+          "steps": [
+            "Loan = 60% of 12,00,000 = ₹7,20,000.",
+            "Tax per house = 0.1% of 8,00,000 = ₹800.",
+            "Panchayat revenue = 800 houses × ₹800 = ₹6,40,000 a year."
+          ],
+          "answer": "He can raise ₹7.2 lakh; the panchayat gains ₹6.4 lakh a year of own revenue. Both depend on the property being recorded (the loan ratio and tax rate are illustrative)."
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "Land reform background",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Measures"
+          ],
+          "rows": [
+            [
+              "1950s to 1970s",
+              "Abolition of zamindari and other intermediaries; tenancy reform (security of tenure, rent regulation, ownership to tenants); ceilings on holdings and redistribution of surplus; consolidation of fragmented holdings"
+            ],
+            [
+              "1980s to 2000s",
+              "Computerisation of records; recognition of forest rights (2006)"
+            ],
+            [
+              "2013",
+              "Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act: compensation up to four times market value in rural areas, social impact assessment, consent of 70% or 80% of owners for PPP and private projects"
+            ],
+            [
+              "2016 onwards",
+              "Model Agricultural Land Leasing Act (NITI Aayog, 2016); Model Conclusive Land Titling Act (2020); digitisation and Bhu-Aadhaar"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Women",
+              "text": "Few women are recorded as owners; joint titles and lower stamp duty for women are State-level responses."
+            },
+            {
+              "label": "Tenants",
+              "text": "Tenancy is concealed in many States because leasing is restricted, which keeps tenants out of credit, insurance and PM-KISAN."
+            },
+            {
+              "label": "Commons and tribal land",
+              "text": "Need separate recording to prevent alienation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Department running DILRMP: Land Resources (Ministry of Rural Development)."
+            },
+            {
+              "angle": "Number of digits in ULPIN (Bhu-Aadhaar): 14."
+            },
+            {
+              "angle": "Ministry running SVAMITVA: Panchayati Raj; technology partner: Survey of India."
+            },
+            {
+              "angle": "Type of land title in India: presumptive (distractor: conclusive)."
+            },
+            {
+              "angle": "Land is a subject in: the State List."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

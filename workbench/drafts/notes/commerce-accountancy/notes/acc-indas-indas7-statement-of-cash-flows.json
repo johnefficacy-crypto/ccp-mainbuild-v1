@@ -1,0 +1,362 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-indas-indas7-statement-of-cash-flows",
+  "title": "Ind AS 7: statement of cash flows",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Ind AS",
+    "topic_id": "bd5cee3f-558e-4a90-ac16-085b402e1425",
+    "microtopic_id": "9f1b83f6-5c62-4c3f-a859-1a95d03caf99",
+    "microtopic_name": "Ind AS 7 — statement of cash flows"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ind AS 7, Statement of Cash Flows",
+    "Companies (Indian Accounting Standards) Rules, 2015 (as amended)",
+    "ICAI Study Material, Financial Reporting (Final)"
+  ],
+  "one_line": "Ind AS 7 requires a statement of cash flows classified into operating, investing and financing activities; it removes the IAS 7 choices on interest and dividends and requires disclosure of changes in financing liabilities.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "int-paid",
+      "prompt": "How does a non-financial entity classify interest paid?",
+      "answer": "Financing activity.",
+      "section_key": "classification"
+    },
+    {
+      "key": "int-rec",
+      "prompt": "How does a non-financial entity classify interest and dividends received?",
+      "answer": "Investing activities.",
+      "section_key": "classification"
+    },
+    {
+      "key": "fin",
+      "prompt": "How does a financial institution classify interest paid and received?",
+      "answer": "Operating activities.",
+      "section_key": "classification"
+    },
+    {
+      "key": "div-paid",
+      "prompt": "How are dividends paid classified?",
+      "answer": "Financing activities, for all entities.",
+      "section_key": "classification"
+    },
+    {
+      "key": "od",
+      "prompt": "When is a bank overdraft part of cash and cash equivalents?",
+      "answer": "When it is repayable on demand and forms an integral part of the entity's cash management.",
+      "section_key": "cash"
+    },
+    {
+      "key": "recon",
+      "prompt": "Which disclosure was added on financing?",
+      "answer": "Changes in liabilities arising from financing activities, covering cash and non-cash changes.",
+      "section_key": "disclosure"
+    },
+    {
+      "key": "nci",
+      "prompt": "How are changes in ownership of a subsidiary without loss of control classified?",
+      "answer": "Financing activities.",
+      "section_key": "special"
+    }
+  ],
+  "sections": [
+    {
+      "key": "classification",
+      "title": "Classification",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Activity",
+            "Definition"
+          ],
+          "rows": [
+            [
+              "Operating",
+              "Principal revenue-producing activities and other activities that are not investing or financing"
+            ],
+            [
+              "Investing",
+              "Acquisition and disposal of long-term assets and other investments not included in cash equivalents"
+            ],
+            [
+              "Financing",
+              "Activities that change the size and composition of contributed equity and borrowings"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "IAS 7 gives a choice for interest and dividends. **Ind AS 7 removes the choice**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Financial institutions",
+            "Other entities"
+          ],
+          "rows": [
+            [
+              "Interest paid",
+              "Operating",
+              "Financing"
+            ],
+            [
+              "Interest received",
+              "Operating",
+              "Investing"
+            ],
+            [
+              "Dividends received",
+              "Operating",
+              "Investing"
+            ],
+            [
+              "Dividends paid",
+              "Financing",
+              "Financing"
+            ],
+            [
+              "Income taxes",
+              "Operating, unless specifically identified with financing or investing",
+              "Same"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Only if an asset results",
+              "text": "Expenditure is investing only if it results in a **recognised asset** in the balance sheet."
+            },
+            {
+              "label": "Assets held for rental then sold",
+              "text": "Payments to make or acquire such assets, and receipts from rent and sale, are operating."
+            },
+            {
+              "label": "Leases",
+              "text": "A lessee's payment of the principal portion of a lease liability is financing; the interest portion follows interest paid."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cash",
+      "title": "Cash and cash equivalents",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cash",
+              "text": "Cash on hand and demand deposits."
+            },
+            {
+              "label": "Cash equivalents",
+              "text": "Short-term, highly liquid investments readily convertible to known amounts of cash and subject to insignificant risk of changes in value; normally a maturity of **three months or less from the date of acquisition**."
+            },
+            {
+              "label": "Equity investments",
+              "text": "Excluded, unless in substance cash equivalents, such as preference shares bought shortly before a specified redemption date."
+            },
+            {
+              "label": "Bank overdrafts",
+              "text": "Included as a component where repayable on demand and **integral to cash management**: the balance often fluctuates from positive to overdrawn. Other bank borrowings are financing."
+            },
+            {
+              "label": "Movements within",
+              "text": "Transfers between cash and cash equivalents are cash management, not cash flows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "methods",
+      "title": "Reporting operating cash flows",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Presentation",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Direct",
+              "Major classes of gross receipts and payments",
+              "Encouraged by the standard"
+            ],
+            [
+              "Indirect",
+              "Profit or loss adjusted for non-cash items, deferrals, accruals and investing or financing items",
+              "Required for listed entities by SEBI's Listing Regulations"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A manufacturing company reports: cash from customers ₹90 lakh; paid to suppliers and employees ₹62 lakh; tax paid ₹6 lakh; interest paid ₹4 lakh; dividend paid ₹3 lakh; interest received ₹1 lakh; plant purchased ₹15 lakh; loan raised ₹10 lakh. Classify and find the net change in cash.",
+          "steps": [
+            "Operating = 90 − 62 − 6 = ₹22 lakh.",
+            "Investing = −15 + 1 = −₹14 lakh.",
+            "Financing = 10 − 4 − 3 = ₹3 lakh.",
+            "Net increase = 22 − 14 + 3."
+          ],
+          "answer": "Net increase in cash and cash equivalents = ₹11 lakh."
+        }
+      ]
+    },
+    {
+      "key": "special",
+      "title": "Special items",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Gross and net",
+              "text": "Report gross, except for cash flows on behalf of customers and items with quick turnover, large amounts and short maturities."
+            },
+            {
+              "label": "Foreign currency",
+              "text": "Translate at the rate on the date of the cash flow; show the effect of exchange rate changes on cash held as a separate reconciling item."
+            },
+            {
+              "label": "Subsidiaries",
+              "text": "Aggregate cash flows from **obtaining or losing control** are presented separately as **investing**, net of cash acquired or disposed of."
+            },
+            {
+              "label": "Without loss of control",
+              "text": "Changes in ownership interests in a subsidiary that do not result in loss of control are **financing**: they are equity transactions."
+            },
+            {
+              "label": "Non-cash transactions",
+              "text": "Excluded; disclosed elsewhere: acquiring assets by lease or by issuing shares, converting debt to equity."
+            },
+            {
+              "label": "Associates and joint ventures",
+              "text": "Under the equity method, only cash flows between the investor and investee are reported."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "disclosure",
+      "title": "Disclosure and comparison with AS 3",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Financing liabilities",
+              "text": "A reconciliation of opening and closing balances of liabilities from financing activities: cash flows, changes from obtaining or losing control, exchange differences, fair value changes, other changes."
+            },
+            {
+              "label": "Components",
+              "text": "Components of cash and cash equivalents, reconciled to the balance sheet."
+            },
+            {
+              "label": "Restricted cash",
+              "text": "Significant balances not available for use by the group, with commentary."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "AS 3",
+            "Ind AS 7"
+          ],
+          "rows": [
+            [
+              "Bank overdraft repayable on demand",
+              "Borrowing: financing",
+              "Cash equivalent if integral to cash management"
+            ],
+            [
+              "Extraordinary items",
+              "Disclosed separately",
+              "No such concept"
+            ],
+            [
+              "Change in ownership without loss of control",
+              "Not addressed",
+              "Financing"
+            ],
+            [
+              "Reconciliation of financing liabilities",
+              "Not required",
+              "Required"
+            ],
+            [
+              "Use of equity or cost method investments",
+              "Mentioned for subsidiaries, associates, JVs",
+              "Guidance for equity method investees"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ind AS 7",
+            "definition": "Fixes interest paid as financing and interest received as investing for non-financial entities."
+          },
+          "b": {
+            "term": "IAS 7",
+            "definition": "Lets entities choose operating or financing for interest paid, and operating or investing for interest received."
+          },
+          "difference": "Ind AS removes the option.",
+          "test": "A carve-out to improve comparability.",
+          "common_error": "Assuming Indian companies can classify interest paid as operating."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a three-month fixed deposit always a cash equivalent?",
+              "a": "Only if it was acquired with three months or less to maturity and is held to meet short-term cash commitments. A one-year deposit with three months left to run is not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Under Ind AS 7, interest paid by a non-financial entity is a financing activity."
+            },
+            {
+              "angle": "Dividends paid are always financing activities."
+            },
+            {
+              "angle": "Bank overdraft integral to cash management is part of cash equivalents."
+            },
+            {
+              "angle": "Cash flows from losing control of a subsidiary are investing activities."
+            },
+            {
+              "angle": "Ind AS 7 requires disclosure of changes in liabilities from financing activities."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

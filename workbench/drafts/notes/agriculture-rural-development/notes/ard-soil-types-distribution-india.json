@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-soil-types-distribution-india",
+  "title": "Soil types of India: the ICAR groups, where they occur and what they grow",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Soil Science, Water and Agro-meteorology",
+    "topic_id": "4d3cbf44-56ce-4464-83b0-e08f3f089122",
+    "microtopic_id": "0ab1ed81-d4c6-42b0-82bf-77f64ab7a0e3",
+    "microtopic_name": "Soil types and their distribution in India"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR, Handbook of Agriculture (soils of India)",
+    "NCERT, India: Physical Environment (Class XI), chapter on soils",
+    "ICAR-NBSS&LUP, Nagpur: Soils of India"
+  ],
+  "one_line": "ICAR groups Indian soils into eight types; alluvial soils cover the largest area (about 40% or more), followed by red and black soils, and each has a characteristic nutrient gap and crop set.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "largest",
+      "prompt": "Which soil group covers the largest area of India?",
+      "answer": "Alluvial soil, about 40% or more of the area, mainly the Indo-Gangetic-Brahmaputra plain and coastal deltas.",
+      "section_key": "groups"
+    },
+    {
+      "key": "khadar",
+      "prompt": "What are khadar and bhangar?",
+      "answer": "Khadar is new alluvium of the flood plain, renewed yearly; bhangar is older alluvium on higher ground, with kankar (lime nodules).",
+      "section_key": "alluvial"
+    },
+    {
+      "key": "regur",
+      "prompt": "What is regur, and from what rock does it form?",
+      "answer": "Black cotton soil, formed from weathering of Deccan Trap basalt; rich in montmorillonite clay.",
+      "section_key": "black"
+    },
+    {
+      "key": "red",
+      "prompt": "Why are red soils red?",
+      "answer": "Diffusion of iron (ferric oxide) in crystalline and metamorphic parent rock; they look yellow when hydrated.",
+      "section_key": "others"
+    },
+    {
+      "key": "laterite",
+      "prompt": "Who named laterite, and what does the word mean?",
+      "answer": "Francis Buchanan in 1807, from the Latin 'later', a brick; it hardens on exposure and is cut for building.",
+      "section_key": "others"
+    },
+    {
+      "key": "deficient",
+      "prompt": "Which nutrients are most Indian soils deficient in?",
+      "answer": "Nitrogen, phosphorus and organic matter (humus); potash and lime are generally adequate in alluvial and black soils.",
+      "section_key": "groups"
+    },
+    {
+      "key": "karewa",
+      "prompt": "What crop is grown on the karewa deposits of Kashmir?",
+      "answer": "Saffron (also almond and walnut).",
+      "section_key": "others"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Two ways to group Indian soils",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The older, genetic grouping used by the Indian Council of Agricultural Research recognises **eight major soil groups** by origin, colour and location. The modern **USDA Soil Taxonomy** orders (Inceptisols, Vertisols and so on) are in the note on soil classification systems and soil orders; how parent rock and climate produce each soil is in the note on rocks, minerals and soil formation."
+        }
+      ]
+    },
+    {
+      "key": "groups",
+      "title": "The eight groups at a glance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Soil",
+            "Main areas",
+            "Rich in",
+            "Poor in",
+            "Typical crops"
+          ],
+          "rows": [
+            [
+              "Alluvial",
+              "Punjab to Assam plains; deltas of Mahanadi, Godavari, Krishna, Cauvery; Gujarat plains",
+              "Potash, lime",
+              "Nitrogen, phosphorus, humus",
+              "Rice, wheat, sugarcane, jute, pulses"
+            ],
+            [
+              "Black (regur)",
+              "Maharashtra, Madhya Pradesh, Gujarat, north Karnataka, Telangana, parts of Tamil Nadu",
+              "Lime, iron, magnesia, alumina, potash",
+              "Nitrogen, phosphorus, organic matter",
+              "Cotton, soybean, sorghum, pigeon pea, sugarcane"
+            ],
+            [
+              "Red and yellow",
+              "Tamil Nadu, Karnataka, Andhra Pradesh, Odisha, Chhattisgarh, Jharkhand",
+              "Iron, potash (variable)",
+              "Nitrogen, phosphorus, lime, humus",
+              "Millets, groundnut, pulses, tobacco"
+            ],
+            [
+              "Laterite",
+              "Western Ghats, Kerala, Karnataka, Odisha, north-east hills",
+              "Iron and aluminium oxides",
+              "Nitrogen, phosphorus, potash, lime",
+              "Tea, coffee, rubber, cashew, coconut"
+            ],
+            [
+              "Arid (desert)",
+              "West Rajasthan, Kutch, south Haryana and Punjab",
+              "Soluble salts, phosphate",
+              "Nitrogen, humus, moisture",
+              "Pearl millet, guar, moth bean; wheat and cotton with canal water"
+            ],
+            [
+              "Saline and alkaline (reh, usar, kallar)",
+              "Uttar Pradesh, Haryana, Punjab, Gujarat coast, Sundarbans",
+              "Sodium, magnesium salts",
+              "Nitrogen, calcium",
+              "Rice, barley after reclamation"
+            ],
+            [
+              "Peaty and marshy",
+              "Kottayam and Alappuzha (Kerala), Sundarbans, coastal Odisha, Uttarakhand tarai",
+              "Organic matter",
+              "Phosphate, potash",
+              "Rice"
+            ],
+            [
+              "Forest and mountain",
+              "Himalaya, Western and Eastern Ghats",
+              "Humus",
+              "Potash, phosphorus, lime",
+              "Tea, fruits, spices, wheat and maize on terraces"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "soil-shares",
+              "claim": "Approximate share of India's area under the main soil groups",
+              "value": "Alluvial about 40–43%; red and yellow about 18%; black about 15%; laterite about 4%; arid about 4%",
+              "as_of": "2011-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "ICAR; NBSS&LUP"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "alluvial",
+      "title": "Alluvial soils",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Transported soil laid down by the Indus, Ganga and Brahmaputra systems and by peninsular rivers in their deltas."
+            },
+            {
+              "label": "Bhangar",
+              "text": "**Old alluvium** above flood level; darker, with **kankar** (calcium carbonate nodules); less fertile."
+            },
+            {
+              "label": "Khadar",
+              "text": "**New alluvium** of the flood plain, renewed each year; lighter and more fertile."
+            },
+            {
+              "label": "Bhabar and tarai",
+              "text": "Bhabar is the porous, pebbly belt at the Himalayan foothills where streams disappear; tarai is the marshy, fine-textured belt below it, rich in organic matter."
+            },
+            {
+              "label": "Economic point",
+              "text": "The most productive group: it carries the **rice–wheat** system of Punjab, Haryana and Uttar Pradesh and most of India's canal and tube-well irrigation. It responds well to nitrogen and phosphate fertiliser."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Khadar",
+            "definition": "New alluvium on the active flood plain; renewed by annual floods; fine, fertile, free of kankar."
+          },
+          "b": {
+            "term": "Bhangar",
+            "definition": "Old alluvium on terraces above flood level; contains kankar nodules; less fertile."
+          },
+          "difference": "Khadar is young and flooded; bhangar is old and raised.",
+          "test": "Kankar nodules or 'above flood level' in the question mean bhangar.",
+          "common_error": "Reversing the two, or placing bhabar (foothill gravel) in the same pair."
+        }
+      ]
+    },
+    {
+      "key": "black",
+      "title": "Black soils",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Black soils, called **regur** or black cotton soils, form on the **Deccan Trap basalt**. Their clay is **montmorillonite**, so they swell and become sticky when wet and shrink and crack deeply when dry; the cracks let surface soil fall in, which is why they are called **self-ploughing**. Clay content is high (commonly 40–60%), water-holding capacity is high and drainage is poor. They are rich in lime, iron, magnesia and potash, and poor in nitrogen, phosphorus and organic matter. Stored moisture lets cotton, sorghum and chickpea grow rainfed."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A branch in Akola district (Vidarbha) receives a proposal for rainfed cotton with a soybean–pigeon pea option. From the soil, what would you expect about workability, moisture and fertiliser need?",
+          "steps": [
+            "Vidarbha lies on Deccan Trap basalt: the soil is deep black (regur), a Vertisol.",
+            "Workability: sticky when wet and hard when dry, so tillage must be timed at the right moisture; drainage through a broad bed and furrow layout helps in heavy rain.",
+            "Moisture: high water-holding capacity supports rainfed cotton and pigeon pea through dry spells.",
+            "Nutrients: potash is generally adequate; nitrogen and phosphorus are needed, with zinc and sulphur often deficient."
+          ],
+          "answer": "Deep black soil suited to rainfed cotton and soybean–pigeon pea; budget for nitrogen, phosphorus and drainage, not potash."
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Red, laterite and the rest",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Red and yellow",
+              "text": "Formed on old crystalline rocks (granite, gneiss) in low-rainfall parts of the eastern and southern Deccan. Red from **ferric oxide**; yellow when hydrated. Light textured, well drained, low in water-holding capacity; kaolinite clay. They respond to fertiliser and irrigation."
+            },
+            {
+              "label": "Laterite",
+              "text": "Formed by intense **leaching** under high temperature and heavy rainfall with wet and dry seasons. Named by **Buchanan (1807)**. Acidic, low in bases; phosphorus is fixed by iron and aluminium. Suited to plantation crops with manuring and liming."
+            },
+            {
+              "label": "Arid",
+              "text": "Sandy, saline in places, low in humus and nitrogen but with adequate phosphate; kankar layers restrict infiltration. Productive under the Indira Gandhi Canal."
+            },
+            {
+              "label": "Peaty",
+              "text": "High organic matter under waterlogging; the **kari** soils of Kerala are strongly acidic."
+            },
+            {
+              "label": "Karewa",
+              "text": "Lake deposits of the Kashmir valley, known for **saffron**."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Largest soil group by area: alluvial (distractors: black, red)."
+            },
+            {
+              "angle": "Soil that is self-ploughing: black soil (distractors: laterite, alluvial)."
+            },
+            {
+              "angle": "Soil formed by leaching in heavy rainfall: laterite (distractors: red, black)."
+            },
+            {
+              "angle": "Old alluvium with kankar: bhangar (distractors: khadar, bhabar, tarai)."
+            },
+            {
+              "angle": "Black soils are rich in potash and lime but poor in nitrogen and phosphorus."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

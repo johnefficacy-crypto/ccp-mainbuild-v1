@@ -35,18 +35,24 @@ import logging
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
-from app.exam_intelligence.authored_scope import apply_authored_filters, authored_rows_for_exam
+from app.db.utils import execute_or_raise
+from app.exam_intelligence.authored_scope import (
+    apply_authored_filters,
+    authored_rows_for_exam,
+    is_other_tier_row,
+)
 
 logger = logging.getLogger("career_copilot.exam_intelligence.diagnostics")
 
 # Mock question types that count as selectable answerable items for GENERATED
-# mocks / readiness. Restricted to MCQ only: the live answer + scoring path is
-# single-option (one selected_option_id compared to one correct_option_id in
-# mock_engine._finalize_submission), with no multi-select or numeric payload, so
-# admitting 'msq'/'integer' here would let the selector pick questions the scorer
-# silently mis-scores. 'msq'/'integer' remain authorable enum values (migration
-# 135: 'mcq','integer','msq') — they are simply not generated-selectable until
-# their answer/scoring paths exist. See docs/study_os/
+# mocks / readiness. Restricted to MCQ only. 'msq' has no scorer, so admitting
+# it would let the selector pick questions the scorer silently mis-scores.
+# 'integer' is scored (mock_engine._grade_numeric_response) and served in TOPIC
+# practice since IMP-NUM-2 (pyq_practice._AUTHORED_QUESTION_TYPES), but stays
+# out of generated mocks on purpose: this tuple sizes every template's readiness
+# pool and selector, so admitting it would change the pools, counts and picks of
+# existing templates. Both remain authorable enum values (migration 135:
+# 'mcq','integer','msq'). See docs/study_os/
 # mock-engine-v2-study-os-integration.md §4a / D1.
 _SELECTABLE_QUESTION_TYPES = ("mcq",)
 
@@ -174,20 +180,48 @@ def find_stuck_text_extract_jobs(
 # ─────────────────────────────────────────────────────────────────────────────
 
 
-def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
+def usable_pool(same_tier: int, other_tier: int, count) -> int:
+    """Rows a generated-mock section can actually draw (TIER-1).
+
+    Same-tier rows always count. Other-tier rows only fill the shortfall up to
+    the section's required ``count``: ``min(count, same_tier + other_tier)``
+    when same-tier alone is short, else ``same_tier``. With no other-tier rows
+    (every untiered exam) this is exactly ``same_tier`` — today's pool.
+    """
+    same_tier = int(same_tier or 0)
+    other_tier = int(other_tier or 0)
+    try:
+        target = int(count) if count not in (None, "") else 0
+    except (TypeError, ValueError):
+        target = 0
+    return same_tier + min(other_tier, max(0, target - same_tier))
+
+
+def authored_pool_rows(sb, *, exam_id: str, statuses, include_other_tier: bool = False) -> list[dict]:
     """Multi-exam authored bank rows eligible for ``exam_id`` (REG-CORPUS-02).
 
     The base pool reads ``.eq("exam_id", exam_id)``; authored rows keep
     ``exam_id`` NULL and are scoped by their primary topic's
     ``metadata.exams`` instead (``authored_scope``). Shared by this depth count
-    and ``mock_blueprint_selection._exam_base_pool`` so selection ≡ readiness.
-    Same status / type / fixture filters as the base read; ``[]`` for an exam
-    with no topic-exam key and no body-agnostic section, and on any read failure.
+    and ``mock_blueprint_selection._exam_base_pool`` so selection ≡ readiness
+    (and the pattern-pack check, which reads that pool). Same status / type /
+    fixture filters as the base read; ``[]`` for an exam with no topic-exam key
+    and no body-agnostic section (no rows — no read is issued).
 
-    Tier-strict (REG-CORPUS-04): a generated mock serves only authored rows of
-    the exam's own tier (``authored_scope.EXAM_TIERS``) plus untiered rows, so an
-    SSC CGL mock never draws an officer-tier row. There is no include-other
-    option here; readiness counts the same tier-filtered pool.
+    Strict (PATTERN-DATA-1-FIX2): a failed read anywhere in the authored path
+    (scope, mapping, pool, topics) RAISES ``DatabaseError``. A silently empty
+    authored pool would read as "this exam has no authored questions".
+    Body-agnostic eligibility counts every subject a section draws from
+    (``exam_phase_section_subjects``, primary and secondary).
+
+    Tier (REG-CORPUS-04, TIER-1): by default only authored rows of the exam's
+    own tier (``authored_scope.EXAM_TIERS``) plus untiered rows are returned.
+    ``include_other_tier`` (the generated-mock base pool and readiness depth)
+    adds the rows of the exam's fallback tier (``authored_scope.TIER_FALLBACK``:
+    officer → foundation only), each tagged ``authored_scope.OTHER_TIER_KEY``.
+    They only ever fill a section whose same-tier pool is short of its count
+    (``mock_blueprint_selection``; ``usable_pool``). A foundation exam gets no
+    officer rows either way, so an SSC CGL mock never draws an officer-tier row.
     """
     statuses = list(statuses or [])
     if not statuses:
@@ -208,7 +242,9 @@ def authored_pool_rows(sb, *, exam_id: str, statuses) -> list[dict]:
                 .or_(f"source_type.is.null,source_type.neq.{_E2E_FIXTURE_SOURCE_TYPE}")
             )
         ),
-        same_tier_only=True,
+        same_tier_only=not include_other_tier,
+        tag_other_tier=include_other_tier,
+        strict=True,
     )
 
 
@@ -237,6 +273,39 @@ def _fetch_all(make_query, *, page_size: int = 1000) -> list[dict]:
             break
         start += page_size
     return rows
+
+
+def section_subject_ids(sb, sections: list[dict]) -> dict:
+    """``{section_id: [subject_id, ...]}`` — the subjects each section draws
+    from (PATTERN-DATA-1 ``exam_phase_section_subjects``), primary first.
+
+    One paged read for the given sections (callers pass one phase's sections).
+    A section with no mapping rows falls back to ``[section.subject_id]``, so an
+    unmapped section reads exactly as before the mapping existed. A failed read
+    RAISES (``DatabaseError``): a silently empty mapping would narrow every
+    mixed section to its primary subject.
+    """
+    section_ids = sorted({str(s["section_id"]) for s in sections if s.get("section_id")})
+    rows: list[dict] = []
+    for chunk in _chunked(section_ids):
+        rows.extend(execute_or_raise(
+            "exam_phase_section_subjects.select",
+            lambda chunk=chunk: _fetch_all(
+                lambda: sb.table("exam_phase_section_subjects")
+                .select("section_id, subject_id, is_primary")
+                .in_("section_id", chunk)
+            ),
+        ))
+    mapped: dict = defaultdict(list)
+    for r in sorted(rows, key=lambda r: (not r.get("is_primary"), str(r.get("subject_id")))):
+        mapped[str(r.get("section_id"))].append(r.get("subject_id"))
+    out: dict = {}
+    for s in sections:
+        sid = s.get("section_id")
+        if sid is None:
+            continue
+        out[sid] = mapped.get(str(sid)) or [s.get("subject_id")]
+    return out
 
 
 def _chunked(items: list, size: int = 500) -> list[list]:
@@ -326,13 +395,17 @@ def section_structure_completeness(
     """
     phases = _fetch_all(
         lambda: sb.table("exam_phases")
-        .select("id, exam_id, phase_name, phase_slug, duration_mins")
+        .select(
+            "id, exam_id, phase_name, phase_slug, duration_mins, "
+            "total_questions, total_marks, negative_marking, metadata"
+        )
         .eq("exam_id", exam_id)
     )
     if exam_phase_id:
         phases = [p for p in phases if p.get("id") == exam_phase_id]
     phase_ids = [p["id"] for p in phases]
     phase_duration = {p["id"]: p.get("duration_mins") for p in phases}
+    phase_by_id = {p["id"]: p for p in phases}
     if not phase_ids:
         return {
             "exam_id": exam_id,
@@ -347,7 +420,8 @@ def section_structure_completeness(
         lambda: sb.table("exam_phase_sections")
         .select(
             "id, exam_phase_id, subject_id, section_label, "
-            "question_count, marks, duration_mins, sort_order"
+            "question_count, marks, duration_mins, sort_order, "
+            "negative_marking, metadata"
         )
         .in_("exam_phase_id", phase_ids)
     )
@@ -377,8 +451,15 @@ def section_structure_completeness(
         ]
         section_dur = s.get("duration_mins")
         phase_dur = phase_duration.get(s.get("exam_phase_id"))
+        # PAPER-TIME-1: a section whose paper's time is stated for the paper
+        # (metadata.paper_duration_mins, written by commit_pattern_pack 333)
+        # shares that time with the paper's other sections.
+        sec_meta = s.get("metadata") if isinstance(s.get("metadata"), dict) else {}
+        paper_dur = sec_meta.get("paper_duration_mins")
         if section_dur is not None:
             duration_source = "section"
+        elif paper_dur is not None:
+            duration_source = "paper"
         elif phase_dur is not None:
             duration_source = "phase"  # common-timer phase covers the section
         else:
@@ -387,8 +468,25 @@ def section_structure_completeness(
         if missing:
             missing_total += 1
         subj = subj_by_id.get(s.get("subject_id")) or {}
+        # MOCK-FIX-1: the live pattern's answer mode and marking, with the
+        # phase-level fallbacks the marking resolver needs. answer_mode is the
+        # section's own (metadata.answer_mode, written by commit_pattern_pack);
+        # a section without one inherits the phase's only when the phase is
+        # single-mode (objective / descriptive) — a "mixed" phase says nothing
+        # about any one section. Absent on legacy rows (treated as objective).
+        phase = phase_by_id.get(s.get("exam_phase_id")) or {}
+        phase_meta = phase.get("metadata") if isinstance(phase.get("metadata"), dict) else {}
+        phase_mode = phase_meta.get("answer_mode")
+        if phase_mode not in ("objective", "descriptive"):
+            phase_mode = None
         out_sections.append(
             {
+                "answer_mode": sec_meta.get("answer_mode") or phase_mode,
+                "negative_marking": s.get("negative_marking"),
+                "marks_per_question_varies": sec_meta.get("marks_per_question_varies") is True,
+                "phase_total_questions": phase.get("total_questions"),
+                "phase_total_marks": phase.get("total_marks"),
+                "phase_negative_marking": phase.get("negative_marking"),
                 "section_id": s.get("id"),
                 "exam_phase_id": s.get("exam_phase_id"),
                 "subject_id": s.get("subject_id"),
@@ -399,6 +497,9 @@ def section_structure_completeness(
                 "marks": s.get("marks"),
                 "duration_mins": section_dur,
                 "duration_source": duration_source,
+                # Only on papered sections: others read exactly as before.
+                **({"paper_label": sec_meta.get("paper_label"), "paper_duration_mins": paper_dur}
+                   if sec_meta.get("paper_label") is not None else {}),
                 "missing": missing,
                 "complete": not missing,
             }
@@ -467,7 +568,7 @@ def selectable_mcq_depth(
         .in_("question_type", list(_SELECTABLE_QUESTION_TYPES))
         .or_(f"source_type.is.null,source_type.neq.{_E2E_FIXTURE_SOURCE_TYPE}")
     )
-    rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses)
+    rows = rows + authored_pool_rows(sb, exam_id=exam_id, statuses=statuses, include_other_tier=True)
 
     # Active-lineage guard (belt-and-suspenders): pyq-derived questions must
     # have an active projection even if reviewer_status was not downgraded.
@@ -491,8 +592,10 @@ def selectable_mcq_depth(
 
     base_groups: dict = defaultdict(int)
     current_groups: dict = defaultdict(int)
+    other_groups: dict = defaultdict(int)
     base_total = 0
     current_total = 0
+    other_total = 0
     for r in rows:
         if not _not_expired(r.get("valid_until"), now_iso):
             continue
@@ -504,6 +607,9 @@ def selectable_mcq_depth(
         if is_current:
             current_groups[gkey] += 1
             current_total += 1
+        elif is_other_tier_row(r):
+            other_groups[gkey] += 1
+            other_total += 1
         else:
             base_groups[gkey] += 1
             base_total += 1
@@ -525,6 +631,12 @@ def selectable_mcq_depth(
     base["current_depth"] = _emit(current_groups)
     base["base_total"] = base_total
     base["current_total"] = current_total
+    if other_total:
+        # TIER-1: other-tier authored rows (fallback only), kept OUT of
+        # base_depth. Present only when the exam has such rows, so every other
+        # exam's depth reads exactly as before.
+        base["base_other_tier_depth"] = _emit(other_groups)
+        base["base_other_tier_total"] = other_total
     return base
 
 
@@ -727,12 +839,20 @@ def readiness_verdict(
     *,
     min_per_section: int,
     min_locked_coverage: int,
+    section_subjects: dict | None = None,
 ) -> dict:
     """Pure verdict over the structure/depth/coverage signals.
 
     Thresholds are PARAMETERS — there is deliberately no default in the body.
     Emits one verdict per (exam, section):
-      - blocked: no_sections | missing_structure | no_locked_coverage
+      - blocked: no_sections | no_objective_sections | missing_structure |
+        no_locked_coverage | mixed_section_unsupported | marks_missing |
+        negative_marking_missing | marks_per_question_varies |
+        negative_marking_invalid
+        (MOCK-FIX-1: descriptive sections are EXCLUDED — they are never part of
+        a generated MCQ mock, so they emit no verdict at all. The marking codes
+        come from ``study_os.marking.resolve_section_marking`` over the live
+        pattern; there is no default penalty.)
       - thin_bank: thin_mcq_pool (structure + coverage OK, pool too shallow)
       - structural_only: a bundle-driven General Awareness section (the
         ``general_awareness`` SubjectRuntimePolicy family). GA content is sourced
@@ -745,11 +865,20 @@ def readiness_verdict(
         current-affairs path, not here.
       - ready: none of the above
 
-    Pool depth is attributed to a section by its subject_id (the only link
-    between exam_phase_sections and mock_question_bank), using the BASE pool —
+    Pool depth is attributed to a section by its subjects — the
+    ``section_subjects`` mapping (``section_subject_ids``: a section drawing
+    from several subjects sums their depth) or, for a section the mapping does
+    not name, its own subject_id — using the BASE pool —
     current-affairs items are excluded from the durable readiness check. The
     emitted ``pool_scope: "subject"`` records that the base pool is subject-
     level, NOT section-selector level (the bank has no phase/section column).
+
+    TIER-1: per section ``same_tier`` (today's pool: exam-owned rows, untiered
+    and same-tier authored rows), ``other_tier`` (the other tier's authored
+    rows) and ``usable`` = ``usable_pool(same_tier, other_tier, question_count)``.
+    ``base_pool`` is ``usable``, and the thin check runs on it. The three keys
+    are emitted when the depth carries ``base_other_tier_depth`` (the exam has
+    other-tier rows); otherwise ``base_pool`` is today's pool unchanged.
 
     Locked coverage is counted as section-attributed rows PLUS phase-level
     (section_id NULL) rows: phase/topic-level coverage applies to every section
@@ -758,9 +887,20 @@ def readiness_verdict(
     is expected to be phase-scoped (as the assembler provides), so its NULL
     bucket is this phase's phase-level coverage.
     """
+    # Local import (leaf module, stdlib-only), same pattern as the GA policy below.
+    from app.study_os.marking import (
+        REASON_NO_OBJECTIVE_SECTIONS,
+        MARKING_REASONS,
+        is_descriptive,
+        resolve_section_marking,
+    )
+
     exam_id = structure.get("exam_id")
     exam_phase_id = structure.get("exam_phase_id")
-    sections = structure.get("sections") or []
+    all_sections = structure.get("sections") or []
+    # Descriptive sections never enter a generated MCQ mock: excluded here and
+    # from every marking check.
+    sections = [s for s in all_sections if not is_descriptive(s.get("answer_mode"))]
 
     if not sections:
         return {
@@ -777,7 +917,9 @@ def readiness_verdict(
                     "subject_id": None,
                     "section_label": None,
                     "verdict": "blocked",
-                    "reasons": ["no_sections"],
+                    "reasons": [
+                        REASON_NO_OBJECTIVE_SECTIONS if all_sections else "no_sections"
+                    ],
                     "base_pool": 0,
                     "locked_coverage": 0,
                 }
@@ -789,6 +931,11 @@ def readiness_verdict(
     pool_by_subject: dict = defaultdict(int)
     for grp in mcq_depth.get("base_depth") or []:
         pool_by_subject[grp.get("subject_id")] += grp.get("count", 0)
+    # TIER-1: other-tier authored rows fill only a short section (usable_pool).
+    other_by_subject: dict = defaultdict(int)
+    for grp in mcq_depth.get("base_other_tier_depth") or []:
+        other_by_subject[grp.get("subject_id")] += grp.get("count", 0)
+    report_tiers = "base_other_tier_depth" in mcq_depth
 
     coverage_by_section = coverage.get("by_section") or {}
     # Phase-level (section_id NULL) locked coverage applies to every section.
@@ -809,7 +956,10 @@ def readiness_verdict(
     for s in sections:
         section_id = s.get("section_id")
         subject_id = s.get("subject_id")
-        base_pool = pool_by_subject.get(subject_id, 0)
+        mapped_subjects = (section_subjects or {}).get(section_id) or [subject_id]
+        same_tier = sum(pool_by_subject.get(sid, 0) for sid in mapped_subjects)
+        other_tier = sum(other_by_subject.get(sid, 0) for sid in mapped_subjects)
+        base_pool = usable_pool(same_tier, other_tier, s.get("question_count"))
         locked = (coverage_by_section.get(section_id) or {}).get(
             _COVERAGE_LOCKED_STATUS, 0
         ) + phase_level_locked
@@ -826,15 +976,19 @@ def readiness_verdict(
         )
 
         reasons = []
-        if s.get("missing"):
+        # Section marks have a phase fallback (resolve_section_marking), so a
+        # missing section ``marks`` is judged there (marks_missing), not here.
+        if [f for f in (s.get("missing") or []) if f != "marks"]:
             reasons.append("missing_structure")
+        marking = resolve_section_marking(s)
+        reasons.extend(marking["reasons"])
         if not is_bundle_ga:
             if locked < min_locked_coverage:
                 reasons.append("no_locked_coverage")
             if base_pool < min_per_section:
                 reasons.append("thin_mcq_pool")
 
-        blocking = {"missing_structure", "no_locked_coverage"}
+        blocking = {"missing_structure", "no_locked_coverage", *MARKING_REASONS}
         if blocking & set(reasons):
             verdict = "blocked"
         elif "thin_mcq_pool" in reasons:
@@ -846,17 +1000,20 @@ def readiness_verdict(
             verdict = "ready"
         summary[verdict] += 1
 
-        results.append(
-            {
-                "section_id": section_id,
-                "subject_id": subject_id,
-                "section_label": s.get("section_label"),
-                "verdict": verdict,
-                "reasons": reasons,
-                "base_pool": base_pool,
-                "locked_coverage": locked,
-            }
-        )
+        entry = {
+            "section_id": section_id,
+            "subject_id": subject_id,
+            "section_label": s.get("section_label"),
+            "verdict": verdict,
+            "reasons": reasons,
+            "base_pool": base_pool,
+            "locked_coverage": locked,
+            "marks_per_correct": marking["marks_per_correct"],
+            "marks_per_wrong": marking["marks_per_wrong"],
+        }
+        if report_tiers:
+            entry.update({"same_tier": same_tier, "other_tier": other_tier, "usable": base_pool})
+        results.append(entry)
 
     return {
         "exam_id": exam_id,
@@ -960,6 +1117,9 @@ def assemble_mock_readiness_report(
                 block["locked_coverage"],
                 min_per_section=min_per_section,
                 min_locked_coverage=min_locked_coverage,
+                section_subjects=section_subject_ids(
+                    sb, block["section_structure"].get("sections") or []
+                ),
             )
         report["phases"].append(block)
 

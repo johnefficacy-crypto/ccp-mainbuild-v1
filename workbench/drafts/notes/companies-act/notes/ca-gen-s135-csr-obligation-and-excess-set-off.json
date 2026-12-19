@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-gen-s135-csr-obligation-and-excess-set-off",
+  "title": "s.135 CSR obligation and excess set-off",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Corporate Social Responsibility",
+    "topic_id": "5a15f6ce-44dd-4aeb-9575-dd3640e4c82f",
+    "microtopic_id": "5dd5b7aa-d3b7-451d-afbf-a909507504b1",
+    "microtopic_name": "s.135 CSR obligation and excess set-off"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 135, 198; Schedule VII",
+    "Companies (Corporate Social Responsibility Policy) Rules, 2014 (as amended in 2021 and 2022)"
+  ],
+  "one_line": "A company above the s.135 thresholds must spend 2% of its three-year average net profit on CSR; excess spending may be set off over the next three financial years.",
+  "est_minutes": 9,
+  "remember": [
+    {
+      "key": "who",
+      "prompt": "Which companies are covered by s.135?",
+      "answer": "Those with net worth of ₹500 crore or more, or turnover of ₹1,000 crore or more, or net profit of ₹5 crore or more, in the immediately preceding financial year.",
+      "section_key": "who"
+    },
+    {
+      "key": "two",
+      "prompt": "How much must be spent?",
+      "answer": "At least 2% of the average net profits made during the three immediately preceding financial years.",
+      "section_key": "spend"
+    },
+    {
+      "key": "committee",
+      "prompt": "What is the composition of the CSR Committee?",
+      "answer": "Three or more directors, with at least one independent director.",
+      "section_key": "who"
+    },
+    {
+      "key": "fifty",
+      "prompt": "When is the committee not required?",
+      "answer": "When the amount to be spent does not exceed ₹50 lakh; the Board discharges its functions.",
+      "section_key": "who"
+    },
+    {
+      "key": "setoff",
+      "prompt": "How may excess CSR spending be used?",
+      "answer": "Set off against the obligation in the immediately succeeding three financial years, by Board resolution.",
+      "section_key": "excess"
+    },
+    {
+      "key": "unspent",
+      "prompt": "What happens to an unspent amount not relating to an ongoing project?",
+      "answer": "It is transferred to a Schedule VII fund within six months of the end of the financial year.",
+      "section_key": "unspent"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the company's penalty for default?",
+      "answer": "Twice the amount required to be transferred, or ₹1 crore, whichever is less.",
+      "section_key": "unspent"
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "Applicability and governance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Test in s.135(1): during the immediately preceding financial year",
+            "Threshold"
+          ],
+          "rows": [
+            [
+              "Net worth",
+              "**₹500 crore or more**"
+            ],
+            [
+              "Turnover",
+              "**₹1,000 crore or more**"
+            ],
+            [
+              "Net profit",
+              "**₹5 crore or more**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Any **one** test suffices. A company ceasing to meet all three for **three consecutive financial years** is out until it meets one again."
+            },
+            {
+              "text": "**CSR Committee**: **three or more directors**, at least **one independent director**. Where no independent director is required, two or more directors; a private company with two directors: those two."
+            },
+            {
+              "text": "**No committee** is needed where the amount to be spent **does not exceed ₹50 lakh**; the Board discharges its functions (s.135(9))."
+            },
+            {
+              "text": "The committee formulates and recommends the **CSR policy**, recommends the **expenditure** and an **annual action plan**, and monitors the policy."
+            },
+            {
+              "text": "The Board approves the policy, discloses it in its report and on the **website**, and ensures the activities are undertaken."
+            },
+            {
+              "text": "Preference is given to the **local area** around which the company operates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "spend",
+      "title": "The 2% obligation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Section 135(5)**: the Board shall ensure that the company **spends, in every financial year, at least two per cent of the average net profits** of the company made during the **three immediately preceding financial years**, or where the company has not completed three financial years since incorporation, during such immediately preceding financial years. **Net profit** is computed under **s.198**, excluding profits of overseas branches and dividends received from other Indian companies covered by s.135."
+        },
+        {
+          "type": "formula",
+          "label": "CSR obligation",
+          "latex": "\\text{CSR obligation} = 2\\% \\times \\frac{NP_{1} + NP_{2} + NP_{3}}{3} - \\text{excess set off} + \\text{earlier shortfall}"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Rule",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Administrative overheads",
+              "Not more than **5%** of total CSR expenditure for the year"
+            ],
+            [
+              "Impact assessment",
+              "Mandatory for a company with average CSR obligation of **₹10 crore or more** in the three preceding years, for projects with outlay of **₹1 crore or more** completed at least a year earlier; cost booked up to **2% of CSR expenditure or ₹50 lakh, whichever is higher**"
+            ],
+            [
+              "Capital assets",
+              "Must be held by a section 8 company, registered trust or society, beneficiaries or a public authority"
+            ],
+            [
+              "Surplus from CSR",
+              "Not business profit; ploughed back, transferred to the unspent account or to a Schedule VII fund"
+            ],
+            [
+              "Implementing agencies",
+              "Registered with the Ministry in Form **CSR-1**"
+            ],
+            [
+              "Not CSR",
+              "Activities in the normal course of business; activities outside India (except training of sports personnel representing India); contributions to political parties; benefits to employees; sponsorship for marketing benefit; fulfilling other statutory obligations"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "excess",
+      "title": "Excess spending and set-off (rule 7(3))",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Where a company spends an amount **in excess** of the requirement under s.135(5), the excess **may be set off against the requirement to spend** up to the **immediately succeeding three financial years**."
+            },
+            {
+              "text": "The excess available for set-off **shall not include the surplus arising out of CSR activities**."
+            },
+            {
+              "text": "The **Board must pass a resolution** to that effect."
+            },
+            {
+              "text": "The set-off is disclosed in the **annual report on CSR**; it is optional, not automatic."
+            },
+            {
+              "text": "The provision applies to excess spent from the financial year 2020-21 onwards."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company's net profits under s.198 for the last three years are ₹90 crore, ₹120 crore and ₹150 crore. In the current year it spends ₹3.1 crore on CSR, including ₹0.2 crore of administrative overheads. Next year its obligation works out to ₹2.9 crore. (a) What is the current year's obligation? (b) Are overheads within the limit? (c) What excess is available and how much must be spent next year if the Board resolves to set it off?",
+          "steps": [
+            "(a) Average net profit = (90 + 120 + 150) ÷ 3 = ₹120 crore; 2% = ₹2.4 crore.",
+            "(b) Overheads cap = 5% × ₹3.1 crore = ₹0.155 crore; ₹0.2 crore exceeds it, so only ₹0.155 crore counts. Eligible spend = 3.1 − 0.2 + 0.155 = ₹3.055 crore.",
+            "(c) Excess = 3.055 − 2.4 = ₹0.655 crore, available for three succeeding financial years.",
+            "Next year: 2.9 − 0.655 = ₹2.245 crore to be spent."
+          ],
+          "answer": "Obligation ₹2.4 crore; excess ₹0.655 crore; next year's net requirement ₹2.245 crore."
+        }
+      ]
+    },
+    {
+      "key": "unspent",
+      "title": "Unspent amounts and penalty",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Unspent amount",
+            "Treatment",
+            "Time"
+          ],
+          "rows": [
+            [
+              "Not relating to an ongoing project: s.135(5), second proviso",
+              "Transfer to a **fund specified in Schedule VII**; reasons stated in the Board's report",
+              "Within **six months** of the expiry of the financial year"
+            ],
+            [
+              "Relating to an **ongoing project**: s.135(6)",
+              "Transfer to a special **Unspent Corporate Social Responsibility Account** in a scheduled bank",
+              "Within **30 days** from the end of the financial year"
+            ],
+            [
+              "Balance in that account",
+              "Spent on the project within **three financial years** from the date of transfer; failing which, transferred to a Schedule VII fund",
+              "Within **30 days** of completion of the third financial year"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "An **ongoing project** is a multi-year project of a timeline **not exceeding three years excluding the financial year in which it was commenced**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Penalty: s.135(7), from 22 January 2021",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Company",
+              "**Twice the amount** required to be transferred to the Schedule VII fund or the Unspent CSR Account, or **₹1 crore, whichever is less**"
+            ],
+            [
+              "Every officer in default",
+              "**One-tenth** of that amount, or **₹2 lakh, whichever is less**"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Excess spent",
+            "definition": "Carried forward and set off for three succeeding years."
+          },
+          "b": {
+            "term": "Amount unspent",
+            "definition": "Transferred to a Schedule VII fund or the Unspent CSR Account."
+          },
+          "difference": "Overspending earns credit; underspending must be deposited.",
+          "test": "Both have a three-year horizon, for different purposes.",
+          "common_error": "Saying unspent CSR can simply be carried forward."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Six months",
+            "definition": "To transfer unspent amounts not tied to an ongoing project to a Schedule VII fund."
+          },
+          "b": {
+            "term": "Thirty days",
+            "definition": "To transfer unspent amounts of an ongoing project to the Unspent CSR Account."
+          },
+          "difference": "No project: six months. Ongoing project: thirty days.",
+          "test": "Both run from the end of the financial year.",
+          "common_error": "Interchanging the two periods."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is CSR 'comply or explain' any longer?",
+              "a": "No. Since January 2021, an unspent amount must be transferred as above and default carries a monetary penalty. Explanation in the Board's report is still required, but it no longer discharges the obligation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "CSR applies at net worth ₹500 crore, turnover ₹1,000 crore or net profit ₹5 crore."
+            },
+            {
+              "angle": "Spend at least 2% of average net profits of the three preceding financial years."
+            },
+            {
+              "angle": "Excess CSR spend can be set off in the three succeeding financial years."
+            },
+            {
+              "angle": "Unspent amount on an ongoing project goes to the Unspent CSR Account within 30 days."
+            },
+            {
+              "angle": "CSR Committee: three or more directors, at least one independent."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

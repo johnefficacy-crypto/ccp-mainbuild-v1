@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-rural-artisan-handloom-sector",
+  "title": "Rural artisans, handloom and khadi: institutions and schemes",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "6301c46d-2155-4c14-a8e4-25b86de9e301",
+    "microtopic_name": "Rural artisan and handloom sector"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Fourth All India Handloom Census 2019-20, Office of the Development Commissioner (Handlooms)",
+    "PM Vishwakarma scheme guidelines, Ministry of Micro, Small and Medium Enterprises (2023)",
+    "Khadi and Village Industries Commission Act, 1956",
+    "Prime Minister's Employment Generation Programme guidelines (as revised 2022)"
+  ],
+  "one_line": "Handloom employs 35.22 lakh weavers and allied workers, 72% of them women; PM Vishwakarma (2023) gives artisans of 18 trades toolkits, training and collateral-free loans of up to ₹3 lakh at 5%.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "census",
+      "prompt": "How many handloom workers did the Fourth Handloom Census (2019-20) count?",
+      "answer": "35.22 lakh weavers and allied workers in 31.45 lakh households; about 72% are women.",
+      "section_key": "sector"
+    },
+    {
+      "key": "day",
+      "prompt": "When is National Handloom Day, and why?",
+      "answer": "7 August, observed since 2015, marking the launch of the Swadeshi movement in 1905.",
+      "section_key": "sector"
+    },
+    {
+      "key": "kvic",
+      "prompt": "What is KVIC and which ministry is it under?",
+      "answer": "A statutory body under the Khadi and Village Industries Commission Act, 1956; Ministry of Micro, Small and Medium Enterprises.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "pmv-launch",
+      "prompt": "When was PM Vishwakarma launched and what is its outlay?",
+      "answer": "On 17 September 2023; ₹13,000 crore for 2023-24 to 2027-28; Central Sector scheme covering 18 trades.",
+      "section_key": "vishwakarma"
+    },
+    {
+      "key": "pmv-loan",
+      "prompt": "What credit does PM Vishwakarma offer?",
+      "answer": "Collateral-free loans of ₹1 lakh (18 months) and then ₹2 lakh (30 months) at 5% interest to the borrower.",
+      "section_key": "vishwakarma"
+    },
+    {
+      "key": "toolkit",
+      "prompt": "What is the PM Vishwakarma toolkit incentive?",
+      "answer": "Up to ₹15,000 as an e-voucher, with a training stipend of ₹500 a day.",
+      "section_key": "vishwakarma"
+    },
+    {
+      "key": "pmegp",
+      "prompt": "What is the PMEGP subsidy for a special-category rural unit?",
+      "answer": "35% of project cost, with own contribution of 5%; KVIC is the national nodal agency.",
+      "section_key": "pmegp"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sector",
+      "title": "The sector and why it matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **rural non-farm sector** absorbs labour that agriculture cannot. Its traditional core is household industry: handloom weaving, handicrafts, khadi, coir, sericulture and village trades such as carpentry, pottery and blacksmithing. Units are tiny, family-run and short of working capital, design inputs and market access, so policy combines **cluster development, subsidised credit, skill training and branding**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Handloom",
+              "text": "The Fourth All India Handloom Census (2019-20) counted **31.45 lakh households** and **35.22 lakh workers**. About **72% are women** and nearly nine-tenths of households are rural. **Assam** has the most handloom households."
+            },
+            {
+              "label": "Protection",
+              "text": "The Handlooms (Reservation of Articles for Production) Act, 1985 reserves **11 articles** for handloom production only."
+            },
+            {
+              "label": "Branding",
+              "text": "Handloom Mark (2006), India Handloom Brand (2015), Geographical Indication tags, and **National Handloom Day on 7 August** since 2015."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Institutions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Basis and ministry",
+            "Role"
+          ],
+          "rows": [
+            [
+              "Khadi and Village Industries Commission (KVIC)",
+              "KVIC Act, 1956; Ministry of MSME; Mumbai",
+              "Khadi, village industries, nodal agency for PMEGP"
+            ],
+            [
+              "Development Commissioner (Handlooms)",
+              "Ministry of Textiles",
+              "Handloom schemes, Weavers' Service Centres, handloom census"
+            ],
+            [
+              "Development Commissioner (Handicrafts)",
+              "Ministry of Textiles",
+              "Handicraft schemes, Pehchan artisan identity cards"
+            ],
+            [
+              "National Handloom Development Corporation",
+              "Ministry of Textiles",
+              "Supplies yarn and dyes under the Raw Material Supply Scheme"
+            ],
+            [
+              "Coir Board",
+              "Coir Industry Act, 1953; Ministry of MSME; Kochi",
+              "Coir development and exports"
+            ],
+            [
+              "Central Silk Board",
+              "Central Silk Board Act, 1948; Ministry of Textiles; Bengaluru",
+              "Sericulture research and seed"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The main handloom scheme is the **National Handloom Development Programme** (2021-22 to 2025-26): cluster development of up to ₹2 crore a cluster, marketing events, weavers' welfare insurance and the concessional **Weavers' MUDRA loan**. The Budget for 2026-27 proposed folding handloom and handicraft schemes into one integrated programme."
+        }
+      ]
+    },
+    {
+      "key": "vishwakarma",
+      "title": "PM Vishwakarma",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**17 September 2023** (Vishwakarma Jayanti). Central Sector scheme; nodal Ministry of MSME, with the Ministry of Skill Development and Entrepreneurship and the Department of Financial Services."
+            },
+            {
+              "label": "Outlay",
+              "text": "**₹13,000 crore** for 2023-24 to 2027-28."
+            },
+            {
+              "label": "Who",
+              "text": "Artisans and craftspeople working with hands and tools in **18 trades**, such as carpenter, blacksmith, goldsmith, potter, cobbler, mason, tailor, barber, washerman and boat maker. One member per family; minimum age 18."
+            },
+            {
+              "label": "Recognition",
+              "text": "PM Vishwakarma certificate and identity card."
+            },
+            {
+              "label": "Skill",
+              "text": "Basic training of 5–7 days and advanced training of 15 days or more, with a stipend of **₹500 a day**."
+            },
+            {
+              "label": "Toolkit",
+              "text": "Incentive of up to **₹15,000** by e-voucher."
+            },
+            {
+              "label": "Credit",
+              "text": "Collateral-free 'enterprise development loans': **₹1 lakh** for 18 months, then **₹2 lakh** for 30 months, at **5%** to the borrower; the Centre bears interest subvention of up to 8% and the credit guarantee fee."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmv-registered",
+              "claim": "Artisans registered under PM Vishwakarma",
+              "value": "30 lakh, the scheme target",
+              "as_of": "2026-09-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Micro, Small and Medium Enterprises"
+            },
+            {
+              "key": "pmv-loans",
+              "claim": "PM Vishwakarma loans sanctioned",
+              "value": "About 6.22 lakh loans for about ₹5,339 crore",
+              "as_of": "2026-09-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Micro, Small and Medium Enterprises"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pmegp",
+      "title": "PMEGP and cluster schemes",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Prime Minister's Employment Generation Programme** (2008) merged the Prime Minister's Rozgar Yojana and the Rural Employment Generation Programme. It is a credit-linked subsidy scheme of the Ministry of MSME; **KVIC** is the national nodal agency, working through state Khadi Boards and District Industries Centres. Maximum project cost is **₹50 lakh** for manufacturing and **₹20 lakh** for services."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Beneficiary",
+            "Own contribution",
+            "Subsidy, urban",
+            "Subsidy, rural"
+          ],
+          "rows": [
+            [
+              "General category",
+              "10%",
+              "15%",
+              "25%"
+            ],
+            [
+              "Special category (SC, ST, OBC, minorities, women, ex-servicemen, differently abled, north-east, hill and border areas)",
+              "5%",
+              "25%",
+              "35%"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A woman artisan in a village sets up a ₹10 lakh handicraft unit under PMEGP. How is the project financed?",
+          "steps": [
+            "A woman is in the special category; the unit is rural, so the subsidy is 35% and own contribution 5%.",
+            "Own contribution: 5% of ₹10 lakh = ₹50,000.",
+            "Bank finance: the remaining 95% = ₹9.5 lakh.",
+            "Margin money subsidy: 35% of ₹10 lakh = ₹3.5 lakh, held as a term deposit for three years and then adjusted against the loan."
+          ],
+          "answer": "₹50,000 own money, ₹9.5 lakh bank loan, of which ₹3.5 lakh is offset by the subsidy."
+        },
+        {
+          "type": "paragraph",
+          "text": "**SFURTI** (Scheme of Fund for Regeneration of Traditional Industries, 2005) funds common facility centres for khadi, coir and village industry clusters."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "PM Vishwakarma",
+            "definition": "Support package for individual artisans in 18 trades: training, toolkit and loans up to ₹3 lakh at 5%."
+          },
+          "b": {
+            "term": "PMEGP",
+            "definition": "Credit-linked capital subsidy of 15–35% for new micro-enterprises costing up to ₹50 lakh."
+          },
+          "difference": "Vishwakarma subsidises interest for existing artisans; PMEGP subsidises capital for new units.",
+          "test": "'Margin money subsidy' or 'KVIC nodal agency' means PMEGP.",
+          "common_error": "Stating that the PM Vishwakarma loan is interest-free; the borrower pays 5%."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's role in the off-farm sector",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Refinance",
+              "text": "Refinance to regional rural banks and co-operative banks for loans to weavers, artisans and rural non-farm units."
+            },
+            {
+              "label": "Producer bodies",
+              "text": "Grant support for **Off-Farm Producer Organisations** of weavers and artisans."
+            },
+            {
+              "label": "Skills",
+              "text": "Micro Enterprise Development Programmes and Livelihood and Enterprise Development Programmes for self-help group members."
+            },
+            {
+              "label": "Markets",
+              "text": "Rural haats, rural marts, exhibitions and support for **Geographical Indication** registration of crafts."
+            },
+            {
+              "label": "Handloom package",
+              "text": "NABARD was the implementing agency for the 2011 Revival, Reform and Restructuring package for handloom co-operatives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Handloom Census 2019-20: 35.22 lakh workers, 72% women; state with most households is Assam."
+            },
+            {
+              "angle": "PM Vishwakarma: 18 trades, ₹15,000 toolkit, ₹1 lakh plus ₹2 lakh at 5% (distractors: 25 trades, 4%, ₹5 lakh)."
+            },
+            {
+              "angle": "Ministry matching: KVIC and Coir Board under MSME; handlooms and Central Silk Board under Textiles."
+            },
+            {
+              "angle": "PMEGP subsidy: 35% rural special category, 15% urban general; nodal agency KVIC."
+            },
+            {
+              "angle": "National Handloom Day: 7 August, linked to the Swadeshi movement of 1905."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-financial-inclusion-jan-dhan",
+  "title": "Financial inclusion and Pradhan Mantri Jan Dhan Yojana",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "2069e64c-0914-4339-bcf1-8d5582ddc6e1",
+    "microtopic_name": "Financial inclusion and Jan Dhan"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Pradhan Mantri Jan Dhan Yojana mission document (Department of Financial Services, 2014)",
+    "Ministry of Finance statement on 12 years of PMJDY (28 August 2026)",
+    "RBI press release on the Financial Inclusion Index for March 2026 (16 July 2026)",
+    "National Strategy for Financial Inclusion 2025-30"
+  ],
+  "one_line": "PMJDY (28 August 2014) has 59.09 crore accounts with ₹3.17 lakh crore of deposits; RBI's Financial Inclusion Index stood at 70.0 in March 2026.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "launch",
+      "prompt": "When was PMJDY launched?",
+      "answer": "28 August 2014, after being announced on 15 August 2014.",
+      "section_key": "pmjdy"
+    },
+    {
+      "key": "accounts",
+      "prompt": "How many PMJDY accounts are there and with what deposits?",
+      "answer": "59.09 crore accounts with deposits of ₹3,16,514 crore as on 19 August 2026.",
+      "section_key": "numbers"
+    },
+    {
+      "key": "od",
+      "prompt": "What overdraft does a PMJDY account carry?",
+      "answer": "Up to ₹10,000; up to ₹2,000 without conditions.",
+      "section_key": "pmjdy"
+    },
+    {
+      "key": "cover",
+      "prompt": "What insurance comes with the RuPay card of a PMJDY account?",
+      "answer": "Accident cover of ₹2 lakh for accounts opened after 28 August 2018 (₹1 lakh for earlier ones).",
+      "section_key": "pmjdy"
+    },
+    {
+      "key": "fi-index",
+      "prompt": "What was the Financial Inclusion Index in March 2026?",
+      "answer": "70.0, up from 67.0 in March 2025.",
+      "section_key": "index"
+    },
+    {
+      "key": "weights",
+      "prompt": "What are the sub-indices of the FI-Index and their weights?",
+      "answer": "Access 35%, usage 45% and quality 20%.",
+      "section_key": "index"
+    },
+    {
+      "key": "definition",
+      "prompt": "How did the Rangarajan Committee define financial inclusion?",
+      "answer": "Ensuring access to financial services and timely, adequate credit for vulnerable groups at an affordable cost.",
+      "section_key": "context"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Meaning",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Rangarajan Committee (2008)** defined financial inclusion as the process of ensuring access to financial services, and timely and adequate credit where needed, by vulnerable groups such as weaker sections and low-income groups at an affordable cost. It has a supply side (branches, business correspondents, products) and a demand side (literacy, trust, income). Earlier steps were bank nationalisation, the Lead Bank Scheme, regional rural banks, 'no-frills' accounts (2005) and the **Basic Savings Bank Deposit Account** (2012). PMJDY turned these into a national mission, and with Aadhaar and mobile phones forms the **JAM trinity** used for direct benefit transfers."
+        }
+      ]
+    },
+    {
+      "key": "pmjdy",
+      "title": "PMJDY design",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**28 August 2014**; Department of Financial Services. A Guinness record was set for 1.8 crore accounts opened in the first week."
+            },
+            {
+              "label": "Aim",
+              "text": "First 'every household', and from 2018 **'every unbanked adult'**; the scheme was made open-ended in 2018."
+            },
+            {
+              "label": "Account",
+              "text": "A basic savings account with **no minimum balance**, interest on deposits, and a **RuPay debit card**."
+            },
+            {
+              "label": "Insurance",
+              "text": "Accident cover of **₹2 lakh** with the RuPay card for accounts opened after 28 August 2018; ₹1 lakh for earlier accounts."
+            },
+            {
+              "label": "Overdraft",
+              "text": "Up to **₹10,000** (₹5,000 before 2018) for one account per household, preferably the woman's; up to ₹2,000 without conditions; age limit 18 to 65."
+            },
+            {
+              "label": "Six pillars",
+              "text": "Universal access to banking, basic accounts with overdraft and RuPay card, financial literacy, a credit guarantee fund, micro-insurance and unorganised-sector pensions."
+            },
+            {
+              "label": "Linked schemes",
+              "text": "The Jan Suraksha trio of 2015: PM Jeevan Jyoti Bima Yojana, PM Suraksha Bima Yojana and Atal Pension Yojana."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "title": "Numbers",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pmjdy-accounts",
+              "claim": "PMJDY accounts and deposits",
+              "value": "59.09 crore accounts; deposits ₹3,16,514 crore; average balance ₹5,356",
+              "as_of": "2026-08-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            },
+            {
+              "key": "findex",
+              "claim": "Adults with an account in India (World Bank Global Findex 2025, data for 2024)",
+              "value": "89%",
+              "as_of": "2025-07-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-12-12",
+              "institution": "World Bank"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A little over half of the accounts belong to **women** and about two-thirds are in **rural and semi-urban** areas. Criticisms are the share of inoperative and zero-balance accounts, low use of overdraft, and dependence on business correspondents with weak viability."
+        }
+      ]
+    },
+    {
+      "key": "index",
+      "title": "Financial Inclusion Index",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Publisher",
+              "text": "Reserve Bank of India, annually in July for the year ended March; first published in August 2021 for March 2021."
+            },
+            {
+              "label": "Scale",
+              "text": "0 to 100, where 100 is full inclusion; it has **no base year**."
+            },
+            {
+              "label": "Coverage",
+              "text": "Banking, investments, insurance, postal and pension sectors; **97 indicators**."
+            },
+            {
+              "label": "Sub-indices",
+              "text": "**Access 35%**, **usage 45%**, **quality 20%** (financial literacy, consumer protection, inequalities and deficiencies in services)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fi-index",
+              "claim": "RBI Financial Inclusion Index, March 2026",
+              "value": "70.0 (67.0 in March 2025; 64.2 in March 2024)",
+              "as_of": "2026-07-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-07-31",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In an illustrative year the three sub-indices are: access 80, usage 62 and quality 72. Compute the composite index using the official weights.",
+          "steps": [
+            "Access: 80 × 0.35 = 28.0.",
+            "Usage: 62 × 0.45 = 27.9.",
+            "Quality: 72 × 0.20 = 14.4.",
+            "Sum = 28.0 + 27.9 + 14.4 = 70.3."
+          ],
+          "answer": "About 70.3. Because usage carries the largest weight, the index moves most when people actually use their accounts."
+        }
+      ]
+    },
+    {
+      "key": "strategy",
+      "title": "Strategy and delivery",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National Strategy for Financial Inclusion",
+              "text": "The first covered 2019-24; the second, for **2025-30**, was approved by the Financial Stability and Development Council's sub-committee and released in December 2025."
+            },
+            {
+              "label": "National Strategy for Financial Education 2020-25",
+              "text": "The '5 Cs': content, capacity, community, communication, collaboration."
+            },
+            {
+              "label": "Delivery points",
+              "text": "A banking outlet within 5 km of every village; business correspondents (Bank Mitras); Centres for Financial Literacy at block level."
+            },
+            {
+              "label": "Committees",
+              "text": "Khan (2005, business correspondents), Rangarajan (2008), Nachiket Mor (2013), Deepak Mohanty (2015)."
+            },
+            {
+              "label": "Saturation drives",
+              "text": "Campaigns at gram panchayat level for re-KYC, Jan Dhan accounts and enrolment in the Jan Suraksha schemes."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "BSBD account",
+            "definition": "The basic no-frills savings account every bank must offer to anyone, under RBI's 2012 instructions."
+          },
+          "b": {
+            "term": "PMJDY account",
+            "definition": "A BSBD account opened under the Jan Dhan mission, with RuPay accident cover and overdraft eligibility."
+          },
+          "difference": "Every PMJDY account is a BSBD account, but not the reverse.",
+          "test": "Overdraft of ₹10,000 and ₹2 lakh accident cover identify a PMJDY account.",
+          "common_error": "Saying the FI-Index has base year 2017 = 100."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "PMJDY launch date: 28 August 2014 (distractor: 15 August 2014, the announcement)."
+            },
+            {
+              "angle": "Overdraft limit in PMJDY: ₹10,000 (distractors: ₹5,000, ₹2,000)."
+            },
+            {
+              "angle": "FI-Index March 2026: 70.0 (distractors: 64.2, 67.0)."
+            },
+            {
+              "angle": "Highest-weighted sub-index of the FI-Index: usage, 45%."
+            },
+            {
+              "angle": "Committee that defined financial inclusion in 2008: Rangarajan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

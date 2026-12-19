@@ -1,0 +1,303 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-engg-extension-teaching-methods",
+  "title": "Extension teaching methods, demonstrations and the adoption process",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Engineering, Mechanisation and Extension",
+    "topic_id": "2bc9535d-1832-4aa4-9e1c-1bc9e1010503",
+    "microtopic_id": "db7456bd-c9cd-428e-8993-960a47662b61",
+    "microtopic_name": "Extension teaching methods"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ray, G. L., Extension Communication and Management (standard text)",
+    "Rogers, E. M., Diffusion of Innovations",
+    "ICAR Handbook of Agriculture, chapter on agricultural extension"
+  ],
+  "one_line": "Extension methods are individual, group or mass contact; result demonstrations prove a practice's worth, method demonstrations teach the skill, and adoption runs awareness, interest, evaluation, trial, adoption.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "classes",
+      "prompt": "How are extension teaching methods classified according to use?",
+      "answer": "Individual contact, group contact and mass contact methods (Wilson and Gallup).",
+      "section_key": "classification"
+    },
+    {
+      "key": "result-demo",
+      "prompt": "What does a result demonstration show?",
+      "answer": "The worth of a recommended practice by comparing it with the farmer's practice on the same field: 'seeing is believing'.",
+      "section_key": "demonstrations"
+    },
+    {
+      "key": "method-demo",
+      "prompt": "What does a method demonstration teach?",
+      "answer": "How to carry out a practice step by step: a skill, taught to a group by 'learning by doing'.",
+      "section_key": "demonstrations"
+    },
+    {
+      "key": "aieta",
+      "prompt": "State the five stages of the adoption process.",
+      "answer": "Awareness, Interest, Evaluation, Trial, Adoption.",
+      "section_key": "adoption"
+    },
+    {
+      "key": "adopters",
+      "prompt": "Give Rogers' adopter categories with percentages.",
+      "answer": "Innovators 2.5%, early adopters 13.5%, early majority 34%, late majority 34%, laggards 16%.",
+      "section_key": "adoption"
+    },
+    {
+      "key": "steps",
+      "prompt": "List the steps in extension teaching.",
+      "answer": "Attention, Interest, Desire, Conviction, Action, Satisfaction.",
+      "section_key": "classification"
+    },
+    {
+      "key": "fld",
+      "prompt": "Who conducts a front-line demonstration and since when?",
+      "answer": "Scientists themselves on farmers' fields; started by ICAR in 1991-92 for oilseeds and pulses.",
+      "section_key": "demonstrations"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why methods matter",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Extension education** changes farmers' knowledge, skills and attitudes so that they adopt improved practices voluntarily. An **extension teaching method** is the device used to create a situation in which communication can take place between the extension worker and the learner. No single method suits every purpose: the choice depends on the audience size, the stage of adoption and the type of change sought. See the note on the agricultural research and extension system for KVK, ATMA and other delivery institutions."
+        }
+      ]
+    },
+    {
+      "key": "classification",
+      "title": "Classification of methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class (by use)",
+            "Examples",
+            "Best for",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Individual contact",
+              "Farm and home visit, office call, personal letter, telephone call, result demonstration",
+              "Building confidence; solving a specific problem; trial and adoption stages",
+              "Costly in time; few farmers covered"
+            ],
+            [
+              "Group contact",
+              "Method demonstration, group meeting, field day, study tour, training, farmer field school",
+              "Teaching skills; interest and evaluation stages",
+              "Needs homogeneous groups"
+            ],
+            [
+              "Mass contact",
+              "Radio, television, newspapers, leaflets, posters, exhibitions, campaigns, SMS and social media",
+              "Creating awareness quickly over a large area",
+              "One-way; little feedback"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "By form",
+              "text": "**Written** (bulletins, leaflets, letters), **spoken** (meetings, visits, radio), **visual** (posters, exhibits, demonstrations) and **audio-visual** (television, films)."
+            },
+            {
+              "label": "Steps in extension teaching",
+              "text": "**Attention → Interest → Desire → Conviction → Action → Satisfaction** (Wilson and Gallup)."
+            },
+            {
+              "label": "Cone of experience",
+              "text": "**Edgar Dale (1946)** arranged teaching aids from abstract (verbal symbols at the top) to concrete (direct purposeful experience at the base): the more senses involved, the better the learning."
+            },
+            {
+              "label": "Communication models",
+              "text": "**Berlo's SMCR** model: Source, Message, Channel, Receiver. **Leagans** lists six elements: communicator, message, channel, treatment, audience and audience response."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "demonstrations",
+      "title": "Demonstrations",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Result demonstration",
+              "definition": "Conducted by a farmer under the extension worker's guidance to show the **value** of a practice, with a comparison (check) plot. Takes a full season; records are kept. Principle: **seeing is believing**."
+            },
+            {
+              "term": "Method demonstration",
+              "definition": "Given by the extension worker to a group to show **how** to do something, such as seed treatment or sprayer calibration. Short; participants practise. Principle: **learning by doing**."
+            },
+            {
+              "term": "National demonstration",
+              "definition": "Started **1964-65**; scientists demonstrated the production potential of new varieties on farmers' fields."
+            },
+            {
+              "term": "Front-line demonstration",
+              "definition": "Started **1991-92** for oilseeds and pulses; scientists demonstrate newly released technology before it enters the State extension system. Now a core KVK activity."
+            },
+            {
+              "term": "On-farm testing",
+              "definition": "Tests whether a technology fits local conditions before it is recommended; an assessment, not a demonstration."
+            },
+            {
+              "term": "Farmer field school",
+              "definition": "Season-long group learning in the field, typically 25-30 farmers meeting weekly; developed by FAO for integrated pest management in rice in Indonesia (1989)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Result demonstration",
+            "definition": "Shows the outcome of a practice against the old one; proves why to adopt. Individual-contact method, season-long."
+          },
+          "b": {
+            "term": "Method demonstration",
+            "definition": "Shows the procedure of a practice; teaches how to do it. Group-contact method, a single session."
+          },
+          "difference": "Result proves the worth; method teaches the skill.",
+          "test": "If there is a check plot and yield comparison, it is a result demonstration.",
+          "common_error": "Classifying result demonstration as a group method because farmers visit it on a field day."
+        }
+      ]
+    },
+    {
+      "key": "adoption",
+      "title": "Adoption and diffusion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Adoption** is the decision of an individual to make full use of an innovation; **diffusion** is the spread of the innovation through a social system over time. The five-stage adoption process is **Awareness, Interest, Evaluation, Trial, Adoption**. Rogers later restated it as the innovation-decision process: knowledge, persuasion, decision, implementation, confirmation."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Adopter category",
+            "Share",
+            "Trait"
+          ],
+          "rows": [
+            [
+              "Innovators",
+              "2.5%",
+              "Venturesome"
+            ],
+            [
+              "Early adopters",
+              "13.5%",
+              "Respected; opinion leaders"
+            ],
+            [
+              "Early majority",
+              "34%",
+              "Deliberate"
+            ],
+            [
+              "Late majority",
+              "34%",
+              "Sceptical"
+            ],
+            [
+              "Laggards",
+              "16%",
+              "Traditional"
+            ]
+          ],
+          "caption": "Rogers' adopter categories follow a normal curve"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Attributes that speed adoption",
+              "text": "Relative advantage, compatibility, low complexity, trialability and observability."
+            },
+            {
+              "label": "Matching method to stage",
+              "text": "Mass methods at awareness; group methods at interest and evaluation; individual contact and demonstrations at trial and adoption."
+            },
+            {
+              "label": "Participatory tools",
+              "text": "**Participatory Rural Appraisal** (Robert Chambers) uses transect walks, social and resource maps, seasonal calendars, Venn diagrams and matrix ranking to plan with villagers."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A block has 2,400 farmers. Using Rogers' categories, how many are early adopters, and how many will have adopted once the early majority has fully adopted?",
+          "steps": [
+            "Innovators: 2.5% of 2,400 = 60.",
+            "Early adopters: 13.5% of 2,400 = 324.",
+            "Early majority: 34% of 2,400 = 816.",
+            "Cumulative after early majority: 60 + 324 + 816 = 1,200, which is 50%."
+          ],
+          "answer": "324 early adopters; 1,200 farmers (50%) have adopted by the end of the early majority."
+        }
+      ]
+    },
+    {
+      "key": "nabard-link",
+      "title": "Use in rural credit work",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Bankers and NABARD's district officers use the same methods in **financial literacy camps**, **Farmers' Club** meetings, exposure visits and demonstration units funded under NABARD's **Farm Sector Promotion Fund**. A descriptive answer on technology transfer should name the method, the adoption stage it serves and the institution delivering it."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is a field day an individual or a group method?",
+              "a": "A group method. It is held at a successful result demonstration plot so that many farmers can see the result and hear the demonstrating farmer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Seeing is believing' is the principle of: result demonstration (distractors: method demonstration, field day, campaign)."
+            },
+            {
+              "angle": "Share of early adopters: 13.5% (distractors: 2.5%, 16%, 34%)."
+            },
+            {
+              "angle": "Correct order of adoption stages: awareness, interest, evaluation, trial, adoption."
+            },
+            {
+              "angle": "Which is a mass contact method: farm visit, method demonstration, radio, office call. Answer: radio."
+            },
+            {
+              "angle": "Cone of experience was given by: Edgar Dale (distractors: Rogers, Leagans, Berlo)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

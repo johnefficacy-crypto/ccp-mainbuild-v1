@@ -160,7 +160,7 @@ class DobWindow(_Strict):
 
 
 class AgeRelaxation(_Strict):
-    kind: Literal["category", "pwbd", "ex_serviceman", "experience", "qualification", "other"]
+    kind: Literal["category", "pwbd", "ex_serviceman", "experience", "qualification", "gender", "other"]
     years: Annotated[JInt, Field(ge=1)]
     #: A central code, or a state scheme's (D20); checked against the cycle's
     #: scheme by :func:`scheme_errors`.
@@ -178,6 +178,11 @@ class AgeRelaxation(_Strict):
     #: D24: ex-servicemen detail.
     min_service_years: Annotated[JInt, Field(ge=1)] | None = None
     release_modes: _nonempty(ReleaseMode) | None = None
+    #: ELIG-FIX-3: applies only to an aspirant of one of these genders
+    #: (``profiles.gender``); gender not entered → ``conditional``. Required
+    #: for kind ``gender``; on kind ``other`` it narrows who the unchecked
+    #: relaxation can reach.
+    genders: _nonempty(Gender) | None = None
 
     @model_validator(mode="after")
     def _kind_fields(self):
@@ -187,6 +192,8 @@ class AgeRelaxation(_Strict):
             raise ValueError("kind 'experience' requires experience_types")
         if self.kind == "qualification" and self.qualification is None:
             raise ValueError("kind 'qualification' requires qualification")
+        if self.kind == "gender" and self.genders is None:
+            raise ValueError("kind 'gender' requires genders")
         if self.method == "service_deduction" and self.kind != "ex_serviceman":
             raise ValueError("method 'service_deduction' is only valid for kind 'ex_serviceman'")
         if self.kind != "ex_serviceman" and (self.min_service_years is not None

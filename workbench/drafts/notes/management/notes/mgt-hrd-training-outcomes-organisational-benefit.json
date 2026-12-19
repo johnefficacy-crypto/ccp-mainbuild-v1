@@ -1,0 +1,332 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-hrd-training-outcomes-organisational-benefit",
+  "title": "Training outcomes and organisational benefit",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Human Resource Development",
+    "topic_id": "c4b9c8fd-725b-415d-83c1-86b3601f0a86",
+    "microtopic_id": "940f9e3a-85bf-4f8f-a81a-bae630a62dfe",
+    "microtopic_name": "Training outcomes and organisational benefit"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Kirkpatrick, D.L. (1959; 1994), Evaluating Training Programs: The Four Levels",
+    "Phillips, J.J. (1997), Return on Investment in Training and Performance Improvement Programs",
+    "Dessler, G., Human Resource Management"
+  ],
+  "one_line": "Training outcomes are judged at four levels (reaction, learning, behaviour and results), with return on investment as a fifth; the organisational benefit lies in results such as productivity, quality, lower cost and retention.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "Name Kirkpatrick's four levels.",
+      "answer": "Reaction, learning, behaviour and results.",
+      "section_key": "levels"
+    },
+    {
+      "key": "fifth",
+      "prompt": "Who added a fifth level, and what is it?",
+      "answer": "Jack Phillips: return on investment (ROI).",
+      "section_key": "roi"
+    },
+    {
+      "key": "roi",
+      "prompt": "Give the ROI formula.",
+      "answer": "(Net programme benefits ÷ programme costs) × 100.",
+      "section_key": "roi"
+    },
+    {
+      "key": "reaction",
+      "prompt": "How is level 1 measured?",
+      "answer": "By feedback forms ('happy sheets') at the end of the programme.",
+      "section_key": "levels"
+    },
+    {
+      "key": "behaviour",
+      "prompt": "What does level 3 measure?",
+      "answer": "Transfer of learning: change in on-the-job behaviour.",
+      "section_key": "levels"
+    },
+    {
+      "key": "benefits",
+      "prompt": "Name four organisational benefits of training.",
+      "answer": "Higher productivity, better quality, fewer accidents and less supervision, lower turnover, adaptability to change.",
+      "section_key": "benefit"
+    },
+    {
+      "key": "transfer",
+      "prompt": "What is transfer of training?",
+      "answer": "Application on the job of the knowledge and skills learned in training.",
+      "section_key": "levels"
+    }
+  ],
+  "sections": [
+    {
+      "key": "levels",
+      "title": "Kirkpatrick's four levels",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Donald Kirkpatrick** (1959) proposed that training be evaluated at four levels, each building on the one before."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Question",
+            "Measured by",
+            "When"
+          ],
+          "rows": [
+            [
+              "1. Reaction",
+              "Did participants like the programme and find it relevant?",
+              "Feedback forms, ratings",
+              "At the end"
+            ],
+            [
+              "2. Learning",
+              "Did they acquire the intended knowledge, skills and attitudes?",
+              "Pre- and post-tests, demonstrations, role plays",
+              "During and at the end"
+            ],
+            [
+              "3. Behaviour",
+              "Are they using it on the job?",
+              "Observation, supervisor and 360-degree reports, performance records",
+              "Three to six months later"
+            ],
+            [
+              "4. Results",
+              "Did the organisation benefit?",
+              "Output, quality, cost, sales, accidents, turnover, customer satisfaction",
+              "Six to twelve months later"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Evaluation becomes **more valuable and more difficult** from level 1 to level 4. Most organisations measure reaction; few measure results. A good reaction does not prove learning, and learning does not ensure **transfer** to the job, which depends on the supervisor's support, opportunity to use the skill and the work climate."
+        }
+      ]
+    },
+    {
+      "key": "roi",
+      "title": "Level 5: return on investment",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Benefit–cost ratio",
+          "latex": "\\text{BCR} = \\frac{\\text{Programme benefits}}{\\text{Programme costs}}"
+        },
+        {
+          "type": "formula",
+          "label": "Return on investment",
+          "latex": "\\text{ROI (\\%)} = \\frac{\\text{Programme benefits} - \\text{Programme costs}}{\\text{Programme costs}} \\times 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Jack Phillips** added **ROI**: convert level 4 results to money, **isolate the effect of training** from other influences, and compare with full cost: design, trainers, materials, venue, travel and the participants' salaries while away."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A bank trains 100 tellers in a new cash-handling procedure at a total cost of ₹12 lakh. Over the next year, cash-shortage losses fall by ₹14 lakh and overtime by ₹10 lakh, of which managers attribute 75% to the training (a new counting machine explains the rest). Compute the benefit–cost ratio and ROI.",
+          "steps": [
+            "Gross benefit = 14 + 10 = ₹24 lakh.",
+            "Benefit attributable to training = 75% × 24 = ₹18 lakh.",
+            "BCR = 18 ÷ 12 = 1.5.",
+            "ROI = (18 − 12) ÷ 12 × 100 = 50%."
+          ],
+          "answer": "Each rupee spent returned ₹1.50; ROI is 50%. Without isolating the machine's effect, ROI would be overstated at 100%."
+        }
+      ]
+    },
+    {
+      "key": "benefit",
+      "title": "Benefits of training",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "To the organisation",
+            "To the employee"
+          ],
+          "rows": [
+            [
+              "Higher productivity: more and better output",
+              "Better skills and knowledge; higher earnings"
+            ],
+            [
+              "Better quality; less waste and rework",
+              "Greater confidence and job satisfaction"
+            ],
+            [
+              "Fewer accidents; less damage to equipment",
+              "Safety"
+            ],
+            [
+              "Less supervision needed",
+              "Autonomy"
+            ],
+            [
+              "Lower absenteeism and turnover; higher morale",
+              "Career growth and promotion"
+            ],
+            [
+              "Flexibility and readiness for change and new technology",
+              "Employability"
+            ],
+            [
+              "A pool of people for higher jobs",
+              "Recognition"
+            ],
+            [
+              "Standardised methods; better customer service; compliance",
+              "Role clarity"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Learning outcome (Kraiger, Ford and Salas)",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Cognitive",
+              "Knowledge of products, rules, procedures"
+            ],
+            [
+              "Skill-based",
+              "Operating a system, negotiating, analysing a balance sheet"
+            ],
+            [
+              "Affective",
+              "Attitudes, motivation, confidence"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "design",
+      "title": "Getting outcomes: the training cycle",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Training needs analysis",
+              "Organisational, task and person analysis: who needs what, and why"
+            ],
+            [
+              "Design",
+              "Objectives, content, methods, sequence"
+            ],
+            [
+              "Delivery",
+              "On-the-job (coaching, job rotation, apprenticeship) or off-the-job (lectures, case studies, simulation, e-learning)"
+            ],
+            [
+              "Evaluation",
+              "Kirkpatrick's levels; ROI where justified"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Training is not always the answer",
+              "text": "Poor performance may come from faulty systems, tools or motivation; training cures only a lack of knowledge or skill."
+            },
+            {
+              "label": "Transfer",
+              "text": "Supported by the supervisor's involvement before and after, practice on real tasks, and follow-up."
+            },
+            {
+              "label": "Costs",
+              "text": "Direct costs and the cost of time away from work."
+            },
+            {
+              "label": "Other models",
+              "text": "CIRO (context, input, reaction, outcome: Warr, Bird and Rackham); CIPP (context, input, process, product: Stufflebeam)."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Learning (level 2)",
+            "definition": "Change in what the trainee knows or can do at the end of the course."
+          },
+          "b": {
+            "term": "Behaviour (level 3)",
+            "definition": "Change in what the trainee actually does back on the job."
+          },
+          "difference": "Capability versus application.",
+          "test": "A trainee can pass the test and still not use the skill.",
+          "common_error": "Treating a good post-test score as proof that the training worked."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Training outcome",
+            "definition": "What changed in the trainee: reaction, learning, behaviour."
+          },
+          "b": {
+            "term": "Organisational benefit",
+            "definition": "What changed in the organisation: results and ROI."
+          },
+          "difference": "Individual change versus business impact.",
+          "test": "Levels 1 to 3 are outcomes for people; levels 4 and 5 are benefits to the organisation.",
+          "common_error": "Reporting attendance and satisfaction scores as business benefit."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should every programme be evaluated up to ROI?",
+              "a": "No. ROI studies are costly. Phillips suggests evaluating all programmes at reaction level, most at learning, a sample at behaviour and results, and only a few large or strategic ones at ROI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Kirkpatrick's levels: reaction, learning, behaviour, results."
+            },
+            {
+              "angle": "ROI as the fifth level was added by Jack Phillips."
+            },
+            {
+              "angle": "Change in on-the-job behaviour is level 3."
+            },
+            {
+              "angle": "Feedback forms measure the reaction level."
+            },
+            {
+              "angle": "ROI = (benefits − costs) ÷ costs × 100."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

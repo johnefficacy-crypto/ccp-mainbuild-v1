@@ -1,0 +1,278 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-housing-finance-price-indices",
+  "title": "Housing finance and house price indices",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "8a64f844-7e04-436c-ab9a-5fa2e9ceb99d",
+    "microtopic_name": "Housing finance and house price indices"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Housing Bank Act, 1987, as amended by the Finance (No. 2) Act, 2019",
+    "RBI Master Direction: NBFC-Housing Finance Company (Reserve Bank) Directions, 2021",
+    "NHB RESIDEX methodology note",
+    "RBI Master Directions on Priority Sector Lending, 2025"
+  ],
+  "one_line": "Housing finance companies have been regulated by RBI since August 2019 while NHB supervises and refinances them; prices are tracked by NHB RESIDEX (50 cities, base 2017-18) and RBI's quarterly House Price Index.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nhb",
+      "prompt": "When was the National Housing Bank set up and who owns it?",
+      "answer": "9 July 1988 under the NHB Act, 1987; wholly owned by the Government of India since 2019.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "regulator",
+      "prompt": "Who regulates housing finance companies?",
+      "answer": "The Reserve Bank, since 9 August 2019; NHB continues to supervise them and handle grievances.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "hfc-test",
+      "prompt": "What asset test defines a housing finance company?",
+      "answer": "At least 60% of total assets in housing finance and at least 50% in housing finance for individuals.",
+      "section_key": "institutions"
+    },
+    {
+      "key": "residex",
+      "prompt": "What is NHB RESIDEX?",
+      "answer": "India's first official housing price index, launched in July 2007; it covers 50 cities quarterly with base year 2017-18.",
+      "section_key": "indices"
+    },
+    {
+      "key": "ltv",
+      "prompt": "What is the maximum loan-to-value ratio for a home loan up to ₹30 lakh?",
+      "answer": "90%; it is 80% for ₹30 lakh to ₹75 lakh and 75% above ₹75 lakh.",
+      "section_key": "norms"
+    },
+    {
+      "key": "psl",
+      "prompt": "Up to what amount is a home loan priority sector in the largest cities?",
+      "answer": "₹50 lakh in centres with population of 50 lakh and above, if the dwelling costs no more than ₹63 lakh.",
+      "section_key": "norms"
+    },
+    {
+      "key": "pmay",
+      "prompt": "What interest subsidy does PMAY-Urban 2.0 give?",
+      "answer": "4% on the first ₹8 lakh of a loan up to ₹25 lakh for a house valued up to ₹35 lakh; maximum ₹1.80 lakh.",
+      "section_key": "schemes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why housing finance is watched",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Housing is the largest asset most households own and home loans are the largest slice of bank retail credit. The sector has long linkages to steel, cement and construction jobs, and house prices affect household wealth, bank collateral and financial stability. Hence two questions for policy: who lends and under what rules, and how prices are measured."
+        }
+      ]
+    },
+    {
+      "key": "institutions",
+      "title": "Lenders and regulators",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Banks",
+              "text": "Largest source of home loans; home loans are a retail product with lower risk weights."
+            },
+            {
+              "label": "Housing finance companies (HFCs)",
+              "text": "A class of NBFC. An HFC must have **net owned funds of ₹20 crore**, and meet the principal business test: **60%** of total assets in housing finance and **50%** in housing loans to individuals."
+            },
+            {
+              "label": "National Housing Bank",
+              "text": "Set up **9 July 1988** under the NHB Act, 1987, as RBI's subsidiary; the Government acquired RBI's entire stake in **2019**. Functions: refinance to banks and HFCs, supervision of HFCs, and promotion (RESIDEX, the Urban Infrastructure Development Fund)."
+            },
+            {
+              "label": "Regulatory shift",
+              "text": "The Finance (No. 2) Act, 2019 moved **regulation** of HFCs from NHB to **RBI** with effect from **9 August 2019**. NHB keeps supervision and the grievance mechanism."
+            },
+            {
+              "label": "Buyer protection",
+              "text": "Real Estate (Regulation and Development) Act, 2016: State regulators, registration of projects, 70% of collections in an escrow account."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "norms",
+      "title": "Lending norms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Home loan size",
+            "Maximum loan-to-value"
+          ],
+          "rows": [
+            [
+              "Up to ₹30 lakh",
+              "90%"
+            ],
+            [
+              "Above ₹30 lakh and up to ₹75 lakh",
+              "80%"
+            ],
+            [
+              "Above ₹75 lakh",
+              "75%"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Centre (population)",
+            "Priority sector loan limit",
+            "Maximum cost of dwelling"
+          ],
+          "rows": [
+            [
+              "50 lakh and above",
+              "₹50 lakh",
+              "₹63 lakh"
+            ],
+            [
+              "10 lakh to below 50 lakh",
+              "₹45 lakh",
+              "₹57 lakh"
+            ],
+            [
+              "Below 10 lakh",
+              "₹35 lakh",
+              "₹44 lakh"
+            ]
+          ],
+          "caption": "Priority sector housing limits under the 2025 Master Directions."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A family buys a flat valued at ₹60 lakh in a city of 12 lakh people. What is the largest loan a bank may give, and would a loan of ₹44 lakh count as priority sector?",
+          "steps": [
+            "A loan between ₹30 lakh and ₹75 lakh has a loan-to-value cap of 80%.",
+            "Maximum loan = 80% of ₹60 lakh = ₹48 lakh.",
+            "Priority sector test for a centre of 10 to 50 lakh people: loan up to ₹45 lakh and dwelling cost up to ₹57 lakh.",
+            "The loan of ₹44 lakh is within ₹45 lakh, but the dwelling costs ₹60 lakh, above ₹57 lakh."
+          ],
+          "answer": "Up to ₹48 lakh can be lent; the ₹44 lakh loan is not priority sector because the dwelling cost exceeds the ceiling."
+        }
+      ]
+    },
+    {
+      "key": "indices",
+      "title": "House price indices",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Index",
+            "Compiler",
+            "Coverage and base",
+            "Data"
+          ],
+          "rows": [
+            [
+              "NHB RESIDEX",
+              "National Housing Bank",
+              "50 cities; base 2017-18 = 100; quarterly",
+              "HPI at Assessment Prices (valuations from lenders) and HPI at Market Prices for under-construction properties (developers)"
+            ],
+            [
+              "House Price Index (HPI)",
+              "Reserve Bank of India",
+              "All-India index from major cities; quarterly; revised series with base 2022-23 and wider city coverage introduced in 2025",
+              "Registered transaction prices from State registration authorities"
+            ],
+            [
+              "Residential Asset Price Monitoring Survey",
+              "Reserve Bank of India",
+              "Select cities; quarterly",
+              "Home loan data from banks and HFCs: loan-to-value and EMI-to-income ratios"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "NHB RESIDEX",
+            "definition": "NHB's index for 50 cities from lender valuations and developer quotes; base 2017-18."
+          },
+          "b": {
+            "term": "RBI House Price Index",
+            "definition": "RBI's index from registered sale transactions in major cities."
+          },
+          "difference": "RESIDEX uses assessed and quoted prices; RBI's HPI uses registration data.",
+          "test": "'Under-construction' and '50 cities' point to RESIDEX.",
+          "common_error": "Saying NHB still regulates housing finance companies."
+        }
+      ]
+    },
+    {
+      "key": "schemes",
+      "title": "Schemes and funds",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "PMAY-Urban 2.0",
+              "text": "September 2024: one crore urban houses in five years. Its **Interest Subsidy Scheme** gives **4%** subsidy on the first ₹8 lakh of loans up to ₹25 lakh for houses valued up to ₹35 lakh, to households with income up to ₹9 lakh; maximum **₹1.80 lakh** in five instalments."
+            },
+            {
+              "label": "SWAMIH",
+              "text": "Special Window for Affordable and Mid-Income Housing, 2019, ₹25,000 crore last-mile funding for stalled projects; a second fund of ₹15,000 crore was announced in Budget 2025-26."
+            },
+            {
+              "label": "Urban Infrastructure Development Fund",
+              "text": "2023, managed by NHB from priority sector shortfall, for tier 2 and tier 3 cities."
+            },
+            {
+              "label": "REITs",
+              "text": "Listed trusts that let small investors hold income-producing real estate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Regulator of HFCs since August 2019: RBI (distractor: NHB)."
+            },
+            {
+              "angle": "Base year and coverage of NHB RESIDEX: 2017-18; 50 cities."
+            },
+            {
+              "angle": "LTV cap for a ₹25 lakh home loan: 90% (distractors: 75%, 80%)."
+            },
+            {
+              "angle": "Minimum net owned funds for an HFC: ₹20 crore."
+            },
+            {
+              "angle": "Year NHB was set up: 1988 (Act of 1987)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

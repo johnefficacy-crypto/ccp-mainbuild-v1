@@ -1,0 +1,268 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fsa-insurance-act-investments-loans-commission",
+  "title": "Insurance Act: investments, loans and commission controls",
+  "subject": "financial-sector-acts",
+  "topic_ref": {
+    "topic_name": "Insurance Act, 1938",
+    "topic_id": "63d9cd92-8ca9-4888-b044-a99685b4aeba",
+    "microtopic_id": "cac1683b-2ec2-49dd-8b25-8b984b275bb6",
+    "microtopic_name": "Insurance Act — investments, loans and commission controls"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insurance Act, 1938 (as amended by the Insurance Laws (Amendment) Act, 2015 and the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025)",
+    "Insurance Act, 1938, Sections 27, 27E, 29, 30, 40, 40B, 40C and 41",
+    "IRDAI (Actuarial, Finance and Investment Functions of Insurers) Regulations, 2024",
+    "IRDAI (Expenses of Management, including Commission, of Insurers) Regulations, 2024"
+  ],
+  "one_line": "Since 5 February 2026 Section 27 leaves the investment pattern to IRDAI regulations; policyholders' funds cannot go abroad, loans to directors and officers are barred, and commission is paid only as regulations allow.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "s27-new",
+      "prompt": "What does Section 27 provide after the 2025 amendment?",
+      "answer": "IRDAI specifies by regulations the time, manner and other conditions of investment of an insurer's assets; Sections 27A to 27C are omitted from 5 February 2026.",
+      "section_key": "investments"
+    },
+    {
+      "key": "s27e",
+      "prompt": "What does Section 27E prohibit?",
+      "answer": "Investing policyholders' funds outside India, directly or indirectly.",
+      "section_key": "investments"
+    },
+    {
+      "key": "life-floor",
+      "prompt": "What is the government-securities floor for a life fund?",
+      "answer": "At least 25% in central government securities and at least 50% in government and other approved securities together; now set in IRDAI regulations.",
+      "section_key": "investments"
+    },
+    {
+      "key": "s29",
+      "prompt": "To whom may an insurer not lend under Section 29?",
+      "answer": "Its directors, managers, actuaries, auditors and officers, and firms or companies in which they are interested; a loan within the surrender value of the borrower's own policy is allowed.",
+      "section_key": "loans"
+    },
+    {
+      "key": "s40",
+      "prompt": "Who can be paid commission for procuring insurance business?",
+      "answer": "Only an insurance agent or an insurance intermediary, and only in the manner specified by IRDAI regulations (Section 40).",
+      "section_key": "commission"
+    },
+    {
+      "key": "s41",
+      "prompt": "What is the penalty for giving or taking a rebate under Section 41?",
+      "answer": "Up to ₹10 lakh.",
+      "section_key": "commission"
+    },
+    {
+      "key": "s30",
+      "prompt": "Who bears a loss caused by a breach of the investment or loan sections?",
+      "answer": "Every director, manager or officer knowingly party to the breach, jointly and severally (Section 30).",
+      "section_key": "loans"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why the Act controls the money",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An insurer holds premiums for years before claims fall due. Part II of the Insurance Act therefore controls three outflows: where **assets are invested** (Sections 27 to 27E), who may **borrow from the insurer** (Sections 29 and 30), and how much goes to **agents and expenses** (Sections 40 to 41). Since 2015 the numbers have moved out of the Act into IRDAI regulations. See the insurance note on investment of insurance funds for exposure limits and practice; this note covers the statute."
+        }
+      ]
+    },
+    {
+      "key": "investments",
+      "title": "Investment of assets (Sections 27 to 27E)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Before 5 February 2026",
+            "Now"
+          ],
+          "rows": [
+            [
+              "Section 27",
+              "Fixed percentages in government and approved securities in the Act itself",
+              "Substituted: IRDAI specifies by regulations the **time, manner and other conditions** of investment of assets"
+            ],
+            [
+              "Sections 27A to 27C",
+              "Lists of approved investments; a bar on investing in **private limited companies**",
+              "**Omitted** by the 2025 Act"
+            ],
+            [
+              "Section 27E",
+              "No investment of policyholders' funds outside India",
+              "Unchanged"
+            ]
+          ],
+          "caption": "Change made by the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025"
+        },
+        {
+          "type": "paragraph",
+          "text": "The familiar floors survive in the regulations. A **life fund** keeps at least **25%** in central government securities and at least **50%** in government and other approved securities taken together. A **general insurer** keeps at least **20%** and **30%** respectively."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "life-gsec-floor",
+              "claim": "Minimum investment of a life fund in central government securities; and in government plus other approved securities",
+              "value": "25%; 50%",
+              "as_of": "2024-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "general-gsec-floor",
+              "claim": "Minimum investment of a general insurer in central government securities; and in government plus other approved securities",
+              "value": "20%; 30%",
+              "as_of": "2024-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "loans",
+      "title": "Loans and liability (Sections 29, 30)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Barred borrowers",
+              "text": "Under **Section 29** an insurer cannot grant loans or temporary advances, on hypothecation of property, personal security or otherwise, to any **director, manager, actuary, auditor or officer**, or to a firm or company in which such a person is a director, manager, actuary, officer or partner."
+            },
+            {
+              "label": "Policy loans",
+              "text": "A loan on the security of a policy on which the insurer bears the risk, issued on the borrower's own life and **within its surrender value**, is permitted."
+            },
+            {
+              "label": "Employees",
+              "text": "Loans to full-time employees are allowed only under a scheme approved by the board, as regulations permit."
+            },
+            {
+              "label": "Agents",
+              "text": "A temporary advance to an insurance agent is allowed only to help the agent's work and must not exceed the **renewal commission the agent earned in the preceding year**."
+            },
+            {
+              "label": "Section 30",
+              "text": "If a breach of the investment or loan provisions causes loss to the insurer or policyholders, every **director, manager or officer knowingly party** to it is **jointly and severally liable** to make good the loss, apart from any penalty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "commission",
+      "title": "Commission, expenses and rebates (Sections 40 to 41)",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Section 40",
+              "text": "No person may be paid **commission or remuneration for soliciting or procuring insurance business** except an **insurance agent or an insurance intermediary**, and only in the manner specified by regulations. Before 2015 the Act itself capped agents' commission as percentages of premium."
+            },
+            {
+              "label": "Sections 40B and 40C",
+              "text": "A life insurer and a general or health insurer cannot spend more on **expenses of management**, commission included, than the limits IRDAI specifies by regulations."
+            },
+            {
+              "label": "Section 41",
+              "text": "No person may offer, and no policyholder may accept, any **rebate** of commission or premium as an inducement to take, renew or continue a policy, except a rebate shown in the insurer's published prospectus or tables. Penalty: up to **₹10 lakh** (it was ₹500 before 2015)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "eom-general",
+              "claim": "Limit on expenses of management of a general insurer; and of a standalone health insurer, as a share of gross premium written in India",
+              "value": "30%; 35%",
+              "as_of": "2024-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI"
+            },
+            {
+              "key": "rebate-penalty",
+              "claim": "Maximum penalty for offering or accepting a rebate (Section 41)",
+              "value": "₹10 lakh",
+              "as_of": "2014-12-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "IRDAI"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An agent earns ₹40,000 first-year commission on a ₹1 lakh premium. To close the sale, the agent pays ₹10,000 of it to the customer. The insurer's prospectus offers no such discount. What follows?",
+          "steps": [
+            "Passing back part of the commission as an inducement to take a policy is a rebate under Section 41.",
+            "The exception does not apply: the rebate is not in the published prospectus or tables.",
+            "Both the person giving and the person accepting the rebate contravene the section."
+          ],
+          "answer": "Each is liable to a penalty of up to ₹10 lakh under Section 41."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Commission (Section 40)",
+            "definition": "Payment by the insurer to an agent or intermediary for procuring business, within limits set by regulations."
+          },
+          "b": {
+            "term": "Rebate (Section 41)",
+            "definition": "Passing part of the commission or premium back to the policyholder as an inducement; prohibited."
+          },
+          "difference": "Commission flows insurer to agent; a rebate flows on to the customer.",
+          "test": "Who ends up with the money: the agent or the policyholder?",
+          "common_error": "Treating a discount printed in the insurer's prospectus as an illegal rebate."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Section 27E bars investment of policyholders' funds outside India (distractors: in equities, in private companies, in infrastructure)."
+            },
+            {
+              "angle": "Life fund floor in central government securities: 25% (distractors: 20%, 30%, 50%)."
+            },
+            {
+              "angle": "Penalty for rebating under Section 41: up to ₹10 lakh (distractors: ₹500, ₹1 lakh, ₹1 crore)."
+            },
+            {
+              "angle": "Loan allowed to a director: only against the director's own policy within surrender value."
+            },
+            {
+              "angle": "After the 2015 amendment, commission limits are set by IRDAI regulations, not in the Act (distractor: fixed at 35% of first-year premium)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

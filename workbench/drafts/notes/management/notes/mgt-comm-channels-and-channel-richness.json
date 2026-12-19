@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-comm-channels-and-channel-richness",
+  "title": "Communication channels and channel richness",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Communication",
+    "topic_id": "428cf324-6bf9-4ac9-a1e4-b90bc9b4e019",
+    "microtopic_id": "eee49054-ca21-469d-8da7-7386c4e8e6fd",
+    "microtopic_name": "Communication channels and channel richness"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Daft and Lengel (1986), 'Organizational Information Requirements, Media Richness and Structural Design', Management Science",
+    "Lengel and Daft (1988), 'The Selection of Communication Media as an Executive Skill', Academy of Management Executive",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Channel richness is the amount of information a medium can carry in one episode: face-to-face talk is richest and impersonal bulletins leanest. Non-routine, ambiguous messages need rich channels; routine ones suit lean channels.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define channel richness.",
+      "answer": "The amount of information that can be transmitted during a communication episode.",
+      "section_key": "richness"
+    },
+    {
+      "key": "who",
+      "prompt": "Who proposed media richness theory?",
+      "answer": "Richard Daft and Robert Lengel (1984, 1986).",
+      "section_key": "richness"
+    },
+    {
+      "key": "richest",
+      "prompt": "Which channel is the richest?",
+      "answer": "Face-to-face conversation.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "leanest",
+      "prompt": "Which channels are the leanest?",
+      "answer": "Impersonal written documents: bulletins, formal reports, numeric printouts.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "criteria",
+      "prompt": "Name three features of a rich channel.",
+      "answer": "Handles multiple cues at once, gives rapid feedback, is personal; also uses natural language.",
+      "section_key": "richness"
+    },
+    {
+      "key": "match",
+      "prompt": "Which messages need rich channels?",
+      "answer": "Non-routine, complex, ambiguous or emotional messages.",
+      "section_key": "match"
+    },
+    {
+      "key": "formal",
+      "prompt": "Distinguish formal and informal channels.",
+      "answer": "Formal channels follow the official structure; informal channels (the grapevine) arise from social relations.",
+      "section_key": "channels"
+    }
+  ],
+  "sections": [
+    {
+      "key": "channels",
+      "title": "Communication channels",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **channel** is the **medium through which a message travels** from sender to receiver. The sender chooses it."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Classification",
+            "Types"
+          ],
+          "rows": [
+            [
+              "By officialdom",
+              "**Formal**: established by the organisation, follows the authority chain, carries work-related messages. **Informal**: spontaneous, personal or social: the grapevine"
+            ],
+            [
+              "By direction",
+              "Downward, upward, lateral, diagonal"
+            ],
+            [
+              "By form",
+              "Oral, written, non-verbal, electronic"
+            ],
+            [
+              "By network",
+              "Chain, wheel, circle, all-channel"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "richness",
+      "title": "Channel richness",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Richard Daft and Robert Lengel's media richness theory** holds that channels **differ in their capacity to convey information**. A channel is **rich** to the extent that it can:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Handle multiple cues simultaneously",
+              "text": "Words, tone, facial expression, gesture, posture."
+            },
+            {
+              "label": "Facilitate rapid feedback",
+              "text": "Verbal and non-verbal, so that misunderstanding is corrected at once."
+            },
+            {
+              "label": "Be very personal",
+              "text": "Being physically present; the message is tailored to the receiver."
+            },
+            {
+              "label": "Use natural language",
+              "text": "Varied, conversational language, not only numbers."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Rich channels reduce **equivocality** (ambiguity: several possible interpretations). Lean channels handle **uncertainty** (lack of information) efficiently when the meaning is already clear."
+        }
+      ]
+    },
+    {
+      "key": "hierarchy",
+      "title": "The hierarchy of channels",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Rank",
+            "Channel",
+            "Richness",
+            "Why"
+          ],
+          "rows": [
+            [
+              "1",
+              "Face-to-face conversation",
+              "Highest",
+              "All cues, immediate feedback, personal presence"
+            ],
+            [
+              "2",
+              "Video conference",
+              "High",
+              "Sight and sound, but less presence"
+            ],
+            [
+              "3",
+              "Telephone conversation",
+              "Moderately high",
+              "Voice cues and quick feedback; no visual cues"
+            ],
+            [
+              "4",
+              "Voice mail; live chat",
+              "Moderate",
+              "Voice or speed, but limited cues"
+            ],
+            [
+              "5",
+              "E-mail, personal letters and memos",
+              "Low",
+              "Addressed to a person; slow feedback; words only"
+            ],
+            [
+              "6",
+              "Formal reports, bulletins, notices, flyers",
+              "Lowest",
+              "Impersonal, one-way, no feedback"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Numeric documents such as computer printouts are placed at the very bottom."
+        }
+      ]
+    },
+    {
+      "key": "match",
+      "title": "Matching channel to message",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Message",
+            "Rich channel",
+            "Lean channel"
+          ],
+          "rows": [
+            [
+              "Non-routine, complex, ambiguous, emotional",
+              "**Effective**",
+              "Fails: too few cues; misunderstanding"
+            ],
+            [
+              "Routine, simple, clear",
+              "Wasteful: too many cues; noise",
+              "**Effective** and economical"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Suitable channel"
+          ],
+          "rows": [
+            [
+              "Announcing a merger or layoffs",
+              "Face-to-face meetings, then written detail"
+            ],
+            [
+              "Resolving a conflict between two managers",
+              "Face-to-face"
+            ],
+            [
+              "Explaining a complex new strategy",
+              "Meeting or video conference"
+            ],
+            [
+              "Routine price list update",
+              "E-mail or bulletin"
+            ],
+            [
+              "Monthly sales figures",
+              "Report"
+            ],
+            [
+              "Quick factual query",
+              "Telephone or chat"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A chief executive must (a) tell 2,000 employees across five cities that the company is being restructured and some roles will change; (b) circulate the holiday list for next year; (c) resolve a dispute between the heads of sales and production over delivery promises. Select channels using media richness.",
+          "steps": [
+            "(a) Non-routine and emotional: town-hall meetings in each city or a live video address with questions, followed by managers' face-to-face team briefings and a written FAQ.",
+            "(b) Routine and unambiguous: e-mail or notice board.",
+            "(c) Ambiguous and interpersonal: a face-to-face meeting of the three."
+          ],
+          "answer": "Rich channels for (a) and (c); a lean channel for (b). Using e-mail for (a) would invite rumour and resentment; calling a meeting for (b) would waste time."
+        },
+        {
+          "type": "paragraph",
+          "text": "Research finds that **high-performing managers are more media-sensitive**: they match richness to the ambiguity of the message more often than low performers."
+        }
+      ]
+    },
+    {
+      "key": "more",
+      "title": "Other factors and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Other factors in choosing a channel",
+              "text": "Speed needed, cost, need for a record, number and location of receivers, confidentiality, the receiver's preference, organisational culture."
+            },
+            {
+              "label": "Trade-off",
+              "text": "Rich channels are slow to reach many people and leave no record; lean channels are fast, cheap and permanent."
+            },
+            {
+              "label": "Combination",
+              "text": "Important messages often need both: a meeting for understanding, a document for reference."
+            },
+            {
+              "label": "Newer media",
+              "text": "Later theories (channel expansion, media synchronicity) note that with experience people can convey rich meaning through lean media such as e-mail and chat."
+            },
+            {
+              "label": "Symbolic meaning",
+              "text": "The channel itself sends a message: a personal visit signals importance; a form letter signals routine."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rich channel",
+            "definition": "Many cues, fast feedback, personal: face-to-face, video."
+          },
+          "b": {
+            "term": "Lean channel",
+            "definition": "Few cues, slow or no feedback, impersonal: reports, bulletins."
+          },
+          "difference": "Capacity to carry meaning.",
+          "test": "The more ambiguous the message, the richer the channel should be.",
+          "common_error": "Believing the richest channel is always the best."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Formal channel",
+            "definition": "Prescribed by the organisation; official."
+          },
+          "b": {
+            "term": "Informal channel",
+            "definition": "Arises from personal relationships; the grapevine."
+          },
+          "difference": "Official versus spontaneous.",
+          "test": "A circular is formal; canteen talk is informal.",
+          "common_error": "Equating informal with oral: formal communication can be oral too."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is e-mail a rich or a lean channel?",
+              "a": "Lean. It carries words only and feedback is delayed, which is why sensitive or complex matters handled by e-mail are so often misunderstood."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Face-to-face conversation is the richest communication channel."
+            },
+            {
+              "angle": "Formal reports and bulletins are the leanest channels."
+            },
+            {
+              "angle": "Media richness theory: Daft and Lengel."
+            },
+            {
+              "angle": "Non-routine messages require rich channels."
+            },
+            {
+              "angle": "Channel richness is the amount of information transmitted in a communication episode."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

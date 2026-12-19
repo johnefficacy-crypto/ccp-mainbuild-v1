@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-inflation-phillips-curve-short-long-run",
+  "title": "Phillips curve: short run and long run",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Inflation & Business Cycles",
+    "topic_id": "94e6b2d7-c1e4-413d-a045-224294ce7443",
+    "microtopic_id": "38570226-9451-435b-a9ee-ee5b19c91fec",
+    "microtopic_name": "Phillips curve — short run and long run"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Phillips, A.W. (1958), Economica",
+    "Samuelson and Solow (1960), American Economic Review",
+    "Friedman (1968), 'The Role of Monetary Policy'; Phelps (1967)",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Mankiw, Macroeconomics)"
+  ],
+  "one_line": "The short-run Phillips curve trades lower unemployment for higher inflation; once expectations adjust, the long-run curve is vertical at the natural rate, so the trade-off disappears.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "original",
+      "prompt": "What did A.W. Phillips find in 1958?",
+      "answer": "An inverse relation between the rate of change of money wages and unemployment in the UK, 1861–1957.",
+      "section_key": "origin"
+    },
+    {
+      "key": "srpc",
+      "prompt": "What does the short-run Phillips curve show?",
+      "answer": "A negative relation between inflation and unemployment for given inflation expectations.",
+      "section_key": "short-run"
+    },
+    {
+      "key": "lrpc",
+      "prompt": "What is the shape of the long-run Phillips curve?",
+      "answer": "Vertical at the natural rate of unemployment.",
+      "section_key": "long-run"
+    },
+    {
+      "key": "who",
+      "prompt": "Who introduced the expectations-augmented Phillips curve?",
+      "answer": "Milton Friedman and Edmund Phelps, in 1967–68.",
+      "section_key": "long-run"
+    },
+    {
+      "key": "shift",
+      "prompt": "What shifts the short-run Phillips curve?",
+      "answer": "A change in expected inflation or a supply shock.",
+      "section_key": "short-run"
+    },
+    {
+      "key": "nairu",
+      "prompt": "What is the NAIRU?",
+      "answer": "The non-accelerating inflation rate of unemployment: the rate at which inflation is stable.",
+      "section_key": "long-run"
+    },
+    {
+      "key": "rational",
+      "prompt": "What do rational expectations imply for the trade-off?",
+      "answer": "Anticipated policy has no effect on unemployment even in the short run (Lucas, Sargent).",
+      "section_key": "long-run"
+    }
+  ],
+  "sections": [
+    {
+      "key": "origin",
+      "title": "Origin",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**A.W. Phillips (1958)** plotted UK data for 1861–1957 and found that **money wages rose faster when unemployment was low**. **Samuelson and Solow (1960)** restated it as a relation between **price inflation and unemployment** and presented it as a **menu of choices** for policymakers: lower unemployment could be bought with higher inflation."
+        }
+      ]
+    },
+    {
+      "key": "short-run",
+      "title": "The short-run curve",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **short-run Phillips curve (SRPC)** slopes downward. When demand rises, firms hire more workers, labour markets tighten, wages and prices rise faster. The curve is drawn for a **given expected rate of inflation**."
+        },
+        {
+          "type": "formula",
+          "label": "Expectations-augmented Phillips curve",
+          "latex": "\\pi = \\pi^e - \\beta\\,(u - u_n) + \\varepsilon"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "π and πᵉ",
+              "definition": "Actual and expected inflation."
+            },
+            {
+              "term": "u and uₙ",
+              "definition": "Actual unemployment and the natural rate."
+            },
+            {
+              "term": "β",
+              "definition": "How strongly inflation responds to the unemployment gap."
+            },
+            {
+              "term": "ε",
+              "definition": "A supply shock, such as an oil price rise."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A change in **expected inflation** or a **supply shock** shifts the whole SRPC up or down. A move along the curve comes from a change in aggregate demand."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Suppose π = πᵉ − 0.5(u − 5). Expected inflation is 4%. What is inflation when unemployment is 3%? What unemployment gives inflation of 4%?",
+          "steps": [
+            "At u = 3: π = 4 − 0.5(3 − 5) = 4 + 1 = 5%.",
+            "For π = 4 = πᵉ: u − 5 = 0, so u = 5%."
+          ],
+          "answer": "Inflation is 5% at 3% unemployment; inflation equals expectations only at the natural rate of 5%."
+        }
+      ]
+    },
+    {
+      "key": "long-run",
+      "title": "The long-run curve",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Friedman (1968)** and **Phelps (1967)** argued that the trade-off is temporary. Workers care about **real wages**. If policy pushes unemployment below the natural rate, inflation rises; workers then revise their expectations and demand higher money wages; real wages return to their old level and so does unemployment, but at a **higher rate of inflation**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Unemployment",
+            "Inflation",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "Start",
+              "5% (natural rate)",
+              "4% = expected",
+              "Equilibrium"
+            ],
+            [
+              "Demand stimulus",
+              "3%",
+              "5%",
+              "Move up along the SRPC; inflation exceeds expectations"
+            ],
+            [
+              "Expectations adjust to 5%",
+              "5%",
+              "5%",
+              "SRPC shifts up; unemployment returns to the natural rate"
+            ],
+            [
+              "To hold 3% again",
+              "3%",
+              "6%, then higher",
+              "Inflation must keep accelerating"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Long-run Phillips curve",
+              "text": "**Vertical at the natural rate**: no permanent trade-off between inflation and unemployment."
+            },
+            {
+              "label": "Accelerationist hypothesis",
+              "text": "Keeping unemployment below the natural rate requires ever-rising inflation."
+            },
+            {
+              "label": "NAIRU",
+              "text": "The unemployment rate consistent with stable inflation."
+            },
+            {
+              "label": "Rational expectations",
+              "text": "Lucas and Sargent: if people foresee policy, expectations adjust at once and even the short-run trade-off vanishes for anticipated policy. Only surprises matter."
+            },
+            {
+              "label": "Evidence",
+              "text": "The stagflation of the 1970s, with high inflation and high unemployment together, discredited the stable trade-off."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Short-run Phillips curve",
+            "definition": "Downward-sloping; a trade-off exists while expected inflation is fixed."
+          },
+          "b": {
+            "term": "Long-run Phillips curve",
+            "definition": "Vertical at the natural rate; no trade-off once expectations adjust."
+          },
+          "difference": "Expectations are fixed in the short run and fully adjusted in the long run.",
+          "test": "Has expected inflation caught up with actual inflation? Then you are on the long-run curve.",
+          "common_error": "Saying higher inflation permanently lowers unemployment."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy lessons",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disinflation is costly",
+              "text": "Reducing inflation requires a period of unemployment above the natural rate. The **sacrifice ratio** is the percentage of annual output lost per percentage point fall in inflation."
+            },
+            {
+              "label": "Credibility helps",
+              "text": "If the central bank's target is believed, expectations fall quickly and the output cost is smaller. This is the case for **inflation targeting** and central bank independence."
+            },
+            {
+              "label": "Anchored expectations",
+              "text": "With well-anchored expectations the curve appears flat: inflation responds little to unemployment."
+            },
+            {
+              "label": "Lowering the natural rate",
+              "text": "Needs supply-side measures such as training and better job matching, not demand stimulus."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the Phillips curve apply to India?",
+              "a": "Studies, including by RBI, find a short-run relation between the output gap and core inflation in India, but it is weak and often swamped by food and fuel supply shocks. Unemployment data are less suited, so the output gap is used instead."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Phillips curve shows the relation between inflation and unemployment."
+            },
+            {
+              "angle": "The long-run Phillips curve is vertical at the natural rate of unemployment."
+            },
+            {
+              "angle": "The expectations-augmented Phillips curve is due to Friedman and Phelps."
+            },
+            {
+              "angle": "The original Phillips curve related wage inflation to unemployment."
+            },
+            {
+              "angle": "A rise in expected inflation shifts the short-run Phillips curve upward."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

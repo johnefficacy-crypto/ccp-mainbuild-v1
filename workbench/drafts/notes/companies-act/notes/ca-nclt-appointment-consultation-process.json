@@ -1,0 +1,311 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ca-nclt-appointment-consultation-process",
+  "title": "Appointment consultation process",
+  "subject": "companies-act",
+  "topic_ref": {
+    "topic_name": "Ch. XXVII — NCLT & Appellate Tribunal",
+    "topic_id": "0d17e694-5bc4-4f14-8886-72372814f2ad",
+    "microtopic_id": "309ce6a3-b01e-4797-bd1a-11ce5e84663e",
+    "microtopic_name": "Appointment consultation process"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (as amended up to the Companies (Amendment) Act, 2020), ss. 412, 417",
+    "Companies (Amendment) Act, 2017",
+    "Tribunals Reforms Act, 2021",
+    "Madras Bar Association v. Union of India (Supreme Court, 2015)"
+  ],
+  "one_line": "The NCLT President and the NCLAT Chairperson and Judicial Members are appointed after consulting the Chief Justice of India; other members on a Selection Committee's recommendation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "cji",
+      "prompt": "Who is appointed after consultation with the Chief Justice of India?",
+      "answer": "The President of the Tribunal, and the Chairperson and Judicial Members of the Appellate Tribunal.",
+      "section_key": "rule"
+    },
+    {
+      "key": "committee",
+      "prompt": "Who is appointed on the Selection Committee's recommendation?",
+      "answer": "Members of the Tribunal and Technical Members of the Appellate Tribunal.",
+      "section_key": "rule"
+    },
+    {
+      "key": "members",
+      "prompt": "Who are the four members of the Selection Committee?",
+      "answer": "The Chief Justice of India or his nominee (Chairperson); a senior Supreme Court Judge or High Court Chief Justice; the Secretaries of Corporate Affairs and of Law and Justice.",
+      "section_key": "committee"
+    },
+    {
+      "key": "casting",
+      "prompt": "Who has the casting vote?",
+      "answer": "The Chairperson of the Selection Committee, on an equality of votes.",
+      "section_key": "committee"
+    },
+    {
+      "key": "convener",
+      "prompt": "Who is the convener?",
+      "answer": "The Secretary, Ministry of Corporate Affairs.",
+      "section_key": "committee"
+    },
+    {
+      "key": "who",
+      "prompt": "Who makes the appointments?",
+      "answer": "The Central Government.",
+      "section_key": "rule"
+    },
+    {
+      "key": "remove",
+      "prompt": "Whom must the Central Government consult before removing a Member?",
+      "answer": "The Chief Justice of India.",
+      "section_key": "committee"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rule",
+      "title": "Section 412(1) and (2)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Office",
+            "Process"
+          ],
+          "rows": [
+            [
+              "**President of the Tribunal**",
+              "Appointed **after consultation with the Chief Justice of India**"
+            ],
+            [
+              "**Chairperson of the Appellate Tribunal**",
+              "Appointed after consultation with the Chief Justice of India"
+            ],
+            [
+              "**Judicial Members of the Appellate Tribunal**",
+              "Appointed after consultation with the Chief Justice of India"
+            ],
+            [
+              "**Members of the Tribunal** (Judicial and Technical)",
+              "Appointed **on the recommendation of a Selection Committee**"
+            ],
+            [
+              "**Technical Members of the Appellate Tribunal**",
+              "Appointed on the recommendation of the Selection Committee"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In every case the appointing authority is the **Central Government**, by notification. The consultation and the committee secure **judicial primacy** in choosing those who will exercise powers formerly held by High Courts."
+        }
+      ]
+    },
+    {
+      "key": "committee",
+      "title": "The Selection Committee (s.412(2) to (5))",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Member",
+            "Capacity"
+          ],
+          "rows": [
+            [
+              "(a) **Chief Justice of India or his nominee**",
+              "**Chairperson**"
+            ],
+            [
+              "(b) A **senior Judge of the Supreme Court or a Chief Justice of a High Court**",
+              "Member"
+            ],
+            [
+              "(c) **Secretary in the Ministry of Corporate Affairs**",
+              "Member"
+            ],
+            [
+              "(d) **Secretary in the Ministry of Law and Justice**",
+              "Member"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Casting vote: s.412(2A)",
+              "text": "Where there is an **equality of votes** in a meeting of the Selection Committee, the **Chairperson shall have a casting vote**."
+            },
+            {
+              "label": "Convener: s.412(3)",
+              "text": "The **Secretary, Ministry of Corporate Affairs**."
+            },
+            {
+              "label": "Procedure: s.412(4)",
+              "text": "The committee **determines its own procedure** for recommending persons."
+            },
+            {
+              "label": "Saving: s.412(5)",
+              "text": "No appointment is invalid merely by reason of any **vacancy or defect** in the constitution of the committee."
+            },
+            {
+              "label": "Removal: s.417",
+              "text": "The Central Government may remove a President, Chairperson or Member only **after consultation with the Chief Justice of India**, and for misbehaviour or incapacity only after an inquiry by a Supreme Court Judge he nominates."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Version",
+            "Composition of the Selection Committee"
+          ],
+          "rows": [
+            [
+              "Section 412 as enacted in 2013",
+              "Five members: the Chief Justice of India or nominee, a senior Supreme Court Judge or High Court Chief Justice, and **three** Secretaries (Corporate Affairs, Law and Justice, and Finance)"
+            ],
+            [
+              "After *Madras Bar Association* (2015)",
+              "Struck down: the executive outnumbered the judiciary. The Court required **two judicial and two executive members**, with a **casting vote** for the Chief Justice of India or his nominee"
+            ],
+            [
+              "After the Companies (Amendment) Act, 2017",
+              "Four members as tabled above, with the casting vote in s.412(2A)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "reform",
+      "title": "Search-cum-Selection Committee under the 2021 Act",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Tribunals Reforms Act, 2021** provides a common mechanism for specified tribunals, including the NCLT and NCLAT."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Matter",
+            "Provision of the 2021 Act"
+          ],
+          "rows": [
+            [
+              "Chairperson of the committee",
+              "The **Chief Justice of India or a Judge of the Supreme Court nominated by him**, with a **casting vote**"
+            ],
+            [
+              "Members",
+              "**Two Secretaries** to the Government of India nominated by the Central Government; and the **sitting or outgoing Chairperson** of the tribunal (or a retired Supreme Court Judge or retired High Court Chief Justice in specified cases)"
+            ],
+            [
+              "Member-Secretary",
+              "The **Secretary of the parent Ministry**, without a vote"
+            ],
+            [
+              "Recommendation",
+              "A **panel of two names** for each post; the Central Government to decide **preferably within three months**"
+            ],
+            [
+              "Tenure",
+              "Four years; minimum age fifty"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Several of these features, notably the panel of two names, the four-year tenure and the minimum age, repeated provisions the Supreme Court had struck down in its July 2021 *Madras Bar Association* judgment, and were challenged again. For questions on the Companies Act, the scheme of **s.412** is what is tested."
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Illustration",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Identify the process under s.412 for each vacancy: (a) President of the NCLT; (b) a Technical Member of the NCLT; (c) a Judicial Member of the NCLT; (d) a Judicial Member of the NCLAT; (e) a Technical Member of the NCLAT. In the Selection Committee, the two judicial members favour candidate X and the two Secretaries favour candidate Y: who is recommended?",
+          "steps": [
+            "(a) Consultation with the Chief Justice of India.",
+            "(b) Selection Committee.",
+            "(c) Selection Committee: all Members of the Tribunal, judicial or technical.",
+            "(d) Consultation with the Chief Justice of India.",
+            "(e) Selection Committee.",
+            "Tie of two against two: the Chairperson of the committee, the Chief Justice of India or his nominee, has the casting vote: candidate X."
+          ],
+          "answer": "Consultation for (a) and (d); Selection Committee for (b), (c) and (e); X is recommended on the casting vote."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Consultation with the CJI",
+            "definition": "For the two heads and for NCLAT Judicial Members."
+          },
+          "b": {
+            "term": "Selection Committee",
+            "definition": "For all NCLT Members and for NCLAT Technical Members."
+          },
+          "difference": "Direct consultation versus a four-member committee.",
+          "test": "An NCLT Judicial Member goes through the committee; an NCLAT Judicial Member does not.",
+          "common_error": "Saying all Judicial Members are appointed in consultation with the Chief Justice of India."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Convener",
+            "definition": "Secretary, Ministry of Corporate Affairs; organises the committee."
+          },
+          "b": {
+            "term": "Chairperson of the committee",
+            "definition": "Chief Justice of India or his nominee; holds the casting vote."
+          },
+          "difference": "Administrative role versus presiding role.",
+          "test": "Both are members with a vote; only the Chairperson breaks a tie.",
+          "common_error": "Giving the casting vote to the convener."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the Chief Justice of India's view binding in the consultation?",
+              "a": "The section says 'after consultation', not 'with the concurrence'. The Supreme Court's tribunal judgments, however, stress primacy of the judiciary in such appointments, and in practice appointments follow the judicial recommendation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "President of the NCLT is appointed after consultation with the Chief Justice of India."
+            },
+            {
+              "angle": "Chairperson and Judicial Members of the NCLAT: after consultation with the Chief Justice of India."
+            },
+            {
+              "angle": "Members of the NCLT and Technical Members of the NCLAT: on the Selection Committee's recommendation."
+            },
+            {
+              "angle": "The Selection Committee is chaired by the Chief Justice of India or his nominee."
+            },
+            {
+              "angle": "The convener is the Secretary, Ministry of Corporate Affairs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

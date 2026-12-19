@@ -1,0 +1,1056 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ibps-specialist-officer-so",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "IBPS SO 2026",
+    "expected_notification_date": "2026-07-01"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-ibps-specialist-officer-so/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-ibps-specialist-officer-so/2026.txt",
+    "title": "IBPS CRP SPL-XVI — Common Recruitment Process for Specialist Officers (Scale I) in Participating Banks (vacancies 2027-28)",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "it-officer",
+      "availability": "offered",
+      "vacancy_count": 301,
+      "create_if_missing": {
+        "name": "IT Officer (Scale I)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "agricultural-field-officer",
+      "availability": "offered",
+      "vacancy_count": 190,
+      "create_if_missing": {
+        "name": "Agricultural Field Officer (Scale I)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "rajbhasha-adhikari",
+      "availability": "offered",
+      "vacancy_count": 89,
+      "create_if_missing": {
+        "name": "Rajbhasha Adhikari (Scale I)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "law-officer",
+      "availability": "offered",
+      "vacancy_count": 105,
+      "create_if_missing": {
+        "name": "Law Officer (Scale I)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "hr-personnel-officer",
+      "availability": "offered",
+      "vacancy_count": 60,
+      "create_if_missing": {
+        "name": "HR/Personnel Officer (Scale I)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "marketing-officer",
+      "availability": "offered",
+      "vacancy_count": 0,
+      "create_if_missing": {
+        "name": "Marketing Officer (Scale I)",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(iv) a Tibetan Refugee who came over to India before 1 st January 1962 with the intention of",
+      "clause_ref": "Para B.I",
+      "explainer": "Indian citizens may apply, and so may subjects of Nepal or Bhutan, Tibetan refugees who came before 1 January 1962, and people of Indian origin who migrated from the listed countries. Everyone except Indian citizens needs a Government of India certificate of eligibility.",
+      "worked_example": "Pema, General, a subject of Bhutan with a certificate of eligibility, may apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-07-02",
+        "born_on_or_before": "2006-07-01",
+        "age_as_on": "2026-07-01"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "A candidate must have been born not earlier than 02.07.1996 and not later than 01 .07.2006",
+      "clause_ref": "Para B.II",
+      "explainer": "You must be 20 to 30 on 1 July 2026: born from 2 July 1996 to 1 July 2006, both days included. The same limits apply to all six posts. The relaxations below raise the upper limit.",
+      "worked_example": "Anil, General, born 2 July 1996, is eligible; born 1 July 1996 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non- creamy layer) 3 years",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "SC candidates get 5 extra years, whether or not the post has SC vacancies.",
+      "worked_example": "A SC candidate born 2 July 1991 is eligible; born 1 July 1991 is not."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non- creamy layer) 3 years",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "ST candidates get 5 extra years, whether or not the post has ST vacancies.",
+      "worked_example": "A ST candidate born 2 July 1991 is eligible; born 1 July 1991 is not."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "1 Scheduled Caste/Scheduled Tribe 5 years 2 Other Backward Classes (Non- creamy layer) 3 years",
+      "clause_ref": "Para B.II, relaxation table",
+      "explainer": "OBC (non-creamy layer) candidates get 3 extra years, whether or not the post has OBC vacancies.",
+      "worked_example": "A OBC candidate born 2 July 1993 is eligible; born 1 July 1993 is not."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "general",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 10 years in all for General PwBD candidates.",
+      "worked_example": "A General PwBD candidate born 2 July 1986 is eligible."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "category": "ews",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 10 years in all for EWS PwBD candidates.",
+      "worked_example": "A EWS PwBD candidate born 2 July 1986 is eligible."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "category": "obc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 13 years in all for OBC PwBD candidates.",
+      "worked_example": "A OBC PwBD candidate born 2 July 1983 is eligible."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "sc",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 15 years in all for SC PwBD candidates.",
+      "worked_example": "A SC PwBD candidate born 2 July 1981 is eligible."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "category": "st",
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "The relaxation in upper age limit to SC/ST/OBC (Non-Creamy Layer) candidates is allowed on cumulative basis with only one of the remaining categories",
+      "clause_ref": "Para B.II, relaxation table item 3 and Note (i)",
+      "explainer": "PwBD candidates get 10 years, added to the category relaxation: 15 years in all for ST PwBD candidates.",
+      "worked_example": "A ST PwBD candidate born 2 July 1981 is eligible."
+    },
+    {
+      "key": "relax_esm_officer",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "min_service_years": 5,
+        "release_modes": [
+          "completed_term"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "Officers (SSCOs) who have rendered at least 5 years military service and have been released on completion of assignment",
+      "clause_ref": "Para B.II, relaxation table item 4 and Note (i)",
+      "explainer": "Ex-servicemen and commissioned officers (including ECOs/SSCOs) with at least 5 years of military service, released on completing their assignment, get 5 extra years, added to the SC/ST/OBC relaxation. Release by dismissal, misconduct, inefficiency, disability or invalidment does not qualify. Commissioned rank, and an assignment due to end by 20.07.2027, are not checked here; check this yourself. There is no reservation for ex-servicemen in officer posts.",
+      "worked_example": "Vikram, General, released in 2025 after 6 years on completing his assignment, born 2 July 1991, is eligible."
+    },
+    {
+      "key": "pwbd_suitability",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "benchmark disabilities are eligible for Reservation. The post is identified suitable for",
+      "clause_ref": "Para B.III",
+      "explainer": "The posts suit visual impairment (blindness, low vision), hearing impairment (deaf, hard of hearing), locomotor disability (including cerebral palsy, leprosy cured, dwarfism, muscular dystrophy and acid attack victims), autism spectrum disorder, specific learning disability and mental illness, and multiple disabilities. Add your disability type so the PwBD relaxation can be confirmed.",
+      "worked_example": "Ritu, OBC PwBD with low vision, gets the PwBD relaxation."
+    },
+    {
+      "key": "marks_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "marks_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "basis": "aggregate_all_semesters",
+        "rounding": "truncate",
+        "university_formula_first": true
+      },
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "The fraction of percentage so arrived will be ignored i.e. 59.99% will be treated as less than 60%",
+      "clause_ref": "Para B.V Note (3)-(4)",
+      "explainer": "Percentages are the aggregate of all subjects in all semesters or years, and fractions are dropped (59.99% is below 60%). A CGPA is converted by your university's own rule. No post sets a minimum percentage.",
+      "worked_example": "Meera's aggregate is 59.99%: it counts as 59%."
+    },
+    {
+      "key": "application_limit",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "application_limit",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "max_posts": 1
+      },
+      "is_knockout": true,
+      "page_start": 15,
+      "page_end": 15,
+      "evidence_quote": "Candidates can apply for only one post. Multiple applications will be summarily rejected.",
+      "clause_ref": "Para B.V Note (5)",
+      "explainer": "You may apply for only one of the six posts; multiple applications are rejected.",
+      "worked_example": "Rahul, eligible as IT Officer and Law Officer, must choose one."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-07-21"
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "V. EDUCATIONAL QUALIFICATIONS (AS ON 21.07.2026):",
+      "clause_ref": "Para B.V",
+      "explainer": "You must hold the post's qualification on 21 July 2026, with the result declared by then.",
+      "worked_example": "Farhan's LL.B result was declared on 30 June 2026, so he qualifies."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "the final result should have been declared on or before 21.07.2026.",
+      "clause_ref": "Para B.V Note (1)-(2)",
+      "explainer": "Final-year students whose result is not declared by 21 July 2026 cannot apply. The date of passing is the date on the mark sheet or provisional certificate.",
+      "worked_example": "Nisha's final-year result is declared on 10 August 2026: she cannot apply."
+    },
+    {
+      "key": "qualification_it-officer",
+      "layer": "cycle",
+      "stream_key": "it-officer",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer science"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer applications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "information technology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electronics"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer science"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer applications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "information technology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electronics"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "doeacc b level"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "a) 4 year Engineering/ Technology Degree in Computer Science/ Computer Applications/ Information Technology/ Electronics/ Electronics & Telecommunications/",
+      "clause_ref": "Para B.V, post 01",
+      "explainer": "You need one of: (a) a 4-year engineering or technology degree in Computer Science, Computer Applications, Information Technology, Electronics, Electronics & Telecommunications, Electronics & Communication or Electronics & Instrumentation; (b) a postgraduate degree in one of those subjects; or (c) a degree in any subject plus DOEACC 'B' level. Enter the course length on your degree so the 4-year condition can be checked.",
+      "worked_example": "Kiran, B.Tech (4 years) in Electronics & Communication, is eligible."
+    },
+    {
+      "key": "reserved_posts_it-officer",
+      "layer": "cycle",
+      "stream_key": "it-officer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 122,
+        "ews": 28,
+        "obc": 82,
+        "sc": 46,
+        "st": 23,
+        "pwbd": 13
+      },
+      "is_knockout": true,
+      "page_start": 40,
+      "page_end": 40,
+      "evidence_quote": "TOTAL 46 23 82 28 122 301 4 5 2 2",
+      "clause_ref": "Annexure I, IT Officer (Scale-I) (TOTAL row)",
+      "explainer": "Indicative vacancies for IT Officer (Scale I): SC 46, ST 23, OBC 82, EWS 28, UR 122 (total 301), of which PwBD 13. Some banks did not report (NR). The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying as IT Officer, competes for its 82 OBC vacancies."
+    },
+    {
+      "key": "qualification_agricultural-field-officer",
+      "layer": "cycle",
+      "stream_key": "agricultural-field-officer",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "agriculture"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "horticulture"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "animal husbandry"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "veterinary science"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "dairy science"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "fishery science"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "pisciculture"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "agri. marketing & cooperation"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "co-operation & banking"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "agro-forestry"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "forestry"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "agricultural biotechnology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "food science"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "agriculture business management"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "food technology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "dairy technology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "agricultural engineering"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "sericulture"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "fisheries engineering"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation",
+                "min_duration_years": 4
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "eng"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "biotechnology"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "4 year Degree (graduation) in Agriculture/ Horticulture/Animal Husbandry/ Veterinary Science/ Dairy Science/ Fishery Science/ Pisciculture/",
+      "clause_ref": "Para B.V, post 02",
+      "explainer": "You need a 4-year degree in Agriculture, Horticulture, Animal Husbandry, Veterinary Science, Dairy Science, Fishery Science, Pisciculture, Agri. Marketing & Cooperation, Co-operation & Banking, Agro-Forestry, Forestry, Agricultural Biotechnology, B.Tech Biotechnology, Food Science, Agriculture Business Management, Food Technology, Dairy Technology, Agricultural Engineering, Sericulture or Fisheries Engineering. Enter the course length on your degree so the 4-year condition can be checked.",
+      "worked_example": "Suman, B.Sc. (4 years) in Horticulture, is eligible; a 3-year B.Sc. in Botany is not."
+    },
+    {
+      "key": "reserved_posts_agricultural-field-officer",
+      "layer": "cycle",
+      "stream_key": "agricultural-field-officer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 79,
+        "ews": 19,
+        "obc": 51,
+        "sc": 28,
+        "st": 13,
+        "pwbd": 7
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "TOTAL 28 13 51 19 79 190 2 2 2 1",
+      "clause_ref": "Annexure I, Agricultural Field Officer (Scale-I) (TOTAL row)",
+      "explainer": "Indicative vacancies for Agricultural Field Officer (Scale I): SC 28, ST 13, OBC 51, EWS 19, UR 79 (total 190), of which PwBD 7. Some banks did not report (NR). The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying as Agricultural Field Officer, competes for its 51 OBC vacancies."
+    },
+    {
+      "key": "qualification_rajbhasha-adhikari",
+      "layer": "cycle",
+      "stream_key": "rajbhasha-adhikari",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "hindi"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "sanskrit"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "Post Graduate Degree in Hindi with English as a subject at the degree (graduation) level",
+      "clause_ref": "Para B.V, post 03",
+      "explainer": "You need a postgraduate degree in Hindi (with English as a subject at graduation), or in Sanskrit (with English and Hindi as subjects at graduation). The graduation subjects are a separate rule below; Hindi at graduation for the Sanskrit route is not checked here, so check it yourself.",
+      "worked_example": "Asha, M.A. Hindi, who studied English in her B.A., is eligible."
+    },
+    {
+      "key": "subjects_rajbhasha-adhikari",
+      "layer": "cycle",
+      "stream_key": "rajbhasha-adhikari",
+      "scope": "all",
+      "rule_type": "subject_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "level": "graduation",
+        "all_of": [
+          "english"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "Post graduate degree in Sanskrit with English and Hindi as subjects at the degree (graduation) level.",
+      "clause_ref": "Para B.V, post 03",
+      "explainer": "Both routes need English as a subject in your graduation. Add your graduation subjects. The Sanskrit route also needs Hindi at graduation; check that yourself.",
+      "worked_example": "Asha studied English and Hindi in her B.A. and holds an M.A. in Hindi: she meets this."
+    },
+    {
+      "key": "reserved_posts_rajbhasha-adhikari",
+      "layer": "cycle",
+      "stream_key": "rajbhasha-adhikari",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 43,
+        "ews": 8,
+        "obc": 21,
+        "sc": 11,
+        "st": 6,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "TOTAL 11 6 21 8 43 89 0 0 0 1",
+      "clause_ref": "Annexure I, Rajbhasha Adhikari (Scale-I) (TOTAL row)",
+      "explainer": "Indicative vacancies for Rajbhasha Adhikari (Scale I): SC 11, ST 6, OBC 21, EWS 8, UR 43 (total 89), of which PwBD 1. Some banks did not report (NR). The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying as Rajbhasha Adhikari, competes for its 21 OBC vacancies."
+    },
+    {
+      "key": "qualification_law-officer",
+      "layer": "cycle",
+      "stream_key": "law-officer",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "law"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "A B achelor Degree in Law (LL .B) and enrolled as an advocate with Bar Council",
+      "clause_ref": "Para B.V, post 04",
+      "explainer": "You need a Bachelor's degree in Law (LL.B). You must also be enrolled as an advocate with the Bar Council; that is not checked here, so check it yourself.",
+      "worked_example": "Imran, LL.B, enrolled with the Bar Council of Delhi, is eligible."
+    },
+    {
+      "key": "reserved_posts_law-officer",
+      "layer": "cycle",
+      "stream_key": "law-officer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 49,
+        "ews": 10,
+        "obc": 26,
+        "sc": 14,
+        "st": 6,
+        "pwbd": 3
+      },
+      "is_knockout": true,
+      "page_start": 40,
+      "page_end": 40,
+      "evidence_quote": "TOTAL 14 6 26 10 49 105 0 1 2 0",
+      "clause_ref": "Annexure I, Law Officer (Scale-I) (TOTAL row)",
+      "explainer": "Indicative vacancies for Law Officer (Scale I): SC 14, ST 6, OBC 26, EWS 10, UR 49 (total 105), of which PwBD 3. Some banks did not report (NR). The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying as Law Officer, competes for its 26 OBC vacancies."
+    },
+    {
+      "key": "qualification_hr-personnel-officer",
+      "layer": "cycle",
+      "stream_key": "hr-personnel-officer",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation",
+            "min_duration_years": 2
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "discipline",
+                "value_text": "personnel management"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "industrial relations"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "hr"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "hrd"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "human resource"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "human resources"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "social work"
+              },
+              {
+                "rule_type": "discipline",
+                "value_text": "labour law"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "Graduate and Two Years Full time Post Graduate degree or Two Years Full time Post Graduate diploma in Personnel Management / Industrial Relations/ HR / HRD/ Social Work / Labour Law.",
+      "clause_ref": "Para B.V, post 05 and note *",
+      "explainer": "You need a degree plus a two-year full-time postgraduate degree or diploma in Personnel Management, Industrial Relations, HR, HRD, Social Work or Labour Law. With dual specialisations one must be in these fields; with major/minor, the major must be. More than two specialisations do not qualify, and full-time study is not checked here. Enter a postgraduate diploma at postgraduate level, with its course length.",
+      "worked_example": "Pooja, two-year MBA (HR), is eligible."
+    },
+    {
+      "key": "reserved_posts_hr-personnel-officer",
+      "layer": "cycle",
+      "stream_key": "hr-personnel-officer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 28,
+        "ews": 6,
+        "obc": 15,
+        "sc": 8,
+        "st": 3,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 39,
+      "page_end": 39,
+      "evidence_quote": "TOTAL 8 3 15 6 28 60 1 1 0 0",
+      "clause_ref": "Annexure I, HR/Personnel Officer (Scale-I) (TOTAL row)",
+      "explainer": "Indicative vacancies for HR/Personnel Officer (Scale I): SC 8, ST 3, OBC 15, EWS 6, UR 28 (total 60), of which PwBD 2. Some banks did not report (NR). The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit, OBC, applying as HR/Personnel Officer, competes for its 15 OBC vacancies."
+    },
+    {
+      "key": "qualification_marketing-officer",
+      "layer": "cycle",
+      "stream_key": "marketing-officer",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "post_graduation",
+            "min_duration_years": 2
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "marketing"
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "Graduate and Two Years Full time MMS (Marketing)/ Two Years Full time MBA (Marketing)/ Two Years Full time PGDBA / PGDBM/ PGPM/ P GDM with specialization in Marketing",
+      "clause_ref": "Para B.V, post 06 and note *",
+      "explainer": "You need a degree plus a two-year full-time MMS, MBA, PGDBA, PGDBM, PGPM or PGDM with a specialisation in Marketing. With dual specialisations one must be Marketing; with major/minor, the major must be. More than two specialisations do not qualify, and full-time study is not checked here. Enter a postgraduate diploma at postgraduate level, with its course length.",
+      "worked_example": "Arjun, two-year PGDM (Marketing), is eligible."
+    },
+    {
+      "key": "reserved_posts_marketing-officer",
+      "layer": "cycle",
+      "stream_key": "marketing-officer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 0,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 0,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 41,
+      "page_end": 41,
+      "evidence_quote": "TOTAL 0 0 0 0 0 0 0 0 0 0",
+      "clause_ref": "Annexure I, Marketing Officer (Scale-I) (TOTAL row)",
+      "explainer": "No bank has reported a Marketing Officer (Scale I) vacancy (every row is 0 or NR), but the post is notified and open to applications. The age relaxations do not depend on these counts.",
+      "worked_example": "Ankit may apply as Marketing Officer; no vacancy has been reported yet."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para B.V (computer literacy, posts other than IT Officer)",
+      "page": 14,
+      "summary": "For posts other than IT Officer, candidates need a certificate, diploma or degree in computer operations or a language, or to have studied computers/IT as a subject at school, college or institute.",
+      "reason": "The alternatives span a certification, a degree discipline and a school subject on different records; subject_requirement cannot sit inside an OR, so any encoding would refuse qualified candidates. Stated in the explainers."
+    },
+    {
+      "clause_ref": "Para B.V, post 04 (Bar Council enrolment)",
+      "page": 14,
+      "summary": "Law Officers must be enrolled as advocates with the Bar Council, in addition to the LL.B.",
+      "reason": "Enrolment is not a profile field; a free-text certification leaf would refuse every LL.B graduate who has not typed it in. Stated in the explainer."
+    },
+    {
+      "clause_ref": "Para B.V, post 03 (Sanskrit route: Hindi at graduation)",
+      "page": 14,
+      "summary": "The Sanskrit route needs both English and Hindi as graduation subjects; the Hindi route needs English only.",
+      "reason": "subject_requirement is a separate rule and cannot be tied to one branch of the qualification OR. The rule checks English (needed by both routes); Hindi for the Sanskrit route is in the explainer."
+    },
+    {
+      "clause_ref": "Para B.V note * (specialisations; full-time)",
+      "page": 14,
+      "summary": "HR and Marketing PG qualifications must be two-year full-time; with dual specialisations one must be in the prescribed field, with major/minor the major must be, and more than two specialisations disqualify.",
+      "reason": "Full-time mode and the number or rank of specialisations are not captured in the profile. Course length (2 years) is checked."
+    },
+    {
+      "clause_ref": "Para B.V note ** (no equivalent qualification)",
+      "page": 14,
+      "summary": "No equivalent educational qualification is accepted; qualifications must be from a university or institution recognised by the Government of India or approved by regulatory bodies.",
+      "reason": "University recognition is not captured; the discipline rules match the notification's subject names."
+    },
+    {
+      "clause_ref": "Para B.II item 4 (ESM: commissioned rank, release within a year)",
+      "page": 6,
+      "summary": "The 5-year ESM relaxation is for ex-servicemen and commissioned officers (including ECOs/SSCOs) released on completing their assignment, including those due to complete it by 20.07.2027, subject to the Government ceiling.",
+      "reason": "Commissioned rank, a release still due, and the Government ceiling are not profile fields; the relaxation row requires 5 years' service and release on completing the term."
+    },
+    {
+      "clause_ref": "Para B.II Note (i)",
+      "page": 7,
+      "summary": "SC/ST/OBC relaxation is cumulative with only one of PwBD or ESM.",
+      "reason": "PwBD totals are authored per category (10/13/15); ESM is cumulative with the category relaxation. A PwBD ex-serviceman's PwBD and ESM years are not further combined."
+    },
+    {
+      "clause_ref": "Para B.II Note (v); Para B.IV",
+      "page": 7,
+      "summary": "OBC certificates must carry the non-creamy-layer clause and be issued on or after 01.04.2026; EWS certificates must be valid for 2026-27.",
+      "reason": "Certificate dates are not captured in the profile."
+    },
+    {
+      "clause_ref": "Para B.III Note (ii)",
+      "page": 12,
+      "summary": "PwBD candidates whose disability is certified as 'likely to improve' (temporary) are not eligible for reservation.",
+      "reason": "The disability's permanence is not a profile field."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 4)",
+    "authored_at": "2026-12-07"
+  }
+}

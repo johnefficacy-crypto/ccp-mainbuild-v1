@@ -1,0 +1,323 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-fund-stages-of-accounting-process",
+  "title": "Stages of the accounting process",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Accounting Fundamentals & Concepts",
+    "topic_id": "13394b55-5f16-4838-b6df-b6fd81525d86",
+    "microtopic_id": "a52b4230-bec5-4a76-812b-f0fe45cd1d58",
+    "microtopic_name": "Stages of the accounting process"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Accounting (Foundation)"
+  ],
+  "one_line": "The accounting cycle runs from source documents to the journal, ledger, trial balance, adjusting entries, final accounts and closing entries, and then starts again with the opening balances.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cycle",
+      "prompt": "List the main stages of the accounting cycle.",
+      "answer": "Source documents, journal, ledger posting, trial balance, adjustments, final accounts, closing entries.",
+      "section_key": "cycle"
+    },
+    {
+      "key": "journal",
+      "prompt": "What is the journal?",
+      "answer": "The book of original (prime) entry, in which transactions are first recorded in date order.",
+      "section_key": "books"
+    },
+    {
+      "key": "ledger",
+      "prompt": "What is the ledger?",
+      "answer": "The principal book, containing all accounts, to which journal entries are posted.",
+      "section_key": "books"
+    },
+    {
+      "key": "tb",
+      "prompt": "What does a trial balance prove?",
+      "answer": "Only the arithmetical accuracy of the ledger: total debits equal total credits.",
+      "section_key": "tb"
+    },
+    {
+      "key": "posting",
+      "prompt": "What is posting?",
+      "answer": "Transferring entries from the journal to the ledger accounts.",
+      "section_key": "books"
+    },
+    {
+      "key": "subsidiary",
+      "prompt": "Name four subsidiary books.",
+      "answer": "Cash book, purchases book, sales book, purchases returns and sales returns books, bills books, journal proper.",
+      "section_key": "books"
+    },
+    {
+      "key": "closing",
+      "prompt": "What do closing entries do?",
+      "answer": "Transfer the balances of nominal accounts to the trading and profit and loss account.",
+      "section_key": "final"
+    }
+  ],
+  "sections": [
+    {
+      "key": "cycle",
+      "title": "The cycle",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "What is done",
+            "Output"
+          ],
+          "rows": [
+            [
+              "1",
+              "Identify the transaction from a **source document**",
+              "Voucher"
+            ],
+            [
+              "2",
+              "**Journalise**: record in the book of original entry",
+              "Journal or subsidiary books"
+            ],
+            [
+              "3",
+              "**Post** to the ledger",
+              "Ledger accounts"
+            ],
+            [
+              "4",
+              "**Balance** the accounts and list the balances",
+              "Trial balance"
+            ],
+            [
+              "5",
+              "Pass **adjusting entries**",
+              "Adjusted trial balance"
+            ],
+            [
+              "6",
+              "Prepare **final accounts**",
+              "Trading and profit and loss account, balance sheet"
+            ],
+            [
+              "7",
+              "Pass **closing entries**; carry forward balances",
+              "Opening entries of the next period"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Source documents include invoices, cash memos, receipts, debit and credit notes, pay-in slips and cheque counterfoils. A **voucher** is the internal document prepared from them to authorise the entry."
+        }
+      ]
+    },
+    {
+      "key": "books",
+      "title": "Journal, subsidiary books and ledger",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Book",
+            "Records"
+          ],
+          "rows": [
+            [
+              "Cash book",
+              "All cash and bank receipts and payments; both a journal and a ledger"
+            ],
+            [
+              "Purchases book",
+              "Credit purchases of goods"
+            ],
+            [
+              "Sales book",
+              "Credit sales of goods"
+            ],
+            [
+              "Purchases returns (returns outward) book",
+              "Goods returned to suppliers"
+            ],
+            [
+              "Sales returns (returns inward) book",
+              "Goods returned by customers"
+            ],
+            [
+              "Bills receivable and bills payable books",
+              "Bills drawn and accepted"
+            ],
+            [
+              "Journal proper",
+              "Opening, closing, adjusting, rectification and transfer entries; credit purchase or sale of assets"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **journal** gives a chronological record with narration. The **ledger** brings together everything affecting one person, asset or expense. Without the ledger the balance of any account could not be known."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Journal",
+            "definition": "Book of original entry; transactions in date order, with narration."
+          },
+          "b": {
+            "term": "Ledger",
+            "definition": "Book of final entry; transactions classified account by account."
+          },
+          "difference": "The journal records; the ledger classifies.",
+          "test": "Entering in the journal is journalising; in the ledger, posting.",
+          "common_error": "Calling the cash book only a subsidiary book: it is also a ledger account."
+        }
+      ]
+    },
+    {
+      "key": "tb",
+      "title": "Trial balance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **trial balance** is a statement of the debit and credit balances of all ledger accounts on a date. It is not an account and not part of the double-entry system."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Purposes",
+              "text": "Check arithmetical accuracy; provide a summary of the ledger; serve as the base for final accounts."
+            },
+            {
+              "label": "Methods",
+              "text": "Totals method, balances method (most used), and the two combined."
+            },
+            {
+              "label": "Errors it does not disclose",
+              "text": "Errors of omission, commission (wrong account of the same class), principle, compensating errors and errors of original entry."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Balances: capital ₹5,00,000; cash ₹40,000; debtors ₹1,60,000; creditors ₹90,000; stock ₹1,20,000; furniture ₹1,00,000; sales ₹8,00,000; purchases ₹6,20,000; salaries ₹1,50,000; loan from bank ₹2,00,000; rent ₹1,00,000; plant ₹3,00,000. Prepare the trial balance totals.",
+          "steps": [
+            "Debit: cash 40,000 + debtors 1,60,000 + stock 1,20,000 + furniture 1,00,000 + purchases 6,20,000 + salaries 1,50,000 + rent 1,00,000 + plant 3,00,000 = ₹15,90,000.",
+            "Credit: capital 5,00,000 + creditors 90,000 + sales 8,00,000 + bank loan 2,00,000 = ₹15,90,000."
+          ],
+          "answer": "The trial balance agrees at ₹15,90,000. Assets and expenses have debit balances; liabilities, capital and income have credit balances."
+        }
+      ]
+    },
+    {
+      "key": "final",
+      "title": "Adjustments, final accounts and closing",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Adjustment",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Closing stock",
+              "Credited to trading account; shown as an asset"
+            ],
+            [
+              "Outstanding expenses",
+              "Added to the expense; shown as a liability"
+            ],
+            [
+              "Prepaid expenses",
+              "Deducted from the expense; shown as an asset"
+            ],
+            [
+              "Accrued income",
+              "Added to the income; shown as an asset"
+            ],
+            [
+              "Income received in advance",
+              "Deducted from the income; shown as a liability"
+            ],
+            [
+              "Depreciation",
+              "Charged to profit and loss; deducted from the asset"
+            ],
+            [
+              "Provision for doubtful debts",
+              "Charged to profit and loss; deducted from debtors"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trading account",
+              "text": "Gross profit = sales − cost of goods sold."
+            },
+            {
+              "label": "Profit and loss account",
+              "text": "Net profit = gross profit + other income − indirect expenses."
+            },
+            {
+              "label": "Balance sheet",
+              "text": "Assets, liabilities and capital at the period end."
+            },
+            {
+              "label": "Closing entries",
+              "text": "Nominal accounts are closed to the trading and profit and loss account; real and personal accounts are carried forward."
+            },
+            {
+              "label": "Opening entry",
+              "text": "Starts the next year's books with the closing balance sheet figures."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "If the trial balance agrees, are the books correct?",
+              "a": "Not necessarily. An entry left out altogether, posted to the wrong account, or wrong on both sides by the same amount will not disturb the agreement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The journal is the book of original entry."
+            },
+            {
+              "angle": "The ledger is the principal book of accounts."
+            },
+            {
+              "angle": "A trial balance checks arithmetical accuracy."
+            },
+            {
+              "angle": "Credit purchases of goods are recorded in the purchases book."
+            },
+            {
+              "angle": "Transferring entries from journal to ledger is posting."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

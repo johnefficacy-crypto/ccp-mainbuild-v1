@@ -1,0 +1,409 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-off-ms-word-ribbon-tabs-and-shortcuts",
+  "title": "MS Word ribbon, tabs and shortcuts",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Office Productivity Software",
+    "topic_id": "01ecba9b-396c-482c-8121-d970ae144f85",
+    "microtopic_id": "bacb7cab-d3dc-4e4d-85f1-f8a9b2263d20",
+    "microtopic_name": "MS Word ribbon, tabs and shortcuts"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Microsoft Support documentation for Word (keyboard shortcuts; page setup)",
+    "NIELIT CCC and O Level course material (IT Tools and Network Basics)"
+  ],
+  "one_line": "MS Word is a word processor whose commands sit on a ribbon of tabs such as Home, Insert, Layout, References, Mailings and Review; most common actions also have Ctrl-key shortcuts.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ext",
+      "prompt": "What is the default extension of a Word document?",
+      "answer": ".docx (since Word 2007; earlier .doc).",
+      "section_key": "window"
+    },
+    {
+      "key": "home",
+      "prompt": "Which tab holds font, paragraph and clipboard commands?",
+      "answer": "Home.",
+      "section_key": "tabs"
+    },
+    {
+      "key": "mail",
+      "prompt": "Which tab holds mail merge?",
+      "answer": "Mailings.",
+      "section_key": "tabs"
+    },
+    {
+      "key": "review",
+      "prompt": "Which tab holds spelling check and track changes?",
+      "answer": "Review.",
+      "section_key": "tabs"
+    },
+    {
+      "key": "f7",
+      "prompt": "Which key starts the spelling and grammar check?",
+      "answer": "F7.",
+      "section_key": "shortcuts"
+    },
+    {
+      "key": "f12",
+      "prompt": "Which key opens Save As?",
+      "answer": "F12.",
+      "section_key": "shortcuts"
+    },
+    {
+      "key": "ctrle",
+      "prompt": "Which shortcuts align text left, centre, right and justify?",
+      "answer": "Ctrl + L, Ctrl + E, Ctrl + R and Ctrl + J.",
+      "section_key": "shortcuts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "window",
+      "title": "The Word window",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Microsoft Word**, first released in **1983**, is the **word-processing** program of Microsoft Office. Documents are saved as **.docx** (Word 2007 onwards), templates as **.dotx**, and macro-enabled documents as **.docm**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Purpose"
+          ],
+          "rows": [
+            [
+              "Title bar",
+              "Shows the document name (default: Document1)"
+            ],
+            [
+              "Quick Access Toolbar",
+              "Save, Undo, Redo; customisable"
+            ],
+            [
+              "**Ribbon**",
+              "Strip of commands organised in **tabs**, each divided into **groups** (introduced in Office 2007)"
+            ],
+            [
+              "File tab (Backstage view)",
+              "New, Open, Save, Save As, Print, Share, Export, Options"
+            ],
+            [
+              "Ruler",
+              "Sets margins, indents and tab stops"
+            ],
+            [
+              "Status bar",
+              "Page number, word count, language, zoom slider"
+            ],
+            [
+              "View buttons",
+              "Read Mode, Print Layout, Web Layout"
+            ],
+            [
+              "Dialog box launcher",
+              "Small arrow at a group's corner opening more options"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "tabs",
+      "title": "Ribbon tabs",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Tab",
+            "Main groups and commands"
+          ],
+          "rows": [
+            [
+              "**Home**",
+              "Clipboard (cut, copy, paste, Format Painter); Font; Paragraph (alignment, bullets, line spacing); Styles; Editing (Find, Replace)"
+            ],
+            [
+              "**Insert**",
+              "Cover page, blank page, page break; Table; Pictures, Shapes, SmartArt, Chart; Links (hyperlink, bookmark); Header, Footer, Page Number; Text Box, WordArt, Drop Cap; Equation, Symbol"
+            ],
+            [
+              "**Design**",
+              "Themes, document formatting, **Watermark**, Page Color, Page Borders"
+            ],
+            [
+              "**Layout** (Page Layout)",
+              "**Margins, Orientation, Size, Columns**, Breaks, Line Numbers, Hyphenation; Indent and Spacing"
+            ],
+            [
+              "**References**",
+              "**Table of Contents**, Footnotes and Endnotes, Citations and Bibliography, Captions, Index"
+            ],
+            [
+              "**Mailings**",
+              "**Mail Merge**, Envelopes, Labels"
+            ],
+            [
+              "**Review**",
+              "**Spelling & Grammar**, Thesaurus, Word Count, Translate, Comments, **Track Changes**, Compare, Protect"
+            ],
+            [
+              "**View**",
+              "Document views, Ruler, Gridlines, Navigation Pane, Zoom, Split, **Macros**"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Mail merge** combines a **main document** (a letter) with a **data source** (names and addresses) to produce personalised copies through **merge fields**."
+        }
+      ]
+    },
+    {
+      "key": "shortcuts",
+      "title": "Keyboard shortcuts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Shortcut",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Ctrl + N / O / S / P / W",
+              "New / Open / Save / Print / Close"
+            ],
+            [
+              "F12",
+              "Save As"
+            ],
+            [
+              "Ctrl + C / X / V",
+              "Copy / Cut / Paste"
+            ],
+            [
+              "Ctrl + Z / Y",
+              "Undo / Redo"
+            ],
+            [
+              "Ctrl + A",
+              "Select all"
+            ],
+            [
+              "Ctrl + B / I / U",
+              "Bold / Italic / Underline"
+            ],
+            [
+              "Ctrl + L / E / R / J",
+              "Align left / **centre** / right / **justify**"
+            ],
+            [
+              "Ctrl + F / H / G",
+              "Find / **Replace** / Go To"
+            ],
+            [
+              "Ctrl + K",
+              "Insert hyperlink"
+            ],
+            [
+              "Ctrl + ] / Ctrl + [",
+              "Increase / decrease font size by 1 point"
+            ],
+            [
+              "Ctrl + Shift + > / <",
+              "Increase / decrease font size"
+            ],
+            [
+              "Ctrl + = / Ctrl + Shift + +",
+              "**Subscript** / **Superscript**"
+            ],
+            [
+              "Ctrl + 1 / 2 / 5",
+              "Single / double / 1.5 line spacing"
+            ],
+            [
+              "Ctrl + Enter",
+              "**Page break**"
+            ],
+            [
+              "Shift + Enter",
+              "Line break without a new paragraph"
+            ],
+            [
+              "Ctrl + Home / Ctrl + End",
+              "Start / end of document"
+            ],
+            [
+              "Home / End",
+              "Start / end of line"
+            ],
+            [
+              "Ctrl + D",
+              "Font dialog box"
+            ],
+            [
+              "Ctrl + M / Ctrl + Shift + M",
+              "Increase / remove indent"
+            ],
+            [
+              "Shift + F3",
+              "Change case"
+            ],
+            [
+              "F7",
+              "**Spelling and grammar**"
+            ],
+            [
+              "Shift + F7",
+              "Thesaurus"
+            ],
+            [
+              "F1",
+              "Help"
+            ],
+            [
+              "F5",
+              "Go To"
+            ],
+            [
+              "Ctrl + Shift + C / V",
+              "Copy / paste formatting"
+            ],
+            [
+              "Ctrl + Backspace / Ctrl + Delete",
+              "Delete the word to the left / right"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Selecting with the mouse",
+              "text": "Double-click selects a **word**; triple-click selects a **paragraph**; Ctrl + click selects a **sentence**; clicking in the left margin selects a line."
+            },
+            {
+              "label": "Wavy underlines",
+              "text": "**Red**: spelling error. **Blue** (green in older versions): grammar or style."
+            },
+            {
+              "label": "AutoCorrect and AutoText",
+              "text": "Fix common typing errors automatically; store reusable text."
+            },
+            {
+              "label": "Format Painter",
+              "text": "Copies formatting from one place to another; double-click to apply repeatedly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Give the tab or shortcut: (a) add a 'CONFIDENTIAL' watermark; (b) create 200 personalised letters from an address list; (c) insert a footnote; (d) see who changed what in a draft; (e) centre a heading; (f) write H₂O with a subscript; (g) start the next section on a new page; (h) replace every 'Rs.' with '₹'; (i) check spelling.",
+          "steps": [
+            "(a) Design tab → Watermark.",
+            "(b) Mailings → Mail Merge.",
+            "(c) References → Insert Footnote.",
+            "(d) Review → Track Changes.",
+            "(e) Ctrl + E.",
+            "(f) Ctrl + =.",
+            "(g) Ctrl + Enter.",
+            "(h) Ctrl + H.",
+            "(i) F7."
+          ],
+          "answer": "Design; Mailings; References; Review; Ctrl+E; Ctrl+=; Ctrl+Enter; Ctrl+H; F7."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Save",
+            "definition": "Stores changes in the same file: Ctrl + S."
+          },
+          "b": {
+            "term": "Save As",
+            "definition": "Stores a copy with a new name, location or format: F12."
+          },
+          "difference": "Overwrite versus new copy.",
+          "test": "The first save of a new document behaves like Save As.",
+          "common_error": "Saying Ctrl + S always asks for a file name."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Ctrl + E",
+            "definition": "Centres the paragraph."
+          },
+          "b": {
+            "term": "Ctrl + J",
+            "definition": "Justifies it: aligned to both margins."
+          },
+          "difference": "Centre versus justify.",
+          "test": "Ctrl + C is copy, so centre uses E.",
+          "common_error": "Giving Ctrl + C for centre."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Footnote",
+            "definition": "Note at the bottom of the same page."
+          },
+          "b": {
+            "term": "Endnote",
+            "definition": "Note at the end of the document or section."
+          },
+          "difference": "Page end versus document end.",
+          "test": "Both are on the References tab.",
+          "common_error": "Looking for footnotes on the Insert tab."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is the 'Layout' tab the same as 'Page Layout'?",
+              "a": "Yes. Word 2007 to 2013 called it Page Layout; later versions shortened it to Layout and moved themes and watermark to a new Design tab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Default extension of a Word document: .docx."
+            },
+            {
+              "angle": "Mail merge is on the Mailings tab."
+            },
+            {
+              "angle": "F7 checks spelling and grammar."
+            },
+            {
+              "angle": "Ctrl + E centres text; Ctrl + J justifies."
+            },
+            {
+              "angle": "Ctrl + Enter inserts a page break."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

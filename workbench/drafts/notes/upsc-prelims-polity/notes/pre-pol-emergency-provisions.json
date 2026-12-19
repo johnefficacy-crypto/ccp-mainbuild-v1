@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-emergency-provisions",
+  "title": "Emergency provisions: Articles 352, 356 and 360",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "180a9b2f-35cf-4c6e-b145-c47a067c06f7",
+    "microtopic_name": "Emergency provisions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part XVIII, Articles 352 to 360",
+    "Constitution (Forty-fourth Amendment) Act, 1978",
+    "S. R. Bommai v. Union of India (1994)",
+    "Minerva Mills v. Union of India (1980)"
+  ],
+  "one_line": "A national emergency needs the Cabinet's written advice and approval by a special majority within one month; President's Rule and a financial emergency need a simple majority within two months.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "grounds",
+      "prompt": "On what grounds can a national emergency be proclaimed?",
+      "answer": "War, external aggression or armed rebellion; 'armed rebellion' replaced 'internal disturbance' in 1978.",
+      "section_key": "compare"
+    },
+    {
+      "key": "cabinet",
+      "prompt": "What must the President receive before proclaiming a national emergency?",
+      "answer": "The written recommendation of the Union Cabinet (44th Amendment).",
+      "section_key": "compare"
+    },
+    {
+      "key": "revoke",
+      "prompt": "How can the Lok Sabha end a national emergency?",
+      "answer": "By a resolution passed by simple majority; one-tenth of its members can require a special sitting within 14 days.",
+      "section_key": "compare"
+    },
+    {
+      "key": "pr-max",
+      "prompt": "What is the maximum duration of President's Rule?",
+      "answer": "Three years, with approval every six months; beyond one year only if a national emergency is in force and the Election Commission certifies elections cannot be held.",
+      "section_key": "compare"
+    },
+    {
+      "key": "art358",
+      "prompt": "How do Articles 358 and 359 differ?",
+      "answer": "Article 358 suspends Article 19 automatically, only for war or external aggression; Article 359 needs a Presidential order and can never touch Articles 20 and 21.",
+      "section_key": "rights"
+    },
+    {
+      "key": "financial",
+      "prompt": "Has a financial emergency ever been proclaimed?",
+      "answer": "No. Article 360 has never been used.",
+      "section_key": "compare"
+    },
+    {
+      "key": "three-times",
+      "prompt": "When has a national emergency been proclaimed?",
+      "answer": "1962 (China), 1971 (Pakistan) and 1975 (internal disturbance); the last two were revoked in 1977.",
+      "section_key": "history"
+    }
+  ],
+  "sections": [
+    {
+      "key": "compare",
+      "title": "The three emergencies side by side",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "National (352)",
+            "President's Rule (356)",
+            "Financial (360)"
+          ],
+          "rows": [
+            [
+              "Ground",
+              "War, external aggression, armed rebellion, or imminent danger of these",
+              "Government of the State cannot be carried on in accordance with the Constitution",
+              "Financial stability or credit of India threatened"
+            ],
+            [
+              "Approval by Parliament",
+              "Within **one month**",
+              "Within **two months**",
+              "Within **two months**"
+            ],
+            [
+              "Majority",
+              "**Special**: majority of total membership and two-thirds present and voting",
+              "Simple",
+              "Simple"
+            ],
+            [
+              "Duration",
+              "Six months at a time; no upper limit",
+              "Six months at a time; maximum three years",
+              "Until revoked; no repeated approval"
+            ],
+            [
+              "Revocation",
+              "By the President; the Lok Sabha may disapprove by simple majority",
+              "By the President",
+              "By the President"
+            ],
+            [
+              "Applies to",
+              "Whole of India or any part (42nd Amendment)",
+              "A State",
+              "Whole or part of India"
+            ],
+            [
+              "Used",
+              "Three times",
+              "Often; first in Punjab, 1951",
+              "Never"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "If the Lok Sabha is dissolved during the approval period, the proclamation survives until **30 days** from the first sitting of the new Lok Sabha, provided the Rajya Sabha has approved it."
+            },
+            {
+              "text": "Article **355** obliges the Union to protect every State against external aggression and internal disturbance; Article **365** allows the President to treat defiance of Union directions as breakdown."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "effects",
+      "title": "Effects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Emergency",
+            "Effects"
+          ],
+          "rows": [
+            [
+              "National",
+              "Union may direct States on **any** matter; Parliament may legislate on the State List (laws lapse six months after the emergency); the President may alter distribution of revenues (Article 354); Lok Sabha and Assembly terms may be extended **one year at a time**, not beyond six months after the emergency ends"
+            ],
+            [
+              "President's Rule",
+              "The President assumes the State government's functions and the Governor's powers; Parliament exercises the State legislature's powers; the Assembly is suspended or dissolved. The **High Court's powers cannot be assumed**. Fundamental Rights are unaffected"
+            ],
+            [
+              "Financial",
+              "Union may direct States on financial propriety; salaries of all classes of persons serving the Union or States, **including Supreme Court and High Court judges**, may be reduced; State Money Bills may be reserved for the President"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rights",
+      "title": "Fundamental Rights during a national emergency",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Article 358",
+            "Article 359"
+          ],
+          "rows": [
+            [
+              "Rights affected",
+              "Article 19 only",
+              "Those named in the President's order; never Articles 20 and 21"
+            ],
+            [
+              "How",
+              "Automatic on proclamation",
+              "By Presidential order, laid before Parliament"
+            ],
+            [
+              "Which emergency",
+              "War or external aggression only",
+              "Any national emergency"
+            ],
+            [
+              "Extent",
+              "Whole country",
+              "Whole or part"
+            ],
+            [
+              "What is suspended",
+              "The right itself",
+              "The right to move a court for enforcement"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In both cases only laws that recite a connection with the emergency are protected, a safeguard added by the 44th Amendment."
+        }
+      ]
+    },
+    {
+      "key": "history",
+      "title": "Amendments and cases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Event",
+            "Point"
+          ],
+          "rows": [
+            [
+              "1975",
+              "38th Amendment",
+              "Made the President's satisfaction final and beyond judicial review"
+            ],
+            [
+              "1976",
+              "42nd Amendment",
+              "Allowed emergency in a part of India; raised President's Rule approval period to one year at a time"
+            ],
+            [
+              "1976",
+              "*ADM Jabalpur*",
+              "Habeas corpus not maintainable during the emergency; overruled in 2017"
+            ],
+            [
+              "1978",
+              "44th Amendment",
+              "Armed rebellion; written Cabinet advice; one-month approval by special majority; six-monthly renewal; Articles 20 and 21 protected; restored six-monthly approval for President's Rule"
+            ],
+            [
+              "1980",
+              "*Minerva Mills*",
+              "A proclamation can be challenged as mala fide or based on irrelevant facts"
+            ],
+            [
+              "1994",
+              "*S. R. Bommai*",
+              "Article 356 proclamations are reviewable; majority is tested on the floor; the Assembly may be dissolved only after Parliament approves; a dismissed government can be restored"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pr-latest",
+              "claim": "Most recent President's Rule",
+              "value": "Manipur: imposed 13 February 2025, revoked 4 February 2026",
+              "as_of": "2026-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 notes discuss misuse of Article 356 and the Sarkaria and Punchhi recommendations."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) A proclamation of national emergency must be approved by each House by a simple majority within two months. (2) During President's Rule the President can take over the powers of the High Court. (3) During a financial emergency the salaries of High Court judges can be reduced. How many are correct?",
+          "steps": [
+            "Statement 1: one month and a special majority since 1978; the figures given belong to Articles 356 and 360. Wrong.",
+            "Statement 2: Article 356(1) expressly excludes the High Court. Wrong.",
+            "Statement 3: Article 360(4) covers judges of the Supreme Court and High Courts. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one statement is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Article 352",
+            "definition": "Centre-State relations change, but the State government and legislature continue."
+          },
+          "b": {
+            "term": "Article 356",
+            "definition": "The State government is dismissed and the legislature suspended or dissolved."
+          },
+          "difference": "The first leaves State organs working; the second replaces them.",
+          "test": "Is the State's ministry still in office? Then it is not Article 356.",
+          "common_error": "Saying Fundamental Rights are suspended under President's Rule."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on approval: one month and special majority (352) against two months and simple majority (356, 360); the figures are exchanged."
+            },
+            {
+              "angle": "Statement set on rights: 'Article 19 is suspended during an emergency on armed rebellion' is false after 1978."
+            },
+            {
+              "angle": "Chronological ordering: 1962 proclamation, 1971 proclamation, 1975 proclamation, 44th Amendment (1978), Bommai (1994)."
+            },
+            {
+              "angle": "Assertion-reason: President's Rule cannot go beyond one year without two conditions; both must hold together."
+            },
+            {
+              "angle": "'Which has never been imposed': financial emergency; and 'which ground was removed in 1978': internal disturbance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

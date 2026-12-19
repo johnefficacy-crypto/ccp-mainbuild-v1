@@ -270,13 +270,14 @@ def test_topic_floor_also_applies_in_shadow_mode():
 
 # ── 7. the floors are mastery-only ────────────────────────────────────────────
 
-def test_refused_attempt_still_writes_corrections_and_error_patterns():
+def test_refused_attempt_keeps_error_patterns_but_drafts_no_corrections():
     """An error is evidence at n=1; a rate estimate is not.
 
-    The attempt floor drops the deltas but never the error/correction signals —
+    The attempt floor drops the deltas but never the error-pattern signal —
     ``error_signal`` is a flat 10.0 in the planner's ``_score_topic``, wider than
-    the top-eight score spread, so suppressing those would move the plan further
-    than the mastery gate does.
+    the top-eight score spread, so suppressing it would move the plan further
+    than the mastery gate does. CORR-1: correction DRAFTS do apply the attempt
+    floor — a thin attempt opens no correction.
     """
     sb = SBStub(_base_db())
     _seed(sb, answered=[("q-1", "t-a", False), ("q-2", "t-a", False)], blanks=[])
@@ -285,9 +286,10 @@ def test_refused_attempt_still_writes_corrections_and_error_patterns():
     assert mw.mastery_gate_metrics["attempt_floor_refused"] == 1
     assert sb.db["mock_mastery_shadow"] == []
     assert sb.db["user_topic_mastery_audit"] == []
-    # ...but the evidence of the two wrong answers survives.
+    # ...the evidence of the two wrong answers survives as error patterns...
     assert {r["topic_id"] for r in sb.db["user_topic_error_patterns"]} == {"t-a"}
-    assert any(c["topic"] == "t-a" for c in sb.db["mock_correction_tasks"])
+    # ...but a 2-answer attempt drafts no correction (CORR-1 B).
+    assert sb.db["mock_correction_tasks"] == []
 
 
 def test_topic_floor_refusal_also_keeps_its_corrections():

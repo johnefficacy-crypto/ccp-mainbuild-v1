@@ -1,0 +1,310 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-mauryan-empire",
+  "title": "Mauryan empire: rulers, Ashoka's edicts and administration",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "1cd9949b-3424-4350-a5eb-073f4d251c31",
+    "microtopic_name": "Mauryan empire"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Themes in Indian History Part I (Kings, Farmers and Towns)",
+    "R.S. Sharma, India's Ancient Past",
+    "Ashokan edicts (E. Hultzsch, Corpus Inscriptionum Indicarum, Vol. I)",
+    "Kautilya's Arthashastra; fragments of Megasthenes' Indica"
+  ],
+  "one_line": "The Mauryas (about 321-185 BCE) built the first subcontinental empire from Pataliputra; Ashoka's fourteen Major Rock Edicts, deciphered by James Prinsep in 1837, are its primary record.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "seleucus",
+      "prompt": "What did Chandragupta Maurya gain from Seleucus Nicator?",
+      "answer": "About 305 BCE: Arachosia, Gedrosia and Paropamisadae, in return for 500 elephants; Megasthenes came as envoy.",
+      "section_key": "rulers"
+    },
+    {
+      "key": "re13",
+      "prompt": "Which edict describes the Kalinga war?",
+      "answer": "Major Rock Edict XIII; it also names five Hellenistic kings to whom dhamma missions went.",
+      "section_key": "edicts"
+    },
+    {
+      "key": "names",
+      "prompt": "Which inscriptions carry the personal name 'Ashoka'?",
+      "answer": "Minor Rock Edicts at Maski, Gujarra, Nittur and Udegolam; elsewhere he is Devanampiya Piyadasi.",
+      "section_key": "edicts"
+    },
+    {
+      "key": "scripts",
+      "prompt": "In which scripts were Ashokan edicts written?",
+      "answer": "Brahmi across most of India; Kharoshthi at Mansehra and Shahbazgarhi; Greek and Aramaic at Kandahar.",
+      "section_key": "edicts"
+    },
+    {
+      "key": "rummindei",
+      "prompt": "What tax concession does the Rummindei pillar record?",
+      "answer": "Lumbini was freed from bali and its bhaga cut to one-eighth, as the Buddha's birthplace.",
+      "section_key": "edicts"
+    },
+    {
+      "key": "officials",
+      "prompt": "Who were the samaharta and sannidhata?",
+      "answer": "The chief collector of revenue and the treasurer, in the Arthashastra.",
+      "section_key": "admin"
+    },
+    {
+      "key": "end",
+      "prompt": "How did the Mauryan dynasty end?",
+      "answer": "Pushyamitra Shunga, the commander, killed the last king Brihadratha about 185 BCE.",
+      "section_key": "rulers"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Magadha's rise under the Haryankas, Shishunagas and Nandas ended in an empire when **Chandragupta Maurya**, guided by Kautilya, overthrew **Dhana Nanda about 321 BCE**. Sources: the **Arthashastra**, Megasthenes' **Indica** (surviving in fragments), Ashoka's inscriptions, the Buddhist Dipavamsa, Mahavamsa and Divyavadana, the Jain Parishishtaparvan and Vishakhadatta's Mudrarakshasa."
+        }
+      ]
+    },
+    {
+      "key": "rulers",
+      "title": "Rulers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ruler",
+            "Approximate reign (BCE)",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Chandragupta Maurya",
+              "321-297",
+              "Defeated Seleucus; called Sandrocottus by Greeks; turned Jain and died at Shravanabelagola by tradition"
+            ],
+            [
+              "Bindusara",
+              "297-273",
+              "'Amitraghata'; envoy Deimachus from Antiochus I; patron of Ajivikas"
+            ],
+            [
+              "Ashoka",
+              "268-232",
+              "Kalinga war in the 8th year after consecration (about 261); dhamma; Third Buddhist Council; sent Mahendra and Sanghamitra to Sri Lanka"
+            ],
+            [
+              "Dasharatha",
+              "After 232",
+              "Gave Nagarjuni caves to Ajivikas"
+            ],
+            [
+              "Brihadratha",
+              "to about 185",
+              "Killed by Pushyamitra Shunga"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "edicts",
+      "title": "Ashoka's edicts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Edict",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Major Rock Edict I",
+              "Bans animal sacrifice and festive gatherings"
+            ],
+            [
+              "II",
+              "Medical care for humans and animals; names Cholas, Pandyas, Satiyaputras, Keralaputras"
+            ],
+            [
+              "III",
+              "Yuktas, rajukas and pradeshikas to tour every five years"
+            ],
+            [
+              "IV",
+              "Dhammaghosha (sound of dhamma) replaces bherighosha (war drum)"
+            ],
+            [
+              "V",
+              "Appointment of dhamma mahamattas"
+            ],
+            [
+              "VI",
+              "King available for public business at all times"
+            ],
+            [
+              "VII and XII",
+              "Tolerance among all sects"
+            ],
+            [
+              "VIII",
+              "Dhammayatras; visit to Bodh Gaya"
+            ],
+            [
+              "XIII",
+              "Kalinga war and remorse; conquest by dhamma; Greek kings named"
+            ],
+            [
+              "Pillar Edict VII",
+              "Summary of dhamma work; the longest pillar edict"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Types",
+              "text": "14 Major Rock Edicts, Minor Rock Edicts, 7 Pillar Edicts, Minor Pillar Edicts (Rummindei, Nigali Sagar, Schism edicts), separate Kalinga edicts at Dhauli and Jaugada, cave inscriptions at Barabar."
+            },
+            {
+              "label": "Language and script",
+              "text": "Prakrit in **Brahmi**; **Kharoshthi** in the north-west; **Greek and Aramaic** at Kandahar. **James Prinsep** read Brahmi in **1837**."
+            },
+            {
+              "label": "Dhamma",
+              "text": "An ethical code, not Buddhism as such: respect for elders, generosity to brahmanas and shramanas, kindness to slaves and servants, non-injury, tolerance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "admin",
+      "title": "Administration, economy and art",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Province",
+            "Capital"
+          ],
+          "rows": [
+            [
+              "Uttarapatha",
+              "Taxila"
+            ],
+            [
+              "Avantiratha",
+              "Ujjain"
+            ],
+            [
+              "Dakshinapatha",
+              "Suvarnagiri"
+            ],
+            [
+              "Kalinga",
+              "Tosali"
+            ],
+            [
+              "Centre (Prachya)",
+              "Pataliputra"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Officials",
+              "text": "Samaharta (revenue), sannidhata (treasury), sitadhyaksha (crown lands), panyadhyaksha (commerce), pautavadhyaksha (weights and measures), akaradhyaksha (mines), rajuka (land measurement and rural justice)."
+            },
+            {
+              "label": "Megasthenes",
+              "text": "City government of Pataliputra by **six boards of five members**; society in **seven classes**; said India had no slavery, which other evidence contradicts."
+            },
+            {
+              "label": "Revenue",
+              "text": "Bhaga, the king's share, normally one-sixth; state monopolies on mines, salt and liquor; punch-marked silver coins (pana)."
+            },
+            {
+              "label": "Famine records",
+              "text": "Sohgaura copper plate and Mahasthan inscription mention storehouses and relief."
+            },
+            {
+              "label": "Art",
+              "text": "Polished Chunar sandstone monolithic pillars; Sarnath lion capital; Dhauli rock-cut elephant; Didarganj yakshi; Lomas Rishi cave in the Barabar hills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: 1. Ashokan edicts in the north-west used the Kharoshthi script. 2. Major Rock Edict XIII refers to the Kalinga war. 3. The name 'Ashoka' occurs in all his Major Rock Edicts. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: Mansehra and Shahbazgarhi are in Kharoshthi. Correct.",
+            "Statement 2: Rock Edict XIII records the war and his remorse. Correct.",
+            "Statement 3: the name occurs only in a few Minor Rock Edicts such as Maski and Gujarra; the absolute 'all' is the trap. Wrong.",
+            "Two statements are correct."
+          ],
+          "answer": "Only two."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Major Rock Edicts",
+            "definition": "Set of 14 edicts on rock surfaces at frontier sites such as Girnar, Kalsi, Dhauli and Shahbazgarhi."
+          },
+          "b": {
+            "term": "Pillar Edicts",
+            "definition": "Set of seven edicts on polished sandstone pillars in the Ganga plain, issued later in the reign."
+          },
+          "difference": "Rock edicts are earlier and on the frontiers; pillar edicts later and in the heartland.",
+          "test": "A numbered edict above VII must be a rock edict.",
+          "common_error": "Placing the Kalinga edict at Dhauli; XIII is omitted there and replaced by two separate edicts."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on edict content: which edict mentions southern kingdoms (II), dhamma mahamattas (V) or Kalinga (XIII); numbers are swapped."
+            },
+            {
+              "angle": "Pair-matching of provincial capitals: Taxila, Ujjain, Tosali, Suvarnagiri."
+            },
+            {
+              "angle": "Assertion-reason: Ashoka's dhamma was not identical with Buddhism because the edicts do not mention the Four Noble Truths or nirvana."
+            },
+            {
+              "angle": "Chronological ordering of Seleucus' treaty, the Kalinga war, the Third Buddhist Council and Pushyamitra's coup."
+            },
+            {
+              "angle": "Map or location: Kandahar bilingual edict (Afghanistan), Maski (Karnataka), Rummindei (Nepal), Girnar (Gujarat), Kalsi (Uttarakhand)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

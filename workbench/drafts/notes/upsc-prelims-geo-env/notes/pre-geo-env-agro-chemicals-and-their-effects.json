@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-env-agro-chemicals-and-their-effects",
+  "title": "Agro-chemicals: fertilisers, pesticides and their effects",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Environment",
+    "topic_id": "d2db62f5-93e2-4264-85f4-86f439e83515",
+    "microtopic_id": "9cb05e22-4838-47b4-82b9-0c2440d20f97",
+    "microtopic_name": "Agro-chemicals and their effects"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Insecticides Act, 1968; Fertiliser (Control) Order, 1985",
+    "Department of Fertilisers and Department of Agriculture and Farmers Welfare, annual reports",
+    "FAO and WHO, International Code of Conduct on Pesticide Management",
+    "NCERT Class XII Biology (pre-2023 edition), Chapter 16 (Environmental Issues) (agro-chemicals and their effects; organic farming)"
+  ],
+  "one_line": "Excess nitrogen fertiliser pollutes groundwater with nitrate and emits nitrous oxide; organochlorine pesticides persist and biomagnify, while organophosphates are less persistent but acutely toxic.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "npk",
+      "prompt": "What is the generally recommended N:P:K ratio for Indian soils?",
+      "answer": "About 4:2:1; actual use is skewed heavily towards nitrogen because urea is the cheapest fertiliser.",
+      "section_key": "fert"
+    },
+    {
+      "key": "neem",
+      "prompt": "Why is urea coated with neem?",
+      "answer": "Neem oil slows the conversion of urea to nitrate, cutting losses and preventing diversion to industry; all urea has been neem-coated since 2015.",
+      "section_key": "fert"
+    },
+    {
+      "key": "n2o",
+      "prompt": "Which greenhouse gas comes from nitrogen fertiliser?",
+      "answer": "Nitrous oxide, released by soil microbes acting on excess nitrogen.",
+      "section_key": "fert"
+    },
+    {
+      "key": "op",
+      "prompt": "How do organophosphate insecticides act?",
+      "answer": "They inhibit the enzyme acetylcholinesterase in the nervous system; examples are malathion, parathion, chlorpyrifos and monocrotophos.",
+      "section_key": "pest"
+    },
+    {
+      "key": "neonic",
+      "prompt": "Which class of insecticide is linked with harm to bees?",
+      "answer": "Neonicotinoids, such as imidacloprid.",
+      "section_key": "pest"
+    },
+    {
+      "key": "act",
+      "prompt": "Which law regulates pesticides in India?",
+      "answer": "The Insecticides Act, 1968; the Central Insecticides Board and Registration Committee registers each product.",
+      "section_key": "law"
+    },
+    {
+      "key": "biofert",
+      "prompt": "Name three biofertilisers.",
+      "answer": "Rhizobium (legumes), Azotobacter and Azospirillum (free-living nitrogen fixers), blue-green algae and Azolla (rice fields), and phosphate-solubilising bacteria.",
+      "section_key": "alternatives"
+    }
+  ],
+  "sections": [
+    {
+      "key": "fert",
+      "title": "Fertilisers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The Green Revolution rested on high-yielding seeds that respond to fertiliser and irrigation. Fertiliser supplies **nitrogen, phosphorus and potassium**; plants take up only part of what is applied, and the rest moves into water and air."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Effect",
+            "Mechanism"
+          ],
+          "rows": [
+            [
+              "**Nitrate in groundwater**",
+              "Nitrate is mobile and leaches below the root zone; causes methaemoglobinaemia in infants"
+            ],
+            [
+              "**Eutrophication**",
+              "Nitrogen and phosphorus in run-off feed algal blooms in lakes and coastal waters"
+            ],
+            [
+              "**Nitrous oxide emissions**",
+              "Soil microbes convert surplus nitrogen to a greenhouse gas that also depletes ozone"
+            ],
+            [
+              "**Soil degradation**",
+              "Acidification; loss of organic matter and micro-organisms; micronutrient deficiency (zinc, sulphur, boron) under unbalanced use"
+            ],
+            [
+              "**Ammonia**",
+              "Volatilised from urea; forms fine particulate matter in air"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Nutrient Based Subsidy",
+              "text": "Since 2010 the subsidy on phosphatic and potassic fertilisers is fixed per kilogram of nutrient; urea stays outside it with a controlled price, which encourages overuse of nitrogen."
+            },
+            {
+              "label": "Neem-coated urea",
+              "text": "Mandatory for all subsidised urea since 2015."
+            },
+            {
+              "label": "Nano urea",
+              "text": "Liquid foliar spray introduced by IFFCO in 2021; its yield benefit has been questioned in some field studies."
+            },
+            {
+              "label": "Soil Health Card",
+              "text": "From 2015; fertiliser recommendation based on a soil test."
+            },
+            {
+              "label": "PM-PRANAM",
+              "text": "From 2023; rewards States that cut chemical fertiliser use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pest",
+      "title": "Pesticides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Class",
+            "Examples",
+            "Character"
+          ],
+          "rows": [
+            [
+              "**Organochlorines**",
+              "DDT, BHC (lindane), aldrin, endosulfan",
+              "Very persistent; fat-soluble; biomagnify; most are banned or restricted"
+            ],
+            [
+              "**Organophosphates**",
+              "Malathion, parathion, chlorpyrifos, monocrotophos",
+              "Break down faster; acutely toxic to nerves"
+            ],
+            [
+              "**Carbamates**",
+              "Carbaryl, carbofuran",
+              "Same target enzyme; shorter-lived"
+            ],
+            [
+              "**Synthetic pyrethroids**",
+              "Cypermethrin, deltamethrin",
+              "Modelled on pyrethrin from chrysanthemum; toxic to fish"
+            ],
+            [
+              "**Neonicotinoids**",
+              "Imidacloprid, thiamethoxam",
+              "Systemic; harmful to pollinators"
+            ],
+            [
+              "**Herbicides**",
+              "Glyphosate, paraquat, 2,4-D, atrazine",
+              "Glyphosate was classed 'probably carcinogenic' by IARC in 2015; regulators differ on the risk"
+            ],
+            [
+              "**Fungicides; rodenticides**",
+              "Mancozeb, carbendazim; zinc phosphide",
+              "Seed and crop protection; grain stores"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Resistance",
+              "text": "Pests evolve resistance, so doses rise and new chemicals are needed: the **pesticide treadmill**."
+            },
+            {
+              "label": "Resurgence",
+              "text": "Broad-spectrum sprays kill natural enemies, and the pest returns in larger numbers."
+            },
+            {
+              "label": "Non-target effects",
+              "text": "Pollinators, fish, birds and soil organisms; residues in food and water."
+            },
+            {
+              "label": "Health",
+              "text": "Acute poisoning of farm workers; chronic effects under study in intensively sprayed regions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Regulation",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Insecticides Act, 1968",
+              "text": "Regulates import, manufacture, sale, transport and use; the **Central Insecticides Board and Registration Committee** registers products; States license sellers."
+            },
+            {
+              "label": "Bans",
+              "text": "A product may be banned, refused registration or restricted to specified uses after review; DDT is confined to public-health use."
+            },
+            {
+              "label": "Residue limits",
+              "text": "Maximum residue limits in food are set by the Food Safety and Standards Authority of India."
+            },
+            {
+              "label": "International",
+              "text": "The Rotterdam Convention requires prior informed consent for trade in listed hazardous pesticides; the Stockholm Convention eliminates persistent ones."
+            },
+            {
+              "label": "New law",
+              "text": "A Pesticide Management Bill to replace the 1968 Act was introduced in 2020 and has not been enacted."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "glyphosate",
+              "claim": "Restriction on glyphosate in India",
+              "value": "Use permitted only through pest control operators, by an order of October 2022",
+              "as_of": "2022-10-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "pmb",
+              "claim": "Status of the Pesticide Management Bill",
+              "value": "Introduced in the Rajya Sabha in 2020; not enacted; a revised draft has been reported",
+              "as_of": "2026-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "alternatives",
+      "title": "Alternatives",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Integrated pest management",
+              "definition": "Combines resistant varieties, crop rotation, natural enemies, pheromone traps and need-based chemical use above an economic threshold."
+            },
+            {
+              "term": "Biopesticides",
+              "definition": "Bacillus thuringiensis (Bt), neem-based azadirachtin, the fungus Trichoderma, nuclear polyhedrosis viruses."
+            },
+            {
+              "term": "Biofertilisers",
+              "definition": "Living organisms that fix nitrogen or mobilise phosphorus."
+            },
+            {
+              "term": "Integrated nutrient management",
+              "definition": "Balanced use of chemical fertiliser with farmyard manure, compost, green manure and biofertiliser."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The note on sustainable agriculture practices takes these further."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Organochlorine pesticides are more persistent in the environment than organophosphates. (2) Urea is covered under the Nutrient Based Subsidy scheme. (3) Excess nitrogen fertiliser can add to greenhouse gas emissions. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: organochlorines such as DDT last for years; organophosphates degrade in days to weeks. Correct.",
+            "Statement 2: the scheme covers phosphatic and potassic fertilisers; urea is outside it. Wrong.",
+            "Statement 3: surplus nitrogen is emitted as nitrous oxide. Correct.",
+            "Count: two. The subsidy statement is an economy fact placed in an environment question; it explains why nitrogen is overused."
+          ],
+          "answer": "Only two (statements 1 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Organochlorines",
+            "definition": "Persistent, fat-soluble insecticides that biomagnify; DDT, endosulfan."
+          },
+          "b": {
+            "term": "Organophosphates",
+            "definition": "Less persistent but acutely neurotoxic insecticides; malathion, chlorpyrifos."
+          },
+          "difference": "Long-term accumulation versus immediate toxicity.",
+          "test": "Eggshell thinning and residues in fat point to organochlorines; farm-worker poisoning to organophosphates.",
+          "common_error": "Assuming a less persistent pesticide is safe to handle."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on effects of excess nitrogen: nitrate, eutrophication, nitrous oxide, soil acidity. All may be true; the trap is an invented effect such as ozone formation in the stratosphere."
+            },
+            {
+              "angle": "Pair-matching: pesticide with class (DDT-organochlorine, malathion-organophosphate, carbaryl-carbamate, imidacloprid-neonicotinoid)."
+            },
+            {
+              "angle": "Statement set on neem-coated urea: slower release, less diversion, mandatory since 2015."
+            },
+            {
+              "angle": "Pair-matching: biofertiliser or biopesticide with crop or target (Rhizobium-legumes, Azolla-rice, Bt-caterpillars, Trichoderma-fungal disease)."
+            },
+            {
+              "angle": "Assertion-reason: pests return after spraying because broad-spectrum chemicals also kill their natural enemies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

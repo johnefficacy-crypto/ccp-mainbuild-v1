@@ -1,0 +1,323 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-pf-government-borrowings-classification",
+  "title": "Government borrowings classification",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Public Finance",
+    "topic_id": "52b2c231-9f56-434d-b9c2-0230fbf0de5d",
+    "microtopic_id": "6b804126-1dae-4221-aba6-7896579a048a",
+    "microtopic_name": "Government borrowings classification"
+  },
+  "exams": [
+    "rbi-grade-b",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Finance, Status Paper on Government Debt",
+    "Constitution of India, Articles 292 and 293",
+    "Government Securities Act, 2006",
+    "RBI, Government Securities Market: A Primer"
+  ],
+  "one_line": "Government liabilities divide into public debt, raised against the Consolidated Fund and split into internal and external, and Public Account liabilities such as small savings and provident funds; internal debt is marketable or non-marketable.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "two",
+      "prompt": "What are the two broad classes of central government liabilities?",
+      "answer": "Public debt (against the Consolidated Fund) and Public Account liabilities.",
+      "section_key": "structure"
+    },
+    {
+      "key": "internal",
+      "prompt": "What makes up internal debt?",
+      "answer": "Marketable debt (dated securities, treasury bills) and non-marketable debt (securities to the NSSF, to international institutions, intermediate treasury bills).",
+      "section_key": "structure"
+    },
+    {
+      "key": "tbills",
+      "prompt": "What are the treasury bill maturities?",
+      "answer": "91, 182 and 364 days; cash management bills are for less than 91 days.",
+      "section_key": "instruments"
+    },
+    {
+      "key": "art292",
+      "prompt": "Which Articles govern government borrowing?",
+      "answer": "Article 292 (Union) and Article 293 (States).",
+      "section_key": "legal"
+    },
+    {
+      "key": "states",
+      "prompt": "Can a state borrow abroad on its own?",
+      "answer": "No. States can borrow only within India, and need the Centre's consent while they owe the Centre money.",
+      "section_key": "legal"
+    },
+    {
+      "key": "wma",
+      "prompt": "What are Ways and Means Advances?",
+      "answer": "Temporary advances from RBI to cover mismatches in receipts and payments, repayable within 90 days.",
+      "section_key": "instruments"
+    },
+    {
+      "key": "net",
+      "prompt": "How is net market borrowing calculated?",
+      "answer": "Gross market borrowing minus repayments of maturing debt.",
+      "section_key": "instruments"
+    }
+  ],
+  "sections": [
+    {
+      "key": "structure",
+      "title": "Structure of liabilities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Category",
+            "Sub-category",
+            "Contents"
+          ],
+          "rows": [
+            [
+              "Public debt",
+              "Internal: marketable",
+              "Dated government securities; treasury bills; cash management bills"
+            ],
+            [
+              "Public debt",
+              "Internal: non-marketable",
+              "Special securities issued to the National Small Savings Fund; 14-day intermediate treasury bills (states' surplus cash); securities issued to international financial institutions; compensation and other bonds"
+            ],
+            [
+              "Public debt",
+              "External",
+              "Loans from multilateral institutions (World Bank, ADB) and bilateral lenders, mostly concessional"
+            ],
+            [
+              "Public Account liabilities",
+              "—",
+              "Small savings, state provident funds, reserve funds and deposits: the government acts as banker"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Public debt** is contracted against the **Consolidated Fund of India** (Article 292). **Public Account** liabilities (Article 266(2)) arise where the government holds money in trust. Over 90% of the Centre's debt is **internal**, mostly fixed-rate and in rupees, which limits currency and rollover risk."
+        }
+      ]
+    },
+    {
+      "key": "instruments",
+      "title": "Instruments",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Tenor",
+            "Features"
+          ],
+          "rows": [
+            [
+              "Treasury bills",
+              "91, 182, 364 days",
+              "Zero-coupon; issued at a discount; weekly auctions"
+            ],
+            [
+              "Cash management bills",
+              "Under 91 days",
+              "For temporary cash mismatches; since 2010"
+            ],
+            [
+              "Dated securities",
+              "Up to 50 years",
+              "Fixed or floating coupon, paid half-yearly"
+            ],
+            [
+              "Floating rate bonds; inflation-indexed bonds",
+              "Medium to long",
+              "Coupon linked to a benchmark or to inflation"
+            ],
+            [
+              "Sovereign green bonds",
+              "Medium to long",
+              "Proceeds for green projects; first issued in 2023"
+            ],
+            [
+              "Sovereign gold bonds",
+              "8 years",
+              "Denominated in grams of gold; fresh issues discontinued"
+            ],
+            [
+              "State Government Securities (SGS)",
+              "Usually 10 years or more",
+              "Issued by states; formerly State Development Loans"
+            ],
+            [
+              "Ways and Means Advances",
+              "Up to 90 days",
+              "From RBI; not a source of deficit financing"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a year the Centre issues dated securities of ₹17.2 lakh crore and repays ₹5.5 lakh crore of maturing securities. What are gross and net market borrowing? If the fiscal deficit is ₹16.96 lakh crore, what share does net market borrowing finance?",
+          "steps": [
+            "Gross = ₹17.2 lakh crore.",
+            "Net = 17.2 − 5.5 = ₹11.7 lakh crore.",
+            "Share = 11.7 ÷ 16.96 = 69%."
+          ],
+          "answer": "Gross ₹17.2 lakh crore, net ₹11.7 lakh crore; net market borrowing finances about 69% of the deficit, the rest coming from small savings and other sources."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "market-borrowing",
+              "claim": "Centre's market borrowing through dated securities, 2026-27 (BE)",
+              "value": "Gross ₹17.2 lakh crore; net ₹11.7 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            },
+            {
+              "key": "debt-gdp",
+              "claim": "Central government debt-to-GDP ratio",
+              "value": "55.6% (2026-27 BE); 56.1% (2025-26 RE); target 50 ± 1% by 31 March 2031",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27 (Budget at a Glance)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "other-bases",
+      "title": "Other ways of classifying public debt",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Types"
+          ],
+          "rows": [
+            [
+              "Source",
+              "Internal and external"
+            ],
+            [
+              "Purpose",
+              "Productive (finances assets that yield income) and unproductive (deadweight: wars, consumption)"
+            ],
+            [
+              "Maturity",
+              "Short-term or floating (treasury bills, WMA) and long-term or funded (dated securities)"
+            ],
+            [
+              "Redemption",
+              "Redeemable and irredeemable (perpetual)"
+            ],
+            [
+              "Choice",
+              "Voluntary and compulsory (forced loans, compulsory deposits)"
+            ],
+            [
+              "Tradability",
+              "Marketable and non-marketable"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Public debt",
+            "definition": "Borrowing against the Consolidated Fund: internal and external debt."
+          },
+          "b": {
+            "term": "Public Account liabilities",
+            "definition": "Money held in trust: small savings, provident funds, deposits."
+          },
+          "difference": "Debt is borrowed; Public Account money is held as banker.",
+          "test": "Total liabilities = public debt + Public Account liabilities.",
+          "common_error": "Using 'public debt' and 'total liabilities' as the same number."
+        }
+      ]
+    },
+    {
+      "key": "legal",
+      "title": "Legal and institutional framework",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Article 292",
+              "text": "The Union may borrow on the security of the Consolidated Fund of India within limits fixed by Parliament."
+            },
+            {
+              "label": "Article 293",
+              "text": "A state may borrow **within India** on the security of its Consolidated Fund; it needs the **Centre's consent** if it has outstanding loans from, or guaranteed by, the Centre. States cannot borrow directly from abroad."
+            },
+            {
+              "label": "Debt manager",
+              "text": "**RBI** manages the debt of the Centre (by statute) and of the states (by agreement), and conducts auctions on its e-Kuber system. A **Public Debt Management Cell** was set up in the Finance Ministry in 2016 as a step towards a separate agency."
+            },
+            {
+              "label": "Law",
+              "text": "The **Government Securities Act, 2006** governs government securities."
+            },
+            {
+              "label": "Holders",
+              "text": "Banks (for SLR), insurance companies, provident funds, RBI, mutual funds and foreign portfolio investors; retail investors can buy through **RBI Retail Direct** (2021)."
+            },
+            {
+              "label": "Index inclusion",
+              "text": "Indian government bonds entered JP Morgan's emerging-market bond index from June 2024, widening foreign demand."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Do Ways and Means Advances add to the fiscal deficit?",
+              "a": "No. They only bridge temporary gaps between receipts and payments within the year and must be repaid within 90 days. They replaced automatic monetisation through ad hoc treasury bills in 1997."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Treasury bills are issued for 91, 182 and 364 days."
+            },
+            {
+              "angle": "States' borrowing is governed by Article 293."
+            },
+            {
+              "angle": "Special securities issued to the NSSF are non-marketable internal debt."
+            },
+            {
+              "angle": "Net borrowing = gross borrowing − repayments."
+            },
+            {
+              "angle": "The debt of the central government is managed by RBI."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

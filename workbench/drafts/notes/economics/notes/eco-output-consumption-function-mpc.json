@@ -1,0 +1,277 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-output-consumption-function-mpc",
+  "title": "Consumption function and marginal propensity to consume",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Output & Employment Determination",
+    "topic_id": "47b052b4-4f54-4f4d-bd39-063a058cab9c",
+    "microtopic_id": "8cdde817-38d0-403c-adb9-03dd9a38a9c9",
+    "microtopic_name": "Consumption function and marginal propensity to consume"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Keynes, J.M. (1936), The General Theory of Employment, Interest and Money",
+    "Standard macroeconomics texts (Dornbusch, Fischer and Startz, Macroeconomics; Shapiro, Macroeconomic Analysis)",
+    "Friedman (1957), A Theory of the Consumption Function; Modigliani and Brumberg (1954); Duesenberry (1949)"
+  ],
+  "one_line": "Consumption rises with income but by less than the rise in income: C = a + bY, where a is autonomous consumption and b, the MPC, lies between 0 and 1.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "law",
+      "prompt": "State Keynes's psychological law of consumption.",
+      "answer": "As income rises, consumption rises, but by less than the increase in income.",
+      "section_key": "function"
+    },
+    {
+      "key": "mpc",
+      "prompt": "Define the marginal propensity to consume.",
+      "answer": "The change in consumption divided by the change in income; between 0 and 1.",
+      "section_key": "propensities"
+    },
+    {
+      "key": "apc",
+      "prompt": "Define the average propensity to consume.",
+      "answer": "Total consumption divided by total income.",
+      "section_key": "propensities"
+    },
+    {
+      "key": "sum",
+      "prompt": "What do MPC and MPS add up to?",
+      "answer": "1; likewise APC + APS = 1.",
+      "section_key": "propensities"
+    },
+    {
+      "key": "apc-falls",
+      "prompt": "What happens to APC as income rises, in the Keynesian function?",
+      "answer": "It falls, and it is always greater than MPC because of autonomous consumption.",
+      "section_key": "propensities"
+    },
+    {
+      "key": "breakeven",
+      "prompt": "What is the break-even point?",
+      "answer": "The income at which consumption equals income, so saving is zero and APC is 1.",
+      "section_key": "function"
+    },
+    {
+      "key": "permanent",
+      "prompt": "Whose theory says consumption depends on permanent income?",
+      "answer": "Milton Friedman's permanent income hypothesis.",
+      "section_key": "later-theories"
+    }
+  ],
+  "sections": [
+    {
+      "key": "function",
+      "title": "The consumption function",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **consumption function** (propensity to consume) relates household consumption to **disposable income**. Keynes's **fundamental psychological law** says that people raise their consumption when income rises, **but not by as much as the rise in income**."
+        },
+        {
+          "type": "formula",
+          "label": "Linear consumption function",
+          "latex": "C = a + bY,\\qquad a > 0,\\quad 0 < b < 1"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Autonomous consumption (a)",
+              "definition": "Consumption when income is zero, financed by past savings or borrowing."
+            },
+            {
+              "term": "Induced consumption (bY)",
+              "definition": "The part of consumption that varies with income."
+            },
+            {
+              "term": "Break-even point",
+              "definition": "The income at which C = Y; below it there is dissaving, above it saving."
+            }
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Saving function",
+          "latex": "S = Y - C = -a + (1 - b)Y"
+        }
+      ]
+    },
+    {
+      "key": "propensities",
+      "title": "Average and marginal propensities",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Measure",
+            "Formula",
+            "Behaviour"
+          ],
+          "rows": [
+            [
+              "APC",
+              "C ÷ Y",
+              "Falls as income rises; greater than 1 below break-even"
+            ],
+            [
+              "MPC",
+              "ΔC ÷ ΔY",
+              "Constant (= b) on a straight-line function; between 0 and 1"
+            ],
+            [
+              "APS",
+              "S ÷ Y",
+              "Rises as income rises; negative below break-even"
+            ],
+            [
+              "MPS",
+              "ΔS ÷ ΔY",
+              "Constant (= 1 − b)"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Identities",
+          "latex": "APC + APS = 1,\\qquad MPC + MPS = 1"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The consumption function is C = 100 + 0.8Y. Find consumption, saving, APC and MPC at Y = 1,000, and the break-even income.",
+          "steps": [
+            "C = 100 + 0.8 × 1,000 = 900; S = 1,000 − 900 = 100.",
+            "APC = 900 ÷ 1,000 = 0.9; MPC = 0.8; MPS = 0.2.",
+            "Break-even: Y = 100 + 0.8Y, so 0.2Y = 100 and Y = 500."
+          ],
+          "answer": "C = 900, S = 100, APC = 0.9, MPC = 0.8; break-even income is 500."
+        },
+        {
+          "type": "paragraph",
+          "text": "Because a > 0, **APC is always greater than MPC**, and APC falls towards MPC as income grows. Geometrically, MPC is the **slope** of the consumption line and APC is the slope of a ray from the origin to a point on it."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Average propensity to consume",
+            "definition": "The share of total income that is consumed (C ÷ Y)."
+          },
+          "b": {
+            "term": "Marginal propensity to consume",
+            "definition": "The share of an additional rupee of income that is consumed (ΔC ÷ ΔY)."
+          },
+          "difference": "APC is about the total; MPC is about the change.",
+          "test": "The multiplier uses MPC, never APC.",
+          "common_error": "Using APC to compute the multiplier."
+        }
+      ]
+    },
+    {
+      "key": "determinants",
+      "title": "What else affects consumption",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Objective factors",
+              "text": "Distribution of income, wealth and windfall gains, interest rates, availability of credit, expectations about prices, and fiscal policy (taxes and transfers)."
+            },
+            {
+              "label": "Subjective factors",
+              "text": "Motives to save such as precaution, foresight and bequest; Keynes thought these change slowly."
+            },
+            {
+              "label": "Distribution",
+              "text": "The poor have a higher MPC than the rich, so transfers to low-income households raise total consumption by more."
+            },
+            {
+              "label": "Policy use",
+              "text": "A higher MPC means a larger multiplier, so the effect of government spending or a tax cut is bigger."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "later-theories",
+      "title": "Later theories of consumption",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Kuznets found that the **long-run APC is roughly constant**, although budget studies show it falling with income in the short run. Later theories reconcile the two."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Author",
+            "Consumption depends on"
+          ],
+          "rows": [
+            [
+              "Absolute income",
+              "Keynes (1936)",
+              "Current disposable income"
+            ],
+            [
+              "Relative income",
+              "Duesenberry (1949)",
+              "Income relative to others (demonstration effect) and one's own past peak income (ratchet effect)"
+            ],
+            [
+              "Life cycle",
+              "Modigliani and Ando",
+              "Expected lifetime income and wealth; people smooth consumption over life"
+            ],
+            [
+              "Permanent income",
+              "Friedman (1957)",
+              "Long-run expected (permanent) income; temporary changes are mostly saved"
+            ]
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why does a one-time tax rebate raise spending less than a permanent tax cut?",
+              "a": "Under the permanent income and life-cycle views, households spread a temporary gain over many years, so most of it is saved at first. A permanent cut raises lifetime income and consumption by more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "MPC + MPS = 1."
+            },
+            {
+              "angle": "In C = a + bY, the MPC is b and autonomous consumption is a."
+            },
+            {
+              "angle": "With a positive intercept, APC > MPC at every income level."
+            },
+            {
+              "angle": "The ratchet effect is associated with Duesenberry."
+            },
+            {
+              "angle": "At the break-even point, APC = 1 and saving is zero."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

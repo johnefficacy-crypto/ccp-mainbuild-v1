@@ -1,0 +1,429 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ck-fund-pioneers-and-landmarks-computing-history",
+  "title": "Pioneers and landmarks in computing history",
+  "subject": "computer-knowledge",
+  "topic_ref": {
+    "topic_name": "Computer Fundamentals and Evolution",
+    "topic_id": "12f99a63-79ff-4a62-a057-92d79ff890db",
+    "microtopic_id": "62afb17d-a714-489d-a179-bb56f7435b3c",
+    "microtopic_name": "Pioneers and landmarks in computing history"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "P.K. Sinha and Priti Sinha, Computer Fundamentals",
+    "V. Rajaraman and Neeharika Adabala, Fundamentals of Computers",
+    "Computer History Museum, timeline of computer history"
+  ],
+  "one_line": "Charles Babbage is called the father of the computer, Ada Lovelace the first programmer, Alan Turing the father of computer science and Tim Berners-Lee the inventor of the World Wide Web.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "babbage",
+      "prompt": "Who is the father of the computer?",
+      "answer": "Charles Babbage, who designed the Difference Engine and the Analytical Engine.",
+      "section_key": "people"
+    },
+    {
+      "key": "ada",
+      "prompt": "Who is regarded as the first programmer?",
+      "answer": "Lady Ada Lovelace.",
+      "section_key": "people"
+    },
+    {
+      "key": "turing",
+      "prompt": "Who is the father of modern computer science?",
+      "answer": "Alan Turing.",
+      "section_key": "people"
+    },
+    {
+      "key": "neumann",
+      "prompt": "Who proposed the stored program concept?",
+      "answer": "John von Neumann.",
+      "section_key": "people"
+    },
+    {
+      "key": "www",
+      "prompt": "Who invented the World Wide Web?",
+      "answer": "Tim Berners-Lee, at CERN in 1989.",
+      "section_key": "people"
+    },
+    {
+      "key": "abacus",
+      "prompt": "Which is the earliest calculating device?",
+      "answer": "The abacus.",
+      "section_key": "machines"
+    },
+    {
+      "key": "param",
+      "prompt": "Which was India's first supercomputer?",
+      "answer": "PARAM 8000, built by C-DAC in 1991.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "machines",
+      "title": "Early calculating machines",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Device",
+            "Inventor",
+            "Year (approx.)",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Abacus",
+              "China and Mesopotamia",
+              "Ancient",
+              "Beads on rods; first calculating aid"
+            ],
+            [
+              "Napier's bones",
+              "John Napier",
+              "1617",
+              "Multiplication rods; he also invented logarithms"
+            ],
+            [
+              "Slide rule",
+              "William Oughtred",
+              "1622",
+              "Based on logarithms"
+            ],
+            [
+              "Pascaline",
+              "Blaise Pascal",
+              "1642",
+              "First mechanical adding machine"
+            ],
+            [
+              "Stepped reckoner",
+              "Gottfried Leibniz",
+              "1673",
+              "Could multiply and divide"
+            ],
+            [
+              "Jacquard loom",
+              "Joseph Marie Jacquard",
+              "1801",
+              "Punched cards to control weaving"
+            ],
+            [
+              "Difference Engine",
+              "Charles Babbage",
+              "1822",
+              "For mathematical tables"
+            ],
+            [
+              "Analytical Engine",
+              "Charles Babbage",
+              "1837",
+              "Design with mill (CPU), store (memory), input and output: the first general-purpose computer concept"
+            ],
+            [
+              "Tabulating machine",
+              "Herman Hollerith",
+              "1890",
+              "Punched cards for the US census; his company became part of IBM"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "electronic",
+      "title": "Electronic computers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Machine",
+            "Year",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Z3",
+              "1941",
+              "Konrad Zuse; first programmable electromechanical computer"
+            ],
+            [
+              "ABC (Atanasoff–Berry Computer)",
+              "1942",
+              "First electronic digital computing device"
+            ],
+            [
+              "Colossus",
+              "1943",
+              "British code-breaking machine"
+            ],
+            [
+              "Mark I (Harvard)",
+              "1944",
+              "Howard Aiken; electromechanical"
+            ],
+            [
+              "ENIAC",
+              "1946",
+              "Electronic Numerical Integrator and Computer; Eckert and Mauchly; first general-purpose electronic computer"
+            ],
+            [
+              "EDSAC",
+              "1949",
+              "Maurice Wilkes; first practical stored-program computer"
+            ],
+            [
+              "EDVAC",
+              "1949 to 1951",
+              "Electronic Discrete Variable Automatic Computer; stored-program design by von Neumann"
+            ],
+            [
+              "UNIVAC I",
+              "1951",
+              "First commercial computer in the US"
+            ],
+            [
+              "Intel 4004",
+              "1971",
+              "First microprocessor"
+            ],
+            [
+              "IBM PC",
+              "1981",
+              "Personal computer standard"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "people",
+      "title": "Pioneers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Person",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Charles Babbage",
+              "**Father of the computer**"
+            ],
+            [
+              "Lady Ada Lovelace",
+              "**First programmer**; the language Ada is named after her"
+            ],
+            [
+              "Alan Turing",
+              "**Father of computer science and artificial intelligence**; Turing machine (1936); Turing test (1950)"
+            ],
+            [
+              "John von Neumann",
+              "**Stored program concept**; von Neumann architecture"
+            ],
+            [
+              "George Boole",
+              "Boolean algebra"
+            ],
+            [
+              "Claude Shannon",
+              "Father of information theory"
+            ],
+            [
+              "Grace Hopper",
+              "First compiler; COBOL; popularised the term 'bug'"
+            ],
+            [
+              "John McCarthy",
+              "Coined 'artificial intelligence' (1956); created LISP"
+            ],
+            [
+              "Dennis Ritchie",
+              "C language; co-creator of UNIX with Ken Thompson"
+            ],
+            [
+              "Bjarne Stroustrup",
+              "C++"
+            ],
+            [
+              "James Gosling",
+              "Java"
+            ],
+            [
+              "Guido van Rossum",
+              "Python"
+            ],
+            [
+              "Douglas Engelbart",
+              "Computer mouse (1960s)"
+            ],
+            [
+              "Vint Cerf and Bob Kahn",
+              "TCP/IP; 'fathers of the internet'"
+            ],
+            [
+              "Tim Berners-Lee",
+              "**World Wide Web** (1989), HTML, HTTP, first browser"
+            ],
+            [
+              "Ray Tomlinson",
+              "Email; the @ sign (1971)"
+            ],
+            [
+              "Linus Torvalds",
+              "Linux kernel (1991)"
+            ],
+            [
+              "Bill Gates and Paul Allen",
+              "Microsoft (1975)"
+            ],
+            [
+              "Steve Jobs and Steve Wozniak",
+              "Apple (1976)"
+            ],
+            [
+              "Larry Page and Sergey Brin",
+              "Google (1998)"
+            ],
+            [
+              "Seymour Cray",
+              "Father of supercomputing"
+            ],
+            [
+              "Martin Cooper",
+              "First handheld mobile phone (1973)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "India and the internet",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Landmark"
+          ],
+          "rows": [
+            [
+              "1955",
+              "HEC-2M installed at the Indian Statistical Institute, Kolkata: first computer in India"
+            ],
+            [
+              "1960",
+              "TIFRAC: first computer developed in India, at TIFR, Mumbai"
+            ],
+            [
+              "1969",
+              "ARPANET: forerunner of the internet (US Department of Defense)"
+            ],
+            [
+              "1986",
+              "First computerised railway reservation, New Delhi"
+            ],
+            [
+              "1991",
+              "**PARAM 8000**: first Indian supercomputer; C-DAC, Pune; Vijay Bhatkar"
+            ],
+            [
+              "1995",
+              "Public internet access in India launched by VSNL on 15 August"
+            ],
+            [
+              "2015",
+              "National Supercomputing Mission launched"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Match: (a) Analytical Engine; (b) Turing test; (c) stored program concept; (d) World Wide Web; (e) first microprocessor; (f) first Indian supercomputer; (g) punched cards for the 1890 census.",
+          "steps": [
+            "(a) Charles Babbage.",
+            "(b) Alan Turing.",
+            "(c) John von Neumann.",
+            "(d) Tim Berners-Lee.",
+            "(e) Intel 4004, 1971.",
+            "(f) PARAM 8000, C-DAC.",
+            "(g) Herman Hollerith."
+          ],
+          "answer": "Babbage; Turing; von Neumann; Berners-Lee; Intel 4004; PARAM 8000; Hollerith."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Internet",
+            "definition": "The global network of networks; grew from ARPANET (1969)."
+          },
+          "b": {
+            "term": "World Wide Web",
+            "definition": "A service on the internet of linked pages; invented in 1989."
+          },
+          "difference": "Infrastructure versus a service running on it.",
+          "test": "Cerf and Kahn for the internet's protocols; Berners-Lee for the Web.",
+          "common_error": "Crediting Tim Berners-Lee with inventing the internet."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Difference Engine",
+            "definition": "Special-purpose machine for polynomial tables."
+          },
+          "b": {
+            "term": "Analytical Engine",
+            "definition": "General-purpose design with memory and control."
+          },
+          "difference": "Calculator versus computer concept.",
+          "test": "The Analytical Engine earned Babbage his title.",
+          "common_error": "Treating the two as the same machine."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Which was the 'first computer'?",
+              "a": "It depends on the definition: the Analytical Engine was the first design; the ABC the first electronic digital device; ENIAC the first general-purpose electronic computer; EDSAC the first practical stored-program computer; UNIVAC I the first commercial one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Father of the computer: Charles Babbage."
+            },
+            {
+              "angle": "First programmer: Ada Lovelace."
+            },
+            {
+              "angle": "ENIAC: first general-purpose electronic computer."
+            },
+            {
+              "angle": "World Wide Web: Tim Berners-Lee."
+            },
+            {
+              "angle": "India's first supercomputer: PARAM 8000."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

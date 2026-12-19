@@ -100,6 +100,19 @@ export async function startAttempt(token: string): Promise<string> {
   return data.attempt_id;
 }
 
+/** TIME-1: persisted per-question active seconds for an attempt (service role). */
+export async function getResponseTimes(
+  attemptId: string,
+): Promise<{ question_id: string; selected_option_id: string | null; time_spent_sec: number | null }[]> {
+  const admin = createNodeSupabaseClient(env().supabaseURL, env().supabaseServiceRoleKey);
+  const { data, error } = await admin
+    .from("mock_attempt_responses")
+    .select("question_id,selected_option_id,time_spent_sec")
+    .eq("attempt_id", attemptId);
+  if (error) throw new Error(`getResponseTimes failed: ${error.message}`);
+  return data ?? [];
+}
+
 async function getAttempt(token: string, attemptId: string): Promise<AttemptQuestion[]> {
   const data = await apiCall("GET", `/api/study/mocks/attempts/${attemptId}`, token);
   return data.questions || [];

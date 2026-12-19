@@ -1,0 +1,286 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-mp-monetary-fiscal-policy-mix",
+  "title": "Monetary and fiscal policy mix",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Monetary Policy",
+    "topic_id": "0160adef-dd03-4ccc-b435-1912a95604d3",
+    "microtopic_id": "e60d7e6f-aacf-4600-baa3-8c572e09e23a",
+    "microtopic_name": "Monetary and fiscal policy mix"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Standard texts (Mishkin, The Economics of Money, Banking and Financial Markets; Dornbusch, Fischer and Startz, Macroeconomics)",
+    "Mundell, R. (1962), 'The Appropriate Use of Monetary and Fiscal Policy for Internal and External Stability', IMF Staff Papers",
+    "Sargent and Wallace (1981), 'Some Unpleasant Monetarist Arithmetic'"
+  ],
+  "one_line": "The same level of demand can be reached with different combinations of fiscal and monetary stance; the mix decides the interest rate, the share of investment in output and the external balance.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mix",
+      "prompt": "What is the policy mix?",
+      "answer": "The combination of fiscal stance (spending and taxes) and monetary stance (money and interest rates) used to manage demand.",
+      "section_key": "meaning"
+    },
+    {
+      "key": "easy-fiscal-tight-money",
+      "prompt": "What does loose fiscal policy with tight money produce?",
+      "answer": "High interest rates; investment is crowded out and the currency tends to appreciate.",
+      "section_key": "combinations"
+    },
+    {
+      "key": "tight-fiscal-easy-money",
+      "prompt": "What does tight fiscal policy with easy money produce?",
+      "answer": "Low interest rates and a higher share of investment in output.",
+      "section_key": "combinations"
+    },
+    {
+      "key": "crowding",
+      "prompt": "What is crowding out?",
+      "answer": "A fall in private investment caused by higher interest rates when government borrowing rises.",
+      "section_key": "combinations"
+    },
+    {
+      "key": "tinbergen",
+      "prompt": "State the Tinbergen rule.",
+      "answer": "To achieve n independent targets, policymakers need at least n independent instruments.",
+      "section_key": "assignment"
+    },
+    {
+      "key": "mundell",
+      "prompt": "What is Mundell's assignment rule under fixed exchange rates?",
+      "answer": "Assign monetary policy to external balance and fiscal policy to internal balance.",
+      "section_key": "assignment"
+    },
+    {
+      "key": "dominance",
+      "prompt": "What is fiscal dominance?",
+      "answer": "A situation where large government deficits force the central bank to keep interest rates low or finance the deficit, overriding its inflation goal.",
+      "section_key": "india"
+    }
+  ],
+  "sections": [
+    {
+      "key": "meaning",
+      "title": "Why the mix matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Fiscal policy** (government spending and taxes) shifts the **IS curve**; **monetary policy** (money supply and the policy rate) shifts the **LM curve**. Either can raise or lower aggregate demand. A given level of output can therefore be reached with **different combinations**, which differ in their effect on the **interest rate**, on the **composition of output** between consumption, investment and government spending, and on the **exchange rate**."
+        }
+      ]
+    },
+    {
+      "key": "combinations",
+      "title": "The four combinations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fiscal",
+            "Monetary",
+            "Output",
+            "Interest rate",
+            "Typical use"
+          ],
+          "rows": [
+            [
+              "Expansionary",
+              "Expansionary",
+              "Rises strongly",
+              "Uncertain",
+              "Deep recession"
+            ],
+            [
+              "Expansionary",
+              "Contractionary",
+              "Uncertain",
+              "Rises",
+              "US in the early 1980s: tax cuts with tight money; investment crowded out, currency appreciates"
+            ],
+            [
+              "Contractionary",
+              "Expansionary",
+              "Uncertain",
+              "Falls",
+              "Fiscal consolidation with support for investment and growth"
+            ],
+            [
+              "Contractionary",
+              "Contractionary",
+              "Falls strongly",
+              "Uncertain",
+              "Overheating with high inflation"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Crowding out",
+              "text": "A fiscal expansion raises income and the demand for money; with unchanged money supply the interest rate rises and private investment falls."
+            },
+            {
+              "label": "Accommodation",
+              "text": "If the central bank raises the money supply alongside, the interest rate need not rise and the full multiplier applies, at the risk of inflation."
+            },
+            {
+              "label": "Extreme cases",
+              "text": "In a **liquidity trap** (flat LM) fiscal policy is fully effective and monetary policy useless; in the **classical case** (vertical LM) the reverse holds."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An economy is at full employment, but investment is low and the fiscal deficit is high. What mix would raise investment without raising demand?",
+          "steps": [
+            "Tighten fiscal policy: lower the deficit, shifting IS left.",
+            "Ease monetary policy: shift LM right, lowering the interest rate.",
+            "Output stays the same; the lower interest rate raises investment."
+          ],
+          "answer": "A tight fiscal, easy money mix: same output, lower interest rate, more investment and less government dissaving."
+        }
+      ]
+    },
+    {
+      "key": "assignment",
+      "title": "Targets and instruments",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tinbergen rule",
+              "text": "At least as many independent instruments as targets."
+            },
+            {
+              "label": "Mundell's principle of effective market classification",
+              "text": "Assign each instrument to the target on which it has the greatest relative effect. With **fixed exchange rates** and mobile capital: **monetary policy for external balance** (interest rates attract capital), **fiscal policy for internal balance**."
+            },
+            {
+              "label": "Mundell–Fleming results",
+              "text": "With **flexible** exchange rates and mobile capital, **monetary policy is powerful** and fiscal policy weak (fiscal expansion appreciates the currency and crowds out net exports); with **fixed** rates the reverse."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fiscal policy",
+            "definition": "Government's use of spending, taxes and borrowing; decided by the Finance Ministry and Parliament."
+          },
+          "b": {
+            "term": "Monetary policy",
+            "definition": "Central bank's control of interest rates and liquidity; decided by the MPC and RBI."
+          },
+          "difference": "Fiscal works through the budget; monetary through the cost and supply of money.",
+          "test": "Who decides it, and which curve shifts: IS (fiscal) or LM (monetary)?",
+          "common_error": "Calling a change in the repo rate a fiscal measure."
+        }
+      ]
+    },
+    {
+      "key": "india",
+      "title": "Coordination in India",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Step"
+          ],
+          "rows": [
+            [
+              "1994–1997",
+              "Agreements to end **ad hoc treasury bills**, which had automatically monetised the deficit; replaced by **Ways and Means Advances** from April 1997"
+            ],
+            [
+              "2003",
+              "**FRBM Act**: fiscal targets; from April 2006 RBI **cannot subscribe to government securities in the primary market**"
+            ],
+            [
+              "2016",
+              "Inflation targeting and the MPC: the Government sets the target, RBI has operational independence"
+            ],
+            [
+              "2026-27",
+              "Centre adopts the **debt-to-GDP ratio** as its fiscal anchor, aiming at 50 ± 1% by 2030-31"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fiscal dominance",
+              "text": "When deficits are large, a central bank is pressed to hold yields down or buy debt, weakening inflation control. Sargent and Wallace showed tight money cannot hold inflation down for long if deficits are not controlled."
+            },
+            {
+              "label": "Debt management",
+              "text": "RBI is also the Government's debt manager, which can conflict with monetary policy when borrowing is heavy."
+            },
+            {
+              "label": "Recent practice",
+              "text": "Fiscal consolidation since 2021-22 has reduced pressure on interest rates and given monetary policy more room."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "fd-2026-27",
+              "claim": "Centre's fiscal deficit",
+              "value": "4.3% of GDP in 2026-27 (BE); 4.4% in 2025-26 (RE)",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-02-01",
+              "institution": "Ministry of Finance, Union Budget 2026-27"
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should monetary and fiscal policy always move in the same direction?",
+              "a": "No. They often should in a deep recession or a boom, but at other times opposite stances are sensible, for example fiscal tightening offset by lower interest rates. What matters is that the two are consistent with each other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Expansionary fiscal policy with tight monetary policy raises interest rates."
+            },
+            {
+              "angle": "Crowding out refers to the fall in private investment due to government borrowing."
+            },
+            {
+              "angle": "In a liquidity trap, fiscal policy is effective and monetary policy is not."
+            },
+            {
+              "angle": "Under flexible exchange rates with capital mobility, monetary policy is more effective (Mundell–Fleming)."
+            },
+            {
+              "angle": "Ad hoc treasury bills were replaced by Ways and Means Advances in 1997."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

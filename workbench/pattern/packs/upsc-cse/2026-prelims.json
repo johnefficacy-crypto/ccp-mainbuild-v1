@@ -1,0 +1,127 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "f68a7de905ff05c6ab76c6bc03ddd5ee2b835e5150f46c8760fd6eb4df82dce2",
+    "document_kind": "notification",
+    "title": "UPSC Civil Services Examination 2026 - Notification",
+    "manifest_path": "workbench/eligibility/sources/upsc-cse/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/upsc-cse/2026.txt"
+  },
+  "phases": [
+    {
+      "phase_slug": "prelims",
+      "answer_mode": "objective",
+      "sections": [
+        {
+          "section_label": "General Studies Paper I",
+          "sort_order": 1,
+          "answer_mode": "objective",
+          "question_count": 100,
+          "marks": 200,
+          "duration_mins": 120,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_id": "09db7afb-0864-46c9-b900-1510b60c0011"
+            }
+          ]
+        },
+        {
+          "section_label": "General Studies Paper II / CSAT",
+          "sort_order": 2,
+          "answer_mode": "objective",
+          "question_count": 80,
+          "marks": 200,
+          "duration_mins": 120,
+          "negative_marking": {
+            "form": "fraction",
+            "value": "1/3"
+          },
+          "subjects": [
+            {
+              "subject_id": "ce8d97ee-c1de-4ce2-a5ef-36d05c14d859"
+            },
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555551"
+            },
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555552"
+            },
+            {
+              "subject_id": "55555555-5555-5555-5555-555555555553"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "evidence": [
+    {
+      "field_path": "phases.0.sections.0.question_count",
+      "claim_value": 100,
+      "kind": "secondary_web",
+      "url": "https://vajiramandravi.com/upsc-exam/upsc-exam-pattern/",
+      "retrieved_on": "2026-12-08",
+      "publisher": "Vajiram & Ravi",
+      "quote": "Paper I | General Studies | 100 | 200 | 2 hours"
+    },
+    {
+      "field_path": "phases.0.sections.0.marks",
+      "claim_value": 200,
+      "page_start": 32,
+      "page_end": 32,
+      "quote": "Paper I - (200 marks) Duration: Two hours"
+    },
+    {
+      "field_path": "phases.0.sections.0.duration_mins",
+      "claim_value": 120,
+      "page_start": 32,
+      "page_end": 32,
+      "quote": "Paper I - (200 marks) Duration: Two hours"
+    },
+    {
+      "field_path": "phases.0.sections.0.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "answer has been given by the candidate, one-third (0.33) of the marks assigned to that question will be deducted as penalty."
+    },
+    {
+      "field_path": "phases.0.sections.1.question_count",
+      "claim_value": 80,
+      "kind": "secondary_web",
+      "url": "https://vajiramandravi.com/upsc-exam/upsc-exam-pattern/",
+      "retrieved_on": "2026-12-08",
+      "publisher": "Vajiram & Ravi",
+      "quote": "Paper II | CSAT | 80 | 200 | 2 hours"
+    },
+    {
+      "field_path": "phases.0.sections.1.marks",
+      "claim_value": 200,
+      "page_start": 32,
+      "page_end": 32,
+      "quote": "Paper II-(200 marks) Duration: Two hours"
+    },
+    {
+      "field_path": "phases.0.sections.1.duration_mins",
+      "claim_value": 120,
+      "page_start": 32,
+      "page_end": 32,
+      "quote": "Paper II-(200 marks) Duration: Two hours"
+    },
+    {
+      "field_path": "phases.0.sections.1.negative_marking",
+      "claim_value": "1/3",
+      "page_start": 25,
+      "page_end": 25,
+      "quote": "answer has been given by the candidate, one-third (0.33) of the marks assigned to that question will be deducted as penalty."
+    }
+  ]
+}

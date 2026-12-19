@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-mot-maslow-hierarchy-of-needs",
+  "title": "Maslow's hierarchy of needs",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Motivation & Incentives",
+    "topic_id": "c1278e6c-3509-4cac-a435-8aeb6dde7063",
+    "microtopic_id": "c600822b-0006-4bd6-a14f-43c83a717e78",
+    "microtopic_name": "Maslow's hierarchy of needs"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Maslow, A.H. (1943), 'A Theory of Human Motivation', Psychological Review",
+    "Maslow, A.H. (1954), Motivation and Personality",
+    "Robbins and Judge, Organizational Behavior"
+  ],
+  "one_line": "Maslow arranged human needs in five levels: physiological, safety, social, esteem and self-actualisation. A lower need must be largely satisfied before the next becomes a motivator, and a satisfied need no longer motivates.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "List the five needs in order.",
+      "answer": "Physiological, safety, social (belonging), esteem and self-actualisation.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "year",
+      "prompt": "When did Maslow publish the theory?",
+      "answer": "1943, in 'A Theory of Human Motivation'.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "satisfied",
+      "prompt": "What happens to a satisfied need?",
+      "answer": "It ceases to motivate; the next higher need becomes dominant.",
+      "section_key": "assumptions"
+    },
+    {
+      "key": "lower",
+      "prompt": "Which are the lower-order needs?",
+      "answer": "Physiological and safety needs, satisfied mainly externally.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "higher",
+      "prompt": "Which are the higher-order needs?",
+      "answer": "Social, esteem and self-actualisation needs, satisfied internally.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "top",
+      "prompt": "What is self-actualisation?",
+      "answer": "The drive to become what one is capable of becoming: growth and self-fulfilment.",
+      "section_key": "hierarchy"
+    },
+    {
+      "key": "erg",
+      "prompt": "Which theory condensed Maslow's five needs into three?",
+      "answer": "Alderfer's ERG theory: existence, relatedness and growth.",
+      "section_key": "assessment"
+    }
+  ],
+  "sections": [
+    {
+      "key": "hierarchy",
+      "title": "The five needs",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Abraham Maslow** (1943) proposed that people are motivated by **unsatisfied needs**, which fall into a **hierarchy of five levels**, usually drawn as a pyramid."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Need",
+            "Includes",
+            "How an organisation satisfies it"
+          ],
+          "rows": [
+            [
+              "1 (lowest)",
+              "Physiological",
+              "Hunger, thirst, shelter, rest",
+              "Basic salary, breaks, canteen, comfortable conditions"
+            ],
+            [
+              "2",
+              "Safety (security)",
+              "Protection from physical and economic harm",
+              "Job security, pension, insurance, safe workplace"
+            ],
+            [
+              "3",
+              "Social (affiliation, belonging)",
+              "Affection, friendship, acceptance",
+              "Teams, friendly supervision, social events"
+            ],
+            [
+              "4",
+              "Esteem",
+              "Self-respect, autonomy, achievement (internal); status, recognition, attention (external)",
+              "Titles, praise, awards, responsibility, promotion"
+            ],
+            [
+              "5 (highest)",
+              "Self-actualisation",
+              "Growth, achieving one's potential, self-fulfilment",
+              "Challenging and creative work, autonomy, development"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Maslow grouped the first two as **lower-order needs**, satisfied mainly **externally** (pay, tenure), and the other three as **higher-order needs**, satisfied **internally**. The lower four are **deficiency needs**; self-actualisation is a **growth need**, which grows stronger as it is fed."
+        }
+      ]
+    },
+    {
+      "key": "assumptions",
+      "title": "Assumptions",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Needs motivate",
+              "text": "Behaviour is driven by needs that are not yet satisfied."
+            },
+            {
+              "label": "Order of priority",
+              "text": "Needs are arranged from basic to higher."
+            },
+            {
+              "label": "Satisfaction–progression",
+              "text": "As each need becomes **substantially satisfied**, the next becomes dominant."
+            },
+            {
+              "label": "A satisfied need is not a motivator",
+              "text": "Offering more of what a person already has enough of does not move him."
+            },
+            {
+              "label": "Not all-or-nothing",
+              "text": "Maslow himself said needs overlap: a person may be 85% satisfied in physiological and 40% in esteem needs at the same time."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A company offers three employees the same reward, a ₹5,000 monthly raise. A is a contract worker supporting a family on a low wage; B is a mid-level officer with secure pay who feels left out of his team; C is a senior specialist, well paid and respected, bored by routine work. Predict the effect using Maslow.",
+          "steps": [
+            "A: physiological and safety needs are unsatisfied: the raise is a strong motivator; so would be a permanent contract.",
+            "B: lower needs are met; his dominant need is social: inclusion in the team matters more than the raise.",
+            "C: esteem needs are met; his dominant need is self-actualisation: a challenging project would motivate, the raise hardly at all."
+          ],
+          "answer": "One reward, three effects. The manager must find where each person stands on the hierarchy and aim at the level above."
+        }
+      ]
+    },
+    {
+      "key": "use",
+      "title": "Use for managers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "If the dominant need is",
+            "Motivate with"
+          ],
+          "rows": [
+            [
+              "Physiological",
+              "Adequate wages, reasonable hours"
+            ],
+            [
+              "Safety",
+              "Stable employment, benefits, clear rules, safe conditions"
+            ],
+            [
+              "Social",
+              "Team work, participation, considerate supervision"
+            ],
+            [
+              "Esteem",
+              "Recognition, status, delegation, merit awards"
+            ],
+            [
+              "Self-actualisation",
+              "Job enrichment, autonomy, opportunities to create and grow"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The theory's practical message: **money and security motivate only up to a point**; beyond it, managers must offer belonging, recognition and growth."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment and related theories",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Strengths",
+            "Criticisms"
+          ],
+          "rows": [
+            [
+              "Simple, intuitive, widely known",
+              "Little empirical support for five distinct levels or a fixed order"
+            ],
+            [
+              "Shows that needs differ between people and over time",
+              "The order varies with person and culture: some put esteem before love; collectivist cultures put social needs higher"
+            ],
+            [
+              "Drew attention to higher-order needs",
+              "Several needs operate at once"
+            ],
+            [
+              "Basis for later theories",
+              "Self-actualisation is vague and hard to measure"
+            ],
+            [
+              "—",
+              "A need does not stop motivating just because it is satisfied: people still want more pay"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Relation to Maslow"
+          ],
+          "rows": [
+            [
+              "Alderfer's ERG",
+              "Three needs: existence, relatedness, growth. Several can operate together; **frustration–regression**: if a higher need is blocked, a lower one becomes more important"
+            ],
+            [
+              "Herzberg's two-factor theory",
+              "Hygiene factors correspond to Maslow's lower needs; motivators to esteem and self-actualisation"
+            ],
+            [
+              "McGregor",
+              "Theory X assumes lower-order needs dominate; Theory Y assumes higher-order needs"
+            ],
+            [
+              "McClelland",
+              "Needs for achievement, power and affiliation: learned, not hierarchical"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Late in life Maslow added **self-transcendence** above self-actualisation; some texts also show cognitive and aesthetic needs, giving seven or eight levels. Examinations use the five-level model."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Maslow",
+            "definition": "Five needs; strict progression upward once a level is satisfied."
+          },
+          "b": {
+            "term": "Alderfer (ERG)",
+            "definition": "Three needs; more than one can be active; a person can move back down when frustrated."
+          },
+          "difference": "Rigid hierarchy versus flexible.",
+          "test": "Frustration–regression is Alderfer's addition.",
+          "common_error": "Attributing ERG to Maslow."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Did Maslow draw the pyramid?",
+              "a": "No. He described a hierarchy in words; the pyramid diagram was added later by management writers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The need hierarchy theory was propounded by Abraham Maslow."
+            },
+            {
+              "angle": "Self-actualisation is the highest-level need."
+            },
+            {
+              "angle": "Job security satisfies safety needs."
+            },
+            {
+              "angle": "A satisfied need is no longer a motivator."
+            },
+            {
+              "angle": "Recognition and status relate to esteem needs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

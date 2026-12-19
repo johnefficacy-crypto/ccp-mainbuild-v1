@@ -1,0 +1,273 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "evs-ff-plants",
+  "title": "Family and Friends: plants around us",
+  "subject": "environmental-studies",
+  "topic_ref": {
+    "topic_name": "Family and Friends",
+    "topic_id": "c47228c6-72d2-4d36-b10f-51955ecf01dc",
+    "microtopic_id": "44dd4813-9554-43f2-b3ed-5dfa20522d77",
+    "microtopic_name": "Plants"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT, Looking Around: Environmental Studies textbook for Class III",
+    "NCERT, Looking Around: Environmental Studies textbook for Class IV",
+    "NCERT, Looking Around: Environmental Studies textbook for Class V",
+    "CBSE, CTET information bulletin: Paper I syllabus, Environmental Studies content themes"
+  ],
+  "one_line": "Plants are observed through their parts, the parts we eat, how seeds travel and germinate, and the trees and forests people depend on.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "potato",
+      "prompt": "Which part of the plant is the potato?",
+      "answer": "An underground stem (tuber); its 'eyes' are buds. Sweet potato and carrot are roots.",
+      "section_key": "parts"
+    },
+    {
+      "key": "germ",
+      "prompt": "What does a seed need to germinate?",
+      "answer": "Water, air and a suitable temperature. Soil and sunlight are not needed for germination itself.",
+      "section_key": "seeds"
+    },
+    {
+      "key": "disperse",
+      "prompt": "Give one seed dispersed by water and one by animals.",
+      "answer": "Coconut by water; seeds with hooks, such as xanthium (gokhru), stick to animals' fur.",
+      "section_key": "seeds"
+    },
+    {
+      "key": "roots",
+      "prompt": "Name the two root types children compare.",
+      "answer": "Taproot, with one main root (mustard, radish), and fibrous roots, a bunch of thin roots (wheat, grass, maize).",
+      "section_key": "parts"
+    },
+    {
+      "key": "chilli",
+      "prompt": "Where did chillies, tomatoes and potatoes first come from?",
+      "answer": "South America; they reached India by sea trade, chillies with the Portuguese.",
+      "section_key": "seeds"
+    },
+    {
+      "key": "vof",
+      "prompt": "Where is the Valley of Flowers?",
+      "answer": "In Chamoli district, Uttarakhand; a national park and part of a UNESCO World Heritage Site.",
+      "section_key": "trees"
+    },
+    {
+      "key": "kurinji",
+      "prompt": "How often does neelakurinji flower?",
+      "answer": "Once in about 12 years, on hills of the Western Ghats in Kerala and Tamil Nadu.",
+      "section_key": "trees"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where plants sit in the theme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Plants appear under **Family and Friends** because children grow up among them: the neighbourhood tree, the kitchen garden, the crop field. NCERT's *Looking Around* asks children to look closely at leaves, bark, roots and seeds, and to ask who uses plants and how. CTET checks whether a teacher knows the content and whether the classroom move is observation-led."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In class",
+              "text": "Adopt-a-tree: each group records one tree over a term (see the EVS pedagogy note 'Activities')."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "parts",
+      "title": "Plant parts and the parts we eat",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Part we eat",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Root",
+              "Carrot, radish, beetroot, sweet potato"
+            ],
+            [
+              "Stem",
+              "Potato, ginger, sugarcane, onion (bulb with fleshy leaves)"
+            ],
+            [
+              "Leaf",
+              "Spinach, cabbage, fenugreek, mint"
+            ],
+            [
+              "Flower",
+              "Cauliflower, broccoli, banana flower"
+            ],
+            [
+              "Fruit",
+              "Tomato, brinjal, lady's finger, mango"
+            ],
+            [
+              "Seed",
+              "Wheat, rice, pulses, groundnut"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Roots",
+              "text": "Hold the plant in the soil and absorb water. Class IV 'Abdul in the Garden' compares taproots and fibrous roots."
+            },
+            {
+              "label": "Leaves",
+              "text": "Make food using sunlight; leaf shapes, vein patterns and leaf prints are classroom activities."
+            },
+            {
+              "label": "Bark",
+              "text": "Bark rubbing shows patterns; bark protects the trunk."
+            },
+            {
+              "label": "In class",
+              "text": "Children bring vegetables from home and sort them by plant part."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "seeds",
+      "title": "Seeds: germination, travel and history",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Germination",
+              "text": "A seed needs **water, air and warmth**. Sprouting moong is the standard activity; children record day-by-day change."
+            },
+            {
+              "label": "Wind",
+              "text": "Light or winged seeds: cotton, madar (aak), drumstick."
+            },
+            {
+              "label": "Water",
+              "text": "Coconut floats long distances."
+            },
+            {
+              "label": "Animals",
+              "text": "Hooked seeds stick to fur (xanthium); birds spread seeds of fruits they eat."
+            },
+            {
+              "label": "Bursting",
+              "text": "Pods of balsam and lady's finger burst and throw seeds."
+            },
+            {
+              "label": "Travelling food plants",
+              "text": "Chillies, tomatoes and potatoes came from **South America**; Class V 'Seeds and Seeds' uses them to show plants travel with people."
+            },
+            {
+              "label": "In class",
+              "text": "Children collect seeds and guess how each travels before checking (see 'Experimentation/Practical Work')."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Children sow moong in three cups: (a) wet cotton, (b) dry cotton, (c) seeds kept under water. Which sprouts and why?",
+          "steps": [
+            "Cup (a) has water, air and warmth: seeds sprout.",
+            "Cup (b) has no water: no sprouting.",
+            "Cup (c) has water but almost no air: little or no sprouting."
+          ],
+          "answer": "Only cup (a) sprouts well; germination needs water, air and warmth together."
+        }
+      ]
+    },
+    {
+      "key": "trees",
+      "title": "Trees, forests and people",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Valley of Flowers",
+              "text": "Chamoli, **Uttarakhand**; a national park, part of the **Nanda Devi and Valley of Flowers** World Heritage Site."
+            },
+            {
+              "label": "Neelakurinji",
+              "text": "Blooms once in about **12 years** in the Western Ghats hills."
+            },
+            {
+              "label": "Forests and communities",
+              "text": "Class V 'Whose Forests?' shows adivasi families who depend on forests for food, fuel and medicine; the **Forest Rights Act, 2006** recognises their rights."
+            },
+            {
+              "label": "Saving trees",
+              "text": "The **Chipko** movement (1973, Uttarakhand) hugged trees to stop felling."
+            },
+            {
+              "label": "Related notes",
+              "text": "The UPSC Prelims note 'Indian flora and forest produce' covers forest produce and the law at exam depth."
+            },
+            {
+              "label": "In class",
+              "text": "A story first, then a discussion on who needs the forest (see 'Discussion')."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Taproot",
+            "definition": "One thick main root with thinner side roots, as in mustard or radish."
+          },
+          "b": {
+            "term": "Fibrous root",
+            "definition": "A bunch of thin roots of similar size from the stem base, as in wheat or grass."
+          },
+          "difference": "One main root versus many equal roots.",
+          "test": "Pull up a seedling and look for one main root.",
+          "common_error": "Calling the potato a root; it is a stem."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Part-eaten matching: potato and ginger are stems; carrot and sweet potato are roots; the potato is the favourite trap."
+            },
+            {
+              "angle": "Germination conditions: water, air, warmth; distractors add sunlight or soil."
+            },
+            {
+              "angle": "Seed dispersal by agent: coconut by water, cotton by wind, xanthium by animals."
+            },
+            {
+              "angle": "Scenario: a teacher takes children to observe a tree and record its changes; this beats copying a labelled diagram."
+            },
+            {
+              "angle": "Valley of Flowers in Uttarakhand and neelakurinji once in 12 years; distractors name Sikkim or 10 years."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

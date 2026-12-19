@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-lean-process-innovation-business-process-reengineering",
+  "title": "Process innovation and Business Process Re-engineering",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Lean System & Innovation",
+    "topic_id": "37356e91-4fb5-408f-b565-be162adb2567",
+    "microtopic_id": "80431c8b-edaf-43bc-9179-ac4ddb667a6b",
+    "microtopic_name": "Process innovation and Business Process Re-engineering"
+  },
+  "exams": [
+    "ifsca-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Strategic Cost Management and Performance Evaluation (Final), chapter on Lean System and Innovation",
+    "Hammer and Champy (1993), Reengineering the Corporation",
+    "Hammer, M. (1990), 'Reengineering Work: Don't Automate, Obliterate', Harvard Business Review",
+    "Davenport, T. (1993), Process Innovation"
+  ],
+  "one_line": "Business process re-engineering is the fundamental rethinking and radical redesign of processes for dramatic gains in cost, quality, service and speed; process innovation is the wider idea of working in a new way.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define BPR (Hammer and Champy).",
+      "answer": "Fundamental rethinking and radical redesign of business processes to achieve dramatic improvements in cost, quality, service and speed.",
+      "section_key": "bpr"
+    },
+    {
+      "key": "four",
+      "prompt": "What are the four key words in the definition?",
+      "answer": "Fundamental, radical, dramatic and processes.",
+      "section_key": "bpr"
+    },
+    {
+      "key": "who",
+      "prompt": "Who are the main proponents of BPR?",
+      "answer": "Michael Hammer and James Champy; Thomas Davenport for process innovation.",
+      "section_key": "bpr"
+    },
+    {
+      "key": "vs",
+      "prompt": "How does BPR differ from continuous improvement?",
+      "answer": "BPR starts from a clean sheet and seeks a quantum leap; Kaizen improves the existing process step by step.",
+      "section_key": "compare"
+    },
+    {
+      "key": "it",
+      "prompt": "What is the role of information technology in BPR?",
+      "answer": "An enabler that makes new process designs possible, not a way to automate old ones.",
+      "section_key": "principles"
+    },
+    {
+      "key": "process",
+      "prompt": "What is a business process?",
+      "answer": "A set of activities that takes inputs and creates an output of value to a customer.",
+      "section_key": "bpr"
+    },
+    {
+      "key": "innovation",
+      "prompt": "What is process innovation?",
+      "answer": "A new or significantly improved way of producing or delivering a product or service.",
+      "section_key": "innovation"
+    }
+  ],
+  "sections": [
+    {
+      "key": "innovation",
+      "title": "Process innovation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Innovation** is the successful application of a new idea. **Product innovation** changes what is offered; **process innovation** changes **how** it is produced or delivered: new methods, equipment, software or organisation of work. Examples: the moving assembly line, online banking, self-service check-in."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Incremental",
+              "Small, continuous improvements to an existing process"
+            ],
+            [
+              "Radical",
+              "A completely new way of working"
+            ],
+            [
+              "Disruptive",
+              "A simpler or cheaper approach that displaces established ones"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Thomas Davenport** used 'process innovation' for radical, IT-enabled redesign; **business process re-engineering (BPR)** is the best-known programme of that kind."
+        }
+      ]
+    },
+    {
+      "key": "bpr",
+      "title": "Business process re-engineering",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Michael Hammer and James Champy** define re-engineering as 'the **fundamental** rethinking and **radical** redesign of business **processes** to achieve **dramatic** improvements in critical, contemporary measures of performance, such as cost, quality, service and speed'."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Key word",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Fundamental",
+              "Ask 'why do we do this at all?', not 'how can we do it better?'"
+            ],
+            [
+              "Radical",
+              "Go to the root; disregard existing structures; start from a clean sheet"
+            ],
+            [
+              "Dramatic",
+              "Seek quantum leaps, not 10% gains"
+            ],
+            [
+              "Processes",
+              "Organise around end-to-end processes that create customer value, not around tasks or departments"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Hammer's classic case: Ford's accounts payable department employed about 500 people matching purchase orders, receiving reports and invoices. After re-engineering, receiving staff confirmed goods against the order on a shared database and payment followed automatically; invoices were eliminated. Headcount fell to about 125. What does this illustrate?",
+          "steps": [
+            "The old question was how to match documents faster.",
+            "The fundamental question was why an invoice was needed at all.",
+            "The process (procurement to payment) was redesigned across departments, with IT as the enabler."
+          ],
+          "answer": "A 75% reduction came from removing the work, not speeding it up: 'don't automate, obliterate'."
+        }
+      ]
+    },
+    {
+      "key": "principles",
+      "title": "Principles and steps",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Hammer's principles",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Organise around outcomes, not tasks",
+              "One person or team handles the whole process"
+            ],
+            [
+              "Have those who use the output perform the process",
+              "Fewer hand-offs"
+            ],
+            [
+              "Capture information once, at the source",
+              "No re-keying"
+            ],
+            [
+              "Put the decision point where the work is done",
+              "Build control into the process; flatten hierarchy"
+            ],
+            [
+              "Link parallel activities instead of integrating their results",
+              "Coordinate while work is in progress"
+            ],
+            [
+              "Treat dispersed resources as though centralised",
+              "Shared databases and networks"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "Action"
+          ],
+          "rows": [
+            [
+              "1",
+              "Develop the vision and objectives"
+            ],
+            [
+              "2",
+              "Identify the processes to redesign"
+            ],
+            [
+              "3",
+              "Understand and measure existing processes"
+            ],
+            [
+              "4",
+              "Identify IT levers"
+            ],
+            [
+              "5",
+              "Design and prototype the new process"
+            ],
+            [
+              "6",
+              "Implement and manage the change"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "BPR and continuous improvement",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "BPR",
+            "Kaizen / TQM"
+          ],
+          "rows": [
+            [
+              "Change",
+              "Radical, one-off",
+              "Incremental, continuous"
+            ],
+            [
+              "Starting point",
+              "Clean sheet",
+              "Existing process"
+            ],
+            [
+              "Direction",
+              "Top-down",
+              "Bottom-up"
+            ],
+            [
+              "Scope",
+              "Broad, cross-functional",
+              "Narrow, within functions"
+            ],
+            [
+              "Risk",
+              "High",
+              "Low"
+            ],
+            [
+              "Enabler",
+              "Information technology",
+              "Statistical tools, people"
+            ],
+            [
+              "Time",
+              "Long projects",
+              "Ongoing"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "BPR",
+            "definition": "Scrap the process and design it again for a breakthrough."
+          },
+          "b": {
+            "term": "Kaizen",
+            "definition": "Keep the process and improve it a little every day."
+          },
+          "difference": "Revolution versus evolution.",
+          "test": "'Dramatic' and 'radical' signal BPR.",
+          "common_error": "Calling routine automation re-engineering."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Benefits",
+              "text": "Lower cost, shorter cycle times, better service, flatter organisation, empowered staff."
+            },
+            {
+              "label": "Why it fails",
+              "text": "Used as a cover for downsizing; weak top-management commitment; resistance to change; too narrow a scope; neglect of people. Hammer himself later admitted the human side was underrated."
+            },
+            {
+              "label": "Cost accounting link",
+              "text": "Re-engineering removes non-value-added activities, which activity-based costing helps to identify."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is BPR the same as downsizing?",
+              "a": "No. Job losses often followed, which gave BPR a bad name, but its purpose is to redesign processes around customer value. Cutting staff without redesigning the work is not re-engineering."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "BPR: fundamental rethinking and radical redesign of business processes."
+            },
+            {
+              "angle": "BPR was propounded by Hammer and Champy."
+            },
+            {
+              "angle": "BPR aims at dramatic, not incremental, improvement."
+            },
+            {
+              "angle": "Kaizen is incremental; BPR is radical."
+            },
+            {
+              "angle": "Information technology is the key enabler of BPR."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

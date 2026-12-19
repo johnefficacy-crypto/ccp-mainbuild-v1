@@ -1,0 +1,312 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-rd-rural-employment-training-programmes",
+  "title": "Rural employment and training: DDU-GKY, RSETIs, PMEGP and NABARD's programmes",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Rural Development, Schemes and Institutions",
+    "topic_id": "7609d74e-97bc-41b0-b009-3940f5cff912",
+    "microtopic_id": "e29b907e-bbcb-468e-bd6d-4c0e656db0ee",
+    "microtopic_name": "Rural employment and training programmes"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "DDU-GKY Programme Guidelines, Ministry of Rural Development",
+    "RSETI Guidelines, Ministry of Rural Development; National Academy of RUDSETI",
+    "PMEGP Guidelines (as revised 2022), Ministry of MSME and KVIC",
+    "Periodic Labour Force Survey Annual Report 2023-24 (MoSPI)"
+  ],
+  "one_line": "DDU-GKY (2014) trains rural poor youth aged 15 to 35 for wage jobs with 70% placement; bank-run RSETIs train for self-employment; PMEGP gives a 15% to 35% subsidy on new micro-enterprises.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ddugky-age",
+      "prompt": "What is the target group of DDU-GKY?",
+      "answer": "Rural poor youth aged 15 to 35; the upper limit is 45 for women, PVTGs, persons with disabilities and other special groups.",
+      "section_key": "wage"
+    },
+    {
+      "key": "ddugky-place",
+      "prompt": "What minimum placement must a DDU-GKY project achieve?",
+      "answer": "At least 70% of trained candidates placed in wage employment.",
+      "section_key": "wage"
+    },
+    {
+      "key": "rseti-model",
+      "prompt": "On which institution are RSETIs modelled, and who runs them?",
+      "answer": "On RUDSETI, set up in 1982 at Ujire, Karnataka. Each RSETI is run by a sponsor bank, normally one per district, with Ministry of Rural Development support.",
+      "section_key": "self"
+    },
+    {
+      "key": "pmegp-merge",
+      "prompt": "Which two schemes were merged to form PMEGP in 2008?",
+      "answer": "Prime Minister's Rozgar Yojana (PMRY) and the Rural Employment Generation Programme (REGP). KVIC is the national nodal agency.",
+      "section_key": "self"
+    },
+    {
+      "key": "pmegp-cost",
+      "prompt": "What is the maximum project cost under PMEGP?",
+      "answer": "₹50 lakh for manufacturing and ₹20 lakh for service units (₹25 lakh and ₹10 lakh before 2022).",
+      "section_key": "self"
+    },
+    {
+      "key": "pmegp-subsidy",
+      "prompt": "What is the PMEGP subsidy rate for a special-category beneficiary in a rural area?",
+      "answer": "35% of project cost (25% in urban areas); general category gets 25% rural and 15% urban.",
+      "section_key": "self"
+    },
+    {
+      "key": "sgsy",
+      "prompt": "Which 1999 scheme merged IRDP, TRYSEM and DWCRA?",
+      "answer": "Swarnjayanti Gram Swarozgar Yojana (SGSY), from 1 April 1999; restructured as NRLM in 2011.",
+      "section_key": "evolution"
+    }
+  ],
+  "sections": [
+    {
+      "key": "evolution",
+      "title": "How the programmes evolved",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rural employment policy has two arms: **wage employment** (public works and placement-linked skilling) and **self-employment** (training plus credit plus subsidy). Each generation of schemes merged the previous ones. The statutory wage guarantee is covered in the note on MGNREGA and the SHG route in the note on self-help groups and DAY-NRLM."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Year",
+            "Programme",
+            "Type"
+          ],
+          "rows": [
+            [
+              "1978-80",
+              "Integrated Rural Development Programme (IRDP); all blocks from 2 October 1980",
+              "Self-employment"
+            ],
+            [
+              "1979",
+              "TRYSEM: Training of Rural Youth for Self-Employment",
+              "Training"
+            ],
+            [
+              "1989",
+              "Jawahar Rozgar Yojana, merging NREP and RLEGP",
+              "Wage"
+            ],
+            [
+              "1999",
+              "SGSY, merging IRDP, TRYSEM, DWCRA and allied schemes",
+              "Self-employment"
+            ],
+            [
+              "2001",
+              "Sampoorna Grameen Rozgar Yojana, merging EAS and JGSY",
+              "Wage"
+            ],
+            [
+              "2006",
+              "MGNREGA (Act of 2005) implemented",
+              "Wage guarantee"
+            ],
+            [
+              "2011",
+              "NRLM, restructured from SGSY; DAY-NRLM since 2015-16",
+              "Self-employment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wage",
+      "title": "Wage employment through skilling: DDU-GKY",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)** was launched on **25 September 2014** by the Ministry of Rural Development as the placement-linked skilling arm of the National Rural Livelihoods Mission. It replaced Aajeevika Skills."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Target group",
+              "text": "Rural poor youth aged **15 to 35**; up to **45** for women, Particularly Vulnerable Tribal Groups, persons with disabilities, transgender persons and other special groups."
+            },
+            {
+              "label": "Model",
+              "text": "Project Implementing Agencies train candidates free of cost in a public-private partnership and must place at least **70%** of them in jobs paying at least the minimum wage."
+            },
+            {
+              "label": "Social inclusion",
+              "text": "Earmarking of **50%** of funds for SC and ST, **15%** for minorities and **33%** for women candidates."
+            },
+            {
+              "label": "Variants",
+              "text": "**Himayat** for Jammu and Kashmir; **Roshni** for districts affected by left-wing extremism."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ddugky-cum",
+              "claim": "DDU-GKY cumulative candidates trained and placed",
+              "value": "About 16.9 lakh trained and about 10.97 lakh placed",
+              "as_of": "2024-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "plfs-rural-ur",
+              "claim": "Unemployment rate, usual status, age 15 and above, PLFS July 2023 to June 2024",
+              "value": "Rural 2.5%; urban 5.1%; all India 3.2%",
+              "as_of": "2024-09-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Ministry of Statistics and Programme Implementation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "self",
+      "title": "Self-employment: RSETIs, PMEGP and SVEP",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "RSETI",
+              "definition": "**Rural Self Employment Training Institute**. Bank-led, normally one in each district, run by the lead or sponsor bank with Ministry of Rural Development support. Free, short, residential courses for rural youth, followed by two years of handholding and credit linkage. Modelled on **RUDSETI** (1982, Ujire, Karnataka), promoted by the Sri Dharmasthala Manjunatheshwara Educational Trust with Syndicate Bank and Canara Bank."
+            },
+            {
+              "term": "PMEGP",
+              "definition": "**Prime Minister's Employment Generation Programme**, 2008, Ministry of MSME. Credit-linked subsidy for new micro-enterprises; **KVIC** is the national nodal agency, with State KVIBs and District Industries Centres."
+            },
+            {
+              "term": "SVEP",
+              "definition": "**Start-up Village Entrepreneurship Programme**, a DAY-NRLM sub-scheme since 2015-16 that helps SHG households start non-farm enterprises through community resource persons and a Community Enterprise Fund."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "PMEGP term",
+            "General category",
+            "Special category"
+          ],
+          "rows": [
+            [
+              "Own contribution",
+              "10%",
+              "5%"
+            ],
+            [
+              "Subsidy, urban",
+              "15%",
+              "25%"
+            ],
+            [
+              "Subsidy, rural",
+              "25%",
+              "35%"
+            ],
+            [
+              "Maximum project cost",
+              "₹50 lakh manufacturing; ₹20 lakh service",
+              "Same"
+            ]
+          ],
+          "caption": "PMEGP: the subsidy (margin money) is back-ended and held in a term deposit for three years. Special category: SC, ST, OBC, women, minorities, ex-servicemen, North-East and hill areas"
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A woman in a village sets up a food-processing (manufacturing) unit costing ₹20 lakh under PMEGP. Work out her contribution, the bank loan and the subsidy.",
+          "steps": [
+            "She is special category (woman) in a rural area: subsidy rate 35%, own contribution 5%.",
+            "Own contribution: 5% of ₹20 lakh = ₹1 lakh.",
+            "Bank finance: the remaining 95% = ₹19 lakh.",
+            "Margin money subsidy: 35% of ₹20 lakh = ₹7 lakh, credited to a term deposit and adjusted against the loan after three years.",
+            "Loan she finally services: ₹19 lakh minus ₹7 lakh = ₹12 lakh."
+          ],
+          "answer": "Own money ₹1 lakh; bank loan ₹19 lakh; subsidy ₹7 lakh, leaving ₹12 lakh to repay."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "DDU-GKY",
+            "definition": "Placement-linked skilling of rural poor youth by private agencies; success is a wage job."
+          },
+          "b": {
+            "term": "RSETI",
+            "definition": "Bank-run district institute training rural youth to start their own enterprise with bank credit."
+          },
+          "difference": "DDU-GKY ends in a wage job; RSETI ends in self-employment with a bank loan.",
+          "test": "'70% placement' or 'Project Implementing Agency' points to DDU-GKY; 'sponsor bank' or 'credit linkage' points to RSETI.",
+          "common_error": "Saying RSETIs are run by NABARD or KVIC; they are run by sponsor banks."
+        }
+      ]
+    },
+    {
+      "key": "nabard",
+      "title": "NABARD's role",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "MEDP",
+              "text": "**Micro Enterprise Development Programme** (since 2006): short, location-specific skill training for members of matured SHGs."
+            },
+            {
+              "label": "LEDP",
+              "text": "**Livelihood and Enterprise Development Programme** (since 2015): clusters of SHG members get skill training, refresher training, backward and forward linkages and credit, over a longer project period than MEDP."
+            },
+            {
+              "label": "Skilling",
+              "text": "Grant support to RSETIs and RUDSETIs and to skill programmes for rural youth, tracked on the **NABSKILL** portal; the off-farm sector work also covers rural haats and marts."
+            },
+            {
+              "label": "Credit",
+              "text": "Refinance to banks for non-farm sector loans, including PMEGP units, which count as priority sector lending."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "DDU-GKY age group: 15 to 35 (distractors: 18 to 35, 18 to 45, 15 to 29)."
+            },
+            {
+              "angle": "Ministry for PMEGP: MSME, with KVIC as nodal agency (distractors: Rural Development, NABARD, SIDBI)."
+            },
+            {
+              "angle": "PMEGP subsidy, special category in rural area: 35% (distractors: 25%, 15%, 50%)."
+            },
+            {
+              "angle": "RSETIs are managed by: sponsor banks (distractors: NABARD, KVIC, NIRD&PR)."
+            },
+            {
+              "angle": "Scheme that merged IRDP and TRYSEM in 1999: SGSY (distractors: JRY, SGRY, NRLM)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

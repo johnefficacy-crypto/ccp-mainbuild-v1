@@ -1,7 +1,7 @@
 'use strict';
 const test = require('node:test');
 const assert = require('node:assert');
-const { check, DOC } = require('../ci/check-corpus-readiness.js');
+const { check, readFirst, DOC } = require('../ci/check-corpus-readiness.js');
 
 const OK = 'corpus-readiness: not regenerated no DB access in CI; operator regenerates on Monday';
 
@@ -93,4 +93,24 @@ test('an empty or missing body cannot satisfy a fired gate', () => {
 test('no trigger plus no body passes — forks and doc-only PRs are not blocked', () => {
   assert.equal(check(['README.md'], undefined).ok, true);
   assert.equal(check([], undefined).ok, true);
+});
+
+test('an unset file candidate falls through to the next one', () => {
+  assert.equal(readFirst({ file: undefined }, 'from env'), 'from env');
+  assert.equal(readFirst({ file: undefined }, undefined), '');
+});
+
+test('CI shape: body only in PR_BODY (PR_BODY_FILE unset) satisfies the gate', () => {
+  const path = require('node:path');
+  const os = require('node:os');
+  const fs = require('node:fs');
+  const { spawnSync } = require('node:child_process');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'corpus-gate-'));
+  const changed = path.join(dir, 'changed-files.txt');
+  fs.writeFileSync(changed, 'scripts/split_optional_buckets.py\n');
+  const env = { ...process.env, PR_BODY: `## Summary\r\n\r\n${OK}\r\n` };
+  delete env.PR_BODY_FILE;
+  const res = spawnSync(process.execPath, [path.join(__dirname, '..', 'ci', 'check-corpus-readiness.js'), changed], { env, encoding: 'utf8' });
+  assert.equal(res.status, 0, res.stderr);
+  assert.match(res.stdout, /opted out/);
 });

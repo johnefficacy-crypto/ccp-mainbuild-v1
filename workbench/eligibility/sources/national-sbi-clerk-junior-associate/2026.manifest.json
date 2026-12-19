@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-sbi-clerk-junior-associate",
+  "cycle_year": 2026,
+  "official_url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+  "pdf_filename": "sbi-clerk-2026.pdf",
+  "pdf_sha256": "5018c4660bc945253f56e7b866d8b22114cdf3fff439311d05a67846f426508b",
+  "page_count": 11,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-07",
+  "server_text_path": "workbench/eligibility/sources/national-sbi-clerk-junior-associate/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

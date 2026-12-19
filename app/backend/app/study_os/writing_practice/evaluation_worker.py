@@ -252,6 +252,12 @@ def run_worker_pass(sb: Any, *, lease_seconds: int = 900) -> dict[str, Any]:
             source_text=claim.get("source_text"),
             active_prior_issues=claim.get("active_prior_issues") or [],
             resolved_prior_lineages=claim.get("resolved_prior_lineages") or [],
+            # EWP-SW-3 Compress (precis/summary only). The claim payload does
+            # not carry these today, so the default band and no hard limit
+            # apply; threading the per-prompt band through the snapshot belongs
+            # with the paragraph_release migration.
+            compression_band=claim.get("compression_band"),
+            word_limit=claim.get("max_words"),
         )
         issues = result.to_issue_dicts()
 
@@ -285,9 +291,14 @@ def run_worker_pass(sb: Any, *, lease_seconds: int = 900) -> dict[str, Any]:
         if flag in ("shadow", "live") and claim.get("is_current") and not needs_review:
             has_must_fix = any(i.get("severity") == "must_fix" for i in issues)
             predecessors = {i.get("predecessor_issue_event_id") for i in issues}
+            # SW-a (migration 343): resolving an ADVISORY prior issue earns no
+            # evidence, so it does not lift the unit tier to 'correction'. The
+            # claim's active_prior_issues carry severity from migration 343 on;
+            # a payload without it (pre-343) counts as before.
             resolved_count = sum(
                 1 for a in (claim.get("active_prior_issues") or [])
                 if a["issue_event_id"] not in predecessors
+                and a.get("severity") != "advisory"
             )
             row = ev.derive_unit_evidence(
                 user_id=claim["user_id"], evaluation_id=claim["evaluation_id"],

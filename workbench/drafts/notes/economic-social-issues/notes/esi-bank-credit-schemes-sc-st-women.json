@@ -1,0 +1,274 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-bank-credit-schemes-sc-st-women",
+  "title": "Credit schemes for SC, ST and women entrepreneurs",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Banking, Credit and Financial Inclusion",
+    "topic_id": "fa945074-e585-4275-999b-f957891d7892",
+    "microtopic_id": "be073866-6a94-4a6a-8c29-741a50707d66",
+    "microtopic_name": "Credit schemes for SC, ST and women entrepreneurs"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Stand-Up India scheme guidelines (Department of Financial Services, 2016; revised 2021)",
+    "Union Budget 2025-26 speech, paragraph on first-time entrepreneurs",
+    "Public Procurement Policy for Micro and Small Enterprises Order, 2012 (amended 2018)",
+    "Annual Reports of NSFDC and NSTFDC"
+  ],
+  "one_line": "Stand-Up India (5 April 2016) offered bank loans of ₹10 lakh to ₹1 crore for greenfield enterprises of SC, ST and women borrowers; Budget 2025-26 announced a successor with term loans up to ₹2 crore.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sui",
+      "prompt": "What loan size did Stand-Up India cover?",
+      "answer": "Composite loans between ₹10 lakh and ₹1 crore for greenfield enterprises in manufacturing, services, trading and activities allied to agriculture.",
+      "section_key": "standup"
+    },
+    {
+      "key": "target",
+      "prompt": "What was the per-branch target under Stand-Up India?",
+      "answer": "At least one SC or ST borrower and at least one woman borrower per branch of every scheduled commercial bank.",
+      "section_key": "standup"
+    },
+    {
+      "key": "margin",
+      "prompt": "What margin money did Stand-Up India require?",
+      "answer": "Up to 15% of project cost (reduced from 25% in 2021), of which the borrower brings at least 10%.",
+      "section_key": "standup"
+    },
+    {
+      "key": "new",
+      "prompt": "What did Budget 2025-26 announce for first-time entrepreneurs?",
+      "answer": "A scheme for five lakh women, SC and ST first-time entrepreneurs with term loans up to ₹2 crore over five years.",
+      "section_key": "standup"
+    },
+    {
+      "key": "procure",
+      "prompt": "What share of government procurement is reserved for SC/ST and women-owned micro and small enterprises?",
+      "answer": "Within the 25% for MSEs, 4% for SC/ST-owned and 3% for women-owned enterprises.",
+      "section_key": "market"
+    },
+    {
+      "key": "corps",
+      "prompt": "Which corporations give concessional finance to SC and ST entrepreneurs?",
+      "answer": "The National Scheduled Castes Finance and Development Corporation (1989) and the National Scheduled Tribes Finance and Development Corporation (2001).",
+      "section_key": "corporations"
+    },
+    {
+      "key": "lakhpati",
+      "prompt": "What is the Lakhpati Didi target?",
+      "answer": "Three crore self-help group women earning at least ₹1 lakh a year.",
+      "section_key": "women"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "The credit gap",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Scheduled Caste, Scheduled Tribe and women entrepreneurs own enterprises far below their share of population, and those they own are mostly tiny. The reasons are lack of collateral (land and property are seldom in their name), thin credit history, small networks and discrimination. Public policy responds on three levels: **targeted bank credit** with guarantee cover, **concessional loans from dedicated corporations**, and **assured markets** through procurement quotas. Micro loans up to ₹20 lakh fall under MUDRA and loans to street vendors under PM SVANidhi; those schemes have separate notes."
+        }
+      ]
+    },
+    {
+      "key": "standup",
+      "title": "Stand-Up India and its successor",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launch",
+              "text": "**5 April 2016**, Department of Financial Services; ran to 31 March 2025 after extension."
+            },
+            {
+              "label": "Borrower",
+              "text": "SC, ST or woman, above 18 years; for a non-individual enterprise, at least **51%** shareholding and control with such a person."
+            },
+            {
+              "label": "Enterprise",
+              "text": "**Greenfield**, that is the borrower's first venture, in manufacturing, services or trading; activities allied to agriculture were added in 2021."
+            },
+            {
+              "label": "Loan",
+              "text": "Composite loan (term loan plus working capital) of **₹10 lakh to ₹1 crore**, covering up to 85% of project cost; repayable in seven years with a moratorium of up to 18 months."
+            },
+            {
+              "label": "Margin",
+              "text": "Up to **15%** (25% before 2021); the borrower must bring at least 10%."
+            },
+            {
+              "label": "Rate and security",
+              "text": "Lowest applicable rate of the bank, not above base rate or MCLR plus 3% plus tenor premium; primary security plus collateral or cover under the **Credit Guarantee Fund Scheme for Stand-Up India** run by NCGTC."
+            },
+            {
+              "label": "Support",
+              "text": "SIDBI's Stand-Up Mitra (later Udyami Mitra) portal for handholding; a RuPay debit card for working capital."
+            },
+            {
+              "label": "Successor",
+              "text": "Budget **2025-26** announced a new scheme for **five lakh** women, SC and ST first-time entrepreneurs: term loans up to **₹2 crore** during the next five years, with online capacity building."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sui-sanction",
+              "claim": "Stand-Up India cumulative sanctions at closure",
+              "value": "Over ₹60,000 crore to about 2.7 lakh accounts, the large majority women",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Financial Services"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A woman starting her first food-packaging unit has a project cost of ₹40 lakh. Under Stand-Up India terms, what is the maximum bank loan, the margin, and the least she must bring herself?",
+          "steps": [
+            "Maximum composite loan = 85% of ₹40 lakh = ₹34 lakh, which is within the ₹10 lakh to ₹1 crore band.",
+            "Margin = 15% = ₹6 lakh.",
+            "Her own contribution must be at least 10% = ₹4 lakh; the remaining ₹2 lakh can come from a convergence subsidy."
+          ],
+          "answer": "Loan ₹34 lakh, margin ₹6 lakh, of which at least ₹4 lakh is her own money."
+        }
+      ]
+    },
+    {
+      "key": "corporations",
+      "title": "Dedicated corporations and funds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution or fund",
+            "Year",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "National Scheduled Castes Finance and Development Corporation",
+              "1989",
+              "Concessional term loans, micro credit and skill loans to SC persons through State channelising agencies"
+            ],
+            [
+              "National Safai Karamcharis Finance and Development Corporation",
+              "1997",
+              "Loans to sanitation workers and their dependants"
+            ],
+            [
+              "National Scheduled Tribes Finance and Development Corporation",
+              "2001",
+              "Term loans and the Adivasi Mahila Sashaktikaran Yojana for ST women"
+            ],
+            [
+              "Venture Capital Fund for Scheduled Castes",
+              "2015",
+              "Equity-linked finance to SC-owned companies, managed by IFCI Venture Capital Funds"
+            ],
+            [
+              "Credit Enhancement Guarantee Scheme for Scheduled Castes",
+              "2015",
+              "Guarantee to lenders financing SC entrepreneurs, through IFCI"
+            ],
+            [
+              "Ambedkar Social Innovation and Incubation Mission",
+              "2020",
+              "Support to SC student start-ups in technology incubators"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "women",
+      "title": "Women-specific channels",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Self-help group credit",
+              "text": "Under DAY-NRLM, women's self-help groups get collateral-free bank loans with interest subvention; the **Lakhpati Didi** drive aims at **three crore** members with annual income of ₹1 lakh or more."
+            },
+            {
+              "label": "MUDRA",
+              "text": "About two-thirds of loan accounts under Pradhan Mantri Mudra Yojana belong to women."
+            },
+            {
+              "label": "Namo Drone Didi",
+              "text": "2023: drones for **15,000** women's self-help groups to provide farm services, with 80% subsidy up to ₹8 lakh."
+            },
+            {
+              "label": "Credit guarantee",
+              "text": "CGTMSE gives women-owned micro and small enterprises a higher guarantee cover and a lower fee."
+            },
+            {
+              "label": "Bank and SIDBI schemes",
+              "text": "Mahila Udyam Nidhi (SIDBI), Stree Shakti (SBI) and similar products; the Women Entrepreneurship Platform of NITI Aayog for information and mentoring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "title": "Market access",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Public Procurement Policy for Micro and Small Enterprises** obliges Central ministries and public sector enterprises to buy **25%** of their annual requirement from MSEs, including **4%** from SC/ST-owned and **3%** from women-owned units. The **National SC-ST Hub** (2016) helps such units register as vendors and meet the quota."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Stand-Up India",
+            "definition": "Bank loans of ₹10 lakh to ₹1 crore for SC, ST and women starting a first enterprise."
+          },
+          "b": {
+            "term": "Start-up India",
+            "definition": "Recognition, tax benefits and funds for innovative start-ups of any founder, run by DPIIT since January 2016."
+          },
+          "difference": "Stand-Up is targeted credit by social group; Start-up is an innovation ecosystem programme.",
+          "test": "A per-branch target of one SC/ST and one woman borrower identifies Stand-Up India.",
+          "common_error": "Saying Stand-Up India funds expansion of existing units; it was greenfield only."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Stand-Up India loan range: ₹10 lakh to ₹1 crore (distractors: up to ₹10 lakh; ₹50 lakh to ₹2 crore)."
+            },
+            {
+              "angle": "Launch date of Stand-Up India: 5 April 2016."
+            },
+            {
+              "angle": "Minimum SC/ST or woman shareholding in a non-individual borrower: 51%."
+            },
+            {
+              "angle": "Procurement sub-targets: 4% SC/ST and 3% women within 25% for MSEs."
+            },
+            {
+              "angle": "Manager of the Venture Capital Fund for Scheduled Castes: IFCI Venture Capital Funds."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

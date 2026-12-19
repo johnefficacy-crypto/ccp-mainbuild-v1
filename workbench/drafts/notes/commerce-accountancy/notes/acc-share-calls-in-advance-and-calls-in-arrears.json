@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "acc-share-calls-in-advance-and-calls-in-arrears",
+  "title": "Calls in advance and calls in arrears",
+  "subject": "commerce-accountancy",
+  "topic_ref": {
+    "topic_name": "Share Capital Transactions",
+    "topic_id": "e49adb13-c7ba-46d0-bb1a-2d0d1bc8cd65",
+    "microtopic_id": "d1db3271-6528-4029-9d1c-ae1a597380a2",
+    "microtopic_name": "Calls in advance and calls in arrears"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, Sections 50 and 51, and Table F of Schedule I",
+    "ICAI Study Material, Accounting (Foundation)"
+  ],
+  "one_line": "Calls in arrears are called-up amounts not paid, deducted from called-up capital, with interest up to 10%; calls in advance are amounts paid before being called, a liability carrying up to 12%.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "arrears",
+      "prompt": "Define calls in arrears.",
+      "answer": "The amount called up on shares but not paid by shareholders by the due date.",
+      "section_key": "arrears"
+    },
+    {
+      "key": "advance",
+      "prompt": "Define calls in advance.",
+      "answer": "Money received from shareholders on shares before it has been called up.",
+      "section_key": "advance"
+    },
+    {
+      "key": "int-arrears",
+      "prompt": "What is the maximum interest on calls in arrears under Table F?",
+      "answer": "10% per annum.",
+      "section_key": "arrears"
+    },
+    {
+      "key": "int-advance",
+      "prompt": "What is the maximum interest on calls in advance under Table F?",
+      "answer": "12% per annum.",
+      "section_key": "advance"
+    },
+    {
+      "key": "bs-arrears",
+      "prompt": "How are calls in arrears shown in the balance sheet?",
+      "answer": "Deducted from called-up (subscribed) capital.",
+      "section_key": "arrears"
+    },
+    {
+      "key": "bs-advance",
+      "prompt": "How are calls in advance shown?",
+      "answer": "Under other current liabilities; not part of share capital.",
+      "section_key": "advance"
+    },
+    {
+      "key": "dividend",
+      "prompt": "Is dividend paid on calls in advance?",
+      "answer": "No dividend arises from the advance itself; Section 51 allows dividend in proportion to amounts paid up only if the articles authorise.",
+      "section_key": "advance"
+    }
+  ],
+  "sections": [
+    {
+      "key": "arrears",
+      "title": "Calls in arrears",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **call** is a demand by the company on shareholders to pay part of the unpaid amount on their shares. If a shareholder does not pay a call (or allotment money) by the due date, the unpaid amount is **calls in arrears** (calls unpaid)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Entry",
+              "text": "Calls in Arrears A/c Dr.; To Share Allotment / Share Call A/c. Some companies open no separate account and leave the debit balance in the call account."
+            },
+            {
+              "label": "Balance sheet",
+              "text": "Shown as a **deduction from called-up capital** in the notes; calls unpaid by directors and officers are disclosed separately."
+            },
+            {
+              "label": "Interest",
+              "text": "The articles may charge interest from the due date to payment. **Table F** allows up to **10% per annum**; the Board may waive it."
+            },
+            {
+              "label": "Consequences",
+              "text": "The company may forfeit the shares after due notice; the member cannot vote while calls are unpaid if the articles so provide."
+            },
+            {
+              "label": "Interest entries",
+              "text": "Shareholder Dr.; To Interest on Calls in Arrears (income). On receipt: Bank Dr.; To Shareholder."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A first call of ₹3 a share was due on 1 July on 50,000 shares. Holders of 2,000 shares paid on 1 October. Interest is charged at 10%. Find the calls in arrears on 1 July and the interest received.",
+          "steps": [
+            "Calls in arrears = 2,000 × 3 = ₹6,000.",
+            "Interest = 6,000 × 10% × 3 ÷ 12 = ₹150."
+          ],
+          "answer": "Calls in arrears ₹6,000; interest ₹150 collected with the call on 1 October."
+        }
+      ]
+    },
+    {
+      "key": "advance",
+      "title": "Calls in advance",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A shareholder may pay **more than the amount called**, covering future calls. **Section 50** lets a company accept such money **if authorised by its articles**. The excess is **calls in advance**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Entry on receipt",
+              "text": "Bank Dr.; To Calls in Advance A/c."
+            },
+            {
+              "label": "When the call is made",
+              "text": "Calls in Advance A/c Dr.; To Share Call A/c."
+            },
+            {
+              "label": "Nature",
+              "text": "A **debt** of the company until the call is made: shown under **other current liabilities**, **not** as share capital."
+            },
+            {
+              "label": "Interest",
+              "text": "The company may pay interest from receipt until the call falls due. **Table F** allows up to **12% per annum**. It is a **charge against profit**, payable even if there is no profit."
+            },
+            {
+              "label": "Voting",
+              "text": "Section 50(2): the member gets **no voting rights** on the advance until it is called."
+            },
+            {
+              "label": "Dividend",
+              "text": "The advance does not rank for dividend. **Section 51** permits dividend in proportion to the amount paid up on each share where the articles authorise."
+            },
+            {
+              "label": "Winding up",
+              "text": "Repaid before any return of paid-up capital to members."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "On allotment (1 April) a holder of 1,000 shares pays the allotment money and also the first call of ₹3 a share. The call is made on 1 August. Interest on calls in advance is 12%. Show the amounts.",
+          "steps": [
+            "Calls in advance on 1 April = 1,000 × 3 = ₹3,000.",
+            "Interest = 3,000 × 12% × 4 ÷ 12 = ₹120.",
+            "1 August: Calls in Advance Dr. 3,000; To Share First Call 3,000.",
+            "Interest on Calls in Advance Dr. 120; To Bank 120."
+          ],
+          "answer": "₹3,000 is a liability for four months; interest expense ₹120."
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Comparison",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Calls in arrears",
+            "Calls in advance"
+          ],
+          "rows": [
+            [
+              "Meaning",
+              "Called up but not paid",
+              "Paid but not yet called"
+            ],
+            [
+              "Authority",
+              "Arises by default of the member",
+              "Accepted only if the articles permit"
+            ],
+            [
+              "Interest (Table F ceiling)",
+              "Charged by the company: up to 10% a year",
+              "Paid by the company: up to 12% a year"
+            ],
+            [
+              "Nature of interest",
+              "Income",
+              "Expense; a charge against profit"
+            ],
+            [
+              "Balance sheet",
+              "Deducted from called-up capital",
+              "Other current liabilities"
+            ],
+            [
+              "Effect on paid-up capital",
+              "Reduces it",
+              "No effect"
+            ],
+            [
+              "Forfeiture",
+              "Shares can be forfeited",
+              "Not applicable"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Calls in arrears",
+            "definition": "An amount owed by shareholders to the company."
+          },
+          "b": {
+            "term": "Calls in advance",
+            "definition": "An amount owed by the company to shareholders."
+          },
+          "difference": "Who owes whom.",
+          "test": "10% is received; 12% is paid.",
+          "common_error": "Adding calls in advance to share capital."
+        }
+      ]
+    },
+    {
+      "key": "combined",
+      "title": "A combined example",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A company makes a final call of ₹2 a share on 1,00,000 shares. One member holding 500 shares had paid the final call along with the first call; another holding 800 shares does not pay. Pass the entries for the final call.",
+          "steps": [
+            "Share Final Call Dr. 2,00,000; To Share Capital 2,00,000.",
+            "Advance adjusted: Calls in Advance Dr. 1,000; To Share Final Call 1,000.",
+            "Cash due = 2,00,000 − 1,000 = 1,99,000; unpaid = 800 × 2 = 1,600.",
+            "Bank Dr. 1,97,400; Calls in Arrears Dr. 1,600; To Share Final Call 1,99,000."
+          ],
+          "answer": "Cash received ₹1,97,400; calls in arrears ₹1,600; calls in advance account closed."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Uniform calls",
+              "text": "Section 49: calls must be made on a uniform basis on all shares of the same class."
+            },
+            {
+              "label": "Call limits (Table F)",
+              "text": "No call should exceed one-fourth of the nominal value of the share or be payable within one month of the last call; at least 14 days' notice is given."
+            },
+            {
+              "label": "Own articles",
+              "text": "A company's own articles may fix different interest rates; Table F applies where they are silent."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is interest on calls in advance paid out of profits like a dividend?",
+              "a": "No. It is interest on a debt and must be paid whether or not the company earns a profit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Interest on calls in arrears under Table F: maximum 10% p.a."
+            },
+            {
+              "angle": "Interest on calls in advance under Table F: maximum 12% p.a."
+            },
+            {
+              "angle": "Calls in arrears are deducted from called-up capital."
+            },
+            {
+              "angle": "Calls in advance are shown under other current liabilities."
+            },
+            {
+              "angle": "Calls in advance carry no voting rights until called (Section 50)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

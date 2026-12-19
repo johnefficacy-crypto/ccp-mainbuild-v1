@@ -1,0 +1,417 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-nuclear-energy-technology",
+  "title": "Nuclear energy technology: reactor types, the three-stage programme, sites and law",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "692609bc-f1b8-41d5-abb7-31db3a3ec72e",
+    "microtopic_name": "Nuclear energy technology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Atomic Energy, annual report",
+    "Nuclear Power Corporation of India Limited, plants in operation and under construction",
+    "Atomic Energy Act, 1962; Civil Liability for Nuclear Damage Act, 2010; SHANTI Act, 2025",
+    "IAEA, Power Reactor Information System"
+  ],
+  "one_line": "India's three-stage programme moves from pressurised heavy water reactors on natural uranium, to fast breeders on plutonium, to thorium-based reactors; the 500 MWe Prototype Fast Breeder Reactor at Kalpakkam opens the second stage.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "stages",
+      "prompt": "State the three stages of India's nuclear power programme.",
+      "answer": "PHWRs on natural uranium; fast breeder reactors on plutonium; thorium-uranium-233 reactors.",
+      "section_key": "stages"
+    },
+    {
+      "key": "phwr",
+      "prompt": "What moderator and coolant does a PHWR use?",
+      "answer": "Heavy water (deuterium oxide) for both; the fuel is natural uranium.",
+      "section_key": "types"
+    },
+    {
+      "key": "fbr",
+      "prompt": "What coolant does the Prototype Fast Breeder Reactor use?",
+      "answer": "Liquid sodium; it has no moderator and uses mixed uranium-plutonium oxide fuel.",
+      "section_key": "stages"
+    },
+    {
+      "key": "apsara",
+      "prompt": "Which was Asia's first research reactor?",
+      "answer": "Apsara, at Trombay, 1956.",
+      "section_key": "sites"
+    },
+    {
+      "key": "tarapur",
+      "prompt": "Which is India's oldest nuclear power station?",
+      "answer": "Tarapur, Maharashtra; two boiling water reactors commissioned in 1969.",
+      "section_key": "sites"
+    },
+    {
+      "key": "aerb",
+      "prompt": "When was the Atomic Energy Regulatory Board set up?",
+      "answer": "1983, by executive order under the Atomic Energy Act, 1962.",
+      "section_key": "law"
+    },
+    {
+      "key": "iter",
+      "prompt": "Where is ITER being built?",
+      "answer": "Cadarache, southern France; India is one of seven members, since 2005.",
+      "section_key": "fusion"
+    }
+  ],
+  "sections": [
+    {
+      "key": "types",
+      "title": "Reactor types",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A fission reactor needs fuel, a moderator to slow neutrons (in thermal reactors), control rods of boron or cadmium to absorb them, and a coolant. The Prelims note on atoms and nuclei gives the physics."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Fuel",
+            "Moderator; coolant",
+            "In India"
+          ],
+          "rows": [
+            [
+              "PHWR",
+              "Natural uranium",
+              "Heavy water; heavy water",
+              "Mainstay: 220, 540 and 700 MWe units"
+            ],
+            [
+              "BWR",
+              "Enriched uranium",
+              "Light water; light water (boils in the core)",
+              "Tarapur 1 and 2"
+            ],
+            [
+              "PWR (VVER)",
+              "Enriched uranium",
+              "Light water; pressurised light water",
+              "Kudankulam, 1,000 MWe units, with Russia"
+            ],
+            [
+              "Fast breeder",
+              "Plutonium-uranium mixed oxide",
+              "None; liquid sodium",
+              "FBTR (1985) and PFBR at Kalpakkam"
+            ],
+            [
+              "Small modular reactor",
+              "Various",
+              "Factory-built units up to about 300 MWe",
+              "Bharat Small Reactor (220 MWe PHWR) and BSMR-200 planned"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "stages",
+      "title": "The three-stage programme",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Homi Bhabha designed the programme in the 1950s around India's resources: modest uranium, and among the world's largest **thorium** reserves, in monazite sands of Kerala, Tamil Nadu, Odisha and Andhra Pradesh."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Reactor",
+            "Fuel cycle"
+          ],
+          "rows": [
+            [
+              "1",
+              "Pressurised heavy water reactors",
+              "Natural uranium; spent fuel yields plutonium-239"
+            ],
+            [
+              "2",
+              "Fast breeder reactors",
+              "Plutonium fuel; breeds more plutonium from uranium-238 and uranium-233 from a thorium blanket"
+            ],
+            [
+              "3",
+              "Advanced thorium reactors",
+              "Thorium-232 and uranium-233; Advanced Heavy Water Reactor design"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Thorium is **fertile**, not fissile: it must first absorb a neutron to become uranium-233."
+            },
+            {
+              "text": "A breeder produces more fissile material than it consumes."
+            },
+            {
+              "text": "**Kamini** at Kalpakkam is a research reactor running on uranium-233."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sites",
+      "title": "Sites and organisations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Station",
+            "State",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Tarapur",
+              "Maharashtra",
+              "Oldest (1969); BWRs and 540 MWe PHWRs"
+            ],
+            [
+              "Rawatbhata",
+              "Rajasthan",
+              "PHWRs, including 700 MWe units"
+            ],
+            [
+              "Kalpakkam (Madras)",
+              "Tamil Nadu",
+              "PHWRs; FBTR; PFBR; IGCAR"
+            ],
+            [
+              "Narora",
+              "Uttar Pradesh",
+              "On the Ganga"
+            ],
+            [
+              "Kakrapar",
+              "Gujarat",
+              "First indigenous 700 MWe PHWRs (units 3 and 4)"
+            ],
+            [
+              "Kaiga",
+              "Karnataka",
+              "On the Kali river"
+            ],
+            [
+              "Kudankulam",
+              "Tamil Nadu",
+              "Largest station; Russian VVERs"
+            ],
+            [
+              "Under construction or planned",
+              "—",
+              "Gorakhpur (Haryana), Mahi Banswara (Rajasthan), Chutka (Madhya Pradesh), Jaitapur (Maharashtra), Kovvada (Andhra Pradesh)"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Organisations",
+              "text": "Atomic Energy Commission (1948); Department of Atomic Energy (1954), under the Prime Minister; BARC, Trombay; NPCIL (1987) runs power reactors; BHAVINI (2003) builds fast breeders; UCIL mines uranium at Jaduguda (Jharkhand) and Tummalapalle (Andhra Pradesh)."
+            },
+            {
+              "label": "Tests",
+              "text": "Pokhran-I on 18 May 1974; Pokhran-II on 11 and 13 May 1998 (National Technology Day is 11 May)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "capacity",
+              "claim": "Installed nuclear capacity",
+              "value": "8,780 MW from 24 operating reactors (RAPS-1 excluded)",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Atomic Energy",
+              "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2238911"
+            },
+            {
+              "key": "pfbr",
+              "claim": "Prototype Fast Breeder Reactor, Kalpakkam",
+              "value": "First criticality attained on 6 April 2026; grid connection and commercial operation to follow",
+              "as_of": "2026-04-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Atomic Energy"
+            },
+            {
+              "key": "rapp8",
+              "claim": "Rajasthan unit 8 (700 MWe PHWR)",
+              "value": "First criticality on 30 November 2026; unit 7 began commercial operation in 2025",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Nuclear Power Corporation of India Limited"
+            },
+            {
+              "key": "target-100gw",
+              "claim": "Nuclear capacity target",
+              "value": "100 GW by 2047; Nuclear Energy Mission of ₹20,000 crore for small modular reactors, five to be operational by 2033",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Union Budget 2025–26; Department of Atomic Energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "law",
+      "title": "Law and international framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Instrument",
+            "Year",
+            "Point"
+          ],
+          "rows": [
+            [
+              "Atomic Energy Act",
+              "1962",
+              "Reserved nuclear power for the Central Government and its companies"
+            ],
+            [
+              "Indo-US 123 Agreement; NSG waiver",
+              "2008",
+              "Civil nuclear trade without India joining the NPT; civilian reactors placed under IAEA safeguards"
+            ],
+            [
+              "Civil Liability for Nuclear Damage Act",
+              "2010",
+              "No-fault liability channelled to the operator; operator's right of recourse against suppliers (Section 17)"
+            ],
+            [
+              "Convention on Supplementary Compensation",
+              "Ratified 2016",
+              "International liability pool"
+            ],
+            [
+              "SHANTI Act",
+              "2025",
+              "Replaces the 1962 and 2010 Acts; permits licensed private participation in nuclear power; gives the regulator a statutory basis; graded operator liability"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "India is not a party to the Non-Proliferation Treaty or the Comprehensive Nuclear-Test-Ban Treaty and is not a member of the Nuclear Suppliers Group. On the 2025 Act, the Government's stated aim is to draw private and foreign capital towards the 100 GW goal; opposition members argued in Parliament that easing supplier liability and private entry weaken safety accountability."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "shanti",
+              "claim": "SHANTI Act, 2025",
+              "value": "Assent 20 December 2025; draft rules published August 2026; commencement of all provisions to be confirmed",
+              "as_of": "2025-12-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Atomic Energy; Gazette of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fusion",
+      "title": "Fusion",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**ITER** is a tokamak, a doughnut-shaped magnetic chamber, meant to show net energy gain from deuterium-tritium fusion. Members: the European Union, India, China, Japan, South Korea, Russia and the United States. India supplied the cryostat."
+            },
+            {
+              "text": "India's own tokamaks, Aditya and SST-1, are at the Institute for Plasma Research, Gandhinagar."
+            },
+            {
+              "text": "The US National Ignition Facility reported fusion 'ignition' by laser confinement in December 2022."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Fast breeder reactors use heavy water as moderator. (2) Thorium-232 is a fissile material. (3) Kudankulam uses pressurised water reactors of Russian design. How many are correct?",
+          "steps": [
+            "Statement 1: fast reactors have no moderator; neutrons stay fast. Wrong.",
+            "Statement 2: thorium is fertile; it breeds fissile uranium-233. Wrong.",
+            "Statement 3: VVER-1000 units. Correct.",
+            "One statement stands."
+          ],
+          "answer": "Only one (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fissile material",
+            "definition": "Can sustain a chain reaction with slow neutrons: uranium-235, plutonium-239, uranium-233."
+          },
+          "b": {
+            "term": "Fertile material",
+            "definition": "Cannot itself sustain a chain reaction but converts to fissile on absorbing a neutron: uranium-238, thorium-232."
+          },
+          "difference": "Fissile splits directly; fertile must first be converted.",
+          "test": "Thorium to uranium-233 and uranium-238 to plutonium-239 are the two conversions.",
+          "common_error": "Saying India's thorium can be loaded directly as reactor fuel."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the three stages; the trap places thorium in stage 2 or calls the fast breeder a heavy-water reactor."
+            },
+            {
+              "angle": "Pair-matching of power station and State: Kaiga-Karnataka, Kakrapar-Gujarat, Narora-Uttar Pradesh, Rawatbhata-Rajasthan; the trap puts Kakrapar in Karnataka."
+            },
+            {
+              "angle": "Pair-matching of reactor and coolant: PHWR-heavy water, fast breeder-liquid sodium, BWR-light water."
+            },
+            {
+              "angle": "Statement on treaties: India 'is a member of the NSG' or 'has signed the NPT' are the traps."
+            },
+            {
+              "angle": "Chronological ordering: Apsara (1956), Tarapur (1969), Pokhran-I (1974), Pokhran-II (1998), NSG waiver (2008)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

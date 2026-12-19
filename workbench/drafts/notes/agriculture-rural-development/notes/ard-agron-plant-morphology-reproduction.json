@@ -1,0 +1,431 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-agron-plant-morphology-reproduction",
+  "title": "Plant morphology and reproduction: plant parts, pollination and fruit types",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agronomy and Crop Production",
+    "topic_id": "153c5512-edac-4d42-94c5-68fcd8a95970",
+    "microtopic_id": "64b97845-e4c5-417f-aa81-361801f72b60",
+    "microtopic_name": "Plant morphology and reproduction"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Agriculture (botany of crop plants)",
+    "Singh, B. D., Plant Breeding: Principles and Methods (modes of reproduction)",
+    "NCERT Biology, Class XI and XII (morphology and sexual reproduction in flowering plants)"
+  ],
+  "one_line": "Crop plants are read by root, stem, inflorescence and fruit type; pollination mode (self in rice and wheat, cross in maize and pearl millet) decides how seed is bred and produced.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "self",
+      "prompt": "Name four self-pollinated field crops.",
+      "answer": "Rice, wheat, barley and gram (also groundnut, soybean, pea).",
+      "section_key": "pollination"
+    },
+    {
+      "key": "cross",
+      "prompt": "Name four cross-pollinated crops.",
+      "answer": "Maize, pearl millet, sunflower and castor (also onion, cucurbits).",
+      "section_key": "pollination"
+    },
+    {
+      "key": "often",
+      "prompt": "Which crops are classed as often cross-pollinated?",
+      "answer": "Cotton, sorghum and pigeon pea, with natural crossing above about 5%.",
+      "section_key": "pollination"
+    },
+    {
+      "key": "double",
+      "prompt": "What is double fertilisation and what does it produce?",
+      "answer": "One male gamete fuses with the egg (zygote, 2n); the other with two polar nuclei (endosperm, 3n).",
+      "section_key": "fertilisation"
+    },
+    {
+      "key": "caryopsis",
+      "prompt": "What is the fruit of cereals called?",
+      "answer": "Caryopsis: a one-seeded dry fruit with seed coat fused to the fruit wall.",
+      "section_key": "fruits"
+    },
+    {
+      "key": "monoecious",
+      "prompt": "Distinguish monoecious and dioecious with examples.",
+      "answer": "Monoecious: separate male and female flowers on one plant (maize, castor, cucurbits). Dioecious: on different plants (papaya, date palm).",
+      "section_key": "flower"
+    },
+    {
+      "key": "tuber",
+      "prompt": "What kind of organ is a potato tuber, and a sweet potato?",
+      "answer": "Potato is a modified stem (tuber with eyes); sweet potato is a modified adventitious root.",
+      "section_key": "vegetative"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why morphology matters to an agronomist",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Morphology decides how a crop is planted, harvested and bred. The economic part may be a root (carrot), stem (potato, sugarcane), leaf (tobacco), flower (saffron), fruit (cotton boll) or seed (cereals). The mode of reproduction fixes the breeding method, the isolation distance in seed production and whether farmers can save their own seed. Horticultural propagation by cuttings, layering and grafting is covered in the note on plant propagation methods."
+        }
+      ]
+    },
+    {
+      "key": "vegetative",
+      "title": "Root, stem and leaf",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Organ",
+            "Type or modification",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Root",
+              "Tap root system",
+              "Dicots: cotton, gram, mustard"
+            ],
+            [
+              "Root",
+              "Fibrous (adventitious) system",
+              "Monocots: rice, wheat, maize"
+            ],
+            [
+              "Root",
+              "Storage tap roots",
+              "Carrot (conical), radish (fusiform), turnip (napiform)"
+            ],
+            [
+              "Root",
+              "Storage adventitious roots",
+              "Sweet potato, tapioca"
+            ],
+            [
+              "Root",
+              "Prop and stilt roots",
+              "Banyan; maize, sugarcane"
+            ],
+            [
+              "Root",
+              "Nodulated roots",
+              "Legumes, with Rhizobium"
+            ],
+            [
+              "Stem",
+              "Tuber",
+              "Potato"
+            ],
+            [
+              "Stem",
+              "Rhizome",
+              "Ginger, turmeric"
+            ],
+            [
+              "Stem",
+              "Corm",
+              "Colocasia, elephant foot yam, gladiolus"
+            ],
+            [
+              "Stem",
+              "Bulb",
+              "Onion, garlic"
+            ],
+            [
+              "Stem",
+              "Runner; sucker",
+              "Strawberry; banana"
+            ],
+            [
+              "Leaf",
+              "Parallel venation; reticulate venation",
+              "Monocots; dicots"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Cereal stems are **culms** with nodes and hollow internodes; side shoots from the base are **tillers**, the main yield component of rice and wheat."
+        }
+      ]
+    },
+    {
+      "key": "flower",
+      "title": "Flower and inflorescence",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Perfect (bisexual) flower",
+              "definition": "Has both stamens and pistil: rice, wheat, cotton."
+            },
+            {
+              "term": "Monoecious",
+              "definition": "Male and female flowers separate but on the same plant: maize (tassel and ear), castor, coconut, cucurbits."
+            },
+            {
+              "term": "Dioecious",
+              "definition": "Male and female plants separate: papaya, date palm, spinach, asparagus."
+            },
+            {
+              "term": "Complete flower",
+              "definition": "Has all four whorls: calyx, corolla, androecium, gynoecium."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Inflorescence",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Panicle",
+              "Rice, sorghum, oats"
+            ],
+            [
+              "Spike (ear)",
+              "Wheat, barley"
+            ],
+            [
+              "Tassel (male) and cob or spadix (female)",
+              "Maize"
+            ],
+            [
+              "Raceme",
+              "Mustard, gram, soybean"
+            ],
+            [
+              "Capitulum (head)",
+              "Sunflower, safflower"
+            ],
+            [
+              "Umbel",
+              "Onion, coriander, carrot"
+            ],
+            [
+              "Arrow (open panicle)",
+              "Sugarcane"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "pollination",
+      "title": "Pollination and breeding behaviour",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Natural crossing",
+            "Crops",
+            "Consequence"
+          ],
+          "rows": [
+            [
+              "Self-pollinated (autogamous)",
+              "Below about 5%",
+              "Rice, wheat, barley, gram, groundnut, soybean, pea, tomato",
+              "Pure-line varieties; farmers can save seed; small isolation distance"
+            ],
+            [
+              "Often cross-pollinated",
+              "About 5 to 30% or more",
+              "Cotton, sorghum, pigeon pea, okra",
+              "Moderate isolation"
+            ],
+            [
+              "Cross-pollinated (allogamous)",
+              "Above 50%",
+              "Maize, pearl millet, sunflower, castor, onion, cucurbits, rapeseed",
+              "Hybrids and composites; large isolation; marked hybrid vigour"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agents",
+              "text": "Wind (anemophily) in maize and most cereals; insects (entomophily) in sunflower, mustard, cucurbits and fruit trees, hence the role of honey bees."
+            },
+            {
+              "label": "Mechanisms favouring selfing",
+              "text": "Cleistogamy (flowers do not open), as in some wheat and groundnut flowers."
+            },
+            {
+              "label": "Mechanisms favouring crossing",
+              "text": "Dicliny (unisexual flowers); dichogamy, as protandry in maize and sunflower and protogyny in pearl millet; self-incompatibility in Brassica; male sterility."
+            },
+            {
+              "label": "Male sterility",
+              "text": "Cytoplasmic-genetic male sterility is the tool for hybrid seed of pearl millet, sorghum, rice and sunflower; maize hybrids use detasselling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fertilisation",
+      "title": "Fertilisation and seed",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "In flowering plants the pollen tube carries two male gametes. **Double fertilisation** (Nawaschin, 1898): one fuses with the egg to form the diploid zygote (**syngamy**); the other fuses with the two polar nuclei to form the triploid **primary endosperm nucleus** (triple fusion)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Monocot seed",
+              "text": "One cotyledon (scutellum); endosperm stores food: cereals."
+            },
+            {
+              "label": "Dicot seed",
+              "text": "Two cotyledons, which store food in pulses and groundnut."
+            },
+            {
+              "label": "Epigeal germination",
+              "text": "Cotyledons come above ground: bean, cotton, castor, sunflower."
+            },
+            {
+              "label": "Hypogeal germination",
+              "text": "Cotyledons stay below: pea, gram, maize, rice, wheat."
+            },
+            {
+              "label": "Parthenocarpy",
+              "text": "Fruit without fertilisation, so seedless: banana, pineapple, seedless grapes."
+            },
+            {
+              "label": "Apomixis",
+              "text": "Seed without fertilisation; gives nucellar seedlings true to the mother in citrus and mango."
+            },
+            {
+              "label": "Xenia",
+              "text": "Immediate effect of pollen on endosperm, seen in maize grain colour."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Maize has 2n = 20. Give the chromosome number of a pollen grain's male gamete, the embryo and the endosperm of the grain.",
+          "steps": [
+            "Gametes are haploid: n = 20 / 2 = 10.",
+            "Embryo arises from egg (10) + male gamete (10) = 20.",
+            "Endosperm arises from two polar nuclei (10 + 10) + male gamete (10) = 30."
+          ],
+          "answer": "Male gamete 10; embryo 20 (2n); endosperm 30 (3n)."
+        }
+      ]
+    },
+    {
+      "key": "fruits",
+      "title": "Fruit types",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Fruit type",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Caryopsis",
+              "Rice, wheat, maize, millets"
+            ],
+            [
+              "Legume (pod)",
+              "Pulses, groundnut, soybean"
+            ],
+            [
+              "Siliqua",
+              "Rapeseed-mustard"
+            ],
+            [
+              "Capsule",
+              "Cotton (boll), sesame, castor, jute"
+            ],
+            [
+              "Cypsela (achene)",
+              "Sunflower, safflower"
+            ],
+            [
+              "Berry",
+              "Tomato, brinjal, grape, banana"
+            ],
+            [
+              "Drupe",
+              "Mango, coconut"
+            ],
+            [
+              "Pome",
+              "Apple, pear"
+            ],
+            [
+              "Hesperidium",
+              "Citrus"
+            ],
+            [
+              "Pepo",
+              "Cucurbits"
+            ],
+            [
+              "Sorosis (composite)",
+              "Pineapple, jackfruit, mulberry"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Self-pollination",
+            "definition": "Pollen from the same flower or plant fertilises the ovule; keeps lines uniform and homozygous."
+          },
+          "b": {
+            "term": "Cross-pollination",
+            "definition": "Pollen from another plant fertilises the ovule; keeps populations heterozygous and variable."
+          },
+          "difference": "Selfing fixes traits; crossing mixes them and enables hybrid vigour.",
+          "test": "Separate male and female flowers, wind-borne pollen or large isolation distance indicate a cross-pollinated crop.",
+          "common_error": "Listing cotton or sorghum as strictly self-pollinated; they are often cross-pollinated."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Which is cross-pollinated: maize (distractors: rice, wheat, gram)."
+            },
+            {
+              "angle": "Ploidy of endosperm in angiosperms: triploid (3n)."
+            },
+            {
+              "angle": "Fruit type of wheat or rice: caryopsis; of mustard: siliqua; of citrus: hesperidium."
+            },
+            {
+              "angle": "Potato is a modified stem; sweet potato a modified root; ginger a rhizome; onion a bulb."
+            },
+            {
+              "angle": "Monoecious crop: maize or castor; dioecious: papaya or date palm."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

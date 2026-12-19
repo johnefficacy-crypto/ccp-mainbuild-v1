@@ -1,0 +1,329 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "mgt-nature-classical-neoclassical-behavioural-modern-schools",
+  "title": "Classical, neoclassical, behavioural and modern schools",
+  "subject": "management",
+  "topic_ref": {
+    "topic_name": "Nature, Scope & Schools of Management",
+    "topic_id": "bd2bd62f-e57f-4f1f-a581-55ff1e1436c5",
+    "microtopic_id": "2a199c59-c80c-46a5-8d46-b5c5bb952311",
+    "microtopic_name": "Classical, neoclassical, behavioural and modern schools"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Koontz and Weihrich, Essentials of Management",
+    "Robbins and Coulter, Management",
+    "L.M. Prasad, Principles and Practice of Management",
+    "Koontz, H. (1961), 'The Management Theory Jungle', Academy of Management Journal"
+  ],
+  "one_line": "Management thought moved from the classical focus on structure and efficiency, to the neoclassical and behavioural focus on people, to modern quantitative, systems and contingency approaches.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "classical",
+      "prompt": "Name the three streams of the classical school.",
+      "answer": "Scientific management (Taylor), administrative management (Fayol) and bureaucracy (Weber).",
+      "section_key": "classical"
+    },
+    {
+      "key": "hawthorne",
+      "prompt": "Who led the Hawthorne studies and where?",
+      "answer": "Elton Mayo and colleagues, at the Western Electric Company's Hawthorne plant, 1924 to 1932.",
+      "section_key": "neoclassical"
+    },
+    {
+      "key": "finding",
+      "prompt": "What was the main finding of the Hawthorne studies?",
+      "answer": "Social and psychological factors, such as group norms and attention, affect productivity more than physical conditions.",
+      "section_key": "neoclassical"
+    },
+    {
+      "key": "systems",
+      "prompt": "What does the systems approach say?",
+      "answer": "An organisation is an open system of interrelated parts interacting with its environment.",
+      "section_key": "modern"
+    },
+    {
+      "key": "contingency",
+      "prompt": "What does the contingency approach say?",
+      "answer": "There is no one best way to manage; the right action depends on the situation.",
+      "section_key": "modern"
+    },
+    {
+      "key": "weber",
+      "prompt": "State four features of Weber's bureaucracy.",
+      "answer": "Division of labour, hierarchy of authority, formal rules, impersonality, selection and promotion on merit.",
+      "section_key": "classical"
+    },
+    {
+      "key": "jungle",
+      "prompt": "Who coined 'management theory jungle'?",
+      "answer": "Harold Koontz, in 1961.",
+      "section_key": "overview"
+    }
+  ],
+  "sections": [
+    {
+      "key": "overview",
+      "title": "Overview",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "School",
+            "Period",
+            "Focus",
+            "View of people"
+          ],
+          "rows": [
+            [
+              "Classical",
+              "1900–1930",
+              "Structure, efficiency, formal organisation",
+              "Economic man: works for money"
+            ],
+            [
+              "Neoclassical (human relations)",
+              "1930–1950",
+              "People, groups, informal organisation",
+              "Social man: works for belonging"
+            ],
+            [
+              "Behavioural science",
+              "1950s onward",
+              "Motivation, leadership, group dynamics",
+              "Complex, self-actualising man"
+            ],
+            [
+              "Modern",
+              "1950s onward",
+              "Quantitative methods, systems, contingency",
+              "Complex man in a system"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The many overlapping approaches led **Harold Koontz** to speak of a '**management theory jungle**' (1961)."
+        }
+      ]
+    },
+    {
+      "key": "classical",
+      "title": "Classical school",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stream",
+            "Thinker",
+            "Core ideas"
+          ],
+          "rows": [
+            [
+              "Scientific management",
+              "F.W. Taylor; also Gantt, Frank and Lillian Gilbreth",
+              "One best way to do each job; time and motion study; differential piece rates; focus on the shop floor"
+            ],
+            [
+              "Administrative management",
+              "Henri Fayol; also Urwick, Gulick, Mooney",
+              "Functions of management; 14 principles; focus on the whole organisation from the top"
+            ],
+            [
+              "Bureaucracy",
+              "Max Weber",
+              "Ideal organisation based on rational-legal authority: division of labour, hierarchy, written rules, impersonality, merit-based careers"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assumptions",
+              "text": "People are rational and motivated by money; the organisation is a closed system; efficiency comes from structure and control."
+            },
+            {
+              "label": "Contribution",
+              "text": "First systematic principles; basis of modern organisation design and work study."
+            },
+            {
+              "label": "Criticism",
+              "text": "Mechanistic; ignores human and social needs, the informal organisation and the environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "neoclassical",
+      "title": "Neoclassical and behavioural schools",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Hawthorne experiments** (1924–1932) at Western Electric, led by **Elton Mayo** with Roethlisberger and Dickson, began the **human relations movement**."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Phase",
+            "Finding"
+          ],
+          "rows": [
+            [
+              "Illumination experiments",
+              "Output rose whether lighting was raised or lowered: physical conditions were not decisive"
+            ],
+            [
+              "Relay assembly test room",
+              "Attention, supervision style and group feeling raised output"
+            ],
+            [
+              "Mass interviewing programme",
+              "Workers' attitudes and feelings mattered; being heard improved morale"
+            ],
+            [
+              "Bank wiring observation room",
+              "Informal groups set their own output norms and enforced them"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hawthorne effect",
+              "text": "People change behaviour when they know they are being observed or given attention."
+            },
+            {
+              "label": "Human relations view",
+              "text": "The worker is a social being; informal groups, communication and participative supervision drive productivity."
+            },
+            {
+              "label": "Behavioural science approach",
+              "text": "A more rigorous successor, using psychology and sociology: **Maslow** (needs), **McGregor** (Theory X and Y), **Herzberg** (two factors), **Likert** (four systems), **Argyris** (immaturity–maturity)."
+            },
+            {
+              "label": "Criticism of human relations",
+              "text": "'Happy workers are productive workers' proved too simple; it neglected structure and economics."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Human relations approach",
+            "definition": "Stresses satisfaction, belonging and informal groups; based on Hawthorne."
+          },
+          "b": {
+            "term": "Behavioural science approach",
+            "definition": "Studies individual and group behaviour scientifically; adds motivation and leadership theory."
+          },
+          "difference": "The second is broader and more research-based.",
+          "test": "Mayo: human relations. Maslow, McGregor, Herzberg: behavioural science.",
+          "common_error": "Placing Mayo in the classical school."
+        }
+      ]
+    },
+    {
+      "key": "modern",
+      "title": "Modern approaches",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Approach",
+            "Idea",
+            "Names"
+          ],
+          "rows": [
+            [
+              "Quantitative (management science, operations research)",
+              "Mathematical models for decisions: linear programming, queuing, simulation, network analysis",
+              "Developed from wartime operations research"
+            ],
+            [
+              "Systems",
+              "The organisation is an **open system**: inputs, transformation, outputs, feedback; sub-systems are interdependent; synergy",
+              "Bertalanffy, Barnard, Kast and Rosenzweig"
+            ],
+            [
+              "Contingency (situational)",
+              "No universal answer: structure and style must fit technology, environment, size and people",
+              "Woodward, Burns and Stalker, Lawrence and Lorsch, Fiedler"
+            ],
+            [
+              "Later ideas",
+              "Management by objectives, Theory Z, total quality management, learning organisation",
+              "Drucker, Ouchi, Deming, Senge"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A software firm copies the tight rules and close supervision that work well in its parent's cement plant. Staff turnover rises and projects slip. Which approach explains the failure?",
+          "steps": [
+            "Classical thinking assumes one best structure for all.",
+            "The contingency approach holds that stable, routine work suits a mechanistic structure, while uncertain, creative work suits an organic one (Burns and Stalker).",
+            "The fit between structure and situation was missing."
+          ],
+          "answer": "The contingency approach: what works in one situation may fail in another."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Systems approach",
+            "definition": "Describes the organisation as interrelated parts in an environment."
+          },
+          "b": {
+            "term": "Contingency approach",
+            "definition": "Prescribes that the right practice depends on the specific situation."
+          },
+          "difference": "Systems thinking is general; contingency thinking is action-oriented.",
+          "test": "'It depends' is the contingency answer.",
+          "common_error": "Calling the contingency approach a search for the one best way."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Have the modern approaches replaced the classical school?",
+              "a": "No. Division of work, hierarchy and standard methods remain in use everywhere. Later schools added people, mathematics and the environment to the picture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Hawthorne experiments: Elton Mayo; human relations school."
+            },
+            {
+              "angle": "Bureaucracy: Max Weber."
+            },
+            {
+              "angle": "Scientific management: F.W. Taylor; administrative management: Henri Fayol."
+            },
+            {
+              "angle": "'No one best way': contingency approach."
+            },
+            {
+              "angle": "Organisation as an open system: systems approach."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-pol-statutory-commissions-and-information-oversight",
+  "title": "Statutory commissions and information oversight",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "Indian Polity and Constitution",
+    "topic_id": "e8948b78-aa3e-434b-9959-32c047b42be9",
+    "microtopic_id": "1645100c-e158-44af-aebb-a4153dcbd931",
+    "microtopic_name": "Statutory commissions and information oversight"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right to Information Act, 2005 (as amended in 2019 and 2023)",
+    "M. Laxmikanth, Indian Polity",
+    "Central Vigilance Commission Act, 2003; Protection of Human Rights Act, 1993; Lokpal and Lokayuktas Act, 2013"
+  ],
+  "one_line": "The Central Information Commission under the Right to Information Act, 2005 hears appeals on information requests; like the CVC, NHRC and Lokpal it is statutory, not constitutional.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rti",
+      "prompt": "When did the RTI Act come into force?",
+      "answer": "12 October 2005.",
+      "section_key": "rti"
+    },
+    {
+      "key": "thirty",
+      "prompt": "Within what time must information be given?",
+      "answer": "30 days; 48 hours where life or liberty is involved.",
+      "section_key": "rti"
+    },
+    {
+      "key": "cic",
+      "prompt": "What is the composition of the Central Information Commission?",
+      "answer": "A Chief Information Commissioner and up to ten Information Commissioners.",
+      "section_key": "cic"
+    },
+    {
+      "key": "appoint",
+      "prompt": "Who appoints them, and on whose recommendation?",
+      "answer": "The President, on a committee of the Prime Minister, the Leader of Opposition in the Lok Sabha and a Union Cabinet Minister.",
+      "section_key": "cic"
+    },
+    {
+      "key": "cvc",
+      "prompt": "On whose recommendation was the CVC set up?",
+      "answer": "The Santhanam Committee; set up in 1964, statutory since 2003.",
+      "section_key": "others"
+    },
+    {
+      "key": "nhrc",
+      "prompt": "Who can chair the NHRC?",
+      "answer": "A former Chief Justice of India or a former Supreme Court judge.",
+      "section_key": "others"
+    },
+    {
+      "key": "types",
+      "prompt": "Give two constitutional and two statutory bodies.",
+      "answer": "Constitutional: Election Commission, UPSC, Finance Commission, CAG. Statutory: CIC, CVC, NHRC, Lokpal.",
+      "section_key": "types"
+    }
+  ],
+  "sections": [
+    {
+      "key": "rti",
+      "title": "Right to Information Act, 2005",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "In force",
+              "**12 October 2005**; replaced the Freedom of Information Act, 2002"
+            ],
+            [
+              "Who can ask",
+              "Any **citizen**"
+            ],
+            [
+              "From whom",
+              "'Public authorities': bodies set up under the Constitution or law, or substantially financed by government"
+            ],
+            [
+              "Fee",
+              "₹10 for central public authorities; none for those below the poverty line"
+            ],
+            [
+              "Time limit",
+              "**30 days**; **48 hours** for life or liberty; 35 days if sent to an assistant officer"
+            ],
+            [
+              "First appeal",
+              "Within 30 days, to a senior officer of the same authority"
+            ],
+            [
+              "Second appeal",
+              "Within **90 days**, to the Central or State Information Commission"
+            ],
+            [
+              "Exemptions",
+              "Section 8: sovereignty and security, cabinet papers, trade secrets, personal information and others"
+            ],
+            [
+              "Exempt organisations",
+              "Section 24 and the Second Schedule: intelligence and security agencies, except for corruption and human rights matters"
+            ],
+            [
+              "Suo motu disclosure",
+              "Section 4"
+            ],
+            [
+              "Penalty",
+              "Section 20: **₹250 a day**, up to **₹25,000**"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Basis",
+              "text": "Flows from Article 19(1)(a); recognised in *Raj Narain* (1975)."
+            },
+            {
+              "label": "2023 change",
+              "text": "The Digital Personal Data Protection Act amended Section 8(1)(j) on personal information."
+            },
+            {
+              "label": "Earlier movement",
+              "text": "Mazdoor Kisan Shakti Sangathan in Rajasthan; Aruna Roy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "cic",
+      "title": "Central Information Commission",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Composition",
+              "Chief Information Commissioner + **not more than ten** Information Commissioners"
+            ],
+            [
+              "Appointment",
+              "By the **President**, on the recommendation of a committee: **Prime Minister** (chair), **Leader of Opposition in the Lok Sabha**, a **Union Cabinet Minister** nominated by the Prime Minister"
+            ],
+            [
+              "Qualifications",
+              "Persons of eminence in public life with knowledge of law, science, social service, management, journalism, media, administration or governance; not an MP or MLA"
+            ],
+            [
+              "Term and salary",
+              "As prescribed by the Central Government since the **2019 amendment** (three years by rule); earlier five years or age 65, with status equal to Election Commissioners"
+            ],
+            [
+              "Removal",
+              "By the President, on a Supreme Court inquiry for proved misbehaviour or incapacity, or on other listed grounds"
+            ],
+            [
+              "Powers",
+              "Of a civil court; can order disclosure, award compensation, impose penalty"
+            ],
+            [
+              "State Information Commissions",
+              "Appointed by the Governor on a committee headed by the Chief Minister"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other oversight bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Law",
+            "Composition and note"
+          ],
+          "rows": [
+            [
+              "**Central Vigilance Commission**",
+              "1964 resolution; CVC Act, 2003",
+              "Central Vigilance Commissioner + up to two Vigilance Commissioners; four years or age 65; supervises the CBI in corruption cases"
+            ],
+            [
+              "**Lokpal**",
+              "Lokpal and Lokayuktas Act, 2013",
+              "Chairperson + up to eight members, half judicial; first Lokpal Justice P.C. Ghose (2019)"
+            ],
+            [
+              "**National Human Rights Commission**",
+              "Protection of Human Rights Act, 1993",
+              "Chairperson (former CJI or Supreme Court judge) and members; three years or age 70"
+            ],
+            [
+              "National Commission for Women",
+              "1992",
+              "Statutory"
+            ],
+            [
+              "National Commission for Minorities",
+              "1992",
+              "Statutory"
+            ],
+            [
+              "National Commission for Protection of Child Rights",
+              "2007",
+              "Under the 2005 Act"
+            ],
+            [
+              "Central Bureau of Investigation",
+              "Delhi Special Police Establishment Act, 1946",
+              "Not a statutory body in its own name"
+            ],
+            [
+              "Enforcement Directorate",
+              "Enforces PMLA and FEMA",
+              "Under the Department of Revenue"
+            ],
+            [
+              "Whistle Blowers Protection Act",
+              "2014",
+              "Protects those reporting corruption"
+            ],
+            [
+              "Comptroller and Auditor-General",
+              "Article 148",
+              "Constitutional: audits public accounts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Classifying bodies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Source",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Constitutional",
+              "An Article of the Constitution",
+              "Election Commission (324), UPSC (315), Finance Commission (280), CAG (148), Attorney General (76), National Commissions for SCs (338), STs (338A) and Backward Classes (338B), GST Council (279A)"
+            ],
+            [
+              "Statutory",
+              "An Act of Parliament",
+              "CIC, CVC, NHRC, Lokpal, NCW, SEBI, TRAI, CCI, NGT, UIDAI, PFRDA, IRDAI"
+            ],
+            [
+              "Executive (non-statutory)",
+              "Government resolution",
+              "NITI Aayog (2015), Law Commission, National Development Council"
+            ],
+            [
+              "Quasi-judicial",
+              "Adjudicates like a court",
+              "CIC, NHRC, CCI, NGT, tribunals"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "An applicant files an RTI request with a Central ministry on 1 March. (a) By when must he get a reply? (b) No reply comes: what is the next step and time limit? (c) The first appeal is rejected on 15 April: where and by when does he go next? (d) The officer is found to have delayed 150 days without cause: what penalty? (e) Is the forum he reaches a constitutional body?",
+          "steps": [
+            "(a) Within 30 days: by 31 March.",
+            "(b) First appeal to the appellate authority within 30 days.",
+            "(c) Second appeal to the Central Information Commission within 90 days: by mid-July.",
+            "(d) ₹250 × 150 = ₹37,500, capped at ₹25,000.",
+            "(e) No: it is a statutory body."
+          ],
+          "answer": "31 March; first appeal; CIC within 90 days; ₹25,000; statutory."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Constitutional body",
+            "definition": "Created by the Constitution; change needs an amendment."
+          },
+          "b": {
+            "term": "Statutory body",
+            "definition": "Created by an Act; can be changed by ordinary law."
+          },
+          "difference": "Source of authority.",
+          "test": "NITI Aayog is neither.",
+          "common_error": "Calling the CIC or NHRC constitutional."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "CVC",
+            "definition": "Advisory vigilance body for central government staff."
+          },
+          "b": {
+            "term": "Lokpal",
+            "definition": "Ombudsman inquiring into corruption complaints against public functionaries, including the Prime Minister with safeguards."
+          },
+          "difference": "Vigilance oversight versus ombudsman.",
+          "test": "Lokayuktas do the same in States.",
+          "common_error": "Saying the CVC can prosecute."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does the RTI Act cover private companies?",
+              "a": "Not directly. It covers public authorities, including bodies substantially financed by government. Information about a private body can be obtained if a public authority can lawfully access it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The RTI Act came into force on 12 October 2005."
+            },
+            {
+              "angle": "Information must be given within 30 days."
+            },
+            {
+              "angle": "The CIC has a Chief Information Commissioner and up to ten Commissioners."
+            },
+            {
+              "angle": "The CIC is a statutory body."
+            },
+            {
+              "angle": "The CVC was set up on the Santhanam Committee's recommendation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

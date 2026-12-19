@@ -1,0 +1,435 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-sci-space-technology-and-launch-vehicles",
+  "title": "Space technology and launch vehicles: propulsion, orbits, ISRO's rockets and the private sector",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Science, Technology and Defence",
+    "topic_id": "c27c2932-0087-4a99-bc96-cf0032186036",
+    "microtopic_id": "e57ad5b3-4576-482b-91f0-0bdfc6339454",
+    "microtopic_name": "Space technology and launch vehicles"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Space Research Organisation, mission pages and annual report",
+    "Department of Space, annual report; Indian Space Policy, 2023",
+    "IN-SPACe, norms, guidelines and procedures for authorisation of space activities (2024)"
+  ],
+  "one_line": "PSLV is ISRO's four-stage workhorse for polar orbits, GSLV uses an indigenous cryogenic upper stage, and LVM3 lifts about 4 tonnes to geosynchronous transfer orbit; SSLV carries 500 kg to low orbit.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "pslv",
+      "prompt": "How many stages has PSLV, and how are they fuelled?",
+      "answer": "Four, alternating solid and liquid: stages one and three solid, two and four liquid.",
+      "section_key": "vehicles"
+    },
+    {
+      "key": "lvm3",
+      "prompt": "What can LVM3 lift?",
+      "answer": "About 4,000 kg to geosynchronous transfer orbit or 8,000 kg to low Earth orbit.",
+      "section_key": "vehicles"
+    },
+    {
+      "key": "cryo",
+      "prompt": "What does a cryogenic engine burn?",
+      "answer": "Liquid hydrogen (−253 °C) with liquid oxygen (−183 °C).",
+      "section_key": "propulsion"
+    },
+    {
+      "key": "geo",
+      "prompt": "At what altitude is geostationary orbit?",
+      "answer": "About 35,786 km above the equator; the satellite appears fixed in the sky.",
+      "section_key": "orbits"
+    },
+    {
+      "key": "sslv",
+      "prompt": "What is SSLV designed for?",
+      "answer": "Launching up to 500 kg to a 500 km orbit on demand; three solid stages and a liquid velocity trimming module.",
+      "section_key": "vehicles"
+    },
+    {
+      "key": "vikrams",
+      "prompt": "Which was India's first privately built rocket to fly?",
+      "answer": "Vikram-S of Skyroot Aerospace, a sub-orbital flight on 18 November 2022.",
+      "section_key": "private"
+    },
+    {
+      "key": "sriharikota",
+      "prompt": "Where is ISRO's main spaceport?",
+      "answer": "Satish Dhawan Space Centre, Sriharikota, Andhra Pradesh.",
+      "section_key": "centres"
+    }
+  ],
+  "sections": [
+    {
+      "key": "propulsion",
+      "title": "Rocket propulsion",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A rocket works by Newton's third law: hot gas expelled backwards pushes it forwards. Unlike a jet engine it carries its own oxidiser, so it works in vacuum. Staging sheds dead weight as tanks empty."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Propellant type",
+            "Example",
+            "Used in"
+          ],
+          "rows": [
+            [
+              "Solid",
+              "HTPB-based composite",
+              "PSLV first stage; S200 strap-ons of LVM3; simple, cannot be throttled or stopped"
+            ],
+            [
+              "Earth-storable liquid",
+              "UDMH with nitrogen tetroxide",
+              "Vikas engine: PSLV second stage, GSLV, L110 core of LVM3"
+            ],
+            [
+              "Cryogenic",
+              "Liquid hydrogen and liquid oxygen",
+              "CE-7.5 (GSLV) and CE-20 (LVM3) upper stages; highest efficiency"
+            ],
+            [
+              "Semi-cryogenic",
+              "Refined kerosene and liquid oxygen",
+              "SE-2000 engine under development"
+            ],
+            [
+              "Electric (ion)",
+              "Xenon",
+              "Station-keeping and orbit-raising of satellites"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**Specific impulse** measures how efficiently an engine uses propellant; cryogenic stages have the highest among chemical rockets."
+            },
+            {
+              "text": "A **scramjet** takes oxygen from the air at supersonic speed; ISRO tested one in 2016."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "orbits",
+      "title": "Orbits",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Orbit",
+            "Altitude",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Low Earth (LEO)",
+              "About 200–2,000 km",
+              "Earth observation, space stations, broadband constellations"
+            ],
+            [
+              "Sun-synchronous polar",
+              "About 600–900 km",
+              "Passes a place at the same local time; remote sensing"
+            ],
+            [
+              "Medium Earth",
+              "About 20,000 km",
+              "Navigation: GPS, Galileo"
+            ],
+            [
+              "Geosynchronous",
+              "35,786 km; period of one sidereal day",
+              "If circular and over the equator it is **geostationary**: communication, weather"
+            ],
+            [
+              "Geosynchronous transfer (GTO)",
+              "Elliptical",
+              "Drop-off orbit; the satellite raises itself"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Launching eastward near the equator gains from Earth's rotation; Sriharikota's east coast site also lets stages fall in the sea."
+            },
+            {
+              "text": "Polar launches from Sriharikota must dog-leg round Sri Lanka; the new spaceport at Kulasekarapattinam, Tamil Nadu, avoids this for small rockets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vehicles",
+      "title": "ISRO launch vehicles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Vehicle",
+            "Stages",
+            "Capability",
+            "Note"
+          ],
+          "rows": [
+            [
+              "SLV-3",
+              "4 solid",
+              "40 kg to LEO",
+              "First success 18 July 1980 (Rohini); A. P. J. Abdul Kalam led the project"
+            ],
+            [
+              "PSLV",
+              "4 (solid, liquid, solid, liquid)",
+              "About 1,750 kg to sun-synchronous orbit",
+              "Chandrayaan-1, Mars Orbiter Mission, Aditya-L1; 104 satellites in one flight (February 2017)"
+            ],
+            [
+              "GSLV (Mk II)",
+              "3, with cryogenic third stage",
+              "About 2,200 kg to GTO",
+              "NISAR; NVS navigation satellites"
+            ],
+            [
+              "LVM3",
+              "2 solid strap-ons, liquid core, cryogenic upper stage",
+              "4,000 kg to GTO",
+              "Chandrayaan-2 and 3; OneWeb; human-rated version for Gaganyaan"
+            ],
+            [
+              "SSLV",
+              "3 solid + trimming module",
+              "500 kg to 500 km",
+              "First success February 2023"
+            ],
+            [
+              "NGLV ('Soorya')",
+              "Partly reusable",
+              "About 30 tonnes to LEO",
+              "Approved September 2024"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "**RLV-TD** ('Pushpak') is a winged reusable-vehicle demonstrator; autonomous landing tests were held at Chitradurga in 2023–24."
+            },
+            {
+              "text": "**SpaDeX** docked two satellites in orbit on 16 January 2025, making India the fourth country to do so."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "launches-2026",
+              "claim": "ISRO orbital launches in 2026",
+              "value": "Three: PSLV-C62 (12 January, failed); GSLV-F17/EOS-05 (4 September); GSLV-F18/NVS-03 (30 October)",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Indian Space Research Organisation",
+              "source_url": "https://www.isro.gov.in/LaunchMissions.html"
+            },
+            {
+              "key": "isro-chair",
+              "claim": "Chairman of ISRO and Secretary, Department of Space",
+              "value": "Dr V. Narayanan, since 14 January 2025",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Space"
+            },
+            {
+              "key": "third-pad",
+              "claim": "New launch infrastructure",
+              "value": "Third Launch Pad at Sriharikota approved January 2025; Kulasekarapattinam spaceport under construction",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Department of Space"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "centres",
+      "title": "Centres",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Centre",
+            "Place",
+            "Work"
+          ],
+          "rows": [
+            [
+              "Vikram Sarabhai Space Centre",
+              "Thiruvananthapuram",
+              "Launch vehicles"
+            ],
+            [
+              "Liquid Propulsion Systems Centre",
+              "Valiamala and Bengaluru",
+              "Liquid and cryogenic engines"
+            ],
+            [
+              "ISRO Propulsion Complex",
+              "Mahendragiri, Tamil Nadu",
+              "Engine testing"
+            ],
+            [
+              "U. R. Rao Satellite Centre",
+              "Bengaluru",
+              "Satellites"
+            ],
+            [
+              "Space Applications Centre",
+              "Ahmedabad",
+              "Payloads"
+            ],
+            [
+              "Satish Dhawan Space Centre",
+              "Sriharikota",
+              "Launches"
+            ],
+            [
+              "National Remote Sensing Centre",
+              "Hyderabad",
+              "Data reception"
+            ],
+            [
+              "Master Control Facility",
+              "Hassan and Bhopal",
+              "Geostationary satellites"
+            ],
+            [
+              "Human Space Flight Centre",
+              "Bengaluru",
+              "Gaganyaan"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "INCOSPAR was formed in 1962 under Vikram Sarabhai; the first sounding rocket rose from **Thumba** on 21 November 1963; ISRO was created on **15 August 1969** and the Department of Space in 1972."
+        }
+      ]
+    },
+    {
+      "key": "private",
+      "title": "Reforms and private players",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NSIL",
+              "text": "NewSpace India Ltd (2019), ISRO's commercial arm; Antrix (1992) is the older one."
+            },
+            {
+              "label": "IN-SPACe",
+              "text": "Indian National Space Promotion and Authorisation Centre (2020); single-window authoriser for private activity; headquartered at Ahmedabad."
+            },
+            {
+              "label": "Indian Space Policy, 2023",
+              "text": "ISRO to focus on research; operations move to NSIL and industry."
+            },
+            {
+              "label": "FDI",
+              "text": "Liberalised in 2024: up to 100% in satellite components, 74% in satellite manufacture and operation, 49% in launch vehicles, under the automatic route."
+            },
+            {
+              "label": "Skyroot",
+              "text": "Vikram-S (2022); orbital Vikram-1 in development."
+            },
+            {
+              "label": "Agnikul Cosmos",
+              "text": "Agnibaan SOrTeD flew on 30 May 2024 from a private pad at Sriharikota with a single-piece 3D-printed semi-cryogenic engine."
+            },
+            {
+              "label": "Space debris",
+              "text": "Kessler syndrome is a cascade of collisions; ISRO's Project NETRA tracks debris, and India aims at debris-free missions by 2030."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) PSLV uses a cryogenic upper stage. (2) A geostationary satellite orbits over the equator. (3) SSLV is meant for payloads of up to 500 kg. How many are correct?",
+          "steps": [
+            "Statement 1: PSLV's fourth stage is a storable liquid stage; cryogenic stages belong to GSLV and LVM3. Wrong.",
+            "Statement 2: only an equatorial circular orbit keeps the satellite fixed in the sky. Correct.",
+            "Statement 3: correct.",
+            "Two statements stand."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Geosynchronous orbit",
+            "definition": "Any orbit with a period of one sidereal day; may be inclined or elliptical."
+          },
+          "b": {
+            "term": "Geostationary orbit",
+            "definition": "The circular, equatorial geosynchronous orbit; satellite stays over one point."
+          },
+          "difference": "Every geostationary orbit is geosynchronous, not the reverse.",
+          "test": "If the satellite traces a figure of eight in the sky, it is geosynchronous but not geostationary.",
+          "common_error": "Using the two words interchangeably."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on vehicles: 'PSLV launches communication satellites to geostationary orbit directly' or 'GSLV has four stages' are the traps."
+            },
+            {
+              "angle": "Pair-matching of centre and city: VSSC-Thiruvananthapuram, SAC-Ahmedabad, NRSC-Hyderabad, MCF-Hassan; the trap puts SAC in Bengaluru."
+            },
+            {
+              "angle": "Pair-matching of propellant and stage: cryogenic-liquid hydrogen and oxygen; Vikas-storable liquid; S200-solid."
+            },
+            {
+              "angle": "Chronological ordering: Thumba launch (1963), ISRO (1969), SLV-3 (1980), PSLV first success (1994), LVM3 (2014 test; 2017 orbital)."
+            },
+            {
+              "angle": "Statement on reforms: IN-SPACe authorises, NSIL commercialises; the trap swaps the roles."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-fish-processing-post-harvest-handling",
+  "title": "Fish processing and post-harvest handling",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Fisheries and Aquaculture",
+    "topic_id": "6c0fe741-4bca-4d70-8fa0-9d631e768f4e",
+    "microtopic_id": "6fc59f8f-06b0-4f72-867a-9d3bd44e5c3a",
+    "microtopic_name": "Fish processing and post-harvest handling"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR-Central Institute of Fisheries Technology (CIFT), Kochi: post-harvest technology manuals",
+    "Pradhan Mantri Matsya Sampada Yojana: Operational Guidelines, 2020",
+    "Export (Quality Control and Inspection) Act, 1963; Export Inspection Council norms for fish and fishery products",
+    "MPEDA marine products export statistics, 2025-26"
+  ],
+  "one_line": "Fish spoils within hours, so it is iced at about 1:1 and frozen for storage at −18°C; post-harvest losses of 20–25% are the gap PMMSY set out to cut to about 10%.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "loss",
+      "prompt": "How large are post-harvest losses in Indian fisheries, and what is the PMMSY target?",
+      "answer": "About 20–25% of the catch; PMMSY aimed to bring this down to about 10%.",
+      "section_key": "context"
+    },
+    {
+      "key": "ice",
+      "prompt": "What fish-to-ice ratio is recommended for chilling fresh fish?",
+      "answer": "About 1 : 1 by weight in tropical conditions, holding the fish near 0°C.",
+      "section_key": "preserve"
+    },
+    {
+      "key": "frozen",
+      "prompt": "At what temperature is frozen fish stored?",
+      "answer": "At −18°C or below, after quick freezing at about −40°C.",
+      "section_key": "preserve"
+    },
+    {
+      "key": "iqf",
+      "prompt": "What does IQF stand for, and where is it used?",
+      "answer": "Individual Quick Freezing; each shrimp or fillet is frozen separately, giving a free-flowing, higher-value product.",
+      "section_key": "preserve"
+    },
+    {
+      "key": "histamine",
+      "prompt": "Which poisoning comes from badly chilled tuna and mackerel?",
+      "answer": "Histamine (scombroid) poisoning; bacteria convert histidine in the flesh to histamine, which cooking does not destroy.",
+      "section_key": "quality"
+    },
+    {
+      "key": "eic",
+      "prompt": "Which body certifies fish and fishery products for export?",
+      "answer": "The Export Inspection Council and its Export Inspection Agencies, under the Export (Quality Control and Inspection) Act, 1963.",
+      "section_key": "quality"
+    },
+    {
+      "key": "chitin",
+      "prompt": "Which by-product is made from shrimp and crab shell?",
+      "answer": "Chitin, and from it chitosan; used in water treatment, pharmaceuticals and agriculture.",
+      "section_key": "byproducts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Why handling matters",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fish is among the most perishable foods: high moisture, near-neutral pH and soft tissue let it spoil within hours at tropical temperatures. Spoilage has three causes: **autolysis** (the fish's own enzymes), **bacterial action** (the main cause, starting from gills, gut and skin) and **oxidation** of fat (rancidity, worst in oily fish such as sardine and mackerel). Losses between landing and consumer are put at **20–25%** of the catch; the **Pradhan Mantri Matsya Sampada Yojana (PMMSY)** set a target of about **10%** and funds ice plants, cold storages and refrigerated vehicles. NABARD, a nodal loaning entity of the Fisheries and Aquaculture Infrastructure Development Fund, lends to States for harbours, landing centres and cold chain."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "phl",
+              "claim": "Post-harvest loss in fisheries and PMMSY target",
+              "value": "20–25% of catch, to be reduced to about 10%",
+              "as_of": "2020-09-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Department of Fisheries, Government of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fresh",
+      "title": "Freshness and on-board handling",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Fresh fish",
+            "Spoiled fish"
+          ],
+          "rows": [
+            [
+              "Eyes",
+              "Bright, clear, bulging",
+              "Sunken, cloudy"
+            ],
+            [
+              "Gills",
+              "Bright red, no slime",
+              "Brown or grey, slimy"
+            ],
+            [
+              "Flesh",
+              "Firm and elastic; finger mark disappears",
+              "Soft; finger mark stays"
+            ],
+            [
+              "Smell",
+              "Seaweed-like",
+              "Sour, ammoniacal"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rigor mortis",
+              "text": "Stiffening of muscle a few hours after death; fish in or before rigor is fresh, and chilling prolongs this stage."
+            },
+            {
+              "label": "Handling steps",
+              "text": "Wash, sort, gut and gill large fish, ice immediately, keep in insulated boxes, avoid sunlight and bruising."
+            },
+            {
+              "label": "Chemical indices",
+              "text": "**Total volatile base nitrogen (TVB-N)** and **trimethylamine (TMA)** rise as marine fish spoils; laboratories use them as freshness limits."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "preserve",
+      "title": "Preservation methods",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Method",
+            "Principle",
+            "Key numbers and points"
+          ],
+          "rows": [
+            [
+              "Chilling (icing)",
+              "Low temperature slows bacteria and enzymes",
+              "Fish : ice about **1 : 1**; held near 0°C; keeps for days, not months"
+            ],
+            [
+              "Freezing",
+              "Water turns to ice, stopping bacterial growth",
+              "Quick freezing at about **−40°C**; storage at **−18°C** or below"
+            ],
+            [
+              "Drying",
+              "Removes water",
+              "Sun drying is the oldest and cheapest; solar and mechanical dryers give a cleaner product"
+            ],
+            [
+              "Salting (curing)",
+              "Salt draws out water",
+              "Dry salting or brining; often combined with drying"
+            ],
+            [
+              "Smoking",
+              "Drying plus preservative action of wood smoke",
+              "Hot or cold smoking; common in the North-East"
+            ],
+            [
+              "Canning",
+              "Heat sterilisation in a sealed container",
+              "Retorting at about **121°C**; tuna, sardine, mackerel"
+            ]
+          ]
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Individual Quick Freezing (IQF)",
+              "definition": "Each piece is frozen separately in a blast of very cold air; used for shrimp and fillets."
+            },
+            {
+              "term": "Block freezing",
+              "definition": "Product frozen in trays between plates of a contact plate freezer; cheaper, used for bulk shrimp and fish."
+            },
+            {
+              "term": "Glazing",
+              "definition": "A thin coat of ice put on frozen fish by dipping or spraying; prevents dehydration (**freezer burn**) and oxidation in store."
+            },
+            {
+              "term": "Surimi",
+              "definition": "Washed, minced fish meat, frozen; base for imitation crab sticks."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Chilling",
+            "definition": "Holding fish near 0°C with ice or chilled water; the flesh does not freeze; short storage."
+          },
+          "b": {
+            "term": "Freezing",
+            "definition": "Lowering fish below −18°C so that most tissue water becomes ice; long storage."
+          },
+          "difference": "Chilling slows spoilage for days; freezing stops bacterial growth for months.",
+          "test": "Ice and 0°C point to chilling; −18°C, −40°C, IQF or plate freezer point to freezing.",
+          "common_error": "Giving −18°C as the temperature of iced fish, or 0°C as the frozen storage temperature."
+        }
+      ]
+    },
+    {
+      "key": "quality",
+      "title": "Quality, safety and export certification",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "HACCP",
+              "text": "**Hazard Analysis and Critical Control Points**; a preventive food-safety system that processing plants must run to export to the United States, the European Union and other markets."
+            },
+            {
+              "label": "Export certification",
+              "text": "The **Export Inspection Council (EIC)**, under the Ministry of Commerce and Industry, is the official certifying body; it approves plants and issues health certificates through Export Inspection Agencies. **MPEDA** registers exporters, plants, vessels and farms."
+            },
+            {
+              "label": "Domestic market",
+              "text": "The **Food Safety and Standards Authority of India** sets standards for fish and fish products; **formalin** (formaldehyde) is not permitted on fish."
+            },
+            {
+              "label": "Histamine",
+              "text": "Formed in scombroid fish (tuna, mackerel, sardine) held warm; it is heat-stable, so only rapid chilling prevents it."
+            },
+            {
+              "label": "Institutions",
+              "text": "**ICAR-CIFT**, Kochi (1957) researches harvest and post-harvest technology; **NIFPHATT**, Kochi, trains and demonstrates processing and value addition."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "shrimp-share",
+              "claim": "Frozen shrimp share of India's seafood exports, 2025-26",
+              "value": "40.19% of quantity and 66.52% of US dollar earnings",
+              "as_of": "2026-06-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "Marine Products Export Development Authority"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Export markets and institutions are covered in the note on fisheries institutions and marine exports."
+        }
+      ]
+    },
+    {
+      "key": "byproducts",
+      "title": "By-products",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "By-product",
+            "Source",
+            "Use"
+          ],
+          "rows": [
+            [
+              "Fish meal",
+              "Trash fish and processing waste, dried and ground",
+              "Protein in poultry and aquaculture feed"
+            ],
+            [
+              "Fish body oil",
+              "Oil sardine and other oily fish",
+              "Feed, leather and paint industries, omega-3 supplements"
+            ],
+            [
+              "Chitin and chitosan",
+              "Shrimp and crab shell",
+              "Water treatment, medicine, agriculture"
+            ],
+            [
+              "Isinglass",
+              "Dried air bladder (fish maws)",
+              "Clarifying wine and beer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "title": "Worked example: value of loss",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A landing centre handles 40 tonnes of fish a day at an average price of ₹150 per kg. Post-harvest loss is 22%. A new ice plant and insulated boxes cut it to 10%. What is the daily value saved?",
+          "steps": [
+            "Loss before = 40 × 22% = 8.8 tonnes.",
+            "Loss after = 40 × 10% = 4.0 tonnes.",
+            "Fish saved = 8.8 − 4.0 = 4.8 tonnes = 4,800 kg.",
+            "Value saved = 4,800 × ₹150 = ₹7,20,000."
+          ],
+          "answer": "₹7.2 lakh a day; this recurring saving is the benefit stream in a cold-chain project appraisal."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Storage temperature of frozen fish: −18°C (distractors: 0°C, −4°C, 4°C)."
+            },
+            {
+              "angle": "Recommended fish-to-ice ratio: 1 : 1 (distractors: 1 : 4, 4 : 1)."
+            },
+            {
+              "angle": "Isinglass is obtained from: the air bladder of fish (distractors: liver, scales, shrimp shell)."
+            },
+            {
+              "angle": "Toxin associated with poorly iced tuna and mackerel: histamine."
+            },
+            {
+              "angle": "Ice coating on frozen fish to prevent freezer burn: glazing (distractors: blanching, curing)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

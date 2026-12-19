@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "esi-welfare-women-child-schemes",
+  "title": "Women and child welfare schemes: Mission Shakti, Mission Vatsalya and savings schemes",
+  "subject": "economic-social-issues",
+  "topic_ref": {
+    "topic_name": "Welfare Schemes and Social Security",
+    "topic_id": "8589fbef-1b21-40b6-ba27-20f00034ca93",
+    "microtopic_id": "f26292d1-d93f-42fa-863a-7049b5a8663c",
+    "microtopic_name": "Women and child welfare schemes"
+  },
+  "exams": [
+    "national-nabard-grade-a",
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mission Shakti guidelines (Ministry of Women and Child Development, 2022)",
+    "Mission Vatsalya guidelines (2022)",
+    "Sukanya Samriddhi Account Scheme, 2019",
+    "Pradhan Mantri Matru Vandana Yojana guidelines under Mission Shakti"
+  ],
+  "one_line": "The women and child ministry runs three umbrellas since 2021-22: Mission Shakti (safety and empowerment of women), Mission Vatsalya (child protection) and Mission Poshan 2.0; Beti Bachao Beti Padhao began on 22 January 2015.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "What are the three umbrella missions of the women and child ministry?",
+      "answer": "Mission Shakti, Mission Vatsalya, and Mission Saksham Anganwadi and Poshan 2.0.",
+      "section_key": "context"
+    },
+    {
+      "key": "shakti",
+      "prompt": "What are the two sub-schemes of Mission Shakti?",
+      "answer": "Sambal, for safety and security, and Samarthya, for empowerment.",
+      "section_key": "shakti"
+    },
+    {
+      "key": "bbbp",
+      "prompt": "When and where was Beti Bachao Beti Padhao launched?",
+      "answer": "22 January 2015 at Panipat, Haryana.",
+      "section_key": "shakti"
+    },
+    {
+      "key": "osc",
+      "prompt": "What is a One Stop Centre?",
+      "answer": "A 'Sakhi' centre giving women affected by violence medical, legal, police, counselling and shelter support under one roof.",
+      "section_key": "shakti"
+    },
+    {
+      "key": "ssy",
+      "prompt": "What are the terms of the Sukanya Samriddhi account?",
+      "answer": "For a girl below 10; deposits of ₹250 to ₹1.5 lakh a year for 15 years; matures 21 years after opening; 8.2% interest, tax-free.",
+      "section_key": "savings"
+    },
+    {
+      "key": "vatsalya",
+      "prompt": "What does Mission Vatsalya cover?",
+      "answer": "Child protection: children in need of care and in conflict with law, institutional and family-based care, sponsorship and child helpline services.",
+      "section_key": "vatsalya"
+    },
+    {
+      "key": "helplines",
+      "prompt": "What are the helplines for women and for children?",
+      "answer": "181 for women and 1098 for children, integrated with the emergency number 112.",
+      "section_key": "shakti"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three umbrellas",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Women and children are about two-thirds of India's population, and the **Ministry of Women and Child Development** is their nodal ministry. In **2021-22** its many schemes were consolidated into three missions for the Fifteenth Finance Commission period: **Mission Shakti** for women's safety and empowerment, **Mission Vatsalya** for child protection and welfare, and **Mission Saksham Anganwadi and Poshan 2.0** for nutrition and early childhood care (covered in the nutrition note). The constitutional basis is **Article 15(3)**, which allows special provisions for women and children, and the Directive Principles in Articles 39, 42, 45 and 47."
+        }
+      ]
+    },
+    {
+      "key": "shakti",
+      "title": "Mission Shakti",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Sub-scheme",
+            "Component",
+            "Content"
+          ],
+          "rows": [
+            [
+              "Sambal (safety and security)",
+              "One Stop Centres",
+              "'Sakhi' centres in every district since 2015 for women facing violence; funded from the Nirbhaya Fund"
+            ],
+            [
+              "Sambal",
+              "Women Helpline 181",
+              "24-hour referral and emergency response"
+            ],
+            [
+              "Sambal",
+              "Beti Bachao Beti Padhao",
+              "Awareness and multi-sector action on child sex ratio and girls' education"
+            ],
+            [
+              "Sambal",
+              "Nari Adalat",
+              "Women's collectives for alternative dispute resolution at gram panchayat level"
+            ],
+            [
+              "Samarthya (empowerment)",
+              "Pradhan Mantri Matru Vandana Yojana",
+              "Maternity benefit of ₹5,000 for the first child and ₹6,000 for a second child if a girl"
+            ],
+            [
+              "Samarthya",
+              "Shakti Sadan",
+              "Shelter and rehabilitation homes, merging Swadhar Greh and Ujjawala"
+            ],
+            [
+              "Samarthya",
+              "Sakhi Niwas",
+              "Working women's hostels"
+            ],
+            [
+              "Samarthya",
+              "Palna",
+              "Creches, including Anganwadi-cum-creches"
+            ],
+            [
+              "Samarthya",
+              "Hubs for Empowerment of Women",
+              "National, State and district hubs for convergence and gender budgeting"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Beti Bachao Beti Padhao",
+              "text": "Launched **22 January 2015** at **Panipat**; run jointly with the health and education ministries; began in 100 districts with low child sex ratio and now covers all districts. The national sex ratio at birth has improved over the decade."
+            },
+            {
+              "label": "Nirbhaya Fund",
+              "text": "A non-lapsable corpus set up in 2013 for projects on women's safety, such as One Stop Centres, the emergency response system and fast track special courts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "vatsalya",
+      "title": "Mission Vatsalya",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Origin",
+              "text": "Successor to the Integrated Child Protection Scheme (2009), then Child Protection Services."
+            },
+            {
+              "label": "Legal basis",
+              "text": "Implements the **Juvenile Justice Act, 2015** and supports the POCSO Act."
+            },
+            {
+              "label": "Institutions",
+              "text": "Child Welfare Committees, Juvenile Justice Boards, District Child Protection Units, Special Juvenile Police Units; Child Care Institutions for children without family care."
+            },
+            {
+              "label": "Non-institutional care",
+              "text": "Preference for family-based care: **sponsorship** (₹4,000 a month per child), foster care, adoption through the Central Adoption Resource Authority, and aftercare for those leaving institutions at 18."
+            },
+            {
+              "label": "Helpline",
+              "text": "Child Helpline **1098**, now run with States and integrated with the 112 emergency system."
+            },
+            {
+              "label": "PM CARES for Children",
+              "text": "2021: support for children who lost parents to Covid-19, including ₹10 lakh at age 23."
+            },
+            {
+              "label": "Funding",
+              "text": "Centrally Sponsored, 60:40; 90:10 for north-eastern and Himalayan States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "savings",
+      "title": "Savings schemes for girls and women",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sukanya Samriddhi Yojana",
+              "text": "Launched **22 January 2015** with Beti Bachao Beti Padhao. An account for a **girl below 10**, one per girl and two per family, at post offices and banks. Deposit **₹250 to ₹1.5 lakh** a year for **15 years**; the account **matures 21 years** after opening; partial withdrawal of up to 50% for education after 18; interest **8.2%**, among the highest small savings rates; deposits, interest and maturity are tax-exempt."
+            },
+            {
+              "label": "Mahila Samman Savings Certificate",
+              "text": "A two-year deposit of up to ₹2 lakh at 7.5% for women, available from April 2023 to 31 March 2025."
+            },
+            {
+              "label": "State cash transfers",
+              "text": "Several States pay monthly amounts to adult women (for example Madhya Pradesh's Ladli Behna and Maharashtra's Ladki Bahin), a fast-growing form of welfare outside Central schemes."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Parents open a Sukanya Samriddhi account when their daughter is 4 and deposit ₹1.5 lakh every year. In which year of her life do deposits stop, when does the account mature, and how much do they deposit in all?",
+          "steps": [
+            "Deposits continue for 15 years from opening: until she is 19.",
+            "Maturity is 21 years from opening: when she is 25.",
+            "Total deposited = 15 × 1,50,000 = ₹22,50,000.",
+            "Interest keeps accruing between years 15 and 21 with no further deposits."
+          ],
+          "answer": "Deposits end when she is 19; the account matures when she is 25; ₹22.5 lakh is deposited and grows with tax-free interest."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ssy-rate",
+              "claim": "Sukanya Samriddhi account interest rate",
+              "value": "8.2% a year",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance",
+              "unit": "per cent"
+            },
+            {
+              "key": "pmmvy-amount",
+              "claim": "Pradhan Mantri Matru Vandana Yojana benefit",
+              "value": "₹5,000 for the first child; ₹6,000 for a second child if a girl",
+              "as_of": "2022-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Women and Child Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compare",
+      "title": "Two schemes launched together",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Beti Bachao Beti Padhao",
+            "definition": "An awareness and convergence campaign on survival, protection and education of girls; no cash benefit."
+          },
+          "b": {
+            "term": "Sukanya Samriddhi Yojana",
+            "definition": "A small savings account in a girl's name with high tax-free interest."
+          },
+          "difference": "One changes attitudes and services; the other builds savings for education and marriage.",
+          "test": "A deposit ceiling of ₹1.5 lakh identifies the savings scheme.",
+          "common_error": "Saying Beti Bachao Beti Padhao pays money to girls' families."
+        }
+      ]
+    },
+    {
+      "key": "assessment",
+      "title": "Assessment",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Progress",
+              "text": "Sex ratio at birth, girls' enrolment, institutional deliveries and women's bank accounts have all improved; One Stop Centres operate in almost every district."
+            },
+            {
+              "label": "Concerns",
+              "text": "A large part of early Beti Bachao spending went on publicity; under-use of the Nirbhaya Fund; thin staffing of child protection units; maternity benefit limited by conditions and low amount."
+            },
+            {
+              "label": "Wider agenda",
+              "text": "Women-led development: self-help groups and Lakhpati Didi, reservation in legislatures under the 106th Amendment, gender budgeting and the rise in women's labour force participation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Launch date and place of Beti Bachao Beti Padhao: 22 January 2015, Panipat."
+            },
+            {
+              "angle": "Two sub-schemes of Mission Shakti: Sambal and Samarthya."
+            },
+            {
+              "angle": "Maximum annual deposit in a Sukanya Samriddhi account: ₹1.5 lakh."
+            },
+            {
+              "angle": "Helpline for women: 181; for children: 1098."
+            },
+            {
+              "angle": "Mission for child protection: Mission Vatsalya."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-cd-gender-social-construct",
+  "title": "Gender as a social construct: roles, bias and educational practice",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Child Development",
+    "topic_id": "493f34db-97d3-4682-8274-8ae2be998be9",
+    "microtopic_id": "2b76d41a-50c5-429f-8415-4689413db5b1",
+    "microtopic_name": "Gender as a social construct; gender roles, gender-bias and educational practice"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT) and its Position Paper on Gender Issues in Education",
+    "National Education Policy 2020 (Ministry of Education) (Gender-Inclusion Fund)",
+    "Transgender Persons (Protection of Rights) Act, 2019"
+  ],
+  "one_line": "Sex is biological; gender is the set of roles and expectations a society builds on it, learned through socialisation and reinforced or challenged by textbooks, teachers and school routines.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "sex-gender",
+      "prompt": "How do sex and gender differ?",
+      "answer": "Sex is biological (chromosomes, anatomy); gender is socially constructed roles, behaviours and expectations.",
+      "section_key": "construct"
+    },
+    {
+      "key": "stereotype",
+      "prompt": "What is a gender stereotype?",
+      "answer": "A fixed, over-generalised belief about what boys or girls are or should do, such as 'girls are weak in maths'.",
+      "section_key": "roles"
+    },
+    {
+      "key": "hidden",
+      "prompt": "What is the hidden curriculum in gender terms?",
+      "answer": "Unstated messages from school practice, such as girls sweeping and boys lifting desks.",
+      "section_key": "school"
+    },
+    {
+      "key": "schema",
+      "prompt": "Who proposed gender schema theory?",
+      "answer": "Sandra Bem (1981): children build mental frameworks of 'male' and 'female' that filter information.",
+      "section_key": "roles"
+    },
+    {
+      "key": "constancy",
+      "prompt": "What is gender constancy?",
+      "answer": "Understanding, by about age 6–7 (Kohlberg), that one's gender stays the same despite changes in appearance.",
+      "section_key": "roles"
+    },
+    {
+      "key": "nep-gif",
+      "prompt": "What NEP 2020 measure targets girls and transgender students?",
+      "answer": "A Gender-Inclusion Fund to build national capacity for equitable quality education for them.",
+      "section_key": "policy"
+    },
+    {
+      "key": "ncf-text",
+      "prompt": "What does NCF 2005 ask of textbooks on gender?",
+      "answer": "Remove stereotypes and show women and men in varied, non-traditional roles.",
+      "section_key": "policy"
+    }
+  ],
+  "sections": [
+    {
+      "key": "construct",
+      "title": "Sex and gender",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Sex** is biological: chromosomes, hormones, anatomy. **Gender** is **social**: what a society expects of people it classes as boys, girls, men, women or other genders. Because gender is constructed, it differs across cultures and changes over time, and schools can either reinforce or question it."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Sex",
+            "definition": "Biological category based on chromosomes, hormones and anatomy."
+          },
+          "b": {
+            "term": "Gender",
+            "definition": "Socially constructed roles, behaviours and expectations attached to sex categories."
+          },
+          "difference": "Sex is given by biology; gender is learned in society.",
+          "test": "Would it change if the culture changed? Then it is gender.",
+          "common_error": "Treating 'girls are caring, boys are strong' as biological facts."
+        }
+      ]
+    },
+    {
+      "key": "roles",
+      "title": "How gender roles are learned",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Process",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Family socialisation",
+              "Dolls for girls, cars for boys; chores split by gender"
+            ],
+            [
+              "Observational learning (Bandura)",
+              "Children copy same-gender adults rewarded for 'fitting' roles"
+            ],
+            [
+              "Gender schema (Bem, 1981)",
+              "Child sorts activities into 'for boys' or 'for girls'"
+            ],
+            [
+              "Gender constancy (Kohlberg)",
+              "By about 6–7, child knows gender is stable"
+            ],
+            [
+              "Media",
+              "Advertisements show mothers cooking, fathers driving"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "school",
+      "title": "Gender bias in schools",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Textbooks",
+              "text": "Men as doctors and pilots, women as nurses and mothers; few women in history chapters."
+            },
+            {
+              "label": "Teacher talk",
+              "text": "More questions to boys in maths and science; praise for girls' neatness, boys' ideas."
+            },
+            {
+              "label": "Tasks",
+              "text": "Girls sweep or decorate, boys carry furniture: the hidden curriculum."
+            },
+            {
+              "label": "Space",
+              "text": "Boys take the playground; girls stay on the margins."
+            },
+            {
+              "label": "Expectations",
+              "text": "'Girls are not good at maths' lowers effort and results."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "In a Class 5 activity a teacher always picks boys to set up science apparatus and girls to write reports. A colleague objects. What should the teacher do?",
+          "steps": [
+            "Recognise the pattern as gender stereotyping through the hidden curriculum.",
+            "Rotate roles so all children handle apparatus and write.",
+            "Discuss with the class why roles should not depend on gender."
+          ],
+          "answer": "Rotate roles and make the bias visible; do not assign tasks by gender."
+        }
+      ]
+    },
+    {
+      "key": "policy",
+      "title": "Policy",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "NCF 2005",
+              "text": "Position paper on Gender Issues in Education; textbooks to challenge stereotypes; gender as a cross-cutting concern."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "A Gender-Inclusion Fund for girls and transgender students; safety, toilets and bicycles as access measures."
+            },
+            {
+              "label": "Law",
+              "text": "The Transgender Persons (Protection of Rights) Act, 2019 bars discrimination in education against transgender persons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are differences between boys' and girls' marks evidence of ability differences?",
+              "a": "Large studies find small or no average differences in ability; gaps that do appear vary by country and era, which points to expectations and opportunities."
+            },
+            {
+              "q": "How can a teacher check her own bias?",
+              "a": "Track who answers questions, who leads groups, who is praised for what, and who uses equipment, then balance it deliberately."
+            },
+            {
+              "q": "Does gender-fair teaching mean treating everyone identically?",
+              "a": "It means equal opportunity and expectation; sometimes extra support, such as safe transport or separate toilets, is needed for equal access."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "terms",
+      "title": "Terms to know",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Gender identity",
+              "definition": "A person's inner sense of their own gender."
+            },
+            {
+              "term": "Gender role",
+              "definition": "Behaviour a society expects from people of a given gender."
+            },
+            {
+              "term": "Gender bias",
+              "definition": "Unequal treatment or expectations based on gender."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Gender is a social construct; distractor 'gender is determined at birth by biology'."
+            },
+            {
+              "angle": "Scenario of role allocation: right option rotates tasks; trap 'follow children's natural preferences'."
+            },
+            {
+              "angle": "Textbook showing only male scientists: response is to discuss and supplement, not ignore."
+            },
+            {
+              "angle": "Sandra Bem with gender schema theory; Kohlberg with gender constancy."
+            },
+            {
+              "angle": "Hidden curriculum example: girls cleaning the class."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

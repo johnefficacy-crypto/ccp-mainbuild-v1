@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-lic-aao-ado",
+  "cycle_year": 2025,
+  "official_url": "https://licindia.in/documents/d/guest/aao-generalist-notification-2025-final",
+  "pdf_filename": "lic-aao-2025.pdf",
+  "pdf_sha256": "0f4a3d4a48d9ddfe91d56569c200bc7dffdfd2409c80162718267511bf2f034b",
+  "page_count": 15,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-07",
+  "server_text_path": "workbench/eligibility/sources/national-lic-aao-ado/2025.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

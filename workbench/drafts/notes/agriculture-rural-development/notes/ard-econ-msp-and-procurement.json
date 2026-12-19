@@ -1,0 +1,296 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-econ-msp-and-procurement",
+  "title": "Minimum Support Price: CACP, cost concepts and procurement",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Agricultural Economics, Credit and Marketing",
+    "topic_id": "efb27b63-ed37-46e0-9659-26754b832848",
+    "microtopic_id": "102804b0-13d0-47a0-96ed-de6cc028e08d",
+    "microtopic_name": "Minimum Support Price and procurement"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CACP Price Policy Reports for Kharif Crops (Marketing Season 2026-27) and Rabi Crops (Marketing Season 2027-28)",
+    "CCEA decisions on MSP: kharif 2026-27 (13 May 2026) and rabi 2027-28 (30 September 2026), PIB",
+    "Food Corporations Act, 1964; Department of Food and Public Distribution buffer norms (2015)",
+    "Report of the High Level Committee on Restructuring of FCI (Shanta Kumar), 2015"
+  ],
+  "one_line": "MSP is announced for 22 mandated crops on CACP's recommendation at no less than 1.5 times the A2+FL cost; FCI and state agencies procure wheat and rice, NAFED pulses and oilseeds.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "crops",
+      "prompt": "For how many crops is MSP announced, and how are they split?",
+      "answer": "22 mandated crops: 14 kharif, 6 rabi and 2 commercial crops (jute and copra). Sugarcane has a separate Fair and Remunerative Price.",
+      "section_key": "basics"
+    },
+    {
+      "key": "cacp",
+      "prompt": "Who recommends MSP and who approves it?",
+      "answer": "The Commission for Agricultural Costs and Prices (CACP) recommends; the Cabinet Committee on Economic Affairs (CCEA) approves.",
+      "section_key": "basics"
+    },
+    {
+      "key": "formula",
+      "prompt": "Which cost is MSP benchmarked to, and by what multiple?",
+      "answer": "At least 1.5 times the all-India weighted average A2+FL cost, since the Union Budget 2018-19.",
+      "section_key": "costs"
+    },
+    {
+      "key": "paddy",
+      "prompt": "What is the MSP of common paddy for kharif marketing season 2026-27?",
+      "answer": "₹2,441 per quintal (Grade A ₹2,461), up ₹72 from ₹2,369.",
+      "section_key": "latest"
+    },
+    {
+      "key": "wheat",
+      "prompt": "What is the wheat MSP for rabi marketing season 2027-28?",
+      "answer": "₹2,610 per quintal, up ₹25 from ₹2,585.",
+      "section_key": "latest"
+    },
+    {
+      "key": "buffer",
+      "prompt": "What is the central pool buffer norm on 1 July?",
+      "answer": "41.12 million tonnes of rice and wheat, the highest of the four quarterly norms; it includes a 5 million tonne strategic reserve.",
+      "section_key": "procurement"
+    },
+    {
+      "key": "fci",
+      "prompt": "When and under which law was FCI set up?",
+      "answer": "1965, under the Food Corporations Act, 1964.",
+      "section_key": "procurement"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "What MSP is and who sets it",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Minimum Support Price (MSP)** is the price at which government agencies offer to buy a crop, announced before sowing so that farmers can plan. It is an administrative decision without statutory backing. The **Commission for Agricultural Costs and Prices (CACP)**, set up in **1965** as the Agricultural Prices Commission and renamed in **1985**, is an attached office of the Ministry of Agriculture and Farmers Welfare. It recommends; the **Cabinet Committee on Economic Affairs (CCEA)** decides."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Number",
+            "Crops"
+          ],
+          "rows": [
+            [
+              "Kharif",
+              "14",
+              "Paddy, jowar, bajra, maize, ragi, tur (arhar), moong, urad, groundnut, soybean, sunflower seed, sesamum, nigerseed, cotton"
+            ],
+            [
+              "Rabi",
+              "6",
+              "Wheat, barley, gram, masur (lentil), rapeseed and mustard, safflower"
+            ],
+            [
+              "Commercial",
+              "2",
+              "Raw jute, copra"
+            ]
+          ],
+          "caption": "22 mandated crops; MSP for toria and de-husked coconut is derived from mustard and copra"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Sugarcane** is outside this list: the Centre fixes a **Fair and Remunerative Price (FRP)** under the Sugarcane (Control) Order, 1966, which mills, not the government, must pay. CACP weighs cost of production, demand and supply, domestic and world prices, inter-crop parity and terms of trade."
+        }
+      ]
+    },
+    {
+      "key": "costs",
+      "title": "Cost concepts behind the price",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "A2",
+              "definition": "All paid-out costs in cash and kind: seed, fertiliser, hired labour, fuel, irrigation, leased-in land rent."
+            },
+            {
+              "term": "A2+FL",
+              "definition": "A2 plus the imputed value of unpaid family labour. This is the cost MSP is benchmarked to."
+            },
+            {
+              "term": "C2",
+              "definition": "A2+FL plus imputed rent on owned land and interest on owned fixed capital. The comprehensive cost; the M.S. Swaminathan Commission asked for MSP at 1.5 times C2."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Since the **Union Budget 2018-19** MSP is fixed at **at least 1.5 times** the all-India weighted average **A2+FL** cost. See the note on farm management and cost accounting for the full cost ladder (A1 to C3)."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "CACP's projected A2+FL cost of wheat for marketing season 2027-28 is ₹1,264 per quintal and the MSP is ₹2,610. Check the 1.5 times rule and find the margin over cost.",
+          "steps": [
+            "Minimum MSP under the rule: 1.5 × ₹1,264 = ₹1,896 per quintal.",
+            "Announced MSP ₹2,610 exceeds ₹1,896, so the rule is met.",
+            "Margin: ₹2,610 − ₹1,264 = ₹1,346.",
+            "Margin over cost: ₹1,346 ÷ ₹1,264 = 1.065, about 106%."
+          ],
+          "answer": "The MSP is about 2.06 times A2+FL cost, a margin of roughly 106%, the highest among rabi crops."
+        }
+      ]
+    },
+    {
+      "key": "latest",
+      "title": "Latest MSPs",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "msp-paddy-kms2627",
+              "claim": "MSP of paddy, kharif marketing season 2026-27 (CCEA, 13 May 2026)",
+              "value": "Common ₹2,441; Grade A ₹2,461 per quintal",
+              "as_of": "2026-05-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "CCEA / Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "msp-kharif-others-2627",
+              "claim": "MSP of tur (arhar) and maize, kharif marketing season 2026-27",
+              "value": "Tur ₹8,450; maize ₹2,410 per quintal",
+              "as_of": "2026-05-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-13",
+              "institution": "CCEA / Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "msp-wheat-rms2728",
+              "claim": "MSP of wheat, rabi marketing season 2027-28 (CCEA, 30 September 2026)",
+              "value": "₹2,610 per quintal",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-10-31",
+              "institution": "CCEA / Department of Agriculture and Farmers Welfare"
+            },
+            {
+              "key": "msp-rabi-others-2728",
+              "claim": "MSP of other rabi crops, marketing season 2027-28",
+              "value": "Barley ₹2,286; gram ₹5,958; masur ₹7,390; safflower ₹7,215 per quintal",
+              "as_of": "2026-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-10-31",
+              "institution": "CCEA / Department of Agriculture and Farmers Welfare"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "In the kharif 2026-27 round the largest absolute increase went to **sunflower seed (₹622)**; in the rabi 2027-28 round to **safflower (₹675)**."
+        }
+      ]
+    },
+    {
+      "key": "procurement",
+      "title": "Procurement and buffer stocks",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "FCI",
+              "text": "The **Food Corporation of India**, set up in **1965** under the Food Corporations Act, 1964, procures wheat and paddy with state agencies at MSP, stores them and moves them to deficit states for the public distribution system."
+            },
+            {
+              "label": "Decentralised procurement",
+              "text": "Under the **DCP scheme (1997-98)** a state procures, stores and distributes within the state and hands only the surplus to FCI."
+            },
+            {
+              "label": "Other crops",
+              "text": "**NAFED** and NCCF buy pulses, oilseeds and copra under the Price Support Scheme; the **Cotton Corporation of India** buys cotton; the **Jute Corporation of India** buys jute."
+            },
+            {
+              "label": "Disposal",
+              "text": "Stocks above the norm are sold through the **Open Market Sale Scheme (Domestic)**."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "As on",
+            "Buffer norm (rice + wheat, million tonnes)"
+          ],
+          "rows": [
+            [
+              "1 April",
+              "21.04"
+            ],
+            [
+              "1 July",
+              "41.12"
+            ],
+            [
+              "1 October",
+              "30.77"
+            ],
+            [
+              "1 January",
+              "21.41"
+            ]
+          ],
+          "caption": "Central pool norms in force since 2015; each includes a strategic reserve of 5 million tonnes (3 wheat, 2 rice)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The **Shanta Kumar Committee (2015)** found that only about **6%** of farmers sold to procurement agencies, concentrated in a few states and two crops. NABARD has no role in fixing MSP; its link is credit, including warehouse and produce-pledge finance that lets farmers avoid distress sales. See the note on value-chain and price stabilisation initiatives for PM-AASHA."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "MSP",
+            "definition": "Price announced by the Centre at which its agencies offer to buy 22 mandated crops."
+          },
+          "b": {
+            "term": "FRP",
+            "definition": "Statutory minimum price sugar mills must pay cane growers, fixed under the Sugarcane (Control) Order, 1966."
+          },
+          "difference": "MSP is paid by government agencies; FRP is a legal obligation on private and co-operative mills.",
+          "test": "If the crop is sugarcane or the payer is a mill, it is FRP.",
+          "common_error": "Counting sugarcane among the 22 MSP crops, or saying MSP is a legal right."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Number of MSP crops: 22, as 14 + 6 + 2 (distractors: 23, 24, 25; adding sugarcane gives 23 price-supported crops)."
+            },
+            {
+              "angle": "Cost used for the 1.5 times formula: A2+FL (distractors: C2, A2, C3)."
+            },
+            {
+              "angle": "Recommending versus approving body: CACP recommends, CCEA approves (distractors: FCI, NITI Aayog, Ministry of Consumer Affairs)."
+            },
+            {
+              "angle": "Highest quarterly buffer norm: 1 July, 41.12 million tonnes (distractors: 1 October 30.77, 1 April 21.04)."
+            },
+            {
+              "angle": "Which is not a rabi MSP crop: for example moong or jowar among wheat, barley, gram, masur, mustard, safflower."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

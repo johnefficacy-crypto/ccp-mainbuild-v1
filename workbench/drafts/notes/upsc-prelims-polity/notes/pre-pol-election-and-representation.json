@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-election-and-representation",
+  "title": "Elections: Part XV, Election Commission and Representation of the People Acts",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "1afc4357-2858-4c3e-96df-b2edce2ef62c",
+    "microtopic_name": "Election and representation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part XV (Articles 324 to 329), Articles 81, 82 and 170",
+    "Representation of the People Act, 1950; Representation of the People Act, 1951",
+    "Chief Election Commissioner and Other Election Commissioners (Appointment, Conditions of Service and Term of Office) Act, 2023",
+    "Association for Democratic Reforms v. Union of India (2002 and 2024)"
+  ],
+  "one_line": "Articles 324 to 329 vest the conduct of elections in the Election Commission, guarantee one general roll and adult suffrage at 18, and bar courts from election matters except by election petition.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "art324",
+      "prompt": "Which elections does the Election Commission conduct?",
+      "answer": "Elections to Parliament, State legislatures and the offices of President and Vice-President. Local body elections belong to State Election Commissions.",
+      "section_key": "part15"
+    },
+    {
+      "key": "cec-removal",
+      "prompt": "How is the Chief Election Commissioner removed?",
+      "answer": "In the same manner and on the same grounds as a Supreme Court judge; other Commissioners only on the Chief Election Commissioner's recommendation.",
+      "section_key": "part15"
+    },
+    {
+      "key": "panel",
+      "prompt": "Who selects the Chief Election Commissioner under the 2023 Act?",
+      "answer": "A committee of the Prime Minister, a Union Cabinet Minister nominated by him and the Leader of the Opposition in the Lok Sabha.",
+      "section_key": "part15"
+    },
+    {
+      "key": "vote-right",
+      "prompt": "What kind of right is the right to vote?",
+      "answer": "A statutory right under Section 62 of the 1951 Act, resting on Article 326; it is not a Fundamental Right.",
+      "section_key": "acts"
+    },
+    {
+      "key": "s8",
+      "prompt": "What sentence disqualifies a legislator under Section 8(3)?",
+      "answer": "Conviction with imprisonment of two years or more: from the date of conviction and for six years after release.",
+      "section_key": "acts"
+    },
+    {
+      "key": "freeze",
+      "prompt": "Until when is the allocation of Lok Sabha seats among States frozen?",
+      "answer": "Until the first census taken after 2026, on 1971 Census figures (84th Amendment, 2001).",
+      "section_key": "delimitation"
+    },
+    {
+      "key": "petition",
+      "prompt": "Which court hears an election petition?",
+      "answer": "The High Court, with appeal to the Supreme Court; for President and Vice-President, the Supreme Court alone.",
+      "section_key": "acts"
+    }
+  ],
+  "sections": [
+    {
+      "key": "part15",
+      "title": "Part XV: Articles 324 to 329",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "324",
+              "Superintendence, direction and control of elections vested in the Election Commission; Chief Election Commissioner and such other Commissioners as the President fixes"
+            ],
+            [
+              "325",
+              "One general electoral roll for every constituency; no exclusion on grounds of religion, race, caste or sex"
+            ],
+            [
+              "326",
+              "Elections on the basis of adult suffrage; voting age 18 since the 61st Amendment (effective 28 March 1989)"
+            ],
+            [
+              "327, 328",
+              "Parliament, and subject to it the State legislature, may make laws on elections"
+            ],
+            [
+              "329",
+              "Delimitation laws cannot be questioned in court; an election can be challenged only by election petition"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "The Commission has had **three members** continuously since 1 October 1993; decisions are by majority and the Chief Election Commissioner has no overriding vote."
+            },
+            {
+              "text": "The Constitution fixes **no qualifications and no term** for Commissioners, and does not bar them from later government appointment."
+            },
+            {
+              "text": "*Anoop Baranwal* (March 2023) directed selection by the Prime Minister, Leader of the Opposition and Chief Justice of India until Parliament made a law; the **2023 Act** replaced the Chief Justice with a Cabinet Minister. Term: six years or age 65."
+            },
+            {
+              "text": "The **Model Code of Conduct** has no statutory backing; it runs from announcement of the schedule to completion of the election."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cec",
+              "claim": "Chief Election Commissioner",
+              "value": "Gyanesh Kumar, 26th Chief Election Commissioner, in office since 19 February 2025",
+              "as_of": "2025-02-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India"
+            },
+            {
+              "key": "ecs",
+              "claim": "Election Commissioners",
+              "value": "Sukhbir Singh Sandhu and Vivek Joshi",
+              "as_of": "2025-02-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Election Commission of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "acts",
+      "title": "The two Representation of the People Acts",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "1950 Act",
+            "1951 Act"
+          ],
+          "rows": [
+            [
+              "Allocation of seats in the Houses",
+              "Conduct of elections; notification, nomination, poll, counting"
+            ],
+            [
+              "Delimitation of constituencies",
+              "Qualifications and disqualifications for membership"
+            ],
+            [
+              "Preparation of electoral rolls; qualifications of voters",
+              "Registration of political parties (Section 29A)"
+            ],
+            [
+              "Filling Rajya Sabha seats of Union Territories",
+              "Corrupt practices and electoral offences; election petitions"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Section (1951 Act)",
+            "Rule"
+          ],
+          "rows": [
+            [
+              "8",
+              "Disqualification on conviction; *Lily Thomas* (2013) struck down the three-month protection for sitting members in Section 8(4)"
+            ],
+            [
+              "62(5)",
+              "A person in prison or police custody cannot vote; those under preventive detention can, by post"
+            ],
+            [
+              "77",
+              "Election expenses of candidates are capped; parties' spending is not"
+            ],
+            [
+              "123",
+              "Corrupt practices: bribery, undue influence, appeals to religion or caste, booth capturing"
+            ],
+            [
+              "126, 126A",
+              "No campaigning in the 48 hours before close of poll; restriction on exit polls"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Security deposit: **₹25,000** for the Lok Sabha and **₹10,000** for an Assembly, half for Scheduled Caste and Tribe candidates; forfeited below **one-sixth** of valid votes."
+            },
+            {
+              "text": "**NOTA** followed *PUCL v. Union of India* (2013); paper-trail machines were first used in Noksen, Nagaland in 2013."
+            },
+            {
+              "text": "*ADR* (2002): voters have a right to know candidates' criminal record, assets and education."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "delimitation",
+      "title": "Systems and delimitation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Election",
+            "System"
+          ],
+          "rows": [
+            [
+              "Lok Sabha and Assemblies",
+              "First past the post, single-member territorial constituencies"
+            ],
+            [
+              "Rajya Sabha and Legislative Councils",
+              "Proportional representation, single transferable vote"
+            ],
+            [
+              "President and Vice-President",
+              "Proportional representation, single transferable vote, secret ballot"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Articles **82** and **170** require readjustment of seats after each census, by an authority Parliament sets up."
+            },
+            {
+              "text": "Delimitation Commissions were set up under Acts of **1952, 1962, 1972 and 2002**; their orders have the force of law and cannot be challenged."
+            },
+            {
+              "text": "The **42nd Amendment** froze seats at 1971 figures until 2000; the **84th** extended this to the first census after 2026; the **87th (2003)** allowed redrawing of boundaries on the 2001 Census without changing the number of seats."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "census-2027",
+              "claim": "Next census",
+              "value": "House-listing April to September 2026; population count February 2027; reference date 1 March 2027",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-04-30",
+              "institution": "Office of the Registrar General and Census Commissioner"
+            },
+            {
+              "key": "bill-132-elections",
+              "claim": "Constitution (132nd Amendment) Bill, 2026 and Delimitation (Second) Bill, 2026",
+              "value": "Passed by both Houses (Lok Sabha 1 Dec, Rajya Sabha 3 Dec 2026); State ratification and assent awaited",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "PRS Legislative Research; Lok Sabha Secretariat"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 notes on the Representation of the People Act and on electoral reform discuss criminalisation, funding and simultaneous polls."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) The Election Commission conducts elections to panchayats. (2) An Election Commissioner can be removed only through the process used for a Supreme Court judge. (3) The Model Code of Conduct is enforceable under the Representation of the People Act, 1951. How many are correct?",
+          "steps": [
+            "Statement 1: Article 243K gives this to State Election Commissions. Wrong.",
+            "Statement 2: that protection is the Chief Election Commissioner's; other Commissioners go on his recommendation. Wrong.",
+            "Statement 3: the Code is a set of agreed norms without statutory force, though some acts it forbids are also offences. Wrong.",
+            "Each statement stretches a true fact to a neighbouring office or instrument."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "1950 Act",
+            "definition": "Deals with seats, constituencies and electoral rolls: who votes and where."
+          },
+          "b": {
+            "term": "1951 Act",
+            "definition": "Deals with the actual conduct of elections, candidates, parties, offences and disputes."
+          },
+          "difference": "Before the election versus the election itself.",
+          "test": "Electoral roll questions point to 1950; disqualification and corrupt practice to 1951.",
+          "common_error": "Placing Section 8 disqualification in the 1950 Act."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on the Commission: 'constitutional qualifications', 'fixed number of members in the Constitution' and 'equal removal protection' are false."
+            },
+            {
+              "angle": "Statement set on the right to vote and to contest: both are statutory, not fundamental; the trap calls them Fundamental Rights."
+            },
+            {
+              "angle": "Pair-matching of amendments: 42nd (freeze to 2000), 61st (voting age), 84th (freeze beyond 2026), 87th (2001 Census for boundaries)."
+            },
+            {
+              "angle": "Assertion-reason: courts cannot stop an election in progress, because of Article 329."
+            },
+            {
+              "angle": "Statement set on Section 8: two years' sentence, six years after release, and immediate effect after *Lily Thomas*."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

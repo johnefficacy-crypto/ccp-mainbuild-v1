@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-volcanism",
+  "title": "Volcanism: volcano types, intrusive forms and world distribution",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "93e6b74b-1946-433e-b10d-5a62a3c85844",
+    "microtopic_name": "Volcanism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 3 (Interior of the Earth: volcanoes and volcanic landforms)",
+    "Geological Survey of India, notes on Barren Island and Narcondam",
+    "Smithsonian Institution, Global Volcanism Program"
+  ],
+  "one_line": "Fluid basaltic lava builds gentle shield volcanoes; viscous andesitic lava builds explosive composite cones; most volcanoes ring the Pacific, and Barren Island is India's only active one.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "barren",
+      "prompt": "Which is India's only active volcano?",
+      "answer": "Barren Island, in the Andaman Sea; Narcondam nearby is dormant.",
+      "section_key": "world"
+    },
+    {
+      "key": "shield",
+      "prompt": "Which volcanoes are the largest, and what lava builds them?",
+      "answer": "Shield volcanoes, built of very fluid basaltic lava; Mauna Loa in Hawaii is the standard example.",
+      "section_key": "types"
+    },
+    {
+      "key": "caldera",
+      "prompt": "What is a caldera?",
+      "answer": "A depression formed when the most explosive volcanoes collapse on themselves after emptying the magma chamber.",
+      "section_key": "types"
+    },
+    {
+      "key": "batholith",
+      "prompt": "What is a batholith?",
+      "answer": "A very large body of magma that cooled at depth, usually granitic, exposed only after denudation.",
+      "section_key": "intrusive"
+    },
+    {
+      "key": "sill-dyke",
+      "prompt": "How does a sill differ from a dyke?",
+      "answer": "A sill is a near-horizontal sheet of intrusive rock; a dyke is a near-vertical wall.",
+      "section_key": "intrusive"
+    },
+    {
+      "key": "ring",
+      "prompt": "What is the Pacific Ring of Fire?",
+      "answer": "The belt of subduction zones around the Pacific Ocean that holds most of the world's active volcanoes.",
+      "section_key": "world"
+    },
+    {
+      "key": "tambora",
+      "prompt": "Which eruption caused the 'year without a summer'?",
+      "answer": "Tambora, Indonesia, in 1815; the cold summer followed in 1816.",
+      "section_key": "world"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "What a volcano is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A volcano is a vent through which gases, ash and molten rock escape to the surface. Molten rock is **magma** below the surface and **lava** above it; the source is the **asthenosphere**. The behaviour of an eruption depends on the silica content of the lava."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Lava",
+            "Silica",
+            "Flow",
+            "Eruption"
+          ],
+          "rows": [
+            [
+              "**Basic (basaltic)**",
+              "Low",
+              "Thin, fluid, travels far",
+              "Quiet, effusive"
+            ],
+            [
+              "**Acidic (andesitic, rhyolitic)**",
+              "High",
+              "Thick, viscous, cools near the vent",
+              "Explosive, with pyroclastic material"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Erupted material includes lava, pyroclastic debris, volcanic bombs, ash and gases. **Water vapour** is the most abundant gas; sulphur dioxide, carbon dioxide, nitrogen compounds and small amounts of chlorine and hydrogen follow."
+        }
+      ]
+    },
+    {
+      "key": "types",
+      "title": "Types of volcano",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Lava and form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "**Shield**",
+              "Basalt; very fluid, so slopes are gentle; the largest volcanoes; explosive only if water enters the vent",
+              "Mauna Loa and Kilauea, Hawaii"
+            ],
+            [
+              "**Composite (strato)**",
+              "Cooler, more viscous lava than basalt, in layers with pyroclastic material; explosive",
+              "Fuji, Vesuvius, Mayon, Krakatoa"
+            ],
+            [
+              "**Caldera**",
+              "The most explosive; the structure collapses into the emptied chamber",
+              "Krakatoa; Toba in Sumatra"
+            ],
+            [
+              "**Flood basalt province**",
+              "Highly fluid lava floods thousands of square kilometres in successive flows",
+              "**Deccan Traps**, Siberian Traps, Columbia-Snake Plateau"
+            ],
+            [
+              "**Mid-ocean ridge**",
+              "A ridge system over 70,000 km long with frequent eruptions in its central part",
+              "Mid-Atlantic Ridge; Iceland"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "intrusive",
+      "title": "Intrusive forms",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Batholith",
+              "definition": "Large granitic body cooled deep in the crust; the cooled part of a magma chamber."
+            },
+            {
+              "term": "Laccolith",
+              "definition": "Dome-shaped intrusion with a level base, fed by a pipe from below; the domal granite hills of the Karnataka plateau are examples."
+            },
+            {
+              "term": "Lopolith",
+              "definition": "Saucer-shaped body, concave to the sky."
+            },
+            {
+              "term": "Phacolith",
+              "definition": "Wavy mass at the crest of an anticline or base of a syncline."
+            },
+            {
+              "term": "Sill and sheet",
+              "definition": "Near-horizontal intrusion; thick ones are sills, thin ones sheets."
+            },
+            {
+              "term": "Dyke",
+              "definition": "Wall-like vertical intrusion; the feeders of the Deccan Traps in western Maharashtra are dykes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "Distribution and named volcanoes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Region",
+            "Volcanoes",
+            "Locating fact"
+          ],
+          "rows": [
+            [
+              "India",
+              "**Barren Island**; Narcondam",
+              "Andaman Sea; Barren is active, Narcondam dormant"
+            ],
+            [
+              "Indonesia",
+              "Krakatoa, Tambora, Merapi, Semeru",
+              "Krakatoa lies in the Sunda Strait; erupted 1883"
+            ],
+            [
+              "Philippines",
+              "Mayon, Taal, Pinatubo",
+              "Pinatubo's 1991 eruption briefly cooled global temperature"
+            ],
+            [
+              "Japan",
+              "Fuji, Sakurajima",
+              "Fuji is on Honshu"
+            ],
+            [
+              "Italy",
+              "Vesuvius, Etna, Stromboli",
+              "Etna is on Sicily; Stromboli is the 'Lighthouse of the Mediterranean'"
+            ],
+            [
+              "Africa",
+              "Kilimanjaro, Nyiragongo",
+              "Kilimanjaro in Tanzania; Nyiragongo in DR Congo"
+            ],
+            [
+              "Americas",
+              "Cotopaxi, Popocatepetl, St Helens",
+              "Ecuador; Mexico; Washington State, USA (1980)"
+            ],
+            [
+              "Iceland",
+              "Eyjafjallajokull, Hekla",
+              "On the Mid-Atlantic Ridge; the 2010 ash cloud disrupted aviation"
+            ],
+            [
+              "Antarctica",
+              "Mount Erebus",
+              "Ross Island"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Belts",
+              "text": "The **Pacific Ring of Fire** (subduction), the mid-Atlantic belt (divergence), the Mediterranean-Himalayan belt, and the East African Rift."
+            },
+            {
+              "label": "Hotspots",
+              "text": "Hawaii, Reunion, Yellowstone and Iceland sit over mantle plumes and can lie far from plate edges."
+            },
+            {
+              "label": "Related features",
+              "text": "Geysers (Old Faithful in Yellowstone), fumaroles and hot springs occur where groundwater meets hot rock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Shield volcanoes are built mainly of basaltic lava and have gentle slopes. (2) The Deccan Traps are an example of a caldera. (3) Barren Island lies in the Lakshadweep Sea. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: fluid basalt spreads far before cooling, so slopes are gentle. Correct.",
+            "Statement 2: the Deccan Traps are a flood basalt province, fed by fissure eruptions, not a collapsed cone. Wrong.",
+            "Statement 3: Barren Island is east of the main Andaman group, in the Andaman Sea. Wrong.",
+            "Count: one. Location statements about India's island volcanoes are the usual trap."
+          ],
+          "answer": "Only one (statement 1)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Shield volcano",
+            "definition": "Broad, gently sloping volcano of fluid basalt; eruptions mostly quiet. Mauna Loa."
+          },
+          "b": {
+            "term": "Composite volcano",
+            "definition": "Steep, layered cone of viscous lava and pyroclasts; eruptions explosive. Fuji."
+          },
+          "difference": "Fluid basalt and gentle slopes versus viscous lava and steep, explosive cones.",
+          "test": "Ask what the lava is: basalt points to a shield; andesite and ash layers point to a composite cone.",
+          "common_error": "Assuming the largest volcanoes are the most explosive."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on lava type and eruption style; the trap says basic lava is viscous and explosive."
+            },
+            {
+              "angle": "Pair-matching: volcano with country (Cotopaxi-Ecuador, Mayon-Philippines, Etna-Italy, Erebus-Antarctica)."
+            },
+            {
+              "angle": "Map-based: place Barren Island and Narcondam relative to the Andaman and Nicobar groups."
+            },
+            {
+              "angle": "Pair-matching of intrusive forms with shape: sill (horizontal), dyke (vertical), lopolith (saucer), laccolith (dome)."
+            },
+            {
+              "angle": "Assertion-reason: volcanoes ring the Pacific because the ocean is bordered by subduction zones."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

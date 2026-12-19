@@ -10,7 +10,9 @@ import { MODULES } from "./drillModules";
  *
  * `items` is GET /api/study/topics?subject_id=… — the caller's SCOPED locked
  * coverage, each row with `verified_pyq_count` (verified PYQs tagged to it for
- * this exam) and `mastery_score` (account-level, written back on submit).
+ * this exam), `authored_count` (authored rows the topic launch would serve for
+ * this exam and tier, CAT-ENG-3) and `mastery_score` (account-level, written
+ * back on submit). A topic is practiceable when the two counts sum above 0.
  */
 export function scopeModules(items) {
   const byId = new Map((items || []).map((it) => [String(it.topic_id), it]));
@@ -23,7 +25,10 @@ export function scopeModules(items) {
       else
         locked.push({
           ...t,
-          verified: Number(row.verified_pyq_count) || 0,
+          // CE3-b/c: one number. Practiceable questions are verified PYQs plus
+          // the authored rows the topic launch would serve; the learner never
+          // sees which is which.
+          verified: (Number(row.verified_pyq_count) || 0) + (Number(row.authored_count) || 0),
           mastery: row.mastery_score == null ? null : Number(row.mastery_score),
         });
     });
@@ -55,29 +60,19 @@ export function initialArrangement(sequence) {
 }
 
 /**
- * The option whose reviewed order equals the learner's arrangement, or null.
- * `optionOrders` comes from the attempt payload (bank option id → labels); no
- * option text is parsed here.
+ * EWP-SW-2-FIX1/FIX2: an arrangement is resolved by the server, never here.
+ * A PYQ order no option names is refused 422 `order_not_in_choices` with this
+ * note. A workshop (authored) item is never refused for its order: the
+ * server saves any arrangement and grades it at Check (SW2F2-b/e).
  */
-export function matchArrangement(optionOrders, arrangement) {
-  const key = (arrangement || []).join("\u0001");
-  const hit = Object.entries(optionOrders || {}).find(([, order]) => (order || []).join("\u0001") === key);
-  return hit ? hit[0] : null;
+export const REFUSED_ORDER_NOTE = Object.freeze({
+  pyq: "That order isn’t one of the answer choices on the paper. Rearrange and try again.",
+});
+
+export function isOrderNotInChoices(e) {
+  return e?.status === 422 && e?.detail?.code === "order_not_in_choices";
 }
 
-export function moveItem(arr, from, to) {
-  if (from == null || to == null || from === to) return arr;
-  const next = arr.slice();
-  const [x] = next.splice(from, 1);
-  next.splice(to, 0, x);
-  return next;
-}
-
-export function swapItems(arr, a, b) {
-  const next = arr.slice();
-  [next[a], next[b]] = [next[b], next[a]];
-  return next;
-}
 
 // ── device-local resume pointer ────────────────────────────────────────────
 // Only the attempt id lives on the device. Answers, grading and mastery are on
@@ -106,5 +101,29 @@ export function clearAttemptPointer(topicId) {
     window.localStorage.removeItem(KEY(topicId));
   } catch (e) {
     /* ignore */
+  }
+}
+
+// ── device-local presentation mode (IPL-a) ─────────────────────────────────
+// Learn | Practise, remembered per device and sent as `presentation_mode` at
+// launch. `timed` is not offered here yet: it has no countdown (IPL-1).
+export const DRILL_PRESENTATION_MODES = Object.freeze(["learn", "practise"]);
+const MODE_KEY = "ccp-english-drills:presentation-mode";
+
+export function loadPresentationMode() {
+  try {
+    const v = window.localStorage.getItem(MODE_KEY);
+    return DRILL_PRESENTATION_MODES.includes(v) ? v : "practise";
+  } catch (e) {
+    return "practise";
+  }
+}
+
+export function savePresentationMode(mode) {
+  if (!DRILL_PRESENTATION_MODES.includes(mode)) return;
+  try {
+    window.localStorage.setItem(MODE_KEY, mode);
+  } catch (e) {
+    /* storage blocked — the choice lasts for this page only */
   }
 }

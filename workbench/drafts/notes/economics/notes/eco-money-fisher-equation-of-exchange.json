@@ -1,0 +1,276 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "eco-money-fisher-equation-of-exchange",
+  "title": "Fisher equation of exchange",
+  "subject": "economics",
+  "topic_ref": {
+    "topic_name": "Money & Banking",
+    "topic_id": "d1a300c4-6388-4204-b1b6-352a9a9dcf2e",
+    "microtopic_id": "c18b82b3-f8b9-4334-99b2-1ea1dba6aed4",
+    "microtopic_name": "Fisher equation of exchange"
+  },
+  "exams": [
+    "pfrda-grade-a",
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Fisher, I. (1911), The Purchasing Power of Money",
+    "Friedman, M. (1956), 'The Quantity Theory of Money: A Restatement'",
+    "Standard texts (Mishkin, The Economics of Money, Banking and Financial Markets; Dornbusch, Fischer and Startz, Macroeconomics)"
+  ],
+  "one_line": "MV = PT: the money stock times its velocity equals the price level times the volume of transactions; with V and T constant, the price level moves in proportion to the money supply.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "equation",
+      "prompt": "State Fisher's equation of exchange.",
+      "answer": "MV = PT (extended form: MV + M′V′ = PT).",
+      "section_key": "equation"
+    },
+    {
+      "key": "symbols",
+      "prompt": "What do M, V, P and T stand for?",
+      "answer": "Money in circulation, velocity of circulation, the general price level and the volume of transactions.",
+      "section_key": "equation"
+    },
+    {
+      "key": "conclusion",
+      "prompt": "What does the quantity theory conclude from the equation?",
+      "answer": "With V and T constant, the price level changes in direct proportion to the money supply.",
+      "section_key": "theory"
+    },
+    {
+      "key": "identity",
+      "prompt": "Is MV = PT an identity or a theory?",
+      "answer": "An identity; it becomes a theory only with the assumptions that V and T are constant and P is passive.",
+      "section_key": "theory"
+    },
+    {
+      "key": "cambridge",
+      "prompt": "State the Cambridge cash-balance equation.",
+      "answer": "M = kPY, where k is the share of income held as money; k = 1 ÷ V.",
+      "section_key": "cambridge"
+    },
+    {
+      "key": "velocity",
+      "prompt": "How is income velocity measured?",
+      "answer": "Nominal GDP divided by the money stock.",
+      "section_key": "equation"
+    },
+    {
+      "key": "growth",
+      "prompt": "State the equation in growth-rate form.",
+      "answer": "Money growth + velocity growth = inflation + real output growth.",
+      "section_key": "theory"
+    }
+  ],
+  "sections": [
+    {
+      "key": "equation",
+      "title": "The equation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Irving Fisher (1911)** expressed the classical **quantity theory of money** through the **equation of exchange**: total spending equals the total value of what is bought."
+        },
+        {
+          "type": "formula",
+          "label": "Equation of exchange",
+          "latex": "MV = PT"
+        },
+        {
+          "type": "formula",
+          "label": "With bank deposits",
+          "latex": "MV + M'V' = PT"
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "M",
+              "definition": "Quantity of money (currency) in circulation."
+            },
+            {
+              "term": "V",
+              "definition": "Transactions velocity: the average number of times a unit of money changes hands in a period."
+            },
+            {
+              "term": "M′ and V′",
+              "definition": "Bank deposits and their velocity."
+            },
+            {
+              "term": "P",
+              "definition": "General price level."
+            },
+            {
+              "term": "T",
+              "definition": "Total volume of transactions in goods and services."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The modern **income version** replaces T with real output Y: **MV = PY**, where PY is nominal GDP and V is the **income velocity** of money."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "The money stock is ₹2,000 crore, velocity is 5 and the volume of transactions is 1,000 units. Find the price level. What happens if money doubles with V and T unchanged?",
+          "steps": [
+            "P = MV ÷ T = (2,000 × 5) ÷ 1,000 = 10.",
+            "With M = 4,000: P = (4,000 × 5) ÷ 1,000 = 20."
+          ],
+          "answer": "P = 10; doubling the money supply doubles the price level to 20."
+        }
+      ]
+    },
+    {
+      "key": "theory",
+      "title": "From identity to theory",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "As written, the equation is a **truism**: spending must equal receipts. The **quantity theory** adds assumptions."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Assumption",
+            "Reason given"
+          ],
+          "rows": [
+            [
+              "V is constant",
+              "It depends on slow-changing payment habits and banking arrangements"
+            ],
+            [
+              "T is constant",
+              "The economy is at full employment, so output is fixed in the short run"
+            ],
+            [
+              "P is passive",
+              "The price level is the effect, never the cause"
+            ],
+            [
+              "M is exogenous",
+              "Fixed by the monetary authority; M′ keeps a fixed ratio to M"
+            ]
+          ]
+        },
+        {
+          "type": "formula",
+          "label": "Growth-rate form",
+          "latex": "\\%\\Delta M + \\%\\Delta V = \\%\\Delta P + \\%\\Delta Y"
+        },
+        {
+          "type": "paragraph",
+          "text": "Then **P varies in direct proportion to M**, and the **value of money** (1/P) varies inversely. Money is **neutral**: it changes prices, not real output."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Money supply grows 12% a year, real output grows 7% and velocity falls 1%. What is the implied inflation rate?",
+          "steps": [
+            "Inflation = money growth + velocity growth − output growth.",
+            "= 12 + (−1) − 7."
+          ],
+          "answer": "About 4%."
+        }
+      ]
+    },
+    {
+      "key": "cambridge",
+      "title": "The Cambridge version",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Cash-balance equation",
+          "latex": "M = kPY,\\qquad k = \\frac{1}{V}"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Marshall and Pigou** at Cambridge reached a similar result by asking how much money people **want to hold**. They hold a fraction **k** of nominal income as cash balances. Fisher stresses money as a **medium of exchange** (money on the wing); Cambridge stresses money as a **store of value** (money sitting), which opened the way to Keynes's liquidity preference."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Fisher's transactions approach",
+            "definition": "MV = PT; focuses on the velocity of money spent; mechanical."
+          },
+          "b": {
+            "term": "Cambridge cash-balance approach",
+            "definition": "M = kPY; focuses on the demand to hold money; behavioural."
+          },
+          "difference": "Fisher asks how fast money moves; Cambridge asks how much is held.",
+          "test": "k is the reciprocal of V.",
+          "common_error": "Treating the two as contradictory; they give the same proportionality."
+        }
+      ]
+    },
+    {
+      "key": "criticism",
+      "title": "Criticism and later views",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "V is not stable",
+              "text": "Velocity falls in recessions and with financial innovation or very low interest rates; in a liquidity trap extra money is hoarded."
+            },
+            {
+              "label": "T is not fixed",
+              "text": "With unemployed resources, more money can raise output, not just prices (Keynes)."
+            },
+            {
+              "label": "Interest rate ignored",
+              "text": "The demand for money depends on the interest rate."
+            },
+            {
+              "label": "Causation",
+              "text": "Prices or output may drive money, not the other way round, when banks create credit on demand."
+            },
+            {
+              "label": "Friedman's restatement",
+              "text": "The quantity theory is a theory of the **demand for money**, which is a stable function of permanent income and returns on assets; so money growth still explains inflation over the long run."
+            }
+          ]
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is this the same as the Fisher equation for interest rates?",
+              "a": "No. That Fisher equation says the nominal interest rate equals the real rate plus expected inflation. The equation of exchange is MV = PT."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "MV = PT is Fisher's equation of exchange."
+            },
+            {
+              "angle": "In the quantity theory, V and T are assumed constant."
+            },
+            {
+              "angle": "According to the theory, the price level varies directly and proportionately with the quantity of money."
+            },
+            {
+              "angle": "In the Cambridge equation M = kPY, k = 1/V."
+            },
+            {
+              "angle": "The value of money varies inversely with the price level."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

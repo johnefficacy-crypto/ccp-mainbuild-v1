@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "ard-pp-crop-diseases-causal-agents",
+  "title": "Crop diseases: causal agents, vectors and control",
+  "subject": "agriculture-rural-development",
+  "topic_ref": {
+    "topic_name": "Plant Protection and Crop Health",
+    "topic_id": "5ead0880-be58-4107-8199-6f2e655b068f",
+    "microtopic_id": "fcf38506-9e51-4dca-bdbe-878b006d780a",
+    "microtopic_name": "Crop diseases and their causal agents"
+  },
+  "exams": [
+    "national-nabard-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAR Handbook of Agriculture (plant pathology chapters)",
+    "Plant Quarantine (Regulation of Import into India) Order, 2003",
+    "Destructive Insects and Pests Act, 1914",
+    "Directorate of Plant Protection, Quarantine and Storage: IPM package of practices"
+  ],
+  "one_line": "Match each major crop disease to its cause: fungi cause most (rusts, smuts, blast, blights), bacteria a few, and viral diseases spread through insect vectors such as whitefly, aphid and leafhopper.",
+  "est_minutes": 8,
+  "remember": [
+    {
+      "key": "triangle",
+      "prompt": "What are the three corners of the disease triangle?",
+      "answer": "A susceptible host, a virulent pathogen and a favourable environment; disease needs all three together.",
+      "section_key": "basics"
+    },
+    {
+      "key": "blast",
+      "prompt": "Which organism causes rice blast?",
+      "answer": "The fungus Magnaporthe oryzae (Pyricularia oryzae); it attacks leaf, node and neck.",
+      "section_key": "fungal"
+    },
+    {
+      "key": "rusts",
+      "prompt": "Name the three wheat rusts and their pathogens.",
+      "answer": "Black or stem rust (Puccinia graminis tritici), brown or leaf rust (P. triticina, earlier P. recondita) and yellow or stripe rust (P. striiformis).",
+      "section_key": "fungal"
+    },
+    {
+      "key": "blb",
+      "prompt": "What causes bacterial leaf blight of rice?",
+      "answer": "The bacterium Xanthomonas oryzae pv. oryzae.",
+      "section_key": "bacterial-viral"
+    },
+    {
+      "key": "whitefly",
+      "prompt": "Which vector spreads yellow vein mosaic of okra and cotton leaf curl?",
+      "answer": "The whitefly, Bemisia tabaci.",
+      "section_key": "bacterial-viral"
+    },
+    {
+      "key": "khaira",
+      "prompt": "What causes khaira disease of rice?",
+      "answer": "Zinc deficiency; it is a non-parasitic disorder, corrected with zinc sulphate.",
+      "section_key": "other-agents"
+    },
+    {
+      "key": "bordeaux",
+      "prompt": "What is the composition of 1% Bordeaux mixture?",
+      "answer": "Copper sulphate, lime and water in the ratio 1:1:100; discovered by Millardet in France in 1882.",
+      "section_key": "control"
+    }
+  ],
+  "sections": [
+    {
+      "key": "basics",
+      "title": "What a plant disease is",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **plant disease** is a harmful change in the normal functioning of a plant caused by a continuous irritant: a living pathogen (fungus, bacterium, virus, phytoplasma, nematode) or a non-living factor such as nutrient deficiency. Disease develops only when a susceptible host, a virulent pathogen and a favourable environment meet: the **disease triangle**. Exam questions on this unit are mostly matching: disease to causal organism, to vector, to the crop stage attacked, or to the standard control measure."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Pathogen",
+              "definition": "The organism that causes the disease."
+            },
+            {
+              "term": "Vector",
+              "definition": "An organism, usually an insect, that carries the pathogen from plant to plant."
+            },
+            {
+              "term": "Seed-borne disease",
+              "definition": "Pathogen carried on or inside the seed; **externally** (covered smut, bunt) or **internally** (loose smut of wheat)."
+            },
+            {
+              "term": "Epidemic (epiphytotic)",
+              "definition": "A disease outbreak over a wide area in a short time, such as wheat rust or potato late blight."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "fungal",
+      "title": "Fungal diseases",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Fungi cause the largest number of crop diseases. Learn the table as pairs."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Crop",
+            "Disease",
+            "Causal fungus",
+            "Point to remember"
+          ],
+          "rows": [
+            [
+              "Rice",
+              "Blast",
+              "Magnaporthe oryzae (Pyricularia oryzae)",
+              "Spindle-shaped leaf spots; neck blast breaks the panicle"
+            ],
+            [
+              "Rice",
+              "Brown spot",
+              "Helminthosporium oryzae (Bipolaris oryzae)",
+              "Linked to the **Bengal famine of 1943**"
+            ],
+            [
+              "Rice",
+              "Sheath blight",
+              "Rhizoctonia solani",
+              "Soil-borne; worse under dense planting and high nitrogen"
+            ],
+            [
+              "Wheat",
+              "Stem, leaf and stripe rust",
+              "Puccinia graminis tritici, P. triticina, P. striiformis",
+              "Stripe rust favours the cool north-west; stem rust the warmer south and centre"
+            ],
+            [
+              "Wheat",
+              "Loose smut",
+              "Ustilago tritici",
+              "Internally seed-borne; controlled by carboxin seed treatment or solar heat treatment"
+            ],
+            [
+              "Wheat",
+              "Karnal bunt",
+              "Tilletia indica (Neovossia indica)",
+              "First reported from **Karnal in 1931**; a quarantine disease in trade"
+            ],
+            [
+              "Potato",
+              "Late blight",
+              "Phytophthora infestans",
+              "Caused the **Irish famine of 1845**"
+            ],
+            [
+              "Sugarcane",
+              "Red rot",
+              "Colletotrichum falcatum",
+              "Called the 'cancer of sugarcane'; spread through infected setts"
+            ],
+            [
+              "Groundnut",
+              "Tikka (leaf spot)",
+              "Cercospora arachidicola, Phaeoisariopsis personata",
+              "Early and late leaf spots"
+            ],
+            [
+              "Pearl millet",
+              "Downy mildew (green ear)",
+              "Sclerospora graminicola",
+              "Ear turns into leafy structures"
+            ],
+            [
+              "Banana",
+              "Panama wilt",
+              "Fusarium oxysporum f. sp. cubense",
+              "Tropical Race 4 threatens Cavendish types"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bacterial-viral",
+      "title": "Bacterial and viral diseases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Disease",
+            "Crop",
+            "Cause",
+            "Spread"
+          ],
+          "rows": [
+            [
+              "Bacterial leaf blight",
+              "Rice",
+              "Xanthomonas oryzae pv. oryzae",
+              "Rain splash, irrigation water"
+            ],
+            [
+              "Citrus canker",
+              "Citrus (acid lime)",
+              "Xanthomonas axonopodis pv. citri",
+              "Rain, wind, leaf miner injury"
+            ],
+            [
+              "Bacterial wilt",
+              "Tomato, brinjal, potato",
+              "Ralstonia solanacearum",
+              "Soil and water"
+            ],
+            [
+              "Tungro",
+              "Rice",
+              "Rice tungro viruses",
+              "Green leafhopper (Nephotettix virescens)"
+            ],
+            [
+              "Yellow vein mosaic",
+              "Okra",
+              "Begomovirus",
+              "Whitefly (Bemisia tabaci)"
+            ],
+            [
+              "Leaf curl",
+              "Cotton, tomato, chilli, papaya",
+              "Begomoviruses",
+              "Whitefly"
+            ],
+            [
+              "Bunchy top",
+              "Banana",
+              "Banana bunchy top virus",
+              "Banana aphid (Pentalonia nigronervosa)"
+            ],
+            [
+              "Mosaic",
+              "Tobacco",
+              "Tobacco mosaic virus",
+              "Sap and contact; no insect vector"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Viruses cannot be cured by sprays. Control means **virus-free planting material**, resistant varieties, roguing of infected plants and control of the vector."
+        }
+      ]
+    },
+    {
+      "key": "other-agents",
+      "title": "Phytoplasma, nematodes and disorders",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Phytoplasma",
+              "text": "Wall-less bacteria spread by leafhoppers: **little leaf of brinjal**, sesame phyllody, grassy shoot of sugarcane, sandal spike."
+            },
+            {
+              "label": "Nematodes",
+              "text": "**Ear cockle of wheat** (Anguina tritici), root-knot of vegetables (Meloidogyne species), molya of wheat and barley (Heterodera avenae), golden nematode of potato (Globodera rostochiensis) in the Nilgiris."
+            },
+            {
+              "label": "Complex",
+              "text": "Tundu or yellow ear rot of wheat: the nematode Anguina tritici together with a bacterium."
+            },
+            {
+              "label": "Non-parasitic",
+              "text": "**Khaira of rice** (zinc deficiency), black heart of potato (oxygen shortage in storage), whiptail of cauliflower (molybdenum deficiency)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Management and quarantine",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exclusion",
+              "text": "Plant quarantine under the **Destructive Insects and Pests Act, 1914** and the **Plant Quarantine (Regulation of Import into India) Order, 2003**, administered by the Directorate of Plant Protection, Quarantine and Storage, Faridabad."
+            },
+            {
+              "label": "Host resistance",
+              "text": "The cheapest method; rust-resistant wheat varieties are the standard example. ICAR institutes and state agricultural universities breed and release them."
+            },
+            {
+              "label": "Seed treatment",
+              "text": "Carboxin for loose smut; thiram or carbendazim for seed and soil-borne fungi; Trichoderma as a biological seed dresser."
+            },
+            {
+              "label": "Chemical",
+              "text": "Contact fungicides (Bordeaux mixture, mancozeb, sulphur for powdery mildew) and systemic fungicides (carbendazim, tricyclazole for blast, metalaxyl for downy mildews)."
+            },
+            {
+              "label": "Cultural",
+              "text": "Crop rotation, clean seed, balanced nitrogen, removal of crop residue and alternate hosts."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A grower needs 50 litres of 1% Bordeaux mixture for a citrus canker spray. How much copper sulphate and lime are required?",
+          "steps": [
+            "Ratio for 1% Bordeaux mixture: copper sulphate : lime : water = 1 kg : 1 kg : 100 litres.",
+            "For 50 litres, halve each quantity: copper sulphate 500 g, lime 500 g.",
+            "Dissolve each separately in 25 litres of water and pour the copper sulphate solution into the lime, never the reverse; avoid iron vessels."
+          ],
+          "answer": "500 g copper sulphate and 500 g quicklime in 50 litres of water."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Loose smut of wheat",
+            "definition": "Internally seed-borne; fungus sits in the embryo and needs systemic seed treatment."
+          },
+          "b": {
+            "term": "Karnal bunt of wheat",
+            "definition": "Soil, seed and air-borne; only part of the grain turns to black powder with a fishy smell."
+          },
+          "difference": "Loose smut destroys the whole ear; Karnal bunt partly infects some grains.",
+          "test": "'Black powder in place of the whole ear' is loose smut; 'fishy odour, partial grain' is Karnal bunt.",
+          "common_error": "Naming Ustilago for Karnal bunt; it is Tilletia (Neovossia) indica."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Disease to pathogen: red rot of sugarcane is Colletotrichum falcatum (distractors: Fusarium, Ustilago, Puccinia)."
+            },
+            {
+              "angle": "Disease to vector: rice tungro by green leafhopper; okra yellow vein mosaic by whitefly; banana bunchy top by aphid."
+            },
+            {
+              "angle": "Odd one out by agent: khaira (zinc deficiency) among fungal diseases; citrus canker (bacterial) among viral diseases."
+            },
+            {
+              "angle": "History: Bengal famine 1943 with brown spot of rice; Irish famine 1845 with late blight of potato."
+            },
+            {
+              "angle": "Control: Bordeaux mixture ratio 1:1:100; carboxin for loose smut; tricyclazole for rice blast."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

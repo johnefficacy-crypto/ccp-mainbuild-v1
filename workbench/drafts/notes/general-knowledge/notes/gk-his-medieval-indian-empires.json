@@ -1,0 +1,317 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gk-his-medieval-indian-empires",
+  "title": "Medieval Indian empires",
+  "subject": "general-knowledge",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "05d91fb6-221d-4e09-8477-c3d0f8a50138",
+    "microtopic_id": "a5161b93-a3a2-4368-b9a3-d7313146789c",
+    "microtopic_name": "Medieval Indian empires"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT History textbooks (Our Pasts I to III; Themes in Indian History I to III)",
+    "R.S. Sharma, India's Ancient Past; Satish Chandra, History of Medieval India",
+    "Satish Chandra, Medieval India: From Sultanat to the Mughals"
+  ],
+  "one_line": "Medieval India saw the Delhi Sultanate (1206 to 1526) under five dynasties, the Mughal Empire founded by Babur in 1526, and regional powers such as Vijayanagara, the Bahmanis, the Cholas and the Marathas.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "five",
+      "prompt": "Name the five dynasties of the Delhi Sultanate in order.",
+      "answer": "Slave (Mamluk), Khalji, Tughlaq, Sayyid, Lodi.",
+      "section_key": "sultanate"
+    },
+    {
+      "key": "panipat",
+      "prompt": "Give the three battles of Panipat.",
+      "answer": "1526: Babur beat Ibrahim Lodi. 1556: Akbar beat Hemu. 1761: Ahmad Shah Abdali beat the Marathas.",
+      "section_key": "mughal"
+    },
+    {
+      "key": "market",
+      "prompt": "Which sultan introduced market control?",
+      "answer": "Alauddin Khalji.",
+      "section_key": "sultanate"
+    },
+    {
+      "key": "mansab",
+      "prompt": "Who introduced the mansabdari system?",
+      "answer": "Akbar.",
+      "section_key": "mughal"
+    },
+    {
+      "key": "vijaya",
+      "prompt": "Who founded the Vijayanagara empire, and who was its greatest ruler?",
+      "answer": "Harihara and Bukka in 1336; Krishnadevaraya.",
+      "section_key": "regional"
+    },
+    {
+      "key": "shivaji",
+      "prompt": "When was Shivaji crowned, and what was his council called?",
+      "answer": "1674 at Raigad; the Ashtapradhan (eight ministers).",
+      "section_key": "regional"
+    },
+    {
+      "key": "sher",
+      "prompt": "Who introduced the silver rupiya and rebuilt the Grand Trunk Road?",
+      "answer": "Sher Shah Suri.",
+      "section_key": "mughal"
+    }
+  ],
+  "sections": [
+    {
+      "key": "sultanate",
+      "title": "Delhi Sultanate (1206–1526)",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dynasty",
+            "Period",
+            "Rulers and points"
+          ],
+          "rows": [
+            [
+              "Slave (Mamluk)",
+              "1206–1290",
+              "**Qutb-ud-din Aibak** (founder; Qutb Minar); **Iltutmish** (silver tanka, iqta system, the Forty); **Razia** (only woman sultan); **Balban** (blood and iron; sijda and paibos)"
+            ],
+            [
+              "Khalji",
+              "1290–1320",
+              "**Alauddin Khalji**: market control, standing army, branding of horses (dagh), Deccan campaigns under Malik Kafur; Alai Darwaza"
+            ],
+            [
+              "Tughlaq",
+              "1320–1414",
+              "**Muhammad bin Tughlaq**: capital shifted to Daulatabad, token currency; **Firoz Shah Tughlaq**: canals, jizya on Brahmins, cities such as Firozabad and Hisar; Timur's invasion, 1398"
+            ],
+            [
+              "Sayyid",
+              "1414–1451",
+              "Khizr Khan"
+            ],
+            [
+              "Lodi",
+              "1451–1526",
+              "First Afghan dynasty; Sikandar Lodi founded Agra; Ibrahim Lodi lost at Panipat"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Earlier invasions",
+              "text": "Muhammad bin Qasim took Sindh (712); Mahmud of Ghazni raided seventeen times, including Somnath (1025); Muhammad Ghori beat Prithviraj Chauhan at the second battle of Tarain (1192)."
+            },
+            {
+              "label": "Amir Khusrau",
+              "text": "Poet at the courts of several sultans; 'Parrot of India'."
+            },
+            {
+              "label": "Administration",
+              "text": "Iqta land assignments; diwan-i-wizarat (finance), diwan-i-arz (army)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mughal",
+      "title": "Mughals and Sur",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Ruler",
+            "Reign",
+            "Points"
+          ],
+          "rows": [
+            [
+              "**Babur**",
+              "1526–1530",
+              "First Panipat (1526); Khanwa (1527) against Rana Sanga; *Baburnama* in Turki"
+            ],
+            [
+              "**Humayun**",
+              "1530–40; 1555–56",
+              "Lost to Sher Shah at Chausa and Kanauj"
+            ],
+            [
+              "**Sher Shah Suri**",
+              "1540–1545",
+              "Silver **rupiya**; Grand Trunk Road; sarais; land survey; tomb at Sasaram"
+            ],
+            [
+              "**Akbar**",
+              "1556–1605",
+              "Second Panipat (1556); Haldighati (1576) against Maharana Pratap; **mansabdari**; Todar Mal's **zabti** revenue system; Din-i-Ilahi (1582); Fatehpur Sikri; Navaratnas; Abul Fazl's *Akbarnama* and *Ain-i-Akbari*"
+            ],
+            [
+              "**Jahangir**",
+              "1605–1627",
+              "Chain of justice; Nur Jahan; Captain Hawkins and Sir Thomas Roe at court; painting at its height"
+            ],
+            [
+              "**Shah Jahan**",
+              "1628–1658",
+              "Taj Mahal, Red Fort, Jama Masjid, Peacock Throne"
+            ],
+            [
+              "**Aurangzeb**",
+              "1658–1707",
+              "Largest extent; reimposed jizya (1679); long Deccan wars; executed Guru Tegh Bahadur"
+            ],
+            [
+              "Later Mughals",
+              "1707–1857",
+              "Nadir Shah's invasion (1739); Bahadur Shah Zafar, the last emperor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regional",
+      "title": "Regional powers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Power",
+            "Points"
+          ],
+          "rows": [
+            [
+              "Cholas (9th–13th century)",
+              "Rajaraja I (Brihadeeswara Temple); Rajendra I (Gangaikondacholapuram; naval expedition to Srivijaya); village self-government"
+            ],
+            [
+              "Rashtrakutas; Chalukyas; Pallavas",
+              "Kailasa Temple at Ellora; Badami and Aihole; Mahabalipuram"
+            ],
+            [
+              "Rajputs",
+              "Prithviraj Chauhan; Rana Kumbha; Rana Sanga; Maharana Pratap"
+            ],
+            [
+              "**Vijayanagara** (1336–1646)",
+              "Founded by Harihara and Bukka; capital Hampi; **Krishnadevaraya** (Tuluva dynasty; *Amuktamalyada*; Ashtadiggajas); defeated at **Talikota** (1565)"
+            ],
+            [
+              "**Bahmani** (1347)",
+              "Founded by Alauddin Hasan Bahman Shah; capital Gulbarga, then Bidar; Mahmud Gawan; split into five Deccan sultanates"
+            ],
+            [
+              "**Marathas**",
+              "**Shivaji** (1627–1680): coronation 1674; Ashtapradhan; chauth and sardeshmukhi; guerrilla warfare. Peshwas: Balaji Vishwanath, Baji Rao I; third Panipat (1761)"
+            ],
+            [
+              "Sikhs",
+              "Ten Gurus from Guru Nanak (1469) to Guru Gobind Singh (Khalsa, 1699); Maharaja Ranjit Singh"
+            ],
+            [
+              "Ahoms",
+              "Ruled Assam for about 600 years; Lachit Borphukan won at Saraighat (1671)"
+            ],
+            [
+              "Bhakti and Sufi movements",
+              "Kabir, Nanak, Mirabai, Tulsidas, Chaitanya; Chishti order: Moinuddin Chishti (Ajmer), Nizamuddin Auliya (Delhi)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Identify the ruler: (a) fixed prices of grain and cloth in Delhi's markets; (b) issued copper tokens in place of silver coins; (c) wrote his memoirs in Turki; (d) graded officers by zat and sawar ranks; (e) was called 'Andhra Bhoja'; (f) set up a council of eight ministers; (g) built roads with sarais and issued the rupiya.",
+          "steps": [
+            "(a) Alauddin Khalji.",
+            "(b) Muhammad bin Tughlaq.",
+            "(c) Babur.",
+            "(d) Akbar.",
+            "(e) Krishnadevaraya.",
+            "(f) Shivaji.",
+            "(g) Sher Shah Suri."
+          ],
+          "answer": "Alauddin Khalji; Muhammad bin Tughlaq; Babur; Akbar; Krishnadevaraya; Shivaji; Sher Shah."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Iqta",
+            "definition": "Sultanate: assignment of land revenue in lieu of salary."
+          },
+          "b": {
+            "term": "Mansab",
+            "definition": "Mughal: rank fixing an officer's status, pay and cavalry."
+          },
+          "difference": "Land assignment versus rank.",
+          "test": "Mughal assignments of revenue were jagirs.",
+          "common_error": "Attributing mansabdari to Alauddin Khalji."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "First battle of Tarain (1191)",
+            "definition": "Prithviraj Chauhan defeated Muhammad Ghori."
+          },
+          "b": {
+            "term": "Second battle of Tarain (1192)",
+            "definition": "Ghori defeated Prithviraj: start of Turkish rule."
+          },
+          "difference": "Opposite results a year apart.",
+          "test": "Panipat, by contrast, has three battles.",
+          "common_error": "Mixing up Tarain with Panipat."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Why is 1526 a turning point?",
+              "a": "Babur's victory over Ibrahim Lodi at Panipat ended the Delhi Sultanate and founded the Mughal Empire; it also marked the effective use of field artillery in north India."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "The Delhi Sultanate was founded by Qutb-ud-din Aibak in 1206."
+            },
+            {
+              "angle": "The first battle of Panipat was fought in 1526."
+            },
+            {
+              "angle": "Akbar introduced the mansabdari system."
+            },
+            {
+              "angle": "Krishnadevaraya ruled Vijayanagara."
+            },
+            {
+              "angle": "Shivaji was crowned at Raigad in 1674."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

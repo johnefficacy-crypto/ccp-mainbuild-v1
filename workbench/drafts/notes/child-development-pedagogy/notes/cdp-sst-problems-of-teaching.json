@@ -1,0 +1,290 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-sst-problems-of-teaching",
+  "title": "Problems of teaching social science and social studies",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Social Studies",
+    "topic_id": "eebc06d7-6cde-4ef5-bffd-5dacec742051",
+    "microtopic_id": "3aa71145-2724-4188-8b50-5f95d5a29578",
+    "microtopic_name": "Problems of teaching Social Science/Social Studies"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Social Sciences (2006)",
+    "Yash Pal Committee, Learning without Burden (1993)"
+  ],
+  "one_line": "Social science seems boring and useless when taught as dates and names to memorise, far from children's lives and tested by recall; NCF 2005 seeks enquiry, plural perspectives and links to the present.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "useless",
+      "prompt": "What perception about social sciences did NCF 2005 note?",
+      "answer": "That they are less useful than science and mathematics and offer no career value.",
+      "section_key": "problems"
+    },
+    {
+      "key": "rote",
+      "prompt": "What is the most common problem in teaching history?",
+      "answer": "Memorisation of dates, names and events without understanding.",
+      "section_key": "problems"
+    },
+    {
+      "key": "distance",
+      "prompt": "Why does social science feel distant to children?",
+      "answer": "Content is about far-off times and places, unconnected to their own lives.",
+      "section_key": "problems"
+    },
+    {
+      "key": "bias",
+      "prompt": "What representational problem does NCF 2005 identify?",
+      "answer": "Neglect of women, Dalits, Adivasis and other marginalised groups in content.",
+      "section_key": "problems"
+    },
+    {
+      "key": "sensitive",
+      "prompt": "How should sensitive or controversial topics be handled?",
+      "answer": "With evidence, multiple perspectives and respect, upholding constitutional values.",
+      "section_key": "solutions"
+    },
+    {
+      "key": "local",
+      "prompt": "How can social science be made relevant?",
+      "answer": "Start from local history, geography, economy and children's experiences.",
+      "section_key": "solutions"
+    },
+    {
+      "key": "resources",
+      "prompt": "Which resources are often missing?",
+      "answer": "Maps, atlases, globes, sources and opportunities for field visits.",
+      "section_key": "problems"
+    }
+  ],
+  "sections": [
+    {
+      "key": "problems",
+      "title": "Problems",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Problem",
+            "Effect"
+          ],
+          "rows": [
+            [
+              "Seen as useless",
+              "Low status; children and parents neglect it"
+            ],
+            [
+              "Rote memorisation",
+              "Dates and names learnt and forgotten"
+            ],
+            [
+              "Distance from children's lives",
+              "Topics feel unreal and boring"
+            ],
+            [
+              "Textbook-bound teaching",
+              "Reading aloud, question–answer copying"
+            ],
+            [
+              "Single narrative",
+              "Rulers and wars; ordinary people missing"
+            ],
+            [
+              "Neglect of marginalised groups",
+              "Women, Dalits, Adivasis, minorities absent"
+            ],
+            [
+              "Controversial topics avoided",
+              "Caste, religion, gender skipped"
+            ],
+            [
+              "Recall-based exams",
+              "Encourage cramming"
+            ],
+            [
+              "Lack of maps and resources",
+              "Spatial understanding weak"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The **NCF 2005 position paper on teaching of social sciences** names the perception that the subject is **'useless'** and notes its **information-heavy** content; the **Yash Pal Committee (1993)** described the wider problem of curricular burden."
+        }
+      ]
+    },
+    {
+      "key": "solutions",
+      "title": "What helps",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Start local",
+              "text": "Local history, geography and economy; children's families and communities."
+            },
+            {
+              "label": "Enquiry methods",
+              "text": "Sources, surveys, interviews, fieldwork."
+            },
+            {
+              "label": "Plural perspectives",
+              "text": "Voices of women, workers, peasants, tribal communities."
+            },
+            {
+              "label": "Link past to present",
+              "text": "Water, migration, equality, livelihoods."
+            },
+            {
+              "label": "Discussion and debate",
+              "text": "Including sensitive topics, with evidence and respect."
+            },
+            {
+              "label": "Varied assessment",
+              "text": "Open-ended, source-based, map and project work."
+            },
+            {
+              "label": "Low-cost resources",
+              "text": "Hand-drawn maps, local photographs, newspaper cuttings."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Content coverage",
+            "definition": "Completing every chapter and fact in the textbook."
+          },
+          "b": {
+            "term": "Conceptual understanding",
+            "definition": "Grasping key ideas such as equality, change and interdependence through enquiry."
+          },
+          "difference": "Coverage counts chapters; understanding builds ideas.",
+          "test": "Can children use the idea in a new case?",
+          "common_error": "Judging social science success by syllabus completion."
+        }
+      ]
+    },
+    {
+      "key": "classroom",
+      "title": "In the classroom",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Class 8 children say history is boring because it is 'just dates'. What should the teacher do?",
+          "steps": [
+            "Recognise rote teaching as the cause, not the subject.",
+            "Begin a topic with a story or source about ordinary people's lives.",
+            "Use role play, source analysis and debates.",
+            "Link to present-day questions children care about."
+          ],
+          "answer": "Change methods to enquiry, stories and relevance; reduce rote."
+        },
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Curricular burden",
+              "definition": "Load of information not understood (Yash Pal Committee, 1993)."
+            },
+            {
+              "term": "Single narrative",
+              "definition": "One version of events presented as the only truth."
+            },
+            {
+              "term": "Relevance",
+              "definition": "Connection of content to learners' lives and present concerns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Should controversial topics be avoided to keep peace?",
+              "a": "No. NCF 2005 wants them discussed carefully with evidence and respect; avoidance leaves children with prejudice unexamined."
+            },
+            {
+              "q": "Is social science really useful?",
+              "a": "It builds citizenship, critical thinking, understanding of society and economy, and skills for many careers."
+            },
+            {
+              "q": "How can maps be taught without atlases?",
+              "a": "Children draw maps of the classroom, school and village, then move to printed maps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teacher",
+      "title": "The teacher's part",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Many of these problems are within the teacher's reach. Starting lessons with a story, a source or a local question; asking children what they already know; using role play and debate; bringing in ordinary people's experiences; and setting open questions in tests all change how children see the subject. The Social and Political Life and Our Pasts books already offer cases and sources to build on."
+        }
+      ]
+    },
+    {
+      "key": "faq2",
+      "title": "More doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "What if the teacher's own training was rote-based?",
+              "a": "Peer observation, in-service training, and trying one enquiry lesson at a time help teachers change gradually."
+            },
+            {
+              "q": "Do children from marginalised groups feel excluded by content?",
+              "a": "When their histories are absent, yes; including their experiences builds belonging and a fuller picture of society."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Main problem: rote of dates and names; trap 'too many activities'."
+            },
+            {
+              "angle": "Perception that social science is 'useless' (NCF 2005)."
+            },
+            {
+              "angle": "Remedy: local, enquiry-based, plural perspectives."
+            },
+            {
+              "angle": "Sensitive topics: discuss with evidence; trap 'avoid'."
+            },
+            {
+              "angle": "Neglect of marginalised groups is a representational problem."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

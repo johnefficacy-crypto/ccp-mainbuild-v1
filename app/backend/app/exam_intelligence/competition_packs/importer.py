@@ -43,6 +43,7 @@ from app.exam_intelligence.competition_packs.linter import (
     lint_pack,
     quote_issues,
     read_sources,
+    status_metadata,
 )
 from app.exam_intelligence.competition_packs.models import Pack
 
@@ -234,7 +235,9 @@ def stage(
         manifest_bytes = manifest_bytes if manifest_bytes is not None else on_disk.manifest
         text_bytes = text_bytes if text_bytes is not None else on_disk.text
     lint = lint_pack(raw, sources=SourceFiles(manifest_bytes, text_bytes, server_text_bytes),
-                     category_codes=_active_codes(sb))
+                     category_codes=_active_codes(sb),
+                     phase_slugs={p["phase_slug"] for p in _cycle_phases(sb, exam_id, cycle_id)
+                                  if p.get("phase_slug")})
     if not lint["ok"]:
         raise PackImportError(422, {"error": "pack_lint_failed", "report": lint})
 
@@ -353,6 +356,9 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str) -> tuple[dict[str, Any], 
             "vacancy_total": metric.vacancy_total, "vacancy_by_category": metric.vacancy_by_category,
             "breakdown_complete": metric.breakdown_complete,
             "cutoff_by_category": metric.cutoff_by_category,
+            # EI-VC-5: the status keys the metric carries; commit (328) copies
+            # each into the row's metadata by name.
+            **status_metadata(metric),
             "evidence": [{"claim_field": ev.claim_field, "category_code": ev.category_code,
                           "claim_value": _json_number(ev.claim_value),
                           "page_start": ev.page_start, "page_end": ev.page_end, "quote": ev.quote}

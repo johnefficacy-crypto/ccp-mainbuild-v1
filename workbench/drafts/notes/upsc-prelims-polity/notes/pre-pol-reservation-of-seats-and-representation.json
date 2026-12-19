@@ -1,0 +1,369 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-pol-reservation-of-seats-and-representation",
+  "title": "Reservation of seats: Scheduled Castes, Scheduled Tribes and women",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Polity",
+    "topic_id": "3e797a71-eecb-4399-8b0b-a5275b3e4f44",
+    "microtopic_id": "e4c262b4-aaf0-4b27-8a6e-fffe80da2484",
+    "microtopic_name": "Reservation of seats and representation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India (as amended), Part XVI (Articles 330 to 342A)",
+    "Constitution (One Hundred and Fourth Amendment) Act, 2019",
+    "Constitution (One Hundred and Sixth Amendment) Act, 2023",
+    "K. Krishna Murthy v. Union of India (2010); Vikas Kishanrao Gawali v. State of Maharashtra (2021)"
+  ],
+  "one_line": "Articles 330 and 332 reserve seats for Scheduled Castes and Tribes in the Lok Sabha and Assemblies, at present until 25 January 2030; the 106th Amendment adds one-third for women after a delimitation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "articles",
+      "prompt": "Which Articles reserve seats for Scheduled Castes and Tribes?",
+      "answer": "Article 330 for the Lok Sabha and Article 332 for State Assemblies.",
+      "section_key": "scst"
+    },
+    {
+      "key": "until",
+      "prompt": "Until when does this reservation run?",
+      "answer": "25 January 2030, after the 104th Amendment, 2019 extended Article 334 by ten years.",
+      "section_key": "scst"
+    },
+    {
+      "key": "anglo",
+      "prompt": "What happened to Anglo-Indian nomination?",
+      "answer": "It ended on 25 January 2020; the 104th Amendment did not extend Articles 331 and 333.",
+      "section_key": "scst"
+    },
+    {
+      "key": "electorate",
+      "prompt": "Is there a separate electorate for reserved seats?",
+      "answer": "No. All voters of the constituency vote; only the candidates must belong to the reserved category.",
+      "section_key": "scst"
+    },
+    {
+      "key": "women-articles",
+      "prompt": "Which Articles did the 106th Amendment insert?",
+      "answer": "Articles 330A, 332A and 334A, with a change to Article 239AA for Delhi.",
+      "section_key": "women"
+    },
+    {
+      "key": "women-term",
+      "prompt": "For how long is women's reservation to last?",
+      "answer": "Fifteen years from commencement, extendable by Parliament; seats rotate after each delimitation.",
+      "section_key": "women"
+    },
+    {
+      "key": "triple",
+      "prompt": "What is the 'triple test' for backward-class seats in local bodies?",
+      "answer": "A dedicated commission's empirical inquiry, quota fixed local body-wise on its findings, and a total ceiling of 50 per cent.",
+      "section_key": "local"
+    }
+  ],
+  "sections": [
+    {
+      "key": "scst",
+      "title": "Scheduled Castes and Scheduled Tribes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Article",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "330",
+              "Seats in the Lok Sabha in proportion to population in each State or Union Territory"
+            ],
+            [
+              "332",
+              "Seats in State Legislative Assemblies"
+            ],
+            [
+              "331, 333",
+              "Nomination of Anglo-Indians (two in the Lok Sabha, one in an Assembly); lapsed in 2020"
+            ],
+            [
+              "334",
+              "Time limit: originally ten years from 1950, extended by amendment every decade"
+            ],
+            [
+              "341, 342",
+              "The President specifies Scheduled Castes and Tribes for each State after consulting the Governor; only Parliament can add to or remove from the lists"
+            ],
+            [
+              "342A",
+              "Socially and educationally backward classes: Central list by the President; States keep their own lists (105th Amendment, 2021)"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Amendment",
+            "Year",
+            "Reservation extended to"
+          ],
+          "rows": [
+            [
+              "8th",
+              "1959",
+              "1970"
+            ],
+            [
+              "23rd",
+              "1969",
+              "1980"
+            ],
+            [
+              "45th",
+              "1980",
+              "1990"
+            ],
+            [
+              "62nd",
+              "1989",
+              "2000"
+            ],
+            [
+              "79th",
+              "1999",
+              "2010"
+            ],
+            [
+              "95th",
+              "2009",
+              "2020"
+            ],
+            [
+              "104th",
+              "2019",
+              "2030"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "There is **no reservation in the Rajya Sabha or Legislative Councils**."
+            },
+            {
+              "text": "Reserved constituencies are picked by the **Delimitation Commission**: Scheduled Tribe seats where their share is highest; Scheduled Caste seats spread across the State."
+            },
+            {
+              "text": "A member of a reserved category **may contest a general seat**."
+            },
+            {
+              "text": "Joint electorates with reserved seats go back to the **Poona Pact, 1932**, which replaced the separate electorates of the Communal Award."
+            },
+            {
+              "text": "**Sikkim** has a seat for the Sangha and seats for Bhutia-Lepchas under Article 371F, upheld in *R. C. Poudyal* (1993)."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ls-reserved",
+              "claim": "Reserved seats in the Lok Sabha",
+              "value": "84 for Scheduled Castes and 47 for Scheduled Tribes, out of 543",
+              "as_of": "2008-02-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Election Commission of India; Delimitation Commission"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "women",
+      "title": "Women: the 106th Amendment, 2023",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Provision"
+          ],
+          "rows": [
+            [
+              "Share",
+              "As nearly as may be **one-third** of seats in the Lok Sabha, every State Assembly and the Delhi Assembly"
+            ],
+            [
+              "Within reserved seats",
+              "One-third of Scheduled Caste and Scheduled Tribe seats are for women of those groups"
+            ],
+            [
+              "Not covered",
+              "Rajya Sabha and Legislative Councils; no sub-quota for backward classes"
+            ],
+            [
+              "Commencement (Article 334A)",
+              "After a delimitation undertaken on the first census held after the Act's commencement"
+            ],
+            [
+              "Duration",
+              "Fifteen years, unless Parliament extends it"
+            ],
+            [
+              "Rotation",
+              "After each subsequent delimitation, as Parliament provides"
+            ],
+            [
+              "Assent",
+              "28 September 2023"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Earlier attempts: Bills of 1996, 1998 and 1999 lapsed; the 108th Amendment Bill, 2008 passed the Rajya Sabha in 2010 and lapsed with the 15th Lok Sabha."
+            },
+            {
+              "text": "Women's reservation in **local bodies** has existed since 1993 under Articles 243D and 243T."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bill-132-women",
+              "claim": "Constitution (132nd Amendment) Bill, 2026: links women's reservation to the first delimitation under the new framework instead of the post-Act census",
+              "value": "Passed by both Houses (Lok Sabha 1 Dec, Rajya Sabha 3 Dec 2026); State ratification and assent awaited",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "PRS Legislative Research; Lok Sabha Secretariat"
+            },
+            {
+              "key": "bill-131-women",
+              "claim": "Earlier attempt: Constitution (131st Amendment) Bill, 2026",
+              "value": "Defeated in the Lok Sabha on 17 April 2026 for want of a two-thirds majority",
+              "as_of": "2026-04-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "local",
+      "title": "Local bodies and other safeguards in Part XVI",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "243D, 243T",
+              "Seats for Scheduled Castes and Tribes in proportion to population; one-third for women; chairperson posts likewise; backward-class seats at the State's option"
+            ],
+            [
+              "*K. Krishna Murthy* (2010)",
+              "Reservation in local bodies differs in purpose from that in jobs and education; 50 per cent ceiling"
+            ],
+            [
+              "*Vikas Kishanrao Gawali* (2021)",
+              "Triple test for backward-class seats"
+            ],
+            [
+              "335",
+              "Claims of Scheduled Castes and Tribes to services, consistently with efficiency of administration; relaxation of qualifying marks allowed (82nd Amendment, 2000)"
+            ],
+            [
+              "338, 338A, 338B",
+              "National Commissions for Scheduled Castes, Scheduled Tribes and Backward Classes"
+            ],
+            [
+              "339",
+              "Union control over administration of Scheduled Areas and welfare of Scheduled Tribes"
+            ],
+            [
+              "340",
+              "Commission to investigate conditions of backward classes: Kaka Kalelkar (1953), B. P. Mandal (1979)"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The Mains GS2 note on recent developments in federalism, reservation and constitutional status discusses the delimitation debate between States; this note holds the provisions and dates."
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) In a constituency reserved for Scheduled Castes only Scheduled Caste voters vote. (2) The 106th Amendment reserves one-third of Rajya Sabha seats for women. (3) A State government can add a community to the Scheduled Caste list for that State. How many are correct?",
+          "steps": [
+            "Statement 1: the electorate is joint; only candidature is restricted. Wrong.",
+            "Statement 2: only directly elected Houses are covered. Wrong.",
+            "Statement 3: Article 341(2) gives that power to Parliament alone. Wrong.",
+            "All three are common beliefs; none survives the text."
+          ],
+          "answer": "None of the statements is correct."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Reserved seat",
+            "definition": "Any voter of the constituency votes; candidates come only from the reserved group."
+          },
+          "b": {
+            "term": "Separate electorate",
+            "definition": "Only voters of a community elect that community's representative."
+          },
+          "difference": "Restriction on candidates versus restriction on voters.",
+          "test": "Who is allowed to vote in the seat?",
+          "common_error": "Describing Articles 330 and 332 as separate electorates."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on Article 334: the ten-year extensions and the 2030 date; 'permanent' reservation is the false statement."
+            },
+            {
+              "angle": "Chronological ordering of extension amendments: 8th, 23rd, 45th, 62nd, 79th, 95th, 104th."
+            },
+            {
+              "angle": "Statement set on the 106th Amendment: 'in force from the 2024 election', 'covers the Rajya Sabha' and 'includes a backward-class sub-quota' are false."
+            },
+            {
+              "angle": "Assertion-reason: the Poona Pact gave more reserved seats than the Communal Award but within a joint electorate."
+            },
+            {
+              "angle": "Statement set on Articles 341 and 342: the President notifies after consulting the Governor; later changes need an Act of Parliament."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

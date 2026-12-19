@@ -1,0 +1,427 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-his-painting-traditions-and-schools",
+  "title": "Painting traditions and schools: murals, miniatures, modern and folk",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "History",
+    "topic_id": "0f90e98f-cffc-4e89-9572-5b144e56cb7c",
+    "microtopic_id": "4ff96891-ea5e-40e2-808c-dacc04c5a1f8",
+    "microtopic_name": "Painting traditions and schools"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, An Introduction to Indian Art, Part I (Later Mural Traditions)",
+    "NCERT Class XII, An Introduction to Indian Art, Part II (Manuscript, Rajasthani, Mughal, Deccani, Pahari, Bengal School, Modern)",
+    "Centre for Cultural Resources and Training (Ministry of Culture) resource pages",
+    "National Museum, New Delhi, miniature painting collection notes"
+  ],
+  "one_line": "Indian painting runs from Bhimbetka and the Ajanta murals through Pala, Mughal, Rajasthani and Pahari miniatures to the Bengal School; Jahangir's atelier marks the Mughal peak and Kangra the Pahari.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "pala",
+      "prompt": "Which is the earliest school of miniature painting in India?",
+      "answer": "The Pala school of eastern India, on palm leaf, illustrating Buddhist texts (eighth to twelfth century).",
+      "section_key": "mural"
+    },
+    {
+      "key": "hamza",
+      "prompt": "Which large project was painted on cloth in Akbar's atelier?",
+      "answer": "The Hamzanama, begun under Mir Sayyid Ali and Abdus Samad.",
+      "section_key": "mughal"
+    },
+    {
+      "key": "mansur",
+      "prompt": "Who was Ustad Mansur?",
+      "answer": "Jahangir's painter of birds, animals and flowers, titled Nadir-ul-Asr.",
+      "section_key": "mughal"
+    },
+    {
+      "key": "bani",
+      "prompt": "Which school produced the 'Bani Thani'?",
+      "answer": "Kishangarh, painted by Nihal Chand under Raja Sawant Singh.",
+      "section_key": "rajput"
+    },
+    {
+      "key": "basohli",
+      "prompt": "Which is the earliest Pahari school?",
+      "answer": "Basohli, with bold colours and beetle-wing ornament; Kangra under Sansar Chand is the mature phase.",
+      "section_key": "rajput"
+    },
+    {
+      "key": "bengal",
+      "prompt": "Who founded the Bengal School?",
+      "answer": "Abanindranath Tagore, supported by E.B. Havell; his Bharat Mata dates to 1905.",
+      "section_key": "modern"
+    },
+    {
+      "key": "warli",
+      "prompt": "What distinguishes Warli painting?",
+      "answer": "White rice-paste figures of circles, triangles and squares on a mud wall; Maharashtra.",
+      "section_key": "modern"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Where it sits",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The classical canon is the **shadanga**, six limbs of painting (form, proportion, emotion, grace, likeness, colour technique), listed in Yashodhara's commentary on the Kamasutra. Painting divides into **murals** (on walls) and **miniatures** (small works on palm leaf, paper or cloth)."
+        }
+      ]
+    },
+    {
+      "key": "mural",
+      "title": "Murals and early miniatures",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Site",
+            "State",
+            "Patron or period",
+            "Subject"
+          ],
+          "rows": [
+            [
+              "Bhimbetka",
+              "Madhya Pradesh",
+              "Prehistoric",
+              "Hunting and dancing scenes"
+            ],
+            [
+              "Ajanta",
+              "Maharashtra",
+              "Satavahana; Vakataka",
+              "Jatakas; bodhisattvas"
+            ],
+            [
+              "Bagh",
+              "Madhya Pradesh",
+              "Gupta period",
+              "Buddhist; more secular in feel"
+            ],
+            [
+              "Badami",
+              "Karnataka",
+              "Early Chalukya",
+              "Cave 3, Vaishnava"
+            ],
+            [
+              "Sittanavasal",
+              "Tamil Nadu",
+              "Pandya",
+              "Jain lotus pond"
+            ],
+            [
+              "Ellora",
+              "Maharashtra",
+              "Rashtrakuta",
+              "Kailasa ceilings"
+            ],
+            [
+              "Brihadishvara, Thanjavur",
+              "Tamil Nadu",
+              "Chola",
+              "Shiva legends; Rajaraja with Karuvur Devar"
+            ],
+            [
+              "Lepakshi",
+              "Andhra Pradesh",
+              "Vijayanagara",
+              "Virabhadra temple ceilings"
+            ],
+            [
+              "Mattancherry, Padmanabhapuram",
+              "Kerala",
+              "Sixteenth century onward",
+              "Kerala mural style"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pala school",
+              "text": "Palm-leaf manuscripts of Buddhist texts from Nalanda and Vikramashila; sinuous line, subdued colour."
+            },
+            {
+              "label": "Western Indian (Jain) school",
+              "text": "Gujarat and Rajasthan; Kalpasutra and Kalakacharya Katha; angular faces with a projecting further eye; paper replaces palm leaf from the fourteenth century."
+            },
+            {
+              "label": "Sultanate",
+              "text": "Nimatnama (book of recipes) of Mandu shows Persian and Indian traits together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mughal",
+      "title": "Mughal and Deccani painting",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Reign",
+            "Painters",
+            "Character and works"
+          ],
+          "rows": [
+            [
+              "Humayun",
+              "Mir Sayyid Ali, Abdus Samad",
+              "Persian masters brought from Safavid Iran"
+            ],
+            [
+              "Akbar",
+              "Daswanth, Basawan, Kesu",
+              "Tasvir Khana; Hamzanama, Tutinama, Razmnama, Akbarnama; vigorous narrative"
+            ],
+            [
+              "Jahangir",
+              "Mansur, Abul Hasan (Nadir-uz-Zaman), Bishandas",
+              "Zenith; portraits, nature studies; European perspective; albums (muraqqa)"
+            ],
+            [
+              "Shah Jahan",
+              "—",
+              "Rich borders and gold; formal court scenes; Padshahnama"
+            ],
+            [
+              "Aurangzeb",
+              "—",
+              "Withdrawal of patronage; painters moved to provincial and hill courts"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "**Deccani painting** (Ahmadnagar, Bijapur, Golconda) is lyrical with rich colour; Ibrahim Adil Shah II of Bijapur, author of the Kitab-i-Nauras, was its chief patron."
+        }
+      ]
+    },
+    {
+      "key": "rajput",
+      "title": "Rajasthani and Pahari schools",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "School",
+            "Region",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "Mewar",
+              "Udaipur",
+              "Sahibdin; Ragamala and Ramayana sets"
+            ],
+            [
+              "Bundi and Kota",
+              "Hadoti",
+              "Lush vegetation; Kota hunting scenes"
+            ],
+            [
+              "Kishangarh",
+              "Near Ajmer",
+              "Elongated faces; Radha as Bani Thani"
+            ],
+            [
+              "Marwar, Bikaner, Jaipur",
+              "Rajasthan",
+              "Bikaner closest to Mughal style"
+            ],
+            [
+              "Malwa",
+              "Central India",
+              "Flat colour bands; Rasikapriya"
+            ],
+            [
+              "Basohli",
+              "Jammu hills",
+              "Rasamanjari; intense reds and yellows"
+            ],
+            [
+              "Guler",
+              "Himachal Pradesh",
+              "Nainsukh's family; naturalism"
+            ],
+            [
+              "Kangra",
+              "Himachal Pradesh",
+              "Sansar Chand; Gita Govinda, Bihari Satsai; soft greens and blues"
+            ],
+            [
+              "Tanjore; Mysore",
+              "South India",
+              "Gold foil and gesso; gem-set icons"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "modern",
+      "title": "Colonial, modern and folk painting",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Company school",
+              "text": "Indian painters working for British patrons in watercolour; Patna Kalam."
+            },
+            {
+              "label": "Raja Ravi Varma",
+              "text": "Travancore; oil painting of epic themes; cheap oleographs spread his images."
+            },
+            {
+              "label": "Bengal School",
+              "text": "Abanindranath Tagore, Nandalal Bose (Haripura Congress posters; decoration of the Constitution's manuscript), Asit Haldar; wash technique; swadeshi inspiration."
+            },
+            {
+              "label": "Others",
+              "text": "Amrita Sher-Gil; Jamini Roy (drawing on Kalighat pats); Rabindranath Tagore."
+            },
+            {
+              "label": "Progressive Artists' Group, Bombay, 1947",
+              "text": "F.N. Souza, S.H. Raza, M.F. Husain, K.H. Ara, H.A. Gade, S.K. Bakre."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Tradition",
+            "State",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Madhubani (Mithila)",
+              "Bihar",
+              "Double outlines, no empty space; done by women"
+            ],
+            [
+              "Warli",
+              "Maharashtra",
+              "Tarpa dance circle"
+            ],
+            [
+              "Pattachitra",
+              "Odisha",
+              "Cloth scrolls; Raghurajpur; Jagannath themes"
+            ],
+            [
+              "Kalamkari",
+              "Andhra Pradesh",
+              "Srikalahasti (pen) and Machilipatnam (block)"
+            ],
+            [
+              "Phad",
+              "Rajasthan",
+              "Scrolls of Pabuji and Devnarayan sung by Bhopas"
+            ],
+            [
+              "Pichwai",
+              "Nathdwara, Rajasthan",
+              "Cloth hangings behind Shrinathji"
+            ],
+            [
+              "Gond",
+              "Madhya Pradesh",
+              "Dots and dashes; Jangarh Singh Shyam"
+            ],
+            [
+              "Pithora",
+              "Gujarat, Madhya Pradesh",
+              "Rathwa and Bhil ritual wall painting"
+            ],
+            [
+              "Cheriyal scrolls",
+              "Telangana",
+              "Narrative scrolls"
+            ],
+            [
+              "Kalighat",
+              "Kolkata",
+              "Nineteenth-century bazaar paintings"
+            ],
+            [
+              "Thangka",
+              "Sikkim, Ladakh",
+              "Buddhist scrolls"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following pairs: 1. Bani Thani - Kangra school. 2. Ustad Mansur - Jahangir. 3. Phad - Rajasthan. How many pairs are correctly matched?",
+          "steps": [
+            "Pair 1: Bani Thani belongs to Kishangarh; Kangra is a Pahari school. Wrong.",
+            "Pair 2: Mansur was Jahangir's nature painter. Correct.",
+            "Pair 3: Phad scrolls are from Rajasthan (Bhilwara, Shahpura). Correct.",
+            "Two pairs are right."
+          ],
+          "answer": "Only two pairs."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Rajasthani schools",
+            "definition": "Courts of the plains: Mewar, Bundi, Kishangarh; bold colour; Krishna legend, Ragamala, court life."
+          },
+          "b": {
+            "term": "Pahari schools",
+            "definition": "Hill courts: Basohli, Guler, Kangra; later, softer naturalism; Gita Govinda and Bhagavata themes."
+          },
+          "difference": "Rajasthan plains versus Himalayan foothills; Pahari matured later.",
+          "test": "Sansar Chand, Nainsukh or Basohli signal Pahari.",
+          "common_error": "Classing Kishangarh as Pahari."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching of folk painting and State: Pattachitra, Cheriyal, Pithora, Phad, Madhubani; one pair swapped."
+            },
+            {
+              "angle": "Statement set on Mughal painting by reign; the trap puts the peak under Akbar or Shah Jahan instead of Jahangir."
+            },
+            {
+              "angle": "Assertion-reason: Pahari and Rajasthani painting flourished in the eighteenth century because artists left the Mughal court."
+            },
+            {
+              "angle": "Chronological ordering of Ajanta, Pala manuscripts, Hamzanama, Kangra and the Bengal School."
+            },
+            {
+              "angle": "Person and school: Nihal Chand, Sahibdin, Nainsukh, Mansur, Nandalal Bose."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

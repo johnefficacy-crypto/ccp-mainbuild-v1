@@ -1,0 +1,297 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-geo-water-in-the-atmosphere",
+  "title": "Water in the atmosphere: humidity, condensation, clouds and rainfall",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Geography",
+    "topic_id": "ca718ba3-c44f-426c-8a96-bf1f3995bf22",
+    "microtopic_id": "b93c6ca1-167d-4776-b505-f34281fb6053",
+    "microtopic_name": "Water in the atmosphere"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 11 (Water in the Atmosphere)",
+    "World Meteorological Organization, International Cloud Atlas",
+    "India Meteorological Department, monsoon and cyclone FAQs and terminology"
+  ],
+  "one_line": "Air cooled to its dew point condenses on hygroscopic nuclei as dew, fog or cloud; rain is convectional, orographic or cyclonic according to what lifts the air.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rh",
+      "prompt": "What is relative humidity?",
+      "answer": "Moisture present as a percentage of the air's full capacity at that temperature; it is 100% at saturation.",
+      "section_key": "humidity"
+    },
+    {
+      "key": "dew-point",
+      "prompt": "What is the dew point?",
+      "answer": "The temperature at which a given sample of air becomes saturated.",
+      "section_key": "humidity"
+    },
+    {
+      "key": "dew-frost",
+      "prompt": "When does frost form instead of dew?",
+      "answer": "When the dew point is at or below freezing, so vapour turns directly into ice crystals.",
+      "section_key": "condensation"
+    },
+    {
+      "key": "cirrus",
+      "prompt": "Which clouds are highest?",
+      "answer": "Cirrus, at 8,000 to 12,000 m; thin, feathery and always white.",
+      "section_key": "clouds"
+    },
+    {
+      "key": "cb",
+      "prompt": "Which cloud brings thunder, lightning and hail?",
+      "answer": "Cumulonimbus, a cloud of great vertical development.",
+      "section_key": "clouds"
+    },
+    {
+      "key": "shadow",
+      "prompt": "What is a rain-shadow area?",
+      "answer": "The dry leeward side of a mountain, where descending air warms and holds its moisture.",
+      "section_key": "rain"
+    },
+    {
+      "key": "belts",
+      "prompt": "Which coasts get more rain between 45 and 65 degrees latitude?",
+      "answer": "The western margins of continents, because the westerlies bring rain there first.",
+      "section_key": "rain"
+    }
+  ],
+  "sections": [
+    {
+      "key": "humidity",
+      "title": "Humidity",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Absolute humidity",
+              "definition": "Actual weight of water vapour per unit volume of air, in grams per cubic metre."
+            },
+            {
+              "term": "Specific humidity",
+              "definition": "Weight of water vapour per unit weight of air; unaffected by changes of pressure or temperature."
+            },
+            {
+              "term": "Relative humidity",
+              "definition": "Vapour present as a percentage of capacity at that temperature. It is greater over oceans and least over continents, and falls as air warms."
+            },
+            {
+              "term": "Saturation and dew point",
+              "definition": "Saturated air holds all the moisture it can; the temperature at which this happens is the dew point."
+            },
+            {
+              "term": "Evaporation",
+              "definition": "Rises with temperature, dryness and movement of air; the heat consumed is latent heat of vaporisation."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Water vapour is between zero and **4%** of the atmosphere by volume. Capacity to hold it rises with temperature, so warm air can be 'drier' in relative terms while holding more water."
+        }
+      ]
+    },
+    {
+      "key": "condensation",
+      "title": "Condensation near the ground",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Condensation follows cooling: air is cooled to its dew point, or both volume and temperature fall, or moisture is added. In free air it needs **hygroscopic nuclei** such as dust, smoke and sea salt."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Form",
+            "Condition",
+            "Note"
+          ],
+          "rows": [
+            [
+              "**Dew**",
+              "Clear sky, calm air, high relative humidity, cold long night; dew point **above** freezing",
+              "Droplets on cool surfaces such as grass blades"
+            ],
+            [
+              "**Frost**",
+              "As for dew, but dew point **at or below** freezing",
+              "Ice crystals instead of droplets"
+            ],
+            [
+              "**Fog**",
+              "Sudden cooling of a moist air mass near the ground",
+              "A cloud at ground level; with smoke it becomes **smog**"
+            ],
+            [
+              "**Mist**",
+              "As fog, but holding more moisture",
+              "Common over mountains; visibility better than in fog"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Fogs are frequent where warm and cold currents of air meet, as off Newfoundland."
+        }
+      ]
+    },
+    {
+      "key": "clouds",
+      "title": "Clouds",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Group",
+            "Types",
+            "Appearance and weather"
+          ],
+          "rows": [
+            [
+              "**High** (5 to 14 km)",
+              "Cirrus, cirrostratus, cirrocumulus",
+              "Thin, feathery, of ice crystals; cirrostratus gives a **halo** round the sun or moon"
+            ],
+            [
+              "**Middle** (2 to 7 km)",
+              "Altostratus, altocumulus",
+              "Grey sheets or rounded masses"
+            ],
+            [
+              "**Low** (under 2 km)",
+              "Stratocumulus, nimbostratus",
+              "Nimbostratus is dark and shapeless and gives continuous rain"
+            ],
+            [
+              "**Vertical development**",
+              "Cumulus, cumulonimbus",
+              "Cumulus looks like cotton wool with a flat base; **cumulonimbus** gives thunderstorms, hail and squalls"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The four basic forms are **cirrus** (high, feathery), **cumulus** (heaped), **stratus** (layered) and **nimbus** (dark rain cloud). Clouds reduce both incoming sunlight by day and loss of heat by night, so cloudy nights are warmer than clear ones."
+        }
+      ]
+    },
+    {
+      "key": "rain",
+      "title": "Precipitation",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type of rainfall",
+            "Lifting mechanism",
+            "Where"
+          ],
+          "rows": [
+            [
+              "**Convectional**",
+              "Heated air rises in convection currents",
+              "Equatorial regions and continental interiors in summer; afternoon showers with thunder"
+            ],
+            [
+              "**Orographic (relief)**",
+              "Moist air forced up a mountain",
+              "Windward slopes; the leeward side is a **rain shadow**: Western Ghats and the Deccan, Meghalaya hills and Shillong"
+            ],
+            [
+              "**Cyclonic (frontal)**",
+              "Warm air lifted along a front or in a depression",
+              "Middle latitudes; western disturbances in north India"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forms",
+              "text": "Rain; snow (below freezing); **sleet** (frozen raindrops and refrozen melted snow); **hail** (layered ice from cumulonimbus)."
+            },
+            {
+              "label": "World pattern",
+              "text": "Rainfall decreases from the Equator to the poles and from coasts to interiors."
+            },
+            {
+              "label": "East and west coasts",
+              "text": "Between **35 and 40 degrees** the east coasts are wetter; between **45 and 65 degrees** the west coasts are wetter because of the westerlies."
+            },
+            {
+              "label": "Adiabatic cooling",
+              "text": "Rising unsaturated air cools about 10 degrees Celsius per km; saturated air cools more slowly because condensation releases latent heat."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following statements: (1) Relative humidity rises when air is heated without adding moisture. (2) Dew forms only when the dew point is above freezing. (3) Cirrus clouds are composed of ice crystals. How many of the statements are correct?",
+          "steps": [
+            "Statement 1: heating raises capacity, so the same moisture is a smaller percentage; relative humidity falls. Wrong.",
+            "Statement 2: at or below freezing the deposit is frost, not dew. Correct.",
+            "Statement 3: cirrus forms above 8,000 m where temperatures are far below freezing. Correct.",
+            "Count: two. The relative humidity statement is the trap, since 'warm air holds more moisture' is misread as higher humidity."
+          ],
+          "answer": "Only two (statements 2 and 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Absolute humidity",
+            "definition": "Actual mass of water vapour in a volume of air."
+          },
+          "b": {
+            "term": "Relative humidity",
+            "definition": "Vapour present as a percentage of what the air could hold at that temperature."
+          },
+          "difference": "An amount versus a ratio that changes with temperature.",
+          "test": "Grams per cubic metre signal absolute humidity; a percentage signals relative humidity.",
+          "common_error": "Assuming desert air at noon holds less water than cold polar air."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Statement set on humidity terms; the trap says relative humidity increases with temperature."
+            },
+            {
+              "angle": "Pair-matching: cloud type with height or weather (cirrus-high, nimbostratus-continuous rain, cumulonimbus-hail)."
+            },
+            {
+              "angle": "Assertion-reason: cloudy nights are warmer than clear nights because clouds return terrestrial radiation."
+            },
+            {
+              "angle": "Map-based: rain-shadow areas of India (Deccan interior, Ladakh, the lee of the Meghalaya plateau)."
+            },
+            {
+              "angle": "Statement set on types of rainfall and where each dominates; convectional rain is wrongly assigned to the middle latitudes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

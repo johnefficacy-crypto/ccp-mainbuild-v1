@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-forex-nri-oci-investment-repatriation-basis",
+  "title": "NRI and OCI investment: repatriation and non-repatriation basis",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Foreign Exchange & External Sector",
+    "topic_id": "82448712-441f-4dec-b3bd-f15cb5f79dfb",
+    "microtopic_id": "297ad27e-8c0b-4d60-aa9c-14356fb9f86d",
+    "microtopic_name": "NRI and OCI investment — repatriation basis"
+  },
+  "exams": [
+    "rbi-grade-b"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Foreign Exchange Management (Non-debt Instruments) Rules, 2019: Schedules III and IV",
+    "Foreign Exchange Management (Deposit) Regulations, 2016",
+    "RBI Master Direction on Foreign Investment in India; Master Direction on Deposits and Accounts"
+  ],
+  "one_line": "An NRI or OCI may buy listed shares on a repatriation basis up to 5% individually and 10% in aggregate (24% by special resolution); non-repatriation investment is treated as domestic.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nri",
+      "prompt": "Who is an NRI under FEMA?",
+      "answer": "An individual resident outside India who is a citizen of India.",
+      "section_key": "who"
+    },
+    {
+      "key": "five",
+      "prompt": "What is the individual limit for an NRI or OCI in a listed company on a repatriation basis?",
+      "answer": "5% of the total paid-up equity capital on a fully diluted basis.",
+      "section_key": "repat"
+    },
+    {
+      "key": "ten",
+      "prompt": "What is the aggregate limit for all NRIs and OCIs together?",
+      "answer": "10%, which the company may raise to 24% by a special resolution.",
+      "section_key": "repat"
+    },
+    {
+      "key": "nonrepat",
+      "prompt": "How is investment on a non-repatriation basis treated?",
+      "answer": "As domestic investment, at par with investment by residents (Schedule IV).",
+      "section_key": "nonrepat"
+    },
+    {
+      "key": "nro",
+      "prompt": "How much can be repatriated from an NRO account?",
+      "answer": "Up to USD 1 million per financial year, after payment of taxes.",
+      "section_key": "accounts"
+    },
+    {
+      "key": "nre",
+      "prompt": "Is the balance in an NRE account repatriable?",
+      "answer": "Yes, fully, both principal and interest; interest is exempt from Indian income tax.",
+      "section_key": "accounts"
+    },
+    {
+      "key": "land",
+      "prompt": "What immovable property can an NRI or OCI not acquire?",
+      "answer": "Agricultural land, plantation property and farm houses.",
+      "section_key": "nonrepat"
+    }
+  ],
+  "sections": [
+    {
+      "key": "who",
+      "title": "Who and on what basis",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "NRI",
+              "definition": "An individual resident outside India who is a **citizen of India**."
+            },
+            {
+              "term": "OCI",
+              "definition": "An individual resident outside India registered as an **Overseas Citizen of India cardholder** under Section 7A of the Citizenship Act, 1955."
+            },
+            {
+              "term": "Repatriation basis",
+              "definition": "The sale proceeds and income, net of taxes, can be remitted abroad. The investment is made by inward remittance or from NRE or FCNR(B) funds."
+            },
+            {
+              "term": "Non-repatriation basis",
+              "definition": "The proceeds stay in India and are credited to an NRO account. The investment may be made from NRO funds as well."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The rules sit in the **FEMA (Non-debt Instruments) Rules, 2019**: **Schedule III** for purchases on a recognised stock exchange on a repatriation basis, and **Schedule IV** for investment on a non-repatriation basis. NRIs and OCIs may also invest under the general FDI route in Schedule I."
+        }
+      ]
+    },
+    {
+      "key": "repat",
+      "title": "Schedule III: repatriation basis",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Route",
+              "text": "Purchase and sale of listed equity instruments on a recognised stock exchange through a designated branch of an authorised dealer bank, earlier called the Portfolio Investment Scheme."
+            },
+            {
+              "label": "Individual limit",
+              "text": "**5%** of the paid-up equity capital on a fully diluted basis, and 5% of each series of debentures, preference shares or warrants."
+            },
+            {
+              "label": "Aggregate limit",
+              "text": "All NRIs and OCIs together: **10%**. The company can raise this to **24%** by a **special resolution** of its general body."
+            },
+            {
+              "label": "Monitoring",
+              "text": "The designated bank and the depositories track the limits; RBI stops fresh purchases when a company nears its ceiling."
+            },
+            {
+              "label": "Other permitted purchases",
+              "text": "Without limit: units of domestic mutual funds, government securities and Treasury bills, and subscription to the National Pension System."
+            },
+            {
+              "label": "Prohibited",
+              "text": "Short selling, and intraday trading without delivery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "nonrepat",
+      "title": "Schedule IV: non-repatriation basis",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Deemed domestic",
+              "text": "Investment by an NRI or OCI, or by a company, trust or partnership firm owned and controlled by them, on a non-repatriation basis is **treated as domestic investment**, at par with residents. Sectoral caps and the 5% and 10% limits do not apply."
+            },
+            {
+              "label": "What may be bought",
+              "text": "Equity instruments of any company, listed or not; units of investment vehicles; capital of LLPs and firms; convertible notes of start-ups."
+            },
+            {
+              "label": "Not allowed",
+              "text": "Investment in a **Nidhi company**, or a company engaged in **agricultural or plantation activities**, **real estate business**, construction of farm houses or dealing in transferable development rights."
+            },
+            {
+              "label": "Exit",
+              "text": "Sale proceeds go to the NRO account and can leave India only within the NRO remittance facility."
+            },
+            {
+              "label": "Immovable property",
+              "text": "An NRI or OCI may buy residential and commercial property in India, but **not agricultural land, plantation property or a farm house**, which can only be inherited."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "accounts",
+      "title": "The bank accounts behind the two bases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "NRE",
+            "NRO",
+            "FCNR(B)"
+          ],
+          "rows": [
+            [
+              "Currency",
+              "Rupees",
+              "Rupees",
+              "Designated foreign currencies"
+            ],
+            [
+              "Type",
+              "Savings, current, term",
+              "Savings, current, term",
+              "Term deposits only, 1 to 5 years"
+            ],
+            [
+              "Source of funds",
+              "Remittances from abroad",
+              "Income earned in India: rent, dividends, pension",
+              "Remittances from abroad"
+            ],
+            [
+              "Repatriation",
+              "Free, principal and interest",
+              "Up to USD 1 million a financial year, after tax",
+              "Free"
+            ],
+            [
+              "Tax on interest in India",
+              "Exempt",
+              "Taxable",
+              "Exempt"
+            ],
+            [
+              "Exchange risk",
+              "Borne by the depositor",
+              "Borne by the depositor",
+              "None for the depositor"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nro-limit",
+              "claim": "Remittance from NRO account balances",
+              "value": "USD 1 million per financial year",
+              "as_of": "2016-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-11-30",
+              "institution": "Reserve Bank of India"
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A listed company has 10 crore fully diluted equity shares. NRI Asha holds 30 lakh shares bought on a repatriation basis and wants 25 lakh more. All NRIs and OCIs together hold 90 lakh shares. The company has passed no special resolution. How many more can she buy on a repatriation basis, and what is the alternative?",
+          "steps": [
+            "Individual limit = 5% × 10 crore = 50 lakh shares. Asha's room = 50 − 30 = 20 lakh.",
+            "Aggregate limit = 10% × 10 crore = 1 crore shares. Room for all NRIs and OCIs = 100 − 90 = 10 lakh.",
+            "The binding limit is the aggregate one: she can buy at most 10 lakh shares on a repatriation basis.",
+            "If the company passes a special resolution raising the aggregate limit to 24% (2.4 crore shares), her own 5% limit would bind and she could buy 20 lakh.",
+            "Alternatively she can buy the remaining shares on a non-repatriation basis from her NRO account, with no limit; those proceeds are not freely repatriable."
+          ],
+          "answer": "10 lakh shares now (20 lakh after a special resolution); the rest only on a non-repatriation basis."
+        }
+      ]
+    },
+    {
+      "key": "confusion",
+      "title": "The two bases",
+      "blocks": [
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Repatriation basis",
+            "definition": "Funds from abroad or NRE/FCNR(B); proceeds freely remittable; counted as foreign investment with limits."
+          },
+          "b": {
+            "term": "Non-repatriation basis",
+            "definition": "Funds may be from NRO; proceeds stay in India; treated as domestic investment."
+          },
+          "difference": "Repatriable investment is capped as foreign; non-repatriable investment is uncapped as domestic.",
+          "test": "A 5%, 10% or 24% limit in the stem means repatriation basis.",
+          "common_error": "Saying NRIs can buy agricultural land on a non-repatriation basis. They cannot purchase it on any basis."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Are NRIs foreign portfolio investors?",
+              "a": "Not individually. They invest under Schedule III or IV. Separately, SEBI allows NRIs and OCIs to own funds registered as FPIs in GIFT IFSC up to 100%, subject to disclosure."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Individual NRI limit in a listed company on a repatriation basis: 5%."
+            },
+            {
+              "angle": "Aggregate NRI and OCI limit: 10%, extendable to 24% by special resolution."
+            },
+            {
+              "angle": "Investment on a non-repatriation basis is treated as: domestic investment."
+            },
+            {
+              "angle": "Annual repatriation limit from an NRO account: USD 1 million."
+            },
+            {
+              "angle": "Account whose interest is tax-free and fully repatriable in rupees: NRE."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

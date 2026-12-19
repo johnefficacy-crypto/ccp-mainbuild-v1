@@ -1,0 +1,348 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "tra-hes-policies-governance-administration",
+  "title": "Policies, governance and administration of higher education",
+  "subject": "teaching-research-aptitude",
+  "topic_ref": {
+    "topic_name": "Higher Education System",
+    "topic_id": "ff46bbf7-012d-4ae7-83ca-e78174c0b943",
+    "microtopic_id": "3a8e62ae-7f72-446e-8c55-71cdd7889fcc",
+    "microtopic_name": "Policies, Governance, and Administration"
+  },
+  "exams": [
+    "national-ugc-net"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UGC NET Paper 1 syllabus, Unit X Higher Education System (National Testing Agency)",
+    "University Grants Commission Act, 1956",
+    "National Education Policy 2020, Ministry of Education, Government of India",
+    "NAAC Manuals for Universities and Colleges; National Institutional Ranking Framework (Ministry of Education)"
+  ],
+  "one_line": "Higher education rests on Union List Entry 66 and Concurrent List Entry 25; the UGC and sectoral councils regulate, NAAC and NIRF assess; a 2025 Bill would set up a single regulator.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "s-12b",
+      "prompt": "What does section 12B of the UGC Act concern?",
+      "answer": "Eligibility of institutions to receive central grants; section 2(f) concerns recognition of colleges.",
+      "section_key": "regulators"
+    },
+    {
+      "key": "naac",
+      "prompt": "When and where was NAAC set up?",
+      "answer": "1994, Bengaluru, as an autonomous institution of the UGC.",
+      "section_key": "quality"
+    },
+    {
+      "key": "nirf",
+      "prompt": "What are NIRF's five parameter groups and weights for overall ranking?",
+      "answer": "Teaching, Learning and Resources 30%; Research and Professional Practice 30%; Graduation Outcomes 20%; Outreach and Inclusivity 10%; Perception 10%.",
+      "section_key": "quality"
+    },
+    {
+      "key": "heci",
+      "prompt": "Name HECI's four verticals proposed by NEP 2020.",
+      "answer": "NHERC (regulation), NAC (accreditation), HEGC (funding) and GEC (standard-setting).",
+      "section_key": "nep"
+    },
+    {
+      "key": "visitor",
+      "prompt": "Who is the Visitor of central universities?",
+      "answer": "The President of India.",
+      "section_key": "administration"
+    },
+    {
+      "key": "bodies",
+      "prompt": "Name the main statutory bodies of a university.",
+      "answer": "Court or Senate, Executive Council or Syndicate, Academic Council, Finance Committee; the Vice-Chancellor is chief executive and academic officer.",
+      "section_key": "administration"
+    },
+    {
+      "key": "ger",
+      "prompt": "What GER target does NEP 2020 set for higher education?",
+      "answer": "50% by 2035, for ages 18 to 23.",
+      "section_key": "nep"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Constitutional and legal basis",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Content"
+          ],
+          "rows": [
+            [
+              "**Union List, Entry 66**",
+              "Coordination and determination of standards in higher education, research, scientific and technical institutions"
+            ],
+            [
+              "**Concurrent List, Entry 25**",
+              "Education, including technical, medical and universities (moved by the **42nd Amendment, 1976**)"
+            ],
+            [
+              "**UGC Act, 1956**",
+              "Section 2(f) recognised universities and colleges; **section 3** deemed universities; **section 12B** eligibility for grants; section 22 right to confer degrees"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regulators",
+      "title": "Regulators and funding",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "UGC",
+              "text": "Coordinates and maintains standards, disburses grants, frames regulations (minimum qualifications for teachers, PhD, ODL)."
+            },
+            {
+              "label": "Sectoral regulators",
+              "text": "AICTE, NCTE, NMC, BCI, PCI and others for professional fields."
+            },
+            {
+              "label": "Funding schemes",
+              "text": "RUSA (2013) and its successor **PM-USHA** for State institutions; **HEFA** (Higher Education Financing Agency, 2017) for infrastructure loans to central institutions."
+            },
+            {
+              "label": "National Testing Agency",
+              "text": "Set up in **2017**; conducts UGC NET, CUET and other entrance tests."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "quality",
+      "title": "Quality assurance and ranking",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Year",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**NAAC**",
+              "1994",
+              "Accredits institutions; seven-point grades A++ to D under the 2017 framework"
+            ],
+            [
+              "**NBA**",
+              "1994 (independent 2010)",
+              "Accredits technical programmes"
+            ],
+            [
+              "**NIRF**",
+              "2015 (first ranks 2016)",
+              "Annual Ministry of Education rankings"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "pm-usha",
+              "claim": "Central scheme for State higher education",
+              "value": "PM Uchchatar Shiksha Abhiyan (PM-USHA), successor to RUSA",
+              "as_of": "2024-02-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Education"
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nirf-weights",
+              "claim": "NIRF overall ranking weights",
+              "value": "TLR 30, RPC 30, GO 20, OI 10, Perception 10 (per cent)",
+              "as_of": "2024-08-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Ministry of Education"
+            },
+            {
+              "key": "naac-reform",
+              "claim": "NAAC accreditation reform",
+              "value": "Binary accreditation and maturity-based graded levels 1 to 5 approved in 2024 for phased rollout",
+              "as_of": "2024-01-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "National Assessment and Accreditation Council"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "administration",
+      "title": "University administration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Office or body",
+            "Role"
+          ],
+          "rows": [
+            [
+              "**Visitor**",
+              "President of India for central universities; inspection and enquiry powers"
+            ],
+            [
+              "**Chancellor**",
+              "Ceremonial head; the Governor in most State universities"
+            ],
+            [
+              "**Vice-Chancellor**",
+              "Principal executive and academic officer"
+            ],
+            [
+              "**Court / Senate**",
+              "Supreme deliberative body"
+            ],
+            [
+              "**Executive Council / Syndicate**",
+              "Principal executive body; finance, appointments"
+            ],
+            [
+              "**Academic Council**",
+              "Curriculum, examinations, standards"
+            ],
+            [
+              "**Registrar, Finance Officer, Controller of Examinations**",
+              "Administrative officers"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "State universities",
+              "text": "Governed by their own State Acts; the State Government funds and appoints most office-holders, while UGC regulations apply for grant eligibility."
+            },
+            {
+              "label": "Autonomy",
+              "text": "UGC's graded-autonomy and autonomous-college regulations let high-performing institutions start courses and set examinations without prior approval."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The economic-social-issues note on higher education and AISHE gives enrolment data and the regulators' outputs; this note covers the legal structure and administration. UGC's **2018 regulations** on minimum qualifications set the VC norm as a distinguished academic with at least **ten years as a Professor**."
+        }
+      ]
+    },
+    {
+      "key": "nep",
+      "title": "NEP 2020 reforms",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "HECI vertical",
+            "Function"
+          ],
+          "rows": [
+            [
+              "National Higher Education Regulatory Council (NHERC)",
+              "Single regulator"
+            ],
+            [
+              "National Accreditation Council (NAC)",
+              "Meta-accrediting body"
+            ],
+            [
+              "Higher Education Grants Council (HEGC)",
+              "Funding"
+            ],
+            [
+              "General Education Council (GEC)",
+              "Learning outcomes; National Higher Education Qualification Framework"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "GER **50% by 2035**; large multidisciplinary universities and colleges; affiliation to be phased out over 15 years; four-year undergraduate degree with multiple entry and exit; Academic Bank of Credits; graded autonomy; National Research Foundation."
+            },
+            {
+              "text": "Medical and legal education remain outside HECI."
+            },
+            {
+              "text": "The **Viksit Bharat Shiksha Adhishthan Bill, 2025** (introduced **15 December 2025**, referred to a **Joint Parliamentary Committee**) gives HECI its form: one Commission with **three** councils for regulation, accreditation and standards, replacing the **UGC, AICTE and NCTE**. Funding stays with the Ministry, so the fourth vertical is dropped."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Which body handles each task under NEP's HECI design: (a) approving a new university's compliance; (b) releasing grants; (c) defining graduate attributes; (d) recognising accreditors?",
+          "steps": [
+            "(a) Regulation: **NHERC**.",
+            "(b) Funding: **HEGC**.",
+            "(c) Standards and outcomes: **GEC**.",
+            "(d) Meta-accreditation: **NAC**."
+          ],
+          "answer": "NHERC; HEGC; GEC; NAC."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Accreditation (NAAC)",
+            "definition": "Judges an institution's quality against fixed criteria and awards a grade or status."
+          },
+          "b": {
+            "term": "Ranking (NIRF)",
+            "definition": "Orders institutions relative to one another on weighted parameters each year."
+          },
+          "difference": "Absolute standard versus relative order.",
+          "test": "A grade like A++ is accreditation; a rank like 7th is ranking.",
+          "common_error": "Saying NIRF accredits institutions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Match UGC Act section with content: 2(f)–recognition, 3–deemed universities, 12B–grants."
+            },
+            {
+              "angle": "Match HECI vertical with function: HEGC–funding, GEC–standards."
+            },
+            {
+              "angle": "Statement set: 'NIRF is conducted by NAAC' is false; it is run by the Ministry of Education."
+            },
+            {
+              "angle": "Match office with role: Visitor–President, Chancellor–Governor in State universities."
+            },
+            {
+              "angle": "Assertion–reason: Parliament sets higher-education standards because of Union List Entry 66."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

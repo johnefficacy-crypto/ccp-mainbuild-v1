@@ -1,0 +1,269 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cdp-math-place-in-curriculum",
+  "title": "Place of mathematics in the curriculum",
+  "subject": "child-development-pedagogy",
+  "topic_ref": {
+    "topic_name": "Pedagogy of Mathematics",
+    "topic_id": "f5d613e3-6d6e-451b-93fa-5e30ec74d81f",
+    "microtopic_id": "cf2477b5-d38a-4c5c-89cc-c62cc3ccf8da",
+    "microtopic_name": "Place of Mathematics in Curriculum"
+  },
+  "exams": [
+    "national-ctet-central-teacher-eligibility-test"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "CTET Information Bulletin: syllabus for Child Development and Pedagogy (CBSE)",
+    "National Curriculum Framework 2005 (NCERT)",
+    "NCERT, Position Paper of the National Focus Group on Teaching of Mathematics (2006)",
+    "National Education Policy 2020 (Ministry of Education)"
+  ],
+  "one_line": "NCF 2005 wants school mathematics that every child can enjoy and use: children talk about mathematics, pose and solve problems, see its structure and its links to daily life, instead of fearing it.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "vision",
+      "prompt": "Name two parts of NCF 2005's vision for school mathematics.",
+      "answer": "Children learn to enjoy mathematics, and see mathematics as something to talk about, communicate and discuss.",
+      "section_key": "vision"
+    },
+    {
+      "key": "problems",
+      "prompt": "What four problems did the NCF 2005 maths position paper identify?",
+      "answer": "Fear and failure in a majority of children; a disappointing curriculum; crude assessment; inadequate teacher preparation and support.",
+      "section_key": "problems"
+    },
+    {
+      "key": "for-all",
+      "prompt": "Why is mathematics compulsory to Class 10?",
+      "answer": "It is a basic tool for daily life and further study; since the Kothari Commission it is part of general education for all.",
+      "section_key": "vision"
+    },
+    {
+      "key": "correlation",
+      "prompt": "What is correlation in curriculum?",
+      "answer": "Linking mathematics with other subjects and with life, such as graphs in social science or measurement in science.",
+      "section_key": "links"
+    },
+    {
+      "key": "nep",
+      "prompt": "What does NEP 2020 add to mathematics in school?",
+      "answer": "Focus on foundational numeracy, mathematical and computational thinking, puzzles and games, and coding from the middle stage.",
+      "section_key": "vision"
+    },
+    {
+      "key": "ambitious",
+      "prompt": "What is an ambitious mathematics curriculum per NCF 2005?",
+      "answer": "One that pursues the higher aim of mathematical thinking, not only procedural skills.",
+      "section_key": "vision"
+    },
+    {
+      "key": "coherent",
+      "prompt": "What does a 'coherent' curriculum mean?",
+      "answer": "Concepts linked and built logically across classes and topics, not as unrelated pieces.",
+      "section_key": "vision"
+    }
+  ],
+  "sections": [
+    {
+      "key": "vision",
+      "title": "NCF 2005's vision",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **Position Paper on Teaching of Mathematics** (NCF 2005) sets a vision in which children:"
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "learn to **enjoy** mathematics rather than fear it;"
+            },
+            {
+              "text": "learn **important** mathematics: more than formulas and mechanical procedures;"
+            },
+            {
+              "text": "see mathematics as something to **talk about**, to communicate, to discuss and to work on together;"
+            },
+            {
+              "text": "**pose and solve** meaningful problems;"
+            },
+            {
+              "text": "use **abstractions** to perceive relationships and structure;"
+            },
+            {
+              "text": "understand the **basic structure** of mathematics; and"
+            },
+            {
+              "text": "the teacher **engages every child** in class."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "It describes a curriculum that is **ambitious** (seeks the higher aim), **coherent** (links methods and concepts) and **important** (worth learning)."
+        }
+      ]
+    },
+    {
+      "key": "problems",
+      "title": "The problems it identified",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Problem",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Fear and failure",
+              "A majority of children have a sense of fear and failure in mathematics"
+            ],
+            [
+              "Disappointing curriculum",
+              "Fails both talented and non-participating children"
+            ],
+            [
+              "Crude assessment",
+              "Tests reward mechanical computation and recall"
+            ],
+            [
+              "Inadequate teacher preparation",
+              "Teachers lack support for conceptual teaching"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "links",
+      "title": "Links across the curriculum and with life",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Subject",
+            "Mathematics used"
+          ],
+          "rows": [
+            [
+              "EVS and science",
+              "Measurement, data, graphs, ratios"
+            ],
+            [
+              "Social science",
+              "Maps, scales, timelines, population data"
+            ],
+            [
+              "Languages",
+              "Reading and writing problems; logical connectives"
+            ],
+            [
+              "Art and craft",
+              "Symmetry, patterns, rangoli, shapes"
+            ],
+            [
+              "Daily life",
+              "Money, time, shopping, cooking, travel"
+            ]
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Correlation",
+            "definition": "Linking mathematics with other subjects and daily life."
+          },
+          "b": {
+            "term": "Integration",
+            "definition": "Merging subjects into a single theme or area without separate boundaries."
+          },
+          "difference": "Correlation links separate subjects; integration merges them.",
+          "test": "Are subjects still taught separately but connected? Then correlation.",
+          "common_error": "Calling occasional real-life examples an integrated curriculum."
+        }
+      ]
+    },
+    {
+      "key": "now",
+      "title": "Current policy",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**NEP 2020** makes foundational numeracy by Grade 3 a national priority, asks for **mathematical and computational thinking** through puzzles and games, and introduces **coding** from the middle stage. **NCF-SE 2023** continues the shift from procedures to understanding and reasoning."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A school allots extra maths periods for drilling sums because results are poor. Which response matches NCF 2005?",
+          "steps": [
+            "Poor results usually come from fear and rote teaching, not too little drill.",
+            "More drill deepens fear.",
+            "Use games, talk, real problems and concrete materials so children understand and enjoy maths."
+          ],
+          "answer": "Change the approach to understanding and enjoyment, not more drill."
+        }
+      ]
+    },
+    {
+      "key": "faq",
+      "title": "Common doubts",
+      "blocks": [
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Does NCF 2005 want less mathematics?",
+              "a": "No. It wants more important mathematics, taught for understanding, with fewer mechanical exercises."
+            },
+            {
+              "q": "What is 'mathematical communication'?",
+              "a": "Children explaining their methods, listening to others, and using words, diagrams and symbols to share ideas."
+            },
+            {
+              "q": "Why is enjoyment stressed?",
+              "a": "Fear blocks learning; children who enjoy maths persist and take on harder problems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "teacher",
+      "title": "What the teacher does",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "To give mathematics its proper place, the teacher plans lessons around **problems and puzzles**, lets children **discuss methods**, connects topics to **other subjects** and to daily life, and assesses **reasoning** as well as answers. She treats every child as capable of mathematical thinking and avoids sorting the class into 'maths people' and others."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "NCF 2005 vision: children enjoy maths and talk about it; trap 'children memorise formulae'."
+            },
+            {
+              "angle": "Problems named: fear and failure, disappointing curriculum, crude assessment, inadequate teacher preparation."
+            },
+            {
+              "angle": "Correlation example: using graphs in social science."
+            },
+            {
+              "angle": "Response to poor results: change approach; trap 'more drill'."
+            },
+            {
+              "angle": "NEP 2020: computational thinking, coding from middle stage."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

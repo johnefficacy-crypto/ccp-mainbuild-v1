@@ -1,0 +1,273 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "cost-mlo-labour-turnover-causes-measurement",
+  "title": "Labour turnover: causes and measurement",
+  "subject": "costing",
+  "topic_ref": {
+    "topic_name": "Material, Labour & Overheads",
+    "topic_id": "67cb7ce3-a61f-4d91-87cb-13cefcd02efc",
+    "microtopic_id": "8fb8f286-0b96-4b9d-9710-5b47fb5895b4",
+    "microtopic_name": "Labour turnover — causes and measurement"
+  },
+  "exams": [
+    "sebi-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "ICAI Study Material, Cost and Management Accounting (Intermediate)",
+    "CIMA Official Terminology"
+  ],
+  "one_line": "Labour turnover is the rate at which workers leave and are replaced in a period, measured by the separation, replacement or flux method against the average workforce; its costs are preventive or replacement costs.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "definition",
+      "prompt": "Define labour turnover.",
+      "answer": "The rate of change in the workforce of an organisation during a period.",
+      "section_key": "measure"
+    },
+    {
+      "key": "separation",
+      "prompt": "Give the separation method formula.",
+      "answer": "Number of separations ÷ average number of workers × 100.",
+      "section_key": "measure"
+    },
+    {
+      "key": "replacement",
+      "prompt": "Give the replacement method formula.",
+      "answer": "Number of workers replaced ÷ average number of workers × 100.",
+      "section_key": "measure"
+    },
+    {
+      "key": "flux",
+      "prompt": "Give the flux method formula.",
+      "answer": "(Separations + accessions) ÷ average number of workers × 100.",
+      "section_key": "measure"
+    },
+    {
+      "key": "average",
+      "prompt": "How is the average number of workers found?",
+      "answer": "(Opening number + closing number) ÷ 2.",
+      "section_key": "measure"
+    },
+    {
+      "key": "costs",
+      "prompt": "Name the two classes of labour turnover cost.",
+      "answer": "Preventive costs and replacement costs.",
+      "section_key": "costs"
+    },
+    {
+      "key": "avoidable",
+      "prompt": "Give two avoidable causes.",
+      "answer": "Low wages, poor working conditions, bad supervision, lack of promotion prospects.",
+      "section_key": "causes"
+    }
+  ],
+  "sections": [
+    {
+      "key": "measure",
+      "title": "Measurement",
+      "blocks": [
+        {
+          "type": "formula",
+          "label": "Separation method",
+          "latex": "\\frac{\\text{Separations (left + discharged)}}{\\text{Average number of workers}}\\times 100"
+        },
+        {
+          "type": "formula",
+          "label": "Replacement method",
+          "latex": "\\frac{\\text{Number of workers replaced}}{\\text{Average number of workers}}\\times 100"
+        },
+        {
+          "type": "formula",
+          "label": "Flux method",
+          "latex": "\\frac{\\text{Separations} + \\text{Accessions}}{\\text{Average number of workers}}\\times 100"
+        },
+        {
+          "type": "paragraph",
+          "text": "**Accessions** are all workers who joined: replacements plus new recruits for expansion. Some texts apply the flux method with **replacements only**; use the form the question indicates. Recruits taken on for expansion are not counted under the replacement method."
+        },
+        {
+          "type": "worked_example",
+          "prompt": "At the start of the year a factory had 380 workers and at the end 420. During the year 16 left and 4 were discharged; 15 were engaged as replacements and 45 for an expansion scheme. Compute labour turnover by each method.",
+          "steps": [
+            "Average workers = (380 + 420) ÷ 2 = 400. Check: 380 − 20 + 60 = 420.",
+            "Separation = 20 ÷ 400 = 5%.",
+            "Replacement = 15 ÷ 400 = 3.75%.",
+            "Flux = (20 + 60) ÷ 400 = 20%; with replacements only, (20 + 15) ÷ 400 = 8.75%."
+          ],
+          "answer": "Separation 5%; replacement 3.75%; flux 20% (or 8.75% counting replacements only)."
+        },
+        {
+          "type": "paragraph",
+          "text": "For a period shorter than a year, the rate can be **annualised**: rate × 365 ÷ days in the period."
+        }
+      ]
+    },
+    {
+      "key": "causes",
+      "title": "Causes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type",
+            "Causes"
+          ],
+          "rows": [
+            [
+              "Personal",
+              "Better job elsewhere, marriage, ill health, family reasons, dislike of the job or place, retirement"
+            ],
+            [
+              "Unavoidable",
+              "Seasonal work, shortage of materials or power, closure of a line, discharge for inefficiency or misconduct, death"
+            ],
+            [
+              "Avoidable",
+              "Low wages, poor working conditions, long hours, bad relations with supervisors, no promotion or training, weak welfare and grievance systems"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Management can act only on **avoidable** causes, so analysis of exit interviews by cause matters more than the overall rate."
+        }
+      ]
+    },
+    {
+      "key": "costs",
+      "title": "Costs and effects",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Cost",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "Preventive costs",
+              "Incurred to keep workers satisfied and stop them leaving",
+              "Welfare, medical and housing schemes, pensions, good personnel administration"
+            ],
+            [
+              "Replacement costs",
+              "Arise because workers have left",
+              "Recruitment and selection, training, lower output and more scrap from new hands, overtime, tool breakage, accidents"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Effects",
+              "text": "Broken flow of production, lower productivity during learning, more wastage and defectives, higher overhead per unit, lower morale."
+            },
+            {
+              "label": "Trade-off",
+              "text": "Spending more on prevention lowers replacement cost; the aim is the lowest total."
+            },
+            {
+              "label": "Treatment in cost accounts",
+              "text": "Normal turnover cost is a factory overhead, apportioned by number of workers; cost due to abnormal causes goes to the costing profit and loss account."
+            }
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "Because of turnover a firm lost 4,000 productive hours while posts were vacant and 1,000 hours of output from trainees. Contribution is ₹60 an hour. Recruitment cost ₹45,000 and training ₹55,000. Find the cost of labour turnover.",
+          "steps": [
+            "Contribution lost = 5,000 hours × 60 = ₹3,00,000.",
+            "Recruitment and training = ₹1,00,000."
+          ],
+          "answer": "Cost of labour turnover = ₹4,00,000, most of it profit forgone and not visible in the accounts."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Separation method",
+            "definition": "Counts workers who left or were discharged."
+          },
+          "b": {
+            "term": "Replacement method",
+            "definition": "Counts workers engaged to fill vacancies; excludes expansion recruits."
+          },
+          "difference": "One counts leavers; the other counts those hired in their place.",
+          "test": "Expansion hiring affects flux, not replacement.",
+          "common_error": "Dividing by the closing workforce."
+        }
+      ]
+    },
+    {
+      "key": "control",
+      "title": "Reducing turnover",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "Fair wages and incentive schemes."
+            },
+            {
+              "text": "Sound selection and placement: the right person in the right job."
+            },
+            {
+              "text": "Training and clear promotion paths."
+            },
+            {
+              "text": "Good working conditions, safety and welfare."
+            },
+            {
+              "text": "Grievance procedure and worker participation."
+            },
+            {
+              "text": "Exit interviews and a personnel department that tracks causes."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "A firm should also compare its rate with the **industry average** and with its own past rates, department by department: a high rate confined to one shop usually points to its supervision or conditions, not to pay."
+        },
+        {
+          "type": "faq",
+          "items": [
+            {
+              "q": "Is zero labour turnover the goal?",
+              "a": "No. Some turnover brings in new skills and removes poor performers. The aim is to keep it low and to eliminate avoidable separations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Separation method: separations ÷ average workers × 100."
+            },
+            {
+              "angle": "Flux method uses separations plus accessions (or replacements)."
+            },
+            {
+              "angle": "Training cost of new workers is a replacement cost."
+            },
+            {
+              "angle": "Welfare expenditure is a preventive cost."
+            },
+            {
+              "angle": "Low wages are an avoidable cause of labour turnover."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

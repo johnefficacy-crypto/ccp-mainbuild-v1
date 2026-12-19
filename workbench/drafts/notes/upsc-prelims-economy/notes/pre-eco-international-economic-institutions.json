@@ -1,0 +1,407 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "pre-eco-international-economic-institutions",
+  "title": "International economic institutions: IMF, World Bank Group, ADB, AIIB, NDB",
+  "subject": "upsc-cse-prelims-gs",
+  "topic_ref": {
+    "topic_name": "Economy and Social Development",
+    "topic_id": "0a59e611-b272-475c-aa0c-24d41818a13a",
+    "microtopic_id": "faae405c-380a-493e-b12d-aff5f9409b89",
+    "microtopic_name": "International economic institutions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IMF Articles of Agreement; IBRD Articles of Agreement",
+    "Agreement Establishing the Asian Development Bank, 1966; AIIB Articles of Agreement, 2015",
+    "Agreement on the New Development Bank (Fortaleza, 2014)",
+    "Department of Economic Affairs, annual report (multilateral institutions)"
+  ],
+  "one_line": "The IMF and the IBRD came out of the 1944 Bretton Woods conference; the World Bank Group has five arms, of which India is a member of four, not of ICSID.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "bw",
+      "prompt": "Which institutions were born at Bretton Woods?",
+      "answer": "The IMF and the IBRD (World Bank), at the July 1944 conference in New Hampshire, USA.",
+      "section_key": "bw"
+    },
+    {
+      "key": "wbg",
+      "prompt": "Name the five World Bank Group institutions.",
+      "answer": "IBRD, IDA, IFC, MIGA and ICSID.",
+      "section_key": "wbg"
+    },
+    {
+      "key": "icsid",
+      "prompt": "Of which World Bank Group body is India not a member?",
+      "answer": "ICSID, the International Centre for Settlement of Investment Disputes.",
+      "section_key": "wbg"
+    },
+    {
+      "key": "quota",
+      "prompt": "What does an IMF quota determine?",
+      "answer": "A member's subscription, its voting power and its access to IMF financing.",
+      "section_key": "bw"
+    },
+    {
+      "key": "ndb",
+      "prompt": "Where is the New Development Bank based and who founded it?",
+      "answer": "Shanghai; founded by the BRICS countries under the 2014 Fortaleza agreement, operational 2015.",
+      "section_key": "regional"
+    },
+    {
+      "key": "aiib",
+      "prompt": "Where is the AIIB based and what is India's position?",
+      "answer": "Beijing; India is the second-largest shareholder after China.",
+      "section_key": "regional"
+    },
+    {
+      "key": "adb",
+      "prompt": "When was the ADB founded and where?",
+      "answer": "1966; Manila, Philippines. Japan and the United States are the largest shareholders.",
+      "section_key": "regional"
+    }
+  ],
+  "sections": [
+    {
+      "key": "context",
+      "title": "Three layers",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Global economic governance has a monetary institution (the **IMF**), development lenders (the **World Bank Group** and regional banks), and a trade body (the **WTO**, covered in the trade note). Around them sit standard-setters and forums such as the **BIS**, **FSB**, **FATF**, **OECD** and the **G20**. Prelims questions test founding year, headquarters, membership quirks and which body publishes which report."
+        }
+      ]
+    },
+    {
+      "key": "bw",
+      "title": "International Monetary Fund",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Point",
+            "Detail"
+          ],
+          "rows": [
+            [
+              "Founded",
+              "Bretton Woods, July 1944; Articles in force December 1945; operations 1947; Washington, D.C."
+            ],
+            [
+              "Purpose",
+              "Exchange stability, balance-of-payments support, surveillance of members' policies"
+            ],
+            [
+              "Quota",
+              "Based on GDP, openness, variability and reserves; paid 25% in reserve assets; decides votes and borrowing access"
+            ],
+            [
+              "SDR",
+              "Reserve asset created in 1969; valued on a basket of five currencies; not a currency"
+            ],
+            [
+              "Lending windows",
+              "Stand-By Arrangement; Extended Fund Facility; Rapid Financing Instrument; concessional loans through the Poverty Reduction and Growth Trust"
+            ],
+            [
+              "Governance",
+              "Board of Governors (India's Governor is the Finance Minister; the RBI Governor is Alternate); 25-member Executive Board; Managing Director by convention a European"
+            ],
+            [
+              "Reports",
+              "World Economic Outlook; Global Financial Stability Report; Fiscal Monitor"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "imf-members",
+              "claim": "IMF membership",
+              "value": "191 members (Liechtenstein joined in October 2024)",
+              "as_of": "2024-10-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Monetary Fund"
+            },
+            {
+              "key": "imf-india-quota",
+              "claim": "India's IMF quota share",
+              "value": "About 2.75%, the eighth largest; a 50% general quota increase approved in 2023 awaits effectiveness",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Monetary Fund"
+            },
+            {
+              "key": "imf-md",
+              "claim": "Managing Director of the IMF",
+              "value": "Kristalina Georgieva (second term from October 2024)",
+              "as_of": "2024-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "International Monetary Fund"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "wbg",
+      "title": "World Bank Group",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Institution",
+            "Year",
+            "Role",
+            "India"
+          ],
+          "rows": [
+            [
+              "**IBRD**",
+              "1944",
+              "Loans to middle-income and creditworthy poorer countries",
+              "Founder member"
+            ],
+            [
+              "**IFC**",
+              "1956",
+              "Lends to and invests in the private sector",
+              "Member"
+            ],
+            [
+              "**IDA**",
+              "1960",
+              "Interest-free credits and grants to the poorest countries",
+              "Member; graduated from IDA borrowing in 2014"
+            ],
+            [
+              "**ICSID**",
+              "1966",
+              "Arbitration of investor-State disputes",
+              "**Not a member**"
+            ],
+            [
+              "**MIGA**",
+              "1988",
+              "Political risk insurance for investors",
+              "Member"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "text": "'**World Bank**' strictly means IBRD + IDA. Headquarters: Washington, D.C. The President is by convention a US nominee."
+            },
+            {
+              "text": "A country must join the **IMF** before it can join the IBRD."
+            },
+            {
+              "text": "Reports: World Development Report; Global Economic Prospects; International Debt Report; Poverty, Prosperity and Planet Report. *Doing Business* was discontinued in 2021 and replaced by **B-READY**."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "wb-president",
+              "claim": "President of the World Bank Group",
+              "value": "Ajay Banga, since 2 June 2023 (five-year term)",
+              "as_of": "2023-06-02",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "World Bank Group"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "regional",
+      "title": "Regional and new development banks",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Bank",
+            "Founded; seat",
+            "Remember"
+          ],
+          "rows": [
+            [
+              "**Asian Development Bank**",
+              "1966; Manila",
+              "Japan and the US are the largest shareholders; the President has always been Japanese; India is a founding member"
+            ],
+            [
+              "**AIIB**",
+              "2016; Beijing",
+              "China holds the largest vote share, with an effective veto on major decisions; India second; over 100 members, many outside Asia"
+            ],
+            [
+              "**New Development Bank**",
+              "2015; Shanghai",
+              "BRICS founders with equal shares; K.V. Kamath first President; new members include Bangladesh, the UAE, Egypt and Algeria"
+            ],
+            [
+              "BRICS Contingent Reserve Arrangement",
+              "2014 treaty",
+              "US$100 billion pool for short-term balance-of-payments pressure"
+            ],
+            [
+              "EBRD",
+              "1991; London",
+              "India joined in 2018"
+            ],
+            [
+              "African Development Bank",
+              "1964; Abidjan",
+              "India is a non-regional member"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ndb-members",
+              "claim": "New Development Bank: leadership and reach",
+              "value": "President Dilma Rousseff (re-elected 2025); members beyond BRICS: Bangladesh, UAE, Egypt, Algeria",
+              "as_of": "2025-07-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "New Development Bank"
+            },
+            {
+              "key": "aiib-president",
+              "claim": "President of the AIIB",
+              "value": "Zou Jiayi, from January 2026, succeeding Jin Liqun",
+              "as_of": "2026-01-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-15",
+              "institution": "Asian Infrastructure Investment Bank"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "others",
+      "title": "Other bodies and their reports",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Body",
+            "Seat",
+            "Known for"
+          ],
+          "rows": [
+            [
+              "Bank for International Settlements (1930)",
+              "Basel",
+              "Bank of central banks; hosts the Basel Committee"
+            ],
+            [
+              "Financial Stability Board (2009)",
+              "Basel",
+              "G20 body monitoring the global financial system"
+            ],
+            [
+              "Financial Action Task Force (1989)",
+              "Paris",
+              "Anti-money-laundering standards; grey and black lists; India a member since 2010"
+            ],
+            [
+              "OECD (1961)",
+              "Paris",
+              "Club of mostly rich economies; India is a key partner, not a member; BEPS project"
+            ],
+            [
+              "UNCTAD (1964)",
+              "Geneva",
+              "World Investment Report; Trade and Development Report"
+            ],
+            [
+              "World Economic Forum",
+              "Cologny, Geneva",
+              "Global Competitiveness, Gender Gap and Global Risks reports; a foundation, not an inter-governmental body"
+            ],
+            [
+              "G20 (1999; leaders since 2008)",
+              "No secretariat",
+              "India's presidency 2023 admitted the African Union"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "apply",
+      "title": "Applying it",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Consider the following: (1) India is a member of ICSID. (2) IDA lends to the private sector in developing countries. (3) The New Development Bank is headquartered in Shanghai. How many are correct?",
+          "steps": [
+            "Statement 1: India has not signed the ICSID Convention. Incorrect.",
+            "Statement 2: that is the IFC; IDA gives concessional credit to governments of the poorest countries. Incorrect.",
+            "Statement 3: Shanghai, with regional offices including GIFT City. Correct.",
+            "Count: one."
+          ],
+          "answer": "Only one statement is correct (statement 3)."
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "IBRD",
+            "definition": "Lends at near-market rates to middle-income countries; raises money by selling bonds."
+          },
+          "b": {
+            "term": "IDA",
+            "definition": "Gives interest-free or very cheap long-term credit to the poorest countries; funded by donors."
+          },
+          "difference": "Market-based loans versus concessional 'soft' loans.",
+          "test": "The phrase 'soft loan window' means IDA.",
+          "common_error": "Saying India still borrows from IDA."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Pair-matching report to publisher: World Economic Outlook with IMF, World Development Report with World Bank, World Investment Report with UNCTAD, Global Risks Report with WEF."
+            },
+            {
+              "angle": "Pair-matching bank to headquarters: ADB with Manila, AIIB with Beijing, NDB with Shanghai, EBRD with London. Trap: swapping AIIB and NDB."
+            },
+            {
+              "angle": "Statement set on the World Bank Group: five institutions; India is in four. Trap: 'India is a member of all five'."
+            },
+            {
+              "angle": "Statement set on the AIIB: more than 100 members, including European countries; India second-largest shareholder; the US and Japan are not members."
+            },
+            {
+              "angle": "Statement set on IMF quotas: decide votes and access; SDR is not a currency. Trap: 'each member has one vote'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

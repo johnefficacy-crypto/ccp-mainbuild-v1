@@ -1,0 +1,294 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "fin-pay-account-aggregator-framework",
+  "title": "Account Aggregator framework",
+  "subject": "finance",
+  "topic_ref": {
+    "topic_name": "Payments, Fintech & Digital Finance",
+    "topic_id": "b3ed1a9b-ca7e-4c8a-9558-c773e62e9fa4",
+    "microtopic_id": "eab5fa38-2696-4ec6-ac94-9da924086f92",
+    "microtopic_name": "Account Aggregator framework"
+  },
+  "exams": [
+    "ifsca-grade-a"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "RBI Master Direction, Non-Banking Financial Company - Account Aggregator (Reserve Bank) Directions, 2016",
+    "NITI Aayog, Data Empowerment and Protection Architecture (DEPA), draft for discussion, August 2020",
+    "ReBIT technical specifications for the Account Aggregator ecosystem"
+  ],
+  "one_line": "An Account Aggregator is an RBI-licensed NBFC that moves a customer's financial data from a provider to a user only on the customer's consent, and cannot read, store or sell that data.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "what",
+      "prompt": "What kind of entity is an Account Aggregator?",
+      "answer": "An NBFC licensed by RBI (NBFC-AA) to provide consent-based retrieval and transfer of financial information.",
+      "section_key": "what"
+    },
+    {
+      "key": "nof",
+      "prompt": "What minimum net owned funds must an NBFC-AA have?",
+      "answer": "₹2 crore.",
+      "section_key": "rules"
+    },
+    {
+      "key": "fip",
+      "prompt": "What is a Financial Information Provider?",
+      "answer": "The institution holding the customer's data: a bank, NBFC, mutual fund, insurer, pension fund or GSTN.",
+      "section_key": "what"
+    },
+    {
+      "key": "fiu",
+      "prompt": "What is a Financial Information User?",
+      "answer": "A regulated entity that receives the data to provide a service, such as a lender or adviser.",
+      "section_key": "what"
+    },
+    {
+      "key": "blind",
+      "prompt": "Why is an Account Aggregator called data-blind?",
+      "answer": "Data passes through it encrypted; it cannot view, store or use the data, only route it.",
+      "section_key": "rules"
+    },
+    {
+      "key": "live",
+      "prompt": "When did the Account Aggregator ecosystem go live?",
+      "answer": "2 September 2021.",
+      "section_key": "what"
+    },
+    {
+      "key": "regulators",
+      "prompt": "Which regulators' entities take part?",
+      "answer": "RBI, SEBI, IRDAI and PFRDA, with GSTN under the Department of Revenue.",
+      "section_key": "what"
+    }
+  ],
+  "sections": [
+    {
+      "key": "what",
+      "title": "The idea",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A person's financial life is scattered across banks, mutual funds, insurers, pension accounts and tax systems. To prove income for a loan, the person had to collect paper statements or share passwords for 'screen scraping'. The **Account Aggregator (AA)** framework replaces this with a secure pipe controlled by the customer. RBI created the licence class **NBFC-AA** by Master Direction on **2 September 2016**, and the ecosystem went live on **2 September 2021** with a group of large banks."
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Role",
+            "Who",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "Customer",
+              "Individual or business",
+              "Gives, limits and revokes consent"
+            ],
+            [
+              "Financial Information Provider (FIP)",
+              "Banks, NBFCs, asset management companies and depositories, insurers, pension fund record-keepers, GSTN",
+              "Holds the data and releases it on valid consent"
+            ],
+            [
+              "Account Aggregator",
+              "NBFC-AA licensed by RBI",
+              "Collects consent and carries encrypted data from FIP to FIU"
+            ],
+            [
+              "Financial Information User (FIU)",
+              "Entities regulated by RBI, SEBI, IRDAI or PFRDA",
+              "Receives the data to offer loans, advice, insurance or wealth services"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The framework is the first application of the **Data Empowerment and Protection Architecture (DEPA)**, the consent layer of India Stack. The four financial regulators agreed on it through the FSDC."
+        }
+      ]
+    },
+    {
+      "key": "rules",
+      "title": "Rules for an NBFC-AA",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Business",
+              "text": "Only account aggregation. It cannot lend, take deposits, or support transactions in financial assets."
+            },
+            {
+              "label": "Capital",
+              "text": "Minimum **net owned funds of ₹2 crore**; leverage ratio not above **seven**."
+            },
+            {
+              "label": "Data-blind",
+              "text": "Information flows **end-to-end encrypted** from FIP to FIU. The AA cannot decrypt, store or process it, and never asks for the customer's banking passwords."
+            },
+            {
+              "label": "Consent first",
+              "text": "No data moves without the customer's explicit **electronic consent**, given through the AA's app or site."
+            },
+            {
+              "label": "Customer rights",
+              "text": "The customer can link or delink accounts, see a log of consents, and revoke consent at any time."
+            },
+            {
+              "label": "Pricing",
+              "text": "A board-approved, published pricing policy; typically the FIU pays."
+            },
+            {
+              "label": "Grievance",
+              "text": "A redress mechanism with defined timelines; the RBI ombudsman scheme applies."
+            },
+            {
+              "label": "Technology",
+              "text": "Open APIs to specifications published by **ReBIT**, RBI's technology arm, so every AA, FIP and FIU can talk to each other."
+            },
+            {
+              "label": "Industry body",
+              "text": "**Sahamati**, a not-for-profit collective, coordinates the ecosystem's participants."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "consent",
+      "title": "The consent artefact",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Consent is not a blanket permission. It is a machine-readable, digitally signed **consent artefact** that must state:"
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Identity of the customer",
+              "AA handle of the customer"
+            ],
+            [
+              "Nature of information",
+              "Savings account statements, last 12 months"
+            ],
+            [
+              "Purpose",
+              "Underwriting a personal loan"
+            ],
+            [
+              "Recipient",
+              "Named FIU"
+            ],
+            [
+              "Data life and frequency",
+              "One-time fetch, or monthly for one year for monitoring"
+            ],
+            [
+              "Consent creation and expiry dates",
+              "Valid for 30 days"
+            ],
+            [
+              "Signature",
+              "Digital signature of the AA; consent log kept"
+            ]
+          ]
+        },
+        {
+          "type": "worked_example",
+          "prompt": "A small trader applies to an NBFC for a ₹5 lakh loan. Trace the flow of consent and data through the Account Aggregator framework, and say what the AA can see.",
+          "steps": [
+            "The NBFC (FIU) sends a consent request through an AA, naming the data it wants: current account statements and GST returns for 12 months, for loan underwriting, as a one-time fetch.",
+            "The trader opens the AA app, selects the bank accounts and GSTIN to share, and approves. The AA creates a signed consent artefact.",
+            "The AA presents the artefact to the bank and GSTN (FIPs). Each verifies it and sends the data encrypted with the FIU's key.",
+            "The AA relays the encrypted data to the NBFC, which decrypts it and runs its credit model. The decision takes minutes.",
+            "The AA saw only the consent details and encrypted packets, not balances or transactions. The trader can revoke consent, after which no new data can be fetched."
+          ],
+          "answer": "FIU requests, customer consents on the AA, FIPs release encrypted data, FIU decrypts. The AA sees no financial data."
+        }
+      ]
+    },
+    {
+      "key": "uses",
+      "title": "Uses and limits",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Credit",
+              "text": "Cash-flow based lending to small businesses and thin-file borrowers who lack collateral or a credit history; quicker, cheaper underwriting."
+            },
+            {
+              "label": "Wealth and insurance",
+              "text": "A consolidated view of deposits, mutual funds, shares, insurance and pension for advice and personal finance management."
+            },
+            {
+              "label": "Monitoring",
+              "text": "With periodic consent, a lender can watch a borrower's account for early warning."
+            },
+            {
+              "label": "Not a credit bureau",
+              "text": "An AA holds no data and gives no score. Credit information companies hold repayment histories under their own Act."
+            },
+            {
+              "label": "Not a payment system",
+              "text": "No money moves through an AA."
+            },
+            {
+              "label": "Risks",
+              "text": "Consent fatigue, over-broad consent requests by FIUs, and data use beyond the stated purpose; the Digital Personal Data Protection Act, 2023 adds purpose limitation and penalties."
+            }
+          ]
+        },
+        {
+          "type": "confusion_pair",
+          "a": {
+            "term": "Account Aggregator",
+            "definition": "Consent manager that transfers the customer's own financial data between institutions; stores nothing."
+          },
+          "b": {
+            "term": "Credit information company",
+            "definition": "Holds lenders' reports on borrowers' repayment history and issues credit scores."
+          },
+          "difference": "An AA carries current data on the customer's instruction; a bureau stores history supplied by lenders.",
+          "test": "'Consent artefact' or 'FIP/FIU' means AA; 'credit score' means a credit information company.",
+          "common_error": "Saying an Account Aggregator can view or analyse the data. It is data-blind."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Licence category of an Account Aggregator: NBFC-AA, regulated by RBI."
+            },
+            {
+              "angle": "Minimum net owned funds of an NBFC-AA: ₹2 crore."
+            },
+            {
+              "angle": "Entity that holds the customer's data: Financial Information Provider."
+            },
+            {
+              "angle": "Feature that prevents the AA from seeing data: end-to-end encryption (data-blind)."
+            },
+            {
+              "angle": "Architecture of which AA is the first application: DEPA."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
