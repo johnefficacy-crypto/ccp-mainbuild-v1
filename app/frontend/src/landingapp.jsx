@@ -6,6 +6,7 @@ import { useAuth } from "./lib/authContext";
 import { SUBSCRIPTIONS_ENABLED } from "./shared/config/env";
 import { FREE_FEATURES, PRO_FEATURES } from "./shared/billing/planCatalog";
 import useProPlans from "./shared/billing/useProPlans";
+import { yearlySavingsFromPlans } from "./shared/billing/yearlySavings";
 import {
   LogoMark,
   FloatCalendar, FloatBook, FloatClock,
@@ -492,10 +493,13 @@ function Pricing() {
   const auth = useAuth();
   const navigate = useNavigate();
   const { plans: proPlans } = useProPlans();
+  const savings = yearlySavingsFromPlans(proPlans);
   const cards = [
     { name: "Free", prices: [{ amt: "₹0", per: "" }], bullets: FREE_FEATURES,
       cta: "Start free", to: auth.isAuthed ? "/app" : "/signup" },
-    { name: "Pro", prices: proPlans.map((p) => ({ amt: p.price, per: "for " + p.term })), bullets: PRO_FEATURES,
+    { name: "Pro", prices: proPlans.map((p) => ({ amt: p.price, per: "for " + p.term,
+        savings: p.code === "pro_annual" ? savings : null })), bullets: PRO_FEATURES,
+      note: "1-month free trial",
       cta: "See Pro", featured: true, to: guestSafe("/app/pricing", auth.isAuthed) },
   ];
   return (
@@ -512,8 +516,20 @@ function Pricing() {
                  style={{ transitionDelay: (i * 100 + 100) + "ms" }} data-testid={"landing-plan-" + p.name.toLowerCase()}>
               <div className="pname">{p.name}</div>
               {p.prices.map((pr) => (
-                <div className="ppr" key={pr.amt + pr.per}><span className="amt">{pr.amt}</span><span className="per">{pr.per}</span></div>
+                <React.Fragment key={pr.amt + pr.per}>
+                  <div className="ppr">
+                    {pr.savings ? <s className="per" data-testid="landing-yearly-full">{pr.savings.fullPrice}</s> : null}
+                    <span className="amt">{pr.amt}</span><span className="per">{pr.per}</span>
+                  </div>
+                  {pr.savings ? (
+                    <div className="psave">
+                      <span className="psave-badge" data-testid="landing-yearly-badge">{pr.savings.badge}</span>
+                      <span className="per" data-testid="landing-yearly-per-month">{pr.savings.perMonth}</span>
+                    </div>
+                  ) : null}
+                </React.Fragment>
               ))}
+              {p.note ? <div className="pnote" data-testid="landing-plan-trial">{p.note}</div> : null}
               <ul>{p.bullets.map((b) => <li key={b}>{b}</li>)}</ul>
               <div className="pcta">
                 <button className={"btn " + (p.featured ? "btn-primary" : "btn-secondary")} style={{ width: "100%" }}

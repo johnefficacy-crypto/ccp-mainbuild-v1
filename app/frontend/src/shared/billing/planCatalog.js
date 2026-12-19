@@ -54,3 +54,11 @@ export function proPlansFrom(plans) {
     };
   });
 }
+
+// "18 January 2027", in IST — the one date format for plan and trial dates.
+export function formatPlanDate(value) {
+  if (!value) return "";
+  const d = new Date(value);
+  if (Number.isNaN(d.getTime())) return "";
+  return d.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
+}

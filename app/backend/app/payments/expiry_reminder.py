@@ -23,6 +23,7 @@ logger = logging.getLogger("career_copilot.payments.expiry_reminder")
 ALERT_TYPE = "subscription_expiring"
 WINDOW = timedelta(days=3)
 LINK = "/app/pricing"
+TRIAL_TITLE = "Your free trial ends in 3 days"
 
 
 def send_expiry_reminders(sb: Any, now: datetime | None = None) -> dict[str, Any]:
@@ -31,7 +32,7 @@ def send_expiry_reminders(sb: Any, now: datetime | None = None) -> dict[str, Any
     now = now or datetime.now(timezone.utc)
     rows = (
         sb.table("user_subscriptions")
-        .select("id,user_id,current_period_end,status")
+        .select("*")
         .eq("status", "active")
         .gt("current_period_end", now.isoformat())
         .lte("current_period_end", (now + WINDOW).isoformat())
@@ -55,6 +56,20 @@ def send_expiry_reminders(sb: Any, now: datetime | None = None) -> dict[str, Any
             skipped += 1
             continue
         stamp = now.isoformat()
+        ends_on = end.astimezone(IST).strftime('%d %b %Y')
+        if row.get("is_trial"):
+            # PRO-OFFER-1: the trial row's end never moves, so this fires once.
+            title = TRIAL_TITLE
+            body = (
+                f"Your free Pro trial ends on {ends_on}. Nothing is charged. "
+                "Choose a plan to keep Pro; the days left on your trial are kept."
+            )
+        else:
+            title = "Your Pro plan ends soon"
+            body = (
+                f"Pro ends on {ends_on}. "
+                "Renew to keep unlimited practice and mocks; renewing early adds to your remaining days."
+            )
         sb.table("notification_alerts").upsert(
             {
                 "user_id": row["user_id"],
@@ -63,11 +78,8 @@ def send_expiry_reminders(sb: Any, now: datetime | None = None) -> dict[str, Any
                 "is_read": False,
                 "sent_at": stamp,
                 "generated_at": stamp,
-                "title": "Your Pro plan ends soon",
-                "body": (
-                    f"Pro ends on {end.astimezone(IST).strftime('%d %b %Y')}. "
-                    "Renew to keep unlimited practice and mocks; renewing early adds to your remaining days."
-                ),
+                "title": title,
+                "body": body,
                 "source": "subscriptions",
                 "source_stage": ALERT_TYPE,
                 "dedupe_key": dedupe_key,

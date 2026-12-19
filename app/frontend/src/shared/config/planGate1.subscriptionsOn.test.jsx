@@ -184,7 +184,9 @@ test("landing shows Free / Pro with API prices, and the old tiers are gone", asy
   expect(pro).toContain("₹299");
   expect(pro).toContain("for 30 days");
   expect(pro).toContain("for 365 days");
-  expect(pricing.textContent).not.toMatch(/Study Plan|Mentor|₹999|trial/);
+  // PRO-OFFER-1: the Pro card now names the free trial.
+  expect(pricing.textContent).not.toMatch(/Study Plan|Mentor|₹999/);
+  expect(pro).toContain("1-month free trial");
   expect(container.querySelector("#faq").textContent).toContain("Pro removes those limits");
 });
 

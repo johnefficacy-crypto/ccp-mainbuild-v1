@@ -2,12 +2,18 @@ import React, { useEffect, useRef, useState } from "react";
 import PropTypes from "prop-types";
 import { Link, useLocation } from "react-router-dom";
 import { formatResetsAt, onPlanLimit, planLimitCopy } from "../../lib/planLimit";
+import useTrial, { TRIAL_CTA, TRIAL_NOTE } from "./useTrial";
 
 // PLAN-GATE-1: what a learner sees when the free plan runs out — what ran
 // out, when it comes back, and the way to Pro. `inline` renders a card in the
 // page; otherwise it is a dialog.
+//
+// PRO-OFFER-1: a learner who can still take the free trial is offered that
+// first. Starting it closes the prompt and shows a toast; the refused action
+// is not retried.
 export default function UpgradePrompt({ detail, inline = false, onClose }) {
   const closeRef = useRef(null);
+  const trial = useTrial({ onStarted: onClose });
   const { title, body } = planLimitCopy(detail);
   const resets = formatResetsAt(detail?.resets_at);
 
@@ -34,8 +40,24 @@ export default function UpgradePrompt({ detail, inline = false, onClose }) {
         </p>
       ) : null}
       <div className="mt-4 flex flex-wrap gap-2">
-        <Link to="/app/pricing" className="btn btn-primary" data-testid="upgrade-prompt-cta" onClick={onClose}>
-          See Pro
+        {trial.eligible ? (
+          <button
+            type="button"
+            className="btn btn-primary"
+            disabled={trial.busy}
+            onClick={trial.start}
+            data-testid="upgrade-prompt-trial"
+          >
+            {TRIAL_CTA}
+          </button>
+        ) : null}
+        <Link
+          to="/app/pricing"
+          className={trial.eligible ? "btn btn-ghost" : "btn btn-primary"}
+          data-testid="upgrade-prompt-cta"
+          onClick={onClose}
+        >
+          {trial.eligible ? "See plans" : "See Pro"}
         </Link>
         {!inline ? (
           <button type="button" ref={closeRef} className="btn btn-ghost" onClick={onClose} data-testid="upgrade-prompt-close">
@@ -43,6 +65,11 @@ export default function UpgradePrompt({ detail, inline = false, onClose }) {
           </button>
         ) : null}
       </div>
+      {trial.eligible ? (
+        <p className="text-xs text-muted-foreground mt-2" data-testid="upgrade-prompt-trial-note">
+          {TRIAL_NOTE}
+        </p>
+      ) : null}
     </>
   );
 

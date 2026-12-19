@@ -27,6 +27,16 @@ export const PRO_PLANS = [
   { label: "365 days", price: "₹3,000", days: 365 },
 ];
 
+// PRO-OFFER-1: the free Pro trial (Terms, section 6).
+export const FREE_TRIAL_DAYS = 30;
+export const FREE_TRIAL_TERMS = [
+  `You can try Pro free for ${FREE_TRIAL_DAYS} days. The trial starts only when you choose to start it.`,
+  "One free trial per account and per phone number.",
+  "We do not ask for or collect any payment details for the trial.",
+  "The trial ends automatically, without any charge. You keep your account and move to the Free plan unless you buy Pro.",
+  "We may end a trial that is being abused, for example by creating several accounts to repeat it.",
+];
+
 export const REFUND_WINDOW_DAYS = 7;
 export const REFUND_MAX_MOCKS_STARTED = 2; // refundable only if FEWER than this many mocks were started
 export const REFUND_PROCESSING = "5–7 working days";
