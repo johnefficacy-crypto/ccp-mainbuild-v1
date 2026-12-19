@@ -120,27 +120,29 @@ def _ctx(*, eng=False, topics=()):
     return srp.InventoryContext(eng_available=eng, available_topic_ids=tuple(topics))
 
 
-def test_english_family_emits_writing_and_pyq():
+def test_english_family_emits_writing_and_practice():
+    # TOPIC-ROUTE-1: "Practice" (interactive_practice) replaced "Topic PYQ practice".
     modes = srp.resolve_subject_modes(
         slug="english-language", subject_group="verbal",
         ctx=_ctx(eng=True, topics=["t-1"]),
     )
     types = [m["type"] for m in modes]
-    assert types == ["english_writing", "error_lab", "topic_pyq", "mock_section"]
-    assert next(m for m in modes if m["type"] == "topic_pyq")["target_topic_id"] == "t-1"
+    assert types == ["english_writing", "error_lab", "interactive_practice", "mock_section"]
+    assert next(m for m in modes if m["type"] == "interactive_practice")["target_topic_id"] == "t-1"
 
 
-def test_reasoning_family_emits_topic_and_timed_practice():
-    # GQR-R10: reasoning surfaces topic PYQ + timed practice, both server_launch, both
-    # targeting the weakest projected topic. Added via policy wiring, no subjects.py branch.
+def test_reasoning_family_emits_one_practice_entry():
+    # TOPIC-ROUTE-1: one "Practice" entry replaces topic PYQ + timed practice on the
+    # hub; timed_practice stays a wired (launchable) Reasoning mode.
     modes = srp.resolve_subject_modes(
         slug="general-intelligence-reasoning", subject_group="reasoning",
         ctx=_ctx(topics=["t-7"]),
     )
     server_modes = [m for m in modes if m["route_type"] == "server_launch"]
-    assert [m["type"] for m in server_modes] == ["topic_pyq", "timed_practice"]
+    assert [m["type"] for m in server_modes] == ["interactive_practice"]
     assert all(m["target_topic_id"] == "t-7" for m in server_modes)
     assert srp.is_wired_mode("timed_practice") is True
+    assert "timed_practice" in srp.SUBJECT_RUNTIME_POLICIES["reasoning"].wired_runtime_modes
 
 
 def test_reasoning_timed_practice_hidden_without_projected_topics():
@@ -149,12 +151,12 @@ def test_reasoning_timed_practice_hidden_without_projected_topics():
     ) == []
 
 
-def test_quant_family_emits_pyq_and_calculation_gym():
+def test_quant_family_emits_practice_and_calculation_gym():
     modes = srp.resolve_subject_modes(
         slug="quantitative-aptitude", subject_group="numerical",
         ctx=_ctx(eng=True, topics=["t-9"]),  # eng signal present but Quant policy omits writing
     )
-    assert [m["type"] for m in modes] == ["topic_pyq", "mock_section", "calculation_gym"]
+    assert [m["type"] for m in modes] == ["interactive_practice", "mock_section", "calculation_gym"]
 
 
 def test_quant_calculation_gym_does_not_require_projected_topics():
@@ -197,7 +199,7 @@ def test_weakest_topic_selection_is_preserved():
         error_topics=frozenset({"t-a"}),
     )
     modes = srp.resolve_subject_modes(slug="quantitative-aptitude", subject_group="numerical", ctx=ctx)
-    assert next(m for m in modes if m["type"] == "topic_pyq")["target_topic_id"] == "t-c"
+    assert next(m for m in modes if m["type"] == "interactive_practice")["target_topic_id"] == "t-c"
 
 
 # ── Planner resolver delegates by family (finding 2) ───────────────────────

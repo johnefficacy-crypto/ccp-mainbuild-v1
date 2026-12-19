@@ -276,16 +276,12 @@
     }
   ],
   "practice": {
-    "kind": "topic_mock",
-    "start": {
-      "exam_id": "11111111-1111-1111-1111-111111111111",
-      "exam_phase_id": "ph-1",
+    "kind": "pyq_topic",
+    "launch": {
       "mode": "topic",
-      "section_id": "sec-fin",
-      "topic_ids": [
-        "aaaaaaaa-0000-0000-0000-000000000002"
-      ],
-      "question_count": 10
+      "target_id": "aaaaaaaa-0000-0000-0000-000000000002",
+      "exam_id": "11111111-1111-1111-1111-111111111111",
+      "limit": 200
     }
   }
 }

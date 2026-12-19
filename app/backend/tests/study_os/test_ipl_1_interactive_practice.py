@@ -2,8 +2,9 @@
 
 Covers:
   * registry: the mode is wired for exactly the english, quant and reasoning
-    families, with a launch handler, and its hub emitter adds nothing;
-  * hub inventory unchanged for every family (snapshot of emitted types);
+    families, with a launch handler;
+  * hub inventory per family (snapshot of emitted types; TOPIC-ROUTE-1 switched
+    the "Practice" entry on);
   * launch: 422 on a bad ``presentation_mode``; default ``practise``; the value
     and the runtime marker frozen into ``template_snapshot``;
     ``stimulus_set_key`` frozen for a PYQ stimulus row and an authored
@@ -79,26 +80,29 @@ _FULL_CTX = srp.InventoryContext(
     error_topics=frozenset({"t-b"}),
 )
 
-# Hub inventory per family before IPL-1, for a context where every mode is
-# eligible. Adding interactive_practice must not change any of these.
+# Hub inventory per family, for a context where every mode is eligible.
+# TOPIC-ROUTE-1 switched the hub on: English, Quant and Reasoning show one
+# "Practice" (interactive_practice) entry in place of topic_pyq / timed_practice;
+# GA and the generic policy are unchanged.
 _HUB_SNAPSHOT = {
-    srp.FAMILY_ENGLISH: ["english_writing", "error_lab", "topic_pyq", "mock_section"],
-    srp.FAMILY_QUANT: ["topic_pyq", "mock_section", "calculation_gym"],
-    srp.FAMILY_REASONING: ["topic_pyq", "mock_section", "timed_practice"],
+    srp.FAMILY_ENGLISH: ["english_writing", "error_lab", "interactive_practice", "mock_section"],
+    srp.FAMILY_QUANT: ["interactive_practice", "mock_section", "calculation_gym"],
+    srp.FAMILY_REASONING: ["interactive_practice", "mock_section"],
     srp.FAMILY_GENERAL_AWARENESS: ["weekly_current_affairs"],
     None: ["english_writing", "error_lab", "topic_pyq", "mock_section"],
 }
 
 
 @pytest.mark.parametrize("family", list(_HUB_SNAPSHOT))
-def test_hub_inventory_unchanged_for_every_family(family):
+def test_hub_inventory_for_every_family(family):
     entries = srp.policy_for_family(family).inventory_resolver(_FULL_CTX)
     assert [e["type"] for e in entries] == _HUB_SNAPSHOT[family]
-    assert all(e.get("launch_mode") != "interactive_practice" for e in entries)
 
 
-def test_emitter_offers_nothing_yet():
-    assert srp._MODE_EMITTERS[srp.MODE_INTERACTIVE_PRACTICE](_FULL_CTX) == []
+def test_emitter_targets_the_weakest_topic():
+    entries = srp._MODE_EMITTERS[srp.MODE_INTERACTIVE_PRACTICE](_FULL_CTX)
+    assert entries[0]["launch_mode"] == "interactive_practice"
+    assert entries[0]["target_topic_id"] == "t-a"
 
 
 # ── launch endpoint ──────────────────────────────────────────────────────────

@@ -216,11 +216,21 @@ WIRED_RUNTIME_MODES: dict[str, RuntimeModeAdapter] = {
     ),
     # IPL-1: topic practice through the same server-owned assembly as topic_pyq,
     # with a server-validated presentation_mode frozen into the attempt (IPL-a).
-    # Launchable now (English drills post it); its hub emitter is empty until the
-    # shared practice shell lands, so the hub is unchanged.
+    # TOPIC-ROUTE-1 (GAP-14): the hub's single "Practice" entry for English, Quant
+    # and Reasoning. The hub posts no presentation_mode, so the launch defaults to
+    # ``practise`` and the learner switches Learn / Practise / Timed in the IPL-3
+    # shell. It carries the "Mock section practice" companion that topic_pyq
+    # carried for those families.
     MODE_INTERACTIVE_PRACTICE: RuntimeModeAdapter(
         mode=MODE_INTERACTIVE_PRACTICE,
-        label="Interactive practice",
+        label="Practice",
+        companion_modes=(
+            {
+                "type": "mock_section", "label": "Mock section practice",
+                "target_topic_id": None, "route_type": "client_route",
+                "route": "/app/study/mocks",
+            },
+        ),
     ),
 }
 
@@ -281,9 +291,14 @@ def _emit_calculation_gym(ctx: InventoryContext) -> list[dict[str, Any]]:
 
 
 def _emit_interactive_practice(ctx: InventoryContext) -> list[dict[str, Any]]:
-    # IPL-1 wires the launch only. No hub entry until the shared practice shell
-    # (IPL-3) exists; until then the hub is visibly unchanged for every family.
-    return []
+    # TOPIC-ROUTE-1 (GAP-14): the IPL-3 shell exists, so the hub offers one
+    # "Practice" entry. Same eligibility and target as topic_pyq: the weakest topic
+    # among ``available_topic_ids``, which subjects.py resolves through
+    # ``practiceable_topic_ids`` (verified PYQ or published authored rows).
+    if not ctx.available_topic_ids:
+        return []
+    chosen = _weakest_available_topic(ctx)
+    return WIRED_RUNTIME_MODES[MODE_INTERACTIVE_PRACTICE].hub_entries(target_topic_id=str(chosen))
 
 
 # Per wired-mode signal resolver. Registering a runtime = adding an entry here + to a
@@ -342,7 +357,10 @@ class SubjectRuntimePolicy:
     """Runtime authority for one subject family (contract §2.2).
 
     ``supported_modes`` is the ordered, hub-exposed product vocabulary. ``wired_runtime_modes``
-    are the v1 runnable adapters (subset actually launchable now). ``inventory_resolver``
+    are the v1 runnable adapters (subset actually launchable now; the launch gate's
+    authority). ``hub_modes`` are the wired modes the hub offers, in order — a subset
+    of ``wired_runtime_modes`` (TOPIC-ROUTE-1: a mode can stay launchable without a
+    hub entry). ``inventory_resolver``
     and ``planner_resolver`` are the live callables consumed by ``subjects.py`` and
     ``planner.py`` respectively. The behavioural flags (``mastery_enabled`` etc.) are
     read by the attempt/mastery layers as the vertical PRs land — GA is always
@@ -353,6 +371,7 @@ class SubjectRuntimePolicy:
     subject_family: str
     supported_modes: tuple[str, ...]
     wired_runtime_modes: tuple[str, ...]
+    hub_modes: tuple[str, ...]
     attempt_kind: str
     mastery_enabled: bool
     correction_enabled: bool
@@ -365,16 +384,21 @@ def _policy(
     *, family: str, supported_modes: tuple[str, ...], wired_runtime_modes: tuple[str, ...],
     attempt_kind: str, mastery_enabled: bool, correction_enabled: bool, retry_policy: str,
     planner_resolver: Callable[..., dict[str, Any] | None],
+    hub_modes: tuple[str, ...] | None = None,
 ) -> SubjectRuntimePolicy:
+    hub = wired_runtime_modes if hub_modes is None else hub_modes
+    if not set(hub) <= set(wired_runtime_modes):
+        raise ValueError(f"{family}: hub_modes must be wired runtime modes")
     return SubjectRuntimePolicy(
         subject_family=family,
         supported_modes=supported_modes,
         wired_runtime_modes=wired_runtime_modes,
+        hub_modes=hub,
         attempt_kind=attempt_kind,
         mastery_enabled=mastery_enabled,
         correction_enabled=correction_enabled,
         retry_policy=retry_policy,
-        inventory_resolver=_make_inventory_resolver(wired_runtime_modes),
+        inventory_resolver=_make_inventory_resolver(hub),
         planner_resolver=planner_resolver,
     )
 
@@ -384,6 +408,9 @@ SUBJECT_RUNTIME_POLICIES: dict[str, SubjectRuntimePolicy] = {
         family=FAMILY_ENGLISH,
         supported_modes=("objective_practice", "english_writing_session"),
         wired_runtime_modes=(MODE_ENGLISH_WRITING, MODE_TOPIC_PYQ, MODE_INTERACTIVE_PRACTICE),
+        # TOPIC-ROUTE-1: "Practice" (interactive_practice) replaces "Topic PYQ
+        # practice" on the hub. topic_pyq stays wired (English drills fall back to it).
+        hub_modes=(MODE_ENGLISH_WRITING, MODE_INTERACTIVE_PRACTICE),
         attempt_kind="learning_session",
         mastery_enabled=True, correction_enabled=True, retry_policy="normal_srs",
         planner_resolver=_pyq_planner_resolver,
@@ -392,6 +419,7 @@ SUBJECT_RUNTIME_POLICIES: dict[str, SubjectRuntimePolicy] = {
         family=FAMILY_QUANT,
         supported_modes=("topic_practice", "timed_practice", "heuristic_drill", "calculation_gym"),
         wired_runtime_modes=(MODE_TOPIC_PYQ, MODE_CALCULATION_GYM, MODE_INTERACTIVE_PRACTICE),
+        hub_modes=(MODE_INTERACTIVE_PRACTICE, MODE_CALCULATION_GYM),
         attempt_kind="mock_attempt",
         mastery_enabled=True, correction_enabled=True, retry_policy="normal_srs",
         planner_resolver=_pyq_planner_resolver,
@@ -403,6 +431,10 @@ SUBJECT_RUNTIME_POLICIES: dict[str, SubjectRuntimePolicy] = {
         # runtime. reasoning_set (shared text/table stimulus sets) is the deferred
         # slice — it needs a stimulus-grouped selector, tracked as GQR-R10 set-runtime.
         wired_runtime_modes=(MODE_TOPIC_PYQ, MODE_TIMED_PRACTICE, MODE_INTERACTIVE_PRACTICE),
+        # TOPIC-ROUTE-1: one "Practice" entry replaces the topic PYQ and timed hub
+        # entries; timed is a presentation choice inside the IPL-3 shell. Both old
+        # modes stay wired launch modes.
+        hub_modes=(MODE_INTERACTIVE_PRACTICE,),
         attempt_kind="mock_attempt",
         mastery_enabled=True, correction_enabled=True, retry_policy="normal_srs",
         planner_resolver=_pyq_planner_resolver,
