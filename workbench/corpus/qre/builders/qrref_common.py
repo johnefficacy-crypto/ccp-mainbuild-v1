@@ -199,6 +199,7 @@ def _ix_write_interactions(self, out_path, old):
     """CNT-IPL-2 gates, in order: every record validates (CI2-c; a refused one is dropped and listed),
     then the items are byte-identical to the committed out/ JSON apart from metadata.interaction (CI2-b)."""
     Q = self.B.Q
+    self.ix.resolve(Q)
     ok, bad = validate_interactions(Q, self.ix.records)
     self.ix.plain += bad
     for q in Q:
@@ -389,7 +390,8 @@ class Interactions:
     """Per-batch record book: records, items left plain (with the reason), defects, scope counts."""
 
     def __init__(self):
-        self.records = {}          # qid -> record
+        self.records = {}          # qid -> record, or a callable(final question) -> (record | None, reason)
+        self.kinds = {}            # qid -> kind
         self.plain = []            # (unit, kind, reason)  unit = set id or item id
         self.defects = []          # (set id, solution count)
         self.scope = Counter()     # kind -> units considered
@@ -402,7 +404,20 @@ class Interactions:
             return False
         for qid in qids:
             self.records[qid] = record
+            self.kinds[qid] = kind
         return True
+
+    def resolve(self, questions):
+        """Turn deferred records (built from the final option order) into records or plain entries."""
+        by_id = {q["id"]: q for q in questions}
+        for qid, r in list(self.records.items()):
+            if callable(r):
+                rec, why = r(by_id[qid])
+                if rec is None:
+                    del self.records[qid]
+                    self.plain.append((qid, self.kinds[qid], why))
+                else:
+                    self.records[qid] = rec
 
     def defect(self, qids, kind, unit, count):
         self.scope[kind] += 1
@@ -514,3 +529,50 @@ def board_for_set(X, qids, unit, kind, geo, w, clues):
         X.ix.defect(qids, kind, unit, n)
         return False
     return X.ix.add(qids, kind, rec, None, unit)
+
+
+# ---------- statement/conclusion keys (SYL, INQ) ----------
+_ROMAN = ("I", "II", "III")
+
+
+def definite_set(key_text):
+    """The conclusions an option of the ``Just I holds`` family claims must hold (either-or partners
+    excluded: neither of them holds on its own). None for an option outside that family."""
+    t = key_text.strip().rstrip(".")
+    low = t.lower()
+    if low.startswith(("neither", "none")):
+        return set()
+    if low.startswith("both"):
+        return {"I", "II"}
+    if low.startswith("all of"):
+        return {"I", "II", "III"}
+    if low.startswith("either"):
+        return set()
+    if low.startswith("just "):
+        body = t[5:].rsplit(" hold", 1)[0]
+        body = body.split(" and either ")[0]
+        return {x.strip() for x in body.replace(" and ", ",").split(",") if x.strip() in _ROMAN}
+    return None
+
+
+def stem_block(stem, head):
+    """Lines of the block that follows ``head`` in a stem (up to the next blank line)."""
+    if head not in stem:
+        return None
+    out = []
+    for line in stem.split(head, 1)[1].lstrip("\n").split("\n"):
+        if not line.strip():
+            break
+        out.append(line.strip())
+    return out
+
+
+def numbered(lines):
+    """``I. text`` lines → [text, …] in order, or None."""
+    out = []
+    for i, line in enumerate(lines or []):
+        pre = f"{_ROMAN[i]}. " if i < len(_ROMAN) else None
+        if not pre or not line.startswith(pre):
+            return None
+        out.append(line[len(pre):])
+    return out or None
