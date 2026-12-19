@@ -1,0 +1,90 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2020
+  },
+  "source": {
+    "pdf_sha256": "44d7e5430a818afda392485b1fe98813c2c6d3eb7fee21151cb9198e52f8c9da",
+    "document_kind": "cutoff_notice",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2020 – General & Legal stream: cut-offs for online examination and last selected candidate",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2020-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2020-cutoff-notice.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-1-2020",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 150.56
+        },
+        "pwbd_2": {
+          "marks": 74.94
+        },
+        "general": {
+          "marks": 158.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 150.56,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "OBC 15.50 10.00 4.50 25.25 7.50 150.56"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 74.94,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "PwBD (Deaf & Hard of Hearing) 15.50 10.00 4.50 25.25 7.50 74.94"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 158.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Unreserved (SC, ST, EWS, UR, PwBD [OC, VI & ID/ MD]) 20.00 16.25 7.25 28.00 11.75 158.75"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-1-2020",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 161.69
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 161.69,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS, UR & PwBD) 20.00 16.25 7.25 28.00 11.75 19.25 N.A. 161.69"
+        }
+      ]
+    }
+  ]
+}

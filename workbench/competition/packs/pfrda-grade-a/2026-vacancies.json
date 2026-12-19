@@ -1,0 +1,272 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2026
+  },
+  "source": {
+    "pdf_sha256": "a744cf9e11ec0df7c1aa8d3b00cec54e71b73c00337145f9a35cc5e995f3f9ab",
+    "document_kind": "notification",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2026 – advertisement: number of posts",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2026-notification.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2026-notification.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "research-economics-statistics",
+      "name": "Research (Economics/Statistics)"
+    },
+    {
+      "stream_key": "actuarial",
+      "name": "Actuarial"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language (Rajbhasha)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "vacancy_total": 25,
+      "vacancy_by_category": {
+        "sc": 4,
+        "st": 2,
+        "obc": 7,
+        "ews": 3,
+        "general": 9,
+        "pwbd_1": 1,
+        "pwbd_2": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 25,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 7,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 9,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 7 3 9 1 (Blindness and Low Vision) 1 (Deaf and Hard of Hearing) 25"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "research-economics-statistics",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "sc": 1,
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Research 1 - - - 1 - 2 Master’s Degree"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Research 1 - - - 1 - 2 Master’s Degree"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Research 1 - - - 1 - 2 Master’s Degree"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "actuarial",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 2
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Actuary - - - - 2 - 2 Graduation"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Actuary - - - - 2 - 2 Graduation"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "(Rajbhasha) - - 1 - - - 1 Master’s Degree in Hindi"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "(Rajbhasha) - - 1 - - - 1 Master’s Degree in Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 30,
+      "vacancy_by_category": {
+        "sc": 5,
+        "st": 2,
+        "obc": 8,
+        "ews": 3,
+        "general": 12
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 30,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 5 2 8 3 12 2 30"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 5,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 5 2 8 3 12 2 30"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 5 2 8 3 12 2 30"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 8,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 5 2 8 3 12 2 30"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 5 2 8 3 12 2 30"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 12,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 5 2 8 3 12 2 30"
+        }
+      ]
+    }
+  ]
+}
