@@ -5,6 +5,8 @@ Endpoints
 Public / user:
     GET  /api/plans                   — list active plans (any visitor)
     GET  /api/subscriptions/me        — current user's active subscription
+    GET  /api/subscriptions/trial     — may the caller start the free trial?
+    POST /api/subscriptions/trial/start — start the 30-day free Pro trial
     GET  /api/payments/me             — current user's payment history
     POST /api/payments/order          — create Razorpay order for a plan
     POST /api/payments/verify         — verify checkout signature, activate sub
@@ -33,6 +35,9 @@ Notes
 * Renewal keeps one active row per user: the paid order's row becomes the
   active one, starting at ``max(now, end of the row it replaces)``, and the
   replaced row is marked ``expired``. A refund undoes exactly that.
+* PRO-OFFER-1: the free trial is an active row with ``is_trial=true`` and no
+  payment, so buying during a trial starts the paid period at the trial's end
+  and refunding that payment makes the trial row active again until its end.
 """
 from __future__ import annotations
 
@@ -55,8 +60,12 @@ from app.core.auth import (
 from app.core.config import get_settings
 from app.db.supabase_client import get_supabase_admin
 from app.payments import razorpay_client
-from app.payments import entitlement, plan_limits
-from app.payments.gate import require_subscriptions_enabled, subscriptions_enabled
+from app.payments import entitlement, plan_limits, trial
+from app.payments.gate import (
+    SUBSCRIPTIONS_DISABLED_DETAIL,
+    require_subscriptions_enabled,
+    subscriptions_enabled,
+)
 
 logger = logging.getLogger("career_copilot.api.payments")
 router = APIRouter()
@@ -469,12 +478,44 @@ def my_subscription(user: dict = Depends(get_current_user)):
         "tier": ent["tier"],
         "plan_code": ent["plan_code"],
         "period_end": ent["period_end"],
+        "is_trial": bool(ent.get("is_trial")),
         "enabled": enabled,
         "usage": plan_limits.usage_summary(user) if enabled else None,
         "tracked_exams_limit": plan_limits.TRACKED_EXAMS_CAP[ent["tier"]] if enabled else None,
         "active": active,
         "history": rows,
     }
+
+
+@router.get("/subscriptions/trial")
+def trial_eligibility(user: dict = Depends(get_current_user)):
+    """``{"eligible", "reason"}`` — whether the caller may start the free trial."""
+    try:
+        return trial.eligibility(user)
+    except Exception as exc:  # noqa: BLE001 — e.g. migration 351 not applied yet
+        logger.error("trial eligibility read failed for %s: %s", user.get("id"), exc)
+        return {"eligible": False, "reason": "disabled"}
+
+
+@router.post("/subscriptions/trial/start")
+def trial_start(user: dict = Depends(get_current_user)):
+    """Start the caller's 30-day free Pro trial. No payment, nothing charged.
+
+    Idempotent: a repeat call while the trial runs returns the same period.
+    503 ``subscriptions_disabled`` when switched off; 409
+    ``trial_not_eligible`` with the reason otherwise.
+    """
+    require_subscriptions_enabled()
+    try:
+        return trial.start(user)
+    except trial.TrialUnavailable:
+        raise HTTPException(status_code=503, detail=dict(SUBSCRIPTIONS_DISABLED_DETAIL))
+    except trial.TrialNotEligible as exc:
+        raise HTTPException(
+            status_code=409,
+            detail={"code": "trial_not_eligible", "reason": exc.reason,
+                    "message": "A free trial is not available for this account."},
+        )
 
 
 @router.get("/payments/me")

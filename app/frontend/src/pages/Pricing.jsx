@@ -5,8 +5,10 @@ import { api } from "../lib/api";
 import { useAuth } from "../lib/authContext";
 import useApiAction from "../lib/hooks/useApiAction";
 import { LEGAL_NAME } from "../shared/config/env";
-import { FREE_FEATURES, PRO_FEATURES, rupees } from "../shared/billing/planCatalog";
+import { FREE_FEATURES, PRO_FEATURES, formatPlanDate, rupees } from "../shared/billing/planCatalog";
 import useProPlans from "../shared/billing/useProPlans";
+import useTrial, { TRIAL_CTA, TRIAL_NOTE } from "../shared/billing/useTrial";
+import { yearlySavingsFromPlans } from "../shared/billing/yearlySavings";
 
 const RZP_SCRIPT = "https://checkout.razorpay.com/v1/checkout.js";
 
@@ -30,12 +32,7 @@ function paymentMessageFromError(err, fallback) {
   return fallback || "Something went wrong with payment. Please try again.";
 }
 
-export function formatDate(value) {
-  if (!value) return "";
-  const d = new Date(value);
-  if (Number.isNaN(d.getTime())) return "";
-  return d.toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric", timeZone: "Asia/Kolkata" });
-}
+export const formatDate = formatPlanDate;
 
 function FeatureList({ items }) {
   return (
@@ -66,6 +63,7 @@ async function openReceipt(paymentId) {
 function MyPlan({ subscription, payments, onRenew }) {
   const { run, busy } = useApiAction();
   const isPro = subscription?.tier === "pro";
+  const onTrial = isPro && Boolean(subscription?.is_trial);
   const receipts = (payments || []).filter((p) => PAID_STATUSES.has(p.status) && p.receipt_no);
   return (
     <section className="rounded-2xl border border-clay-200 bg-white p-6 space-y-4" data-testid="my-plan" aria-labelledby="my-plan-heading">
@@ -76,7 +74,7 @@ function MyPlan({ subscription, payments, onRenew }) {
             {isPro ? <ShieldCheck className="h-4 w-4 text-sage-700" aria-hidden="true" /> : null}
             {isPro ? (
               <span>
-                <span className="font-semibold">Pro</span> until{" "}
+                <span className="font-semibold">{onTrial ? "Pro (trial)" : "Pro"}</span> until{" "}
                 <span data-testid="my-plan-expiry">{formatDate(subscription.period_end)}</span>
               </span>
             ) : (
@@ -85,13 +83,15 @@ function MyPlan({ subscription, payments, onRenew }) {
           </p>
           {isPro ? (
             <p className="text-xs text-muted-foreground mt-1">
-              Pro does not renew by itself. Renewing early adds to the days you have left.
+              {onTrial
+                ? "Your free trial ends by itself and nothing is charged. If you buy a plan now, it starts when the trial ends."
+                : "Pro does not renew by itself. Renewing early adds to the days you have left."}
             </p>
           ) : null}
         </div>
         {isPro ? (
           <button type="button" className="btn btn-secondary" onClick={onRenew} data-testid="my-plan-renew">
-            Renew
+            {onTrial ? "Choose a plan" : "Renew"}
           </button>
         ) : null}
       </div>
@@ -127,7 +127,7 @@ function MyPlan({ subscription, payments, onRenew }) {
   );
 }
 MyPlan.propTypes = {
-  subscription: PropTypes.shape({ tier: PropTypes.string, period_end: PropTypes.string }),
+  subscription: PropTypes.shape({ tier: PropTypes.string, period_end: PropTypes.string, is_trial: PropTypes.bool }),
   payments: PropTypes.arrayOf(PropTypes.object),
   onRenew: PropTypes.func.isRequired,
 };
@@ -156,6 +156,9 @@ export default function Pricing() {
   }, [loadAccount]);
 
   const isPro = subscription?.tier === "pro";
+  const onTrial = isPro && Boolean(subscription?.is_trial);
+  const trial = useTrial({ enabled: Boolean(user), onStarted: loadAccount });
+  const savings = yearlySavingsFromPlans(plans);
 
   async function buy(plan) {
     setBusyId(plan.id);
@@ -250,17 +253,58 @@ export default function Pricing() {
             ) : null}
           </div>
           <FeatureList items={PRO_FEATURES} />
+          {trial.eligible ? (
+            <div className="rounded-xl border border-dusk-700 bg-[#F5EDE0] p-4 flex flex-col gap-2" data-testid="pricing-trial">
+              <button
+                type="button"
+                className="btn btn-primary"
+                disabled={trial.busy || busyId !== null}
+                onClick={trial.start}
+                data-testid="pricing-trial-start"
+              >
+                {TRIAL_CTA}
+              </button>
+              <p className="text-sm text-muted-foreground">{TRIAL_NOTE}</p>
+            </div>
+          ) : null}
+          {onTrial ? (
+            <div className="rounded-xl border border-clay-200 bg-[#F5EDE0] p-4 flex flex-wrap items-center justify-between gap-2" data-testid="pricing-trial-active">
+              <span className="text-sm font-semibold">Pro trial · ends {formatDate(subscription.period_end)}</span>
+              <button
+                type="button"
+                className="btn btn-primary"
+                data-testid="pricing-trial-keep"
+                onClick={() => document.getElementById("pro-plan-list")?.scrollIntoView({ behavior: "smooth", block: "center" })}
+              >
+                Keep Pro — choose a plan
+              </button>
+            </div>
+          ) : null}
           {plans.length > 0 ? (
-            <div className="mt-auto grid gap-3 sm:grid-cols-2">
+            <div className="mt-auto grid gap-3 sm:grid-cols-2" id="pro-plan-list">
               {plans.map((plan) => (
                 <div key={plan.code} className="rounded-xl border border-clay-200 p-4 flex flex-col gap-2" data-testid={`pricing-plan-${plan.code}`}>
-                  <div className="flex items-baseline gap-1.5">
+                  <div className="flex flex-wrap items-baseline gap-1.5">
+                    {plan.code === "pro_annual" && savings ? (
+                      <s className="text-sm text-muted-foreground" data-testid="pricing-yearly-full">
+                        <span className="sr-only">12 months at the monthly price: </span>
+                        {savings.fullPrice}
+                      </s>
+                    ) : null}
                     <span className="font-heading text-3xl font-semibold">{plan.price}</span>
                     <span className="text-sm text-muted-foreground">for {plan.term}</span>
                   </div>
+                  {plan.code === "pro_annual" && savings ? (
+                    <div className="flex flex-wrap items-center gap-2 text-xs">
+                      <span className="rounded-full bg-sage-100 text-sage-700 font-semibold px-2 py-0.5" data-testid="pricing-yearly-badge">
+                        {savings.badge}
+                      </span>
+                      <span className="text-muted-foreground" data-testid="pricing-yearly-per-month">{savings.perMonth}</span>
+                    </div>
+                  ) : null}
                   <button
                     type="button"
-                    className="btn btn-primary"
+                    className={trial.eligible ? "btn btn-ghost mt-auto" : "btn btn-primary mt-auto"}
                     disabled={busyId !== null}
                     onClick={() => (user ? buy(plan) : window.location.assign("/login?next=/app/pricing"))}
                     data-testid={`pricing-buy-${plan.code}`}

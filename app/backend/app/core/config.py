@@ -32,6 +32,12 @@ class Settings:
     # Marketplace and mentor payments stay on PAYMENTS_ENABLED.
     SUBSCRIPTIONS_ENABLED: bool = os.getenv("SUBSCRIPTIONS_ENABLED", "").lower() == "true"
 
+    # PRO-OFFER-1: secret key for hashing a phone number before it is stored
+    # as a free-trial claim (trial_claims.phone_hash). A long random value.
+    # Unset = the free trial is not offered. Changing it later would let
+    # every phone claim a second trial.
+    TRIAL_PHONE_PEPPER: str = os.getenv("TRIAL_PHONE_PEPPER", "")
+
     # Seller identity printed on payment receipts (an unregistered individual;
     # no GST is charged or shown).
     LEGAL_NAME: str = os.getenv("LEGAL_NAME", "")

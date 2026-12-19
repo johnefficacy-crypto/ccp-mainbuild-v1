@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import LegalLayout, { Bullets, ContactEmail, Section } from "../../features/legal/LegalLayout";
-import { LEGAL_PATHS, PRO_PLANS, TRADING_NAME, legalIdentity } from "../../features/legal/legalContent";
+import { FREE_TRIAL_TERMS, LEGAL_PATHS, PRO_PLANS, TRADING_NAME, legalIdentity } from "../../features/legal/legalContent";
 
 export default function TermsOfService() {
   const id = legalIdentity();
@@ -78,6 +78,10 @@ export default function TermsOfService() {
             "Pro unlocks the paid study features described on the Pricing page at the time you buy. Eligibility checks, deadline tracking and the community stay free.",
           ]}
         />
+        <div data-testid="terms-free-trial">
+          <h3 className="font-semibold mt-4">Free trial</h3>
+          <Bullets items={FREE_TRIAL_TERMS} />
+        </div>
         <p>
           Refunds follow our <Link to={LEGAL_PATHS.refund} className="link-under">Refund &amp; Cancellation Policy</Link>.
         </p>

@@ -188,7 +188,7 @@ def test_forged_user_metadata_plan_gives_free(sb):
     )
     user = builder(forged, {"sub": UID, "user_metadata": {"plan": "pro"}})
     assert "plan" not in user
-    assert entitlement.get_entitlement(UID) == {"tier": "free", "plan_code": None, "period_end": None}
+    assert entitlement.get_entitlement(UID) == {"tier": "free", "plan_code": None, "period_end": None, "is_trial": False}
 
 
 def test_notes_list_ignores_forged_plan_on_user_dict(sb):

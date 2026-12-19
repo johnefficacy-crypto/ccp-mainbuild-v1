@@ -24,7 +24,7 @@ logger = logging.getLogger("career_copilot.payments.entitlement")
 
 CACHE_TTL_SECONDS = 60.0
 
-FREE: dict[str, Any] = {"tier": "free", "plan_code": None, "period_end": None}
+FREE: dict[str, Any] = {"tier": "free", "plan_code": None, "period_end": None, "is_trial": False}
 
 _cache: dict[str, tuple[float, dict[str, Any]]] = {}
 _lock = threading.Lock()
@@ -48,7 +48,7 @@ def _read(user_id: str) -> dict[str, Any]:
     sb = get_supabase_admin()
     rows = (
         sb.table("user_subscriptions")
-        .select("id,plan_id,status,current_period_end")
+        .select("*")  # "*" so is_trial is optional until migration 351 is applied
         .eq("user_id", user_id)
         .eq("status", "active")
         .execute()
@@ -77,7 +77,8 @@ def _read(user_id: str) -> dict[str, Any]:
         plan_code = plans[0].get("plan_code") if plans else None
     except Exception as exc:  # noqa: BLE001 — the plan label is cosmetic
         logger.warning("entitlement plan_code lookup failed for %s: %s", user_id, exc)
-    return {"tier": "pro", "plan_code": plan_code, "period_end": end.isoformat()}
+    return {"tier": "pro", "plan_code": plan_code, "period_end": end.isoformat(),
+            "is_trial": bool(row.get("is_trial"))}
 
 
 def get_entitlement(user_id: str | None) -> dict[str, Any]:
