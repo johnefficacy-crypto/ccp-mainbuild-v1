@@ -8,7 +8,7 @@ Calibrated (pattern / difficulty only) against the reasoning reference books.
 import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import itertools, math, random  # noqa: E402
-from qrref_common import GirBatch  # noqa: E402
+from qrref_common import GirBatch, direction_record  # noqa: E402
 
 X = GirBatch("DIR")
 REL = "reas-direction-of-one-point-relative-to-another-783ac0e9"
@@ -571,4 +571,5 @@ rel_items()
 path_items()
 pyt_items()
 two_items()
+X.ix.per_question("direction_plot", direction_record)  # CNT-IPL-2: one-walker items
 X.finish()

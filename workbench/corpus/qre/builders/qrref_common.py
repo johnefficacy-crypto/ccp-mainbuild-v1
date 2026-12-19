@@ -823,3 +823,112 @@ def family_record(kin, names, statements, x, y, world=None):
             return None, f"key {key!r} is outside the board's relation vocabulary (side or generation qualifier)"
         return rec, None
     return build
+
+
+# ---------- direction_plot records from the GIR-D stem forms ----------
+_COMPASS = {"north": "N", "east": "E", "south": "S", "west": "W", "north-east": "NE", "north-west": "NW",
+            "south-east": "SE", "south-west": "SW"}
+_OPP = {"N": "S", "S": "N", "E": "W", "W": "E", "NE": "SW", "SW": "NE", "NW": "SE", "SE": "NW"}
+_WALK = re.compile(r"^([A-Z][a-z]+) starts from a point facing ([a-z-]+) and walks (\d+) m((?:,(?: then)? turns (?:right|left) and walks \d+ m)*)\. ")
+_LEG = re.compile(r"turns (right|left) and walks (\d+) m")
+_LEGS2 = re.compile(r"^([A-Z][a-z]+) walks (\d+) m towards the ([a-z]+) and then (\d+) m towards the ([a-z]+)\. ")
+_REL = re.compile(r"([A-Z]) is (\d+) m ([a-z]+) of ([A-Z])\.")
+_CODED = re.compile(r"'P (\S+) Q' means P is to the ([a-z]+) of Q")
+
+
+def _dir_tail(text):
+    m = re.search(r"\b(north-east|north-west|south-east|south-west|north|south|east|west)\b", text.lower())
+    return _COMPASS[m.group(1)] if m else None
+
+
+def _first_int(text):
+    m = re.search(r"\d+(?:\.\d+)?", text)
+    return float(m.group(0)) if m else None
+
+
+def direction_record(q):
+    stem = q["stem"]
+    opts = q.get("options") or []
+    key = next((o["text"] for o in opts if o["is_correct"]), None)
+    if " start from the same point." in stem or "'s starting point." in stem:
+        return None, "two walkers: the board plots one path"
+    if "walks some distance" in stem:
+        return None, "a leg of unknown length is the question: the board needs every distance"
+    if "shadow" in stem:
+        return None, "shadow item: no walk to plot"
+    if "renamed" in stem:
+        return None, "answer is given in renamed directions, not on the board's compass"
+    moves, start, question = None, None, None
+    m = _WALK.match(stem)
+    if m:
+        start = _COMPASS.get(m.group(2))
+        moves = [{"dir": start, "distance": int(m.group(3))}] + \
+            [{"turn": t, "distance": int(d)} for t, d in _LEG.findall(m.group(4))]
+        question = stem[m.end():]
+    m2 = _LEGS2.match(stem)
+    if m2:
+        moves = [{"dir": _COMPASS[m2.group(3)], "distance": int(m2.group(2))},
+                 {"dir": _COMPASS[m2.group(5)], "distance": int(m2.group(4))}]
+        question = stem[m2.end():]
+    if moves is None:
+        rels = _REL.findall(stem)
+        coded = dict(_CODED.findall(stem))
+        if coded:
+            rels = [(a, d, coded[s], b) for a, s, b, d in re.findall(r"([A-Z]) (\S+) ([A-Z]) \((\d+) m\)", stem)
+                    if s in coded]
+        tm = re.search(r"(?:direction is|direction is) ([A-Z]) (?:with respect to|from) ([A-Z])\?", stem)
+        if not rels or not tm:
+            return None, "turns without walking: nothing to plot" if " turns " in stem else "could not read a walk"
+        target, ref = tm.group(1), tm.group(2)
+        edges = {}
+        for a, d, w, b in rels:
+            if w not in _COMPASS:
+                return None, f"direction word {w!r}"
+            edges.setdefault(b, []).append((a, _COMPASS[w], int(d)))
+            edges.setdefault(a, []).append((b, _OPP[_COMPASS[w]], int(d)))
+        path, seen, todo = {ref: []}, {ref}, [ref]
+        while todo:
+            cur = todo.pop(0)
+            for nxt, w, d in edges.get(cur, []):
+                if nxt not in seen:
+                    seen.add(nxt)
+                    path[nxt] = path[cur] + [{"dir": w, "distance": d, "text": f"{cur} → {nxt}"}]
+                    todo.append(nxt)
+        if target not in path:
+            return None, "the two points are not linked by the statements"
+        moves, question = path[target], stem[tm.start():]
+    if len(moves) > 10:
+        return None, f"{len(moves)} legs (board limit 10)"
+    load_interaction_meta()
+    boards = __import__("sys").modules["app.study_os.interaction_boards"]
+    x, y = boards.plot(start, moves)
+    d = round((x * x + y * y) ** 0.5, 6)
+    bearing = boards.bearing(x, y)
+    rec = {"kind": "direction_plot", "start_facing": start, "moves": moves,
+           "answer": {"x": x, "y": y, "distance": d, "direction": bearing}}
+    if key is None:  # TITA: the plot only
+        return rec, None
+    ql = question.lower()
+    heading = None
+    if start:
+        h = boards.DIRS.index(start)
+        for mv in moves[1:]:
+            h = (h + boards.TURNS[mv["turn"]]) % 8
+        heading = boards.DIRS[h]
+    if "facing now" in ql:
+        if _dir_tail(key) != heading:
+            return None, "final heading does not match the key"
+        return rec, None
+    num, word = _first_int(key), _dir_tail(key)
+    if "reach the starting point" in ql:
+        ok = num is not None and abs(num - d) <= 0.01 and word == _OPP.get(bearing)
+        rec["asks"] = "distance"
+    elif num is not None:
+        ok = abs(num - d) <= 0.01 and (word is None or word == bearing)
+        rec["asks"] = "distance"
+    else:
+        ok = word == bearing
+        rec["asks"] = "direction"
+    if not ok:
+        return None, f"plot ({x}, {y}) does not match the key {key!r}"
+    return rec, None
