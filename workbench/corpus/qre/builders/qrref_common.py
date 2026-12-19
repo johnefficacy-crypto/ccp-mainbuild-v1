@@ -457,13 +457,13 @@ def _clue_list(clues):
 
 def seating_record(geo, w, clues):
     """board_seating for a Line(row) / RowMix / Circle world, or (None, reason)."""
-    from gira_engine import P, F
+    from gira_engine import P, F as FACING
     from gira_geo import Line, RowMix, Circle
     names = list(geo.names)
     seats = {names[e]: w[P][e] + 1 for e in range(geo.n)}
     facing = None
     if isinstance(geo, RowMix):
-        layout, facing = "linear_one_side", {names[e]: ("north" if w[F][e] == 0 else "south") for e in range(geo.n)}
+        layout, facing = "linear_one_side", {names[e]: ("north" if w[FACING][e] == 0 else "south") for e in range(geo.n)}
     elif isinstance(geo, Line):
         if geo.kind != "row":
             return None, f"a {geo.kind} order is a grid, not a seating board"
@@ -665,7 +665,7 @@ def syllogism_record(q):
         return None, f"{len(terms)} terms (board limit 4)"
     if any(t not in terms for p in co for t in (p["a"], p["b"])):
         return None, "a conclusion uses a term outside the statements"
-    IM = load_interaction_meta()
+    load_interaction_meta()
     boards = __import__("sys").modules["app.study_os.interaction_boards"]
     rec = {"kind": "syllogism", "statements": st, "conclusions": co}
     verdicts = boards._syllogism_verdicts(boards._syllogism_key(rec))
@@ -775,23 +775,23 @@ def family_record(kin, names, statements, x, y, world=None):
     relation to equal the key."""
     def build(q):
         slot = dict(names)
-        name_of = {s: n for n, s in slot.items()}
+        name_of = {s: nm for nm, s in slot.items()}
         if world is not None:
             G = world
         else:  # a gender the statements fix, directly or through a couple (same in every consistent world)
             ws = kin.worlds()
             G = {p: (ws[0][p] if ws and all(w[p] == ws[0][p] for w in ws) else None) for p in kin.g}
         parents, spouses, seen = [], [], set()
-        for n, s in slot.items():
+        for nm, s in slot.items():
             if s in kin.pc:
                 for p in sorted(kin.cp[kin.pc[s]]):
                     if p in name_of:
-                        parents.append({"parent": name_of[p], "child": n})
+                        parents.append({"parent": name_of[p], "child": nm})
             sp = kin.spouse_of(s)
-            if sp in name_of and frozenset((n, name_of[sp])) not in seen:
-                seen.add(frozenset((n, name_of[sp])))
-                spouses.append([n, name_of[sp]])
-        genders = {n: G[s].upper() for n, s in slot.items() if G.get(s)}
+            if sp in name_of and frozenset((nm, name_of[sp])) not in seen:
+                seen.add(frozenset((nm, name_of[sp])))
+                spouses.append([nm, name_of[sp]])
+        genders = {nm: G[s].upper() for nm, s in slot.items() if G.get(s)}
         rec = {"kind": "family_tree", "persons": list(slot), "statements": list(statements),
                "tree": {"parents": parents, "spouses": spouses, "genders": genders}, "asks": {"a": x, "b": y}}
         if len(slot) > 12:

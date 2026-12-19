@@ -458,3 +458,84 @@ For each `out/QRE-GIR-REF-<GROUP>.json`:
 5. Verify.
 
 Band-3 items carry `metadata.stretch: true`. Practice selection does not read it yet.
+
+## Board records (CNT-IPL-2)
+
+`metadata.interaction` added by the builders (`qrref_common.Interactions`, gates in `GirBatch._write_interactions`). Every record passes `interaction_meta.validate` and `cross_check_error` against the question as imported (CI2-c); every batch is byte-identical to its pre-CNT-IPL-2 content apart from that key (CI2-b, pinned in `app/backend/tests/scripts/test_cnt_ipl_2_corpus_records.py`); every seating / grid board's clue set has exactly one solution, equal to the record's (CI2-d, exhaustive `gira_engine.solve`). Set boards sit on every question of the set; the runtime keeps the lead's copy. No item was edited to fit a record. ANA, CLR, CRT, MAC, ORD and SER carry no record.
+
+Rebuilds in this PR replayed the novelty gate's recorded decisions (the reference index is off-repo); the CI2-b gate proves the items are unchanged. Live rows get the records through `scripts/apply_interaction_records.py` (see Operator follow-ups).
+
+| Group | Kind | In scope | Records (items) | Plain | Non-unique defects |
+|---|---|---|---|---|---|
+| ARR | `board_seating` 184 | 60 sets | 184 | 14 sets | 0 |
+| PUZ | `board_grid` 188, `board_seating` 20 | 90 sets | 208 | 38 sets | 0 |
+| SYL | `syllogism` 106 | 240 items | 106 | 134 items | 0 |
+| INQ | `inequality_chain` 112 | 160 items | 112 | 48 items | 0 |
+| BLD | `family_tree` 65 | 160 items | 65 | 95 items | 0 |
+| DIR | `direction_plot` 88 | 160 items | 88 | 72 items | 0 |
+| COD | `code_map` 24 | 120 items | 24 | 96 items | 0 |
+
+COD scope is the letter-shift, letter-to-symbol and word-message microtopics (CI2-a); number, conditional and word-formation coding get nothing. PUZ data-sufficiency sets are counted as plain sets.
+
+### Left as plain MCQ, by reason
+
+**ARR — Seating arrangement**
+
+- rectangular table (two long sides, two ends): no board geometry (4): QRGARR-SQR-01, QRGARR-SQR-02, QRGARR-SQR-03, QRGARR-SQR-06
+- row of unknown length (the searched seat count is part of the answer): no fixed board (10): QRGARR-RUN-01, QRGARR-RUN-02, QRGARR-RUN-03, QRGARR-RUN-04, QRGARR-RUN-05, QRGARR-RUN-06, QRGARR-RUN-07, QRGARR-RUN-08, QRGARR-RUN-09, QRGARR-RUN-10
+
+**PUZ — Puzzles**
+
+- 7 persons (grid limit 6 rows) (14): QRGPUZ-BOX-06, QRGPUZ-BOX-07, QRGPUZ-BOX-08, QRGPUZ-CLK-06, QRGPUZ-CLK-07, QRGPUZ-CLK-08, QRGPUZ-DAY-04, QRGPUZ-DAY-06, QRGPUZ-DAY-07, QRGPUZ-DAY-09, QRGPUZ-DAY-10, QRGPUZ-FLR-06, QRGPUZ-FLR-07, QRGPUZ-FLR-08
+- 8 persons (grid limit 6 rows) (13): QRGPUZ-BOX-09, QRGPUZ-BOX-10, QRGPUZ-CLK-09, QRGPUZ-CLK-10, QRGPUZ-FFL-07, QRGPUZ-FFL-09, QRGPUZ-FFL-10, QRGPUZ-FLR-09, QRGPUZ-FLR-10, QRGPUZ-MON-07, QRGPUZ-MON-09, QRGPUZ-MON-10, QRGPUZ-ODD-10
+- rectangular table (two long sides, two ends): no board geometry (1): QRGPUZ-ODD-05
+- data-sufficiency set: the common information admits several arrangements by design, so there is no single board solution (10): QRGPUZ-DSN-01, QRGPUZ-DSN-02, QRGPUZ-DSN-03, QRGPUZ-DSN-04, QRGPUZ-DSN-05, QRGPUZ-DSN-06, QRGPUZ-DSN-07, QRGPUZ-DSN-08, QRGPUZ-DSN-09, QRGPUZ-DSN-10
+
+**SYL — Syllogism**
+
+- missing-premise item: the options are candidate statements, so a board would show the key (8): QRGSYL-025, QRGSYL-026, QRGSYL-027, QRGSYL-028, QRGSYL-037, QRGSYL-038, QRGSYL-039, QRGSYL-040
+- 5 terms (board limit 4) (29): QRGSYL-061, QRGSYL-062, QRGSYL-063, QRGSYL-064, QRGSYL-065, QRGSYL-066, QRGSYL-067, QRGSYL-068, QRGSYL-069, QRGSYL-070, QRGSYL-071, QRGSYL-072, QRGSYL-073, QRGSYL-074, QRGSYL-075, QRGSYL-076, QRGSYL-077, QRGSYL-078, QRGSYL-079, QRGSYL-080, QRGSYL-153, QRGSYL-154, QRGSYL-157, QRGSYL-158, QRGSYL-160, QRGSYL-197, QRGSYL-198, QRGSYL-199, QRGSYL-200
+- an 'only a few' statement has no single quantifier in the board's normal form (39): QRGSYL-081, QRGSYL-082, QRGSYL-083, QRGSYL-084, QRGSYL-085, QRGSYL-086, QRGSYL-087, QRGSYL-088, QRGSYL-093, QRGSYL-094, QRGSYL-095, QRGSYL-096, QRGSYL-101, QRGSYL-102, QRGSYL-103, QRGSYL-104, QRGSYL-105, QRGSYL-106, QRGSYL-107, QRGSYL-108, QRGSYL-109, QRGSYL-110, QRGSYL-111, QRGSYL-112, QRGSYL-117, QRGSYL-120, QRGSYL-137, QRGSYL-138, QRGSYL-139, QRGSYL-150, QRGSYL-151, QRGSYL-159, QRGSYL-189, QRGSYL-190, QRGSYL-191, QRGSYL-192, QRGSYL-193, QRGSYL-195, QRGSYL-196
+- an 'only' statement has no single quantifier in the board's normal form (18): QRGSYL-089, QRGSYL-090, QRGSYL-091, QRGSYL-092, QRGSYL-097, QRGSYL-098, QRGSYL-099, QRGSYL-100, QRGSYL-113, QRGSYL-114, QRGSYL-115, QRGSYL-116, QRGSYL-118, QRGSYL-119, QRGSYL-141, QRGSYL-144, QRGSYL-155, QRGSYL-156
+- Venn / set-count item: no statements and conclusions (40): QRGSYL-201, QRGSYL-202, QRGSYL-203, QRGSYL-204, QRGSYL-205, QRGSYL-206, QRGSYL-207, QRGSYL-208, QRGSYL-209, QRGSYL-210, QRGSYL-211, QRGSYL-212, QRGSYL-213, QRGSYL-214, QRGSYL-215, QRGSYL-216, QRGSYL-217, QRGSYL-218, QRGSYL-219, QRGSYL-220, QRGSYL-221, QRGSYL-222, QRGSYL-223, QRGSYL-224, QRGSYL-225, QRGSYL-226, QRGSYL-227, QRGSYL-228, QRGSYL-229, QRGSYL-230, QRGSYL-231, QRGSYL-232, QRGSYL-233, QRGSYL-234, QRGSYL-235, QRGSYL-236, QRGSYL-237, QRGSYL-238, QRGSYL-239, QRGSYL-240
+
+**INQ — Inequality**
+
+- expression / symbol-fill item: no statements-and-conclusions to judge (28): QRGINQ-013, QRGINQ-014, QRGINQ-015, QRGINQ-016, QRGINQ-025, QRGINQ-026, QRGINQ-027, QRGINQ-028, QRGINQ-037, QRGINQ-038, QRGINQ-039, QRGINQ-040, QRGINQ-085, QRGINQ-086, QRGINQ-087, QRGINQ-088, QRGINQ-093, QRGINQ-094, QRGINQ-095, QRGINQ-096, QRGINQ-097, QRGINQ-098, QRGINQ-099, QRGINQ-100, QRGINQ-109, QRGINQ-110, QRGINQ-111, QRGINQ-112
+- 7 statement links (board limit 6) (20): QRGINQ-077, QRGINQ-078, QRGINQ-079, QRGINQ-080, QRGINQ-101, QRGINQ-102, QRGINQ-103, QRGINQ-104, QRGINQ-105, QRGINQ-106, QRGINQ-107, QRGINQ-108, QRGINQ-113, QRGINQ-114, QRGINQ-115, QRGINQ-116, QRGINQ-117, QRGINQ-118, QRGINQ-119, QRGINQ-120
+
+**BLD — Blood relations**
+
+- options are coded expressions: a tree for the item would show the key (8): QRGBLD-025, QRGBLD-026, QRGBLD-027, QRGBLD-028, QRGBLD-037, QRGBLD-038, QRGBLD-039, QRGBLD-040
+- pointing statement: the chain runs through unnamed people (16): QRGBLD-045, QRGBLD-046, QRGBLD-047, QRGBLD-048, QRGBLD-053, QRGBLD-054, QRGBLD-055, QRGBLD-056, QRGBLD-065, QRGBLD-066, QRGBLD-067, QRGBLD-068, QRGBLD-077, QRGBLD-078, QRGBLD-079, QRGBLD-080
+- gender left open by design: no single tree (key: cannot be determined) (16): QRGBLD-121, QRGBLD-122, QRGBLD-123, QRGBLD-124, QRGBLD-129, QRGBLD-130, QRGBLD-131, QRGBLD-132, QRGBLD-141, QRGBLD-142, QRGBLD-143, QRGBLD-144, QRGBLD-153, QRGBLD-154, QRGBLD-155, QRGBLD-156
+- asks which fact would fix the relation: the tree is open by design (8): QRGBLD-149, QRGBLD-150, QRGBLD-151, QRGBLD-152, QRGBLD-157, QRGBLD-158, QRGBLD-159, QRGBLD-160
+- a sibling link with no named parent: the board draws named people only (19): QRGBLD-005, QRGBLD-012, QRGBLD-022, QRGBLD-031, QRGBLD-033, QRGBLD-057, QRGBLD-058, QRGBLD-060, QRGBLD-061, QRGBLD-069, QRGBLD-070, QRGBLD-071, QRGBLD-074, QRGBLD-125, QRGBLD-135, QRGBLD-136, QRGBLD-137, QRGBLD-139, QRGBLD-147
+- key … is outside the board's relation vocabulary (side or generation qualifier) (26): QRGBLD-007, QRGBLD-009, QRGBLD-015, QRGBLD-017, QRGBLD-019, QRGBLD-020, QRGBLD-021, QRGBLD-024, QRGBLD-034, QRGBLD-050, QRGBLD-051, QRGBLD-052, QRGBLD-064, QRGBLD-075, QRGBLD-086, QRGBLD-089, QRGBLD-094, QRGBLD-095, QRGBLD-099, QRGBLD-100, QRGBLD-102, QRGBLD-105, QRGBLD-116, QRGBLD-126, QRGBLD-140, QRGBLD-145
+- no parent or spouse link among the named people (2): QRGBLD-016, QRGBLD-128
+
+**DIR — Direction sense**
+
+- answer is given in renamed directions, not on the board's compass (8): QRGDIR-029, QRGDIR-030, QRGDIR-031, QRGDIR-032, QRGDIR-037, QRGDIR-038, QRGDIR-039, QRGDIR-040
+- turns without walking: nothing to plot (8): QRGDIR-053, QRGDIR-054, QRGDIR-055, QRGDIR-056, QRGDIR-065, QRGDIR-066, QRGDIR-067, QRGDIR-068
+- shadow item: no walk to plot (8): QRGDIR-057, QRGDIR-058, QRGDIR-059, QRGDIR-060, QRGDIR-077, QRGDIR-078, QRGDIR-079, QRGDIR-080
+- a leg of unknown length is the question: the board needs every distance (8): QRGDIR-105, QRGDIR-106, QRGDIR-107, QRGDIR-108, QRGDIR-117, QRGDIR-118, QRGDIR-119, QRGDIR-120
+- two walkers: the board plots one path (40): QRGDIR-121, QRGDIR-122, QRGDIR-123, QRGDIR-124, QRGDIR-125, QRGDIR-126, QRGDIR-127, QRGDIR-128, QRGDIR-129, QRGDIR-130, QRGDIR-131, QRGDIR-132, QRGDIR-133, QRGDIR-134, QRGDIR-135, QRGDIR-136, QRGDIR-137, QRGDIR-138, QRGDIR-139, QRGDIR-140, QRGDIR-141, QRGDIR-142, QRGDIR-143, QRGDIR-144, QRGDIR-145, QRGDIR-146, QRGDIR-147, QRGDIR-148, QRGDIR-149, QRGDIR-150, QRGDIR-151, QRGDIR-152, QRGDIR-153, QRGDIR-154, QRGDIR-155, QRGDIR-156, QRGDIR-157, QRGDIR-158, QRGDIR-159, QRGDIR-160
+
+**COD — Coding-decoding**
+
+- rule depends on the letter's place: not a fixed letter-for-letter code (20): QRGCOD-049, QRGCOD-050, QRGCOD-051, QRGCOD-052, QRGCOD-057, QRGCOD-058, QRGCOD-059, QRGCOD-060, QRGCOD-065, QRGCOD-066, QRGCOD-067, QRGCOD-068, QRGCOD-073, QRGCOD-074, QRGCOD-075, QRGCOD-076, QRGCOD-077, QRGCOD-078, QRGCOD-079, QRGCOD-080
+- alphabet-position item: no code pairs (8): QRGCOD-053, QRGCOD-054, QRGCOD-055, QRGCOD-056, QRGCOD-069, QRGCOD-070, QRGCOD-071, QRGCOD-072
+- codes are not written letter for letter in place (e.g. reversed) (8): QRGCOD-089, QRGCOD-090, QRGCOD-091, QRGCOD-092, QRGCOD-093, QRGCOD-094, QRGCOD-095, QRGCOD-096
+- symbols are jumbled within each word: no positional letter map (24): QRGCOD-097, QRGCOD-098, QRGCOD-099, QRGCOD-100, QRGCOD-101, QRGCOD-102, QRGCOD-103, QRGCOD-104, QRGCOD-105, QRGCOD-106, QRGCOD-107, QRGCOD-108, QRGCOD-109, QRGCOD-110, QRGCOD-111, QRGCOD-112, QRGCOD-113, QRGCOD-114, QRGCOD-115, QRGCOD-116, QRGCOD-117, QRGCOD-118, QRGCOD-119, QRGCOD-120
+- the sentences leave some word's code open, and the board needs every word coded (36): QRGCOD-201, QRGCOD-202, QRGCOD-203, QRGCOD-204, QRGCOD-205, QRGCOD-206, QRGCOD-207, QRGCOD-208, QRGCOD-209, QRGCOD-210, QRGCOD-211, QRGCOD-212, QRGCOD-213, QRGCOD-214, QRGCOD-215, QRGCOD-217, QRGCOD-218, QRGCOD-219, QRGCOD-220, QRGCOD-221, QRGCOD-222, QRGCOD-223, QRGCOD-224, QRGCOD-225, QRGCOD-226, QRGCOD-228, QRGCOD-231, QRGCOD-232, QRGCOD-233, QRGCOD-234, QRGCOD-235, QRGCOD-236, QRGCOD-237, QRGCOD-238, QRGCOD-239, QRGCOD-240
+
+### Non-unique puzzles
+
+None: every ARR / PUZ seating or grid clue set in scope solves to exactly one arrangement, the builder's.
+
+### Operator follow-ups (CNT-IPL-2)
+
+1. `python scripts/apply_interaction_records.py` with the service role (dry run): expect `update` for imported QR-REF rows, `missing` for any batch not yet imported, and no `blocked` row. A `blocked` row is a live row whose stem, options or key no longer match the corpus; it is listed with its id and never written.
+2. `python scripts/apply_interaction_records.py --live --plan-sha <sha printed by step 1>`: writes `metadata.interaction` only, merged into the row's metadata.
+3. Click-through: one practice session per group (ARR, PUZ, SYL, INQ, BLD, DIR, COD) on a boarded item; for a set, check that the board appears once, on the set's first question.
