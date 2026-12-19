@@ -2,6 +2,8 @@ import React, { useCallback, useEffect, useState } from "react";
 import { AlertTriangle, Store } from "lucide-react";
 import { api, getApiErrorMessage } from "../../lib/api";
 import { EmptyState, LoadingSkeleton, StatusBadge } from "../../shared/ui/core";
+import SellerListingEditor from "../../features/marketplace/SellerListingEditor";
+import { ListingTypeBadge } from "../../features/marketplace/directPay";
 
 const TABS = [
   { id: "overview", label: "Overview" },
@@ -87,6 +89,7 @@ function CoursesTab() {
   const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState("all");
   const [error, setError] = useState("");
+  const [editing, setEditing] = useState(null);
 
   const refresh = useCallback(() => {
     setLoading(true);
@@ -141,8 +144,22 @@ function CoursesTab() {
                   ₹{Number(c.price_inr || 0).toLocaleString()} · {c.level} · {c.language} ·{" "}
                   <StatusBadge status={c.status === "published" ? "verified" : c.status === "archived" ? "rejected" : "pending"} label={c.status} />
                 </div>
+                {c.listing_type || c.seller_payment_url ? (
+                  <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground" data-testid={`admin-course-listing-${c.id}`}>
+                    <ListingTypeBadge type={c.listing_type} />
+                    {c.seller_payment_url ? <span>Pays {c.seller_name || "the seller"} directly</span> : null}
+                  </div>
+                ) : null}
               </div>
               <div className="flex gap-2">
+                <button
+                  className="btn btn-ghost text-xs"
+                  data-testid={`edit-seller-${c.id}`}
+                  aria-expanded={editing === c.id}
+                  onClick={() => setEditing(editing === c.id ? null : c.id)}
+                >
+                  Edit seller listing
+                </button>
                 {c.status !== "published" && (
                   <button className="btn btn-primary text-xs" data-testid={`publish-${c.id}`} onClick={() => act(c.id, "publish")}>
                     Publish
@@ -155,6 +172,16 @@ function CoursesTab() {
                 )}
               </div>
             </div>
+            {editing === c.id ? (
+              <SellerListingEditor
+                course={c}
+                onCancel={() => setEditing(null)}
+                onSaved={(saved) => {
+                  setItems((prev) => prev.map((x) => (x.id === c.id ? { ...x, ...saved } : x)));
+                  setEditing(null);
+                }}
+              />
+            ) : null}
           </article>
         ))}
       </div>

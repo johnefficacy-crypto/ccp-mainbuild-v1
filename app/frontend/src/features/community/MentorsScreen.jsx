@@ -4,6 +4,7 @@ import { api } from "../../lib/api";
 import useApiAction from "../../lib/hooks/useApiAction";
 import { ENABLE_DEMO_DATA, PAYMENTS_ENABLED } from "../../shared/config/env";
 import { MENTORS, MENTOR_EARNINGS, MENTOR_SESSIONS } from "./data";
+import { DirectPayButton, ListingTypeBadge, isDirectPay } from "../marketplace/directPay";
 import {
   FieldAvatar,
   FieldButton,
@@ -212,6 +213,7 @@ function FeaturedSessions({ sessions, mentors, onBooked }) {
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-1.5 flex-wrap">
                     <MentorBadgeTag badge={m.badge} />
+                    {s.listing_type ? <ListingTypeBadge type={s.listing_type} /> : null}
                   </div>
                   <h3 className="font-sans text-[15px] font-semibold mt-1.5 leading-tight text-field-ink">
                     {s.title}
@@ -233,7 +235,21 @@ function FeaturedSessions({ sessions, mentors, onBooked }) {
                         {s.booked || 0} / {s.capacity || 0} booked
                       </div>
                     </div>
-                    {!PAYMENTS_ENABLED && !s.youBooked && Number(s.price || 0) > 0 ? (
+                    {!s.youBooked && isDirectPay(s) ? (
+                      // LIST-1: paid to the seller directly, never through Career Copilot.
+                      <div className="basis-full">
+                        <span className="font-mono text-[11px] text-field-accent-ink font-semibold" data-testid={`price-${s.id}`}>
+                          ₹{s.price}
+                        </span>
+                        <DirectPayButton
+                          compact
+                          listingId={String(s.id)}
+                          sellerName={s.seller_name}
+                          sellerPaymentUrl={s.seller_payment_url}
+                          testId={`direct-pay-${s.id}`}
+                        />
+                      </div>
+                    ) : !PAYMENTS_ENABLED && !s.youBooked && Number(s.price || 0) > 0 ? (
                       // MONEY-1: a paid session cannot be paid for while payments are off.
                       <div className="flex items-center gap-2">
                         <span className="font-mono text-[11px] text-field-accent-ink font-semibold" data-testid={`price-${s.id}`}>

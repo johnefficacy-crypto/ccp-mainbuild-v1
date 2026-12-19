@@ -23,6 +23,7 @@ from pydantic import BaseModel, Field
 from app.core.auth import get_current_user, get_optional_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import razorpay_client
+from app.payments.direct_pay import LISTING_COLUMNS, LISTING_TABLES, LISTING_TYPES, listing_fields
 from app.payments.gate import require_payments_enabled
 
 logger = logging.getLogger("career_copilot.api.marketplace")
@@ -72,17 +73,32 @@ def _shape_course(c: dict[str, Any]) -> dict[str, Any]:
         "refund_window_days": c.get("refund_window_days"),
         "is_affiliate": c.get("is_affiliate") or False,
         "affiliate_disclosure": c.get("affiliate_disclosure"),
+        # LIST-1: "pay the seller directly" listing (migration 352).
+        **listing_fields(c),
     }
 
 
-def _course_select() -> str:
+def _course_select(with_listing: bool = True) -> str:
     return (
         "id, title, slug, short_description, thumbnail_url, price_inr, "
         "original_price_inr, level, language, exam_tags, total_lessons, "
         "total_duration_mins, avg_rating, total_enrollments, status, "
         "refund_window_days, is_affiliate, affiliate_disclosure, "
-        "profiles!instructor_id ( full_name )"
+        + (f"{LISTING_COLUMNS}, " if with_listing else "")
+        + "profiles!instructor_id ( full_name )"
     )
+
+
+def _rows_with_listing_fallback(build) -> list[dict[str, Any]]:
+    """Run ``build(with_listing)``; retry without the LIST-1 columns.
+
+    Before the operator applies migration 352 the listing columns do not
+    exist and PostgREST rejects the select; the catalogue must keep working.
+    """
+    rows = _safe(lambda: build(True).execute().data, default=None)
+    if rows is None:
+        rows = _safe(lambda: build(False).execute().data, default=[])
+    return rows or []
 
 
 # ════════════════════════════════════════════════════════════════════════════
@@ -91,12 +107,27 @@ def _course_select() -> str:
 
 
 @router.get("/resources")
-async def list_resources(exam: str | None = Query(default=None), type: str | None = Query(default=None)):
+async def list_resources(
+    exam: str | None = Query(default=None),
+    type: str | None = Query(default=None),
+    listing_type: str | None = Query(default=None),
+):
+    if listing_type and listing_type not in LISTING_TYPES:
+        raise HTTPException(status_code=422, detail={"code": "invalid_listing_type", "allowed": list(LISTING_TYPES)})
     sb = get_supabase_admin()
-    q = sb.table("courses").select(_course_select()).eq("status", "published")
-    if exam:
-        q = q.contains("exam_tags", [exam])
-    rows = _safe(lambda: q.order("total_enrollments", desc=True).limit(60).execute().data, default=[]) or []
+
+    def build(with_listing: bool):
+        q = sb.table("courses").select(_course_select(with_listing)).eq("status", "published")
+        if exam:
+            q = q.contains("exam_tags", [exam])
+        if listing_type and with_listing:
+            q = q.eq("listing_type", listing_type)
+        return q.order("total_enrollments", desc=True).limit(60)
+
+    rows = _rows_with_listing_fallback(build)
+    if listing_type:
+        # Without migration 352 no row has a type, so a type filter matches nothing.
+        rows = [r for r in rows if r.get("listing_type") == listing_type]
     return {"items": [_shape_course(r) for r in rows]}
 
 
@@ -276,22 +307,29 @@ async def list_mentors(exam: str | None = Query(default=None)):
 @router.get("/mentors/{mid}")
 async def mentor_detail(mid: str):
     sb = get_supabase_admin()
-    rows = _safe(
-        lambda: sb.table("profiles")
-        .select(
-            "id, full_name, instructor_bio, avatar_url, "
-            "courses!instructor_id ( id, title, slug, exam_tags, price_inr, avg_rating, total_enrollments )"
+
+    def build(with_listing: bool):
+        extra = f", status, {LISTING_COLUMNS}" if with_listing else ""
+        return (
+            sb.table("profiles")
+            .select(
+                "id, full_name, instructor_bio, avatar_url, "
+                f"courses!instructor_id ( id, title, slug, exam_tags, price_inr, avg_rating, total_enrollments{extra} )"
+            )
+            .eq("id", mid)
+            .limit(1)
         )
-        .eq("id", mid)
-        .limit(1)
-        .execute()
-        .data,
-        default=[],
-    ) or []
+
+    rows = _rows_with_listing_fallback(build)
     if not rows:
         raise HTTPException(status_code=404, detail="Mentor not found")
     p = rows[0]
     courses = p.get("courses") or []
+    # LIST-1: only a published course offers its seller link (the outbound
+    # endpoint refuses drafts too).
+    for c in courses:
+        if c.get("status") not in (None, "published"):
+            c["seller_payment_url"] = None
     prices = [c.get("price_inr") for c in courses if c.get("price_inr") is not None]
     ratings = [c.get("avg_rating") for c in courses if c.get("avg_rating")]
     return {
@@ -309,6 +347,45 @@ async def mentor_detail(mid: str):
         "availability": [],
         "testimonials": [],
     }
+
+
+# ════════════════════════════════════════════════════════════════════════════
+#  LIST-1 — "Pay the seller directly" outbound click
+# ════════════════════════════════════════════════════════════════════════════
+
+
+@router.post("/listings/{table}/{listing_id}/outbound")
+async def listing_outbound(table: str, listing_id: str, user: dict | None = Depends(get_optional_user)):
+    """Record one "Pay seller directly" click and return the stored seller link.
+
+    The URL always comes from the published listing row, never from the
+    request, and the server never redirects: the client opens it. Career
+    Copilot does not collect or hold this payment. The click row stores the
+    listing, the user (if signed in) and the time — no IP, no user agent.
+    """
+    if table not in LISTING_TABLES:
+        raise HTTPException(status_code=404, detail="Listing not found")
+    sb = get_supabase_admin()
+    rows = _safe(
+        lambda: sb.table(table)
+        .select("id, seller_payment_url")
+        .eq("id", listing_id)
+        .eq("status", "published")
+        .limit(1)
+        .execute()
+        .data,
+        default=[],
+    ) or []
+    url = (rows[0] or {}).get("seller_payment_url") if rows else None
+    if not url:
+        raise HTTPException(status_code=404, detail="Listing has no seller payment link")
+    try:
+        sb.table("listing_outbound_clicks").insert(
+            {"listing_table": table, "listing_id": listing_id, "user_id": (user or {}).get("id")}
+        ).execute()
+    except Exception as exc:  # noqa: BLE001 — counting must never block the buyer
+        logger.warning("listing.outbound.click_not_recorded listing=%s err=%s", listing_id, exc)
+    return {"url": url}
 
 
 # ════════════════════════════════════════════════════════════════════════════

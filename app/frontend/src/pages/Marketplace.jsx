@@ -3,10 +3,11 @@ import { Link } from "react-router-dom";
 import { Star } from "lucide-react";
 import { api } from "../lib/api";
 import { Card, Eyebrow, PageHeader, Pill, SectionHeader } from "../shared/ui/studyos";
+import { LISTING_TYPES, LISTING_TYPE_FILTER_LABELS, ListingTypeBadge, isDirectPay } from "../features/marketplace/directPay";
 
 const REFUND_RULES = [
   { k: "01", t: "No surprise upsells", b: "The final price is shown before checkout. The price you see is the price you pay." },
-  { k: "02", t: "Refunds on every product", b: "5–14 days depending on type. Refunds go through Razorpay automatically." },
+  { k: "02", t: "Refund terms stated up front", b: "Each product shows its refund window. Items paid to the seller directly are refunded by the seller." },
   { k: "03", t: "Affiliate cuts disclosed", b: "If we earn an affiliate cut, it is shown on the product card and detail." },
   { k: "04", t: "No fake scarcity", b: "Seat counts on mentor programs are real. Countdown timers we don't do." },
 ];
@@ -26,8 +27,9 @@ export default function Marketplace() {
     ]).catch(() => setLoadError(true));
   }, []);
 
-  const filtered = filter === "all" ? resources : resources.filter((r) => r.type === filter);
-  const types = ["all", ...new Set(resources.map((r) => r.type))];
+  // LIST-1: filter by listing type (notes, mentor lectures, marketplace products).
+  const filtered = filter === "all" ? resources : resources.filter((r) => r.listing_type === filter);
+  const types = ["all", ...LISTING_TYPES];
 
   return (
     <div className="space-y-6" data-testid="marketplace-page">
@@ -39,7 +41,7 @@ export default function Marketplace() {
       <PageHeader
         eyebrow="Marketplace"
         title="Curated commerce, the same trust rules as the rest of Study OS."
-        sub="Mock tests, courses, notes, books and coaching partners — curated, quiet, non-promotional. Refund windows on every product. Affiliate disclosure is mandatory; we don't take paid placements."
+        sub="Mock tests, courses, notes, books and coaching partners — curated, quiet, non-promotional. Refund terms on every product. Affiliate disclosure is mandatory; we don't take paid placements."
       />
 
       <div className="flex flex-wrap gap-2">
@@ -47,6 +49,7 @@ export default function Marketplace() {
           <button
             key={t}
             onClick={() => setFilter(t)}
+            aria-pressed={filter === t}
             data-testid={`mkt-filter-${t}`}
             className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition ${
               filter === t
@@ -54,7 +57,7 @@ export default function Marketplace() {
                 : "bg-white/70 border border-[#E7DECB] text-clay-700 hover:bg-[#F3EADB]"
             }`}
           >
-            {t === "all" ? "All resources" : t}
+            {t === "all" ? "All resources" : LISTING_TYPE_FILTER_LABELS[t]}
           </button>
         ))}
       </div>
@@ -64,7 +67,7 @@ export default function Marketplace() {
           <div>
             <Eyebrow>All resources</Eyebrow>
             <h2 className="font-heading text-[22px] mt-1">
-              {filtered.length} matching · {filter === "all" ? "all categories" : filter}
+              {filtered.length} matching · {filter === "all" ? "all categories" : LISTING_TYPE_FILTER_LABELS[filter]}
             </h2>
           </div>
         </div>
@@ -89,7 +92,11 @@ export default function Marketplace() {
                   {r.is_affiliate ? <Pill tone="amber">Affiliate</Pill> : null}
                 </div>
                 <div className="num-mono text-[10.5px] text-clay-700 mt-1">{r.provider}</div>
-                {Number(r.refund_window_days || 0) > 0 ? (
+                {r.listing_type ? <ListingTypeBadge type={r.listing_type} className="mt-2 self-start" /> : null}
+                {isDirectPay(r) ? (
+                  <div className="num-mono text-[10px] text-clay-600 mt-1" data-testid={`mkt-direct-${r.id}`}>Paid to the seller directly</div>
+                ) : null}
+                {Number(r.refund_window_days || 0) > 0 && !isDirectPay(r) ? (
                   <div className="num-mono text-[10px] text-clay-600 mt-1">{r.refund_window_days}-day refund window</div>
                 ) : null}
                 <div className="mt-auto pt-3 flex items-center justify-between border-t border-[#E7DECB] mt-3">
