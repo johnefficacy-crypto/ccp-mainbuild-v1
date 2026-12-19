@@ -1,6 +1,7 @@
 import { expect, type Page } from "@playwright/test";
 import { createNodeSupabaseClient } from "./supabaseNodeClient";
 import { readEnv } from "./env";
+import { ensureConsentRecorded } from "./consent";
 import { loginViaUiWithPhone } from "./seedUser";
 
 /**
@@ -41,6 +42,7 @@ async function ensureAdminProfileRow(args: { id: string; email: string }): Promi
     { onConflict: "id" },
   );
   if (error) throw new Error(`profiles upsert for E2E admin: ${error.message}`);
+  await ensureConsentRecorded(client, args);
 }
 
 /**
