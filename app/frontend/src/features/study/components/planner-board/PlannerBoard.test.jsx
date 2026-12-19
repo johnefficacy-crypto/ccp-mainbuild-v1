@@ -514,3 +514,73 @@ test("a keyboard move under a filter writes the full-board position", async () =
     }),
   );
 });
+
+// ── PLAN-GUARD-1: no active plan ────────────────────────────────────────
+// Every board write answers 409 `no_active_plan` without a plan, so the board
+// must not offer one.
+
+async function renderPlanless(props = {}, payload = { ...board(), plan_id: null }) {
+  wireGet(payload);
+  render(<PlannerBoard {...props} />);
+  await waitFor(() => expect(screen.getAllByTestId("palette-topic").length).toBeGreaterThan(0));
+}
+
+test("with no active plan the palette is disabled and says why in words", async () => {
+  await renderPlanless({ noPlanMessage: "No active plan for SSC CGL." });
+
+  const notice = screen.getByTestId("board-no-plan");
+  expect(notice).toHaveAttribute("role", "status");
+  expect(notice).toHaveTextContent("No active plan for SSC CGL.");
+
+  for (const topic of screen.getAllByTestId("palette-topic")) {
+    expect(topic).toHaveAttribute("draggable", "false");
+    expect(within(topic).getByRole("button", { name: "Add" })).toBeDisabled();
+  }
+});
+
+test("with no active plan nothing can POST to board/tasks — click, column drop, or gap drop", async () => {
+  await renderPlanless({ noPlanMessage: "No active plan for SSC CGL." });
+
+  const firstTopic = screen.getAllByTestId("palette-topic")[0];
+  fireEvent.click(within(firstTopic).getByRole("button", { name: "Add" }));
+
+  const target = dayColumn("Tue 15 Sep");
+  fireEvent.dragOver(target, { dataTransfer: DT("topic:t-9") });
+  fireEvent.drop(target, { dataTransfer: DT("topic:t-9") });
+  const gap = screen.getAllByTestId("board-drop-gap")[0];
+  if (gap) fireEvent.drop(gap, { dataTransfer: DT("topic:t-9") });
+
+  await Promise.resolve();
+  expect(mockPost).not.toHaveBeenCalled();
+  expect(mockPatch).not.toHaveBeenCalled();
+});
+
+test("a board that reports no plan disables itself even without the page's message", async () => {
+  await renderPlanless();
+
+  expect(screen.getByTestId("board-no-plan")).toHaveTextContent("No active plan yet.");
+  const firstTopic = screen.getAllByTestId("palette-topic")[0];
+  expect(within(firstTopic).getByRole("button", { name: "Add" })).toBeDisabled();
+  fireEvent.drop(dayColumn("Tue 15 Sep"), { dataTransfer: DT("topic:t-9") });
+  await Promise.resolve();
+  expect(mockPost).not.toHaveBeenCalled();
+});
+
+test("with an active plan the palette is enabled and a palette drop still posts", async () => {
+  mockPost.mockResolvedValue(card("new-1", "Time and Work", { user: true, date: "2026-09-15" }));
+  await renderBoard(board({ "2026-09-13": [card("a", "Percentage")] }));
+
+  expect(screen.queryByTestId("board-no-plan")).toBeNull();
+  const firstTopic = screen.getAllByTestId("palette-topic")[0];
+  expect(firstTopic).toHaveAttribute("draggable", "true");
+  expect(within(firstTopic).getByRole("button", { name: "Add" })).toBeEnabled();
+
+  fireEvent.drop(dayColumn("Tue 15 Sep"), { dataTransfer: DT("topic:t-9") });
+  await waitFor(() =>
+    expect(mockPost).toHaveBeenCalledWith("/api/study/plan/board/tasks", {
+      topic_id: "t-9",
+      scheduled_date: "2026-09-15",
+      position: 0,
+    }),
+  );
+});

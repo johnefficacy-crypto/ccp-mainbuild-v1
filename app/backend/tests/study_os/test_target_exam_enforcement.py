@@ -65,8 +65,13 @@ def test_set_target_exam_rejects_missing_exam_id():
     assert r.status_code == 422
 
 
-def test_set_target_exam_happy_path_accepts_uuid():
+def test_set_target_exam_happy_path_accepts_uuid(monkeypatch):
     exam_id = "11111111-1111-4111-8111-111111111111"
+    # PLAN-GUARD-1: a switch only stands if it produces a plan. This test is
+    # about UUID acceptance, so the planner is stubbed to succeed.
+    monkeypatch.setattr(
+        study_os_api, "_apply_plan_envelope", lambda *_a, **_k: {"generated": True}
+    )
     sb = SBStub({
         "profiles": [{"id": "u-1", "target_exam": None}],
         "exams": [{"id": exam_id, "slug": "ssc-cgl", "name": "SSC CGL", "is_active": True}],

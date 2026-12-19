@@ -34,8 +34,16 @@ import {
  * SYL-1 (L5): `topicId` narrows the visible task list to one topic (opened
  * from the roadmap's Schedule link). Indices shown are in that filtered view;
  * every write translates them back to the full board first.
+ *
+ * PLAN-GUARD-1: with no active plan every board write answers 409
+ * `no_active_plan`. `noPlanMessage` (from the Plan page's `plan_state`) — or a
+ * board that came back with no plan of its own — switches the palette and every
+ * drop target off and says why in words, so the board never offers a drag it
+ * cannot accept.
  */
-export default function PlannerBoard({ topicId = null, onClearTopic }) {
+export const NO_PLAN_FALLBACK_MESSAGE = "No active plan yet.";
+
+export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessage = "" }) {
   const [board, setBoard] = useState(null);
   const [candidates, setCandidates] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -54,6 +62,11 @@ export default function PlannerBoard({ topicId = null, onClearTopic }) {
   const [applying, setApplying] = useState(false);
 
   const { run, busy } = useApiAction();
+
+  // `plan_id: null` is the board's own "no active plan" answer; `undefined`
+  // (an older payload) is not treated as one.
+  const noPlan = Boolean(noPlanMessage) || board?.plan_id === null;
+  const noPlanText = noPlanMessage || NO_PLAN_FALLBACK_MESSAGE;
 
   const view = useMemo(() => filterBoardByTopic(board, topicId), [board, topicId]);
   const toBoardIndex = useCallback(
@@ -145,6 +158,9 @@ export default function PlannerBoard({ topicId = null, onClearTopic }) {
 
   const commitAdd = useCallback(
     async (item, toDate, toIndex) => {
+      // Belt and braces: the controls are disabled, and this is the only path
+      // to POST /plan/board/tasks.
+      if (noPlan) return { ok: false, blocked: true };
       const previous = board;
       const placeholder = {
         id: `pending-${item.topic_id}`,
@@ -178,12 +194,13 @@ export default function PlannerBoard({ topicId = null, onClearTopic }) {
       }
       return result;
     },
-    [board, run, loadBoard, loadCandidates],
+    [board, run, loadBoard, loadCandidates, noPlan],
   );
 
   /** Pointer drop: a board card by id, or a palette topic by `topic:<id>`. */
   const handleDropAt = useCallback(
     (payload, toDate, toIndex) => {
+      if (noPlan) return;
       if (payload.startsWith("topic:")) {
         const topicId = payload.slice("topic:".length);
         const item = candidates.find((c) => c.topic_id === topicId);
@@ -192,7 +209,7 @@ export default function PlannerBoard({ topicId = null, onClearTopic }) {
       }
       commitMove(payload, toDate, toBoardIndex(toDate, toIndex));
     },
-    [candidates, commitAdd, commitMove, toBoardIndex],
+    [candidates, commitAdd, commitMove, toBoardIndex, noPlan],
   );
 
   const toggleGrab = useCallback(
@@ -325,6 +342,16 @@ export default function PlannerBoard({ topicId = null, onClearTopic }) {
         </div>
       )}
 
+      {noPlan && (
+        <p
+          role="status"
+          data-testid="board-no-plan"
+          className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 text-[13px] font-medium text-amber-900"
+        >
+          {noPlanText} Generate a plan to arrange topics here.
+        </p>
+      )}
+
       <div className="rounded-xl border border-[#E7DECB] bg-[#FBF6EF] px-4 py-3">
         <p className="text-[12.5px] leading-relaxed text-[#2E2218]">
           Blocks marked <strong>Yours · stays put</strong> are ones you arranged.
@@ -367,8 +394,8 @@ export default function PlannerBoard({ topicId = null, onClearTopic }) {
               onGrabToggle={toggleGrab}
               onCardKeyDown={handleCardKeyDown}
               onRemove={commitRemove}
-              onDropAt={handleDropAt}
-              busy={busy}
+              onDropAt={noPlan ? undefined : handleDropAt}
+              busy={busy || noPlan}
               // A filtered day shows a subset, so its count is not the day's load.
               maxTasks={topicId ? undefined : board?.max_tasks_per_day ?? undefined}
             />
@@ -378,8 +405,8 @@ export default function PlannerBoard({ topicId = null, onClearTopic }) {
         <TopicPalette
           items={candidates}
           days={days}
-          onAdd={(item, date) => commitAdd(item, date, undefined)}
-          busy={busy}
+          onAdd={noPlan ? undefined : (item, date) => commitAdd(item, date, undefined)}
+          busy={busy || noPlan}
           error={paletteError}
         />
       </div>
@@ -390,4 +417,6 @@ export default function PlannerBoard({ topicId = null, onClearTopic }) {
 PlannerBoard.propTypes = {
   topicId: PropTypes.string,
   onClearTopic: PropTypes.func,
+  /** Non-empty when the user has no active plan; disables every board write. */
+  noPlanMessage: PropTypes.string,
 };

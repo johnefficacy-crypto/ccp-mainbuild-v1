@@ -7,8 +7,10 @@
 had no automatic route back. Three live plans were archived this way on
 2026-07-13 and the platform planned for nobody for two months.
 
-The switch now attempts generation for the NEW exam in the same request, as a
-best-effort step that reports its outcome without ever failing the switch.
+The switch attempts generation for the NEW exam in the same request. Since
+PLAN-GUARD-1 that step is no longer best-effort: a switch that cannot produce a
+plan is rolled back (see test_plan_guard_switch.py), with ``calibration_required``
+the single exception.
 """
 from __future__ import annotations
 
@@ -179,32 +181,33 @@ def test_archived_plan_exam_id_is_not_repointed():
 
 
 # ── 3. generation declines ─────────────────────────────────────────────────
+#
+# PLAN-GUARD-1 replaced the "switch always succeeds, generation is best-effort"
+# contract: a switch that cannot produce a plan is rolled back (409), except
+# for ``calibration_required``, which the user can only clear if the switch
+# stands. The full rollback matrix lives in test_plan_guard_switch.py.
 
 
-def test_generation_refusal_passes_reason_through_and_writes_no_plan():
-    """New exam has no locked coverage → planner refuses; switch still succeeds."""
+def test_generation_refusal_rolls_the_switch_back_with_the_verbatim_reason():
+    """New exam has no locked coverage → planner refuses → nothing persists."""
     sb = SBStub(_seed(with_active_plan=True, plannable_new_exam=False))  # gate satisfied
     r = _client(sb).put(f"/api/study/target-exam?confirm_archive=true", json={"exam_id": _NEW})
 
-    assert r.status_code == 200
+    assert r.status_code == 409
     body = r.json()
-    assert body["ok"] is True
-    assert body["plan"]["created"] is False
+    assert body["code"] == "plan_regeneration_failed"
     # Verbatim planner vocabulary, not a string invented by the route.
-    assert body["plan"]["reason"] == "no_locked_coverage"
-    assert _active(sb) == []
-    # The switch itself still happened.
-    assert sb.db["profiles"][0]["target_exam"] == _NEW
+    assert body["reason"] == "no_locked_coverage"
+    assert [p["id"] for p in _active(sb)] == ["p-old"]
+    assert sb.db["profiles"][0]["target_exam"] == _OLD
 
 
 def test_uncalibrated_new_exam_reports_calibration_required():
     """The common real-world switch: the user has not calibrated for the new exam.
 
-    The calibration gate is a pre-first-plan interstitial, and a freshly-chosen
-    exam has no plan to grandfather the user. Generation therefore declines and
-    the switch reports the gate's own reason verbatim so the client can route
-    the user into calibration — rather than leaving them on a dead Study Plan
-    page wondering where their tasks went.
+    The one plan-less outcome where the switch stands: calibration resolves the
+    exam from ``profiles.target_exam``, so rolling back would make the new exam
+    impossible to calibrate for. The response tells the client what comes next.
     """
     sb = SBStub(_seed(with_active_plan=True, calibrated_for_new=False))
     r = _client(sb).put(
@@ -214,17 +217,19 @@ def test_uncalibrated_new_exam_reports_calibration_required():
     assert r.status_code == 200
     body = r.json()
     assert body["ok"] is True
-    assert body["plan"]["created"] is False
-    assert body["plan"]["reason"] == "calibration_required"
+    assert body["plan"] == {
+        "created": False,
+        "reason": "calibration_required",
+        "next": "calibrate",
+    }
     assert _active(sb) == []
-    # The switch itself is complete regardless.
     assert sb.db["profiles"][0]["target_exam"] == _NEW
 
 
 # ── 4. generation raises ───────────────────────────────────────────────────
 
 
-def test_generation_exception_does_not_fail_the_switch(monkeypatch, caplog):
+def test_generation_exception_rolls_the_switch_back_and_is_logged(monkeypatch, caplog):
     sb = SBStub(_seed(with_active_plan=True))
 
     def _boom(*_a: Any, **_k: Any) -> dict[str, Any]:
@@ -237,15 +242,14 @@ def test_generation_exception_does_not_fail_the_switch(monkeypatch, caplog):
             f"/api/study/target-exam?confirm_archive=true", json={"exam_id": _NEW}
         )
 
-    assert r.status_code == 200
+    assert r.status_code == 409
     body = r.json()
-    assert body["ok"] is True
-    assert body["plan"]["created"] is False
-    assert body["plan"]["reason"] == "error"
+    assert body["code"] == "plan_regeneration_failed"
+    assert body["reason"] == "error"
     # The exception did not reach the client, but it is on the record.
     assert "plan regeneration failed" in caplog.text
-    # The switch still landed.
-    assert sb.db["profiles"][0]["target_exam"] == _NEW
+    assert sb.db["profiles"][0]["target_exam"] == _OLD
+    assert [p["id"] for p in _active(sb)] == ["p-old"]
 
 
 # ── 5. no prior plan ───────────────────────────────────────────────────────
