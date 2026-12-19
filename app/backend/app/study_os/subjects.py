@@ -11,6 +11,7 @@ exam never appear.
 from __future__ import annotations
 
 import logging
+from concurrent.futures import ThreadPoolExecutor
 from typing import Any, Callable
 
 from app.study_os.planner import (  # type: ignore  # private helpers reused intentionally
@@ -217,6 +218,18 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
     if not coverage:
         return []
 
+    # PERF-SUBJ-1: the practice-readiness probe needs only the covered topic
+    # ids, so it starts now and overlaps the reads below instead of following
+    # them. Same call, same fail-closed default; joined where it is used.
+    all_topic_ids = [c.get("topic_id") for c in coverage if c.get("topic_id")]
+    background = ThreadPoolExecutor(max_workers=1, thread_name_prefix="subjects-practiceable")
+    pyq_topics_future = background.submit(
+        _safe,
+        lambda: practiceable_topic_ids(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
+        set(),
+    )
+    background.shutdown(wait=False)
+
     mastery, error_topics = _load_user_signals(supabase, user_id, exam_id)
 
     # SYL-GROUP-1: the exam paper (section) each covered topic is shown under,
@@ -266,15 +279,16 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
     prev_by_subject = _previous_review_mastery_by_subject(supabase, user_id)
 
     subject_ids = [b["subject_id"] for b in buckets.values() if b.get("subject_id")]
-    all_topic_ids = [t for b in buckets.values() for t in b["topic_ids"] if t]
     eng_subject_ids = _safe(
         lambda: available_writing_subject_ids(supabase, subject_ids, exam_id=exam_id),
         default=set(),
     ) or set()
-    pyq_topic_ids = _safe(
-        lambda: practiceable_topic_ids(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
-        default=set(),
-    ) or set()
+    # Read before joining the readiness probe, so it overlaps the probe too.
+    ca_bundle = _safe(
+        lambda: resolve_eligible_bundle(supabase, exam_id=exam_id, cadence="weekly"),
+        default=None,
+    )
+    pyq_topic_ids = pyq_topics_future.result() or set()
 
     items: list[dict[str, Any]] = []
     for (_, sid), bucket in buckets.items():
@@ -307,10 +321,6 @@ def list_subjects(supabase: Any, user_id: str) -> list[dict[str, Any]]:
     # above. Emit it as a governed virtual subject WHENEVER the exam has a servable weekly
     # bundle — the launch gate resolves the reserved id to the GA family without coverage,
     # and the policy emitter (not a branch here) supplies the runnable mode.
-    ca_bundle = _safe(
-        lambda: resolve_eligible_bundle(supabase, exam_id=exam_id, cadence="weekly"),
-        default=None,
-    )
     if ca_bundle:
         items.append(
             {

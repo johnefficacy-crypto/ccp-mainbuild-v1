@@ -187,12 +187,12 @@ def test_rollup_uses_the_same_order():
 def test_practiceable_topic_ids_judges_the_interleaved_slice(monkeypatch):
     bank = _three_by_four_plus_two()
     judged: list[list[str]] = []
-    real = svc._load_questions
+    real = svc._readiness_probe
 
-    def spy(sb, ids):
+    def spy(sb, ids, **kw):  # PERF-SUBJ-1: readiness is judged by the narrow probe
         judged.append(list(ids))
-        return real(sb, ids)
+        return real(sb, ids, **kw)
 
-    monkeypatch.setattr(svc, "_load_questions", spy)
+    monkeypatch.setattr(svc, "_readiness_probe", spy)
     assert svc.practiceable_topic_ids(_db(copy.deepcopy(bank)), exam_id=SEBI, topic_ids=[T_COST], limit=5) == {T_COST}
     assert judged == [_INTERLEAVED[:5]]

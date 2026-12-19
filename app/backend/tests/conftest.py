@@ -82,6 +82,20 @@ def _reset_planner_cache():
     invalidate_planner_cache()
 
 
+@pytest.fixture(autouse=True)
+def _reset_practiceable_cache():
+    """PERF-SUBJ-1: ``practiceable_topic_ids`` caches per process for 300 s,
+    keyed on (exam, topics, limit). Tests reuse those keys over different seeds."""
+    try:
+        from app.study_os.pyq_practice import clear_practiceable_cache
+    except ImportError:
+        yield
+        return
+    clear_practiceable_cache()
+    yield
+    clear_practiceable_cache()
+
+
 @pytest.fixture
 def payments_on(monkeypatch):
     """MONEY-1: switch PAYMENTS_ENABLED on for tests of the paid flows.
