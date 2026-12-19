@@ -4,6 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { api } from "../../../lib/api";
 import { Pill, SectionHeader, StudyCard } from "../../../shared/ui/studyos";
 import useGeneratedMockStart from "./useGeneratedMockStart";
+import useSubscription, { quotaHint } from "../../../shared/billing/useSubscription";
 
 // MOCK-FIX-2 — learner entry to the generated mocks of a tracked exam: full,
 // short, adaptive (ADAPT-1: the short shell with a per-aspirant topic mix) and
@@ -62,15 +63,21 @@ Reasons.propTypes = {
   testId: PropTypes.string,
 };
 
-function ModeCard({ title, blurb, option, starting, onStart, testId }) {
+function ModeCard({ title, blurb, option, starting, onStart, testId, pro = false, quota = null }) {
   const ready = Boolean(option?.ready);
   return (
     <StudyCard data-testid={testId}>
       <div className="flex items-start justify-between gap-3">
         <h3 className="font-heading text-lg">{title}</h3>
-        {ready ? <Pill tone="sage">Ready</Pill> : <Pill tone="outline">Not available</Pill>}
+        <div className="flex items-center gap-1.5">
+          {pro ? <span data-testid={`${testId}-pro`}><Pill tone="ink">Pro</Pill></span> : null}
+          {ready ? <Pill tone="sage">Ready</Pill> : <Pill tone="outline">Not available</Pill>}
+        </div>
       </div>
       <p className="text-[13px] text-clay-700 mt-1">{blurb}</p>
+      {quota ? (
+        <p className="text-[13px] text-clay-700 mt-1" data-testid={`${testId}-quota`}>{quota}</p>
+      ) : null}
       {option ? (
         <div className="mt-3 text-sm text-clay-900" data-testid={`${testId}-facts`}>
           {option.question_count} questions · {fmtMins(option.time_limit_mins)}
@@ -235,6 +242,8 @@ TopicCard.propTypes = {
   ).isRequired,
   starting: PropTypes.bool,
   onStart: PropTypes.func.isRequired,
+  pro: PropTypes.bool,
+  quota: PropTypes.string,
 };
 
 export default function GeneratedMockLauncher() {
@@ -245,6 +254,9 @@ export default function GeneratedMockLauncher() {
   const [phaseId, setPhaseId] = useState("");
   const [loadingOptions, setLoadingOptions] = useState(false);
   const { start: startMock, starting } = useGeneratedMockStart();
+  // PLAN-GATE-1: null while subscriptions are off, so no hint or badge renders.
+  const { data: subscription, isPro } = useSubscription();
+  const usage = subscription?.usage;
   const [err, setErr] = useState("");
   const [startReasons, setStartReasons] = useState([]);
 
@@ -396,6 +408,7 @@ export default function GeneratedMockLauncher() {
             starting={starting === "full"}
             onStart={() => start("full")}
             testId="mock-mode-full"
+            quota={quotaHint(usage, "mock_full", "full mocks", "this month")}
           />
           <ModeCard
             title="Short mock"
@@ -404,6 +417,7 @@ export default function GeneratedMockLauncher() {
             starting={starting === "short"}
             onStart={() => start("short")}
             testId="mock-mode-short"
+            quota={quotaHint(usage, "mock_short", "short mocks", "this month")}
           />
           {phase.modes?.adaptive ? (
             <ModeCard
@@ -413,6 +427,7 @@ export default function GeneratedMockLauncher() {
               starting={starting === "adaptive"}
               onStart={() => start("adaptive")}
               testId="mock-mode-adaptive"
+              pro={Boolean(subscription) && !isPro}
             />
           ) : null}
           {phase.topic_sections?.length ? (

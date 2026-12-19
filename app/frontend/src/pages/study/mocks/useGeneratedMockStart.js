@@ -22,6 +22,10 @@ export function classifyStartError(e) {
   if (typeof detail === "string" && detail.toLowerCase().includes("active attempt")) {
     return { message: ACTIVE_ATTEMPT_MESSAGE, reasons: [] };
   }
+  if (e?.status === 402 && detail && typeof detail === "object" && detail.code === "plan_limit") {
+    // PLAN-GATE-1: the upgrade prompt explains; the card repeats it in a line.
+    return { message: e.message, reasons: [] };
+  }
   if (e?.status === 409 && detail && typeof detail === "object" && detail.message) {
     // ADAPT-1: an adaptive start refused with a plain server message.
     return { message: detail.message, reasons: [] };

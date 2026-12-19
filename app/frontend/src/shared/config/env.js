@@ -22,9 +22,18 @@ const ENABLE_DEMO_DATA = process.env.REACT_APP_ENABLE_DEMO_DATA === "true";
 const PAYMENTS_ENABLED =
   String(process.env.REACT_APP_PAYMENTS_ENABLED || "").toLowerCase() === "true";
 
+// PLAN-GATE-1: the Pro subscription (Pricing, checkout, free-tier limits and
+// the upgrade prompt) is shown only when this is exactly "true"
+// (case-insensitive). Unset = off: the app looks and behaves as it did before
+// the gate. Pair with the backend's SUBSCRIPTIONS_ENABLED. Marketplace and
+// mentor payments stay on PAYMENTS_ENABLED.
+const SUBSCRIPTIONS_ENABLED =
+  String(process.env.REACT_APP_SUBSCRIPTIONS_ENABLED || "").toLowerCase() === "true";
+
 // LEGAL-1: seller identity on the legal pages (privacy, terms, refund,
 // contact). Not decided yet, so never hard-coded: an empty value renders
-// "[to be published]" on those pages instead.
+// "[to be published]" on those pages instead. PLAN-GATE-1 also requires all
+// three in a production build with subscriptions on (guard below).
 const LEGAL_NAME = (process.env.REACT_APP_LEGAL_NAME || "").trim();
 const LEGAL_EMAIL = (process.env.REACT_APP_LEGAL_EMAIL || "").trim();
 const LEGAL_CITY = (process.env.REACT_APP_LEGAL_CITY || "").trim();
@@ -42,6 +51,22 @@ if (process.env.NODE_ENV === "production" && process.env.REACT_APP_ENABLE_PROTOT
   );
 }
 
+// Money cannot be taken without a published seller identity.
+if (process.env.NODE_ENV === "production" && SUBSCRIPTIONS_ENABLED) {
+  const missing = [
+    ["REACT_APP_LEGAL_NAME", LEGAL_NAME],
+    ["REACT_APP_LEGAL_EMAIL", LEGAL_EMAIL],
+    ["REACT_APP_LEGAL_CITY", LEGAL_CITY],
+  ]
+    .filter(([, value]) => !value)
+    .map(([name]) => name);
+  if (missing.length > 0) {
+    throw new Error(
+      `REACT_APP_SUBSCRIPTIONS_ENABLED is true but ${missing.join(", ")} ${missing.length > 1 ? "are" : "is"} empty. Set the seller's legal name, email and city before building with subscriptions on.`
+    );
+  }
+}
+
 export {
   BACKEND_URL,
   API_TIMEOUT_MS,
@@ -49,6 +74,7 @@ export {
   CAPTCHA_REQUIRED_FOR_ANON,
   ENABLE_DEMO_DATA,
   PAYMENTS_ENABLED,
+  SUBSCRIPTIONS_ENABLED,
   LEGAL_NAME,
   LEGAL_EMAIL,
   LEGAL_CITY,

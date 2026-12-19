@@ -116,3 +116,32 @@ def payments_off(monkeypatch):
 
     monkeypatch.setattr(get_settings(), "PAYMENTS_ENABLED", False)
     yield
+
+
+@pytest.fixture(autouse=True)
+def _reset_entitlement_cache():
+    """PLAN-GATE-1: entitlement is cached per process for 60 s; a test must
+    never see another test's tier."""
+    from app.payments import entitlement
+
+    entitlement.invalidate()
+    yield
+    entitlement.invalidate()
+
+
+@pytest.fixture
+def subscriptions_on(monkeypatch):
+    """PLAN-GATE-1: switch SUBSCRIPTIONS_ENABLED on (it defaults off)."""
+    from app.core.config import get_settings
+
+    monkeypatch.setattr(get_settings(), "SUBSCRIPTIONS_ENABLED", True)
+    yield
+
+
+@pytest.fixture
+def subscriptions_off(monkeypatch):
+    """PLAN-GATE-1: pin SUBSCRIPTIONS_ENABLED off regardless of the environment."""
+    from app.core.config import get_settings
+
+    monkeypatch.setattr(get_settings(), "SUBSCRIPTIONS_ENABLED", False)
+    yield

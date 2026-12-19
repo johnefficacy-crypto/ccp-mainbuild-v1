@@ -234,6 +234,13 @@ def _job_ca_promote_sweep() -> dict[str, Any]:
     return {**sweep_expired_current_events(sb), **sweep_expired_retry_items(sb)}
 
 
+def _job_subscription_expiry_reminder() -> dict[str, Any]:
+    # PLAN-GATE-1 — one in-app reminder per Pro period ending within 3 days.
+    from app.payments.expiry_reminder import send_expiry_reminders
+
+    return send_expiry_reminders(get_supabase_admin())
+
+
 # Per-job permission overrides for the manual-trigger admin endpoint.
 # Jobs not listed here fall back to the endpoint's default (require_admin).
 # The value is the permission string checked by require_permission().
@@ -255,6 +262,7 @@ JOBS: dict[str, callable] = {  # type: ignore[type-arg]
     "ca:ingest": _job_ca_ingest,
     "ca:generate": _job_ca_generate,
     "ca:promote-sweep": _job_ca_promote_sweep,
+    "subscriptions:expiry_reminder": _job_subscription_expiry_reminder,
 }
 
 
@@ -411,6 +419,16 @@ def start_scheduler() -> BackgroundScheduler | None:
         _wrap("ca:promote-sweep", _job_ca_promote_sweep),
         CronTrigger(hour=2, minute=30, timezone="UTC"),
         id="ca:promote-sweep",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+    )
+
+    # Daily 09:00 IST = 03:30 UTC — Pro periods ending within 3 days.
+    sched.add_job(
+        _wrap("subscriptions:expiry_reminder", _job_subscription_expiry_reminder),
+        CronTrigger(hour=3, minute=30, timezone="UTC"),
+        id="subscriptions:expiry_reminder",
         replace_existing=True,
         max_instances=1,
         coalesce=True,
