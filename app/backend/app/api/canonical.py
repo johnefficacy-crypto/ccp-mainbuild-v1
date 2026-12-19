@@ -34,13 +34,14 @@ from app.api.community_seed import (
     COMMUNITY_THREADS as _COMMUNITY_THREADS_SNAPSHOT,
     COMMUNITY_USERS as _COMMUNITY_USERS_SNAPSHOT,
 )
-from app.core.auth import get_current_user, get_optional_user
+from app.core.auth import get_current_user, get_current_user_required_permanent, get_optional_user
 from app.core.errors import DatabaseError
 from app.db.supabase_client import get_supabase_admin
 from app.db.utils import execute_or_raise
 from app.utils.safe import SchemaDriftError, detect_schema_drift, safe_required
 from app.eligibility.recompute_queue import enqueue_eligibility_recompute
 from app.profile.eligibility_mapper import build_user_eligibility_profile
+from app.profile.consent import record_consent
 from app.eligibility.experience import (
     CATEGORY_CODE_PATTERN,
     ESM_RELEASE_MODES,
@@ -910,6 +911,25 @@ async def get_profile(user: dict = Depends(get_current_user)):
         "avatar": profile.get("avatar_url"),
         "profile": assembled,
     }
+
+
+class ConsentIn(BaseModel):
+    # Any string up to 32 chars reaches record_consent, which accepts only the
+    # server's LEGAL_VERSION (422 consent_version_mismatch otherwise).
+    version: str = Field(max_length=32)
+
+
+@router_profile.post("/consent")
+async def record_profile_consent(body: ConsentIn, user: dict = Depends(get_current_user_required_permanent)):
+    """LEGAL-1: record Terms + Privacy consent for a permanent account.
+
+    The client sends the LEGAL_VERSION it showed; the server accepts only its
+    own current LEGAL_VERSION and stamps ``consented_at`` with its clock. Anonymous (guest) sessions are refused with 403: consent is
+    taken when the account becomes permanent.
+    """
+    supabase = get_supabase_admin()
+    _ensure_profile_row(supabase, user["id"], user.get("email"))
+    return {"consent": record_consent(supabase, user["id"], body.version)}
 
 
 @router_profile.put("/me")

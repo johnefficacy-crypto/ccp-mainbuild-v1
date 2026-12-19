@@ -579,9 +579,10 @@ function Footer() {
         <div className="nav-spacer" />
         <div className="foot-links">
           <button type="button">About</button>
-          <button type="button">Privacy</button>
-          <button type="button">Terms</button>
-          <button type="button">Contact</button>
+          <Link to="/privacy" data-testid="footer-privacy">Privacy</Link>
+          <Link to="/terms" data-testid="footer-terms">Terms</Link>
+          <Link to="/refund-policy" data-testid="footer-refund">Refund Policy</Link>
+          <Link to="/contact" data-testid="footer-contact">Contact</Link>
         </div>
         <div style={{ width: "100%", textAlign: "center", paddingTop: 14, color: "var(--ink-4)", fontSize: 13 }}>
           © 2026 Career Copilot. Made for aspirants in India.

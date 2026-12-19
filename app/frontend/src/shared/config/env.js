@@ -22,6 +22,13 @@ const ENABLE_DEMO_DATA = process.env.REACT_APP_ENABLE_DEMO_DATA === "true";
 const PAYMENTS_ENABLED =
   String(process.env.REACT_APP_PAYMENTS_ENABLED || "").toLowerCase() === "true";
 
+// LEGAL-1: seller identity on the legal pages (privacy, terms, refund,
+// contact). Not decided yet, so never hard-coded: an empty value renders
+// "[to be published]" on those pages instead.
+const LEGAL_NAME = (process.env.REACT_APP_LEGAL_NAME || "").trim();
+const LEGAL_EMAIL = (process.env.REACT_APP_LEGAL_EMAIL || "").trim();
+const LEGAL_CITY = (process.env.REACT_APP_LEGAL_CITY || "").trim();
+
 if (!BACKEND_URL) {
   throw new Error(
     "Missing REACT_APP_BACKEND_URL. Set it in app/frontend/.env (for local dev) or CI environment variables before running the frontend."
@@ -42,4 +49,7 @@ export {
   CAPTCHA_REQUIRED_FOR_ANON,
   ENABLE_DEMO_DATA,
   PAYMENTS_ENABLED,
+  LEGAL_NAME,
+  LEGAL_EMAIL,
+  LEGAL_CITY,
 };
