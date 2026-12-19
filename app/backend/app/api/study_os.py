@@ -427,20 +427,32 @@ async def set_target_exam(
 
     rollback_ops: list[tuple[str, Callable[[], Any]]] = []
 
-    def _unwind() -> bool:
-        """Run the compensating actions in reverse. True only if every one ran."""
-        clean = True
+    failed_steps: list[str] = []
+
+    def _unwind() -> None:
+        """Run the compensating actions in reverse, recording each that failed.
+
+        A failed step never stops the rest, with one deliberate exception: the
+        old plan is NOT reactivated when ``profiles.target_exam`` could not be
+        put back (see ``_restore_plan``). Every reachable end state is then one
+        of: old exam + old plan (clean); or an exam with ZERO active plans,
+        which the plan read reports as ``plan_state: "none"`` so the Plan page
+        offers Generate. Never "new exam + the old exam's plan active", which
+        the planner would silently refill with the new exam's tasks.
+        """
         for label, op in reversed(rollback_ops):
             try:
-                if op() is False:
-                    clean = False
+                ok = op() is not False
             except Exception:  # noqa: BLE001 — keep unwinding the rest
-                clean = False
+                ok = False
                 logger.exception(
-                    "target-exam switch: rollback step %s failed for user=%s", label, user_id
+                    "target-exam switch: rollback step failed user=%s step=%s",
+                    user_id,
+                    label,
                 )
+            if not ok:
+                failed_steps.append(label)
         rollback_ops.clear()
-        return clean
 
     reason: str | None = None
     created = False
@@ -453,6 +465,18 @@ async def set_target_exam(
             archived_plan_id = str(plan_id)
 
             def _restore_plan() -> bool:
+                # Runs last (reverse order). If the profile is still on the new
+                # exam, leave the old plan archived: zero active plans is the
+                # recoverable state, a plan for the wrong exam is not.
+                if "profiles.restore" in failed_steps:
+                    logger.error(
+                        "target-exam switch: rollback step skipped user=%s "
+                        "step=study_plans.restore plan=%s — profiles.target_exam was "
+                        "not restored",
+                        user_id,
+                        plan_id,
+                    )
+                    return False
                 # Never resurrect the old plan beside another active row.
                 others = (
                     supabase.table("study_plans")
@@ -466,10 +490,11 @@ async def set_target_exam(
                 )
                 if others:
                     logger.error(
-                        "target-exam switch: not restoring plan=%s — user=%s already has "
-                        "active plan=%s",
-                        plan_id,
+                        "target-exam switch: rollback step skipped user=%s "
+                        "step=study_plans.restore plan=%s — user already has active "
+                        "plan=%s",
                         user_id,
+                        plan_id,
                         others[0].get("id"),
                     )
                     return False
@@ -550,25 +575,33 @@ async def set_target_exam(
     else:
         # Everything else — a gate the user cannot fix, a transient fault, or a
         # reason this code has never seen — puts the account back as it was.
-        rolled_back = _unwind()
+        _unwind()
+        rolled_back = not failed_steps
+        exam_restored = "profiles.restore" not in failed_steps
         logger.error(
             "target-exam switch rolled back user=%s kept_exam=%s rejected_exam=%s "
-            "restored_plan=%s reason=%s clean=%s",
+            "restored_plan=%s reason=%s clean=%s failed_steps=%s",
             user_id,
             previous_target,
             exam_id,
             archived_plan_id,
             reason,
             rolled_back,
+            ",".join(failed_steps) or "-",
         )
         return JSONResponse(
             status_code=409,
             content={
                 "code": "plan_regeneration_failed",
                 "reason": reason,
+                # False when a compensating step itself failed; ``failed_steps``
+                # then names each one (in the order they were attempted).
                 "rolled_back": rolled_back,
+                "failed_steps": failed_steps,
+                # Null when there was no previous exam — or when the profile
+                # could not be put back, in which case it is NOT unchanged.
                 "target_exam_unchanged": (
-                    str(previous_target) if previous_target else None
+                    str(previous_target) if previous_target and exam_restored else None
                 ),
             },
         )

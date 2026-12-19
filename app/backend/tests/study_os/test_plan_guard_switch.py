@@ -162,6 +162,7 @@ def test_not_created_with_a_reason_rolls_back_and_409s_with_it(monkeypatch):
         "code": "plan_regeneration_failed",
         "reason": "planner_activation_disabled",
         "rolled_back": True,
+        "failed_steps": [],
         "target_exam_unchanged": _OLD,
     }
     _assert_fully_rolled_back(sb)
@@ -290,8 +291,175 @@ def test_rollback_never_resurrects_old_plan_beside_another_active_row(monkeypatc
 
     assert r.status_code == 409
     assert r.json()["rolled_back"] is False
+    assert r.json()["failed_steps"] == ["study_plans.restore"]
     assert [p["id"] for p in _active(sb)] == ["p-stray"]
     assert violations == []
+
+
+# ── a compensating step itself fails ───────────────────────────────────────
+
+
+def _fail_writes(sb: SBStub, table_name: str, should_fail) -> None:
+    """Make ``update`` on *table_name* raise at execute when should_fail(patch)."""
+    original_table = sb.table
+
+    def table(name: str):
+        query = original_table(name)
+        if name == table_name:
+            original_update = query.update
+
+            def update(patch: Any):
+                if isinstance(patch, dict) and should_fail(patch):
+                    def _raise(*_a: Any, **_k: Any):
+                        raise RuntimeError(f"{table_name} write failed")
+
+                    query.execute = _raise
+                    return query
+                return original_update(patch)
+
+            query.update = update
+        return query
+
+    sb.table = table  # type: ignore[method-assign]
+
+
+def _calibrate(sb: SBStub, exam_id: str) -> None:
+    sb.db.setdefault("user_exam_calibration", []).append(
+        {
+            "id": f"cal-{exam_id[:4]}",
+            "user_id": "u-1",
+            "exam_id": exam_id,
+            "status": "completed",
+            "required_subject_set_hash": None,
+            "attempts_used": 1,
+        }
+    )
+
+
+def test_archive_restore_fails_then_plan_state_none_and_generate_recovers(
+    monkeypatch, caplog
+):
+    """Worst reachable outcome of a failed unwind: old exam, zero active plans.
+
+    The response must not claim a clean rollback, the plan read must report
+    ``plan_state: "none"`` so the banner appears, and Generate must work.
+    """
+    sb = SBStub(_seed_with_end_date())
+    violations = _watch_active_invariant(sb)
+    _fail_writes(sb, "study_plans", lambda patch: patch.get("status") == "active")
+    real_envelope = study_os_api._apply_plan_envelope
+    monkeypatch.setattr(
+        study_os_api,
+        "_apply_plan_envelope",
+        lambda *_a, **_k: {"generated": False, "reason": "error"},
+    )
+    client = _client(sb)
+    with caplog.at_level("ERROR"):
+        r = client.put(_URL, json={"exam_id": _NEW})
+
+    assert r.status_code == 409
+    assert r.json() == {
+        "code": "plan_regeneration_failed",
+        "reason": "error",
+        "rolled_back": False,
+        "failed_steps": ["study_plans.restore"],
+        # The exam itself WAS put back.
+        "target_exam_unchanged": _OLD,
+    }
+    # What the user is left with: old exam, old plan still archived, no plan.
+    assert sb.db["profiles"][0]["target_exam"] == _OLD
+    assert sb.db["aspirant_preferences"][0]["target_exams"] == ["old-exam"]
+    assert _plan(sb, "p-old")["status"] == "archived"
+    assert _active(sb) == []
+    # Logged at error with the user id and the failed step.
+    failures = [
+        rec for rec in caplog.records
+        if rec.levelname == "ERROR" and "rollback step failed" in rec.getMessage()
+    ]
+    assert len(failures) == 1
+    assert "user=u-1" in failures[0].getMessage()
+    assert "step=study_plans.restore" in failures[0].getMessage()
+    assert "failed_steps=study_plans.restore" in caplog.text
+
+    # §2D still fires, so the banner recovers them …
+    assert client.get("/api/study/plan").json()["plan_state"] == "none"
+
+    # … and Generate (the existing apply path) produces exactly one active plan.
+    monkeypatch.setattr(study_os_api, "_apply_plan_envelope", real_envelope)
+    _calibrate(sb, _OLD)
+    applied = client.post("/api/study/plan/apply", json={})
+    assert applied.status_code == 200
+    active = _active(sb)
+    assert len(active) == 1
+    assert str(active[0]["exam_id"]) == _OLD
+    assert client.get("/api/study/plan").json()["plan_state"] == "active"
+    assert violations == []
+
+
+def test_profile_restore_fails_leaves_new_exam_with_no_plan_not_a_mismatched_one(
+    monkeypatch, caplog
+):
+    """If the profile cannot be put back, the old plan is NOT reactivated.
+
+    New exam + the old exam's plan active would be silently refilled with the
+    new exam's tasks. New exam + zero plans is the state the banner recovers.
+    """
+    sb = SBStub(_seed_with_end_date())
+    violations = _watch_active_invariant(sb)
+    _fail_writes(sb, "profiles", lambda patch: patch.get("target_exam") == _OLD)
+    real_envelope = study_os_api._apply_plan_envelope
+    monkeypatch.setattr(
+        study_os_api,
+        "_apply_plan_envelope",
+        lambda *_a, **_k: {"generated": False, "reason": "error"},
+    )
+    client = _client(sb)
+    with caplog.at_level("ERROR"):
+        r = client.put(_URL, json={"exam_id": _NEW})
+
+    assert r.status_code == 409
+    body = r.json()
+    assert body["rolled_back"] is False
+    assert body["failed_steps"] == ["profiles.restore", "study_plans.restore"]
+    # Not unchanged, so not claimed.
+    assert body["target_exam_unchanged"] is None
+    assert sb.db["profiles"][0]["target_exam"] == _NEW
+    assert _plan(sb, "p-old")["status"] == "archived"
+    assert _active(sb) == []
+    assert "user=u-1 step=profiles.restore" in caplog.text
+    assert "user=u-1 step=study_plans.restore" in caplog.text
+
+    assert client.get("/api/study/plan").json()["plan_state"] == "none"
+
+    monkeypatch.setattr(study_os_api, "_apply_plan_envelope", real_envelope)
+    applied = client.post("/api/study/plan/apply", json={})
+    assert applied.status_code == 200
+    active = _active(sb)
+    assert len(active) == 1
+    assert str(active[0]["exam_id"]) == _NEW
+    assert violations == []
+
+
+def test_preferences_restore_failure_is_named_and_does_not_block_the_rest(monkeypatch):
+    sb = SBStub(_seed_with_end_date())
+    _fail_writes(
+        sb, "aspirant_preferences", lambda patch: patch.get("target_exams") == ["old-exam"]
+    )
+    monkeypatch.setattr(
+        study_os_api,
+        "_apply_plan_envelope",
+        lambda *_a, **_k: {"generated": False, "reason": "error"},
+    )
+    r = _client(sb).put(_URL, json={"exam_id": _NEW})
+
+    body = r.json()
+    assert body["rolled_back"] is False
+    assert body["failed_steps"] == ["aspirant_preferences.restore"]
+    assert body["target_exam_unchanged"] == _OLD
+    # Exam and plan are back; only the preferences array kept the new slug.
+    assert sb.db["profiles"][0]["target_exam"] == _OLD
+    assert [p["id"] for p in _active(sb)] == ["p-old"]
+    assert sb.db["aspirant_preferences"][0]["target_exams"] == ["new-exam", "old-exam"]
 
 
 # ── same exam ──────────────────────────────────────────────────────────────

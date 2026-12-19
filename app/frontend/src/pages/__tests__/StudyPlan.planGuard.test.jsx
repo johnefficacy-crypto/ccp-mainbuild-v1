@@ -301,3 +301,35 @@ test("a switch that needs calibration opens on calibration for the new exam", as
     "No active plan for IBPS PO.",
   );
 });
+
+// ── rollback that could not be completed ────────────────────────────────
+
+test("an incomplete rollback does not claim the exam is unchanged and the banner recovers", async () => {
+  planResponse = { plan: { id: "p1", theme: "Plan" }, tasks: [], plan_state: "active" };
+  mockPut.mockImplementation(() => {
+    // The server could not reactivate the old plan: old exam, zero active plans.
+    planResponse = { plan: null, tasks: [], plan_state: "none" };
+    const err = rollbackError("error");
+    err.data = {
+      ...err.data,
+      rolled_back: false,
+      failed_steps: ["study_plans.restore"],
+    };
+    return Promise.reject(err);
+  });
+  await renderPage();
+  await pickExamB();
+
+  const alert = await screen.findByTestId("exam-switch-error");
+  expect(alert).toHaveAttribute("role", "alert");
+  expect(alert).toHaveTextContent(/couldn't fully undo the change/i);
+  expect(alert.textContent).not.toMatch(/unchanged/i);
+  expect(alert.textContent).not.toMatch(/study_plans\.restore/);
+  // The page re-reads the plan, so the route back appears without a reload.
+  const banner = await screen.findByTestId("no-active-plan-banner");
+  expect(banner).toHaveTextContent("No active plan for SSC CGL.");
+  await act(async () => {
+    fireEvent.click(screen.getByTestId("generate-plan-btn"));
+  });
+  await waitFor(() => expect(mockGet).toHaveBeenCalledWith("/api/study/plan/draft"));
+});

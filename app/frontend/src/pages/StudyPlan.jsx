@@ -116,11 +116,16 @@ const SWITCH_FAILURE_REASONS = {
   all_topics_muted: "every topic for this exam is muted",
 };
 
-export function switchFailureMessage(reason, examName, keptExamName) {
+export function switchFailureMessage(reason, examName, keptExamName, rolledBack = true) {
   const why =
     SWITCH_FAILURE_REASONS[reason] ||
     "a plan couldn't be built just now — try again shortly";
   const target = examName ? ` to ${examName}` : "";
+  // The server could not put everything back. Do not claim "unchanged": the
+  // page re-reads the exam and plan, and the no-active-plan banner takes over.
+  if (!rolledBack) {
+    return `Couldn't switch${target}: ${why}. We couldn't fully undo the change — check your exam and plan below.`;
+  }
   const kept = keptExamName
     ? `Your exam is unchanged — still ${keptExamName}.`
     : "Your exam is unchanged.";
@@ -365,13 +370,23 @@ export default function StudyPlan() {
       if (isSwitchRollback(e)) {
         // Rolled back server-side: nothing about the switch persisted. Say why,
         // in words, and that the exam is unchanged. Never a silent no-op.
-        const reason = e?.data?.reason || e?.detail?.reason;
+        const body = e?.data || e?.detail || {};
         const attempted = examItems.find((x) => x.id === examId);
         const kept = examItems.find((x) => x.id === selectedExamId);
         setSwitchNotice("");
-        setSwitchError(switchFailureMessage(reason, attempted?.name, kept?.name));
+        setSwitchError(
+          switchFailureMessage(
+            body.reason,
+            attempted?.name,
+            kept?.name,
+            body.rolled_back !== false,
+          ),
+        );
         // Close the drawer so the message is not hidden behind it.
         closeSelector();
+        // A partial unwind may have left a different exam or no plan: re-read
+        // both so the page (and the no-active-plan banner) shows what is true.
+        if (body.rolled_back === false) setReloadKey((k) => k + 1);
         return;
       }
       if (e?.status === 409 && !confirm) {
