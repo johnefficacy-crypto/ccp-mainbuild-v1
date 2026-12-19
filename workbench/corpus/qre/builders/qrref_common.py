@@ -395,6 +395,11 @@ class Interactions:
         self.plain = []            # (unit, kind, reason)  unit = set id or item id
         self.defects = []          # (set id, solution count)
         self.scope = Counter()     # kind -> units considered
+        self.hooks = []            # (kind, fn(final question) -> None if out of scope, else (record | None, reason))
+
+    def per_question(self, kind, fn):
+        """Build records from each written question (final option order)."""
+        self.hooks.append((kind, fn))
 
     def add(self, qids, kind, record=None, reason=None, unit=None):
         unit = unit or (qids[0] if len(qids) == 1 else None)
@@ -410,6 +415,11 @@ class Interactions:
     def resolve(self, questions):
         """Turn deferred records (built from the final option order) into records or plain entries."""
         by_id = {q["id"]: q for q in questions}
+        for kind, fn in self.hooks:
+            for q in questions:
+                got = fn(q)
+                if got is not None:
+                    self.add([q["id"]], kind, got[0], got[1], q["id"])
         for qid, r in list(self.records.items()):
             if callable(r):
                 rec, why = r(by_id[qid])
@@ -532,7 +542,7 @@ def board_for_set(X, qids, unit, kind, geo, w, clues):
 
 
 # ---------- statement/conclusion keys (SYL, INQ) ----------
-_ROMAN = ("I", "II", "III")
+_ROMAN = ("I", "II", "III", "IV")
 
 
 def definite_set(key_text):
@@ -576,3 +586,102 @@ def numbered(lines):
             return None
         out.append(line[len(pre):])
     return out or None
+
+
+# ---------- syllogism records from the GIR-L sentence forms ----------
+_SYL_POSS = re.compile(r"^(All|Some) (\w+) (not )?being (\w+) is a possibility$")
+_SYL_POSS_NO = re.compile(r"^No (\w+) being an? (\w+) is a possibility$")
+_SYL_FORMS = [(re.compile(r"^All (\w+) are (\w+)$"), "all"), (re.compile(r"^Some (\w+) are not (\w+)$"), "some_not"),
+              (re.compile(r"^Some (\w+) are (\w+)$"), "some"), (re.compile(r"^No (\w+) is an? (\w+)$"), "no")]
+
+
+def _plural():
+    from gira_logic import NOUNS
+    m = {sg: pl for pl, sg in NOUNS}
+    m.update({pl: pl for pl, _ in NOUNS})
+    return m
+
+
+def syl_prop(sentence):
+    """One engine sentence → ({q, a, b}, is_possibility) or (None, reason)."""
+    t = sentence.strip().rstrip(".")
+    pl = _plural()
+    if t.startswith("Only a few "):
+        return None, "an 'only a few' statement has no single quantifier in the board's normal form"
+    if t.startswith("Only "):
+        return None, "an 'only' statement has no single quantifier in the board's normal form"
+    m = _SYL_POSS_NO.match(t)
+    if m:
+        a, b, q, poss = m.group(1), m.group(2), "no", True
+    elif _SYL_POSS.match(t):
+        m = _SYL_POSS.match(t)
+        q = {"All": "all", "Some": "some_not" if m.group(3) else "some"}[m.group(1)]
+        a, b, poss = m.group(2), m.group(4), True
+    else:
+        for rx, q in _SYL_FORMS:
+            m = rx.match(t)
+            if m:
+                a, b, poss = m.group(1), m.group(2), False
+                break
+        else:
+            return None, f"sentence outside the board's normal form: {t!r}"
+    if a not in pl or b not in pl:
+        return None, f"unknown term in {t!r}"
+    return {"q": q, "a": pl[a], "b": pl[b]}, poss
+
+
+def syllogism_record(q):
+    """(record, None) for a statements-and-conclusions item whose sentences fit the normal form and whose
+    key agrees with the recomputed verdicts; (None, reason) otherwise."""
+    stem = q["stem"]
+    if "Statements:" not in stem:
+        if "Statement I:" in stem:
+            return None, "missing-premise item: the options are candidate statements, so a board would show the key"
+        return None, "Venn / set-count item: no statements and conclusions"
+    st_lines = stem_block(stem, "Statements:")
+    which = "Conclusions:" not in stem
+    co_lines = [o["text"] for o in q["options"]] if which \
+        else numbered(stem_block(stem, "Conclusions:"))
+    if not st_lines or not co_lines:
+        return None, "could not read the statements and conclusions"
+    st, co, poss = [], [], []
+    for line in st_lines:
+        p, why = syl_prop(line)
+        if p is None:
+            return None, why
+        if why:
+            return None, "possibility wording in a statement"
+        st.append(p)
+    for line in co_lines:
+        p, why = syl_prop(line)
+        if p is None:
+            return None, why
+        co.append(p)
+        poss.append(why)
+    if len(st) > 4 or len(co) > 4:
+        return None, "more than 4 statements or conclusions"
+    terms = {t for p in st for t in (p["a"], p["b"])}
+    if len(terms) > 4:
+        return None, f"{len(terms)} terms (board limit 4)"
+    if any(t not in terms for p in co for t in (p["a"], p["b"])):
+        return None, "a conclusion uses a term outside the statements"
+    IM = load_interaction_meta()
+    boards = __import__("sys").modules["app.study_os.interaction_boards"]
+    rec = {"kind": "syllogism", "statements": st, "conclusions": co}
+    verdicts = boards._syllogism_verdicts(boards._syllogism_key(rec))
+    if verdicts is None:
+        return None, "statements are inconsistent under the board's non-empty-term rule"
+    rec["verdicts"] = list(verdicts)
+    # the item's own reading of each conclusion: a definite one holds iff it follows; a possibility one
+    # holds iff it is possible (the engine never asks a possibility that is already definite)
+    holds = {_ROMAN[i] for i, v in enumerate(verdicts) if (v == "possible" if poss[i] else v == "follows")}
+    if any(p and v == "follows" for p, v in zip(poss, verdicts)):
+        return None, "a possibility conclusion that is already definite has no board verdict"
+    key = next(o for o in q["options"] if o["is_correct"])
+    if which:
+        want = {_ROMAN[q["options"].index(key)]}  # options in corpus order, as bank_question imports them
+    else:
+        want = definite_set(key["text"])
+    if want is None or holds != want:
+        return None, f"recomputed verdicts {list(verdicts)} do not match the key {key['text']!r}"
+    return rec, None
