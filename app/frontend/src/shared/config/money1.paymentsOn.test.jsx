@@ -1,7 +1,12 @@
 /**
- * MONEY-1 — with REACT_APP_PAYMENTS_ENABLED=true every screen renders exactly
- * as on main. The snapshots in __snapshots__/money1.paymentsOn.test.jsx.snap
- * were recorded against main's source (before MONEY-1) and must not change.
+ * MONEY-1 — with REACT_APP_PAYMENTS_ENABLED=true the marketplace and mentor
+ * screens render exactly as on main. The snapshots in
+ * __snapshots__/money1.paymentsOn.test.jsx.snap were recorded against main's
+ * source (before MONEY-1) and must not change.
+ *
+ * PLAN-GATE-1 moved Pricing (route, sidebar, landing) from PAYMENTS_ENABLED to
+ * SUBSCRIPTIONS_ENABLED, so with payments on and subscriptions off those three
+ * surfaces are hidden; planGate1.subscriptionsOn.test.jsx covers them when on.
  */
 import React, { Suspense } from "react";
 import { MemoryRouter, Routes, Route } from "react-router-dom";
@@ -54,37 +59,36 @@ function at(path, element, routePath = path) {
   );
 }
 
-test("/app/pricing serves the Pricing page", async () => {
+test("/app/pricing is not served by PAYMENTS_ENABLED alone", async () => {
   const { appRouteElements } = require("../../routes/appRoutes");
   render(
     <MemoryRouter initialEntries={["/app/pricing"]}>
       <Suspense fallback={<div>loading</div>}><Routes>{appRouteElements}</Routes></Suspense>
     </MemoryRouter>,
   );
-  expect(await screen.findByTestId("pricing-page")).toBeTruthy();
+  expect(await screen.findByTestId("today-page")).toBeTruthy();
+  expect(screen.queryByTestId("pricing-page")).toBeNull();
 });
 
-test("sidebar matches main", async () => {
+test("sidebar has no Pricing item on PAYMENTS_ENABLED alone", async () => {
   const DashShell = jest.requireActual("../../pages/DashShell").default;
-  const { container } = render(
+  render(
     <QueryClientProvider client={new QueryClient()}>
       <MemoryRouter initialEntries={["/app/notifications"]}>
         <Routes><Route path="/app/*" element={<DashShell />} /></Routes>
       </MemoryRouter>
     </QueryClientProvider>,
   );
-  expect(await screen.findByTestId("sidebar-pricing")).toBeTruthy();
-  expect(screen.getByTestId("sidebar-upgrade")).toBeTruthy();
-  expect(container.querySelector("aside").outerHTML).toMatchSnapshot();
+  expect(await screen.findByTestId("sidebar-notifications")).toBeTruthy();
+  expect(screen.queryByTestId("sidebar-pricing")).toBeNull();
+  expect(screen.queryByTestId("sidebar-upgrade")).toBeNull();
 });
 
-test("landing nav, pricing and FAQ match main", () => {
+test("landing shows no pricing on PAYMENTS_ENABLED alone", () => {
   const Landing = require("../../landingapp").default;
   const { container } = render(<MemoryRouter><Landing /></MemoryRouter>);
-  expect(container.querySelector("#pricing")).toBeTruthy();
-  expect(container.querySelector("nav").outerHTML).toMatchSnapshot("nav");
-  expect(container.querySelector("#pricing").outerHTML).toMatchSnapshot("pricing");
-  expect(container.querySelector("#faq").outerHTML).toMatchSnapshot("faq");
+  expect(container.querySelector("#pricing")).toBeNull();
+  expect(container.querySelector('nav a[href="#pricing"]')).toBeNull();
 });
 
 test.each(["c-paid", "c-free"])("resource detail %s matches main", async (id) => {

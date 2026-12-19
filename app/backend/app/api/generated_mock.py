@@ -32,8 +32,9 @@ from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
+from app.payments import plan_limits
 from app.study_os.generated_mock_attempt import build_mode_options, persist_and_start
-from app.study_os.mock_modes import MAX_TOPIC_IDS
+from app.study_os.mock_modes import MAX_TOPIC_IDS, TOPIC_QUESTION_COUNTS
 
 logger = logging.getLogger("career_copilot.api.generated_mock")
 
@@ -61,6 +62,24 @@ async def start_generated(
     body: GeneratedStartBody,
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
+    # PLAN-GATE-1 (free tier): full and short mocks count against the monthly
+    # quota at attempt creation; a topic mock needs its whole question count
+    # left in today's practice quota and takes it; the adaptive mock is Pro.
+    # Anything that stops the start below (422, 409, 500) gives the units back.
+    if body.mode == "adaptive":
+        plan_limits.require_pro(user, plan_limits.MOCK_ADAPTIVE)
+    feature, amount = {
+        "full": (plan_limits.MOCK_FULL, 1),
+        "short": (plan_limits.MOCK_SHORT, 1),
+        "topic": (plan_limits.PRACTICE_Q, body.question_count or 0),
+    }.get(body.mode, (None, 0))
+    if body.mode == "topic" and body.question_count not in TOPIC_QUESTION_COUNTS:
+        feature = None  # invalid count: let the service answer 422, count nothing
+    with plan_limits.reserved(user, feature, amount):
+        return _start_generated(body, user)
+
+
+def _start_generated(body: GeneratedStartBody, user: dict) -> dict[str, Any]:
     user_id = user["id"]
     try:
         result = persist_and_start(

@@ -17,6 +17,7 @@ from pydantic import BaseModel, Field, field_validator, model_validator
 
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
+from app.payments import plan_limits
 from app.study_os.mission_control import (
     build_mission_control,
     build_mission_control_async,
@@ -341,6 +342,7 @@ async def get_target_exam(user: dict = Depends(get_current_user)) -> dict[str, A
 async def set_target_exam(
     body: SetTargetExamBody,
     confirm_archive: bool = False,
+    replace: bool = False,
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
     user_id = user.get("id")
@@ -353,6 +355,33 @@ async def set_target_exam(
     if not exam_rows:
         raise HTTPException(status_code=400, detail="Invalid active exam_id")
     exam = exam_rows[0]
+    # PLAN-GATE-1: the planner tracks 1 exam on the free tier and 3 on Pro.
+    # Selecting an exam that is not tracked yet adds it, so at the cap it is
+    # refused (402 tracked_exams) — unless the caller asks to ``replace``, which
+    # keeps the count: the new exam takes the place of the tracked ones.
+    replace_tracked = False
+    if plan_limits.subscriptions_enabled():
+        cap = plan_limits.TRACKED_EXAMS_CAP[plan_limits.tier_of(user)]
+        tracked_rows = (
+            supabase.table("aspirant_preferences").select("target_exams").eq("user_id", user_id).limit(1).execute().data
+            or []
+        )
+        tracked = [s for s in ((tracked_rows[0].get("target_exams") if tracked_rows else []) or []) if s]
+        if exam.get("slug") not in tracked and len(tracked) >= cap:
+            if not replace:
+                raise HTTPException(
+                    status_code=402,
+                    detail={
+                        "code": "plan_limit",
+                        "feature": plan_limits.TRACKED_EXAMS,
+                        "limit": cap,
+                        "used": len(tracked),
+                        "resets_at": None,
+                        "upgrade": True,
+                        "can_replace": True,
+                    },
+                )
+            replace_tracked = True
     active = (
         supabase.table("study_plans")
         .select("id,exam_id,target_exam,end_date,status")
@@ -386,6 +415,9 @@ async def set_target_exam(
     )
     cur = list((pref[0].get("target_exams") if pref else []) or [])
     next_exams = [exam.get("slug")] + [x for x in cur if x != exam.get("slug")]
+    if replace_tracked:
+        # Keep the newest (cap - 1) tracked exams behind the new one.
+        next_exams = next_exams[:cap]
     supabase.table("aspirant_preferences").upsert({"user_id": user_id, "target_exams": next_exams}, on_conflict="user_id").execute()
 
     # D5 — regenerate for the NEW exam before returning.
@@ -2086,6 +2118,9 @@ async def attempt_correction_tasks(
         )
     except LookupError:
         raise HTTPException(status_code=404, detail="Attempt not found.")
+    # PLAN-GATE-1: free tier gets deep analysis on its most recent submitted
+    # mock only (402 analysis_history for older ones). Checked after ownership.
+    plan_limits.require_deep_analysis(get_supabase_admin(), user, attempt_id)
     return {"items": items}
 
 
@@ -2244,6 +2279,7 @@ async def create_board_task(
     body: BoardCreateBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
     """Create a user-placed task from a palette topic."""
+    plan_limits.require_pro(user, plan_limits.PLAN_MANUAL_OVERRIDE)
     try:
         return planner_board_service.create_user_task(
             get_supabase_admin(),
@@ -2265,6 +2301,7 @@ async def move_board_task(
     task_id: str, body: BoardPlacementBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
     """Move one task to a day and a position. Reorder and move are one call."""
+    plan_limits.require_pro(user, plan_limits.PLAN_MANUAL_OVERRIDE)
     try:
         return planner_board_service.move_task(
             get_supabase_admin(),
@@ -2285,6 +2322,7 @@ async def delete_board_task(
     task_id: str, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
     """Remove one task from the board."""
+    plan_limits.require_pro(user, plan_limits.PLAN_MANUAL_OVERRIDE)
     try:
         return planner_board_service.delete_task(
             get_supabase_admin(), user.get("id"), task_id

@@ -15,6 +15,8 @@ const mockGet = jest.fn();
 const mockPost = jest.fn();
 const mockPatch = jest.fn();
 
+// PLAN-GATE-1: the launcher reads the subscription flag; off here, as on main.
+jest.mock("../../shared/config/env", () => ({ __esModule: true, SUBSCRIPTIONS_ENABLED: false }));
 jest.mock("../../lib/api", () => ({
   __esModule: true,
   api: {
