@@ -43,7 +43,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-1"
+        "variant_family": "INQ-reas-direct-coded-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": "=",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": ">",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "=",
+              "b": "C"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": "<",
+              "b": "D"
+            },
+            {
+              "a": "B",
+              "op": "=",
+              "b": "D"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -107,7 +143,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-1"
+        "variant_family": "INQ-reas-direct-coded-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "T",
+              "op": "<",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": "<",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "V"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "T",
+              "op": "<",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "T"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -171,7 +243,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-1"
+        "variant_family": "INQ-reas-direct-coded-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "N",
+              "op": "<",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "=",
+              "b": "L"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "L",
+              "op": "<=",
+              "b": "K"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -235,7 +343,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-1"
+        "variant_family": "INQ-reas-direct-coded-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "N",
+              "op": "<",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "Q"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "N"
+            },
+            {
+              "a": "P",
+              "op": ">",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -299,7 +443,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-1"
+        "variant_family": "INQ-reas-direct-coded-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "U",
+              "op": "<=",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "V"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": "=",
+              "b": "U"
+            },
+            {
+              "a": "V",
+              "op": "<",
+              "b": "U"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -363,7 +543,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-1"
+        "variant_family": "INQ-reas-direct-coded-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "R"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "R",
+              "op": ">=",
+              "b": "P"
+            },
+            {
+              "a": "R",
+              "op": "<",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -427,7 +643,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-1"
+        "variant_family": "INQ-reas-direct-coded-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": ">",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "=",
+              "b": "E"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "E"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -491,7 +743,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-1"
+        "variant_family": "INQ-reas-direct-coded-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "V",
+              "op": ">",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": ">",
+              "b": "T"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "T",
+              "op": "=",
+              "b": "S"
+            },
+            {
+              "a": "T",
+              "op": "<",
+              "b": "S"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -555,7 +843,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-2"
+        "variant_family": "INQ-reas-direct-coded-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "L"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "M",
+              "op": "=",
+              "b": "L"
+            },
+            {
+              "a": "K",
+              "op": "<",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -619,7 +948,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-2"
+        "variant_family": "INQ-reas-direct-coded-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "D",
+              "op": "<",
+              "b": "C"
+            },
+            {
+              "a": "E",
+              "op": "<",
+              "b": "B"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -684,7 +1054,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-2"
+        "variant_family": "INQ-reas-direct-coded-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "=",
+              "b": "R"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "T"
+            },
+            {
+              "a": "S",
+              "op": "<",
+              "b": "T"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -748,7 +1159,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-direct-coded-inequality-2"
+        "variant_family": "INQ-reas-direct-coded-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "L"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "J",
+              "op": ">=",
+              "b": "N"
+            },
+            {
+              "a": "K",
+              "op": ">",
+              "b": "M"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1068,7 +1520,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-4"
+        "variant_family": "INQ-reas-direct-coded-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": ">",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": ">=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "E"
+            },
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": "=",
+              "b": "C"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "D",
+              "op": ">",
+              "b": "F"
+            },
+            {
+              "a": "B",
+              "op": "<",
+              "b": "C"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -1132,7 +1630,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-4"
+        "variant_family": "INQ-reas-direct-coded-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": "<",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": ">",
+              "b": "A"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "E"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "D",
+              "op": ">",
+              "b": "F"
+            },
+            {
+              "a": "D",
+              "op": "<",
+              "b": "F"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -1196,7 +1740,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-4"
+        "variant_family": "INQ-reas-direct-coded-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "R"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "R",
+              "op": ">",
+              "b": "S"
+            },
+            {
+              "a": "N",
+              "op": "<=",
+              "b": "Q"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1260,7 +1850,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-4"
+        "variant_family": "INQ-reas-direct-coded-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "B"
+            },
+            {
+              "a": "A",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<=",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "F",
+              "op": "<",
+              "b": "C"
+            },
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "B"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1325,7 +1961,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-5"
+        "variant_family": "INQ-reas-direct-coded-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "L",
+              "op": ">=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": ">=",
+              "b": "N"
+            },
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "<",
+              "b": "M"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "K"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "K",
+              "op": "<",
+              "b": "M"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1390,7 +2078,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-5"
+        "variant_family": "INQ-reas-direct-coded-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "T",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "=",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "=",
+              "b": "P"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "U"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "U",
+              "op": ">",
+              "b": "T"
+            },
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -1455,7 +2195,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-5"
+        "variant_family": "INQ-reas-direct-coded-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "L",
+              "op": ">=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "K",
+              "op": "=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "Q"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "L",
+              "op": ">=",
+              "b": "M"
+            },
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "L"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -1520,7 +2312,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-5"
+        "variant_family": "INQ-reas-direct-coded-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "M",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">=",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": ">",
+              "b": "K"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "<",
+              "b": "J"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "P",
+              "op": "<",
+              "b": "L"
+            },
+            {
+              "a": "J",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "K"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1840,7 +2684,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-7"
+        "variant_family": "INQ-reas-direct-coded-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "U",
+              "op": ">=",
+              "b": "W"
+            },
+            {
+              "a": "W",
+              "op": ">",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": ">=",
+              "b": "V"
+            },
+            {
+              "a": "S",
+              "op": "=",
+              "b": "X"
+            },
+            {
+              "a": "X",
+              "op": "=",
+              "b": "Y"
+            },
+            {
+              "a": "Y",
+              "op": "<=",
+              "b": "T"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "U",
+              "op": ">",
+              "b": "X"
+            },
+            {
+              "a": "U",
+              "op": ">",
+              "b": "S"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -1905,7 +2800,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-7"
+        "variant_family": "INQ-reas-direct-coded-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": "=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "=",
+              "b": "F"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "G"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": "<",
+              "b": "G"
+            },
+            {
+              "a": "B",
+              "op": "=",
+              "b": "G"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -1969,7 +2915,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-7"
+        "variant_family": "INQ-reas-direct-coded-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "H",
+              "op": ">=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "G"
+            },
+            {
+              "a": "H",
+              "op": "=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": ">",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "E"
+            },
+            {
+              "a": "B",
+              "op": ">",
+              "b": "C"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2033,7 +3030,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-direct-coded-inequality-7"
+        "variant_family": "INQ-reas-direct-coded-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "J",
+              "op": "<",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "H"
+            },
+            {
+              "a": "H",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "D",
+              "op": "<",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": ">=",
+              "b": "K"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "F",
+              "op": ">",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": ">",
+              "b": "G"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2099,7 +3147,64 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "INQ-reas-direct-coded-inequality-8"
+        "variant_family": "INQ-reas-direct-coded-inequality-8",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "X",
+              "op": "<=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "=",
+              "b": "Y"
+            },
+            {
+              "a": "Y",
+              "op": "<=",
+              "b": "S"
+            },
+            {
+              "a": "U",
+              "op": ">",
+              "b": "W"
+            },
+            {
+              "a": "W",
+              "op": "<=",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": ">",
+              "b": "V"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "U",
+              "op": ">",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "<=",
+              "b": "S"
+            },
+            {
+              "a": "T",
+              "op": ">=",
+              "b": "Y"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -2165,7 +3270,64 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "INQ-reas-direct-coded-inequality-8"
+        "variant_family": "INQ-reas-direct-coded-inequality-8",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "<",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "R"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "V",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "T",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "R",
+              "op": ">",
+              "b": "V"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2231,7 +3393,64 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "INQ-reas-direct-coded-inequality-8"
+        "variant_family": "INQ-reas-direct-coded-inequality-8",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">=",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "=",
+              "b": "K"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "=",
+              "b": "K"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "M",
+              "op": "=",
+              "b": "L"
+            },
+            {
+              "a": "P",
+              "op": "=",
+              "b": "N"
+            },
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -2297,7 +3516,64 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "INQ-reas-direct-coded-inequality-8"
+        "variant_family": "INQ-reas-direct-coded-inequality-8",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "<=",
+              "b": "S"
+            },
+            {
+              "a": "V",
+              "op": ">=",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "T"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "U",
+              "op": "=",
+              "b": "P"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": "<",
+              "b": "V"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -2622,7 +3898,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-1"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "K",
+              "op": "=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": "=",
+              "b": "J"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "J",
+              "op": "=",
+              "b": "M"
+            },
+            {
+              "a": "J",
+              "op": "<",
+              "b": "M"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2686,7 +3998,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-1"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "B"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "D",
+              "op": "=",
+              "b": "B"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2751,7 +4099,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-1"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "A"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": "<",
+              "b": "A"
+            },
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "A"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2815,7 +4199,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-1"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "A"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": ">",
+              "b": "C"
+            },
+            {
+              "a": "B",
+              "op": "=",
+              "b": "C"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2880,7 +4300,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "F",
+              "op": "<",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<=",
+              "b": "B"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "C",
+              "op": "=",
+              "b": "B"
+            },
+            {
+              "a": "C",
+              "op": "<",
+              "b": "B"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -2944,7 +4405,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "F",
+              "op": ">=",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": "=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<",
+              "b": "H"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "F",
+              "op": "<",
+              "b": "D"
+            },
+            {
+              "a": "F",
+              "op": ">=",
+              "b": "D"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -3008,7 +4510,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "F",
+              "op": "<",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "<",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "C"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "B"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -3073,7 +4616,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "C",
+              "op": "<",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "<",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "E"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "E",
+              "op": "<",
+              "b": "F"
+            },
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "F"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3137,7 +4721,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": ">",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "D"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": "=",
+              "b": "E"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "E"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3202,7 +4827,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": "<",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": "=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "<=",
+              "b": "N"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "L",
+              "op": ">=",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3266,7 +4932,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "K",
+              "op": "=",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": ">=",
+              "b": "M"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "K",
+              "op": ">",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3331,7 +5038,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": ">",
+              "b": "H"
+            },
+            {
+              "a": "H",
+              "op": ">=",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "G",
+              "op": "<",
+              "b": "D"
+            },
+            {
+              "a": "G",
+              "op": "=",
+              "b": "D"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3396,7 +5144,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-3"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-3",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "M",
+              "op": "<",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": "=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": ">=",
+              "b": "N"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "N"
+            },
+            {
+              "a": "K",
+              "op": "<",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3460,7 +5249,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-3"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-3",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "M",
+              "op": "<=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "N"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -3525,7 +5355,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-3"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-3",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "<=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": "<=",
+              "b": "W"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "W",
+              "op": ">",
+              "b": "T"
+            },
+            {
+              "a": "W",
+              "op": "<=",
+              "b": "T"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3589,7 +5460,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-3"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-3",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "<=",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "<=",
+              "b": "M"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "M",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -3655,7 +5567,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-4"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": "=",
+              "b": "B"
+            },
+            {
+              "a": "F",
+              "op": "<",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": ">",
+              "b": "E"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "E"
+            },
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "E"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "E"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3721,7 +5685,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-4"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "R",
+              "op": ">",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "P"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "N"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3787,7 +5803,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-4"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "U",
+              "op": ">",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<=",
+              "b": "V"
+            },
+            {
+              "a": "W",
+              "op": "<",
+              "b": "X"
+            },
+            {
+              "a": "X",
+              "op": ">",
+              "b": "U"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "W",
+              "op": ">",
+              "b": "T"
+            },
+            {
+              "a": "V",
+              "op": ">",
+              "b": "W"
+            },
+            {
+              "a": "V",
+              "op": "<=",
+              "b": "W"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3853,7 +5921,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-4"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "=",
+              "b": "A"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "D"
+            },
+            {
+              "a": "A",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "A",
+              "op": "<",
+              "b": "C"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3918,7 +6038,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-5"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": ">",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": "<",
+              "b": "D"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "B"
+            },
+            {
+              "a": "E",
+              "op": "<",
+              "b": "B"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -3982,7 +6148,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-5"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "N",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "=",
+              "b": "P"
+            },
+            {
+              "a": "M",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "<=",
+              "b": "S"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": "<",
+              "b": "M"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4047,7 +6259,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-5"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "T",
+              "op": ">=",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": ">=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "T",
+              "op": ">=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "S"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "Q",
+              "op": ">",
+              "b": "R"
+            },
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "R"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4111,7 +6369,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-5"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "R",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "S"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "Q"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4177,7 +6481,64 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "R",
+              "op": ">=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "P",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "K"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "P",
+              "op": "=",
+              "b": "K"
+            },
+            {
+              "a": "R",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "R",
+              "op": ">=",
+              "b": "Q"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4243,7 +6604,64 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "G"
+            },
+            {
+              "a": "A",
+              "op": "<=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<=",
+              "b": "C"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "G"
+            },
+            {
+              "a": "C",
+              "op": ">",
+              "b": "D"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4309,7 +6727,64 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "C",
+              "op": "<",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "=",
+              "b": "A"
+            },
+            {
+              "a": "G",
+              "op": "<=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "B"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "G",
+              "op": "<",
+              "b": "C"
+            },
+            {
+              "a": "G",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "E"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4375,7 +6850,64 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "T",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "=",
+              "b": "Q"
+            },
+            {
+              "a": "M",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "S"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "N",
+              "op": "=",
+              "b": "S"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "N",
+              "op": "<",
+              "b": "S"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4439,7 +6971,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-7"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "G",
+              "op": ">=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "H"
+            },
+            {
+              "a": "H",
+              "op": "<=",
+              "b": "C"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "E"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "F",
+              "op": "<",
+              "b": "H"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "F"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -4504,7 +7087,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-7"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": "=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">",
+              "b": "K"
+            },
+            {
+              "a": "L",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "=",
+              "b": "N"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "Q",
+              "op": "=",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4568,7 +7202,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-7"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "Q",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "<",
+              "b": "M"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "R",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "R",
+              "op": ">=",
+              "b": "T"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -4633,7 +7318,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-7"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "H"
+            },
+            {
+              "a": "H",
+              "op": "<=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": "<",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "K",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "E"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4700,7 +7436,64 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "T",
+              "op": ">=",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": ">=",
+              "b": "X"
+            },
+            {
+              "a": "X",
+              "op": ">=",
+              "b": "Y"
+            },
+            {
+              "a": "W",
+              "op": "=",
+              "b": "Y"
+            },
+            {
+              "a": "Y",
+              "op": ">=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "=",
+              "b": "S"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "W",
+              "op": ">=",
+              "b": "S"
+            },
+            {
+              "a": "W",
+              "op": "<",
+              "b": "U"
+            },
+            {
+              "a": "W",
+              "op": ">=",
+              "b": "U"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4767,7 +7560,64 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": "<",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">",
+              "b": "A"
+            },
+            {
+              "a": "G",
+              "op": "=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "<",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "G"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "A"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -4834,7 +7684,64 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "=",
+              "b": "J"
+            },
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "=",
+              "b": "L"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "K",
+              "op": "<",
+              "b": "J"
+            },
+            {
+              "a": "K",
+              "op": "=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": "<",
+              "b": "M"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -4901,7 +7808,64 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6"
+        "variant_family": "INQ-reas-either-or-conclusions-in-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "V",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": ">=",
+              "b": "U"
+            },
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "<=",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": ">",
+              "b": "S"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "Q"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -5233,7 +8197,53 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1"
+        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "N",
+              "op": "<",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "<=",
+              "b": "K"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": ">=",
+              "b": "M"
+            },
+            {
+              "a": "L",
+              "op": "<",
+              "b": "M"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -5297,7 +8307,53 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1"
+        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "J",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": "<",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "E"
+            },
+            {
+              "a": "F",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<",
+              "b": "H"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "F",
+              "op": ">=",
+              "b": "J"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "G"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -5361,7 +8417,53 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1"
+        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": "<",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "<",
+              "b": "S"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": ">=",
+              "b": "U"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": ">",
+              "b": "U"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "S"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -5425,7 +8527,53 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1"
+        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "=",
+              "b": "N"
+            },
+            {
+              "a": "L",
+              "op": "<",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": "<",
+              "b": "J"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": "=",
+              "b": "N"
+            },
+            {
+              "a": "M",
+              "op": "<",
+              "b": "J"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -5746,7 +8894,53 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1"
+        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "A",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "E"
+            },
+            {
+              "a": "A",
+              "op": "=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "B"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "C",
+              "op": "<",
+              "b": "F"
+            },
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "F"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -5810,7 +9004,53 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1"
+        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "R",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">",
+              "b": "S"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "S",
+              "op": "=",
+              "b": "R"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -5874,7 +9114,53 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1"
+        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "U",
+              "op": "<=",
+              "b": "W"
+            },
+            {
+              "a": "W",
+              "op": "=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "<",
+              "b": "T"
+            },
+            {
+              "a": "S",
+              "op": "=",
+              "b": "X"
+            },
+            {
+              "a": "X",
+              "op": ">",
+              "b": "W"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "T",
+              "op": "=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<",
+              "b": "U"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -5938,7 +9224,53 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1"
+        "variant_family": "INQ-reas-multi-chain-inequality-with-linked-variables-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "N",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "P",
+              "op": ">=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "Q"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "Q"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -7815,7 +11147,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-1"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "G"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "E",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "G"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -7880,7 +11248,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-1"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "B",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": "<",
+              "b": "D"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": "=",
+              "b": "D"
+            },
+            {
+              "a": "B",
+              "op": "<",
+              "b": "D"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -7945,7 +11349,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-1"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "F",
+              "op": "=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "=",
+              "b": "G"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "G",
+              "op": ">=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "D"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -8010,7 +11450,43 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-1"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "M",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "=",
+              "b": "P"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "M",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "Q"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -8076,7 +11552,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-2"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "T",
+              "op": "=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "R"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "S",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "R"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8141,7 +11658,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-2"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "N",
+              "op": ">",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": ">",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "L"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "K",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "K",
+              "op": "=",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8206,7 +11764,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-2"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "B",
+              "op": "=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "F"
+            },
+            {
+              "a": "E",
+              "op": "<",
+              "b": "B"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8271,7 +11870,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-2"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "N",
+              "op": ">=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": "<=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": "=",
+              "b": "M"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "J",
+              "op": "<=",
+              "b": "L"
+            },
+            {
+              "a": "J",
+              "op": "<=",
+              "b": "M"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -8336,7 +11976,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-2"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "N",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": "<",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": ">",
+              "b": "M"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "L",
+              "op": ">=",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -8401,7 +12082,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-2"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "R",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "<",
+              "b": "Q"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "N",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -8467,7 +12189,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-2"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "B",
+              "op": ">",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": "<",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">",
+              "b": "D"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "D",
+              "op": "<",
+              "b": "A"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "A"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8532,7 +12295,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-2"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "S",
+              "op": "=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "<",
+              "b": "W"
+            },
+            {
+              "a": "W",
+              "op": "<=",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "U"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "W",
+              "op": "<",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "=",
+              "b": "W"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8597,7 +12401,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-3"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-3",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "M",
+              "op": "<=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "=",
+              "b": "L"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": "<",
+              "b": "K"
+            },
+            {
+              "a": "L",
+              "op": "=",
+              "b": "K"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8662,7 +12507,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-3"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-3",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "<=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "N"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "R",
+              "op": "=",
+              "b": "P"
+            },
+            {
+              "a": "R",
+              "op": "<",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -8727,7 +12613,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-3"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-3",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "C",
+              "op": ">",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "D"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "E"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "A"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8793,7 +12720,48 @@
       ],
       "metadata": {
         "band": 1,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-3"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-3",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": ">",
+              "b": "Q"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "R",
+              "op": "=",
+              "b": "N"
+            },
+            {
+              "a": "R",
+              "op": "<",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8858,7 +12826,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-4"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "L",
+              "op": "=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "K"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "<",
+              "b": "P"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "M",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "M",
+              "op": "<",
+              "b": "L"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -8923,7 +12937,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-4"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "W",
+              "op": ">=",
+              "b": "X"
+            },
+            {
+              "a": "X",
+              "op": "<",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "=",
+              "b": "U"
+            },
+            {
+              "a": "T",
+              "op": "=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "<",
+              "b": "U"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "X",
+              "op": "<",
+              "b": "U"
+            },
+            {
+              "a": "X",
+              "op": ">=",
+              "b": "U"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -8989,7 +13049,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-4"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "C",
+              "op": ">=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": "<=",
+              "b": "E"
+            },
+            {
+              "a": "F",
+              "op": "<",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">",
+              "b": "E"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "D",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "D",
+              "op": "=",
+              "b": "E"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9054,7 +13160,53 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-4"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-4",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "J",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": ">=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "D"
+            },
+            {
+              "a": "G",
+              "op": ">=",
+              "b": "H"
+            },
+            {
+              "a": "H",
+              "op": "<=",
+              "b": "E"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "J",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "H"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9120,7 +13272,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-5"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "C",
+              "op": ">",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": ">",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "=",
+              "b": "D"
+            },
+            {
+              "a": "A",
+              "op": ">=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "<=",
+              "b": "B"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "D",
+              "op": "=",
+              "b": "B"
+            },
+            {
+              "a": "E",
+              "op": "<",
+              "b": "F"
+            },
+            {
+              "a": "C",
+              "op": "<",
+              "b": "F"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9187,7 +13391,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-5"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "V",
+              "op": "<",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<",
+              "b": "X"
+            },
+            {
+              "a": "X",
+              "op": "<",
+              "b": "W"
+            },
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "W"
+            },
+            {
+              "a": "W",
+              "op": ">",
+              "b": "U"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "V",
+              "op": "<",
+              "b": "U"
+            },
+            {
+              "a": "V",
+              "op": ">=",
+              "b": "U"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "T"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9253,7 +13509,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-5"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": ">",
+              "b": "B"
+            },
+            {
+              "a": "C",
+              "op": ">",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">=",
+              "b": "G"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "C"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "C"
+            },
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "D"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9320,7 +13628,59 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-5"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-5",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "H",
+              "op": ">=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": ">=",
+              "b": "G"
+            },
+            {
+              "a": "E",
+              "op": ">",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "<",
+              "b": "H"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "J",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "J"
+            },
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "J"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9385,7 +13745,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-6"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "L"
+            },
+            {
+              "a": "L",
+              "op": ">=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">",
+              "b": "R"
+            },
+            {
+              "a": "N",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "=",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "K"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "P",
+              "op": "<",
+              "b": "M"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "R"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -9451,7 +13862,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-6"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "K",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": ">=",
+              "b": "D"
+            },
+            {
+              "a": "H",
+              "op": ">=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": ">",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "K",
+              "op": "<",
+              "b": "H"
+            },
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "H"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9516,7 +13978,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-6"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": "=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": ">",
+              "b": "F"
+            },
+            {
+              "a": "B",
+              "op": "<",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "C"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "A",
+              "op": "=",
+              "b": "F"
+            },
+            {
+              "a": "A",
+              "op": "<",
+              "b": "F"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9581,7 +14094,58 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-6"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-6",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "Y",
+              "op": "=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": "<",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "<=",
+              "b": "T"
+            },
+            {
+              "a": "X",
+              "op": "<=",
+              "b": "W"
+            },
+            {
+              "a": "W",
+              "op": ">",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": "<",
+              "b": "U"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "Y",
+              "op": "<",
+              "b": "V"
+            },
+            {
+              "a": "S",
+              "op": "<",
+              "b": "W"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -9648,7 +14212,64 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-7"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "Y",
+              "op": ">=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": ">=",
+              "b": "T"
+            },
+            {
+              "a": "T",
+              "op": ">",
+              "b": "S"
+            },
+            {
+              "a": "W",
+              "op": "<=",
+              "b": "Y"
+            },
+            {
+              "a": "Y",
+              "op": "<=",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": "<=",
+              "b": "X"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "V",
+              "op": "<",
+              "b": "X"
+            },
+            {
+              "a": "V",
+              "op": ">=",
+              "b": "X"
+            },
+            {
+              "a": "X",
+              "op": "=",
+              "b": "T"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9714,7 +14335,64 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-7"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": "=",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": ">",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "Q"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": "<",
+              "b": "R"
+            },
+            {
+              "a": "R",
+              "op": "<",
+              "b": "T"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "U",
+              "op": "<",
+              "b": "Q"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "T"
+            },
+            {
+              "a": "R",
+              "op": "<=",
+              "b": "S"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9780,7 +14458,64 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-7"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "D",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": "=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "=",
+              "b": "F"
+            },
+            {
+              "a": "H",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<",
+              "b": "G"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "G",
+              "op": ">",
+              "b": "E"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "F"
+            },
+            {
+              "a": "D",
+              "op": "<",
+              "b": "C"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9847,7 +14582,64 @@
       ],
       "metadata": {
         "band": 2,
-        "variant_family": "INQ-reas-symbol-substitution-inequality-7"
+        "variant_family": "INQ-reas-symbol-substitution-inequality-7",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": "=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": "=",
+              "b": "H"
+            },
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "G"
+            },
+            {
+              "a": "G",
+              "op": "<=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": "<",
+              "b": "F"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "D",
+              "op": "<=",
+              "b": "G"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "G"
+            },
+            {
+              "a": "H",
+              "op": ">",
+              "b": "E"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9914,7 +14706,53 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGINQ-SYM-1"
+        "variant_family": "QRGINQ-SYM-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": ">=",
+              "b": "K"
+            },
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<",
+              "b": "L"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": "<",
+              "b": "P"
+            },
+            {
+              "a": "L",
+              "op": ">=",
+              "b": "P"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -9980,7 +14818,58 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGINQ-SYM-1"
+        "variant_family": "QRGINQ-SYM-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "H"
+            },
+            {
+              "a": "H",
+              "op": "<=",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">=",
+              "b": "D"
+            },
+            {
+              "a": "G",
+              "op": "<=",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<=",
+              "b": "J"
+            },
+            {
+              "a": "J",
+              "op": "<=",
+              "b": "K"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "J",
+              "op": "<=",
+              "b": "H"
+            },
+            {
+              "a": "E",
+              "op": ">",
+              "b": "F"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -10046,7 +14935,53 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGINQ-SYM-1"
+        "variant_family": "QRGINQ-SYM-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "E",
+              "op": ">",
+              "b": "F"
+            },
+            {
+              "a": "F",
+              "op": "<",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "B"
+            },
+            {
+              "a": "F",
+              "op": ">",
+              "b": "A"
+            },
+            {
+              "a": "A",
+              "op": "=",
+              "b": "C"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "C",
+              "op": "=",
+              "b": "B"
+            },
+            {
+              "a": "B",
+              "op": "<=",
+              "b": "E"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -10112,7 +15047,58 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGINQ-SYM-1"
+        "variant_family": "QRGINQ-SYM-1",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": ">",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">",
+              "b": "S"
+            },
+            {
+              "a": "T",
+              "op": "<",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": "<",
+              "b": "U"
+            },
+            {
+              "a": "U",
+              "op": "<",
+              "b": "R"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "R",
+              "op": ">",
+              "b": "T"
+            },
+            {
+              "a": "S",
+              "op": "<",
+              "b": "U"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -10178,7 +15164,53 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGINQ-SYM-2"
+        "variant_family": "QRGINQ-SYM-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "K",
+              "op": ">=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<",
+              "b": "L"
+            },
+            {
+              "a": "K",
+              "op": ">",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "M"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": "<=",
+              "b": "Q"
+            },
+            {
+              "a": "L",
+              "op": ">",
+              "b": "Q"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -10244,7 +15276,58 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGINQ-SYM-2"
+        "variant_family": "QRGINQ-SYM-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "U",
+              "op": ">",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": ">",
+              "b": "V"
+            },
+            {
+              "a": "V",
+              "op": ">",
+              "b": "R"
+            },
+            {
+              "a": "T",
+              "op": "<=",
+              "b": "S"
+            },
+            {
+              "a": "S",
+              "op": ">=",
+              "b": "Q"
+            },
+            {
+              "a": "Q",
+              "op": ">=",
+              "b": "P"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "P",
+              "op": ">",
+              "b": "R"
+            },
+            {
+              "a": "S",
+              "op": ">",
+              "b": "V"
+            }
+          ],
+          "verdicts": [
+            "follows",
+            "follows"
+          ]
+        }
       },
       "options": [
         {
@@ -10311,7 +15394,53 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGINQ-SYM-2"
+        "variant_family": "QRGINQ-SYM-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "K",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "N",
+              "op": ">",
+              "b": "M"
+            },
+            {
+              "a": "M",
+              "op": "<",
+              "b": "L"
+            },
+            {
+              "a": "J",
+              "op": "<=",
+              "b": "P"
+            },
+            {
+              "a": "P",
+              "op": "<=",
+              "b": "L"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "L",
+              "op": "<=",
+              "b": "N"
+            },
+            {
+              "a": "L",
+              "op": ">",
+              "b": "N"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {
@@ -10377,7 +15506,58 @@
       "metadata": {
         "band": 3,
         "stretch": true,
-        "variant_family": "QRGINQ-SYM-2"
+        "variant_family": "QRGINQ-SYM-2",
+        "interaction": {
+          "kind": "inequality_chain",
+          "statements": [
+            {
+              "a": "F",
+              "op": ">",
+              "b": "H"
+            },
+            {
+              "a": "H",
+              "op": "<=",
+              "b": "C"
+            },
+            {
+              "a": "C",
+              "op": "<=",
+              "b": "G"
+            },
+            {
+              "a": "B",
+              "op": "<",
+              "b": "E"
+            },
+            {
+              "a": "E",
+              "op": ">",
+              "b": "D"
+            },
+            {
+              "a": "D",
+              "op": ">",
+              "b": "H"
+            }
+          ],
+          "conclusions": [
+            {
+              "a": "B",
+              "op": "=",
+              "b": "G"
+            },
+            {
+              "a": "B",
+              "op": "<",
+              "b": "G"
+            }
+          ],
+          "verdicts": [
+            "does_not_follow",
+            "does_not_follow"
+          ]
+        }
       },
       "options": [
         {

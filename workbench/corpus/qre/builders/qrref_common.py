@@ -685,3 +685,77 @@ def syllogism_record(q):
     if want is None or holds != want:
         return None, f"recomputed verdicts {list(verdicts)} do not match the key {key['text']!r}"
     return rec, None
+
+
+# ---------- inequality_chain records from the GIR-L chain forms ----------
+_INEQ_OP = {">": ">", "<": "<", "=": "=", "≥": ">=", "≤": "<="}
+_INEQ_TOKEN = re.compile(r"\s*([A-Z])\s*")
+
+
+def _ineq_links(chain, ops):
+    """'D = A > B = C' (symbols in ``ops``) → [{a, op, b}, …] adjacent links, or None."""
+    parts = chain.strip().split(" ")
+    if len(parts) < 3 or len(parts) % 2 == 0:
+        return None
+    terms, syms = parts[0::2], parts[1::2]
+    if not all(re.fullmatch(r"[A-Z]", t) for t in terms) or not all(s in ops for s in syms):
+        return None
+    return [{"a": terms[i], "op": ops[syms[i]], "b": terms[i + 1]} for i in range(len(syms))]
+
+
+def _ineq_legend(stem):
+    """Coded items: {symbol: op} from the "'P @ Q' means 'P is … Q'." lines."""
+    from gira_logic import MEAN, MEAN2
+    by_meaning = {}
+    for table in (MEAN, MEAN2):
+        for op, words in table.items():
+            by_meaning[words] = _INEQ_OP[op]
+    out = {}
+    for sym, words in re.findall(r"'P (\S+) Q' means 'P is ([^']+) Q'", stem):
+        if words not in by_meaning:
+            return None
+        out[sym] = by_meaning[words]
+    return out
+
+
+def inequality_record(q):
+    stem = q["stem"]
+    if "Statements:" not in stem or "Conclusions:" not in stem:
+        return None, "expression / symbol-fill item: no statements-and-conclusions to judge"
+    ops = _INEQ_OP
+    if "' means '" in stem:
+        ops = _ineq_legend(stem)
+        if not ops:
+            return None, "could not decode the symbol legend"
+    st_line = stem_block(stem, "Statements:") or [stem.split("Statements:", 1)[1].split("\n", 1)[0]]
+    st_text = " ".join(st_line).strip()
+    st = []
+    for chain in st_text.split(";"):
+        links = _ineq_links(chain, ops)
+        if links is None:
+            return None, f"statement outside the chain form: {chain.strip()!r}"
+        st += links
+    co = []
+    for line in numbered(stem_block(stem, "Conclusions:")) or []:
+        links = _ineq_links(line, ops)
+        if links is None or len(links) != 1:
+            return None, f"conclusion outside the single-relation form: {line!r}"
+        co += links
+    if not co:
+        return None, "could not read the conclusions"
+    terms = {t for p in st for t in (p["a"], p["b"])}
+    if len(st) > 6:
+        return None, f"{len(st)} statement links (board limit 6)"
+    if len(terms) > 8:
+        return None, f"{len(terms)} terms (board limit 8)"
+    load_interaction_meta()
+    boards = __import__("sys").modules["app.study_os.interaction_boards"]
+    closure = boards._ineq_closure(st)
+    if closure is None:
+        return None, "statements contradict"
+    verdicts = ["follows" if boards._ineq_follows(closure, p) else "does_not_follow" for p in co]
+    key = next(o for o in q["options"] if o["is_correct"])
+    want = definite_set(key["text"])
+    if want is None or {_ROMAN[i] for i, v in enumerate(verdicts) if v == "follows"} != want:
+        return None, f"recomputed verdicts {verdicts} do not match the key {key['text']!r}"
+    return {"kind": "inequality_chain", "statements": st, "conclusions": co, "verdicts": verdicts}, None

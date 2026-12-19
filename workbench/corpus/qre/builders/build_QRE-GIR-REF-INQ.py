@@ -9,7 +9,7 @@ four statement sets each). Calibrated (pattern / difficulty only) against the re
 import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import random  # noqa: E402
-from qrref_common import GirBatch  # noqa: E402
+from qrref_common import GirBatch, inequality_record  # noqa: E402
 from gira_logic import (add_two, add_three, add_expr_true, add_fill_symbol, add_fill_seq, add_symbol, make_code,  # noqa: E402
                         MI_DIRECT, MI_EITHER, MI_MULTI, MI_SYMBOL)
 
@@ -147,4 +147,5 @@ sym(M, 2, "L3", "Sh", 7, 2, three_eo=[True, False, False, True])
 sym_set(M, 3, "SC1", ["E", "I", "N", "B"], 1)
 sym_set(M, 3, "SC2", ["II", "B", "E", "N"], 2)
 
+X.ix.per_question("inequality_chain", inequality_record)  # CNT-IPL-2: statements-and-conclusions items
 X.finish()
