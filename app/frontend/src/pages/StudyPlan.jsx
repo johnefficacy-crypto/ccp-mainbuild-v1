@@ -107,6 +107,40 @@ function switchNoticeFor(reason) {
   );
 }
 
+// PLAN-GUARD-1. A switch that cannot produce a plan is rolled back server-side
+// (409 `plan_regeneration_failed`). Why it failed, in the aspirant's terms —
+// the planner's code never reaches the page.
+const SWITCH_FAILURE_REASONS = {
+  no_locked_coverage: "the syllabus for this exam isn't ready for planning yet",
+  planner_activation_disabled: "planning isn't open for this exam yet",
+  all_topics_muted: "every topic for this exam is muted",
+};
+
+export function switchFailureMessage(reason, examName, keptExamName) {
+  const why =
+    SWITCH_FAILURE_REASONS[reason] ||
+    "a plan couldn't be built just now — try again shortly";
+  const target = examName ? ` to ${examName}` : "";
+  const kept = keptExamName
+    ? `Your exam is unchanged — still ${keptExamName}.`
+    : "Your exam is unchanged.";
+  return `Couldn't switch${target}: ${why}. ${kept}`;
+}
+
+function isSwitchRollback(e) {
+  const code = e?.code || e?.data?.code || e?.detail?.code;
+  return e?.status === 409 && code === "plan_regeneration_failed";
+}
+
+function planFromResponse(d) {
+  return {
+    plan: d?.plan || null,
+    tasks: Array.isArray(d?.tasks) ? d.tasks : [],
+    // "none" = a target exam and zero active plans. Absent on older payloads.
+    planState: typeof d?.plan_state === "string" ? d.plan_state : null,
+  };
+}
+
 /**
  * SYL-1 (L5): `?tab=arrange[&topic_id=<uuid>]` opens Arrange, optionally
  * filtered to one topic (the roadmap's Schedule link). Read once at mount from
@@ -142,10 +176,14 @@ export default function StudyPlan() {
   // chips plus one "Change or add exam" control, and the full searchable list —
   // planner-ready first, not-ready collapsed under "Other exams" — lives in the
   // drawer instead of rendering every exam inline.
-  // Set from PUT /api/study/target-exam. The switch always succeeds; a plan is
-  // only attempted. When none was created the server hands back the planner's
-  // own reason so the page can say what is still needed instead of going quiet.
+  // Set from PUT /api/study/target-exam. A switch either lands with a plan, or
+  // lands needing calibration (the notice says what is still needed), or is
+  // rolled back by the server — then `switchError` says why and that the exam
+  // was left unchanged.
   const [switchNotice, setSwitchNotice] = useState("");
+  const [switchError, setSwitchError] = useState("");
+  const [generateHint, setGenerateHint] = useState("");
+  const calibrationGateRef = React.useRef(null);
   const [selectorOpen, setSelectorOpen] = useState(false);
   const [examSearch, setExamSearch] = useState("");
   const [showOtherExams, setShowOtherExams] = useState(false);
@@ -175,7 +213,7 @@ export default function StudyPlan() {
   async function refetchPlan() {
     try {
       const d = await api.get("/api/study/plan");
-      setPlan({ plan: d?.plan || null, tasks: Array.isArray(d?.tasks) ? d.tasks : [] });
+      setPlan(planFromResponse(d));
     } catch (e) {
       if (process.env.NODE_ENV !== "production") console.error(e);
     }
@@ -184,7 +222,7 @@ export default function StudyPlan() {
   useEffect(() => {
     api
       .get("/api/study/plan")
-      .then((d) => setPlan({ plan: d?.plan || null, tasks: Array.isArray(d?.tasks) ? d.tasks : [] }))
+      .then((d) => setPlan(planFromResponse(d)))
       .catch((e) => {
         setErr("Study plan is temporarily unavailable.");
         if (process.env.NODE_ENV !== "production") console.error(e);
@@ -312,16 +350,30 @@ export default function StudyPlan() {
     const suffix = confirm ? "?confirm_archive=true" : "";
     try {
       const resp = await api.put(`/api/study/target-exam${suffix}`, { exam_id: examId });
+      setSwitchError("");
+      setGenerateHint("");
       setSelectedExamId(examId);
-      // Switching archives the previous plan, so a failure to build the new one
-      // leaves the page with nothing to show. Say why rather than look empty.
-      setSwitchNotice(
-        resp?.plan && resp.plan.created === false
-          ? switchNoticeFor(resp.plan.reason)
-          : "",
-      );
+      // The switch stood without a plan only when calibration is what is
+      // missing. Say so, and open on the calibration step for the new exam.
+      const planless = resp?.plan && resp.plan.created === false;
+      setSwitchNotice(planless ? switchNoticeFor(resp.plan.reason) : "");
+      if (planless) setTab("plan");
       await refreshTrackedExams();
+      // Re-read the plan for the exam now in force (also refreshes plan_state).
+      await refetchPlan();
     } catch (e) {
+      if (isSwitchRollback(e)) {
+        // Rolled back server-side: nothing about the switch persisted. Say why,
+        // in words, and that the exam is unchanged. Never a silent no-op.
+        const reason = e?.data?.reason || e?.detail?.reason;
+        const attempted = examItems.find((x) => x.id === examId);
+        const kept = examItems.find((x) => x.id === selectedExamId);
+        setSwitchNotice("");
+        setSwitchError(switchFailureMessage(reason, attempted?.name, kept?.name));
+        // Close the drawer so the message is not hidden behind it.
+        closeSelector();
+        return;
+      }
       if (e?.status === 409 && !confirm) {
         const ok = window.confirm("Replace current plan for the selected exam?");
         if (ok) return chooseExam(examId, true);
@@ -372,6 +424,37 @@ export default function StudyPlan() {
     };
   }, []);
 
+  function routeToCalibration() {
+    setTab("plan");
+    setGenerateHint("Set your starting point first — your plan is built from it.");
+    // After the tab swap has rendered the calibration step.
+    setTimeout(() => {
+      const el = calibrationGateRef.current;
+      if (!el) return;
+      if (typeof el.scrollIntoView === "function") el.scrollIntoView({ block: "start" });
+      if (typeof el.focus === "function") el.focus();
+    }, 0);
+  }
+
+  // The no-active-plan banner's one action. It is the existing regenerate path;
+  // when calibration is what stands in the way it goes there instead of
+  // no-opping (previewRegenerate fails closed on calibrated !== true).
+  function generateFromBanner() {
+    setGenerateHint("");
+    if (calibrated === true) {
+      setTab("plan");
+      previewRegenerate();
+      return;
+    }
+    if (calibrated === false && !checkFailed) {
+      routeToCalibration();
+      return;
+    }
+    // Calibration state unknown (loading or the check failed): re-check, say so.
+    setGenerateHint("Checking your setup — try again in a moment.");
+    refetchCalibration();
+  }
+
   async function previewRegenerate() {
     if (!selectedExamId) return;
     // Defense-in-depth: never let plan generation proceed unless calibration
@@ -384,6 +467,15 @@ export default function StudyPlan() {
     setApplyError("");
     try {
       const d = await api.get("/api/study/plan/draft");
+      if (d?.calibration_required || d?.reason === "calibration_required") {
+        // The planner is asking for calibration. Route there instead of showing
+        // a dead "cannot regenerate" drawer.
+        setDraftOpen(false);
+        setDraft(null);
+        routeToCalibration();
+        refetchCalibration();
+        return;
+      }
       setDraft(d || null);
     } catch (e) {
       setDraft({ generated: false, reason: "error", error: e?.message });
@@ -582,6 +674,14 @@ export default function StudyPlan() {
   // that invariant load-bearing and robust against future refactors.)
   const showCalibrationGate =
     !calibrationCheckFailed && (planControlsBlocked || showEditPanel);
+  // PLAN-GUARD-1: a target exam and zero active plans. Nothing regenerates a
+  // plan for this account on its own, so the page must offer the route back.
+  const noActivePlan = hasExam && plan.planState === "none";
+  const noPlanMessage = noActivePlan
+    ? selectedExam?.name
+      ? `No active plan for ${selectedExam.name}.`
+      : "No active plan for your exam."
+    : "";
   const showUpdateBanner =
     planControlsReady &&
     hasEditableSubjects &&
@@ -689,6 +789,15 @@ export default function StudyPlan() {
             {switchNotice}
           </p>
         ) : null}
+        {switchError ? (
+          <p
+            role="alert"
+            className="mt-3 rounded-xl border border-rose-300 bg-rose-50 px-3 py-2 text-sm font-medium text-rose-900"
+            data-testid="exam-switch-error"
+          >
+            {switchError}
+          </p>
+        ) : null}
         {!examsLoading && !examsError && examItems.length > 0 && !selectedExamId && (
           <p className="text-sm text-clay-700 mt-2">Choose the exam you are preparing for.</p>
         )}
@@ -696,6 +805,31 @@ export default function StudyPlan() {
           <p className="text-sm text-amber-700 mt-2">Planner not ready — no locked topic coverage.</p>
         )}
       </Card>
+
+      {noActivePlan && (
+        <div
+          role="status"
+          className="rounded-xl border border-amber-300 bg-amber-50 px-4 py-3 flex flex-wrap items-center justify-between gap-3"
+          data-testid="no-active-plan-banner"
+        >
+          <div>
+            <p className="text-[13px] font-medium text-amber-900">{noPlanMessage}</p>
+            {generateHint ? (
+              <p className="text-[12px] text-amber-800 mt-0.5" data-testid="no-active-plan-hint">
+                {generateHint}
+              </p>
+            ) : null}
+          </div>
+          <button
+            type="button"
+            className="btn btn-primary shrink-0"
+            onClick={generateFromBanner}
+            data-testid="generate-plan-btn"
+          >
+            Generate plan
+          </button>
+        </div>
+      )}
 
       <Tabs
         value={tab}
@@ -718,6 +852,7 @@ export default function StudyPlan() {
           <PlannerBoard
             topicId={arrangeTopicId}
             onClearTopic={() => setArrangeTopicId(null)}
+            noPlanMessage={noPlanMessage}
           />
         </Suspense>
       ) : tab === "changes" ? (
@@ -738,7 +873,12 @@ export default function StudyPlan() {
           A calibrated user who needs an update (or clicked the edit link) gets
           the same component prefilled, NON-blocking. */}
       {showCalibrationGate && (
-        <div className="mt-6">
+        <div className="mt-6" ref={calibrationGateRef} tabIndex={-1} data-testid="calibration-gate">
+          {planControlsBlocked && selectedExam?.name ? (
+            <h2 className="mb-3 text-[15px] font-semibold text-[#2E2218]" data-testid="calibration-gate-heading">
+              Set your starting point for {selectedExam.name}
+            </h2>
+          ) : null}
           <PrePlanCalibration
             requiredSubjects={requiredSubjects}
             items={calibrationItems}

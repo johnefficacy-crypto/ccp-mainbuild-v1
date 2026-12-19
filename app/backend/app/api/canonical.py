@@ -2439,13 +2439,59 @@ def _plan_last_refresh(supabase, plan_id: str) -> dict | None:
     }
 
 
+def _plan_state_without_plan(supabase: Client, user_id: str) -> str:
+    """PLAN-GUARD-1 self-heal signal for a plan read that found no active plan.
+
+    ``"none"`` — the user has a target exam and ZERO active plans: the stranded
+    state. Nothing regenerates a plan for such an account on its own (both regen
+    entry points require an active plan), so the Plan page must be told in a
+    machine-readable way and offer the route back. ``"no_target"`` — no exam
+    chosen yet, the ordinary first-run state. ``"unknown"`` — a read failed, so
+    this must NOT be reported as "none" (``_active_plan_row`` swallows read
+    errors; a blip would otherwise look like a stranded account).
+
+    Read-only by contract: no write, no auto-generate.
+    """
+    try:
+        active = (
+            supabase.table("study_plans")
+            .select("id")
+            .eq("user_id", user_id)
+            .eq("status", "active")
+            .limit(1)
+            .execute()
+            .data
+            or []
+        )
+        if active:
+            return "unknown"
+        profile = (
+            supabase.table("profiles")
+            .select("target_exam")
+            .eq("id", user_id)
+            .limit(1)
+            .execute()
+            .data
+            or []
+        )
+    except Exception:  # noqa: BLE001 — unknown, never a false "none"
+        logger.exception("plan_state read failed for %s", user_id)
+        return "unknown"
+    return "none" if profile and profile[0].get("target_exam") else "no_target"
+
+
 @router_study.get("/plan")
 async def get_plan(user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     today = datetime.now(timezone.utc).date().isoformat()
     plan_row = _active_plan_row(supabase, user["id"])
     if not plan_row:
-        return {"date": today, "plan": None, "tasks": []}
+        return {
+            "date": today,
+            "plan": None,
+            "tasks": [],
+            "plan_state": _plan_state_without_plan(supabase, user["id"]),
+        }
     plan_id = plan_row["id"]
     # Pull the planner's reasoning columns (added in migration 034) alongside
     # the display fields so the StudyPlan task list can show the deterministic
@@ -2508,6 +2554,7 @@ async def get_plan(user: dict = Depends(get_current_user)):
             "last_refresh": _plan_last_refresh(supabase, plan_id),
         },
         "tasks": out_tasks,
+        "plan_state": "active",
     }
 
 

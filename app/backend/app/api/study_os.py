@@ -9,10 +9,11 @@ from __future__ import annotations
 import logging
 import os
 from datetime import datetime, timedelta, timezone
-from typing import Annotated, Any
+from typing import Annotated, Any, Callable
 from uuid import UUID
 
 from fastapi import APIRouter, Depends, HTTPException
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator, model_validator
 
 from app.core.auth import get_current_user
@@ -337,6 +338,17 @@ async def get_target_exam(user: dict = Depends(get_current_user)) -> dict[str, A
     }
 
 
+# Planner reasons for which an exam switch STANDS even though no plan was
+# created. This is the whole list, in one place: anything not on it — including
+# a reason string this code has never seen — rolls the switch back (fail safe).
+SWITCH_COMMIT_REASONS: frozenset[str] = frozenset({"calibration_required"})
+
+
+def switch_commits_without_plan(reason: str | None) -> bool:
+    """True when a plan-less switch must persist rather than roll back."""
+    return reason in SWITCH_COMMIT_REASONS
+
+
 @router.put("/target-exam")
 async def set_target_exam(
     body: SetTargetExamBody,
@@ -365,6 +377,7 @@ async def set_target_exam(
     )
     previous_exam: str | None = None
     archived_plan_id: str | None = None
+    plan_to_archive: dict[str, Any] | None = None
     if active:
         p = active[0]
         prev = p.get("exam_id") or p.get("target_exam")
@@ -374,52 +387,190 @@ async def set_target_exam(
                     status_code=409,
                     detail={"code": "ACTIVE_PLAN_EXISTS", "requires_confirmation": True},
                 )
-            from datetime import datetime, timezone
-            today = datetime.now(timezone.utc).date().isoformat()
-            supabase.table("study_plans").update({"status": "archived", "end_date": today}).eq("id", p["id"]).execute()
+            plan_to_archive = p
             previous_exam = str(prev)
-            archived_plan_id = str(p.get("id"))
-    supabase.table("profiles").update({"target_exam": exam_id}).eq("id", user_id).execute()
+
+    # PLAN-GUARD-1 — the switch is all-or-nothing.
+    #
+    # Either the user ends on the new exam WITH an active plan, or nothing about
+    # the switch persists. A switch that cannot produce a plan is not a switch.
+    #
+    # Why: ``archived`` is terminal — nothing in the repo writes
+    # study_plans.status back to 'active' except the planner's own INSERT in
+    # _persist — and BOTH regeneration entry points require an active plan
+    # (regenerate_stale_plans filters .eq("status","active"), regenerate_on_signal
+    # returns no_active_plan). The previous contract ("the switch has already
+    # succeeded, generation is best-effort") meant one transient planner failure
+    # left an account with zero active plans and no route back for six days.
+    #
+    # supabase-py exposes no client-side transaction, so this is a
+    # compensating-rollback stack in the shape of planner._persist's: every write
+    # pushes the action that undoes it, and a failure unwinds them in reverse.
+    #
+    # Order is load-bearing:
+    #   * archive BEFORE regenerating — two rows with status='active' must never
+    #     exist, even momentarily: _active_plan takes .limit(1) with no ordering
+    #     and would pick arbitrarily (no DB constraint enforces one-active-plan).
+    #   * regenerate strictly AFTER the profiles and aspirant_preferences writes —
+    #     the planner resolves the target exam from profiles, so running earlier
+    #     would rebuild the plan for the exam the user just left.
+    profile_rows = (
+        supabase.table("profiles").select("target_exam").eq("id", user_id).limit(1).execute().data
+        or []
+    )
+    previous_target = profile_rows[0].get("target_exam") if profile_rows else None
     pref = (
         supabase.table("aspirant_preferences").select("id,target_exams").eq("user_id", user_id).limit(1).execute().data
         or []
     )
-    cur = list((pref[0].get("target_exams") if pref else []) or [])
-    next_exams = [exam.get("slug")] + [x for x in cur if x != exam.get("slug")]
-    supabase.table("aspirant_preferences").upsert({"user_id": user_id, "target_exams": next_exams}, on_conflict="user_id").execute()
+    previous_prefs = pref[0].get("target_exams") if pref else None
 
-    # D5 — regenerate for the NEW exam before returning.
-    #
-    # ``archived`` is terminal: nothing in the repo ever writes study_plans.status
-    # back to 'active' (the only writer of 'active' is the planner's own INSERT in
-    # _persist), and BOTH regeneration entry points require an active plan —
-    # regenerate_stale_plans filters .eq("status","active") and regenerate_on_signal
-    # returns no_active_plan. So a switch that archives without regenerating leaves
-    # the user with zero active plans and no automatic route back; that is what
-    # stopped this platform planning for two months.
-    #
-    # Strictly AFTER both the profiles and aspirant_preferences writes: the planner
-    # resolves the target exam from profiles, so running earlier would rebuild the
-    # plan for the exam the user just left. The old plan is never resurrected — the
-    # planner INSERTs a fresh row for the new exam.
-    #
-    # Best-effort by contract: the switch is the user's request and has already
-    # succeeded. Generation never fails it; the outcome is reported, not swallowed.
-    plan_outcome: dict[str, Any] = {"created": False, "reason": "error"}
+    rollback_ops: list[tuple[str, Callable[[], Any]]] = []
+
+    def _unwind() -> bool:
+        """Run the compensating actions in reverse. True only if every one ran."""
+        clean = True
+        for label, op in reversed(rollback_ops):
+            try:
+                if op() is False:
+                    clean = False
+            except Exception:  # noqa: BLE001 — keep unwinding the rest
+                clean = False
+                logger.exception(
+                    "target-exam switch: rollback step %s failed for user=%s", label, user_id
+                )
+        rollback_ops.clear()
+        return clean
+
+    reason: str | None = None
+    created = False
     try:
+        if plan_to_archive is not None:
+            plan_id = plan_to_archive["id"]
+            prior_end_date = plan_to_archive.get("end_date")
+            today = datetime.now(timezone.utc).date().isoformat()
+            supabase.table("study_plans").update({"status": "archived", "end_date": today}).eq("id", plan_id).execute()
+            archived_plan_id = str(plan_id)
+
+            def _restore_plan() -> bool:
+                # Never resurrect the old plan beside another active row.
+                others = (
+                    supabase.table("study_plans")
+                    .select("id")
+                    .eq("user_id", user_id)
+                    .eq("status", "active")
+                    .limit(1)
+                    .execute()
+                    .data
+                    or []
+                )
+                if others:
+                    logger.error(
+                        "target-exam switch: not restoring plan=%s — user=%s already has "
+                        "active plan=%s",
+                        plan_id,
+                        user_id,
+                        others[0].get("id"),
+                    )
+                    return False
+                supabase.table("study_plans").update(
+                    {"status": "active", "end_date": prior_end_date}
+                ).eq("id", plan_id).execute()
+                return True
+
+            rollback_ops.append(("study_plans.restore", _restore_plan))
+
+        supabase.table("profiles").update({"target_exam": exam_id}).eq("id", user_id).execute()
+        rollback_ops.append(
+            (
+                "profiles.restore",
+                lambda: supabase.table("profiles")
+                .update({"target_exam": previous_target})
+                .eq("id", user_id)
+                .execute(),
+            )
+        )
+
+        cur = list(previous_prefs or [])
+        next_exams = [exam.get("slug")] + [x for x in cur if x != exam.get("slug")]
+        supabase.table("aspirant_preferences").upsert({"user_id": user_id, "target_exams": next_exams}, on_conflict="user_id").execute()
+        if pref:
+            # Restore the old array verbatim (including a stored NULL).
+            rollback_ops.append(
+                (
+                    "aspirant_preferences.restore",
+                    lambda: supabase.table("aspirant_preferences")
+                    .update({"target_exams": previous_prefs})
+                    .eq("user_id", user_id)
+                    .execute(),
+                )
+            )
+        else:
+            # The upsert created the row; undoing it means removing it.
+            rollback_ops.append(
+                (
+                    "aspirant_preferences.delete",
+                    lambda: supabase.table("aspirant_preferences")
+                    .delete()
+                    .eq("user_id", user_id)
+                    .execute(),
+                )
+            )
+
         envelope = _apply_plan_envelope(supabase, user_id)
         created = bool(envelope.get("generated") or envelope.get("applied"))
-        plan_outcome = {
-            "created": created,
-            # Verbatim planner vocabulary — calibration_required, no_locked_coverage,
-            # planner_activation_disabled, ... Never a string invented here.
-            "reason": None if created else (envelope.get("reason") or "error"),
-        }
-    except Exception:  # noqa: BLE001 — a generation fault must not fail the switch
+        # Verbatim planner vocabulary — calibration_required, no_locked_coverage,
+        # planner_activation_disabled, ... Never a string invented here.
+        reason = None if created else (envelope.get("reason") or "error")
+    except Exception:  # noqa: BLE001 — unwound and reported below, never swallowed
+        created = False
+        reason = "error"
         logger.exception(
-            "target-exam switch: plan regeneration failed for user=%s new_exam=%s",
+            "target-exam switch: plan regeneration failed for user=%s new_exam=%s reason=%s",
             user_id,
             exam_id,
+            reason,
+        )
+
+    selected_exam = {"id": exam["id"], "slug": exam.get("slug"), "name": exam.get("name")}
+
+    if created:
+        rollback_ops.clear()
+        plan_outcome: dict[str, Any] = {"created": True, "reason": None}
+    elif switch_commits_without_plan(reason):
+        # The one gate the USER can clear — and only if the switch stands.
+        # Calibration reads the exam from profiles.target_exam, so rolling back
+        # would make the new exam permanently uncalibratable and would stop a
+        # brand-new user from ever picking a first exam. The old plan stays
+        # archived and no new plan exists; that is safe ONLY because the plan
+        # read reports ``plan_state: "none"`` and the Plan page turns it into a
+        # visible route back (calibrate → generate). Those are not optional.
+        rollback_ops.clear()
+        plan_outcome = {"created": False, "reason": reason, "next": "calibrate"}
+    else:
+        # Everything else — a gate the user cannot fix, a transient fault, or a
+        # reason this code has never seen — puts the account back as it was.
+        rolled_back = _unwind()
+        logger.error(
+            "target-exam switch rolled back user=%s kept_exam=%s rejected_exam=%s "
+            "restored_plan=%s reason=%s clean=%s",
+            user_id,
+            previous_target,
+            exam_id,
+            archived_plan_id,
+            reason,
+            rolled_back,
+        )
+        return JSONResponse(
+            status_code=409,
+            content={
+                "code": "plan_regeneration_failed",
+                "reason": reason,
+                "rolled_back": rolled_back,
+                "target_exam_unchanged": (
+                    str(previous_target) if previous_target else None
+                ),
+            },
         )
 
     logger.info(
@@ -434,7 +585,7 @@ async def set_target_exam(
     )
     return {
         "ok": True,
-        "selected_exam": {"id": exam["id"], "slug": exam.get("slug"), "name": exam.get("name")},
+        "selected_exam": selected_exam,
         "plan": plan_outcome,
     }
 
