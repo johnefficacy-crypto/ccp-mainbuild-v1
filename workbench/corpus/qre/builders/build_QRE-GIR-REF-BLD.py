@@ -10,7 +10,7 @@ Calibrated (pattern / difficulty only) against the reasoning reference books.
 import os as _os, sys
 sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
 import itertools, random  # noqa: E402
-from qrref_common import GirBatch  # noqa: E402
+from qrref_common import GirBatch, family_record  # noqa: E402
 from girb_kin import Kin, Contradiction, build_chain, confusers, cap  # noqa: E402
 from girb_p2 import (find_chain, det, rel_opts, chain_sentence, explain_chain, tpl, CBD, GENDERED,  # noqa: E402
                      SIMPLE, INTERESTING)
@@ -29,6 +29,21 @@ def ask(x, y):
     return f"How is {x} related to {y}?"
 
 
+def chain_board(qid, rule, stem, k, pp, r):
+    """CNT-IPL-2 (CI2-a): family_tree record for a chain item, or the reason it stays plain."""
+    if rule.startswith("amb-amb"):
+        return X.ix.add([qid], "family_tree", None, "gender left open by design: no single tree (key: cannot be determined)")
+    if rule.startswith("amb-fixer"):
+        return X.ix.add([qid], "family_tree", None, "asks which fact would fix the relation: the tree is open by design")
+    if stem.startswith("Symbols stand for"):
+        legend, expr = stem.split("\n\nGiven that '", 1)
+        statements = [ln[2:] for ln in legend.split("\n")[1:]] + [expr.split("' holds", 1)[0]]
+    else:
+        body = stem.rsplit(" How is ", 1)[0]
+        statements = [t if t.endswith(".") else t + "." for t in body.split(". ")]
+    X.ix.add([qid], "family_tree", family_record(k, {p: p for p in pp}, statements, r[0], r[1]), unit=qid)
+
+
 def chain_item(M, band, level, rule, seed, n, pool, cond, pp, used, make):
     """find a chain (fresh seed suffix while the item would echo a source), then let make() emit it."""
     for att in range(60):
@@ -37,7 +52,8 @@ def chain_item(M, band, level, rule, seed, n, pool, cond, pp, used, make):
         if not X.echo(M, item[0], [item[1]] + [w for w, _ in item[2][:3]]):
             used.add(tuple(ops))
             stem, key, cands, steps, formula, trap = item
-            X.mcq(M, band, level, stem, key, cands, steps, formula, trap, rule=rule)
+            qid = X.mcq(M, band, level, stem, key, cands, steps, formula, trap, rule=rule)
+            chain_board(qid, rule, stem, k, pp, r)
             return
     raise RuntimeError(seed)
 
@@ -94,8 +110,9 @@ def direct_items():
                 continue
             steps = [f"{spk} is {'male' if g == 'm' else 'female'}.", f"Work from the end of the statement: {spk}'s {rels[-1]} first"] + \
                     [f"then the {r} of that person" for r in rels[-2::-1]] + [f"So the {obj.split()[1]} is {spk}'s {key}."]
-            X.mcq(DIRECT, band, level, stem, cap(key), cands, steps, "Unwind 'the X of the Y of my Z' from the speaker outwards",
-                  "Start from 'my …' (the speaker), not from the first relation word.", rule=f"dir-pointing-{depth}")
+            qid = X.mcq(DIRECT, band, level, stem, cap(key), cands, steps, "Unwind 'the X of the Y of my Z' from the speaker outwards",
+                        "Start from 'my …' (the speaker), not from the first relation word.", rule=f"dir-pointing-{depth}")
+            X.ix.add([qid], "family_tree", None, "pointing statement: the chain runs through unnamed people")
             return
         raise RuntimeError(tag)
 
@@ -178,11 +195,12 @@ def coded_items():
             stem = f"Symbols stand for family relations:\n{code_block(codes)}\n\nWhich expression makes {pp[0]} the {target} of {pp[-1]}?"
             if X.echo(CODED, stem, [ex(kops)] + [w for w, _ in wr]):
                 continue
-            X.mcq(CODED, band, level, stem, ex(kops), wr,
+            qid = X.mcq(CODED, band, level, stem, ex(kops), wr,
                   ["Decode the correct option: " + " ".join(explain_chain(pp, list(kops))), f"{pp[0]} is the {target} of {pp[-1]} in every consistent tree.",
                    "Each other option, decoded the same way, gives a different or undetermined relation."],
                   "Decode every option; only one fixes the required relation", "Check gender and side (paternal/maternal) as well as generation.",
                   rule=f"code-which-{nops}")
+            X.ix.add([qid], "family_tree", None, "options are coded expressions: a tree for the item would show the key")
             return
         raise RuntimeError(tag)
 
@@ -412,12 +430,14 @@ def tree_items():
             cands = rel_opts(key)
             if X.echo(TREE, stem, [cap(key)] + [w for w, _ in cands[:3]]):
                 continue
-            X.mcq(TREE, band, level, stem, cap(key), cands,
+            qid = X.mcq(TREE, band, level, stem, cap(key), cands,
                   ["Trying every way of placing the names in the family leaves exactly one arrangement.",
                    "Members: " + ", ".join(f"{n} ({'M' if G[truth[n]] == 'm' else 'F'})" for n in names) + ".",
                    f"{x} → {y}: {key}."],
                   "Fix couples and generations first, then read the relation", "Paternal vs maternal depends on which parent links the two.",
                   rule=f"tree-{kind}")
+            X.ix.add([qid], "family_tree", family_record(k, {n: truth[n] for n in names}, [clue_text(c) for c in clues], x, y, G),
+                     unit=qid)
             return
         raise RuntimeError(tag)
 
@@ -457,11 +477,13 @@ def tree_items():
         else:
             raise RuntimeError("tree set")
         for x, y, key in qs:
-            X.mcq(TREE, 3, "L4", head + "\n\n" + ask(x, y), cap(key), rel_opts(key),
+            qid = X.mcq(TREE, 3, "L4", head + "\n\n" + ask(x, y), cap(key), rel_opts(key),
                   ["Trying every way of placing the names in the family leaves exactly one arrangement.",
                    "Members: " + ", ".join(f"{n} ({'M' if G[truth[n]] == 'm' else 'F'})" for n in names) + ".", f"{x} → {y}: {key}."],
                   "Anchor on unique roles (the only grandparents, the only in-law) first", "Cousins share grandparents, not parents.",
                   group=f"QRGBLD-TREE-{si + 1:02d}")
+            X.ix.add([qid], "family_tree", family_record(k, {n: truth[n] for n in names}, [clue_text(c) for c in clues], x, y, G),
+                     unit=qid)
 
 
 coded_items()

@@ -759,3 +759,67 @@ def inequality_record(q):
     if want is None or {_ROMAN[i] for i, v in enumerate(verdicts) if v == "follows"} != want:
         return None, f"recomputed verdicts {verdicts} do not match the key {key['text']!r}"
     return {"kind": "inequality_chain", "statements": st, "conclusions": co, "verdicts": verdicts}, None
+
+
+# ---------- family_tree records from the GIR-B kinship model ----------
+FAMILY_WORDS = {"husband", "wife", "father", "mother", "son", "daughter", "brother", "sister", "grandfather", "grandmother",
+                "grandson", "granddaughter", "uncle", "aunt", "nephew", "niece", "cousin", "father-in-law", "mother-in-law",
+                "son-in-law", "daughter-in-law", "brother-in-law", "sister-in-law"}
+
+
+def family_record(kin, names, statements, x, y, world=None):
+    """Deferred family_tree record: ``names`` maps each shown name to its slot in ``kin``; ``world`` is the
+    slot → gender map for a fully fixed family (tree puzzles), else the genders the statements fix.
+    The tree holds named people only; the gate requires the board's relation for every pair of names to
+    agree with the kinship engine wherever either gives a relation the board can name, and the asked
+    relation to equal the key."""
+    def build(q):
+        slot = dict(names)
+        name_of = {s: n for n, s in slot.items()}
+        if world is not None:
+            G = world
+        else:  # a gender the statements fix, directly or through a couple (same in every consistent world)
+            ws = kin.worlds()
+            G = {p: (ws[0][p] if ws and all(w[p] == ws[0][p] for w in ws) else None) for p in kin.g}
+        parents, spouses, seen = [], [], set()
+        for n, s in slot.items():
+            if s in kin.pc:
+                for p in sorted(kin.cp[kin.pc[s]]):
+                    if p in name_of:
+                        parents.append({"parent": name_of[p], "child": n})
+            sp = kin.spouse_of(s)
+            if sp in name_of and frozenset((n, name_of[sp])) not in seen:
+                seen.add(frozenset((n, name_of[sp])))
+                spouses.append([n, name_of[sp]])
+        genders = {n: G[s].upper() for n, s in slot.items() if G.get(s)}
+        rec = {"kind": "family_tree", "persons": list(slot), "statements": list(statements),
+               "tree": {"parents": parents, "spouses": spouses, "genders": genders}, "asks": {"a": x, "b": y}}
+        if len(slot) > 12:
+            return None, f"{len(slot)} people (board limit 12)"
+        if not parents and not spouses:
+            return None, "no parent or spouse link among the named people"
+        load_interaction_meta()
+        boards = __import__("sys").modules["app.study_os.interaction_boards"]
+        fam = boards._Family(rec["tree"], rec["persons"])
+        if not fam.valid():
+            return None, "the named people do not form a valid board tree"
+
+        def engine(a, b):
+            if world is not None:
+                return kin.rel(slot[a], slot[b], world, False)
+            s = kin.rel_set(slot[a], slot[b], False)
+            return next(iter(s)) if len(s) == 1 else None
+
+        pairs = [(a, b) for a in slot for b in slot if a != b]
+        if any(kin.pc.get(slot[a]) is not None and kin.pc.get(slot[a]) == kin.pc.get(slot[b])
+               and b not in fam.siblings(a) for a, b in pairs):
+            return None, "a sibling link with no named parent: the board draws named people only"
+        for a, b in pairs:
+            want, got = engine(a, b), fam.relation(a, b)
+            if (want in FAMILY_WORDS or got is not None) and want != got:
+                return None, f"board reads {a}→{b} as {got!r}, the statements give {want!r}"
+        key = next(o for o in q["options"] if o["is_correct"])["text"].strip().lower().replace(" ", "-")
+        if fam.relation(x, y) != key:
+            return None, f"key {key!r} is outside the board's relation vocabulary (side or generation qualifier)"
+        return rec, None
+    return build
