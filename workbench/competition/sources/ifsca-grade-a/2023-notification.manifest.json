@@ -1,0 +1,12 @@
+{
+  "exam_slug": "ifsca-grade-a",
+  "cycle_year": 2023,
+  "official_url": null,
+  "pdf_filename": "ifsca-grade-a_2023_notification.pdf",
+  "pdf_sha256": "d5a39c62ec670f5b50c741dd404c47137c5982e5d40bffa5c84ac3297a505244",
+  "page_count": 13,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/ifsca-grade-a/2023-notification.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

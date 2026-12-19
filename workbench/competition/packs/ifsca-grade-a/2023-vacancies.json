@@ -1,0 +1,86 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ifsca-grade-a",
+  "cycle": {
+    "year": 2023
+  },
+  "source": {
+    "pdf_sha256": "d5a39c62ec670f5b50c741dd404c47137c5982e5d40bffa5c84ac3297a505244",
+    "document_kind": "notification",
+    "title": "IFSCA Officer Grade A (Assistant Manager) 2023 – advertisement: number of posts",
+    "manifest_path": "workbench/competition/sources/ifsca-grade-a/2023-notification.manifest.json",
+    "text_path": "workbench/competition/sources/ifsca-grade-a/2023-notification.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "vacancy_total": 20,
+      "vacancy_by_category": {
+        "general": 10,
+        "obc": 5,
+        "sc": 3,
+        "st": 1,
+        "ews": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 20,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "UR OBC SC ST EWS Total General 10 5 3 1 1 20"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 10,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "UR OBC SC ST EWS Total General 10 5 3 1 1 20"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "UR OBC SC ST EWS Total General 10 5 3 1 1 20"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "UR OBC SC ST EWS Total General 10 5 3 1 1 20"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "UR OBC SC ST EWS Total General 10 5 3 1 1 20"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "UR OBC SC ST EWS Total General 10 5 3 1 1 20"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ifsca-grade-a",
+  "cycle": {
+    "year": 2024
+  },
+  "source": {
+    "pdf_sha256": "d0efa1fb9c0b5aa179a5be2f9053612371763090f9d2c7cb0f0e9ba6c2272ca5",
+    "document_kind": "cutoff_notice",
+    "title": "IFSCA Officer Grade A (Assistant Manager) 2024 – declaration of cut-off marks of Phase II and final selection",
+    "manifest_path": "workbench/competition/sources/ifsca-grade-a/2024-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/ifsca-grade-a/2024-cutoff-notice.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 15,
+      "vacancy_by_category": {
+        "general": 6,
+        "obc": 4,
+        "ews": 2,
+        "sc": 2,
+        "st": 1,
+        "pwbd_2": 1,
+        "pwbd_3": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "cutoffs_status": "not_published",
+      "cutoffs_status_note": "IFSCA's 2024 cut-off notice covers Phase II and final selection only; no Phase I cut-off table was published.",
+      "cutoffs_not_published_phases": [
+        "ifsca-grade-a-phase-1-2024"
+      ],
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 15,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total Out Of which PwBD (D&HH) (LD ) 6 4 2 2 1 15 1 (OBC) 1(UR)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 6,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total Out Of which PwBD (D&HH) (LD ) 6 4 2 2 1 15 1 (OBC) 1(UR)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total Out Of which PwBD (D&HH) (LD ) 6 4 2 2 1 15 1 (OBC) 1(UR)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total Out Of which PwBD (D&HH) (LD ) 6 4 2 2 1 15 1 (OBC) 1(UR)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total Out Of which PwBD (D&HH) (LD ) 6 4 2 2 1 15 1 (OBC) 1(UR)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total Out Of which PwBD (D&HH) (LD ) 6 4 2 2 1 15 1 (OBC) 1(UR)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total Out Of which PwBD (D&HH) (LD ) 6 4 2 2 1 15 1 (OBC) 1(UR)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total Out Of which PwBD (D&HH) (LD ) 6 4 2 2 1 15 1 (OBC) 1(UR)"
+        }
+      ]
+    }
+  ]
+}

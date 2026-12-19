@@ -1,0 +1,106 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ifsca-grade-a",
+  "cycle": {
+    "year": 2023
+  },
+  "source": {
+    "pdf_sha256": "95408712af4663d5821f4d6982787c766e5fa9035472f0baa46bd933baed7789",
+    "document_kind": "cutoff_notice",
+    "title": "IFSCA Officer Grade A (Assistant Manager) 2023 – Phase I cut-off points applied on Paper I, Paper II and total",
+    "manifest_path": "workbench/competition/sources/ifsca-grade-a/2023-cutoff-notice-phase1.manifest.json",
+    "text_path": "workbench/competition/sources/ifsca-grade-a/2023-cutoff-notice-phase1.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "ifsca-grade-a-phase-1-2023",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 80,
+          "max_marks": 200,
+          "sections": {
+            "Paper 1": 30,
+            "Paper 2": 40
+          }
+        },
+        "obc": {
+          "marks": 80,
+          "max_marks": 200,
+          "sections": {
+            "Paper 1": 30,
+            "Paper 2": 40
+          }
+        },
+        "ews": {
+          "marks": 80,
+          "max_marks": 200,
+          "sections": {
+            "Paper 1": 30,
+            "Paper 2": 40
+          }
+        },
+        "sc": {
+          "marks": 80,
+          "max_marks": 200,
+          "sections": {
+            "Paper 1": 30,
+            "Paper 2": 40
+          }
+        },
+        "st": {
+          "marks": 80,
+          "max_marks": 200,
+          "sections": {
+            "Paper 1": 30,
+            "Paper 2": 40
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 80,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC, ST , OBC(NCL), EWS, UNRESERVED & PWBD 30 (30%) 40 (40%) 80 (40%)"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 80,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC, ST , OBC(NCL), EWS, UNRESERVED & PWBD 30 (30%) 40 (40%) 80 (40%)"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 80,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC, ST , OBC(NCL), EWS, UNRESERVED & PWBD 30 (30%) 40 (40%) 80 (40%)"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 80,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC, ST , OBC(NCL), EWS, UNRESERVED & PWBD 30 (30%) 40 (40%) 80 (40%)"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 80,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC, ST , OBC(NCL), EWS, UNRESERVED & PWBD 30 (30%) 40 (40%) 80 (40%)"
+        }
+      ]
+    }
+  ]
+}
