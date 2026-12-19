@@ -1,4 +1,4 @@
-"""LIST-1 — "Pay the seller directly" listings (migration 352).
+"""LIST-1 — "Pay the seller directly" listings (migration 351).
 
 Admins set ``listing_type`` / ``seller_name`` / ``seller_payment_url`` on a
 courses row; learners see them on the catalogue, detail and mentor reads and
@@ -20,7 +20,7 @@ from tests.marketplace._helpers import MktSBStub, client, seed_course
 
 ADMIN = {"id": "admin-1", "email": "admin@example.com", "role": "super_admin"}
 USER = {"id": "user-a", "email": "u@example.com", "role": "user"}
-MIGRATION = Path(__file__).resolve().parents[3] / "supabase" / "migrations" / "352_list_1_direct_pay.sql"
+MIGRATION = Path(__file__).resolve().parents[3] / "supabase" / "migrations" / "351_list_1_direct_pay.sql"
 
 GOOD_URLS = ["https://rzp.io/l/seller-notes", "upi://pay?pa=seller@okicici&pn=Seller&am=299"]
 BAD_URLS = [
@@ -265,7 +265,7 @@ def test_community_mentor_sessions_expose_listing_fields(monkeypatch):
     assert item["seller_payment_url"] == "https://rzp.io/l/asha"
 
 
-def test_reads_keep_working_before_migration_352():
+def test_reads_keep_working_before_migration_351():
     sb = _PreMigrationSB()
     seed_course(sb, id="c1", title="Plain course", price_inr=299)
     c = client(sb)
@@ -331,10 +331,10 @@ def test_outbound_404s_without_a_published_link(path, seed):
     assert not sb.db.get("listing_outbound_clicks")
 
 
-# ── Migration 352 text contract ──────────────────────────────────────────────
+# ── Migration 351 text contract ──────────────────────────────────────────────
 
 
-def test_migration_352_shape():
+def test_migration_351_shape():
     lowered = MIGRATION.read_text().lower()
     for col in ("listing_type", "seller_name", "seller_payment_url"):
         assert f"alter table public.courses add column if not exists {col} text;" in lowered

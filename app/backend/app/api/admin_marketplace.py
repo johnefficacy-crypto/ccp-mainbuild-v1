@@ -152,7 +152,7 @@ class CourseIn(BaseModel):
     delivery_model: str = "platform_course"
     affiliate_partner_id: str | None = None
     external_product_url: str | None = None
-    # LIST-1: "pay the seller directly" listing fields (migration 352).
+    # LIST-1: "pay the seller directly" listing fields (migration 351).
     listing_type: str | None = Field(default=None, max_length=32)
     seller_name: str | None = Field(default=None, max_length=200)
     seller_payment_url: str | None = Field(default=None, max_length=4096)

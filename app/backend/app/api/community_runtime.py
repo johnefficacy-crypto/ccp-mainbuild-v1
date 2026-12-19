@@ -821,7 +821,7 @@ async def list_mentor_sessions(user: dict | None = Depends(get_optional_user)):
 
     try:
         courses = _rows(_sessions_query(True))
-    except Exception:  # noqa: BLE001 — LIST-1 columns absent until migration 352 is applied
+    except Exception:  # noqa: BLE001 — LIST-1 columns absent until migration 351 is applied
         courses = _rows(_sessions_query(False))
     bookings = _rows(sb.table("mentor_bookings").select("mentor_id, slot, status").eq("user_id", user["id"])) if user else []
     booked_ids = {b.get("mentor_id") for b in bookings}
@@ -843,7 +843,7 @@ async def list_mentor_sessions(user: dict | None = Depends(get_optional_user)):
                 "status": "booking_open",
                 "mentor": _shape_mentor_profile({**mentor, "courses": [course]}),
                 "youBooked": course.get("instructor_id") in booked_ids,
-                # LIST-1: "pay the seller directly" listing (migration 352).
+                # LIST-1: "pay the seller directly" listing (migration 351).
                 **listing_fields(course),
             }
         )

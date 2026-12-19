@@ -73,7 +73,7 @@ def _shape_course(c: dict[str, Any]) -> dict[str, Any]:
         "refund_window_days": c.get("refund_window_days"),
         "is_affiliate": c.get("is_affiliate") or False,
         "affiliate_disclosure": c.get("affiliate_disclosure"),
-        # LIST-1: "pay the seller directly" listing (migration 352).
+        # LIST-1: "pay the seller directly" listing (migration 351).
         **listing_fields(c),
     }
 
@@ -92,7 +92,7 @@ def _course_select(with_listing: bool = True) -> str:
 def _rows_with_listing_fallback(build) -> list[dict[str, Any]]:
     """Run ``build(with_listing)``; retry without the LIST-1 columns.
 
-    Before the operator applies migration 352 the listing columns do not
+    Before the operator applies migration 351 the listing columns do not
     exist and PostgREST rejects the select; the catalogue must keep working.
     """
     rows = _safe(lambda: build(True).execute().data, default=None)
@@ -126,7 +126,7 @@ async def list_resources(
 
     rows = _rows_with_listing_fallback(build)
     if listing_type:
-        # Without migration 352 no row has a type, so a type filter matches nothing.
+        # Without migration 351 no row has a type, so a type filter matches nothing.
         rows = [r for r in rows if r.get("listing_type") == listing_type]
     return {"items": [_shape_course(r) for r in rows]}
 

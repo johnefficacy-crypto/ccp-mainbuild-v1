@@ -4,10 +4,10 @@ Career Copilot never collects money for third parties (Option A, locked
 2026-12-19). A paid note, mentor lecture or marketplace product instead carries
 the seller's own payment link; the buyer pays the seller directly.
 
-All three listing types live on ``public.courses`` (migration 352):
+All three listing types live on ``public.courses`` (migration 351):
 ``listing_type`` (notes | mentor_lecture | product), ``seller_name`` and
 ``seller_payment_url``. Only admins set them, through FastAPI on the service
-role; migration 352's trigger keeps them out of reach of direct client writes.
+role; migration 351's trigger keeps them out of reach of direct client writes.
 
 ``SELLER_URL_RE`` is the same rule as the ``courses_seller_payment_url_check``
 constraint: ``https://<non-space>`` or ``upi://pay?<non-space>``, nothing else.
@@ -26,7 +26,7 @@ SELLER_NAME_MAX = 120
 SELLER_URL_RE = re.compile(r"^(https://\S+|upi://pay\?\S+)$")
 
 # PostgREST select fragment for the listing columns. Kept separate so a read
-# can retry without it while migration 352 is not yet applied.
+# can retry without it while migration 351 is not yet applied.
 LISTING_COLUMNS = "listing_type, seller_name, seller_payment_url"
 
 SELLER_RIGHTS_CONFIRMATION = "Seller confirmed they own or are licensed to sell this content"

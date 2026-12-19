@@ -1,4 +1,4 @@
--- 352_list_1_direct_pay.sql
+-- 351_list_1_direct_pay.sql
 -- LIST-1 — "Pay the seller directly" listings.
 --
 -- Career Copilot is run by an unregistered individual and never collects money
@@ -110,7 +110,7 @@ BEGIN
     $ddl$;
 
     COMMENT ON FUNCTION public.fn_courses_protect_seller_columns() IS
-      'LIST-1 (migration 352): keeps courses.listing_type / seller_name / seller_payment_url out of reach of any non-service_role INSERT or UPDATE (NULL on insert, OLD on update). Does not raise.';
+      'LIST-1 (migration 351): keeps courses.listing_type / seller_name / seller_payment_url out of reach of any non-service_role INSERT or UPDATE (NULL on insert, OLD on update). Does not raise.';
 
     DROP TRIGGER IF EXISTS tg_courses_protect_seller_columns ON public.courses;
     CREATE TRIGGER tg_courses_protect_seller_columns
@@ -175,7 +175,7 @@ BEGIN
        WHERE table_schema = 'public' AND table_name = 'courses'
          AND column_name IN ('listing_type', 'seller_name', 'seller_payment_url')
     ) <> 3 THEN
-      RAISE EXCEPTION 'LIST-1: courses seller columns missing after migration 352';
+      RAISE EXCEPTION 'LIST-1: courses seller columns missing after migration 351';
     END IF;
     IF NOT EXISTS (
       SELECT 1 FROM pg_trigger
@@ -183,7 +183,7 @@ BEGIN
          AND tgname = 'tg_courses_protect_seller_columns'
          AND NOT tgisinternal
     ) THEN
-      RAISE EXCEPTION 'LIST-1: tg_courses_protect_seller_columns missing after migration 352';
+      RAISE EXCEPTION 'LIST-1: tg_courses_protect_seller_columns missing after migration 351';
     END IF;
   END IF;
   IF NOT (SELECT relrowsecurity FROM pg_class WHERE oid = 'public.listing_outbound_clicks'::regclass) THEN

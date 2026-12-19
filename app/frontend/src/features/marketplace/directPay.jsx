@@ -29,7 +29,7 @@ export const LISTING_TYPE_FILTER_LABELS = {
   product: "Marketplace products",
 };
 
-// Same rule as the courses_seller_payment_url_check constraint (migration 352)
+// Same rule as the courses_seller_payment_url_check constraint (migration 351)
 // and app/payments/direct_pay.py SELLER_URL_RE.
 const SELLER_URL_RE = /^(https:\/\/\S+|upi:\/\/pay\?\S+)$/;
 const SELLER_URL_MAX = 2048;
