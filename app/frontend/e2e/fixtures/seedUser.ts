@@ -1,6 +1,7 @@
 import { createNodeSupabaseClient } from "./supabaseNodeClient";
 import { expect, type Page } from "@playwright/test";
 import { readEnv, E2E_TEST_OTP } from "./env";
+import { ensureConsentRecorded } from "./consent";
 
 /**
  * Seeded aspirant. Created idempotently against the (local) Supabase via the
@@ -22,6 +23,7 @@ export async function ensureSeededUser(): Promise<{ id: string; email: string; p
   });
 
   if (created?.user) {
+    await ensureConsentRecorded(admin, { id: created.user.id, email: env.user.email });
     return { id: created.user.id, email: env.user.email, password: env.user.password };
   }
 
@@ -38,6 +40,7 @@ export async function ensureSeededUser(): Promise<{ id: string; email: string; p
     phone: env.user.phone,
     phone_confirm: true,
   });
+  await ensureConsentRecorded(admin, { id: existing.id, email: env.user.email });
   return { id: existing.id, email: env.user.email, password: env.user.password };
 }
 
