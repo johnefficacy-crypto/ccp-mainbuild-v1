@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, Star, Check, Lock, ShieldCheck } from "lucide-react";
 import { api, getApiErrorMessage } from "../lib/api";
 import { PAYMENTS_ENABLED } from "../shared/config/env";
+import { DirectPayButton, ListingTypeBadge, isDirectPay } from "../features/marketplace/directPay";
 
 function loadRazorpayScript() {
   return new Promise((resolve) => {
@@ -105,7 +106,11 @@ export default function ResourceDetail() {
   const state = access?.state || "not_enrolled";
   const isFree = price <= 0;
   const paidLocked = !isFree && !PAYMENTS_ENABLED;
-  const comingSoon = (testId) => (
+  // LIST-1: a priced listing with a seller link is paid to the seller directly.
+  const directPay = isDirectPay(r);
+  const paidAction = (testId) => directPay ? (
+    <DirectPayButton listingId={String(r.id || id)} sellerName={r.seller_name} sellerPaymentUrl={r.seller_payment_url} />
+  ) : (
     <>
       <button type="button" className="btn btn-muted w-full mt-4" disabled aria-describedby="paid-coming-soon-hint" data-testid={testId}>
         Coming soon
@@ -128,6 +133,7 @@ export default function ResourceDetail() {
             <div className="p-6">
               <div className="text-[11px] uppercase tracking-widest text-muted-foreground">{r.type}</div>
               <h1 className="font-heading text-3xl font-semibold mt-1">{r.title}</h1>
+              {r.listing_type ? <ListingTypeBadge type={r.listing_type} className="mt-2" /> : null}
               <div className="text-muted-foreground text-sm">{r.provider}</div>
               <div className="mt-4 inline-flex items-center gap-2 text-sm">
                 <Star className="h-4 w-4 text-amber-500" fill="currentColor" /> {r.rating}
@@ -197,29 +203,31 @@ export default function ResourceDetail() {
               Refund pending ({access?.refund_status})
             </button>
           ) : state === "refunded" && paidLocked ? (
-            comingSoon("buy-again-btn")
+            paidAction("buy-again-btn")
           ) : state === "refunded" ? (
             <button onClick={buy} disabled={busy} className="btn btn-primary w-full mt-4" data-testid="buy-again-btn">
               {busy ? "Loading…" : isFree ? "Enrol free" : `Buy again · ₹${price.toLocaleString()}`}
             </button>
           ) : paidLocked ? (
-            comingSoon("buy-btn")
+            paidAction("buy-btn")
           ) : (
             <button onClick={buy} disabled={busy} className="btn btn-primary w-full mt-4" data-testid="buy-btn">
               {busy ? "Loading…" : isFree ? "Enrol free" : `Buy · ₹${price.toLocaleString()}`}
             </button>
           )}
 
-          <div className="mt-5 pt-5 border-t border-border text-sm text-muted-foreground space-y-2">
-            <div>Lifetime access after purchase</div>
-            <div>Community discussion thread included</div>
-            <div data-testid="refund-window">
-              {Number(r.refund_window_days || 0) > 0
-                ? `${r.refund_window_days}-day refund window`
-                : "No refund window on this product"}
+          {directPay ? null : (
+            <div className="mt-5 pt-5 border-t border-border text-sm text-muted-foreground space-y-2">
+              <div>Lifetime access after purchase</div>
+              <div>Community discussion thread included</div>
+              <div data-testid="refund-window">
+                {Number(r.refund_window_days || 0) > 0
+                  ? `${r.refund_window_days}-day refund window`
+                  : "No refund window on this product"}
+              </div>
+              <div className="text-[11px]">Final price is shown above. No surprise upsells.</div>
             </div>
-            <div className="text-[11px]">Final price is shown above. No surprise upsells.</div>
-          </div>
+          )}
         </aside>
       </div>
     </div>

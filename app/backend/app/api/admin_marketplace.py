@@ -18,6 +18,10 @@ from pydantic import BaseModel, Field
 from app.core.auth import require_admin
 from app.db.supabase_client import get_supabase_admin
 from app.payments import razorpay_client
+from app.payments.direct_pay import (
+    SELLER_RIGHTS_CONFIRMATION,
+    normalise_listing_fields,
+)
 
 logger = logging.getLogger("career_copilot.api.admin_marketplace")
 router = APIRouter(prefix="/admin/marketplace", tags=["admin-marketplace"])
@@ -148,6 +152,11 @@ class CourseIn(BaseModel):
     delivery_model: str = "platform_course"
     affiliate_partner_id: str | None = None
     external_product_url: str | None = None
+    # LIST-1: "pay the seller directly" listing fields (migration 351).
+    listing_type: str | None = Field(default=None, max_length=32)
+    seller_name: str | None = Field(default=None, max_length=200)
+    seller_payment_url: str | None = Field(default=None, max_length=4096)
+    seller_rights_confirmed: bool = False
 
 
 class CoursePatch(BaseModel):
@@ -170,6 +179,42 @@ class CoursePatch(BaseModel):
     delivery_model: str | None = None
     affiliate_partner_id: str | None = None
     external_product_url: str | None = None
+    # LIST-1: "" clears a field; omitted (None) leaves it unchanged.
+    listing_type: str | None = Field(default=None, max_length=32)
+    seller_name: str | None = Field(default=None, max_length=200)
+    seller_payment_url: str | None = Field(default=None, max_length=4096)
+    seller_rights_confirmed: bool = False
+
+
+_LISTING_KEYS = ("listing_type", "seller_name", "seller_payment_url")
+
+
+def _take_listing_fields(record: dict[str, Any], *, confirmed: bool) -> dict[str, Any]:
+    """Pop and validate the LIST-1 keys from ``record``.
+
+    Setting a seller name or payment link requires the admin to confirm the
+    seller's rights (the "Seller confirmed they own or are licensed to sell
+    this content" checkbox); the confirmation is recorded in the audit row.
+    """
+    raw = {k: record.pop(k) for k in _LISTING_KEYS if k in record}
+    listing = normalise_listing_fields(raw)
+    sets_seller = any(listing.get(k) for k in ("seller_name", "seller_payment_url"))
+    if sets_seller and not confirmed:
+        raise HTTPException(
+            status_code=422,
+            detail={"code": "seller_rights_unconfirmed", "message": SELLER_RIGHTS_CONFIRMATION},
+        )
+    return listing
+
+
+def _listing_audit(listing: dict[str, Any], *, confirmed: bool) -> dict[str, Any]:
+    if not listing:
+        return {}
+    out: dict[str, Any] = {"listing": listing}
+    if confirmed and any(listing.get(k) for k in ("seller_name", "seller_payment_url")):
+        out["seller_rights_confirmed"] = True
+        out["seller_rights_confirmation"] = SELLER_RIGHTS_CONFIRMATION
+    return out
 
 
 @router.get("/courses")
@@ -203,6 +248,9 @@ def create_course(payload: CourseIn, admin: dict = Depends(require_admin)):
         external_product_url=payload.external_product_url,
     )
     record = payload.model_dump(exclude_none=True)
+    confirmed = bool(record.pop("seller_rights_confirmed", False))
+    listing = _take_listing_fields(record, confirmed=confirmed)
+    record.update({k: v for k, v in listing.items() if v is not None})
     record["status"] = "draft"
     if not record.get("slug"):
         record["slug"] = _slug(record["title"])
@@ -210,7 +258,10 @@ def create_course(payload: CourseIn, admin: dict = Depends(require_admin)):
     if not rows:
         raise HTTPException(status_code=400, detail="Could not create course")
     course = rows[0]
-    _audit(sb, actor=admin, action="marketplace.course.create", entity_type="course", entity_id=course["id"], new_value=record)
+    _audit(
+        sb, actor=admin, action="marketplace.course.create", entity_type="course", entity_id=course["id"],
+        new_value={**record, **_listing_audit(listing, confirmed=confirmed)},
+    )
     return {"course": course}
 
 
@@ -218,6 +269,9 @@ def create_course(payload: CourseIn, admin: dict = Depends(require_admin)):
 def update_course(course_id: str, patch: CoursePatch, admin: dict = Depends(require_admin)):
     sb = get_supabase_admin()
     update = patch.model_dump(exclude_none=True)
+    confirmed = bool(update.pop("seller_rights_confirmed", False))
+    listing = _take_listing_fields(update, confirmed=confirmed)
+    update.update(listing)
     if not update:
         raise HTTPException(status_code=400, detail="No fields to update")
     if update.get("is_affiliate") is True and update.get("affiliate_disclosure") in (None, ""):
@@ -253,7 +307,10 @@ def update_course(course_id: str, patch: CoursePatch, admin: dict = Depends(requ
     rows = sb.table("courses").update(update).eq("id", course_id).execute().data or []
     if not rows:
         raise HTTPException(status_code=404, detail="Course not found")
-    _audit(sb, actor=admin, action="marketplace.course.update", entity_type="course", entity_id=course_id, new_value=update)
+    _audit(
+        sb, actor=admin, action="marketplace.course.update", entity_type="course", entity_id=course_id,
+        new_value={**update, **_listing_audit(listing, confirmed=confirmed)},
+    )
     return {"course": rows[0]}
 
 

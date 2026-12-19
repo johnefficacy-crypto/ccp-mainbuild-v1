@@ -16,6 +16,7 @@ from pydantic import BaseModel, Field, HttpUrl
 
 from app.core.auth import get_current_user, get_optional_user, require_admin
 from app.db.supabase_client import get_supabase_admin
+from app.payments.direct_pay import LISTING_COLUMNS, listing_fields
 from app.payments.gate import require_payments_enabled
 
 
@@ -808,12 +809,20 @@ async def mentor_detail(mentor_id: str):
 @router.get("/community/mentor-sessions")
 async def list_mentor_sessions(user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
-    courses = _rows(
-        sb.table("courses")
-        .select("id, instructor_id, title, exam_tags, price_inr, total_enrollments, profiles!instructor_id ( id, full_name, display_name, instructor_bio )")
-        .eq("status", "published")
-        .limit(80)
-    )
+
+    def _sessions_query(with_listing: bool):
+        listing = f"{LISTING_COLUMNS}, " if with_listing else ""
+        return (
+            sb.table("courses")
+            .select(f"id, instructor_id, title, exam_tags, price_inr, total_enrollments, {listing}profiles!instructor_id ( id, full_name, display_name, instructor_bio )")
+            .eq("status", "published")
+            .limit(80)
+        )
+
+    try:
+        courses = _rows(_sessions_query(True))
+    except Exception:  # noqa: BLE001 — LIST-1 columns absent until migration 351 is applied
+        courses = _rows(_sessions_query(False))
     bookings = _rows(sb.table("mentor_bookings").select("mentor_id, slot, status").eq("user_id", user["id"])) if user else []
     booked_ids = {b.get("mentor_id") for b in bookings}
     items = []
@@ -834,6 +843,8 @@ async def list_mentor_sessions(user: dict | None = Depends(get_optional_user)):
                 "status": "booking_open",
                 "mentor": _shape_mentor_profile({**mentor, "courses": [course]}),
                 "youBooked": course.get("instructor_id") in booked_ids,
+                # LIST-1: "pay the seller directly" listing (migration 351).
+                **listing_fields(course),
             }
         )
     return {"items": items, "total": len(items), "aspirantsBooked": sum(i["booked"] for i in items)}

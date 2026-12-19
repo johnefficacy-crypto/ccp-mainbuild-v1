@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { ArrowLeft, Star, CalendarClock } from "lucide-react";
 import { api } from "../lib/api";
 import { PAYMENTS_ENABLED } from "../shared/config/env";
+import { DirectPayButton, ListingTypeBadge, isDirectPay } from "../features/marketplace/directPay";
 
 export default function MentorDetail() {
   const { id } = useParams();
@@ -20,6 +21,11 @@ export default function MentorDetail() {
   // action that would always fail. See docs/audits/2026-06-25-auth-rbac-security-review.md.
 
   if (!m) return <div>Loading…</div>;
+
+  // LIST-1: this mentor's priced lectures that are paid to the seller directly.
+  const directPayCourses = (m.courses || []).filter(
+    (c) => (c.status === undefined || c.status === "published") && isDirectPay(c),
+  );
 
   return (
     <div className="space-y-6" data-testid={`mentor-detail-${id}`}>
@@ -43,6 +49,33 @@ export default function MentorDetail() {
             <span>Languages: {m.languages.join(", ")}</span>
           </div>
           <p className="mt-5 text-foreground/85">{m.bio}</p>
+
+          {directPayCourses.length ? (
+            <div className="mt-8" data-testid="mentor-direct-pay">
+              <h2 className="font-heading text-xl font-semibold">Lectures</h2>
+              <ul className="mt-3 space-y-3">
+                {directPayCourses.map((c) => (
+                  <li key={c.id} className="soft-card rounded-xl p-4" data-testid={`mentor-course-${c.id}`}>
+                    <div className="flex items-start justify-between gap-3">
+                      <div>
+                        <div className="text-sm font-semibold">{c.title}</div>
+                        <ListingTypeBadge type={c.listing_type} className="mt-1" />
+                      </div>
+                      <div className="font-heading text-lg font-semibold">₹{Number(c.price_inr || 0).toLocaleString()}</div>
+                    </div>
+                    <div className="max-w-sm">
+                      <DirectPayButton
+                        listingId={String(c.id)}
+                        sellerName={c.seller_name}
+                        sellerPaymentUrl={c.seller_payment_url}
+                        testId={`direct-pay-${c.id}`}
+                      />
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
 
           <div className="mt-8">
             <h2 className="font-heading text-xl font-semibold">Testimonials</h2>
