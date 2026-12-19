@@ -8,12 +8,11 @@ Use this runbook (gate `notes-3`) to smoke-test the topic page on the deployed a
   - its roadmap state, the same values the roadmap shows for that row;
   - the verified, active `topic_note` cards on the topic and its descendants, ordered by verified primary PYQ count (N4-g);
   - `views_available` (`["learn"]` when there is at least one note, otherwise `[]`);
-  - `practice`, in exactly one of three shapes (NOTES-3-FIX):
-    - `{"kind": "topic_mock", "start": {…}}`: a coverage row names a section, so a topic mock can start (`POST /api/study/mocks/generated/start`);
-    - `{"kind": "pyq_topic", "launch": {…}}`: no section, but the topic (for a macro, the topic or any descendant) has at least one verified primary PYQ for the target exam. This starts topic PYQ practice (`POST /api/study/mocks/practice/start`), with mode `topic_rollup` for a macro topic and `topic` otherwise;
-    - `{"kind": "none", "reason": "no_section_mapping"}`: neither is available.
+  - `practice`, in exactly one of two shapes (TOPIC-ROUTE-1, replacing NOTES-3-FIX):
+    - `{"kind": "pyq_topic", "launch": {…}}`: the topic is practicable for the target exam (verified PYQ or published authored questions; for a macro topic, the topic or any active descendant). This starts interactive topic practice (`POST /api/study/mocks/practice/start`), with mode `topic_rollup` for a macro topic with subtopics and `topic` otherwise;
+    - `{"kind": "none", "reason": "not_practicable"}`: nothing would start, or the readiness read failed.
 
-    It never carries a count.
+    It never carries a count, and it is never `topic_mock`: a generated topic mock starts only from the Mocks page.
 
   The endpoint answers 404 when the topic is outside the user's scoped locked coverage for the target exam, 409 when the exam is not planner-ready, and 422 for any `view` other than `learn`.
 
@@ -43,7 +42,7 @@ Commands are for PowerShell 5.1. Set `$env:CCP_API_BASE` and a learner `$env:CCP
    $p.practice | ConvertTo-Json
    ```
 
-   Expected: a topic name; a state (`not_started`, `studied` or `mastered`); `views_available` empty; `notes` empty; `practice.kind` one of `topic_mock`, `pyq_topic` or `none`. With `topic_mock`, `practice.start.topic_ids` is `[$topic]`; with `pyq_topic`, `practice.launch.target_id` is `$topic`. `practice` is never null.
+   Expected: a topic name; a state (`not_started`, `studied` or `mastered`); `views_available` empty; `notes` empty; `practice.kind` either `pyq_topic` or `none`. With `pyq_topic`, `practice.launch.target_id` is `$topic`. `practice` is never null.
 
 3. Guards:
 
@@ -60,7 +59,7 @@ Commands are for PowerShell 5.1. Set `$env:CCP_API_BASE` and a learner `$env:CCP
    - the breadcrumb shows subject › topic;
    - the state chip matches that row in the roadmap, with Weak/Revise flags shown only where the roadmap shows them;
    - "Practice this topic" is shown, and it never sends you to the mocks list:
-     - with `topic_mock` or `pyq_topic`, clicking it opens the new attempt;
+     - with `pyq_topic`, clicking it opens the new interactive practice attempt;
      - if a start fails, the page stays put and reads "Couldn't start practice. Try again.";
      - with `none`, the button is disabled and the line under it reads "Practice for this topic opens once its questions are mapped to your exam's papers.";
    - the body reads "Notes for this topic are being prepared.";
@@ -71,11 +70,10 @@ Commands are for PowerShell 5.1. Set `$env:CCP_API_BASE` and a learner `$env:CCP
 ## 2a. NOTES-3-FIX smoke checks
 
 1. **PFRDA, RBI Act 1934.** Set the learner's target exam to `pfrda-grade-a` and open topic `e90b6cb0-1226-414f-b605-43e6c68067a4` (Reserve Bank of India Act, 1934).
-   - Its locked coverage rows have `section_id` NULL, so `practice.kind` must not be `topic_mock`.
+   - `practice.kind` is never `topic_mock` (TOPIC-ROUTE-1), whether or not its coverage rows name a section.
    - Record which kind you see:
-     - `pyq_topic`: the topic or a descendant has verified primary PYQs for PFRDA. Clicking the button opens a PYQ practice attempt.
-     - `none`: there are no such PYQs. The button is disabled, with the one line under it, and clicking does nothing.
-   - Re-check after COV-RESECT-1 tags sections: the kind must then become `topic_mock`.
+     - `pyq_topic`: the topic or a descendant has practicable PYQ or authored questions for PFRDA. Clicking the button opens an interactive practice attempt.
+     - `none`: nothing is practicable. The button is disabled, with the one line under it, and clicking does nothing.
 2. **Multi-note page.** Open a macro topic that shows more than one note, for example the RBI Act macro, whose two notes both have a `how-asked` section.
    - The "Sections" index is grouped under each note's title, and each title links to `#n-<card_code>`.
    - Section links read `#n-<card_code>--s-<key>`.

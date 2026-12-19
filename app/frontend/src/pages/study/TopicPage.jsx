@@ -7,8 +7,9 @@
  *
  * Source of truth: GET /api/study/topics/{id}/note (useTopicNote). Header:
  * breadcrumb, the roadmap state chip + Weak / Revise flags, "Practice this
- * topic" (topic mock or topic PYQ practice by `practice.kind`, via the
- * useTopicPracticeStart data-layer hook; disabled with a note when neither). Body: the Learn view when the server
+ * topic" (interactive topic practice when `practice.kind` is `pyq_topic`, via
+ * the useTopicPracticeStart data-layer hook; disabled with a note otherwise).
+ * No generated topic mock here: the Mocks page starts those. Body: the Learn view when the server
  * lists it in `views_available`, else a quiet empty state. A macro topic lists
  * its subtopics as links. Reading never records progress.
  */
@@ -31,10 +32,9 @@ export const PRACTICE_NONE_COPY =
 export const PRACTICE_ERROR_COPY = "Couldn't start practice. Try again.";
 
 /**
- * "Practice this topic", by `practice.kind` (NOTES-3-FIX):
- *   topic_mock → start the topic mock, open the attempt;
- *   pyq_topic  → start topic PYQ practice, open the attempt;
- *   none       → disabled, one line under it; no navigation.
+ * "Practice this topic", by `practice.kind` (NOTES-3-FIX, TOPIC-ROUTE-1):
+ *   pyq_topic → start interactive topic practice, open the attempt;
+ *   none      → disabled, one line under it; no navigation.
  * A failed start shows an inline error and stays on the page. Never falls
  * back to the mocks list.
  */
@@ -44,7 +44,7 @@ export function PracticeButton({ practice, testId = "topic-practice" }) {
   const { start, starting } = useTopicPracticeStart();
   const [error, setError] = React.useState("");
   const kind = practice?.kind;
-  const startable = kind === "topic_mock" || kind === "pyq_topic";
+  const startable = kind === "pyq_topic";
 
   async function onClick() {
     if (!startable || starting) return;
@@ -89,8 +89,7 @@ export function PracticeButton({ practice, testId = "topic-practice" }) {
 }
 PracticeButton.propTypes = {
   practice: PropTypes.shape({
-    kind: PropTypes.oneOf(["topic_mock", "pyq_topic", "none"]),
-    start: PropTypes.object,
+    kind: PropTypes.oneOf(["pyq_topic", "none"]),
     launch: PropTypes.object,
     reason: PropTypes.string,
   }),

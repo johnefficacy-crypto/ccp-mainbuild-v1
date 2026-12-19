@@ -102,33 +102,57 @@ test("empty state: header, state chip and Practice, plus the quiet copy", async 
   expect(screen.getByRole("link", { name: "Perpetuities" }).getAttribute("href")).toBe("/app/study/topics/child-1");
 });
 
-test("topic_mock: Practice starts the topic mock and opens the attempt", async () => {
-  mockGet.mockResolvedValue(page);
-  mockPost.mockResolvedValue({ attempt_id: "att-9" });
-  renderAt(`/app/study/topics/${TOPIC}`);
-  fireEvent.click(await screen.findByTestId("topic-practice"));
-  await screen.findByTestId("attempt-page");
-  expect(mockPost).toHaveBeenCalledWith("/api/study/mocks/generated/start", page.practice.start);
-  expect(page.practice.start).toMatchObject({ mode: "topic", topic_ids: [TOPIC] });
-});
-
 const PYQ = {
   kind: "pyq_topic",
   launch: { mode: "topic", target_id: TOPIC, exam_id: page.exam_id, limit: 200 },
 };
+const ROLLUP = {
+  kind: "pyq_topic",
+  launch: { mode: "topic_rollup", target_id: TOPIC, exam_id: page.exam_id, limit: 200 },
+};
 
-test("pyq_topic: Practice starts topic PYQ practice and opens the attempt", async () => {
-  mockGet.mockResolvedValue({ ...page, practice: PYQ });
+test.each([
+  ["topic", PYQ],
+  ["topic_rollup", ROLLUP],
+])("pyq_topic (%s): the primary Practice starts /practice/start and opens the attempt", async (_mode, practice) => {
+  mockGet.mockResolvedValue({ ...page, practice });
   mockPost.mockResolvedValue({ attempt_id: "att-pyq" });
   renderAt(`/app/study/topics/${TOPIC}`);
-  fireEvent.click(await screen.findByTestId("topic-practice"));
+  const btn = await screen.findByTestId("topic-practice");
+  expect(btn).toHaveAccessibleName("Practice this topic");
+  expect(btn.disabled).toBe(false);
+  expect(btn.getAttribute("aria-describedby")).toBeNull();
+  fireEvent.click(btn);
   await screen.findByTestId("attempt-page");
   expect(mockPost).toHaveBeenCalledTimes(1);
-  expect(mockPost).toHaveBeenCalledWith("/api/study/mocks/practice/start", PYQ.launch);
+  // The launch body exactly as served: no presentation_mode (IPL-1 default).
+  expect(mockPost).toHaveBeenCalledWith("/api/study/mocks/practice/start", practice.launch);
+  expect(mockPost.mock.calls[0][1]).not.toHaveProperty("presentation_mode");
+});
+
+test("the page offers no generated topic mock and no secondary practice link", async () => {
+  mockGet.mockResolvedValue({ ...page, practice: PYQ });
+  renderAt(`/app/study/topics/${TOPIC}`);
+  await screen.findByTestId("topic-practice");
+  // Header and footer render the same single control; nothing else offers practice.
+  const buttons = screen.getAllByRole("button", { name: /practice|mock/i });
+  expect(buttons.map((b) => b.dataset.testid).sort()).toEqual(["topic-practice", "topic-practice-footer"]);
+  buttons.forEach((b) => expect(b).toHaveAccessibleName("Practice this topic"));
+  const hrefs = screen.queryAllByRole("link").map((l) => l.getAttribute("href"));
+  expect(hrefs.filter((h) => h && h.startsWith("/app/study/mocks"))).toEqual([]);
+});
+
+test("an unknown practice kind is treated as not startable", async () => {
+  mockGet.mockResolvedValue({ ...page, practice: { kind: "topic_mock", start: { mode: "topic" } } });
+  renderAt(`/app/study/topics/${TOPIC}`);
+  const btn = await screen.findByTestId("topic-practice");
+  expect(btn.disabled).toBe(true);
+  fireEvent.click(btn);
+  expect(mockPost).not.toHaveBeenCalled();
 });
 
 test("none: Practice is disabled with one line under it and never navigates", async () => {
-  mockGet.mockResolvedValue({ ...page, practice: { kind: "none", reason: "no_section_mapping" } });
+  mockGet.mockResolvedValue({ ...page, practice: { kind: "none", reason: "not_practicable" } });
   renderAt(`/app/study/topics/${TOPIC}`);
   const btn = await screen.findByTestId("topic-practice");
   expect(btn.disabled).toBe(true);
@@ -142,10 +166,10 @@ test("none: Practice is disabled with one line under it and never navigates", as
 });
 
 test.each([
-  ["topic_mock", null],
-  ["pyq_topic", PYQ],
-])("%s: a failed start shows the inline error and stays on the page", async (_kind, practice) => {
-  mockGet.mockResolvedValue(practice ? { ...page, practice } : page);
+  ["topic", PYQ],
+  ["topic_rollup", ROLLUP],
+])("pyq_topic (%s): a failed start shows the inline error and stays on the page", async (_mode, practice) => {
+  mockGet.mockResolvedValue({ ...page, practice });
   mockPost.mockRejectedValue(Object.assign(new Error("x"), { status: 409 }));
   renderAt(`/app/study/topics/${TOPIC}`);
   fireEvent.click(await screen.findByTestId("topic-practice"));

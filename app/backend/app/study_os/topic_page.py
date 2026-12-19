@@ -12,16 +12,18 @@
   descendants, ordered by the exam's verified primary PYQ counts (N4-g, the
   learner-safe ``exam_intel_pyq_topic_counts`` source behind ``pyq-summary``).
 * ``views_available`` — ``["learn"]`` when there is at least one note, else ``[]``.
-* ``practice`` — exactly one of (NOTES-3-FIX):
-  ``{"kind": "topic_mock", "start": {...}}`` — body for
-  ``POST /api/study/mocks/generated/start`` (mode ``topic``), when a coverage row
-  names a section and phase;
+* ``practice`` — exactly one of (TOPIC-ROUTE-1):
   ``{"kind": "pyq_topic", "launch": {...}}`` — body for
-  ``POST /api/study/mocks/practice/start`` (the PYQ Explorer topic launcher),
-  when there is no topic mock but the topic (a macro: it or any descendant) has
-  at least one verified primary PYQ for the exam;
-  ``{"kind": "none", "reason": "no_section_mapping"}`` otherwise.
-  Never carries a count.
+  ``POST /api/study/mocks/practice/start`` (interactive topic practice, the PYQ
+  Explorer's launcher), when the topic is practicable: a leaf in ``topic`` mode
+  per :func:`pyq_practice.practiceable_topic_ids`; a ``level='topic'`` node with
+  descendants in ``topic_rollup`` mode per
+  :func:`pyq_practice.practiceable_rollup_topic_ids` (the Explorer's rule).
+  Verified PYQ and published authored rows both count;
+  ``{"kind": "none", "reason": "not_practicable"}`` otherwise, and on a failed
+  readiness read (fail closed).
+  The page never offers a generated topic mock (``topic_mock``); the Mocks page
+  is the one place to start one. Never carries a count.
 
 ``None`` when the topic is not in the universe (the route answers 404).
 Read-only: reading a note never writes mastery, tasks or progress.
@@ -35,17 +37,16 @@ from typing import Any
 from app.exam_intelligence.coverage import verified_pyq_topic_counts_agg
 from app.study_os import roadmap as R
 from app.study_os import topic_notes
+from app.study_os.pyq_practice import practiceable_rollup_topic_ids, practiceable_topic_ids
 
 logger = logging.getLogger(__name__)
 
 VIEW_LEARN = "learn"
 VIEWS = (VIEW_LEARN,)
-PRACTICE_QUESTION_COUNT = 10
 PYQ_PRACTICE_LIMIT = 200  # PyqExplorerSection TOPIC_PRACTICE_LIMIT
-PRACTICE_TOPIC_MOCK = "topic_mock"
 PRACTICE_PYQ_TOPIC = "pyq_topic"
 PRACTICE_NONE = "none"
-REASON_NO_SECTION_MAPPING = "no_section_mapping"
+REASON_NOT_PRACTICABLE = "not_practicable"
 MACRO_STATE_FIELDS = ("state", "weak", "revise", "score", "attempts", "last_practiced")
 MICRO_STATE_FIELDS = ("state", "completed_tasks")
 
@@ -55,55 +56,31 @@ def state_payload(entry: dict[str, Any], is_macro: bool) -> dict[str, Any]:
     return {"kind": "macro" if is_macro else "micro", **{k: entry.get(k) for k in fields}}
 
 
-def topic_mock_start(
-    inputs: R.RoadmapInputs, exam_id: str, topic_id: str
+def practice_launch(
+    supabase: Any, inputs: R.RoadmapInputs, exam_id: str, topic_id: str
 ) -> dict[str, Any] | None:
-    """Topic-mock launch body from the nearest coverage row that names a section:
-    the topic's own row, else its closest covered ancestor's, else its
-    highest-priority covered descendant's."""
-    nodes, cov = inputs.nodes, inputs.coverage_by_topic
+    """Interactive topic-practice launch body, or ``None`` when nothing would start.
 
-    def usable(tid: str) -> dict[str, Any] | None:
-        row = cov.get(tid)
-        return row if row and row.get("section_id") and row.get("exam_phase_id") else None
-
-    row = None
-    cur: str | None = topic_id
-    seen: set[str] = set()
-    while cur and cur in nodes and cur not in seen and row is None:
-        seen.add(cur)
-        row = usable(cur)
-        cur = nodes[cur].get("parent_topic_id")
-    if row is None:
-        below = [t for t in R.subtree_ids(nodes, topic_id) if usable(t)]
-        if below:
-            best = max(below, key=lambda t: (R._priority_key(cov[t]), t))
-            row = cov[best]
-    if row is None:
-        return None
-    return {
-        "exam_id": exam_id,
-        "exam_phase_id": str(row["exam_phase_id"]),
-        "mode": "topic",
-        "section_id": str(row["section_id"]),
-        "topic_ids": [topic_id],
-        "question_count": PRACTICE_QUESTION_COUNT,
-    }
-
-
-def pyq_topic_launch(
-    inputs: R.RoadmapInputs, exam_id: str, topic_id: str, heat: dict[str, int]
-) -> dict[str, Any] | None:
-    """PYQ topic practice launch body, or ``None`` with no verified primary PYQ.
-
-    Mirrors the PYQ Explorer's choice of mode: a ``level='topic'`` node with
-    descendants practises as ``topic_rollup`` (itself + every descendant);
-    anything else as ``topic`` (that id only)."""
+    Mirrors the PYQ Explorer: a ``level='topic'`` node with descendants practises
+    as ``topic_rollup`` (itself + every active descendant), anything else as
+    ``topic`` (that id only). Readiness is one cached ``practiceable_topic_ids``
+    call (directly, or through ``practiceable_rollup_topic_ids``) over the same
+    ``limit`` the launch uses. Fail closed: a failed read means ``None``."""
     nodes = inputs.nodes
-    subtree = R.subtree_ids(nodes, topic_id)
-    rollup = nodes[topic_id].get("level") == "topic" and len(subtree) > 1
-    ids = subtree if rollup else [topic_id]
-    if not any(int(heat.get(t, 0) or 0) > 0 for t in ids):
+    rollup = nodes[topic_id].get("level") == "topic" and len(R.subtree_ids(nodes, topic_id)) > 1
+    try:
+        if rollup:
+            ready = practiceable_rollup_topic_ids(
+                supabase, exam_id=exam_id, parent_ids=[topic_id], limit=PYQ_PRACTICE_LIMIT
+            )
+        else:
+            ready = practiceable_topic_ids(
+                supabase, exam_id=exam_id, topic_ids=[topic_id], limit=PYQ_PRACTICE_LIMIT
+            )
+    except Exception:  # noqa: BLE001 — fail closed: no practice offered, page still renders
+        logger.warning("topic page: practice readiness unavailable for %s", topic_id, exc_info=True)
+        return None
+    if str(topic_id) not in {str(t) for t in ready}:
         return None
     return {
         "mode": "topic_rollup" if rollup else "topic",
@@ -114,15 +91,12 @@ def pyq_topic_launch(
 
 
 def practice_payload(
-    inputs: R.RoadmapInputs, exam_id: str, topic_id: str, heat: dict[str, int]
+    supabase: Any, inputs: R.RoadmapInputs, exam_id: str, topic_id: str
 ) -> dict[str, Any]:
-    start = topic_mock_start(inputs, exam_id, topic_id)
-    if start is not None:
-        return {"kind": PRACTICE_TOPIC_MOCK, "start": start}
-    launch = pyq_topic_launch(inputs, exam_id, topic_id, heat)
+    launch = practice_launch(supabase, inputs, exam_id, topic_id)
     if launch is not None:
         return {"kind": PRACTICE_PYQ_TOPIC, "launch": launch}
-    return {"kind": PRACTICE_NONE, "reason": REASON_NO_SECTION_MAPPING}
+    return {"kind": PRACTICE_NONE, "reason": REASON_NOT_PRACTICABLE}
 
 
 def topic_payload(inputs: R.RoadmapInputs, topic_id: str) -> dict[str, Any]:
@@ -189,5 +163,5 @@ def build_topic_page(
         "view": VIEW_LEARN,
         "views_available": [VIEW_LEARN] if notes else [],
         "notes": notes,
-        "practice": practice_payload(inputs, exam_id, topic_id, heat),
+        "practice": practice_payload(supabase, inputs, exam_id, topic_id),
     }
