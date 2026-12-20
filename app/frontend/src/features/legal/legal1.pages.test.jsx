@@ -48,6 +48,7 @@ const EXPECTED_PROCESSORS = [
   "google",
   "fontshare",
   "anthropic",
+  "sentry", // OBS-1 error monitoring
 ];
 
 const PAGES = [
@@ -137,6 +138,13 @@ test("privacy page names exactly the P2 processors", () => {
   const items = within(list).getAllByRole("listitem");
   expect(items.map((li) => li.getAttribute("data-testid"))).toEqual(
     EXPECTED_PROCESSORS.map((k) => `processor-${k}`),
+  );
+});
+
+test("privacy page lists Sentry as the error-monitoring processor (OBS-1)", () => {
+  renderPage(PrivacyPolicy);
+  expect(screen.getByTestId("processor-sentry").textContent).toMatch(
+    /Sentry — Error monitoring; receives technical error data and your account id/,
   );
 });
 
