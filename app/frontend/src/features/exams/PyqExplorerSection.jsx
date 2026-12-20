@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useSearchParams } from "react-router-dom";
 import { ChevronDown, ChevronUp, Search } from "lucide-react";
 import { api, getApiErrorMessage } from "../../lib/api";
 import useApiAction from "../../lib/hooks/useApiAction";
@@ -158,13 +158,19 @@ export default function PyqExplorerSection({ examSlug, examName }) {
   // Overview, subject tabs and topic rows all come from one summary read.
   const [summary, setSummary] = useState(null);
 
+  // PYQ-NAV-1 (N3): deep links seed the initial state only, and nothing is
+  // written back to the URL. `?subject=<subject_id>` preselects that tab when
+  // it is in `by_subject` (an unknown id falls back to the first subject via
+  // activeSubjectId below, silently); `?browse=1` opens Browse questions.
+  const [searchParams] = useSearchParams();
+
   // The active subject tab scopes both the topic list and Browse.
-  const [subject, setSubject] = useState(""); // subject_id
+  const [subject, setSubject] = useState(() => searchParams.get("subject") || ""); // subject_id
   const [year, setYear] = useState("");
   const [phase, setPhase] = useState(""); // phase_key
   const [topic, setTopic] = useState(""); // topic_id
 
-  const [browseOpen, setBrowseOpen] = useState(false);
+  const [browseOpen, setBrowseOpen] = useState(() => searchParams.get("browse") === "1");
   const [page, setPage] = useState(1);
 
   const [data, setData] = useState(null);

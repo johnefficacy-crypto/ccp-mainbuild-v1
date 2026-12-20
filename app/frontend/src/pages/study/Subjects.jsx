@@ -10,6 +10,7 @@ import { LoadingSkeleton, EmptyState, ErrorState } from "../../shared/ui/core";
 import { TopicRadarChart } from "./components/reports";
 import SubjectTopicTree from "../../features/study/components/SubjectTopicTree";
 import { ExamNotReadyGate } from "../../features/study/components/ExamNotReady";
+import useTargetExam, { examIntelligenceHref } from "../../features/study/hooks/useTargetExam";
 
 const TREND_LABEL = { up: "↑ improving", down: "↓ declining", flat: "→ steady" };
 
@@ -32,7 +33,7 @@ const CA_STATE_COPY = {
 // action and surfaced as a calm inline note rather than the generic error toast
 // (mirrors PyqExplorerSection.startPaperPractice). Client-route modes are plain
 // react-router links — no POST.
-function SubjectPracticeCard({ subject }) {
+function SubjectPracticeCard({ subject, targetExamSlug = null }) {
   const navigate = useNavigate();
   const { run, busy } = useApiAction();
   const [practiceError, setPracticeError] = useState("");
@@ -49,6 +50,16 @@ function SubjectPracticeCard({ subject }) {
   // lazily fetch the subject's topic → microtopic tree on first expand from
   // GET /api/study/subjects/{subject_id}/topics (PR #1032). GA has no topic tree.
   const canDrillDown = !isCurrentAffairs && !!subject.subject_id;
+  // PYQ-NAV-1 (N4): one click to this subject's past papers in the target
+  // exam's PYQ Explorer. Only with a target exam slug and a real subject id
+  // (GA current-affairs is a virtual subject); no PYQ read decides it.
+  const pastPapersHref =
+    targetExamSlug && canDrillDown
+      ? examIntelligenceHref(targetExamSlug, {
+        section: "pyq-explorer",
+        subjectId: subject.subject_id,
+      })
+      : null;
   const [showTopics, setShowTopics] = useState(false);
   const [topicTree, setTopicTree] = useState(null);
   const [treeStatus, setTreeStatus] = useState("idle"); // idle | loading | ready | error
@@ -169,6 +180,16 @@ function SubjectPracticeCard({ subject }) {
         )}
       </div>
 
+      {pastPapersHref ? (
+        <Link
+          to={pastPapersHref}
+          className="mt-2 inline-block text-xs font-medium text-slate-600 underline underline-offset-2 hover:text-slate-900"
+          data-testid={`subject-past-papers-${subjectId}`}
+        >
+          Past papers
+        </Link>
+      ) : null}
+
       {practiceError ? (
         <p
           className="mt-2 text-xs text-clay-700"
@@ -227,6 +248,7 @@ SubjectPracticeCard.propTypes = {
       ),
     }),
   }).isRequired,
+  targetExamSlug: PropTypes.string,
 };
 
 /**
@@ -258,6 +280,8 @@ function cardKey(subject) {
 
 export default function Subjects() {
   const { items, status, refresh } = useApiCollection("/api/study/subjects");
+  const { exam: targetExam } = useTargetExam();
+  const targetExamSlug = targetExam?.slug || null;
 
   const radar = items
     // GA current-affairs has no mastery (domain rule) — never plot it on the mastery
@@ -299,7 +323,11 @@ export default function Subjects() {
                 <h2 className="font-heading text-lg text-neutral-900">{group.label}</h2>
                 <div className="grid md:grid-cols-2 gap-3">
                   {group.items.map((subject) => (
-                    <SubjectPracticeCard key={cardKey(subject)} subject={subject} />
+                    <SubjectPracticeCard
+                      key={cardKey(subject)}
+                      subject={subject}
+                      targetExamSlug={targetExamSlug}
+                    />
                   ))}
                 </div>
               </div>
@@ -307,7 +335,11 @@ export default function Subjects() {
           ) : (
             <div className="grid md:grid-cols-2 gap-3">
               {items.map((subject) => (
-                <SubjectPracticeCard key={cardKey(subject)} subject={subject} />
+                <SubjectPracticeCard
+                      key={cardKey(subject)}
+                      subject={subject}
+                      targetExamSlug={targetExamSlug}
+                    />
               ))}
             </div>
           )}
