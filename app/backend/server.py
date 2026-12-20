@@ -124,6 +124,7 @@ logging.basicConfig(
 # full SerpApi URL at INFO; it leaked the key once). Attach after basicConfig
 # so the root handler exists.
 from app.core.logging_filters import install_log_redaction
+from app.core.security_headers import SecurityHeadersMiddleware
 
 install_log_redaction()
 
@@ -249,6 +250,9 @@ app.add_middleware(
     allow_headers=["*"],
     expose_headers=["*"],
 )
+# SEC-HDR-1: added after CORS so it is the outermost layer and also covers
+# preflight and CORS-rejected responses.
+app.add_middleware(SecurityHeadersMiddleware)
 
 
 @app.exception_handler(RemoteProtocolError)
