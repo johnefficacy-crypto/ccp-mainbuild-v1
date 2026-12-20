@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from "react";
+import HelpLink from "../../features/help/HelpLink";
 import usePublicPageHead from "../../shared/seo/publicPageHead";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Loader2 } from "lucide-react";
@@ -234,6 +235,11 @@ export default function Signup() {
                 <button type="button" onClick={() => { setStep("details"); setCode(""); }} className="link-under">
                   Edit details
                 </button>
+              </p>
+              <p className="mt-1 text-[11px] text-muted-foreground">
+                <HelpLink publicPage hash="otp" testId="signup-otp-help">
+                  Didn&apos;t get the code?
+                </HelpLink>
               </p>
             </div>
             {error && (

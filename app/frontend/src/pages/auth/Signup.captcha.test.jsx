@@ -127,6 +127,8 @@ test("verify creates the account and navigates to signup default", async () => {
   act(() => cbs.onSuccess("cap"));
 
   await screen.findByTestId("signup-otp");
+  // SUPPORT-1: the code step links to the public help page, on the OTP answers.
+  expect(screen.getByTestId("signup-otp-help")).toHaveAttribute("href", "/help#otp");
   fireEvent.change(screen.getByTestId("signup-otp"), { target: { value: "123456" } });
   await act(async () => fireEvent.click(screen.getByTestId("signup-verify")));
   await waitFor(() => expect(mockVerifyPhoneOtp).toHaveBeenCalledWith("+919999900001", "123456"));

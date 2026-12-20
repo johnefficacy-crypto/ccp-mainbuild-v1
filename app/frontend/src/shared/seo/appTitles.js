@@ -6,6 +6,7 @@
 const APP_TITLES = [
   [/^\/app\/today$/, "Today"],
   [/^\/app\/profile$/, "Profile"],
+  [/^\/app\/help$/, "Help & support"],
   [/^\/app\/saved$/, "Saved"],
   [/^\/app\/eligibility\/recruitments(\/[^/]+)?$/, "Recruitments"],
   [/^\/app\/eligibility\/tracker$/, "Application tracker"],

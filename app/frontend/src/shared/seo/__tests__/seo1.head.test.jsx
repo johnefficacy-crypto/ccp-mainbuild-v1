@@ -276,7 +276,7 @@ describe("public assets", () => {
 });
 
 describe("sitemap build script", () => {
-  const LISTED = ["/", "/privacy", "/terms", "/refund-policy", "/contact", "/sell"];
+  const LISTED = ["/", "/privacy", "/terms", "/refund-policy", "/contact", "/sell", "/help"];
   const locs = (xml) => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 
   function fakeBuild() {
