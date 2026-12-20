@@ -20,6 +20,8 @@ import pytest
 from tests.test_ipl_2_migration import _apply
 from tests.test_sec_fix_1d_migration import _DSN, _PSQL, _db_dsn, _psql
 
+pytestmark = pytest.mark.shared_postgres
+
 _MIG_DIR = pathlib.Path(__file__).resolve().parents[2] / "supabase" / "migrations"
 _PATH = _MIG_DIR / "347_ipl_6_hint_ladder_card.sql"
 _PATH_340 = _MIG_DIR / "340_notes_1_topic_note_body.sql"

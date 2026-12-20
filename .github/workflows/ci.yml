@@ -224,4 +224,8 @@ jobs:
           --ignore-vuln CVE-2026-54278
           --ignore-vuln CVE-2026-54279
           --ignore-vuln CVE-2026-54280
-      - run: pytest -q --cov=app --cov-report=term-missing --cov-fail-under=60
+      # CI-XDIST-1: one worker per vCPU. --dist loadgroup keeps every test
+      # module that uses the shared Postgres databases on one worker (see
+      # tests/conftest.py); everything else is spread across the workers.
+      # pytest-cov combines the workers' coverage before --cov-fail-under.
+      - run: pytest -q -n auto --dist loadgroup --cov=app --cov-report=term-missing --cov-fail-under=60

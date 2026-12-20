@@ -43,6 +43,7 @@ from urllib.parse import urlsplit, urlunsplit
 import pytest
 
 from app.exam_intelligence.pattern_packs import importer
+from tests._shared_postgres import require_shared_postgres
 from tests.persona_questions._stub import SBStub
 
 _DSN = os.environ.get("EWP_PG_DSN")
@@ -51,10 +52,10 @@ _MIGRATIONS = Path(__file__).parents[3] / "supabase" / "migrations"
 _FIXTURE = Path(__file__).resolve().parents[1] / "fixtures" / "pattern_packs" / "synthetic-pattern-2026.json"
 _DB = "pattern_data_1_it"
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 _STUB = r"""
 do $$ begin create role anon login; exception when duplicate_object then null; end $$;
@@ -140,6 +141,7 @@ def _dsn_for(db: str) -> str:
 
 
 def _psql(sql: str, *, db: str | None = None, check: bool = True) -> subprocess.CompletedProcess:
+    require_shared_postgres("tests.exam_intelligence.test_pattern_data_1_migration_integration._psql")
     proc = subprocess.run([_PSQL, _dsn_for(db) if db else _DSN, "-v", "ON_ERROR_STOP=1", "-q", "-At", "-c", sql],
                           capture_output=True, text=True)
     if check:
