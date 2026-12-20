@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import PropTypes from "prop-types";
 import { CheckCircle2, Loader2, ShieldCheck } from "lucide-react";
 import { api } from "../lib/api";
@@ -7,8 +8,11 @@ import useApiAction from "../lib/hooks/useApiAction";
 import { LEGAL_NAME } from "../shared/config/env";
 import { FREE_FEATURES, PRO_FEATURES, formatPlanDate, rupees } from "../shared/billing/planCatalog";
 import useProPlans from "../shared/billing/useProPlans";
-import useTrial, { TRIAL_CTA, TRIAL_NOTE } from "../shared/billing/useTrial";
+import { TRIAL_CTA, TRIAL_NOTE } from "../shared/billing/useTrial";
 import { yearlySavingsFromPlans } from "../shared/billing/yearlySavings";
+import usePlanState, { PLAN_STATES, announcePlanChange, extendedEnd } from "../shared/billing/usePlanState";
+import { signupHref } from "../shared/cta/returnPath";
+import { REFUND_MAX_MOCKS_STARTED, REFUND_WINDOW_DAYS } from "../features/legal/legalContent";
 
 const RZP_SCRIPT = "https://checkout.razorpay.com/v1/checkout.js";
 
@@ -33,6 +37,17 @@ function paymentMessageFromError(err, fallback) {
 }
 
 export const formatDate = formatPlanDate;
+
+// CTA-1: what each buy button says, by plan state. The price is the live one.
+export function buyLabel(plan, state) {
+  if (state === PLAN_STATES.PRO) return `Extend Pro by ${plan.ctaTerm} — ${plan.price}`;
+  if (state === PLAN_STATES.TRIAL) return `Keep Pro after your trial — ${plan.price}`;
+  return `Get Pro for ${plan.ctaTerm} — ${plan.price}`;
+}
+
+export const PRO_FACTS = `One-time payment · no auto-renewal · ${REFUND_WINDOW_DAYS}-day refund if you've started fewer than ${REFUND_MAX_MOCKS_STARTED} mocks`;
+export const PAYMENT_FAILED = "Payment didn't go through — nothing was charged.";
+const PRICING_PATH = "/app/pricing";
 
 function FeatureList({ items }) {
   return (
@@ -90,8 +105,8 @@ function MyPlan({ subscription, payments, onRenew }) {
           ) : null}
         </div>
         {isPro ? (
-          <button type="button" className="btn btn-secondary" onClick={onRenew} data-testid="my-plan-renew">
-            {onTrial ? "Choose a plan" : "Renew"}
+          <button type="button" className="cta btn btn-ghost" onClick={onRenew} data-testid="my-plan-renew">
+            {onTrial ? "Keep Pro" : "Extend Pro"}
           </button>
         ) : null}
       </div>
@@ -135,45 +150,45 @@ MyPlan.propTypes = {
 export default function Pricing() {
   const { user } = useAuth();
   const { plans, status: plansStatus } = useProPlans();
-  const [subscription, setSubscription] = useState(null);
+  const plan = usePlanState({ enabled: Boolean(user) });
+  const subscription = plan.subscription;
   const [payments, setPayments] = useState([]);
   const [busyId, setBusyId] = useState(null);
   const [msg, setMsg] = useState(null);
+  // CTA-1: the plan whose checkout failed or was closed, for "Try again".
+  const [failedPlan, setFailedPlan] = useState(null);
 
-  const loadAccount = useCallback(async () => {
+  const loadPayments = useCallback(async () => {
     if (!user) return;
-    // Background reads: the plan cards work without them.
-    const [s, p] = await Promise.all([
-      api.get("/api/subscriptions/me").catch(() => null),
-      api.get("/api/payments/me").catch(() => null),
-    ]);
-    setSubscription(s);
+    // Background read: the plan cards work without it.
+    const p = await api.get("/api/payments/me").catch(() => null);
     setPayments(p?.payments || []);
   }, [user]);
 
   useEffect(() => {
-    loadAccount();
-  }, [loadAccount]);
+    loadPayments();
+  }, [loadPayments]);
 
-  const isPro = subscription?.tier === "pro";
-  const onTrial = isPro && Boolean(subscription?.is_trial);
-  const trial = useTrial({ enabled: Boolean(user), onStarted: loadAccount });
+  const state = plan.state;
+  const onTrial = state === PLAN_STATES.TRIAL;
+  const trialEligible = state === PLAN_STATES.FREE_TRIAL_ELIGIBLE;
   const savings = yearlySavingsFromPlans(plans);
 
-  async function buy(plan) {
-    setBusyId(plan.id);
+  async function buy(item) {
+    setBusyId(item.id);
     setMsg(null);
+    setFailedPlan(null);
     try {
       const ok = await loadRazorpay();
       if (!ok) throw new Error("network");
-      const { order, key_id } = await api.post("/api/payments/order", { plan_id: plan.id });
+      const { order, key_id } = await api.post("/api/payments/order", { plan_id: item.id });
       const rzp = new window.Razorpay({
         key: key_id,
         amount: order.amount,
         currency: order.currency,
         order_id: order.id,
         name: "Career Copilot",
-        description: `Pro · ${plan.term}`,
+        description: `Pro · ${item.term}`,
         prefill: { name: user?.name || "", email: user?.email || "" },
         theme: { color: "#2C2A4A" },
         handler: async (resp) => {
@@ -184,17 +199,23 @@ export default function Pricing() {
               razorpay_signature: resp.razorpay_signature,
             });
             setMsg(`Payment received. Pro is active until ${formatDate(v.period_end)}.`);
-            await loadAccount();
+            announcePlanChange();
+            await loadPayments();
           } catch (e) {
             setMsg(paymentMessageFromError(e, "We couldn't confirm the payment."));
           } finally {
             setBusyId(null);
           }
         },
-        modal: { ondismiss: () => setBusyId(null) },
+        modal: {
+          ondismiss: () => {
+            setFailedPlan(item);
+            setBusyId(null);
+          },
+        },
       });
       rzp.on("payment.failed", () => {
-        setMsg("The payment did not go through. Nothing was charged; please try again.");
+        setFailedPlan(item);
         setBusyId(null);
       });
       rzp.open();
@@ -206,6 +227,12 @@ export default function Pricing() {
 
   function scrollToPlans() {
     document.getElementById("pro-plans")?.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  // One primary per view: the trial while it can be taken, else the yearly plan.
+  function buyClass(item) {
+    const primary = !trialEligible && item.code === "pro_annual";
+    return `cta btn ${primary ? "btn-primary" : "btn-ghost"} mt-auto`;
   }
 
   return (
@@ -223,6 +250,25 @@ export default function Pricing() {
       {msg ? (
         <div className="rounded-xl border border-clay-200 bg-[#F5EDE0] px-4 py-3 text-sm" role="status" data-testid="pricing-message">
           {msg}
+        </div>
+      ) : null}
+
+      {failedPlan ? (
+        <div
+          className="rounded-xl border border-clay-200 bg-[#F5EDE0] px-4 py-3 text-sm flex flex-wrap items-center justify-between gap-3"
+          role="alert"
+          data-testid="pricing-payment-failed"
+        >
+          <span>{PAYMENT_FAILED}</span>
+          <button
+            type="button"
+            className="cta btn btn-ghost"
+            disabled={busyId !== null}
+            onClick={() => buy(failedPlan)}
+            data-testid="pricing-retry"
+          >
+            Try again
+          </button>
         </div>
       ) : null}
 
@@ -253,13 +299,13 @@ export default function Pricing() {
             ) : null}
           </div>
           <FeatureList items={PRO_FEATURES} />
-          {trial.eligible ? (
+          {trialEligible ? (
             <div className="rounded-xl border border-dusk-700 bg-[#F5EDE0] p-4 flex flex-col gap-2" data-testid="pricing-trial">
               <button
                 type="button"
-                className="btn btn-primary"
-                disabled={trial.busy || busyId !== null}
-                onClick={trial.start}
+                className="cta btn btn-primary"
+                disabled={plan.trial.busy || busyId !== null}
+                onClick={plan.trial.start}
                 data-testid="pricing-trial-start"
               >
                 {TRIAL_CTA}
@@ -269,32 +315,30 @@ export default function Pricing() {
           ) : null}
           {onTrial ? (
             <div className="rounded-xl border border-clay-200 bg-[#F5EDE0] p-4 flex flex-wrap items-center justify-between gap-2" data-testid="pricing-trial-active">
-              <span className="text-sm font-semibold">Pro trial · ends {formatDate(subscription.period_end)}</span>
-              <button
-                type="button"
-                className="btn btn-primary"
-                data-testid="pricing-trial-keep"
-                onClick={() => document.getElementById("pro-plan-list")?.scrollIntoView({ behavior: "smooth", block: "center" })}
-              >
-                Keep Pro — choose a plan
-              </button>
+              <span className="text-sm font-semibold">Pro trial · ends {formatDate(plan.periodEnd)}</span>
+              <span className="text-sm text-muted-foreground">A plan bought now starts when the trial ends.</span>
             </div>
           ) : null}
           {plans.length > 0 ? (
             <div className="mt-auto grid gap-3 sm:grid-cols-2" id="pro-plan-list">
-              {plans.map((plan) => (
-                <div key={plan.code} className="rounded-xl border border-clay-200 p-4 flex flex-col gap-2" data-testid={`pricing-plan-${plan.code}`}>
+              {plans.map((item) => (
+                <div key={item.code} className="rounded-xl border border-clay-200 p-4 flex flex-col gap-2" data-testid={`pricing-plan-${item.code}`}>
+                  {item.code === "pro_annual" ? (
+                    <span className="self-start rounded-full bg-dusk-700 text-white text-[11px] font-semibold px-2 py-0.5" data-testid="pricing-best-value">
+                      Best value
+                    </span>
+                  ) : null}
                   <div className="flex flex-wrap items-baseline gap-1.5">
-                    {plan.code === "pro_annual" && savings ? (
+                    {item.code === "pro_annual" && savings ? (
                       <s className="text-sm text-muted-foreground" data-testid="pricing-yearly-full">
                         <span className="sr-only">12 months at the monthly price: </span>
                         {savings.fullPrice}
                       </s>
                     ) : null}
-                    <span className="font-heading text-3xl font-semibold">{plan.price}</span>
-                    <span className="text-sm text-muted-foreground">for {plan.term}</span>
+                    <span className="font-heading text-3xl font-semibold">{item.price}</span>
+                    <span className="text-sm text-muted-foreground">for {item.term}</span>
                   </div>
-                  {plan.code === "pro_annual" && savings ? (
+                  {item.code === "pro_annual" && savings ? (
                     <div className="flex flex-wrap items-center gap-2 text-xs">
                       <span className="rounded-full bg-sage-100 text-sage-700 font-semibold px-2 py-0.5" data-testid="pricing-yearly-badge">
                         {savings.badge}
@@ -302,23 +346,38 @@ export default function Pricing() {
                       <span className="text-muted-foreground" data-testid="pricing-yearly-per-month">{savings.perMonth}</span>
                     </div>
                   ) : null}
-                  <button
-                    type="button"
-                    className={trial.eligible ? "btn btn-ghost mt-auto" : "btn btn-primary mt-auto"}
-                    disabled={busyId !== null}
-                    onClick={() => (user ? buy(plan) : window.location.assign("/login?next=/app/pricing"))}
-                    data-testid={`pricing-buy-${plan.code}`}
-                  >
-                    {busyId === plan.id ? (
-                      <><Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> Opening…</>
-                    ) : isPro ? (
-                      `Add ${plan.term}`
-                    ) : (
-                      `Get Pro for ${plan.term}`
-                    )}
-                  </button>
+                  {user ? (
+                    <button
+                      type="button"
+                      className={buyClass(item)}
+                      disabled={busyId !== null}
+                      onClick={() => buy(item)}
+                      data-testid={`pricing-buy-${item.code}`}
+                    >
+                      {busyId === item.id ? (
+                        <><Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> Opening…</>
+                      ) : (
+                        buyLabel(item, state)
+                      )}
+                    </button>
+                  ) : (
+                    <Link to={signupHref(PRICING_PATH)} className={buyClass(item)} data-testid={`pricing-buy-${item.code}`}>
+                      {buyLabel(item, null)}
+                    </Link>
+                  )}
+                  {user && state === PLAN_STATES.PRO && plan.periodEnd ? (
+                    <p className="text-xs text-muted-foreground" data-testid={`pricing-extends-${item.code}`}>
+                      Pro until {formatDate(extendedEnd(plan.periodEnd, item.days))} after this
+                    </p>
+                  ) : null}
                 </div>
               ))}
+              <p className="sm:col-span-2 text-xs text-muted-foreground" data-testid="pricing-facts">
+                {PRO_FACTS} ·{" "}
+                <Link to="/refund-policy" className="link-under" data-testid="pricing-refund-link">
+                  Refund policy
+                </Link>
+              </p>
             </div>
           ) : null}
         </article>

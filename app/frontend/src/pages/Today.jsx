@@ -7,6 +7,8 @@ import { useAuth } from "../lib/authContext";
 import { Eyebrow, StudyCard } from "../shared/ui/studyos";
 import TodayProfileBanner from "../features/profile/components/TodayProfileBanner";
 import HowItWorksHeaderButton from "../shared/components/HowItWorksHeaderButton";
+import ProEndingBanner from "../shared/billing/ProEndingBanner";
+import { SUBSCRIPTIONS_ENABLED } from "../shared/config/env";
 
 // PR3 reorg: Today is now scoped to what an aspirant needs to act on
 // today — one primary action, up to three quick actions, an
@@ -58,6 +60,7 @@ export default function Today() {
         />
       </div>
       <TodayProfileBanner />
+      {SUBSCRIPTIONS_ENABLED ? <ProEndingBanner /> : null}
 
       {heroAction ? (
         <StudyCard data-testid="hero-next-action">

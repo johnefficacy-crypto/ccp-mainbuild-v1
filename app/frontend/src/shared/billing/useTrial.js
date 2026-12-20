@@ -14,6 +14,9 @@ export const TRIAL_NOTE = "No payment needed. Ends on its own after 30 days.";
 // fetched and `eligible` stays false. `enabled=false` skips the read (guests).
 export default function useTrial({ enabled = true, onStarted } = {}) {
   const [eligible, setEligible] = useState(false);
+  // CTA-1: true once the eligibility read has answered (or failed), so a
+  // caller can wait instead of flashing the "trial used" state first.
+  const [loaded, setLoaded] = useState(false);
   const { run, busy } = useApiAction();
   const toast = useToast();
   const active = SUBSCRIPTIONS_ENABLED && enabled;
@@ -24,7 +27,8 @@ export default function useTrial({ enabled = true, onStarted } = {}) {
     return api
       .get("/api/subscriptions/trial")
       .then((d) => setEligible(Boolean(d?.eligible)))
-      .catch(() => setEligible(false));
+      .catch(() => setEligible(false))
+      .finally(() => setLoaded(true));
   }, [active]);
 
   useEffect(() => {
@@ -45,5 +49,5 @@ export default function useTrial({ enabled = true, onStarted } = {}) {
     [run, onStarted, toast],
   );
 
-  return { eligible: active && eligible, start, busy, refresh };
+  return { eligible: active && eligible, loaded: active && loaded, start, busy, refresh };
 }

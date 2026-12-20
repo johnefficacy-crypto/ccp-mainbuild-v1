@@ -129,7 +129,9 @@ test("Pricing shows Free vs Pro with the ₹299 / ₹3,000 plans from the API", 
   expect(text).toContain("No GST is charged");
   expect(text).toContain("Sold by John Example");
   expect(text).not.toMatch(/\d+\s?% ?GST|GSTIN|incl\.? GST|plus GST/i);
-  expect(text).not.toMatch(/auto-?renew|cancel anytime|trial/i);
+  // CTA-1: the buy buttons carry the facts; nothing claims a renewal.
+  expect(text).toContain("One-time payment · no auto-renewal");
+  expect(text).not.toMatch(/auto-?renews|renews automatically|cancel anytime|trial/i);
 });
 
 test("a failed price read says so and shows no made-up price", async () => {
@@ -168,7 +170,7 @@ test("My plan shows the expiry, a Renew button and receipt links for Pro", async
   fireEvent.click(screen.getByTestId("receipt-p-1"));
   await waitFor(() => expect(api.get).toHaveBeenCalledWith("/api/payments/p-1/receipt"));
   await waitFor(() => expect(open).toHaveBeenCalledWith("blob:receipt", "_blank", "noopener"));
-  expect((await screen.findByTestId("pricing-buy-pro_monthly")).textContent).toBe("Add 30 days");
+  expect((await screen.findByTestId("pricing-buy-pro_monthly")).textContent).toBe("Extend Pro by 30 days — ₹299");
 });
 
 test("landing shows Free / Pro with API prices, and the old tiers are gone", async () => {
@@ -204,11 +206,15 @@ test("the landing and Pricing pages list the same features", () => {
   expect(PRO_FEATURES.join(" ")).not.toMatch(/download/i);
 });
 
-test("the mocks launcher shows what is left and marks the adaptive mock Pro", async () => {
+test("the mocks launcher shows what is used and marks the adaptive mock Pro", async () => {
   const Launcher = require("../../pages/study/mocks/GeneratedMockLauncher").default;
   render(<MemoryRouter><Launcher /></MemoryRouter>);
-  expect((await screen.findByTestId("mock-mode-full-quota")).textContent).toBe("1 of 2 full mocks left this month");
-  expect(screen.getByTestId("mock-mode-short-quota").textContent).toBe("4 of 4 short mocks left this month");
+  // CTA-1: what has been used, with the way to Pro; nothing at 0 used.
+  expect((await screen.findByTestId("mock-mode-full-quota")).textContent).toBe(
+    "1 of 2 free full mocks used this month · Get Pro for unlimited",
+  );
+  expect(within(screen.getByTestId("mock-mode-full-quota")).getByRole("link").getAttribute("href")).toBe("/app/pricing");
+  expect(screen.queryByTestId("mock-mode-short-quota")).toBeNull();
   expect(screen.getByTestId("mock-mode-adaptive-pro").textContent).toBe("Pro");
 });
 
@@ -222,11 +228,13 @@ test("a Pro user sees no quota line and no Pro badge on the launcher", async () 
   expect(screen.queryByTestId("mock-mode-adaptive-pro")).toBeNull();
 });
 
-test("AI chat shows messages left, and a refused message is taken back out", async () => {
+test("AI chat shows messages used, and a refused message is taken back out", async () => {
   const AIChat = require("../../pages/AIChat").default;
   Element.prototype.scrollIntoView = jest.fn();
   render(<MemoryRouter><AIChat /></MemoryRouter>);
-  expect((await screen.findByTestId("ai-quota-hint")).textContent).toBe("3 of 5 messages left today");
+  expect((await screen.findByTestId("ai-quota-hint")).textContent).toBe(
+    "2 of 5 free AI messages used today · Get Pro for more messages",
+  );
   api.post.mockRejectedValue(Object.assign(new Error("limit"), { status: 402 }));
   fireEvent.change(screen.getByTestId("ai-input"), { target: { value: "one more" } });
   fireEvent.submit(screen.getByTestId("ai-form"));

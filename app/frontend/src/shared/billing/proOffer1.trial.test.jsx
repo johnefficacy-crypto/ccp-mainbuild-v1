@@ -95,7 +95,9 @@ test.each(["used", "paid_before", "phone_used", "anonymous", "disabled"])(
     await waitFor(() => expect(api.get).toHaveBeenCalledWith("/api/subscriptions/trial"));
     expect(screen.queryByTestId("pricing-trial-start")).toBeNull();
     expect(screen.getByTestId("pricing-page").textContent).not.toMatch(/free trial/i);
-    expect(screen.getByTestId("pricing-buy-pro_monthly").className).toContain("btn-primary");
+    // CTA-1: with no trial to offer, the yearly plan is the primary button.
+    expect(screen.getByTestId("pricing-buy-pro_annual").className).toContain("btn-primary");
+    expect(screen.getByTestId("pricing-buy-pro_monthly").className).toContain("btn-ghost");
   },
 );
 
@@ -130,11 +132,9 @@ test("starting the trial shows the toast, and My plan shows Pro (trial) with the
 
   const active = screen.getByTestId("pricing-trial-active");
   expect(active.textContent).toContain("Pro trial · ends 18 January 2027");
-  const keep = screen.getByTestId("pricing-trial-keep");
-  expect(keep.textContent).toBe("Keep Pro — choose a plan");
-  fireEvent.click(keep);
-  expect(Element.prototype.scrollIntoView).toHaveBeenCalled();
-  expect(screen.getByTestId("pricing-buy-pro_monthly")).toBeTruthy();
+  // CTA-1: the buy buttons themselves say "Keep Pro after your trial".
+  expect(screen.getByTestId("pricing-buy-pro_monthly").textContent).toBe("Keep Pro after your trial — ₹299");
+  expect(screen.getByTestId("pricing-buy-pro_annual").textContent).toBe("Keep Pro after your trial — ₹3,000");
 });
 
 test("a failed start says so and changes nothing", async () => {
@@ -152,7 +152,7 @@ test("a paid Pro learner sees plain Pro, not the trial wording", async () => {
   await waitFor(() => expect(screen.getByTestId("my-plan-tier").textContent).toContain("Pro until"));
   expect(screen.getByTestId("my-plan-tier").textContent).not.toContain("trial");
   expect(screen.queryByTestId("pricing-trial-active")).toBeNull();
-  expect(screen.getByTestId("my-plan-renew").textContent).toBe("Renew");
+  expect(screen.getByTestId("my-plan-renew").textContent).toBe("Extend Pro");
 });
 
 // ─── yearly display ───────────────────────────────────────────────────────────
@@ -208,7 +208,7 @@ test("the upgrade prompt offers the trial first; starting it closes the prompt, 
   expect(start.textContent).toBe("Start 1-month free trial");
   expect(start.className).toContain("btn-primary");
   const plans = screen.getByTestId("upgrade-prompt-cta");
-  expect(plans.textContent).toBe("See plans");
+  expect(plans.textContent).toBe("See Pro plans");
   expect(plans.className).toContain("btn-ghost");
   expect(plans.getAttribute("href")).toBe("/app/pricing");
   // The trial comes before the link to plans.
@@ -221,14 +221,15 @@ test("the upgrade prompt offers the trial first; starting it closes the prompt, 
   expect(api.post.mock.calls).toEqual([["/api/subscriptions/trial/start"]]);
 });
 
-test("the upgrade prompt is unchanged for a learner who cannot take the trial", async () => {
+test("the upgrade prompt leads with Pro for a learner who cannot take the trial", async () => {
   state.trial = { eligible: false, reason: "used" };
   renderHost();
   act(() => emitPlanLimit(DETAIL));
   await screen.findByTestId("upgrade-prompt");
   await waitFor(() => expect(api.get).toHaveBeenCalledWith("/api/subscriptions/trial"));
   expect(screen.queryByTestId("upgrade-prompt-trial")).toBeNull();
-  expect(screen.getByTestId("upgrade-prompt-cta").textContent).toBe("See Pro");
+  // CTA-1: the Pro button carries the lowest live monthly price.
+  await waitFor(() => expect(screen.getByTestId("upgrade-prompt-cta").textContent).toBe("Get Pro — from ₹250/month"));
   expect(screen.getByTestId("upgrade-prompt-cta").className).toContain("btn-primary");
 });
 

@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import CommunityModuleHeader from "./CommunityModuleHeader";
 import { api } from "../../lib/api";
 import useApiAction from "../../lib/hooks/useApiAction";
@@ -148,6 +149,13 @@ export default function MentorsScreen() {
 
       {view === "browse" ? (
         <>
+          {/* CTA-1: mentors are listed by the admin team; this opens the seller page. */}
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-md border border-field-line bg-field-paper px-4 py-3 text-[13px]" data-testid="mentors-become">
+            <span>Teach aspirants on Career Copilot.</span>
+            <Link to="/sell?type=mentor_lecture" className="cta btn btn-ghost" data-testid="mentors-become-link">
+              Become a mentor
+            </Link>
+          </div>
           <FeaturedSessions sessions={sessions} mentors={mentors} onBooked={reloadSessions} />
           <div className="mt-8">
             <MentorsGrid mentors={mentors} onPick={(m) => setActiveMentor(m)} />

@@ -26,3 +26,18 @@ export function yearlySavingsFromPlans(plans) {
   const price = (code) => (plans || []).find((p) => p.code === code)?.price_inr;
   return yearlySavings(price("pro_monthly"), price("pro_annual"));
 }
+
+// CTA-1: the lowest monthly price Pro is on sale at — the monthly plan, or the
+// yearly plan spread over 12 months, whichever is less ("from ₹250/month").
+// Same rounding as `perMonth` above. null when no plan has a price.
+export function lowestMonthlyPrice(plans) {
+  const candidates = [];
+  for (const p of plans || []) {
+    const paise = Number(p?.price_inr);
+    if (!Number.isFinite(paise) || paise <= 0) continue;
+    if (p.code === "pro_monthly") candidates.push(paise);
+    if (p.code === "pro_annual") candidates.push(Math.round(paise / 12 / 100) * 100);
+  }
+  if (!candidates.length) return null;
+  return rupees(Math.min(...candidates));
+}

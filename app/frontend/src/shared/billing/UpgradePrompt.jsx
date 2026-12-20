@@ -3,6 +3,8 @@ import PropTypes from "prop-types";
 import { Link, useLocation } from "react-router-dom";
 import { formatResetsAt, onPlanLimit, planLimitCopy } from "../../lib/planLimit";
 import useTrial, { TRIAL_CTA, TRIAL_NOTE } from "./useTrial";
+import useProPlans from "./useProPlans";
+import { lowestMonthlyPrice } from "./yearlySavings";
 
 // PLAN-GATE-1: what a learner sees when the free plan runs out — what ran
 // out, when it comes back, and the way to Pro. `inline` renders a card in the
@@ -11,9 +13,16 @@ import useTrial, { TRIAL_CTA, TRIAL_NOTE } from "./useTrial";
 // PRO-OFFER-1: a learner who can still take the free trial is offered that
 // first. Starting it closes the prompt and shows a toast; the refused action
 // is not retried.
+//
+// CTA-1: the Pro button says what it costs ("Get Pro — from ₹250/month"),
+// from the live plans; "See Pro plans" when the trial comes first or the
+// prices could not be read.
 export default function UpgradePrompt({ detail, inline = false, onClose }) {
   const closeRef = useRef(null);
   const trial = useTrial({ onStarted: onClose });
+  // CTA-1: the same label as the sidebar — "Get Pro — from ₹250/month".
+  const { plans } = useProPlans();
+  const from = lowestMonthlyPrice(plans);
   const { title, body } = planLimitCopy(detail);
   const resets = formatResetsAt(detail?.resets_at);
 
@@ -43,7 +52,7 @@ export default function UpgradePrompt({ detail, inline = false, onClose }) {
         {trial.eligible ? (
           <button
             type="button"
-            className="btn btn-primary"
+            className="cta btn btn-primary"
             disabled={trial.busy}
             onClick={trial.start}
             data-testid="upgrade-prompt-trial"
@@ -53,14 +62,14 @@ export default function UpgradePrompt({ detail, inline = false, onClose }) {
         ) : null}
         <Link
           to="/app/pricing"
-          className={trial.eligible ? "btn btn-ghost" : "btn btn-primary"}
+          className={trial.eligible ? "cta btn btn-ghost" : "cta btn btn-primary"}
           data-testid="upgrade-prompt-cta"
           onClick={onClose}
         >
-          {trial.eligible ? "See plans" : "See Pro"}
+          {trial.eligible || !from ? "See Pro plans" : `Get Pro — from ${from}/month`}
         </Link>
         {!inline ? (
-          <button type="button" ref={closeRef} className="btn btn-ghost" onClick={onClose} data-testid="upgrade-prompt-close">
+          <button type="button" ref={closeRef} className="cta btn btn-ghost" onClick={onClose} data-testid="upgrade-prompt-close">
             Not now
           </button>
         ) : null}
