@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
+import usePublicPageHead from "../shared/seo/publicPageHead";
 import { Link, useSearchParams } from "react-router-dom";
 import { Compass } from "lucide-react";
 import { LEGAL_EMAIL } from "../shared/config/env";
@@ -58,10 +59,7 @@ export default function Sell() {
   const [params] = useSearchParams();
   const preset = params.get("type");
   const [type, setType] = useState(LISTING_TYPES.includes(preset) ? preset : "notes");
-
-  useEffect(() => {
-    document.title = "Sell on Career Copilot";
-  }, []);
+  usePublicPageHead("/sell");
 
   return (
     <div className="min-h-screen linen-bg" data-testid="sell-page">

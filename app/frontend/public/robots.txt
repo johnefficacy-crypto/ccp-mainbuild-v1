@@ -1,0 +1,14 @@
+# Career Copilot (SEO-1). The Sitemap line is rewritten at build time when
+# REACT_APP_SITE_URL is set (scripts/generate-seo.js).
+User-agent: *
+Allow: /
+Allow: /privacy
+Allow: /terms
+Allow: /refund-policy
+Allow: /contact
+Allow: /sell
+Allow: /help
+Disallow: /app/
+Disallow: /admin/
+
+Sitemap: https://ccp-web-demo.vercel.app/sitemap.xml

@@ -130,6 +130,7 @@ logging.basicConfig(
 # full SerpApi URL at INFO; it leaked the key once). Attach after basicConfig
 # so the root handler exists.
 from app.core.logging_filters import install_log_redaction
+from app.core.compression import SelectiveGZipMiddleware
 from app.core.security_headers import SecurityHeadersMiddleware
 
 install_log_redaction()
@@ -248,6 +249,9 @@ if cors_env.strip():
     cors_origins = [o.strip() for o in cors_env.split(",") if o.strip()]
 else:
     cors_origins = settings.BACKEND_CORS_ORIGINS
+# SEO-1: gzip sits innermost (added first), so CORS and the SEC-HDR-1 headers
+# are applied to the already-compressed response on its way out.
+app.add_middleware(SelectiveGZipMiddleware, minimum_size=1024)
 app.add_middleware(
     CORSMiddleware,
     allow_origins=cors_origins,
