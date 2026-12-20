@@ -145,3 +145,34 @@ def subscriptions_off(monkeypatch):
 
     monkeypatch.setattr(get_settings(), "SUBSCRIPTIONS_ENABLED", False)
     yield
+
+
+# --- CI-XDIST-1: parallel runs (pytest -n auto --dist loadgroup) -----------
+#
+# Every test module that reaches the CI Postgres service reads EWP_PG_DSN or
+# SNAP_LOCK_PG_DSN. Those modules share two databases (ewp_it, snap_lock_it)
+# and apply migrations or reset schemas in them, so two xdist workers must
+# never run them at once. Put each such module's tests in one xdist group;
+# ``--dist loadgroup`` sends a whole group to a single worker, so they run
+# one after another exactly as in a serial run, while every other test is
+# spread across the workers. Without xdist the mark is inert.
+_SHARED_PG_ENV = ("EWP_PG_DSN", "SNAP_LOCK_PG_DSN")
+_SHARED_PG_GROUP = "shared_postgres"
+
+
+def _uses_shared_postgres(path, cache: dict) -> bool:
+    key = str(path)
+    if key not in cache:
+        try:
+            src = path.read_text(encoding="utf-8")
+        except OSError:
+            src = ""
+        cache[key] = any(name in src for name in _SHARED_PG_ENV)
+    return cache[key]
+
+
+def pytest_collection_modifyitems(config, items):
+    cache: dict = {}
+    for item in items:
+        if _uses_shared_postgres(item.path, cache):
+            item.add_marker(pytest.mark.xdist_group(_SHARED_PG_GROUP))
