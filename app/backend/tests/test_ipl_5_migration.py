@@ -33,6 +33,8 @@ from tests.test_sec_fix_1d_migration import (
 )
 from tests.test_sec_fix_1d_migration import _PATH as _PATH_344
 
+pytestmark = pytest.mark.shared_postgres
+
 _MIG_DIR = pathlib.Path(__file__).resolve().parents[2] / "supabase" / "migrations"
 _PATH = _MIG_DIR / "346_ipl_5_text_answer.sql"
 SQL = _PATH.read_text(encoding="utf-8")

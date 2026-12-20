@@ -22,6 +22,10 @@ import subprocess
 
 import pytest
 
+from tests._shared_postgres import require_shared_postgres
+
+pytestmark = pytest.mark.shared_postgres
+
 _MIG_DIR = pathlib.Path(__file__).resolve().parents[2] / "supabase" / "migrations"
 _PATH = _MIG_DIR / "344_sec_fix_1d_mock_attempt_owner_lockdown.sql"
 SQL = _PATH.read_text(encoding="utf-8")
@@ -120,6 +124,7 @@ GRANT ALL ON public.mock_attempts, public.mock_attempt_responses TO authenticate
 
 
 def _psql(dsn: str, sql: str) -> str:
+    require_shared_postgres("tests.test_sec_fix_1d_migration._psql")
     out = subprocess.run(
         [_PSQL, dsn, "-v", "ON_ERROR_STOP=1", "-X", "-q", "-At", "-c", sql],
         capture_output=True, text=True,
