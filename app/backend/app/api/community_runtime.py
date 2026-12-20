@@ -891,15 +891,6 @@ async def book_mentor_session(session_id: str, payload: MentorBooking, user: dic
     }
 
 
-# NOTE: POST /accountability/mentors/book previously lived here as a
-# direct uuid-only booker. The richer handler in ``accountability.py``
-# (which accepts both uuid and slug, computes price, tracks payment
-# status, and is what wins via registration order) is the single
-# owner now. Event + notification emission that this handler did
-# should be ported into ``accountability.book_mentor`` if needed —
-# tracked as a follow-up.
-
-
 @router.post("/community/mentor-sessions/{session_id}/cancel")
 async def cancel_mentor_session(session_id: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()

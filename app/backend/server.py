@@ -407,7 +407,7 @@ api.include_router(profile_onboarding_router)  # POST /api/profile/onboarding-an
 api.include_router(profile_merge_claim_router)  # POST /api/onboarding/merge-claim/{create,consume} (anon→permanent merge)
 api.include_router(profile_readiness_router)  # GET  /api/profile/readiness (per-feature unlock cards)
 # Real Supabase-backed accountability + admin ops — must precede community_runtime
-# and placeholders so route order wins for /accountability/mentors/* and /admin/*.
+# and placeholders so route order wins for /accountability/* and /admin/*.
 api.include_router(accountability_router)
 api.include_router(_load_required_router("app.api.admin_ops"))
 api.include_router(community_runtime_router)  # durable community/social routes — must precede canonical seed fallbacks
@@ -439,8 +439,7 @@ api.include_router(admin_copyright_router)  # /admin/copyright/...
 # Placeholder/demo-only endpoints (3 admin `*-static` routes + a notifications
 # toggle stub) are NOT part of the production surface and are deferred to v2.
 # They are off by default; set FF_ENABLE_PLACEHOLDER_ENDPOINTS=1 to expose them
-# (e.g. for local/demo). The module is still imported above because real routers
-# (accountability) consume its MENTORS catalogue constant.
+# (e.g. for local/demo).
 if (os.getenv("FF_ENABLE_PLACEHOLDER_ENDPOINTS") or "").strip().lower() in ("1", "true", "yes", "on"):
     api.include_router(placeholders_router)
 app.include_router(api)
