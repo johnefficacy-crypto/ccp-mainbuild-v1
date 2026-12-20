@@ -1,4 +1,4 @@
-"""REV-LOOP-1 — migration 354 against a real Postgres.
+"""REV-LOOP-1 — migration 355 against a real Postgres.
 
 Proves what the in-memory stub cannot: the migration applies (twice — it is
 idempotent) over tables shaped like migrations 092 / 093, existing duplicates
@@ -25,7 +25,7 @@ pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     reason="set SNAP_LOCK_PG_DSN to a disposable Postgres superuser DB (and have psql in PATH)",
 )]
 
-_MIGRATION = Path(__file__).parents[2] / "supabase" / "migrations" / "354_rev_loop_1_mistake_loop.sql"
+_MIGRATION = Path(__file__).parents[2] / "supabase" / "migrations" / "355_rev_loop_1_mistake_loop.sql"
 _U1 = "00000000-0000-0000-0354-0000000000a1"
 _U2 = "00000000-0000-0000-0354-0000000000a2"
 _Q1 = "00000000-0000-0000-0354-0000000000b1"
