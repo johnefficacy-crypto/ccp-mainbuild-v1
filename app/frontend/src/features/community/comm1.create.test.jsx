@@ -20,6 +20,8 @@ jest.mock("../../lib/api", () => ({
   },
 }));
 jest.mock("../../lib/authContext", () => ({ useAuth: () => ({ user: mockUser, isAdmin: false }) }));
+// env.js throws without REACT_APP_BACKEND_URL, which the CI test step does not set.
+jest.mock("../../shared/config/env", () => ({ ENABLE_DEMO_DATA: false }));
 jest.mock("../../shared/ui/core", () => ({
   useToast: () => ({ success: jest.fn(), error: jest.fn() }),
 }));
