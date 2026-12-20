@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, useLocation, useParams } from "react-router-dom";
 import {
   ArrowLeft,
   Bookmark,
@@ -16,7 +16,10 @@ import {
 } from "lucide-react";
 import { api } from "../lib/api";
 import ExamIntelligenceTab, { patternPhaseSummary } from "../features/exams/ExamIntelligenceTab";
-import ExamDetailAnchorNav from "../features/exams/ExamDetailAnchorNav";
+import ExamDetailAnchorNav, {
+  ANCHOR_NAV_OFFSET,
+  prefersReducedMotion,
+} from "../features/exams/ExamDetailAnchorNav";
 import PyqExplorerSection from "../features/exams/PyqExplorerSection";
 import ExamDocumentsSection from "../features/exams/ExamDocumentsSection";
 import SubjectBooklistSection from "../features/exams/SubjectBooklistSection";
@@ -60,6 +63,63 @@ const SECTIONS = [
   { id: "groups", label: "Groups" },
 ];
 
+// PYQ-NAV-1 (N2): a deep link (`#<section id>`) lands on its section once the
+// page's async content has stopped arriving. The anchor nav's one-shot scroll
+// fires when the exam meta lands; sections above the target (the recruitment
+// detail, Competition, PYQ Explorer...) load afterwards and push it down. So
+// wait until the DOM has been quiet for SETTLE_MS (capped at MAX_WAIT_MS), then
+// scroll with the anchor nav's sticky offset and move focus to the section's
+// heading for screen-reader users. Any wheel / touch / key input first cancels
+// it: the page never yanks a reader who has started moving.
+const DEEP_LINK_SETTLE_MS = 300;
+const DEEP_LINK_MAX_WAIT_MS = 4000;
+
+export function revealSectionWhenSettled(id, {
+  settleMs = DEEP_LINK_SETTLE_MS,
+  maxWaitMs = DEEP_LINK_MAX_WAIT_MS,
+} = {}) {
+  if (typeof window === "undefined" || typeof document === "undefined") return () => {};
+  let settleTimer = null;
+  let maxTimer = null;
+  let observer = null;
+  let done = false;
+  const cancelEvents = ["wheel", "touchstart", "keydown"];
+
+  function cleanup() {
+    done = true;
+    clearTimeout(settleTimer);
+    clearTimeout(maxTimer);
+    if (observer) observer.disconnect();
+    cancelEvents.forEach((e) => window.removeEventListener(e, onUserMove));
+  }
+  function reveal() {
+    if (done) return;
+    cleanup();
+    const el = document.getElementById(id);
+    if (!el) return;
+    const top = el.getBoundingClientRect().top + window.scrollY - ANCHOR_NAV_OFFSET;
+    window.scrollTo({ top, behavior: prefersReducedMotion() ? "auto" : "smooth" });
+    const heading = document.getElementById(`${id}-heading`);
+    if (heading) heading.focus({ preventScroll: true });
+  }
+  function onUserMove() {
+    cleanup();
+  }
+  function arm() {
+    clearTimeout(settleTimer);
+    settleTimer = setTimeout(reveal, settleMs);
+  }
+
+  if (typeof MutationObserver !== "undefined") {
+    observer = new MutationObserver(arm);
+    observer.observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+  cancelEvents.forEach((e) => window.addEventListener(e, onUserMove, { passive: true }));
+  maxTimer = setTimeout(reveal, maxWaitMs);
+  arm();
+  return cleanup;
+}
+
 function VerdictBadge({ verdict }) {
   const map = {
     eligible: { cls: "pill-sage", icon: ShieldCheck, label: "Eligible" },
@@ -92,7 +152,12 @@ function Section({ id, eyebrow, title, children, testId }) {
       <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
         {eyebrow}
       </div>
-      <h2 id={headingId} className="font-heading text-2xl font-semibold mt-1">
+      {/* tabIndex=-1: a deep link moves focus here (PYQ-NAV-1, N2). */}
+      <h2
+        id={headingId}
+        tabIndex={-1}
+        className="font-heading text-2xl font-semibold mt-1 focus:outline-none"
+      >
         {title}
       </h2>
       <div className="mt-4">{children}</div>
@@ -179,6 +244,20 @@ export default function ExamDetail() {
       cancelled = true;
     };
   }, [slug]);
+
+  // PYQ-NAV-1 (N2): honour `#<section id>` once the page has rendered.
+  const { hash } = useLocation();
+  const pageReady = Boolean(r || examMeta);
+  useEffect(() => {
+    let id = "";
+    try {
+      id = decodeURIComponent((hash || "").replace(/^#/, ""));
+    } catch {
+      id = "";
+    }
+    if (!pageReady || !SECTIONS.some((s) => s.id === id)) return undefined;
+    return revealSectionWhenSettled(id);
+  }, [hash, pageReady, slug]);
 
   async function toggleSave() {
     if (!r?.id) return;

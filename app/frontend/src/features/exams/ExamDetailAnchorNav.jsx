@@ -51,7 +51,9 @@ export default function ExamDetailAnchorNav({ sections, ready }) {
       if (typeof window === "undefined") return;
       const want = id ? `#${id}` : "";
       if (window.location.hash === want) return;
-      window.history.replaceState(null, "", `${pathname}${want}`);
+      // Keep the query string (PYQ-NAV-1: `?subject=` / `?browse=` deep links
+      // must survive the scroll-spy's hash rewrite, so a reload or share keeps them).
+      window.history.replaceState(null, "", `${pathname}${window.location.search}${want}`);
     },
     [pathname],
   );

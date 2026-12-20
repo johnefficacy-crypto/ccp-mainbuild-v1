@@ -1,7 +1,9 @@
 import React, { useEffect, useMemo, useState } from "react";
+import PropTypes from "prop-types";
 import { Link } from "react-router-dom";
-import { ArrowRight, BarChart3, Search } from "lucide-react";
+import { ArrowRight, BarChart3, FileText, Search } from "lucide-react";
 import { api } from "../../lib/api";
+import useTargetExam, { examIntelligenceHref } from "../../features/study/hooks/useTargetExam";
 
 // Top-level Exam Intelligence landing (PR #942 item 13). This is the
 // study-intelligence catalogue — NOT the eligibility/recruitment funnel.
@@ -92,7 +94,60 @@ function ExamCard({ exam }) {
   );
 }
 
+// PYQ-NAV-1 (N1): the learner's target exam, pinned above the search. Two
+// links: the exam page, and its PYQ Explorer (`#pyq-explorer` only — Browse
+// stays collapsed; the by-subject topic list is the primary view). The exam
+// still appears in the grid and in search results.
+function TargetExamCard({ exam }) {
+  return (
+    <div
+      className="soft-card rounded-2xl p-5 mb-4 flex flex-wrap items-center justify-between gap-3"
+      data-testid="exam-intelligence-target"
+      aria-labelledby="exam-intelligence-target-heading"
+      role="region"
+    >
+      <div className="min-w-0">
+        <div className="text-[11px] uppercase tracking-[0.22em] text-muted-foreground font-semibold">
+          Your exam
+        </div>
+        <div
+          id="exam-intelligence-target-heading"
+          className="font-heading text-[17px] font-semibold text-clay-900 truncate"
+        >
+          {exam.name}
+        </div>
+      </div>
+      <div className="flex flex-wrap items-center gap-2">
+        <Link
+          to={examIntelligenceHref(exam.slug, { section: "pyq-explorer" })}
+          className="btn btn-primary text-sm inline-flex items-center gap-1.5"
+          data-testid="exam-intelligence-target-past-papers"
+        >
+          <FileText className="h-4 w-4" aria-hidden="true" />
+          Past papers
+        </Link>
+        <Link
+          to={examIntelligenceHref(exam.slug)}
+          className="btn btn-ghost text-sm inline-flex items-center gap-1.5"
+          data-testid="exam-intelligence-target-open"
+        >
+          Open exam intelligence
+          <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+        </Link>
+      </div>
+    </div>
+  );
+}
+
+TargetExamCard.propTypes = {
+  exam: PropTypes.shape({
+    slug: PropTypes.string.isRequired,
+    name: PropTypes.string,
+  }).isRequired,
+};
+
 export default function ExamIntelligenceCatalogue() {
+  const { exam: targetExam } = useTargetExam();
   const [data, setData] = useState(null);
   const [error, setError] = useState(false);
   const [reloadKey, setReloadKey] = useState(0);
@@ -121,6 +176,11 @@ export default function ExamIntelligenceCatalogue() {
   }, [reloadKey]);
 
   const exams = useMemo(() => (Array.isArray(data?.items) ? data.items : []), [data]);
+  // Pin only an exam the verified catalogue lists, with the catalogue's name.
+  const pinned = useMemo(
+    () => (targetExam ? exams.find((e) => e.slug === targetExam.slug) || null : null),
+    [exams, targetExam],
+  );
   const filtered = useMemo(
     () => exams.filter((e) => examMatchesQuery(e, query)),
     [exams, query],
@@ -176,6 +236,7 @@ export default function ExamIntelligenceCatalogue() {
         </div>
       ) : (
         <>
+          {pinned ? <TargetExamCard exam={pinned} /> : null}
           <label className="relative block mb-4 max-w-md">
             <span className="sr-only">Search exams</span>
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-clay-500" aria-hidden="true" />
