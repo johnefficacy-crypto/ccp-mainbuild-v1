@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
 import { ChevronDown } from "lucide-react";
+import RailTooltip from "./RailTooltip";
 
 export default function NavSection({ label, items = [], onItemClick, tone = "app", collapsed = false, collapsible = false, defaultOpen = true, testId }) {
   const adminTone = tone === "admin";
@@ -55,22 +56,42 @@ export default function NavSection({ label, items = [], onItemClick, tone = "app
       )}
       {visible && (
         <div className="space-y-0.5">
-          {items.map((l) => (
+          {items.map((l) => (collapsed ? (
+            // SIDEBAR-1: in the icon rail the label is a visible tooltip
+            // (hover and keyboard focus), not only a native title.
+            <RailTooltip key={l.to} label={l.label}>
+              {(tip) => (
+                <NavLink
+                  to={l.to}
+                  end={l.end}
+                  onClick={onItemClick}
+                  data-testid={l.testId}
+                  aria-label={l.label}
+                  {...tip}
+                  className={({ isActive }) =>
+                    `nav-link ${adminTone ? "nav-link-admin" : ""} ${isActive ? "active" : ""} justify-center`
+                  }
+                >
+                  <l.icon className="nav-glyph h-4 w-4 shrink-0" strokeWidth={1.8} aria-hidden="true" />
+                </NavLink>
+              )}
+            </RailTooltip>
+          ) : (
             <NavLink
               key={l.to}
               to={l.to}
               end={l.end}
               onClick={onItemClick}
               data-testid={l.testId}
-              title={collapsed ? l.label : l.description}
+              title={l.description}
               className={({ isActive }) =>
-                `nav-link ${adminTone ? "nav-link-admin" : ""} ${isActive ? "active" : ""} ${collapsed ? "justify-center" : ""}`
+                `nav-link ${adminTone ? "nav-link-admin" : ""} ${isActive ? "active" : ""} `
               }
             >
               <l.icon className="nav-glyph h-4 w-4 shrink-0" strokeWidth={1.8} />
-              {!collapsed && <span className="truncate flex-1">{l.label}</span>}
+              <span className="truncate flex-1">{l.label}</span>
             </NavLink>
-          ))}
+          )))}
         </div>
       )}
     </div>

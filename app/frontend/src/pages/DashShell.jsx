@@ -7,6 +7,7 @@ import { UpgradePromptHost } from "../shared/billing/UpgradePrompt";
 import SidebarPlanCard from "../shared/billing/SidebarPlanCard";
 import { api } from "../lib/api";
 import AppSidebar from "../shared/layouts/AppSidebar";
+import useSidebarCollapsed from "../shared/layouts/useSidebarCollapsed";
 import TopBar from "../shared/layouts/TopBar";
 import UserMenu from "../shared/layouts/UserMenu";
 import HowItWorksProvider from "../shared/components/HowItWorksProvider";
@@ -92,6 +93,8 @@ export default function DashShell() {
   const auth = useAuth();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [unreadCount, setUnreadCount] = useState(0);
+  // SIDEBAR-1: desktop only — the mobile drawer below always opens expanded.
+  const [navCollapsed, toggleNavCollapsed] = useSidebarCollapsed();
 
   useEffect(() => { setSidebarOpen(false); }, [pathname]);
   useEffect(() => { api.get("/api/notifications/me/unread-count").then((d) => setUnreadCount(Number(d?.count || 0))).catch(() => setUnreadCount(0)); }, [pathname]);
@@ -100,7 +103,7 @@ export default function DashShell() {
     <BreadcrumbLeafProvider>
     <HowItWorksProvider>
     <div className="min-h-screen flex linen-bg">
-      <div className="hidden lg:block"><AppSidebar brandIcon={Compass} brandTitle="Career Copilot" brandSubtitle="Aspirant OS" sections={SECTIONS} user={auth.user} footer={{ adminLink: <Link to="/admin" data-testid="sidebar-admin" className="flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm bg-dusk-100 text-dusk-700 hover:bg-dusk-200"><Shield className="h-4 w-4" strokeWidth={1.8} /> Admin console</Link>, bottom: SUBSCRIPTIONS_ENABLED ? <SidebarPlanCard /> : undefined }} /></div>
+      <div className="hidden lg:block"><AppSidebar brandIcon={Compass} brandTitle="Career Copilot" brandSubtitle="Aspirant OS" sections={SECTIONS} user={auth.user} collapsed={navCollapsed} onToggleCollapse={toggleNavCollapsed} footer={{ adminLink: <Link to="/admin" data-testid="sidebar-admin" className="flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm bg-dusk-100 text-dusk-700 hover:bg-dusk-200"><Shield className="h-4 w-4" strokeWidth={1.8} /> Admin console</Link>, bottom: SUBSCRIPTIONS_ENABLED ? <SidebarPlanCard /> : undefined }} /></div>
       {sidebarOpen && <div className="lg:hidden fixed inset-0 z-40 flex"><div className="absolute inset-0 bg-black/30" onClick={() => setSidebarOpen(false)} /><div className="relative z-10"><AppSidebar brandIcon={Compass} brandTitle="Career Copilot" brandSubtitle="Aspirant OS" sections={SECTIONS} user={auth.user} onClose={() => setSidebarOpen(false)} footer={{ adminLink: <Link to="/admin" onClick={() => setSidebarOpen(false)} data-testid="sidebar-admin" className="flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm bg-dusk-100 text-dusk-700 hover:bg-dusk-200"><Shield className="h-4 w-4" strokeWidth={1.8} /> Admin console</Link> }} /></div></div>}
 
       <div className="flex-1 min-w-0">
