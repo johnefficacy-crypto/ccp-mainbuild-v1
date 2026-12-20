@@ -3,7 +3,9 @@
  * exactly as on main. The snapshots in
  * __snapshots__/planGate1.subscriptionsOff.test.jsx.snap were recorded by
  * running this file against main's source (ce6951e, before PLAN-GATE-1) and
- * must not change.
+ * must not change. One deliberate exception: AI-1 added the standing accuracy
+ * notice under the AI chat input, which shows whatever the flag says, so the
+ * AI chat snapshot was re-recorded with that one line.
  */
 import React, { Suspense } from "react";
 import { MemoryRouter, Routes, Route } from "react-router-dom";

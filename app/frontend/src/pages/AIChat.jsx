@@ -4,12 +4,37 @@ import { api } from "../lib/api";
 import useSubscription from "../shared/billing/useSubscription";
 import UsageHint, { usageText } from "../shared/billing/UsageHint";
 
+// AI-1: the server marks a reply it could not get from the model.
+const LIMITED_MODEL = "scripted-v1";
+export const AI_NOTICE = "AI answers can be wrong — check the official notification before you act.";
+
+const replyOf = (r) => (typeof r === "string"
+  ? { reply: r, limited: false }
+  : { reply: typeof r?.content === "string" ? r.content : "", limited: r?.model === LIMITED_MODEL });
+
+// History arrives as one row per message; the thread shows question + answer.
+export function toTurns(items) {
+  const turns = [];
+  (Array.isArray(items) ? items : []).forEach((row) => {
+    const content = typeof row?.content === "string" ? row.content : "";
+    if (row?.role === "assistant") {
+      const last = turns[turns.length - 1];
+      if (last && !last.reply) Object.assign(last, replyOf(row));
+      else turns.push({ message: "", ...replyOf(row) });
+    } else if (row?.role === "user") {
+      turns.push({ message: content, reply: "" });
+    } else if (typeof row?.message === "string") {
+      turns.push({ message: row.message, ...replyOf(row.reply ?? "") });
+    }
+  });
+  return turns.filter((t) => t.message || t.reply);
+}
+
 export default function AIChat() {
   const [guidance, setGuidance] = useState(null);
   const [messages, setMessages] = useState([]);
   const [text, setText] = useState("");
   const [sending, setSending] = useState(false);
-  const normalize = (m) => ({ message: typeof m?.message === "string" ? m.message : (typeof m?.content === "string" ? m.content : ""), reply: typeof m?.reply === "string" ? m.reply : (m?.role === "assistant" ? (m?.content || "") : (typeof m?.assistant === "string" ? m.assistant : null)) });
   const endRef = useRef(null);
   const { data: subscription, refresh: refreshQuota, isPro } = useSubscription();
   // CTA-1: "3 of 5 free AI messages used today · Get Pro for more messages".
@@ -17,7 +42,7 @@ export default function AIChat() {
 
   useEffect(() => {
     api.get("/api/ai/guidance").then(setGuidance).catch(() => {});
-    api.get("/api/ai/history").then((d) => setMessages((Array.isArray(d?.items) ? d.items : []).map(normalize).filter((m) => m.message || m.reply))).catch((e) => { if (process.env.NODE_ENV !== "production") console.error(e); });
+    api.get("/api/ai/history").then((d) => setMessages(toTurns(d?.items))).catch((e) => { if (process.env.NODE_ENV !== "production") console.error(e); });
   }, []);
 
   useEffect(() => {
@@ -29,12 +54,12 @@ export default function AIChat() {
     if (!body?.trim()) return;
     setSending(true);
     setText("");
-    setMessages((m) => [...m, { message: body, reply: null }]);
+    setMessages((m) => [...m, { message: body, reply: "", pending: true }]);
     try {
       const r = await api.post("/api/ai/chat", { message: body, prompt_id: promptId });
       setMessages((m) => {
         const next = [...m];
-        next[next.length - 1] = { message: body, reply: r.reply };
+        next[next.length - 1] = { message: body, ...replyOf(r?.reply) };
         return next;
       });
     } catch (e) {
@@ -96,20 +121,26 @@ export default function AIChat() {
           )}
           {messages.map((m, i) => (
             <div key={i}>
-              <div className="flex justify-end">
-                <div className="max-w-lg bg-clay-500 text-white rounded-2xl rounded-tr-sm px-4 py-3 text-sm">{String(m.message || "")}</div>
-              </div>
-              {m.reply != null ? (
+              {m.message ? (
+                <div className="flex justify-end">
+                  <div className="max-w-lg bg-clay-500 text-white rounded-2xl rounded-tr-sm px-4 py-3 text-sm">{String(m.message)}</div>
+                </div>
+              ) : null}
+              {m.reply ? (
                 <div className="flex justify-start mt-2">
-                  <div className="max-w-2xl bg-clay-50 border border-clay-100 text-foreground rounded-2xl rounded-tl-sm px-4 py-3 text-sm whitespace-pre-wrap">
-                    {String(m.reply || "")}
+                  <div className="max-w-2xl bg-clay-50 border border-clay-100 text-foreground rounded-2xl rounded-tl-sm px-4 py-3 text-sm whitespace-pre-wrap" data-testid="ai-reply">
+                    {m.limited ? (
+                      <span className="block mb-1 text-[11px] uppercase tracking-widest text-muted-foreground" data-testid="ai-limited-tag">Limited mode</span>
+                    ) : null}
+                    {String(m.reply)}
                   </div>
                 </div>
-              ) : (
+              ) : null}
+              {m.pending ? (
                 <div className="flex justify-start mt-2">
                   <div className="bg-clay-50 rounded-2xl px-4 py-3 text-sm text-muted-foreground">thinking…</div>
                 </div>
-              )}
+              ) : null}
             </div>
           ))}
           <div ref={endRef} />
@@ -139,6 +170,7 @@ export default function AIChat() {
             <Send className="h-4 w-4" /> Send
           </button>
         </form>
+        <p className="px-4 pb-3 -mt-1 text-xs text-muted-foreground" data-testid="ai-notice">{AI_NOTICE}</p>
       </div>
     </div>
   );

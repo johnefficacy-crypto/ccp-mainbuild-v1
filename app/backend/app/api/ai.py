@@ -2,13 +2,20 @@
 
 Supersedes the in-memory placeholder at /ai/{guidance,chat,history}. All
 messages are durable so the weekly-review service, KPI pipeline, and
-copyright/abuse moderation can read them. Replies are still rule-based
-(scripted) — wiring a real LLM provider is a follow-up PR; the contract
-here doesn't change when that lands.
+copyright/abuse moderation can read them.
+
+AI-1: chat replies come from a real model through
+``app.ai.copilot_adapter``. The scripted replies remain as the fallback
+(``model: "scripted-v1"``) when no key is set, the call fails or times out, or
+the global daily cap (``AI_DAILY_MSG_CAP``) is reached; a fallback reply is
+not counted against the learner's daily quota. The response shape is
+unchanged. ``/guidance`` is still deterministic.
 """
 from __future__ import annotations
 
-from datetime import datetime, timezone
+import logging
+import os
+from datetime import date, datetime, timezone
 from typing import Any
 from uuid import UUID
 
@@ -16,8 +23,14 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
 from app.core.auth import get_current_user
+from app.ai import copilot_adapter
 from app.db.supabase_client import get_supabase_admin
-from app.payments import plan_limits
+from app.eligibility.education_taxonomy import canonical_level, level_rank
+from app.eligibility.runner import get_all_eligibility_results
+from app.payments import entitlement, plan_limits
+from app.payments.gate import subscriptions_enabled
+
+logger = logging.getLogger("career_copilot.api.ai")
 
 
 router = APIRouter(prefix="/ai", tags=["ai"])
@@ -32,6 +45,13 @@ SCRIPTED_REPLIES = [
     "If RBI Grade B is on your list, prioritise ESI + F&M reading; objective is volume, not speed.",
     "Consistency over intensity. A 75-minute day for 5 days beats a 6-hour Sunday binge.",
 ]
+
+
+BUSY_NOTE = "The copilot is busy right now — try again tomorrow."
+_DEFAULT_DAILY_CAP = 2000
+_MAX_VERDICTS = 8
+_AGE_BANDS = ((18, "under 18"), (21, "18-20"), (24, "21-23"), (27, "24-26"), (30, "27-29"),
+              (33, "30-32"), (36, "33-35"), (41, "36-40"))
 
 
 def _now_iso() -> str:
@@ -215,6 +235,133 @@ def chat(body: ChatBody, user: dict = Depends(get_current_user)) -> dict:
         return _chat(body, user)
 
 
+def _daily_cap() -> int:
+    try:
+        return max(0, int(os.getenv("AI_DAILY_MSG_CAP") or _DEFAULT_DAILY_CAP))
+    except ValueError:
+        return _DEFAULT_DAILY_CAP
+
+
+def _cap_reached(sb) -> bool:
+    """True when today's (IST) model-answered replies, across all learners,
+    have reached ``AI_DAILY_MSG_CAP``. A failed count reads as reached: the
+    guard exists to bound spend, so it fails towards the scripted reply."""
+    day_start = datetime.now(plan_limits.IST).replace(hour=0, minute=0, second=0, microsecond=0)
+    try:
+        res = (
+            sb.table("ai_messages")
+            .select("id", count="exact")
+            .eq("role", "assistant")
+            .neq("model", copilot_adapter.SCRIPTED_MODEL)
+            .gte("created_at", day_start.isoformat())
+            .limit(1)
+            .execute()
+        )
+    except Exception as exc:  # noqa: BLE001
+        logger.error("ai daily cap count failed: %s", exc)
+        return True
+    return (getattr(res, "count", None) or 0) >= _daily_cap()
+
+
+def _age_band(dob: Any) -> str | None:
+    """A coarse age band from the date of birth. The date itself never leaves."""
+    try:
+        born = date.fromisoformat(str(dob)[:10])
+    except (TypeError, ValueError):
+        return None
+    today = datetime.now(plan_limits.IST).date()
+    age = today.year - born.year - ((today.month, today.day) < (born.month, born.day))
+    if age < 0:
+        return None
+    return next((label for limit, label in _AGE_BANDS if age < limit), "over 40")
+
+
+def _safe_rows(query) -> list[dict]:
+    try:
+        return query.execute().data or []
+    except Exception as exc:  # noqa: BLE001 — context is best-effort
+        logger.warning("ai context read failed: %s", exc)
+        return []
+
+
+def _verdict(row: dict) -> dict | None:
+    post = row.get("posts") or {}
+    recruitment = post.get("recruitments") or {}
+    name = recruitment.get("name")
+    if not name:
+        return None
+    out: dict[str, Any] = {
+        "recruitment": name,
+        "post": post.get("post_name"),
+        "organisation": (recruitment.get("organizations") or {}).get("name"),
+        "year": recruitment.get("year"),
+        "verdict": "eligible" if row.get("is_eligible") else "conditional" if row.get("is_conditional") else "not eligible",
+    }
+    reasons = [str(r)[:200] for r in (row.get("fail_reasons") or []) if isinstance(r, str)][:2]
+    if reasons:
+        out["reasons"] = reasons
+    return {k: v for k, v in out.items() if v not in (None, "")}
+
+
+def _build_context(sb, user: dict) -> dict[str, Any]:
+    """What the model is told about the learner — and nothing else.
+
+    Target exams, category, an age band, education level, the eligibility
+    verdicts the engine already computed, and the plan. Never phone, email,
+    name or the exact date of birth; only this learner's rows are read.
+    """
+    uid = user["id"]
+    profile = (_safe_rows(
+        sb.table("profiles").select("date_of_birth,category,target_exam").eq("id", uid).limit(1)) or [{}])[0]
+    prefs = (_safe_rows(
+        sb.table("aspirant_preferences").select("target_exams").eq("user_id", uid).limit(1)) or [{}])[0]
+    reservation = (_safe_rows(
+        sb.table("aspirant_reservations").select("category").eq("user_id", uid).limit(1)) or [{}])[0]
+    education = _safe_rows(sb.table("aspirant_education").select("level,is_completed").eq("user_id", uid))
+
+    slugs = [s for s in (prefs.get("target_exams") or []) if isinstance(s, str)][:5]
+    exams = _safe_rows(sb.table("exams").select("slug,name").in_("slug", slugs)) if slugs else []
+    by_slug = {e.get("slug"): e for e in exams}
+    target_exams = [
+        {"name": by_slug[s].get("name") or s, "app_path": f"/app/exams/{s}"} for s in slugs if s in by_slug
+    ]
+
+    levels = [canonical_level(r.get("level")) for r in education if r.get("is_completed") is not False]
+    levels = [lv for lv in levels if lv]
+    try:
+        verdict_rows = get_all_eligibility_results(uid, sb)
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("ai context eligibility read failed: %s", exc)
+        verdict_rows = []
+    verdicts = [v for v in (_verdict(r) for r in verdict_rows[:_MAX_VERDICTS]) if v]
+    # A reason that quotes the date of birth is dropped: only the band leaves.
+    dob = str(profile.get("date_of_birth") or "")[:10]
+    if dob:
+        for v in verdicts:
+            kept = [r for r in v.get("reasons", []) if dob not in r]
+            if kept:
+                v["reasons"] = kept
+            else:
+                v.pop("reasons", None)
+
+    ent = entitlement.get_entitlement(uid)
+    plan = "trial" if ent.get("is_trial") else ent.get("tier") or "free"
+    return copilot_adapter.safe_context({
+        "target_exams": target_exams,
+        "category": reservation.get("category") or profile.get("category"),
+        "age_band": _age_band(profile.get("date_of_birth")),
+        "education_level": max(levels, key=level_rank) if levels else None,
+        "eligibility": verdicts,
+        "plan": plan,
+    })
+
+
+def _release_quota(user: dict) -> None:
+    """Give back the unit ``chat`` reserved: a fallback reply is not counted."""
+    if subscriptions_enabled() and plan_limits.limit_for(plan_limits.tier_of(user), plan_limits.AI_MSG) is not None:
+        plan_limits.release(user, plan_limits.AI_MSG, 1)
+
+
 def _chat(body: ChatBody, user: dict) -> dict:
     sb = get_supabase_admin()
 
@@ -245,7 +392,6 @@ def _chat(body: ChatBody, user: dict) -> dict:
             raise HTTPException(status_code=500, detail="Failed to start conversation")
         conv_id = created[0]["id"]
 
-    # Pick a deterministic reply based on existing message count so repeats vary.
     count_row = (
         sb.table("ai_messages")
         .select("id", count="exact")
@@ -253,7 +399,50 @@ def _chat(body: ChatBody, user: dict) -> dict:
         .execute()
     )
     prior = getattr(count_row, "count", None) or 0
-    reply_text = SCRIPTED_REPLIES[prior % len(SCRIPTED_REPLIES)]
+
+    # The last turns of this conversation only (this learner's own messages).
+    history = list(reversed(
+        sb.table("ai_messages")
+        .select("role,content,created_at")
+        .eq("conversation_id", conv_id)
+        .eq("user_id", user["id"])
+        .order("created_at", desc=True)
+        .limit(copilot_adapter.MAX_HISTORY)
+        .execute()
+        .data
+        or []
+    )) if prior else []
+
+    # Model reply, or the scripted fallback: no key, global daily cap, or a
+    # failed / timed-out call.
+    result = None
+    if not copilot_adapter.configured():
+        fallback = "no_key"
+    elif _cap_reached(sb):
+        fallback = "daily_cap"
+    else:
+        result = copilot_adapter.generate_reply(_build_context(sb, user), history, body.message)
+        fallback = None if result.ok else result.status
+
+    if fallback is None:
+        reply_text, model, confidence = result.text, result.model, None
+        metadata: dict[str, Any] = {"llm": result.telemetry()}
+    else:
+        index = prior % len(SCRIPTED_REPLIES)
+        reply_text, model, confidence = SCRIPTED_REPLIES[index], copilot_adapter.SCRIPTED_MODEL, 0.50
+        if fallback == "daily_cap":
+            reply_text = f"{BUSY_NOTE}\n\n{reply_text}"
+        metadata = {"reply_index": index, "fallback_reason": fallback}
+        if result is not None:
+            metadata["llm"] = result.telemetry()
+        _release_quota(user)
+    logger.info(
+        "ai_chat_reply provider=%s model=%s prompt_version=%s status=%s tokens_in=%s tokens_out=%s "
+        "cost_usd=%s latency_ms=%s",
+        copilot_adapter.PROVIDER, model, copilot_adapter.PROMPT_VERSION, fallback or "ok",
+        getattr(result, "tokens_in", None), getattr(result, "tokens_out", None),
+        getattr(result, "cost_usd", None), getattr(result, "latency_ms", None),
+    )
 
     user_msg = (
         sb.table("ai_messages")
@@ -277,10 +466,10 @@ def _chat(body: ChatBody, user: dict) -> dict:
                 "user_id": user["id"],
                 "role": "assistant",
                 "content": reply_text,
-                "model": "scripted-v1",
-                "confidence": 0.50,
+                "model": model,
+                "confidence": confidence,
                 "prompt_id": body.prompt_id,
-                "metadata": {"reply_index": prior % len(SCRIPTED_REPLIES)},
+                "metadata": metadata,
             }
         )
         .execute()
