@@ -4,6 +4,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { api } from "../../../lib/api";
 import AttemptSummaryCard from "../components/reports/AttemptSummaryCard";
 import CorrectionTaskCard from "../components/reports/CorrectionTaskCard";
+import CutoffCompareCard from "../components/reports/CutoffCompareCard";
 import SectionBreakdownBars from "../components/reports/SectionBreakdownBars";
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { errorTypeLabel } from "./errorTypeLabels";
@@ -163,6 +164,8 @@ export default function MockResult() {
           ← {returnCtx.source_label}
         </Link>
       ) : null}
+
+      <CutoffCompareCard compare={result.cutoff_compare} />
 
       <div data-testid="result-summary" data-score={result.score_percentage ?? ""}>
         <AttemptSummaryCard

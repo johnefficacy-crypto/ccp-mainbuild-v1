@@ -66,6 +66,7 @@ beforeEach(() => {
     if (path === "/api/recruitments") return Promise.resolve({ items: [], counts: {} });
     if (path === "/api/applications/me") return Promise.resolve({ items: [] });
     if (path === "/api/profile/completion") return Promise.resolve({ pct: 0 });
+    if (path === "/api/study/on-track") return Promise.resolve({ status: "not_enough_data", next_step: "" });
     return Promise.reject(new Error(`unexpected GET ${path}`));
   });
 });
@@ -74,6 +75,9 @@ const ALLOWED = new Set([
   "/api/recruitments",
   "/api/applications/me",
   "/api/profile/completion",
+  // CUT-1: the compact "on track?" chip — one read-only verdict, linking to
+  // /app/study/progress. Not mission-control, not a study plan read.
+  "/api/study/on-track",
 ]);
 
 const FORBIDDEN = new Set([
@@ -102,7 +106,7 @@ test("Today first mount fetches only the allowed dashboard endpoints", async () 
     expect(ALLOWED.has(p)).toBe(true);
     expect(FORBIDDEN.has(p)).toBe(false);
   }
-  expect(unique.size).toBeLessThanOrEqual(3);
+  expect(unique.size).toBeLessThanOrEqual(4);
 });
 
 test("Today does not call mission-control or deprecated dashboard endpoints", async () => {

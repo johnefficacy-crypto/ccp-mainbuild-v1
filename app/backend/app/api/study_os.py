@@ -1250,6 +1250,16 @@ async def reports_mock_trend(
         })
     return {"items": items, "mode": mode}
 
+@router.get("/on-track")
+async def on_track(user: dict = Depends(get_current_user)) -> dict[str, Any]:
+    """CUT-1: one deterministic "are you on track?" verdict — the last full
+    mocks (TREND-1 full mode) against the last published cutoff, with days
+    left to the target exam. Read-only; never AI."""
+    from app.study_os.cutoff_compare import verdict
+
+    return verdict(get_supabase_admin(), user.get("id"))
+
+
 @router.get("/reports/mistakes")
 async def reports_mistakes(days: int = 90, user: dict = Depends(get_current_user)) -> dict[str, Any]:
     sb = get_supabase_admin(); user_id = user.get("id")
