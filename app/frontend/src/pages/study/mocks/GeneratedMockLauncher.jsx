@@ -4,7 +4,8 @@ import { useNavigate } from "react-router-dom";
 import { api } from "../../../lib/api";
 import { Pill, SectionHeader, StudyCard } from "../../../shared/ui/studyos";
 import useGeneratedMockStart from "./useGeneratedMockStart";
-import useSubscription, { quotaHint } from "../../../shared/billing/useSubscription";
+import useSubscription from "../../../shared/billing/useSubscription";
+import UsageHint, { usageText } from "../../../shared/billing/UsageHint";
 
 // MOCK-FIX-2 — learner entry to the generated mocks of a tracked exam: full,
 // short, adaptive (ADAPT-1: the short shell with a per-aspirant topic mix) and
@@ -243,7 +244,7 @@ TopicCard.propTypes = {
   starting: PropTypes.bool,
   onStart: PropTypes.func.isRequired,
   pro: PropTypes.bool,
-  quota: PropTypes.string,
+  quota: PropTypes.node,
 };
 
 export default function GeneratedMockLauncher() {
@@ -257,6 +258,12 @@ export default function GeneratedMockLauncher() {
   // PLAN-GATE-1: null while subscriptions are off, so no hint or badge renders.
   const { data: subscription, isPro } = useSubscription();
   const usage = subscription?.usage;
+  // CTA-1: "1 of 2 free full mocks used this month · Get Pro for unlimited",
+  // from the server's counters; nothing at 0 used or for Pro.
+  const mockUsage = (feature, noun) => {
+    const text = usageText(usage, feature, noun, "this month", isPro);
+    return text ? <UsageHint text={text} cta="Get Pro for unlimited" /> : null;
+  };
   const [err, setErr] = useState("");
   const [startReasons, setStartReasons] = useState([]);
 
@@ -408,7 +415,7 @@ export default function GeneratedMockLauncher() {
             starting={starting === "full"}
             onStart={() => start("full")}
             testId="mock-mode-full"
-            quota={quotaHint(usage, "mock_full", "full mocks", "this month")}
+            quota={mockUsage("mock_full", "full mocks")}
           />
           <ModeCard
             title="Short mock"
@@ -417,7 +424,7 @@ export default function GeneratedMockLauncher() {
             starting={starting === "short"}
             onStart={() => start("short")}
             testId="mock-mode-short"
-            quota={quotaHint(usage, "mock_short", "short mocks", "this month")}
+            quota={mockUsage("mock_short", "short mocks")}
           />
           {phase.modes?.adaptive ? (
             <ModeCard

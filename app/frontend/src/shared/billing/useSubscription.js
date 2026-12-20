@@ -24,9 +24,3 @@ export default function useSubscription() {
   return { data, refresh, isPro: data?.tier === "pro" };
 }
 
-// "1 of 2 full mocks left this month" — null when the tier has no limit.
-export function quotaHint(usage, feature, noun, period) {
-  const u = usage?.[feature];
-  if (!u || u.limit == null) return null;
-  return `${u.remaining} of ${u.limit} ${noun} left ${period}`;
-}

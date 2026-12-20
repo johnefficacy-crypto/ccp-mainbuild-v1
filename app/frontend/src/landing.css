@@ -501,6 +501,32 @@
 .cc-landing .foot-row a:hover,
 .cc-landing .foot-row .foot-links button:hover { color: var(--teal); }
 
+/* ---------- CTA-1: bands, links, sticky bar ---------- */
+.cc-landing .hero-trial { margin-top: 12px; font-size: 15px; }
+.cc-landing .cta-link { color: var(--teal-2); font-weight: 600; }
+.cc-landing .cta-link:hover { color: var(--teal); }
+.cc-landing .pcard .pmore { margin-top: 10px; text-align: center; font-size: 14px; }
+.cc-landing .band {
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-lg);
+  padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-between;
+  box-shadow: var(--shadow-sm);
+}
+.cc-landing .band .h { margin-top: 6px; }
+.cc-landing .band-final { background: var(--teal-soft); border-color: transparent; }
+.cc-landing .band-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.cc-landing .sticky-start { display: none; }
+@media (max-width: 640px) {
+  .cc-landing .btn-sm { min-height: 44px; }
+  .cc-landing .band-cta { width: 100%; }
+  .cc-landing .band-cta .btn { flex: 1 1 100%; }
+  .cc-landing .sticky-start {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+    background: rgba(251, 244, 230, 0.97); border-top: 1px solid var(--line);
+  }
+  .cc-landing .sticky-start .btn { width: 100%; }
+}
+
 /* ---------- Confetti ---------- */
 /* Canvas is appended to document.body, so this rule stays unscoped. */
 .confetti-canvas { position: fixed; inset: 0; pointer-events: none; z-index: 100; }

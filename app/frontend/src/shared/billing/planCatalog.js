@@ -29,9 +29,10 @@ export const PRO_FEATURES = [
 
 export const PRO_PLAN_CODES = ["pro_monthly", "pro_annual"];
 
+// `cta` is how a buy button names the term ("Get Pro for 1 year — ₹3,000").
 const TERM = {
-  pro_monthly: { label: "30 days", days: 30 },
-  pro_annual: { label: "365 days", days: 365 },
+  pro_monthly: { label: "30 days", cta: "30 days", days: 30 },
+  pro_annual: { label: "365 days", cta: "1 year", days: 365 },
 };
 
 export function rupees(paise) {
@@ -50,6 +51,7 @@ export function proPlansFrom(plans) {
       price: rupees(plan.price_inr),
       price_inr: plan.price_inr,
       term: TERM[code].label,
+      ctaTerm: TERM[code].cta,
       days: TERM[code].days,
     };
   });

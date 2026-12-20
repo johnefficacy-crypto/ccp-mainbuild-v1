@@ -190,6 +190,11 @@ h1, h2, h3, h4, h5 {
   border: 1px solid #E7DECB;
 }
 .btn-ghost:hover { background: #F3EADB; }
+/* CTA-1: every call-to-action is at least 44px tall on phones. */
+@media (max-width: 640px) {
+  .cta { min-height: 44px; }
+  .cta-link { display: inline-flex; align-items: center; }
+}
 
 /* Ticker / marquee */
 .marquee {
