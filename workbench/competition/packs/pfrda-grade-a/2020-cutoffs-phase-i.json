@@ -24,7 +24,7 @@
   "metrics": [
     {
       "kind": "phase_cutoff",
-      "phase_slug": "pfrda-grade-a-phase-1-2020",
+      "phase_slug": "pfrda-grade-a-phase-1-2025",
       "stream_key": "general",
       "score_basis": "raw",
       "cutoff_by_category": {
@@ -67,7 +67,7 @@
     },
     {
       "kind": "phase_cutoff",
-      "phase_slug": "pfrda-grade-a-phase-1-2020",
+      "phase_slug": "pfrda-grade-a-phase-1-2025",
       "stream_key": "legal",
       "score_basis": "raw",
       "cutoff_by_category": {
