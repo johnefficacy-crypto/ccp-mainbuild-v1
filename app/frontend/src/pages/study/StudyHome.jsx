@@ -5,6 +5,7 @@ import { api } from "../../lib/api";
 import ExamCycleTimeline from "../../features/study/components/ExamCycleTimeline";
 import ExamJourneyCard from "../../features/study/components/ExamJourneyCard";
 import PlanChangeLogCard from "../../features/study/components/PlanChangeLogCard";
+import { ExamNotReadyGate } from "../../features/study/components/ExamNotReady";
 import HowItWorksHeaderButton from "../../shared/components/HowItWorksHeaderButton";
 import LaunchWritingPracticeButton from "../../features/study/english-practice/LaunchWritingPracticeButton";
 
@@ -229,18 +230,20 @@ function ActivePlanCard({ plan, tasks, loading, error, onRetry }) {
       ) : error ? (
         <CardError message="Couldn't load your plan." onRetry={onRetry} />
       ) : !plan ? (
-        <div className="text-sm">
-          <p className="text-muted-foreground">
-            No active plan. Set a target and we'll build one.
-          </p>
-          <Link
-            to="/app/study/plan"
-            className="btn btn-primary mt-3 inline-flex"
-            data-testid="study-home-plan-empty-cta"
-          >
-            Create plan
-          </Link>
-        </div>
+        <ExamNotReadyGate compact loadingFallback={<CardSkeleton />}>
+          <div className="text-sm">
+            <p className="text-muted-foreground">
+              No active plan. Set a target and we'll build one.
+            </p>
+            <Link
+              to="/app/study/plan"
+              className="btn btn-primary mt-3 inline-flex"
+              data-testid="study-home-plan-empty-cta"
+            >
+              Create plan
+            </Link>
+          </div>
+        </ExamNotReadyGate>
       ) : (
         <div className="text-sm text-clay-800 space-y-1">
           {plan.target_exam ? (

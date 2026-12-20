@@ -9,6 +9,7 @@ import useApiCollection from "../../lib/hooks/useApiCollection";
 import { LoadingSkeleton, EmptyState, ErrorState } from "../../shared/ui/core";
 import { TopicRadarChart } from "./components/reports";
 import SubjectTopicTree from "../../features/study/components/SubjectTopicTree";
+import { ExamNotReadyGate } from "../../features/study/components/ExamNotReady";
 
 const TREND_LABEL = { up: "↑ improving", down: "↓ declining", flat: "→ steady" };
 
@@ -282,11 +283,13 @@ export default function Subjects() {
           onRetry={refresh}
         />
       ) : status === "empty" ? (
-        <EmptyState
-          icon={Layers}
-          title="No subjects yet"
-          description="Your subject mastery will appear here once you start practicing."
-        />
+        <ExamNotReadyGate loadingFallback={<LoadingSkeleton />}>
+          <EmptyState
+            icon={Layers}
+            title="No subjects yet"
+            description="Your subject mastery will appear here once you start practicing."
+          />
+        </ExamNotReadyGate>
       ) : (
         <>
           <TopicRadarChart data={radar} loading={false} />

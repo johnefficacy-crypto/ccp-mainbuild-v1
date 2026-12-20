@@ -92,3 +92,46 @@ test("falls back to empty options when api.get rejects", async () => {
   expect(screen.queryByText("UPSC CSE")).toBeNull();
   expect(screen.getByText("Not provided")).toBeTruthy();
 });
+
+describe("GATE-1 readiness label", () => {
+  function primeReadiness(study) {
+    api.get.mockImplementation((path) =>
+      path === "/api/study/exams"
+        ? study instanceof Error
+          ? Promise.reject(study)
+          : Promise.resolve(study)
+        : Promise.resolve({ items: EXAM_ITEMS }),
+    );
+  }
+
+  test("a not-ready exam is labelled 'Syllabus coming soon' and stays selectable", async () => {
+    primeReadiness({
+      items: [
+        { slug: "upsc-cse", planner_ready: true },
+        { slug: "ssc-cgl", planner_ready: false },
+      ],
+    });
+    render(<ExamSelect />);
+    const soon = await screen.findByText("SSC CGL · Syllabus coming soon");
+    expect(soon.closest("option").value).toBe("ssc-cgl");
+    expect(soon.closest("option").disabled).toBe(false);
+    // A ready exam carries no label.
+    expect(screen.getByText("UPSC CSE").closest("option").value).toBe("upsc-cse");
+    fireEvent.change(screen.getByTestId("exam-select"), { target: { value: "ssc-cgl" } });
+    expect(screen.getByTestId("exam-select").value).toBe("ssc-cgl");
+  });
+
+  test.each([
+    ["the readiness read fails", new Error("down")],
+    ["the coverage read behind it failed", {
+      coverage_read_failed: true,
+      items: [{ slug: "ssc-cgl", planner_ready: false }],
+    }],
+  ])("no exam is labelled when %s", async (_name, study) => {
+    primeReadiness(study);
+    render(<ExamSelect />);
+    expect(await screen.findByText("SSC CGL")).toBeTruthy();
+    await waitFor(() => expect(api.get).toHaveBeenCalledWith("/api/study/exams"));
+    expect(screen.queryByText(/Syllabus coming soon/)).toBeNull();
+  });
+});

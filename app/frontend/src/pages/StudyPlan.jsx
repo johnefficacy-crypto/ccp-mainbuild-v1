@@ -10,6 +10,8 @@ import useApiAction from "../lib/hooks/useApiAction";
 import HowItWorksHeaderButton from "../shared/components/HowItWorksHeaderButton";
 import useCalibrationPriors from "../features/study/hooks/useCalibrationPriors";
 import PrePlanCalibration from "../features/study/components/PrePlanCalibration";
+import ExamNotReady from "../features/study/components/ExamNotReady";
+import { SYLLABUS_SOON_LABEL } from "../shared/hooks/useExamOptions";
 
 // Lazy so PlanImpactTimeline and its chart deps stay out of the plan page's
 // initial chunk — the timeline only loads when the "Plan changes" tab opens.
@@ -750,7 +752,7 @@ export default function StudyPlan() {
                       title={
                         e.planner_ready
                           ? "Make primary"
-                          : "Planner not ready for this exam yet"
+                          : SYLLABUS_SOON_LABEL
                       }
                     >
                       {e.name}
@@ -831,7 +833,14 @@ export default function StudyPlan() {
           <p className="text-sm text-clay-700 mt-2">Choose the exam you are preparing for.</p>
         )}
         {selectedExam && !selectedExam.planner_ready && (
-          <p className="text-sm text-amber-700 mt-2">Planner not ready — no locked topic coverage.</p>
+          <div className="mt-3" data-testid="study-plan-exam-not-ready">
+            <ExamNotReady
+              examSlug={selectedExam.slug}
+              examName={selectedExam.name}
+              compact
+              onSwitched={() => setReloadKey((k) => k + 1)}
+            />
+          </div>
         )}
       </Card>
 
@@ -1217,11 +1226,13 @@ export default function StudyPlan() {
                       key={e.id}
                       className="flex items-center justify-between rounded-xl border border-[#E7DECB] bg-white/40 px-3 py-2 text-sm text-clay-600"
                       data-testid={`exam-option-${e.id}`}
-                      title="Planner not ready for this exam yet"
                     >
                       <span>{e.name}</span>
-                      <span className="num-mono text-[9px] uppercase tracking-[0.18em] text-clay-500">
-                        Not ready yet
+                      <span
+                        className="num-mono text-[9px] uppercase tracking-[0.18em] text-clay-500"
+                        data-testid={`exam-option-soon-${e.id}`}
+                      >
+                        {SYLLABUS_SOON_LABEL}
                       </span>
                     </div>
                   ))}

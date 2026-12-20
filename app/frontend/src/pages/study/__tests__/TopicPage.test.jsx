@@ -244,6 +244,18 @@ test("a topic outside the plan shows a quiet not-found state", async () => {
   expect(await screen.findByTestId("topic-page-not-found")).toBeTruthy();
 });
 
+test("409 not_planner_ready is not shown as 'not on your plan' (GATE-1)", async () => {
+  mockGet.mockImplementation((path) =>
+    path.endsWith("/note")
+      ? Promise.reject(Object.assign(new Error("409"), { status: 409, detail: { reason: "not_planner_ready" } }))
+      : Promise.resolve({ selected_exam: null }),
+  );
+  renderAt(`/app/study/topics/${TOPIC}`);
+  expect(await screen.findByTestId("topic-page-not-ready")).toBeTruthy();
+  expect(await screen.findByTestId("exam-not-ready")).toBeTruthy();
+  expect(screen.queryByTestId("topic-page-not-found")).toBeNull();
+});
+
 test("hub tree rows link to the topic page", () => {
   render(
     <MemoryRouter>

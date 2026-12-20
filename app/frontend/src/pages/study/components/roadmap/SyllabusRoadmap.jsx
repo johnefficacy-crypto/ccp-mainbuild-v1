@@ -18,6 +18,7 @@ import { Link } from "react-router-dom";
 import { api } from "../../../../lib/api";
 import useApiAction from "../../../../lib/hooks/useApiAction";
 import { topicHref } from "../../../../features/study/topic-note/paths";
+import ExamNotReady from "../../../../features/study/components/ExamNotReady";
 
 const PLAN_PATH = "/app/study/plan";
 
@@ -520,6 +521,7 @@ export default function SyllabusRoadmap() {
   const [data, setData] = useState(null);
   const [attempt, setAttempt] = useState(0);
   const [examId, setExamId] = useState(null);
+  const [exam, setExam] = useState(null);
   const { run, busy } = useApiAction();
 
   const retry = useCallback(() => setAttempt((n) => n + 1), []);
@@ -560,6 +562,7 @@ export default function SyllabusRoadmap() {
           if (!cancelled) setStatus("no_exam");
           return;
         }
+        if (!cancelled) setExam(target.selected_exam);
         const body = await api.get(roadmapPath(id));
         if (cancelled) return;
         setExamId(id);
@@ -591,9 +594,9 @@ export default function SyllabusRoadmap() {
         </p>
       )}
       {status === "not_ready" && (
-        <p className="text-sm text-neutral-700" data-testid="roadmap-not-ready">
-          This exam&apos;s syllabus isn&apos;t ready for planning yet, so there&apos;s no roadmap to show.
-        </p>
+        <div data-testid="roadmap-not-ready">
+          <ExamNotReady examSlug={exam?.slug} examName={exam?.name} compact />
+        </div>
       )}
       {status === "error" && (
         <div className="flex flex-wrap items-center gap-3" role="alert" data-testid="roadmap-error">
