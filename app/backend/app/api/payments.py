@@ -492,7 +492,7 @@ def trial_eligibility(user: dict = Depends(get_current_user)):
     """``{"eligible", "reason"}`` — whether the caller may start the free trial."""
     try:
         return trial.eligibility(user)
-    except Exception as exc:  # noqa: BLE001 — e.g. migration 351 not applied yet
+    except Exception as exc:  # noqa: BLE001 — e.g. migration 352 not applied yet
         logger.error("trial eligibility read failed for %s: %s", user.get("id"), exc)
         return {"eligible": False, "reason": "disabled"}
 

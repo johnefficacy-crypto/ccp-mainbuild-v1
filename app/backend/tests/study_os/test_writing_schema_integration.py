@@ -28,10 +28,10 @@ _MIGRATION = (
     / "supabase/migrations/205_english_writing_practice_schema.sql"
 )
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 _HEXA = "a" * 64  # a valid content-hash / evidence-key shaped value
 _KEY_A = "1" * 64
