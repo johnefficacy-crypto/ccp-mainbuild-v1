@@ -1,4 +1,5 @@
 import React, { useEffect, useMemo, useState } from "react";
+import usePublicPageHead from "../../shared/seo/publicPageHead";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import AuthLayout from "./AuthLayout";
@@ -26,6 +27,7 @@ function isUnknownUserError(err) {
 }
 
 export default function Login() {
+  usePublicPageHead("/login");
   const [phone, setPhone] = useState("");
   const [code, setCode] = useState("");
   const [step, setStep] = useState("phone"); // phone | code

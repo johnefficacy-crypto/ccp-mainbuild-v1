@@ -3,11 +3,37 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#F56A3F" />
+    <meta name="theme-color" content="#2F7E7E" />
     <meta
       name="description"
       content="Career Copilot — the exam preparation operating system for Indian government-job aspirants. Official-first, eligibility-aware, beautifully opinionated."
     />
+    <!-- SEO-1: link-preview defaults. Public pages override title, description
+         and og:url at runtime (shared/seo/useDocumentHead). The absolute URLs
+         are rewritten at build time when REACT_APP_SITE_URL is set. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Career Copilot" />
+    <meta property="og:title" content="Career Copilot — Your mission control for Indian govt exams" />
+    <meta
+      property="og:description"
+      content="Career Copilot — the exam preparation operating system for Indian government-job aspirants. Official-first, eligibility-aware, beautifully opinionated."
+    />
+    <meta property="og:url" content="https://ccp-web-demo.vercel.app/" />
+    <meta property="og:image" content="https://ccp-web-demo.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Career Copilot — check your eligibility, track dates and follow a daily study plan for Indian government exams." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Career Copilot — Your mission control for Indian govt exams" />
+    <meta
+      name="twitter:description"
+      content="Career Copilot — the exam preparation operating system for Indian government-job aspirants. Official-first, eligibility-aware, beautifully opinionated."
+    />
+    <meta name="twitter:image" content="https://ccp-web-demo.vercel.app/og-image.png" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="%PUBLIC_URL%/favicon-32.png" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/apple-touch-icon.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
     <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

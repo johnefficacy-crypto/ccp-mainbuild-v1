@@ -1,0 +1,94 @@
+{
+  "defaultSiteUrl": "https://ccp-web-demo.vercel.app",
+  "siteName": "Career Copilot",
+  "defaultTitle": "Career Copilot — Your mission control for Indian govt exams",
+  "defaultDescription": "Career Copilot — the exam preparation operating system for Indian government-job aspirants. Official-first, eligibility-aware, beautifully opinionated.",
+  "pages": [
+    {
+      "path": "/",
+      "title": "Career Copilot — check eligibility, track dates and study for Indian government exams",
+      "description": "Check which Indian government exams you can apply for, track important dates, follow a daily study plan and get support when you are stuck.",
+      "sitemap": true
+    },
+    {
+      "path": "/login",
+      "title": "Log in",
+      "description": "Log in to Career Copilot to see today's plan, your eligible exams and your progress."
+    },
+    {
+      "path": "/signup",
+      "title": "Create your free account",
+      "description": "Start free on Career Copilot: check your eligibility for Indian government exams and get a daily study plan."
+    },
+    {
+      "path": "/auth/callback",
+      "title": "Signing you in",
+      "description": "Completing your Career Copilot sign-in."
+    },
+    {
+      "path": "/privacy",
+      "title": "Privacy Policy",
+      "description": "What personal data Career Copilot collects, why, how long it is kept, and your rights under India's DPDP Act, 2023.",
+      "sitemap": true
+    },
+    {
+      "path": "/terms",
+      "title": "Terms of Service",
+      "description": "The terms that apply when you use Career Copilot, including accounts, payments, content and acceptable use.",
+      "sitemap": true
+    },
+    {
+      "path": "/refund-policy",
+      "title": "Refund & Cancellation Policy",
+      "description": "When and how Career Copilot refunds a payment or cancels a subscription, and how to ask for one.",
+      "sitemap": true
+    },
+    {
+      "path": "/contact",
+      "title": "Contact & Grievance Officer",
+      "description": "How to contact Career Copilot and its Grievance Officer about your account, your data or a complaint.",
+      "sitemap": true
+    },
+    {
+      "path": "/sell",
+      "title": "Sell on Career Copilot",
+      "description": "Teach or sell on Career Copilot: list notes, courses or mentoring for Indian government exam aspirants.",
+      "sitemap": true
+    },
+    {
+      "path": "/copyright",
+      "title": "Copyright / IP claim",
+      "description": "Report content on Career Copilot that you believe infringes your copyright or other intellectual property."
+    },
+    {
+      "path": "/dmca",
+      "title": "Copyright / IP claim",
+      "description": "Report content on Career Copilot that you believe infringes your copyright or other intellectual property."
+    },
+    {
+      "path": "/blog",
+      "title": "Blog",
+      "description": "Guides and updates from Career Copilot for Indian government exam aspirants."
+    },
+    {
+      "path": "/blog/:slug",
+      "title": "Blog",
+      "description": "Guides and updates from Career Copilot for Indian government exam aspirants."
+    },
+    {
+      "path": "/app/onboarding/chat",
+      "title": "Get started",
+      "description": "Answer a few questions so Career Copilot can check your eligibility and build your plan."
+    },
+    {
+      "path": "/go/:intent/:recruitmentSlug",
+      "title": "Check your eligibility",
+      "description": "Check whether you can apply for this recruitment and what to do next, on Career Copilot."
+    },
+    {
+      "path": "/go/:intent/:recruitmentSlug/:postSlug",
+      "title": "Check your eligibility",
+      "description": "Check whether you can apply for this post and what to do next, on Career Copilot."
+    }
+  ]
+}

@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from "react";
+import usePublicPageHead from "../../shared/seo/publicPageHead";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import AuthLayout from "./AuthLayout";
@@ -20,6 +21,7 @@ function humanizeAuthError(err) {
 }
 
 export default function Signup() {
+  usePublicPageHead("/signup");
   const [searchParams] = useSearchParams();
   const [name, setName] = useState("");
   const [email, setEmail] = useState(""); // optional

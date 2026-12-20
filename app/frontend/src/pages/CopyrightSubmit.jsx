@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import usePublicPageHead from "../shared/seo/publicPageHead";
 import { copyrightService } from "../services/studyToolsService";
 
 const CLAIM_TYPES = [
@@ -19,6 +20,7 @@ const TARGETS = [
 ];
 
 export default function CopyrightSubmit() {
+  usePublicPageHead("/copyright");
   const [form, setForm] = useState({
     claim_type: "dmca",
     claimant_name: "",

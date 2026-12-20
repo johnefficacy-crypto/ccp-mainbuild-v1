@@ -1,8 +1,10 @@
 import React, { useEffect, useState } from "react";
+import usePublicPageHead from "../shared/seo/publicPageHead";
 import { Link } from "react-router-dom";
 import { api } from "../lib/api";
 
 export default function Blogs() {
+  usePublicPageHead("/blog");
   const [items, setItems] = useState([]);
   const [loadError, setLoadError] = useState(false);
   useEffect(() => {

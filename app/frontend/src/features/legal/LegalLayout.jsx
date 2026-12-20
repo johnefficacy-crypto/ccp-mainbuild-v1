@@ -1,16 +1,19 @@
-import React, { useEffect } from "react";
+import React from "react";
 import PropTypes from "prop-types";
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import { Compass } from "lucide-react";
+import useDocumentHead from "../../shared/seo/useDocumentHead";
+import { publicPage } from "../../shared/seo/publicPageHead";
 import { LEGAL_LAST_UPDATED, LEGAL_LINKS, LEGAL_VERSION } from "./version";
 
 // Public, logged-out layout for the four legal pages. Same tokens as the auth
 // pages (linen background, clay brand mark, heading font); single column,
 // phone-first.
 export default function LegalLayout({ title, testId, children }) {
-  useEffect(() => {
-    document.title = `${title} · Career Copilot`;
-  }, [title]);
+  // SEO-1: the description comes from the public route list; the title prop
+  // stays the fallback so the layout still names the page on any other route.
+  const page = publicPage(useLocation().pathname);
+  useDocumentHead({ title: page?.title || title, description: page?.description });
 
   return (
     <div className="min-h-screen linen-bg" data-testid={testId}>

@@ -1,10 +1,12 @@
 import React, { useEffect, useState } from "react";
+import usePublicPageHead from "../shared/seo/publicPageHead";
 import { useParams, Link } from "react-router-dom";
 import { api } from "../lib/api";
 
 export default function BlogDetail() {
   const { slug } = useParams();
   const [post, setPost] = useState(null);
+  usePublicPageHead("/blog/:slug", { title: post?.title, description: post?.excerpt });
 
   useEffect(() => {
     api.get(`/api/blogs/${slug}`).then(setPost).catch(() => setPost(null));

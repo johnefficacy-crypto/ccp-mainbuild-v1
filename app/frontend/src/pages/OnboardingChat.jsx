@@ -1,4 +1,5 @@
 import React from "react";
+import usePublicPageHead from "../shared/seo/publicPageHead";
 import { Link, useSearchParams } from "react-router-dom";
 import ProfileOnboardingShell from "../features/onboarding-chat/ProfileOnboardingShell";
 import UnifiedOnboardingShell from "../features/onboarding-chat/UnifiedOnboardingShell";
@@ -13,6 +14,7 @@ import UnifiedOnboardingShell from "../features/onboarding-chat/UnifiedOnboardin
 // (it depends on the recruitment_question_requirements flow); that
 // will be migrated in item 8.
 export default function OnboardingChat() {
+  usePublicPageHead("/app/onboarding/chat");
   const [searchParams] = useSearchParams();
   const mode = searchParams.get("mode") || "discovery";
   const intent = searchParams.get("intent") || undefined;
