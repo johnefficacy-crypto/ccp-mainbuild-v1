@@ -103,6 +103,13 @@ export const PROCESSORS = [
       "AI feedback on written practice answers — only if that feature is switched on (it is off today). Your answer text, not your profile",
     country: "United States",
   },
+  {
+    // OBS-1: only receives data once SENTRY_DSN / REACT_APP_SENTRY_DSN is set.
+    key: "sentry",
+    name: "Sentry",
+    purpose: "Error monitoring; receives technical error data and your account id",
+    country: "Region of our Sentry organisation",
+  },
 ];
 
 // What we collect and why (privacy page, section 2–3).

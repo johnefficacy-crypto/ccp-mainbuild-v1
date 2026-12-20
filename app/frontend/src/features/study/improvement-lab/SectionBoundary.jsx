@@ -1,6 +1,7 @@
 import React from "react";
 import PropTypes from "prop-types";
 import ErrorState from "../../../shared/ui/ErrorState";
+import { captureException } from "../../../lib/observability";
 
 /**
  * Per-section error isolation for the Improvement Lab (GQR-S5).
@@ -20,6 +21,11 @@ export default class SectionBoundary extends React.Component {
 
   static getDerivedStateFromError() {
     return { failed: true };
+  }
+
+  componentDidCatch(error, info) {
+    // OBS-1: report the section crash (a no-op unless Sentry is configured).
+    captureException(error, { contexts: { react: { componentStack: info?.componentStack } } });
   }
 
   render() {

@@ -9,6 +9,7 @@ import React, {
 } from "react";
 
 import { auth as authApi } from "./api";
+import { setUserId } from "./observability";
 import { ADMIN_ROLES, ROLES } from "./rbac";
 import { supabase } from "./supabase";
 
@@ -64,6 +65,11 @@ function mergeUser(supabaseUser, backendUser) {
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [status, setStatus] = useState("checking"); // checking | guest | session_authed | backend_authed
+  const userId = user?.id || null;
+  // OBS-1: error reports name the learner by Supabase user id only.
+  useEffect(() => {
+    setUserId(userId);
+  }, [userId]);
   // Dedup concurrent hydrate() calls (e.g. onAuthStateChange + verifyPhoneOtp).
   // Three refs collaborate:
   //   lastHydratedTokenRef  — token of the last *completed* successful hydration
