@@ -494,3 +494,83 @@ def test_report_dup_covers_horizontal_categories(tmp_path):
     assert "| pwbd_3 | 40.66 | DUP with pwbd_5 |" in text
     assert "| pwbd_5 | 40.66 | DUP with pwbd_3 |" in text
     assert "| esm | 70 |  |" in text
+
+
+# ── validate (offline) — EI-DATA-3-FIX1 ─────────────────────────────────────
+
+def _checker(results: dict[str, dict]):
+    calls: list[tuple[str, str]] = []
+
+    def check(pack_path, pdf_path, repo_root):
+        calls.append((pack_path.name, pdf_path.name))
+        return results[pack_path.name]
+    return check, calls
+
+
+_OK = {"ok": True, "errors": [], "summary": {"evidence": 3}}
+
+
+def _fail(code: str, path: str) -> dict:
+    return {"ok": False, "errors": [{"code": code, "path": path, "message": "m"}]}
+
+
+def test_validate_all_pass_exits_0(env):
+    check, calls = _checker({"a.json": _OK, "b.json": _OK})
+    out: list[str] = []
+    assert cpb.validate([env["packs"]], env["pdfs"], repo_root=env["repo"], checker=check, out=out.append) == 0
+    assert calls == [("a.json", "a.json.pdf"), ("b.json", "b.json.pdf")]
+    assert out[-1] == "2 pack(s) checked, 0 failed."
+    assert all(line.startswith("ok   ") for line in out[:-1])
+
+
+def test_validate_checks_every_pack_and_reports_code_and_path(env):
+    check, calls = _checker({"a.json": _fail("server_evidence_quote_not_found", "metrics.0.evidence.1"),
+                             "b.json": _fail("pdf_mismatch", "source.pdf_sha256")})
+    out: list[str] = []
+    assert cpb.validate([env["packs"]], env["pdfs"], repo_root=env["repo"], checker=check, out=out.append) == 1
+    assert [c[0] for c in calls] == ["a.json", "b.json"]  # never stops at the first failure
+    text = "\n".join(out)
+    assert "FAIL packs/a.json (a.json.pdf):" in text
+    assert "  [server_evidence_quote_not_found] metrics.0.evidence.1: m" in text
+    assert "FAIL packs/b.json (b.json.pdf):" in text
+    assert "  [pdf_mismatch] source.pdf_sha256: m" in text
+    assert out[-1] == "2 pack(s) checked, 2 failed."
+
+
+def test_validate_one_failure_exits_1_and_still_checks_the_rest(env):
+    check, calls = _checker({"a.json": _fail("schema_invalid", "metrics.0"), "b.json": _OK})
+    out: list[str] = []
+    assert cpb.validate([env["packs"]], env["pdfs"], repo_root=env["repo"], checker=check, out=out.append) == 1
+    assert len(calls) == 2
+    assert out[-1] == "2 pack(s) checked, 1 failed."
+
+
+def test_validate_missing_pdf_is_a_failure_not_a_stop(env):
+    (env["pdfs"] / "a.json.pdf").unlink()
+    check, calls = _checker({"a.json": _OK, "b.json": _OK})
+    out: list[str] = []
+    assert cpb.validate([env["packs"]], env["pdfs"], repo_root=env["repo"], checker=check, out=out.append) == 1
+    assert calls == [("b.json", "b.json.pdf")]
+    assert out[0].startswith("FAIL packs/a.json: expected exactly one PDF")
+
+
+def test_validate_several_directories(env, tmp_path):
+    more = tmp_path / "repo" / "more"
+    more.mkdir()
+    data, sha = _pdf(b"c")
+    (env["pdfs"] / "c.pdf").write_bytes(data)
+    _write_pack(env["repo"], more, "c.json", sha)
+    check, calls = _checker({"a.json": _OK, "b.json": _OK, "c.json": _OK})
+    assert cpb.validate([env["packs"], more], env["pdfs"], repo_root=env["repo"], checker=check,
+                        out=lambda _line: None) == 0
+    assert [c[0] for c in calls] == ["a.json", "b.json", "c.json"]
+
+
+def test_validate_no_packs_is_a_usage_error(tmp_path, capsys):
+    empty, pdfs = tmp_path / "empty", tmp_path / "pdfs"
+    empty.mkdir()
+    pdfs.mkdir()
+    with pytest.raises(cpb.UsageError, match="no \\*.json packs"):
+        cpb.validate([empty], pdfs, checker=lambda *a: _OK, out=lambda _line: None)
+    assert cpb.main(["validate", "--packs", str(empty), "--pdf-root", str(pdfs)]) == 2
+    assert "no *.json packs" in capsys.readouterr().err
