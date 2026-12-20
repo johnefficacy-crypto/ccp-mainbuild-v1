@@ -7,10 +7,15 @@ the CMS review endpoint) checks the cycle's stored source_url against it before
 calling ``review_exam_cycle(..., p_review_mode => 'single_operator')``. The RPC
 (migration 325) is the backstop for the https requirement only.
 
+A Wayback copy of an official page (VC-D26, the rule ``scripts/fetch_sources.py``
+applies) is checked by its original's host: ``source_host`` is the one parser
+both checks use (EI-DATA-3-FIX1 F1-c).
+
 Reads only; no writes.
 """
 from __future__ import annotations
 
+import re
 from typing import Any
 from urllib.parse import urlsplit
 
@@ -97,10 +102,41 @@ def host_allowed(host: str, domains: tuple[str, ...]) -> bool:
     return any(host == d or host.endswith("." + d) for d in domains)
 
 
+#: https://web.archive.org/web/<14-digit timestamp>[id_]/<http or https original URL>.
+#: Any other web.archive.org form (http, a short or wildcard timestamp, if_/im_
+#: modifiers, /save/, no /web/<ts>/ at all) is not a Wayback copy here.
+_WAYBACK = re.compile(r"(?i:https://web\.archive\.org)/web/\d{14}(?:id_)?/(https?://.+)")
+
+
+def wayback_original(url: Any) -> str | None:
+    """The original URL of an accepted Wayback copy, else None."""
+    m = _WAYBACK.fullmatch(str(url or "").strip())
+    if m is None:
+        return None
+    try:
+        return m.group(1) if urlsplit(m.group(1)).hostname else None
+    except ValueError:
+        return None
+
+
+def source_host(url: Any) -> str:
+    """The host a source_url is checked against the allowlist by: for an
+    accepted Wayback copy its original's host, else the URL's own host
+    (so any other web.archive.org URL is checked, and refused, as
+    ``web.archive.org``). Lower-case; "" when there is none. The https
+    requirement is on the URL as given and is checked by the caller."""
+    target = wayback_original(url) or str(url or "").strip()
+    try:
+        return (urlsplit(target).hostname or "").lower()
+    except ValueError:
+        return ""
+
+
 def single_operator_source_problem(source_url: Any, org_name: str | None) -> str | None:
     """Why a cycle's stored source_url does NOT qualify for single-operator
-    verification, or None when it does: https, a host, and the host on the
-    official-domain allowlist for the exam's conducting organization."""
+    verification, or None when it does: https, a host, and the host (for a
+    Wayback copy, its original's host) on the official-domain allowlist for
+    the exam's conducting organization."""
     url = str(source_url or "").strip()
     if not url:
         return "single_operator: the cycle has no source_url"
@@ -110,8 +146,9 @@ def single_operator_source_problem(source_url: Any, org_name: str | None) -> str
     domains = domains_for_organization(org_name)
     if domains is None:
         return f"single_operator: no official-domain allowlist for organization '{org_name}'"
-    if not host_allowed(parts.hostname, domains):
-        return (f"single_operator: host '{parts.hostname}' is not an official domain for "
+    host = source_host(url)
+    if not host_allowed(host, domains):
+        return (f"single_operator: host '{host}' is not an official domain for "
                 f"'{org_name}' (allowed: {', '.join(domains)})")
     return None
 

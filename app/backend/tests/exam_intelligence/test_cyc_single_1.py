@@ -118,6 +118,45 @@ def test_single_operator_source_problem(url, org, fragment):
         assert fragment in problem
 
 
+# EI-DATA-3-FIX1 F1-c: a Wayback copy is checked by its original's host (VC-D26).
+SSC_2018_WAYBACK = ("https://web.archive.org/web/20180508021456id_/http://ssc.nic.in/"
+                    "SSC_WEBSITE_LATEST/notice/notice_pdf/CGLE_Notice_2018_05.05.2018.pdf")
+
+
+@pytest.mark.parametrize("url, original", [
+    (SSC_2018_WAYBACK, "http://ssc.nic.in/SSC_WEBSITE_LATEST/notice/notice_pdf/CGLE_Notice_2018_05.05.2018.pdf"),
+    ("https://web.archive.org/web/20170522194836/https://ssc.nic.in/a.pdf?x=1", "https://ssc.nic.in/a.pdf?x=1"),
+    ("https://web.archive.org/", None),
+    ("https://web.archive.org/web/2018/http://ssc.nic.in/a.pdf", None),
+    ("https://web.archive.org/web/20180508021456*/http://ssc.nic.in/a.pdf", None),
+    ("https://web.archive.org/web/20180508021456if_/http://ssc.nic.in/a.pdf", None),
+    ("http://web.archive.org/web/20180508021456id_/http://ssc.nic.in/a.pdf", None),
+    ("https://web.archive.org/web/20180508021456id_/ftp://ssc.nic.in/a.pdf", None),
+    ("https://ssc.nic.in/a.pdf", None),
+])
+def test_wayback_original(url, original):
+    assert official_domains.wayback_original(url) == original
+
+
+@pytest.mark.parametrize("url, org, fragment", [
+    (SSC_2018_WAYBACK, "Staff Selection Commission", None),
+    ("https://web.archive.org/web/20180508021456id_/http://ssc-results.example.com/a.pdf",
+     "Staff Selection Commission", "host 'ssc-results.example.com' is not an official domain"),
+    ("https://web.archive.org/", "Staff Selection Commission",
+     "host 'web.archive.org' is not an official domain"),
+    ("http://web.archive.org/web/20180508021456id_/http://ssc.nic.in/a.pdf",
+     "Staff Selection Commission", "not an https URL"),
+    ("https://web.archive.org/web/20180508021456*/http://ssc.nic.in/a.pdf",
+     "Staff Selection Commission", "host 'web.archive.org' is not an official domain"),
+])
+def test_single_operator_source_problem_wayback(url, org, fragment):
+    problem = official_domains.single_operator_source_problem(url, org)
+    if fragment is None:
+        assert problem is None
+    else:
+        assert fragment in problem
+
+
 def test_bulk_import_module_reexports_the_one_allowlist():
     from app.exam_intelligence import cycle_bulk_import as svc
     assert svc.OFFICIAL_DOMAINS is official_domains.OFFICIAL_DOMAINS
