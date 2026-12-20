@@ -1,4 +1,4 @@
-"""PRO-OFFER-1 — migration 351 against a real Postgres.
+"""PRO-OFFER-1 — migration 352 against a real Postgres.
 
 Proves what the in-memory stub cannot: the migration applies (twice — it is
 idempotent), ``start_pro_trial`` creates exactly one trial under real
@@ -27,7 +27,7 @@ pytestmark = pytest.mark.skipif(
     reason="set SNAP_LOCK_PG_DSN to a disposable Postgres superuser DB (and have psql in PATH)",
 )
 
-_MIGRATION = Path(__file__).parents[2] / "supabase" / "migrations" / "351_pro_offer_1_trial.sql"
+_MIGRATION = Path(__file__).parents[2] / "supabase" / "migrations" / "352_pro_offer_1_trial.sql"
 _U1 = "00000000-0000-0000-0351-000000000001"
 _U2 = "00000000-0000-0000-0351-000000000002"
 _PLAN = "00000000-0000-0000-0351-0000000000aa"

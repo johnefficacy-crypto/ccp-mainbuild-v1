@@ -48,7 +48,7 @@ def _read(user_id: str) -> dict[str, Any]:
     sb = get_supabase_admin()
     rows = (
         sb.table("user_subscriptions")
-        .select("*")  # "*" so is_trial is optional until migration 351 is applied
+        .select("*")  # "*" so is_trial is optional until migration 352 is applied
         .eq("user_id", user_id)
         .eq("status", "active")
         .execute()

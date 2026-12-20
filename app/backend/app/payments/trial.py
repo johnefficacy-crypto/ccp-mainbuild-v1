@@ -14,7 +14,7 @@ Rules (locked 2026-12-19):
   is stored (``trial_claims.phone_hash``), keyed with ``TRIAL_PHONE_PEPPER``.
 
 Eligibility is settled inside the ``start_pro_trial`` database function
-(migration 351) in one transaction; ``eligibility`` here is the read-only
+(migration 352) in one transaction; ``eligibility`` here is the read-only
 answer for the UI and is never trusted by ``start``.
 """
 from __future__ import annotations
