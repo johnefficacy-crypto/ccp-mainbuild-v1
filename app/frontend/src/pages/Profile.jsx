@@ -21,6 +21,7 @@ import CompletionSidebar from "../features/profile/components/CompletionSidebar"
 import PersonaSummaryCard from "../features/profile/components/PersonaSummaryCard";
 import { profileSchema, toProfilePayload } from "../features/profile/profileSchema";
 import { ErrorState, LoadingSkeleton } from "../shared/ui/core";
+import YourDataSection from "../features/privacy/YourDataSection";
 
 const FIELD_TO_SECTION = {
   name: "identity",
@@ -336,6 +337,14 @@ export default function Profile() {
                 <p className="mb-2 text-xs text-amber-700">Unable to load exam attempts right now.</p>
               )}
               <ExamAttemptsSection newAttempt={state.newAttempt} setNewAttempt={state.setNewAttempt} attemptRows={state.attemptRows} setAttemptRows={state.setAttemptRows} />
+            </SectionCard>
+            <SectionCard
+              id="your-data"
+              title="Your data"
+              summary="Download or delete"
+              defaultOpen={sectionOpen("your-data")}
+            >
+              <YourDataSection />
             </SectionCard>
 
             <div className="flex items-center gap-3 pt-2"><button disabled={!dirty || methods.formState.isSubmitting} className="btn btn-primary" data-testid="profile-save">{methods.formState.isSubmitting ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />} Save profile</button>{msg && <span className="text-sm text-muted-foreground">{msg}</span>}</div>

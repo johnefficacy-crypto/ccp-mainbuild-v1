@@ -57,6 +57,10 @@ def _is_noop_result(name: str, result: Any) -> bool:
         return bool(result.get("killed")) or (result.get("sent") or 0) == 0
     if name == "anon:cleanup":
         return (result.get("deleted") or 0) == 0
+    if name == "privacy:erase_due_accounts":
+        return not any((result.get(k) or 0) for k in ("due", "relocked"))
+    if name == "privacy:relock":
+        return (result.get("relocked") or 0) == 0
     if name == "mock:sweeper":
         return not any(
             (result.get(k) or 0)
@@ -159,6 +163,20 @@ def _job_cleanup_anonymous_users() -> dict[str, Any]:
     return cleanup_anonymous_users(get_supabase_admin())
 
 
+def _job_privacy_erase_due_accounts() -> dict[str, Any]:
+    # PRIV-1 — erase accounts whose 7-day deletion grace period has passed.
+    from app.privacy.deletion import erase_due_accounts
+
+    return erase_due_accounts(get_supabase_admin())
+
+
+def _job_privacy_relock() -> dict[str, Any]:
+    # PRIV-1 — re-ban accounts whose 15-minute sign-in-to-cancel window lapsed.
+    from app.privacy.deletion import relock_lapsed_windows
+
+    return relock_lapsed_windows(get_supabase_admin())
+
+
 def _job_mock_sweeper() -> dict[str, Any]:
     # Lazy import — mock_engine pulls in the study_os package, which the
     # scheduler module is imported ahead of during startup.
@@ -255,6 +273,8 @@ JOBS: dict[str, callable] = {  # type: ignore[type-arg]
     "elig:recompute": _job_recompute,
     "study:plan_regen": _job_plan_regen,
     "anon:cleanup": _job_cleanup_anonymous_users,
+    "privacy:erase_due_accounts": _job_privacy_erase_due_accounts,
+    "privacy:relock": _job_privacy_relock,
     "mock:sweeper": _job_mock_sweeper,
     "doc:text_extract": _job_text_extract_worker,
     "writing:evaluate": _job_writing_evaluator,
@@ -345,6 +365,24 @@ def start_scheduler() -> BackgroundScheduler | None:
         _wrap("anon:cleanup", _job_cleanup_anonymous_users),
         CronTrigger(hour=4, minute=0, timezone="UTC"),
         id="anon:cleanup",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+    )
+    # PRIV-1 — daily 03:20 UTC: erase accounts past their 7-day grace period.
+    sched.add_job(
+        _wrap("privacy:erase_due_accounts", _job_privacy_erase_due_accounts),
+        CronTrigger(hour=3, minute=20, timezone="UTC"),
+        id="privacy:erase_due_accounts",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+    )
+    # PRIV-1 — every 5 min: close lapsed sign-in-to-cancel windows.
+    sched.add_job(
+        _wrap("privacy:relock", _job_privacy_relock),
+        IntervalTrigger(minutes=5),
+        id="privacy:relock",
         replace_existing=True,
         max_instances=1,
         coalesce=True,

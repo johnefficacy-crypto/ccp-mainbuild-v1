@@ -29,6 +29,8 @@ const FIELD_TARGET = {
   pwd_type: ["eligibility-details", "elig-pwd_type"],
   languages: ["eligibility-details", "elig-languages"],
   physical: ["eligibility-details", "elig-physical"],
+  // PRIV-1: the privacy page links here ("Download my data", "Delete my account").
+  your_data: ["your-data", null],
 };
 
 export function profileTarget(field) {
