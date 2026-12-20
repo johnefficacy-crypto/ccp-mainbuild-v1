@@ -185,7 +185,83 @@ def list_groups(
     res = _safe(lambda: q.range(offset, offset + limit - 1).execute(), default=None)
     items = (res.data if res else []) or []
     total = getattr(res, "count", None) if res else None
-    return {"items": items, "total": total, "limit": limit, "offset": offset}
+    return {"items": _with_creators(supabase, items), "total": total, "limit": limit, "offset": offset}
+
+
+def _with_creators(supabase, rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Attach ``created_by_name`` so an operator sees who made a learner-created
+    group or channel without leaving the console."""
+    ids = sorted({str(r["created_by"]) for r in rows if r.get("created_by")})
+    if not ids:
+        return rows
+    profiles = (
+        _safe(lambda: supabase.table("profiles").select("id, email, full_name").in_("id", ids).execute().data, default=[])
+        or []
+    )
+    names = {str(p.get("id")): p.get("full_name") or p.get("email") for p in profiles}
+    return [{**r, "created_by_name": names.get(str(r.get("created_by")))} for r in rows]
+
+
+CHANNEL_STATUSES = {"active", "archived", "hidden"}
+
+
+@router.get("/admin/community/channels")
+def list_channels(
+    status: str | None = Query(default=None),
+    limit: int = Query(default=50, ge=1, le=200),
+    offset: int = Query(default=0, ge=0),
+    _admin: dict = Depends(_require_perm(PERM_COMMUNITY)),
+) -> dict[str, Any]:
+    """List community channels, learner-created ones included, with their
+    lifecycle status (active / archived by the owner / hidden by an admin)."""
+    supabase = get_supabase_admin()
+    q = supabase.table("community_channels").select("*", count="exact").order("created_at", desc=True)
+    if status in CHANNEL_STATUSES:
+        q = q.eq("status", status)
+    res = _safe(lambda: q.range(offset, offset + limit - 1).execute(), default=None)
+    items = (res.data if res else []) or []
+    total = getattr(res, "count", None) if res else None
+    space_ids = sorted({str(c["space_id"]) for c in items if c.get("space_id")})
+    spaces = (
+        _safe(lambda: supabase.table("community_spaces").select("id, name").in_("id", space_ids).execute().data, default=[])
+        if space_ids
+        else []
+    ) or []
+    space_names = {str(sp.get("id")): sp.get("name") for sp in spaces}
+    items = [{**c, "space_name": space_names.get(str(c.get("space_id")))} for c in items]
+    return {"items": _with_creators(supabase, items), "total": total, "limit": limit, "offset": offset}
+
+
+@router.post("/admin/community/channels/{channel_id}/hide")
+def channel_hide(
+    channel_id: str,
+    body: WriteEnvelope,
+    admin: dict = Depends(_require_perm(PERM_COMMUNITY)),
+) -> dict[str, Any]:
+    """Hide a channel from learners (status='hidden'), or restore it with
+    ``payload.unhide=true``. Refuses no-op transitions."""
+    supabase = get_supabase_admin()
+    rows = _safe(lambda: supabase.table("community_channels").select("*").eq("id", channel_id).limit(1).execute().data, default=[]) or []
+    if not rows:
+        raise HTTPException(status_code=404, detail="Channel not found")
+    current = rows[0].get("status") or "active"
+    unhide = bool(body.payload.get("unhide"))
+    target = "active" if unhide else "hidden"
+    if unhide and current != "hidden":
+        raise HTTPException(status_code=409, detail="Channel is not hidden")
+    if not unhide and current == "hidden":
+        raise HTTPException(status_code=409, detail="Channel already hidden")
+    supabase.table("community_channels").update({"status": target, "updated_at": _now_iso()}).eq("id", channel_id).execute()
+    audit_id = _audit(
+        supabase,
+        admin,
+        "admin.channel.unhide" if unhide else "admin.channel.hide",
+        entity_type="community_channel",
+        entity_id=channel_id,
+        old_value={"status": current},
+        new_value={"status": target, "reason": body.reason},
+    )
+    return {"ok": True, "audit_id": audit_id, "channel_id": channel_id, "status": target}
 
 
 @router.get("/admin/community/groups/{group_id}")
