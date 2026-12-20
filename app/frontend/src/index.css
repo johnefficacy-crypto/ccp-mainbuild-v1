@@ -389,6 +389,10 @@ details > summary::-webkit-details-marker { display: none; }
 .nav-link-admin:hover { background: #DDDAE3; color: #221D2A; }
 .nav-link-admin.active { background: #F7F4FB; color: #221D2A; border: 1px solid #CFC6E0; }
 .nav-link-admin.active .nav-glyph { color: #7C7097; }
+/* SIDEBAR-1: no width animation for people who ask for reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  .cc-sidebar-shell aside { transition: none; }
+}
 .nav-section {
   font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
   color: #A68057; padding: 14px 12px 6px; font-weight: 600;

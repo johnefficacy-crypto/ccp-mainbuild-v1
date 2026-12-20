@@ -1257,6 +1257,52 @@ def _build_tasks(
 
 
 # ─── Persistence ──────────────────────────────────────────────────────────
+#: Partial unique index on study_plans (user_id) WHERE status = 'active'
+#: (migration 353). The database's statement of the one-active-plan invariant.
+ONE_ACTIVE_PLAN_INDEX = "uq_study_plans_one_active_per_user"
+
+
+class ActivePlanInvariantError(RuntimeError):
+    """Creating a plan would give a user a second ``status='active'`` row.
+
+    Raised when the ``study_plans`` insert is rejected by
+    ``uq_study_plans_one_active_per_user``. Reaching the insert at all means
+    ``_active_plan`` reported no active plan while one exists — a lost read or
+    a concurrent creation — so the caller's assumption is already broken.
+    Never retried, never swallowed, and nothing is archived to make room: it
+    must surface as a plan-creation failure, not as an empty board.
+    """
+
+    def __init__(self, user_id: str) -> None:
+        self.user_id = user_id
+        super().__init__(
+            "one-active-study-plan-per-user invariant violated "
+            f"({ONE_ACTIVE_PLAN_INDEX}): user {user_id} already has an active "
+            "study plan"
+        )
+
+
+def _is_one_active_plan_violation(exc: BaseException) -> bool:
+    """True for a Postgres 23505 raised by the one-active-plan index.
+
+    supabase-py raises ``postgrest.APIError`` (``.code`` / ``.message`` /
+    ``.details``) rather than returning an error payload; the stringified form
+    carries the same fields. Both the SQLSTATE and the index name must match,
+    so no other unique violation is mistaken for this invariant.
+    """
+    text = " ".join(
+        str(part)
+        for part in (
+            exc,
+            getattr(exc, "code", ""),
+            getattr(exc, "message", ""),
+            getattr(exc, "details", ""),
+        )
+        if part
+    )
+    return "23505" in text and ONE_ACTIVE_PLAN_INDEX in text
+
+
 def _active_plan(supabase: Any, user_id: str) -> dict[str, Any] | None:
     rows = (
         _safe(
@@ -1465,8 +1511,18 @@ def _persist(
         plan_id = plan["id"]
         prev_version_id = plan.get("current_plan_version_id")
     else:
-        created = safe_required(
-            lambda: (
+        invariant_violation: list[BaseException] = []
+
+        def _insert_active_plan() -> Any:
+            try:
+                return _build_active_plan_insert().execute()
+            except Exception as exc:  # noqa: BLE001 — classified, then re-raised
+                if _is_one_active_plan_violation(exc):
+                    invariant_violation.append(exc)
+                raise
+
+        def _build_active_plan_insert() -> Any:
+            return (
                 supabase.table("study_plans")
                 .insert(
                     {
@@ -1485,10 +1541,20 @@ def _persist(
                         "updated_at": _now_iso(),
                     }
                 )
-                .execute()
-            ),
-            op="study_plans.insert",
-        )
+            )
+
+        created = safe_required(_insert_active_plan, op="study_plans.insert")
+        if invariant_violation:
+            # DATA-PLAN-UNIQ-1. Another active plan exists for this user, so
+            # the "no active plan" this branch acted on was wrong. No retry,
+            # no fallback write, nothing archived to make room.
+            logger.error(
+                "plan creation refused: one-active-plan invariant violated "
+                "user=%s index=%s",
+                user_id,
+                ONE_ACTIVE_PLAN_INDEX,
+            )
+            raise ActivePlanInvariantError(user_id) from invariant_violation[0]
         if created is None:
             return {"generated": False, "reason": "plan_persist_failed"}
         plan_id = created[0]["id"]
@@ -2249,6 +2315,11 @@ def apply_plan(
             "tasks": after_tasks,  # back-compat with /api/study/plan/generate callers
             "generated_at": _now_iso(),
         }
+    except ActivePlanInvariantError:
+        # DATA-PLAN-UNIQ-1: not an ordinary planner failure to fold into an
+        # in-band ``reason`` — the one-active-plan assumption is broken. Already
+        # logged at error with the user id; let it reach the caller by name.
+        raise
     except Exception as exc:  # noqa: BLE001
         logger.exception("apply_plan failed for %s", user_id)
         return {
