@@ -2,6 +2,13 @@ name: migration-numbers
 on:
   pull_request:
     paths: ['app/supabase/migrations/**']
+  # MIG-GUARD-1: a PR run only compares the branch with the main it was
+  # checked against, so a stale-but-green PR can still merge a duplicate
+  # number. Re-check the whole tree on main after every merge that touches
+  # migrations, so main's own CI goes red at once.
+  push:
+    branches: [main]
+    paths: ['app/supabase/migrations/**']
 
 jobs:
   validate:
@@ -9,79 +16,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
-      - name: Validate migration numbering
-        run: |
-          set -euo pipefail
-          BASE=$(git merge-base origin/main HEAD)
-
-          ON_MAIN=$(git ls-tree -r --name-only "$BASE" -- app/supabase/migrations/ \
-            | grep -E '^app/supabase/migrations/[0-9]+_.*\.sql$' \
-            | sed -E 's|.*/([0-9]+)_.*|\1|' | sort -n)
-          MAX_ON_MAIN=$(echo "$ON_MAIN" | tail -1)
-
-          ADDED=$(git diff --name-only --diff-filter=A "$BASE"...HEAD -- 'app/supabase/migrations/*.sql' \
-            | grep -E '^app/supabase/migrations/[0-9]+_.*\.sql$' \
-            | sed -E 's|.*/([0-9]+)_.*|\1|' | sort -n || true)
-          DELETED=$(git diff --name-only --diff-filter=D "$BASE"...HEAD -- 'app/supabase/migrations/*.sql' || true)
-          RENAMED=$(git diff --name-only --diff-filter=R "$BASE"...HEAD -- 'app/supabase/migrations/*.sql' || true)
-
-          if [[ -n "$DELETED" || -n "$RENAMED" ]]; then
-            # Exception: allow renaming a migration whose version number is a
-            # duplicate on main (two files share the same number). The rename
-            # resolves the Supabase schema_migrations unique-key violation; it
-            # is the only valid forward path when a duplicate slips through.
-            ALL_EXEMPT=true
-            for f in $DELETED $RENAMED; do
-              num=$(echo "$f" | sed -E 's|.*/([0-9]+)_.*|\1|')
-              # --name-only with --diff-filter=R emits both the old (source) and
-              # new (destination) path. The destination number won't exist on
-              # main at all — skip it. Only the source number must be a duplicate.
-              if ! echo "$ON_MAIN" | grep -qx "$num"; then
-                continue
-              fi
-              count=$(echo "$ON_MAIN" | grep -cx "$num" || true)
-              if [[ "$count" -lt 2 ]]; then
-                ALL_EXEMPT=false
-                break
-              fi
-            done
-            if [[ "$ALL_EXEMPT" == "false" ]]; then
-              echo "ERROR: applied migrations must not be deleted or renamed."
-              echo "Deleted: $DELETED"
-              echo "Renamed: $RENAMED"
-              echo ""
-              echo "If you need to undo an applied migration, write a NEW forward"
-              echo "migration that reverses the change. Never modify a migration"
-              echo "that exists on main."
-              exit 1
-            fi
-            echo "OK: rename/delete is a duplicate-version hotfix — exempted."
-          fi
-
-          if [[ -z "$ADDED" ]]; then
-            echo "OK: no new migrations in this PR"
-            exit 0
-          fi
-
-          for num in $ADDED; do
-            if echo "$ON_MAIN" | grep -qx "$num"; then
-              echo "ERROR: migration number $num already exists on main"
-              echo "Existing file:"
-              git ls-tree -r --name-only "$BASE" -- app/supabase/migrations/ | grep "/${num}_"
-              exit 1
-            fi
-          done
-
-          # Force base-10: sed preserves leading zeros (001-099 exist), which
-          # bash would otherwise parse as octal (008/009 crash, 017 -> 15).
-          EXPECTED=$((10#$MAX_ON_MAIN + 1))
-          for num in $ADDED; do
-            if (( 10#$num != EXPECTED )); then
-              echo "ERROR: expected migration $EXPECTED, got $num"
-              echo "Migrations must be contiguous starting from $((10#$MAX_ON_MAIN + 1))"
-              exit 1
-            fi
-            EXPECTED=$((EXPECTED + 1))
-          done
-
-          echo "OK: $ADDED contiguous from $((MAX_ON_MAIN + 1))"
+      - name: Validate migration numbering (PR)
+        if: github.event_name == 'pull_request'
+        run: bash scripts/check_migration_numbers.sh pr origin/main
+      - name: Validate migration numbering (main)
+        if: github.event_name == 'push'
+        run: bash scripts/check_migration_numbers.sh tree app/supabase/migrations
