@@ -531,7 +531,14 @@ def test_PIN_no_safe_wrapper_on_the_new_write_paths():
 
 
 def test_PIN_only_the_admin_route_imports_the_importer():
-    importers = set()
+    # The admin route is the only writer path. EI-DATA-3's offline checker
+    # (``python -m ...offline_check``, no database) may import the importer,
+    # but only the pure ``check_evidence(pack, pages)`` — never refresh,
+    # commit or anything that takes a client.
+    readonly_importers = {
+        "exam_intelligence/competition_packs/offline_check.py": {"check_evidence"},
+    }
+    importers: dict[str, set[str]] = {}
     for path in _APP_ROOT.rglob("*.py"):
         src = path.read_text(encoding="utf-8")
         if "competition_packs" not in src:
@@ -541,8 +548,12 @@ def test_PIN_only_the_admin_route_imports_the_importer():
                     node.module == "app.exam_intelligence.competition_packs.importer"
                     or (node.module == "app.exam_intelligence.competition_packs"
                         and any(a.name == "importer" for a in node.names))):
-                importers.add(path.relative_to(_APP_ROOT).as_posix())
-    assert importers == {"api/admin_exam_intel_competition_packs.py"}, importers
+                names = ({a.name for a in node.names}
+                         if node.module.endswith(".importer") else {"importer"})
+                importers.setdefault(path.relative_to(_APP_ROOT).as_posix(), set()).update(names)
+    assert set(importers) == {"api/admin_exam_intel_competition_packs.py", *readonly_importers}, importers
+    for rel, allowed in readonly_importers.items():
+        assert importers[rel] <= allowed, (rel, importers[rel])
 
 
 def test_PIN_commit_refuses_anything_but_ready_before_planning():
