@@ -32,6 +32,7 @@ from app.study_os.pyq_practice import (
     start_pyq_practice,
 )
 from app.study_os.interaction_meta import TEXT_ANSWER_MAX
+from app.study_os.mistake_loop import record_attempt_mistakes
 from app.study_os.mastery_writer import (
     MasteryClassificationNotReady,
     MasteryWriter,
@@ -465,6 +466,13 @@ async def submit(
     return out
 
 
+def _record_mistakes(sb: Any, user_id: str, attempt_id: str) -> None:
+    try:
+        record_attempt_mistakes(sb, user_id, attempt_id)
+    except Exception:  # noqa: BLE001 — the fan-out must never fail a submit
+        logger.exception("mistake fan-out failed attempt=%s user=%s", attempt_id, user_id)
+
+
 async def _submit(attempt_id: str, body: SubmitBody, user: dict) -> dict[str, Any]:
     user_id = user["id"]
     try:
@@ -476,6 +484,9 @@ async def _submit(attempt_id: str, body: SubmitBody, user: dict) -> dict[str, An
         # derivation failure cannot silently suppress the write-back.
         was_submitted = _attempt_status(sb, attempt_id) == "submitted"
         result = submit_attempt(sb, user_id, attempt_id, body.claimed_answered_count)
+        # REV-LOOP-1: wrong answers → mistake book + revision queue. After
+        # scoring, never part of the response, never able to fail the submit.
+        _record_mistakes(sb, user_id, attempt_id)
         # Resolve the per-user effective flag, pinned to any existing mastery job
         # so a global FF or allowlist change between submit and a later
         # analytics_retry cannot produce BOTH a live and a shadow mastery job for

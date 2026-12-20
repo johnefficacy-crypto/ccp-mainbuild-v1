@@ -21,6 +21,8 @@ from app.services.srs import schedule as srs_schedule, DEFAULT_EASE
 router = APIRouter(prefix="/mistakes", tags=["mistakes"])
 
 ROOT_CAUSES = {"concept", "silly", "application", "time_pressure", "misread", "unknown"}
+SOURCE_KINDS = {"manual", "mock", "pyq", "practice"}
+STATUSES = {"open", "reviewing", "mastered", "archived"}
 
 
 def _is_uuid(v: Any) -> bool:
@@ -52,6 +54,8 @@ def _shape(row: dict) -> dict:
         "tags": row.get("tags") or [],
         "status": row.get("status") or "open",
         "review_count": row.get("review_count") or 0,
+        "seen_count": row.get("seen_count") or 1,
+        "last_seen_at": row.get("last_seen_at"),
         "next_review_at": row.get("next_review_at"),
         "mastered_at": row.get("mastered_at"),
         "promoted_card_id": row.get("promoted_card_id"),
@@ -95,6 +99,7 @@ def list_mistakes(
     status: str | None = None,
     subject_id: str | None = None,
     root_cause: str | None = None,
+    source_kind: str | None = None,
     tag: str | None = None,
     due_only: bool = False,
     limit: int = Query(default=200, ge=1, le=1000),
@@ -108,6 +113,8 @@ def list_mistakes(
         q = q.eq("subject_id", subject_id)
     if root_cause and root_cause in ROOT_CAUSES:
         q = q.eq("root_cause", root_cause)
+    if source_kind and source_kind in SOURCE_KINDS:
+        q = q.eq("source_kind", source_kind)
     if tag:
         q = q.contains("tags", [tag])
     if due_only:
@@ -173,6 +180,18 @@ def create_mistake(body: MistakeCreate, user: dict = Depends(get_current_user)) 
         payload["topic_id"] = None
     if payload.get("source_id") and not _is_uuid(payload["source_id"]):
         payload["source_id"] = None
+    if payload.get("source_kind") not in SOURCE_KINDS:
+        raise HTTPException(status_code=400, detail=f"Invalid source_kind; expected one of {sorted(SOURCE_KINDS)}")
+    if payload.get("source_id"):
+        # REV-LOOP-1: one row per (user, source_kind, source_id) — return the
+        # entry that already exists instead of tripping the unique index.
+        existing = (
+            sb.table("mistake_entries").select("*").eq("user_id", user["id"])
+            .eq("source_kind", payload["source_kind"]).eq("source_id", payload["source_id"])
+            .limit(1).execute().data
+        )
+        if existing:
+            return _shape(existing[0])
     row = sb.table("mistake_entries").insert(payload).execute().data
     if not row:
         raise HTTPException(status_code=500, detail="Failed to create mistake")
@@ -186,6 +205,10 @@ def update_mistake(mistake_id: str, body: MistakePatch, user: dict = Depends(get
     patch = {k: v for k, v in body.model_dump(exclude_unset=True).items()}
     if "root_cause" in patch and patch["root_cause"] not in ROOT_CAUSES:
         raise HTTPException(status_code=400, detail="Invalid root_cause")
+    if "status" in patch:
+        if patch["status"] not in STATUSES:
+            raise HTTPException(status_code=400, detail="Invalid status")
+        patch["mastered_at"] = _now_iso() if patch["status"] == "mastered" else None
     sb = get_supabase_admin()
     updated = (
         sb.table("mistake_entries")

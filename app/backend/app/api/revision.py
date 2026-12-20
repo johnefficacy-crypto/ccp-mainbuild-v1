@@ -135,6 +135,16 @@ def create_revision(body: RevisionUpsert, user: dict = Depends(get_current_user)
         payload["subject_id"] = None
     if payload.get("topic_id") and not _is_uuid(payload["topic_id"]):
         payload["topic_id"] = None
+    if payload["source_kind"] == "mistake" and payload.get("source_id"):
+        # REV-LOOP-1: never two scheduled items for one mistake — return the
+        # one already queued instead of tripping the partial unique index.
+        queued = (
+            sb.table("revision_items").select("*").eq("user_id", user["id"])
+            .eq("source_kind", "mistake").eq("source_id", payload["source_id"])
+            .eq("status", "scheduled").limit(1).execute().data
+        )
+        if queued:
+            return _shape(queued[0])
     row = sb.table("revision_items").insert(payload).execute().data
     if not row:
         raise HTTPException(status_code=500, detail="Failed to schedule revision")
