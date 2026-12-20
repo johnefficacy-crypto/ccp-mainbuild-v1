@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import pytest
 
+from tests import _shared_postgres
+
 
 @pytest.fixture(autouse=True)
 def _reset_per_exam_intelligence_cache():
@@ -145,3 +147,49 @@ def subscriptions_off(monkeypatch):
 
     monkeypatch.setattr(get_settings(), "SUBSCRIPTIONS_ENABLED", False)
     yield
+
+
+# --- CI-XDIST-1: parallel runs (pytest -n auto --dist loadgroup) -----------
+#
+# Test modules that reach the CI Postgres service share two databases (ewp_it,
+# snap_lock_it) and apply migrations or reset schemas in them, so two xdist
+# workers must never run them at once. Such a module says so itself:
+#
+#     pytestmark = pytest.mark.shared_postgres
+#
+# and every marked test joins one xdist group; ``--dist loadgroup`` sends a
+# whole group to a single worker, so they run one after another exactly as in
+# a serial run, while every other test is spread across the workers. Without
+# xdist the group is inert.
+#
+# The marker alone decides the grouping. tests/_shared_postgres.py only
+# detects modules that look like they reach the database (a DSN name, psql, a
+# Postgres driver, or a helper imported from such a module); one of those
+# without the marker stops the run here rather than flaking later.
+_SHARED_PG_GROUP = "shared_postgres"
+
+
+def pytest_collection_modifyitems(config, items):
+    unmarked: dict = {}
+    for item in items:
+        if item.get_closest_marker(_shared_postgres.MARKER) is not None:
+            item.add_marker(pytest.mark.xdist_group(_SHARED_PG_GROUP))
+        elif item.path not in unmarked:
+            unmarked[item.path] = _shared_postgres.evidence(item.path)
+    problems = [
+        _shared_postgres.unmarked_message(path, reasons)
+        for path, reasons in unmarked.items() if reasons
+    ]
+    if problems:
+        raise pytest.UsageError("\n".join(["CI-XDIST-1 shared_postgres check failed:", *problems]))
+
+
+@pytest.hookimpl(tryfirst=True)
+def pytest_runtest_setup(item):
+    # Lets the shared _psql helpers see which test is calling them.
+    _shared_postgres.set_current_item(item)
+
+
+@pytest.hookimpl(trylast=True)
+def pytest_runtest_teardown(item):
+    _shared_postgres.set_current_item(None)

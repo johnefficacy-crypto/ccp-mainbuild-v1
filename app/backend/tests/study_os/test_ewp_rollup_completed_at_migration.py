@@ -26,6 +26,8 @@ from pathlib import Path
 
 import pytest
 
+pytestmark = pytest.mark.shared_postgres
+
 _MIG_DIR = Path(__file__).resolve().parents[3] / "supabase" / "migrations"
 _M205 = _MIG_DIR / "205_english_writing_practice_schema.sql"
 _M207 = _MIG_DIR / "207_english_writing_practice_rpcs.sql"

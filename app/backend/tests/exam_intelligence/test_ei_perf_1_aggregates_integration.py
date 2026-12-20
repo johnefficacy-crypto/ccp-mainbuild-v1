@@ -36,10 +36,10 @@ _PSQL = shutil.which("psql")
 _MIGRATIONS = Path(__file__).parents[3] / "supabase" / "migrations"
 _DB = "ei_perf1_it"
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 # Only the columns the functions and the helpers read, with production types.
 _STUB = r"""
