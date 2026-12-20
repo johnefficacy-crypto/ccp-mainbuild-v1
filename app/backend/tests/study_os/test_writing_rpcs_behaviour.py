@@ -30,10 +30,10 @@ _MIG_DIR = Path(__file__).parents[3] / "supabase/migrations"
 _M205 = _MIG_DIR / "205_english_writing_practice_schema.sql"
 _M207 = _MIG_DIR / "207_english_writing_practice_rpcs.sql"
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 _A = "00000000-0000-0000-0000-0000000000aa"   # owner
 _B = "00000000-0000-0000-0000-0000000000bb"   # other user

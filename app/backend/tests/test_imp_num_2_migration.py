@@ -22,6 +22,8 @@ import pytest
 from tests.test_ipl_2_migration import _apply
 from tests.test_sec_fix_1d_migration import _DSN, _PSQL, _db_dsn, _psql
 
+pytestmark = pytest.mark.shared_postgres
+
 _MIG_DIR = pathlib.Path(__file__).resolve().parents[2] / "supabase" / "migrations"
 _PATH = _MIG_DIR / "348_imp_num_2_integer_explanation_verify.sql"
 _PATH_310 = _MIG_DIR / "310_authored_question_explanations.sql"

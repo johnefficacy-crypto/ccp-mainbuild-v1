@@ -31,10 +31,10 @@ _DSN = os.environ.get("EWP_PG_DSN")
 _PSQL = shutil.which("psql")
 _MIG = Path(__file__).parents[3] / "supabase/migrations"
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 _U1 = "00000000-0000-0000-0000-0000000000a1"
 _U2 = "00000000-0000-0000-0000-0000000000a2"

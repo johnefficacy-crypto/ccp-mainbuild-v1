@@ -24,10 +24,10 @@ _PSQL = shutil.which("psql")
 _MIG = Path(__file__).parents[3] / "supabase/migrations"
 _PRIVATE_DB = "ewp_it_sw1_343"
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 _A = "00000000-0000-0000-0000-0000000000aa"
 _PROMPT = "00000000-0000-0000-0000-0000000000d1"

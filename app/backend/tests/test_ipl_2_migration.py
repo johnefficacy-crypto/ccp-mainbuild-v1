@@ -16,6 +16,7 @@ import subprocess
 
 import pytest
 
+from tests._shared_postgres import require_shared_postgres
 from tests.test_sec_fix_1d_migration import (
     _A1,
     _A2,
@@ -31,6 +32,8 @@ from tests.test_sec_fix_1d_migration import (
     _psql,
 )
 from tests.test_sec_fix_1d_migration import _PATH as _PATH_344
+
+pytestmark = pytest.mark.shared_postgres
 
 _MIG_DIR = pathlib.Path(__file__).resolve().parents[2] / "supabase" / "migrations"
 _PATH = _MIG_DIR / "345_ipl_2_check_lock.sql"
@@ -84,6 +87,7 @@ _DB = "ipl_2_345"
 
 
 def _apply(dsn: str, path: pathlib.Path) -> None:
+    require_shared_postgres("tests.test_ipl_2_migration._apply")
     out = subprocess.run(
         [_PSQL, dsn, "-v", "ON_ERROR_STOP=1", "-X", "-q", "-f", str(path)],
         capture_output=True, text=True,

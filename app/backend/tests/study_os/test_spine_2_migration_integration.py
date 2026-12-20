@@ -33,10 +33,10 @@ _MIGRATIONS = Path(__file__).parents[3] / "supabase" / "migrations"
 _DB = "spine2_it"
 _SIG = "public.apply_mock_review_mastery_delta(uuid, uuid, uuid, numeric, text)"
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 _USER = "00000000-0000-0000-0000-00000000a001"
 _TOPIC = "00000000-0000-0000-0000-00000000b001"
