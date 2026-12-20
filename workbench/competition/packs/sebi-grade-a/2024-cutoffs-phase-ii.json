@@ -1,0 +1,378 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2024
+  },
+  "source": {
+    "pdf_sha256": "493a8af018c3c888813e336ad30350c841afe6c4c7b6ebe71274f7184f37113a",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Officer Grade A 2024 – results of Phase II: minimum aggregate marks (TWS out of 100) of shortlisted candidates",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2024-cutoff-notice-phase2.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2024-cutoff-notice-phase2.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "research",
+      "name": "Research Stream"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language Stream"
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "name": "Engineering (Electrical) Stream"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2024",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 62.5,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 64.5,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 63.83,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 62.5,
+          "max_marks": 100
+        },
+        "pwbd_4": {
+          "marks": 67.0,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 66.5,
+          "max_marks": 100
+        },
+        "pwbd_1": {
+          "marks": 54.0,
+          "max_marks": 100
+        },
+        "pwbd_3": {
+          "marks": 57.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 62.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 62.5 64.5 63.83 62.5 67 66.5 54 57"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 64.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 62.5 64.5 63.83 62.5 67 66.5 54 57"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 63.83,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 62.5 64.5 63.83 62.5 67 66.5 54 57"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 62.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 62.5 64.5 63.83 62.5 67 66.5 54 57"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_4",
+          "claim_value": 67.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 62.5 64.5 63.83 62.5 67 66.5 54 57"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 66.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 62.5 64.5 63.83 62.5 67 66.5 54 57"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 54.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 62.5 64.5 63.83 62.5 67 66.5 54 57"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 57.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 62.5 64.5 63.83 62.5 67 66.5 54 57"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2024",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 65.5,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 68.5,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 67.84,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 71.33,
+          "max_marks": 100
+        },
+        "pwbd_2": {
+          "marks": 58.17,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 65.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "by shortlisted candidates 65.5 - 68.5 67.84 71.33 58.17"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 68.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "by shortlisted candidates 65.5 - 68.5 67.84 71.33 58.17"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 67.84,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "by shortlisted candidates 65.5 - 68.5 67.84 71.33 58.17"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 71.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "by shortlisted candidates 65.5 - 68.5 67.84 71.33 58.17"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 58.17,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "by shortlisted candidates 65.5 - 68.5 67.84 71.33 58.17"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2024",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 79.67,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 63.0,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 81.0,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 82.0,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 83.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 79.67,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 79.67 63 81 82 83 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 63.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 79.67 63 81 82 83 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 81.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 79.67 63 81 82 83 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 82.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 79.67 63 81 82 83 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 83.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 79.67 63 81 82 83 - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2024",
+      "stream_key": "research",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 53.67,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 56.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 53.67,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 53.67 - - - 56 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 56.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 53.67 - - - 56 -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2024",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 52.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 52.0,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "shortlisted candidates - - - - 52"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2024",
+      "stream_key": "electrical-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "st": {
+          "marks": 51.84,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 57.17,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 51.84,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "shortlisted candidates - 51.84 - - 57.17 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 57.17,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "shortlisted candidates - 51.84 - - 57.17 -"
+        }
+      ]
+    }
+  ]
+}

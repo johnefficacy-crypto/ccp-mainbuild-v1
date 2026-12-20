@@ -1,0 +1,88 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "47a1eef5b175cbbf3c423d5a9cf061de5ffbf0b3fc8031025dab102256584918",
+    "document_kind": "vacancy_notice",
+    "title": "SSC CGL 2025 – final vacancies (as on 06.03.2026)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2025-vacancy-notice.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2025-vacancy-notice.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 15125,
+      "vacancy_by_category": {
+        "general": 6459,
+        "sc": 2223,
+        "st": 1134,
+        "obc": 3834,
+        "ews": 1475,
+        "esm": 354
+      },
+      "breakdown_complete": true,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 15125,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "6459 2223 1134 3834 1475 15125 354 162 155 154 148TOTAL"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 6459,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "6459 2223 1134 3834 1475 15125 354 162 155 154 148TOTAL"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 2223,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "6459 2223 1134 3834 1475 15125 354 162 155 154 148TOTAL"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1134,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "6459 2223 1134 3834 1475 15125 354 162 155 154 148TOTAL"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 3834,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "6459 2223 1134 3834 1475 15125 354 162 155 154 148TOTAL"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 1475,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "6459 2223 1134 3834 1475 15125 354 162 155 154 148TOTAL"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "esm",
+          "claim_value": 354,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "6459 2223 1134 3834 1475 15125 354 162 155 154 148TOTAL"
+        }
+      ]
+    }
+  ]
+}

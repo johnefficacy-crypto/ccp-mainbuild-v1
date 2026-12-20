@@ -1,0 +1,272 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2021
+  },
+  "source": {
+    "pdf_sha256": "1360974153f12a7bf98a1674d3298bbfcfca61d1d7c43e6a7eca29b99931e14c",
+    "document_kind": "cutoff_notice",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2021 – notice: cut-offs for Phase I, Phase II and final selection",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2021-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2021-cutoff-notice.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "actuarial",
+      "name": "Actuarial"
+    },
+    {
+      "stream_key": "finance-accounts",
+      "name": "Finance and Accounts"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language (Rajbhasha)"
+    },
+    {
+      "stream_key": "research-economics",
+      "name": "Research (Economics)"
+    },
+    {
+      "stream_key": "research-statistics",
+      "name": "Research (Statistics)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2021",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 66.9,
+          "max_marks": 100
+        },
+        "sc": {
+          "marks": 56.77,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 58.35,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 64.05,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 61.63,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 66.9,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "General UR/Gen 66.90"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 56.77,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "SC 56.77"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 58.35,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ST 58.35"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 64.05,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "OBC 64.05"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 61.63,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "EWS 61.63"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2021",
+      "stream_key": "actuarial",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 58.05,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 58.05,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Actuarial UR/Gen 58.05"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2021",
+      "stream_key": "finance-accounts",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 69.01,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 77.26,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 69.01,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Finance and Accounts OBC 69.01"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 77.26,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "UR/Gen 77.26"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2021",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 59.32,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 59.45,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 59.32,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Information Technology OBC 59.32"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 59.45,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "UR/Gen 59.45"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2021",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 61.95,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 61.95,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Official Language (Rajbhasha) UR/Gen 61.95"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2021",
+      "stream_key": "research-economics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 65.72,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 65.72,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Economics) UR/Gen 65.72"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2021",
+      "stream_key": "research-statistics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 71.54,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 71.54,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Statistics) UR/Gen 71.54"
+        }
+      ]
+    }
+  ]
+}

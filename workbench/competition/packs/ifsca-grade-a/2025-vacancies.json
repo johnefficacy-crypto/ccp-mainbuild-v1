@@ -1,0 +1,85 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ifsca-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "9e4ae43d94292a94640c53432832af862e89dfeb3e8fa408a17e6db675847a72",
+    "document_kind": "cutoff_notice",
+    "title": "IFSCA Officer Grade A (Assistant Manager) 2025 – declaration of cut-off marks for Phase II and final selection",
+    "manifest_path": "workbench/competition/sources/ifsca-grade-a/2025-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/ifsca-grade-a/2025-cutoff-notice.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 19,
+      "vacancy_by_category": {
+        "general": 7,
+        "obc": 5,
+        "ews": 2,
+        "sc": 3,
+        "st": 2
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "cutoffs_status": "not_published",
+      "cutoffs_status_note": "IFSCA's 2025 cut-off notice covers Phase II and final selection only; no Phase I cut-off table was published.",
+      "cutoffs_not_published_phases": [
+        "ifsca-grade-a-phase-1-2025"
+      ],
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 19,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total 7 5 2 3 2 19"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 7,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total 7 5 2 3 2 19"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 5,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total 7 5 2 3 2 19"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total 7 5 2 3 2 19"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total 7 5 2 3 2 19"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Unreserved OBC (NCL) EWS SC ST Total 7 5 2 3 2 19"
+        }
+      ]
+    }
+  ]
+}

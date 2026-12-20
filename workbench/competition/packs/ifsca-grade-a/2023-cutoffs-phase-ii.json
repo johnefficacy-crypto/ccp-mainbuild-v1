@@ -1,0 +1,87 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ifsca-grade-a",
+  "cycle": {
+    "year": 2023
+  },
+  "source": {
+    "pdf_sha256": "9b97a28b6f8e860ba532e83786bbd7960b7cde6a9165381e2ba994dbfd737665",
+    "document_kind": "cutoff_notice",
+    "title": "IFSCA Officer Grade A (Assistant Manager) 2023 – IBPS cut-off marks for shortlisting to interview",
+    "manifest_path": "workbench/competition/sources/ifsca-grade-a/2023-cutoff-notice-phase2.manifest.json",
+    "text_path": "workbench/competition/sources/ifsca-grade-a/2023-cutoff-notice-phase2.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "ifsca-grade-a-phase-2-2023",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 54.67
+        },
+        "st": {
+          "marks": 54.67
+        },
+        "obc": {
+          "marks": 59.33
+        },
+        "ews": {
+          "marks": 59.67
+        },
+        "general": {
+          "marks": 59.67
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 54.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC(NCL) EWS UR 54.67 54.67 59.33 59.67 59.67"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 54.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC(NCL) EWS UR 54.67 54.67 59.33 59.67 59.67"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 59.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC(NCL) EWS UR 54.67 54.67 59.33 59.67 59.67"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 59.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC(NCL) EWS UR 54.67 54.67 59.33 59.67 59.67"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 59.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SC ST OBC(NCL) EWS UR 54.67 54.67 59.33 59.67 59.67"
+        }
+      ]
+    }
+  ]
+}

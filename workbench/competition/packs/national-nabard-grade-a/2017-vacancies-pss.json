@@ -1,0 +1,77 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2017
+  },
+  "source": {
+    "pdf_sha256": "aadb5dfab73cd53862ba58de2380e7a00bc0da857b42712a1f8763da45981338",
+    "document_kind": "notification",
+    "title": "NABARD Assistant Manager Grade A (P&SS) 2017 – advertisement: number of vacancies",
+    "manifest_path": "workbench/competition/sources/national-nabard-grade-a/2017-notification-pss.manifest.json",
+    "text_path": "workbench/competition/sources/national-nabard-grade-a/2017-notification-pss.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "protocol-security",
+      "name": "Assistant Manager (Protocol & Security Service)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "protocol-security",
+      "score_basis": "raw",
+      "vacancy_total": 9,
+      "vacancy_by_category": {
+        "sc": 1,
+        "st": 1,
+        "obc": 2,
+        "general": 5
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 9,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 01 02 05 09"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 01 02 05 09"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 01 02 05 09"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 01 02 05 09"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 01 02 05 09"
+        }
+      ]
+    }
+  ]
+}

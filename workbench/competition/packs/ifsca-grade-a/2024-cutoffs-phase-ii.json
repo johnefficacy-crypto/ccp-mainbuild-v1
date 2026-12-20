@@ -1,0 +1,154 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ifsca-grade-a",
+  "cycle": {
+    "year": 2024
+  },
+  "source": {
+    "pdf_sha256": "d0efa1fb9c0b5aa179a5be2f9053612371763090f9d2c7cb0f0e9ba6c2272ca5",
+    "document_kind": "cutoff_notice",
+    "title": "IFSCA Officer Grade A (Assistant Manager) 2024 – declaration of cut-off marks of Phase II and final selection",
+    "manifest_path": "workbench/competition/sources/ifsca-grade-a/2024-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/ifsca-grade-a/2024-cutoff-notice.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "ifsca-grade-a-phase-2-2024",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 60.34,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 57.66,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 68.0,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 62.33,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 69.66,
+          "max_marks": 100
+        },
+        "pwbd_2": {
+          "marks": 43.0,
+          "max_marks": 100
+        },
+        "pwbd_3": {
+          "marks": 61.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 60.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(GENERAL STREAM) 60.34 57.66 68.00 62.33 69.66 43.00* 61.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 57.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(GENERAL STREAM) 60.34 57.66 68.00 62.33 69.66 43.00* 61.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 68.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(GENERAL STREAM) 60.34 57.66 68.00 62.33 69.66 43.00* 61.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 62.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(GENERAL STREAM) 60.34 57.66 68.00 62.33 69.66 43.00* 61.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 69.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(GENERAL STREAM) 60.34 57.66 68.00 62.33 69.66 43.00* 61.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 43.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(GENERAL STREAM) 60.34 57.66 68.00 62.33 69.66 43.00* 61.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 61.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(GENERAL STREAM) 60.34 57.66 68.00 62.33 69.66 43.00* 61.00 - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "ifsca-grade-a-phase-2-2024",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "ews": {
+          "marks": 75.67,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 75.67,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 75.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(LEGAL STREAM) % % % 75.67$ 75.67 @ ^ - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 75.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(LEGAL STREAM) % % % 75.67$ 75.67 @ ^ - -"
+        }
+      ]
+    }
+  ]
+}

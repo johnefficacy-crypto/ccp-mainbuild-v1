@@ -1,0 +1,386 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "59eaa90e3b8f84c48601738fde638c50ee5d4fbcb78f65cd2e9d559a6503f8c9",
+    "document_kind": "cutoff_notice",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2025 – notice: cut-offs for Phase I, Phase II and final selection",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2025-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2025-cutoff-notice.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal"
+    },
+    {
+      "stream_key": "finance-accounts",
+      "name": "Finance and Accounts"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language (Rajbhasha)"
+    },
+    {
+      "stream_key": "research-statistics",
+      "name": "Research (Statistics)"
+    },
+    {
+      "stream_key": "actuarial",
+      "name": "Actuarial"
+    },
+    {
+      "stream_key": "research-economics",
+      "name": "Research (Economics)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-2-2025",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 63.0,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 49.0,
+            "Paper 2": 60.5
+          }
+        },
+        "sc": {
+          "marks": 58.67,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 47.0,
+            "Paper 2": 57.0
+          }
+        },
+        "st": {
+          "marks": 55.33,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 48.0,
+            "Paper 2": 54.5
+          }
+        },
+        "obc": {
+          "marks": 60.0,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 45.0,
+            "Paper 2": 60.0
+          }
+        },
+        "ews": {
+          "marks": 52.67,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 49.0,
+            "Paper 2": 50.0
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 63.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General UR/Gen 49.00 60.50 63.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 58.67,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC 47.00 57.00 58.67"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 55.33,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ST 48.00 54.50 55.33"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 60.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "OBC 45.00 60.00 60.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 52.67,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "EWS 49.00 50.00 52.67"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-2-2025",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 71.33,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 50.0,
+            "Paper 2": 77.5
+          }
+        },
+        "obc": {
+          "marks": 61.67,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 47.0,
+            "Paper 2": 61.5
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 71.33,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Legal UR/Gen 50.00 77.50 71.33"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 61.67,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "OBC 47.00 61.50 61.67"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-2-2025",
+      "stream_key": "finance-accounts",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 53.33,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 50.0,
+            "Paper 2": 49.5
+          }
+        },
+        "sc": {
+          "marks": 41.67,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 48.0,
+            "Paper 2": 37.0
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 53.33,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Finance & Accounts UR/Gen 50.00 49.50 53.33"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 41.67,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC 48.00 37.00 41.67"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-2-2025",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 73.33,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 51.0,
+            "Paper 2": 78.5
+          }
+        },
+        "sc": {
+          "marks": 59.0,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 45.0,
+            "Paper 2": 62.5
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 73.33,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Information Technology UR/Gen 51.00 78.50 73.33"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 59.0,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "SC 45.00 62.50 59.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-2-2025",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 54.0,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 51.0,
+            "Paper 2": 53.5
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 54.0,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Official Language (Rajbhasha) UR/Gen 51.00 53.50 54"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-2-2025",
+      "stream_key": "research-statistics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 56.67,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 49.0,
+            "Paper 2": 57.5
+          }
+        },
+        "st": {
+          "marks": 32.67,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 49.0,
+            "Paper 2": 18.5
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 56.67,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Statistics) UR/Gen 49.00 57.50 56.67"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 32.67,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ST 49.00 18.50 32.67"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-2-2025",
+      "stream_key": "actuarial",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 21.33,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 29.0,
+            "Paper 2": 17.5
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 21.33,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Actuary UR/Gen 29.00 17.50 21.33"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-phase-2-2025",
+      "stream_key": "research-economics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 57.33,
+          "max_marks": 100,
+          "sections": {
+            "Paper 1": 47.0,
+            "Paper 2": 56.0
+          }
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 57.33,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Economics) OBC 47.00 56.00 57.33"
+        }
+      ]
+    }
+  ]
+}

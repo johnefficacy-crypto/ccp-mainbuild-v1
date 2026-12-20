@@ -1,0 +1,174 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "299ecfaa051738dc200cd5cbba2298a179fd3fbe236f73c08e0d596ce6eb68a1",
+    "document_kind": "final_result",
+    "title": "SEBI Grade A 2018 – number of candidates selected stream-wise",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2018-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2018-final-result.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "civil-engineering",
+      "name": "Engineering Stream - Civil"
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "name": "Engineering Stream - Electrical"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 49,
+        "obc": 23,
+        "sc": 11,
+        "st": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 49,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "49 23 11 1 -"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 23,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "49 23 11 1 -"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 11,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "49 23 11 1 -"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "49 23 11 1 -"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 2
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 - - - -"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 4
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 4,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "4 - - - -"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "civil-engineering",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 3,
+        "obc": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "3 1 - - -"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "3 1 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "electrical-engineering",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 - - - -"
+        }
+      ]
+    }
+  ]
+}

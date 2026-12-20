@@ -1,0 +1,446 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "7d45de0fce4a8c0b35aa0625e8cbda1478fdd217557436303647fa971984a3f5",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Officer Grade A 2025 – minimum marks secured by the last selected candidate, category-wise",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2025-cutoff-notice-final.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2025-cutoff-notice-final.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "research",
+      "name": "Research Stream"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language Stream"
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "name": "Engineering (Electrical) Stream"
+    },
+    {
+      "stream_key": "civil-engineering",
+      "name": "Engineering (Civil) Stream"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2025",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 70.286
+        },
+        "obc": {
+          "marks": 66.325
+        },
+        "ews": {
+          "marks": 65.031
+        },
+        "sc": {
+          "marks": 64.945
+        },
+        "st": {
+          "marks": 62.281
+        },
+        "pwbd_1": {
+          "marks": 68.225
+        },
+        "pwbd_4": {
+          "marks": 52.781
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 70.286,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "70.286 66.325 65.031 64.945 62.281 68.225 52.781"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 66.325,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "70.286 66.325 65.031 64.945 62.281 68.225 52.781"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 65.031,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "70.286 66.325 65.031 64.945 62.281 68.225 52.781"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 64.945,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "70.286 66.325 65.031 64.945 62.281 68.225 52.781"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 62.281,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "70.286 66.325 65.031 64.945 62.281 68.225 52.781"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 68.225,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "70.286 66.325 65.031 64.945 62.281 68.225 52.781"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_4",
+          "claim_value": 52.781,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "70.286 66.325 65.031 64.945 62.281 68.225 52.781"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2025",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 75.7
+        },
+        "obc": {
+          "marks": 74.256
+        },
+        "ews": {
+          "marks": 71.325
+        },
+        "sc": {
+          "marks": 69.47
+        },
+        "st": {
+          "marks": 68.189
+        },
+        "pwbd_2": {
+          "marks": 62.381
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 75.7,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "75.700 74.256 71.325 69.470 68.189 62.381"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 74.256,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "75.700 74.256 71.325 69.470 68.189 62.381"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 71.325,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "75.700 74.256 71.325 69.470 68.189 62.381"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 69.47,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "75.700 74.256 71.325 69.470 68.189 62.381"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 68.189,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "75.700 74.256 71.325 69.470 68.189 62.381"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 62.381,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "75.700 74.256 71.325 69.470 68.189 62.381"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2025",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 79.57
+        },
+        "obc": {
+          "marks": 74.986
+        },
+        "ews": {
+          "marks": 73.75
+        },
+        "sc": {
+          "marks": 74.439
+        },
+        "st": {
+          "marks": 73.025
+        },
+        "pwbd_3": {
+          "marks": 59.814
+        },
+        "pwbd_1": {
+          "marks": 60.839
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 79.57,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "79.570 74.986 73.750 74.439 73.025 59.814 60.839 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 74.986,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "79.570 74.986 73.750 74.439 73.025 59.814 60.839 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 73.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "79.570 74.986 73.750 74.439 73.025 59.814 60.839 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 74.439,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "79.570 74.986 73.750 74.439 73.025 59.814 60.839 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 73.025,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "79.570 74.986 73.750 74.439 73.025 59.814 60.839 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 59.814,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "79.570 74.986 73.750 74.439 73.025 59.814 60.839 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 60.839,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "79.570 74.986 73.750 74.439 73.025 59.814 60.839 -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2025",
+      "stream_key": "research",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 59.731
+        },
+        "obc": {
+          "marks": 60.181
+        },
+        "sc": {
+          "marks": 59.92
+        },
+        "pwbd_1": {
+          "marks": 56.881
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 59.731,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "59.731 60.181 - 59.920 - - - 56.881"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 60.181,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "59.731 60.181 - 59.920 - - - 56.881"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 59.92,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "59.731 60.181 - 59.920 - - - 56.881"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 56.881,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "59.731 60.181 - 59.920 - - - 56.881"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2025",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 68.4
+        },
+        "st": {
+          "marks": 67.831
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 68.4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "68.400 - - - 67.831 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 67.831,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "68.400 - - - 67.831 -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2025",
+      "stream_key": "electrical-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 68.97
+        },
+        "st": {
+          "marks": 64.72
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 68.97,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "68.970 - - - 64.720 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 64.72,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "68.970 - - - 64.720 -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2025",
+      "stream_key": "civil-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 65.4
+        },
+        "obc": {
+          "marks": 64.92
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 65.4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "65.400 64.920 - - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 64.92,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "65.400 64.920 - - - -"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2021
+  },
+  "source": {
+    "pdf_sha256": "a81e541efe79f8f267824efddfbf25e05b468a65aac0cf272b03c2459d480d09",
+    "document_kind": "final_result",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2021 – final result: list of candidates selected",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2021-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2021-final-result.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "actuarial",
+      "name": "Actuarial"
+    },
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "finance-accounts",
+      "name": "Finance and Accounts"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology"
+    },
+    {
+      "stream_key": "research-economics",
+      "name": "Research (Economics)"
+    },
+    {
+      "stream_key": "research-statistics",
+      "name": "Research (Statistics)"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language (Rajbhasha)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "actuarial",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 2
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Actuarial Stream (Vacancy Distribution: 02-UR/GEN)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1,
+        "sc": 1,
+        "st": 1,
+        "obc": 1,
+        "ews": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Stream (Vacancy Distribution: 01-UR/GEN, 01-SC, 01-ST, 01-OBC, 01-EWS)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Stream (Vacancy Distribution: 01-UR/GEN, 01-SC, 01-ST, 01-OBC, 01-EWS)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Stream (Vacancy Distribution: 01-UR/GEN, 01-SC, 01-ST, 01-OBC, 01-EWS)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Stream (Vacancy Distribution: 01-UR/GEN, 01-SC, 01-ST, 01-OBC, 01-EWS)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Stream (Vacancy Distribution: 01-UR/GEN, 01-SC, 01-ST, 01-OBC, 01-EWS)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "finance-accounts",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1,
+        "obc": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance and Accounts Stream (Vacancy Distribution: 01-UR/GEN, 01-OBC)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance and Accounts Stream (Vacancy Distribution: 01-UR/GEN, 01-OBC)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1,
+        "obc": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology Stream (Vacancy Distribution: 01-UR/GEN, 01-OBC)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology Stream (Vacancy Distribution: 01-UR/GEN, 01-OBC)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "research-economics",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Research (Economics) Stream (Vacancy Distribution: 01-UR/GEN)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "research-statistics",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Research (Statistics) Stream (Vacancy Distribution: 01-UR/GEN)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Official Language (Rajbhasha) Stream (Vacancy Distribution: 01-UR/GEN)"
+        }
+      ]
+    }
+  ]
+}

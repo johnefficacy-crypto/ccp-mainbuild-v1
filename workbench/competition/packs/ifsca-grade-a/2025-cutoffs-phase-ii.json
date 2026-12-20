@@ -1,0 +1,192 @@
+{
+  "pack_version": 1,
+  "exam_slug": "ifsca-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "9e4ae43d94292a94640c53432832af862e89dfeb3e8fa408a17e6db675847a72",
+    "document_kind": "cutoff_notice",
+    "title": "IFSCA Officer Grade A (Assistant Manager) 2025 – declaration of cut-off marks for Phase II and final selection",
+    "manifest_path": "workbench/competition/sources/ifsca-grade-a/2025-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/ifsca-grade-a/2025-cutoff-notice.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "ifsca-grade-a-phase-2-2025",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 70.67,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 71.34,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 74.5,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 72,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 77.33,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 70.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(General Stream) 70.67 71.34 74.50 72 77.33 @"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 71.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(General Stream) 70.67 71.34 74.50 72 77.33 @"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 74.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(General Stream) 70.67 71.34 74.50 72 77.33 @"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 72,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(General Stream) 70.67 71.34 74.50 72 77.33 @"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 77.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(General Stream) 70.67 71.34 74.50 72 77.33 @"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "ifsca-grade-a-phase-2-2025",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 66.33,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 76,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 76.33,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 66.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(Legal Stream) 66.33 - 76 - 76.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 76,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(Legal Stream) 66.33 - 76 - 76.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 76.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(Legal Stream) 66.33 - 76 - 76.33 -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "ifsca-grade-a-phase-2-2025",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "st": {
+          "marks": 40.34,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 59,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 65.33,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 40.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(IT Stream) - 40.34 59 - 65.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 59,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(IT Stream) - 40.34 59 - 65.33 -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 65.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "(IT Stream) - 40.34 59 - 65.33 -"
+        }
+      ]
+    }
+  ]
+}

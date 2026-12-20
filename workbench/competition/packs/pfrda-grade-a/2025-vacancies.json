@@ -1,0 +1,418 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "fa51e39c4103d541b8ed06b97662582aa15ef98d42075fbf5ab6d3b3becbbb40",
+    "document_kind": "notification",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2025 – advertisement: number of posts",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2025-notification.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2025-notification.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "finance-accounts",
+      "name": "Finance and Accounts"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology"
+    },
+    {
+      "stream_key": "research-economics",
+      "name": "Research (Economics)"
+    },
+    {
+      "stream_key": "research-statistics",
+      "name": "Research (Statistics)"
+    },
+    {
+      "stream_key": "actuarial",
+      "name": "Actuarial"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language (Rajbhasha)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "vacancy_total": 28,
+      "vacancy_by_category": {
+        "sc": 4,
+        "st": 2,
+        "obc": 8,
+        "ews": 4,
+        "general": 10
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 28,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 8 4 10 28 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 8 4 10 28 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 8 4 10 28 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 8,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 8 4 10 28 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 8 4 10 28 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 10,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "General 4 2 8 4 10 28 1*"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "finance-accounts",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "sc": 1,
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Accounts 1 - - - 1 2 - Graduation"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Accounts 1 - - - 1 2 - Graduation"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Accounts 1 - - - 1 2 - Graduation"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "sc": 1,
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Learning (ML)) 1 - - - 1 2 - Bachelor’s Degree in Engineering"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Learning (ML)) 1 - - - 1 2 - Bachelor’s Degree in Engineering"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Learning (ML)) 1 - - - 1 2 - Bachelor’s Degree in Engineering"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "research-economics",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Economics) - - 1 - - 1 -"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Economics) - - 1 - - 1 -"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "research-statistics",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "st": 1,
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Statistics) - 1 - - 1 2 -"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Statistics) - 1 - - 1 2 -"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Statistics) - 1 - - 1 2 -"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "actuarial",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "obc": 1,
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Actuary - - 1 - 1 2 - Graduation"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Actuary - - 1 - 1 2 - Graduation"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Actuary - - 1 - 1 2 - Graduation"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "obc": 1,
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Legal - - 1 - 1 2 - Bachelor’s Degree in Law"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Legal - - 1 - 1 2 - Bachelor’s Degree in Law"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Legal - - 1 - 1 2 - Bachelor’s Degree in Law"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "(Rajbhasha) - - - - 1 1 - Master's Degree in Hindi"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "(Rajbhasha) - - - - 1 1 - Master's Degree in Hindi"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 40,
+      "vacancy_by_category": {
+        "sc": 6,
+        "st": 3,
+        "obc": 11,
+        "ews": 4,
+        "general": 16
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 40,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 6 3 11 4 16 40 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 6,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 6 3 11 4 16 40 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 6 3 11 4 16 40 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 11,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 6 3 11 4 16 40 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 4,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 6 3 11 4 16 40 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 16,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Total 6 3 11 4 16 40 1*"
+        }
+      ]
+    }
+  ]
+}

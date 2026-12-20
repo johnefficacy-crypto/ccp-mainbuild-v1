@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle_year": 2025,
+  "official_url": null,
+  "pdf_filename": "national-ssc-combined-graduate-level-cgl_2025_vacancy_notice.pdf",
+  "pdf_sha256": "47a1eef5b175cbbf3c423d5a9cf061de5ffbf0b3fc8031025dab102256584918",
+  "page_count": 4,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2025-vacancy-notice.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

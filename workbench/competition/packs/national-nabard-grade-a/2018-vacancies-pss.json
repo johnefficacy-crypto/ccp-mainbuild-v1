@@ -1,0 +1,68 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "34755d94fb658905719abbc736ba3c9df0dea02eeb616e150e294783ea0c8dd4",
+    "document_kind": "notification",
+    "title": "NABARD Assistant Manager Grade A (P&SS) 2018 – advertisement: number of vacancies",
+    "manifest_path": "workbench/competition/sources/national-nabard-grade-a/2018-notification-pss.manifest.json",
+    "text_path": "workbench/competition/sources/national-nabard-grade-a/2018-notification-pss.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "protocol-security",
+      "name": "Assistant Manager (Protocol & Security Service)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "protocol-security",
+      "score_basis": "raw",
+      "vacancy_total": 7,
+      "vacancy_by_category": {
+        "sc": 1,
+        "obc": 3,
+        "general": 3
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 7,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 - 03 03 07"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 - 03 03 07"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 - 03 03 07"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Assistant Manager (P&SS) 01 - 03 03 07"
+        }
+      ]
+    }
+  ]
+}

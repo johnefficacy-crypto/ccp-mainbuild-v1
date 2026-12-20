@@ -1,0 +1,12 @@
+{
+  "exam_slug": "pfrda-grade-a",
+  "cycle_year": 2021,
+  "official_url": null,
+  "pdf_filename": "pfrda-grade-a_2021_cutoff_notice.pdf",
+  "pdf_sha256": "1360974153f12a7bf98a1674d3298bbfcfca61d1d7c43e6a7eca29b99931e14c",
+  "page_count": 3,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/pfrda-grade-a/2021-cutoff-notice.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

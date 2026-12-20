@@ -1,0 +1,71 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2016
+  },
+  "source": {
+    "pdf_sha256": "2902a3791ba127a2455969ef28a945620ccc178549526f7ea82ad5c3327e5cca",
+    "document_kind": "final_result",
+    "title": "Civil Services Examination, 2016 – final result (vacancies reported by Government)",
+    "manifest_path": "workbench/competition/sources/upsc-cse/2016-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/upsc-cse/2016-final-result.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 1209,
+      "vacancy_by_category": {
+        "general": 610,
+        "obc": 347,
+        "sc": 163,
+        "st": 89
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1209,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 610 347 163 89 1209*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 610,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 610 347 163 89 1209*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 347,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 610 347 163 89 1209*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 163,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 610 347 163 89 1209*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 89,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 610 347 163 89 1209*"
+        }
+      ]
+    }
+  ]
+}

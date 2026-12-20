@@ -1,0 +1,127 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2016
+  },
+  "source": {
+    "pdf_sha256": "9de62304fa8396a7d5c3bb3def8b497ac257f2039d14df1d76cf7078423cbb63",
+    "document_kind": "notification",
+    "title": "NABARD Assistant Manager Grade A (Rajbhasha) and (Protocol & Security) 2016 – advertisement: posts advertised",
+    "manifest_path": "workbench/competition/sources/national-nabard-grade-a/2016-notification-rajbhasha-pss.manifest.json",
+    "text_path": "workbench/competition/sources/national-nabard-grade-a/2016-notification-rajbhasha-pss.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "rajbhasha",
+      "name": "Assistant Manager (Rajbhasha)"
+    },
+    {
+      "stream_key": "protocol-security",
+      "name": "Assistant Manager (Protocol & Security Service)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rajbhasha",
+      "score_basis": "raw",
+      "vacancy_total": 8,
+      "vacancy_by_category": {
+        "sc": 1,
+        "st": 1,
+        "obc": 2,
+        "general": 4
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 8,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Managers (Rajbhasha) in Grad e ‘ A’ 01 01 02 04 08"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Managers (Rajbhasha) in Grad e ‘ A’ 01 01 02 04 08"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Managers (Rajbhasha) in Grad e ‘ A’ 01 01 02 04 08"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Managers (Rajbhasha) in Grad e ‘ A’ 01 01 02 04 08"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Managers (Rajbhasha) in Grad e ‘ A’ 01 01 02 04 08"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "protocol-security",
+      "score_basis": "raw",
+      "vacancy_total": 6,
+      "vacancy_by_category": {
+        "sc": 1,
+        "obc": 2,
+        "general": 3
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 6,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Manager (Protocol and Security) in Grad e ‘ A’ 01 -- 02 03 06"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Manager (Protocol and Security) in Grad e ‘ A’ 01 -- 02 03 06"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Manager (Protocol and Security) in Grad e ‘ A’ 01 -- 02 03 06"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Assistant Manager (Protocol and Security) in Grad e ‘ A’ 01 -- 02 03 06"
+        }
+      ]
+    }
+  ]
+}
