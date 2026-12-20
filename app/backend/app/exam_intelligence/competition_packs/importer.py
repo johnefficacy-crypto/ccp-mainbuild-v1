@@ -130,6 +130,14 @@ def _active_codes(sb) -> set[str]:
     return set(_active_category_codes(sb))
 
 
+def _category_scope(sb, exam_id: str) -> tuple[dict[str, str], str | None]:
+    """CAT-STATE-1: the state-scoped codes and the exam's organization state,
+    handed to the linter the same way as the active codes."""
+    from app.api.admin_exam_intel_cms import _category_state_scopes, _exam_org_state
+
+    return dict(_category_state_scopes(sb) or {}), _exam_org_state(sb, exam_id)
+
+
 # ── resolution ──────────────────────────────────────────────────────────────
 
 def _resolve_exam_and_cycle(sb, pack: Pack) -> tuple[dict[str, Any], dict[str, Any]]:
@@ -234,8 +242,10 @@ def stage(
             server_text_bytes = on_disk.server_text
         manifest_bytes = manifest_bytes if manifest_bytes is not None else on_disk.manifest
         text_bytes = text_bytes if text_bytes is not None else on_disk.text
+    category_states, exam_org_state = _category_scope(sb, exam_id)
     lint = lint_pack(raw, sources=SourceFiles(manifest_bytes, text_bytes, server_text_bytes),
                      category_codes=_active_codes(sb),
+                     category_states=category_states, exam_org_state=exam_org_state,
                      phase_slugs={p["phase_slug"] for p in _cycle_phases(sb, exam_id, cycle_id)
                                   if p.get("phase_slug")})
     if not lint["ok"]:

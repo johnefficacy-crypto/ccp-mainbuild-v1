@@ -183,10 +183,36 @@ def _empty_summary() -> dict[str, Any]:
         "competition_series": [],
         "cutoff_series": {},
         "vacancy_series": {"total": [], "by_category": {}},
+        "category_labels": {},
         "pyq_papers": [],
         "difficulty_heatmap": copy.deepcopy(_EMPTY_HEATMAP),
         "pattern": None,
         "verified_only": True,
+    }
+
+
+def category_labels(supabase: Any, codes: set[str]) -> dict[str, dict[str, Any]] | None:
+    """CAT-STATE-1 (CS-e): ``{code: {label, axis}}`` from
+    ``reservation_categories`` for the category codes the series carry. None
+    when the read fails (the section then counts as failed, so the summary is
+    not cached and the page falls back to its local labels)."""
+    if not codes:
+        return {}
+    try:
+        rows = (
+            supabase.table("reservation_categories")
+            .select("code, label, category_axis")
+            .in_("code", sorted(codes))
+            .execute()
+            .data
+        ) or []
+    except Exception:  # noqa: BLE001
+        logger.exception("reservation_categories label read failed")
+        return None
+    return {
+        r["code"]: {"label": r.get("label"), "axis": r.get("category_axis")}
+        for r in rows
+        if r.get("code") in codes and r.get("label")
     }
 
 
@@ -245,13 +271,21 @@ def exam_intelligence_summary(
     competition = _timed("competition", lambda: competition_series(supabase, exam_id))
     cutoffs = cutoff_series(competition)
     vacancies = vacancy_series(competition)
+    series_codes = {*cutoffs, *((vacancies or {}).get("by_category") or {})}
+    # Counted inside the competition section: the labels belong to its series.
+    t_labels = time.perf_counter()
+    labels = category_labels(supabase, series_codes)
+    timings["competition"] = timings.get("competition", 0.0) + (time.perf_counter() - t_labels) * 1000.0
     pyq_papers = _timed("papers", lambda: verified_pyq_papers_agg(supabase, exam_id))
     heatmap = _timed("heatmap", lambda: difficulty_heatmap_agg(supabase, exam_id))
     # Exam pattern (EI-UI-1). Deliberately NOT part of `available`: that flag
     # means "verified PYQ / coverage / competition intelligence exists".
     pattern = _timed("pattern", lambda: exam_pattern(supabase, exam_id))
 
-    failed = coverage_rows is None or pyq_counts is None or pyq_papers is None or heatmap is None
+    failed = (
+        coverage_rows is None or pyq_counts is None or pyq_papers is None or heatmap is None
+        or labels is None
+    )
     available = (
         bool(coverage_rows)
         or any((pyq_counts or {}).values())
@@ -271,6 +305,7 @@ def exam_intelligence_summary(
         "competition_series": competition,
         "cutoff_series": cutoffs,
         "vacancy_series": vacancies,
+        "category_labels": labels or {},
         "pyq_papers": pyq_papers or [],
         "difficulty_heatmap": heatmap if heatmap is not None else copy.deepcopy(_EMPTY_HEATMAP),
         "pattern": pattern,

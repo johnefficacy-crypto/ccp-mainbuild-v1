@@ -45,6 +45,22 @@ Never put synthetic packs here.
 Category codes are `reservation_categories.code` (`general`, `ews`, `obc`, `sc`,
 `st`, `pwbd_1`…, `esm`).
 
+State-scoped codes (CAT-STATE-1, migration 354) are valid only on an exam whose
+conducting organization's `organizations.state` equals the code's state; an exam
+whose organization has no state (SSC, UPSC, ...) cannot use them. National codes
+stay valid on every exam. The server lint (stage) and the CMS refuse a wrong-state
+code with a 422; offline lint does not check the state, and the database trigger
+`trg_ecm_check_state_category_scope` refuses it at commit.
+
+| state | codes |
+|---|---|
+| Bihar | `br_ebc` (EBC) |
+| Rajasthan | `rj_mbc` (MBC) |
+| Tamil Nadu | `tn_bcm` (BC Muslim), `tn_mbc_dc` (MBC/DC) |
+| Haryana | `hr_bca` (BC-A), `hr_bcb` (BC-B) |
+| West Bengal | `wb_obc_a` (OBC-A), `wb_obc_b` (OBC-B) |
+| Karnataka | `ka_c1` (Category-1), `ka_2a`, `ka_2b`, `ka_3a`, `ka_3b` (Category 2A/2B/3A/3B) |
+
 ## Evidence rules
 
 - **Total coverage.** Exactly one evidence entry per populated value:
