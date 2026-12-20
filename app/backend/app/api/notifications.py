@@ -62,14 +62,15 @@ def my_alerts(
         rec = it.get("recruitment") or {}
         title = it.get("title") or f"Next action: {(it.get('alert_type') or 'update').replace('_', ' ')}"
         body = it.get("body") or "Review your latest recommendation update."
-        slug_or_id = rec.get("slug") if isinstance(rec, dict) else None
         shaped.append({
             **it,
             "type": it.get("alert_type"),
             "title": title,
             "body": body,
             "priority": it.get("priority"),
-            "recruitment_link": f"/app/exams/{slug_or_id or it.get('recruitment_id')}" if it.get("recruitment_id") else None,
+            # The recruitment detail route resolves the DB id (ALERT-1); the old
+            # /app/exams/<slug> link matched no route and rendered a 404.
+            "recruitment_link": f"/app/eligibility/recruitments/{it['recruitment_id']}" if it.get("recruitment_id") else None,
             "created_at": it.get("sent_at"),
             "read": bool(it.get("is_read")),
             "organization": (rec.get("organization") or {}).get("name") if isinstance(rec, dict) else None,
