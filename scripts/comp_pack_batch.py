@@ -18,6 +18,13 @@ Drives the same API as ``scripts/comp_pack.ps1`` over a directory of packs:
            Category → value mapping table per metric; flags rows where two
            categories share a value. Written to <dir>/../reports/<batch>_mapping.md.
            No network.
+  validate --packs <dir> [--packs <dir> ...] --pdf-root <dir>
+           Offline server check (EI-DATA-3): for each pack, find its PDF by
+           sha256 under --pdf-root, then run
+           ``app.exam_intelligence.competition_packs.offline_check`` — the
+           repo linter plus the server's own evidence check against pages the
+           server's extraction code pulls from that PDF. Every pack is checked;
+           exit 1 if any fails. No network, no database.
 
 Environment (run / publish): COMP_PACK_ADMIN_TOKEN (exam_intelligence.review
 admin token; never printed) and COMP_PACK_API_URL (default http://localhost:8000).
@@ -184,6 +191,24 @@ def run_linter(pack_path: Path, repo_root: Path) -> dict[str, Any]:
         report = json.loads(proc.stdout)
     except ValueError:
         report = {"ok": False, "errors": [{"code": "linter_crashed", "path": "",
+                                           "message": (proc.stderr or proc.stdout).strip()[-2000:]}]}
+    if proc.returncode != 0:
+        report["ok"] = False
+    return report
+
+
+def run_offline_check(pack_path: Path, pdf_path: Path, repo_root: Path) -> dict[str, Any]:
+    """``python -m app.exam_intelligence.competition_packs.offline_check``: the
+    linter plus the server evidence check on the server's extraction of
+    ``pdf_path`` (both imported from the backend, not reimplemented)."""
+    cmd = [sys.executable, "-m", "app.exam_intelligence.competition_packs.offline_check",
+           str(pack_path.resolve()), "--pdf", str(pdf_path.resolve()), "--repo-root", str(repo_root)]
+    proc = subprocess.run(cmd, cwd=str(repo_root / "app" / "backend"), capture_output=True,
+                          text=True, encoding="utf-8", check=False)
+    try:
+        report = json.loads(proc.stdout)
+    except ValueError:
+        report = {"ok": False, "errors": [{"code": "offline_check_crashed", "path": "",
                                            "message": (proc.stderr or proc.stdout).strip()[-2000:]}]}
     if proc.returncode != 0:
         report["ok"] = False
@@ -482,6 +507,38 @@ def report(packs_dir: Path, batch: str | None = None, out=print) -> tuple[int, P
     return 0, target
 
 
+# ── validate (offline) ──────────────────────────────────────────────────────
+
+def validate(packs_dirs: list[Path], pdf_root: Path, *, repo_root: Path = REPO_ROOT,
+             checker: Callable[..., dict[str, Any]] = run_offline_check, out=print) -> int:
+    """Check every pack of every directory; never stops early. 0 when all pass."""
+    index = PdfIndex(pdf_root)
+    paths = [p for d in packs_dirs for p in list_packs(d)]
+    if not paths:
+        raise UsageError("no *.json packs in " + ", ".join(str(d) for d in packs_dirs))
+    failed = 0
+    for path in paths:
+        label = f"{path.parent.name}/{path.name}"
+        try:
+            pack = read_pack(path)
+            pdf = index.find(str((pack.get("source") or {}).get("pdf_sha256") or ""))
+        except BatchError as exc:
+            failed += 1
+            out(f"FAIL {label}: {exc}")
+            continue
+        report = checker(path, pdf, repo_root)
+        evidence = (report.get("summary") or {}).get("evidence")
+        if report.get("ok"):
+            out(f"ok   {label}: {evidence} evidence entries on {pdf.name}")
+            continue
+        failed += 1
+        out(f"FAIL {label} ({pdf.name}):")
+        for issue in report.get("errors") or []:
+            out(f"  [{issue.get('code')}] {issue.get('path')}: {issue.get('message')}")
+    out(f"{len(paths)} pack(s) checked, {failed} failed.")
+    return 1 if failed else 0
+
+
 # ── CLI ─────────────────────────────────────────────────────────────────────
 
 def _api_from_env() -> Api:
@@ -505,11 +562,17 @@ def main(argv: list[str] | None = None) -> int:
     p_rep = sub.add_parser("report", help="category mapping table with duplicate flags (no network)")
     p_rep.add_argument("--packs", type=Path, required=True)
     p_rep.add_argument("--batch", default=None, help="report name (default: the packs directory name)")
+    p_val = sub.add_parser("validate", help="offline server check of every pack against its PDF (no network)")
+    p_val.add_argument("--packs", type=Path, action="append", required=True,
+                       help="pack directory (repeat for several)")
+    p_val.add_argument("--pdf-root", type=Path, required=True)
     args = parser.parse_args(argv)
 
     try:
         if args.command == "report":
             return report(args.packs, args.batch)[0]
+        if args.command == "validate":
+            return validate(args.packs, args.pdf_root)
         api = _api_from_env()
         if args.command == "run":
             return Runner(api, args.state).run(args.packs, args.pdf_root)

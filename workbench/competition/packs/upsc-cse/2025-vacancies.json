@@ -1,0 +1,71 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2025
+  },
+  "source": {
+    "pdf_sha256": "dcf6dcea428efee344472af3c8d0cb5622c4b07638dabcc586c3f2ec19fe6910",
+    "document_kind": "notification",
+    "title": "Civil Services Examination, 2025 – notification (vacancies advertised)",
+    "manifest_path": "workbench/competition/sources/upsc-cse/2025-notification.manifest.json",
+    "text_path": "workbench/competition/sources/upsc-cse/2025-notification.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 979,
+      "vacancy_by_category": {
+        "pwbd_1": 12,
+        "pwbd_2": 7,
+        "pwbd_3": 10,
+        "pwbd_5": 9
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 979,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "The number of vacancies to be filled through the examination is expected to be approximately 979"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 12,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "i.e. 12 Vacancies for candidates of (a) blindness and low vision;"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 7,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "7 Vacancies for (b) deaf and hard of hearing;"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 10,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "10 Vacancies for (c) locomotor disability including cerebral palsy, leprosy cured, dwarfism, acid attack victims and muscular dystrophy;"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_5",
+          "claim_value": 9,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "and 9 Vacancies for (e) multiple disabilities from amongst persons under clauses (a) to (c) including deaf-blindness."
+        }
+      ]
+    }
+  ]
+}

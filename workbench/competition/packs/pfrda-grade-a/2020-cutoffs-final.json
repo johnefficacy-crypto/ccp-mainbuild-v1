@@ -1,0 +1,90 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2020
+  },
+  "source": {
+    "pdf_sha256": "44d7e5430a818afda392485b1fe98813c2c6d3eb7fee21151cb9198e52f8c9da",
+    "document_kind": "cutoff_notice",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2020 – General & Legal stream: cut-offs for online examination and last selected candidate",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2020-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2020-cutoff-notice.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2020",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 203.14
+        },
+        "pwbd_2": {
+          "marks": 165.13
+        },
+        "general": {
+          "marks": 210.19
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 203.14,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "OBC PwBD (Deaf & Hard of Hearing) Unreserved (SC, ST, EWS, UR, PwBD [OC, VI & ID/ MD]) 203.14 165.13 210.19"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 165.13,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "OBC PwBD (Deaf & Hard of Hearing) Unreserved (SC, ST, EWS, UR, PwBD [OC, VI & ID/ MD]) 203.14 165.13 210.19"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 210.19,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "OBC PwBD (Deaf & Hard of Hearing) Unreserved (SC, ST, EWS, UR, PwBD [OC, VI & ID/ MD]) 203.14 165.13 210.19"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2020",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 269.73
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 269.73,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UNRESERVED (SC, ST, OBC, EWS, UR & PwBD) 269.73"
+        }
+      ]
+    }
+  ]
+}

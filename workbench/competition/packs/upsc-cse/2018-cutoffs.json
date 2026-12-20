@@ -1,0 +1,332 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "676c1a53756f8fdfd7df7f64a0e1175c69f68e3ab2c70fc9c8596e07664d8df0",
+    "document_kind": "marks_notice",
+    "title": "Civil Services Examination, 2018 – recommendation details and cut-off marks (category wise)",
+    "manifest_path": "workbench/competition/sources/upsc-cse/2018-marks-notice.manifest.json",
+    "text_path": "workbench/competition/sources/upsc-cse/2018-marks-notice.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "prelims",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 98.0,
+          "max_marks": 200
+        },
+        "obc": {
+          "marks": 96.66,
+          "max_marks": 200
+        },
+        "sc": {
+          "marks": 84.0,
+          "max_marks": 200
+        },
+        "st": {
+          "marks": 83.34,
+          "max_marks": 200
+        },
+        "pwbd_1": {
+          "marks": 73.34,
+          "max_marks": 200
+        },
+        "pwbd_2": {
+          "marks": 53.34,
+          "max_marks": 200
+        },
+        "pwbd_3": {
+          "marks": 40.0,
+          "max_marks": 200
+        },
+        "pwbd_5": {
+          "marks": 45.34,
+          "max_marks": 200
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 98.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1. General 414 28 386 333 98.00 774 982"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 96.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2. OBC 209 05 204 204 96.66 732 938"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 84.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "3. SC 128 02 126 126 84.00 719 912"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 83.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "4. ST 61 01 60 60 83.34 719 912"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 73.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "a. PwBD‐1 11 11 (10 Gen, 01 OBC) Nil ‐ 73.34 711 899"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 53.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "b. PwBD‐2 12 12 (09 Gen, 02 OBC, 01 ST) Nil ‐ 53.34 696 908"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 40.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "c. PwBD‐3 11 11 (08 Gen, 02 OBC, 01 SC) Nil ‐ 40.00 520 754"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_5",
+          "claim_value": 45.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "d. PwBD‐5 02 02 (01 Gen, 01 SC) Nil ‐ 45.34 460 718"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "mains",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 774,
+          "max_marks": 1750
+        },
+        "obc": {
+          "marks": 732,
+          "max_marks": 1750
+        },
+        "sc": {
+          "marks": 719,
+          "max_marks": 1750
+        },
+        "st": {
+          "marks": 719,
+          "max_marks": 1750
+        },
+        "pwbd_1": {
+          "marks": 711,
+          "max_marks": 1750
+        },
+        "pwbd_2": {
+          "marks": 696,
+          "max_marks": 1750
+        },
+        "pwbd_3": {
+          "marks": 520,
+          "max_marks": 1750
+        },
+        "pwbd_5": {
+          "marks": 460,
+          "max_marks": 1750
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 774,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1. General 414 28 386 333 98.00 774 982"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 732,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2. OBC 209 05 204 204 96.66 732 938"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 719,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "3. SC 128 02 126 126 84.00 719 912"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 719,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "4. ST 61 01 60 60 83.34 719 912"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 711,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "a. PwBD‐1 11 11 (10 Gen, 01 OBC) Nil ‐ 73.34 711 899"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 696,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "b. PwBD‐2 12 12 (09 Gen, 02 OBC, 01 ST) Nil ‐ 53.34 696 908"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 520,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "c. PwBD‐3 11 11 (08 Gen, 02 OBC, 01 SC) Nil ‐ 40.00 520 754"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_5",
+          "claim_value": 460,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "d. PwBD‐5 02 02 (01 Gen, 01 SC) Nil ‐ 45.34 460 718"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "personality-test",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 982,
+          "max_marks": 2025
+        },
+        "obc": {
+          "marks": 938,
+          "max_marks": 2025
+        },
+        "sc": {
+          "marks": 912,
+          "max_marks": 2025
+        },
+        "st": {
+          "marks": 912,
+          "max_marks": 2025
+        },
+        "pwbd_1": {
+          "marks": 899,
+          "max_marks": 2025
+        },
+        "pwbd_2": {
+          "marks": 908,
+          "max_marks": 2025
+        },
+        "pwbd_3": {
+          "marks": 754,
+          "max_marks": 2025
+        },
+        "pwbd_5": {
+          "marks": 718,
+          "max_marks": 2025
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 982,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1. General 414 28 386 333 98.00 774 982"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 938,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2. OBC 209 05 204 204 96.66 732 938"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 912,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "3. SC 128 02 126 126 84.00 719 912"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 912,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "4. ST 61 01 60 60 83.34 719 912"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 899,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "a. PwBD‐1 11 11 (10 Gen, 01 OBC) Nil ‐ 73.34 711 899"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 908,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "b. PwBD‐2 12 12 (09 Gen, 02 OBC, 01 ST) Nil ‐ 53.34 696 908"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 754,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "c. PwBD‐3 11 11 (08 Gen, 02 OBC, 01 SC) Nil ‐ 40.00 520 754"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_5",
+          "claim_value": 718,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "d. PwBD‐5 02 02 (01 Gen, 01 SC) Nil ‐ 45.34 460 718"
+        }
+      ]
+    }
+  ]
+}

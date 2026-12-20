@@ -1,0 +1,319 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2022
+  },
+  "source": {
+    "pdf_sha256": "8c5b078af207397f0db87870b8a863e988677b9d9b7a44612ce1b67cfd04e6fa",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Grade A recruitment exercise 2022 – minimum marks secured by the last selected candidate, stream-wise and category-wise",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2022-cutoff-notice-final.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2022-cutoff-notice-final.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "research",
+      "name": "Research Stream"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language Stream"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2022",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 64.82
+        },
+        "obc": {
+          "marks": 57.58
+        },
+        "ews": {
+          "marks": 59.0
+        },
+        "sc": {
+          "marks": 57.32
+        },
+        "st": {
+          "marks": 55.87
+        },
+        "pwbd_1": {
+          "marks": 58.75
+        },
+        "pwbd_2": {
+          "marks": 58.85
+        },
+        "pwbd_3": {
+          "marks": 60.58
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 64.82,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "64.82 57.58 59.00 57.32 55.87 58.75 58.85 60.58 54.60"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 57.58,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "64.82 57.58 59.00 57.32 55.87 58.75 58.85 60.58 54.60"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 59.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "64.82 57.58 59.00 57.32 55.87 58.75 58.85 60.58 54.60"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 57.32,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "64.82 57.58 59.00 57.32 55.87 58.75 58.85 60.58 54.60"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 55.87,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "64.82 57.58 59.00 57.32 55.87 58.75 58.85 60.58 54.60"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 58.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "64.82 57.58 59.00 57.32 55.87 58.75 58.85 60.58 54.60"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 58.85,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "64.82 57.58 59.00 57.32 55.87 58.75 58.85 60.58 54.60"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 60.58,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "64.82 57.58 59.00 57.32 55.87 58.75 58.85 60.58 54.60"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2022",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 69.08
+        },
+        "obc": {
+          "marks": 63.82
+        },
+        "ews": {
+          "marks": 63.64
+        },
+        "sc": {
+          "marks": 65.22
+        },
+        "st": {
+          "marks": 58.64
+        },
+        "pwbd_1": {
+          "marks": 57.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 69.08,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.08 63.82 63.64 65.22 58.64 57.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 63.82,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.08 63.82 63.64 65.22 58.64 57.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 63.64,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.08 63.82 63.64 65.22 58.64 57.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 65.22,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.08 63.82 63.64 65.22 58.64 57.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 58.64,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.08 63.82 63.64 65.22 58.64 57.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 57.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "69.08 63.82 63.64 65.22 58.64 57.25"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2022",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 55.78
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 55.78,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "55.78 No candidate qualified"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2022",
+      "stream_key": "research",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 71.24
+        },
+        "obc": {
+          "marks": 68.39
+        },
+        "sc": {
+          "marks": 66.39
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 71.24,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "71.24 68.39 No vacancy 66.39 No vacancy"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 68.39,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "71.24 68.39 No vacancy 66.39 No vacancy"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 66.39,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "71.24 68.39 No vacancy 66.39 No vacancy"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-interview-2022",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 78.03
+        },
+        "obc": {
+          "marks": 77.8
+        },
+        "pwbd_2": {
+          "marks": 72.72
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 78.03,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "78.03 77.80 No vacancy 72.72"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 77.8,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "78.03 77.80 No vacancy 72.72"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 72.72,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "78.03 77.80 No vacancy 72.72"
+        }
+      ]
+    }
+  ]
+}

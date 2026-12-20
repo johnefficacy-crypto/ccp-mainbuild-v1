@@ -1,0 +1,107 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "818cb051f8d32df26e64d86d77c668eb62dd58bb729eb4a84869bf2ba038cf10",
+    "document_kind": "final_result",
+    "title": "Civil Services Examination, 2018 – final result (vacancies reported by Government)",
+    "manifest_path": "workbench/competition/sources/upsc-cse/2018-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/upsc-cse/2018-final-result.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 812,
+      "vacancy_by_category": {
+        "general": 414,
+        "obc": 209,
+        "sc": 128,
+        "st": 61,
+        "pwbd_1": 11,
+        "pwbd_2": 12,
+        "pwbd_3": 11,
+        "pwbd_5": 2
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 812,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 414 209 128 61 812*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 414,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 414 209 128 61 812*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 209,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 414 209 128 61 812*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 128,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 414 209 128 61 812*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 61,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Total 414 209 128 61 812*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 11,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "* includes 36 PwBD vacancies (11 PwBD-1, 12 PwBD-2, 11 PwBD-3 & 02 PwBD-5)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 12,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "* includes 36 PwBD vacancies (11 PwBD-1, 12 PwBD-2, 11 PwBD-3 & 02 PwBD-5)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 11,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "* includes 36 PwBD vacancies (11 PwBD-1, 12 PwBD-2, 11 PwBD-3 & 02 PwBD-5)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_5",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "* includes 36 PwBD vacancies (11 PwBD-1, 12 PwBD-2, 11 PwBD-3 & 02 PwBD-5)"
+        }
+      ]
+    }
+  ]
+}

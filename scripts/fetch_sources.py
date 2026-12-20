@@ -19,11 +19,18 @@ Each row's url is downloaded to <root>/<exam_slug>/results/<file_name>:
     web.archive.org, but only on a /web/<timestamp>[id_]/ URL whose embedded
     original is official (rewritten to id_ again);
   * the response must be Content-Type application/pdf AND start with %PDF-;
-  * an existing file with the same bytes is kept ("exists"); with different
-    bytes the download goes to <file_name>.conflict and is reported. An earlier
-    conflict download is never replaced: different bytes go to the next free
-    <file_name>.conflict.<n>; bytes already kept in a conflict file are reused;
-  * one request at a time, browser User-Agent, 3 retries with backoff.
+  * a row whose target file already exists is not requested at all: it is
+    reported "exists" with the local file's size and sha256 (EI-DATA-3). With
+    --refetch the row is downloaded again and compared: the same bytes are kept
+    ("exists"); different bytes go to <file_name>.conflict and are reported. An
+    earlier conflict download is never replaced: different bytes go to the next
+    free <file_name>.conflict.<n>; bytes already kept in a conflict file are reused;
+  * one request at a time, browser User-Agent, 3 attempts. A retryable failure
+    (network error, HTTP 5xx, 429) waits with exponential backoff (2 s, 4 s; 15 s,
+    30 s for web.archive.org); a 429/503 Retry-After (seconds or HTTP date) is
+    honoured when longer, capped at 300 s;
+  * consecutive requests to web.archive.org are spaced at least 5 s apart
+    (EI-DATA-3: the archive rate-limits bursts).
 
 Writes <list.csv>.result.csv: the input columns (original_url filled with url
 for a direct row) + fetched_url (the URL that served the bytes), status, bytes,
@@ -33,6 +40,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import email.utils
 import hashlib
 import re
 import sys
@@ -50,6 +58,9 @@ USER_AGENT = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 RETRIES = 3
 BACKOFF_SECONDS = 2.0
+ARCHIVE_BACKOFF_SECONDS = 15.0
+ARCHIVE_DELAY_SECONDS = 5.0
+MAX_RETRY_AFTER_SECONDS = 300.0
 MAX_REDIRECTS = 10
 TIMEOUT = 120
 _SAFE_PART = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,199}$")
@@ -64,10 +75,47 @@ _WAYBACK = re.compile(r"^https?://web\.archive\.org/web/(\d{1,14})(id_)?/(https?
 class FetchError(Exception):
     """This row is refused or failed; the message goes into the result CSV."""
 
-    def __init__(self, status: str, detail: str):
+    def __init__(self, status: str, detail: str, retry_after: float | None = None):
         super().__init__(detail)
         self.status = status
         self.detail = detail
+        self.retry_after = retry_after
+
+
+class ArchivePacer:
+    """Spaces consecutive web.archive.org requests ``ARCHIVE_DELAY_SECONDS``
+    apart; requests to any other host pass straight through."""
+
+    def __init__(self, sleep: Callable[[float], None] = time.sleep,
+                 clock: Callable[[], float] = time.monotonic, delay: float = ARCHIVE_DELAY_SECONDS):
+        self.sleep, self.clock, self.delay = sleep, clock, delay
+        self._last: float | None = None
+
+    def before(self, url: str) -> None:
+        if not is_wayback(url):
+            return
+        if self._last is not None:
+            wait = self.delay - (self.clock() - self._last)
+            if wait > 0:
+                self.sleep(wait)
+        self._last = self.clock()
+
+
+def parse_retry_after(value: str | None, now: Callable[[], float] = time.time) -> float | None:
+    """Seconds to wait from a Retry-After header (delta-seconds or HTTP date);
+    None when absent or unparseable."""
+    value = (value or "").strip()
+    if not value:
+        return None
+    if value.isdigit():
+        return float(value)
+    try:
+        when = email.utils.parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        return None
+    if when is None or when.tzinfo is None:
+        return None
+    return max(0.0, when.timestamp() - now())
 
 
 def load_allowlist(path: Path) -> list[str]:
@@ -156,28 +204,42 @@ def resolve_row(row: dict[str, str], allowlist: list[str]) -> tuple[str, str, bo
     return url, url, False
 
 
+def retry_delay(attempt: int, archive: bool, retry_after: float | None) -> float:
+    """Wait before attempt ``attempt + 1``: exponential backoff, or the server's
+    Retry-After when that is longer, never more than ``MAX_RETRY_AFTER_SECONDS``."""
+    base = ARCHIVE_BACKOFF_SECONDS if archive else BACKOFF_SECONDS
+    delay = base * (2 ** (attempt - 1))
+    if retry_after is not None:
+        delay = max(delay, retry_after)
+    return min(delay, MAX_RETRY_AFTER_SECONDS)
+
+
 def download(session, url: str, allowlist: list[str], *, archive: bool = False,
-             sleep: Callable[[float], None] = time.sleep) -> tuple[bytes, str]:
+             sleep: Callable[[float], None] = time.sleep,
+             pacer: ArchivePacer | None = None) -> tuple[bytes, str]:
     """GET with manual redirects (each hop checked) and retries.
     Returns the bytes and the URL that served them."""
     last: FetchError | None = None
     for attempt in range(1, RETRIES + 1):
         try:
-            return _download_once(session, url, allowlist, archive)
+            return _download_once(session, url, allowlist, archive, pacer)
         except FetchError as exc:
             if exc.status != "http_error":
                 raise
             last = exc
         if attempt < RETRIES:
-            sleep(BACKOFF_SECONDS * (2 ** (attempt - 1)))
+            sleep(retry_delay(attempt, archive, last.retry_after))
     assert last is not None
     raise last
 
 
-def _download_once(session, url: str, allowlist: list[str], archive: bool) -> tuple[bytes, str]:
+def _download_once(session, url: str, allowlist: list[str], archive: bool,
+                   pacer: ArchivePacer | None = None) -> tuple[bytes, str]:
     current = url
     for _ in range(MAX_REDIRECTS + 1):
         current = _hop(current, allowlist, archive)
+        if pacer is not None:
+            pacer.before(current)
         try:
             resp = session.get(current, headers={"User-Agent": USER_AGENT, "Accept": "application/pdf,*/*"},
                                timeout=TIMEOUT, allow_redirects=False)
@@ -190,7 +252,13 @@ def _download_once(session, url: str, allowlist: list[str], archive: bool) -> tu
             current = urljoin(current, location)
             continue
         if resp.status_code >= 500 or resp.status_code == 429:
-            raise FetchError("http_error", f"HTTP {resp.status_code}")
+            retry_after = None
+            if resp.status_code in (429, 503):
+                retry_after = parse_retry_after(resp.headers.get("Retry-After"))
+            detail = f"HTTP {resp.status_code}"
+            if retry_after is not None:
+                detail += f" (Retry-After {retry_after:g} s)"
+            raise FetchError("http_error", detail, retry_after)
         if resp.status_code >= 400:
             raise FetchError("http_refused", f"HTTP {resp.status_code}")
         content_type = (resp.headers.get("Content-Type") or "").split(";", 1)[0].strip().lower()
@@ -220,14 +288,20 @@ def _keep_conflict(target: Path, data: bytes, sha: str) -> Path:
 
 
 def fetch_row(session, row: dict[str, str], root: Path, allowlist: list[str], *,
-              sleep: Callable[[float], None] = time.sleep) -> dict[str, str]:
+              sleep: Callable[[float], None] = time.sleep, refetch: bool = False,
+              pacer: ArchivePacer | None = None) -> dict[str, str]:
     result = {c: row.get(c) or "" for c in COLUMNS}
     result["fetched_url"] = ""
     try:
         target = _target(root, row)
         fetch_url, original, archive = resolve_row(row, allowlist)
         result["original_url"] = original
-        data, served_by = download(session, fetch_url, allowlist, archive=archive, sleep=sleep)
+        if target.exists() and not refetch:
+            local = target.read_bytes()
+            return {**result, "status": "exists", "bytes": str(len(local)),
+                    "sha256": hashlib.sha256(local).hexdigest(),
+                    "detail": f"{target} already present; not requested"}
+        data, served_by = download(session, fetch_url, allowlist, archive=archive, sleep=sleep, pacer=pacer)
     except FetchError as exc:
         return {**result, "status": exc.status, "bytes": "", "sha256": "", "detail": exc.detail}
     sha = hashlib.sha256(data).hexdigest()
@@ -246,7 +320,8 @@ def fetch_row(session, row: dict[str, str], root: Path, allowlist: list[str], *,
 
 
 def run(csv_path: Path, root: Path, allowlist_path: Path, session=None, *,
-        sleep: Callable[[float], None] = time.sleep, out=print) -> int:
+        sleep: Callable[[float], None] = time.sleep, out=print, refetch: bool = False,
+        clock: Callable[[], float] = time.monotonic) -> int:
     if session is None:
         import requests
 
@@ -260,8 +335,9 @@ def run(csv_path: Path, root: Path, allowlist_path: Path, session=None, *,
             return 2
         rows = list(reader)
     results = []
+    pacer = ArchivePacer(sleep=sleep, clock=clock)
     for row in rows:
-        res = fetch_row(session, row, root, allowlist, sleep=sleep)
+        res = fetch_row(session, row, root, allowlist, sleep=sleep, refetch=refetch, pacer=pacer)
         results.append(res)
         out(f"{res['status']:<12} {res['exam_slug']}/{res['file_name']}  {res['detail']}")
     result_path = csv_path.with_name(csv_path.name + ".result.csv")
@@ -279,11 +355,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("csv", type=Path)
     parser.add_argument("--root", type=Path, required=True)
     parser.add_argument("--allowlist", type=Path, default=DEFAULT_ALLOWLIST)
+    parser.add_argument("--refetch", action="store_true",
+                        help="download rows whose file already exists and compare the bytes")
     args = parser.parse_args(argv)
     if not args.csv.is_file():
         print(f"error: CSV not found: {args.csv}", file=sys.stderr)
         return 2
-    return run(args.csv, args.root, args.allowlist)
+    return run(args.csv, args.root, args.allowlist, refetch=args.refetch)
 
 
 if __name__ == "__main__":

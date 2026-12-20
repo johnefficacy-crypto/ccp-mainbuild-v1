@@ -1,19 +1,16 @@
 import { useCallback, useState } from "react";
 import { api } from "../../../lib/api";
 
-// NOTES-3-FIX data-layer mutation for the topic page's "Practice this topic".
-// One start per practice kind, each through the endpoint its own launcher
-// already uses:
-//   topic_mock → POST /api/study/mocks/generated/start (GeneratedMockLauncher)
-//   pyq_topic  → POST /api/study/mocks/practice/start  (PyqExplorerSection)
-// `none` never starts anything. Resolves { ok, attemptId } — never navigates.
+// Data-layer mutation for the topic page's "Practice this topic"
+// (NOTES-3-FIX, TOPIC-ROUTE-1). The page offers interactive topic practice only:
+//   pyq_topic → POST /api/study/mocks/practice/start (PyqExplorerSection's launcher)
+// `none` never starts anything. A generated topic mock starts from the Mocks
+// page, never from here. Resolves { ok, attemptId } — never navigates.
 export const START_PATHS = Object.freeze({
-  topic_mock: "/api/study/mocks/generated/start",
   pyq_topic: "/api/study/mocks/practice/start",
 });
 
 export function practiceBody(practice) {
-  if (practice?.kind === "topic_mock") return practice.start || null;
   if (practice?.kind === "pyq_topic") return practice.launch || null;
   return null;
 }

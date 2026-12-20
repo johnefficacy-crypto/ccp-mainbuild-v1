@@ -1,0 +1,79 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2017
+  },
+  "source": {
+    "pdf_sha256": "e2ff5c9883def96b87e2b0a1a55e6d6fff4eb06964713e32d7f48070c8da6e64",
+    "document_kind": "final_result",
+    "title": "SSC CGL 2017 – final result (category-wise vacancies)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2017-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2017-final-result.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 8121,
+      "vacancy_by_category": {
+        "general": 4144,
+        "obc": 1999,
+        "sc": 1322,
+        "st": 656,
+        "esm": 349
+      },
+      "breakdown_complete": true,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 8121,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH Vacancies 4144# 1999 1322 656 8121 349 127 96 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 4144,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH Vacancies 4144# 1999 1322 656 8121 349 127 96 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1999,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH Vacancies 4144# 1999 1322 656 8121 349 127 96 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1322,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH Vacancies 4144# 1999 1322 656 8121 349 127 96 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 656,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH Vacancies 4144# 1999 1322 656 8121 349 127 96 25"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "esm",
+          "claim_value": 349,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH Vacancies 4144# 1999 1322 656 8121 349 127 96 25"
+        }
+      ]
+    }
+  ]
+}

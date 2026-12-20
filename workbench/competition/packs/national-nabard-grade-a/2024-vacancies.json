@@ -1,0 +1,864 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2024
+  },
+  "source": {
+    "pdf_sha256": "0165c78eff328e10b5d046f73cb75bd438e893d260c6a31dc87eb4a7df31e680",
+    "document_kind": "notification",
+    "title": "NABARD Grade A (RDBS/Rajbhasha) 2024 – advertisement: vacancies and reservation",
+    "manifest_path": "workbench/competition/sources/national-nabard-grade-a/2024-notification.manifest.json",
+    "text_path": "workbench/competition/sources/national-nabard-grade-a/2024-notification.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "rdbs-general",
+      "name": "Assistant Manager (RDBS) – General"
+    },
+    {
+      "stream_key": "rdbs-chartered-accountant",
+      "name": "Assistant Manager (RDBS) – Chartered Accountant"
+    },
+    {
+      "stream_key": "rdbs-finance",
+      "name": "Assistant Manager (RDBS) – Finance"
+    },
+    {
+      "stream_key": "rdbs-computer-it",
+      "name": "Assistant Manager (RDBS) – Computer/ Information Technology"
+    },
+    {
+      "stream_key": "rdbs-agriculture",
+      "name": "Assistant Manager (RDBS) – Agriculture"
+    },
+    {
+      "stream_key": "rdbs-animal-husbandry",
+      "name": "Assistant Manager (RDBS) – Animal Husbandry"
+    },
+    {
+      "stream_key": "rdbs-fisheries",
+      "name": "Assistant Manager (RDBS) – Fisheries"
+    },
+    {
+      "stream_key": "rdbs-food-processing",
+      "name": "Assistant Manager (RDBS) – Food Processing"
+    },
+    {
+      "stream_key": "rdbs-forestry",
+      "name": "Assistant Manager (RDBS) – Forestry"
+    },
+    {
+      "stream_key": "rdbs-plantation-horticulture",
+      "name": "Assistant Manager (RDBS) – Plantation & Horticulture"
+    },
+    {
+      "stream_key": "rdbs-geo-informatics",
+      "name": "Assistant Manager (RDBS) – Geo Informatics"
+    },
+    {
+      "stream_key": "rdbs-development-management",
+      "name": "Assistant Manager (RDBS) – Development Management"
+    },
+    {
+      "stream_key": "rdbs-statistics",
+      "name": "Assistant Manager (RDBS) – Statistics"
+    },
+    {
+      "stream_key": "rdbs-civil-engineering",
+      "name": "Assistant Manager (RDBS) – Civil Engineering"
+    },
+    {
+      "stream_key": "rdbs-electrical-engineering",
+      "name": "Assistant Manager (RDBS) – Electrical Engineering"
+    },
+    {
+      "stream_key": "rdbs-environmental-engineering",
+      "name": "Assistant Manager (RDBS) – Environmental Engineering/Science"
+    },
+    {
+      "stream_key": "rdbs-human-resource-management",
+      "name": "Assistant Manager (RDBS) – Human Resource Management"
+    },
+    {
+      "stream_key": "rajbhasha",
+      "name": "Assistant Manager (Rajbhasha)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-general",
+      "score_basis": "raw",
+      "vacancy_total": 50,
+      "vacancy_by_category": {
+        "general": 23,
+        "sc": 7,
+        "st": 3,
+        "obc": 12,
+        "ews": 5
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 50,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "I AM (RDBS) i) General 23# 7 3 12 5 50 7@@"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 23,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "I AM (RDBS) i) General 23# 7 3 12 5 50 7@@"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 7,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "I AM (RDBS) i) General 23# 7 3 12 5 50 7@@"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "I AM (RDBS) i) General 23# 7 3 12 5 50 7@@"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 12,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "I AM (RDBS) i) General 23# 7 3 12 5 50 7@@"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 5,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "I AM (RDBS) i) General 23# 7 3 12 5 50 7@@"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-chartered-accountant",
+      "score_basis": "raw",
+      "vacancy_total": 4,
+      "vacancy_by_category": {
+        "general": 2,
+        "obc": 1,
+        "ews": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ii) Chartered Accountant 2 - - 1 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ii) Chartered Accountant 2 - - 1 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ii) Chartered Accountant 2 - - 1 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ii) Chartered Accountant 2 - - 1 1 4"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-finance",
+      "score_basis": "raw",
+      "vacancy_total": 7,
+      "vacancy_by_category": {
+        "general": 3,
+        "sc": 1,
+        "st": 1,
+        "obc": 1,
+        "ews": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 7,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iii) Finance 3 1* 1* 1 1 7"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iii) Finance 3 1* 1* 1 1 7"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iii) Finance 3 1* 1* 1 1 7"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iii) Finance 3 1* 1* 1 1 7"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iii) Finance 3 1* 1* 1 1 7"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iii) Finance 3 1* 1* 1 1 7"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-computer-it",
+      "score_basis": "raw",
+      "vacancy_total": 16,
+      "vacancy_by_category": {
+        "general": 9,
+        "sc": 1,
+        "st": 1,
+        "obc": 5
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 16,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iv) Computer/ Information Technology 9 1 1 5 - 16"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 9,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iv) Computer/ Information Technology 9 1 1 5 - 16"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iv) Computer/ Information Technology 9 1 1 5 - 16"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iv) Computer/ Information Technology 9 1 1 5 - 16"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 5,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "iv) Computer/ Information Technology 9 1 1 5 - 16"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-agriculture",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 1,
+        "ews": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "v) Agriculture 1 - - - 1 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "v) Agriculture 1 - - - 1 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "v) Agriculture 1 - - - 1 2"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-animal-husbandry",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "vi) Animal Husbandry 1 - - 1 - 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "vi) Animal Husbandry 1 - - 1 - 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "vi) Animal Husbandry 1 - - 1 - 2"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-fisheries",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "st": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "vii) Fisheries - - 1 - - 1"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "vii) Fisheries - - 1 - - 1"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-food-processing",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "viii) Food Processing - - - 1 - 1"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "viii) Food Processing - - - 1 - 1"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-forestry",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ix) Forestry 1 - - 1 - 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ix) Forestry 1 - - 1 - 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "ix) Forestry 1 - - 1 - 2"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-plantation-horticulture",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "x) Plantation & Horticulture 1 - - - - 1"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "x) Plantation & Horticulture 1 - - - - 1"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-geo-informatics",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xi) Geo Informatics - - - 1 - 1"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xi) Geo Informatics - - - 1 - 1"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-development-management",
+      "score_basis": "raw",
+      "vacancy_total": 3,
+      "vacancy_by_category": {
+        "general": 1,
+        "st": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xii) Development Management 1 - 1 1 - 3"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xii) Development Management 1 - 1 1 - 3"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xii) Development Management 1 - 1 1 - 3"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xii) Development Management 1 - 1 1 - 3"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-statistics",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "st": 1,
+        "ews": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xiii) Statistics - - 1 - 1 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xiii) Statistics - - 1 - 1 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xiii) Statistics - - 1 - 1 2"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-civil-engineering",
+      "score_basis": "raw",
+      "vacancy_total": 3,
+      "vacancy_by_category": {
+        "general": 1,
+        "obc": 2
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xiv) Civil Engineering 1 - - 2 - 3"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xiv) Civil Engineering 1 - - 2 - 3"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xiv) Civil Engineering 1 - - 2 - 3"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-electrical-engineering",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "st": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xv) Electrical Engineering - - 1 - - 1"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xv) Electrical Engineering - - 1 - - 1"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-environmental-engineering",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 1,
+        "st": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xvi Environmental Engineering/Science 1 - 1 - - 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xvi Environmental Engineering/Science 1 - 1 - - 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xvi Environmental Engineering/Science 1 - 1 - - 2"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-human-resource-management",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 1,
+        "sc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xvii) Human Resource Management 1 1 - - - 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xvii) Human Resource Management 1 1 - - - 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "xvii) Human Resource Management 1 1 - - - 2"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rajbhasha",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 1,
+        "sc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "II AM (Rajbhasha) 1 1* - - - 2 1$"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "II AM (Rajbhasha) 1 1* - - - 2 1$"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "II AM (Rajbhasha) 1 1* - - - 2 1$"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 102,
+      "vacancy_by_category": {
+        "general": 46,
+        "sc": 11,
+        "st": 10,
+        "obc": 26,
+        "ews": 9
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 102,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Grand Total 46 11 10 26 9 102"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 46,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Grand Total 46 11 10 26 9 102"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 11,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Grand Total 46 11 10 26 9 102"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 10,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Grand Total 46 11 10 26 9 102"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 26,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Grand Total 46 11 10 26 9 102"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 9,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Grand Total 46 11 10 26 9 102"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,894 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2020
+  },
+  "source": {
+    "pdf_sha256": "59929e4b5ee39869e2cf8cb8c422a1cdc65e061a0b01b9f624dcd7641cf24b7b",
+    "document_kind": "cutoff_notice",
+    "title": "NABARD Assistant Manager Grade A 2020 – Phase II (main) discipline-wise and category-wise cut-off points",
+    "manifest_path": "workbench/competition/sources/national-nabard-grade-a/2020-cutoff-notice-phase2.manifest.json",
+    "text_path": "workbench/competition/sources/national-nabard-grade-a/2020-cutoff-notice-phase2.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "rdbs-general",
+      "name": "Assistant Manager (RDBS) – General"
+    },
+    {
+      "stream_key": "rdbs-agriculture",
+      "name": "Assistant Manager (RDBS) – General Agriculture"
+    },
+    {
+      "stream_key": "rdbs-agriculture-engineering",
+      "name": "Assistant Manager (RDBS) – Agriculture Engineering"
+    },
+    {
+      "stream_key": "rdbs-food-processing",
+      "name": "Assistant Manager (RDBS) – Food/ Dairy Processing"
+    },
+    {
+      "stream_key": "rdbs-land-development-soil-science",
+      "name": "Assistant Manager (RDBS) – Land Development – Soil Science"
+    },
+    {
+      "stream_key": "rdbs-environmental-engineering",
+      "name": "Assistant Manager (RDBS) – Environmental Engg/Sciences"
+    },
+    {
+      "stream_key": "rdbs-agri-marketing",
+      "name": "Assistant Manager (RDBS) – Agriculture Marketing/Agri Business Management"
+    },
+    {
+      "stream_key": "rdbs-geo-informatics",
+      "name": "Assistant Manager (RDBS) – Geo Informatics"
+    },
+    {
+      "stream_key": "rdbs-economics",
+      "name": "Assistant Manager (RDBS) – Agriculture Economics/Economics"
+    },
+    {
+      "stream_key": "rdbs-computer-it",
+      "name": "Assistant Manager (RDBS) – Information Technology"
+    },
+    {
+      "stream_key": "rdbs-chartered-accountant",
+      "name": "Assistant Manager (RDBS) – Chartered Accountant"
+    },
+    {
+      "stream_key": "rdbs-company-secretary",
+      "name": "Assistant Manager (RDBS) – Company Secretary"
+    },
+    {
+      "stream_key": "rdbs-finance",
+      "name": "Assistant Manager (RDBS) – Finance"
+    },
+    {
+      "stream_key": "rdbs-human-resource-management",
+      "name": "Assistant Manager (RDBS) – Human Resource Management"
+    },
+    {
+      "stream_key": "rdbs-statistics",
+      "name": "Assistant Manager (RDBS) – Statistics"
+    },
+    {
+      "stream_key": "rajbhasha",
+      "name": "Assistant Manager (Rajbhasha)"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Assistant Manager (Legal)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 116.75
+        },
+        "st": {
+          "marks": 115.25
+        },
+        "obc": {
+          "marks": 117.0
+        },
+        "ews": {
+          "marks": 117.0
+        },
+        "general": {
+          "marks": 126.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 116.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General 116.75 115.25 117.00 117.00 126.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 115.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General 116.75 115.25 117.00 117.00 126.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 117.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General 116.75 115.25 117.00 117.00 126.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 117.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General 116.75 115.25 117.00 117.00 126.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 126.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General 116.75 115.25 117.00 117.00 126.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-agriculture",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "st": {
+          "marks": 100.0
+        },
+        "obc": {
+          "marks": 112.0
+        },
+        "ews": {
+          "marks": 103.5
+        },
+        "general": {
+          "marks": 117.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 100.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Agriculture - 100.00 112.00 103.50 117.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 112.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Agriculture - 100.00 112.00 103.50 117.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 103.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Agriculture - 100.00 112.00 103.50 117.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 117.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "General Agriculture - 100.00 112.00 103.50 117.75"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-agriculture-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 101.0
+        },
+        "obc": {
+          "marks": 108.5
+        },
+        "general": {
+          "marks": 125.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 101.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Engineering 101.00 - 108.50 - 125.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 108.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Engineering 101.00 - 108.50 - 125.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 125.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Engineering 101.00 - 108.50 - 125.25"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-food-processing",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "st": {
+          "marks": 84.5
+        },
+        "obc": {
+          "marks": 106.25
+        },
+        "general": {
+          "marks": 119.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 84.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Food/ Dairy Processing - 84.50 106.25 - 119.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 106.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Food/ Dairy Processing - 84.50 106.25 - 119.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 119.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Food/ Dairy Processing - 84.50 106.25 - 119.50"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-land-development-soil-science",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 107.0
+        },
+        "st": {
+          "marks": 82.0
+        },
+        "general": {
+          "marks": 117.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 107.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Land Development – Soil Science 107.00 82.00 - - 117.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 82.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Land Development – Soil Science 107.00 82.00 - - 117.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 117.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Land Development – Soil Science 107.00 82.00 - - 117.50"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-environmental-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 107.25
+        },
+        "st": {
+          "marks": 101.5
+        },
+        "obc": {
+          "marks": 114.75
+        },
+        "general": {
+          "marks": 124.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 107.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Environmental Engg/Sciences 107.25 101.50 114.75 - 124.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 101.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Environmental Engg/Sciences 107.25 101.50 114.75 - 124.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 114.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Environmental Engg/Sciences 107.25 101.50 114.75 - 124.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 124.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Environmental Engg/Sciences 107.25 101.50 114.75 - 124.75"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-agri-marketing",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 105.0
+        },
+        "general": {
+          "marks": 110.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 105.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Marketing/Agri business Management - - 105.00 - 110.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 110.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Marketing/Agri business Management - - 105.00 - 110.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-geo-informatics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 93.0
+        },
+        "general": {
+          "marks": 103.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 93.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Geo Informatics - - 93.00 - 103.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 103.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Geo Informatics - - 93.00 - 103.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-economics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 129.0
+        },
+        "obc": {
+          "marks": 137.0
+        },
+        "ews": {
+          "marks": 123.25
+        },
+        "general": {
+          "marks": 145.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 129.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Economics/Economics 129.00 - 137.00 123.25 145.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 137.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Economics/Economics 129.00 - 137.00 123.25 145.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 123.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Economics/Economics 129.00 - 137.00 123.25 145.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 145.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Agriculture Economics/Economics 129.00 - 137.00 123.25 145.75"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-computer-it",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 102.5
+        },
+        "st": {
+          "marks": 100.5
+        },
+        "obc": {
+          "marks": 97.25
+        },
+        "ews": {
+          "marks": 93.75
+        },
+        "general": {
+          "marks": 113.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 102.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology 102.50 100.50 97.25 93.75 113.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 100.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology 102.50 100.50 97.25 93.75 113.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 97.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology 102.50 100.50 97.25 93.75 113.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 93.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology 102.50 100.50 97.25 93.75 113.75"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 113.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology 102.50 100.50 97.25 93.75 113.75"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-chartered-accountant",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 97.25
+        },
+        "obc": {
+          "marks": 102.75
+        },
+        "ews": {
+          "marks": 97.75
+        },
+        "general": {
+          "marks": 110.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 97.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Chartered Accountant 97.25 @ 102.75 97.75 110.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 102.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Chartered Accountant 97.25 @ 102.75 97.75 110.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 97.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Chartered Accountant 97.25 @ 102.75 97.75 110.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 110.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Chartered Accountant 97.25 @ 102.75 97.75 110.50"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-company-secretary",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 106.75
+        },
+        "obc": {
+          "marks": 99.25
+        },
+        "general": {
+          "marks": 119.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 106.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Company Secretary 106.75 - 99.25 - 119.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 99.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Company Secretary 106.75 - 99.25 - 119.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 119.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Company Secretary 106.75 - 99.25 - 119.50"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-finance",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 109.5
+        },
+        "st": {
+          "marks": 102.25
+        },
+        "obc": {
+          "marks": 103.25
+        },
+        "ews": {
+          "marks": 100.75
+        },
+        "general": {
+          "marks": 122.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 109.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance 109.50 102.25 103.25 100.75 122.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 102.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance 109.50 102.25 103.25 100.75 122.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 103.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance 109.50 102.25 103.25 100.75 122.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 100.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance 109.50 102.25 103.25 100.75 122.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 122.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance 109.50 102.25 103.25 100.75 122.50"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-human-resource-management",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 116.25
+        },
+        "ews": {
+          "marks": 105.5
+        },
+        "general": {
+          "marks": 139.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 116.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Human Resource Management - - 116.25 105.50 139.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 105.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Human Resource Management - - 116.25 105.50 139.25"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 139.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Human Resource Management - - 116.25 105.50 139.25"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-statistics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 108.25
+        },
+        "general": {
+          "marks": 122.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 108.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Statistics - - 108.25 - 122.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 122.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Statistics - - 108.25 - 122.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rajbhasha",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 119.75
+        },
+        "st": {
+          "marks": 98.75
+        },
+        "general": {
+          "marks": 131.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 119.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AM (Rajbjasha) 119.75 98.75 - - 131.50 - 110.50 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 98.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AM (Rajbjasha) 119.75 98.75 - - 131.50 - 110.50 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 131.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AM (Rajbjasha) 119.75 98.75 - - 131.50 - 110.50 - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 114.0
+        },
+        "st": {
+          "marks": 89.75
+        },
+        "general": {
+          "marks": 121.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 114.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AM (Legal) 114.00 89.75 - - 121.50 - - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 89.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AM (Legal) 114.00 89.75 - - 121.50 - - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 121.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AM (Legal) 114.00 89.75 - - 121.50 - - - -"
+        }
+      ]
+    }
+  ]
+}

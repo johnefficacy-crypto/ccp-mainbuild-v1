@@ -1,0 +1,536 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "f4617d4eab5b977053053cc925967466f7d8755de89843022795123b84341d24",
+    "document_kind": "notification",
+    "title": "NABARD Assistant Manager Grade A (RDBS) 2018 – advertisement: reservation of vacancies",
+    "manifest_path": "workbench/competition/sources/national-nabard-grade-a/2018-notification.manifest.json",
+    "text_path": "workbench/competition/sources/national-nabard-grade-a/2018-notification.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "rdbs-general",
+      "name": "Assistant Manager (RDBS) – General"
+    },
+    {
+      "stream_key": "rdbs-animal-husbandry",
+      "name": "Assistant Manager (RDBS) – Animal Husbandry"
+    },
+    {
+      "stream_key": "rdbs-chartered-accountant",
+      "name": "Assistant Manager (RDBS) – Chartered Accountant"
+    },
+    {
+      "stream_key": "rdbs-economics",
+      "name": "Assistant Manager (RDBS) – Economics"
+    },
+    {
+      "stream_key": "rdbs-environmental-engineering",
+      "name": "Assistant Manager (RDBS) – Environmental Engineering"
+    },
+    {
+      "stream_key": "rdbs-food-processing",
+      "name": "Assistant Manager (RDBS) – Food Processing / Food Technology"
+    },
+    {
+      "stream_key": "rdbs-forestry",
+      "name": "Assistant Manager (RDBS) – Forestry"
+    },
+    {
+      "stream_key": "rdbs-land-development-soil-science",
+      "name": "Assistant Manager (RDBS) – Land Development (Soil Science) / Agriculture"
+    },
+    {
+      "stream_key": "rdbs-water-resources",
+      "name": "Assistant Manager (RDBS) – Minor Irrigation (Water Resources)"
+    },
+    {
+      "stream_key": "rdbs-social-work",
+      "name": "Assistant Manager (RDBS) – Social Work"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-general",
+      "score_basis": "raw",
+      "vacancy_total": 46,
+      "vacancy_by_category": {
+        "general": 23,
+        "sc": 7,
+        "st": 3,
+        "obc": 13
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 46,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "AM (RDBS) i) General 23 7 3 13* 46 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 23,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "AM (RDBS) i) General 23 7 3 13* 46 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 7,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "AM (RDBS) i) General 23 7 3 13* 46 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "AM (RDBS) i) General 23 7 3 13* 46 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 13,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "AM (RDBS) i) General 23 7 3 13* 46 4"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-animal-husbandry",
+      "score_basis": "raw",
+      "vacancy_total": 5,
+      "vacancy_by_category": {
+        "general": 3,
+        "sc": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 5,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ii) Animal Husbandry 3 1 - 1 5"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ii) Animal Husbandry 3 1 - 1 5"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ii) Animal Husbandry 3 1 - 1 5"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ii) Animal Husbandry 3 1 - 1 5"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-chartered-accountant",
+      "score_basis": "raw",
+      "vacancy_total": 5,
+      "vacancy_by_category": {
+        "general": 3,
+        "sc": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 5,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "iii) Chartered Accountant 3 1 - 1 5"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "iii) Chartered Accountant 3 1 - 1 5"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "iii) Chartered Accountant 3 1 - 1 5"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "iii) Chartered Accountant 3 1 - 1 5"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-economics",
+      "score_basis": "raw",
+      "vacancy_total": 9,
+      "vacancy_by_category": {
+        "general": 5,
+        "st": 1,
+        "obc": 3
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 9,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "iv) Economics 5 - 1 3 9"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 5,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "iv) Economics 5 - 1 3 9"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "iv) Economics 5 - 1 3 9"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "iv) Economics 5 - 1 3 9"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-environmental-engineering",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "v) Environmental Engineering 1 - - 1 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "v) Environmental Engineering 1 - - 1 2"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "v) Environmental Engineering 1 - - 1 2"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-food-processing",
+      "score_basis": "raw",
+      "vacancy_total": 4,
+      "vacancy_by_category": {
+        "general": 2,
+        "st": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 4,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "vi) Food Processing / Food Technology 2 - 1 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "vi) Food Processing / Food Technology 2 - 1 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "vi) Food Processing / Food Technology 2 - 1 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "vi) Food Processing / Food Technology 2 - 1 1 4"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-forestry",
+      "score_basis": "raw",
+      "vacancy_total": 4,
+      "vacancy_by_category": {
+        "general": 2,
+        "sc": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 4,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "vii) Forestry 2 1 - 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "vii) Forestry 2 1 - 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "vii) Forestry 2 1 - 1 4"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "vii) Forestry 2 1 - 1 4"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-land-development-soil-science",
+      "score_basis": "raw",
+      "vacancy_total": 8,
+      "vacancy_by_category": {
+        "general": 4,
+        "sc": 1,
+        "st": 1,
+        "obc": 2
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 8,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "viii) Land Development (Soil Science) / Agriculture 4 1 1 2 8"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 4,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "viii) Land Development (Soil Science) / Agriculture 4 1 1 2 8"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "viii) Land Development (Soil Science) / Agriculture 4 1 1 2 8"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "viii) Land Development (Soil Science) / Agriculture 4 1 1 2 8"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 2,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "viii) Land Development (Soil Science) / Agriculture 4 1 1 2 8"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-water-resources",
+      "score_basis": "raw",
+      "vacancy_total": 6,
+      "vacancy_by_category": {
+        "general": 3,
+        "sc": 1,
+        "st": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 6,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ix) Minor Irrigation (Water Resources) 3 1 1* 1 6"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ix) Minor Irrigation (Water Resources) 3 1 1* 1 6"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ix) Minor Irrigation (Water Resources) 3 1 1* 1 6"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ix) Minor Irrigation (Water Resources) 3 1 1* 1 6"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ix) Minor Irrigation (Water Resources) 3 1 1* 1 6"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "rdbs-social-work",
+      "score_basis": "raw",
+      "vacancy_total": 3,
+      "vacancy_by_category": {
+        "general": 1,
+        "sc": 1,
+        "obc": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "advertised",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 3,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "x) Social Work 1 1 - 1 3"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "x) Social Work 1 1 - 1 3"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "x) Social Work 1 1 - 1 3"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "x) Social Work 1 1 - 1 3"
+        }
+      ]
+    }
+  ]
+}

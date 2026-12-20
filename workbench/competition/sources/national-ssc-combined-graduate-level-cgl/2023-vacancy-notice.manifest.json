@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle_year": 2023,
+  "official_url": null,
+  "pdf_filename": "national-ssc-combined-graduate-level-cgl_2023_vacancy_notice.pdf",
+  "pdf_sha256": "7dff84df66554f53c798f28f73f376262a9ea0368eb872b0096759953ae4adc7",
+  "page_count": 4,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2023-vacancy-notice.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

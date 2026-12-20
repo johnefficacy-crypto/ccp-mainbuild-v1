@@ -1,0 +1,36 @@
+RE EL CK GA ES AR QA
+(20) (40) (20) (20) (40) (40) (20)
+SC, ST, OBC, PWBD 1.00 3.50 1.50 1.00 1.00 1.00 1.00
+EWS, UNRESERVED 2.25 8.50 3.25 1.75 2.00 1.00 1.25
+DISCIPLINE SC ST OBC EWS UR
+Category-B Category-C Category-A Category-E
+ AM (RDBS) 
+General 98.50 92.00 104.00 95.75 118.50
+General Agriculture - 62.25 82.25 61.75 99.50
+Agriculture Engineering 62.50 - 82.25 - 96.50
+Food/ Dairy Processing - 33.25 71.00 - 87.75
+Land Development – Soil Science 70.50 33.50 - - 88.25
+Environmental Engg/Sciences 49.50 22.25 48.75 - 82.00
+Agriculture Marketing/ Agri business 
+Management - - 56.25 - 71.00
+Geo Informatics - - 26.50 - 45.75
+Agriculture Economics/Economics 55.50 - 72.75 31.00 93.75
+Information Technology 74.50 50.75 69.25 34.75 94.25
+Chartered Accountant 37.00 36.50 37.75 44.25 57.50
+Company Secretary 50.25 - 47.25 - 50.25
+Finance 31.75 32.75 25.75 35.25 65.50
+Human Resource Management - - 27.50 # 66.25
+ Statistics - - 33.25 - 61.50
+AM (Rajbjasha) 23.75 25.00 - - 34.25 - 25.00 - -
+AM (Legal) 36.75 28.50 - - 84.50 - - - -
+(Disclaimer : Though utmost care has been taken while preparing the merit list, NABARD reserves the right to rectify inadevertent errors, if 
+any)
+TABLE SHOWING DISCIPLINE-WISE & CATEGORY-WISE CUT-OFF POINTS APPLIED ON TOTAL
+CATEGORY
+NATIONAL BANK FOR AGRICULTURE AND RURAL DEVELOPMENT (NABARD)
+RECRUITMENT OF ASSISTANT MANAGER IN GRADE 'A' (RDBS/RAJBHASHA/LEGAL)
+PHASE-I - PRELIMINARY EXAMINATION : DATE - 25-02-2020
+CATEGORY-WISE CUT-OFF POINTS USED ON OBJECTIVE TEST FOR ALL POSTS
+PWBD
+51.00 - 77.75 31.00
+# ALL QUALIFIED CANDIDATES ARE MERIT LISTED UNDER UNRESERVED CATEGORY ON OWN MERIT HENCE NO CANDIDATE AVAILABLE

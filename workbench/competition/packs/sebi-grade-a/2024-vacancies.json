@@ -1,0 +1,360 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2024
+  },
+  "source": {
+    "pdf_sha256": "047cc903b617534a54c256b3f1a38050c69b3e426a6d993aa08217c095879e60",
+    "document_kind": "final_result",
+    "title": "SEBI Officer Grade A 2024 – number of candidates selected category-wise",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2024-final-result-category.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2024-final-result-category.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "research",
+      "name": "Research Stream"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language Stream"
+    },
+    {
+      "stream_key": "electrical-engineering",
+      "name": "Engineering (Electrical) Stream"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 34,
+        "obc": 14,
+        "ews": 6,
+        "sc": 7,
+        "st": 1,
+        "pwbd_1": 2,
+        "pwbd_3": 1,
+        "pwbd_4": 0
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "34 14 6 7 1 2* 1* 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 14,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "34 14 6 7 1 2* 1* 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 6,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "34 14 6 7 1 2* 1* 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 7,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "34 14 6 7 1 2* 1* 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "34 14 6 7 1 2* 1* 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "34 14 6 7 1 2* 1* 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "34 14 6 7 1 2* 1* 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_4",
+          "claim_value": 0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "34 14 6 7 1 2* 1* 0"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 2,
+        "obc": 1,
+        "ews": 1,
+        "sc": 1,
+        "pwbd_2": 1
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 1 1 1 - 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 1 1 1 - 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 1 1 1 - 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 1 1 1 - 1*"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "2 1 1 1 - 1*"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 10,
+        "obc": 8,
+        "ews": 2,
+        "sc": 2,
+        "st": 2,
+        "pwbd_1": 0,
+        "pwbd_2": 0
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 10,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "10 8 2 2 2 0 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 8,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "10 8 2 2 2 0 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "10 8 2 2 2 0 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "10 8 2 2 2 0 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "10 8 2 2 2 0 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "10 8 2 2 2 0 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "10 8 2 2 2 0 0"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "research",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1,
+        "sc": 1,
+        "pwbd_2": 0
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 - - 1 - 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 - - 1 - 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 - - 1 - 0"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1,
+        "st": 0
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 - - - 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "1 - - - 0"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "electrical-engineering",
+      "score_basis": "raw",
+      "vacancy_by_category": {
+        "general": 1,
+        "st": 1,
+        "pwbd_2": 0
+      },
+      "breakdown_complete": false,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "1 - - - 1 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "1 - - - 1 0"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "1 - - - 1 0"
+        }
+      ]
+    }
+  ]
+}

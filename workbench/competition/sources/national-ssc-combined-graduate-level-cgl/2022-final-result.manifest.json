@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle_year": 2022,
+  "official_url": null,
+  "pdf_filename": "national-ssc-combined-graduate-level-cgl_2022_final_result.pdf",
+  "pdf_sha256": "f03a9163e49fb9e1c570220fa9a690cb4626163772977ad1aa00f050c5e58a2a",
+  "page_count": 16,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2022-final-result.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

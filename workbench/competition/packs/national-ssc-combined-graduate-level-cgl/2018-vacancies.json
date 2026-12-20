@@ -1,0 +1,79 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "7f74ba7bd3a51b24c8bf1f970746f0d9669b0cd95c566cf6a53b2ab4dea2c8c5",
+    "document_kind": "final_result",
+    "title": "SSC CGL 2018 – final result (category-wise vacancies)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2018-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2018-final-result.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 11105,
+      "vacancy_by_category": {
+        "general": 5703,
+        "obc": 2867,
+        "sc": 1690,
+        "st": 845,
+        "esm": 680
+      },
+      "breakdown_complete": true,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 11105,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH PwD- Others Vacancies 5703 2867 1690 845 11105 680 167 157 56 34"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 5703,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH PwD- Others Vacancies 5703 2867 1690 845 11105 680 167 157 56 34"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 2867,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH PwD- Others Vacancies 5703 2867 1690 845 11105 680 167 157 56 34"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1690,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH PwD- Others Vacancies 5703 2867 1690 845 11105 680 167 157 56 34"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 845,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH PwD- Others Vacancies 5703 2867 1690 845 11105 680 167 157 56 34"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "esm",
+          "claim_value": 680,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST Total ESM OH HH VH PwD- Others Vacancies 5703 2867 1690 845 11105 680 167 157 56 34"
+        }
+      ]
+    }
+  ]
+}

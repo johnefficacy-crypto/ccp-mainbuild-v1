@@ -1,0 +1,32 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2023
+  },
+  "source": {
+    "pdf_sha256": "7dff84df66554f53c798f28f73f376262a9ea0368eb872b0096759953ae4adc7",
+    "document_kind": "vacancy_notice",
+    "title": "SSC CGL 2023 – final vacancies (as on 16.11.2023)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2023-vacancy-notice.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2023-vacancy-notice.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 8415,
+      "breakdown_complete": false,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 8415,
+          "page_start": 4,
+          "page_end": 4,
+          "quote": "Total 8415"
+        }
+      ]
+    }
+  ]
+}

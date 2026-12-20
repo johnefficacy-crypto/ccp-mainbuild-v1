@@ -1,0 +1,340 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2022
+  },
+  "source": {
+    "pdf_sha256": "0ccaa39682ce9d38e9999cb24d792992447aa0510e1b20a8dbef5f8bc50ae38e",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Officer Grade A 2022 – Phase II: minimum aggregate marks (weighted score out of 100) of candidates shortlisted for Phase III",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2022-cutoff-notice-phase2.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2022-cutoff-notice-phase2.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General Stream"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal Stream"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology Stream"
+    },
+    {
+      "stream_key": "research",
+      "name": "Research Stream"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language Stream"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2022",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 55.67,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 53.0,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 58.0,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 59.33,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 62.34,
+          "max_marks": 100
+        },
+        "pwbd_1": {
+          "marks": 55.0,
+          "max_marks": 100
+        },
+        "pwbd_2": {
+          "marks": 52.33,
+          "max_marks": 100
+        },
+        "pwbd_3": {
+          "marks": 57.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 55.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 55.67 53.00 58.00 59.33 62.34 56.00* 55.00 52.33* 57.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 53.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 55.67 53.00 58.00 59.33 62.34 56.00* 55.00 52.33* 57.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 58.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 55.67 53.00 58.00 59.33 62.34 56.00* 55.00 52.33* 57.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 59.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 55.67 53.00 58.00 59.33 62.34 56.00* 55.00 52.33* 57.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 62.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 55.67 53.00 58.00 59.33 62.34 56.00* 55.00 52.33* 57.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 55.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 55.67 53.00 58.00 59.33 62.34 56.00* 55.00 52.33* 57.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 52.33,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 55.67 53.00 58.00 59.33 62.34 56.00* 55.00 52.33* 57.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 57.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 55.67 53.00 58.00 59.33 62.34 56.00* 55.00 52.33* 57.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2022",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 64.0,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 52.0,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 63.67,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 66.34,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 67.67,
+          "max_marks": 100
+        },
+        "pwbd_1": {
+          "marks": 55.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 64.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 64.00 52.00 63.67 66.34 67.67 # 55.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 52.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 64.00 52.00 63.67 66.34 67.67 # 55.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 63.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 64.00 52.00 63.67 66.34 67.67 # 55.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 66.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 64.00 52.00 63.67 66.34 67.67 # 55.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 67.67,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 64.00 52.00 63.67 66.34 67.67 # 55.00 - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 55.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "shortlisted candidates 64.00 52.00 63.67 66.34 67.67 # 55.00 - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2022",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 50.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 50.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates # # # # 50.00* - # # -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2022",
+      "stream_key": "research",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 62.34,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 62.33,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 64.33,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 62.34,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 62.34 - 62.33 - 64.33 - - @ -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 62.33,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 62.34 - 62.33 - 64.33 - - @ -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 64.33,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates 62.34 - 62.33 - 64.33 - - @ -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-2-2022",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 75.33,
+          "max_marks": 100
+        },
+        "general": {
+          "marks": 75.33,
+          "max_marks": 100
+        },
+        "pwbd_2": {
+          "marks": 71.67,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 75.33,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates - - 75.33$ - 75.33 - - 71.67* -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 75.33,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates - - 75.33$ - 75.33 - - 71.67* -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 71.67,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "shortlisted candidates - - 75.33$ - 75.33 - - 71.67* -"
+        }
+      ]
+    }
+  ]
+}

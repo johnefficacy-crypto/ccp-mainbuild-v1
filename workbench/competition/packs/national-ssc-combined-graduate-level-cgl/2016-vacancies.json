@@ -1,0 +1,79 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2016
+  },
+  "source": {
+    "pdf_sha256": "fc379a58bccffc7c2e01c00caea0be898ed6992a8fe02ad2df734d10eeb9298e",
+    "document_kind": "final_result",
+    "title": "SSC CGL 2016 – final result (category-wise vacancies)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2016-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2016-final-result.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "score_basis": "raw",
+      "vacancy_total": 10661,
+      "vacancy_by_category": {
+        "general": 5722,
+        "obc": 2581,
+        "sc": 1520,
+        "st": 838,
+        "esm": 628
+      },
+      "breakdown_complete": true,
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 10661,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST EXS OH HH VH TOTAL Vacancies 5722 2581 1520 838 628 150 113 47 10661"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 5722,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST EXS OH HH VH TOTAL Vacancies 5722 2581 1520 838 628 150 113 47 10661"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 2581,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST EXS OH HH VH TOTAL Vacancies 5722 2581 1520 838 628 150 113 47 10661"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 1520,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST EXS OH HH VH TOTAL Vacancies 5722 2581 1520 838 628 150 113 47 10661"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 838,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST EXS OH HH VH TOTAL Vacancies 5722 2581 1520 838 628 150 113 47 10661"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "esm",
+          "claim_value": 628,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "UR OBC SC ST EXS OH HH VH TOTAL Vacancies 5722 2581 1520 838 628 150 113 47 10661"
+        }
+      ]
+    }
+  ]
+}

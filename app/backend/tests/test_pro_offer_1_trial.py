@@ -2,7 +2,7 @@
 
 Eligibility, the start endpoint, entitlement during and after the trial,
 buying and refunding mid-trial, the trial reminder, and phone privacy. The
-stub's ``start_pro_trial`` mirrors migration 351 (a lock stands in for the
+stub's ``start_pro_trial`` mirrors migration 352 (a lock stands in for the
 transaction); the SQL itself is proven in
 ``test_pro_offer_1_migration_integration.py``.
 """
@@ -290,7 +290,7 @@ def test_pro_during_the_trial_and_free_after_it_ends(sb):
     assert _client().get("/api/subscriptions/me").json()["is_trial"] is False
 
 
-def test_entitlement_still_works_before_migration_351_adds_the_column(sb):
+def test_entitlement_still_works_before_migration_352_adds_the_column(sb):
     sb.db["user_subscriptions"].append({
         "id": str(uuid.uuid4()), "user_id": UID, "plan_id": PLAN_M, "status": "active",
         "current_period_end": (datetime.now(UTC) + timedelta(days=5)).isoformat()})

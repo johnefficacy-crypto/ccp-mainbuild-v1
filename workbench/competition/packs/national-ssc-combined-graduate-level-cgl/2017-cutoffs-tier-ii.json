@@ -1,0 +1,81 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2017
+  },
+  "source": {
+    "pdf_sha256": "bb67725a18ab35791090e041a4e0130827f72d509d1df1305274c542f8ec5221",
+    "document_kind": "cutoff_notice",
+    "title": "SSC CGL 2017 – Tier-II result (List-3: all other posts; Tier-I + Tier-II aggregate)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2017-cutoff-notice-tier2-original.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2017-cutoff-notice-tier2-original.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "tier-ii",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 338.25
+        },
+        "st": {
+          "marks": 311.25
+        },
+        "obc": {
+          "marks": 379.75
+        },
+        "esm": {
+          "marks": 263.5
+        },
+        "general": {
+          "marks": 415.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 338.25,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC EXM OH HH VH UR TOTAL Cut-off Marks Tier-I + Tier-II (Paper I+II) 338.25 311.25 379.75 263.50 294.00 191.00 311.00 415.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 311.25,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC EXM OH HH VH UR TOTAL Cut-off Marks Tier-I + Tier-II (Paper I+II) 338.25 311.25 379.75 263.50 294.00 191.00 311.00 415.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 379.75,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC EXM OH HH VH UR TOTAL Cut-off Marks Tier-I + Tier-II (Paper I+II) 338.25 311.25 379.75 263.50 294.00 191.00 311.00 415.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "esm",
+          "claim_value": 263.5,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC EXM OH HH VH UR TOTAL Cut-off Marks Tier-I + Tier-II (Paper I+II) 338.25 311.25 379.75 263.50 294.00 191.00 311.00 415.50"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 415.5,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC EXM OH HH VH UR TOTAL Cut-off Marks Tier-I + Tier-II (Paper I+II) 338.25 311.25 379.75 263.50 294.00 191.00 311.00 415.50"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "pack_version": 1,
+  "exam_slug": "sebi-grade-a",
+  "cycle": {
+    "year": 2024
+  },
+  "source": {
+    "pdf_sha256": "69e7431433406c8e210a540381bbfd19c6d200b161a78cad86646c8a2ce2ca71",
+    "document_kind": "cutoff_notice",
+    "title": "SEBI Officer Grade A 2024 – Phase I cut-off and candidates qualified for Phase II",
+    "manifest_path": "workbench/competition/sources/sebi-grade-a/2024-cutoff-notice-phase1.manifest.json",
+    "text_path": "workbench/competition/sources/sebi-grade-a/2024-cutoff-notice-phase1.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "sebi-grade-a-phase-1-2024",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 80.0,
+          "max_marks": 200
+        },
+        "obc": {
+          "marks": 80.0,
+          "max_marks": 200
+        },
+        "ews": {
+          "marks": 80.0,
+          "max_marks": 200
+        },
+        "sc": {
+          "marks": 80.0,
+          "max_marks": 200
+        },
+        "st": {
+          "marks": 80.0,
+          "max_marks": 200
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 80.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "AGGREGATE (Out of 200) 30.00 40.00 80.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 80.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "AGGREGATE (Out of 200) 30.00 40.00 80.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 80.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "AGGREGATE (Out of 200) 30.00 40.00 80.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 80.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "AGGREGATE (Out of 200) 30.00 40.00 80.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 80.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "AGGREGATE (Out of 200) 30.00 40.00 80.00"
+        }
+      ]
+    }
+  ]
+}

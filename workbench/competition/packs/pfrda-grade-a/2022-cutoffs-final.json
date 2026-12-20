@@ -1,0 +1,234 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2022
+  },
+  "source": {
+    "pdf_sha256": "156617dd6ebf89f5ad58b5698c3164c0966eb092df04c8f086a1c78ab70daec4",
+    "document_kind": "cutoff_notice",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2022 – notice: cut-offs for Phase I, Phase II and final selection",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2022-cutoff-notice.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2022-cutoff-notice.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "general",
+      "name": "General"
+    },
+    {
+      "stream_key": "legal",
+      "name": "Legal"
+    },
+    {
+      "stream_key": "finance-accounts",
+      "name": "Finance and Accounts"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language (Rajbhasha)"
+    },
+    {
+      "stream_key": "research-economics",
+      "name": "Research (Economics)"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2022",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 71.22,
+          "max_marks": 100
+        },
+        "sc": {
+          "marks": 66.26,
+          "max_marks": 100
+        },
+        "st": {
+          "marks": 61.66,
+          "max_marks": 100
+        },
+        "obc": {
+          "marks": 68.7,
+          "max_marks": 100
+        },
+        "ews": {
+          "marks": 68.67,
+          "max_marks": 100
+        },
+        "pwbd_1": {
+          "marks": 62.0,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 71.22,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "General UR/Gen 71.22"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 66.26,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "SC 66.26"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 61.66,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "ST 61.66"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 68.7,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "OBC 68.70"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "ews",
+          "claim_value": 68.67,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "EWS 68.67"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 62.0,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "B&LV 62.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2022",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 70.23,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 70.23,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Legal UR/Gen 70.23"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2022",
+      "stream_key": "finance-accounts",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 70.5,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 70.5,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Finance and Accounts UR/Gen 70.50"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2022",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 64.52,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 64.52,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Information Technology UR/Gen 64.52"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2022",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 74.23,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 74.23,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Official Language (Rajbhasha) UR/Gen 74.23"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "pfrda-grade-a-interview-2022",
+      "stream_key": "research-economics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 75.58,
+          "max_marks": 100
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 75.58,
+          "page_start": 3,
+          "page_end": 3,
+          "quote": "Research (Economics) UR/Gen 75.58"
+        }
+      ]
+    }
+  ]
+}

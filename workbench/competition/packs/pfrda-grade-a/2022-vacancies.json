@@ -1,0 +1,255 @@
+{
+  "pack_version": 1,
+  "exam_slug": "pfrda-grade-a",
+  "cycle": {
+    "year": 2022
+  },
+  "source": {
+    "pdf_sha256": "929977bfd4d7f6aad85a08c99c714fc0c08e77aa2d36b5b8576ec4564052b195",
+    "document_kind": "final_result",
+    "title": "PFRDA Officer Grade A (Assistant Manager) 2022 – final result: list of candidates selected",
+    "manifest_path": "workbench/competition/sources/pfrda-grade-a/2022-final-result.manifest.json",
+    "text_path": "workbench/competition/sources/pfrda-grade-a/2022-final-result.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "legal",
+      "name": "Legal"
+    },
+    {
+      "stream_key": "finance-accounts",
+      "name": "Finance and Accounts"
+    },
+    {
+      "stream_key": "research-economics",
+      "name": "Research (Economics)"
+    },
+    {
+      "stream_key": "information-technology",
+      "name": "Information Technology"
+    },
+    {
+      "stream_key": "official-language",
+      "name": "Official Language (Rajbhasha)"
+    },
+    {
+      "stream_key": "general",
+      "name": "General"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "cycle_summary",
+      "stream_key": "legal",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 2
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Legal Stream (No. of Vacancies: 02, Reservation: 02 - UR/Gen)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Legal Stream (No. of Vacancies: 02, Reservation: 02 - UR/Gen)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "finance-accounts",
+      "score_basis": "raw",
+      "vacancy_total": 2,
+      "vacancy_by_category": {
+        "general": 2
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance and Accounts Stream (No. of Vacancies: 02, Reservation: 02 - UR/Gen)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 2,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Finance and Accounts Stream (No. of Vacancies: 02, Reservation: 02 - UR/Gen)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "research-economics",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Research (Economics) Stream (No. of Vacancies: 01, Reservation: 01 - UR/Gen)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Research (Economics) Stream (No. of Vacancies: 01, Reservation: 01 - UR/Gen)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "information-technology",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology Stream (No. of Vacancies: 01, Reservation: 01 - UR/Gen)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "Information Technology Stream (No. of Vacancies: 01, Reservation: 01 - UR/Gen)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "official-language",
+      "score_basis": "raw",
+      "vacancy_total": 1,
+      "vacancy_by_category": {
+        "general": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Official Language (Rajbhasha) Stream (No. of Vacancies: 01, Reservation: 01 - UR/Gen)"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "Official Language (Rajbhasha) Stream (No. of Vacancies: 01, Reservation: 01 - UR/Gen)"
+        }
+      ]
+    },
+    {
+      "kind": "cycle_summary",
+      "stream_key": "general",
+      "score_basis": "raw",
+      "vacancy_total": 15,
+      "vacancy_by_category": {
+        "general": 4,
+        "sc": 3,
+        "st": 1,
+        "ews": 2,
+        "obc": 5,
+        "pwbd_1": 1
+      },
+      "breakdown_complete": true,
+      "vacancy_basis": "final",
+      "evidence": [
+        {
+          "claim_field": "vacancy_total",
+          "claim_value": 15,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "No. of Vacancies: 15, Reservation: 04 - UR/Gen, 3 - SC, 1 - ST, 2 - EWS, 5 - OBC [out of which 1 -B&LV]"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "general",
+          "claim_value": 4,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "No. of Vacancies: 15, Reservation: 04 - UR/Gen, 3 - SC, 1 - ST, 2 - EWS, 5 - OBC [out of which 1 -B&LV]"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "sc",
+          "claim_value": 3,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "No. of Vacancies: 15, Reservation: 04 - UR/Gen, 3 - SC, 1 - ST, 2 - EWS, 5 - OBC [out of which 1 -B&LV]"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "st",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "No. of Vacancies: 15, Reservation: 04 - UR/Gen, 3 - SC, 1 - ST, 2 - EWS, 5 - OBC [out of which 1 -B&LV]"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "ews",
+          "claim_value": 2,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "No. of Vacancies: 15, Reservation: 04 - UR/Gen, 3 - SC, 1 - ST, 2 - EWS, 5 - OBC [out of which 1 -B&LV]"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "obc",
+          "claim_value": 5,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "No. of Vacancies: 15, Reservation: 04 - UR/Gen, 3 - SC, 1 - ST, 2 - EWS, 5 - OBC [out of which 1 -B&LV]"
+        },
+        {
+          "claim_field": "vacancy_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "No. of Vacancies: 15, Reservation: 04 - UR/Gen, 3 - SC, 1 - ST, 2 - EWS, 5 - OBC [out of which 1 -B&LV]"
+        }
+      ]
+    }
+  ]
+}

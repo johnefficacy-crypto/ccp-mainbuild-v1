@@ -1,0 +1,81 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle": {
+    "year": 2018
+  },
+  "source": {
+    "pdf_sha256": "22dfd46df1072347b9be9b100e0de74e4df51c3d3537437dd254f7eeee846f5a",
+    "document_kind": "cutoff_notice",
+    "title": "SSC CGL 2018 – Tier-I result (List-3: all other posts)",
+    "manifest_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2018-cutoff-notice-tier1.manifest.json",
+    "text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2018-cutoff-notice-tier1.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "tier-i",
+      "score_basis": "normalised",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 111.1
+        },
+        "st": {
+          "marks": 103.22
+        },
+        "obc": {
+          "marks": 131.18
+        },
+        "general": {
+          "marks": 137.07
+        },
+        "esm": {
+          "marks": 40.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 111.1,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks 111.10 103.22 131.18 137.07 40.00 95.55 40.00 70.25 40.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 103.22,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks 111.10 103.22 131.18 137.07 40.00 95.55 40.00 70.25 40.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 131.18,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks 111.10 103.22 131.18 137.07 40.00 95.55 40.00 70.25 40.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 137.07,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks 111.10 103.22 131.18 137.07 40.00 95.55 40.00 70.25 40.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "esm",
+          "claim_value": 40.0,
+          "page_start": 2,
+          "page_end": 2,
+          "quote": "SC ST OBC UR ESM OH HH VH Other PwD Total Cut-off Marks 111.10 103.22 131.18 137.07 40.00 95.55 40.00 70.25 40.00"
+        }
+      ]
+    }
+  ]
+}

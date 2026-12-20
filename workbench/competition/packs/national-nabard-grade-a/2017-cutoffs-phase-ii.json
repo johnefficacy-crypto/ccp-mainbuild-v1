@@ -1,0 +1,676 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-nabard-grade-a",
+  "cycle": {
+    "year": 2017
+  },
+  "source": {
+    "pdf_sha256": "baf3e8db4584e775b9d9e2bd3b3dd343e8ad131c805ed8f97e939c77e3cdd66d",
+    "document_kind": "cutoff_notice",
+    "title": "NABARD Assistant Manager (RDBS) Grade A 2017 – Phase II (main) discipline-wise and category-wise cut-off applied on total",
+    "manifest_path": "workbench/competition/sources/national-nabard-grade-a/2017-cutoff-notice-phase2.manifest.json",
+    "text_path": "workbench/competition/sources/national-nabard-grade-a/2017-cutoff-notice-phase2.txt"
+  },
+  "streams": [
+    {
+      "stream_key": "rdbs-general",
+      "name": "Assistant Manager (RDBS) – General"
+    },
+    {
+      "stream_key": "rdbs-economics",
+      "name": "Assistant Manager (RDBS) – Economics"
+    },
+    {
+      "stream_key": "rdbs-agriculture",
+      "name": "Assistant Manager (RDBS) – Agriculture"
+    },
+    {
+      "stream_key": "rdbs-agriculture-engineering",
+      "name": "Assistant Manager (RDBS) – Agriculture Engineering"
+    },
+    {
+      "stream_key": "rdbs-plantation-horticulture",
+      "name": "Assistant Manager (RDBS) – Plantation And Horti Culture"
+    },
+    {
+      "stream_key": "rdbs-animal-husbandry",
+      "name": "Assistant Manager (RDBS) – Animal Husbandry"
+    },
+    {
+      "stream_key": "rdbs-fisheries",
+      "name": "Assistant Manager (RDBS) – Fisheries"
+    },
+    {
+      "stream_key": "rdbs-food-processing",
+      "name": "Assistant Manager (RDBS) – Food Processing"
+    },
+    {
+      "stream_key": "rdbs-forestry",
+      "name": "Assistant Manager (RDBS) – Forestry"
+    },
+    {
+      "stream_key": "rdbs-environmental-engineering",
+      "name": "Assistant Manager (RDBS) – Environmen Tal Engineering"
+    },
+    {
+      "stream_key": "rdbs-water-resources",
+      "name": "Assistant Manager (RDBS) – Water Resource Development & Management"
+    },
+    {
+      "stream_key": "rdbs-social-work",
+      "name": "Assistant Manager (RDBS) – Social Work"
+    },
+    {
+      "stream_key": "rdbs-chartered-accountant",
+      "name": "Assistant Manager (RDBS) – Chartered Accountant"
+    },
+    {
+      "stream_key": "rdbs-company-secretary",
+      "name": "Assistant Manager (RDBS) – Company Secretary"
+    }
+  ],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-general",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 118.5
+        },
+        "st": {
+          "marks": 115.75
+        },
+        "obc": {
+          "marks": 125.0
+        },
+        "general": {
+          "marks": 132.5
+        },
+        "pwbd_2": {
+          "marks": 111.25
+        },
+        "pwbd_3": {
+          "marks": 110.0
+        },
+        "pwbd_1": {
+          "marks": 116.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 118.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "GENERAL 118.50 115.75 125.00 132.50 111.25 110.00 116.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 115.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "GENERAL 118.50 115.75 125.00 132.50 111.25 110.00 116.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 125.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "GENERAL 118.50 115.75 125.00 132.50 111.25 110.00 116.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 132.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "GENERAL 118.50 115.75 125.00 132.50 111.25 110.00 116.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_2",
+          "claim_value": 111.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "GENERAL 118.50 115.75 125.00 132.50 111.25 110.00 116.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_3",
+          "claim_value": 110.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "GENERAL 118.50 115.75 125.00 132.50 111.25 110.00 116.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "pwbd_1",
+          "claim_value": 116.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "GENERAL 118.50 115.75 125.00 132.50 111.25 110.00 116.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-economics",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 126.5
+        },
+        "st": {
+          "marks": 114.0
+        },
+        "obc": {
+          "marks": 128.0
+        },
+        "general": {
+          "marks": 137.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 126.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ECONOMICS 126.50 114.00 128.00 137.25 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 114.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ECONOMICS 126.50 114.00 128.00 137.25 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 128.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ECONOMICS 126.50 114.00 128.00 137.25 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 137.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ECONOMICS 126.50 114.00 128.00 137.25 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-agriculture",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 104.75
+        },
+        "st": {
+          "marks": 101.5
+        },
+        "obc": {
+          "marks": 116.25
+        },
+        "general": {
+          "marks": 119.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 104.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AGRICULTURE 104.75 101.50 116.25 119.00 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 101.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AGRICULTURE 104.75 101.50 116.25 119.00 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 116.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AGRICULTURE 104.75 101.50 116.25 119.00 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 119.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AGRICULTURE 104.75 101.50 116.25 119.00 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-agriculture-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 102.0
+        },
+        "general": {
+          "marks": 113.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 102.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AGRICULTURE ENGINEERING - - 102.00 113.25 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 113.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "AGRICULTURE ENGINEERING - - 102.00 113.25 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-plantation-horticulture",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 99.25
+        },
+        "obc": {
+          "marks": 115.25
+        },
+        "general": {
+          "marks": 117.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 99.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "PLANTATION AND HORTI CULTURE 99.25 - 115.25 117.75 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 115.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "PLANTATION AND HORTI CULTURE 99.25 - 115.25 117.75 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 117.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "PLANTATION AND HORTI CULTURE 99.25 - 115.25 117.75 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-animal-husbandry",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 94.75
+        },
+        "obc": {
+          "marks": 104.25
+        },
+        "general": {
+          "marks": 110.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 94.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ANIMAL HUSBANDRY 94.75 - 104.25 110.75 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 104.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ANIMAL HUSBANDRY 94.75 - 104.25 110.75 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 110.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ANIMAL HUSBANDRY 94.75 - 104.25 110.75 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-fisheries",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 79.75
+        },
+        "obc": {
+          "marks": 90.5
+        },
+        "general": {
+          "marks": 96.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 79.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "FISHERIES 79.75 - 90.50 96.25 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 90.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "FISHERIES 79.75 - 90.50 96.25 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 96.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "FISHERIES 79.75 - 90.50 96.25 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-food-processing",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 98.75
+        },
+        "general": {
+          "marks": 102.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 98.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "FOOD PROCESSING - - 98.75 102.00 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 102.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "FOOD PROCESSING - - 98.75 102.00 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-forestry",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 118.5
+        },
+        "general": {
+          "marks": 121.75
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 118.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "FORESTRY - - 118.50 121.75 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 121.75,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "FORESTRY - - 118.50 121.75 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-environmental-engineering",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 107.5
+        },
+        "general": {
+          "marks": 111.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 107.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ENVIRONMEN TAL ENGINEERING - - 107.50 111.50 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 111.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "ENVIRONMEN TAL ENGINEERING - - 107.50 111.50 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-water-resources",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 87.5
+        },
+        "st": {
+          "marks": 89.0
+        },
+        "general": {
+          "marks": 106.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 87.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "WATER RESOURCE DEVELOPMENT & MANAGEMENT 87.50 89.00 - 106.00 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 89.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "WATER RESOURCE DEVELOPMENT & MANAGEMENT 87.50 89.00 - 106.00 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 106.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "WATER RESOURCE DEVELOPMENT & MANAGEMENT 87.50 89.00 - 106.00 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-social-work",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 114.0
+        },
+        "general": {
+          "marks": 124.5
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 114.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SOCIAL WORK - - 114.00 124.50 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 124.5,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "SOCIAL WORK - - 114.00 124.50 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-chartered-accountant",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "sc": {
+          "marks": 128.25
+        },
+        "obc": {
+          "marks": 117.25
+        },
+        "general": {
+          "marks": 128.25
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 128.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CHARTERED ACCOUNTANT 128.25 - 117.25 128.25 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 117.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CHARTERED ACCOUNTANT 128.25 - 117.25 128.25 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 128.25,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CHARTERED ACCOUNTANT 128.25 - 117.25 128.25 - - -"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "phase-2",
+      "stream_key": "rdbs-company-secretary",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "obc": {
+          "marks": 127.0
+        },
+        "general": {
+          "marks": 138.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 127.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "COMPANY SECRETARY - - 127.00 138.00 - - -"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 138.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "COMPANY SECRETARY - - 127.00 138.00 - - -"
+        }
+      ]
+    }
+  ]
+}

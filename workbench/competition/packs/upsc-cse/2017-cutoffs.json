@@ -1,0 +1,176 @@
+{
+  "pack_version": 1,
+  "exam_slug": "upsc-cse",
+  "cycle": {
+    "year": 2017
+  },
+  "source": {
+    "pdf_sha256": "7e4e8303918d45480896a51d294acc1fde14529955836fe7ae4cd792a968ddcf",
+    "document_kind": "marks_notice",
+    "title": "Civil Services Examination, 2017 – minimum qualifying marks",
+    "manifest_path": "workbench/competition/sources/upsc-cse/2017-marks-notice.manifest.json",
+    "text_path": "workbench/competition/sources/upsc-cse/2017-marks-notice.txt"
+  },
+  "streams": [],
+  "metrics": [
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "prelims",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 105.34
+        },
+        "obc": {
+          "marks": 102.66
+        },
+        "sc": {
+          "marks": 88.66
+        },
+        "st": {
+          "marks": 88.66
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 105.34,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)* 105.34 102.66 88.66 88.66 85.34 61.34 40.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 102.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)* 105.34 102.66 88.66 88.66 85.34 61.34 40.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 88.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)* 105.34 102.66 88.66 88.66 85.34 61.34 40.00"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 88.66,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Prelim)* 105.34 102.66 88.66 88.66 85.34 61.34 40.00"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "mains",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 809.0
+        },
+        "obc": {
+          "marks": 770.0
+        },
+        "sc": {
+          "marks": 756.0
+        },
+        "st": {
+          "marks": 749.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 809.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 809 770 756 749 734 745 578"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 770.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 809 770 756 749 734 745 578"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 756.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 809 770 756 749 734 745 578"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 749.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Main)# 809 770 756 749 734 745 578"
+        }
+      ]
+    },
+    {
+      "kind": "phase_cutoff",
+      "phase_slug": "personality-test",
+      "score_basis": "raw",
+      "cutoff_by_category": {
+        "general": {
+          "marks": 1006.0
+        },
+        "obc": {
+          "marks": 968.0
+        },
+        "sc": {
+          "marks": 944.0
+        },
+        "st": {
+          "marks": 939.0
+        }
+      },
+      "evidence": [
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "general",
+          "claim_value": 1006.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 1006 968 944 939 923 948 830"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "obc",
+          "claim_value": 968.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 1006 968 944 939 923 948 830"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "sc",
+          "claim_value": 944.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 1006 968 944 939 923 948 830"
+        },
+        {
+          "claim_field": "cutoff_by_category",
+          "category_code": "st",
+          "claim_value": 939.0,
+          "page_start": 1,
+          "page_end": 1,
+          "quote": "CS(Final) 1006 968 944 939 923 948 830"
+        }
+      ]
+    }
+  ]
+}

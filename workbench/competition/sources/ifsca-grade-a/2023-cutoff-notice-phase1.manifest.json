@@ -1,0 +1,12 @@
+{
+  "exam_slug": "ifsca-grade-a",
+  "cycle_year": 2023,
+  "official_url": null,
+  "pdf_filename": "ifsca-grade-a_2023_cutoff_notice_phase1.pdf",
+  "pdf_sha256": "95408712af4663d5821f4d6982787c766e5fa9035472f0baa46bd933baed7789",
+  "page_count": 1,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/ifsca-grade-a/2023-cutoff-notice-phase1.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

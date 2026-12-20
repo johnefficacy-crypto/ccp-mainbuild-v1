@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-ssc-combined-graduate-level-cgl",
+  "cycle_year": 2025,
+  "official_url": null,
+  "pdf_filename": "national-ssc-combined-graduate-level-cgl_2025_cutoff_notice_tier1_corrigendum.pdf",
+  "pdf_sha256": "c052e02d6cba9dd3b02faf5f4e6ab94416398149e9507555f313ffafb7778130",
+  "page_count": 3,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": null,
+  "server_text_path": "workbench/competition/sources/national-ssc-combined-graduate-level-cgl/2025-cutoff-notice-tier1-corrigendum.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
