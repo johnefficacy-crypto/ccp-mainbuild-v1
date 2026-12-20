@@ -17,6 +17,7 @@ from pydantic import BaseModel, Field, HttpUrl
 
 from app.core.auth import get_current_user, get_optional_user, require_admin
 from app.db.supabase_client import get_supabase_admin
+from app.privacy.user_data_registry import DELETED_USER_LABEL  # PRIV-1
 from app.payments.direct_pay import LISTING_COLUMNS, listing_fields
 from app.payments.gate import require_payments_enabled
 
@@ -326,7 +327,7 @@ def _shape_thread(row: dict[str, Any], uid: str | None = None, replies: list[dic
         "title": row.get("title"),
         "body": row.get("body"),
         "author": row.get("author_id"),
-        "authorName": _profile_name(author, row.get("author_id")),
+        "authorName": _profile_name(author, row.get("author_id") or DELETED_USER_LABEL),
         "flair": row.get("flair") or row.get("tag") or "discussion",
         "upvotes": row.get("vote_count") or 0,
         "downvotes": 0,
@@ -345,7 +346,7 @@ def _shape_reply(row: dict[str, Any], uid: str | None = None) -> dict[str, Any]:
     return {
         "id": row.get("id"),
         "author": row.get("author_id"),
-        "authorName": _profile_name(author, row.get("author_id")),
+        "authorName": _profile_name(author, row.get("author_id") or DELETED_USER_LABEL),
         "body": row.get("body"),
         "upvotes": row.get("vote_count") or 0,
         "netVotes": row.get("vote_count") or 0,

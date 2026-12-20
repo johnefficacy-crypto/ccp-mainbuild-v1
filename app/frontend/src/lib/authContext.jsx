@@ -64,7 +64,7 @@ function mergeUser(supabaseUser, backendUser) {
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
-  const [status, setStatus] = useState("checking"); // checking | guest | session_authed | backend_authed
+  const [status, setStatus] = useState("checking"); // checking | guest | session_authed | backend_authed | deletion_scheduled
   const userId = user?.id || null;
   // OBS-1: error reports name the learner by Supabase user id only.
   useEffect(() => {
@@ -122,6 +122,20 @@ export function AuthProvider({ children }) {
         return merged;
       } catch (err) {
         hydrateInFlightRef.current = null;
+        if (err?.status === 403 && err?.code === "account_deletion_scheduled") {
+          // PRIV-1: the account is in its 7-day deletion grace period. The
+          // backend refuses everything except the cancel routes, so this is
+          // neither a guest nor a signed-in app session: ProtectedRoute and
+          // GuestOnly show the scheduled-deletion screen instead.
+          lastHydratedTokenRef.current = null;
+          lastHydratedUserRef.current = null;
+          setUser({
+            ...mergeUser(session.user, null),
+            deletion_scheduled_for: err?.detail?.scheduled_for || null,
+          });
+          setStatus("deletion_scheduled");
+          return null;
+        }
         if (err?.status === 401) {
           // Token rejected by the backend — treat as a real auth loss and
           // clear state so the user gets a clean login prompt.
@@ -319,6 +333,8 @@ export function AuthProvider({ children }) {
       isAuthed: status === "session_authed" || status === "backend_authed",
       hasBackendSession: status === "backend_authed",
       isChecking: status === "checking",
+      // PRIV-1: signed in, but the account is scheduled for deletion.
+      isDeletionScheduled: status === "deletion_scheduled",
       isAdmin: ADMIN_ROLES.includes(user?.role),
       isSuperAdmin: user?.role === ROLES.SUPER_ADMIN,
       isMentor: Boolean(user?.capabilities?.mentor),

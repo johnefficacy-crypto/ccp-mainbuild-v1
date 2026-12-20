@@ -73,6 +73,7 @@ from app.api.admin_verification_reports import router as admin_verification_repo
 from app.api.evidence import router as evidence_router
 from app.api.flashcards import router as flashcards_router
 from app.api.mistakes import router as mistakes_router
+from app.api.privacy import router as privacy_router  # PRIV-1 export + delete account
 from app.api.library import router as library_router
 from app.api.notes import router as notes_router
 from app.api.reports import router as reports_router
@@ -440,6 +441,7 @@ api.include_router(library_router)  # PR1 document-asset foundation (user upload
 api.include_router(notes_router)
 api.include_router(flashcards_router)
 api.include_router(mistakes_router)
+api.include_router(privacy_router)  # PRIV-1 /me/export, /me/delete*
 api.include_router(revision_router)
 api.include_router(reports_router)
 # Moderation & trust workflows
