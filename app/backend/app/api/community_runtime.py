@@ -364,7 +364,7 @@ async def list_spaces(user: dict | None = Depends(get_optional_user)):
         .eq("is_active", True)
         .order("created_at")
     )
-    # select("*"): status / description / created_by arrive with migration 353,
+    # select("*"): status / description / created_by arrive with migration 354,
     # and naming them here would break this read on a database without it.
     channels = _rows(
         sb.table("community_channels")

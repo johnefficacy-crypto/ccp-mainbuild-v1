@@ -1,4 +1,4 @@
-"""COMM-1 — migration 353 against a real Postgres.
+"""COMM-1 — migration 354 against a real Postgres.
 
 Proves what the in-memory stub cannot: the migration applies (twice — it is
 idempotent) over tables shaped like migrations 018 / 070 / 095, the
@@ -26,7 +26,7 @@ pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     reason="set SNAP_LOCK_PG_DSN to a disposable Postgres superuser DB (and have psql in PATH)",
 )]
 
-_MIGRATION = Path(__file__).parents[2] / "supabase" / "migrations" / "353_comm_1_create.sql"
+_MIGRATION = Path(__file__).parents[2] / "supabase" / "migrations" / "354_comm_1_create.sql"
 _U1 = "00000000-0000-0000-0353-000000000001"
 _SPACE = "00000000-0000-0000-0353-0000000000aa"
 _EXAM = "00000000-0000-0000-0353-0000000000ee"
