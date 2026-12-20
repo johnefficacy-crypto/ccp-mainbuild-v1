@@ -382,6 +382,9 @@ Before adding any new admin navigation entry, count: (a) how many top-level dest
 
 When multiple implementation PRs must edit the same navigation/routing files — `AdminShell.jsx`, `adminRoutes.jsx`, page shells, context providers, route/title tests — they MUST be dispatched serially to one owner, not fanned out to parallel agents. Parallel agents on shared routing files produce conflicts, duplicate dead code, and broken active-nav state. I8-A → I8-B → I8-C is the canonical example: all three touch routing and navigation; all three must be one agent's sequential work. If a prompt says "implement I8-A and I8-B in parallel", refuse and re-sequence.
 
+### 21. One active study plan per user — enforced by a unique index
+`uq_study_plans_one_active_per_user` (migration 353, `study_plans (user_id) WHERE status = 'active'`) guarantees at most one active plan per user; `planner._active_plan` (`.limit(1)`, no ordering) and its callers in `planner.py`, `planner_board.py`, `regen.py` and the target-exam switch rely on it. A 23505 on it raises `ActivePlanInvariantError` — never retry, swallow, or archive to make room.
+
 ### 17. Uniqueness constraints for exam identity graph
 - Cycle uniqueness: `(exam_id, year, cycle_name)` — enforced by unique index.
 - Phase uniqueness: `(exam_id, exam_cycle_id, phase_slug)` — enforced by
