@@ -90,6 +90,10 @@ test('CSP directives match the SEC-HDR-1 origin inventory', () => {
   for (const origin of ['https://ccp-api-demo.onrender.com', 'https://ylfnbxyqiyiqvxtthhum.supabase.co']) {
     assert.ok(csp['connect-src'].includes(origin), `connect-src ${origin}`);
   }
+  // CSP-FIX-1: Sentry sends straight to the DSN's ingest host (no tunnel).
+  for (const origin of ['https://*.ingest.sentry.io', 'https://*.ingest.us.sentry.io', 'https://*.ingest.de.sentry.io']) {
+    assert.ok(csp['connect-src'].includes(origin), `connect-src ${origin}`);
+  }
   for (const origin of ['https://checkout.razorpay.com', 'https://api.razorpay.com', 'https://challenges.cloudflare.com']) {
     assert.ok(csp['frame-src'].includes(origin), `frame-src ${origin}`);
   }
