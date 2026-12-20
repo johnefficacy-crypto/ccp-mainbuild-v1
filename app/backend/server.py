@@ -23,6 +23,12 @@ from dotenv import load_dotenv
 # Load .env before importing anything that reads settings.
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
+from app.core.observability import init_sentry
+
+# OBS-1: Sentry error monitoring. A no-op unless SENTRY_DSN is set; must run
+# before the app is built so its FastAPI/Starlette integrations attach.
+init_sentry()
+
 from fastapi import APIRouter, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
@@ -124,6 +130,7 @@ logging.basicConfig(
 # full SerpApi URL at INFO; it leaked the key once). Attach after basicConfig
 # so the root handler exists.
 from app.core.logging_filters import install_log_redaction
+from app.core.security_headers import SecurityHeadersMiddleware
 
 install_log_redaction()
 
@@ -249,6 +256,9 @@ app.add_middleware(
     allow_headers=["*"],
     expose_headers=["*"],
 )
+# SEC-HDR-1: added after CORS so it is the outermost layer and also covers
+# preflight and CORS-rejected responses.
+app.add_middleware(SecurityHeadersMiddleware)
 
 
 @app.exception_handler(RemoteProtocolError)
@@ -407,7 +417,7 @@ api.include_router(profile_onboarding_router)  # POST /api/profile/onboarding-an
 api.include_router(profile_merge_claim_router)  # POST /api/onboarding/merge-claim/{create,consume} (anon→permanent merge)
 api.include_router(profile_readiness_router)  # GET  /api/profile/readiness (per-feature unlock cards)
 # Real Supabase-backed accountability + admin ops — must precede community_runtime
-# and placeholders so route order wins for /accountability/mentors/* and /admin/*.
+# and placeholders so route order wins for /accountability/* and /admin/*.
 api.include_router(accountability_router)
 api.include_router(_load_required_router("app.api.admin_ops"))
 api.include_router(community_runtime_router)  # durable community/social routes — must precede canonical seed fallbacks
@@ -439,8 +449,7 @@ api.include_router(admin_copyright_router)  # /admin/copyright/...
 # Placeholder/demo-only endpoints (3 admin `*-static` routes + a notifications
 # toggle stub) are NOT part of the production surface and are deferred to v2.
 # They are off by default; set FF_ENABLE_PLACEHOLDER_ENDPOINTS=1 to expose them
-# (e.g. for local/demo). The module is still imported above because real routers
-# (accountability) consume its MENTORS catalogue constant.
+# (e.g. for local/demo).
 if (os.getenv("FF_ENABLE_PLACEHOLDER_ENDPOINTS") or "").strip().lower() in ("1", "true", "yes", "on"):
     api.include_router(placeholders_router)
 app.include_router(api)

@@ -126,6 +126,7 @@ export default function GroupsConsole() {
                       <span className="font-medium truncate">{g.name}</span>
                       <span className="text-muted-foreground shrink-0">{g.status}{g.frozen_at ? " · frozen" : ""}</span>
                     </div>
+                    <div className="text-muted-foreground truncate">by {g.created_by_name || (g.created_by ? `${g.created_by.slice(0, 8)}…` : "—")}</div>
                   </button>
                 </li>
               ))}

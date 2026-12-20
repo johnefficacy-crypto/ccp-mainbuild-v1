@@ -5,6 +5,8 @@ import { useAuth } from "../../lib/authContext";
 import useApiAction from "../../lib/hooks/useApiAction";
 import { useBreadcrumbLeaf } from "../../shared/navigation/BreadcrumbLeafContext";
 import CommunityModuleHeader from "./CommunityModuleHeader";
+import ReportEntityButton from "./ReportEntityButton";
+import { communityErrorMessage } from "./communityErrors";
 import {
   COMMUNITY_SPACES as SEED_SPACES,
   COMMUNITY_USERS as SEED_USERS,
@@ -29,10 +31,6 @@ import {
   FieldTextarea,
   FieldVoteColumn,
 } from "./ui";
-
-// Channel creation hits the deprecated seed-only /spaces/{id}/channels handler.
-// Keep gated until it migrates to community_runtime.
-const CHANNEL_CREATION_ENABLED = false;
 
 function parseTime(s) {
   if (!s) return 0;
@@ -97,12 +95,15 @@ function flairTone(kind) {
 export default function CommunityScreen() {
   const params = useParams();
   const navigate = useNavigate();
-  const { isAdmin } = useAuth();
+  const { user } = useAuth();
+  // COMM-1: any signed-in learner on a permanent account may create a channel.
+  const canCreate = Boolean(user?.id) && !user?.is_anonymous;
 
   const [spaces, setSpaces] = useState(SEED_SPACES);
   const [users, setUsers] = useState(SEED_USERS);
   const [threadsByChannel, setThreadsByChannel] = useState(SEED_THREADS);
   const [newChannelOpen, setNewChannelOpen] = useState(false);
+  const [editingChannel, setEditingChannel] = useState(null);
 
   const [spaceId, setSpaceId] = useState(params.spaceId || SEED_SPACES[0].id);
   const [channelId, setChannelId] = useState(params.channelId || SEED_SPACES[0].channels[0].id);
@@ -147,9 +148,11 @@ export default function CommunityScreen() {
   const thread = useMemo(() => (threadId ? threads.find((t) => t.id === threadId) : null), [threadId, threads]);
 
   function pickSpace(s) {
+    // A space can have no channels yet (or its last one was just archived).
+    const first = s.channels[0]?.id || null;
     setSpaceId(s.id);
-    setChannelId(s.channels[0].id);
-    navigate(`/app/community/${s.id}/${s.channels[0].id}`);
+    setChannelId(first);
+    navigate(first ? `/app/community/${s.id}/${first}` : `/app/community/${s.id}`);
   }
   function pickChannel(c) {
     setChannelId(c.id);
@@ -181,16 +184,34 @@ export default function CommunityScreen() {
             space={space}
             activeId={channel?.id}
             onPick={pickChannel}
-            isAdmin={isAdmin}
+            canCreate={canCreate}
             onCreateChannel={() => setNewChannelOpen(true)}
           />
         </aside>
 
         <section className="flex-1 min-w-0 flex flex-col bg-field-paper">
-          <ChannelHeader space={space} channel={channel} onCompose={() => setComposerOpen(true)} />
+          <ChannelHeader
+            space={space}
+            channel={channel}
+            canReport={canCreate}
+            onCompose={() => setComposerOpen(true)}
+            onEdit={() => setEditingChannel(channel)}
+            onArchived={() => {
+              refreshSpaces();
+              if (space) navigate(`/app/community/${space.id}`);
+            }}
+          />
           {channel ? <ChannelRules channel={channel} /> : null}
 
-          {thread ? (
+          {!channel ? (
+            <div className="px-6 py-10">
+              <FieldEmpty
+                icon="◌"
+                title="No channels here yet."
+                body={canCreate ? "Start the first one from the list on the left." : "Check back soon."}
+              />
+            </div>
+          ) : thread ? (
             <ThreadDetail
               thread={thread}
               channel={channel}
@@ -242,12 +263,25 @@ export default function CommunityScreen() {
         ) : null}
 
         {newChannelOpen ? (
-          <NewChannelDrawer
+          <ChannelFormDrawer
             space={space}
             onClose={() => setNewChannelOpen(false)}
-            onCreated={() => {
-              refreshSpaces();
+            onSaved={async (created) => {
+              await refreshSpaces();
+              if (created?.id && space) {
+                setChannelId(created.id);
+                navigate(`/app/community/${space.id}/${created.id}`);
+              }
             }}
+          />
+        ) : null}
+
+        {editingChannel ? (
+          <ChannelFormDrawer
+            space={space}
+            channel={editingChannel}
+            onClose={() => setEditingChannel(null)}
+            onSaved={() => refreshSpaces()}
           />
         ) : null}
       </div>
@@ -306,7 +340,7 @@ function CommunityTopNav({ spaces, activeId, onPick }) {
 
 /* ─── Channels rail ────────────────────────────────────────────────────── */
 
-function ChannelsRail({ space, activeId, onPick, isAdmin, onCreateChannel }) {
+function ChannelsRail({ space, activeId, onPick, canCreate, onCreateChannel }) {
   if (!space) return null;
   const grouped = {
     pinned: space.channels.filter((c) => c.lockedAdminWrite),
@@ -348,7 +382,7 @@ function ChannelsRail({ space, activeId, onPick, isAdmin, onCreateChannel }) {
         {grouped.quiet.length > 0 ? (
           <RailGroup title="Quiet" channels={grouped.quiet} activeId={activeId} onPick={onPick} muted />
         ) : null}
-        {isAdmin && CHANNEL_CREATION_ENABLED ? (
+        {canCreate ? (
           <button
             type="button"
             onClick={onCreateChannel}
@@ -359,7 +393,6 @@ function ChannelsRail({ space, activeId, onPick, isAdmin, onCreateChannel }) {
               +
             </span>
             <span className="text-[12.5px] font-medium">New channel</span>
-            <FieldLabel className="ml-auto">admin</FieldLabel>
           </button>
         ) : null}
       </div>
@@ -425,8 +458,20 @@ function RailGroup({ title, channels, activeId, onPick, muted }) {
 
 /* ─── Channel header + rules ───────────────────────────────────────────── */
 
-function ChannelHeader({ space, channel, onCompose }) {
+function ChannelHeader({ space, channel, canReport, onCompose, onEdit, onArchived }) {
+  const { run, busy } = useApiAction();
   if (!channel || !space) return null;
+
+  function archive() {
+    run({
+      confirm: `Archive #${channel.name}? It will disappear for everyone and can't be reopened.`,
+      action: () => api.patch(`/api/community/channels/${channel.id}`, { archive: true }),
+      successMessage: "Channel archived.",
+      errorMessage: "Could not archive the channel.",
+      onSuccess: onArchived,
+    });
+  }
+
   return (
     <div className="px-6 pt-5 pb-4 border-b border-field-line bg-field-canvas flex items-end justify-between gap-4">
       <div className="min-w-0">
@@ -443,14 +488,33 @@ function ChannelHeader({ space, channel, onCompose }) {
           <p className="text-[12.5px] text-field-ink-muted mt-1 max-w-[64ch]">{channel.purpose}</p>
         ) : null}
       </div>
-      {!channel.lockedAdminWrite ? (
-        <FieldButton variant="primary" size="sm" onClick={onCompose} data-testid="new-thread-btn">
-          <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
-            <path d="M6 2v8M2 6h8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
-          </svg>
-          New thread
-        </FieldButton>
-      ) : null}
+      <div className="flex shrink-0 items-center gap-2">
+        {channel.isOwner ? (
+          <>
+            <FieldButton variant="secondary" size="sm" onClick={onEdit} data-testid="channel-edit-btn">
+              Edit
+            </FieldButton>
+            <FieldButton variant="danger" size="sm" onClick={archive} disabled={busy} data-testid="channel-archive-btn">
+              Archive
+            </FieldButton>
+          </>
+        ) : canReport ? (
+          <ReportEntityButton
+            entityType="community_channel"
+            entityId={String(channel.id)}
+            label={`#${channel.name}`}
+            testId="channel-report"
+          />
+        ) : null}
+        {!channel.lockedAdminWrite ? (
+          <FieldButton variant="primary" size="sm" onClick={onCompose} data-testid="new-thread-btn">
+            <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+              <path d="M6 2v8M2 6h8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
+            </svg>
+            New thread
+          </FieldButton>
+        ) : null}
+      </div>
     </div>
   );
 }
@@ -1090,33 +1154,40 @@ function ComposerDrawer({ channel, onClose, onCreated }) {
   );
 }
 
-function NewChannelDrawer({ space, onClose, onCreated }) {
-  const [name, setName] = useState("");
-  const [purpose, setPurpose] = useState("");
-  const [locked, setLocked] = useState(false);
-  const [submitting, setSubmitting] = useState(false);
+// Create a channel in a space, or — when `channel` is passed — edit the name
+// and description of one you own.
+function ChannelFormDrawer({ space, channel, onClose, onSaved }) {
+  const editing = Boolean(channel);
+  const [name, setName] = useState(channel?.name || "");
+  const [description, setDescription] = useState(channel?.description || "");
   const [error, setError] = useState(null);
+  const { run, busy } = useApiAction();
 
   async function submit() {
-    const slug = name.trim().toLowerCase();
-    if (!/^[a-z0-9][a-z0-9-]{1,31}$/.test(slug)) {
-      setError("Channel name must be lowercase letters, numbers, or dashes (2–32 chars).");
+    const length = name.trim().length;
+    if (length < 3 || length > 60) {
+      setError("Names must be 3 to 60 characters long.");
       return;
     }
-    setSubmitting(true);
+    if (description.trim().length > 300) {
+      setError("Descriptions can be at most 300 characters long.");
+      return;
+    }
     setError(null);
-    try {
-      const d = await api.post(`/api/community/spaces/${space.id}/channels`, {
-        name: slug,
-        purpose: purpose || null,
-        lockedAdminWrite: locked,
-      });
-      onCreated && onCreated(d?.channel);
+    const body = { name: name.trim(), description: description.trim() };
+    const result = await run({
+      action: () =>
+        editing
+          ? api.patch(`/api/community/channels/${channel.id}`, body)
+          : api.post(`/api/community/spaces/${space.id}/channels`, body),
+      successMessage: editing ? "Channel updated." : "Channel created.",
+      errorMessage: editing ? "Could not update the channel." : "Could not create the channel.",
+    });
+    if (result.ok) {
+      if (onSaved) await onSaved(result.data?.channel);
       onClose();
-    } catch (e) {
-      setError(e?.message || "Could not create channel.");
-    } finally {
-      setSubmitting(false);
+    } else if (!result.cancelled) {
+      setError(communityErrorMessage(result.error, "channel"));
     }
   }
 
@@ -1124,7 +1195,7 @@ function NewChannelDrawer({ space, onClose, onCreated }) {
     <FieldDrawer
       open
       onClose={onClose}
-      title={`New channel in ${space?.name || ""}`}
+      title={editing ? `Edit #${channel.name}` : `New channel in ${space?.name || ""}`}
       width={520}
       footer={
         <div className="flex justify-end gap-2">
@@ -1135,50 +1206,42 @@ function NewChannelDrawer({ space, onClose, onCreated }) {
             variant="primary"
             size="sm"
             onClick={submit}
-            disabled={submitting || !name.trim()}
+            disabled={busy || !name.trim()}
             data-testid="new-channel-submit"
           >
-            {submitting ? "Creating…" : "Create channel"}
+            {busy ? "Saving…" : editing ? "Save changes" : "Create channel"}
           </FieldButton>
         </div>
       }
     >
       <div className="space-y-4" data-testid="new-channel-drawer">
-        <FieldFieldGroup
-          label="Channel name"
-          hint="lowercase · letters, numbers, dashes only · 2–32 chars"
-        >
+        <FieldFieldGroup label="Channel name" hint="3 to 60 characters.">
           <FieldInput
             value={name}
+            maxLength={60}
             onChange={(e) => setName(e.target.value)}
-            placeholder="e.g. mock-tests"
+            placeholder="e.g. Mock test review"
+            aria-label="Channel name"
             data-testid="new-channel-name"
-            className="font-mono"
           />
         </FieldFieldGroup>
-        <FieldFieldGroup label="Purpose">
-          <FieldInput
-            value={purpose}
-            onChange={(e) => setPurpose(e.target.value)}
-            placeholder="What this channel is for (visible at the top)"
+        <FieldFieldGroup label="Description" hint={`${description.length} / 300`}>
+          <FieldTextarea
+            rows={3}
+            maxLength={300}
+            value={description}
+            onChange={(e) => setDescription(e.target.value)}
+            placeholder="What this channel is for (shown at the top)."
+            aria-label="Channel description"
+            data-testid="new-channel-description"
           />
         </FieldFieldGroup>
-        <label className="flex items-start gap-2.5 cursor-pointer">
-          <input
-            type="checkbox"
-            checked={locked}
-            onChange={(e) => setLocked(e.target.checked)}
-            className="mt-0.5 accent-field-accent"
-          />
-          <span className="text-[12.5px] text-field-ink">
-            <strong className="font-medium">Admin-write only.</strong>
-            <span className="block text-[11px] text-field-ink-muted mt-0.5">
-              Replies are locked. Only admin posts appear. Use for official update channels.
-            </span>
-          </span>
-        </label>
         {error ? (
-          <div className="rounded-md border border-field-danger/30 bg-field-danger-soft p-3 text-[12px] text-field-danger">
+          <div
+            role="alert"
+            className="rounded-md border border-field-danger/30 bg-field-danger-soft p-3 text-[12px] text-field-danger"
+            data-testid="new-channel-error"
+          >
             {error}
           </div>
         ) : null}
