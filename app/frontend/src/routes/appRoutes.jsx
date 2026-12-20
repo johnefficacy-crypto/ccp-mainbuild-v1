@@ -15,6 +15,7 @@ const DashShell = lazy(() => import("../pages/DashShell"));
 const Profile = lazy(() => import("../pages/Profile"));
 const ExamDetail = lazy(() => import("../pages/ExamDetail"));
 const ExamDetailRedirect = lazy(() => import("../pages/ExamDetailRedirect"));
+const RecruitmentLinkRedirect = lazy(() => import("../pages/RecruitmentLinkRedirect"));
 // ELIG-UI-1: the in-app notification viewer (pdf.js loads inside it, on demand).
 const NotificationViewer = lazy(() => import("../pages/NotificationViewer"));
 const ExamIntelligenceCatalogue = lazy(() => import("../pages/exam-intelligence/ExamIntelligenceCatalogue"));
@@ -99,6 +100,9 @@ export const appRouteElements = (
       <Route path="/app/exam-intelligence/exams/:slug" element={<ExamDetail />} />
       {/* Not a sidebar destination: reached only from a rule's clause link. */}
       <Route path="/app/exams/:slug/notification/:documentId" element={<NotificationViewer />} />
+      {/* Old notification/email recruitment links (ALERT-1). Exact match only:
+          the notification viewer route above keeps its own, more specific path. */}
+      <Route path="/app/exams/:slug" element={<RecruitmentLinkRedirect />} />
 
       <Route path="/app/study" element={<StudyShell />}>
         <Route index element={<StudyHome />} />

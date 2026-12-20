@@ -152,7 +152,7 @@ def _render_email(alert: dict[str, Any]) -> tuple[str, str]:
         "alert_type": alert.get("alert_type"),
         "apply_start": (rec.get("apply_start_date") if isinstance(rec, dict) else None) or "—",
         "apply_end": (rec.get("apply_end_date") if isinstance(rec, dict) else None) or "—",
-        "url": f"{os.environ.get('PUBLIC_APP_URL', '').rstrip('/')}/app/exams/{alert.get('recruitment_id')}",
+        "url": f"{os.environ.get('PUBLIC_APP_URL', '').rstrip('/')}/app/eligibility/recruitments/{alert.get('recruitment_id')}",
     }
     alert_type = alert.get("alert_type") or "default"
     subject = _SUBJECTS.get(alert_type, _SUBJECTS["default"]).format(**ctx)
