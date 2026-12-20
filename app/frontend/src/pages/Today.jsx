@@ -8,6 +8,7 @@ import { Eyebrow, StudyCard } from "../shared/ui/studyos";
 import TodayProfileBanner from "../features/profile/components/TodayProfileBanner";
 import HowItWorksHeaderButton from "../shared/components/HowItWorksHeaderButton";
 import ProEndingBanner from "../shared/billing/ProEndingBanner";
+import OnTrackChip from "../features/on-track/OnTrackChip";
 import { SUBSCRIPTIONS_ENABLED } from "../shared/config/env";
 
 // PR3 reorg: Today is now scoped to what an aspirant needs to act on
@@ -93,6 +94,8 @@ export default function Today() {
           </div>
         </StudyCard>
       ) : null}
+
+      <OnTrackChip />
 
       <TodaysActions
         topMatches={dashTopMatches}
