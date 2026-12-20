@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ListChecks, LogOut, UserCircle } from "lucide-react";
+import { LifeBuoy, ListChecks, LogOut, UserCircle } from "lucide-react";
+import HelpLink from "../../features/help/HelpLink";
 import useProfileCompletion from "../../features/profile/hooks/useProfileCompletion";
 
 // PR5 of the reorg: the user-menu trigger carries a status dot that
@@ -116,6 +117,13 @@ export default function UserMenu({ user, onLogout }) {
             >
               <ListChecks className="h-4 w-4" /> Onboarding
             </Link>
+            <HelpLink
+              onClick={() => setOpen(false)}
+              className="flex items-center gap-2 px-3 py-2 rounded-lg text-sm hover:bg-clay-100"
+              testId="menu-help"
+            >
+              <LifeBuoy className="h-4 w-4" /> Help &amp; support
+            </HelpLink>
             <button
               onClick={onLogout}
               className="flex items-center gap-2 w-full px-3 py-2 rounded-lg text-sm text-destructive hover:bg-destructive/10"

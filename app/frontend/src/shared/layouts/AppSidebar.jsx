@@ -1,9 +1,10 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import { ChevronsLeft, ChevronsRight, Ellipsis } from "lucide-react";
+import { ChevronsLeft, ChevronsRight, Ellipsis, LifeBuoy } from "lucide-react";
 import NavSection from "./NavSection";
 import RailTooltip from "./RailTooltip";
 import LegalLinkRow from "../../features/legal/LegalLinkRow";
+import HelpLink from "../../features/help/HelpLink";
 
 const RAIL_BUTTON = "h-8 w-8 grid place-items-center rounded-lg border border-border bg-white/70 text-clay-700 hover:bg-[#F1E1CD] hover:text-ink";
 
@@ -51,13 +52,37 @@ export default function AppSidebar({ brandTitle, brandSubtitle, sections, footer
         )}
       </nav>
       {!collapsed && footer?.bottom && <div className="p-4 border-t border-border">{footer.bottom}</div>}
+      {/* SUPPORT-1: Help & support in the footer, not a nav destination. */}
+      {!collapsed && tone === "app" && (
+        <div className="px-3 pt-3 border-t border-border">
+          <HelpLink
+            onClick={onClose}
+            testId="sidebar-help"
+            className="flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm text-clay-700 hover:bg-[#F1E1CD] hover:text-ink"
+          >
+            <LifeBuoy className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" /> Help &amp; support
+          </HelpLink>
+        </div>
+      )}
       {/* LEGAL-1: Privacy / Terms / Refund / Contact on every learner surface
           (desktop sidebar and the mobile drawer, which share this component). */}
       {!collapsed && tone === "app" && <LegalLinkRow onNavigate={onClose} testId="sidebar-legal-row" />}
       {/* SIDEBAR-1: the plan card, legal links and admin link are hidden in the
           rail; this opens the sidebar so they stay reachable. */}
       {collapsed && canToggle && (
-        <div className="p-3 border-t border-border flex justify-center">
+        <div className="p-3 border-t border-border flex flex-col items-center gap-2">
+          {tone === "app" && (
+            <RailTooltip label="Help & support">
+              {(tip) => (
+                <span {...tip}>
+                  <HelpLink testId="sidebar-help-rail" className={RAIL_BUTTON}>
+                    <LifeBuoy className="h-4 w-4" strokeWidth={1.8} aria-hidden="true" />
+                    <span className="sr-only">Help &amp; support</span>
+                  </HelpLink>
+                </span>
+              )}
+            </RailTooltip>
+          )}
           <RailTooltip label="More: plan and links">
             {(tip) => (
               <button

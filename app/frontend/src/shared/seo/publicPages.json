@@ -56,6 +56,12 @@
       "sitemap": true
     },
     {
+      "path": "/help",
+      "title": "Help & support",
+      "description": "Answers to common Career Copilot questions: login codes, eligibility, alerts, study plans and mocks, and how to reach support.",
+      "sitemap": true
+    },
+    {
       "path": "/copyright",
       "title": "Copyright / IP claim",
       "description": "Report content on Career Copilot that you believe infringes your copyright or other intellectual property."

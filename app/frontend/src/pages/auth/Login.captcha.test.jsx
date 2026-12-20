@@ -119,6 +119,8 @@ test("verify step calls verifyPhoneOtp and role-redirects", async () => {
   await waitFor(() => expect(mockRequestPhoneOtp).toHaveBeenCalled());
 
   await screen.findByTestId("login-otp");
+  // SUPPORT-1: the code step links to the public help page, on the OTP answers.
+  expect(screen.getByTestId("login-otp-help")).toHaveAttribute("href", "/help#otp");
   fireEvent.change(screen.getByTestId("login-otp"), { target: { value: "123456" } });
   await act(async () => {
     fireEvent.click(screen.getByTestId("login-verify"));
