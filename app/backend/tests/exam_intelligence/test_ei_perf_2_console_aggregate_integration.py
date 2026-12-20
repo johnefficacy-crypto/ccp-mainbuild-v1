@@ -40,10 +40,10 @@ _MIGRATIONS = Path(__file__).parents[3] / "supabase" / "migrations"
 _DB = "ei_perf2_it"
 _FN = "public.exam_intel_console_aggregate(uuid[])"
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 # Only the columns the function and the Python aggregate read.
 _STUB = r"""

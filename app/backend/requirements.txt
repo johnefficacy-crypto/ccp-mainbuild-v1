@@ -23,6 +23,7 @@ distro==1.9.0
 dnspython==2.8.0
 ecdsa==0.19.2
 email-validator==2.3.0
+execnet==2.1.2
 fastapi==0.136.1
 fastuuid==0.14.0
 filelock==3.29.0
@@ -100,6 +101,7 @@ pyroaring==1.1.0
 pytest==9.0.3
 pypdf==6.13.3
 pytest-cov==7.0.0
+pytest-xdist==3.9.0
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.2
 python-multipart==0.0.31
