@@ -320,6 +320,8 @@ test("409 shows the exam-not-ready message, not an error", async () => {
   );
   renderIt(<SyllabusRoadmap />);
   await waitFor(() => expect(screen.getByTestId("roadmap-not-ready")).toBeTruthy());
+  // GATE-1: the shared screen, not a one-line dead end.
+  await waitFor(() => expect(screen.getByTestId("exam-not-ready")).toBeTruthy());
   expect(screen.queryByTestId("roadmap-error")).toBeNull();
   expect(screen.queryByTestId("roadmap-retry")).toBeNull();
 });
