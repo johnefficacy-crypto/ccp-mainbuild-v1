@@ -48,10 +48,10 @@ _CHAIN = (
     "242", "244", "248", "312", "318", "319", "321", "323", "328",
 )
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason="set EWP_PG_DSN to a disposable Postgres superuser DB (and have psql) to run",
-)
+)]
 
 _EXAM = "00000000-0000-0000-0000-0000000005e1"
 _CYCLE = "00000000-0000-0000-0000-0000000005c1"

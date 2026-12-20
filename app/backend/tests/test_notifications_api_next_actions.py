@@ -87,4 +87,16 @@ def test_my_alerts_shaping_and_recruitment_link(monkeypatch):
     out = notifications.my_alerts(user={"id": "u"})
     assert out["items"][0]["title"] == "T"
     assert out["items"][0]["body"] == "B"
-    assert out["items"][0]["recruitment_link"] == "/app/exams/exam-1"
+    assert out["items"][0]["recruitment_link"] == "/app/eligibility/recruitments/rid"
+
+
+def test_my_alerts_without_recruitment_has_no_link(monkeypatch):
+    monkeypatch.setattr(notifications, "get_supabase_admin", lambda: None)
+    monkeypatch.setattr(
+        notifications,
+        "get_user_alerts",
+        lambda *_a, **_k: [{"alert_type": "complete_profile", "priority": 2, "is_read": False, "sent_at": "2026-05-07T00:00:00Z", "recruitment_id": None, "recruitment": None}],
+    )
+    out = notifications.my_alerts(user={"id": "u"})
+    assert out["items"][0]["recruitment_link"] is None
+

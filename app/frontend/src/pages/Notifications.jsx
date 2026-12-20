@@ -9,8 +9,9 @@ import { EmptyState, ErrorState, LoadingSkeleton } from "../shared/ui/core";
 const FILTERS_KEY = "ccp.notifications.filters.v1";
 const DEFAULT_FILTERS = { unreadOnly: false, priority: "", type: "" };
 
-function routeForNotification(n) {
+export function routeForNotification(n) {
   const t = n.type || n.alert_type;
+  if (t === "new_match") return n.recruitment_link || "/app/eligibility/recruitments";
   if (t === "complete_profile") return "/app/profile";
   if (t === "apply_deadline_urgent") return n.recruitment_link || "/app/eligibility/exams";
   if (t === "continue_application" || t === "submit_form") return "/app/eligibility/tracker";

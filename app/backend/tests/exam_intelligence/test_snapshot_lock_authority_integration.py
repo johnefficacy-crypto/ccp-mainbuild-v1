@@ -31,13 +31,13 @@ import pytest
 _DSN  = os.environ.get("SNAP_LOCK_PG_DSN")
 _PSQL = shutil.which("psql")
 
-pytestmark = pytest.mark.skipif(
+pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     not (_DSN and _PSQL),
     reason=(
         "set SNAP_LOCK_PG_DSN to a disposable Postgres superuser DB "
         "(and have psql in PATH) to run snapshot lock-authority integration tests"
     ),
-)
+)]
 
 # ─── Deterministic IDs ───────────────────────────────────────────────────────
 
