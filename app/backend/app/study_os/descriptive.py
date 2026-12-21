@@ -15,7 +15,8 @@ Where the shape lives:
 * `pyq_questions.metadata` carries `optional_subject`, `optional_paper_number`,
   `marks` (~13% present), `marks_source`, `word_limit` (mostly null = no limit),
   `parent_question_number`, `requires_map_sheet`, `map_item`,
-  `verified_against_official`, `question_format`, `section_ref`.
+  `verified_against_official`, `question_format`, `section_ref`, `serve`,
+  `container_of`, `instruction`.
 * `pyq_papers.metadata` carries `paper_kind`, `corpus_half`, `retired` and
   `split_from_bucket_id`.
 
@@ -179,6 +180,13 @@ def _as_int(value: Any) -> int | None:
         return None
 
 
+def _as_text(value: Any) -> str | None:
+    """A non-empty stripped string, else ``None``."""
+    if isinstance(value, str) and value.strip():
+        return value.strip()
+    return None
+
+
 def _as_bool(value: Any) -> bool:
     """Truthiness of a jsonb value that may be a real bool or a string.
 
@@ -242,6 +250,28 @@ def is_retired(paper: dict[str, Any]) -> bool:
     would double every question it was split into.
     """
     return _as_bool(_meta(paper).get("retired"))
+
+
+def is_unserved(question: dict[str, Any]) -> bool:
+    """`metadata.serve is false` — a row that is kept but never offered.
+
+    RBI Grade B Phase II English has an essay CONTAINER per year ("write an
+    essay on any one of the following topics", then the list) whose options
+    were split out as their own rows. Serving the container as well would
+    put every essay topic on the list twice, once as a menu nobody answers.
+    The container stays (its `container_of` names the split rows, and its
+    review status is the reviewer's), it is just not practisable.
+
+    Only an explicit false excludes: an absent key is the common case and
+    means "serve". A string "false" counts too — jsonb from the extractors is
+    not uniformly typed (see `_as_bool`).
+    """
+    raw = _meta(question).get("serve")
+    if raw is None:
+        return False
+    if isinstance(raw, str) and not raw.strip():
+        return False
+    return not _as_bool(raw)
 
 
 def is_thematic_question(question: dict[str, Any]) -> bool:
@@ -636,6 +666,10 @@ def question_payload(
         # the question it is part (b) of.
         "parent_question_number": meta.get("parent_question_number"),
         "parent_text": parent_text,
+        # The instruction a split-out option lost when it left its container
+        # ("Write an essay of about 600-620 words on this topic."). Shown
+        # above the prompt; absent for every question that never had one.
+        "instruction": _as_text(meta.get("instruction")),
         "marks": marks,
         "marks_source": meta.get("marks_source"),
         "word_limit": _as_int(meta.get("word_limit")),
@@ -779,6 +813,9 @@ def _exam_corpus(
     questions = _verified_questions_for_papers(supabase, live_ids) if live_ids else []
     if questions is None:
         return None
+    # Every surface reads the corpus through here — catalogue, question list,
+    # coverage — so the container exclusion lives here once.
+    questions = [q for q in questions if not is_unserved(q)]
     _corpus_cache[exam_id] = (
         _monotonic() + CORPUS_TTL_SECONDS, list(papers), list(questions)
     )
