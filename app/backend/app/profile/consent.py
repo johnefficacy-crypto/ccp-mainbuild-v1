@@ -27,7 +27,7 @@ logger = logging.getLogger("career_copilot.profile.consent")
 
 # Bump together with LEGAL_VERSION in app/frontend/src/features/legal/version.js
 # whenever the Terms or Privacy Policy change; a test fails if they differ.
-LEGAL_VERSION = "2026-12-19"
+LEGAL_VERSION = "2026-12-21"
 
 
 def read_consent(sb, user_id: str) -> dict[str, Any]:

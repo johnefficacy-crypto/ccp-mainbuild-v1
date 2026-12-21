@@ -235,7 +235,7 @@ test("the upgrade prompt leads with Pro for a learner who cannot take the trial"
 
 // ─── terms ────────────────────────────────────────────────────────────────────
 
-test("the Terms carry the Free trial clause and the legal version is unchanged", () => {
+test("the Terms carry the Free trial clause at the current legal version", () => {
   const Terms = require("../../pages/legal/TermsOfService").default;
   const { LEGAL_VERSION } = require("../../features/legal/version");
   render(<MemoryRouter><Terms /></MemoryRouter>);
@@ -246,5 +246,5 @@ test("the Terms carry the Free trial clause and the legal version is unchanged",
   expect(clause).toMatch(/do not ask for or collect any payment details/);
   expect(clause).toMatch(/ends automatically, without any charge/);
   expect(clause).toMatch(/may end a trial that is being abused/);
-  expect(LEGAL_VERSION).toBe("2026-12-19");
+  expect(LEGAL_VERSION).toBe("2026-12-21");
 });

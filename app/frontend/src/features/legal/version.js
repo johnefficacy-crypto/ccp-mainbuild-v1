@@ -9,8 +9,8 @@
 // LEGAL_VERSION in app/backend/app/profile/consent.py, and /api/auth/me reports
 // it as consent.current_version. The two constants must match —
 // app/backend/tests/test_legal1_consent.py fails CI if they differ.
-export const LEGAL_VERSION = "2026-12-19";
-export const LEGAL_LAST_UPDATED = "19 December 2026";
+export const LEGAL_VERSION = "2026-12-21";
+export const LEGAL_LAST_UPDATED = "21 December 2026";
 
 export const LEGAL_PATHS = {
   privacy: "/privacy",
