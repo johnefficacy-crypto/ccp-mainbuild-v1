@@ -1,5 +1,5 @@
 /**
- * PLAN-BUG-02 F6 — the palette must stay inside its container.
+ * PLAN-BUG-02 F6 — the week must scroll inside its container, not push the page wide.
  *
  * jsdom does not lay out, so this asserts the CSS contract rather than pixels:
  * the grid track that holds the day scroller must be able to shrink, and the
@@ -7,7 +7,7 @@
  * rules are the whole fix, and either one missing reproduces the overflow.
  */
 import React from "react";
-import { render, screen, waitFor } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 
 const mockGet = jest.fn();
 
@@ -69,9 +69,9 @@ test("the day scroller sits in a track that can shrink below its content", async
 
   // A bare `1fr` track has `min-width: auto` and refuses to shrink below the
   // seven 210px columns inside it — the track grows, `overflow-x-auto` never
-  // engages, and the palette column is pushed outside the container.
-  expect(grid.className).toContain("lg:grid-cols-[minmax(0,1fr)_460px]");
-  expect(grid.className).not.toMatch(/lg:grid-cols-\[1fr_/);
+  // engages, and the page scrolls sideways instead of the week.
+  expect(grid.className).toContain("grid-cols-[minmax(0,1fr)]");
+  expect(grid.className).not.toMatch(/grid-cols-\[1fr/);
 });
 
 test("the scroller is allowed to be narrower than the columns it holds", async () => {
@@ -85,9 +85,16 @@ test("the scroller is allowed to be narrower than the columns it holds", async (
   expect(scroller.className).toContain("min-w-0");
 });
 
-test("the palette's own panes scroll rather than growing the panel", async () => {
+test("the picker's list scrolls inside the dialog rather than growing it", async () => {
   render(<PlannerBoard />);
-  const tree = await screen.findByTestId("palette-tree");
-  expect(tree.className).toContain("overflow-y-auto");
-  expect(tree.className).toMatch(/max-h-\[\d+px\]/);
+  await waitFor(() => expect(screen.getByLabelText(/^Today,/)).toBeInTheDocument());
+  fireEvent.click(screen.getByRole("button", { name: "Add a topic to Today" }));
+
+  const list = screen.getByRole("listbox", { name: "Topics" });
+  expect(list.className).toContain("overflow-y-auto");
+  expect(list.className).toContain("min-h-0");
+  // Full height on a narrow screen; a bounded dialog from `sm` up.
+  const dialog = screen.getByTestId("topic-picker");
+  expect(dialog.className).toContain("h-full");
+  expect(dialog.className).toMatch(/sm:max-h-\[\d+vh\]/);
 });

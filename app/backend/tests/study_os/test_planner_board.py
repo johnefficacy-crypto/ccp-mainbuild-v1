@@ -290,6 +290,47 @@ def test_candidates_exclude_muted_topics_and_sort_by_priority():
     assert scores == sorted(scores, reverse=True)
 
 
+# ── PLAN-PICK-1: estimated minutes ──────────────────────────────────────
+
+
+def test_candidates_carry_the_block_length_create_would_plan():
+    """Same preference, same size table as create_user_task — the picker must
+    not quote a length the board then contradicts."""
+    days = _dates()
+    sb = _seed_with_plan()
+    out = board.list_candidates(sb, "u-1")
+    by_topic = {i["topic_id"]: i for i in out["items"]}
+
+    created = board.create_user_task(
+        sb, "u-1", topic_id="t2", scheduled_date=days[0], position=None
+    )
+    # t1 has mastery in the seed, t4 has none: both carry the same estimate.
+    assert by_topic["t1"]["estimated_minutes"] == created["planned_minutes"]
+    assert by_topic["t4"]["estimated_minutes"] == created["planned_minutes"]
+    assert all(isinstance(i["estimated_minutes"], int) for i in out["items"])
+
+
+def test_candidates_follow_the_preferred_task_size():
+    from app.study_os.planner import _SIZE_MINUTES
+
+    sb = _seed_with_plan()
+    sb.db["user_study_plan_preferences"] = [
+        {"user_id": "u-1", "focus": "balanced", "muted_topic_ids": [],
+         "pinned_topic_ids": [], "auto_regenerate": True,
+         "preferred_task_size": "large"}
+    ]
+    out = board.list_candidates(sb, "u-1")
+
+    assert {i["estimated_minutes"] for i in out["items"]} == {_SIZE_MINUTES["large"]}
+
+
+def test_a_topic_outside_scoped_coverage_is_absent_not_estimated():
+    """Draft coverage (t5) never becomes a candidate, so it carries nothing."""
+    out = board.list_candidates(_seed_with_plan(), "u-1")
+
+    assert "t5" not in {i["topic_id"] for i in out["items"]}
+
+
 # ── create ──────────────────────────────────────────────────────────────
 
 

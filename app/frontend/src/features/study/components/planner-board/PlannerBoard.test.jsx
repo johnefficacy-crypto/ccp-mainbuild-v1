@@ -39,7 +39,18 @@ jest.mock("../../../../lib/hooks/useApiAction", () => ({
 }));
 
 // eslint-disable-next-line import/first
-import PlannerBoard from "./PlannerBoard";
+import { MemoryRouter } from "react-router-dom";
+// eslint-disable-next-line import/first
+import PlannerBoardBare from "./PlannerBoard";
+
+// The card sheet navigates when practice starts, so the board needs a router.
+function PlannerBoard(props) {
+  return (
+    <MemoryRouter>
+      <PlannerBoardBare {...props} />
+    </MemoryRouter>
+  );
+}
 
 const DAYS = [
   { date: "2026-09-13", label: "Today" },
@@ -248,26 +259,25 @@ test("a keyboard move that changes nothing does not write", async () => {
   expect(mockPatch).not.toHaveBeenCalled();
 });
 
-// ── palette ─────────────────────────────────────────────────────────────
+// ── picker (PLAN-PICK-1) ────────────────────────────────────────────────
 
-test("the palette lists candidates and adds one to a chosen day without a pointer", async () => {
+function openPicker(dayLabel = "Tue 15 Sep") {
+  fireEvent.click(screen.getByRole("button", { name: `Add a topic to ${dayLabel}` }));
+  return screen.getByTestId("topic-picker");
+}
+
+test("the picker opens for a day, lists candidates and places one without a pointer", async () => {
   mockPost.mockResolvedValue(card("new-1", "Time and Work", { user: true, date: "2026-09-15" }));
   await renderBoard(board({ "2026-09-13": [card("a", "Percentage")] }));
 
-  // PLAN-UI-02: the palette is a syllabus tree now, so it opens on one subject
-  // rather than listing every candidate at once. The other subject's topic is
-  // one click away, not gone.
-  expect(screen.getByText("Time and Work")).toBeInTheDocument();
-  expect(screen.queryByText("Polity Basics")).not.toBeInTheDocument();
-  fireEvent.click(screen.getByRole("button", { name: /General Studies/ }));
-  expect(screen.getByText("Polity Basics")).toBeInTheDocument();
-  fireEvent.click(screen.getByRole("button", { name: /Quantitative Aptitude/ }));
+  // No picker until a day asks for one: the board owns the screen.
+  expect(screen.queryByTestId("topic-picker")).toBeNull();
+  const picker = openPicker("Tue 15 Sep");
+  expect(within(picker).getByText("Time and Work")).toBeInTheDocument();
+  expect(within(picker).getByText("Polity Basics")).toBeInTheDocument();
+  expect(within(picker).getByLabelText("Place on")).toHaveValue("2026-09-15");
 
-  fireEvent.change(screen.getByLabelText("Day for Time and Work"), {
-    target: { value: "2026-09-15" },
-  });
-  const firstTopic = screen.getAllByTestId("palette-topic")[0];
-  fireEvent.click(within(firstTopic).getByRole("button", { name: "Add" }));
+  fireEvent.keyDown(within(picker).getByLabelText("Search topics and subjects"), { key: "Enter" });
 
   await waitFor(() =>
     expect(mockPost).toHaveBeenCalledWith("/api/study/plan/board/tasks", {
@@ -276,25 +286,94 @@ test("the palette lists candidates and adds one to a chosen day without a pointe
       position: undefined,
     }),
   );
+  expect(mockPost).toHaveBeenCalledTimes(1);
+  expect(screen.queryByTestId("topic-picker")).toBeNull();
 });
 
-test("the palette excludes topics already scheduled", async () => {
-  // The server does the excluding; the component must not re-add them.
+test("an exam with nothing to add says why instead of showing an empty list", async () => {
   wireGet(board({ "2026-09-13": [card("a", "Percentage")] }), { items: [] });
   render(<PlannerBoard />);
-  await waitFor(() =>
-    expect(screen.getByText(/Every verified topic is already on your board/i)).toBeInTheDocument(),
+  await waitFor(() => expect(screen.getAllByTestId("board-task").length).toBeGreaterThan(0));
+
+  const picker = openPicker();
+  expect(within(picker).getByTestId("picker-empty")).toHaveTextContent(
+    /syllabus isn't ready to plan from yet/i,
   );
-  expect(screen.queryAllByTestId("palette-topic")).toHaveLength(0);
+  expect(within(picker).queryAllByTestId("picker-row")).toHaveLength(0);
 });
 
-test("palette search narrows the list", async () => {
+test("picker search narrows the list", async () => {
   await renderBoard(board({ "2026-09-13": [card("a", "Percentage")] }));
-  fireEvent.change(screen.getByLabelText("Search topics"), {
-    target: { value: "polity" },
+  const picker = openPicker();
+  fireEvent.change(within(picker).getByLabelText("Search topics and subjects"), { target: { value: "polity" } });
+  expect(within(picker).queryByText("Time and Work")).not.toBeInTheDocument();
+  expect(within(picker).getByText("Polity Basics")).toBeInTheDocument();
+});
+
+test("the picker's labels come from the roadmap read for the candidates' exam", async () => {
+  mockGet.mockImplementation((path) => {
+    if (path === "/api/study/plan/board") {
+      return Promise.resolve(board({ "2026-09-13": [card("a", "Percentage")] }));
+    }
+    if (path === "/api/study/plan/candidates") {
+      return Promise.resolve({ ...CANDIDATES, exam_id: "exam-1" });
+    }
+    if (path === "/api/study/progress/roadmap?exam_id=exam-1") {
+      return Promise.resolve({
+        thresholds: { weak_below: 50, mastered_at: 75, min_attempts: 2, revise_after_days: 14 },
+        subjects: [
+          {
+            macros: [
+              { topic_id: "t-9", state: "studied", weak: true, revise: false, score: 41, attempts: 3, children: [] },
+            ],
+          },
+        ],
+      });
+    }
+    return Promise.resolve({});
   });
-  expect(screen.queryByText("Time and Work")).not.toBeInTheDocument();
-  expect(screen.getByText("Polity Basics")).toBeInTheDocument();
+  render(<PlannerBoard />);
+  await waitFor(() => expect(screen.getAllByTestId("board-task").length).toBeGreaterThan(0));
+  await waitFor(() =>
+    expect(mockGet).toHaveBeenCalledWith("/api/study/progress/roadmap?exam_id=exam-1"),
+  );
+
+  const picker = openPicker();
+  const rows = within(picker).getAllByTestId("picker-row");
+  const weak = rows.find((r) => r.getAttribute("data-topic-id") === "t-9");
+  const untouched = rows.find((r) => r.getAttribute("data-topic-id") === "t-8");
+  expect(within(weak).getByTestId("roadmap-state-chip")).toHaveTextContent("Studied");
+  expect(within(weak).getByTestId("picker-weak-badge")).toBeInTheDocument();
+  // The roadmap has nothing on t-8: Not started, never a blank.
+  expect(within(untouched).getByTestId("roadmap-state-chip")).toHaveTextContent("Not started");
+});
+
+// ── card sheet (PLAN-PICK-1) ────────────────────────────────────────────
+
+test("a placed card opens its sheet over the board, and the week is still there", async () => {
+  await renderBoard(board({ "2026-09-13": [card("a", "Percentage")] }));
+  mockGet.mockImplementation((path) => {
+    if (path === "/api/study/topics/topic-a/note") {
+      return Promise.resolve({
+        topic: { id: "topic-a", name: "Percentage", subject: { id: "s1", name: "Quantitative Aptitude" } },
+        state: { kind: "micro", state: "not_started" },
+        notes: [],
+        practice: { kind: "none" },
+      });
+    }
+    if (path.startsWith("/api/notes")) return Promise.resolve({ notes: [] });
+    return Promise.resolve({ items: [] });
+  });
+
+  fireEvent.click(screen.getByRole("button", { name: /^Open Percentage/ }));
+
+  const sheet = await screen.findByTestId("topic-sheet");
+  expect(sheet).toHaveAttribute("role", "dialog");
+  expect(screen.getAllByRole("region", { hidden: true })).toHaveLength(7);
+
+  fireEvent.click(within(sheet).getByTestId("sheet-remove"));
+  await waitFor(() => expect(mockDel).toHaveBeenCalledWith("/api/study/plan/board/tasks/a"));
+  expect(screen.queryByTestId("topic-sheet")).toBeNull();
 });
 
 // ── removal ─────────────────────────────────────────────────────────────
@@ -522,27 +601,30 @@ test("a keyboard move under a filter writes the full-board position", async () =
 async function renderPlanless(props = {}, payload = { ...board(), plan_id: null }) {
   wireGet(payload);
   render(<PlannerBoard {...props} />);
-  await waitFor(() => expect(screen.getAllByTestId("palette-topic").length).toBeGreaterThan(0));
+  await waitFor(() => expect(screen.getAllByTestId("day-add-topic")).toHaveLength(7));
+  await waitFor(() => expect(mockGet).toHaveBeenCalledWith("/api/study/plan/candidates"));
 }
 
-test("with no active plan the palette is disabled and says why in words", async () => {
+test("with no active plan every way to add a topic is disabled and says why in words", async () => {
   await renderPlanless({ noPlanMessage: "No active plan for SSC CGL." });
 
   const notice = screen.getByTestId("board-no-plan");
   expect(notice).toHaveAttribute("role", "status");
   expect(notice).toHaveTextContent("No active plan for SSC CGL.");
 
-  for (const topic of screen.getAllByTestId("palette-topic")) {
-    expect(topic).toHaveAttribute("draggable", "false");
-    expect(within(topic).getByRole("button", { name: "Add" })).toBeDisabled();
+  // Disabled, not hidden: the aspirant can see where topics would be added.
+  for (const opener of screen.getAllByTestId("day-add-topic")) {
+    expect(opener).toBeDisabled();
   }
 });
 
-test("with no active plan nothing can POST to board/tasks — click, column drop, or gap drop", async () => {
+test("with no active plan nothing can POST to board/tasks — picker, column drop, or gap drop", async () => {
   await renderPlanless({ noPlanMessage: "No active plan for SSC CGL." });
 
-  const firstTopic = screen.getAllByTestId("palette-topic")[0];
-  fireEvent.click(within(firstTopic).getByRole("button", { name: "Add" }));
+  // The picker inherits the guard: its only openers are the disabled buttons,
+  // so there is no picker, and so no create call to reach.
+  fireEvent.click(screen.getAllByTestId("day-add-topic")[0]);
+  expect(screen.queryByTestId("topic-picker")).toBeNull();
 
   const target = dayColumn("Tue 15 Sep");
   fireEvent.dragOver(target, { dataTransfer: DT("topic:t-9") });
@@ -559,28 +641,29 @@ test("a board that reports no plan disables itself even without the page's messa
   await renderPlanless();
 
   expect(screen.getByTestId("board-no-plan")).toHaveTextContent("No active plan yet.");
-  const firstTopic = screen.getAllByTestId("palette-topic")[0];
-  expect(within(firstTopic).getByRole("button", { name: "Add" })).toBeDisabled();
-  fireEvent.drop(dayColumn("Tue 15 Sep"), { dataTransfer: DT("topic:t-9") });
+  expect(screen.getAllByTestId("day-add-topic")[0]).toBeDisabled();
+  fireEvent.click(screen.getAllByTestId("day-add-topic")[0]);
+  expect(screen.queryByTestId("topic-picker")).toBeNull();
   await Promise.resolve();
   expect(mockPost).not.toHaveBeenCalled();
 });
 
-test("with an active plan the palette is enabled and a palette drop still posts", async () => {
+test("with an active plan the openers are enabled and the picker still posts", async () => {
   mockPost.mockResolvedValue(card("new-1", "Time and Work", { user: true, date: "2026-09-15" }));
   await renderBoard(board({ "2026-09-13": [card("a", "Percentage")] }));
 
   expect(screen.queryByTestId("board-no-plan")).toBeNull();
-  const firstTopic = screen.getAllByTestId("palette-topic")[0];
-  expect(firstTopic).toHaveAttribute("draggable", "true");
-  expect(within(firstTopic).getByRole("button", { name: "Add" })).toBeEnabled();
+  for (const opener of screen.getAllByTestId("day-add-topic")) {
+    expect(opener).toBeEnabled();
+  }
 
-  fireEvent.drop(dayColumn("Tue 15 Sep"), { dataTransfer: DT("topic:t-9") });
+  const picker = openPicker("Tue 15 Sep");
+  fireEvent.click(within(picker).getByRole("button", { name: "Add Time and Work to Tue 15 Sep" }));
   await waitFor(() =>
     expect(mockPost).toHaveBeenCalledWith("/api/study/plan/board/tasks", {
       topic_id: "t-9",
       scheduled_date: "2026-09-15",
-      position: 0,
+      position: undefined,
     }),
   );
 });

@@ -3,7 +3,9 @@ import PropTypes from "prop-types";
 import { api } from "../../../../lib/api";
 import useApiAction from "../../../../lib/hooks/useApiAction";
 import DayColumn from "./DayColumn";
-import TopicPalette from "./TopicPalette";
+import TopicPicker from "./TopicPicker";
+import TopicCardSheet from "./TopicCardSheet";
+import { withLabels } from "./pickerModel";
 import RegeneratePreview from "./RegeneratePreview";
 import {
   applyMove,
@@ -18,7 +20,8 @@ import {
 } from "./boardModel";
 
 /**
- * The drag-and-drop planner: seven day columns plus a palette of topics.
+ * The drag-and-drop planner: seven day columns, a topic picker to add to
+ * them, and a sheet that opens a placed topic's notes and practice.
  *
  * Every action writes immediately — there is no save button. Each write is
  * optimistic with an explicit rollback, so a failed request puts the card back
@@ -37,9 +40,15 @@ import {
  *
  * PLAN-GUARD-1: with no active plan every board write answers 409
  * `no_active_plan`. `noPlanMessage` (from the Plan page's `plan_state`) — or a
- * board that came back with no plan of its own — switches the palette and every
- * drop target off and says why in words, so the board never offers a drag it
- * cannot accept.
+ * board that came back with no plan of its own — switches every way to add a
+ * topic and every drop target off and says why in words, so the board never
+ * offers a drag it cannot accept.
+ *
+ * PLAN-PICK-1: the palette is now a picker (`TopicPicker`) opened from a day,
+ * and a placed card opens `TopicCardSheet`. Both are overlays on this board —
+ * neither is a route, so the week is never lost. The picker inherits the guard
+ * above by construction: its only openers are the buttons the guard disables,
+ * and `commitAdd` is still the single path to POST /plan/board/tasks.
  */
 export const NO_PLAN_FALLBACK_MESSAGE = "No active plan yet.";
 
@@ -50,6 +59,11 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
   const [error, setError] = useState("");
   const [paletteError, setPaletteError] = useState("");
   const [announcement, setAnnouncement] = useState("");
+  // The roadmap payload the picker's labels are copied from (PLAN-PICK-1).
+  const [roadmap, setRoadmap] = useState(null);
+  const roadmapExamRef = useRef(null);
+  const [pickerDay, setPickerDay] = useState(null); // a date while the picker is open
+  const [sheetTaskId, setSheetTaskId] = useState(null);
 
   // Keyboard grab state: which card is picked up, and where it currently sits.
   const [grabbedId, setGrabbedId] = useState(null);
@@ -85,6 +99,22 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
       const data = await api.get("/api/study/plan/candidates");
       setCandidates(Array.isArray(data?.items) ? data.items : []);
       setPaletteError("");
+      // State chips and Weak / Revise come from the syllabus roadmap's own
+      // read — the same payload the Progress tab renders — so the two cannot
+      // disagree. Read once per exam, not on every candidates refresh: moving
+      // a card does not change what has been studied. Non-blocking: without
+      // it the picker still lists and places topics, just without chips.
+      const examId = data?.exam_id;
+      if (examId && roadmapExamRef.current !== examId) {
+        roadmapExamRef.current = examId;
+        api
+          .get(`/api/study/progress/roadmap?exam_id=${encodeURIComponent(examId)}`)
+          .then((payload) => setRoadmap(payload || null))
+          .catch(() => {
+            roadmapExamRef.current = null;
+            setRoadmap(null);
+          });
+      }
     } catch {
       setCandidates([]);
       setPaletteError("Topics are unavailable right now. Your board still works.");
@@ -197,19 +227,19 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
     [board, run, loadBoard, loadCandidates, noPlan],
   );
 
-  /** Pointer drop: a board card by id, or a palette topic by `topic:<id>`. */
+  /** Pointer drop of a board card, by id. */
   const handleDropAt = useCallback(
     (payload, toDate, toIndex) => {
       if (noPlan) return;
-      if (payload.startsWith("topic:")) {
-        const topicId = payload.slice("topic:".length);
-        const item = candidates.find((c) => c.topic_id === topicId);
-        if (item) commitAdd(item, toDate, toBoardIndex(toDate, toIndex));
-        return;
-      }
       commitMove(payload, toDate, toBoardIndex(toDate, toIndex));
     },
-    [candidates, commitAdd, commitMove, toBoardIndex, noPlan],
+    [commitMove, toBoardIndex, noPlan],
+  );
+
+  const pickerItems = useMemo(() => withLabels(candidates, roadmap), [candidates, roadmap]);
+  const sheetTask = useMemo(
+    () => (sheetTaskId ? (findTask(board, sheetTaskId) || {}).task || null : null),
+    [board, sheetTaskId],
   );
 
   const toggleGrab = useCallback(
@@ -379,10 +409,11 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
       {/* `minmax(0,1fr)`, not `1fr`: a bare fr track has `min-width: auto`, so it
           refuses to shrink below its content's intrinsic width. The scroller
           below holds seven `min-w-[210px]` columns (~1500px), so the track grew
-          to fit them, `overflow-x-auto` never engaged, and the 460px palette was
-          pushed outside the container. `min-w-0` on the child is the same rule
-          one level down, for the flex item. */}
-      <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_460px] lg:items-start">
+          to fit them, `overflow-x-auto` never engaged, and the page scrolled
+          sideways instead of the week. `min-w-0` on the child is the same rule
+          one level down, for the flex item. (PLAN-PICK-1 removed the palette
+          column; the picker is an overlay, so the week has the full width.) */}
+      <div className="grid gap-6 grid-cols-[minmax(0,1fr)]">
         <div className="flex min-w-0 gap-3 overflow-x-auto pb-2">
           {days.map((day) => (
             <DayColumn
@@ -394,6 +425,11 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
               onGrabToggle={toggleGrab}
               onCardKeyDown={handleCardKeyDown}
               onRemove={commitRemove}
+              onOpen={(task) => setSheetTaskId(task.id)}
+              onAddTopic={(d) => {
+                if (!noPlan) setPickerDay(d.date);
+              }}
+              canAdd={!noPlan}
               onDropAt={noPlan ? undefined : handleDropAt}
               busy={busy || noPlan}
               // A filtered day shows a subset, so its count is not the day's load.
@@ -401,15 +437,41 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
             />
           ))}
         </div>
-
-        <TopicPalette
-          items={candidates}
-          days={days}
-          onAdd={noPlan ? undefined : (item, date) => commitAdd(item, date, undefined)}
-          busy={busy || noPlan}
-          error={paletteError}
-        />
       </div>
+
+      {pickerDay && !noPlan && (
+        <TopicPicker
+          items={pickerItems}
+          days={days}
+          initialDay={pickerDay}
+          thresholds={roadmap?.thresholds}
+          error={paletteError}
+          busy={busy}
+          onPlace={(item, date) => {
+            setPickerDay(null);
+            commitAdd(item, date, undefined);
+          }}
+          onClose={() => setPickerDay(null)}
+        />
+      )}
+
+      {sheetTask && sheetTask.topic_id && (
+        <TopicCardSheet
+          key={sheetTask.id}
+          task={sheetTask}
+          days={board?.days || []}
+          busy={busy}
+          onMove={(task, date) => {
+            setSheetTaskId(null);
+            commitMove(task.id, date, undefined);
+          }}
+          onRemove={(task) => {
+            setSheetTaskId(null);
+            commitRemove(task);
+          }}
+          onClose={() => setSheetTaskId(null)}
+        />
+      )}
     </div>
   );
 }

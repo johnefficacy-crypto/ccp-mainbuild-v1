@@ -355,6 +355,11 @@ def list_candidates(supabase: Any, user_id: str) -> dict[str, Any]:
       week. Scheduled topics are no longer dropped from the list: hiding them
       left a user unable to tell "not in my syllabus" from "already placed".
 
+    PLAN-PICK-1 adds ``estimated_minutes`` — the block length
+    ``create_user_task`` would give the topic, from the same preference and the
+    same size table, so the picker never quotes a length the board then
+    contradicts. It costs no read: the preferences are already loaded here.
+
     Three reads per request, each chunked and indexed, none per topic.
     """
     exam = _safe(lambda: _resolve_target_exam(supabase, user_id), default=None)
@@ -437,9 +442,14 @@ def list_candidates(supabase: Any, user_id: str) -> dict[str, Any]:
         supabase, [str(c["section_id"]) for c in offered if c.get("section_id")]
     )
 
+    size = prefs.get("preferred_task_size") or _DEFAULT_SIZE
+    minutes = _SIZE_MINUTES.get(size, _SIZE_MINUTES[_DEFAULT_SIZE])
+
     items = [
         {
             "topic_id": str(c["topic_id"]),
+            # What a block for this topic would be planned at (PLAN-PICK-1).
+            "estimated_minutes": minutes,
             "topic": c.get("topic_name"),
             "subject": c.get("subject_name"),
             "subject_id": c.get("subject_id"),
