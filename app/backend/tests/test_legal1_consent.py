@@ -72,10 +72,10 @@ def test_consent_is_recorded_with_server_time_and_version(monkeypatch):
     res = _client(sb, PERM, monkeypatch).post("/api/profile/consent", json={"version": LEGAL_VERSION})
     assert res.status_code == 200
     row = sb.db["profiles"][0]
-    assert row["consent_version"] == "2026-12-19"
+    assert row["consent_version"] == "2026-12-21"
     stamped = datetime.fromisoformat(row["consented_at"])
     assert before <= stamped <= datetime.now(timezone.utc) + timedelta(seconds=1)
-    assert res.json()["consent"]["version"] == "2026-12-19"
+    assert res.json()["consent"]["version"] == "2026-12-21"
 
 
 def test_client_cannot_choose_consented_at(monkeypatch):
@@ -89,7 +89,7 @@ def test_client_cannot_choose_consented_at(monkeypatch):
 
 
 @pytest.mark.parametrize(
-    "version", ["2099-12-31", "2026-01-01", "", "latest", "2026-12-1", "2026/12/19", "<script>x"]
+    "version", ["2099-12-31", "2026-01-01", "2026-12-19", "", "latest", "2026-12-1", "2026/12/19", "<script>x"]
 )
 def test_only_the_server_legal_version_is_accepted(monkeypatch, version):
     sb = SBStub()
@@ -98,6 +98,27 @@ def test_only_the_server_legal_version_is_accepted(monkeypatch, version):
     assert res.status_code == 422
     assert res.json()["detail"] == {"code": "consent_version_mismatch", "current": LEGAL_VERSION}
     assert "consent_version" not in sb.db["profiles"][0]
+
+
+def test_learner_on_2026_12_19_is_stale_and_old_version_is_refused(monkeypatch):
+    """LEGAL-VER-2: consent to the previous version (2026-12-19) is out of
+    date — /me reports it below current_version, so the sheet shows once —
+    and re-posting the old version is a 422 consent_version_mismatch."""
+    assert LEGAL_VERSION == "2026-12-21"
+    sb = SBStub()
+    sb.db["profiles"] = [
+        {"id": PERM["id"], "full_name": "A", "consent_version": "2026-12-19",
+         "consented_at": "2026-12-19T10:00:00+00:00"}
+    ]
+    c = _client(sb, PERM, monkeypatch)
+    consent = c.get("/api/auth/me").json()["user"]["consent"]
+    assert consent["version"] == "2026-12-19"
+    assert consent["current_version"] == "2026-12-21"
+    assert consent["version"] < consent["current_version"]
+    res = c.post("/api/profile/consent", json={"version": "2026-12-19"})
+    assert res.status_code == 422
+    assert res.json()["detail"] == {"code": "consent_version_mismatch", "current": "2026-12-21"}
+    assert sb.db["profiles"][0]["consent_version"] == "2026-12-19"
 
 
 def test_oversized_version_is_refused_without_a_write(monkeypatch):

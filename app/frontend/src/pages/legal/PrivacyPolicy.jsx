@@ -4,6 +4,7 @@ import LegalLayout, { Bullets, ContactEmail, Section } from "../../features/lega
 import {
   DATA_WE_COLLECT,
   LEGAL_PATHS,
+  PRIVACY_WHAT_CHANGED,
   PROCESSORS,
   RESPONSE_DAYS,
   RETENTION_ITEMS,
@@ -17,6 +18,9 @@ export default function PrivacyPolicy() {
   const id = legalIdentity();
   return (
     <LegalLayout title="Privacy Policy" testId="legal-privacy">
+      <p className="text-sm rounded-lg border border-border bg-[#FBF6EF] px-4 py-3" data-testid="privacy-what-changed">
+        <strong className="font-semibold">What changed:</strong> {PRIVACY_WHAT_CHANGED}
+      </p>
       <Section id="who" title="1. Who we are">
         <p>
           {TRADING_NAME} is run by <strong data-testid="legal-name">{id.name}</strong>, an individual based in{" "}

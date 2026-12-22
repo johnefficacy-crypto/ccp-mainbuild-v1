@@ -238,6 +238,35 @@ describe("ConsentGate", () => {
     expect(screen.queryByTestId("consent-sheet")).toBeNull();
   });
 
+  test("a learner who consented to 2026-12-19 sees the sheet once after the 2026-12-21 bump", async () => {
+    expect(LEGAL_VERSION).toBe("2026-12-21");
+    mockAuth.user = {
+      id: "u1",
+      is_anonymous: false,
+      consent: { available: true, version: "2026-12-19", consented_at: "2026-12-19T10:00:00Z", current_version: "2026-12-21" },
+    };
+    mockAuth.hasBackendSession = true;
+    mockAuth.refreshUser.mockImplementation(async () => {
+      mockAuth.user = {
+        ...mockAuth.user,
+        consent: { available: true, version: LEGAL_VERSION, current_version: "2026-12-21" },
+      };
+      return mockAuth.user;
+    });
+    const view = renderGate("/app/today");
+    await screen.findByTestId("consent-sheet");
+    fireEvent.click(screen.getByTestId("consent-sheet-check"));
+    await act(async () => fireEvent.click(screen.getByTestId("consent-sheet-accept")));
+    expect(api.post).toHaveBeenCalledTimes(1);
+    expect(api.post).toHaveBeenCalledWith("/api/profile/consent", { version: "2026-12-21" });
+    view.rerender(
+      <MemoryRouter initialEntries={["/app/today"]}>
+        <ConsentGate />
+      </MemoryRouter>,
+    );
+    expect(screen.queryByTestId("consent-sheet")).toBeNull();
+  });
+
   test("a failed save keeps the sheet up with an error", async () => {
     mockAuth.user = { id: "u1", is_anonymous: false, consent: NULL_CONSENT };
     mockAuth.hasBackendSession = true;

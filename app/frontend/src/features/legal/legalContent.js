@@ -37,6 +37,10 @@ export const FREE_TRIAL_TERMS = [
   "We may end a trial that is being abused, for example by creating several accounts to repeat it.",
 ];
 
+// Shown at the top of the Privacy Policy: what this LEGAL_VERSION changed.
+export const PRIVACY_WHAT_CHANGED =
+  "21 Dec 2026: added Sentry (error monitoring) as a processor; you can now download your data and delete your account from Profile → Your data.";
+
 export const REFUND_WINDOW_DAYS = 7;
 export const REFUND_MAX_MOCKS_STARTED = 2; // refundable only if FEWER than this many mocks were started
 export const REFUND_PROCESSING = "5–7 working days";

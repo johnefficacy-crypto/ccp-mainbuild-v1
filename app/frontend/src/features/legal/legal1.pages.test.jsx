@@ -3,7 +3,7 @@
  */
 import React, { Suspense } from "react";
 import { MemoryRouter, Routes } from "react-router-dom";
-import { render, screen, within } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 
 const mockEnv = { name: "", email: "", city: "" };
 jest.mock("../../shared/config/env", () => ({
@@ -129,6 +129,18 @@ test("terms name the courts at the env city", () => {
   expect(screen.getByTestId("legal-terms").textContent).toMatch(
     /no GST is charged as the seller is not registered under GST/i,
   );
+});
+
+test("Privacy and Terms show 21 December 2026 as last updated; Privacy says what changed", () => {
+  renderPage(PrivacyPolicy);
+  expect(screen.getByTestId("legal-last-updated").textContent).toMatch(/Last updated: 21 December 2026 · Version 2026-12-21/);
+  expect(screen.getByTestId("privacy-what-changed").textContent).toBe(
+    "What changed: 21 Dec 2026: added Sentry (error monitoring) as a processor; you can now download your data and delete your account from Profile → Your data.",
+  );
+  cleanup();
+  renderPage(TermsOfService);
+  expect(screen.getByTestId("legal-last-updated").textContent).toMatch(/Last updated: 21 December 2026 · Version 2026-12-21/);
+  expect(screen.queryByTestId("privacy-what-changed")).toBeNull();
 });
 
 test("privacy page names exactly the P2 processors", () => {
