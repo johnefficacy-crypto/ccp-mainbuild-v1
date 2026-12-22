@@ -3,6 +3,7 @@ fallback. The Anthropic SDK is always mocked: no test makes a network call."""
 from __future__ import annotations
 
 import json
+from pathlib import Path
 import logging
 import threading
 from datetime import datetime, timedelta, timezone
@@ -191,13 +192,29 @@ def test_price_table_and_unknown_model_cost():
 # ─── context: only what the reply needs ───────────────────────────────────────
 
 
+def test_exam_links_point_to_exam_intelligence_route(sb, model):
+    """AI-1-FIX1: /app/exams/:slug redirects to a recruitment page, which has
+    nothing for an exam slug. The exam page is the Exam Intelligence detail
+    route, and that route must still exist in the frontend route table."""
+    _send()
+    context = json.loads(model.calls[0]["system"][1]["text"].split("\n")[1])
+    paths = [exam["app_path"] for exam in context["target_exams"]]
+    assert paths == ["/app/exam-intelligence/exams/ssc-cgl", "/app/exam-intelligence/exams/rbi-grade-b"]
+    assert not any(p.startswith("/app/exams/") for p in paths)
+
+    routes = Path(__file__).resolve().parents[2] / "frontend" / "src" / "routes" / "appRoutes.jsx"
+    assert '<Route path="/app/exam-intelligence/exams/:slug"' in routes.read_text(encoding="utf-8")
+
+
 def test_context_has_the_allowed_facts_and_no_personal_identifiers(sb, model):
     _send()
     payload = json.dumps(model.calls[0], ensure_ascii=False, default=str)
     context = json.loads(model.calls[0]["system"][1]["text"].split("\n")[1])
     assert set(context) == {"target_exams", "category", "age_band", "education_level", "eligibility", "plan"}
-    assert context["target_exams"] == [{"name": "SSC CGL", "app_path": "/app/exams/ssc-cgl"},
-                                       {"name": "RBI Grade B", "app_path": "/app/exams/rbi-grade-b"}]
+    assert context["target_exams"] == [
+        {"name": "SSC CGL", "app_path": "/app/exam-intelligence/exams/ssc-cgl"},
+        {"name": "RBI Grade B", "app_path": "/app/exam-intelligence/exams/rbi-grade-b"},
+    ]
     assert context["category"] == "OBC-NCL" and context["plan"] == "free"
     assert context["age_band"] == "27-29" and context["education_level"]
     assert [v["verdict"] for v in context["eligibility"]] == ["eligible", "not eligible"]
