@@ -296,7 +296,9 @@ def test_list_subjects_meets_the_ps_d_budget(corpus):
     assert [r for r, name in repeat if name.startswith(probe_threads)] == []  # 0 readiness reads
     assert not [t for (t, _), _name in repeat if t in _READINESS_TABLES]
     assert len(repeat) <= n - len(probe_reads)  # only list_subjects' own reads (some are cached too)
-    assert repeat_wall < wall
+    # Compare like with like: `wall` has the fake's CPU cost taken off, the
+    # repeat's raw time does not, so put it back before comparing.
+    assert repeat_wall < wall + fake_cost
 
 
 def test_practiceable_repeat_within_ttl_makes_zero_reads(corpus):
