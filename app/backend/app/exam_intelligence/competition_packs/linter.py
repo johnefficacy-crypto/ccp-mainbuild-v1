@@ -50,7 +50,7 @@ import json
 import re
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any, Iterable, Mapping
 
 from pydantic import ValidationError
 
@@ -64,6 +64,7 @@ __all__ = ["REPO_ROOT", "SourceFiles", "lint_pack", "pack_sha256", "read_sources
 
 #: The placeholder cycle id of ``metric_create_payload``.
 _PACK_CYCLE = "pack-cycle"
+_PACK_EXAM = "pack-exam"
 
 MIN_QUOTE_WORDS = 2
 MAX_QUOTE_WORDS = 40
@@ -124,7 +125,7 @@ def status_metadata(metric: PackMetric) -> dict[str, Any]:
 
 def metric_create_payload(metric: PackMetric) -> dict[str, Any]:
     """The metric's values as a CMS create payload (scope ids are placeholders)."""
-    payload: dict[str, Any] = {"exam_id": "pack-exam", "exam_cycle_id": _PACK_CYCLE,
+    payload: dict[str, Any] = {"exam_id": _PACK_EXAM, "exam_cycle_id": _PACK_CYCLE,
                                "score_basis": metric.score_basis}
     if metric.kind == "phase_cutoff":
         payload["exam_phase_id"] = "pack-phase"
@@ -140,17 +141,24 @@ def metric_create_payload(metric: PackMetric) -> dict[str, Any]:
 
 def metric_value_errors(
     metric: PackMetric, category_codes: Iterable[str], phase_slugs: Iterable[str] | None = None,
+    *, category_states: Mapping[str, str] | None = None, exam_org_state: str | None = None,
 ) -> list[dict[str, str]]:
     """The CMS create contract on the metric's values (VC-D5 shape, category
     codes, score_basis, field ownership, status keys, derived metric_kind).
     ``phase_slugs`` (the cycle's phases) checks ``cutoffs_not_published_phases``;
-    None leaves them unchecked."""
+    None leaves them unchecked. ``category_states`` (``{code: state}`` of the
+    state-scoped codes) with ``exam_org_state`` (the pack exam's organization
+    state, None = no state) turns the CAT-STATE-1 state-scope check on; None
+    leaves it to the database trigger at commit."""
     from fastapi import HTTPException
 
     from app.api.admin_exam_intel_cms import _prepare_competition_create
 
     cache = {"_reservation_category_codes": set(category_codes),
              f"_cycle_phase_slugs:{_PACK_CYCLE}": set(phase_slugs) if phase_slugs is not None else None}
+    if category_states is not None:
+        cache["_reservation_category_states"] = dict(category_states)
+        cache[f"_exam_org_state:{_PACK_EXAM}"] = exam_org_state
     try:
         prepared = _prepare_competition_create(None, metric_create_payload(metric), cache,
                                                source_kind="bulk_import")
@@ -199,12 +207,15 @@ def lint_pack(
     sources: SourceFiles | None = None,
     category_codes: Iterable[str] | None = None,
     phase_slugs: Iterable[str] | None = None,
+    category_states: Mapping[str, str] | None = None,
+    exam_org_state: str | None = None,
 ) -> dict[str, Any]:
     """Lint one decoded pack. ``sources`` overrides reading the manifest, the
     layout text and the server text from ``repo_root``; ``category_codes`` (the
     active ``reservation_categories`` codes) turns the category check on;
     ``phase_slugs`` (the phase slugs of the pack's cycle) turns the
-    ``cutoffs_not_published_phases`` check on."""
+    ``cutoffs_not_published_phases`` check on; ``category_states`` with
+    ``exam_org_state`` turns the CAT-STATE-1 state-scope check on."""
     errors: list[dict[str, str]] = []
     warnings: list[dict[str, str]] = []
     report: dict[str, Any] = {"ok": False, "pack_version": None, "exam_slug": None,
@@ -248,7 +259,8 @@ def lint_pack(
             scopes[scope] = i
         codes = category_codes if category_codes is not None else {
             *(metric.vacancy_by_category or {}), *(metric.cutoff_by_category or {})}
-        for err in metric_value_errors(metric, codes, phase_slugs):
+        for err in metric_value_errors(metric, codes, phase_slugs,
+                                       category_states=category_states, exam_org_state=exam_org_state):
             path = f"{base}.{err['path']}" if err["path"] else base
             errors.append(_issue(err["code"], path, err["message"]))
         errors.extend(_cutoffs_status_conflicts(pack, i, metric))

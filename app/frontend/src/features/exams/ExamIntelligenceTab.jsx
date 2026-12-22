@@ -62,6 +62,45 @@ function categoryOrder(k) {
   return h !== -1 ? 100 + h : 50;
 }
 
+// State-scoped categories (CAT-STATE-1: br_ebc, ka_2a, ...) have no fixed
+// colour; each takes one from this palette by a stable per-code index, so no
+// series is ever drawn without a colour.
+const STATE_CATEGORY_PALETTE = [
+  "#B5704F",
+  "#5E7F8C",
+  "#8C7A3E",
+  "#7D5A7A",
+  "#4F7F6A",
+  "#A0525A",
+  "#6B6FA0",
+  "#9A7B5C",
+];
+
+function stableIndex(code) {
+  let h = 0;
+  for (let i = 0; i < code.length; i += 1) h = (h * 31 + code.charCodeAt(i)) >>> 0;
+  return h % STATE_CATEGORY_PALETTE.length;
+}
+
+export function categoryColor(k) {
+  return CATEGORY_COLORS[k] || STATE_CATEGORY_PALETTE[stableIndex(String(k))];
+}
+
+// Label order: the API label (reservation_categories, CAT-STATE-1 CS-e),
+// then the local map, then the upper-cased code.
+export function categoryLabel(k, labels) {
+  return labels?.[k]?.label || CATEGORY_LABELS[k] || String(k).toUpperCase();
+}
+
+// Central five first, state codes next (ordered by label), horizontal last.
+export function compareCategories(a, b, labels) {
+  return (
+    categoryOrder(a) - categoryOrder(b) ||
+    categoryLabel(a, labels).localeCompare(categoryLabel(b, labels)) ||
+    a.localeCompare(b)
+  );
+}
+
 const DIFFICULTY_LABEL = {
   easy: "Easy",
   medium: "Medium",
@@ -69,8 +108,8 @@ const DIFFICULTY_LABEL = {
   unknown: "Unknown",
 };
 
-function CategoryLabel({ k }) {
-  return CATEGORY_LABELS[k] || k.toUpperCase();
+function CategoryLabel({ k, labels }) {
+  return categoryLabel(k, labels);
 }
 
 function EmptyState({ icon: Icon, title, body }) {
@@ -467,6 +506,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
   const activeStream = streams.length
     ? (streams.find((o) => o.value === streamChoice) || streams[0]).value
     : null;
+  const categoryLabels = data?.category_labels;
   const cutoffPhases = useMemo(
     () =>
       cutoffChartPhases(data?.cutoff_series || {}).filter((g) =>
@@ -483,8 +523,8 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
   const cutoffCategories = useMemo(() => {
     if (!activeCutoffPhase) return [];
     const all = [...activeCutoffPhase.categories, ...activeCutoffPhase.qualifyingCategories];
-    return Array.from(new Set(all)).sort((a, b) => categoryOrder(a) - categoryOrder(b) || a.localeCompare(b));
-  }, [activeCutoffPhase]);
+    return Array.from(new Set(all)).sort((a, b) => compareCategories(a, b, categoryLabels));
+  }, [activeCutoffPhase, categoryLabels]);
   // null = default selection: every vertical category shown, horizontal ones
   // (PwBD, ESM) hidden until picked. All shown when there is no vertical one.
   const [shownCategories, setShownCategories] = useState(null);
@@ -533,7 +573,8 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
     () =>
       Object.entries(data?.vacancy_series?.by_category || {})
         .map(([cat, points]) => [cat, (points || []).filter((p) => inStream(p, activeStream))])
-        .filter(([, points]) => points.length > 0),
+        .filter(([, points]) => points.length > 0)
+        .sort(([a], [b]) => compareCategories(a, b, data?.category_labels)),
     [data, activeStream]
   );
   // pyq_papers arrives newest-first from verified_pyq_papers().
@@ -708,7 +749,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                     }`}
                     data-testid={`cutoff-category-${cat}`}
                   >
-                    {CATEGORY_LABELS[cat] || cat.toUpperCase()}
+                    {categoryLabel(cat, categoryLabels)}
                   </button>
                 );
               })}
@@ -750,8 +791,8 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                         key={cat}
                         type="monotone"
                         dataKey={cat}
-                        name={CATEGORY_LABELS[cat] || cat.toUpperCase()}
-                        stroke={CATEGORY_COLORS[cat] || "#7A6A55"}
+                        name={categoryLabel(cat, categoryLabels)}
+                        stroke={categoryColor(cat)}
                         strokeWidth={2}
                         dot={{ r: 2 }}
                         connectNulls
@@ -764,8 +805,8 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                         key={`${cat}${QUALIFYING_SUFFIX}`}
                         type="monotone"
                         dataKey={`${cat}${QUALIFYING_SUFFIX}`}
-                        name={`${CATEGORY_LABELS[cat] || cat.toUpperCase()} · qualifying mark`}
-                        stroke={CATEGORY_COLORS[cat] || "#7A6A55"}
+                        name={`${categoryLabel(cat, categoryLabels)} · qualifying mark`}
+                        stroke={categoryColor(cat)}
                         strokeWidth={1.5}
                         strokeDasharray="4 4"
                         dot={{ r: 2 }}
@@ -829,7 +870,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                 return (
                   <div key={cat} className="rounded-lg bg-clay-50 border border-clay-100 px-3 py-2">
                     <div className="text-[10px] uppercase tracking-wider text-clay-700">
-                      <CategoryLabel k={cat} /> · {latest.year}
+                      <CategoryLabel k={cat} labels={categoryLabels} /> · {latest.year}
                       {latest.vacancy_basis === "advertised" ? " · Advertised" : ""}
                     </div>
                     <div className="font-heading text-lg">{latest.count.toLocaleString("en-IN")}</div>

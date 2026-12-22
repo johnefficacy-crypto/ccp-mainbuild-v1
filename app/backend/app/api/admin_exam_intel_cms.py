@@ -3001,6 +3001,91 @@ def _active_category_codes(supabase, cache: dict | None = None) -> set[str]:
     return codes
 
 
+def _category_state_scopes(supabase, cache: dict | None = None) -> dict[str, str] | None:
+    """CAT-STATE-1 (CS-c): ``{code: state}`` for the active codes whose
+    ``metadata.state`` is set (state-scoped codes only). None = not checked:
+    no database and no cache entry (an offline pack lint). A failed read
+    raises."""
+    key = "_reservation_category_states"
+    if cache is not None and key in cache:
+        return cache[key]
+    if supabase is None:
+        return None
+    rows = execute_or_raise(
+        "reservation_categories.state_scopes",
+        lambda: supabase.table("reservation_categories")
+        .select("code, metadata")
+        .eq("is_active", True)
+        .execute()
+        .data,
+    ) or []
+    scopes = {
+        r["code"]: r["metadata"]["state"]
+        for r in rows
+        if r.get("code") and isinstance(r.get("metadata"), dict) and r["metadata"].get("state")
+    }
+    if cache is not None:
+        cache[key] = scopes
+    return scopes
+
+
+_ORG_STATE_UNKNOWN = object()
+
+
+def _exam_org_state(supabase, exam_id: Any, cache: dict | None = None) -> Any:
+    """The ``organizations.state`` of the exam's conducting organization
+    (None = no organization or no state). ``_ORG_STATE_UNKNOWN`` = not
+    checked: no database and no cache entry. A failed read raises."""
+    key = f"_exam_org_state:{exam_id}"
+    if cache is not None and key in cache:
+        return cache[key]
+    if supabase is None:
+        return _ORG_STATE_UNKNOWN
+    exams = execute_or_raise(
+        "exams.conducting_organization",
+        lambda: supabase.table("exams").select("id, conducting_organization_id")
+        .eq("id", exam_id).limit(1).execute().data,
+    ) or []
+    org_id = exams[0].get("conducting_organization_id") if exams else None
+    state = None
+    if org_id:
+        orgs = execute_or_raise(
+            "organizations.state",
+            lambda: supabase.table("organizations").select("id, state")
+            .eq("id", org_id).limit(1).execute().data,
+        ) or []
+        state = (orgs[0].get("state") if orgs else None) or None
+    if cache is not None:
+        cache[key] = state
+    return state
+
+
+def _check_category_state_scope(
+    supabase, codes: list[str], exam_id: Any, cache: dict | None = None,
+) -> None:
+    """CS-c/CS-d app layer: a state-scoped code is valid only on an exam whose
+    conducting organization is in that state. Same message as the DB trigger
+    ``_ecm_check_state_category_scope`` (migration 357), as a 422."""
+    scopes = _category_state_scopes(supabase, cache)
+    if not scopes:
+        return
+    scoped = sorted(c for c in set(codes) if c in scopes)
+    if not scoped:
+        return
+    org_state = _exam_org_state(supabase, exam_id, cache)
+    if org_state is _ORG_STATE_UNKNOWN:
+        return
+    for code in scoped:
+        if org_state != scopes[code]:
+            raise HTTPException(
+                status_code=422,
+                detail=(
+                    f"category {code} is scoped to {scopes[code]}; exam {exam_id} is conducted by "
+                    f"an organization in {org_state or 'no state'}"
+                ),
+            )
+
+
 def _is_number(value: Any) -> bool:
     return isinstance(value, (int, float)) and not isinstance(value, bool)
 
@@ -3034,7 +3119,11 @@ def _validate_cutoff_value(cat: str, val: Any) -> None:
         raise HTTPException(status_code=422, detail=f"{where}.qualifying_only must be a boolean")
 
 
-def _validate_competition_payload(supabase, row: dict[str, Any], cache: dict | None = None) -> None:
+def _validate_competition_payload(
+    supabase, row: dict[str, Any], cache: dict | None = None, *, exam_id: Any = None,
+) -> None:
+    """``exam_id`` overrides ``row["exam_id"]`` for the state-scope check (a
+    PATCH body carries no scope fields)."""
     if row.get("source_basis") and row["source_basis"] not in _COMPETITION_SOURCE_BASIS:
         raise HTTPException(
             status_code=422,
@@ -3078,6 +3167,11 @@ def _validate_competition_payload(supabase, row: dict[str, Any], cache: dict | N
                 raise HTTPException(status_code=422, detail=f"vacancy_by_category: unknown category {cat!r}")
             if not isinstance(val, int) or isinstance(val, bool) or val < 0:
                 raise HTTPException(status_code=422, detail=f"vacancy_by_category[{cat}] must be a non-negative integer")
+    if cutoff or vacancy:
+        _check_category_state_scope(
+            supabase, [*(cutoff or {}), *(vacancy or {})],
+            exam_id if exam_id is not None else row.get("exam_id"), cache,
+        )
     difficulty = row.get("difficulty_assessment")
     if difficulty:
         if not isinstance(difficulty, dict) or difficulty.get("level") not in ("harder", "stable", "easier"):
@@ -3304,7 +3398,7 @@ def update_competition_metric(
     }
     if not patch:
         raise HTTPException(status_code=422, detail="No allowed fields in payload")
-    _validate_competition_payload(supabase, patch)
+    _validate_competition_payload(supabase, patch, exam_id=existing.get("exam_id"))
 
     # Field-ownership (OD-11), same rule create enforces. metric_kind is fixed
     # at create (scope fields are immutable here), so validate the MERGED row
