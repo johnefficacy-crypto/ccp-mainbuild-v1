@@ -45,7 +45,7 @@ Never put synthetic packs here.
 Category codes are `reservation_categories.code` (`general`, `ews`, `obc`, `sc`,
 `st`, `pwbd_1`…, `esm`).
 
-State-scoped codes (CAT-STATE-1, migration 354) are valid only on an exam whose
+State-scoped codes (CAT-STATE-1, migration 357) are valid only on an exam whose
 conducting organization's `organizations.state` equals the code's state; an exam
 whose organization has no state (SSC, UPSC, ...) cannot use them. National codes
 stay valid on every exam. The server lint (stage) and the CMS refuse a wrong-state

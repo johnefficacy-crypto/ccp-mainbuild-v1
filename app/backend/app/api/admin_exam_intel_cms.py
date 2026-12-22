@@ -3065,7 +3065,7 @@ def _check_category_state_scope(
 ) -> None:
     """CS-c/CS-d app layer: a state-scoped code is valid only on an exam whose
     conducting organization is in that state. Same message as the DB trigger
-    ``_ecm_check_state_category_scope`` (migration 354), as a 422."""
+    ``_ecm_check_state_category_scope`` (migration 357), as a 422."""
     scopes = _category_state_scopes(supabase, cache)
     if not scopes:
         return

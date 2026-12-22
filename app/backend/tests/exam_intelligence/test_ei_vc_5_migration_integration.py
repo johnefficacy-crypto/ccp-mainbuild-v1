@@ -45,7 +45,7 @@ _MIGRATIONS = Path(__file__).parents[3] / "supabase" / "migrations"
 _DB = "ei_vc5_it"
 _CHAIN = (
     "055", "057", "116", "149", "151", "195", "216", "219",
-    "242", "244", "248", "312", "318", "319", "321", "323", "328", "354",
+    "242", "244", "248", "312", "318", "319", "321", "323", "328", "357",
 )
 
 pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(

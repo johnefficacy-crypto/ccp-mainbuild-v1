@@ -1,7 +1,7 @@
-"""Behavioural integration test for migration 354 (CAT-STATE-1).
+"""Behavioural integration test for migration 357 (CAT-STATE-1).
 
-Applies the EI-VC-5 chain (which ends with 354) on top of the EI-VC-3 harness
-stub, then 354 a second time for idempotency, to a fresh Postgres database.
+Applies the EI-VC-5 chain (which ends with 357) on top of the EI-VC-3 harness
+stub, then 357 a second time for idempotency, to a fresh Postgres database.
 The stub's organizations table gains the production ``state`` column. Then:
 
 * the second apply changes nothing (13 rows, one trigger, same row ids);
@@ -30,7 +30,7 @@ from tests.exam_intelligence.test_ei_vc_5_migration_integration import _CHAIN
 _DSN = os.environ.get("EWP_PG_DSN")
 _PSQL = shutil.which("psql")
 _MIGRATIONS = Path(__file__).parents[3] / "supabase" / "migrations"
-_M354 = _MIGRATIONS / "354_cat_state_1_state_categories.sql"
+_M357 = _MIGRATIONS / "357_cat_state_1_state_categories.sql"
 _DB = "cat_state_1_it"
 
 pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
@@ -111,7 +111,7 @@ _SNAPSHOT = (
 
 @pytest.fixture(scope="module", autouse=True)
 def _database():
-    assert _CHAIN[-1] == "354"
+    assert _CHAIN[-1] == "357"
     _psql(f"drop database if exists {_DB}")
     _psql(f"create database {_DB}")
     _psql(_STUB, db=_DB)
@@ -119,7 +119,7 @@ def _database():
         (path,) = _MIGRATIONS.glob(f"{number}_*.sql")
         _psql_file(path)
     first = _q(_SNAPSHOT)
-    _psql_file(_M354)  # second apply: idempotent
+    _psql_file(_M357)  # second apply: idempotent
     assert _q(_SNAPSHOT) == first
     _psql(_FIXTURES, db=_DB)
     yield

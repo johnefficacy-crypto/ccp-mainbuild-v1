@@ -1,4 +1,4 @@
-"""Static contract for migration 354 (CAT-STATE-1), against the SQL text.
+"""Static contract for migration 357 (CAT-STATE-1), against the SQL text.
 
 The behavioural proof runs against a real Postgres in
 tests/exam_intelligence/test_cat_state_1_migration_integration.py.
@@ -9,9 +9,9 @@ import re
 from pathlib import Path
 
 _DIR = Path(__file__).resolve().parents[2] / "supabase" / "migrations"
-M354 = (_DIR / "354_cat_state_1_state_categories.sql").read_text(encoding="utf-8")
+M357 = (_DIR / "357_cat_state_1_state_categories.sql").read_text(encoding="utf-8")
 # The SQL without its comments, for the "does not contain" checks.
-CODE = re.sub(r"--[^\n]*", "", M354)
+CODE = re.sub(r"--[^\n]*", "", M357)
 
 EXPECTED = [
     (51, "br_ebc", "EBC (Bihar)", "Bihar"),
@@ -38,7 +38,7 @@ _ROW = re.compile(
 
 
 def _rows():
-    return [m.groupdict() for m in _ROW.finditer(M354)]
+    return [m.groupdict() for m in _ROW.finditer(M357)]
 
 
 def test_exactly_the_13_locked_codes():
@@ -62,14 +62,14 @@ def test_insert_is_additive_only():
 
 
 def test_state_scope_trigger():
-    low = M354.lower()
+    low = M357.lower()
     assert "create or replace function public._ecm_check_state_category_scope() returns trigger" in low
     assert "drop trigger if exists trg_ecm_check_state_category_scope on public.exam_competition_metrics" in low
     assert "before insert or update of cutoff_by_category, vacancy_by_category, exam_id" in low
     assert "for each row execute function public._ecm_check_state_category_scope()" in low
-    assert "category % is scoped to %; exam % is conducted by an organization in %" in M354
-    assert "coalesce(v_org_state, 'no state')" in M354
-    assert "errcode = 'P0422'" in M354
+    assert "category % is scoped to %; exam % is conducted by an organization in %" in M357
+    assert "coalesce(v_org_state, 'no state')" in M357
+    assert "errcode = 'P0422'" in M357
     # Same settings as _ecm_validate_jsonb (216): invoker, no pinned search_path.
     code = CODE.lower()
     assert "security definer" not in code

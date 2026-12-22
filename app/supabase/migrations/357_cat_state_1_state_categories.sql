@@ -1,4 +1,4 @@
--- 354_cat_state_1_state_categories.sql
+-- 357_cat_state_1_state_categories.sql
 -- CAT-STATE-1: state-scoped reservation categories (locked 2026-12-20).
 --
 -- State PSCs publish cut-offs for state-only backward-class groups (Bihar
