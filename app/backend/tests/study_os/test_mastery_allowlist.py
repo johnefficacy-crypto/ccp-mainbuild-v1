@@ -95,6 +95,86 @@ def _count_analytics_jobs(sb: SBStub) -> list[dict]:
     return [j for j in sb.db["mock_attempt_jobs"] if j.get("job_kind") == JOB_ANALYTICS_RETRY]
 
 
+
+# ── MASTERY-FF-2: the `*` sentinel means everyone ────────────────────────────
+
+class TestLiveForEveryoneSentinel:
+    ENV = "FF_MOCK_MASTERY_LIVE_USER_IDS"
+
+    @pytest.mark.parametrize("raw", ["*", " * ", "\t*\n", "*,", ",*,"])
+    def test_sentinel_resolves_any_user_to_live(self, monkeypatch, raw):
+        monkeypatch.setenv(self.ENV, raw)
+        assert mw.resolve_effective_mastery_flag("live", USER_A) == "live"
+        assert mw.resolve_effective_mastery_flag("live", USER_B) == "live"
+        assert mw.resolve_effective_mastery_flag("live", "never-seen-before") == "live"
+
+    @pytest.mark.parametrize("raw", [f"*,{USER_A}", f"{USER_A}, * ", f"{USER_A},*,x"])
+    def test_sentinel_with_uuid_is_live_for_user_not_in_list(self, monkeypatch, raw):
+        monkeypatch.setenv(self.ENV, raw)
+        assert mw.resolve_effective_mastery_flag("live", USER_B) == "live"
+
+    def test_uuid_only_is_live_for_that_user_shadow_for_another(self, monkeypatch):
+        monkeypatch.setenv(self.ENV, USER_A)
+        assert mw.resolve_effective_mastery_flag("live", USER_A) == "live"
+        assert mw.resolve_effective_mastery_flag("live", USER_B) == "shadow"
+
+    @pytest.mark.parametrize("raw", ["", "   ", "\t\n", ",,,", " , , "])
+    def test_empty_whitespace_or_commas_only_stays_shadow(self, monkeypatch, raw):
+        monkeypatch.setenv(self.ENV, raw)
+        assert mw.resolve_effective_mastery_flag("live", USER_A) == "shadow"
+
+    @pytest.mark.parametrize(
+        "raw", ["all", "ALL", "%", "All", "**", "* *", "everyone", "true", "*.*"]
+    )
+    def test_only_the_literal_star_is_the_sentinel(self, monkeypatch, raw):
+        monkeypatch.setenv(self.ENV, raw)
+        assert mw.resolve_effective_mastery_flag("live", USER_A) == "shadow"
+
+    @pytest.mark.parametrize("user_id", ["", "   ", None])
+    @pytest.mark.parametrize("raw", ["*", f"*,{USER_A}"])
+    def test_sentinel_never_makes_a_blank_user_live(self, monkeypatch, raw, user_id):
+        monkeypatch.setenv(self.ENV, raw)
+        assert mw.resolve_effective_mastery_flag("live", user_id) == "shadow"
+
+    def test_blank_user_is_not_live_even_if_listed_literally(self, monkeypatch):
+        monkeypatch.setenv(self.ENV, USER_A)
+        assert mw.resolve_effective_mastery_flag("live", "") == "shadow"
+
+    def test_user_literally_named_star_needs_no_special_case(self, monkeypatch):
+        # A user id of "*" is not an allowlist bypass when the sentinel is absent.
+        monkeypatch.setenv(self.ENV, USER_A)
+        assert mw.resolve_effective_mastery_flag("live", "*") == "shadow"
+
+    @pytest.mark.parametrize("requested", ["shadow", "off"])
+    def test_sentinel_does_not_upgrade_shadow_or_off(self, monkeypatch, requested):
+        monkeypatch.setenv(self.ENV, "*")
+        assert mw.resolve_effective_mastery_flag(requested, USER_A) == requested
+
+    def test_sentinel_path_logs_once_at_info_saying_everyone_is_live(
+        self, monkeypatch, caplog
+    ):
+        monkeypatch.setenv(self.ENV, "*")
+        with caplog.at_level("INFO", logger=mw.logger.name):
+            assert mw.resolve_effective_mastery_flag("live", USER_B) == "live"
+        records = [r for r in caplog.records if r.name == mw.logger.name]
+        assert len(records) == 1
+        assert records[0].levelname == "INFO"
+        message = records[0].getMessage()
+        assert "everyone is live" in message
+        assert "'*'" in message
+        assert USER_B not in message
+
+    def test_allowlist_match_does_not_log_the_sentinel_line(self, monkeypatch, caplog):
+        monkeypatch.setenv(self.ENV, USER_A)
+        with caplog.at_level("INFO", logger=mw.logger.name):
+            assert mw.resolve_effective_mastery_flag("live", USER_A) == "live"
+        assert not [r for r in caplog.records if "everyone is live" in r.getMessage()]
+
+    def test_docstring_matrix_names_the_sentinel(self):
+        doc = mw.resolve_effective_mastery_flag.__doc__
+        assert "`*`" in doc and "everyone" in doc
+        assert mw.LIVE_FOR_EVERYONE_SENTINEL == "*"
+
 class TestAutoSubmitAllowlist:
     """D2 (revised): auto_submit_attempt enqueues only analytics_retry.
     Mastery mode is resolved later by the JOB_ANALYTICS_RETRY handler

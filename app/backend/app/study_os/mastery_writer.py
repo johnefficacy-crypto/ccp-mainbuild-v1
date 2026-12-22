@@ -851,23 +851,42 @@ def get_mastery_write_flag() -> FlagState:
     return raw if raw in {"off", "shadow", "live"} else "off"
 
 
+LIVE_FOR_EVERYONE_SENTINEL = "*"
+
+
 def resolve_effective_mastery_flag(requested_flag: FlagState, user_id: str) -> FlagState:
     """Resolve the global flag against the per-user live allowlist.
 
     Behaviour matrix:
-      off    → off   (allowlist irrelevant)
-      shadow → shadow (allowlist irrelevant)
+      off    → off   (allowlist and sentinel irrelevant)
+      shadow → shadow (allowlist and sentinel irrelevant)
+      live + user_id missing/blank      → shadow   (fail-closed, even with `*`)
+      live + allowlist contains `*`     → live     (everyone; MASTERY-FF-2)
       live + user in allowlist          → live
       live + user NOT in allowlist      → shadow   (fail-closed)
       live + allowlist empty/malformed  → shadow   (fail-closed)
 
     The allowlist is read from FF_MOCK_MASTERY_LIVE_USER_IDS as a
-    comma-separated list of user UUIDs.  An empty or whitespace-only value
-    is treated as "no users allowed" (fail-closed), so flipping the global
-    FF to live with an empty allowlist produces shadow writes only.
+    comma-separated list of user UUIDs.  An empty or whitespace-only value,
+    or one with no entries (``,,,``), is treated as "no users allowed"
+    (fail-closed), so flipping the global FF to live with an empty allowlist
+    produces shadow writes only.
+
+    The one exception to fail-closed is the sentinel: the literal ``*`` as
+    one entry of the list after trimming (``*``, `` * ``, ``*,<uuid>``) means
+    every user with a non-blank id resolves to live.  No other spelling
+    (``all``, ``ALL``, ``%``) is a sentinel — those are ordinary entries that
+    match no user.  There is deliberately no second environment variable.
     """
     if requested_flag != "live":
         return requested_flag
+
+    if not isinstance(user_id, str) or not user_id.strip():
+        logger.warning(
+            "resolve_effective_mastery_flag: FF=live but user_id is missing or "
+            "blank — downgrading to shadow",
+        )
+        return "shadow"
 
     raw_ids = os.getenv("FF_MOCK_MASTERY_LIVE_USER_IDS", "").strip()
     if not raw_ids:
@@ -887,6 +906,13 @@ def resolve_effective_mastery_flag(requested_flag: FlagState, user_id: str) -> F
             user_id,
         )
         return "shadow"
+
+    if LIVE_FOR_EVERYONE_SENTINEL in allowlist:
+        logger.info(
+            "resolve_effective_mastery_flag: FF_MOCK_MASTERY_LIVE_USER_IDS contains "
+            "the sentinel '*' — everyone is live (not a per-user allowlist match)",
+        )
+        return "live"
 
     if user_id in allowlist:
         return "live"

@@ -93,6 +93,35 @@ test("a sub-part shows its parent stem", async () => {
   expect(screen.getByText(QUESTION.text)).toBeInTheDocument();
 });
 
+test("a split essay option shows its instruction above the prompt (DESC-RBI-1)", async () => {
+  wire();
+  render(
+    <QuestionScreen
+      question={{
+        ...QUESTION,
+        parent_text: null,
+        text: "Green finance",
+        instruction: "Write an essay of about 600-620 words on this topic.",
+      }}
+    />,
+  );
+  await screen.findByTestId("descriptive-question-screen");
+
+  const instruction = screen.getByTestId("descriptive-instruction");
+  expect(instruction).toHaveTextContent("Write an essay of about 600-620 words on this topic.");
+  const prompt = screen.getByText("Green finance");
+  // Above, in document order — the instruction is read first.
+  expect(
+    instruction.compareDocumentPosition(prompt) & Node.DOCUMENT_POSITION_FOLLOWING,
+  ).toBeTruthy();
+});
+
+test("a question without an instruction renders no instruction line", async () => {
+  wire();
+  await renderScreen();
+  expect(screen.queryByTestId("descriptive-instruction")).toBeNull();
+});
+
 test("opening the question opens exactly one attempt", async () => {
   wire();
   await renderScreen();
