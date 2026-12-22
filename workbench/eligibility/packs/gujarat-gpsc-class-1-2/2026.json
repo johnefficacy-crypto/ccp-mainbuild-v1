@@ -1,0 +1,1207 @@
+{
+  "pack_version": 1,
+  "exam_slug": "gujarat-gpsc-class-1-2",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "GPSC Class 1-2 2026",
+    "expected_notification_date": "2026-04-02"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/gujarat-gpsc-class-1-2/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/gujarat-gpsc-class-1-2/2026.txt",
+    "title": "Gujarat Public Service Commission, Advertisement No. 5/2026-27, Gujarat Administrative Service Class-1, Gujarat Civil Services Class-1 and Class-2 and Gujarat Municipal Chief Officer Service Class-2",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "gas",
+      "availability": "offered",
+      "vacancy_count": 5,
+      "create_if_missing": {
+        "name": "Gujarat Administrative Service, Class-1 (Junior Scale)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "dysp",
+      "availability": "offered",
+      "vacancy_count": 8,
+      "create_if_missing": {
+        "name": "Deputy Superintendent of Police, Class-1",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "govt-labour-officer",
+      "availability": "offered",
+      "vacancy_count": 13,
+      "create_if_missing": {
+        "name": "Government Labour Officer, Class-2",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "asst-district-registrar",
+      "availability": "offered",
+      "vacancy_count": 7,
+      "create_if_missing": {
+        "name": "Assistant District Registrar (Cooperative Societies), Class-2",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "superintendent-prohibition-excise",
+      "availability": "offered",
+      "vacancy_count": 11,
+      "create_if_missing": {
+        "name": "Superintendent of Prohibition and Excise, Class-2",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "social-welfare-officer",
+      "availability": "offered",
+      "vacancy_count": 11,
+      "create_if_missing": {
+        "name": "Social Welfare Officer (Developing Castes), Class-2",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "asst-director-food-civil-supply",
+      "availability": "offered",
+      "vacancy_count": 6,
+      "create_if_missing": {
+        "name": "Assistant Director, Food and Civil Supply, Class-2",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "asst-director-information",
+      "availability": "offered",
+      "vacancy_count": 4,
+      "create_if_missing": {
+        "name": "Assistant Director of Information (Administrative), Class-2",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "chief-officer",
+      "availability": "offered",
+      "vacancy_count": 6,
+      "create_if_missing": {
+        "name": "Chief Officer, Class-2",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "category_scheme",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "category_scheme",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "scheme": "state",
+        "state_code": "GJ",
+        "categories": [
+          "sc",
+          "st",
+          "sebc",
+          "ews",
+          "general"
+        ],
+        "non_domicile_category": "general"
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "(૧) મૂળ ગુજરાતના અનુસૂિચત ðિત, અનુસૂિચત જનðિત, સામાિજક અને શૈģિણક રીતે પછાત વગĨ અને આિથĨક રીતે નબળા વગĨ ના ઉમેદવારોને જ અનામત",
+      "clause_ref": "Para 8(1), p 7",
+      "explainer": "Only SC, ST, SEBC and EWS candidates of Gujarat origin get the benefits of a reserved category. Everyone else, including reserved-category candidates of other States, is treated as General. SEBC candidates also need a non-creamy-layer certificate.",
+      "worked_example": "Ravi, SC with a caste certificate from Rajasthan, competes as General; Hetal, SC of Gujarat, gets the SC age relaxation."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 24,
+      "page_end": 24,
+      "evidence_quote": "(ક) ભારતનો નાગĬરક અથવા (ખ) નેપાળનો Ëðજન અથવા (ગ) ભૂતાનનો Ëðજન અથવા (ઘ) િતબેટનો િનવાĨિસત જે ભારતમાં કાયમી",
+      "clause_ref": "General instructions 1; para 4, pp 5-6",
+      "explainer": "Indian citizens, subjects of Nepal or Bhutan, Tibetan refugees who came to India before 1 January 1962, and people of Indian origin who migrated from the listed countries to settle in India may apply. Everyone except Indian citizens needs a certificate of eligibility from the Government.",
+      "worked_example": "Pema, a subject of Bhutan, may apply and must have the certificate of eligibility."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1991-04-17",
+        "born_on_or_before": "2006-04-16",
+        "age_as_on": "2026-04-16"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "A candidate shall not be less than 20 years of age and not be more than 35 years of age as on 16/04/2026.",
+      "clause_ref": "Age, p 23; para 5(2), p 6",
+      "explainer": "You must have completed 20 years and must not have completed 35 on 16 April 2026, the last date for applications: born from 17 April 1991 to 16 April 2006, both days included.",
+      "worked_example": "Anil, General, born 17 April 1991, is within the limit; born 16 April 1991 he turned 35 on the last date and is not."
+    },
+    {
+      "key": "relax_category_sebc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sebc"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "1 S.&E.B.C., E.W.S., S.C. & S.T. Male candidates of Gujarat origin only 05 years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, rows 1-2, p 23; para 5(3), note, p 6",
+      "explainer": "SEBC candidates of Gujarat origin get 5 extra years on the upper age limit (never above 45). Women of these categories get 10 years, which includes the 5 years for women. A SEBC candidate who applies for an unreserved post gets no category relaxation, so it is counted only where the post has SEBC vacancies.",
+      "worked_example": "Hetal, SEBC of Gujarat, born 17 April 1986, is within the limit for a post with SEBC vacancies."
+    },
+    {
+      "key": "relax_category_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "1 S.&E.B.C., E.W.S., S.C. & S.T. Male candidates of Gujarat origin only 05 years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, rows 1-2, p 23; para 5(3), note, p 6",
+      "explainer": "EWS candidates of Gujarat origin get 5 extra years on the upper age limit (never above 45). Women of these categories get 10 years, which includes the 5 years for women. A EWS candidate who applies for an unreserved post gets no category relaxation, so it is counted only where the post has EWS vacancies.",
+      "worked_example": "Hetal, EWS of Gujarat, born 17 April 1986, is within the limit for a post with EWS vacancies."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "1 S.&E.B.C., E.W.S., S.C. & S.T. Male candidates of Gujarat origin only 05 years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, rows 1-2, p 23; para 5(3), note, p 6",
+      "explainer": "SC candidates of Gujarat origin get 5 extra years on the upper age limit (never above 45). Women of these categories get 10 years, which includes the 5 years for women. A SC candidate who applies for an unreserved post gets no category relaxation, so it is counted only where the post has SC vacancies.",
+      "worked_example": "Hetal, SC of Gujarat, born 17 April 1986, is within the limit for a post with SC vacancies."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "1 S.&E.B.C., E.W.S., S.C. & S.T. Male candidates of Gujarat origin only 05 years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, rows 1-2, p 23; para 5(3), note, p 6",
+      "explainer": "ST candidates of Gujarat origin get 5 extra years on the upper age limit (never above 45). Women of these categories get 10 years, which includes the 5 years for women. A ST candidate who applies for an unreserved post gets no category relaxation, so it is counted only where the post has ST vacancies.",
+      "worked_example": "Hetal, ST of Gujarat, born 17 April 1986, is within the limit for a post with ST vacancies."
+    },
+    {
+      "key": "relax_women",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "gender",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "genders": [
+          "female"
+        ],
+        "ceiling_age": 45,
+        "label": "women"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "3 Women candidates of unreserved Category 05 years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, rows 2-3, p 23",
+      "explainer": "Women get 5 extra years on the upper age limit. For women of the SEBC, EWS, SC and ST categories of Gujarat it adds to the 5 years for the category, 10 in all. No one may have completed 45.",
+      "worked_example": "Meera, General, born 17 April 1986, is within the limit; as an SC woman of Gujarat she could be born from 17 April 1981."
+    },
+    {
+      "key": "relax_ex_servicemen",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 25,
+      "page_end": 25,
+      "evidence_quote": "૪ માñ સૈિનકો, ઇ.સી.ઓ., એસ.સી.ઓ સĬહત ઉમેદવારો સંરģણ સેવામાં બðવેલ સેવા ઉપરાંત બીð Æણ વષĨ",
+      "clause_ref": "General instructions 4(2), row 4",
+      "explainer": "Ex-servicemen, including ECOs and SSCOs, deduct their military service from their age; the result may exceed the upper limit by up to 3 years. This needs your service record. The table in the advertisement itself does not list this relaxation, and no post is reserved for ex-servicemen; it comes from the general instructions attached to the advertisement. Check this yourself with GPSC.",
+      "worked_example": "Farhan, General, 45, with 15 years of service, counts as 30."
+    },
+    {
+      "key": "qualification",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 22,
+      "page_end": 22,
+      "evidence_quote": "(1) A candidate shall hold a bachelor’s degree of any University incorporated by an Act of the Parliament or State Legislature in India",
+      "clause_ref": "Educational Qualification (1)-(2), p 22; para 3, p 5",
+      "explainer": "You need a bachelor's degree in any subject from a recognised university, or an equivalent recognised by the Government. No minimum marks are stated.",
+      "worked_example": "Kiran, B.A. from Gujarat University, qualifies; with a three-year diploma after Class 10 alone she does not."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-04-16"
+      },
+      "is_knockout": true,
+      "page_start": 22,
+      "page_end": 22,
+      "evidence_quote": "whose results have not been declared may apply for the Preliminary Examination, but they should have obtained the educational qualification mentioned in the advertisement by the last date of application for the Main Examination.",
+      "clause_ref": "Educational Qualification (1)-(2), p 22; para 3, p 5",
+      "explainer": "Those who already hold the degree must have it by the last date for applications, 16 April 2026. Final-year candidates are covered by the result-awaited rule.",
+      "worked_example": "Farhan, whose result was declared in June last year, meets the date."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "with_mains_application"
+      },
+      "is_knockout": true,
+      "page_start": 22,
+      "page_end": 22,
+      "evidence_quote": "appeared or are about to appear in the last semester/year examination of the prescribed qualification but whose results have not been declared may apply for the Preliminary Examination",
+      "clause_ref": "Educational Qualification (1)-(2), p 22; para 3, p 5",
+      "explainer": "You may apply for the Preliminary Examination if you have appeared, or will appear, in the last semester or year of the degree. You must have passed and send proof by the last date of applications for the Main Examination.",
+      "worked_example": "Nisha, awaiting her final B.Sc. result, may apply; she must hold the degree when the Main Examination applications close."
+    },
+    {
+      "key": "reserved_posts_gas",
+      "layer": "cycle",
+      "stream_key": "gas",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 3,
+        "ews": 2,
+        "sebc": 0,
+        "sc": 0,
+        "st": 0,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "05 03 02 00 00 00 01",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Gujarat Administrative Service, Class-1 (Junior Scale) has 5 vacancies: General 3, EWS 2, SEBC 0, SC 0, ST 0. None is reserved for PwBD. None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, has no reserved vacancy in this post and competes for the unreserved ones."
+    },
+    {
+      "key": "relax_pwbd_gas",
+      "layer": "cycle",
+      "stream_key": "gas",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "4 Physically disabled candidates maximum up to 10 (ten) years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, row 4, p 23",
+      "explainer": "Persons with a benchmark disability that suits this post get up to 10 extra years on the upper age limit, in all; no one may have completed 45. This applies even where no vacancy is reserved for PwBD.",
+      "worked_example": "Kiran, General, with a listed disability, born 17 April 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_gas",
+      "layer": "cycle",
+      "stream_key": "gas",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "CP",
+          "LC",
+          "AAV",
+          "DW",
+          "SLD",
+          "ASD(M)",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "B, LV (40-70%) D, HH (40-70%) OA, OL, OAL, BL, BA, CP, LC, AAV, Dw",
+      "clause_ref": "Table of suitable disabilities, p 21; para 1, pp 3-4",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. Some are limited to 40-70%, which is not checked here. The notice also lists BA, SD, SI and ID, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_dysp",
+      "layer": "cycle",
+      "stream_key": "dysp",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 3,
+        "ews": 1,
+        "sebc": 3,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "08 03 01 03 00 01 01",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Deputy Superintendent of Police, Class-1 has 8 vacancies: General 3, EWS 1, SEBC 3, SC 0, ST 1. None is reserved for PwBD. None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 3 SEBC vacancies."
+    },
+    {
+      "key": "reserved_posts_govt-labour-officer",
+      "layer": "cycle",
+      "stream_key": "govt-labour-officer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 4,
+        "ews": 1,
+        "sebc": 4,
+        "sc": 2,
+        "st": 2,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "officer 13 04 01 04 02 02 01",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Government Labour Officer, Class-2 has 13 vacancies: General 4, EWS 1, SEBC 4, SC 2, ST 2. None is reserved for PwBD. None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 4 SEBC vacancies."
+    },
+    {
+      "key": "relax_pwbd_govt-labour-officer",
+      "layer": "cycle",
+      "stream_key": "govt-labour-officer",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "4 Physically disabled candidates maximum up to 10 (ten) years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, row 4, p 23",
+      "explainer": "Persons with a benchmark disability that suits this post get up to 10 extra years on the upper age limit, in all; no one may have completed 45. This applies even where no vacancy is reserved for PwBD.",
+      "worked_example": "Kiran, General, with a listed disability, born 17 April 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_govt-labour-officer",
+      "layer": "cycle",
+      "stream_key": "govt-labour-officer",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "CP",
+          "LC",
+          "AAV",
+          "DW",
+          "SLD",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "LV (40-70 %) HH (40-70 %) OA, OL, OAL, BA, BL, CP, LC, AAV, Dw",
+      "clause_ref": "Table of suitable disabilities, p 21; para 1, pp 3-4",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. Some are limited to 40-70%, which is not checked here. The notice also lists BA, SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_asst-district-registrar",
+      "layer": "cycle",
+      "stream_key": "asst-district-registrar",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 4,
+        "ews": 0,
+        "sebc": 2,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "Societies) 07 04 00 02 00 01 01",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Assistant District Registrar (Cooperative Societies), Class-2 has 7 vacancies: General 4, EWS 0, SEBC 2, SC 0, ST 1. None is reserved for PwBD. None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 2 SEBC vacancies."
+    },
+    {
+      "key": "relax_pwbd_asst-district-registrar",
+      "layer": "cycle",
+      "stream_key": "asst-district-registrar",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "4 Physically disabled candidates maximum up to 10 (ten) years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, row 4, p 23",
+      "explainer": "Persons with a benchmark disability that suits this post get up to 10 extra years on the upper age limit, in all; no one may have completed 45. This applies even where no vacancy is reserved for PwBD.",
+      "worked_example": "Kiran, General, with a listed disability, born 17 April 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_asst-district-registrar",
+      "layer": "cycle",
+      "stream_key": "asst-district-registrar",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "BL",
+          "OAL",
+          "LC",
+          "CP",
+          "DW",
+          "AAV",
+          "SLD",
+          "ASD(M)",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "B, LV (40-70 %) D, HH (40-70 %) OA, OL, BL, BA, OAL, LC, CP, Dw, AAV",
+      "clause_ref": "Table of suitable disabilities, p 21; para 1, pp 3-4",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. Some are limited to 40-70%, which is not checked here. The notice also lists BA, SD, SI and ID, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_superintendent-prohibition-excise",
+      "layer": "cycle",
+      "stream_key": "superintendent-prohibition-excise",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 4,
+        "ews": 1,
+        "sebc": 3,
+        "sc": 1,
+        "st": 2,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "Excise 11 04 01 03 01 02 01",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Superintendent of Prohibition and Excise, Class-2 has 11 vacancies: General 4, EWS 1, SEBC 3, SC 1, ST 2. None is reserved for PwBD. None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 3 SEBC vacancies."
+    },
+    {
+      "key": "relax_pwbd_superintendent-prohibition-excise",
+      "layer": "cycle",
+      "stream_key": "superintendent-prohibition-excise",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "4 Physically disabled candidates maximum up to 10 (ten) years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, row 4, p 23",
+      "explainer": "Persons with a benchmark disability that suits this post get up to 10 extra years on the upper age limit, in all; no one may have completed 45. This applies even where no vacancy is reserved for PwBD.",
+      "worked_example": "Kiran, General, with a listed disability, born 17 April 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_superintendent-prohibition-excise",
+      "layer": "cycle",
+      "stream_key": "superintendent-prohibition-excise",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "HH",
+          "AAV",
+          "SLD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "Prohibition and Excise - HH (40-70 %) AAV SLD",
+      "clause_ref": "Table of suitable disabilities, p 21; para 1, pp 3-4",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. Some are limited to 40-70%, which is not checked here.",
+      "worked_example": "Kiran, with hearing impairment (HH), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_social-welfare-officer",
+      "layer": "cycle",
+      "stream_key": "social-welfare-officer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 6,
+        "ews": 1,
+        "sebc": 3,
+        "sc": 1,
+        "st": 0,
+        "pwbd": 1
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "Castes) 11 06 01 03 01 00 01",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Social Welfare Officer (Developing Castes), Class-2 has 11 vacancies: General 6, EWS 1, SEBC 3, SC 1, ST 0. One vacancy is reserved for PwBD (blindness or low vision). None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 3 SEBC vacancies."
+    },
+    {
+      "key": "relax_pwbd_social-welfare-officer",
+      "layer": "cycle",
+      "stream_key": "social-welfare-officer",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "4 Physically disabled candidates maximum up to 10 (ten) years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, row 4, p 23",
+      "explainer": "Persons with a benchmark disability that suits this post get up to 10 extra years on the upper age limit, in all; no one may have completed 45. This applies even where no vacancy is reserved for PwBD.",
+      "worked_example": "Kiran, General, with a listed disability, born 17 April 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_social-welfare-officer",
+      "layer": "cycle",
+      "stream_key": "social-welfare-officer",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "HH",
+          "OA",
+          "OL",
+          "LC",
+          "CP",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "B, LV (40-70 %) HH (40-70 %) OA, BA, OL, LC, CP, Dw, AAV",
+      "clause_ref": "Table of suitable disabilities, p 21; para 1, pp 3-4",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. Some are limited to 40-70%, which is not checked here. The notice also lists BA, SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_asst-director-food-civil-supply",
+      "layer": "cycle",
+      "stream_key": "asst-director-food-civil-supply",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 3,
+        "ews": 0,
+        "sebc": 1,
+        "sc": 1,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "Supply 06 03 00 01 01 01 01",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Assistant Director, Food and Civil Supply, Class-2 has 6 vacancies: General 3, EWS 0, SEBC 1, SC 1, ST 1. None is reserved for PwBD. None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 1 SEBC vacancies."
+    },
+    {
+      "key": "relax_pwbd_asst-director-food-civil-supply",
+      "layer": "cycle",
+      "stream_key": "asst-director-food-civil-supply",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "4 Physically disabled candidates maximum up to 10 (ten) years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, row 4, p 23",
+      "explainer": "Persons with a benchmark disability that suits this post get up to 10 extra years on the upper age limit, in all; no one may have completed 45. This applies even where no vacancy is reserved for PwBD.",
+      "worked_example": "Kiran, General, with a listed disability, born 17 April 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_asst-director-food-civil-supply",
+      "layer": "cycle",
+      "stream_key": "asst-director-food-civil-supply",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "CP",
+          "DW",
+          "LC",
+          "AAV",
+          "SLD",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "B, LV HH (40-70 %) OA, OL, OAL, BL, BA*, BLOA, CP, Dw, LC, AAV",
+      "clause_ref": "Table of suitable disabilities, p 21; para 1, pp 3-4",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. Some are limited to 40-70%, which is not checked here. The notice also lists BA, BLOA, MDy, SI and SD, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_asst-director-information",
+      "layer": "cycle",
+      "stream_key": "asst-director-information",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 0,
+        "ews": 1,
+        "sebc": 2,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "(Administrative) 04 00 01 02 00 01 00",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Assistant Director of Information (Administrative), Class-2 has 4 vacancies: General 0, EWS 1, SEBC 2, SC 0, ST 1. None is reserved for PwBD. None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 2 SEBC vacancies."
+    },
+    {
+      "key": "relax_pwbd_asst-director-information",
+      "layer": "cycle",
+      "stream_key": "asst-director-information",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "4 Physically disabled candidates maximum up to 10 (ten) years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, row 4, p 23",
+      "explainer": "Persons with a benchmark disability that suits this post get up to 10 extra years on the upper age limit, in all; no one may have completed 45. This applies even where no vacancy is reserved for PwBD.",
+      "worked_example": "Kiran, General, with a listed disability, born 17 April 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_asst-director-information",
+      "layer": "cycle",
+      "stream_key": "asst-director-information",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "CP",
+          "LC",
+          "AAV",
+          "DW",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "B, LV (40-70 %) D, HH (40-70%) OA, OL, OAL, BL, BA, CP, LC, AAV, Dw",
+      "clause_ref": "Table of suitable disabilities, p 21; para 1, pp 3-4",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. Some are limited to 40-70%, which is not checked here. The notice also lists BA, MDy, SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_chief-officer",
+      "layer": "cycle",
+      "stream_key": "chief-officer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 3,
+        "ews": 1,
+        "sebc": 1,
+        "sc": 0,
+        "st": 1,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 20,
+      "page_end": 20,
+      "evidence_quote": "Officer 06 03 01 01 00 01 01",
+      "clause_ref": "Table of posts, p 20",
+      "explainer": "Chief Officer, Class-2 has 6 vacancies: General 3, EWS 1, SEBC 1, SC 0, ST 1. None is reserved for PwBD. None is reserved for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 1 SEBC vacancies."
+    },
+    {
+      "key": "relax_pwbd_chief-officer",
+      "layer": "cycle",
+      "stream_key": "chief-officer",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "4 Physically disabled candidates maximum up to 10 (ten) years (Maximum up to 45 years.)",
+      "clause_ref": "Age relaxation, row 4, p 23",
+      "explainer": "Persons with a benchmark disability that suits this post get up to 10 extra years on the upper age limit, in all; no one may have completed 45. This applies even where no vacancy is reserved for PwBD.",
+      "worked_example": "Kiran, General, with a listed disability, born 17 April 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_chief-officer",
+      "layer": "cycle",
+      "stream_key": "chief-officer",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "OA",
+          "OL",
+          "DW",
+          "LC",
+          "AAV",
+          "BL",
+          "SLD",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 21,
+      "page_end": 21,
+      "evidence_quote": "LV (40-70 %) -- OA, OL, Dw, LC, AAV, BA, BL",
+      "clause_ref": "Table of suitable disabilities, p 21; para 1, pp 3-4",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. Some are limited to 40-70%, which is not checked here. The notice also lists BA, SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "physical_standard_dysp",
+      "layer": "cycle",
+      "stream_key": "dysp",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "rows": [
+          {
+            "gender": "male",
+            "categories": [
+              "general",
+              "ews",
+              "sebc",
+              "sc"
+            ],
+            "min_height_cm": 165,
+            "min_weight_kg": 50,
+            "min_chest_cm": 84,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 160,
+            "min_weight_kg": 50,
+            "min_chest_cm": 84,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "general",
+              "ews",
+              "sebc",
+              "sc"
+            ],
+            "min_height_cm": 158,
+            "min_weight_kg": 45
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 156,
+            "min_weight_kg": 45
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "૧ પુòષ ઉ મેદવાર માટે (મૂળ ગુજરાતના અનુસૂિચત જનðિત િસવાયના) ૧૬૫ ૮૪ ૮૯ ૫ ૫૦",
+      "clause_ref": "Para 2, table, item 1",
+      "explainer": "Men need a height of 165 cm, a chest of 84 cm (at least 89 cm expanded) and a weight of 50 kg; women 158 cm and 45 kg. For ST candidates of Gujarat the height is 160 cm for men and 156 cm for women. This is checked at the medical stage and does not decide whether you may apply.",
+      "worked_example": "Ravi, ST of Gujarat, 161 cm tall, meets the height standard; a General man of 161 cm does not."
+    },
+    {
+      "key": "physical_standard_superintendent-prohibition-excise",
+      "layer": "cycle",
+      "stream_key": "superintendent-prohibition-excise",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "rows": [
+          {
+            "gender": "male",
+            "categories": [
+              "general",
+              "ews",
+              "sebc",
+              "sc"
+            ],
+            "min_height_cm": 165,
+            "min_weight_kg": 50,
+            "min_chest_cm": 77,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "male",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 160,
+            "min_weight_kg": 50,
+            "min_chest_cm": 77,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "general",
+              "ews",
+              "sebc",
+              "sc"
+            ],
+            "min_height_cm": 158,
+            "min_weight_kg": 45
+          },
+          {
+            "gender": "female",
+            "categories": [
+              "st"
+            ],
+            "min_height_cm": 156,
+            "min_weight_kg": 45
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "૧ પુòષ ઉ મેદવાર માટે (મૂળ ગુજરાતના અનુસૂિચત જનðિત િસવાયના) ૧૬૫ ૭૭ ૮૨ ૫ ૫૦",
+      "clause_ref": "Para 2, table, item 2",
+      "explainer": "Men need a height of 165 cm, a chest of 77 cm (at least 82 cm expanded) and a weight of 50 kg; women 158 cm and 45 kg. For ST candidates of Gujarat the height is 160 cm for men and 156 cm for women. Candidates with knock knee, pigeon chest, squint, flat feet, varicose veins and the other conditions listed on page 5 are not eligible. This is checked at the medical stage and does not decide whether you may apply.",
+      "worked_example": "Ravi, ST of Gujarat, 161 cm tall, meets the height standard; a General man of 161 cm does not."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Physical defects, p 5",
+      "page": 5,
+      "summary": "Knock knee, pigeon chest, squint eye, flat feet, varicose veins, hammer toes, fractured limb, decayed teeth, communicable or skin disease disqualify for Superintendent of Prohibition and Excise.",
+      "reason": "No rule type for medical disqualifications; named in the physical-standard explainer."
+    },
+    {
+      "clause_ref": "Table of suitable disabilities, p 21",
+      "page": 21,
+      "summary": "Severity of 40-70% for LV, HH, MI and MD in several posts; BA, BLOA, SD, SI, MDy and ID are suitable for some posts.",
+      "reason": "The percentage is not captured and the profile has no code for these disabilities. Such a candidate gets no PwBD relaxation here (fails closed)."
+    },
+    {
+      "clause_ref": "Table of suitable disabilities, p 21",
+      "page": 21,
+      "summary": "No disability is suitable for Deputy Superintendent of Police.",
+      "reason": "`pwbd_suitability` cannot be empty. No PwBD relaxation is authored for this post, so the ordinary age limit applies; a PwBD candidate inside it still reads `eligible`, although the post is not identified as suitable."
+    },
+    {
+      "clause_ref": "Educational Qualification (3), p 22",
+      "page": 22,
+      "summary": "Medical graduates who have not finished the internship may appear provisionally in the Main Examination.",
+      "reason": "Internship status is not captured; the degree route covers them once declared."
+    },
+    {
+      "clause_ref": "Table of posts, p 20",
+      "page": 20,
+      "summary": "Vacancies reserved for women in each category.",
+      "reason": "`reserved_posts` has no women key."
+    },
+    {
+      "clause_ref": "Age relaxation, row 5, p 23",
+      "page": 23,
+      "summary": "Government servants of Gujarat get no relaxation.",
+      "reason": "Nothing to relax; no rule needed."
+    },
+    {
+      "clause_ref": "Para 1, pp 3-4; p 22",
+      "page": 22,
+      "summary": "Disability certificates only in Forms V, VI or VII of the 2017 Rules.",
+      "reason": "A document check at a later stage."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 5)",
+    "authored_at": "2026-12-22"
+  }
+}

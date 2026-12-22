@@ -1,0 +1,446 @@
+{
+  "pack_version": 1,
+  "exam_slug": "gujarat-civil-judge",
+  "cycle": {
+    "year": 2025,
+    "cycle_name": "Gujarat Civil Judge 2025",
+    "expected_notification_date": "2025-01-30"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/gujarat-civil-judge/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/gujarat-civil-judge/2025.txt",
+    "title": "High Court of Gujarat, Advertisement for Recruitment of Civil Judges, RC/0719/2024-25",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "civil-judge",
+      "availability": "offered",
+      "vacancy_count": 212,
+      "create_if_missing": {
+        "name": "Civil Judge",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "category_scheme",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "category_scheme",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "scheme": "state",
+        "state_code": "GJ",
+        "categories": [
+          "sc",
+          "st",
+          "sebc",
+          "ews",
+          "general"
+        ],
+        "non_domicile_category": "general"
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "issued by the Competent Authority of the State of Gujarat, is produced",
+      "clause_ref": "Item 10(4)",
+      "explainer": "Reservation is for SC, ST, SEBC and EWS candidates with a certificate from the competent authority of the State of Gujarat. Everyone else, including reserved-category candidates of other States, is treated as General. SEBC candidates also need a non-creamy-layer certificate for the current financial year.",
+      "worked_example": "Ravi, SC with a caste certificate from Rajasthan, competes as General; Hetal, SC of Gujarat, gets the reserved-category age limit."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "No person shall be eligible for appointment to the service – (i) unless he/she is a citizen of India.",
+      "clause_ref": "Item 8(i)",
+      "explainer": "Only citizens of India can be appointed.",
+      "worked_example": "Pema, a subject of Bhutan, cannot be appointed as a Civil Judge."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1990-03-02",
+        "born_on_or_before": "2025-02-28",
+        "age_as_on": "2025-03-01"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "candidate belonging to General Category must not have crossed the age of 35 years",
+      "clause_ref": "Item 3",
+      "explainer": "A General candidate must not have crossed 35 on 1 March 2025, the last date for applications: born on or after 2 March 1990. The advertisement prints no minimum age; the latest date shown here is only a placeholder, because a law degree and practice at the Bar are needed anyway.",
+      "worked_example": "Anil, General, born 2 March 1990, is within the limit; born 1 March 1990 he turned 35 on the last date and is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "belonging to Scheduled Castes or Scheduled Tribes or Socially & Educationally Backward Classes or Persons with Benchmark Disability (PwBD) or Economically Weaker Sections, must not have completed 38 years of age.",
+      "clause_ref": "Item 3",
+      "explainer": "SC candidates of Gujarat must not have completed 38 years on 1 March 2025, which is 3 years more than the General limit.",
+      "worked_example": "Hetal, SC of Gujarat, born 2 March 1987, is within the limit."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "belonging to Scheduled Castes or Scheduled Tribes or Socially & Educationally Backward Classes or Persons with Benchmark Disability (PwBD) or Economically Weaker Sections, must not have completed 38 years of age.",
+      "clause_ref": "Item 3",
+      "explainer": "ST candidates of Gujarat must not have completed 38 years on 1 March 2025, which is 3 years more than the General limit.",
+      "worked_example": "Hetal, ST of Gujarat, born 2 March 1987, is within the limit."
+    },
+    {
+      "key": "relax_category_sebc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sebc"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "belonging to Scheduled Castes or Scheduled Tribes or Socially & Educationally Backward Classes or Persons with Benchmark Disability (PwBD) or Economically Weaker Sections, must not have completed 38 years of age.",
+      "clause_ref": "Item 3",
+      "explainer": "SEBC candidates of Gujarat must not have completed 38 years on 1 March 2025, which is 3 years more than the General limit.",
+      "worked_example": "Hetal, SEBC of Gujarat, born 2 March 1987, is within the limit."
+    },
+    {
+      "key": "relax_category_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "belonging to Scheduled Castes or Scheduled Tribes or Socially & Educationally Backward Classes or Persons with Benchmark Disability (PwBD) or Economically Weaker Sections, must not have completed 38 years of age.",
+      "clause_ref": "Item 3",
+      "explainer": "EWS candidates of Gujarat must not have completed 38 years on 1 March 2025, which is 3 years more than the General limit.",
+      "worked_example": "Hetal, EWS of Gujarat, born 2 March 1987, is within the limit."
+    },
+    {
+      "key": "relax_pwbd",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "belonging to Scheduled Castes or Scheduled Tribes or Socially & Educationally Backward Classes or Persons with Benchmark Disability (PwBD) or Economically Weaker Sections, must not have completed 38 years of age.",
+      "clause_ref": "Item 3; notes to item 1, p 2",
+      "explainer": "Persons with benchmark disabilities must not have completed 38 years on 1 March 2025: 3 years more than the General limit, and nothing further for a reserved category.",
+      "worked_example": "Kiran, General, hard of hearing, born 2 March 1987, is within the limit."
+    },
+    {
+      "key": "relax_court_employees",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "employees of the courts and allied departments (length of service, at most 5 years; never above 40)"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "The employees working in the Courts or other Allied Departments shall be allowed on a uniform basis, relaxation of a maximum period of 05 years",
+      "clause_ref": "Item 3",
+      "explainer": "Employees of the courts and of the allied departments listed in item 2 get up to 5 years, or their length of service if less. The upper limit is 40 for every category. This is not checked here; check this yourself.",
+      "worked_example": "Mehul, General, 38, who has worked 6 years in a subordinate court, is within the limit of 40."
+    },
+    {
+      "key": "qualification",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "graduation"
+          },
+          {
+            "rule_type": "discipline",
+            "value_text": "law"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "certification",
+                "value_text": "computer"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "computers"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "ccc"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "ccc+"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "dca"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "pgdca"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "nielit"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "doeacc"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 3,
+      "evidence_quote": "(i) A prospective Candidate must possess a Degree in Law from a University recognized by law in India",
+      "clause_ref": "Item 2(i)-(ii)",
+      "explainer": "You need a degree in Law from a university recognised by law in India, and a certificate of basic knowledge of computer application or operation. Add the computer certificate to your certifications (for example \"Basic Computer Course\" or \"CCC\"). You must also be a practising advocate in civil or criminal courts, or working in the courts or an allied department, on 1 March 2025; if you took your law degree from 2009-10 onwards you must have passed the All India Bar Examination (AIBE XIX candidates awaiting results may apply with an undertaking). Practice, employment and the AIBE are not checked here; check this yourself. If you did not study Gujarati for SSC or HSC you must also pass a Gujarati language test during selection.",
+      "worked_example": "Hetal, LL.B., with a CCC certificate and in practice at the Rajkot courts, qualifies; without a computer certificate she does not."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2025-03-01"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "must be practicing as an Advocate in Courts of Civil and / or Criminal Jurisdiction on the last date fixed for submission of Online Application.",
+      "clause_ref": "Item 2(i)",
+      "explainer": "You must hold the law degree by 1 March 2025, the last date for applications: you have to be in practice, or in court service, on that date.",
+      "worked_example": "Farhan, whose LL.B. result was declared in June 2023, meets the date."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "(i) A prospective Candidate must possess a Degree in Law from a University recognized by law in India",
+      "clause_ref": "Item 2(i)",
+      "explainer": "You must already possess the law degree. Candidates awaiting the final result do not.",
+      "worked_example": "Nisha, in the final semester of her LL.B., cannot apply."
+    },
+    {
+      "key": "reserved_posts_civil-judge",
+      "layer": "cycle",
+      "stream_key": "civil-judge",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 87,
+        "ews": 21,
+        "sebc": 57,
+        "sc": 15,
+        "st": 32,
+        "pwbd": 8
+      },
+      "is_knockout": true,
+      "page_start": 1,
+      "page_end": 1,
+      "evidence_quote": "212 87 15 32 57 21 29 05 10 19 07 08",
+      "clause_ref": "Item 1",
+      "explainer": "Approximately 212 vacancies: General 87, SC 15, ST 32, SEBC 57, EWS 21. Of these 29, 5, 10, 19 and 7 are reserved for women, and 8 in all for persons with benchmark disabilities. The High Court may change the numbers.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 57 SEBC vacancies, 19 of them reserved for women."
+    },
+    {
+      "key": "pwbd_suitability_civil-judge",
+      "layer": "cycle",
+      "stream_key": "civil-judge",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "LC",
+          "DW",
+          "AAV"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "c) Locomotor disability including Acid Attack victim of not less than 40 percent, leprosy cured, dwarfism and muscular dystrophy but excluding cerebral palsy.",
+      "clause_ref": "Item 1, notes on PwBD",
+      "explainer": "PwBD candidates may apply only with: low vision below 50%; hard of hearing below 50 dB in both ears; locomotor disability of at least 40% including acid attack, leprosy cured, dwarfism and muscular dystrophy, but not cerebral palsy. The percentages are not checked here, and muscular dystrophy has no code on the profile; check this yourself.",
+      "worked_example": "Kiran, General, hard of hearing at 45 dB, may apply and gets the PwBD age limit."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Item 2(i)",
+      "page": 2,
+      "summary": "The candidate must be practising as an advocate in civil or criminal courts on the last date, or working in the courts or an allied department.",
+      "reason": "No length of practice is stated. `experience_requirement` counts completed years, so 0 years passes everyone and 1 year would turn away lawful candidates. Stated in the qualification explainer; needs an engine form for \"in practice on a date\"."
+    },
+    {
+      "clause_ref": "Item 2(i); Note-2, p 3",
+      "page": 2,
+      "summary": "Law graduates from 2009-10 onwards must have passed the All India Bar Examination; AIBE XIX candidates may apply on an undertaking.",
+      "reason": "Conditional on the year of the degree, with a pending-result exception; neither can be expressed on a certification rule."
+    },
+    {
+      "clause_ref": "Item 2(i), proviso and Note-1; item 5(I)(iv)",
+      "page": 2,
+      "summary": "Candidates must pass a Gujarati language test unless they passed SSC or HSC with Gujarati; Gujarati passed as a single subject from an open school does not exempt.",
+      "reason": "A test taken during selection, with an exemption: nobody is barred from applying for lack of Gujarati. A `language_requirement` row, even with `is_knockout: false`, would turn every candidate without Gujarati on the profile `conditional`. Stated in the qualification explainer."
+    },
+    {
+      "clause_ref": "Item 1, notes on PwBD",
+      "page": 2,
+      "summary": "Severity limits: low vision below 50%, hearing loss below 50 dB, locomotor disability at least 40%.",
+      "reason": "The percentage of disability is not captured."
+    },
+    {
+      "clause_ref": "Item 1",
+      "page": 1,
+      "summary": "29 General, 5 SC, 10 ST, 19 SEBC and 7 EWS vacancies are reserved for women.",
+      "reason": "`reserved_posts` has no women key; stated in the explainer."
+    },
+    {
+      "clause_ref": "Item 8(v)",
+      "page": 9,
+      "summary": "A man with more than one wife living, or a woman married to a man who already has a wife, is disqualified.",
+      "reason": "`marital_status` can only require \"unmarried\"."
+    },
+    {
+      "clause_ref": "Item 8(ii)-(iii)",
+      "page": 9,
+      "summary": "Persons dismissed from public service, convicted of an offence involving moral turpitude, or debarred are disqualified.",
+      "reason": "Conduct and service history are not captured."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 5)",
+    "authored_at": "2026-12-22"
+  }
+}
