@@ -135,7 +135,7 @@ test("Privacy and Terms show 21 December 2026 as last updated; Privacy says what
   renderPage(PrivacyPolicy);
   expect(screen.getByTestId("legal-last-updated").textContent).toMatch(/Last updated: 21 December 2026 · Version 2026-12-21/);
   expect(screen.getByTestId("privacy-what-changed").textContent).toBe(
-    "What changed: 21 Dec 2026: added Sentry (error monitoring) as a processor; you can now download your data and delete your account from Settings.",
+    "What changed: 21 Dec 2026: added Sentry (error monitoring) as a processor; you can now download your data and delete your account from Profile → Your data.",
   );
   cleanup();
   renderPage(TermsOfService);
