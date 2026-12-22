@@ -1,0 +1,12 @@
+{
+  "exam_slug": "gujarat-tat-secondary",
+  "cycle_year": 2026,
+  "official_url": "https://sebexam.org/AdvertiseFiles/2026/tat%20-%20s%202026%20notification_022026.pdf",
+  "pdf_filename": "gujarat-tat-s-2026.pdf",
+  "pdf_sha256": "eda4edfa1d9c6e59265c7a3b6f3e091fdc8b525c50532a0df59aa8e27685ea19",
+  "page_count": 100,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/gujarat-tat-secondary/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

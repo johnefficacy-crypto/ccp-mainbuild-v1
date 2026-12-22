@@ -1,0 +1,12 @@
+{
+  "exam_slug": "national-rrb-group-d-level-1",
+  "cycle_year": 2025,
+  "official_url": "https://rrb.indianrailways.gov.in/-/image/1785986914371examsDocuments.pdf/examsDocuments",
+  "pdf_filename": "rrb-group-d-2025.pdf",
+  "pdf_sha256": "72702d1287b4badb5827aca7428708db6207589844cacde82e281da71770d5db",
+  "page_count": 74,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-08",
+  "server_text_path": "workbench/eligibility/sources/national-rrb-group-d-level-1/2025.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
