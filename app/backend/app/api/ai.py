@@ -323,7 +323,7 @@ def _build_context(sb, user: dict) -> dict[str, Any]:
     exams = _safe_rows(sb.table("exams").select("slug,name").in_("slug", slugs)) if slugs else []
     by_slug = {e.get("slug"): e for e in exams}
     target_exams = [
-        {"name": by_slug[s].get("name") or s, "app_path": f"/app/exams/{s}"} for s in slugs if s in by_slug
+        {"name": by_slug[s].get("name") or s, "app_path": f"/app/exam-intelligence/exams/{s}"} for s in slugs if s in by_slug
     ]
 
     levels = [canonical_level(r.get("level")) for r in education if r.get("is_completed") is not False]
