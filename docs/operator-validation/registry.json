@@ -703,6 +703,37 @@
           ]
         },
         {
+          "id": "reg-add-2-wave-5-exam-identities",
+          "title": "REG-ADD-2 wave 5 exam identities (migration 358) and CYC-DATA-5 cycles",
+          "status": "operator_pending",
+          "summary": "Migration 358 adds ten wave-5 exam rows (four RRB, KVS & NVS, five Gujarat) with phase templates and creates their conducting organizations when absent; CYC-DATA-5 adds 11 cycles and holds the existing RRB Group D 2025 cycle. Code and data landed; neither has been applied or imported on production.",
+          "updated_at": "2026-12-22",
+          "review_by": "2027-01-05T18:00:00Z",
+          "next_action": "Run REG-ADD-2_verify.sql Queries 0a-0c, apply 358, run Queries 1-4, deploy the backend (official-domain allowlist), then dry-run, commit and verify CYC-DATA-5_cycles.csv per workbench/cycles/CYC-DATA-5_report.md and record one evidence file.",
+          "implementation_refs": [
+            "app/supabase/migrations/358_reg_add_2_wave_5_exam_identities.sql",
+            "app/backend/app/exam_intelligence/official_domains.py",
+            "workbench/sql/REG-ADD-2_verify.sql",
+            "workbench/cycles/CYC-DATA-5_cycles.csv",
+            "workbench/cycles/CYC-DATA-5_held_existing_exams.csv",
+            "workbench/cycles/CYC-DATA-5_report.md"
+          ],
+          "runbook": "workbench/cycles/CYC-DATA-5_report.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Production apply of migration 358 and the CYC-DATA-5 import are operator-only.",
+            "Whether High Court of Gujarat, Kendriya Vidyalaya Sangathan, Gujarat Public Service Commission and State Examination Board, Gujarat already exist on production (possibly under other names) is not recorded in the repo; Query 0b must be read before apply.",
+            "rrb-ntpc production phase names are not recorded in the repo; the held file needs Query 6 before import.",
+            "The RRB Group D 2025 cycle already exists with a notification_date from a non-official source; importing the held correction is an operator decision.",
+            "Four cycles are marked completed from the notice schedule alone; no result notice was available to confirm."
+          ],
+          "depends_on": [
+            "reg-fix-1-registry-data"
+          ]
+        },
+        {
           "id": "sec-fix-1-client-lockdown",
           "title": "SEC-FIX-1 client lockdown (migration 311)",
           "status": "partial_pass",
