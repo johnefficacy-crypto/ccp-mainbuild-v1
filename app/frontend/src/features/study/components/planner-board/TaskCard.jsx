@@ -17,6 +17,7 @@ export default function TaskCard({
   onGrabToggle,
   onKeyDown,
   onRemove,
+  onOpen,
   onDragStart,
   onDragEnd,
   busy,
@@ -65,9 +66,25 @@ export default function TaskCard({
             <GripVertical size={14} aria-hidden="true" />
           </button>
           <div className="min-w-0 flex-1">
-            <p className="text-[13px] leading-snug text-[#2E2218]">
-              {task.topic || task.title}
-            </p>
+            {onOpen && task.topic_id ? (
+              // PLAN-PICK-1: the card opens its study — notes and practice —
+              // in a sheet over the board. Never disabled by a busy write:
+              // opening reads, it does not move anything.
+              <button
+                type="button"
+                data-testid="board-task-open"
+                aria-haspopup="dialog"
+                aria-label={`Open ${task.topic || task.title}: notes and practice`}
+                onClick={() => onOpen(task)}
+                className="rounded text-left text-[13px] leading-snug text-[#2E2218] underline-offset-2 hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2E2218]"
+              >
+                {task.topic || task.title}
+              </button>
+            ) : (
+              <p className="text-[13px] leading-snug text-[#2E2218]">
+                {task.topic || task.title}
+              </p>
+            )}
             <p className="num-mono mt-1 text-[10.5px] text-clay-700">
               {task.task_type || "study"}
               {minutes ? ` · ${minutes} min` : ""}
@@ -106,6 +123,7 @@ TaskCard.propTypes = {
     id: PropTypes.string.isRequired,
     title: PropTypes.string,
     topic: PropTypes.string,
+    topic_id: PropTypes.string,
     task_type: PropTypes.string,
     planned_minutes: PropTypes.number,
     priority_score: PropTypes.number,
@@ -116,6 +134,8 @@ TaskCard.propTypes = {
   onGrabToggle: PropTypes.func,
   onKeyDown: PropTypes.func,
   onRemove: PropTypes.func,
+  /** Opens the topic card sheet; omitted, the title is plain text. */
+  onOpen: PropTypes.func,
   onDragStart: PropTypes.func,
   onDragEnd: PropTypes.func,
   busy: PropTypes.bool,

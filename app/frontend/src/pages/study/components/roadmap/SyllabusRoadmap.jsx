@@ -88,7 +88,7 @@ export function Sparkline({ points, width = 72, height = 20 }) {
 }
 Sparkline.propTypes = { points: PropTypes.array, width: PropTypes.number, height: PropTypes.number };
 
-function Legend({ thresholds }) {
+export function Legend({ thresholds }) {
   if (!thresholds) return null;
   const { weak_below: weak, mastered_at: mastered, min_attempts: minAttempts, revise_after_days: days } = thresholds;
   return (

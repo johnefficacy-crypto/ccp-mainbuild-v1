@@ -22,6 +22,9 @@ export default function DayColumn({
   onGrabToggle,
   onCardKeyDown,
   onRemove,
+  onOpen,
+  onAddTopic,
+  canAdd = true,
   onDragStart,
   onDragEnd,
   onDropAt,
@@ -106,6 +109,7 @@ export default function DayColumn({
               onGrabToggle={onGrabToggle}
               onKeyDown={onCardKeyDown}
               onRemove={onRemove}
+              onOpen={onOpen}
               onDragStart={onDragStart}
               onDragEnd={onDragEnd}
               busy={busy}
@@ -117,8 +121,24 @@ export default function DayColumn({
 
       {tasks.length === 0 && (
         <p className="py-3 text-[11.5px] text-clay-700">
-          Nothing here yet. Drag a topic in, or use Add on a topic in the list.
+          Nothing here yet. Add a topic, or drag a block in from another day.
         </p>
+      )}
+
+      {onAddTopic && (
+        // PLAN-PICK-1: the picker opens for THIS day. Switched off — not
+        // hidden — when there is no plan to add to (PLAN-GUARD-1).
+        <button
+          type="button"
+          data-testid="day-add-topic"
+          aria-haspopup="dialog"
+          aria-label={`Add a topic to ${day.label}`}
+          disabled={!canAdd}
+          onClick={() => onAddTopic(day)}
+          className="mt-auto rounded-lg border border-dashed border-[#2E2218]/50 px-2 py-1.5 text-[12px] font-semibold text-[#2E2218] hover:bg-[#F3EADB] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2E2218] disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          + Add topic
+        </button>
       )}
     </section>
   );
@@ -139,6 +159,11 @@ DayColumn.propTypes = {
   onGrabToggle: PropTypes.func,
   onCardKeyDown: PropTypes.func,
   onRemove: PropTypes.func,
+  onOpen: PropTypes.func,
+  /** Opens the topic picker for this day. */
+  onAddTopic: PropTypes.func,
+  /** False when nothing can be added (no active plan). */
+  canAdd: PropTypes.bool,
   onDragStart: PropTypes.func,
   onDragEnd: PropTypes.func,
   onDropAt: PropTypes.func,
