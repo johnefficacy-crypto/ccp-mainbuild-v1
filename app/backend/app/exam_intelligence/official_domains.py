@@ -60,6 +60,17 @@ OFFICIAL_DOMAINS: tuple[dict[str, tuple[str, ...]], ...] = (
      "domains": ("nta.ac.in", "nta.nic.in")},
     {"names": ("Central Board of Secondary Education", "CBSE"),
      "domains": ("cbse.gov.in", "ctet.nic.in")},
+    # REG-ADD-2 (wave 5). KVS/NVS notices are served from the NIC S3WaaS CDN
+    # that hosts kvsangathan.nic.in's uploads; only that exact CDN host is listed.
+    {"names": ("Kendriya Vidyalaya Sangathan", "KVS"),
+     "domains": ("kvsangathan.nic.in", "navodaya.gov.in", "cbse.gov.in",
+                 "cdnbbsr.s3waas.gov.in")},
+    {"names": ("High Court of Gujarat",),
+     "domains": ("gujarathighcourt.nic.in", "hc-ojas.gujarat.gov.in")},
+    {"names": ("Gujarat Public Service Commission", "GPSC"),
+     "domains": ("gpsc.gujarat.gov.in", "gpsc-ojas.gujarat.gov.in")},
+    {"names": ("State Examination Board, Gujarat", "State Examination Board"),
+     "domains": ("sebexam.org",)},
 )
 
 
