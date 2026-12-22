@@ -1,0 +1,731 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-rrb-assistant-loco-pilot-alp",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "RRB ALP 2026",
+    "expected_notification_date": "2026-03-21"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-rrb-assistant-loco-pilot-alp/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-rrb-assistant-loco-pilot-alp/2026.txt",
+    "title": "Railway Recruitment Boards, CEN No. 01/2026, Assistant Loco Pilot",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "alp",
+      "availability": "offered",
+      "vacancy_count": 11127,
+      "create_if_missing": {
+        "name": "Assistant Loco Pilot (Level 2)",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(i) a citizen of India, or (ii) a citizen of Nepal, or (iii) a subject of Bhutan, or (iv) a Tibetan refugee who came over to India, before 01.01.1962",
+      "clause_ref": "Para 4.0(a)",
+      "explainer": "Indian citizens, people from Nepal or Bhutan, Tibetan refugees who came to India before 1 January 1962, and people of Indian origin who migrated from the listed countries to settle in India may apply. Everyone except Indian citizens needs a certificate of eligibility from the Government of India at document verification; check this yourself.",
+      "worked_example": "Pema, a subject of Bhutan, may apply and must show the certificate of eligibility at document verification."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1996-07-02",
+        "born_on_or_before": "2008-07-01",
+        "age_as_on": "2026-07-01"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "18 – 30 02.07.1996 02.07.1993 02.07.1991 01.07.2008",
+      "clause_ref": "Para 5.0, 5.2",
+      "explainer": "You must be 18 to 30 on 1 July 2026: born from 2 July 1996 to 1 July 2008, both days included. The relaxations raise the upper limit only.",
+      "worked_example": "Anil, General, born 2 July 1996, is within the limit; born 1 July 1996 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "1 SC & ST candidates 5 Years",
+      "clause_ref": "Para 5.1, rows 1-2; note (ii), p 9",
+      "explainer": "SC candidates get 5 extra years on the upper age limit, for vacancies reserved for SC. The CEN gives no age relaxation to SC candidates applying against unreserved vacancies, so the relaxation is counted only where the post has SC vacancies.",
+      "worked_example": "Ravi, SC, who is 5 years over the General limit on the reference date, is still within the limit for a post with SC vacancies."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "1 SC & ST candidates 5 Years",
+      "clause_ref": "Para 5.1, rows 1-2; note (ii), p 9",
+      "explainer": "ST candidates get 5 extra years on the upper age limit, for vacancies reserved for ST. The CEN gives no age relaxation to ST candidates applying against unreserved vacancies, so the relaxation is counted only where the post has ST vacancies.",
+      "worked_example": "Ravi, ST, who is 5 years over the General limit on the reference date, is still within the limit for a post with ST vacancies."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "2 OBC (Non-Creamy Layer) candidates 3 Years",
+      "clause_ref": "Para 5.1, rows 1-2; note (ii), p 9",
+      "explainer": "OBC (Non-Creamy Layer) candidates get 3 extra years on the upper age limit, for vacancies reserved for OBC (Non-Creamy Layer). The CEN gives no age relaxation to OBC (Non-Creamy Layer) candidates applying against unreserved vacancies, so the relaxation is counted only where the post has OBC vacancies.",
+      "worked_example": "Ravi, OBC, who is 3 years over the General limit on the reference date, is still within the limit for a post with OBC vacancies."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "3 Ex-servicemen candidates who have put in more than six months service after attestation Ex-servicemen (UR & EWS) 3 years (after deduction of length of service from age)",
+      "clause_ref": "Para 5.1, row 3",
+      "explainer": "Ex-servicemen with more than six months' service after attestation deduct their military service from their age, then get 3 more years (6 for OBC-NCL and 8 for SC/ST, which is 3 plus the community relaxation). Work this out from your discharge certificate; check this yourself.",
+      "worked_example": "Suresh, General, 42, who served 15 years: 42 minus 15 is 27, within the limit plus 3."
+    },
+    {
+      "key": "relax_railway_staff",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "label": "railway staff and substitutes with 3 years' service (up to 40; 43 OBC-NCL; 45 SC/ST)"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 9,
+      "evidence_quote": "4 Candidates who are serving Group 'C' and erstwhile Group 'D' Railway Staff with minimum 3 years’ service as UR & EWS 40 Years of age",
+      "clause_ref": "Para 5.1, row 4",
+      "explainer": "Serving Group C and erstwhile Group D railway staff, and substitutes, with at least 3 years' service may apply up to age 40 (43 for OBC-NCL, 45 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Mohan, General, 38, a railway employee with 5 years' service, is within the limit of 40."
+    },
+    {
+      "key": "relax_quasi_admin",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "staff of quasi-administrative offices of the railways (length of service, at most 5 years)"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "5 Candidates who are working in Ǫuasi -Administrative offices of the Railway organization such as Railway Canteens, Co-operative Societies and Institutes Up to the length of service rendered OR 5 years, whichever is less",
+      "clause_ref": "Para 5.1, row 5",
+      "explainer": "Staff of quasi-administrative offices of the railways (canteens, co-operative societies, institutes) get their length of service or 5 years, whichever is less. It is not added to a community relaxation. This is not checked here; check this yourself.",
+      "worked_example": "Geeta, General, who has worked 4 years in a railway canteen, gets 4 years."
+    },
+    {
+      "key": "relax_widows",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "label": "widowed, divorced or judicially separated women who have not remarried (up to 35; 38 OBC-NCL; 40 SC/ST)",
+        "genders": [
+          "female"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "6 Female candidates, who are widowed, divorced or judicially separated from husband but not remarried. UR & EWS 35 years of age",
+      "clause_ref": "Para 5.1, row 6",
+      "explainer": "Women who are widowed, divorced or judicially separated and have not remarried may apply up to age 35 (38 for OBC-NCL, 40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Lata, General, 34, a widow who has not remarried, is within the limit of 35."
+    },
+    {
+      "key": "relax_ccaa_training",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "label": "Course Completed Act Apprentices (extent of the training)"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "7 Course Completed Act Apprentices applying for the post for which minimum qualification is ITI/Course Completed Act Apprenticeship. Shall be relaxed to the extent of Apprentice Training undergone by them under the Apprentice Act 1961.",
+      "clause_ref": "Para 5.1, row 7",
+      "explainer": "Course Completed Act Apprentices get extra time equal to the apprentice training they completed under the Apprentices Act 1961. This CEN prints no maximum; it is shown here as up to 3 years. This is not checked here; check this yourself.",
+      "worked_example": "Imran, General, who completed a one-year Act apprenticeship, gets 1 year."
+    },
+    {
+      "key": "relax_ccaa_before_25",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "label": "became a Course Completed Act Apprentice before age 25 (up to 35; 38 OBC-NCL; 40 SC/ST)"
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "8 Candidates who became Course Completed Act Apprentices, under the Apprenticeship Act, before attaining the age of 25 years UR & EWS 35 years of age",
+      "clause_ref": "Para 5.1, row 8",
+      "explainer": "Candidates who became Course Completed Act Apprentices before turning 25 may apply up to age 35 (38 for OBC-NCL, 40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Imran, General, 34, who completed his Act Apprenticeship at 22, is within the limit of 35."
+    },
+    {
+      "key": "qualification",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "10th"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "certification",
+                    "value_text": "iti"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "industrial training institute"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "ncvt"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "scvt"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "act apprenticeship"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "act apprentice"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "ccaa"
+                  }
+                ]
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "certification",
+                    "value_text": "fitter"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "electrician"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "instrument mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "millwright maintenance mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "millwright"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "maintenance mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "mechanic (radio & tv)"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "mechanic radio & tv"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "mechanic (radio and tv)"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "mechanic radio and tv"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "electronics mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "mechanic (motor vehicle)"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "mechanic motor vehicle"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "motor vehicle mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "wireman"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "tractor mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "armature & coil winder"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "armature and coil winder"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "mechanic (diesel)"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "mechanic diesel"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "diesel mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "heat engine"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "turner"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "machinist"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "refrigeration & air-conditioning mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "refrigeration and air-conditioning mechanic"
+                  },
+                  {
+                    "rule_type": "certification",
+                    "value_text": "refrigeration & air conditioning mechanic"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical engineering"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electrical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electronics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "automobile"
+                  }
+                ]
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "engineering"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "b.e"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "be"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "b.tech"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "btech"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bachelor of technology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "technology"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "diploma",
+                "min_duration_years": 3
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical engineering"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electrical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electronics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "automobile"
+                  }
+                ]
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "diploma"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "polytechnic"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 23,
+      "page_end": 23,
+      "evidence_quote": "A) Matriculation / SSLC plus ITI from recognised institutions of NCVT/SCVT in the trades of Fitter, Electrician, Instrument Mechanic,",
+      "clause_ref": "Annexure A",
+      "explainer": "Class 10 (Matriculation/SSLC) plus one of: an ITI (NCVT/SCVT) certificate, or a completed Act Apprenticeship, in a listed trade (Fitter, Electrician, Instrument Mechanic, Millwright/Maintenance Mechanic, Mechanic (Radio & TV), Electronics Mechanic, Mechanic (Motor Vehicle), Wireman, Tractor Mechanic, Armature & Coil Winder, Mechanic (Diesel), Heat Engine, Turner, Machinist, Refrigeration & Air-Conditioning Mechanic); a three-year diploma in Mechanical, Electrical, Electronics or Automobile Engineering or a combination of these; or a degree in one of those engineering disciplines. Add your ITI or apprenticeship to your certifications with its trade, for example \"ITI Fitter\" or \"Act Apprenticeship Fitter\": both the words and the trade are read from there.",
+      "worked_example": "Ravi, Class 10 with the certificate \"ITI Fitter\", qualifies; Meena, Class 12 without an ITI, does not."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-06-14"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "(ii) Candidates must ensure that they fulfill all the prescribed educational and technical qualifications for the post on or before the closing date for submitting application against this CEN.",
+      "clause_ref": "Important instructions (ii); closing date, p 4; para 6.0(b)",
+      "explainer": "You must already hold the prescribed qualification on 14 June 2026, the last date for online applications. The date that counts is the date the result was declared.",
+      "worked_example": "Farhan's result was declared on 14 June 2026: he qualifies. One day later he would not."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "(c) Those awaiting results of their final examination of the prescribed educational/technical qualification, SHOULD NOT apply.",
+      "clause_ref": "Para 6.0(c)",
+      "explainer": "Candidates waiting for the final result of the prescribed qualification must not apply.",
+      "worked_example": "Nisha's final result is still awaited on 14 June 2026: she cannot apply."
+    },
+    {
+      "key": "reserved_posts_alp",
+      "layer": "cycle",
+      "stream_key": "alp",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 4611,
+        "ews": 1008,
+        "obc": 2828,
+        "sc": 1767,
+        "st": 913,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 24,
+      "page_end": 24,
+      "evidence_quote": "Total 4611 1767 913 2828 1008 11127 1114",
+      "clause_ref": "Annexure B, total row",
+      "explainer": "Assistant Loco Pilot: 11127 vacancies across all RRBs: General 4611, SC 1767, ST 913, OBC 2828, EWS 1008. 1,114 of these are for ex-servicemen; none are for PwBD. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 2828 notified across India."
+    },
+    {
+      "key": "medical_alp",
+      "layer": "cycle",
+      "stream_key": "alp",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "A-1",
+            "label": "A-1",
+            "vision_text": "distance 6/6, 6/6 without glasses, with fogging test (must not accept +2D); near 0.6, 0.6 without glasses; colour, binocular, field of vision, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "i) DistantVision:6/6,6/6 without glasses with fogging test (must not accept +2D) ii) Near",
+      "clause_ref": "Para 3.0",
+      "explainer": "Medical standard for Assistant Loco Pilot: A-1 (distance 6/6, 6/6 without glasses, with fogging test (must not accept +2D); near 0.6, 0.6 without glasses; colour, binocular, field of vision, night and mesopic vision tests). Candidates who have had LASIK or any other surgery for refractive error are not eligible for this post. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 4.0(b)",
+      "page": 8,
+      "summary": "Nepal/Bhutan subjects and migrants need a certificate of eligibility by document verification.",
+      "reason": "A document produced after the examination; stated in the explainer."
+    },
+    {
+      "clause_ref": "Important instructions (iii), (viii); para 12.0(a)",
+      "page": 4,
+      "summary": "One application to one RRB, with an order of preference for the posts.",
+      "reason": "Posts are preferences inside one application, not separate applications, so there is no `application_limit`. The choice of RRB is not captured."
+    },
+    {
+      "clause_ref": "Para 3.0, note (b)",
+      "page": 8,
+      "summary": "Candidates who have had LASIK or other surgery for refractive error are barred from the posts with the strictest vision standards.",
+      "reason": "Eye surgery is not captured. Medical standards are advisory (D18); the medical explainer says it."
+    },
+    {
+      "clause_ref": "Para 1.2, 1.5",
+      "page": 5,
+      "summary": "Candidates debarred by an RRB/RRC or convicted, and candidates who apply to more than one RRB, are rejected.",
+      "reason": "Debarment and conduct are not captured."
+    },
+    {
+      "clause_ref": "Annexure A",
+      "page": 23,
+      "summary": "The post is \"Not Suitable\" for persons with benchmark disability.",
+      "reason": "`pwbd_suitability` cannot be empty. No PwBD relaxation is authored and `reserved_posts.pwbd` is 0, so a PwBD candidate is held to the ordinary age limit. Whether a PwBD candidate may apply at all is decided at the A-1 medical examination."
+    },
+    {
+      "clause_ref": "Para 3.0, note (c)",
+      "page": 8,
+      "summary": "Ex-servicemen have their own medical standards in the Indian Railway Medical Manual.",
+      "reason": "The figures are in the Manual, not in the CEN."
+    },
+    {
+      "clause_ref": "Annexure A",
+      "page": 23,
+      "summary": "The ITI must be from an institution recognised by NCVT/SCVT.",
+      "reason": "Recognition of the institution is not captured."
+    },
+    {
+      "clause_ref": "Para 6.0(b)",
+      "page": 9,
+      "summary": "The ITI or apprenticeship must have been completed by the closing date.",
+      "reason": "Certifications on the profile carry no result date; the cut-off is checked on education records only."
+    },
+    {
+      "clause_ref": "Annexure B",
+      "page": 24,
+      "summary": "Vacancies by RRB and railway zone.",
+      "reason": "RRBs are not State codes and there is no domicile condition; the stream carries the all-India total."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 5)",
+    "authored_at": "2026-12-22"
+  }
+}

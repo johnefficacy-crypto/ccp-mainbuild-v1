@@ -52,6 +52,8 @@ from tests.persona_questions._stub import SBStub
 
 _CATEGORY = {"UR": "general", "EWS": "ews", "OBC": "obc", "SC": "sc", "ST": "st"}
 _RESERVED_KEY = {"general": "ur", "ews": "ews", "obc": "obc", "sc": "sc", "st": "st"}
+#: Gujarat's name for the OBC class.
+_STATE_CATEGORY = {"obc": "sebc"}
 #: The engine's qualification rule types, restated so I7 does not lean on the engine.
 _QUALIFICATION_TYPES = {"education_min_level", "discipline", "min_percentage", "certification",
                         "qualification_combination"}
@@ -181,10 +183,24 @@ def _who(profile_id: str) -> Who:
 
 
 @functools.lru_cache(maxsize=None)
+def _scheme_state(pack_id: str) -> str | None:
+    """The home state of a cycle with a state category scheme, else ``None``."""
+    v = next((r.get("value_json") or {} for r in load_pack(pack_id)["rules"]
+              if r["rule_type"] == "category_scheme"), {})
+    return v.get("state_code") if v.get("scheme") == "state" else None
+
+
+@functools.lru_cache(maxsize=None)
 def _person(pack_id: str, key: str | None, who: Who) -> dict[str, Any]:
     category, sub, pwbd, gender = who
     out = dict(_loaded(pack_id, key))
     out.update(gender=gender, pwbd_status="yes" if pwbd else "none")
+    state = _scheme_state(pack_id)
+    if state:
+        # A state category scheme (D20): the matrix category is the home-state
+        # one, else every verdict stops at "add your domicile state".
+        out.update(domicile_state=state, state_category=(
+            "general" if sub == "creamy_layer" else _STATE_CATEGORY.get(category, category)))
     for field, value in (("category", category), ("sub_category", sub)):
         if value is None:
             out.pop(field, None)
@@ -327,6 +343,10 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
             cat_years = max([int(v.get("years") or 0) for v in relax
                              if v.get("kind") == "category" and v.get("category") == effective] or [0])
             cap = max(int((pw_row or {}).get("years") or 0), cat_years)
+            for v in relax:  # a women's relaxation is stated separately from the PwBD one
+                if v.get("kind") == "gender" and gender in (v.get("genders") or []):
+                    add = int(v.get("years") or 0)
+                    cap = cap + add if v.get("cumulative_with_category") else max(cap, add)
             if (age["relaxation_years"] or 0) > cap:
                 out.append(("I3", f"PwBD total <= {cap} years (stated for {effective})",
                             f"{age['relaxation_years']} years"))
@@ -411,6 +431,25 @@ FINDINGS: dict[tuple[str, str | None, str], str] = {
     ("national-ugc-net/2026", "jrf", "T-EWS-NOPWD"): _I6_EWS_THIRD_GENDER,
     ("national-ugc-net/2026", "phd-only", "T-EWS-NOPWD"): _I6_EWS_THIRD_GENDER,
 }
+# The requirements page works out the age window from the central category and is
+# not given the cycle's state category scheme (``schema2.with_scheme`` is applied
+# by the verdict only), so an SEBC aspirant is shown the General window while the
+# verdict gives the SEBC relaxation.
+_I5_STATE_SCHEME = ("I5: the requirements page shows an SEBC aspirant the General age window; the verdict "
+                    "applies the state category scheme (D20). Engine gap, not a pack error.")
+_SEBC = tuple(f"{g}-OBCNCL-N-NOPWD" for g in "MFT")
+_SEBC_NO_PWBD_ROW = _SEBC + tuple(f"{g}-OBCNCL-N-PWD" for g in "MFT")  # no PwBD relaxation to hide it
+for _pack, _keys in {
+    "gujarat-civil-judge/2025": ("civil-judge",),
+    "gujarat-gpsc-class-1-2/2026": (
+        "dysp", "govt-labour-officer", "asst-district-registrar", "superintendent-prohibition-excise",
+        "social-welfare-officer", "asst-director-food-civil-supply", "asst-director-information",
+        "chief-officer"),
+    "gujarat-gpsc-dyso-deputy-mamlatdar/2025": ("dso-secretariat", "dso-vidhansabha", "dso-gpsc"),
+}.items():
+    for _key in _keys:
+        for _profile in (_SEBC_NO_PWBD_ROW if _key == "dysp" else _SEBC):
+            FINDINGS[(_pack, _key, _profile)] = _I5_STATE_SCHEME
 
 
 def _finding(pack_id: str, key: str | None, profile_id: str) -> str | None:

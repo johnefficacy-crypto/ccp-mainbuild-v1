@@ -1,0 +1,565 @@
+{
+  "pack_version": 1,
+  "exam_slug": "gujarat-gpsc-dyso-deputy-mamlatdar",
+  "cycle": {
+    "year": 2025,
+    "cycle_name": "GPSC DySO 2025",
+    "expected_notification_date": "2025-06-25"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/gujarat-gpsc-dyso-deputy-mamlatdar/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/gujarat-gpsc-dyso-deputy-mamlatdar/2025.txt",
+    "title": "Gujarat Public Service Commission, Advertisement No. 08/2025-26, Deputy Section Officer and Deputy Mamlatdar, Class-3",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "dso-secretariat",
+      "availability": "offered",
+      "vacancy_count": 92,
+      "create_if_missing": {
+        "name": "Deputy Section Officer (Secretariat), Class-3",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "dso-vidhansabha",
+      "availability": "offered",
+      "vacancy_count": 1,
+      "create_if_missing": {
+        "name": "Deputy Section Officer (Gujarat Legislative Assembly), Class-3",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "dso-gpsc",
+      "availability": "offered",
+      "vacancy_count": 9,
+      "create_if_missing": {
+        "name": "Deputy Section Officer (GPSC), Class-3",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "category_scheme",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "category_scheme",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "scheme": "state",
+        "state_code": "GJ",
+        "categories": [
+          "sc",
+          "st",
+          "sebc",
+          "ews",
+          "general"
+        ],
+        "non_domicile_category": "general"
+      },
+      "is_knockout": true,
+      "page_start": 6,
+      "page_end": 6,
+      "evidence_quote": "(૧) અનામત વગĨનો લાભ મૂળ ગુજરાતના આિથĨક રીતે નબળા વગâ, અનુસૂિચત ðિત, અનુ.જનðિત અને સા.અને શૈ.પ. વગĨના ઉમેદવારોને જ મળશે.",
+      "clause_ref": "Para 10(1), p 6",
+      "explainer": "Only SC, ST, SEBC and EWS candidates of Gujarat origin get the benefits of a reserved category. Everyone else, including reserved-category candidates of other States, is treated as General. SEBC candidates also need a non-creamy-layer certificate.",
+      "worked_example": "Ravi, SC with a caste certificate from Rajasthan, competes as General; Hetal, SC of Gujarat, gets the SC age relaxation."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 9,
+      "page_end": 9,
+      "evidence_quote": "(ક) ભારતનો નાગĬરક અથવા (ખ) નેપાળનો Ëðજન અથવા (ગ) ભૂતાનનો Ëðજન અથવા (ઘ) િતબેટનો િનવાĨિસત જે ભારતમાં કાયમી",
+      "clause_ref": "General instructions 1, p 9",
+      "explainer": "Indian citizens, subjects of Nepal or Bhutan, Tibetan refugees who came to India before 1 January 1962, and people of Indian origin who migrated from the listed countries to settle in India may apply. Everyone except Indian citizens needs a certificate of eligibility from the Government.",
+      "worked_example": "Pema, a subject of Bhutan, may apply and must have the certificate of eligibility."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1990-07-10",
+        "born_on_or_before": "2005-07-09",
+        "age_as_on": "2025-07-09"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "A candidate must have attained the age of 20 years and must not have attained the age of 35 years as on 09/07/2025",
+      "clause_ref": "Age, p 8; para 2(1), p 2",
+      "explainer": "You must have completed 20 years and must not have completed 35 on 9 July 2025, the last date for applications: born from 10 July 1990 to 9 July 2005, both days included.",
+      "worked_example": "Anil, General, born 10 July 1990, is within the limit; born 9 July 1990 he turned 35 on the last date and is not."
+    },
+    {
+      "key": "relax_category_sebc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sebc"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "૨ મૂળ ગુજરાતના આિથĨક રીતે નબળા વગĨના, સામાિજક અને શૈģિણક રીતે પછાત વગĨના, અનુસૂિચત ðિત, અનુસૂિચત જનðિતના પુíષ ઉમેદવારો પાંચ વષĨ",
+      "clause_ref": "Para 2(3), rows 2-3, p 2",
+      "explainer": "SEBC candidates of Gujarat origin get 5 extra years on the upper age limit (never above 45). Women of these categories get 10 years, which includes the 5 years for women.",
+      "worked_example": "Hetal, SEBC of Gujarat, born 10 July 1985, is within the limit."
+    },
+    {
+      "key": "relax_category_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "૨ મૂળ ગુજરાતના આિથĨક રીતે નબળા વગĨના, સામાિજક અને શૈģિણક રીતે પછાત વગĨના, અનુસૂિચત ðિત, અનુસૂિચત જનðિતના પુíષ ઉમેદવારો પાંચ વષĨ",
+      "clause_ref": "Para 2(3), rows 2-3, p 2",
+      "explainer": "EWS candidates of Gujarat origin get 5 extra years on the upper age limit (never above 45). Women of these categories get 10 years, which includes the 5 years for women.",
+      "worked_example": "Hetal, EWS of Gujarat, born 10 July 1985, is within the limit."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "૨ મૂળ ગુજરાતના આિથĨક રીતે નબળા વગĨના, સામાિજક અને શૈģિણક રીતે પછાત વગĨના, અનુસૂિચત ðિત, અનુસૂિચત જનðિતના પુíષ ઉમેદવારો પાંચ વષĨ",
+      "clause_ref": "Para 2(3), rows 2-3, p 2",
+      "explainer": "SC candidates of Gujarat origin get 5 extra years on the upper age limit (never above 45). Women of these categories get 10 years, which includes the 5 years for women.",
+      "worked_example": "Hetal, SC of Gujarat, born 10 July 1985, is within the limit."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "૨ મૂળ ગુજરાતના આિથĨક રીતે નબળા વગĨના, સામાિજક અને શૈģિણક રીતે પછાત વગĨના, અનુસૂિચત ðિત, અનુસૂિચત જનðિતના પુíષ ઉમેદવારો પાંચ વષĨ",
+      "clause_ref": "Para 2(3), rows 2-3, p 2",
+      "explainer": "ST candidates of Gujarat origin get 5 extra years on the upper age limit (never above 45). Women of these categories get 10 years, which includes the 5 years for women.",
+      "worked_example": "Hetal, ST of Gujarat, born 10 July 1985, is within the limit."
+    },
+    {
+      "key": "relax_women",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "gender",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "genders": [
+          "female"
+        ],
+        "ceiling_age": 45,
+        "label": "women"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "૧ િબન અનામત (સામા¤ય) મĬહલા ઉમેદવારો પાંચ વષĨ (વધુમાં વધુ ૪૫ વષĨની મયાĨદામાં)",
+      "clause_ref": "Para 2(3), rows 1 and 3, p 2",
+      "explainer": "Women get 5 extra years on the upper age limit. For women of the SEBC, EWS, SC and ST categories of Gujarat it adds to the 5 years for the category, 10 in all. No one may have completed 45.",
+      "worked_example": "Meera, General, born 10 July 1985, is within the limit; as an SC woman of Gujarat she could be born from 10 July 1980."
+    },
+    {
+      "key": "relax_ex_servicemen",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "if the resultant age does not exceed the maximum age limit prescribed for the post for which he is seeking appointment by more than three years",
+      "clause_ref": "Para 2(3), row 4, p 3",
+      "explainer": "Ex-servicemen, including ECOs and SSCOs, deduct their military service from their age; the result may exceed the upper limit by up to 3 years. This needs your service record.",
+      "worked_example": "Farhan, General, 45, with 15 years of service, counts as 30."
+    },
+    {
+      "key": "qualification",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(i) A bachelor’s degree obtained from any of the Universities established or incorporated by or under the Central or a State Act in India",
+      "clause_ref": "Education Qualification (i), p 8; para 3(1), p 3",
+      "explainer": "You need a bachelor's degree in any subject from a recognised university, or an equivalent recognised by the Government. You also need basic knowledge of computer application as prescribed in the Gujarat Civil Services Classification and Recruitment (General) Rules 1967, and adequate knowledge of Gujarati or Hindi or both. Those two are not checked here; check this yourself.",
+      "worked_example": "Kiran, B.A. from Gujarat University, qualifies; with a three-year diploma after Class 10 alone she does not."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2025-07-09"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "qualify and submit the required qualification as advertised before the last date of submitting the application for mains examination.",
+      "clause_ref": "Education Qualification (i), p 8; para 3(1), p 3",
+      "explainer": "Those who already hold the degree must have it by the last date for applications, 9 July 2025. Final-year candidates are covered by the result-awaited rule.",
+      "worked_example": "Farhan, whose result was declared in June last year, meets the date."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "with_mains_application"
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "A candidate who has appeared or intends to appear or awaiting the result of the final semester/year of the required qualification, can apply",
+      "clause_ref": "Education Qualification (i), p 8; para 3(1), p 3",
+      "explainer": "You may apply for the Preliminary Examination if you have appeared, or will appear, in the last semester or year of the degree. You must have passed and send proof by the last date of applications for the Main Examination.",
+      "worked_example": "Nisha, awaiting her final B.Sc. result, may apply; she must hold the degree when the Main Examination applications close."
+    },
+    {
+      "key": "relax_pwbd",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "૫ Ĭદ­યાંગતા ધરાવતા ઉમેદવારો દસ વષĨ (વધુમાં વધુ ૪૫ વષĨની મયાĨદામાં)",
+      "clause_ref": "Para 2(3), row 5, p 3",
+      "explainer": "Persons with a benchmark disability that suits the post get 10 extra years on the upper age limit, in all; no one may have completed 45.",
+      "worked_example": "Kiran, General, with a listed disability, born 10 July 1980, is within the limit."
+    },
+    {
+      "key": "reserved_posts_dso-secretariat",
+      "layer": "cycle",
+      "stream_key": "dso-secretariat",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 56,
+        "ews": 9,
+        "sebc": 15,
+        "sc": 4,
+        "st": 8,
+        "pwbd": 5
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "Class-3 92 56 09 15 04 08 19",
+      "clause_ref": "Table of posts, p 7",
+      "explainer": "Deputy Section Officer (Secretariat), Class-3 has 92 vacancies: General 56, EWS 9, SEBC 15, SC 4, ST 8. Of these, 5 are for PwBD and 9 for ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 15 SEBC vacancies."
+    },
+    {
+      "key": "pwbd_suitability_dso-secretariat",
+      "layer": "cycle",
+      "stream_key": "dso-secretariat",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "BL",
+          "OAL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(Secretariate), Class-3 B, LV D, HH OA, BA, OL, BL, OAL, CP, LC, Dw, AAV",
+      "clause_ref": "For Persons with Disabilities, p 8; para 1, pp 1-2",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. The notice also lists BA (both arms), SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_dso-vidhansabha",
+      "layer": "cycle",
+      "stream_key": "dso-vidhansabha",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 0,
+        "ews": 0,
+        "sebc": 1,
+        "sc": 0,
+        "st": 0,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "Class-3 01 00 00 01 00 00 00",
+      "clause_ref": "Table of posts, p 7",
+      "explainer": "Deputy Section Officer (Gujarat Legislative Assembly), Class-3 has 1 vacancy: General 0, EWS 0, SEBC 1, SC 0, ST 0. None is reserved for PwBD or ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, competes for the 1 SEBC vacancy."
+    },
+    {
+      "key": "pwbd_suitability_dso-vidhansabha",
+      "layer": "cycle",
+      "stream_key": "dso-vidhansabha",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "BL",
+          "OAL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(Vidhansabha), Class-3 B, LV D, HH OA, BA, OL, BL, OAL, CP, LC, Dw, AAV",
+      "clause_ref": "For Persons with Disabilities, p 8; para 1, pp 1-2",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. The notice also lists BA (both arms), SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    },
+    {
+      "key": "reserved_posts_dso-gpsc",
+      "layer": "cycle",
+      "stream_key": "dso-gpsc",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "general": 5,
+        "ews": 2,
+        "sebc": 0,
+        "sc": 2,
+        "st": 0,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 7,
+      "page_end": 7,
+      "evidence_quote": "Class-3 09 05 02 00 02 00 02",
+      "clause_ref": "Table of posts, p 7",
+      "explainer": "Deputy Section Officer (GPSC), Class-3 has 9 vacancies: General 5, EWS 2, SEBC 0, SC 2, ST 0. None is reserved for PwBD or ex-servicemen.",
+      "worked_example": "Arpita, SEBC of Gujarat, has no reserved vacancy in this post and competes for the unreserved ones."
+    },
+    {
+      "key": "pwbd_suitability_dso-gpsc",
+      "layer": "cycle",
+      "stream_key": "dso-gpsc",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "BL",
+          "OAL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 8,
+      "page_end": 8,
+      "evidence_quote": "(GPSC), Class-3 B, LV D, HH OA, BA, OL, BL, OAL, CP, LC, Dw, AAV",
+      "clause_ref": "For Persons with Disabilities, p 8; para 1, pp 1-2",
+      "explainer": "PwBD candidates may apply for this post only with one of the listed disabilities, at 40% or more. The notice also lists BA (both arms), SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), may apply for this post and gets the PwBD age relaxation."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Education Qualification (ii), p 8; para 3(2), p 3",
+      "page": 8,
+      "summary": "Basic knowledge of Computer Application as prescribed in the 1967 Rules.",
+      "reason": "The Rules are not in the source and no certificate or course is named, so there is nothing to match. Stated in the qualification explainer."
+    },
+    {
+      "clause_ref": "Education Qualification (iii), p 8; para 3(3), p 3",
+      "page": 8,
+      "summary": "Adequate knowledge of Gujarati or Hindi or both.",
+      "reason": "`language_requirement` names one language and rows are combined with AND; either-or cannot be expressed. Authoring one language would turn away lawful candidates. Stated in the qualification explainer."
+    },
+    {
+      "clause_ref": "For Persons with Disabilities, p 8",
+      "page": 8,
+      "summary": "BA, SD and SI are suitable for all three posts.",
+      "reason": "The profile has no code for these disabilities. Such a candidate gets no PwBD relaxation here (fails closed)."
+    },
+    {
+      "clause_ref": "Table of posts, p 7",
+      "page": 7,
+      "summary": "Vacancies reserved for women (30) and ex-servicemen (9).",
+      "reason": "`reserved_posts` has no key for either."
+    },
+    {
+      "clause_ref": "Para 2(3), row 6, p 3",
+      "page": 3,
+      "summary": "Government servants of Gujarat get no relaxation.",
+      "reason": "Nothing to relax; no rule needed."
+    },
+    {
+      "clause_ref": "Pay Scale, p 8",
+      "page": 8,
+      "summary": "Fixed pay for five years, then Level 7.",
+      "reason": "Not an eligibility condition."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 5)",
+    "authored_at": "2026-12-22"
+  }
+}

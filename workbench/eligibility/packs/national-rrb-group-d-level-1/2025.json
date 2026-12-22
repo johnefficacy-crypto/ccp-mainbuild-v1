@@ -1,0 +1,1786 @@
+{
+  "pack_version": 1,
+  "exam_slug": "national-rrb-group-d-level-1",
+  "cycle": {
+    "year": 2025,
+    "cycle_name": "RRB Group D 2025",
+    "expected_notification_date": "2025-12-27"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/national-rrb-group-d-level-1/2025.manifest.json",
+    "text_path": "workbench/eligibility/sources/national-rrb-group-d-level-1/2025.txt",
+    "title": "Railway Recruitment Boards, CEN No. 09/2025, Various Posts in Level 1 of the 7th CPC Pay Matrix",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "trd",
+      "availability": "offered",
+      "vacancy_count": 800,
+      "create_if_missing": {
+        "name": "Assistant TRD (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "ops-elec",
+      "availability": "offered",
+      "vacancy_count": 604,
+      "create_if_missing": {
+        "name": "Assistant Operations (Electrical) (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "tl-ac",
+      "availability": "offered",
+      "vacancy_count": 500,
+      "create_if_missing": {
+        "name": "Assistant TL and AC (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "snt",
+      "availability": "offered",
+      "vacancy_count": 1509,
+      "create_if_missing": {
+        "name": "Assistant (S and T) (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "pointsman",
+      "availability": "offered",
+      "vacancy_count": 5053,
+      "create_if_missing": {
+        "name": "Pointsman B (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "track-machine",
+      "availability": "offered",
+      "vacancy_count": 597,
+      "create_if_missing": {
+        "name": "Assistant Track Machine (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "trackmaintainer",
+      "availability": "offered",
+      "vacancy_count": 11032,
+      "create_if_missing": {
+        "name": "Track Maintainer Grade IV (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "bridge",
+      "availability": "offered",
+      "vacancy_count": 600,
+      "create_if_missing": {
+        "name": "Assistant Bridge (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "cw",
+      "availability": "offered",
+      "vacancy_count": 1000,
+      "create_if_missing": {
+        "name": "Assistant Carriage and Wagon (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "loco-shed",
+      "availability": "offered",
+      "vacancy_count": 200,
+      "create_if_missing": {
+        "name": "Assistant Loco Shed (Electrical) (Level 1)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "pway",
+      "availability": "offered",
+      "vacancy_count": 300,
+      "create_if_missing": {
+        "name": "Assistant P.Way (Level 1)",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen",
+          "nepal",
+          "bhutan",
+          "tibetan_refugee_pre_1962",
+          "pio_migrated"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "(i) a citizen of India, or (ii) a citizen of Nepal, or (iii) a subject of Bhutan, or (iv) a Tibetan refugee who came over to India, before 01.01.1962",
+      "clause_ref": "Para 4.1",
+      "explainer": "Indian citizens, people from Nepal or Bhutan, Tibetan refugees who came to India before 1 January 1962, and people of Indian origin who migrated from the listed countries to settle in India may apply. Everyone except Indian citizens needs a certificate of eligibility from the Government of India at document verification; check this yourself.",
+      "worked_example": "Pema, a subject of Bhutan, may apply and must show the certificate of eligibility at document verification."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1993-01-02",
+        "born_on_or_before": "2008-01-01",
+        "age_as_on": "2026-01-01"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "5.0 AGE LIMIT: The lower and upper age limits (18 to 33 year) indicated for a particular post(s) in the Post Parameter Table (Annexure-A) will be reckoned as on 01.01.2026.",
+      "clause_ref": "Para 5.0, 5.1",
+      "explainer": "You must be 18 to 33 on 1 January 2026: born from 2 January 1993 to 1 January 2008, both days included. The relaxations raise the upper limit only.",
+      "worked_example": "Anil, General, born 2 January 1993, is within the limit; born 1 January 1993 he is not."
+    },
+    {
+      "key": "relax_category_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "OBC-Non Creamy Layer (NCL) 3 Years 2 SC/ST 5 Years",
+      "clause_ref": "Para 5.2, rows 1-2; note (ii), p 13",
+      "explainer": "SC candidates get 5 extra years on the upper age limit, for vacancies reserved for SC. The CEN gives no age relaxation to SC candidates applying against unreserved vacancies, so the relaxation is counted only where the post has SC vacancies.",
+      "worked_example": "Ravi, SC, who is 5 years over the General limit on the reference date, is still within the limit for a post with SC vacancies."
+    },
+    {
+      "key": "relax_category_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "OBC-Non Creamy Layer (NCL) 3 Years 2 SC/ST 5 Years",
+      "clause_ref": "Para 5.2, rows 1-2; note (ii), p 13",
+      "explainer": "ST candidates get 5 extra years on the upper age limit, for vacancies reserved for ST. The CEN gives no age relaxation to ST candidates applying against unreserved vacancies, so the relaxation is counted only where the post has ST vacancies.",
+      "worked_example": "Ravi, ST, who is 5 years over the General limit on the reference date, is still within the limit for a post with ST vacancies."
+    },
+    {
+      "key": "relax_category_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "OBC-Non Creamy Layer (NCL) 3 Years 2 SC/ST 5 Years",
+      "clause_ref": "Para 5.2, rows 1-2; note (ii), p 13",
+      "explainer": "OBC (Non-Creamy Layer) candidates get 3 extra years on the upper age limit, for vacancies reserved for OBC (Non-Creamy Layer). The CEN gives no age relaxation to OBC (Non-Creamy Layer) candidates applying against unreserved vacancies, so the relaxation is counted only where the post has OBC vacancies.",
+      "worked_example": "Ravi, OBC, who is 3 years over the General limit on the reference date, is still within the limit for a post with OBC vacancies."
+    },
+    {
+      "key": "relax_pwbd_general",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "general"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 13,
+      "evidence_quote": "Persons with Benchmark Disabilities (PwBD) OBC-NCL 13 Years SC/ST 15 Years",
+      "clause_ref": "Para 5.2, row 4; note (iii), p 13",
+      "explainer": "Persons with benchmark disabilities (General) get 10 years in all, if the post is suitable for their disability.",
+      "worked_example": "Kiran, General, with a disability the post is suitable for, may be up to 10 years over the General limit."
+    },
+    {
+      "key": "relax_pwbd_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 13,
+      "evidence_quote": "Persons with Benchmark Disabilities (PwBD) OBC-NCL 13 Years SC/ST 15 Years",
+      "clause_ref": "Para 5.2, row 4; note (iii), p 13",
+      "explainer": "Persons with benchmark disabilities (EWS) get 10 years in all, if the post is suitable for their disability.",
+      "worked_example": "Kiran, EWS, with a disability the post is suitable for, may be up to 10 years over the General limit."
+    },
+    {
+      "key": "relax_pwbd_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 13,
+      "evidence_quote": "Persons with Benchmark Disabilities (PwBD) OBC-NCL 13 Years SC/ST 15 Years",
+      "clause_ref": "Para 5.2, row 4; note (iii), p 13",
+      "explainer": "Persons with benchmark disabilities (OBC) get 13 years in all, already including the community relaxation, if the post is suitable for their disability. Against an unreserved vacancy only the 10 years for PwBD (UR) apply; check this yourself.",
+      "worked_example": "Kiran, OBC, with a disability the post is suitable for, may be up to 13 years over the General limit."
+    },
+    {
+      "key": "relax_pwbd_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 13,
+      "evidence_quote": "Persons with Benchmark Disabilities (PwBD) OBC-NCL 13 Years SC/ST 15 Years",
+      "clause_ref": "Para 5.2, row 4; note (iii), p 13",
+      "explainer": "Persons with benchmark disabilities (SC) get 15 years in all, already including the community relaxation, if the post is suitable for their disability. Against an unreserved vacancy only the 10 years for PwBD (UR) apply; check this yourself.",
+      "worked_example": "Kiran, SC, with a disability the post is suitable for, may be up to 15 years over the General limit."
+    },
+    {
+      "key": "relax_pwbd_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 13,
+      "evidence_quote": "Persons with Benchmark Disabilities (PwBD) OBC-NCL 13 Years SC/ST 15 Years",
+      "clause_ref": "Para 5.2, row 4; note (iii), p 13",
+      "explainer": "Persons with benchmark disabilities (ST) get 15 years in all, already including the community relaxation, if the post is suitable for their disability. Against an unreserved vacancy only the 10 years for PwBD (UR) apply; check this yourself.",
+      "worked_example": "Kiran, ST, with a disability the post is suitable for, may be up to 15 years over the General limit."
+    },
+    {
+      "key": "relax_esm",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "service_deduction"
+      },
+      "is_knockout": true,
+      "page_start": 12,
+      "page_end": 12,
+      "evidence_quote": "Ex-servicemen with at least 6 months service after attestation UR&EWS 3 years (after deduction of length of service from age)",
+      "clause_ref": "Para 5.2, row 3",
+      "explainer": "Ex-servicemen with at least six months' continuous service after attestation deduct their military service from their age, then get 3 more years (6 for OBC-NCL and 8 for SC/ST, which is 3 plus the community relaxation). Work this out from your discharge certificate; check this yourself.",
+      "worked_example": "Suresh, General, 42, who served 15 years: 42 minus 15 is 27, within the limit plus 3."
+    },
+    {
+      "key": "relax_railway_staff",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 7,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "label": "railway staff and substitutes with 3 years' service (up to 40; 43 OBC-NCL; 45 SC/ST)"
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "Group 'D' Railway Staff and Substitutes and have put in minimum 3 years of service (continuous or in broken spells). UR&EWS 40 Years of age",
+      "clause_ref": "Para 5.2, row 5",
+      "explainer": "Serving Group C and erstwhile Group D railway staff, and substitutes, with at least 3 years' service may apply up to age 40 (43 for OBC-NCL, 45 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Mohan, General, 38, a railway employee with 5 years' service, is within the limit of 40."
+    },
+    {
+      "key": "relax_quasi_admin",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "staff of quasi-administrative offices of the railways (length of service, at most 5 years)"
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "Candidates who are working in Quasi - Administrative offices of the Railway organization such as Railway Canteens, Co - operative Societies and Institutes. Up to the length of service rendered or 5 years whichever is less",
+      "clause_ref": "Para 5.2, row 6",
+      "explainer": "Staff of quasi-administrative offices of the railways (canteens, co-operative societies, institutes) get their length of service or 5 years, whichever is less. It is not added to a community relaxation. This is not checked here; check this yourself.",
+      "worked_example": "Geeta, General, who has worked 4 years in a railway canteen, gets 4 years."
+    },
+    {
+      "key": "relax_widows",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 2,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "label": "widowed, divorced or judicially separated women who have not remarried (up to 35; 38 OBC-NCL; 40 SC/ST)",
+        "genders": [
+          "female"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "Female candidates, who are widowed, divorced or judicially separated from husband but not remarried. UR 35 Years of age",
+      "clause_ref": "Para 5.2, row 7",
+      "explainer": "Women who are widowed, divorced or judicially separated and have not remarried may apply up to age 35 (38 for OBC-NCL, 40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Lata, General, 34, a widow who has not remarried, is within the limit of 35."
+    },
+    {
+      "key": "relax_ccaa_training",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "label": "Course Completed Act Apprentices (extent of the training)"
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "Shall be relaxed to the extent of Apprentice Training undergone by them under the Apprentice Act 1961. (Maximum 3 years)",
+      "clause_ref": "Para 5.2, row 8",
+      "explainer": "Course Completed Act Apprentices trained in Railway Establishments get extra time equal to their training under the Apprentices Act 1961, at most 3 years (6 for OBC-NCL and 8 for SC/ST, community relaxation included). This is not checked here; check this yourself.",
+      "worked_example": "Imran, General, who completed a one-year Act apprenticeship, gets 1 year."
+    },
+    {
+      "key": "relax_ccaa_before_25",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 2,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": true,
+        "method": "standard",
+        "label": "Act Apprenticeship begun before age 25 (up to 35; 38 OBC-NCL; 40 SC/ST)"
+      },
+      "is_knockout": true,
+      "page_start": 13,
+      "page_end": 13,
+      "evidence_quote": "Candidates who have commenced Act Apprenticeship under the Apprenticeship Act before attaining the age of 25 years UR and EWS 35 years of age",
+      "clause_ref": "Para 5.2, row 9",
+      "explainer": "Candidates who began an Act Apprenticeship before turning 25 may apply up to age 35 (38 for OBC-NCL, 40 for SC/ST). This is not checked here; check this yourself.",
+      "worked_example": "Imran, General, 34, who began his Act Apprenticeship at 22, is within the limit of 35."
+    },
+    {
+      "key": "qualification",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "rule_type": "education_min_level",
+            "value_text": "10th"
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "certification",
+                "value_text": "iti"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "industrial training institute"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "nac"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "national apprenticeship certificate"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "10th pass or ITI or equivalent or National Apprenticeship Certificate(NAC) granted by NCVT",
+      "clause_ref": "Annexure A, all posts",
+      "explainer": "You need any one of: a Class 10 pass; an ITI or equivalent; or a National Apprenticeship Certificate (NAC) granted by NCVT. Add an ITI or NAC to your certifications; it is read from there.",
+      "worked_example": "Pooja, SC, who passed Class 10 in 2023, meets the qualification for every post."
+    },
+    {
+      "key": "qualification_as_on",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "qualification_as_on",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "date": "2026-03-02"
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "(a) Candidates must already have the Educational/Technical qualifications prescribed in the CEN from recognized Board/Institute/University as on the last date (i.e. 02.03.2026) for submission of ONLINE application.",
+      "clause_ref": "Para 6.0(a)",
+      "explainer": "You must already hold the prescribed qualification on 2 March 2026, the last date for online applications. The date that counts is the date the result was declared.",
+      "worked_example": "Farhan's result was declared on 2 March 2026: he qualifies. One day later he would not."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": false
+      },
+      "is_knockout": true,
+      "page_start": 14,
+      "page_end": 14,
+      "evidence_quote": "(b) Those awaiting results of their final examination of the prescribed minimum educational/technical qualification SHOULD NOT apply.",
+      "clause_ref": "Para 6.0(b)",
+      "explainer": "Candidates waiting for the final result of the prescribed qualification must not apply.",
+      "worked_example": "Nisha's final result is still awaited on 2 March 2026: she cannot apply."
+    },
+    {
+      "key": "reserved_posts_trd",
+      "layer": "cycle",
+      "stream_key": "trd",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 321,
+        "ews": 83,
+        "obc": 168,
+        "sc": 113,
+        "st": 59,
+        "pwbd": 180
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "11 ASSISTANT TRD ELECTRICAL WR (MUMBAI) 17 6 2 9 6 96 9 9 0 7 5 0 4 0 0 28 0 28",
+      "clause_ref": "Annexure B; category 1",
+      "explainer": "Assistant TRD: 800 vacancies across all RRBs: General 321, SC 113, ST 59, OBC 168, EWS 83. 180 are for PwBD (56 of them backlog vacancies, counted in the total on top of the community figures), 151 for ex-servicemen and 150 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 168 notified across India."
+    },
+    {
+      "key": "pwbd_suitability_trd",
+      "layer": "cycle",
+      "stream_key": "trd",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OL",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "1 ASSISTANT TRD ELECTRICAL TRD B1 No D, HH OL, LC, DW, AAV",
+      "clause_ref": "Annexure A, category 1",
+      "explainer": "Benchmark disabilities the post is suitable for: deaf, hard of hearing, one leg, leprosy cured, dwarfism, acid attack victims, multiple disabilities. SD (spinal deformity) and SI (spinal injury) without neurological or limb dysfunction have no code in the profile, so they are not matched here; check this yourself.",
+      "worked_example": "Kiran, General, with deaf, gets the PwBD age relaxation for this post."
+    },
+    {
+      "key": "medical_trd",
+      "layer": "cycle",
+      "stream_key": "trd",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 1",
+      "explainer": "Medical standard for Assistant TRD: B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_ops-elec",
+      "layer": "cycle",
+      "stream_key": "ops-elec",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 222,
+        "ews": 76,
+        "obc": 135,
+        "sc": 67,
+        "st": 56,
+        "pwbd": 148
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "4 ASSISTANT OPERATIONS (ELECTRICAL) ELECTRICAL WR (MUMBAI) 13 7 3 10 3 84 8 8 5 2 4 0 3 0 0 24 0 24",
+      "clause_ref": "Annexure B; category 2 and 12",
+      "explainer": "Assistant Operations (Electrical): 604 vacancies across all RRBs: General 222, SC 67, ST 56, OBC 135, EWS 76. 148 are for PwBD (48 of them backlog vacancies, counted in the total on top of the community figures), 113 for ex-servicemen and 113 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 135 notified across India."
+    },
+    {
+      "key": "pwbd_suitability_ops-elec",
+      "layer": "cycle",
+      "stream_key": "ops-elec",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "D",
+          "HH",
+          "OL",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "2 ASSISTANT OPERATIONS (ELECTRICAL) ELECTRICAL GENERAL SERVICES B1 LV D, HH OL, LC, DW, AAV",
+      "clause_ref": "Annexure A, category 2 and 12",
+      "explainer": "Benchmark disabilities the post is suitable for: low vision, deaf, hard of hearing, one leg, leprosy cured, dwarfism, acid attack victims, multiple disabilities. SD (spinal deformity) and SI (spinal injury) without neurological or limb dysfunction have no code in the profile, so they are not matched here; check this yourself.",
+      "worked_example": "Kiran, General, with low vision, gets the PwBD age relaxation for this post."
+    },
+    {
+      "key": "medical_ops-elec",
+      "layer": "cycle",
+      "stream_key": "ops-elec",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          },
+          {
+            "code": "C-1",
+            "label": "C-1",
+            "vision_text": "distance 6/12, 6/18 and near 0.6, 0.6 with or without glasses"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 2 and 12",
+      "explainer": "Medical standard for Assistant Operations (Electrical): B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests); C-1 (distance 6/12, 6/18 and near 0.6, 0.6 with or without glasses). B-1 applies in the open line and C-1 in workshops. Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_tl-ac",
+      "layer": "cycle",
+      "stream_key": "tl-ac",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 201,
+        "ews": 43,
+        "obc": 114,
+        "sc": 74,
+        "st": 35,
+        "pwbd": 124
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "5 ASSISTANT TL AND AC ELECTRICAL WR (MUMBAI) 11 4 2 6 2 58 4 4 4 2 2 0 2 0 0 16 0 17",
+      "clause_ref": "Annexure B; category 3",
+      "explainer": "Assistant TL and AC: 500 vacancies across all RRBs: General 201, SC 74, ST 35, OBC 114, EWS 43. 124 are for PwBD (33 of them backlog vacancies, counted in the total on top of the community figures), 91 for ex-servicemen and 91 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 114 notified across India."
+    },
+    {
+      "key": "pwbd_suitability_tl-ac",
+      "layer": "cycle",
+      "stream_key": "tl-ac",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "D",
+          "HH",
+          "OL",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "3 ASSISTANT TL AND AC ELECTRICAL GENERAL SERVICES B1 LV D, HH OL, LC, DW, AAV",
+      "clause_ref": "Annexure A, category 3",
+      "explainer": "Benchmark disabilities the post is suitable for: low vision, deaf, hard of hearing, one leg, leprosy cured, dwarfism, acid attack victims, multiple disabilities. SD (spinal deformity) and SI (spinal injury) without neurological or limb dysfunction have no code in the profile, so they are not matched here; check this yourself.",
+      "worked_example": "Kiran, General, with low vision, gets the PwBD age relaxation for this post."
+    },
+    {
+      "key": "medical_tl-ac",
+      "layer": "cycle",
+      "stream_key": "tl-ac",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 3",
+      "explainer": "Medical standard for Assistant TL and AC: B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_snt",
+      "layer": "cycle",
+      "stream_key": "snt",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 574,
+        "ews": 139,
+        "obc": 314,
+        "sc": 212,
+        "st": 100,
+        "pwbd": 448
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "8 ASSISTANT (S and T) S & T WR (MUMBAI) 57 20 8 30 15 300 25 25 17 10 10 0 12 0 0 85 0 85",
+      "clause_ref": "Annexure B; category 4 and 14",
+      "explainer": "Assistant (S and T): 1509 vacancies across all RRBs: General 574, SC 212, ST 100, OBC 314, EWS 139. 448 are for PwBD (170 of them backlog vacancies, counted in the total on top of the community figures), 268 for ex-servicemen and 268 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 314 notified across India."
+    },
+    {
+      "key": "pwbd_suitability_snt",
+      "layer": "cycle",
+      "stream_key": "snt",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "D",
+          "HH",
+          "OL",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "4 ASSISTANT (S and T) S and T SIGNAL B1 LV D, HH OL, LC, DW, AAV",
+      "clause_ref": "Annexure A, category 4 and 14",
+      "explainer": "Benchmark disabilities the post is suitable for: low vision, deaf, hard of hearing, one leg, leprosy cured, dwarfism, acid attack victims, multiple disabilities. SD (spinal deformity) and SI (spinal injury) without neurological or limb dysfunction have no code in the profile, so they are not matched here; check this yourself.",
+      "worked_example": "Kiran, General, with low vision, gets the PwBD age relaxation for this post."
+    },
+    {
+      "key": "medical_snt",
+      "layer": "cycle",
+      "stream_key": "snt",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          },
+          {
+            "code": "C-1",
+            "label": "C-1",
+            "vision_text": "distance 6/12, 6/18 and near 0.6, 0.6 with or without glasses"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 4 and 14",
+      "explainer": "Medical standard for Assistant (S and T): B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests); C-1 (distance 6/12, 6/18 and near 0.6, 0.6 with or without glasses). B-1 applies in the open line and C-1 in workshops. Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_pointsman",
+      "layer": "cycle",
+      "stream_key": "pointsman",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 2201,
+        "ews": 487,
+        "obc": 1189,
+        "sc": 769,
+        "st": 407,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "10 POINTSMAN B TRAFFIC WR (MUMBAI) 318 120 49 185 79 751 150 150 0 0 0 0 0 0 0 0 0 0",
+      "clause_ref": "Annexure B; category 5",
+      "explainer": "Pointsman B: 5053 vacancies across all RRBs: General 2201, SC 769, ST 407, OBC 1189, EWS 487. 0 are for PwBD, 1014 for ex-servicemen and 1014 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 1189 notified across India."
+    },
+    {
+      "key": "relax_pwbd_general_pointsman",
+      "layer": "cycle",
+      "stream_key": "pointsman",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "general"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "5 POINTSMAN B TRAFFIC TRAFFIC A2",
+      "clause_ref": "Annexure A, category 5",
+      "explainer": "Annexure A leaves the disability columns blank for Pointsman B and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_ews_pointsman",
+      "layer": "cycle",
+      "stream_key": "pointsman",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "5 POINTSMAN B TRAFFIC TRAFFIC A2",
+      "clause_ref": "Annexure A, category 5",
+      "explainer": "Annexure A leaves the disability columns blank for Pointsman B and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_obc_pointsman",
+      "layer": "cycle",
+      "stream_key": "pointsman",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "5 POINTSMAN B TRAFFIC TRAFFIC A2",
+      "clause_ref": "Annexure A, category 5",
+      "explainer": "Annexure A leaves the disability columns blank for Pointsman B and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_sc_pointsman",
+      "layer": "cycle",
+      "stream_key": "pointsman",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "5 POINTSMAN B TRAFFIC TRAFFIC A2",
+      "clause_ref": "Annexure A, category 5",
+      "explainer": "Annexure A leaves the disability columns blank for Pointsman B and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_st_pointsman",
+      "layer": "cycle",
+      "stream_key": "pointsman",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "5 POINTSMAN B TRAFFIC TRAFFIC A2",
+      "clause_ref": "Annexure A, category 5",
+      "explainer": "Annexure A leaves the disability columns blank for Pointsman B and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "medical_pointsman",
+      "layer": "cycle",
+      "stream_key": "pointsman",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "A-2",
+            "label": "A-2",
+            "vision_text": "distance 6/9, 6/9 and near 0.6, 0.6, both without glasses; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/9 without glasses (no fogging test) Near Vision: Sn. 0.6, 0.6 without glasses",
+      "clause_ref": "Para 3.0; Annexure A, category 5",
+      "explainer": "Medical standard for Pointsman B: A-2 (distance 6/9, 6/9 and near 0.6, 0.6, both without glasses; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are not eligible for this post. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_track-machine",
+      "layer": "cycle",
+      "stream_key": "track-machine",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 251,
+        "ews": 50,
+        "obc": 150,
+        "sc": 87,
+        "st": 40,
+        "pwbd": 87
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "9 ASSISTANT TRACK MACHINE Engineering WR (MUMBAI) 4 2 1 4 1 30 2 2 0 0 0 0 1 0 0 9 0 9",
+      "clause_ref": "Annexure B; category 6",
+      "explainer": "Assistant Track Machine: 597 vacancies across all RRBs: General 251, SC 87, ST 40, OBC 150, EWS 50. 87 are for PwBD (19 of them backlog vacancies, counted in the total on top of the community figures), 118 for ex-servicemen and 118 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 150 notified across India."
+    },
+    {
+      "key": "pwbd_suitability_track-machine",
+      "layer": "cycle",
+      "stream_key": "track-machine",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OL",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "6 ASSISTANT TRACK MACHINE ENGINEERING TRACK MACHINE A3 No D, HH OL, LC, DW, AAV",
+      "clause_ref": "Annexure A, category 6",
+      "explainer": "Benchmark disabilities the post is suitable for: deaf, hard of hearing, one leg, leprosy cured, dwarfism, acid attack victims, multiple disabilities. SD (spinal deformity) and SI (spinal injury) without neurological or limb dysfunction have no code in the profile, so they are not matched here; check this yourself.",
+      "worked_example": "Kiran, General, with deaf, gets the PwBD age relaxation for this post."
+    },
+    {
+      "key": "medical_track-machine",
+      "layer": "cycle",
+      "stream_key": "track-machine",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "A-3",
+            "label": "A-3",
+            "vision_text": "distance 6/9, 6/9 with or without glasses, lens power up to 2D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/9 with or without glasses (power of lenses not to exceed 2D).",
+      "clause_ref": "Para 3.0; Annexure A, category 6",
+      "explainer": "Medical standard for Assistant Track Machine: A-3 (distance 6/9, 6/9 with or without glasses, lens power up to 2D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are not eligible for this post. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_trackmaintainer",
+      "layer": "cycle",
+      "stream_key": "trackmaintainer",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 4703,
+        "ews": 1168,
+        "obc": 2686,
+        "sc": 1621,
+        "st": 854,
+        "pwbd": 2
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "7 TRACKMAINTAINER-IV Engineering WR (MUMBAI) 685 227 103 416 168 1599 320 320 0 0 0 0 0 0 0 0 0 0",
+      "clause_ref": "Annexure B; category 7",
+      "explainer": "Track Maintainer Grade IV: 11032 vacancies across all RRBs: General 4703, SC 1621, ST 854, OBC 2686, EWS 1168. 2 are for PwBD, 2203 for ex-servicemen and 2203 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 2686 notified across India."
+    },
+    {
+      "key": "medical_trackmaintainer",
+      "layer": "cycle",
+      "stream_key": "trackmaintainer",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 7",
+      "explainer": "Medical standard for Track Maintainer Grade IV: B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_bridge",
+      "layer": "cycle",
+      "stream_key": "bridge",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 249,
+        "ews": 62,
+        "obc": 153,
+        "sc": 94,
+        "st": 42,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "1 ASSISTANT BRIDGE Engineering WR (MUMBAI) 17 6 2 13 5 43 9 9 0 0 0 0 0 0 0 0 0 0",
+      "clause_ref": "Annexure B; category 8",
+      "explainer": "Assistant Bridge: 600 vacancies across all RRBs: General 249, SC 94, ST 42, OBC 153, EWS 62. 0 are for PwBD, 117 for ex-servicemen and 117 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 153 notified across India."
+    },
+    {
+      "key": "relax_pwbd_general_bridge",
+      "layer": "cycle",
+      "stream_key": "bridge",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "general"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "8 ASSISTANT BRIDGE ENGINEERING BRIDGE B1",
+      "clause_ref": "Annexure A, category 8",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant Bridge and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_ews_bridge",
+      "layer": "cycle",
+      "stream_key": "bridge",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "8 ASSISTANT BRIDGE ENGINEERING BRIDGE B1",
+      "clause_ref": "Annexure A, category 8",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant Bridge and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_obc_bridge",
+      "layer": "cycle",
+      "stream_key": "bridge",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "8 ASSISTANT BRIDGE ENGINEERING BRIDGE B1",
+      "clause_ref": "Annexure A, category 8",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant Bridge and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_sc_bridge",
+      "layer": "cycle",
+      "stream_key": "bridge",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "8 ASSISTANT BRIDGE ENGINEERING BRIDGE B1",
+      "clause_ref": "Annexure A, category 8",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant Bridge and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_st_bridge",
+      "layer": "cycle",
+      "stream_key": "bridge",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "8 ASSISTANT BRIDGE ENGINEERING BRIDGE B1",
+      "clause_ref": "Annexure A, category 8",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant Bridge and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "medical_bridge",
+      "layer": "cycle",
+      "stream_key": "bridge",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 8",
+      "explainer": "Medical standard for Assistant Bridge: B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_cw",
+      "layer": "cycle",
+      "stream_key": "cw",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 387,
+        "ews": 93,
+        "obc": 218,
+        "sc": 132,
+        "st": 84,
+        "pwbd": 260
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "2 ASSISTANT CARRIAGE and WAGON Mechanical WR (MUMBAI) 24 11 5 18 8 152 13 13 0 6 6 0 5 0 0 43 0 43",
+      "clause_ref": "Annexure B; category 9",
+      "explainer": "Assistant Carriage and Wagon: 1000 vacancies across all RRBs: General 387, SC 132, ST 84, OBC 218, EWS 93. 260 are for PwBD (86 of them backlog vacancies, counted in the total on top of the community figures), 185 for ex-servicemen and 185 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 218 notified across India."
+    },
+    {
+      "key": "pwbd_suitability_cw",
+      "layer": "cycle",
+      "stream_key": "cw",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "D",
+          "HH",
+          "OL",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "9 ASSISTANT CARRIAGE and WAGON MECHANICAL CARRIAGE and WAGON B1 No D, HH OL, LC, DW, AAV",
+      "clause_ref": "Annexure A, category 9",
+      "explainer": "Benchmark disabilities the post is suitable for: deaf, hard of hearing, one leg, leprosy cured, dwarfism, acid attack victims, multiple disabilities. SD (spinal deformity) and SI (spinal injury) without neurological or limb dysfunction have no code in the profile, so they are not matched here; check this yourself.",
+      "worked_example": "Kiran, General, with deaf, gets the PwBD age relaxation for this post."
+    },
+    {
+      "key": "medical_cw",
+      "layer": "cycle",
+      "stream_key": "cw",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 9",
+      "explainer": "Medical standard for Assistant Carriage and Wagon: B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_loco-shed",
+      "layer": "cycle",
+      "stream_key": "loco-shed",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 85,
+        "ews": 20,
+        "obc": 42,
+        "sc": 31,
+        "st": 16,
+        "pwbd": 45
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "3 ASSISTANT LOCO SHED (ELECTRICAL) ELECTRICAL WR (MUMBAI) 3 1 1 1 0 12 1 1 1 0 0 0 0 0 0 3 0 3",
+      "clause_ref": "Annexure B; category 10 and 13",
+      "explainer": "Assistant Loco Shed (Electrical): 200 vacancies across all RRBs: General 85, SC 31, ST 16, OBC 42, EWS 20. 45 are for PwBD (6 of them backlog vacancies, counted in the total on top of the community figures), 39 for ex-servicemen and 39 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 42 notified across India."
+    },
+    {
+      "key": "pwbd_suitability_loco-shed",
+      "layer": "cycle",
+      "stream_key": "loco-shed",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "LV",
+          "D",
+          "HH",
+          "OL",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "10 ASSISTANT LOCO SHED (ELECTRICAL) ELECTRICAL ELECTRICAL SHED B1 LV D,HH OL, LC, DW, AAV",
+      "clause_ref": "Annexure A, category 10 and 13",
+      "explainer": "Benchmark disabilities the post is suitable for: low vision, deaf, hard of hearing, one leg, leprosy cured, dwarfism, acid attack victims, multiple disabilities. SD (spinal deformity) and SI (spinal injury) without neurological or limb dysfunction have no code in the profile, so they are not matched here; check this yourself.",
+      "worked_example": "Kiran, General, with low vision, gets the PwBD age relaxation for this post."
+    },
+    {
+      "key": "medical_loco-shed",
+      "layer": "cycle",
+      "stream_key": "loco-shed",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 10 and 13",
+      "explainer": "Medical standard for Assistant Loco Shed (Electrical): B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "reserved_posts_pway",
+      "layer": "cycle",
+      "stream_key": "pway",
+      "scope": "all",
+      "rule_type": "reserved_posts",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "ur": 128,
+        "ews": 29,
+        "obc": 71,
+        "sc": 39,
+        "st": 33,
+        "pwbd": 0
+      },
+      "is_knockout": true,
+      "page_start": 59,
+      "page_end": 74,
+      "evidence_quote": "6 ASSISTANT P.WAY Engineering WR (MUMBAI) 11 3 2 6 1 23 4 4 0 0 0 0 0 0 0 0 0 0",
+      "clause_ref": "Annexure B; category 11",
+      "explainer": "Assistant P.Way: 300 vacancies across all RRBs: General 128, SC 39, ST 33, OBC 71, EWS 29. 0 are for PwBD, 57 for ex-servicemen and 57 for Course Completed Act Apprentices trained by the railways. These are the RRB-wise figures of Annexure B added up; you compete only in the one RRB you choose.",
+      "worked_example": "Arif, OBC, competes for the OBC vacancies of the RRB he chooses, part of the 71 notified across India."
+    },
+    {
+      "key": "relax_pwbd_general_pway",
+      "layer": "cycle",
+      "stream_key": "pway",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "general"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "11 ASSISTANT P.WAY ENGINEERING P WAY B1",
+      "clause_ref": "Annexure A, category 11",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant P.Way and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_ews_pway",
+      "layer": "cycle",
+      "stream_key": "pway",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 10,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "11 ASSISTANT P.WAY ENGINEERING P WAY B1",
+      "clause_ref": "Annexure A, category 11",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant P.Way and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_obc_pway",
+      "layer": "cycle",
+      "stream_key": "pway",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 13,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "11 ASSISTANT P.WAY ENGINEERING P WAY B1",
+      "clause_ref": "Annexure A, category 11",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant P.Way and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_sc_pway",
+      "layer": "cycle",
+      "stream_key": "pway",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "11 ASSISTANT P.WAY ENGINEERING P WAY B1",
+      "clause_ref": "Annexure A, category 11",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant P.Way and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "relax_pwbd_st_pway",
+      "layer": "cycle",
+      "stream_key": "pway",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 15,
+        "requires_reserved_posts": true,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 57,
+      "page_end": 57,
+      "evidence_quote": "11 ASSISTANT P.WAY ENGINEERING P WAY B1",
+      "clause_ref": "Annexure A, category 11",
+      "explainer": "Annexure A leaves the disability columns blank for Assistant P.Way and no PwBD vacancy is notified for it. No PwBD age relaxation is given here; check this yourself with the RRB.",
+      "worked_example": "Kiran, with a benchmark disability, is held to the ordinary age limit for this post."
+    },
+    {
+      "key": "medical_pway",
+      "layer": "cycle",
+      "stream_key": "pway",
+      "scope": "all",
+      "rule_type": "medical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "medical",
+        "categories": [
+          {
+            "code": "B-1",
+            "label": "B-1",
+            "vision_text": "distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests"
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 11,
+      "page_end": 11,
+      "evidence_quote": "Distant Vision: 6/9, 6/12 with or without glasses (power of lenses not to exceed 4D),",
+      "clause_ref": "Para 3.0; Annexure A, category 11",
+      "explainer": "Medical standard for Assistant P.Way: B-1 (distance 6/9, 6/12 with or without glasses, lens power up to 4D; near 0.6, 0.6; colour, binocular, night and mesopic vision tests). Candidates who have had LASIK or similar surgery are eligible subject to the conditions in Annexure VII. You are tested only if called for the railway medical examination; this does not decide eligibility to apply.",
+      "worked_example": "Ravi, called for document verification, is appointed to this post only if the railway medical examination finds him fit in this standard."
+    },
+    {
+      "key": "pwbd_suitability_trackmaintainer",
+      "layer": "cycle",
+      "stream_key": "trackmaintainer",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "c"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 70,
+      "page_end": 70,
+      "evidence_quote": "15 TRACKMAINTAINER-IV ENGINEERING METRO(KOLKATA) 15 5 6 1 5 32 6 6 0 2 0 0 0 0 0 0 0 0",
+      "clause_ref": "Annexure B, Track Maintainer row (LD column); Annexure A, category 7",
+      "explainer": "Annexure A leaves the disability columns blank for Track Maintainer, but Annexure B notifies 2 vacancies for locomotor disability (LD). Only locomotor disabilities are matched here; confirm with the RRB before applying, check this yourself.",
+      "worked_example": "Kiran, General, with one leg affected, gets the PwBD age relaxation for this post."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 4.2",
+      "page": 12,
+      "summary": "Nepal/Bhutan subjects and migrants need a certificate of eligibility by document verification.",
+      "reason": "A document produced after the examination; stated in the explainer."
+    },
+    {
+      "clause_ref": "Important instructions 5, 7",
+      "page": 5,
+      "summary": "One application to one RRB, with an order of preference for the posts.",
+      "reason": "Posts are preferences inside one application, not separate applications, so there is no `application_limit`. The choice of RRB is not captured."
+    },
+    {
+      "clause_ref": "Para 3.0, notes B-C",
+      "page": 11,
+      "summary": "Candidates who have had LASIK or other surgery for refractive error are barred from the posts with the strictest vision standards.",
+      "reason": "Eye surgery is not captured. Medical standards are advisory (D18); the medical explainer says it."
+    },
+    {
+      "clause_ref": "Para 3.0, notes D-E",
+      "page": 11,
+      "summary": "Ex-servicemen and PwBD candidates have their own medical standards in the Indian Railway Medical Manual.",
+      "reason": "The figures are in the Manual, not in the CEN."
+    },
+    {
+      "clause_ref": "Annexure A",
+      "page": 57,
+      "summary": "The posts are also suitable for SD (spinal deformity) and SI (spinal injury) without neurological or limb dysfunction.",
+      "reason": "The profile has no code for SD or SI. Such a candidate gets no PwBD relaxation here (fails closed); the explainer tells them to check."
+    },
+    {
+      "clause_ref": "Para 1.3-1.4",
+      "page": 8,
+      "summary": "Candidates debarred by an RRB/RRC or convicted, and candidates who apply to more than one RRB, are rejected.",
+      "reason": "Debarment and conduct are not captured."
+    },
+    {
+      "clause_ref": "Para 14.2",
+      "page": 28,
+      "summary": "Physical Efficiency Test: carrying a weight and a 1000 m run within a time limit, different for men and women; PwBD candidates, ex-servicemen and Course Completed Act Apprentices are exempt.",
+      "reason": "A qualifying test at a later stage, not an eligibility condition; the CEN gives no height, chest or weight standard."
+    },
+    {
+      "clause_ref": "Para 6.0(c)",
+      "page": 14,
+      "summary": "A diploma or degree in engineering is not accepted in lieu of ITI/Course Completed Act Apprenticeship unless specified.",
+      "reason": "It has no effect here: Class 10 alone qualifies, and a diploma or degree holder has passed Class 10."
+    },
+    {
+      "clause_ref": "Important instructions, vacancy note",
+      "page": 4,
+      "summary": "CCAA vacancies are only for apprentices trained in Railway Establishments.",
+      "reason": "Where an apprentice was trained is not captured; the counts are in the explainer."
+    },
+    {
+      "clause_ref": "Annexure B",
+      "page": 59,
+      "summary": "Vacancies by railway zone.",
+      "reason": "Railway zones are not State codes and there is no domicile condition; each stream carries the all-India total."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 5)",
+    "authored_at": "2026-12-22"
+  }
+}
