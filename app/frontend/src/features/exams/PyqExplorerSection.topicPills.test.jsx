@@ -2,7 +2,10 @@ import React from "react";
 import { render, screen, fireEvent, within } from "@testing-library/react";
 import ToastProvider from "../../shared/ui/ToastProvider";
 
-jest.mock("react-router-dom", () => ({ useNavigate: () => jest.fn() }));
+jest.mock("react-router-dom", () => ({
+  useNavigate: () => jest.fn(),
+  useSearchParams: () => [new URLSearchParams()],
+}));
 jest.mock("../../lib/api", () => ({ api: { get: jest.fn(), post: jest.fn() } }));
 const { api } = require("../../lib/api");
 const PyqExplorerSection = require("./PyqExplorerSection").default;

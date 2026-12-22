@@ -1,6 +1,11 @@
-import React, { useEffect, useState } from "react";
+import React, { useCallback, useEffect, useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import CommunityModuleHeader from "./CommunityModuleHeader";
+import CreateGroupForm from "./CreateGroupForm";
+import ReportEntityButton from "./ReportEntityButton";
+import { communityErrorMessage } from "./communityErrors";
 import { api } from "../../lib/api";
+import { useAuth } from "../../lib/authContext";
 import useApiAction from "../../lib/hooks/useApiAction";
 import { ENABLE_DEMO_DATA } from "../../shared/config/env";
 import { COMMUNITY_USERS, STUDY_GROUPS, STUDY_ROOM_SESSIONS } from "./data";
@@ -28,6 +33,12 @@ function normalizeUrl(link) {
 }
 
 export default function StudyGroupsScreen() {
+  const { user } = useAuth();
+  // COMM-1: creating needs a permanent account; guests are told why by the server.
+  const canCreate = Boolean(user?.id) && !user?.is_anonymous;
+  const [searchParams] = useSearchParams();
+  const linkedGroupId = searchParams.get("group");
+  const [formFor, setFormFor] = useState(null); // null | "new" | group being edited
   const [groups, setGroups] = useState(ENABLE_DEMO_DATA ? STUDY_GROUPS : []);
   const [rooms, setRooms] = useState(ENABLE_DEMO_DATA ? STUDY_ROOM_SESSIONS : []);
   const [hasLiveGroups, setHasLiveGroups] = useState(false);
@@ -36,24 +47,43 @@ export default function StudyGroupsScreen() {
   const [roomsError, setRoomsError] = useState(false);
   const [activeId, setActiveId] = useState((ENABLE_DEMO_DATA ? STUDY_GROUPS : [])[0]?.id || null);
 
+  const mineCount = groups.filter((g) => g.isMine).length;
+  const [tab, setTab] = useState(mineCount > 0 ? "mine" : "open");
+
+  // `focusId` selects that group once the list is back (a group just created,
+  // or one opened from an invite link).
+  const loadGroups = useCallback(async (focusId, isCancelled = () => false) => {
+    try {
+      const d = await api.get("/api/community/groups");
+      if (isCancelled() || !Array.isArray(d?.items)) return;
+      let items = d.items;
+      if (focusId && !items.some((g) => g.id === focusId)) {
+        // Invite-link groups are not in the browsable list: fetch by id.
+        const linked = await api.get(`/api/community/groups/${encodeURIComponent(focusId)}`).catch(() => null);
+        if (isCancelled()) return;
+        if (linked?.group) items = [linked.group, ...items];
+      }
+      setGroups(items);
+      setHasLiveGroups(true);
+      setGroupsError(false);
+      if (items.length > 0) {
+        setActiveId((cur) => {
+          if (focusId && items.some((g) => g.id === focusId)) return focusId;
+          return items.some((g) => g.id === cur) ? cur : items[0].id;
+        });
+      }
+      if (focusId && items.some((g) => g.id === focusId)) setTab("all");
+    } catch {
+      if (!isCancelled()) {
+        if (!ENABLE_DEMO_DATA) setGroups([]);
+        setGroupsError(true);
+      }
+    }
+  }, []);
+
   useEffect(() => {
     let cancelled = false;
-    api
-      .get("/api/community/groups")
-      .then((d) => {
-        if (cancelled) return;
-        if (!Array.isArray(d?.items)) return;
-        setGroups(d.items);
-        setHasLiveGroups(true);
-        if (d.items.length > 0)
-          setActiveId((cur) => (d.items.some((g) => g.id === cur) ? cur : d.items[0].id));
-      })
-      .catch(() => {
-        if (!cancelled) {
-          if (!ENABLE_DEMO_DATA) setGroups([]);
-          setGroupsError(true);
-        }
-      });
+    loadGroups(linkedGroupId, () => cancelled);
     api
       .get("/api/community/study-rooms")
       .then((d) => {
@@ -71,10 +101,8 @@ export default function StudyGroupsScreen() {
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [loadGroups, linkedGroupId]);
 
-  const mineCount = groups.filter((g) => g.isMine).length;
-  const [tab, setTab] = useState(mineCount > 0 ? "mine" : "open");
   useEffect(() => {
     if (hasLiveGroups && tab === "mine" && mineCount === 0) setTab("open");
   }, [hasLiveGroups, mineCount, tab]);
@@ -95,7 +123,7 @@ export default function StudyGroupsScreen() {
       <FieldHeader
         eyebrow="Study Groups"
         title="Pace yourself with people on the same exam."
-        sub="2–8 members per group. Shared weekly goals. Daily check-ins. Study rooms with your link — we don't host video; we coordinate around it."
+        sub="Join a group or start your own. Shared weekly goals. Daily check-ins. Study rooms with your link — we don't host video; we coordinate around it."
       />
       {groupsError && (
         <div role="alert" className="rounded-md border border-field-danger/40 bg-field-danger/10 px-4 py-3 text-[13px] text-field-danger mb-4">
@@ -115,9 +143,16 @@ export default function StudyGroupsScreen() {
             { value: "all", label: "All" },
           ]}
         />
-        <FieldLabel>
-          {filtered.length} groups · {rooms.length} rooms this week
-        </FieldLabel>
+        <div className="flex items-center gap-3">
+          <FieldLabel>
+            {filtered.length} groups · {rooms.length} rooms this week
+          </FieldLabel>
+          {canCreate ? (
+            <FieldButton variant="primary" size="sm" onClick={() => setFormFor("new")} data-testid="create-group-btn">
+              Create a group
+            </FieldButton>
+          ) : null}
+        </div>
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-[340px_1fr] gap-6">
@@ -129,12 +164,28 @@ export default function StudyGroupsScreen() {
             <FieldEmpty
               icon="◇"
               title="No groups in this view."
-              body="Try a different tab to find groups to join."
+              body={canCreate ? "Try a different tab, or create a group of your own." : "Try a different tab to find groups to join."}
             />
           ) : null}
         </div>
-        {active ? <GroupDetail group={active} hasLiveGroups={hasLiveGroups} /> : null}
+        {active ? (
+          <GroupDetail
+            group={active}
+            hasLiveGroups={hasLiveGroups}
+            canReport={canCreate}
+            onEdit={() => setFormFor(active)}
+            onChanged={() => loadGroups()}
+          />
+        ) : null}
       </div>
+
+      {formFor ? (
+        <CreateGroupForm
+          group={formFor === "new" ? undefined : formFor}
+          onClose={() => setFormFor(null)}
+          onSaved={(saved) => loadGroups(saved?.id)}
+        />
+      ) : null}
 
       <div className="mt-8">
         {roomsError && (
@@ -168,7 +219,7 @@ function GroupListItem({ g, active, onPick }) {
         <div className="min-w-0">
           <div className="font-sans text-[14.5px] font-semibold leading-tight text-field-ink truncate">{g.name}</div>
           <div className="font-mono text-[10.5px] text-field-ink-quiet mt-1 uppercase tracking-[0.06em]">
-            {g.exam} · {g.schedule}
+            {[g.exam, g.schedule].filter(Boolean).join(" · ")}
           </div>
         </div>
         <FieldPill tone={g.status === "active" ? "accent" : g.status === "paused" ? "warn" : "outline"}>
@@ -205,10 +256,31 @@ function GroupListItem({ g, active, onPick }) {
   );
 }
 
-function GroupDetail({ group, hasLiveGroups }) {
+function GroupDetail({ group, hasLiveGroups, canReport, onEdit, onChanged }) {
   const founder = COMMUNITY_USERS[group.founder];
+  const founderName = founder?.name || group.founder;
   const { run, busy } = useApiAction();
   const [requested, setRequested] = useState(!!group.youRequested);
+  const [joinError, setJoinError] = useState(null);
+
+  function archive() {
+    run({
+      confirm: `Archive "${group.name}"? It will disappear for every member and can't be reopened.`,
+      action: () => api.patch(`/api/community/groups/${group.id}`, { archive: true }),
+      successMessage: "Group archived.",
+      errorMessage: "Could not archive the group.",
+      onSuccess: onChanged,
+    });
+  }
+
+  function copyInviteLink() {
+    const link = `${window.location.origin}/app/groups?group=${encodeURIComponent(group.id)}`;
+    run({
+      action: () => navigator.clipboard.writeText(link),
+      successMessage: "Invite link copied.",
+      errorMessage: "Could not copy the link.",
+    });
+  }
 
   useEffect(() => {
     setRequested(!!group.youRequested);
@@ -216,13 +288,16 @@ function GroupDetail({ group, hasLiveGroups }) {
 
   async function join() {
     const prev = requested;
-    await run({
+    setJoinError(null);
+    const result = await run({
       action: () => api.post(`/api/community/groups/${group.id}/join`, {}),
       optimistic: () => setRequested(true),
       rollback: () => setRequested(prev),
       successMessage: "Join request sent.",
       errorMessage: "Could not send join request.",
+      onSuccess: onChanged,
     });
+    if (!result.ok && !result.cancelled) setJoinError(communityErrorMessage(result.error, "group"));
   }
 
   return (
@@ -234,11 +309,38 @@ function GroupDetail({ group, hasLiveGroups }) {
               {group.exam} · {group.visibility} · {group.status}
             </FieldLabel>
             <h2 className="font-sans text-[22px] font-semibold mt-1 leading-tight text-field-ink">{group.name}</h2>
-            <div className="text-[12.5px] text-field-ink-muted mt-1.5">
-              {group.schedule} · founded by {founder?.name || group.founder}
-            </div>
+            {group.schedule || founderName ? (
+              <div className="text-[12.5px] text-field-ink-muted mt-1.5">
+                {[group.schedule, founderName ? `founded by ${founderName}` : null].filter(Boolean).join(" · ")}
+              </div>
+            ) : null}
+            {group.description ? (
+              <p className="text-[13px] text-field-ink mt-2 max-w-[64ch]">{group.description}</p>
+            ) : null}
           </div>
-          <div className="shrink-0">
+          <div className="shrink-0 flex flex-wrap items-center justify-end gap-2">
+            {group.isOwner ? (
+              <>
+                {group.visibility === "invite-only" ? (
+                  <FieldButton variant="secondary" size="sm" onClick={copyInviteLink} data-testid="group-copy-link-btn">
+                    Copy invite link
+                  </FieldButton>
+                ) : null}
+                <FieldButton variant="secondary" size="sm" onClick={onEdit} data-testid="group-edit-btn">
+                  Edit
+                </FieldButton>
+                <FieldButton variant="danger" size="sm" onClick={archive} disabled={busy} data-testid="group-archive-btn">
+                  Archive
+                </FieldButton>
+              </>
+            ) : canReport && hasLiveGroups ? (
+              <ReportEntityButton
+                entityType="study_group"
+                entityId={String(group.id)}
+                label={group.name}
+                testId="group-report"
+              />
+            ) : null}
             {group.isMine ? (
               <FieldPill tone="ink">You're in</FieldPill>
             ) : (
@@ -254,6 +356,12 @@ function GroupDetail({ group, hasLiveGroups }) {
             )}
           </div>
         </div>
+
+        {joinError ? (
+          <div role="alert" className="mt-3 text-[12px] text-field-danger" data-testid="group-join-error">
+            {joinError}
+          </div>
+        ) : null}
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-5">
           <FieldKpi label="Members" value={`${group.members || 0} / ${group.capacity || 0}`} sub="capacity" />

@@ -1,5 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { Link, Outlet, useLocation } from "react-router-dom";
+import useDocumentHead from "../shared/seo/useDocumentHead";
+import { appTitleFor } from "../shared/seo/appTitles";
 import { Activity, BarChart3, Bell, Bookmark, Bot, CalendarRange, Compass, FileText, GraduationCap, HandHeart, Layers, Library, LineChart, Menu, MessagesSquare, NotebookPen, RotateCw, Settings, Shield, ShoppingBag, Tag, Trophy, Users, XCircle, ShieldCheck } from "lucide-react";
 import { useAuth } from "../lib/authContext";
 import { SUBSCRIPTIONS_ENABLED } from "../shared/config/env";
@@ -40,7 +42,6 @@ const SECTIONS = [
     defaultOpen: false,
     items: [
       { to: "/app/study/subjects", label: "Subjects", icon: LineChart, testId: "sidebar-subjects" },
-      { to: "/app/study/resources", label: "Resources", icon: Library, testId: "sidebar-study-resources" },
       { to: "/app/notes", label: "Notes", icon: NotebookPen, testId: "sidebar-notes" },
       { to: "/app/flashcards", label: "Flashcards", icon: Layers, testId: "sidebar-flashcards" },
       { to: "/app/study/revision", label: "Revision", icon: RotateCw, testId: "sidebar-revision" },
@@ -90,6 +91,8 @@ const SECTIONS = [
 
 export default function DashShell() {
   const { pathname } = useLocation();
+  // SEO-1: tab title per learner page ("Today · Career Copilot"); title only.
+  useDocumentHead({ title: appTitleFor(pathname) || undefined });
   const auth = useAuth();
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [unreadCount, setUnreadCount] = useState(0);

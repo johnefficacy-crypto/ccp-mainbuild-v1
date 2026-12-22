@@ -1,4 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
+import HelpLink from "../../features/help/HelpLink";
+import usePublicPageHead from "../../shared/seo/publicPageHead";
 import { Link, useLocation, useNavigate, useSearchParams } from "react-router-dom";
 import { Loader2 } from "lucide-react";
 import AuthLayout from "./AuthLayout";
@@ -25,7 +27,32 @@ function isUnknownUserError(err) {
   return /signups?\s+not\s+allowed|user\s+not\s+found|otp_disabled|not\s+exist/i.test(raw);
 }
 
+// PRIV-1: Supabase refuses a disabled ("banned") account. The one way a
+// learner's own account gets disabled is a deletion request, so this is where
+// they come back to cancel it.
+function isBannedError(err) {
+  const raw = (err && (err.message || err.error_description || err)) || "";
+  return /banned/i.test(String(raw));
+}
+
+const DISABLED_COPY =
+  "This account is disabled. If you asked to delete it and the 7 days have passed, it can no longer be restored.";
+const DELETION_SCHEDULED_NOTICE =
+  "Your account is scheduled for deletion. Sign in within 7 days to cancel.";
+
+// Loaded on demand: the login page is a public entry surface and almost no
+// sign-in ever needs this.
+async function openReauthWindow(identity) {
+  try {
+    const { privacyApi } = await import("../../features/privacy/privacyApi");
+    await privacyApi.openReauthWindow(identity);
+  } catch {
+    /* the retry below reports what the learner needs to know */
+  }
+}
+
 export default function Login() {
+  usePublicPageHead("/login");
   const [phone, setPhone] = useState("");
   const [code, setCode] = useState("");
   const [step, setStep] = useState("phone"); // phone | code
@@ -46,7 +73,41 @@ export default function Login() {
   } = useTurnstileChallenge();
 
   const urlError = useMemo(() => searchParams.get("error"), [searchParams]);
-  const [bannerError, setBannerError] = useState(urlError);
+  const googleBanned = isBannedError(urlError);
+  const [bannerError, setBannerError] = useState(googleBanned ? null : urlError);
+  const justScheduled = searchParams.get("account") === "deletion-scheduled";
+  const [reauthEmail, setReauthEmail] = useState("");
+
+  // PRIV-1: ask the server to let a scheduled-for-deletion account sign in
+  // for a few minutes, then run the sign-in step again. The server answers
+  // the same whether or not such an account exists.
+  async function withDeletionReauth(identity, action) {
+    try {
+      return await action();
+    } catch (err) {
+      if (!isBannedError(err)) throw err;
+      await openReauthWindow(identity);
+      try {
+        return await action();
+      } catch (again) {
+        if (isBannedError(again)) throw new Error(DISABLED_COPY);
+        throw again;
+      }
+    }
+  }
+
+  async function handleGoogleReauth(e) {
+    e.preventDefault();
+    setLoading(true);
+    setError(null);
+    try {
+      await openReauthWindow({ email: reauthEmail.trim() });
+      await auth.loginWithGoogle({ redirectTo });
+    } catch (err) {
+      setError(err.message || "Unable to sign in with Google");
+      setLoading(false);
+    }
+  }
 
   useEffect(() => {
     stashMergeClaim(searchParams.get("merge_claim"));
@@ -91,7 +152,9 @@ export default function Login() {
       const captchaToken = await getCaptcha();
       // Login NEVER creates a new account. An unknown phone is rejected by
       // Supabase (shouldCreateUser:false) and routed to /signup below.
-      await auth.requestPhoneOtp(e164, { captchaToken, shouldCreateUser: false });
+      await withDeletionReauth({ phone: e164 }, () =>
+        auth.requestPhoneOtp(e164, { captchaToken, shouldCreateUser: false }),
+      );
       setSentTo(e164);
       setStep("code");
     } catch (err) {
@@ -113,7 +176,7 @@ export default function Login() {
     setLoading(true);
     setError(null);
     try {
-      const user = await auth.verifyPhoneOtp(sentTo, code.trim());
+      const user = await withDeletionReauth({ phone: sentTo }, () => auth.verifyPhoneOtp(sentTo, code.trim()));
       if (user.role === "admin" || user.role === "super_admin") {
         nav("/admin", { replace: true });
       } else {
@@ -163,6 +226,42 @@ export default function Login() {
           >
             {bannerError}
           </div>
+        )}
+        {justScheduled && (
+          <div
+            role="status"
+            className="rounded-xl bg-amber-50 border border-amber-300 text-amber-900 text-sm px-3 py-2"
+            data-testid="login-deletion-scheduled"
+          >
+            {DELETION_SCHEDULED_NOTICE}
+          </div>
+        )}
+        {googleBanned && (
+          <form
+            onSubmit={handleGoogleReauth}
+            className="rounded-xl bg-amber-50 border border-amber-300 text-amber-900 text-sm px-3 py-3 space-y-2"
+            data-testid="login-google-reauth"
+          >
+            <p>
+              This account is disabled. If you asked to delete it, enter its Google email to sign in and cancel
+              the deletion.
+            </p>
+            <label htmlFor="login-reauth-email" className="sr-only">Google email</label>
+            <input
+              id="login-reauth-email"
+              type="email"
+              required
+              autoComplete="email"
+              value={reauthEmail}
+              onChange={(e) => setReauthEmail(e.target.value)}
+              placeholder="you@gmail.com"
+              className="w-full px-3 py-2 rounded-lg bg-white border border-border outline-none text-sm text-foreground"
+              data-testid="login-reauth-email"
+            />
+            <button type="submit" disabled={loading} className="btn btn-ghost w-full disabled:opacity-60" data-testid="login-reauth-submit">
+              Continue with Google
+            </button>
+          </form>
         )}
         <button
           type="button"
@@ -239,6 +338,11 @@ export default function Login() {
                 <button type="button" onClick={() => { setStep("phone"); setCode(""); }} className="link-under">
                   Change number
                 </button>
+              </p>
+              <p className="mt-1 text-[11px] text-muted-foreground">
+                <HelpLink publicPage hash="otp" testId="login-otp-help">
+                  Didn&apos;t get the code?
+                </HelpLink>
               </p>
             </div>
             {error && (

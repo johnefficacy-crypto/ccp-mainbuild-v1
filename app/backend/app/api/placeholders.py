@@ -10,10 +10,6 @@ equivalent yet (the three `*-static` readouts and a notifications-toggle stub).
 They are **off by default** — ``server.py`` only mounts this router when
 ``FF_ENABLE_PLACEHOLDER_ENDPOINTS`` is truthy (local/demo use). They are tracked
 as v2 scope, not part of the production surface.
-
-The module stays importable because the real accountability router consumes the
-``MENTORS`` mentor catalogue below; that constant is the only thing other code
-depends on here.
 """
 from __future__ import annotations
 
@@ -24,14 +20,6 @@ from pydantic import BaseModel
 
 from app.core.auth import require_admin
 
-
-# ── Mentor catalogue (consumed by the real accountability router) ────────────
-MENTORS = [
-    {"id": "rohan-iyer", "name": "Rohan Iyer", "headline": "Ex-RBI Grade B · interview specialist", "price_per_hour": 2499, "rating": 4.9, "sessions": 134, "exams": ["rbi-grade-b-2026"], "languages": ["English", "Hindi"], "bio": "Cleared RBI Grade B 2018, served 3 years before mentoring full-time."},
-    {"id": "priyanka-desai", "name": "Priyanka Desai", "headline": "AIR 42 UPSC CSE 2022 · answer writing", "price_per_hour": 3499, "rating": 5.0, "sessions": 88, "exams": ["upsc-cse-2026"], "languages": ["English"], "bio": "IRS officer. Focus: Mains answer architecture and essay framing."},
-    {"id": "sandeep-reddy", "name": "Sandeep Reddy", "headline": "SSC CGL Quant trainer · topper of '19", "price_per_hour": 999, "rating": 4.7, "sessions": 412, "exams": ["ssc-cgl-2026"], "languages": ["English", "Telugu"], "bio": "Trained 8000+ students. Focus: shortcut-free accuracy building."},
-    {"id": "fatima-ahmed", "name": "Fatima Ahmed", "headline": "IBPS PO · working CM with 6yr ops", "price_per_hour": 1499, "rating": 4.8, "sessions": 176, "exams": ["ibps-po-xv", "sbi-clerk-2026"], "languages": ["English", "Urdu"], "bio": "Mains strategy + banking awareness without bloat."},
-]
 
 _now = lambda: datetime.now(timezone.utc).isoformat()  # noqa: E731
 

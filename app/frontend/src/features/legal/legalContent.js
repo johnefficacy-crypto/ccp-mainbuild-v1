@@ -43,6 +43,32 @@ export const REFUND_PROCESSING = "5–7 working days";
 export const RESPONSE_DAYS = 30;
 export const ERASURE_RETENTION_DAYS = 90;
 
+// PRIV-1: the in-app tools on Profile → "Your data".
+export const DELETION_GRACE_DAYS = 7;
+export const PAYMENT_RECORD_RETENTION_YEARS = 8;
+export const YOUR_DATA_PATH = "/app/profile?field=your_data";
+
+// Privacy page, section 5.
+export const RETENTION_ITEMS = [
+  "Account and study data: while your account is active.",
+  `When you delete your account it is disabled at once and erased after ${DELETION_GRACE_DAYS} days. Until then you can sign in and cancel.`,
+  `Backups: erased data can remain in encrypted backups for up to ${ERASURE_RETENTION_DAYS} days, until those backups expire. We do not restore it.`,
+  "Community posts you made stay after your account is deleted, shown as written by “Deleted user”.",
+  `Payment records: kept for ${PAYMENT_RECORD_RETENTION_YEARS} years as Indian tax and accounting law requires, with your account detached once it is deleted.`,
+  "Server logs: kept briefly for security and debugging, then deleted.",
+];
+
+// Privacy page, section 6: how to use the access and erasure rights.
+export const RIGHTS_SELF_SERVICE = {
+  intro: "You can do two of these yourself, in the app, under Profile → Your data:",
+  items: [
+    "Download my data gives you a ZIP of everything we hold about you. You can use it once every 24 hours.",
+    `Delete my account disables your account at once and erases your data after ${DELETION_GRACE_DAYS} days.`,
+  ],
+  linkLabel: "Open Your data",
+  otherRequests: "For anything else — a correction you cannot make yourself, a nomination or a complaint — email",
+};
+
 // Third parties that actually receive learner data, each proven by code or
 // deploy config in this repository (LEGAL-1 preflight P2). The privacy page
 // lists exactly these; a test pins the list. Add or remove a processor here
@@ -102,6 +128,13 @@ export const PROCESSORS = [
     purpose:
       "AI feedback on written practice answers — only if that feature is switched on (it is off today). Your answer text, not your profile",
     country: "United States",
+  },
+  {
+    // OBS-1: only receives data once SENTRY_DSN / REACT_APP_SENTRY_DSN is set.
+    key: "sentry",
+    name: "Sentry",
+    purpose: "Error monitoring; receives technical error data and your account id",
+    country: "Region of our Sentry organisation",
   },
 ];
 

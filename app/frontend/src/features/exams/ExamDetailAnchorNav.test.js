@@ -139,6 +139,17 @@ describe("ExamDetailAnchorNav (PR11)", () => {
     expect(chip.getAttribute("aria-selected")).toBe("true");
   });
 
+  test("the scroll-spy hash rewrite keeps the query string (PYQ-NAV-1)", () => {
+    window.history.replaceState(null, "", "/?subject=s-eco&browse=1");
+    renderNav();
+    const eligEl = document.getElementById("eligibility");
+    act(() => {
+      observerInstances[0].__emit([{ target: eligEl, isIntersecting: true }]);
+    });
+    expect(window.location.search).toBe("?subject=s-eco&browse=1");
+    expect(window.location.hash).toBe("#eligibility");
+  });
+
   test("IntersectionObserver-driven scroll-spy updates active chip and URL hash", () => {
     renderNav();
     expect(observerInstances).toHaveLength(1);

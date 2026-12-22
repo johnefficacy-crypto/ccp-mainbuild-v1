@@ -1,3 +1,4 @@
+import { parseSupportWhatsapp } from "./whatsapp";
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 
 const API_TIMEOUT_MS = Number(process.env.REACT_APP_API_TIMEOUT_MS || 15000);
@@ -37,6 +38,17 @@ const SUBSCRIPTIONS_ENABLED =
 const LEGAL_NAME = (process.env.REACT_APP_LEGAL_NAME || "").trim();
 const LEGAL_EMAIL = (process.env.REACT_APP_LEGAL_EMAIL || "").trim();
 const LEGAL_CITY = (process.env.REACT_APP_LEGAL_CITY || "").trim();
+
+// SUPPORT-1: optional WhatsApp support number for the Help page. Must be
+// E.164 ("+919876543210"); spaces and dashes are tolerated. Anything else is
+// treated as unset, and the button is not shown.
+const SUPPORT_WHATSAPP = parseSupportWhatsapp(process.env.REACT_APP_SUPPORT_WHATSAPP);
+
+// SUPPORT-1: the build a learner is on, for support emails. The same source
+// the error reporter uses; "unknown" for a local build.
+const APP_VERSION =
+  (process.env.REACT_APP_SENTRY_RELEASE || process.env.REACT_APP_VERCEL_GIT_COMMIT_SHA || "").trim().slice(0, 12) ||
+  "unknown";
 
 if (!BACKEND_URL) {
   throw new Error(
@@ -78,4 +90,6 @@ export {
   LEGAL_NAME,
   LEGAL_EMAIL,
   LEGAL_CITY,
+  SUPPORT_WHATSAPP,
+  APP_VERSION,
 };

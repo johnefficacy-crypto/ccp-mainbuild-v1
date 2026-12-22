@@ -3,7 +3,10 @@ import { render, screen, fireEvent, waitFor, within } from "@testing-library/rea
 import ToastProvider from "../../shared/ui/ToastProvider";
 
 const mockNavigate = jest.fn();
-jest.mock("react-router-dom", () => ({ useNavigate: () => mockNavigate }));
+jest.mock("react-router-dom", () => ({
+  useNavigate: () => mockNavigate,
+  useSearchParams: () => [new URLSearchParams()],
+}));
 jest.mock("../../lib/api", () => ({
   api: { get: jest.fn(), post: jest.fn() },
   getApiErrorMessage: (e) => (e && e.detail && e.detail.detail) || (e && e.message) || "",

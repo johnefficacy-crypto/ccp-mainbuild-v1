@@ -1,4 +1,5 @@
 import React, { useEffect } from "react";
+import usePublicPageHead from "../../shared/seo/publicPageHead";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { supabase } from "../../lib/supabase";
 import { api } from "../../lib/api";
@@ -16,6 +17,7 @@ import { useToast } from "../../shared/ui/ToastProvider";
 const STITCH_TIMEOUT_MS = 3000;
 
 export default function AuthCallback() {
+  usePublicPageHead("/auth/callback");
   const nav = useNavigate();
   const [params] = useSearchParams();
   const toast = useToast();

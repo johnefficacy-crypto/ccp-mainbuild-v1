@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Users, UserMinus2, FileText, ShieldAlert, ExternalLink, Flag } from "lucide-react";
 import { api, getApiErrorMessage } from "../../lib/api";
+import ChannelsPanel from "./community/ChannelsPanel";
 
 // Reframed per docs/engineering/community-governance-spec-v1.md §4.5:
 // the central trust desk owns flag triage (/admin/moderation). This page
@@ -94,6 +95,8 @@ export default function AdminCommunityConsole() {
           count={counts.mentors} busy={busy.mentors} error={errors.mentors}
           description="Approve mentors, KYC-verify, suspend/reinstate, set payout holds." />
       </div>
+
+      <ChannelsPanel />
     </div>
   );
 }

@@ -22,6 +22,7 @@ import { topicHref } from "../../features/study/topic-note/paths";
 import useTopicPracticeStart from "../../features/study/topic-note/useTopicPracticeStart";
 import { setAttemptReturnContext } from "./mocks/attemptReturnContext";
 import { FlagBadge, StateChip } from "./components/roadmap/SyllabusRoadmap";
+import ExamNotReady from "../../features/study/components/ExamNotReady";
 
 const PROGRESS_PATH = "/app/study/progress";
 const VIEW_LABELS = { learn: "Learn" };
@@ -200,6 +201,13 @@ export default function TopicPage() {
       <p className="p-4 text-sm text-clay-700" role="status" data-testid="topic-page-loading">
         Loading topic…
       </p>
+    );
+  }
+  if (status === "not_ready") {
+    return (
+      <div className="mx-auto max-w-3xl p-4" data-testid="topic-page-not-ready">
+        <ExamNotReady />
+      </div>
     );
   }
   if (status === "not_found") {

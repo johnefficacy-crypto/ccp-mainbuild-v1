@@ -31,6 +31,7 @@ from cachetools import TTLCache
 from fastapi import Depends, HTTPException, Request, status
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 
+from app.core.observability import set_user_id
 from app.db.supabase_client import get_supabase_admin
 
 logger = logging.getLogger("career_copilot.auth")
@@ -199,9 +200,47 @@ def _serialize_user(user: Any, claims: dict | None = None) -> dict:
         "goal_exams": metadata.get("goal_exams", []),
         "permissions": permissions,
         "is_anonymous": is_anonymous,
+        # PRIV-1: set (service-role only) while the account is in its 7-day
+        # deletion grace period. See _admit().
+        "deletion_scheduled_at": app_metadata.get("deletion_scheduled_at") or None,
         "created_at": getattr(user, "created_at", None),
         "claims": claims,
     }
+
+
+def _observe(user: dict) -> dict:
+    """OBS-1: tag error reports with the Supabase user id only (no-op when
+    Sentry is off)."""
+    set_user_id((user or {}).get("id"))
+    return user
+
+
+#: PRIV-1 — the only routes an account scheduled for deletion may call: read
+#: the status, cancel, or keep the deletion and sign out.
+_DELETION_ALLOWED_PATHS = frozenset({
+    "/api/me/delete",
+    "/api/me/delete/cancel",
+    "/api/me/delete/relock",
+})
+
+
+def _admit(request: Request, user: dict) -> dict:
+    """Refuse a still-valid access token of an account in its deletion grace
+    period. The Supabase ban blocks token refresh; this closes the minutes an
+    already-issued access token would otherwise keep working, and keeps the
+    account disabled while its owner signs in to cancel."""
+    if user.get("deletion_scheduled_at"):
+        path = (getattr(getattr(request, "url", None), "path", "") or "").rstrip("/")
+        if path not in _DELETION_ALLOWED_PATHS:
+            raise HTTPException(
+                status_code=status.HTTP_403_FORBIDDEN,
+                detail={
+                    "code": "account_deletion_scheduled",
+                    "message": "This account is scheduled for deletion.",
+                    "scheduled_for": user.get("deletion_scheduled_at"),
+                },
+            )
+    return _observe(user)
 
 
 def get_current_user(
@@ -228,7 +267,7 @@ def get_current_user(
     cached_token = getattr(request.state, "current_user_token", None)
     if cached is not None and cached_token == token:
         _adbg("request_memo_hit", token)
-        return cached
+        return _admit(request, cached)
 
     # 2. Cross-request TTL cache. Invalid tokens are NEVER cached.
     cross_request_cached = _cache_get(token)
@@ -236,7 +275,7 @@ def get_current_user(
         request.state.current_user = cross_request_cached
         request.state.current_user_token = token
         _adbg("ttl_cache_hit", token)
-        return cross_request_cached
+        return _admit(request, cross_request_cached)
 
     # 3. Single-flight: only one thread per token issues the Supabase
     # round-trip when the cache is cold. Concurrent siblings block on
@@ -254,7 +293,7 @@ def get_current_user(
             request.state.current_user_token = token
             _release_flight_lock(cache_key)
             _adbg("flight_followed_leader", token)
-            return cross_request_cached
+            return _admit(request, cross_request_cached)
         _adbg("flight_leader_round_trip", token)
 
         try:
@@ -295,7 +334,7 @@ def get_current_user(
         _cache_set(token, serialised)
         # Cache is now warm — the per-token lock has served its purpose.
         _release_flight_lock(cache_key)
-        return serialised
+        return _admit(request, serialised)
 
 
 def require_admin(user: dict = Depends(get_current_user)) -> dict:

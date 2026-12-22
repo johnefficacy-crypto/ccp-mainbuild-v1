@@ -192,6 +192,28 @@ async function _apiFetchOnce(path, options = {}) {
   return data;
 }
 
+// PRIV-1: fetch a file (the learner's data export). No timeout — a large
+// archive may take longer than an ordinary call — and no GET dedup. Errors
+// have the same shape as apiFetch's.
+export async function apiDownload(path) {
+  const token = await getAccessToken();
+  const headers = token ? { Authorization: `Bearer ${token}` } : {};
+  let res;
+  try {
+    res = await fetch(`${BACKEND_URL}${path}`, { headers });
+  } catch (error) {
+    throw buildApiError({ status: 0, data: null, detail: error?.message || "Network error", message: "Network error" });
+  }
+  if (!res.ok) {
+    const ct = res.headers.get("content-type") || "";
+    const data = ct.includes("application/json") ? await res.json() : await res.text();
+    const detail = typeof data === "object" ? data?.detail || data?.message : data;
+    throw buildApiError({ status: res.status, data, detail, message: getApiErrorMessage({ data, detail }) || `API ${res.status}` });
+  }
+  const match = /filename="?([^";]+)"?/.exec(res.headers.get("content-disposition") || "");
+  return { blob: await res.blob(), filename: match ? match[1] : null };
+}
+
 export const api = {
   get: (p, options = {}) => apiFetch(p, options),
   post: (p, body, options = {}) => apiFetch(p, { ...options, method: "POST", body: JSON.stringify(body || {}) }),

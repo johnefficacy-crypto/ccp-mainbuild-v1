@@ -5,6 +5,17 @@ import { useAuth } from "./authContext";
 import { ROLE_HIERARCHY, ROLES } from "./rbac";
 import { isSafeInternalPath } from "./resolvePostAuthRedirect";
 
+// PRIV-1: loaded only for an account in its deletion grace period.
+const ScheduledDeletionScreen = React.lazy(() => import("../features/privacy/ScheduledDeletionScreen"));
+
+function ScheduledDeletion() {
+  return (
+    <React.Suspense fallback={<div className="min-h-screen linen-bg" data-testid="auth-checking" />}>
+      <ScheduledDeletionScreen />
+    </React.Suspense>
+  );
+}
+
 export function ProtectedRoute({ children, role, permission, requireBackend = false }) {
   const auth = useAuth();
   const location = useLocation();
@@ -18,6 +29,9 @@ export function ProtectedRoute({ children, role, permission, requireBackend = fa
       </div>
     );
   }
+
+  // PRIV-1: an account in its deletion grace period sees only this screen.
+  if (auth.isDeletionScheduled) return <ScheduledDeletion />;
 
   if (!auth.isAuthed) {
     return <Navigate to="/login" state={{ from: location }} replace />;
@@ -66,6 +80,8 @@ export function GuestOnly({ children }) {
       </div>
     );
   }
+
+  if (auth.isDeletionScheduled) return <ScheduledDeletion />;
 
   if (auth.isAuthed) {
     const next = searchParams.get("next");

@@ -7,7 +7,8 @@ community resource library.
 """
 from __future__ import annotations
 
-from datetime import datetime, timezone
+import re
+from datetime import datetime, timedelta, timezone
 from typing import Any
 from uuid import UUID
 
@@ -16,6 +17,7 @@ from pydantic import BaseModel, Field, HttpUrl
 
 from app.core.auth import get_current_user, get_optional_user, require_admin
 from app.db.supabase_client import get_supabase_admin
+from app.privacy.user_data_registry import DELETED_USER_LABEL  # PRIV-1
 from app.payments.direct_pay import LISTING_COLUMNS, listing_fields
 from app.payments.gate import require_payments_enabled
 
@@ -184,10 +186,108 @@ def _rpc_inc(sb, fn_name: str, params: dict[str, Any], fallback_table: str, fall
     return new_val
 
 
+# COMM-1 — learner-created channels and study groups.
+#
+# Limits locked 2026-12-20: permanent accounts only, at most three channels and
+# three groups created per learner in any seven days, names of 3–60 characters,
+# descriptions of at most 300, and no two names alike (ignoring case) in one
+# space or for one exam. Every refusal carries a machine code the client maps
+# to plain words.
+
+CREATE_LIMIT = 3
+CREATE_WINDOW_DAYS = 7
+NAME_MIN_LEN = 3
+NAME_MAX_LEN = 60
+DESCRIPTION_MAX_LEN = 300
+GROUP_DEFAULT_MAX_MEMBERS = 50
+GROUP_MAX_MEMBERS_CAP = 200
+GROUP_VISIBILITIES = {"public", "invite"}
+_ADMIN_ROLES = {"admin", "super_admin"}
+
+
+def _coded(status_code: int, code: str, message: str) -> HTTPException:
+    return HTTPException(status_code=status_code, detail={"code": code, "message": message})
+
+
+def _is_admin(user: dict | None) -> bool:
+    return (user or {}).get("role") in _ADMIN_ROLES
+
+
+def _require_permanent_account(user: dict) -> None:
+    if user.get("is_anonymous"):
+        raise _coded(403, "anonymous_not_allowed", "Create an account to do this. Guest sessions can't create channels or groups.")
+
+
+def _clean_name(raw: Any) -> str:
+    name = " ".join(str(raw or "").split())
+    if not (NAME_MIN_LEN <= len(name) <= NAME_MAX_LEN) or not any(ch.isalnum() for ch in name):
+        raise _coded(422, "invalid_name", f"Names must be {NAME_MIN_LEN} to {NAME_MAX_LEN} characters long.")
+    return name
+
+
+def _clean_description(raw: Any) -> str | None:
+    text = str(raw or "").strip()
+    if len(text) > DESCRIPTION_MAX_LEN:
+        raise _coded(422, "invalid_description", f"Descriptions can be at most {DESCRIPTION_MAX_LEN} characters long.")
+    return text or None
+
+
+def _enforce_create_limit(sb, table: str, user: dict, noun: str) -> None:
+    """At most CREATE_LIMIT rows created by this learner in the rolling window.
+
+    Archived and hidden rows still count, so archiving does not buy a new slot.
+    """
+    if _is_admin(user):
+        return
+    since = (datetime.now(timezone.utc) - timedelta(days=CREATE_WINDOW_DAYS)).isoformat()
+    recent = _rows(sb.table(table).select("id").eq("created_by", user["id"]).gte("created_at", since).limit(CREATE_LIMIT))
+    if len(recent) >= CREATE_LIMIT:
+        raise _coded(
+            429,
+            "rate_limited",
+            f"You can create up to {CREATE_LIMIT} {noun} every {CREATE_WINDOW_DAYS} days. Try again later.",
+        )
+
+
+def _same_name_rows(query, name: str) -> list[dict[str, Any]]:
+    """Rows whose name equals ``name`` ignoring case. The ILIKE narrows the read;
+    the exact comparison here is what decides, so a wildcard cannot over-match."""
+    pattern = name.replace("\\", "\\\\").replace("%", "\\%").replace("_", "\\_")
+    wanted = name.casefold()
+    return [r for r in _rows(query.ilike("name", pattern)) if " ".join(str(r.get("name") or "").split()).casefold() == wanted]
+
+
+def _is_duplicate_error(exc: Exception) -> bool:
+    text = str(exc).lower()
+    return "23505" in text or "duplicate key" in text
+
+
+def _channel_status(row: dict[str, Any]) -> str:
+    return row.get("status") or "active"
+
+
+def _slugify(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:48].strip("-") or "channel"
+
+
+def _resolve_space(sb, space_ref: str) -> dict[str, Any] | None:
+    key = "id" if _is_uuid(space_ref) else "slug"
+    row = _first(sb.table("community_spaces").select("id, is_active").eq(key, space_ref))
+    return row if row and row.get("is_active", True) else None
+
+
+def _open_channel(sb, channel_id: str) -> dict[str, Any] | None:
+    """The channel row when learners may still read and post in it."""
+    row = _first(sb.table("community_channels").select("*").eq("id", channel_id))
+    if not row or row.get("is_active") is False or _channel_status(row) != "active":
+        return None
+    return row
+
+
 # Community / forum
 
 
-def _shape_space(row: dict[str, Any], channels: list[dict[str, Any]]) -> dict[str, Any]:
+def _shape_space(row: dict[str, Any], channels: list[dict[str, Any]], uid: str | None = None) -> dict[str, Any]:
     return {
         "id": row.get("id"),
         "name": row.get("name") or row.get("slug"),
@@ -196,11 +296,11 @@ def _shape_space(row: dict[str, Any], channels: list[dict[str, Any]]) -> dict[st
         "description": row.get("description"),
         "members": row.get("member_count") or 0,
         "online": 0,
-        "channels": [_shape_channel(c) for c in channels],
+        "channels": [_shape_channel(c, uid) for c in channels],
     }
 
 
-def _shape_channel(row: dict[str, Any]) -> dict[str, Any]:
+def _shape_channel(row: dict[str, Any], uid: str | None = None) -> dict[str, Any]:
     locked = row.get("locked_admin_write")
     if locked is None:
         locked = row.get("channel_type") in {"official", "admin"}
@@ -209,6 +309,9 @@ def _shape_channel(row: dict[str, Any]) -> dict[str, Any]:
         "name": row.get("name") or row.get("slug"),
         "slug": row.get("slug"),
         "purpose": row.get("purpose") or row.get("description") or row.get("channel_type") or "Discussion channel.",
+        "description": row.get("description"),
+        "status": _channel_status(row),
+        "isOwner": bool(uid and row.get("created_by") == uid),
         "lockedAdminWrite": bool(locked),
         "unread": 0,
         "pinned": row.get("pinned_count") or 0,
@@ -224,7 +327,7 @@ def _shape_thread(row: dict[str, Any], uid: str | None = None, replies: list[dic
         "title": row.get("title"),
         "body": row.get("body"),
         "author": row.get("author_id"),
-        "authorName": _profile_name(author, row.get("author_id")),
+        "authorName": _profile_name(author, row.get("author_id") or DELETED_USER_LABEL),
         "flair": row.get("flair") or row.get("tag") or "discussion",
         "upvotes": row.get("vote_count") or 0,
         "downvotes": 0,
@@ -243,7 +346,7 @@ def _shape_reply(row: dict[str, Any], uid: str | None = None) -> dict[str, Any]:
     return {
         "id": row.get("id"),
         "author": row.get("author_id"),
-        "authorName": _profile_name(author, row.get("author_id")),
+        "authorName": _profile_name(author, row.get("author_id") or DELETED_USER_LABEL),
         "body": row.get("body"),
         "upvotes": row.get("vote_count") or 0,
         "netVotes": row.get("vote_count") or 0,
@@ -253,25 +356,30 @@ def _shape_reply(row: dict[str, Any], uid: str | None = None) -> dict[str, Any]:
 
 
 @router.get("/community/spaces")
-async def list_spaces():
+async def list_spaces(user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
+    uid = (user or {}).get("id")
     spaces = _rows(
         sb.table("community_spaces")
         .select("id, name, slug, description, is_active, created_at")
         .eq("is_active", True)
         .order("created_at")
     )
+    # select("*"): status / description / created_by arrive with migration 354,
+    # and naming them here would break this read on a database without it.
     channels = _rows(
         sb.table("community_channels")
-        .select("id, space_id, name, slug, channel_type, is_active, created_at")
+        .select("*")
         .eq("is_active", True)
         .order("created_at")
     )
     by_space: dict[str, list[dict[str, Any]]] = {}
     for channel in channels:
+        if _channel_status(channel) != "active":
+            continue  # archived by its owner, or hidden by an admin
         by_space.setdefault(str(channel.get("space_id")), []).append(channel)
     return {
-        "spaces": [_shape_space(s, by_space.get(str(s.get("id")), [])) for s in spaces],
+        "spaces": [_shape_space(s, by_space.get(str(s.get("id")), []), uid) for s in spaces],
         "users": {},
         "threads": {},
         "flairs": {},
@@ -287,7 +395,7 @@ async def list_channel_threads(
 ):
     sb = get_supabase_admin()
     resolved_channel_id = _resolve_channel_id(sb, channel_id)
-    if not resolved_channel_id:
+    if not resolved_channel_id or not _open_channel(sb, resolved_channel_id):
         raise HTTPException(status_code=404, detail="Channel not found")
     q = (
         sb.table("community_threads")
@@ -308,7 +416,7 @@ async def list_channel_threads(
 async def get_channel_thread(channel_id: str, thread_id: str, user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     resolved_channel_id = _resolve_channel_id(sb, channel_id)
-    if not resolved_channel_id:
+    if not resolved_channel_id or not _open_channel(sb, resolved_channel_id):
         raise HTTPException(status_code=404, detail="Channel not found")
     resolved_thread_id = _resolve_thread_id(sb, resolved_channel_id, thread_id)
     if not resolved_thread_id:
@@ -344,7 +452,7 @@ async def create_channel_thread(channel_id: str, payload: ThreadCreate, user: di
     resolved_channel_id = _resolve_channel_id(sb, channel_id)
     if not resolved_channel_id:
         raise HTTPException(status_code=404, detail="Channel not found")
-    channel = _first(sb.table("community_channels").select("id, space_id, channel_type").eq("id", resolved_channel_id))
+    channel = _open_channel(sb, resolved_channel_id)
     if not channel:
         raise HTTPException(status_code=404, detail="Channel not found")
     if channel.get("channel_type") in {"official", "admin"} and user.get("role") not in {"admin", "super_admin"}:
@@ -376,7 +484,7 @@ class ReplyCreate(BaseModel):
 async def create_thread_reply(channel_id: str, thread_id: str, payload: ReplyCreate, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     resolved_channel_id = _resolve_channel_id(sb, channel_id)
-    if not resolved_channel_id:
+    if not resolved_channel_id or not _open_channel(sb, resolved_channel_id):
         raise HTTPException(status_code=404, detail="Channel not found")
     resolved_thread_id = _resolve_thread_id(sb, resolved_channel_id, thread_id)
     if not resolved_thread_id:
@@ -497,42 +605,286 @@ async def report_channel_thread(channel_id: str, thread_id: str, payload: Report
     return {"reported": True, "id": (row[0] or {}).get("id") if row else None}
 
 
+class ChannelCreate(BaseModel):
+    # Lengths are checked in the handler so a bad name answers with the
+    # ``invalid_name`` code rather than a bare validation error.
+    name: str
+    description: str | None = None
+
+
+class OwnedUpdate(BaseModel):
+    name: str | None = None
+    description: str | None = None
+    archive: bool | None = None
+
+
+def _channel_name_taken(sb, space_id: str, name: str, exclude_id: str | None = None) -> bool:
+    rows = _same_name_rows(sb.table("community_channels").select("id, name, status").eq("space_id", space_id), name)
+    return any(r.get("id") != exclude_id and _channel_status(r) != "archived" for r in rows)
+
+
+def _free_channel_slug(sb, space_id: str, name: str) -> str:
+    base = _slugify(name)
+    taken = {r.get("slug") for r in _rows(sb.table("community_channels").select("slug").eq("space_id", space_id).ilike("slug", f"{base}%"))}
+    slug, n = base, 1
+    while slug in taken:
+        n += 1
+        slug = f"{base}-{n}"
+    return slug
+
+
+@router.post("/community/spaces/{space_id}/channels")
+async def create_channel(space_id: str, payload: ChannelCreate, user: dict = Depends(get_current_user)):
+    _require_permanent_account(user)
+    name = _clean_name(payload.name)
+    description = _clean_description(payload.description)
+    sb = get_supabase_admin()
+    space = _resolve_space(sb, space_id)
+    if not space:
+        raise _coded(404, "space_not_found", "This space isn't available.")
+    _enforce_create_limit(sb, "community_channels", user, "channels")
+    taken = _coded(409, "name_taken", "A channel with this name already exists in this space. Pick a different name.")
+    if _channel_name_taken(sb, space["id"], name):
+        raise taken
+    row = {
+        "space_id": space["id"],
+        "name": name,
+        "slug": _free_channel_slug(sb, space["id"], name),
+        "description": description,
+        "channel_type": "discussion",
+        "is_active": True,
+        "status": "active",
+        "created_by": user["id"],
+        "created_at": _now_iso(),
+    }
+    try:
+        inserted = _rows(sb.table("community_channels").insert(row))
+    except Exception as exc:
+        # The unique index decides a race two requests both won above.
+        if _is_duplicate_error(exc):
+            raise taken from exc
+        raise
+    if not inserted:
+        raise HTTPException(status_code=500, detail="Could not create channel")
+    _event(sb, user["id"], "community.channel.created", {"channel_id": inserted[0]["id"], "space_id": space["id"]})
+    return {"channel": _shape_channel(inserted[0], user["id"])}
+
+
+def _owned_or_403(row: dict[str, Any], user: dict, noun: str) -> None:
+    if not _is_admin(user) and row.get("created_by") != user["id"]:
+        raise _coded(403, "not_owner", f"Only the person who created this {noun} can change it.")
+
+
+@router.patch("/community/channels/{channel_id}")
+async def update_channel(channel_id: str, payload: OwnedUpdate, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    resolved = _resolve_channel_id(sb, channel_id)
+    channel = _first(sb.table("community_channels").select("*").eq("id", resolved)) if resolved else None
+    if not channel:
+        raise HTTPException(status_code=404, detail="Channel not found")
+    _owned_or_403(channel, user, "channel")
+    if _channel_status(channel) != "active" and not _is_admin(user):
+        # An owner cannot edit their way out of an admin hide, or revive an archive.
+        raise _coded(409, "not_editable", "This channel is no longer open, so it can't be changed.")
+    update: dict[str, Any] = {}
+    if payload.name is not None:
+        name = _clean_name(payload.name)
+        if _channel_name_taken(sb, channel["space_id"], name, exclude_id=channel["id"]):
+            raise _coded(409, "name_taken", "A channel with this name already exists in this space. Pick a different name.")
+        update["name"] = name
+    if payload.description is not None:
+        update["description"] = _clean_description(payload.description)
+    if payload.archive:
+        update["status"] = "archived"
+    if not update:
+        raise _coded(422, "nothing_to_update", "Nothing to change.")
+    update["updated_at"] = _now_iso()
+    try:
+        rows = _rows(sb.table("community_channels").update(update).eq("id", channel["id"]))
+    except Exception as exc:
+        if _is_duplicate_error(exc):
+            raise _coded(409, "name_taken", "A channel with this name already exists in this space. Pick a different name.") from exc
+        raise
+    if _is_admin(user) and channel.get("created_by") != user["id"]:
+        _audit(sb, user, "community.channel.update", "community_channel", channel["id"], update)
+    _event(sb, user["id"], "community.channel.archived" if payload.archive else "community.channel.updated", {"channel_id": channel["id"]})
+    return {"channel": _shape_channel(rows[0] if rows else {**channel, **update}, user["id"])}
+
+
 # Study groups
 
 
-def _shape_group(row: dict[str, Any], joined: bool = False, member_count: int = 0) -> dict[str, Any]:
+def _shape_group(
+    row: dict[str, Any],
+    joined: bool = False,
+    member_count: int = 0,
+    uid: str | None = None,
+    exam_labels: dict[str, str] | None = None,
+) -> dict[str, Any]:
+    visibility = row.get("visibility", "private")
+    exam_id = row.get("exam_id")
     return {
         "id": row.get("id"),
         "name": row.get("name"),
-        "exam": row.get("exam_label") or row.get("exam_id") or "General",
-        "visibility": "open" if row.get("visibility") == "public" else row.get("visibility", "private"),
+        "description": row.get("description"),
+        "exam": row.get("exam_label") or (exam_labels or {}).get(str(exam_id)) or "General",
+        "examId": exam_id,
+        "visibility": {"public": "open", "invite": "invite-only"}.get(visibility, visibility),
         "status": row.get("status", "active"),
         "members": member_count,
         "maxMembers": row.get("max_members"),
+        "capacity": row.get("max_members"),
         "isMine": joined or row.get("joined") or False,
+        "isOwner": bool(uid and row.get("created_by") == uid),
         "youRequested": False,
         "nextSession": row.get("next_session"),
     }
+
+
+def _exam_labels(sb, groups: list[dict[str, Any]]) -> dict[str, str]:
+    ids = sorted({str(g["exam_id"]) for g in groups if g.get("exam_id")})
+    if not ids:
+        return {}
+    rows = _safe(lambda: _rows(sb.table("exams").select("id, name").in_("id", ids)), default=[]) or []
+    return {str(r.get("id")): r.get("name") for r in rows if r.get("name")}
 
 
 @router.get("/community/groups")
 async def list_groups(user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     uid = (user or {}).get("id")
+    # status='active' drops groups archived by their owner or by an admin.
     groups = _rows(sb.table("study_groups").select("*").eq("status", "active").limit(80))
     memberships = _rows(sb.table("study_group_members").select("group_id, user_id").eq("status", "active"))
     joined = {m["group_id"] for m in memberships if uid and m.get("user_id") == uid}
     counts: dict[str, int] = {}
     for m in memberships:
         counts[str(m.get("group_id"))] = counts.get(str(m.get("group_id")), 0) + 1
-    return {"items": [_shape_group(g, g.get("id") in joined, counts.get(str(g.get("id")), 0)) for g in groups], "total": len(groups)}
+    # Invite-link groups are reached by their link, not by browsing.
+    groups = [
+        g for g in groups
+        if g.get("visibility") != "invite" or g.get("id") in joined or (uid and g.get("created_by") == uid)
+    ]
+    labels = _exam_labels(sb, groups)
+    return {
+        "items": [_shape_group(g, g.get("id") in joined, counts.get(str(g.get("id")), 0), uid, labels) for g in groups],
+        "total": len(groups),
+    }
+
+
+class GroupCreate(BaseModel):
+    name: str
+    description: str | None = None
+    exam: str | None = None  # exam id or slug from the exam list; omit for a general group
+    visibility: str = "public"
+    max_members: int = GROUP_DEFAULT_MAX_MEMBERS
+
+
+def _group_name_taken(sb, exam_id: str | None, name: str, exclude_id: str | None = None) -> bool:
+    rows = _same_name_rows(sb.table("study_groups").select("id, name, exam_id, status").eq("status", "active"), name)
+    return any(r.get("id") != exclude_id and (r.get("exam_id") or None) == (exam_id or None) for r in rows)
+
+
+_GROUP_NAME_TAKEN = "A group with this name already exists for this exam. Pick a different name."
+
+
+@router.post("/community/groups")
+async def create_group(payload: GroupCreate, user: dict = Depends(get_current_user)):
+    _require_permanent_account(user)
+    name = _clean_name(payload.name)
+    description = _clean_description(payload.description)
+    if payload.visibility not in GROUP_VISIBILITIES:
+        raise _coded(422, "invalid_visibility", "Choose public or invite link.")
+    if not 2 <= payload.max_members <= GROUP_MAX_MEMBERS_CAP:
+        raise _coded(422, "invalid_max_members", f"A group can have 2 to {GROUP_MAX_MEMBERS_CAP} members.")
+    sb = get_supabase_admin()
+    exam = None
+    if payload.exam:
+        key = "id" if _is_uuid(payload.exam) else "slug"
+        exam = _first(sb.table("exams").select("id, name, is_active").eq(key, payload.exam).eq("is_active", True))
+        if not exam:
+            raise _coded(422, "invalid_exam", "Pick an exam from the list.")
+    exam_id = exam["id"] if exam else None
+    _enforce_create_limit(sb, "study_groups", user, "groups")
+    if _group_name_taken(sb, exam_id, name):
+        raise _coded(409, "name_taken", _GROUP_NAME_TAKEN)
+    row = {
+        "name": name,
+        "description": description,
+        "group_type": "exam_specific" if exam_id else "behavior",
+        "exam_id": exam_id,
+        "max_members": payload.max_members,
+        "visibility": payload.visibility,
+        "created_by": user["id"],
+        "status": "active",
+        "created_at": _now_iso(),
+    }
+    try:
+        inserted = _rows(sb.table("study_groups").insert(row))
+    except Exception as exc:
+        if _is_duplicate_error(exc):
+            raise _coded(409, "name_taken", _GROUP_NAME_TAKEN) from exc
+        raise
+    if not inserted:
+        raise HTTPException(status_code=500, detail="Could not create group")
+    group = inserted[0]
+    try:
+        # The creator owns the group and is its first member.
+        sb.table("study_group_members").insert(
+            {"group_id": group["id"], "user_id": user["id"], "role": "owner", "status": "active"}
+        ).execute()
+    except Exception as exc:
+        # A group with no owner-member must not survive: roll the parent back.
+        _safe(lambda: sb.table("study_groups").delete().eq("id", group["id"]).execute())
+        raise HTTPException(status_code=500, detail="Could not create group") from exc
+    _event(sb, user["id"], "study_group.created", {"group_id": group["id"]})
+    labels = {str(exam_id): exam.get("name")} if exam and exam.get("name") else {}
+    return {"group": _shape_group(group, True, 1, user["id"], labels)}
+
+
+@router.patch("/community/groups/{group_id}")
+async def update_group(group_id: str, payload: OwnedUpdate, user: dict = Depends(get_current_user)):
+    sb = get_supabase_admin()
+    group = _first(sb.table("study_groups").select("*").eq("id", group_id)) if _is_uuid(group_id) else None
+    if not group:
+        raise HTTPException(status_code=404, detail="Group not found")
+    _owned_or_403(group, user, "group")
+    if group.get("status") != "active" and not _is_admin(user):
+        raise _coded(409, "not_editable", "This group is archived, so it can't be changed.")
+    update: dict[str, Any] = {}
+    if payload.name is not None:
+        name = _clean_name(payload.name)
+        if _group_name_taken(sb, group.get("exam_id"), name, exclude_id=group["id"]):
+            raise _coded(409, "name_taken", _GROUP_NAME_TAKEN)
+        update["name"] = name
+    if payload.description is not None:
+        update["description"] = _clean_description(payload.description)
+    if payload.archive:
+        update["status"] = "archived"
+    if not update:
+        raise _coded(422, "nothing_to_update", "Nothing to change.")
+    update["updated_at"] = _now_iso()
+    try:
+        rows = _rows(sb.table("study_groups").update(update).eq("id", group["id"]))
+    except Exception as exc:
+        if _is_duplicate_error(exc):
+            raise _coded(409, "name_taken", _GROUP_NAME_TAKEN) from exc
+        raise
+    if _is_admin(user) and group.get("created_by") != user["id"]:
+        _audit(sb, user, "community.group.update", "study_group", group["id"], update)
+    _event(sb, user["id"], "study_group.archived" if payload.archive else "study_group.updated", {"group_id": group["id"]})
+    row = rows[0] if rows else {**group, **update}
+    return {"group": _shape_group(row, True, 0, user["id"], _exam_labels(sb, [row]))}
 
 
 @router.get("/community/groups/{group_id}")
 async def group_detail(group_id: str, user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
+    uid = (user or {}).get("id")
     group = _first(sb.table("study_groups").select("*").eq("id", group_id))
     if not group:
+        raise HTTPException(status_code=404, detail="Group not found")
+    if group.get("status", "active") != "active" and not (_is_admin(user) or (uid and group.get("created_by") == uid)):
         raise HTTPException(status_code=404, detail="Group not found")
     members = _rows(sb.table("study_group_members").select("id, user_id, role, joined_at, status").eq("group_id", group_id).eq("status", "active"))
     checkins = _rows(
@@ -543,7 +895,7 @@ async def group_detail(group_id: str, user: dict | None = Depends(get_optional_u
         .limit(30)
     )
     return {
-        "group": _shape_group(group, any(m.get("user_id") == (user or {}).get("id") for m in members), len(members)),
+        "group": _shape_group(group, any(m.get("user_id") == uid for m in members), len(members), uid, _exam_labels(sb, [group])),
         "members": [{"user": {"id": m.get("user_id"), "name": m.get("user_id")}, "joinedAt": m.get("joined_at"), "role": m.get("role")} for m in members],
         "checkins": [{"id": c.get("id"), "u": c.get("user_id"), **(c.get("metadata") or {}), "at": c.get("created_at")} for c in checkins if (c.get("metadata") or {}).get("group_id") == group_id],
         "sessionLog": [],
@@ -560,6 +912,13 @@ async def join_group(group_id: str, user: dict = Depends(get_current_user)):
         raise HTTPException(status_code=404, detail="Group not found")
     if group.get("status") != "active":
         raise HTTPException(status_code=409, detail="Group is not active")
+    members = _rows(sb.table("study_group_members").select("user_id, role").eq("group_id", group_id).eq("status", "active"))
+    mine = next((m for m in members if m.get("user_id") == user["id"]), None)
+    if mine:
+        # Re-joining must not reset an owner's role through the upsert below.
+        return {"status": "joined", "groupId": group_id, "membership": mine}
+    if group.get("max_members") and len(members) >= group["max_members"]:
+        raise _coded(409, "group_full", "This group is full.")
     row = _rows(
         sb.table("study_group_members").upsert(
             {"group_id": group_id, "user_id": user["id"], "status": "active"},
@@ -889,15 +1248,6 @@ async def book_mentor_session(session_id: str, payload: MentorBooking, user: dic
         "paymentToken": payload.payment_token,
         "status": (booking[0] or {}).get("status", "pending_payment") if booking else "pending_payment",
     }
-
-
-# NOTE: POST /accountability/mentors/book previously lived here as a
-# direct uuid-only booker. The richer handler in ``accountability.py``
-# (which accepts both uuid and slug, computes price, tracks payment
-# status, and is what wins via registration order) is the single
-# owner now. Event + notification emission that this handler did
-# should be ported into ``accountability.book_mentor`` if needed —
-# tracked as a follow-up.
 
 
 @router.post("/community/mentor-sessions/{session_id}/cancel")

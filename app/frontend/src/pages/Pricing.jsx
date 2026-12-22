@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useState } from "react";
+import HelpLink from "../features/help/HelpLink";
 import { Link } from "react-router-dom";
 import PropTypes from "prop-types";
 import { CheckCircle2, Loader2, ShieldCheck } from "lucide-react";
@@ -259,7 +260,12 @@ export default function Pricing() {
           role="alert"
           data-testid="pricing-payment-failed"
         >
-          <span>{PAYMENT_FAILED}</span>
+          <span>
+            {PAYMENT_FAILED}{" "}
+            <HelpLink hash="pro" testId="pricing-payment-help">
+              Get help
+            </HelpLink>
+          </span>
           <button
             type="button"
             className="cta btn btn-ghost"

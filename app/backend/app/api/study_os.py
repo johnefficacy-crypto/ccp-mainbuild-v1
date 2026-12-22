@@ -28,6 +28,7 @@ from app.study_os.plan_preferences import get_plan_preferences, upsert_plan_pref
 from app.study_os.mastery_writer import get_mastery_write_flag
 from app.study_os.planner import apply_plan, compute_draft_plan, generate_plan
 from app.study_os import calibration
+from app.study_os import exam_availability as exam_availability_service
 from app.study_os import mocks as mocks_service
 from app.study_os.mock_trend_mode import effective_mode, parse_trend_mode
 from app.study_os import plan_by_subject as plan_by_subject_service
@@ -293,6 +294,26 @@ async def list_study_exams(
         if planner_ready is None or row["planner_ready"] == planner_ready:
             out.append(row)
     return {"items": out, "coverage_read_failed": not coverage_ok}
+
+
+@router.get("/exams/{slug}/availability")
+async def exam_availability(
+    slug: str,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """GATE-1 — what a learner can use today for one exam (read-only).
+
+    ``{exam, planner_ready, has_pyqs, has_mocks, related_ready}``. Fails soft:
+    a read that fails reports ``false`` / ``[]`` for that fact, never an error,
+    so the "syllabus isn't ready" screen always renders.
+    """
+    del user
+    return exam_availability_service.build_availability(
+        get_supabase_admin(),
+        slug,
+        locked_counts=_locked_coverage_counts,
+        is_planner_ready=_is_planner_ready,
+    )
 
 
 @router.get("/target-exam")
@@ -1249,6 +1270,16 @@ async def reports_mock_trend(
             "mode": mode,
         })
     return {"items": items, "mode": mode}
+
+@router.get("/on-track")
+async def on_track(user: dict = Depends(get_current_user)) -> dict[str, Any]:
+    """CUT-1: one deterministic "are you on track?" verdict — the last full
+    mocks (TREND-1 full mode) against the last published cutoff, with days
+    left to the target exam. Read-only; never AI."""
+    from app.study_os.cutoff_compare import verdict
+
+    return verdict(get_supabase_admin(), user.get("id"))
+
 
 @router.get("/reports/mistakes")
 async def reports_mistakes(days: int = 90, user: dict = Depends(get_current_user)) -> dict[str, Any]:

@@ -1,4 +1,5 @@
 import React from "react";
+import usePublicPageHead from "../../shared/seo/publicPageHead";
 import { Link, useParams } from "react-router-dom";
 import UnifiedOnboardingShell from "../onboarding-chat/UnifiedOnboardingShell";
 
@@ -13,6 +14,7 @@ import UnifiedOnboardingShell from "../onboarding-chat/UnifiedOnboardingShell";
 // Unverified or generated questions are never exposed.
 export default function FunnelLandingRouter() {
   const { intent, recruitmentSlug, postSlug } = useParams();
+  usePublicPageHead(postSlug ? "/go/:intent/:recruitmentSlug/:postSlug" : "/go/:intent/:recruitmentSlug");
 
   return (
     <div className="min-h-screen bg-clay-50">

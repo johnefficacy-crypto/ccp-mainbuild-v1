@@ -245,6 +245,8 @@ describe("Pricing buy buttons", () => {
     const failed = screen.getByTestId("pricing-payment-failed");
     expect(failed.getAttribute("role")).toBe("alert");
     expect(failed.textContent).toContain("Payment didn't go through — nothing was charged.");
+    // SUPPORT-1: the failure message links to the Pro answers on the Help page.
+    expect(screen.getByTestId("pricing-payment-help")).toHaveAttribute("href", "/app/help#pro");
     fireEvent.click(screen.getByTestId("pricing-retry"));
     await waitFor(() => expect(instances).toHaveLength(2));
     expect(api.post).toHaveBeenLastCalledWith("/api/payments/order", { plan_id: "pro_annual" });

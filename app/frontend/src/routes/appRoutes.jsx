@@ -13,6 +13,7 @@ const ResourcesScreen = lazy(() => import("../features/community/ResourcesScreen
 const Today = lazy(() => import("../pages/Today"));
 const DashShell = lazy(() => import("../pages/DashShell"));
 const Profile = lazy(() => import("../pages/Profile"));
+const HelpPage = lazy(() => import("../features/help/HelpPage"));
 const ExamDetail = lazy(() => import("../pages/ExamDetail"));
 const ExamDetailRedirect = lazy(() => import("../pages/ExamDetailRedirect"));
 const RecruitmentLinkRedirect = lazy(() => import("../pages/RecruitmentLinkRedirect"));
@@ -69,6 +70,7 @@ export const appRouteElements = (
       <Route path="/app/dashboard" element={<Navigate to="/app/today" replace />} />
       <Route path="/app/today" element={<Today />} />
       <Route path="/app/profile" element={<Profile />} />
+      <Route path="/app/help" element={<HelpPage />} />
       <Route path="/app/onboarding" element={<Navigate to="/app/onboarding/chat?mode=discovery" replace />} />
       <Route path="/app/saved" element={<Saved />} />
 
@@ -170,7 +172,9 @@ export const appRouteElements = (
       <Route path="/app/flashcards" element={<Flashcards />} />
       <Route path="/app/flashcards/:deckId" element={<FlashcardsDeck />} />
       <Route path="/app/study/mistakes" element={<Mistakes />} />
-      <Route path="/app/study/resources" element={<ResourcesScreen />} />
+      {/* CLEAN-1: one Resources destination, /app/resources (Community).
+          The former Learning entry redirects so old links keep working. */}
+      <Route path="/app/study/resources" element={<Navigate to="/app/resources" replace />} />
       <Route path="/app/study/revision" element={<Revision />} />
       <Route path="/app/reports" element={<Reports />} />
       <Route path="/app/community" element={<CommunityScreen />} />

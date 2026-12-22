@@ -3,10 +3,12 @@ import { Link } from "react-router-dom";
 import LegalLayout, { Bullets, ContactEmail, Section } from "../../features/legal/LegalLayout";
 import {
   DATA_WE_COLLECT,
-  ERASURE_RETENTION_DAYS,
   LEGAL_PATHS,
   PROCESSORS,
   RESPONSE_DAYS,
+  RETENTION_ITEMS,
+  RIGHTS_SELF_SERVICE,
+  YOUR_DATA_PATH,
   TRADING_NAME,
   legalIdentity,
 } from "../../features/legal/legalContent";
@@ -70,14 +72,7 @@ export default function PrivacyPolicy() {
       </Section>
 
       <Section id="retention" title="5. How long we keep it">
-        <Bullets
-          items={[
-            "Account and study data: while your account is active, and for up to " +
-              `${ERASURE_RETENTION_DAYS} days after you ask us to delete it (so we can finish backups and resolve open issues).`,
-            "Payment records: as long as Indian tax and accounting law requires, even after your account is deleted.",
-            "Server logs: kept briefly for security and debugging, then deleted.",
-          ]}
-        />
+        <Bullets items={RETENTION_ITEMS} />
       </Section>
 
       <Section id="rights" title="6. Your rights">
@@ -91,11 +86,18 @@ export default function PrivacyPolicy() {
             "resolve a complaint (grievance).",
           ]}
         />
+        <p>{RIGHTS_SELF_SERVICE.intro}</p>
+        <Bullets items={RIGHTS_SELF_SERVICE.items} />
         <p>
-          Until in-app tools exist, email <ContactEmail identity={id} /> from the email on your account, or include the
-          phone number you sign in with. We respond within {RESPONSE_DAYS} days. If you are not satisfied with our
-          answer, you can complain to the Data Protection Board of India. Our Grievance Officer is listed on the{" "}
-          <Link to={LEGAL_PATHS.contact} className="link-under">Contact page</Link>.
+          <Link to={YOUR_DATA_PATH} className="link-under" data-testid="privacy-your-data-link">
+            {RIGHTS_SELF_SERVICE.linkLabel}
+          </Link>
+        </p>
+        <p>
+          {RIGHTS_SELF_SERVICE.otherRequests} <ContactEmail identity={id} /> from the email on your account, or
+          include the phone number you sign in with. We respond within {RESPONSE_DAYS} days. If you are not satisfied
+          with our answer, you can complain to the Data Protection Board of India. Our Grievance Officer is listed on
+          the <Link to={LEGAL_PATHS.contact} className="link-under">Contact page</Link>.
         </p>
       </Section>
 

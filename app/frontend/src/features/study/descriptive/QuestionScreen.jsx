@@ -137,6 +137,17 @@ export default function QuestionScreen({ question, onNext, hasNext }) {
             {question.parent_text}
           </p>
         )}
+        {question.instruction && (
+          // An essay option split out of its container keeps the container's
+          // instruction ("Write an essay of about 600-620 words on this
+          // topic."); without it the prompt is a bare topic title.
+          <p
+            className="mb-2 text-sm font-medium text-foreground"
+            data-testid="descriptive-instruction"
+          >
+            {question.instruction}
+          </p>
+        )}
         <p className="text-base leading-relaxed">{question.text}</p>
         {/* Subject · Paper · Section · Topic, then where it came from. Each
             level is omitted when unknown rather than blanked. */}
@@ -337,6 +348,7 @@ QuestionScreen.propTypes = {
     id: PropTypes.string.isRequired,
     text: PropTypes.string,
     parent_text: PropTypes.string,
+    instruction: PropTypes.string,
     optional_subject: PropTypes.string,
     subject: PropTypes.string,
     year: PropTypes.number,

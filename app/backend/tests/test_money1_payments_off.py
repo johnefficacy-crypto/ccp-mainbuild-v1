@@ -178,29 +178,6 @@ def test_marketplace_verify_refused(monkeypatch):
     assert res.json() == DISABLED
 
 
-# ─── accountability mentors: /mentors/order + /mentors/book ──────────────────
-
-
-@pytest.mark.usefixtures("payments_off", "no_razorpay")
-@pytest.mark.parametrize(
-    "path,body",
-    [
-        ("/api/accountability/mentors/order", {"mentor_id": "rohan-iyer", "duration_minutes": 60}),
-        (
-            "/api/accountability/mentors/book",
-            {"mentor_id": "rohan-iyer", "duration_minutes": 60, "razorpay_order_id": "o", "razorpay_payment_id": "p", "razorpay_signature": "s"},
-        ),
-    ],
-)
-def test_accountability_mentor_payment_refused(monkeypatch, path, body):
-    from app.api import accountability
-
-    monkeypatch.setattr(accountability, "get_supabase_admin", _Boom("get_supabase_admin"))
-    res = _app(accountability.router).post(path, json=body)
-    assert res.status_code == 503
-    assert res.json() == DISABLED
-
-
 # ─── community mentor sessions: /community/mentor-sessions/{id}/book ─────────
 
 

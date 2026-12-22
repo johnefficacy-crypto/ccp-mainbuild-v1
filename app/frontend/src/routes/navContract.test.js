@@ -20,7 +20,6 @@ const DASH_NAV_PATHS = [
   "/app/exam-intelligence",
   "/app/study",
   "/app/study/subjects",
-  "/app/study/resources",
   "/app/notes",
   "/app/flashcards",
   "/app/study/revision",

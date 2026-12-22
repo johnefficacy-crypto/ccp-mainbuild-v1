@@ -1750,7 +1750,20 @@ def get_result(supabase: Any, user_id: str, attempt_id: str) -> dict:
     attempt = _fetch_attempt(supabase, user_id, attempt_id)
     if attempt["status"] != "submitted":
         raise ValueError("attempt not yet submitted")
-    return _build_result(supabase, attempt)
+    out = _build_result(supabase, attempt)
+    # CUT-1: score vs. the last published cutoff — an additive, optional field,
+    # present only for a full mock whose exam phase has a published cutoff.
+    # Read-only and fail-closed: any miss leaves the result exactly as before.
+    try:
+        from app.study_os.cutoff_compare import compare_for_attempt
+
+        compare = compare_for_attempt(supabase, user_id, attempt, out.get("score_raw"))
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("cutoff_compare failed attempt=%s: %s", attempt_id, exc)
+        compare = None
+    if compare is not None:
+        out["cutoff_compare"] = compare
+    return out
 
 
 # ── internal helpers ───────────────────────────────────────────────────────────

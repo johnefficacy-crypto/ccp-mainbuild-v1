@@ -9,6 +9,7 @@ import App from "./App";
 import { AuthProvider } from "./lib/authContext";
 import { queryClient } from "./shared/api/queryClient";
 import { ToastProvider } from "./shared/ui/core";
+import { initSentry } from "./lib/observability";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
@@ -24,3 +25,10 @@ root.render(
     </QueryClientProvider>
   </React.StrictMode>
 );
+
+// OBS-1: error monitoring loads after first paint, in its own chunk, and only
+// when REACT_APP_SENTRY_DSN is set. Unset = nothing is downloaded or sent.
+const scheduleIdle = window.requestIdleCallback || ((cb) => window.setTimeout(cb, 1));
+scheduleIdle(() => {
+  initSentry();
+});

@@ -3,7 +3,10 @@ import { act, fireEvent, render, screen, waitFor } from "@testing-library/react"
 import ToastProvider from "../../shared/ui/ToastProvider";
 
 const mockNavigate = jest.fn();
-jest.mock("react-router-dom", () => ({ useNavigate: () => mockNavigate }));
+jest.mock("react-router-dom", () => ({
+  useNavigate: () => mockNavigate,
+  useSearchParams: () => [new URLSearchParams()],
+}));
 // The whole api module is stubbed (requireActual would construct the real
 // Supabase client). Two separate claims, two separate tests:
 //   * that getApiErrorMessage maps {detail, code} to the human text lives in

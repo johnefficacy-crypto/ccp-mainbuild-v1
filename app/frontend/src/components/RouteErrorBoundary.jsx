@@ -1,6 +1,7 @@
 import React from "react";
 import { AlertTriangle } from "lucide-react";
 import { Link, Outlet, useLocation } from "react-router-dom";
+import { captureException } from "../lib/observability";
 
 class ErrorBoundaryInner extends React.Component {
   constructor(props) {
@@ -10,6 +11,8 @@ class ErrorBoundaryInner extends React.Component {
   static getDerivedStateFromError() { return { hasError: true }; }
   componentDidCatch(error, info) {
     if (process.env.NODE_ENV !== "production") console.error("Route render failed", error, info);
+    // OBS-1: report the crash (a no-op unless Sentry is configured).
+    captureException(error, { contexts: { react: { componentStack: info?.componentStack } } });
   }
   render() {
     if (this.state.hasError) {

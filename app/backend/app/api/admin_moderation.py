@@ -29,6 +29,8 @@ admin_router = APIRouter(prefix="/admin/moderation", tags=["admin-moderation"])
 ENTITY_TYPES = {
     "forum_thread", "forum_post", "community_resource",
     "mentor_profile", "marketplace_listing", "ai_response", "user_profile",
+    # COMM-1: learner-created channels and study groups (migration 354).
+    "community_channel", "study_group",
 }
 SEVERITIES = {"p0", "p1", "p2", "p3"}
 TERMINAL_STATUSES = {"resolved", "dismissed"}

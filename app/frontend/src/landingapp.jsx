@@ -20,6 +20,7 @@ import {
   SceneCommunity, SceneGroup, ScenePartner, SceneMentor, SceneResources, SceneShop,
   TrustFilterScene, ShieldCheck, ShieldQuestion,
 } from "./landingart";
+import usePublicPageHead from "./shared/seo/publicPageHead";
 import "./landing.css";
 
 // For `/app/*` deep links, send guests through signup with a `next` param so
@@ -711,6 +712,7 @@ function Footer() {
 
 // ---- Page ----
 export default function Landing() {
+  usePublicPageHead("/");
   return (
     <div className="cc-landing">
       <Nav />
