@@ -272,6 +272,8 @@ REQUIRED_COLUMNS = {
         "explanation",
         "email_sent",
         "email_sent_at",
+        "email_hold_until",
+        "email_status",
         "delivery_error",
         "source",
         "source_stage",

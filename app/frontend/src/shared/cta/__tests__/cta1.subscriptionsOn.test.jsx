@@ -40,7 +40,7 @@ const PLANS = [
   { id: "pro_monthly", plan_code: "pro_monthly", name: "Pro", price_inr: 29900, interval: "monthly" },
 ];
 const USAGE = {
-  practice_q: { used: 4, limit: 20, remaining: 16 },
+  practice_q: { used: 4, limit: 25, remaining: 21 },
   mock_full: { used: 1, limit: 2, remaining: 1 },
   mock_short: { used: 0, limit: 4, remaining: 4 },
   ai_msg: { used: 3, limit: 5, remaining: 2 },

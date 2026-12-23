@@ -142,6 +142,18 @@ export function filterBoardByTopic(board, topicId) {
   };
 }
 
+/** JOURNEY-1: the same narrowing by subject (the "My preparation" link). */
+export function filterBoardBySubject(board, subjectId) {
+  if (!board || !subjectId) return board;
+  return {
+    ...board,
+    days: (board.days || []).map((d) => ({
+      ...d,
+      tasks: (d.tasks || []).filter((t) => t.subject_id === subjectId),
+    })),
+  };
+}
+
 /**
  * Translate a gap index in a filtered day into the same gap in the full day.
  *

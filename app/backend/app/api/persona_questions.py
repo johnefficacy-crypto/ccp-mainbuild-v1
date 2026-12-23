@@ -17,6 +17,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.persona_questions.answers import (
@@ -73,7 +74,7 @@ async def get_next_question(user: dict = Depends(get_current_user)) -> dict[str,
         }
 
 
-@router.post("/answer")
+@router.post("/answer", dependencies=[Depends(limit_user("learner.write"))])
 async def post_answer(
     body: AnswerBody,
     user: dict = Depends(get_current_user),
@@ -126,7 +127,7 @@ async def post_answer(
     }
 
 
-@router.post("/skip")
+@router.post("/skip", dependencies=[Depends(limit_user("learner.write"))])
 async def post_skip(
     body: SkipBody,
     user: dict = Depends(get_current_user),

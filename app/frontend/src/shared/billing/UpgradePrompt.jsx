@@ -5,6 +5,7 @@ import { formatResetsAt, onPlanLimit, planLimitCopy } from "../../lib/planLimit"
 import useTrial, { TRIAL_CTA, TRIAL_NOTE } from "./useTrial";
 import useProPlans from "./useProPlans";
 import { lowestMonthlyPrice } from "./yearlySavings";
+import { eventSlug, track } from "../../lib/track";
 
 // PLAN-GATE-1: what a learner sees when the free plan runs out — what ran
 // out, when it comes back, and the way to Pro. `inline` renders a card in the
@@ -124,7 +125,11 @@ UpgradePrompt.propTypes = {
 export function UpgradePromptHost() {
   const [detail, setDetail] = useState(null);
   const { pathname } = useLocation();
-  useEffect(() => onPlanLimit((d) => { if (!d?.passive) setDetail(d); }), []);
+  useEffect(() => onPlanLimit((d) => {
+    if (d?.passive) return;
+    track("upgrade_prompt_shown", { reason: eventSlug(d?.feature) });
+    setDetail(d);
+  }), []);
   useEffect(() => { setDetail(null); }, [pathname]);
   if (!detail) return null;
   return <UpgradePrompt detail={detail} onClose={() => setDetail(null)} />;

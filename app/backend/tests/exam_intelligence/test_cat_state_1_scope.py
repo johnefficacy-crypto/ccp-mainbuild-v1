@@ -213,6 +213,16 @@ def test_lint_pack_forwards_the_scopes():
     assert "invalid_metric" not in [e["code"] for e in good["errors"]]
 
 
+def test_lint_pack_wrong_state_message_names_the_exam_slug():
+    pack = copy.deepcopy(_PACK)
+    idx = next(i for i, m in enumerate(pack["metrics"]) if m["kind"] == "phase_cutoff")
+    pack["metrics"][idx] = json.loads(_cutoff_metric("ka_2a").model_dump_json(exclude_none=True))
+    report = lint_pack(pack, category_codes=_CODES, category_states=_SCOPES, exam_org_state="Bihar")
+    [err] = [e for e in report["errors"] if e["code"] == "invalid_metric"]
+    assert pack["exam_slug"] and f"exam {pack['exam_slug']} " in err["message"]
+    assert "pack-exam" not in err["message"]
+
+
 # ── aspirant summary: category_labels ───────────────────────────────────────
 
 

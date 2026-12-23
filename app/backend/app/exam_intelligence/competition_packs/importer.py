@@ -37,14 +37,15 @@ from uuid import uuid4
 
 from pydantic import ValidationError
 
+from app.exam_eligibility.packs.text import WHITESPACE_NORMALISED, quote_match
 from app.exam_intelligence.competition_packs.linter import (
     REPO_ROOT,
     SourceFiles,
     lint_pack,
-    quote_issues,
     read_sources,
     status_metadata,
 )
+from app.exam_intelligence.competition_packs.evidence import _metric_key, check_evidence
 from app.exam_intelligence.competition_packs.models import Pack
 
 logger = logging.getLogger("career_copilot.exam_intelligence.competition_packs.importer")
@@ -308,10 +309,6 @@ def stage(
 
 # ── plan (dry run) ──────────────────────────────────────────────────────────
 
-def _metric_key(metric) -> str:
-    return ":".join([metric.kind, metric.phase_slug or "-", metric.stream_key or "-"])
-
-
 def _json_number(value: float) -> int | float:
     return int(value) if float(value).is_integer() else value
 
@@ -416,22 +413,12 @@ def _latest_extract_job(sb, document_id: str) -> dict[str, Any] | None:
     return rows[0] if rows else None
 
 
-def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
-    """Evidence entries whose quote (with its number) is not on their cited
-    page(s) of the server's pages, or whose pages were not extracted."""
-    failures: list[dict[str, Any]] = []
-    for i, metric in enumerate(pack.metrics):
-        for j, ev in enumerate(metric.evidence):
-            where = {"metric": _metric_key(metric), "path": f"metrics.{i}.evidence.{j}",
-                     "claim_field": ev.claim_field, "category_code": ev.category_code,
-                     "page_start": ev.page_start, "page_end": ev.page_end}
-            missing = [n for n in range(ev.page_start, ev.page_end + 1) if n not in pages]
-            if missing:
-                failures.append({**where, "reason": "page_not_extracted", "pages": missing})
-                continue
-            for issue in quote_issues(ev, pages, None):
-                failures.append({**where, "reason": issue["code"], "message": issue["message"]})
-    return failures
+def whitespace_matches(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
+    """Entries whose quote is on its page(s) only once whitespace is ignored."""
+    return [{"metric": _metric_key(metric), "path": f"metrics.{i}.evidence.{j}", "page_start": ev.page_start,
+             "page_end": ev.page_end, "match": WHITESPACE_NORMALISED}
+            for i, metric in enumerate(pack.metrics) for j, ev in enumerate(metric.evidence)
+            if quote_match(ev.quote, pages, ev.page_start, ev.page_end) == WHITESPACE_NORMALISED]
 
 
 def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
@@ -458,11 +445,14 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
         return _save_import(sb, imp, {"report": report})
 
     pack = _pack_of(imp)
-    failures = check_evidence(pack, _server_pages(sb, document_id))
+    pages = _server_pages(sb, document_id)
+    failures = check_evidence(pack, pages)
     report["extraction"] = {"document_status": "processed", "checked_at": _now()}
     report["evidence"] = {"ok": not failures, "checked_at": _now(), "source": "server_extraction",
                           "entries_checked": sum(len(m.evidence) for m in pack.metrics),
                           "failures": failures}
+    if matches := whitespace_matches(pack, pages):
+        report["evidence"]["matches"] = matches
     return _save_import(sb, imp, {"status": "failed" if failures else "ready", "report": report})
 
 

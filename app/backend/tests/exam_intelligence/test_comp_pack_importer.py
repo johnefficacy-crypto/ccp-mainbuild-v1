@@ -298,6 +298,17 @@ def test_a_missing_quote_fails_with_the_entry(ctx):
     assert failure["category_code"] == "obc"
 
 
+def test_a_quote_found_only_without_whitespace_is_ready_and_recorded(ctx):
+    import_id = _stage(ctx).json()["import_id"]
+    pages = split_pages(SERVER_TEXT_BYTES.decode("utf-8"))
+    assert "OBC           91.00" in pages[1]
+    _extract(ctx, import_id, [pages[0], pages[1].replace("OBC           91.00", "O BC 91.00")])
+    body = ctx.client.get(f"{_BASE}/{import_id}").json()
+    assert body["status"] == "ready"
+    (match,) = body["report"]["evidence"]["matches"]
+    assert match["path"] == "metrics.2.evidence.1" and match["match"] == "whitespace_normalised"
+
+
 def test_a_page_the_server_did_not_extract_fails(ctx):
     import_id = _stage(ctx).json()["import_id"]
     _extract(ctx, import_id, split_pages(SERVER_TEXT_BYTES.decode("utf-8"))[:1])
@@ -531,14 +542,7 @@ def test_PIN_no_safe_wrapper_on_the_new_write_paths():
 
 
 def test_PIN_only_the_admin_route_imports_the_importer():
-    # The admin route is the only writer path. EI-DATA-3's offline checker
-    # (``python -m ...offline_check``, no database) may import the importer,
-    # but only the pure ``check_evidence(pack, pages)`` — never refresh,
-    # commit or anything that takes a client.
-    readonly_importers = {
-        "exam_intelligence/competition_packs/offline_check.py": {"check_evidence"},
-    }
-    importers: dict[str, set[str]] = {}
+    importers = set()
     for path in _APP_ROOT.rglob("*.py"):
         src = path.read_text(encoding="utf-8")
         if "competition_packs" not in src:
@@ -548,12 +552,20 @@ def test_PIN_only_the_admin_route_imports_the_importer():
                     node.module == "app.exam_intelligence.competition_packs.importer"
                     or (node.module == "app.exam_intelligence.competition_packs"
                         and any(a.name == "importer" for a in node.names))):
-                names = ({a.name for a in node.names}
-                         if node.module.endswith(".importer") else {"importer"})
-                importers.setdefault(path.relative_to(_APP_ROOT).as_posix(), set()).update(names)
-    assert set(importers) == {"api/admin_exam_intel_competition_packs.py", *readonly_importers}, importers
-    for rel, allowed in readonly_importers.items():
-        assert importers[rel] <= allowed, (rel, importers[rel])
+                importers.add(path.relative_to(_APP_ROOT).as_posix())
+    assert importers == {"api/admin_exam_intel_competition_packs.py"}, importers
+
+
+def test_PIN_offline_check_uses_the_shared_evidence_check():
+    from app.exam_intelligence.competition_packs import evidence, importer
+
+    assert importer.check_evidence is evidence.check_evidence
+    path = _APP_ROOT / "exam_intelligence" / "competition_packs" / "offline_check.py"
+    imports = {(node.module, a.name) for node in ast.walk(ast.parse(path.read_text(encoding="utf-8")))
+               if isinstance(node, ast.ImportFrom) for a in node.names}
+    assert ("app.exam_intelligence.competition_packs.evidence", "check_evidence") in imports, imports
+    assert not {i for i in imports if i[0] == "app.exam_intelligence.competition_packs.importer"
+                or i == ("app.exam_intelligence.competition_packs", "importer")}, imports
 
 
 def test_PIN_commit_refuses_anything_but_ready_before_planning():

@@ -200,17 +200,20 @@ def test_the_api_passes_the_choice_through():
     assert _section_ids(sb, r.json()["attempt_id"]) == ["s-gir", "s-ga", CIVIL]
 
 
-def test_topic_mock_is_one_section_and_stores_no_choice():
-    sb = _je()
-    res = _start(sb, mode="topic", section_id=MECH, question_count=10)
+def test_fixed_test_is_one_section_and_stores_no_choice():
+    # MOCK-SIZE-1's topic / subject tests on an elective phase: no branch is asked for.
+    sb = _je(topics=True)
+    sb.db["topics"].append({"id": "subj-mech-t0", "subject_id": "subj-mech", "name": "Thermodynamics",
+                            "parent_topic_id": None, "level": "topic", "is_active": True})
+    res = _start(sb, mode="topic", section_id=MECH, test_kind="topic_10", topic_id="subj-mech-t0")
     assert res["outcome"] == "ready" and res["question_count"] == 10
     assert res["time_limit_mins"] == 6            # 120 min / 200 Q of the paper with this branch
     snap = _attempt(sb, res["attempt_id"])["template_snapshot"]
     assert [s["section_id"] for s in snap["sections"]] == [MECH] and "elective" not in snap
     assert svc.last_elective_choice(sb, USER, EXAM) is None
 
-    other = _start(sb, mode="topic", section_id="s-gir", question_count=10)
-    assert other["outcome"] == "ready" and other["time_limit_mins"] == 6
+    other = _start(sb, mode="topic", section_id="s-gir", test_kind="subject_25")
+    assert other["outcome"] == "ready" and (other["question_count"], other["time_limit_mins"]) == (25, 15)
 
 
 # ── E6: readiness and the picker ────────────────────────────────────────────
@@ -229,9 +232,9 @@ def test_options_offer_only_ready_branches_and_the_group_is_ready_with_one():
     assert (phase["modes"]["short"]["question_count"], phase["modes"]["short"]["time_limit_mins"]) == (50, 30)
     for s in block["sections"]:
         assert s["modes"]["full"]["ready"] and s["modes"]["full"]["question_count"] == 200
-    # Topic practice still lists every objective section, each timed in its own paper.
+    # The fixed tests still list every objective section, each timed in its own paper.
     assert [t["section_id"] for t in phase["topic_sections"]] == ["s-gir", "s-ga", CIVIL, ELEC, MECH]
-    assert {t["time_limit_mins_by_count"]["10"] for t in phase["topic_sections"]} == {6}
+    assert {t["subject_test"]["time_limit_mins"] for t in phase["topic_sections"]} == {15}
 
 
 def test_options_default_to_the_last_chosen_branch_when_it_is_still_ready():
@@ -369,6 +372,19 @@ def test_short_mock_includes_the_qualifying_section():
     assert res["outcome"] == "ready"
     snap = _attempt(sb, res["attempt_id"])["template_snapshot"]
     assert [s["section_id"] for s in snap["sections"]] == ["s-reason", "s-quant", "s-ck"]
+
+
+def test_a_subject_test_on_a_qualifying_section_is_scored_as_itself():
+    """MOCK-SIZE-1 × E3: the one section of a fixed test is the score, not set apart."""
+    sb = _sb(QUALIFYING)
+    res = _start(sb, mode="topic", section_id="s-ck", test_kind="subject_25")
+    assert res["outcome"] == "ready" and res["question_count"] == 25
+    rows = [r["question_snapshot"] for r in sb.db["mock_attempt_responses"]]
+    assert len(rows) == 25 and not any("qualifying" in q for q in rows)
+    _answer(sb, res["attempt_id"], rows[0], right=True, seq=1)
+    out = engine.submit_attempt(sb, USER, res["attempt_id"])
+    assert (out["total_correct"], out["total_unattempted"], float(out["score_raw"])) == (1, 24, 2.0)
+    assert "qualifying_sections" not in out and out["test_kind"] == "subject_25"
 
 
 # ── packs without selection kinds: identical blueprints ─────────────────────

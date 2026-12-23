@@ -22,6 +22,8 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.ai import copilot_adapter
 from app.db.supabase_client import get_supabase_admin
@@ -204,7 +206,7 @@ def list_conversations(user: dict = Depends(get_current_user), limit: int = Quer
     return {"conversations": [_shape_conv(r) for r in rows]}
 
 
-@router.post("/conversations")
+@router.post("/conversations", dependencies=[Depends(limit_user("learner.write"))])
 def create_conversation(body: ConvUpsert, user: dict = Depends(get_current_user)) -> dict:
     if body.intent not in INTENTS:
         raise HTTPException(status_code=400, detail=f"intent must be one of {sorted(INTENTS)}")
@@ -227,7 +229,7 @@ class ChatBody(BaseModel):
     prompt_id: str | None = None
 
 
-@router.post("/chat")
+@router.post("/chat", dependencies=[Depends(limit_user("ai.chat"))])
 def chat(body: ChatBody, user: dict = Depends(get_current_user)) -> dict:
     # PLAN-GATE-1: each message sent counts against the daily AI quota (free 5,
     # Pro 50). A request that fails below is not counted.
@@ -253,7 +255,7 @@ def _cap_reached(sb) -> bool:
             .select("id", count="exact")
             .eq("role", "assistant")
             .neq("model", copilot_adapter.SCRIPTED_MODEL)
-            .gte("created_at", day_start.isoformat())
+            .gte("created_at", day_start.astimezone(timezone.utc).isoformat())
             .limit(1)
             .execute()
         )
@@ -476,6 +478,7 @@ def _chat(body: ChatBody, user: dict) -> dict:
         .data
     )
     _bump_counts(sb, conv_id, increment=2)
+    record_event(sb, user["id"], "ai_message_sent", {"mode": "model" if fallback is None else "limited"})
 
     return {
         "conversation_id": conv_id,
@@ -508,7 +511,7 @@ class FlagBody(BaseModel):
     reason: str = Field(min_length=4, max_length=500)
 
 
-@router.post("/messages/{message_id}/flag")
+@router.post("/messages/{message_id}/flag", dependencies=[Depends(limit_user("learner.write"))])
 def flag_message(message_id: str, body: FlagBody, user: dict = Depends(get_current_user)) -> dict:
     """Self-report a bad AI response so trust ops can review.
 

@@ -1,0 +1,12 @@
+{
+  "exam_slug": "maharashtra-maharashtra-non-gazetted-group-b-services",
+  "cycle_year": 2026,
+  "official_url": "https://mpsc.gov.in/web/api/v1/downloadFile/english/13068",
+  "pdf_filename": "mpsc-group-b-2026-ocr.pdf",
+  "pdf_sha256": "b184bb384245d7f38935fa01e2f93f3b05584bae4a87cadfd53c1d332a1ea59a",
+  "page_count": 8,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-24",
+  "server_text_path": "workbench/eligibility/sources/maharashtra-maharashtra-non-gazetted-group-b-services/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}

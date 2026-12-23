@@ -459,7 +459,7 @@ def test_ist_period_keys_and_reset_times():
 
 @pytest.mark.usefixtures("subscriptions_on")
 def test_ten_parallel_consumes_at_limit_minus_one_allow_exactly_one(sb):
-    for _ in range(19):
+    for _ in range(24):
         plan_limits.consume_or_402(USER, "practice_q")
 
     def attempt(_):
@@ -472,7 +472,7 @@ def test_ten_parallel_consumes_at_limit_minus_one_allow_exactly_one(sb):
     with ThreadPoolExecutor(max_workers=10) as pool:
         results = list(pool.map(attempt, range(10)))
     assert results.count(True) == 1
-    assert _used(sb, "practice_q") == 20
+    assert _used(sb, "practice_q") == 25
 
 
 @pytest.mark.usefixtures("subscriptions_on")
@@ -495,7 +495,7 @@ def test_counter_outage_fails_open(sb, monkeypatch):
     assert plan_limits.consume_or_402(USER, "ai_msg") == 0
 
 
-# ─── practice: 20 questions per IST day ───────────────────────────────────────
+# ─── practice: 25 questions per IST day ───────────────────────────────────────
 
 
 @pytest.fixture
@@ -526,19 +526,19 @@ def practice(sb, monkeypatch):
 
 
 @pytest.mark.usefixtures("subscriptions_on")
-def test_21st_practice_question_is_402_and_next_ist_day_resets(sb, practice, monkeypatch):
+def test_26th_practice_question_is_402_and_next_ist_day_resets(sb, practice, monkeypatch):
     day = datetime(2026, 12, 19, 18, 0, tzinfo=UTC)  # 23:30 IST
     monkeypatch.setattr(plan_limits, "_now", lambda: day)
-    for i in range(20):
+    for i in range(25):
         assert practice.check(f"q{i}").status_code == 200
-    detail = _assert_limit(practice.check("q20"), "practice_q", limit=20)
-    assert detail["used"] == 20 and detail["resets_at"] == "2026-12-20T00:00:00+05:30"
+    detail = _assert_limit(practice.check("q25"), "practice_q", limit=25)
+    assert detail["used"] == 25 and detail["resets_at"] == "2026-12-20T00:00:00+05:30"
     # A question already checked is not counted again and is not refused.
     assert practice.check("q0").status_code == 200
-    assert _used(sb, "practice_q") == 20
+    assert _used(sb, "practice_q") == 25
     # 40 minutes later it is the next IST day although still 19 Dec in UTC.
     monkeypatch.setattr(plan_limits, "_now", lambda: day + timedelta(minutes=40))
-    assert practice.check("q20").status_code == 200
+    assert practice.check("q25").status_code == 200
 
 
 @pytest.mark.usefixtures("subscriptions_on")
@@ -568,9 +568,9 @@ def test_submit_counts_unchecked_practice_answers_and_is_never_refused(sb, pract
 
     monkeypatch.setattr(mock_engine, "_submit", fake_submit)
     assert practice.post("/api/study/mocks/attempts/att-p/submit", json={}).status_code == 200
-    assert _used(sb, "practice_q") == 20  # 5 checked + 25 unchecked, capped at the limit
+    assert _used(sb, "practice_q") == 25  # 5 checked + 25 unchecked, capped at the limit
     assert practice.post("/api/study/mocks/attempts/att-p/submit", json={}).status_code == 200
-    assert _used(sb, "practice_q") == 20  # a repeat submit counts nothing
+    assert _used(sb, "practice_q") == 25  # a repeat submit counts nothing
 
 
 @pytest.mark.usefixtures("subscriptions_on")
@@ -594,11 +594,12 @@ def test_submitting_a_mock_does_not_touch_the_practice_quota(sb, practice, monke
 def mocks(sb, monkeypatch):
     from app.api import generated_mock, mock_engine
 
-    def fake_start(_sb, *, mode, question_count=None, **kw):
-        if mode == "topic" and not kw.get("topic_ids"):
-            raise ValueError("topic_ids required")
+    def fake_start(_sb, *, mode, test_kind=None, **kw):
+        if mode == "topic" and test_kind == "topic_10" and not kw.get("topic_id"):
+            raise ValueError("topic_id required")
         return {"outcome": "ready", "blueprint_id": "bp", "attempt_id": "att", "mode": mode,
-                "question_count": question_count or 100, "time_limit_mins": 60, "expires_at": None,
+                "question_count": {"topic_10": 10, "subject_25": 25}.get(test_kind, 100),
+                "time_limit_mins": 60, "expires_at": None,
                 "selector_snapshot": {}}
 
     monkeypatch.setattr(generated_mock, "persist_and_start", fake_start)
@@ -659,18 +660,29 @@ def test_adaptive_is_402_for_free_and_works_for_pro(sb, mocks):
 
 
 @pytest.mark.usefixtures("subscriptions_on")
+def test_free_user_can_take_one_subject_test_a_day(sb, mocks):
+    # MOCK-SIZE-1-FIX1 X1: the free daily cap (25) fits exactly one subject test.
+    assert plan_limits.LIMITS["free"]["practice_q"] == 25
+    assert mocks.start("topic", section_id="s", test_kind="subject_25").status_code == 200
+    assert _used(sb, "practice_q") == 25
+    _assert_limit(mocks.start("topic", section_id="s", test_kind="topic_10", topic_id="t"), "practice_q", limit=25)
+    assert _used(sb, "practice_q") == 25
+
+
+@pytest.mark.usefixtures("subscriptions_on")
 def test_topic_mock_larger_than_remaining_practice_is_402_and_consumes_nothing(sb, mocks):
-    topic = {"section_id": "s", "topic_ids": ["t"]}
-    assert mocks.start("topic", question_count=10, **topic).status_code == 200
+    topic = {"section_id": "s", "test_kind": "topic_10", "topic_id": "t"}
+    assert mocks.start("topic", **topic).status_code == 200
     assert _used(sb, "practice_q") == 10
-    _assert_limit(mocks.start("topic", question_count=20, **topic), "practice_q", limit=20)
+    # MOCK-SIZE-1-FIX1: 10 used, so the 25-question subject test needs 25 of the 15 left.
+    _assert_limit(mocks.start("topic", section_id="s", test_kind="subject_25"), "practice_q", limit=25)
     assert _used(sb, "practice_q") == 10
-    assert mocks.start("topic", question_count=10, **topic).status_code == 200
+    assert mocks.start("topic", **topic).status_code == 200
     assert _used(sb, "practice_q") == 20
-    # A topic mock that fails validation is not counted.
+    # A topic test that fails validation is not counted.
     sb.db["plan_usage"].clear()
-    assert mocks.start("topic", question_count=10).status_code == 422
-    assert mocks.start("topic", question_count=7, **topic).status_code in (200, 422)
+    assert mocks.start("topic", section_id="s", test_kind="topic_10").status_code == 422
+    assert mocks.start("topic", section_id="s", test_kind="topic_7").status_code in (200, 422)
     assert _used(sb, "practice_q") == 0
 
 
@@ -680,6 +692,7 @@ def test_topic_mock_larger_than_remaining_practice_is_402_and_consumes_nothing(s
 @pytest.mark.usefixtures("subscriptions_on")
 def test_sixth_ai_message_is_402_and_pro_gets_fifty(sb, monkeypatch):
     from app.api import ai
+    from app.core import rate_limit  # RATE-1: a day's messages, not a minute's
 
     monkeypatch.setattr(ai, "_chat", lambda body, user: {"reply": "ok"})
     client = _client(ai.router)
@@ -691,7 +704,9 @@ def test_sixth_ai_message_is_402_and_pro_gets_fifty(sb, monkeypatch):
     assert _used(sb, "ai_msg") == 5
     _make_pro(sb)
     for _ in range(45):
+        rate_limit.reset()
         assert client.post("/api/ai/chat", json={"message": "hi"}).status_code == 200
+    rate_limit.reset()
     _assert_limit(client.post("/api/ai/chat", json={"message": "hi"}), "ai_msg", limit=50)
 
 
@@ -808,6 +823,7 @@ def test_plan_manual_override_is_pro_only(sb, planner):
 @pytest.mark.usefixtures("subscriptions_off")
 def test_flag_off_enforces_no_limit_anywhere(sb, practice, mocks, analysis, planner, monkeypatch):
     from app.api import ai
+    from app.core import rate_limit
 
     monkeypatch.setattr(ai, "_chat", lambda body, user: {"reply": "ok"})
     chat = _client(ai.router)
@@ -815,10 +831,11 @@ def test_flag_off_enforces_no_limit_anywhere(sb, practice, mocks, analysis, plan
         assert practice.check(f"q{i}").status_code == 200
     for _ in range(4):
         assert mocks.start("full").status_code == 200
+    rate_limit.reset()  # RATE-1: a month's mock starts, not a minute's
     for _ in range(6):
         assert mocks.start("short").status_code == 200
     assert mocks.start("adaptive").status_code == 200
-    assert mocks.start("topic", question_count=30, section_id="s", topic_ids=["t"]).status_code == 200
+    assert mocks.start("topic", test_kind="subject_25", section_id="s").status_code == 200
     for _ in range(7):
         assert chat.post("/api/ai/chat", json={"message": "hi"}).status_code == 200
     older = analysis.get("/api/study/mocks/attempts/old/analytics").json()

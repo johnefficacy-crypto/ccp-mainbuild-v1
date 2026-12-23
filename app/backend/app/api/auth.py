@@ -10,6 +10,7 @@ import logging
 
 from fastapi import APIRouter, Depends
 
+from app.analytics.signup import note_session
 from app.core.auth import AUTH_ROLES, get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.profile.consent import read_consent, unavailable_consent
@@ -43,8 +44,12 @@ def _authoritative_role(sb, user_id: str, fallback: str) -> str:
     return fallback
 
 
-def _sync_profile_from_auth(sb, user_id: str, email: str | None, phone: str | None, name: str | None) -> None:
+def _sync_profile_from_auth(sb, user_id: str, email: str | None, phone: str | None, name: str | None) -> tuple[bool, str | None]:
     """Ensure profiles row exists; backfill phone/full_name if not yet set.
+
+    Returns ``(created, created_at)``: whether this call created the row, and
+    the row's creation time when it already existed (ANALYTICS-1 uses both to
+    tell a new account from an old one).
 
     Called on every /auth/me so that phone-OTP signup users (whose profile was
     never created via the canonical profile flow) get a valid profile row with
@@ -54,7 +59,7 @@ def _sync_profile_from_auth(sb, user_id: str, email: str | None, phone: str | No
     try:
         rows = (
             sb.table("profiles")
-            .select("id, full_name, phone, email")
+            .select("id, full_name, phone, email, created_at")
             .eq("id", user_id)
             .limit(1)
             .execute()
@@ -69,6 +74,7 @@ def _sync_profile_from_auth(sb, user_id: str, email: str | None, phone: str | No
             if email:
                 payload["email"] = email
             sb.table("profiles").upsert(payload, on_conflict="id").execute()
+            return True, None
         else:
             row = rows[0]
             updates: dict = {}
@@ -80,8 +86,10 @@ def _sync_profile_from_auth(sb, user_id: str, email: str | None, phone: str | No
                 updates["email"] = email
             if updates:
                 sb.table("profiles").update(updates).eq("id", user_id).execute()
+            return False, row.get("created_at")
     except Exception:  # noqa: BLE001
         logger.warning("auth.sync_profile.failed user_id=%s", user_id)
+    return False, None
 
 
 def _mentor_capability(sb, user_id: str) -> bool:
@@ -118,13 +126,14 @@ async def me(current_user: dict = Depends(get_current_user)):
         if sb is not None:
             role = _authoritative_role(sb, user_id, role)
             capabilities["mentor"] = _mentor_capability(sb, user_id)
-            _sync_profile_from_auth(
+            created, created_at = _sync_profile_from_auth(
                 sb,
                 user_id,
                 email=current_user.get("email"),
                 phone=current_user.get("phone"),
                 name=current_user.get("name"),
             )
+            note_session(sb, current_user, profile_created=created, profile_created_at=created_at)
             if not current_user.get("is_anonymous"):
                 consent = read_consent(sb, user_id)
     return {"user": {**current_user, "role": role, "capabilities": capabilities, "consent": consent}}

@@ -11,9 +11,14 @@ sections are never part of a generated MCQ mock — MOCK-FIX-1, D3):
   when every objective section has its own duration (each rounded up, min 1),
   else for the phase. SSC tier-i: 15 × 7/25 = 4.2 → 5, 15 × 6/25 = 3.6 → 4,
   so 5 + 4 + 4 + 4 = 17 min.
-* ``topic`` — one objective section, ``question_count`` ∈ {10, 20, 30}, the pool
-  optionally narrowed to up to 10 topic / microtopic ids of that section's
-  mapped subjects (the narrowing itself lives in ``mock_blueprint_selection``).
+* ``topic`` — MOCK-SIZE-1: one of two fixed tests over one objective section
+  (``TEST_KINDS``). ``topic_10``: exactly one topic of the section's mapped
+  subjects, 10 questions. ``subject_25``: the whole section, 25 questions
+  spread across its topics. Both carry a fixed difficulty mix
+  (``TEST_DIFFICULTY_MIX``; the draw itself lives in ``mock_fixed_tests``) and
+  are never served short: below the size the test is not offered
+  (``TEST_NEEDS_REASON``). Time = the section's pattern time per question ×
+  count, rounded up; with no pattern time, 1 minute per question.
 * ``adaptive`` (ADAPT-1) — the SHORT shell exactly (targets, time, marking,
   section order, readiness); only the topic mix inside each adaptable section
   differs (``adaptive_mix``, via the selection's personalization rung).
@@ -57,8 +62,21 @@ MODE_TOPIC = "topic"
 MODE_ADAPTIVE = "adaptive"
 MODES = (MODE_FULL, MODE_SHORT, MODE_TOPIC, MODE_ADAPTIVE)
 
-TOPIC_QUESTION_COUNTS = (10, 20, 30)
-MAX_TOPIC_IDS = 10
+# MOCK-SIZE-1: the two fixed tests of the ``topic`` mode. The kind is stored
+# on the attempt (``template_snapshot.test_kind``).
+TEST_TOPIC = "topic_10"
+TEST_SUBJECT = "subject_25"
+TEST_KINDS = (TEST_TOPIC, TEST_SUBJECT)
+TEST_QUESTION_COUNT = {TEST_TOPIC: 10, TEST_SUBJECT: 25}
+# Fixed difficulty mix per test (M4). A missing tag counts as medium.
+TEST_DIFFICULTY_MIX = {
+    TEST_TOPIC: {"easy": 3, "medium": 4, "hard": 3},
+    TEST_SUBJECT: {"easy": 8, "medium": 10, "hard": 7},
+}
+# Not offered below the size (M5 / M8): the reason carries the size.
+TEST_NEEDS_REASON = {TEST_TOPIC: "needs_10", TEST_SUBJECT: "needs_25"}
+# M6: pace when the pattern states no time for the section.
+TEST_DEFAULT_MINS_PER_QUESTION = 1
 SHORT_SHARE = Fraction(1, 4)
 
 REASON_DURATION_MISSING = "duration_missing"
@@ -79,7 +97,7 @@ class ModeRequestInvalid(ValueError):
 
 # ── A. Selection kinds (PACK-SEL-1, E1–E3) ──────────────────────────────────
 #
-# ``exam_phase_sections.selection_kind`` (migrations 287 / 359), carried on a
+# ``exam_phase_sections.selection_kind`` (migrations 287 / 363), carried on a
 # section dict only when it is not ``compulsory``:
 #   * ``elective``   — the candidate sits ONE section of the phase's elective
 #                      group. A full / short / adaptive mock serves exactly one,
@@ -173,26 +191,24 @@ def section_targets(
     sections: list[dict],
     *,
     section_id: str | None = None,
-    question_count: int | None = None,
+    test_kind: str | None = None,
 ) -> dict:
     """``{section_id: target}`` for one mode over a phase's objective ``sections``.
 
     Raises ``ModeRequestInvalid`` for an unknown mode, a topic ``section_id``
-    that is not one of ``sections`` or a topic count outside 10/20/30.
+    that is not one of ``sections`` or a ``test_kind`` outside ``TEST_KINDS``.
     """
     if mode == MODE_FULL:
         return {s.get("section_id"): _int(s.get("question_count")) for s in sections}
     if mode in (MODE_SHORT, MODE_ADAPTIVE):
         return short_targets(sections)
     if mode == MODE_TOPIC:
-        if question_count not in TOPIC_QUESTION_COUNTS:
-            raise ModeRequestInvalid(
-                f"question_count must be one of {list(TOPIC_QUESTION_COUNTS)} for a topic mock"
-            )
+        if test_kind not in TEST_KINDS:
+            raise ModeRequestInvalid(f"test_kind must be one of {list(TEST_KINDS)}")
         if not any(str(s.get("section_id")) == str(section_id) for s in sections):
             raise ModeRequestInvalid("section_id is not an objective section of this phase")
         match = next(s for s in sections if str(s.get("section_id")) == str(section_id))
-        return {match.get("section_id"): int(question_count)}
+        return {match.get("section_id"): TEST_QUESTION_COUNT[test_kind]}
     raise ModeRequestInvalid(f"unknown mode {mode!r}; expected one of {list(MODES)}")
 
 
@@ -348,10 +364,18 @@ def time_limit(
             section, sections, phase_duration_mins=phase_duration_mins,
             has_excluded_sections=has_excluded_sections,
         )
-        if tpq is None:
-            return unresolved
+        # MOCK-SIZE-1 (M6): no pattern time → 1 minute per question; a fixed
+        # test is never refused for a missing duration.
+        default_pace = tpq is None
+        if default_pace:
+            tpq = Fraction(TEST_DEFAULT_MINS_PER_QUESTION)
         mins = _ceil_mins(tpq * _int(n))
-        return {"time_limit_mins": mins, "section_time_mins": {section_id: mins}, "reasons": []}
+        return {
+            "time_limit_mins": mins,
+            "section_time_mins": {section_id: mins},
+            "reasons": [],
+            "time_basis": "default_pace" if default_pace else "pattern",
+        }
 
     raise ModeRequestInvalid(f"unknown mode {mode!r}")
 
@@ -371,6 +395,7 @@ def section_status(
     same_tier: int,
     other_tier: int = 0,
     selected: int | None = None,
+    test_kind: str | None = None,
 ) -> dict:
     """``{section_id, target, usable, reasons}`` for one targeted section.
 
@@ -381,6 +406,10 @@ def section_status(
     tier up to the shortfall — ``diagnostics.usable_pool``) is below the target,
     and ``selection_below_question_count`` when a pool that covers the target
     still selected fewer (a blocking source-mix minimum).
+
+    MOCK-SIZE-1: for a fixed test (``test_kind``) a pool below the size reads
+    ``needs_10`` / ``needs_25`` (``TEST_NEEDS_REASON``) instead of
+    ``pool_below_target``; ``usable`` is the available count.
     """
     from app.exam_intelligence.diagnostics import usable_pool
 
@@ -391,7 +420,7 @@ def section_status(
     reasons = [r for r in (vs.get("reasons") or []) if r in keep]
     usable = usable_pool(_int(same_tier), _int(other_tier), _int(target))
     if usable < _int(target):
-        reasons.append(REASON_POOL_BELOW_TARGET)
+        reasons.append(TEST_NEEDS_REASON.get(test_kind, REASON_POOL_BELOW_TARGET))
     elif selected is not None and selected < _int(target):
         reasons.append(REASON_SELECTION_BELOW_TARGET)
     return {

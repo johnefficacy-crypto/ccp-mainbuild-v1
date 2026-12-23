@@ -384,12 +384,19 @@ def _full_mocks_for_exam(sb: Any, user_id: str, exam_id: str) -> list[dict[str, 
     return out
 
 
-def verdict(sb: Any, user_id: str, *, today: date | None = None) -> dict[str, Any]:
-    """The learner's one "on track?" verdict. Deterministic; never AI."""
+def verdict(
+    sb: Any, user_id: str, *, today: date | None = None, exam: dict[str, Any] | None = None
+) -> dict[str, Any]:
+    """The learner's one "on track?" verdict. Deterministic; never AI.
+
+    ``exam`` (an ``exams`` row with ``id`` and ``name``) asks for the same
+    verdict on another tracked exam (JOURNEY-1); omitted, it is the target exam.
+    """
     from app.study_os.planner import _resolve_target_exam
 
     reasons: list[str] = []
-    exam = _safe(lambda: _resolve_target_exam(sb, user_id), default=None) or {}
+    if exam is None:
+        exam = _safe(lambda: _resolve_target_exam(sb, user_id), default=None) or {}
     exam_id = exam.get("id")
     days_left = None
     target_phase_slug = None

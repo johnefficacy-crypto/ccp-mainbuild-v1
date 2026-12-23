@@ -96,6 +96,13 @@ export default function Today() {
       ) : null}
 
       <OnTrackChip />
+      <Link
+        to="/app/study/journey"
+        data-testid="today-journey-link"
+        className="inline-block text-[13px] font-semibold link-under text-clay-700"
+      >
+        My preparation: the big picture →
+      </Link>
 
       <TodaysActions
         topMatches={dashTopMatches}

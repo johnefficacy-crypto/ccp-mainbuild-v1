@@ -35,7 +35,7 @@ def _mcq(idx: int, **over) -> dict:
         "topic_id": "topic-1",
         "difficulty": "medium",
         "question_type": "mcq",
-        "reviewer_status": "verified",
+        "reviewer_status": "published",
         "is_current": False,
         "is_current_based": False,
         "valid_until": None,
@@ -239,3 +239,17 @@ def test_route_is_registered_once_without_double_prefix():
     ]
     assert len(matches) == 1
     assert not any("/api/api/" in getattr(r, "path", "") for r in server.app.routes)
+
+
+# ─── INV-MOCK-READY-01 D4: the default pool is the generated mock's (published) ─
+def test_default_pool_is_published_only():
+    seed = _seed()
+    for row in seed["mock_question_bank"]:
+        row["reviewer_status"] = "verified"
+    client = _admin_app(SBStub(seed))
+    default_body = client.get(f"{BASE}/{EXAM}/mock-readiness").json()
+    assert default_body["summary"] == {"ready": 0, "thin_bank": 1, "blocked": 0}
+    widened = client.get(
+        f"{BASE}/{EXAM}/mock-readiness", params={"selectable_status": ["verified", "published"]}
+    ).json()
+    assert widened["summary"] == {"ready": 1, "thin_bank": 0, "blocked": 0}

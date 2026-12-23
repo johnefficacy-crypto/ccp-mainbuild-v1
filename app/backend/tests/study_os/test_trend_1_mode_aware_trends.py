@@ -302,14 +302,22 @@ def test_reports_mock_trend_rejects_unknown_mode(client):
     assert c.get("/api/study/reports/mock-trend?mode=weekly").status_code == 422
 
 
+TARGET_EXAM = "11111111-1111-4111-8111-111111111111"
+
+
 def _mock_tests_sb():
+    # MOCKS-UX-1: the list route's trend is the target exam's mocks, so every
+    # row here belongs to it; the mode split below is what this file tests.
+    rows = [
+        _mock("f1", 60, 40, mode="full"),
+        _mock("s1", 20, 30, mode="short"),
+        _mock("t1", 30, 20, mode=None, attempt_id="a-topic"),
+        _mock("m1", 65, 10, mode=None),  # manual log
+    ]
     return SBStub({
-        "mock_tests": [
-            _mock("f1", 60, 40, mode="full"),
-            _mock("s1", 20, 30, mode="short"),
-            _mock("t1", 30, 20, mode=None, attempt_id="a-topic"),
-            _mock("m1", 65, 10, mode=None),  # manual log
-        ],
+        "mock_tests": [{**r, "exam_id": TARGET_EXAM} for r in rows],
+        "profiles": [{"id": USER, "target_exam": TARGET_EXAM}],
+        "exams": [{"id": TARGET_EXAM, "slug": "exam-a", "name": "Exam A", "is_active": True}],
         "mock_attempts": [{"id": "a-topic", "template_snapshot": {"source": "pyq_practice_topic"}}],
         "mock_subject_breakdowns": [],
     })

@@ -69,7 +69,7 @@ PACK-SEL-1 (E1) adds, optional (a pack without them reads exactly as before):
                          on any other. A phase has at most one group in v1.
 
 Both are stored on ``exam_phase_sections`` (columns from migration 287, kinds
-widened by 359). The commit writes them only for a section whose pack entry
+widened by 363). The commit writes them only for a section whose pack entry
 names ``selection_kind``; a section that does not keeps its live value.
 """
 from __future__ import annotations

@@ -1,6 +1,6 @@
-"""PACK-SEL-1 — static contract of migration 359 (no database needed).
+"""PACK-SEL-1 — static contract of migration 363 (no database needed).
 
-359 widens the selection_kind check to three kinds, restates the elective-group
+363 widens the selection_kind check to three kinds, restates the elective-group
 pair check and re-creates commit_pattern_pack: 333's function with the
 selection fields written for a plan section that names ``selection_kind``. No
 column and no table is added (the columns are migration 287's).
@@ -11,7 +11,7 @@ import difflib
 from pathlib import Path
 
 _MIGRATIONS = Path(__file__).resolve().parents[2] / "supabase" / "migrations"
-(_PATH,) = _MIGRATIONS.glob("359_*.sql")
+(_PATH,) = _MIGRATIONS.glob("363_*.sql")
 (_P333,) = _MIGRATIONS.glob("333_*.sql")
 SQL = _PATH.read_text(encoding="utf-8")
 _CODE = "\n".join(line.split("--", 1)[0] for line in SQL.splitlines())
@@ -23,10 +23,10 @@ def _fn(text: str) -> list[str]:
 
 
 def test_file_name_number_and_single_transaction():
-    assert _PATH.name == "359_pack_sel_1_selection_kind.sql"
-    assert len(list(_MIGRATIONS.glob("359_*.sql"))) == 1
+    assert _PATH.name == "363_pack_sel_1_selection_kind.sql"
+    assert len(list(_MIGRATIONS.glob("363_*.sql"))) == 1
     numbers = sorted(int(p.name.split("_", 1)[0]) for p in _MIGRATIONS.glob("[0-9]*_*.sql"))
-    assert numbers[-1] >= 359 and 358 in numbers
+    assert numbers[-1] >= 363 and 358 in numbers
     assert _CODE.strip().startswith("BEGIN;") and _CODE.strip().endswith("COMMIT;")
     assert "notify pgrst, 'reload schema';" in _CODE
 

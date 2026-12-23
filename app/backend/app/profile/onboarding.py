@@ -31,6 +31,8 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event
+from app.core.rate_limit import limit_ip
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.persona_questions.answers import (
@@ -342,7 +344,7 @@ async def onboarding_next(
     }
 
 
-@router.post("/onboarding-answer")
+@router.post("/onboarding-answer", dependencies=[Depends(limit_ip("onboarding.guest"))])
 async def onboarding_answer(
     body: OnboardingAnswerBody,
     user: dict = Depends(get_current_user),
@@ -406,6 +408,8 @@ async def onboarding_answer(
             onboarding_step=None,
             onboarding_completed=True,
         )
+        if not profile.get("onboarding_completed"):
+            record_event(supabase, user_id, "onboarding_completed")
         # Persona snapshot recompute is best-effort and never blocks.
         try:
             enqueue_persona_recompute(
@@ -445,7 +449,7 @@ async def onboarding_answer(
     }
 
 
-@router.post("/onboarding-skip-all")
+@router.post("/onboarding-skip-all", dependencies=[Depends(limit_ip("onboarding.guest"))])
 async def onboarding_skip_all(
     body: OnboardingSkipAllBody,
     user: dict = Depends(get_current_user),

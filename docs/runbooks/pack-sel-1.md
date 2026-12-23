@@ -12,16 +12,16 @@ PACK-SEL-1 lets a pack section say `selection_kind`:
 | `elective` (+ `elective_group`) | the candidate sits one section of the group | full, short and adaptive mocks hold exactly one section of the group, picked at mock start |
 | `qualifying` | sat by all, pass/fail only | in full and short (and adaptive, which fills the short shell); scored and shown apart, not in the total |
 
-Migration 359 widens the existing `exam_phase_sections.selection_kind` check (migration 287) to the three kinds and
+Migration 363 widens the existing `exam_phase_sections.selection_kind` check (migration 287) to the three kinds and
 makes `commit_pattern_pack` write `selection_kind` / `elective_group`. No column is added. A pack section that does
 not name `selection_kind` leaves the live values as they are.
 
 Order matters: **migration → merge → deploy → packs → coverage**. The backend this PR ships sends the two fields in
-the commit plan; the pre-359 function would drop them silently, so the migration goes first.
+the commit plan; the pre-363 function would drop them silently, so the migration goes first.
 
-## 1. Migration 359 (before merge)
+## 1. Migration 363 (before merge)
 
-Apply `app/supabase/migrations/359_pack_sel_1_selection_kind.sql` in the Supabase SQL editor (one transaction,
+Apply `app/supabase/migrations/363_pack_sel_1_selection_kind.sql` in the Supabase SQL editor (one transaction,
 re-runnable). Then, read-only:
 
 ```sql
@@ -41,7 +41,7 @@ select selection_kind, count(*) from public.exam_phase_sections group by 1 order
 Expect the same counts as before the migration (it rewrites no row).
 
 ```sql
-select position('elective_choice' in pg_get_functiondef('public.commit_pattern_pack(text,text,text,text)'::regprocedure)) > 0 as is_359;
+select position('elective_choice' in pg_get_functiondef('public.commit_pattern_pack(text,text,text,text)'::regprocedure)) > 0 as is_363;
 ```
 
 Expect `true`.
@@ -162,7 +162,7 @@ no live smoke here; it is covered by tests only.
 
 ## Rollback
 
-- Before any JE commit: nothing to undo; 359 is additive (a wider check, a function that writes two more fields
+- Before any JE commit: nothing to undo; 363 is additive (a wider check, a function that writes two more fields
   only when a pack names them).
 - After a JE commit: do not hand-edit rows. Re-stage a corrected pack; a section that names
   `"selection_kind": "compulsory"` resets kind and group.

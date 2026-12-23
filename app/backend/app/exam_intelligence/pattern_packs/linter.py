@@ -114,7 +114,7 @@ from pydantic import ValidationError
 
 from app.exam_eligibility.packs.linter import REPO_ROOT, SourceFiles, pack_sha256, read_sources
 from app.exam_eligibility.packs.models import Manifest
-from app.exam_eligibility.packs.text import normalise, quote_on_pages, split_pages, word_count
+from app.exam_eligibility.packs.text import DIRECT, normalise, quote_match, split_pages, word_count
 from app.exam_intelligence.competition_packs.linter import number_in_quote
 from app.exam_intelligence.pattern_packs.models import (
     KIND_ELECTIVE,
@@ -128,7 +128,7 @@ from app.exam_intelligence.pattern_packs.models import (
 from app.exam_intelligence.pattern_packs.normalise import NotNormalisable, fraction_in_range, per_question_penalty
 
 __all__ = ["REPO_ROOT", "SourceFiles", "lint_pack", "pack_sha256", "read_sources",
-           "claimed_values", "claim_in_quote", "quote_issues", "number_word_in", "secondary_entries",
+           "claimed_values", "claim_in_quote", "quote_issues", "evidence_match", "number_word_in", "secondary_entries",
            "SECONDARY_LABEL", "official_document_entries", "OFFICIAL_DOCUMENT_LABEL"]
 
 MIN_QUOTE_WORDS = 2
@@ -356,22 +356,24 @@ def quote_issues(ev, pages, page_count: int | None) -> list[dict[str, str]]:
     if not claim_in_quote(ev.field_path, ev.claim_value, ev.quote):
         out.append(_issue("evidence_number_missing", "quote",
                           f"the claimed value {ev.claim_value} is not in the quote"))
-    if pages is not None and in_bounds and not _quote_found(ev.quote, pages, ev.page_start, ev.page_end):
+    if pages is not None and in_bounds and evidence_match(ev, pages) is None:
         out.append(_issue("evidence_quote_not_found", "quote",
                           f"not found on page(s) {ev.page_start}-{ev.page_end} of the server text"))
     return out
 
 
-def _quote_found(quote: str, pages, page_start: int, page_end: int) -> bool:
-    """The quote on the pages as extracted, or with split decimals joined on
-    both sides (PATTERN-DATA-4b)."""
-    if quote_on_pages(quote, pages, page_start, page_end):
-        return True
+def evidence_match(ev, pages) -> str | None:
+    """``quote_match`` for the entry's quote: on the pages as extracted, or with
+    split decimals joined on both sides (PATTERN-DATA-4b)."""
+    found = quote_match(ev.quote, pages, ev.page_start, ev.page_end)
+    if found == DIRECT:
+        return found
     if isinstance(pages, dict):
         joined = {k: join_split_decimals(v) for k, v in pages.items()}
     else:
         joined = [join_split_decimals(p) for p in pages]
-    return quote_on_pages(join_split_decimals(quote), joined, page_start, page_end)
+    joined_match = quote_match(join_split_decimals(ev.quote), joined, ev.page_start, ev.page_end)
+    return joined_match if joined_match == DIRECT else found or joined_match
 
 
 def _secondary_issues(ev) -> list[dict[str, str]]:

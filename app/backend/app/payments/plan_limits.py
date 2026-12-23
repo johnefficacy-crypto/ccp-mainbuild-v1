@@ -40,7 +40,9 @@ MONTHLY_FEATURES = frozenset({MOCK_FULL, MOCK_SHORT})
 
 # A missing feature means "not limited for this tier".
 LIMITS: dict[str, dict[str, int]] = {
-    "free": {PRACTICE_Q: 20, MOCK_FULL: 2, MOCK_SHORT: 4, AI_MSG: 5},
+    # MOCK-SIZE-1-FIX1 X1: 25 a day, so a free user can take one 25-question
+    # subject test a day.
+    "free": {PRACTICE_Q: 25, MOCK_FULL: 2, MOCK_SHORT: 4, AI_MSG: 5},
     "pro": {AI_MSG: 50},
 }
 

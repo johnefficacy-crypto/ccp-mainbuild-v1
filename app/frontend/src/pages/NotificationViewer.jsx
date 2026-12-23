@@ -1,7 +1,7 @@
 import React, { useCallback, useEffect, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 import { api } from "../lib/api";
-import loadPdfjs from "../features/exam-eligibility/viewer/loadPdfjs";
+import loadPdfjs, { SAFE_DOCUMENT_OPTIONS } from "../features/exam-eligibility/viewer/loadPdfjs";
 import PdfPageView from "../features/exam-eligibility/viewer/PdfPageView";
 
 /* In-app notification viewer (ELIG-UI-1 L2):
@@ -39,7 +39,7 @@ export default function NotificationViewer() {
       }
       try {
         const pdfjs = await loadPdfjs();
-        loadingTask = pdfjs.getDocument({ url: meta.url, disableRange: true, disableStream: true });
+        loadingTask = pdfjs.getDocument({ url: meta.url, disableRange: true, disableStream: true, ...SAFE_DOCUMENT_OPTIONS });
         const doc = await loadingTask.promise;
         if (!cancelled) setState({ status: "ready", meta, pdfjs, doc });
       } catch {
