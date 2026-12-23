@@ -52,8 +52,6 @@ from tests.persona_questions._stub import SBStub
 
 _CATEGORY = {"UR": "general", "EWS": "ews", "OBC": "obc", "SC": "sc", "ST": "st"}
 _RESERVED_KEY = {"general": "ur", "ews": "ews", "obc": "obc", "sc": "sc", "st": "st"}
-#: Gujarat's name for the OBC class.
-_STATE_CATEGORY = {"obc": "sebc"}
 #: The engine's qualification rule types, restated so I7 does not lean on the engine.
 _QUALIFICATION_TYPES = {"education_min_level", "discipline", "min_percentage", "certification",
                         "qualification_combination"}
@@ -183,11 +181,22 @@ def _who(profile_id: str) -> Who:
 
 
 @functools.lru_cache(maxsize=None)
-def _scheme_state(pack_id: str) -> str | None:
-    """The home state of a cycle with a state category scheme, else ``None``."""
+def _state_scheme(pack_id: str) -> dict[str, Any] | None:
+    """The cycle's state category scheme (D20), else ``None``."""
     v = next((r.get("value_json") or {} for r in load_pack(pack_id)["rules"]
               if r["rule_type"] == "category_scheme"), {})
-    return v.get("state_code") if v.get("scheme") == "state" else None
+    return v if v.get("scheme") == "state" else None
+
+
+def _scheme_code(pack_id: str, category: str | None) -> str | None:
+    """The scheme's own code for a matrix category: Maharashtra writes General
+    as ``open``; Gujarat has ``sebc`` where the matrix has OBC."""
+    scheme = _state_scheme(pack_id)
+    if scheme is None:
+        return category
+    if category == "general":
+        return scheme["non_domicile_category"]
+    return "sebc" if category == "obc" and "obc" not in scheme["categories"] else category
 
 
 @functools.lru_cache(maxsize=None)
@@ -195,12 +204,12 @@ def _person(pack_id: str, key: str | None, who: Who) -> dict[str, Any]:
     category, sub, pwbd, gender = who
     out = dict(_loaded(pack_id, key))
     out.update(gender=gender, pwbd_status="yes" if pwbd else "none")
-    state = _scheme_state(pack_id)
-    if state:
+    scheme = _state_scheme(pack_id)
+    if scheme:
         # A state category scheme (D20): the matrix category is the home-state
         # one, else every verdict stops at "add your domicile state".
-        out.update(domicile_state=state, state_category=(
-            "general" if sub == "creamy_layer" else _STATE_CATEGORY.get(category, category)))
+        out.update(domicile_state=scheme["state_code"], state_category=_scheme_code(
+            pack_id, "general" if sub == "creamy_layer" else category))
     for field, value in (("category", category), ("sub_category", sub)):
         if value is None:
             out.pop(field, None)
@@ -285,8 +294,8 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
     creamy = sub == "creamy_layer"
     effective = "general" if creamy else category
     # The code the pack's age and reserved-post rows use for this category.
-    state = _scheme_state(pack_id) is not None
-    code = _STATE_CATEGORY.get(effective, effective) if state else effective
+    state = _state_scheme(pack_id) is not None
+    code = _scheme_code(pack_id, effective)
     ur_who: Who = ("general", None, pwbd, gender)          # same PwBD status, category UR
     plain_who: Who = (category, sub, False, gender)        # same category, no PwBD
     base = _person(pack_id, key, who)
