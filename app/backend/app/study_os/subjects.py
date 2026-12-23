@@ -25,11 +25,12 @@ from app.study_os import paper_groups as PG
 from app.study_os.roadmap import _read_all as _roadmap_read_all
 from app.study_os.roadmap import active_plan_exam_ids
 from app.current_affairs.bundles import resolve_eligible_bundle
-from app.study_os.pyq_practice import practiceable_topic_ids
+from app.study_os.pyq_practice import PRACTICE_BANDS, practiceable_topic_bands, practiceable_topic_ids
 from app.study_os.subject_runtime_policy import (
     CURRENT_AFFAIRS_VIRTUAL_SUBJECT_ID,
     InventoryContext,
     resolve_subject_modes,
+    weakest_first,
 )
 from app.study_os.writing_practice.subject_launch import available_writing_subject_ids
 
@@ -621,3 +622,75 @@ def in_scope_subject(subject_id: Any, declined_ids: set[str] | None) -> bool:
     if not subject_id:
         return True
     return str(subject_id) not in declined_ids
+
+
+# Topics marked "Suggested" on the Practice page (PRACTICE-1 L3).
+SUGGESTED_TOPICS = 3
+
+
+def subject_practice_availability(
+    supabase: Any, user_id: str | None, exam_id: str | None, subject_id: str | None
+) -> dict[str, Any] | None:
+    """Practice availability for one subject's topics (PRACTICE-1 L4).
+
+    ``None`` when the subject is not in the user's scoped locked coverage for
+    ``exam_id``. Otherwise::
+
+        {
+          "topics": [{"topic_id", "practicable": bool, "bands": [..], "mastery": int|None}],
+          "section": {"practicable": bool, "bands": [..]},
+          "suggested": [topic_id, ...],   # up to 3, weakest practicable first
+          "order": [topic_id, ...],       # every practicable topic, weakest first
+        }
+
+    Readiness is :func:`practiceable_topic_ids` over the SAME id set the
+    subjects hub probes (the exam's whole scoped coverage), so a page opened
+    after the hub is served from the PERF-SUBJ-1 cache; bands ride on the same
+    probe. One mastery read. No counts: the client learns only whether a topic
+    starts and which difficulty bands it can serve."""
+    if not exam_id or not subject_id:
+        return None
+    coverage = load_scoped_coverage(supabase, user_id, exam_id) or []
+    mine = [
+        str(c.get("topic_id")) for c in coverage
+        if c.get("topic_id") and str(c.get("subject_id")) == str(subject_id)
+    ]
+    if not mine:
+        return None
+    all_topic_ids = [c.get("topic_id") for c in coverage if c.get("topic_id")]
+    ready = _safe(
+        lambda: practiceable_topic_ids(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
+        set(),
+    ) or set()
+    bands = _safe(
+        lambda: practiceable_topic_bands(supabase, exam_id=exam_id, topic_ids=all_topic_ids),
+        {},
+    ) or {}
+    mastery, error_topics = _load_user_signals(supabase, user_id, exam_id)
+    mine = list(dict.fromkeys(mine))
+    practicable = [t for t in mine if t in ready]
+    order = [str(t) for t in weakest_first(practicable, mastery, error_topics)]
+    band_order = list(PRACTICE_BANDS)
+
+    def _bands(tid: str) -> list[str]:
+        have = set(bands.get(tid) or ())
+        return [b for b in band_order if b in have]
+
+    section_bands = {b for t in practicable for b in _bands(t)}
+    return {
+        "topics": [
+            {
+                "topic_id": t,
+                "practicable": t in ready,
+                "bands": _bands(t) if t in ready else [],
+                "mastery": int(round(mastery[t])) if mastery.get(t) is not None else None,
+            }
+            for t in mine
+        ],
+        "section": {
+            "practicable": bool(practicable),
+            "bands": [b for b in band_order if b in section_bands],
+        },
+        "suggested": order[:SUGGESTED_TOPICS],
+        "order": order,
+    }

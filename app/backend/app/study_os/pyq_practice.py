@@ -105,6 +105,13 @@ INTERACTIVE_PRACTICE_RUNTIME = "interactive_practice"
 PRESENTATION_MODES: tuple[str, ...] = ("learn", "practise", "timed")
 DEFAULT_PRESENTATION_MODE = "practise"
 
+# PRACTICE-1: difficulty bands of authored rows (``metadata.band``: 1 foundation,
+# 2 officer, 3 officer + ``stretch``; QR-d, workbench/corpus/qre/REVIEW.md).
+# ``None`` is "mixed": no band filter, today's selection. PYQ rows carry no
+# band, so a band-filtered set serves authored rows only.
+PRACTICE_BANDS: dict[str, int] = {"foundation": 1, "officer": 2, "stretch": 3}
+_BAND_NAMES = {v: k for k, v in PRACTICE_BANDS.items()}
+
 
 def _now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
@@ -331,7 +338,7 @@ _AUTHORED_COUNT_SELECT = (
 # selection orders and caps by (exam_tier, stimulus_group, variant_family), as
 # JSON paths rather than the whole metadata blob. Reshaped back into
 # ``metadata`` by :func:`_metadata_from_aliases`.
-_METADATA_ALIASES = ("exam_tier", "stimulus_group", "variant_family")
+_METADATA_ALIASES = ("exam_tier", "stimulus_group", "variant_family", "band")
 _PRACTICEABLE_AUTHORED_SELECT = (
     "id,pyq_question_id,topic_id,microtopic_id,exam_id,reviewer_status,"
     "valid_until,pyq_year,source_kind,question_type,numeric_answer,correct_option_id,"
@@ -691,6 +698,24 @@ def _authored_group(r: dict) -> str | None:
     return str(group) if group else None
 
 
+def _row_band(r: dict) -> str | None:
+    """A row's difficulty band name (:data:`PRACTICE_BANDS`), or None: every
+    PYQ row, and an authored row with no or an unknown ``metadata.band``."""
+    if r.get("pyq_question_id"):
+        return None
+    meta = r.get("metadata") if isinstance(r.get("metadata"), dict) else {}
+    raw = meta.get("band")
+    try:
+        return _BAND_NAMES.get(int(raw)) if raw is not None and not isinstance(raw, bool) else None
+    except (TypeError, ValueError):
+        return None
+
+
+def _validate_band(band: str | None) -> None:
+    if band is not None and band not in PRACTICE_BANDS:
+        raise PracticeInputError(f"unknown band: {band!r}")
+
+
 def _cap_topic_rows(
     rows: list[dict], limit: int, anchors: dict[str, tuple[int, str]] | None = None,
 ) -> list[dict]:
@@ -780,6 +805,7 @@ def select_practice_rows(
     include_other_tier: bool = False,
     seen: dict | None = None,
     now: datetime | None = None,
+    band: str | None = None,
 ) -> list[dict]:
     """Resolve the projected-PYQ bank rows for a practice request.
 
@@ -790,7 +816,14 @@ def select_practice_rows(
     topic mode before the cap (:func:`_cooldown_topic_pool`); the chosen rows
     keep topic order. ``None`` (every learner-picked launch) leaves the
     selection exactly as before. Paper/section modes refuse it.
+
+    ``band`` (PRACTICE-1, topic mode only) keeps the pool's rows of that
+    :data:`PRACTICE_BANDS` band before ordering and the cap; ``None`` (mixed)
+    leaves the selection exactly as before.
     """
+    _validate_band(band)
+    if band is not None and mode != "topic":
+        raise PracticeInputError("band applies only to topic practice")
     if seen is not None and mode != "topic":
         raise PracticeInputError("exposure cooldown applies only to topic practice")
     if mode not in _MODES:
@@ -848,6 +881,8 @@ def select_practice_rows(
             sb, exam_id=exam_id, target_ids=[target_id], now_iso=now_iso,
             same_tier_only=not include_other_tier,
         )
+        if band is not None:
+            pool = [r for r in pool if _row_band(r) == band]
     if not pool:
         return []
 
@@ -1151,27 +1186,46 @@ def practiceable_topic_ids(
     successful result is cached per process for 300 s on
     ``(exam_id, topic ids, limit)``. A result reached through any failed read is
     never cached."""
+    return set(_practiceable_entry(sb, exam_id=exam_id, topic_ids=topic_ids, limit=limit)[0])
+
+
+def practiceable_topic_bands(
+    sb, *, exam_id: str | None, topic_ids: list[str], limit: int = _DEFAULT_LIMIT
+) -> dict[str, tuple[str, ...]]:
+    """``{topic_id: bands}`` for the practiceable topics of :func:`practiceable_topic_ids`
+    (PRACTICE-1): the :data:`PRACTICE_BANDS` whose band-filtered topic set would
+    start (rows exist and every selected row passes the same freeze readiness).
+    A practiceable topic with no ready band maps to ``()``. Same probe, same
+    cache entry: a call with the same arguments as the subjects hub's
+    readiness probe is served from its cache. Never counts."""
+    return dict(_practiceable_entry(sb, exam_id=exam_id, topic_ids=topic_ids, limit=limit)[1])
+
+
+def _practiceable_entry(
+    sb, *, exam_id: str | None, topic_ids: list[str], limit: int,
+) -> tuple[frozenset[str], dict[str, tuple[str, ...]]]:
     ids = [str(t) for t in dict.fromkeys(topic_ids) if t]
     if not ids or not exam_id:
-        return set()
+        return frozenset(), {}
     limit = max(1, min(int(limit or _DEFAULT_LIMIT), _MAX_LIMIT))
     key = (str(exam_id), frozenset(ids), limit)
     with _PRACTICEABLE_LOCK:
         cached = _PRACTICEABLE_CACHE.get(key)
     if cached is not None:
-        return set(cached)
+        return cached
     with ThreadPoolExecutor(max_workers=_PROBE_WORKERS, thread_name_prefix="practiceable") as ex:
-        result, complete = _practiceable_uncached(sb, exam_id=str(exam_id), ids=ids, limit=limit, executor=ex)
+        result, bands, complete = _practiceable_uncached(sb, exam_id=str(exam_id), ids=ids, limit=limit, executor=ex)
+    entry = (frozenset(result), {t: tuple(b) for t, b in bands.items()})
     if complete:
         with _PRACTICEABLE_LOCK:
-            _PRACTICEABLE_CACHE[key] = frozenset(result)
-    return result
+            _PRACTICEABLE_CACHE[key] = entry
+    return entry
 
 
 def _practiceable_uncached(
     sb, *, exam_id: str, ids: list[str], limit: int, executor: ThreadPoolExecutor,
-) -> tuple[set[str], bool]:
-    """:func:`practiceable_topic_ids` without the cache: ``(topics, complete)``,
+) -> tuple[set[str], dict[str, list[str]], bool]:
+    """:func:`practiceable_topic_ids` without the cache: ``(topics, bands, complete)``,
     where ``complete`` is False when any read failed (the result is then the
     fail-closed one and must not be cached).
 
@@ -1181,6 +1235,9 @@ def _practiceable_uncached(
          anchors) and PYQ option counts for the PYQ rows at a wanted level;
          as soon as the authored pool is in: its option counts;
       3. selection (unchanged), then the verdict over the selected rows.
+    ``bands`` (PRACTICE-1) maps each practiceable topic to the bands whose
+    band-filtered selection is ready too; those slices join the same one
+    readiness probe, so it adds no read.
     Readiness is a pure function of a row, so probing every candidate row
     before selection judges each selected row exactly as probing after it."""
     now_iso = _now_iso()
@@ -1221,7 +1278,7 @@ def _practiceable_uncached(
     if res is None:
         _settle(authored_read)
         _settle(*authored_option_reads)
-        return set(), False
+        return set(), {}, False
     # Narrow to the requested locks HERE rather than in the query. A locked target
     # can sit in `topic_id` or in `microtopic_id` depending on whether its row has
     # been re-synced under migration 270, so a server-side predicate would need
@@ -1261,11 +1318,11 @@ def _practiceable_uncached(
     except Exception:  # noqa: BLE001 — fail-closed: unresolved projection guard => no availability
         logger.warning("practiceable_topic_ids: active-projection probe failed", exc_info=True)
         _settle(stimulus_read, *option_reads)
-        return set(), False
+        return set(), {}, False
     pool = [r for r in candidates if str(r["id"]) in active] + authored
     if not pool:
         _settle(stimulus_read, *option_reads)
-        return set(), complete
+        return set(), {}, complete
 
     by_topic: dict[str, list[dict]] = {}
     for r in pool:
@@ -1282,9 +1339,10 @@ def _practiceable_uncached(
         if len(pyq_ids) >= 2:
             logger.warning("practiceable_topic_ids: stimulus read failed", exc_info=True)
             _settle(*option_reads)
-            return set(), False
+            return set(), {}, False
         complete = False  # unused by this pool, but the read did fail
     selected_by_topic: dict[str, list[str]] = {}
+    band_slices: dict[str, dict[str, list[str]]] = {}
     selected_ids: list[str] = []
     for tid, rows in by_topic.items():
         anchors = _anchors_from_first_stimuli(first_stimuli, rows)
@@ -1293,6 +1351,15 @@ def _practiceable_uncached(
         chosen = [str(r["id"]) for r in _cap_topic_rows(rows, limit, anchors)]
         selected_by_topic[tid] = chosen
         selected_ids.extend(chosen)
+        # PRACTICE-1: the slice a band-filtered launch would select (filter,
+        # then the same order and cap), judged by the same probe below.
+        for name in PRACTICE_BANDS:
+            in_band = [r for r in rows if _row_band(r) == name]
+            if in_band:
+                picked = [str(r["id"]) for r in _cap_topic_rows(in_band, limit, anchors)]
+                band_slices.setdefault(tid, {})[name] = picked
+                selected_ids.extend(picked)
+    selected_ids = list(dict.fromkeys(selected_ids))
 
     # Option counts were read for every candidate row, so the probe judges
     # exactly the selected slice from them (a row lacking a probe column is
@@ -1304,12 +1371,20 @@ def _practiceable_uncached(
         )
     except Exception:  # noqa: BLE001 — fail-closed: any probe read failure => no availability
         logger.warning("practiceable_topic_ids: readiness probe failed", exc_info=True)
-        return set(), False
-    return {
+        return set(), {}, False
+    topics = {
         tid
         for tid, chosen in selected_by_topic.items()
         if chosen and all(ready.get(qid) for qid in chosen)
-    }, complete
+    }
+    bands = {
+        tid: [
+            name for name, picked in band_slices.get(tid, {}).items()
+            if picked and all(ready.get(qid) for qid in picked)
+        ]
+        for tid in topics
+    }
+    return topics, bands, complete
 
 
 def _settle(*started: Any) -> None:
@@ -1383,25 +1458,14 @@ def rollup_target_sets(sb, parent_ids: list[str]) -> dict[str, list[str]]:
     return sets
 
 
-def select_rollup_practice_rows(
-    sb, *, exam_id: str, target_id: str, limit: int, include_other_tier: bool = False,
+def _target_set_pool(
+    sb, *, exam_id: str, target_ids: list[str], include_other_tier: bool = False,
 ) -> list[dict]:
-    """Bank rows for ``topic_rollup`` practice: a top-level topic and all of its
-    active descendants, as one set.
-
-    Composes topic mode rather than widening it. Each id of the target set is
-    matched with the SAME level-preserving rule topic mode uses
-    (:func:`_row_level_id`, i.e. :func:`_row_matches_topic_target` per id); the
-    per-id results are unioned, de-duplicated by bank id, then ordered and capped
-    exactly as topic mode does. Authored rows join through
-    :func:`_authored_rows_for_targets` over the full target set, with topic
-    mode's ``same_tier_only`` semantics. Raises :class:`RollupTargetError` when
-    the target is not a ``level='topic'`` row.
-    """
-    _require_uuid(target_id, "target_id")
-    target_ids = rollup_target_sets(sb, [target_id]).get(str(target_id))
-    if not target_ids:
-        raise RollupTargetError("topic_rollup target_id must be a top-level topic")
+    """Unordered, uncapped topic-mode pool for a SET of practised levels: the
+    projected PYQ rows whose own level id (:func:`_row_level_id`) is one of
+    ``target_ids``, actively projected and unexpired, plus the authored rows
+    topic mode serves for them, de-duplicated by bank id. Shared by
+    ``topic_rollup`` and the PRACTICE-1 whole-section set."""
     wanted = set(target_ids)
     now_iso = _now_iso()
 
@@ -1451,12 +1515,86 @@ def select_rollup_practice_rows(
         if r["id"] not in seen:
             seen.add(r["id"])
             pool.append(r)
+    return pool
+
+
+def select_rollup_practice_rows(
+    sb, *, exam_id: str, target_id: str, limit: int, include_other_tier: bool = False,
+) -> list[dict]:
+    """Bank rows for ``topic_rollup`` practice: a top-level topic and all of its
+    active descendants, as one set.
+
+    Composes topic mode rather than widening it. Each id of the target set is
+    matched with the SAME level-preserving rule topic mode uses
+    (:func:`_row_level_id`, i.e. :func:`_row_matches_topic_target` per id); the
+    per-id results are unioned, de-duplicated by bank id, then ordered and capped
+    exactly as topic mode does. Authored rows join through
+    :func:`_authored_rows_for_targets` over the full target set, with topic
+    mode's ``same_tier_only`` semantics. Raises :class:`RollupTargetError` when
+    the target is not a ``level='topic'`` row.
+    """
+    _require_uuid(target_id, "target_id")
+    target_ids = rollup_target_sets(sb, [target_id]).get(str(target_id))
+    if not target_ids:
+        raise RollupTargetError("topic_rollup target_id must be a top-level topic")
+    pool = _target_set_pool(
+        sb, exam_id=exam_id, target_ids=target_ids, include_other_tier=include_other_tier,
+    )
     if not pool:
         return []
     anchors = _pyq_set_anchors(sb, pool)
     rounds = _authored_rounds(pool)
     pool.sort(key=lambda r: _topic_order_key(r, anchors, rounds))
     return _cap_topic_rows(pool, limit, anchors)
+
+
+def select_subject_practice_rows(
+    sb, *, exam_id: str, topic_ids: list[str], limit: int,
+    include_other_tier: bool = False, band: str | None = None,
+    topic_cap: int = _DEFAULT_LIMIT,
+) -> list[dict]:
+    """Bank rows for a whole-section set (PRACTICE-1): up to ``limit`` rows
+    spread across ``topic_ids`` (the caller's order is the round order).
+
+    Each topic's rows are filtered to ``band`` (``None`` = mixed), ordered and
+    capped at ``topic_cap`` exactly as a topic launch selects them, so a topic
+    contributes only from the slice :func:`practiceable_topic_ids` judged
+    ready. The set then takes one unit (a row, or a whole stimulus / case
+    set) from each topic in turn; a unit that would cross ``limit`` is
+    skipped, never split. One pool read for every topic, no read per row."""
+    _require_uuid(exam_id, "exam_id")
+    _validate_band(band)
+    ids = [str(t) for t in dict.fromkeys(topic_ids) if t]
+    for tid in ids:
+        _require_uuid(tid, "topic_id")
+    if not ids:
+        return []
+    pool = _target_set_pool(sb, exam_id=exam_id, target_ids=ids, include_other_tier=include_other_tier)
+    if band is not None:
+        pool = [r for r in pool if _row_band(r) == band]
+    if not pool:
+        return []
+    anchors = _pyq_set_anchors(sb, pool)
+    by_topic: dict[str, list[dict]] = {}
+    for r in pool:
+        by_topic.setdefault(str(_row_level_id(r)), []).append(r)
+    queues: list[list[list[dict]]] = []
+    for tid in ids:
+        rows = by_topic.get(tid)
+        if not rows:
+            continue
+        rounds = _authored_rounds(rows)
+        rows.sort(key=lambda r, rk=rounds: _topic_order_key(r, anchors, rk))
+        queues.append(_topic_units(_cap_topic_rows(rows, topic_cap, anchors), anchors))
+    out: list[dict] = []
+    while len(out) < limit and any(queues):
+        for q in queues:
+            if not q or len(out) >= limit:
+                continue
+            unit = q.pop(0)
+            if not out or len(out) + len(unit) <= limit:
+                out.extend(unit)
+    return out
 
 
 def practiceable_rollup_topic_ids(
@@ -1709,6 +1847,7 @@ def start_pyq_practice(
     include_other_tier: bool = False,
     presentation_mode: str | None = None,
     exposure_cooldown: bool = False,
+    band: str | None = None,
 ) -> dict:
     """Assemble and atomically start a PYQ practice attempt.
 
@@ -1737,9 +1876,15 @@ def start_pyq_practice(
     (:func:`select_practice_rows`). Any other mode refuses it
     (``PracticeInputError``). ``False`` leaves selection and the frozen record
     exactly as before.
+
+    ``band`` (PRACTICE-1): topic mode only; see :func:`select_practice_rows`.
+    ``None`` leaves selection exactly as before.
     """
     if presentation_mode is not None and presentation_mode not in PRESENTATION_MODES:
         raise PracticeInputError(f"unknown presentation_mode: {presentation_mode!r}")
+    _validate_band(band)
+    if band is not None and mode != "topic":
+        raise PracticeInputError("band applies only to topic practice")
     is_rollup = mode == ROLLUP_MODE
     if mode not in _MODES and not is_rollup:
         raise PracticeInputError(f"unknown practice mode: {mode!r}")
@@ -1770,11 +1915,13 @@ def start_pyq_practice(
             sb, mode=mode, exam_id=exam_id, target_id=target_id, limit=limit,
             include_other_tier=include_other_tier,
             seen=mock_exposure.load_seen_set(sb, user_id),
+            **({"band": band} if band is not None else {}),
         )
     else:
         rows = select_practice_rows(
             sb, mode=mode, exam_id=exam_id, target_id=target_id, limit=limit,
             include_other_tier=include_other_tier,
+            **({"band": band} if band is not None else {}),
         )
     if not rows:
         return {"outcome": "empty_pool", "question_count": 0}

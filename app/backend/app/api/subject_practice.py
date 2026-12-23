@@ -9,6 +9,8 @@ choosing a prompt_id or a question set:
     via the existing PYQ practice engine (topic mode).
   * interactive_practice -> the topic_pyq assembly, with a validated
     presentation_mode (learn | practise | timed) frozen into the attempt.
+    PRACTICE-1: optional question_count (10/20/40) and band, and
+    scope="subject" (topic_id null) for a whole-section set.
   * calculation_gym -> create a deterministic frozen Quant fluency session with
     server-owned limits and seed.
 Exam context is ALWAYS resolved server-side from the caller's target exam — a
@@ -35,8 +37,11 @@ from app.study_os.calc_gym import create_session as create_calc_gym_session
 from app.study_os.planner import _resolve_target_exam
 from app.study_os.pyq_practice import (
     DEFAULT_PRESENTATION_MODE,
+    PRACTICE_BANDS,
     PRESENTATION_MODES,
     PracticeInputError,
+    select_subject_practice_rows,
+    start_practice_from_rows,
     start_pyq_practice,
 )
 from app.study_os.subject_runtime_policy import (
@@ -49,7 +54,11 @@ from app.study_os.subject_runtime_policy import (
     is_wired_mode,
     policy_for_family,
 )
-from app.study_os.subjects import locked_topic_ids_for_subject, resolve_subject_family
+from app.study_os.subjects import (
+    locked_topic_ids_for_subject,
+    resolve_subject_family,
+    subject_practice_availability,
+)
 from app.study_os.writing_practice.subject_launch import resolve_launch_prompt_id
 
 logger = logging.getLogger("career_copilot.api.subject_practice")
@@ -70,6 +79,12 @@ _CALC_GYM_DEFAULT_SKILL = "tables"
 _CALC_GYM_QUESTION_COUNT = 20
 _CALC_GYM_DURATION_SEC = 180
 
+# PRACTICE-1: the setup sheet's set sizes, and a whole-section set's size when
+# the request names none. A topic set with no count keeps _PRACTICE_LIMIT.
+QUESTION_COUNTS = (10, 20, 40)
+_SECTION_DEFAULT_COUNT = 20
+SCOPES = ("topic", "subject")
+
 
 class StartSubjectPracticeRequest(BaseModel):
     mode: str
@@ -80,6 +95,14 @@ class StartSubjectPracticeRequest(BaseModel):
     # interactive_practice only (IPL-a): learn | practise | timed, default practise.
     # Validated server-side; ignored by every other mode.
     presentation_mode: str | None = None
+    # interactive_practice only (PRACTICE-1); any other mode refuses them (422).
+    # question_count: 10 | 20 | 40; None keeps today's cap (_PRACTICE_LIMIT).
+    # band: foundation | officer | stretch; None is mixed (today's selection).
+    # scope: "topic" (default; topic_id required) | "subject" (topic_id null:
+    # a set across the subject's practicable topics).
+    question_count: int | None = None
+    band: str | None = None
+    scope: str | None = None
 
 
 @router.post("/{subject_id}/practice/start", dependencies=[Depends(limit_user("mock.start"))])
@@ -121,6 +144,7 @@ def start_subject_practice(
             status_code=422,
             detail=f"unknown presentation_mode: {body.presentation_mode!r}",
         )
+    _validate_set_options(body, interactive=handler is _handle_interactive_practice)
     # Subject-family gate (checkpost #960): a wired mode must also be wired for THIS
     # subject's family — the browser is never trusted to only send modes the hub
     # offered. e.g. timed_practice is Reasoning-only in v1; posting it to a Quant
@@ -147,6 +171,9 @@ def start_subject_practice(
     extra = {"include_other_tier": body.include_other_tier} if handler in _TOPIC_HANDLERS else {}
     if handler is _handle_interactive_practice:
         extra["presentation_mode"] = body.presentation_mode or DEFAULT_PRESENTATION_MODE
+        extra["question_count"] = body.question_count
+        extra["band"] = body.band
+        extra["scope"] = body.scope or "topic"
     outcome = handler(
         supabase, user_id=user_id, subject_id=str(subject_id),
         topic_id=str(body.topic_id) if body.topic_id else None, exam_id=exam_id, **extra,
@@ -188,18 +215,48 @@ def _handle_timed_practice(supabase, *, user_id, subject_id, topic_id, exam_id, 
     return {"kind": "pyq_practice", "route": f"/app/study/mocks/attempts/{attempt_id}"}
 
 
+def _validate_set_options(body: StartSubjectPracticeRequest, *, interactive: bool) -> None:
+    """PRACTICE-1: question_count / band / scope belong to interactive_practice
+    alone and take only their listed values; topic scope needs a topic, subject
+    scope takes none. Every refusal is a 422 before any read."""
+    sent = body.question_count is not None or body.band is not None or body.scope is not None
+    if sent and not interactive:
+        raise HTTPException(
+            status_code=422,
+            detail="question_count, band and scope apply only to interactive_practice",
+        )
+    if body.question_count is not None and body.question_count not in QUESTION_COUNTS:
+        raise HTTPException(status_code=422, detail=f"unknown question_count: {body.question_count!r}")
+    if body.band is not None and body.band not in PRACTICE_BANDS:
+        raise HTTPException(status_code=422, detail=f"unknown band: {body.band!r}")
+    if body.scope is not None and body.scope not in SCOPES:
+        raise HTTPException(status_code=422, detail=f"unknown scope: {body.scope!r}")
+    if body.scope == "subject" and body.topic_id is not None:
+        raise HTTPException(status_code=422, detail="a whole-section set takes no topic_id")
+
+
 def _handle_interactive_practice(
     supabase, *, user_id, subject_id, topic_id, exam_id, include_other_tier=False,
-    presentation_mode=DEFAULT_PRESENTATION_MODE,
+    presentation_mode=DEFAULT_PRESENTATION_MODE, question_count=None, band=None, scope="topic",
 ) -> dict:
     # IPL-1: the topic_pyq assembly and scope gate, unchanged; the attempt also
     # freezes the runtime marker, the presentation mode and per-question
     # stimulus_set_key. Grading, submit, timer and review are untouched — timed
-    # only records the value here.
-    attempt_id = _launch_topic_pyq(
-        supabase, user_id=user_id, subject_id=subject_id, topic_id=topic_id, exam_id=exam_id,
-        include_other_tier=include_other_tier, presentation_mode=presentation_mode,
-    )
+    # only records the value here. PRACTICE-1: question_count caps the set
+    # (None keeps _PRACTICE_LIMIT), band filters it (None = mixed), and
+    # scope="subject" assembles a whole-section set instead of a topic one.
+    if scope == "subject":
+        attempt_id = _launch_subject_set(
+            supabase, user_id=user_id, subject_id=subject_id, exam_id=exam_id,
+            include_other_tier=include_other_tier, presentation_mode=presentation_mode,
+            question_count=question_count, band=band,
+        )
+    else:
+        attempt_id = _launch_topic_pyq(
+            supabase, user_id=user_id, subject_id=subject_id, topic_id=topic_id, exam_id=exam_id,
+            include_other_tier=include_other_tier, presentation_mode=presentation_mode,
+            limit=question_count or _PRACTICE_LIMIT, band=band,
+        )
     return {
         "kind": "pyq_practice",
         "route": f"/app/study/mocks/attempts/{attempt_id}",
@@ -294,7 +351,7 @@ def _launch_english(supabase, *, user_id, subject_id, topic_id, exam_id):
 
 
 def _launch_topic_pyq(supabase, *, user_id, subject_id, topic_id, exam_id, seconds_per_question=None,
-                      include_other_tier=False, presentation_mode=None):
+                      include_other_tier=False, presentation_mode=None, limit=_PRACTICE_LIMIT, band=None):
     if not topic_id:
         raise HTTPException(status_code=422, detail="topic_id is required for topic practice")
     if not exam_id:
@@ -310,10 +367,11 @@ def _launch_topic_pyq(supabase, *, user_id, subject_id, topic_id, exam_id, secon
     try:
         result = start_pyq_practice(
             supabase, user_id=user_id, mode="topic", target_id=topic_id,
-            exam_id=exam_id, limit=_PRACTICE_LIMIT,
+            exam_id=exam_id, limit=limit,
             seconds_per_question=seconds_per_question,
             include_other_tier=include_other_tier,
             **({"presentation_mode": presentation_mode} if presentation_mode is not None else {}),
+            **({"band": band} if band is not None else {}),
         )
     except PracticeInputError as exc:
         raise HTTPException(status_code=422, detail=str(exc))
@@ -323,3 +381,68 @@ def _launch_topic_pyq(supabase, *, user_id, subject_id, topic_id, exam_id, secon
     if result.get("outcome") == "empty_pool":
         raise HTTPException(status_code=409, detail="No verified practice set yet for this topic.")
     return result.get("attempt_id")
+
+
+def _launch_subject_set(supabase, *, user_id, subject_id, exam_id, include_other_tier,
+                        presentation_mode, question_count, band):
+    """A whole-section set (PRACTICE-1): rows spread across the subject's
+    practicable topics, weakest first, from the slices the readiness probe
+    judged (for a band, only topics that can serve it). Frozen as an
+    interactive attempt through the TRAP-1 explicit-rows path, labelled
+    ``subject`` with the subject as its target."""
+    if not exam_id:
+        raise HTTPException(status_code=409, detail="no target exam resolved for topic practice")
+    avail = subject_practice_availability(supabase, user_id, exam_id, subject_id)
+    if not avail:
+        raise HTTPException(status_code=422, detail="subject not found in your exam's practice scope")
+    banded = {t["topic_id"] for t in avail["topics"] if band in t["bands"]} if band else None
+    topic_ids = [t for t in avail["order"] if banded is None or t in banded]
+    if not topic_ids:
+        raise HTTPException(status_code=409, detail="No verified practice set yet for this section.")
+    try:
+        rows = select_subject_practice_rows(
+            supabase, exam_id=exam_id, topic_ids=topic_ids,
+            limit=question_count or _SECTION_DEFAULT_COUNT,
+            include_other_tier=include_other_tier, band=band,
+        )
+        result = start_practice_from_rows(
+            supabase, user_id=user_id, rows=rows, exam_id=exam_id,
+            practice_mode="subject", target_id=subject_id,
+            presentation_mode=presentation_mode,
+        )
+    except PracticeInputError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))
+    except RuntimeError:
+        logger.exception("subject section practice failed user=%s subject=%s", user_id, subject_id)
+        raise HTTPException(status_code=500, detail="Could not create practice attempt.")
+    if result.get("outcome") == "empty_pool":
+        raise HTTPException(status_code=409, detail="No verified practice set yet for this section.")
+    return result.get("attempt_id")
+
+
+@router.get("/{subject_id}/practice/topics")
+def subject_practice_topics(
+    subject_id: UUID,
+    user: dict = Depends(get_current_user),
+) -> dict:
+    """Which of a subject's topics start practice, and at which difficulty
+    bands (PRACTICE-1 L4). Batched over the subject's topics in one readiness
+    probe (PERF-SUBJ-1 cache); never question counts. ``suggested``: up to
+    three practicable topics, weakest first. 404 for a subject outside the
+    caller's scoped coverage, 422 for an inactive target exam."""
+    user_id = user.get("id")
+    supabase = get_supabase_admin()
+    try:
+        target = _resolve_target_exam(supabase, user_id)
+    except InactiveExamError as exc:
+        raise HTTPException(status_code=422, detail="target exam is not active") from exc
+    exam_id = target.get("id") if target else None
+    avail = subject_practice_availability(supabase, user_id, exam_id, str(subject_id))
+    if avail is None:
+        raise HTTPException(status_code=404, detail="Subject not found in your practice scope.")
+    return {
+        "subject_id": str(subject_id),
+        "topics": avail["topics"],
+        "section": avail["section"],
+        "suggested": avail["suggested"],
+    }

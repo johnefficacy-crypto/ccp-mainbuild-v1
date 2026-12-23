@@ -199,8 +199,8 @@ def test_family_hub_shows_practice_not_the_old_entries(family):
         "type": "interactive_practice", "label": "Practice", "target_topic_id": "t-a",
         "route_type": "server_launch", "launch_mode": "interactive_practice",
     }
-    # Kept entries.
-    assert "Mock section practice" in labels
+    # Kept entries. PRACTICE-1: "Mock section practice" is gone.
+    assert "Mock section practice" not in labels
     if family == srp.FAMILY_QUANT:
         assert "Calculation Gym" in labels
     if family == srp.FAMILY_ENGLISH:
@@ -224,7 +224,7 @@ def test_generic_policy_is_unchanged():
     modes = srp.resolve_subject_modes(slug="upsc-polity", subject_group="gs", ctx=_CTX)
     assert [(m["type"], m["label"]) for m in modes] == [
         ("english_writing", "Sentence practice"), ("error_lab", "Improvement Lab"),
-        ("topic_pyq", "Topic PYQ practice"), ("mock_section", "Mock section practice"),
+        ("topic_pyq", "Topic PYQ practice"),
     ]
     ga = srp.resolve_subject_modes(slug="general-awareness", subject_group="general-awareness", ctx=_CTX)
     assert [m["type"] for m in ga] == ["weekly_current_affairs"]
