@@ -25,6 +25,7 @@ from uuid import UUID, uuid4
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.core.config import get_settings
 from app.db.supabase_client import get_supabase_admin
@@ -225,7 +226,7 @@ class DownloadUrlResponse(BaseModel):
 # ── Endpoints ─────────────────────────────────────────────────────────────
 
 
-@router.post("/upload-url", response_model=UploadUrlResponse)
+@router.post("/upload-url", response_model=UploadUrlResponse, dependencies=[Depends(limit_user("upload"))])
 def create_upload_url(
     body: UploadUrlRequest, user: dict = Depends(get_current_user)
 ) -> UploadUrlResponse:
@@ -274,7 +275,7 @@ def create_upload_url(
     )
 
 
-@router.post("/complete-upload")
+@router.post("/complete-upload", dependencies=[Depends(limit_user("upload"))])
 def complete_upload(
     body: CompleteUploadRequest, user: dict = Depends(get_current_user)
 ) -> dict:
@@ -497,7 +498,7 @@ def list_processing_jobs(
     return {"jobs": rows, "count": len(rows)}
 
 
-@router.post("/items/{item_id}/process-text")
+@router.post("/items/{item_id}/process-text", dependencies=[Depends(limit_user("compute"))])
 def process_text(item_id: str, user: dict = Depends(get_current_user)) -> dict:
     """Synchronously run the text-extraction job for a PDF document.
 
@@ -623,7 +624,7 @@ def list_pages(
     }
 
 
-@router.delete("/items/{item_id}")
+@router.delete("/items/{item_id}", dependencies=[Depends(limit_user("learner.write"))])
 def archive_item(item_id: str, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(item_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -718,7 +719,7 @@ def _owner_check_item(sb, item_id: str, user_id: str) -> bool:
     return bool(rows)
 
 
-@router.post("/items/{item_id}/ocr")
+@router.post("/items/{item_id}/ocr", dependencies=[Depends(limit_user("compute"))])
 def enqueue_ocr(
     item_id: str,
     body: OcrEnqueueRequest,

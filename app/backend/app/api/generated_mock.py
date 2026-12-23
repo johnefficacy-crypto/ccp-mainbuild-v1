@@ -37,6 +37,7 @@ from typing import Any, Literal
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import plan_limits
@@ -97,7 +98,7 @@ def legacy_topic_request(body: GeneratedStartBody) -> GeneratedStartBody:
     # weakened by the caller.
 
 
-@router.post("/start")
+@router.post("/start", dependencies=[Depends(limit_user("mock.start"))])
 async def start_generated(
     body: GeneratedStartBody,
     user: dict = Depends(get_current_user),

@@ -23,13 +23,14 @@ from dotenv import load_dotenv
 # Load .env before importing anything that reads settings.
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
+from app.core.rate_limit import limit_ip
 from app.core.observability import init_sentry
 
 # OBS-1: Sentry error monitoring. A no-op unless SENTRY_DSN is set; must run
 # before the app is built so its FastAPI/Starlette integrations attach.
 init_sentry()
 
-from fastapi import APIRouter, FastAPI, HTTPException, Request
+from fastapi import APIRouter, Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from httpx import ConnectError, RemoteProtocolError
@@ -332,7 +333,7 @@ async def health() -> Health:
     )
 
 
-@api.get("/db-health", response_model=DbHealth)
+@api.get("/db-health", response_model=DbHealth, dependencies=[Depends(limit_ip("public.read.health"))])
 async def db_health() -> DbHealth:
     settings = get_settings()
     supabase_status = "unreachable"
