@@ -305,7 +305,7 @@ def dispatch_pending_alerts(
         except Exception as exc:  # noqa: BLE001
             if not _looks_like_missing_hold_column(exc):
                 raise
-            # Migration 359 not applied yet: behave as before (send at once).
+            # Migration 360 not applied yet: behave as before (send at once).
             logger.warning(
                 "notification_alerts.email_hold_until is missing; "
                 "quiet hours and digests are not applied"
