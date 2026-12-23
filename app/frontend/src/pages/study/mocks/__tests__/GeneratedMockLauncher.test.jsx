@@ -221,8 +221,17 @@ test("without a tracked exam it points to the study plan", async () => {
 });
 
 test("reasonWords maps unknown codes to one plain fallback", () => {
-  expect(reasonWords(["no_locked_coverage", "missing_structure"])).toEqual([
+  expect(reasonWords(["missing_structure", "no_sections"])).toEqual([
     "This paper's pattern isn't ready for a mock yet.",
+  ]);
+});
+
+test("reasonWords words missing coverage and written-only phases (INV-MOCK-READY-01 D1)", () => {
+  expect(reasonWords(["no_locked_coverage", "pool_below_target"])).toEqual([
+    "Not enough practice questions for this mock yet.",
+  ]);
+  expect(reasonWords(["no_objective_sections"])).toEqual([
+    "This paper has only written answers, so it can't be mocked here.",
   ]);
 });
 

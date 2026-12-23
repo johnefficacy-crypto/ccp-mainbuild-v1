@@ -30,6 +30,10 @@ const REASON_WORDS = {
   mixed_section_unsupported: "This paper mixes written and objective answers, so it can't be mocked here.",
   adaptive_cold_start: "Answer more questions on this exam first (a Short mock is a good start).",
   adaptive_no_eligible_section: "Not enough questions per topic for this exam yet.",
+  // INV-MOCK-READY-01 D1: a section with no locked coverage has nothing a mock
+  // can be built from yet; a phase of written papers only is never mocked here.
+  no_locked_coverage: "Not enough practice questions for this mock yet.",
+  no_objective_sections: "This paper has only written answers, so it can't be mocked here.",
 };
 const FALLBACK_WORDS = "This paper's pattern isn't ready for a mock yet.";
 
