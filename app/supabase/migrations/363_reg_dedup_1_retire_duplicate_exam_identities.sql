@@ -1,4 +1,4 @@
--- 364_reg_dedup_1_retire_duplicate_exam_identities.sql
+-- 363_reg_dedup_1_retire_duplicate_exam_identities.sql
 -- REG-DEDUP-1 — retire the non-canonical row of each duplicate exam identity.
 --
 -- The ONLY write to a real table is:
@@ -212,7 +212,7 @@ WHERE p.decision = 'retire'
 INSERT INTO public.admin_audit_logs
   (actor_id, actor_email, action, entity_type, entity_id, old_value, new_value, notes)
 SELECT
-  NULL, 'migration:364_reg_dedup_1_retire_duplicate_exam_identities',
+  NULL, 'migration:363_reg_dedup_1_retire_duplicate_exam_identities',
   'registry.reg_dedup_1.exam_retire', 'exam', e.id::text,
   jsonb_build_object('slug', s.slug, 'is_active', s.is_active),
   jsonb_build_object('slug', e.slug, 'is_active', e.is_active,
