@@ -5,6 +5,10 @@ Channel adapters:
     * **email**    — sends via Resend if ``RESEND_API_KEY`` is set,
                      otherwise logs the rendered body. Marks
                      ``notification_alerts.email_sent=true`` once delivered.
+                     Every email carries an unsubscribe footer and the
+                     List-Unsubscribe / List-Unsubscribe-Post headers
+                     (EMAIL-1); with no unsubscribe link available it is
+                     not sent at all.
     * **whatsapp** — Phase-3 placeholder (logs only).
 
 The dispatcher is **idempotent**: it only picks up rows where
@@ -20,6 +24,8 @@ from typing import Any
 
 import httpx
 from supabase import Client
+
+from app.notifications import unsubscribe
 
 
 def _looks_like_missing_email_sent(exc: Exception) -> bool:
@@ -166,8 +172,14 @@ def _render_email(alert: dict[str, Any]) -> tuple[str, str]:
 _RESEND_ENDPOINT = "https://api.resend.com/emails"
 
 
-def _send_email(*, to: str, subject: str, body: str) -> dict[str, Any]:
-    """Send via Resend if configured, otherwise log and return a mock id."""
+def _send_email(
+    *, to: str, subject: str, body: str, headers: dict[str, str] | None = None
+) -> dict[str, Any]:
+    """Send via Resend if configured, otherwise log and return a mock id.
+
+    ``headers`` are extra MIME headers (Resend's ``headers`` field). Notification
+    emails pass the List-Unsubscribe pair; a transactional email passes none.
+    """
     api_key = os.environ.get("RESEND_API_KEY", "").strip()
     from_addr = (
         os.environ.get("RESEND_FROM_EMAIL")
@@ -179,11 +191,14 @@ def _send_email(*, to: str, subject: str, body: str) -> dict[str, Any]:
         logger.info("[email:LOG-ONLY] to=%s subject=%s body=%r", to, subject, body[:200])
         return {"ok": True, "id": "logged-only", "channel": "email", "delivered": False}
 
+    payload: dict[str, Any] = {"from": from_addr, "to": [to], "subject": subject, "text": body}
+    if headers:
+        payload["headers"] = dict(headers)
     try:
         resp = httpx.post(
             _RESEND_ENDPOINT,
             headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-            json={"from": from_addr, "to": [to], "subject": subject, "text": body},
+            json=payload,
             timeout=10.0,
         )
         resp.raise_for_status()
@@ -276,6 +291,7 @@ def dispatch_pending_alerts(
             emails_map[uid] = None
 
     in_app = emailed = skipped = failed = 0
+    warned_no_unsub = False
     for alert in rows:
         uid = alert["user_id"]
         prefs = prefs_map.get(uid)
@@ -299,8 +315,26 @@ def dispatch_pending_alerts(
         if not to:
             skipped += 1
             continue
+        # EMAIL-1: never send a notification email without a working
+        # unsubscribe link. The alert stays email_sent=false, so it goes out
+        # once EMAIL_UNSUB_SECRET (and the public API URL) are set.
+        extras = unsubscribe.notification_email_extras(uid)
+        if extras is None:
+            if not warned_no_unsub:
+                logger.warning(
+                    "notification email not sent: no unsubscribe link "
+                    "(set EMAIL_UNSUB_SECRET and PUBLIC_API_URL)"
+                )
+                warned_no_unsub = True
+            skipped += 1
+            continue
         subject, body = _render_email(alert)
-        result = _send_email(to=to, subject=subject, body=body)
+        result = _send_email(
+            to=to,
+            subject=subject,
+            body=f"{body}\n{extras['footer']}",
+            headers=extras["headers"],
+        )
         if result.get("ok"):
             try:
                 supabase.table("notification_alerts").update(
