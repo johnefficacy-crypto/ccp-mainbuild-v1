@@ -264,7 +264,7 @@ _WARNED_NO_PROVIDER = False
 def _pending_rows(supabase: Client, *, limit: int, now: datetime, with_hold: bool) -> list[dict[str, Any]]:
     """Alerts whose email is still open and not held past now.
 
-    ``with_hold=False`` is the pre-migration-360 read: unsent rows only.
+    ``with_hold=False`` is the pre-migration-361 read: unsent rows only.
     """
     query = supabase.table("notification_alerts").select(
         _ALERT_COLUMNS + (", email_hold_until, email_status, metadata" if with_hold else "")
@@ -341,7 +341,7 @@ def dispatch_pending_alerts(
         except Exception as exc:  # noqa: BLE001
             if not _looks_like_missing_hold_column(exc):
                 raise
-            # Migration 360 not applied yet: behave as before (send at once).
+            # Migration 361 not applied yet: behave as before (send at once).
             logger.warning(
                 "notification_alerts.email_hold_until / email_status is missing; "
                 "quiet hours, digests and expiry are not applied"
@@ -430,7 +430,7 @@ def dispatch_pending_alerts(
                 # The learner's settings say no email: settled, never re-read.
                 _settle(supabase, alert, STATUS_SKIPPED, skip_reason, now)
             else:
-                # Before migration 360 the only way to stop re-checking.
+                # Before migration 361 the only way to stop re-checking.
                 try:
                     supabase.table("notification_alerts").update(
                         {"email_sent": True}

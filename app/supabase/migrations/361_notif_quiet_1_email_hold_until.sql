@@ -1,4 +1,4 @@
--- 360_notif_quiet_1_email_hold_until.sql
+-- 361_notif_quiet_1_email_hold_until.sql
 -- NOTIF-QUIET-1 (T-NT-10) — let the notification dispatcher hold an alert's
 -- email for quiet hours or a daily/weekly digest.
 --
