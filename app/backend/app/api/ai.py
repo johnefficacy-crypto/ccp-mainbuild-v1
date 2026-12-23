@@ -22,6 +22,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.ai import copilot_adapter
 from app.db.supabase_client import get_supabase_admin
@@ -204,7 +205,7 @@ def list_conversations(user: dict = Depends(get_current_user), limit: int = Quer
     return {"conversations": [_shape_conv(r) for r in rows]}
 
 
-@router.post("/conversations")
+@router.post("/conversations", dependencies=[Depends(limit_user("learner.write"))])
 def create_conversation(body: ConvUpsert, user: dict = Depends(get_current_user)) -> dict:
     if body.intent not in INTENTS:
         raise HTTPException(status_code=400, detail=f"intent must be one of {sorted(INTENTS)}")
@@ -227,7 +228,7 @@ class ChatBody(BaseModel):
     prompt_id: str | None = None
 
 
-@router.post("/chat")
+@router.post("/chat", dependencies=[Depends(limit_user("ai.chat"))])
 def chat(body: ChatBody, user: dict = Depends(get_current_user)) -> dict:
     # PLAN-GATE-1: each message sent counts against the daily AI quota (free 5,
     # Pro 50). A request that fails below is not counted.
@@ -508,7 +509,7 @@ class FlagBody(BaseModel):
     reason: str = Field(min_length=4, max_length=500)
 
 
-@router.post("/messages/{message_id}/flag")
+@router.post("/messages/{message_id}/flag", dependencies=[Depends(limit_user("learner.write"))])
 def flag_message(message_id: str, body: FlagBody, user: dict = Depends(get_current_user)) -> dict:
     """Self-report a bad AI response so trust ops can review.
 

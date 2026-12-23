@@ -26,6 +26,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_ip, limit_user, limit_user_or_ip
 from app.core.auth import get_current_user, get_optional_user
 from app.db.supabase_client import get_supabase_admin
 from app.onboarding_unified.answer_validator import (
@@ -205,7 +206,7 @@ def _filter_field_hints(supabase: Any, raw: str | None) -> list[str]:
     return [k for k in deduped if k in registry]
 
 
-@router.get("/resolve")
+@router.get("/resolve", dependencies=[Depends(limit_user_or_ip("public.read.onboarding"))])
 async def resolve(
     mode: str | None = None,
     intent: str | None = None,
@@ -282,7 +283,7 @@ def _load_owned_session(
     return session
 
 
-@router.post("/answer")
+@router.post("/answer", dependencies=[Depends(limit_ip("onboarding.guest"))])
 async def answer(
     body: AnswerBody,
     user: dict | None = Depends(get_optional_user),
@@ -405,7 +406,7 @@ def _save_onboarding_answer(
         logger.warning("onboarding_answers insert failed: %s", exc)
 
 
-@router.post("/skip")
+@router.post("/skip", dependencies=[Depends(limit_ip("onboarding.guest"))])
 async def skip(
     body: SkipBody,
     user: dict | None = Depends(get_optional_user),
@@ -454,7 +455,7 @@ async def skip(
     return _build_state(supabase, session)
 
 
-@router.post("/stitch-anonymous")
+@router.post("/stitch-anonymous", dependencies=[Depends(limit_user("account.write"))])
 async def stitch_anonymous(
     body: StitchBody,
     user: dict = Depends(get_current_user),
@@ -477,7 +478,7 @@ async def stitch_anonymous(
     return result
 
 
-@router.post("/complete")
+@router.post("/complete", dependencies=[Depends(limit_ip("onboarding.guest"))])
 async def complete(
     body: CompleteBody,
     user: dict | None = Depends(get_optional_user),

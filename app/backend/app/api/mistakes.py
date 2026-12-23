@@ -13,6 +13,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.services.srs import schedule as srs_schedule, DEFAULT_EASE
@@ -167,7 +168,7 @@ def summary(user: dict = Depends(get_current_user)) -> dict:
     }
 
 
-@router.post("")
+@router.post("", dependencies=[Depends(limit_user("study.write"))])
 def create_mistake(body: MistakeCreate, user: dict = Depends(get_current_user)) -> dict:
     if body.root_cause not in ROOT_CAUSES:
         raise HTTPException(status_code=400, detail=f"Invalid root_cause; expected one of {sorted(ROOT_CAUSES)}")
@@ -198,7 +199,7 @@ def create_mistake(body: MistakeCreate, user: dict = Depends(get_current_user)) 
     return _shape(row[0])
 
 
-@router.patch("/{mistake_id}")
+@router.patch("/{mistake_id}", dependencies=[Depends(limit_user("study.write"))])
 def update_mistake(mistake_id: str, body: MistakePatch, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(mistake_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -223,7 +224,7 @@ def update_mistake(mistake_id: str, body: MistakePatch, user: dict = Depends(get
     return _shape(updated[0])
 
 
-@router.delete("/{mistake_id}")
+@router.delete("/{mistake_id}", dependencies=[Depends(limit_user("study.write"))])
 def delete_mistake(mistake_id: str, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(mistake_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -232,7 +233,7 @@ def delete_mistake(mistake_id: str, user: dict = Depends(get_current_user)) -> d
     return {"ok": True, "id": mistake_id}
 
 
-@router.post("/{mistake_id}/review")
+@router.post("/{mistake_id}/review", dependencies=[Depends(limit_user("study.write"))])
 def review_mistake(mistake_id: str, body: ReviewBody, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(mistake_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -286,7 +287,7 @@ class PromoteBody(BaseModel):
     new_deck_name: str | None = None
 
 
-@router.post("/{mistake_id}/promote")
+@router.post("/{mistake_id}/promote", dependencies=[Depends(limit_user("study.write"))])
 def promote_to_card(mistake_id: str, body: PromoteBody, user: dict = Depends(get_current_user)) -> dict:
     """Create a flashcard from a mistake. Either deck_id or new_deck_name required."""
     if not _is_uuid(mistake_id):

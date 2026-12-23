@@ -16,6 +16,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.persona.queue import enqueue_persona_recompute
@@ -66,7 +67,7 @@ async def get_my_persona(user: dict = Depends(get_current_user)) -> dict[str, An
     return {"snapshot": _serialize_snapshot(snapshot)}
 
 
-@router.post("/recompute")
+@router.post("/recompute", dependencies=[Depends(limit_user("eligibility.recompute"))])
 async def recompute_my_persona(
     body: RecomputeBody | None = None,
     user: dict = Depends(get_current_user),

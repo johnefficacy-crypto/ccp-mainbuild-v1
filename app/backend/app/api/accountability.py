@@ -15,6 +15,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 
@@ -74,7 +75,7 @@ class CancelBody(BaseModel):
     reason: str | None = None
 
 
-@router.post("/mentors/bookings/{booking_id}/cancel")
+@router.post("/mentors/bookings/{booking_id}/cancel", dependencies=[Depends(limit_user("community.member"))])
 def cancel_booking(booking_id: str, body: CancelBody, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(booking_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -130,7 +131,7 @@ def list_partners(user: dict = Depends(get_current_user)) -> dict:
     return {"suggested": suggestions, "pairs": pairs}
 
 
-@router.post("/partners/request")
+@router.post("/partners/request", dependencies=[Depends(limit_user("community.member"))])
 def request_partner(body: PartnerReq, user: dict = Depends(get_current_user)) -> dict:
     """Create a *pending* partner request. Consent-first: the pair is created
     only when the recipient accepts via ``/partners/requests/{id}/respond``."""
@@ -152,7 +153,7 @@ class PartnerRespondReq(BaseModel):
     action: str
 
 
-@router.post("/partners/requests/{request_id}/respond")
+@router.post("/partners/requests/{request_id}/respond", dependencies=[Depends(limit_user("community.member"))])
 def respond_partner_request(request_id: str, body: PartnerRespondReq, user: dict = Depends(get_current_user)) -> dict:
     """Recipient accepts/declines a pending request. Accept atomically creates
     the pair with a one-active-pair guard (migration 193)."""
@@ -179,7 +180,7 @@ class GroupJoinBody(BaseModel):
     group_id: str
 
 
-@router.post("/groups/join")
+@router.post("/groups/join", dependencies=[Depends(limit_user("community.member"))])
 def join_group(body: GroupJoinBody, user: dict = Depends(get_current_user)) -> dict:
     from app.study_os.social_sessions import join_group as svc_join
 

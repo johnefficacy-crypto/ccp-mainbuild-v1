@@ -15,6 +15,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field, HttpUrl
 
+from app.core.rate_limit import limit_ip, limit_user, limit_user_or_ip
 from app.core.auth import get_current_user, get_optional_user, require_admin
 from app.db.supabase_client import get_supabase_admin
 from app.privacy.user_data_registry import DELETED_USER_LABEL  # PRIV-1
@@ -355,7 +356,7 @@ def _shape_reply(row: dict[str, Any], uid: str | None = None) -> dict[str, Any]:
     }
 
 
-@router.get("/community/spaces")
+@router.get("/community/spaces", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def list_spaces(user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     uid = (user or {}).get("id")
@@ -387,7 +388,7 @@ async def list_spaces(user: dict | None = Depends(get_optional_user)):
     }
 
 
-@router.get("/community/channels/{channel_id}/threads")
+@router.get("/community/channels/{channel_id}/threads", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def list_channel_threads(
     channel_id: str,
     sort: str = Query(default="hot"),
@@ -412,7 +413,7 @@ async def list_channel_threads(
     return {"items": [_shape_thread(t, (user or {}).get("id")) for t in _rows(q.limit(50))], "channelId": channel_id}
 
 
-@router.get("/community/channels/{channel_id}/threads/{thread_id}")
+@router.get("/community/channels/{channel_id}/threads/{thread_id}", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def get_channel_thread(channel_id: str, thread_id: str, user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     resolved_channel_id = _resolve_channel_id(sb, channel_id)
@@ -446,7 +447,7 @@ class ThreadCreate(BaseModel):
     flair: str | None = Field(default="discussion", max_length=24)
 
 
-@router.post("/community/channels/{channel_id}/threads")
+@router.post("/community/channels/{channel_id}/threads", dependencies=[Depends(limit_user("community.post"))])
 async def create_channel_thread(channel_id: str, payload: ThreadCreate, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     resolved_channel_id = _resolve_channel_id(sb, channel_id)
@@ -480,7 +481,7 @@ class ReplyCreate(BaseModel):
     body: str = Field(min_length=1, max_length=4000)
 
 
-@router.post("/community/channels/{channel_id}/threads/{thread_id}/replies")
+@router.post("/community/channels/{channel_id}/threads/{thread_id}/replies", dependencies=[Depends(limit_user("community.post"))])
 async def create_thread_reply(channel_id: str, thread_id: str, payload: ReplyCreate, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     resolved_channel_id = _resolve_channel_id(sb, channel_id)
@@ -518,7 +519,7 @@ class VotePayload(BaseModel):
     direction: int = Field(default=1)
 
 
-@router.post("/community/channels/{channel_id}/threads/{thread_id}/vote")
+@router.post("/community/channels/{channel_id}/threads/{thread_id}/vote", dependencies=[Depends(limit_user("community.vote"))])
 async def vote_channel_thread(channel_id: str, thread_id: str, payload: VotePayload, user: dict = Depends(get_current_user)):
     if payload.direction not in (-1, 0, 1):
         raise HTTPException(status_code=400, detail="direction must be -1, 0, or 1")
@@ -548,7 +549,7 @@ async def vote_channel_thread(channel_id: str, thread_id: str, payload: VotePayl
     return {"threadId": thread_id, "yourVote": new_vote, "netVotes": net}
 
 
-@router.post("/community/channels/{channel_id}/threads/{thread_id}/replies/{reply_id}/vote")
+@router.post("/community/channels/{channel_id}/threads/{thread_id}/replies/{reply_id}/vote", dependencies=[Depends(limit_user("community.vote"))])
 async def vote_thread_reply(
     channel_id: str,
     thread_id: str,
@@ -591,7 +592,7 @@ class ReportBody(BaseModel):
     reason: str = Field(min_length=3, max_length=300)
 
 
-@router.post("/community/channels/{channel_id}/threads/{thread_id}/report")
+@router.post("/community/channels/{channel_id}/threads/{thread_id}/report", dependencies=[Depends(limit_user("community.report"))])
 async def report_channel_thread(channel_id: str, thread_id: str, payload: ReportBody, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     if not _first(sb.table("community_threads").select("id").eq("id", thread_id).eq("channel_id", channel_id)):
@@ -675,7 +676,7 @@ def _owned_or_403(row: dict[str, Any], user: dict, noun: str) -> None:
         raise _coded(403, "not_owner", f"Only the person who created this {noun} can change it.")
 
 
-@router.patch("/community/channels/{channel_id}")
+@router.patch("/community/channels/{channel_id}", dependencies=[Depends(limit_user("community.member"))])
 async def update_channel(channel_id: str, payload: OwnedUpdate, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     resolved = _resolve_channel_id(sb, channel_id)
@@ -749,7 +750,7 @@ def _exam_labels(sb, groups: list[dict[str, Any]]) -> dict[str, str]:
     return {str(r.get("id")): r.get("name") for r in rows if r.get("name")}
 
 
-@router.get("/community/groups")
+@router.get("/community/groups", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def list_groups(user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     uid = (user or {}).get("id")
@@ -842,7 +843,7 @@ async def create_group(payload: GroupCreate, user: dict = Depends(get_current_us
     return {"group": _shape_group(group, True, 1, user["id"], labels)}
 
 
-@router.patch("/community/groups/{group_id}")
+@router.patch("/community/groups/{group_id}", dependencies=[Depends(limit_user("community.member"))])
 async def update_group(group_id: str, payload: OwnedUpdate, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     group = _first(sb.table("study_groups").select("*").eq("id", group_id)) if _is_uuid(group_id) else None
@@ -877,7 +878,7 @@ async def update_group(group_id: str, payload: OwnedUpdate, user: dict = Depends
     return {"group": _shape_group(row, True, 0, user["id"], _exam_labels(sb, [row]))}
 
 
-@router.get("/community/groups/{group_id}")
+@router.get("/community/groups/{group_id}", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def group_detail(group_id: str, user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     uid = (user or {}).get("id")
@@ -904,7 +905,7 @@ async def group_detail(group_id: str, user: dict | None = Depends(get_optional_u
     }
 
 
-@router.post("/community/groups/{group_id}/join")
+@router.post("/community/groups/{group_id}/join", dependencies=[Depends(limit_user("community.member"))])
 async def join_group(group_id: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     group = _first(sb.table("study_groups").select("id, max_members, status").eq("id", group_id))
@@ -934,7 +935,7 @@ class GroupCheckin(BaseModel):
     hours: float | None = Field(default=None, ge=0, le=24)
 
 
-@router.post("/community/groups/{group_id}/checkins")
+@router.post("/community/groups/{group_id}/checkins", dependencies=[Depends(limit_user("community.member"))])
 async def post_group_checkin(group_id: str, payload: GroupCheckin, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     if not _first(sb.table("study_groups").select("id").eq("id", group_id)):
@@ -945,7 +946,7 @@ async def post_group_checkin(group_id: str, payload: GroupCheckin, user: dict = 
     return {"id": (row[0] or {}).get("id") if row else None, "u": user["id"], **metadata, "at": _now_iso()}
 
 
-@router.get("/community/study-rooms")
+@router.get("/community/study-rooms", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def list_study_rooms(user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     uid = (user or {}).get("id")
@@ -975,7 +976,7 @@ async def list_study_rooms(user: dict | None = Depends(get_optional_user)):
     }
 
 
-@router.post("/community/study-rooms/{session_id}/rsvp")
+@router.post("/community/study-rooms/{session_id}/rsvp", dependencies=[Depends(limit_user("community.member"))])
 async def rsvp_room(session_id: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     if not _first(sb.table("social_study_sessions").select("id").eq("id", session_id)):
@@ -1035,7 +1036,7 @@ class PartnerCheckin(BaseModel):
     note: str | None = Field(default=None, max_length=400)
 
 
-@router.post("/community/partner/checkins")
+@router.post("/community/partner/checkins", dependencies=[Depends(limit_user("community.member"))])
 async def post_partner_checkin(payload: PartnerCheckin, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     metadata = {"did_study": payload.did_study, "note": payload.note}
@@ -1050,7 +1051,7 @@ class PartnerInvite(BaseModel):
     exam_id: str | None = None
 
 
-@router.post("/community/partner/invite")
+@router.post("/community/partner/invite", dependencies=[Depends(limit_user("community.member"))])
 async def invite_partner(payload: PartnerInvite, user: dict = Depends(get_current_user)):
     if not _is_uuid(payload.candidate_id) or payload.candidate_id == user["id"]:
         raise HTTPException(status_code=400, detail="Invalid candidate")
@@ -1078,7 +1079,7 @@ class PartnerRespond(BaseModel):
     action: str = Field(description="accept | decline")
 
 
-@router.post("/community/partner/requests/{request_id}/respond")
+@router.post("/community/partner/requests/{request_id}/respond", dependencies=[Depends(limit_user("community.member"))])
 async def respond_partner_request(request_id: str, payload: PartnerRespond, user: dict = Depends(get_current_user)):
     """Recipient accepts or declines a pending partner invite. Accept atomically
     creates the pair with a one-active-pair guard (see migration 193)."""
@@ -1100,7 +1101,7 @@ async def respond_partner_request(request_id: str, payload: PartnerRespond, user
     return result
 
 
-@router.post("/community/partner/end")
+@router.post("/community/partner/end", dependencies=[Depends(limit_user("community.member"))])
 async def end_partnership(user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     pairs = _rows(sb.table("accountability_pairs").select("id").eq("status", "active").or_(f"user_a.eq.{user['id']},user_b.eq.{user['id']}"))
@@ -1134,7 +1135,7 @@ def _shape_mentor_profile(row: dict[str, Any]) -> dict[str, Any]:
     }
 
 
-@router.get("/community/mentors")
+@router.get("/community/mentors", dependencies=[Depends(limit_ip("public.read.community"))])
 async def list_mentors(topic: str | None = None, role: str | None = None, max_price: int | None = None):
     sb = get_supabase_admin()
     rows = _rows(
@@ -1151,7 +1152,7 @@ async def list_mentors(topic: str | None = None, role: str | None = None, max_pr
     return {"items": items, "total": len(items)}
 
 
-@router.get("/community/mentors/{mentor_id}")
+@router.get("/community/mentors/{mentor_id}", dependencies=[Depends(limit_ip("public.read.community"))])
 async def mentor_detail(mentor_id: str):
     sb = get_supabase_admin()
     row = _first(
@@ -1165,7 +1166,7 @@ async def mentor_detail(mentor_id: str):
     return {"mentor": mentor, "sessions": row.get("courses") or []}
 
 
-@router.get("/community/mentor-sessions")
+@router.get("/community/mentor-sessions", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def list_mentor_sessions(user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
 
@@ -1220,7 +1221,7 @@ class MentorDirectBooking(BaseModel):
     duration_minutes: int = Field(default=60, ge=15, le=240)
 
 
-@router.post("/community/mentor-sessions/{session_id}/book")
+@router.post("/community/mentor-sessions/{session_id}/book", dependencies=[Depends(limit_user("community.member"))])
 async def book_mentor_session(session_id: str, payload: MentorBooking, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     course = _first(sb.table("courses").select("id, instructor_id, title, price_inr").eq("id", session_id).eq("status", "published"))
@@ -1250,7 +1251,7 @@ async def book_mentor_session(session_id: str, payload: MentorBooking, user: dic
     }
 
 
-@router.post("/community/mentor-sessions/{session_id}/cancel")
+@router.post("/community/mentor-sessions/{session_id}/cancel", dependencies=[Depends(limit_user("community.member"))])
 async def cancel_mentor_session(session_id: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     booking = _first(sb.table("mentor_bookings").select("*").eq("id", session_id).eq("user_id", user["id"]))
@@ -1395,7 +1396,7 @@ def _shape_resource(row: dict[str, Any], uid: str | None = None) -> dict[str, An
     }
 
 
-@router.get("/community/resources")
+@router.get("/community/resources", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def list_resources(
     exam: str | None = None,
     exam_id: str | None = None,
@@ -1458,7 +1459,7 @@ async def list_resources(
     }
 
 
-@router.get("/community/resources/{resource_id}")
+@router.get("/community/resources/{resource_id}", dependencies=[Depends(limit_user_or_ip("public.read.community"))])
 async def resource_detail(resource_id: str, user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     row = _first(sb.table("community_resources").select("*").eq("id", resource_id))
@@ -1490,7 +1491,7 @@ class ResourceContribute(BaseModel):
     usableForMockGeneration: bool = False
 
 
-@router.post("/community/resources")
+@router.post("/community/resources", dependencies=[Depends(limit_user("upload"))])
 async def contribute_resource(payload: ResourceContribute, user: dict = Depends(get_current_user)):
     if payload.sourceTrust not in {"official", "community", "coaching", "unknown"}:
         raise HTTPException(status_code=400, detail="Invalid sourceTrust")
@@ -1531,7 +1532,7 @@ async def contribute_resource(payload: ResourceContribute, user: dict = Depends(
     return _shape_resource(row[0], user["id"]) if row else {}
 
 
-@router.post("/community/resources/{resource_id}/vote")
+@router.post("/community/resources/{resource_id}/vote", dependencies=[Depends(limit_user("community.vote"))])
 async def vote_resource(resource_id: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     resource = _first(sb.table("community_resources").select("id, upvote_count").eq("id", resource_id))
@@ -1557,7 +1558,7 @@ async def vote_resource(resource_id: str, user: dict = Depends(get_current_user)
     return {"voted": voted, "resourceId": resource_id, "upvotes": count}
 
 
-@router.post("/community/resources/{resource_id}/report")
+@router.post("/community/resources/{resource_id}/report", dependencies=[Depends(limit_user("community.report"))])
 async def report_resource(resource_id: str, payload: ReportBody, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     resource = _first(sb.table("community_resources").select("id, report_count").eq("id", resource_id))

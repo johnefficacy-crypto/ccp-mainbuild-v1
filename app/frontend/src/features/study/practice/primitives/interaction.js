@@ -147,6 +147,6 @@ export function postPracticeEvent(attemptId, eventType, payload) {
   return api
     .post(`/api/study/mocks/attempts/${encodeURIComponent(attemptId)}/events`, {
       events: [{ event_type: eventType, sequence_no: null, occurred_at: new Date().toISOString(), payload }],
-    })
+    }, { autosave: true })
     .catch(() => null);
 }

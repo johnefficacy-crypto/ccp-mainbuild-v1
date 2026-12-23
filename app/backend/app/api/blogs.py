@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_ip
 from app.core.auth import require_admin, require_permission
 from app.db.supabase_client import get_supabase_admin
 
@@ -42,7 +43,7 @@ def _cta_missing(row: dict) -> bool:
     return not (row.get("primary_cta_label") and row.get("primary_cta_url"))
 
 
-@router.get("/blogs")
+@router.get("/blogs", dependencies=[Depends(limit_ip("public.read.catalog"))])
 def list_public_blogs(
     q: str | None = Query(default=None),
     category_id: int | None = Query(default=None),
@@ -56,7 +57,7 @@ def list_public_blogs(
     return {"items": query.execute().data or []}
 
 
-@router.get("/blogs/{slug}")
+@router.get("/blogs/{slug}", dependencies=[Depends(limit_ip("public.read.catalog"))])
 def get_public_blog(slug: str):
     sb = get_supabase_admin()
     row = sb.table("blog_posts").select("*").eq("slug", slug).eq("status", "published").limit(1).execute().data
