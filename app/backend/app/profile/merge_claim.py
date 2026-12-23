@@ -32,6 +32,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_ip, limit_user
 from app.core.auth import (
     get_current_user_required_anonymous,
     get_current_user_required_permanent,
@@ -61,7 +62,7 @@ def _hash_token(token: str) -> str:
     return hashlib.sha256(token.encode("utf-8")).hexdigest()
 
 
-@router.post("/merge-claim/create")
+@router.post("/merge-claim/create", dependencies=[Depends(limit_ip("onboarding.guest"))])
 async def create_merge_claim(
     user: dict = Depends(get_current_user_required_anonymous),
 ) -> dict[str, Any]:
@@ -89,7 +90,7 @@ async def create_merge_claim(
     return {"token": token, "expires_at": expires_at.isoformat()}
 
 
-@router.post("/merge-claim/consume")
+@router.post("/merge-claim/consume", dependencies=[Depends(limit_user("account.write"))])
 async def consume_merge_claim(
     body: MergeClaimConsumeBody,
     user: dict = Depends(get_current_user_required_permanent),

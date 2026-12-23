@@ -89,7 +89,7 @@ export default function TrapDrillModal({
   // A save landing after its question was checked is refused 409
   // answer_locked; the server already holds the checked answer.
   const postAnswer = useCallback(
-    (payload) => tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p))(payload),
+    (payload) => tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p, { autosave: true }))(payload),
     [attemptId]
   );
   const sync = useAnswerSync({ postAnswer, debounceMs: 300 });

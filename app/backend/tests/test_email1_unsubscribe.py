@@ -221,6 +221,7 @@ def test_get_redirects_to_the_public_page_and_changes_nothing(monkeypatch):
 
 
 def test_routes_are_rate_limited_per_ip(monkeypatch):
+    # True-Client-IP decides; a different X-Forwarded-For each time does not help.
     rate_limit.configure("notifications.unsubscribe", per_minute=2, burst=2)
     try:
         sb = _FakeSb([], known_users=[])
@@ -229,15 +230,15 @@ def test_routes_are_rate_limited_per_ip(monkeypatch):
             client.post(
                 "/api/notifications/unsubscribe",
                 params={"t": "bad"},
-                headers={"X-Forwarded-For": "203.0.113.7"},
+                headers={"True-Client-IP": "203.0.113.7", "X-Forwarded-For": f"192.0.2.{i}"},
             ).status_code
-            for _ in range(3)
+            for i in range(3)
         ]
         assert codes == [400, 400, 429]
         other = client.post(
             "/api/notifications/unsubscribe",
             params={"t": "bad"},
-            headers={"X-Forwarded-For": "203.0.113.8"},
+            headers={"True-Client-IP": "203.0.113.8"},
         )
         assert other.status_code == 400
     finally:

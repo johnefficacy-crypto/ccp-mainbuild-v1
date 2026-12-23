@@ -28,6 +28,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.study_os.behavior_scores import read_compare_me, upsert_behavior_snapshot
@@ -101,7 +102,7 @@ async def get_settings(user: dict = Depends(get_current_user)) -> dict[str, Any]
     }
 
 
-@router.put("/compare/settings")
+@router.put("/compare/settings", dependencies=[Depends(limit_user("learner.write"))])
 async def put_settings(
     body: ComparisonSettings, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -168,7 +169,7 @@ class CreateGroupBody(BaseModel):
     visibility: str = "private"
 
 
-@router.post("/social/groups")
+@router.post("/social/groups", dependencies=[Depends(limit_user("community.member"))])
 async def social_create_group(
     body: CreateGroupBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -186,7 +187,7 @@ async def social_create_group(
         raise HTTPException(status_code=400, detail=str(exc))
 
 
-@router.post("/social/groups/{group_id}/join")
+@router.post("/social/groups/{group_id}/join", dependencies=[Depends(limit_user("community.member"))])
 async def social_join_group(
     group_id: str, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -209,7 +210,7 @@ class StartSessionBody(BaseModel):
     planned_minutes: int | None = None
 
 
-@router.post("/social/sessions/start")
+@router.post("/social/sessions/start", dependencies=[Depends(limit_user("learner.write"))])
 async def session_start(
     body: StartSessionBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -231,7 +232,7 @@ class CheckinBody(BaseModel):
     declared_task_completed: bool | None = None
 
 
-@router.post("/social/sessions/{session_id}/checkin")
+@router.post("/social/sessions/{session_id}/checkin", dependencies=[Depends(limit_user("learner.write"))])
 async def session_checkin(
     session_id: str, body: CheckinBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -251,7 +252,7 @@ class EndSessionBody(BaseModel):
     declared_task_completed: bool | None = None
 
 
-@router.post("/social/sessions/{session_id}/end")
+@router.post("/social/sessions/{session_id}/end", dependencies=[Depends(limit_user("learner.write"))])
 async def session_end(
     session_id: str,
     body: EndSessionBody | None = None,
@@ -281,7 +282,7 @@ class PartnerReq(BaseModel):
     exam_id: str | None = None
 
 
-@router.post("/social/partner/request")
+@router.post("/social/partner/request", dependencies=[Depends(limit_user("community.member"))])
 async def partner_request(
     body: PartnerReq, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -328,7 +329,7 @@ class AttestBody(BaseModel):
     verified_max_score: float | None = None
 
 
-@router.post("/mocks/{mock_id}/attest")
+@router.post("/mocks/{mock_id}/attest", dependencies=[Depends(limit_user("learner.write"))])
 async def mock_attest(
     mock_id: str, body: AttestBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -360,7 +361,7 @@ class MentorFeedbackBody(BaseModel):
     feedback_private: dict[str, Any] | None = None
 
 
-@router.post("/social/mentor-feedback")
+@router.post("/social/mentor-feedback", dependencies=[Depends(limit_user("community.member"))])
 async def post_mentor_feedback(
     body: MentorFeedbackBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -380,7 +381,7 @@ async def post_mentor_feedback(
 
 # ──────────────── Admin trigger: recompute behavior snapshot ───────────────
 
-@router.post("/compare/recompute")
+@router.post("/compare/recompute", dependencies=[Depends(limit_user("compute"))])
 async def recompute_self(user: dict = Depends(get_current_user)) -> dict[str, Any]:
     sb = _supabase()
     payload = upsert_behavior_snapshot(sb, user["id"])

@@ -16,6 +16,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query, Response
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import plan_limits
@@ -971,7 +972,7 @@ class TrapDrillStartBody(BaseModel):
     seed: int | None = Field(None, ge=1, le=2**31 - 1)
 
 
-@router.post("/exams/{slug}/trap-drill/start")
+@router.post("/exams/{slug}/trap-drill/start", dependencies=[Depends(limit_user("mock.start"))])
 def start_trap_drill(
     slug: str,
     body: TrapDrillStartBody,

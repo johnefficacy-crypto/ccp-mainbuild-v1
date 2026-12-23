@@ -347,6 +347,7 @@ test("without Check (no presentation mode), answers save; checking the set submi
     expect(api.post).toHaveBeenCalledWith(
       "/api/study/mocks/attempts/att-1/answer",
       expect.objectContaining({ question_id: "q1", selected_option_id: "o2" }),
+      { autosave: true },
     ),
   );
 
@@ -412,6 +413,7 @@ test("a reviewed parajumble renders all N segments and the server resolves the p
   expect(api.post).toHaveBeenCalledWith(
     "/api/study/mocks/attempts/att-2/answer",
     expect.objectContaining({ question_id: "pq1", arrangement: ["A", "B", "D", "C", "E"] }),
+    { autosave: true },
   );
   expect(screen.queryByTestId("ed-save-failed")).toBeNull();
 
@@ -424,6 +426,7 @@ test("a reviewed parajumble renders all N segments and the server resolves the p
     expect(api.post).toHaveBeenCalledWith(
       "/api/study/mocks/attempts/att-2/answer",
       expect.objectContaining({ question_id: "pq1", arrangement: ["B", "A", "D", "C", "E"] }),
+      { autosave: true },
     ),
   );
   // The device never sends an option of its own for a sequence answer.
@@ -496,6 +499,7 @@ test("an authored arrangement is posted and saved without naming or highlighting
     expect(api.post).toHaveBeenCalledWith(
       "/api/study/mocks/attempts/att-9/answer",
       expect.objectContaining({ question_id: "cq1", arrangement: ["P", "R", "Q"] }),
+      { autosave: true },
     ),
   );
   const chosen = await screen.findByTestId("ed-pj-chosen");
@@ -660,6 +664,7 @@ test("practise: check one answer — verdict, buzzer, locked; finishing marks it
   expect(api.post).toHaveBeenCalledWith(
     "/api/study/mocks/attempts/att-5/answer",
     expect.objectContaining({ question_id: "r1", selected_option_id: "r1-b" }),
+    { autosave: true },
   );
   expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-5/questions/r1/check");
   expect(sound.playVerdict).toHaveBeenCalledWith(false);
@@ -685,7 +690,7 @@ test("a late answer save refused 409 answer_locked is not shown as an error", as
   await openSet();
   fireEvent.click(within(screen.getByTestId("ps-question-r2")).getByTestId("ed-opt-0"));
   await waitFor(() =>
-    expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-5/answer", expect.objectContaining({ question_id: "r2" })),
+    expect(api.post).toHaveBeenCalledWith("/api/study/mocks/attempts/att-5/answer", expect.objectContaining({ question_id: "r2" }), { autosave: true }),
   );
   await act(async () => {});
   expect(screen.queryByTestId("ed-save-failed")).toBeNull();
@@ -758,6 +763,7 @@ test("a text_entry item resumes the typed answer, saves text_answer, and shows t
   expect(api.post).toHaveBeenCalledWith(
     "/api/study/mocks/attempts/att-7/answer",
     expect.objectContaining({ question_id: "tx1", text_answer: " Acrophobia " }),
+    { autosave: true },
   );
   expect(screen.getByTestId("ps-text-reveal-tx1")).toHaveTextContent("Acrophobia");
   expect(screen.getByTestId("ps-text-tx1")).toHaveAttribute("readonly");

@@ -1,0 +1,12 @@
+{
+  "exam_slug": "maharashtra-mpsc-rajyaseva-maharashtra-civil-services",
+  "cycle_year": 2026,
+  "official_url": "https://mpsc.gov.in/web/api/v1/downloadFile/english/12414",
+  "pdf_filename": "mpsc-rajyaseva-2025-ocr.pdf",
+  "pdf_sha256": "9d458261eee6cfe13ff8827f391438f9519c01151c251412b46903f79b43bc2d",
+  "page_count": 10,
+  "extracted_with": "pdftotext -layout -enc UTF-8",
+  "downloaded_on": "2026-12-24",
+  "server_text_path": "workbench/eligibility/sources/maharashtra-mpsc-rajyaseva-maharashtra-civil-services/2026.server.txt",
+  "server_extracted_with": "pypdf==6.13.3 page.extract_text(), stripped (backend text_extract parity)"
+}
