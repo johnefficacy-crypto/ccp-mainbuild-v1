@@ -860,6 +860,39 @@
           "depends_on": [
             "sec-fix-1c"
           ]
+        },
+        {
+          "id": "rls-fix-1",
+          "title": "RLS-FIX-1 learner writes via backend only; no anon writes (migration 359)",
+          "status": "operator_pending",
+          "summary": "RLS-FIX-1 (migration 359) drops the 26 learner write policies found by OPS-RLS-1 (2026-12-23) on 18 tables, replaces six FOR ALL owner policies with owner SELECT policies so reads are unchanged, and revokes INSERT/UPDATE/DELETE/TRUNCATE from anon on every table in public and from default privileges. profiles_update_own is kept. All writers use the service role. A CI guard (tests/test_rls_guard.py) covers later migrations. Code landed; not yet applied on production.",
+          "updated_at": "2026-12-23",
+          "review_by": "2027-01-06T18:00:00Z",
+          "next_action": "Apply migration 359 in the SQL editor, run app/supabase/tests/regression_359_rls_fix_1.sql (all PASS), smoke-test AI chat, tracking a recruitment, a flashcard review and the notification settings per docs/runbooks/rls-fix-1.md, and record one evidence file.",
+          "implementation_refs": [
+            "app/supabase/migrations/359_rls_fix_1_backend_only_writes.sql",
+            "app/supabase/tests/regression_359_rls_fix_1.sql",
+            "app/backend/tests/test_rls_guard.py"
+          ],
+          "runbook": "docs/runbooks/rls-fix-1.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "rls-fix-1-learner-direct-write",
+              "summary": "26 policies on 18 learner tables let a signed-in learner write directly through PostgREST, bypassing FastAPI validation and rate limits. On ai_messages a learner could insert rows to exhaust the AI global daily cap for everyone or alter cost telemetry."
+            },
+            {
+              "id": "rls-fix-1-anon-write-grants",
+              "summary": "anon holds the Supabase-default INSERT/UPDATE/DELETE/TRUNCATE grants on every public table, inert only while RLS is on everywhere and no policy lets anon write."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Production apply of migration 359 is operator-only."
+          ],
+          "depends_on": [
+            "sec-fix-1d"
+          ]
         }
       ]
     },
