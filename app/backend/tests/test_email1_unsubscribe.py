@@ -310,6 +310,10 @@ class _DispatchSb:
         return _DispatchTable(self, name)
 
 
+def _sent_updates(sb):
+    return [u for name, u in sb.updates if name == "notification_alerts" and u.get("email_sent") is True]
+
+
 def test_notification_email_carries_footer_and_both_headers(monkeypatch):
     sent = _capture_resend(monkeypatch)
     sb = _DispatchSb()
@@ -329,7 +333,7 @@ def test_notification_email_carries_footer_and_both_headers(monkeypatch):
     assert f"Unsubscribe from all emails: {https_part[1:-1]}" in body
     assert "Career Copilot · Asha Rao, Pune" in body
     assert EMAIL not in https_part
-    assert ("notification_alerts", {"email_sent": True}) in sb.updates
+    assert _sent_updates(sb)
 
 
 def test_transactional_send_has_no_unsubscribe_header_or_footer(monkeypatch):
@@ -349,7 +353,7 @@ def test_missing_secret_skips_the_notification_email_and_warns(monkeypatch, capl
         out = dispatcher.dispatch_pending_alerts(sb)
     assert sent == []
     assert out["emailed"] == 0 and out["skipped"] >= 1
-    assert ("notification_alerts", {"email_sent": True}) not in sb.updates
+    assert not _sent_updates(sb)
     assert any("EMAIL_UNSUB_SECRET" in r.getMessage() for r in caplog.records)
 
 
