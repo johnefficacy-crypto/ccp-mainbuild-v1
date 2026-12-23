@@ -1,0 +1,351 @@
+#!/usr/bin/env python3
+"""INV-MOCK-READY-01 — generated-mock readiness census, every exam, every mode.
+
+READ-ONLY operator script. It talks to the deployed backend with the admin
+token and calls GET endpoints only; POST / PATCH / PUT / DELETE are refused by
+the client itself (``ReadOnlyApi``), so the script cannot write, ever.
+
+Reads, per run:
+
+  exams      GET /api/admin/exam-intelligence-cms/exams                      (paged)
+  coverage   GET /api/admin/exam-intelligence-cms/exam-topic-coverage
+               ?exam_id=…&reviewer_status=locked&limit=1                     (total only)
+  options    GET /api/study/mocks/generated/options?exam_id=…               (what the Mocks page shows)
+  readiness  GET /api/admin/exam-intelligence/exams/{id}/mock-readiness
+               ?selectable_status=published                                 (per-section structure)
+
+``options`` is the learner endpoint the Mocks page reads, called with the admin
+user's own token. Full / short / topic readiness does not depend on the user.
+Adaptive does: it reports ``adaptive_cold_start`` until the CALLING user has
+answered 30 questions on the exam. The census labels that reason as the admin
+user's own history, not the exam's.
+
+``readiness`` is called with ``selectable_status=published``, the status the
+generated-mock path uses (``generated_mock_attempt._SELECTABLE_STATUSES``). The
+endpoint's default (verified + published) would count a pool the mock never draws.
+
+Scope: every exam with at least one LOCKED coverage row (``--all`` for every
+exam; ``--exam SLUG`` repeatable to pick some), every phase of its current cycle
+(the phases ``options`` returns), every mode (full, short, adaptive, and topic
+per objective section).
+
+Outputs, in ``--out-dir`` (default ``mock_ready_census_out``):
+
+  census.csv  one row per (exam, phase, mode, section); mode rows carry the
+              mode's offered flag, reason codes and learner message, section
+              rows the section's target / pool / coverage / marking / duration
+  census.txt  per exam and phase, each mode's state and learner message; then
+              the reason-code tally and every row that shows the generic
+              "pattern isn't ready" fallback
+
+Usage (PowerShell, after `. D:\\GovtExamAgent\\Set-CcpToken.ps1; Set-CcpToken`):
+
+  python scripts/mock_ready_census.py
+  python scripts/mock_ready_census.py --exam national-nabard-grade-a --exam rbi-grade-b
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import os
+import sys
+from collections import Counter
+from pathlib import Path
+from typing import Any
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import cov_resect_1 as cr  # noqa: E402  (shared HTTP client, paging, wake)
+
+DEFAULT_BASE = "https://ccp-api-demo.onrender.com"
+DEFAULT_OUT = "mock_ready_census_out"
+CMS, EI = cr.CMS, cr.EI
+OPTIONS = "/api/study/mocks/generated/options"
+SELECTABLE_STATUS = "published"      # generated_mock_attempt._SELECTABLE_STATUSES
+MIN_PER_SECTION = 30                 # generated_mock_attempt._MIN_PER_SECTION
+MIN_LOCKED_COVERAGE = 1              # generated_mock_attempt._MIN_LOCKED_COVERAGE
+MODES = ("full", "short", "adaptive")
+
+# The learner wording, mirrored from
+# app/frontend/src/pages/study/mocks/GeneratedMockLauncher.jsx (REASON_WORDS,
+# FALLBACK_WORDS). A code outside this map shows the fallback.
+REASON_WORDS = {
+    "pool_below_target": "Not enough practice questions for this mock yet.",
+    "thin_mcq_pool": "Not enough practice questions for this mock yet.",
+    "selection_below_question_count": "Not enough practice questions for this mock yet.",
+    "duration_missing": "The exam's timing for this paper isn't available yet.",
+    "marks_missing": "The marking scheme for this paper isn't available yet.",
+    "negative_marking_missing": "The marking scheme for this paper isn't available yet.",
+    "negative_marking_invalid": "The marking scheme for this paper isn't available yet.",
+    "marks_per_question_varies": "Marks vary by question in this paper, so it can't be mocked yet.",
+    "mixed_section_unsupported": "This paper mixes written and objective answers, so it can't be mocked here.",
+    "adaptive_cold_start": "Answer more questions on this exam first (a Short mock is a good start).",
+    "adaptive_no_eligible_section": "Not enough questions per topic for this exam yet.",
+    "no_locked_coverage": "Not enough practice questions for this mock yet.",
+    "no_objective_sections": "This paper has only written answers, so it can't be mocked here.",
+}
+FALLBACK_WORDS = "This paper's pattern isn't ready for a mock yet."
+
+CSV_FIELDS = [
+    "exam_slug", "exam_id", "phase_name", "phase_id", "mode", "row", "offered",
+    "reasons", "learner_message", "fallback", "question_count", "time_limit_mins",
+    "section_label", "section_id", "target", "usable_pool", "section_reasons",
+    "pattern_question_count", "locked_coverage", "verdict", "negative_marking",
+    "marks_per_wrong", "duration_source", "missing_structure",
+]
+
+
+class ReadOnlyApi(cr.Api):
+    """The shared client with every write verb refused."""
+
+    def _call(self, method: str, path: str, params: dict | None = None, body: Any = None) -> Any:
+        if method != "GET":
+            raise cr.Stop(f"mock_ready_census is read-only: refused {method} {path}")
+        return super()._call(method, path, params, body)
+
+    def post(self, path: str, body: Any) -> Any:  # pragma: no cover - guarded by _call
+        raise cr.Stop(f"mock_ready_census is read-only: refused POST {path}")
+
+    def patch(self, path: str, body: Any) -> Any:  # pragma: no cover - guarded by _call
+        raise cr.Stop(f"mock_ready_census is read-only: refused PATCH {path}")
+
+
+# ── Pure helpers ──────────────────────────────────────────────────────────
+
+
+def learner_messages(reasons: list[str], message: str | None = None) -> list[str]:
+    """What the Mocks page shows for a non-ready card (ModeCard: an explicit
+    ``message`` wins, else ``reasonWords(reasons)``)."""
+    if message:
+        return [message]
+    out: list[str] = []
+    for code in reasons or []:
+        words = REASON_WORDS.get(code, FALLBACK_WORDS)
+        if words not in out:
+            out.append(words)
+    return out
+
+
+def unmapped(reasons: list[str]) -> list[str]:
+    return [r for r in reasons or [] if r not in REASON_WORDS]
+
+
+def _join(values) -> str:
+    return ";".join(str(v) for v in values or [])
+
+
+def _section_index(readiness: dict, phase_id: str) -> dict:
+    """``{section_id: {structure…, verdict…}}`` for one phase of the readiness report."""
+    for ph in (readiness or {}).get("phases") or []:
+        if ph.get("exam_phase_id") != phase_id:
+            continue
+        out: dict = {}
+        for s in (ph.get("section_structure") or {}).get("sections") or []:
+            out.setdefault(s.get("section_id"), {}).update({"structure": s})
+        for v in (ph.get("readiness_verdict") or {}).get("sections") or []:
+            out.setdefault(v.get("section_id"), {}).update({"verdict": v})
+        return out
+    return {}
+
+
+def _section_fields(info: dict | None) -> dict:
+    st = (info or {}).get("structure") or {}
+    vd = (info or {}).get("verdict") or {}
+    neg = st.get("negative_marking")
+    if neg in (None, "", {}):
+        neg = st.get("phase_negative_marking")
+    return {
+        "pattern_question_count": st.get("question_count"),
+        "locked_coverage": vd.get("locked_coverage"),
+        "verdict": vd.get("verdict"),
+        "negative_marking": "" if neg in (None, "", {}) else str(neg),
+        "marks_per_wrong": vd.get("marks_per_wrong"),
+        "duration_source": st.get("duration_source") or "",
+        "missing_structure": _join(st.get("missing")),
+    }
+
+
+def census_rows(exam: dict, options: dict, readiness: dict) -> list[dict]:
+    """Every CSV row for one exam (pure: no I/O)."""
+    base = {"exam_slug": exam.get("slug"), "exam_id": exam.get("id")}
+    rows: list[dict] = []
+    if options.get("retired"):
+        return [{**base, "mode": "-", "row": "exam", "offered": False, "reasons": "exam_retired",
+                 "learner_message": "(no Mocks card: exam retired)", "fallback": False}]
+    phases = options.get("phases") or []
+    if not phases:
+        return [{**base, "mode": "-", "row": "exam", "offered": False,
+                 "reasons": "no_phases_in_current_cycle",
+                 "learner_message": "(no Mocks card: no phase in the current cycle)", "fallback": False}]
+    for ph in phases:
+        pid = ph.get("phase_id")
+        pbase = {**base, "phase_name": ph.get("phase_name"), "phase_id": pid}
+        index = _section_index(readiness, pid)
+        labels = {s.get("section_id"): s.get("label") for s in ph.get("topic_sections") or []}
+        for mode in MODES:
+            opt = (ph.get("modes") or {}).get(mode)
+            if opt is None:
+                continue
+            reasons = list(opt.get("reasons") or [])
+            offered = bool(opt.get("ready"))
+            msgs = [] if offered else learner_messages(reasons, opt.get("message"))
+            if mode == "adaptive" and "adaptive_cold_start" in reasons:
+                msgs = [m + " [admin user's own history]" for m in msgs]
+            rows.append({
+                **pbase, "mode": mode, "row": "mode", "offered": offered,
+                "reasons": _join(reasons), "learner_message": " | ".join(msgs),
+                "fallback": (not offered) and not opt.get("message") and bool(unmapped(reasons)),
+                "question_count": opt.get("question_count"),
+                "time_limit_mins": opt.get("time_limit_mins"),
+            })
+            for st in opt.get("sections") or []:
+                sid = st.get("section_id")
+                rows.append({
+                    **pbase, "mode": mode, "row": "section", "section_id": sid,
+                    "section_label": st.get("section_label") or labels.get(sid)
+                    or ((index.get(sid) or {}).get("structure") or {}).get("section_label"),
+                    "target": st.get("target"), "usable_pool": st.get("usable"),
+                    "section_reasons": _join(st.get("reasons")),
+                    **_section_fields(index.get(sid)),
+                })
+        for ts in ph.get("topic_sections") or []:
+            sid = ts.get("section_id")
+            reasons = list(ts.get("reasons") or [])
+            offered = bool(ts.get("ready"))
+            rows.append({
+                **pbase, "mode": "topic", "row": "section", "offered": offered,
+                "reasons": _join(reasons),
+                "learner_message": "" if offered else " | ".join(learner_messages(reasons)),
+                "fallback": (not offered) and bool(unmapped(reasons)),
+                "question_count": _join(ts.get("question_counts")),
+                "section_id": sid, "section_label": ts.get("label"),
+                "usable_pool": ts.get("usable"), "section_reasons": _join(reasons),
+                **_section_fields(index.get(sid)),
+            })
+    return rows
+
+
+def summary_lines(rows: list[dict]) -> list[str]:
+    """census.txt (pure)."""
+    lines: list[str] = ["INV-MOCK-READY-01 mock readiness census", ""]
+    by_exam: dict = {}
+    for r in rows:
+        by_exam.setdefault(r.get("exam_slug"), []).append(r)
+    for slug, rs in by_exam.items():
+        lines.append(f"== {slug}")
+        for r in rs:
+            if r.get("row") == "exam":
+                lines.append(f"   {r['reasons']}: {r['learner_message']}")
+                continue
+            if r.get("row") == "mode" or r.get("mode") == "topic":
+                where = r.get("phase_name") or ""
+                what = r["mode"] if r["mode"] != "topic" else f"topic · {r.get('section_label')}"
+                state = "READY" if r.get("offered") else "NOT AVAILABLE"
+                size = ""
+                if r["mode"] != "topic":
+                    size = f" ({r.get('question_count')} q · {r.get('time_limit_mins')} min)"
+                tail = "" if r.get("offered") else f" — {r.get('learner_message')} [{r.get('reasons')}]"
+                lines.append(f"   {where} · {what}: {state}{size}{tail}")
+        lines.append("")
+    tally = Counter()
+    for r in rows:
+        if r.get("row") in ("mode", "exam") or r.get("mode") == "topic":
+            for code in (r.get("reasons") or "").split(";"):
+                if code:
+                    tally[(r.get("mode"), code)] += 1
+    lines.append("== reason codes (mode, code): rows")
+    for (mode, code), n in sorted(tally.items()):
+        flag = "" if code in REASON_WORDS else "   <- no learner wording: shows the fallback"
+        lines.append(f"   {mode:9} {code:32} {n}{flag}")
+    lines.append("")
+    lines.append(f"== rows showing the fallback \"{FALLBACK_WORDS}\"")
+    hits = [r for r in rows if r.get("fallback")]
+    for r in hits:
+        lines.append(
+            f"   {r.get('exam_slug')} · {r.get('phase_name')} · {r.get('mode')}"
+            f"{' · ' + str(r.get('section_label')) if r.get('mode') == 'topic' else ''}:"
+            f" {_join(unmapped((r.get('reasons') or '').split(';')))}"
+        )
+    if not hits:
+        lines.append("   none")
+    return lines
+
+
+# ── Live reads ────────────────────────────────────────────────────────────
+
+
+def locked_coverage_total(api, exam_id: str) -> int:
+    page = api.get(f"{CMS}/exam-topic-coverage",
+                   {"exam_id": exam_id, "reviewer_status": "locked", "limit": 1, "offset": 0}) or {}
+    return int(page.get("total") or 0)
+
+
+def select_exams(api, *, slugs: list[str], every: bool, log=print) -> list[dict]:
+    exams = sorted(api.offset_pages(f"{CMS}/exams"), key=lambda e: str(e.get("slug")))
+    if slugs:
+        by_slug = {e.get("slug"): e for e in exams}
+        missing = [s for s in slugs if s not in by_slug]
+        if missing:
+            raise cr.Stop(f"exam slug(s) not found: {missing}")
+        return [by_slug[s] for s in slugs]
+    if every:
+        return exams
+    picked = []
+    for e in exams:
+        n = locked_coverage_total(api, e["id"])
+        if n:
+            picked.append(e)
+    log(f"· {len(picked)} of {len(exams)} exams have locked coverage")
+    return picked
+
+
+def run(api, *, slugs: list[str], every: bool, log=print) -> list[dict]:
+    rows: list[dict] = []
+    for exam in select_exams(api, slugs=slugs, every=every, log=log):
+        log(f"· {exam.get('slug')}")
+        options = api.get(OPTIONS, {"exam_id": exam["id"]}) or {}
+        readiness = api.get(
+            f"{EI}/exams/{exam['id']}/mock-readiness",
+            {"selectable_status": SELECTABLE_STATUS, "min_per_section": MIN_PER_SECTION,
+             "min_locked_coverage": MIN_LOCKED_COVERAGE},
+        ) or {}
+        rows.extend(census_rows(exam, options, readiness))
+    return rows
+
+
+def write_outputs(rows: list[dict], out_dir: Path) -> tuple[Path, Path]:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    csv_path, txt_path = out_dir / "census.csv", out_dir / "census.txt"
+    with csv_path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=CSV_FIELDS, extrasaction="ignore")
+        w.writeheader()
+        for r in rows:
+            w.writerow(r)
+    txt_path.write_text("\n".join(summary_lines(rows)) + "\n", encoding="utf-8")
+    return csv_path, txt_path
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("--base", default=os.environ.get("CCP_API_BASE") or DEFAULT_BASE)
+    ap.add_argument("--out-dir", default=DEFAULT_OUT)
+    ap.add_argument("--exam", action="append", default=[], help="exam slug (repeatable)")
+    ap.add_argument("--all", action="store_true", help="every exam, not only those with locked coverage")
+    args = ap.parse_args(argv)
+    token = os.environ.get("CCP_ADMIN_JWT")
+    if not token:
+        print("CCP_ADMIN_JWT is not set — run Set-CcpToken first.", file=sys.stderr)
+        return 2
+    api = ReadOnlyApi(args.base, token)
+    try:
+        api.wake()
+        rows = run(api, slugs=args.exam, every=args.all)
+    except cr.Stop as exc:
+        print(f"STOP: {exc}", file=sys.stderr)
+        return 1
+    csv_path, txt_path = write_outputs(rows, Path(args.out_dir))
+    print(f"wrote {csv_path} and {txt_path} ({len(rows)} rows)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
