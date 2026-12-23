@@ -559,9 +559,9 @@ def selectable_mcq_depth(
     rows = _fetch_all(
         lambda: sb.table("mock_question_bank")
         .select(
-            "id, exam_id, subject_id, topic_id, difficulty, question_type, "
-            "reviewer_status, is_current, is_current_based, valid_until, "
-            "pyq_question_id"
+            "id, exam_id, subject_id, topic_id, microtopic_id, difficulty, "
+            "question_type, reviewer_status, is_current, is_current_based, "
+            "valid_until, pyq_question_id"
         )
         .eq("exam_id", exam_id)
         .in_("reviewer_status", statuses)
@@ -593,6 +593,9 @@ def selectable_mcq_depth(
     base_groups: dict = defaultdict(int)
     current_groups: dict = defaultdict(int)
     other_groups: dict = defaultdict(int)
+    # MOCK-SIZE-1: base rows per topic NODE — a row counts once for its topic
+    # and once for its microtopic — the pool a one-topic test draws from.
+    node_groups: dict = defaultdict(lambda: [0, 0])
     base_total = 0
     current_total = 0
     other_total = 0
@@ -604,6 +607,9 @@ def selectable_mcq_depth(
             continue
         gkey = (r.get("subject_id"), r.get("topic_id"), r.get("difficulty"))
         is_current = bool(r.get("is_current")) or bool(r.get("is_current_based"))
+        if not is_current:
+            for node in {r.get("topic_id"), r.get("microtopic_id")} - {None}:
+                node_groups[(r.get("subject_id"), node)][1 if is_other_tier_row(r) else 0] += 1
         if is_current:
             current_groups[gkey] += 1
             current_total += 1
@@ -631,6 +637,12 @@ def selectable_mcq_depth(
     base["current_depth"] = _emit(current_groups)
     base["base_total"] = base_total
     base["current_total"] = current_total
+    base["base_node_depth"] = [
+        {"subject_id": subject_id, "topic_id": node, "same_tier": same, "other_tier": other}
+        for (subject_id, node), (same, other) in sorted(
+            node_groups.items(), key=lambda kv: (str(kv[0]),)
+        )
+    ]
     if other_total:
         # TIER-1: other-tier authored rows (fallback only), kept OUT of
         # base_depth. Present only when the exam has such rows, so every other
@@ -1035,6 +1047,74 @@ def readiness_verdict(
     }
 
 
+def fixed_test_readiness(
+    structure: dict, mcq_depth: dict, *, section_subjects: dict | None = None
+) -> list[dict]:
+    """MOCK-SIZE-1 (M8): can each objective section serve the two fixed tests?
+
+    Pure, over the same depth the verdict reads. Per section:
+    ``subject_25`` — ``{needs, available, ready, reasons}`` over the section's
+    whole pool; ``topic_10`` — one such entry per topic node that has at least
+    one question (``topic_id`` is a topic or a microtopic id). ``available`` is
+    ``usable_pool`` (same tier, then the other tier up to the shortfall).
+    Below the size the reason is ``needs_25`` / ``needs_10``. Structure,
+    coverage and marking are judged by ``readiness_verdict``, not here.
+    """
+    from app.study_os.marking import is_descriptive
+    from app.study_os.mock_modes import (
+        TEST_NEEDS_REASON,
+        TEST_QUESTION_COUNT,
+        TEST_SUBJECT,
+        TEST_TOPIC,
+    )
+
+    same_by_subject: dict = defaultdict(int)
+    for grp in mcq_depth.get("base_depth") or []:
+        same_by_subject[grp.get("subject_id")] += grp.get("count", 0)
+    other_by_subject: dict = defaultdict(int)
+    for grp in mcq_depth.get("base_other_tier_depth") or []:
+        other_by_subject[grp.get("subject_id")] += grp.get("count", 0)
+    nodes_by_subject: dict = defaultdict(list)
+    for grp in mcq_depth.get("base_node_depth") or []:
+        nodes_by_subject[grp.get("subject_id")].append(grp)
+
+    def entry(kind: str, same: int, other: int) -> dict:
+        needs = TEST_QUESTION_COUNT[kind]
+        available = usable_pool(same, other, needs)
+        return {
+            "needs": needs,
+            "available": available,
+            "ready": available >= needs,
+            "reasons": [] if available >= needs else [TEST_NEEDS_REASON[kind]],
+        }
+
+    out = []
+    for s in structure.get("sections") or []:
+        if is_descriptive(s.get("answer_mode")):
+            continue
+        section_id = s.get("section_id")
+        mapped = (section_subjects or {}).get(section_id) or [s.get("subject_id")]
+        nodes: dict = defaultdict(lambda: [0, 0])
+        for sid in mapped:
+            for grp in nodes_by_subject.get(sid, []):
+                nodes[grp.get("topic_id")][0] += grp.get("same_tier", 0)
+                nodes[grp.get("topic_id")][1] += grp.get("other_tier", 0)
+        out.append({
+            "section_id": section_id,
+            "section_label": s.get("section_label"),
+            TEST_SUBJECT: entry(
+                TEST_SUBJECT,
+                sum(same_by_subject.get(sid, 0) for sid in mapped),
+                sum(other_by_subject.get(sid, 0) for sid in mapped),
+            ),
+            TEST_TOPIC: [
+                {"topic_id": node, **entry(TEST_TOPIC, same, other)}
+                for node, (same, other) in sorted(nodes.items(), key=lambda kv: str(kv[0]))
+            ],
+        })
+    return out
+
+
 def assemble_mock_readiness_report(
     sb,
     *,
@@ -1118,15 +1198,21 @@ def assemble_mock_readiness_report(
                 sb, exam_id, verified_status, exam_phase_id=pid
             )
         if can_verdict:
+            subjects_by_section = section_subject_ids(
+                sb, block["section_structure"].get("sections") or []
+            )
             block["readiness_verdict"] = readiness_verdict(
                 block["section_structure"],
                 mcq_depth,
                 block["locked_coverage"],
                 min_per_section=min_per_section,
                 min_locked_coverage=min_locked_coverage,
-                section_subjects=section_subject_ids(
-                    sb, block["section_structure"].get("sections") or []
-                ),
+                section_subjects=subjects_by_section,
+            )
+            # MOCK-SIZE-1: the fixed topic (10) / subject (25) tests.
+            block["fixed_tests"] = fixed_test_readiness(
+                block["section_structure"], mcq_depth,
+                section_subjects=subjects_by_section,
             )
         report["phases"].append(block)
 

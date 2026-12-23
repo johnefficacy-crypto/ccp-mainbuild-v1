@@ -506,6 +506,113 @@ def _validate_topic_ids(sb, section: dict, topic_ids: list[str]) -> None:
         )
 
 
+def _coverage_topic_order(sb, *, exam_id: str, exam_phase_id: str, section_id) -> list[str]:
+    """MOCK-SIZE-1 (M2): the section's covered topics in coverage order.
+
+    Locked ``exam_topic_coverage`` rows of the phase that name this section (or
+    no section: phase-level coverage), highest ``exam_priority_score`` first,
+    then topic id. A covered microtopic stands for its parent topic, because
+    the subject test spreads over the bank's ``topic_id`` (top-level since
+    migration 270). Topics outside coverage are not listed; the draw puts
+    them after these.
+    """
+    rows = execute_or_raise(
+        "exam_topic_coverage.select_for_subject_test",
+        lambda: _fetch_rows(
+            lambda: sb.table("exam_topic_coverage")
+            .select("id, section_id, topic_id, exam_priority_score, reviewer_status")
+            .eq("exam_id", exam_id)
+            .eq("exam_phase_id", exam_phase_id)
+        ),
+    )
+    rows = [
+        r for r in rows
+        if r.get("reviewer_status") == "locked"
+        and r.get("topic_id")
+        and r.get("section_id") in (None, section_id)
+    ]
+    rows.sort(key=lambda r: (-float(r.get("exam_priority_score") or 0), str(r.get("topic_id"))))
+    ids = list(dict.fromkeys(str(r["topic_id"]) for r in rows))
+    parent: dict[str, str] = {}
+    for chunk in _chunks(ids, _ID_BATCH):
+        topic_rows = execute_or_raise(
+            "topics.select_parents_for_subject_test",
+            lambda c=chunk: sb.table("topics").select("id, parent_topic_id").in_("id", c).execute().data
+            or [],
+        )
+        for t in topic_rows:
+            if t.get("parent_topic_id"):
+                parent[str(t.get("id"))] = str(t["parent_topic_id"])
+    return list(dict.fromkeys(parent.get(i, i) for i in ids))
+
+
+def _fetch_rows(make_query) -> list[dict]:
+    from app.exam_intelligence.diagnostics import _fetch_all
+
+    return _fetch_all(make_query)
+
+
+def _json_key(row: dict, key: str):
+    """``template_snapshot->key`` selected as ``key``; tolerate a client that
+    returns the whole jsonb column instead of the projected alias."""
+    if key in row:
+        return row.get(key)
+    blob = row.get("template_snapshot")
+    return blob.get(key) if isinstance(blob, dict) else None
+
+
+RECENT_TEST_SCORES = 3
+
+
+def recent_test_scores(sb, *, user_id: str | None, exam_id: str) -> dict:
+    """MOCK-SIZE-1 (M7): the aspirant's last scores per fixed test.
+
+    ``{(test_kind, section_id, topic_id | None): [{attempt_id, score_pct,
+    submitted_at}]}``, newest first, at most ``RECENT_TEST_SCORES`` each. One
+    read of the user's submitted attempts; display-only, so a failed read
+    yields ``{}`` (the card then shows no history) rather than failing options.
+    """
+    if not user_id:
+        return {}
+    try:
+        rows = _fetch_rows(
+            lambda: sb.table("mock_attempts")
+            .select(
+                "id, submitted_at, score_percentage, "
+                "exam_id:template_snapshot->>exam_id, "
+                "test_kind:template_snapshot->>test_kind, "
+                "topic_filter:template_snapshot->topic_filter"
+            )
+            .eq("user_id", user_id)
+            .eq("status", "submitted")
+        )
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("recent test scores unavailable user=%s exam=%s: %s", user_id, exam_id, exc)
+        return {}
+    out: dict = {}
+    rows = [r for r in rows if r.get("submitted_at")]
+    for r in sorted(rows, key=lambda r: str(r.get("submitted_at")), reverse=True):
+        kind = _json_key(r, "test_kind")
+        if kind not in mock_modes.TEST_KINDS or str(_json_key(r, "exam_id")) != str(exam_id):
+            continue
+        scope = _json_key(r, "topic_filter")
+        scope = scope if isinstance(scope, dict) else {}
+        topic_ids = scope.get("topic_ids") or []
+        key = (kind, scope.get("section_id"), str(topic_ids[0]) if topic_ids else None)
+        bucket = out.setdefault(key, [])
+        if len(bucket) < RECENT_TEST_SCORES:
+            try:
+                score = float(r.get("score_percentage")) if r.get("score_percentage") is not None else None
+            except (TypeError, ValueError):
+                score = None
+            bucket.append({
+                "attempt_id": r.get("id"),
+                "score_pct": score,
+                "submitted_at": r.get("submitted_at"),
+            })
+    return out
+
+
 # ADAPT-1 non-ready reasons (409 / options), learner wording in the FE.
 REASON_ADAPTIVE_COLD_START = "adaptive_cold_start"
 REASON_ADAPTIVE_NO_ELIGIBLE_SECTION = "adaptive_no_eligible_section"
@@ -571,24 +678,30 @@ def persist_and_start(
     source: str = "exam_realistic",
     mode: str = mock_modes.MODE_FULL,
     section_id: str | None = None,
-    topic_ids: list[str] | None = None,
-    question_count: int | None = None,
+    test_kind: str | None = None,
+    topic_id: str | None = None,
 ) -> dict:
     """Build a generated blueprint and atomically start an attempt from it.
 
     ``mode`` (MOCK-FIX-2): ``full`` (every objective section at its pattern
-    count), ``short`` (D2-M2 25% split) or ``topic`` (one objective
-    ``section_id``, ``question_count`` 10/20/30, optional ``topic_ids``). Request
-    fields that do not fit the phase raise ``mock_modes.ModeRequestInvalid``
-    (a ``ValueError`` → 422) before anything is selected.
+    count), ``short`` (D2-M2 25% split) or ``topic`` — MOCK-SIZE-1: one
+    objective ``section_id`` and a ``test_kind``: ``topic_10`` (exactly one
+    ``topic_id``, 10 questions) or ``subject_25`` (the whole section, 25
+    questions, no ``topic_id``), each with its fixed difficulty mix and never
+    served short. Request fields that do not fit the phase raise
+    ``mock_modes.ModeRequestInvalid`` (a ``ValueError`` → 422) before anything
+    is selected.
 
     Returns a dict carrying ``outcome``:
       * ready    → {outcome:'ready', blueprint_id, attempt_id, question_count,
-        expires_at, time_limit_mins, mode, selector_snapshot}.
+        expires_at, time_limit_mins, mode, selector_snapshot}; a fixed test
+        adds test_kind and difficulty_mix ({target, actual}).
       * non-ready (thin_bank / blocked) → {outcome, mode, readiness,
         section_shortfall, thresholds, section_reasons, sections} and performs
         ZERO writes (the endpoint maps this to 409). ``sections`` is
-        ``[{section_id, target, usable, reasons}]`` per targeted section.
+        ``[{section_id, target, usable, reasons}]`` per targeted section; a
+        fixed test below its size adds ``test`` = {kind, needs, available}
+        with reason ``needs_10`` / ``needs_25``.
 
     Raises RuntimeError if the readiness was 'ready' but the atomic RPC write
     failed (the transaction rolled back, so nothing was persisted).
@@ -603,20 +716,28 @@ def persist_and_start(
         source = PERSONALIZED
     elif source == PERSONALIZED:
         raise mock_modes.ModeRequestInvalid("source 'personalized' is only the adaptive mock")
-    topic_ids = [str(t) for t in (topic_ids or [])] if mode == mock_modes.MODE_TOPIC else []
-    if len(topic_ids) > mock_modes.MAX_TOPIC_IDS:
-        raise mock_modes.ModeRequestInvalid(
-            f"at most {mock_modes.MAX_TOPIC_IDS} topic_ids are allowed"
-        )
-    if len(set(topic_ids)) != len(topic_ids):
-        raise mock_modes.ModeRequestInvalid("topic_ids must not repeat")
+    # MOCK-SIZE-1: the topic mode is one of two fixed tests.
+    topic_ids: list[str] = []
+    if mode == mock_modes.MODE_TOPIC:
+        if test_kind not in mock_modes.TEST_KINDS:
+            raise mock_modes.ModeRequestInvalid(
+                f"test_kind must be one of {list(mock_modes.TEST_KINDS)}"
+            )
+        if test_kind == mock_modes.TEST_TOPIC:
+            if not topic_id:
+                raise mock_modes.ModeRequestInvalid("a topic test needs exactly one topic_id")
+            topic_ids = [str(topic_id)]
+        elif topic_id:
+            raise mock_modes.ModeRequestInvalid("a subject test takes no topic_id")
+    else:
+        test_kind = None
 
     objective: dict = {}
 
     def _targets_for(sections: list[dict]) -> dict:
         objective["sections"] = list(sections)
         targets = mock_modes.section_targets(
-            mode, sections, section_id=section_id, question_count=question_count
+            mode, sections, section_id=section_id, test_kind=test_kind
         )
         if topic_ids:
             (sid,) = targets
@@ -661,6 +782,21 @@ def persist_and_start(
         seen=seen,
         seed=blueprint_id,
         adaptive=signals,
+        fixed_test=(
+            {
+                "kind": test_kind,
+                # M2: only the subject test spreads across topics.
+                "topic_order": (
+                    _coverage_topic_order(
+                        sb, exam_id=exam_id, exam_phase_id=exam_phase_id, section_id=section_id
+                    )
+                    if test_kind == mock_modes.TEST_SUBJECT
+                    else None
+                ),
+            }
+            if test_kind
+            else None
+        ),
     )
     objective_sections = objective.get("sections")
     if objective_sections is None:
@@ -695,6 +831,7 @@ def persist_and_start(
             same_tier=sel.get("eligible_pool_count"),
             other_tier=sel.get("other_tier_pool_count", 0),
             selected=sel.get("selected_count"),
+            test_kind=test_kind,
         )
         status["section_id"] = sel.get("section_id")
         status["section_label"] = sel.get("section_label")
@@ -746,9 +883,22 @@ def persist_and_start(
         if outcome == "ready" and not any(p["eligible"] for p in adaptive_plan):
             return _adaptive_not_offered(REASON_ADAPTIVE_NO_ELIGIBLE_SECTION)
 
+    # MOCK-SIZE-1: the fixed test's record (kind, available, difficulty mix).
+    fixed_record = next(
+        (s.get("fixed_test") for s in selector_sections if s.get("fixed_test")), None
+    )
+
     if outcome != "ready":
         # READY-GATE: start nothing, write nothing. Surface the verdict.
+        not_ready = {}
+        if fixed_record is not None:
+            not_ready["test"] = {
+                "kind": fixed_record["kind"],
+                "needs": fixed_record["question_count"],
+                "available": fixed_record["available"],
+            }
         return {
+            **not_ready,
             "outcome": outcome,
             "mode": mode,
             # readiness_snapshot.mode is this mode's verdict; .verdict / .summary
@@ -798,6 +948,11 @@ def persist_and_start(
     if adaptive_plan is not None:
         # ADAPT-1: per section, the topics picked and why (A6 chips).
         mode_record["adaptive_plan"] = adaptive_plan
+    if fixed_record is not None:
+        # MOCK-SIZE-1 (M7): the test kind and the mix served, on the attempt.
+        # The topic / section is ``topic_filter`` above.
+        mode_record["test_kind"] = fixed_record["kind"]
+        mode_record["difficulty_mix"] = fixed_record["difficulty_mix"]
     template_snapshot.update(mode_record)
     cooldown_by_section = {
         s.get("section_id"): {
@@ -875,6 +1030,11 @@ def persist_and_start(
         "time_limit_mins": time_limit_mins,
         "mode": mode,
         "selector_snapshot": payload.get("selector_snapshot"),
+        **(
+            {"test_kind": fixed_record["kind"], "difficulty_mix": fixed_record["difficulty_mix"]}
+            if fixed_record is not None
+            else {}
+        ),
     }
 
 
@@ -982,13 +1142,20 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
     minimum or a topic narrowing that the pool cannot cover — both surface as
     the start's 409). Every table is read a constant number of times,
     independent of the number of phases and sections (no per-section loops).
+
+    MOCK-SIZE-1: ``topic_sections`` carries, per objective section, the
+    ``subject_test`` (25 questions) and one entry per topic that has questions
+    (the 10-question topic test), each ``{kind, question_count,
+    time_limit_mins, available, ready, reasons, recent_scores}`` — reasons
+    ``needs_25`` / ``needs_10`` below the size, ``recent_scores`` the user's
+    last three results for that test.
     """
     from app.exam_intelligence.diagnostics import (
         _fetch_all,
+        fixed_test_readiness,
         readiness_verdict,
         section_structure_completeness,
         selectable_mcq_depth,
-        usable_pool,
     )
     from app.exam_intelligence.work_queue import select_current_cycle
     from app.study_os.marking import is_descriptive
@@ -1059,20 +1226,29 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
             "topics.select_for_mock_options",
             lambda: _fetch_all(
                 lambda: sb.table("topics")
-                .select("id, subject_id, name, level, is_active")
+                .select("id, subject_id, parent_topic_id, name, level, is_active")
                 .in_("subject_id", subject_ids)
-                .eq("level", "microtopic")
                 .eq("is_active", True)
             ),
         )
         if subject_ids
         else []
     )
+    # MOCK-SIZE-1: the picker lists every topic and microtopic, each topic
+    # followed by its microtopics, by name.
+    topic_names = {str(t.get("id")): str(t.get("name") or "") for t in topic_rows}
+
+    def _topic_sort(t: dict):
+        parent = str(t.get("parent_topic_id")) if t.get("parent_topic_id") else None
+        name = str(t.get("name") or "")
+        return (topic_names.get(parent, name) if parent else name, bool(parent), name, str(t.get("id")))
+
     topics_by_subject: dict = {}
-    for t in sorted(topic_rows, key=lambda r: (str(r.get("name") or ""), str(r.get("id")))):
+    for t in sorted(topic_rows, key=_topic_sort):
         topics_by_subject.setdefault(str(t.get("subject_id")), []).append(
             {"id": t.get("id"), "name": t.get("name")}
         )
+    recent = recent_test_scores(sb, user_id=user_id, exam_id=exam_id)
 
     # ADAPT-1: the user's signals (no roadmap: options only needs the answered
     # count, and topic nodes are the bank's top-level topic_id since migration
@@ -1130,44 +1306,76 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
         verdict_by_section = {vs.get("section_id"): vs for vs in verdict.get("sections") or []}
         kw = {"phase_duration_mins": ph.get("duration_mins"), "has_excluded": has_excluded}
 
-        topic_sections = []
-        max_count = max(mock_modes.TOPIC_QUESTION_COUNTS)
-        for s in objective:
-            vs = verdict_by_section.get(s.get("section_id"))
-            same, other = _pool_counts(vs)
-            smallest = min(mock_modes.TOPIC_QUESTION_COUNTS)
-            st = mock_modes.section_status(
-                vs, mode=mock_modes.MODE_TOPIC, target=smallest, same_tier=same, other_tier=other,
+        # MOCK-SIZE-1: per objective section, the subject test (25) and the
+        # topic test (10) for each topic that has questions.
+        fixed_by_section = {
+            f["section_id"]: f
+            for f in fixed_test_readiness(
+                {"sections": sections}, mcq_depth, section_subjects=subjects
             )
+        }
+        topic_sections = []
+        for s in objective:
+            sid = s.get("section_id")
+            # Structure, coverage and marking block both tests (D3); the pool
+            # floor is each test's own size, not the full mock's.
+            blocked = mock_modes.section_status(
+                verdict_by_section.get(sid), mode=mock_modes.MODE_TOPIC,
+                target=0, same_tier=0,
+            )["reasons"]
             tpq = mock_modes.time_per_question(
                 s, objective, phase_duration_mins=kw["phase_duration_mins"],
                 has_excluded_sections=has_excluded,
             )
-            reasons = list(st["reasons"])
-            if tpq is None:
-                reasons.append(mock_modes.REASON_DURATION_MISSING)
-            subject_ids_s = list(subjects.get(s.get("section_id")) or [s.get("subject_id")])
+
+            def _mins(kind: str, section=s) -> int:
+                return mock_modes.time_limit(
+                    mock_modes.MODE_TOPIC, objective,
+                    {section.get("section_id"): mock_modes.TEST_QUESTION_COUNT[kind]},
+                    phase_duration_mins=kw["phase_duration_mins"],
+                    has_excluded_sections=has_excluded,
+                )["time_limit_mins"]
+
+            def _offer(kind: str, pool: dict, topic_id=None, section_id=sid) -> dict:
+                reasons = list(blocked) + list(pool.get("reasons") or [])
+                return {
+                    "kind": kind,
+                    "question_count": mock_modes.TEST_QUESTION_COUNT[kind],
+                    "time_limit_mins": _mins(kind),
+                    "available": int(pool.get("available") or 0),
+                    "ready": not reasons,
+                    "reasons": reasons,
+                    "recent_scores": recent.get(
+                        (kind, section_id, str(topic_id) if topic_id else None), []
+                    ),
+                }
+
+            fixed = fixed_by_section.get(sid) or {}
+            subject_ids_s = list(subjects.get(sid) or [s.get("subject_id")])
+            node_pool = {str(n["topic_id"]): n for n in fixed.get(mock_modes.TEST_TOPIC) or []}
+            subject_test = _offer(
+                mock_modes.TEST_SUBJECT,
+                fixed.get(mock_modes.TEST_SUBJECT)
+                or {"available": 0, "reasons": [mock_modes.TEST_NEEDS_REASON[mock_modes.TEST_SUBJECT]]},
+            )
+            topics = [
+                {**t, **_offer(mock_modes.TEST_TOPIC, node_pool[str(t["id"])], topic_id=t["id"])}
+                for subj in subject_ids_s
+                for t in topics_by_subject.get(str(subj), [])
+                if str(t["id"]) in node_pool
+            ]
             topic_sections.append({
-                "section_id": s.get("section_id"),
+                "section_id": sid,
                 "label": s.get("section_label"),
                 "subject_ids": subject_ids_s,
-                "usable": usable_pool(same, other, max_count),
-                "time_per_question_secs": mock_modes.time_per_question_secs(tpq),
-                # The exact limit start will use for each size (mock_modes.time_limit).
-                "time_limit_mins_by_count": {
-                    str(n): mock_modes.time_limit(
-                        mock_modes.MODE_TOPIC, objective, {s.get("section_id"): n},
-                        phase_duration_mins=kw["phase_duration_mins"],
-                        has_excluded_sections=has_excluded,
-                    )["time_limit_mins"]
-                    for n in mock_modes.TOPIC_QUESTION_COUNTS
-                },
-                "question_counts": [
-                    n for n in mock_modes.TOPIC_QUESTION_COUNTS if usable_pool(same, other, n) >= n
-                ],
-                "ready": not reasons,
-                "reasons": reasons,
-                "topics": [t for sid in subject_ids_s for t in topics_by_subject.get(str(sid), [])],
+                "time_per_question_secs": mock_modes.time_per_question_secs(
+                    tpq if tpq is not None else mock_modes.TEST_DEFAULT_MINS_PER_QUESTION
+                ),
+                "subject_test": subject_test,
+                "topics": topics,
+                # Some fixed test of this section can start.
+                "ready": subject_test["ready"] or any(t["ready"] for t in topics),
+                "reasons": list(blocked),
             })
 
         short_option = _mode_option(mock_modes.MODE_SHORT, objective, verdict_by_section, **kw)

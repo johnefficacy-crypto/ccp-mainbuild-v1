@@ -44,9 +44,12 @@ NABARD_OPTIONS = {
         },
         "topic_sections": [
             {"section_id": "s-gir", "label": "Test of Reasoning", "ready": True, "reasons": [],
-             "usable": 40, "question_counts": [10, 20, 30]},
+             "subject_test": {"kind": "subject_25", "question_count": 25, "available": 40,
+                              "ready": True, "reasons": []}},
             {"section_id": "s-ga", "label": "General Awareness", "ready": False,
-             "reasons": ["no_locked_coverage", "pool_below_target"], "usable": 0, "question_counts": []},
+             "reasons": ["no_locked_coverage", "needs_25"],
+             "subject_test": {"kind": "subject_25", "question_count": 25, "available": 0,
+                              "ready": False, "reasons": ["no_locked_coverage", "needs_25"]}},
         ],
     }],
 }

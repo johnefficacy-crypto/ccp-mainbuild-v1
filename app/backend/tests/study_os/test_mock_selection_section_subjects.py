@@ -49,6 +49,9 @@ _MOCK_FIX_1_KEYS = {
     "marking_reasons", "excluded_descriptive_sections", "section_reasons",
     "negative_marking", "phase_total_marks", "phase_total_questions",
     "phase_negative_marking", "authored_sections_missing_structure",
+    # MOCK-SIZE-1, also purely additive on the readiness report: the per-topic
+    # depth and the fixed topic / subject test readiness.
+    "base_node_depth", "fixed_tests",
 }
 
 

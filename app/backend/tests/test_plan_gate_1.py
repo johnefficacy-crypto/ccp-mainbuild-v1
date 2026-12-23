@@ -594,11 +594,12 @@ def test_submitting_a_mock_does_not_touch_the_practice_quota(sb, practice, monke
 def mocks(sb, monkeypatch):
     from app.api import generated_mock, mock_engine
 
-    def fake_start(_sb, *, mode, question_count=None, **kw):
-        if mode == "topic" and not kw.get("topic_ids"):
-            raise ValueError("topic_ids required")
+    def fake_start(_sb, *, mode, test_kind=None, **kw):
+        if mode == "topic" and test_kind == "topic_10" and not kw.get("topic_id"):
+            raise ValueError("topic_id required")
         return {"outcome": "ready", "blueprint_id": "bp", "attempt_id": "att", "mode": mode,
-                "question_count": question_count or 100, "time_limit_mins": 60, "expires_at": None,
+                "question_count": {"topic_10": 10, "subject_25": 25}.get(test_kind, 100),
+                "time_limit_mins": 60, "expires_at": None,
                 "selector_snapshot": {}}
 
     monkeypatch.setattr(generated_mock, "persist_and_start", fake_start)
@@ -660,17 +661,18 @@ def test_adaptive_is_402_for_free_and_works_for_pro(sb, mocks):
 
 @pytest.mark.usefixtures("subscriptions_on")
 def test_topic_mock_larger_than_remaining_practice_is_402_and_consumes_nothing(sb, mocks):
-    topic = {"section_id": "s", "topic_ids": ["t"]}
-    assert mocks.start("topic", question_count=10, **topic).status_code == 200
+    topic = {"section_id": "s", "test_kind": "topic_10", "topic_id": "t"}
+    assert mocks.start("topic", **topic).status_code == 200
     assert _used(sb, "practice_q") == 10
-    _assert_limit(mocks.start("topic", question_count=20, **topic), "practice_q", limit=20)
+    # MOCK-SIZE-1: the 25-question subject test needs 25 left of the daily 20.
+    _assert_limit(mocks.start("topic", section_id="s", test_kind="subject_25"), "practice_q", limit=20)
     assert _used(sb, "practice_q") == 10
-    assert mocks.start("topic", question_count=10, **topic).status_code == 200
+    assert mocks.start("topic", **topic).status_code == 200
     assert _used(sb, "practice_q") == 20
-    # A topic mock that fails validation is not counted.
+    # A topic test that fails validation is not counted.
     sb.db["plan_usage"].clear()
-    assert mocks.start("topic", question_count=10).status_code == 422
-    assert mocks.start("topic", question_count=7, **topic).status_code in (200, 422)
+    assert mocks.start("topic", section_id="s", test_kind="topic_10").status_code == 422
+    assert mocks.start("topic", section_id="s", test_kind="topic_7").status_code in (200, 422)
     assert _used(sb, "practice_q") == 0
 
 
@@ -818,7 +820,7 @@ def test_flag_off_enforces_no_limit_anywhere(sb, practice, mocks, analysis, plan
     for _ in range(6):
         assert mocks.start("short").status_code == 200
     assert mocks.start("adaptive").status_code == 200
-    assert mocks.start("topic", question_count=30, section_id="s", topic_ids=["t"]).status_code == 200
+    assert mocks.start("topic", test_kind="subject_25", section_id="s").status_code == 200
     for _ in range(7):
         assert chat.post("/api/ai/chat", json={"message": "hi"}).status_code == 200
     older = analysis.get("/api/study/mocks/attempts/old/analytics").json()

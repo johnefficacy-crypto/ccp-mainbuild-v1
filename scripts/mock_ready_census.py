@@ -78,6 +78,8 @@ REASON_WORDS = {
     "negative_marking_invalid": "The marking scheme for this paper isn't available yet.",
     "marks_per_question_varies": "Marks vary by question in this paper, so it can't be mocked yet.",
     "mixed_section_unsupported": "This paper mixes written and objective answers, so it can't be mocked here.",
+    "needs_10": "Not enough questions on this topic for a topic test yet.",
+    "needs_25": "Not enough questions in this subject for a subject test yet.",
     "adaptive_cold_start": "Answer more questions on this exam first (a Short mock is a good start).",
     "adaptive_no_eligible_section": "Not enough questions per topic for this exam yet.",
 }
@@ -207,16 +209,18 @@ def census_rows(exam: dict, options: dict, readiness: dict) -> list[dict]:
                 })
         for ts in ph.get("topic_sections") or []:
             sid = ts.get("section_id")
-            reasons = list(ts.get("reasons") or [])
-            offered = bool(ts.get("ready"))
+            # MOCK-SIZE-1: the section row is the 25-question subject test.
+            st = ts.get("subject_test") or {}
+            reasons = list(st.get("reasons") or ts.get("reasons") or [])
+            offered = bool(st.get("ready"))
             rows.append({
                 **pbase, "mode": "topic", "row": "section", "offered": offered,
                 "reasons": _join(reasons),
                 "learner_message": "" if offered else " | ".join(learner_messages(reasons)),
                 "fallback": (not offered) and bool(unmapped(reasons)),
-                "question_count": _join(ts.get("question_counts")),
+                "question_count": st.get("question_count"),
                 "section_id": sid, "section_label": ts.get("label"),
-                "usable_pool": ts.get("usable"), "section_reasons": _join(reasons),
+                "usable_pool": st.get("available"), "section_reasons": _join(reasons),
                 **_section_fields(index.get(sid)),
             })
     return rows
