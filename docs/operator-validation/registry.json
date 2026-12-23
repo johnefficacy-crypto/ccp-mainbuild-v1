@@ -1173,7 +1173,7 @@
           "summary": "NOTES-3 (decisions N4-a, N4-i, N4-g; no migration) adds the topic page route /app/study/topics/:topicId under StudyShell (not in the sidebar), GET /api/study/topics/{topic_id}/note (coverage-gated, learner-allowlisted note DTO, roadmap state from a single-topic loader, N4-g section order by verified primary PYQ count, views_available, practice params: since TOPIC-ROUTE-1 interactive topic practice (pyq_topic, topic or topic_rollup) when practicable, else none; never topic_mock), the Learn-view block renderer with a separate svg_figure sanitiser profile, and entry links from the subject hub tree and the syllabus roadmap. Code-side only until the deployed path is smoke-tested.",
           "updated_at": "2026-12-19",
           "review_by": "2026-12-26T12:00:00Z",
-          "next_action": "After deploy, run docs/runbooks/notes-3.md with 0 published notes: open a Finance topic page from the hub tree and from the roadmap, confirm the empty state, state chip and Practice button, and the API guards; run step 2a (NOTES-3-FIX): record practice.kind for the PFRDA RBI Act 1934 topic (pyq_topic or none; never topic_mock after TOPIC-ROUTE-1) and check the grouped index and unique anchors on a multi-note page; attach one evidence record. Full Learn-view check is deferred to SUBJ-OPS-1.",
+          "next_action": "After deploy, run docs/runbooks/notes-3.md with 0 published notes: open a Finance topic page from the hub tree and from the roadmap, confirm the empty state, state chip and Practice button (opens the Practice page setup sheet since PRACTICE-1), and the API guards; run step 2a (NOTES-3-FIX): record practice.kind for the PFRDA RBI Act 1934 topic (pyq_topic or none; never topic_mock after TOPIC-ROUTE-1) and check the grouped index and unique anchors on a multi-note page; attach one evidence record. Full Learn-view check is deferred to SUBJ-OPS-1.",
           "implementation_refs": [
             "app/backend/app/api/study_os.py",
             "app/backend/app/study_os/topic_page.py",
@@ -1185,7 +1185,9 @@
             "app/frontend/src/routes/appRoutes.jsx",
             "app/frontend/src/features/study/topic-note/LearnView.jsx",
             "app/frontend/src/features/study/topic-note/paths.js",
-            "app/frontend/src/features/study/topic-note/useTopicPracticeStart.js"
+            "app/frontend/src/pages/study/Practice.jsx",
+            "app/frontend/src/features/study/practice-hub/PracticeSetupSheet.jsx",
+            "app/frontend/src/features/study/practice-hub/practiceData.js"
           ],
           "runbook": "docs/runbooks/notes-3.md",
           "evidence": [],
