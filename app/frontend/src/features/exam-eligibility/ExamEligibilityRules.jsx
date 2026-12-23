@@ -188,13 +188,20 @@ function StandardsPart({ warnings, rules, slug, cycleName }) {
 }
 StandardsPart.propTypes = { warnings: PropTypes.array.isRequired, rules: PropTypes.array.isRequired, slug: PropTypes.string, cycleName: PropTypes.string };
 
-function PostsTable({ posts, hasCategory }) {
+/** The API's own rows (a state scheme has its own categories); an older
+ * response without ``rows`` is read as the five central categories. */
+function postRows(posts, hasCategory) {
+  if (Array.isArray(posts.rows)) return posts.rows;
   const mine = hasCategory ? posts.your_category?.category : null;
+  return POST_ROWS.map(([key, label, cat]) => ({ key, label, count: posts.reserved?.[key], yours: mine === cat }));
+}
+
+function PostsTable({ posts, hasCategory }) {
   return (
     <BlockTable caption="Posts by category" columns={["Category", "Posts"]} testid="posts-table">
-      {POST_ROWS.map(([k, label, cat]) => (
-        <TableRow key={k} head={label} you={mine === cat} testid={`posts-row-${k}`}>
-          <span data-testid={`posts-${k}`}>{posts.reserved?.[k] ?? "—"}</span>
+      {postRows(posts, hasCategory).map(({ key, label, count, yours }) => (
+        <TableRow key={key} head={label} you={yours} testid={`posts-row-${key}`}>
+          <span data-testid={`posts-${key}`}>{count ?? "—"}</span>
         </TableRow>
       ))}
       {posts.reserved?.pwbd != null && (
@@ -279,6 +286,9 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
   const applied = r ? appliedRuleIds(r) : null;
   const marks = r?.education && hasMarksRequirement(r);
   const posts = r?.posts || null;
+  // The field that would mark the aspirant's posts row; not always "category"
+  // (a state category scheme reads domicile and state category).
+  const postsField = Array.isArray(posts?.rows) ? posts.add_field : (noCategory ? "category" : null);
 
   return (
     <div className="elig-scope space-y-4" data-testid="exam-eligibility-rules">
@@ -366,7 +376,7 @@ export default function ExamEligibilityRules({ examSlug, apiClient }) {
         <SectionState loading={pending} error={failed} testid="posts-section" />
         {!pending && !posts && <p data-testid="posts-empty">The notification gives no category split for this.</p>}
         {posts && <PostsTable posts={posts} hasCategory={hasCategory} />}
-        {posts && noCategory && <AddCategoryLine id="posts" />}
+        {posts && postsField && <AddCategoryLine id="posts" field={postsField} />}
         <SourceLine id="posts" slug={examSlug} rules={bySection("posts")} sources={posts?.source ? [{ source: posts.source }] : []} />
       </section>
 

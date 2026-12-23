@@ -56,6 +56,11 @@
       "sitemap": true
     },
     {
+      "path": "/unsubscribe",
+      "title": "Unsubscribe from emails",
+      "description": "Stop notification emails from Career Copilot with one click, or turn them back on in your settings."
+    },
+    {
       "path": "/help",
       "title": "Help & support",
       "description": "Answers to common Career Copilot questions: login codes, eligibility, alerts, study plans and mocks, and how to reach support.",

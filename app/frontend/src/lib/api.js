@@ -4,6 +4,7 @@
 import { API_TIMEOUT_MS, BACKEND_URL } from "../shared/config/env";
 import { supabase } from "./supabase";
 import { emitPlanLimit, planLimitMessage } from "./planLimit";
+import { AUTOSAVE_RETRIES, autosaveDelayMs, emitRateLimited, rateLimitMessage } from "./rateLimit";
 
 if (!BACKEND_URL) {
   // eslint-disable-next-line no-console
@@ -28,6 +29,7 @@ function formatApiErrorDetail(detail) {
   if (detail == null) return "Something went wrong. Please try again.";
   if (typeof detail === "string") return detail;
   if (detail && detail.code === "plan_limit") return planLimitMessage(detail);
+  if (detail && detail.code === "rate_limited" && detail.retry_after_s != null) return rateLimitMessage(detail);
   if (Array.isArray(detail))
     return detail
       .map((e) => (e && typeof e.msg === "string" ? e.msg : JSON.stringify(e)))
@@ -134,7 +136,7 @@ export async function apiFetch(path, options = {}) {
     return _inflightGets.get(path);
   }
 
-  const promise = _apiFetchOnce(path, options);
+  const promise = options.autosave ? _apiFetchAutosave(path, options) : _apiFetchOnce(path, options);
   if (dedupable) {
     _inflightGets.set(path, promise);
     // Settle handler that swallows the rejection on this *side* branch
@@ -148,6 +150,24 @@ export async function apiFetch(path, options = {}) {
   return promise;
 }
 
+const isRateLimited = (error) => error?.status === 429 && error?.code === "rate_limited";
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// RATE-1: an autosave (`options.autosave`) refused with 429 waits and tries
+// again, quietly. The learner is never shown a toast for a background save;
+// if it still fails the caller gets the error and keeps its own "not saved"
+// state.
+async function _apiFetchAutosave(path, options) {
+  for (let attempt = 0; ; attempt += 1) {
+    try {
+      return await _apiFetchOnce(path, options);
+    } catch (error) {
+      if (!isRateLimited(error) || attempt >= AUTOSAVE_RETRIES) throw error;
+      await sleep(autosaveDelayMs(error.detail, attempt));
+    }
+  }
+}
+
 async function _apiFetchOnce(path, options = {}) {
   const token = await getAccessToken();
   const controller = new AbortController();
@@ -159,7 +179,7 @@ async function _apiFetchOnce(path, options = {}) {
 
   let res;
   try {
-    const { skipUpgradePrompt: _skipUpgradePrompt, ...fetchOptions } = options;
+    const { skipUpgradePrompt: _skipUpgradePrompt, autosave: _autosave, ...fetchOptions } = options;
     res = await fetch(`${BACKEND_URL}${path}`, {
       ...fetchOptions,
       signal,
@@ -185,6 +205,11 @@ async function _apiFetchOnce(path, options = {}) {
     // page shows it inline rather than have a dialog open on load.
     if (res.status === 402 && detail && typeof detail === "object" && detail.code === "plan_limit" && !options.skipUpgradePrompt) {
       emitPlanLimit({ ...detail, passive: (options.method || "GET").toUpperCase() === "GET" });
+    }
+    // RATE-1: every 429 rate_limited is announced here, once (rateLimit.js
+    // collapses a burst into one toast). Autosaves stay silent.
+    if (res.status === 429 && detail && typeof detail === "object" && detail.code === "rate_limited" && detail.retry_after_s != null && !options.autosave) {
+      emitRateLimited(detail);
     }
     throw buildApiError({ status: res.status, data, detail, message });
   }

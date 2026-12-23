@@ -131,6 +131,17 @@ def _reset_entitlement_cache():
     entitlement.invalidate()
 
 
+@pytest.fixture(autouse=True)
+def _reset_rate_limits():
+    """RATE-1: token buckets live at module scope; a test must never start
+    with another test's spent bucket."""
+    from app.core import rate_limit
+
+    rate_limit.reset()
+    yield
+    rate_limit.reset()
+
+
 @pytest.fixture
 def subscriptions_on(monkeypatch):
     """PLAN-GATE-1: switch SUBSCRIPTIONS_ENABLED on (it defaults off)."""

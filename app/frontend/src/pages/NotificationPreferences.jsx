@@ -34,6 +34,7 @@ export default function NotificationPreferences() {
   };
 
   return <div className="space-y-4"><h1 className="font-heading text-3xl">Notification preferences</h1>
+    <div className="soft-card rounded-2xl p-4 space-y-2"><div className="font-semibold">Email alerts</div><CheckboxField label="Send me email alerts" checked={prefs.email_enabled !== false} onChange={()=>setPrefs({...prefs,email_enabled:prefs.email_enabled===false})} data-testid="prefs-email-enabled" /></div>
     <div className="soft-card rounded-2xl p-4 space-y-2"><div className="font-semibold">In-app by type</div>{TYPES.map((t)=><CheckboxField key={t} label={t} checked={!(prefs.in_app_types_disabled||[]).includes(t)} onChange={()=>toggleType('in_app_types_disabled', t)} />)}</div>
     <div className="soft-card rounded-2xl p-4 space-y-2"><div className="font-semibold">Email by type (preference only)</div>{TYPES.map((t)=><CheckboxField key={t+':e'} label={t} checked={!(prefs.email_types_disabled||[]).includes(t)} onChange={()=>toggleType('email_types_disabled', t)} />)}</div>
     <div className="soft-card rounded-2xl p-4 grid md:grid-cols-3 gap-3">

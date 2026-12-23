@@ -41,7 +41,7 @@ export default function useCurrentAffairsAttempt() {
             is_marked_for_review: isMarkedForReview,
             time_spent_sec: timeSpentSec,
             client_seq: clientSeq,
-          }),
+          }, { autosave: true }),
         errorMessage: "Could not save your answer. Please try again.",
       }),
     [run],

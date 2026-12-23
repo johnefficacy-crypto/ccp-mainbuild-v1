@@ -15,6 +15,7 @@ from fastapi.testclient import TestClient
 
 from app.ai import copilot_adapter
 from app.api import ai
+from app.core import rate_limit
 from app.core.auth import get_current_user
 from app.payments import entitlement, plan_limits
 from tests.persona_questions._stub import SBStub, _RpcCall
@@ -374,6 +375,26 @@ def test_at_the_daily_cap_the_busy_message_is_returned_and_quota_is_unchanged(sb
     assert _used(sb) == 1 and len(model.calls) == 1  # no model call, nothing counted
 
 
+@pytest.mark.parametrize("hour,minute", [(18, 29), (18, 31), (23, 59), (0, 1), (12, 0)])
+def test_the_cap_holds_at_any_hour(sb, monkeypatch, hour, minute):
+    """The IST day starts at 18:30 UTC; the boundary is sent in UTC, the form
+    created_at is stored in, so the evening hours count too."""
+    now = datetime(2026, 12, 23, hour, minute, tzinfo=UTC)
+
+    class Clock(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return now.astimezone(tz)
+
+    monkeypatch.setattr(ai, "datetime", Clock)
+    monkeypatch.setenv("AI_DAILY_MSG_CAP", "3")
+    _model_replies_today(sb, 3, when=now)
+    assert ai._cap_reached(sb) is True
+    sb.db["ai_messages"].clear()
+    _model_replies_today(sb, 3, when=now - timedelta(days=1))
+    assert ai._cap_reached(sb) is False
+
+
 def test_the_cap_counts_only_todays_model_replies(sb, model, monkeypatch):
     monkeypatch.setenv("AI_DAILY_MSG_CAP", "3")
     _model_replies_today(sb, 5, when=datetime.now(UTC) - timedelta(days=2))
@@ -394,6 +415,7 @@ def test_default_cap_is_2000(monkeypatch):
 def test_sixth_message_is_402_for_free_and_fifty_is_the_pro_limit(sb, model):
     for _ in range(5):
         assert _send().status_code == 200
+    rate_limit.reset()  # RATE-1: these are a day's messages, not a minute's
     res = _send()
     assert res.status_code == 402
     detail = res.json()["detail"]
@@ -405,7 +427,9 @@ def test_sixth_message_is_402_for_free_and_fifty_is_the_pro_limit(sb, model):
         "current_period_end": (datetime.now(UTC) + timedelta(days=5)).isoformat()})
     entitlement.invalidate()
     for _ in range(45):
+        rate_limit.reset()
         assert _send().status_code == 200
+    rate_limit.reset()
     res = _send()
     assert res.status_code == 402 and res.json()["detail"]["limit"] == 50
     assert _used(sb) == 50
