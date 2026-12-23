@@ -35,6 +35,8 @@ from __future__ import annotations
 import logging
 from typing import Any
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger("career_copilot.study_os.pyq_explanations")
 
 # The learner-safe DTO. NO governance or provenance field may ever appear here.
@@ -117,17 +119,15 @@ def _option_index_by_pyq_option_id(supabase: Any, pyq_question_ids: list[str]) -
     the mapping could not be established unambiguously. It stays until the
     backfill is complete enough to drop it; removing it is not part of 307.
     """
-    rows = getattr(
-        _safe(
-            lambda: supabase.table("pyq_options")
+    rows = _safe(
+        lambda: in_chunks(pyq_question_ids, lambda batch: (
+            supabase.table("pyq_options")
             .select("id,question_id,option_label")
-            .in_("question_id", pyq_question_ids)
+            .in_("question_id", batch)
             .eq("reviewer_status", "verified")
-            .execute(),
-            default=None,
-        ),
-        "data",
-        None,
+            .execute()
+        )),
+        default=None,
     ) or []
 
     by_question: dict[str, list[dict]] = {}
@@ -203,15 +203,14 @@ def _verified_rows(
 
     ``key`` is ``question_id`` (PYQ) or ``mock_question_id`` (authored)."""
     select = _SELECT if key == "question_id" else _SELECT.replace("question_id", "mock_question_id", 1)
-    call = (
-        lambda: supabase.table("pyq_question_explanations")
+    call = lambda: in_chunks(ids, lambda batch: (  # noqa: E731
+        supabase.table("pyq_question_explanations")
         .select(select)
-        .in_(key, ids)
+        .in_(key, batch)
         .eq("reviewer_status", "verified")
         .execute()
-    )
-    res = call() if strict else _safe(call, default=None)
-    return getattr(res, "data", None) or []
+    ))
+    return (call() if strict else _safe(call, default=None)) or []
 
 
 def explanations_for_pyq_questions(

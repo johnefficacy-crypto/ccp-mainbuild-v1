@@ -35,7 +35,7 @@ import logging
 import time
 from typing import Any, Iterable
 from urllib.parse import urlparse
-from app.common.pagination import paginate
+from app.common.pagination import in_chunks, paginate
 
 logger = logging.getLogger("career_copilot.scraping.source_drafts")
 
@@ -181,6 +181,11 @@ def _notes(host: str, source_url: str, *, queue_id: str | None) -> str:
     return " · ".join(parts)
 
 
+#: Percent-encoded URLs are several times longer than the ids ``in_chunks`` is
+#: sized for, so fewer go in one request.
+_URL_CHUNK = 25
+
+
 def _existing_by_official_url(supabase, urls: Iterable[str]) -> dict[str, dict[str, Any]]:
     """Look up source_registry rows whose ``official_url`` matches any of
     the given canonical URLs. Returns a dict keyed by official_url."""
@@ -190,11 +195,13 @@ def _existing_by_official_url(supabase, urls: Iterable[str]) -> dict[str, dict[s
         return out
     try:
         rows = (
-            supabase.table("source_registry")
-            .select("id, source_name, official_url, source_type, is_verified, verification_status, discovery_only, is_active")
-            .in_("official_url", urls_list)
-            .execute()
-            .data
+            in_chunks(urls_list, lambda batch: (
+                supabase.table("source_registry")
+                .select("id, source_name, official_url, source_type, is_verified, verification_status, discovery_only, is_active")
+                .in_("official_url", batch)
+                .execute()
+                .data
+            ), size=_URL_CHUNK)
             or []
         )
     except Exception:

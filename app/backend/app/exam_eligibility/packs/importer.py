@@ -26,6 +26,7 @@ from uuid import uuid4
 
 from pydantic import ValidationError
 
+from app.common.pagination import in_chunks
 from app.exam_eligibility.packs.linter import REPO_ROOT, SourceFiles, lint_pack, read_sources
 from app.exam_eligibility.packs.models import Pack
 from app.exam_eligibility.packs.text import WHITESPACE_NORMALISED, quote_match, quote_on_pages
@@ -521,7 +522,10 @@ def _live_rules(sb, imp: dict[str, Any]) -> dict[str, dict[str, Any]]:
         if not ids:
             continue
         cols = _CYCLE_RULE_COLS if layer == "cycle" else _BASELINE_RULE_COLS
-        for row in _rows(sb.table(_RULE_TABLE[layer]).select(cols).in_("id", list(ids)).limit(5000)):
+        for row in in_chunks(
+            ids,
+            lambda batch: _rows(sb.table(_RULE_TABLE[layer]).select(cols).in_("id", batch).limit(5000)),
+        ):
             out[ids[str(row["id"])]] = row
     return out
 

@@ -41,6 +41,7 @@ from __future__ import annotations
 
 from typing import Any, Iterable
 
+from app.common.pagination import in_chunks
 from app.db.utils import maybe_single
 
 # Most-specific -> least-specific precedence bands.
@@ -148,12 +149,12 @@ def _fetch_targets(supabase: Any, prompt_ids: list[str]) -> dict[str, list[dict]
     grouped: dict[str, list[dict]] = {pid: [] for pid in prompt_ids}
     if not prompt_ids:
         return grouped
-    rows = (
+    rows = in_chunks(prompt_ids, lambda batch: (
         supabase.table("writing_prompt_targets")
         .select(_TARGET_COLUMNS)
-        .in_("prompt_id", prompt_ids)
+        .in_("prompt_id", batch)
         .execute()
-    ).data or []
+    ))
     for r in rows:
         pid = _as_str(r.get("prompt_id"))
         if pid in grouped:

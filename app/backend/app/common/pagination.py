@@ -56,7 +56,7 @@ from __future__ import annotations
 
 import logging
 from dataclasses import dataclass
-from typing import Any, Callable
+from typing import Any, Callable, Iterable
 
 logger = logging.getLogger("career_copilot.common.pagination")
 
@@ -76,6 +76,33 @@ BATCH = 250
 def chunks(items: list[Any], size: int = BATCH) -> list[list[Any]]:
     """``items`` split into lists of at most ``size`` — for chunking IN() filters."""
     return [items[i : i + size] for i in range(0, len(items), size)]
+
+
+#: Ids per request for :func:`in_chunks`. A UUID costs 37-39 bytes of URL, so
+#: this keeps the filter near 4 KB; 646 ids in one GET (~24 KB) is what made the
+#: gateway refuse the eligibility pack review page (ELIG-FIX-6).
+IN_CHUNK = 100
+
+
+def in_chunks(
+    values: Iterable[Any], fetch: Callable[[list[Any]], Any], *, size: int = IN_CHUNK
+) -> list[dict[str, Any]]:
+    """Rows of an ``.in_(column, values)`` query whose list has no fixed bound.
+
+    ``fetch(batch)`` runs the query for at most ``size`` values and returns the
+    PostgREST response or its rows; the batches' rows come back as one list.
+    Values are deduplicated first: one IN() returns a row once however often its
+    value repeats, and two batches sharing a value would return it twice.
+
+    Any exception propagates, so a caller's fail-soft wrapper goes around the
+    whole call and never sees a partial result. A row ``limit`` and an ``order``
+    inside ``fetch`` apply per batch: a caller that needs either across the
+    whole result re-applies it to the returned list.
+    """
+    rows: list[dict[str, Any]] = []
+    for batch in chunks(list(dict.fromkeys(values)), size):
+        rows.extend(_unwrap(fetch(batch))[0])
+    return rows
 
 
 def _identity(row: Any, key: str) -> Any:

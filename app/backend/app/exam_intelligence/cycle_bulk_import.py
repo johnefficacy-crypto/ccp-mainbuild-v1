@@ -76,6 +76,7 @@ from typing import Any
 from urllib.parse import urlsplit
 from zoneinfo import ZoneInfo
 
+from app.common.pagination import in_chunks
 from app.exam_intelligence.official_domains import (  # noqa: F401 - re-exported
     OFFICIAL_DOMAINS,
     REVIEW_MODES,
@@ -468,11 +469,13 @@ def _load_exams(supabase: Any, slugs: set[str]) -> dict[str, dict[str, Any]]:
     if not slugs:
         return {}
     rows = (
-        supabase.table("exams")
-        .select("id, slug, name, is_active, conducting_organization_id")
-        .in_("slug", sorted(slugs))
-        .execute()
-        .data
+        in_chunks(sorted(slugs), lambda batch: (
+            supabase.table("exams")
+            .select("id, slug, name, is_active, conducting_organization_id")
+            .in_("slug", batch)
+            .execute()
+            .data
+        ))
     ) or []
     return {r["slug"]: r for r in rows}
 
@@ -481,11 +484,13 @@ def _load_org_names(supabase: Any, org_ids: set[str]) -> dict[str, str]:
     if not org_ids:
         return {}
     rows = (
-        supabase.table("organizations")
-        .select("id, name")
-        .in_("id", sorted(org_ids))
-        .execute()
-        .data
+        in_chunks(sorted(org_ids), lambda batch: (
+            supabase.table("organizations")
+            .select("id, name")
+            .in_("id", batch)
+            .execute()
+            .data
+        ))
     ) or []
     return {str(r["id"]): r.get("name") or "" for r in rows}
 
@@ -494,16 +499,18 @@ def _load_cycles(supabase: Any, exam_ids: set[str], cycle_ids: set[str]) -> dict
     found: dict[str, dict[str, Any]] = {}
     if exam_ids:
         for r in (
-            supabase.table("exam_cycles").select("*")
-            .in_("exam_id", sorted(exam_ids)).execute().data
+            in_chunks(sorted(exam_ids), lambda batch: (
+                supabase.table("exam_cycles").select("*")
+                .in_("exam_id", batch).execute().data
+            ))
         ) or []:
             found[str(r["id"])] = dict(r)
     missing = sorted(c for c in cycle_ids if c not in found)
     if missing:
-        for r in (
+        for r in in_chunks(missing, lambda batch: (
             supabase.table("exam_cycles").select("*")
-            .in_("id", missing).execute().data
-        ) or []:
+            .in_("id", batch).execute().data
+        )):
             found[str(r["id"])] = dict(r)
     return found
 
@@ -511,10 +518,10 @@ def _load_cycles(supabase: Any, exam_ids: set[str], cycle_ids: set[str]) -> dict
 def _load_phases(supabase: Any, exam_ids: set[str]) -> dict[str, list[dict[str, Any]]]:
     by_exam: dict[str, list[dict[str, Any]]] = {}
     if exam_ids:
-        for r in (
+        for r in in_chunks(sorted(exam_ids), lambda batch: (
             supabase.table("exam_phases").select("*")
-            .in_("exam_id", sorted(exam_ids)).execute().data
-        ) or []:
+            .in_("exam_id", batch).execute().data
+        )):
             by_exam.setdefault(str(r["exam_id"]), []).append(dict(r))
     return by_exam
 

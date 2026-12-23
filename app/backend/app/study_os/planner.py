@@ -48,7 +48,7 @@ from app.study_os.update_context import policy_update_context
 from app.study_os.writing_practice import planner_tasks
 from app.study_os.writing_practice.launch import LAUNCH_ENGLISH_WRITING_SESSION
 from app.utils.safe import safe_required
-from app.common.pagination import paginate
+from app.common.pagination import in_chunks, paginate
 
 logger = logging.getLogger("career_copilot.study_os.planner")
 
@@ -760,13 +760,15 @@ def _load_prerequisites(
     rows = (
         _safe(
             lambda: (
-                supabase.table("topic_prerequisites")
-                .select("topic_id, prerequisite_topic_id, relation_type")
-                .in_("topic_id", topic_ids)
-                .eq("reviewer_status", "locked")
-                .limit(5000)
-                .execute()
-                .data
+                in_chunks(topic_ids, lambda batch: (
+                    supabase.table("topic_prerequisites")
+                    .select("topic_id, prerequisite_topic_id, relation_type")
+                    .in_("topic_id", batch)
+                    .eq("reviewer_status", "locked")
+                    .limit(5000)
+                    .execute()
+                    .data
+                ))
             ),
             default=[],
         )
@@ -941,13 +943,15 @@ def _load_topic_priors(
 
     # Expand: find which coverage topic_ids belong to which subject
     topic_rows = _safe(lambda: (
-        supabase.table("topics")
-        .select("id, subject_id")
-        .in_("id", coverage_topic_ids)
-        .in_("subject_id", list(subject_priors.keys()))
-        .limit(5000)
-        .execute()
-        .data
+        in_chunks(coverage_topic_ids, lambda batch: (
+            supabase.table("topics")
+            .select("id, subject_id")
+            .in_("id", batch)
+            .in_("subject_id", list(subject_priors.keys()))
+            .limit(5000)
+            .execute()
+            .data
+        ))
     ), default=[]) or []
 
     priors: dict[str, dict[str, Any]] = {}

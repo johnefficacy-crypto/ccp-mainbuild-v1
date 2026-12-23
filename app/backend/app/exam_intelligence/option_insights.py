@@ -16,6 +16,8 @@ from __future__ import annotations
 import logging
 from typing import Any, Callable
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger("career_copilot.exam_intelligence.option_insights")
 
 # Display names for the elimination markers emitted by the admin
@@ -124,13 +126,15 @@ def option_insights(
     if paper_ids:
         q_rows = _safe(
             lambda: (
-                sb.table("pyq_questions")
-                .select("id")
-                .in_("pyq_paper_id", paper_ids)
-                .eq("reviewer_status", "verified")
-                .limit(10000)
-                .execute()
-                .data
+                in_chunks(paper_ids, lambda batch: (
+                    sb.table("pyq_questions")
+                    .select("id")
+                    .in_("pyq_paper_id", batch)
+                    .eq("reviewer_status", "verified")
+                    .limit(10000)
+                    .execute()
+                    .data
+                ))
             ),
             default=[],
         ) or []
@@ -138,12 +142,14 @@ def option_insights(
         if q_ids:
             opt_rows = _safe(
                 lambda: (
-                    sb.table("pyq_options")
-                    .select("id, is_correct, question_id")
-                    .in_("question_id", q_ids)
-                    .limit(40000)
-                    .execute()
-                    .data
+                    in_chunks(q_ids, lambda batch: (
+                        sb.table("pyq_options")
+                        .select("id, is_correct, question_id")
+                        .in_("question_id", batch)
+                        .limit(40000)
+                        .execute()
+                        .data
+                    ))
                 ),
                 default=[],
             ) or []
@@ -151,13 +157,15 @@ def option_insights(
             if options_by_id:
                 elim_rows = _safe(
                     lambda: (
-                        sb.table("pyq_option_patterns")
-                        .select("option_id, pattern_type, metadata, topic_id")
-                        .in_("option_id", list(options_by_id))
-                        .eq("pattern_type", "elimination_pattern")
-                        .limit(20000)
-                        .execute()
-                        .data
+                        in_chunks(options_by_id, lambda batch: (
+                            sb.table("pyq_option_patterns")
+                            .select("option_id, pattern_type, metadata, topic_id")
+                            .in_("option_id", batch)
+                            .eq("pattern_type", "elimination_pattern")
+                            .limit(20000)
+                            .execute()
+                            .data
+                        ))
                     ),
                     default=[],
                 ) or []

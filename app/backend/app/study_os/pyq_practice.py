@@ -41,7 +41,7 @@ from app.study_os.generated_mock_attempt import _load_questions
 from app.study_os.mock_engine import _numeric_answer_spec, _question_snapshot
 from app.study_os.topic_leaf import resolve_leaf_topic_id
 from app.utils.safe import safe_required
-from app.common.pagination import paginate
+from app.common.pagination import IN_CHUNK, chunks, paginate
 
 logger = logging.getLogger("career_copilot.study_os.pyq_practice")
 
@@ -1072,7 +1072,7 @@ def practice_ready_counts_by_paper(
         return {}
     now_iso = _now_iso()
 
-    def _bank_page(from_n: int, to_n: int):
+    def _bank_page(from_n: int, to_n: int, papers: list | None):
         q = (
             sb.table("mock_question_bank")
             .select("id,pyq_paper_id,valid_until")
@@ -1081,8 +1081,8 @@ def practice_ready_counts_by_paper(
             .not_.is_("pyq_question_id", "null")
             .or_(f"valid_until.is.null,valid_until.gt.{now_iso}")
         )
-        if allowed is not None:
-            q = q.in_("pyq_paper_id", list(allowed))
+        if papers is not None:
+            q = q.in_("pyq_paper_id", papers)
         # Stable key so successive pages partition the exam's bank deterministically.
         return q.order("id").range(from_n, to_n)
 
@@ -1090,7 +1090,15 @@ def practice_ready_counts_by_paper(
         # Range-paginated rather than one `.limit(50000)`: a bare limit does not
         # defeat Supabase's `db-max-rows` cap, so a >1000-row exam was silently
         # truncated to an arbitrary page and undercounted.
-        res = _read_paged(_bank_page, op="pyq_practice.ready_by_paper")
+        res: list[dict] | None = []
+        for papers in [None] if allowed is None else chunks(list(allowed), IN_CHUNK):
+            part = _read_paged(
+                lambda a, b, p=papers: _bank_page(a, b, p), op="pyq_practice.ready_by_paper"
+            )
+            if part is None:
+                res = None
+                break
+            res.extend(part)
     except Exception:  # noqa: BLE001 — fail-closed to empty
         logger.warning("practice_ready_counts_by_paper: bank read failed", exc_info=True)
         return {}

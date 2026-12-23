@@ -25,6 +25,7 @@ from typing import Any
 import httpx
 from supabase import Client
 
+from app.common.pagination import in_chunks
 from app.notifications import delivery_window, unsubscribe
 
 
@@ -362,11 +363,13 @@ def dispatch_pending_alerts(
     if user_ids:
         try:
             for p in (
-                supabase.table("notification_preferences")
-                .select("*")
-                .in_("user_id", user_ids)
-                .execute()
-                .data
+                in_chunks(user_ids, lambda batch: (
+                    supabase.table("notification_preferences")
+                    .select("*")
+                    .in_("user_id", batch)
+                    .execute()
+                    .data
+                ))
                 or []
             ):
                 prefs_map[p["user_id"]] = p

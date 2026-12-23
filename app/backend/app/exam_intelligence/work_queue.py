@@ -33,6 +33,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta, timezone
 from typing import Any, Callable, Iterable
 
+from app.common.pagination import IN_CHUNK
 from app.core.errors import DatabaseError
 from app.db.utils import execute_or_raise
 from app.exam_intelligence.pyq_readiness import aggregate_pyq_evidence_batch
@@ -47,7 +48,7 @@ STALE_REVIEW_DAYS = 14
 # in one page; small datasets in tests fetch in one page too. Monkeypatched to a
 # small value in the paging tests.
 _PAGE_SIZE = 1000
-_CHUNK = 500  # batch size for `.in_(...)` reads (URL-length safety)
+_CHUNK = IN_CHUNK  # batch size for `.in_(...)` reads (URL-length safety)
 
 # Per-table "awaiting reviewer action" lifecycle states. Each table has its own
 # vocabulary — do NOT blanket one set across tables.
