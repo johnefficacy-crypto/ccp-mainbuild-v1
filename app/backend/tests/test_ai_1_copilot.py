@@ -382,6 +382,28 @@ def test_the_cap_counts_only_todays_model_replies(sb, model, monkeypatch):
     assert _send().json()["reply"]["model"] == "claude-haiku-5-5"
 
 
+@pytest.mark.parametrize("now", [
+    "2026-12-23T12:00:00+00:00",  # 17:30 IST, same UTC and IST date
+    "2026-12-23T18:34:00+00:00",  # 00:04 IST, already the next IST date
+    "2026-12-23T23:59:00+00:00",
+])
+def test_the_cap_day_starts_at_ist_midnight_at_any_hour(sb, monkeypatch, now):
+    at = datetime.fromisoformat(now)
+
+    class Frozen(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return at.astimezone(tz)
+
+    monkeypatch.setattr(ai, "datetime", Frozen)
+    monkeypatch.setenv("AI_DAILY_MSG_CAP", "1")
+    ist_midnight = at.astimezone(ai.plan_limits.IST).replace(hour=0, minute=0, second=0, microsecond=0)
+    _model_replies_today(sb, 1, when=(ist_midnight - timedelta(minutes=1)).astimezone(UTC))
+    assert ai._cap_reached(sb) is False  # yesterday in IST
+    _model_replies_today(sb, 1, when=(ist_midnight + timedelta(minutes=1)).astimezone(UTC))
+    assert ai._cap_reached(sb) is True
+
+
 def test_default_cap_is_2000(monkeypatch):
     monkeypatch.delenv("AI_DAILY_MSG_CAP", raising=False)
     assert ai._daily_cap() == 2000

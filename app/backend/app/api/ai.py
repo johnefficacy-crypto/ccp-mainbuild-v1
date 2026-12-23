@@ -254,7 +254,7 @@ def _cap_reached(sb) -> bool:
             .select("id", count="exact")
             .eq("role", "assistant")
             .neq("model", copilot_adapter.SCRIPTED_MODEL)
-            .gte("created_at", day_start.isoformat())
+            .gte("created_at", day_start.astimezone(timezone.utc).isoformat())
             .limit(1)
             .execute()
         )
