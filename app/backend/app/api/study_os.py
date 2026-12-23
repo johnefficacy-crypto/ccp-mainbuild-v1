@@ -2239,8 +2239,23 @@ async def list_mocks(
         mode = parse_trend_mode(mode)
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
-    items = mocks_service.list_mocks(get_supabase_admin(), user.get("id"))
-    return {"items": items, "trend": mocks_service.mock_trend(items, mode), "trend_mode": mode}
+    # MOCKS-UX-1: the trend and the stat row are the target exam's mocks only.
+    # The stat row does not follow ``mode``: see ``mocks_service.stat_row``.
+    from app.study_os.planner import _resolve_target_exam
+
+    sb = get_supabase_admin()
+    items = mocks_service.list_mocks(sb, user.get("id"))
+    try:
+        exam = _resolve_target_exam(sb, user.get("id")) or {}
+    except Exception:  # noqa: BLE001 — no target exam is "no trend", not a 500
+        exam = {}
+    trend = mocks_service.mock_trend(items, mode, exam_id=exam.get("id"))
+    return {
+        "items": items,
+        "trend": trend,
+        "trend_mode": mode,
+        "stats": mocks_service.stat_row(items, exam.get("id"), exam.get("name")),
+    }
 
 
 @router.post("/mocks", dependencies=[Depends(limit_user("learner.write"))])
