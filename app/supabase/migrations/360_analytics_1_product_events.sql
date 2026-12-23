@@ -1,4 +1,4 @@
--- 359_analytics_1_product_events.sql
+-- 360_analytics_1_product_events.sql
 -- ANALYTICS-1 — first-party product analytics: funnel, retention, OTP health.
 --
 -- 1. public.product_events — one row per product event. Written by FastAPI on

@@ -1,4 +1,4 @@
-"""ANALYTICS-1 — migration 359 against a real Postgres.
+"""ANALYTICS-1 — migration 360 against a real Postgres.
 
 Proves what a stub cannot: the migration applies (twice — it is idempotent);
 a learner can neither read nor write product_events nor run the metrics
@@ -26,7 +26,7 @@ pytestmark = [pytest.mark.shared_postgres, pytest.mark.skipif(
     reason="set SNAP_LOCK_PG_DSN to a disposable Postgres superuser DB (and have psql in PATH)",
 )]
 
-_MIGRATION = Path(__file__).parents[2] / "supabase" / "migrations" / "359_analytics_1_product_events.sql"
+_MIGRATION = Path(__file__).parents[2] / "supabase" / "migrations" / "360_analytics_1_product_events.sql"
 _FUNCTIONS = ("product_metrics_funnel", "product_metrics_daily", "product_metrics_retention")
 
 

@@ -1,6 +1,6 @@
 """ANALYTICS-1 — the numbers behind the admin "Product metrics" page.
 
-Each function calls one SQL function from migration 359 on the service role
+Each function calls one SQL function from migration 360 on the service role
 and keeps the answer for ten minutes, so opening the page (or several admins
 opening it) costs the database at most one run of each query per ten minutes.
 """
