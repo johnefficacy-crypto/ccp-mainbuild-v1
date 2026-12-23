@@ -38,10 +38,36 @@ Outputs, in ``--out-dir`` (default ``mock_ready_census_out``):
               the reason-code tally and every row that shows the generic
               "pattern isn't ready" fallback
 
+MOCK-SIZE-1-FIX1 (X3) — ``--fixed-tests``: the shortfall census for the fixed
+topic (10 questions, 3 easy / 4 medium / 3 hard) and subject (25, 8 / 10 / 7)
+tests. Same scope, auth and no-write rule. Extra read:
+
+  coverage   GET /api/admin/exam-intelligence-cms/exam-topic-coverage
+               ?exam_id=…&reviewer_status=locked                             (paged rows)
+
+and it writes, instead of census.csv / census.txt:
+
+  fixed_tests.csv  one row per (exam, phase, objective section, topic): every
+                   topic / microtopic the picker lists (it has ≥ 1 question),
+                   plus every topic locked-covered on that section that has
+                   none yet (in_picker = no). usable_total / usable_<band> are
+                   after the tier rule (TIER-1) and before cooldown;
+                   topic_short_by = max(0, 10 − usable_total); mix_short is
+                   the per-band gap to 3 / 4 / 3; section_short_by and
+                   section_mix_short are the section's gap to 25 and 8 / 10 / 7.
+                   A band count includes the other tier whenever the same tier
+                   alone is below the size (the draw may then pick any of
+                   those rows), so the bands can add up to more than the total.
+  fixed_tests.txt  per exam: topics short (topic_short_by > 0) / topics listed,
+                   and the questions needed to bring every short topic to 10
+                   with a 3 / 4 / 3 mix. Topics that reach 10 (so are offered)
+                   but miss the mix are counted on their own line.
+
 Usage (PowerShell, after `. D:\\GovtExamAgent\\Set-CcpToken.ps1; Set-CcpToken`):
 
   python scripts/mock_ready_census.py
   python scripts/mock_ready_census.py --exam national-nabard-grade-a --exam rbi-grade-b
+  python scripts/mock_ready_census.py --fixed-tests
 """
 from __future__ import annotations
 
@@ -78,6 +104,8 @@ REASON_WORDS = {
     "negative_marking_invalid": "The marking scheme for this paper isn't available yet.",
     "marks_per_question_varies": "Marks vary by question in this paper, so it can't be mocked yet.",
     "mixed_section_unsupported": "This paper mixes written and objective answers, so it can't be mocked here.",
+    "needs_10": "Not enough questions on this topic for a topic test yet.",
+    "needs_25": "Not enough questions in this subject for a subject test yet.",
     "adaptive_cold_start": "Answer more questions on this exam first (a Short mock is a good start).",
     "adaptive_no_eligible_section": "Not enough questions per topic for this exam yet.",
     "no_locked_coverage": "Not enough practice questions for this mock yet.",
@@ -209,16 +237,18 @@ def census_rows(exam: dict, options: dict, readiness: dict) -> list[dict]:
                 })
         for ts in ph.get("topic_sections") or []:
             sid = ts.get("section_id")
-            reasons = list(ts.get("reasons") or [])
-            offered = bool(ts.get("ready"))
+            # MOCK-SIZE-1: the section row is the 25-question subject test.
+            st = ts.get("subject_test") or {}
+            reasons = list(st.get("reasons") or ts.get("reasons") or [])
+            offered = bool(st.get("ready"))
             rows.append({
                 **pbase, "mode": "topic", "row": "section", "offered": offered,
                 "reasons": _join(reasons),
                 "learner_message": "" if offered else " | ".join(learner_messages(reasons)),
                 "fallback": (not offered) and bool(unmapped(reasons)),
-                "question_count": _join(ts.get("question_counts")),
+                "question_count": st.get("question_count"),
                 "section_id": sid, "section_label": ts.get("label"),
-                "usable_pool": ts.get("usable"), "section_reasons": _join(reasons),
+                "usable_pool": st.get("available"), "section_reasons": _join(reasons),
                 **_section_fields(index.get(sid)),
             })
     return rows
@@ -268,6 +298,158 @@ def summary_lines(rows: list[dict]) -> list[str]:
     if not hits:
         lines.append("   none")
     return lines
+
+
+# ── MOCK-SIZE-1-FIX1 (X3): fixed-test shortfall ──────────────────────────
+
+BANDS = ("easy", "medium", "hard")
+TOPIC_SIZE, SUBJECT_SIZE = 10, 25
+TOPIC_MIX = {"easy": 3, "medium": 4, "hard": 3}
+SUBJECT_MIX = {"easy": 8, "medium": 10, "hard": 7}
+FIXED_FIELDS = [
+    "exam_slug", "phase_name", "phase_id", "section_label", "section_id",
+    "topic", "topic_id", "in_picker",
+    "usable_total", "usable_easy", "usable_medium", "usable_hard",
+    "topic_short_by", "mix_short",
+    "section_usable_total", "section_usable_easy", "section_usable_medium", "section_usable_hard",
+    "section_short_by", "section_mix_short",
+]
+
+
+def band_gaps(by_band: dict | None, mix: dict) -> dict:
+    """``{band: max(0, target − usable)}`` for the bands that are short."""
+    by_band = by_band or {}
+    return {b: mix[b] - int(by_band.get(b) or 0) for b in BANDS if int(by_band.get(b) or 0) < mix[b]}
+
+
+def _gap_text(gaps: dict) -> str:
+    return ";".join(f"{b}:{n}" for b, n in gaps.items())
+
+
+def fill_needed(usable_total: int, by_band: dict | None, size: int, mix: dict) -> int:
+    """Questions to add so the test reaches ``size`` AND its mix: the larger of
+    the size gap and the summed band gaps."""
+    return max(max(0, size - usable_total), sum(band_gaps(by_band, mix).values()))
+
+
+def _fixed_index(readiness: dict, phase_id: str) -> dict:
+    for ph in (readiness or {}).get("phases") or []:
+        if ph.get("exam_phase_id") == phase_id:
+            return {f.get("section_id"): f for f in ph.get("fixed_tests") or []}
+    return {}
+
+
+def fixed_test_rows(exam: dict, options: dict, readiness: dict, coverage: list[dict]) -> list[dict]:
+    rows: list[dict] = []
+    covered: dict = {}
+    for c in coverage or []:
+        if c.get("section_id") and c.get("topic_id"):
+            covered.setdefault((c.get("exam_phase_id"), c.get("section_id")), []).append(str(c["topic_id"]))
+    for ph in options.get("phases") or []:
+        pid = ph.get("phase_id")
+        fixed = _fixed_index(readiness, pid)
+        for ts in ph.get("topic_sections") or []:
+            sid = ts.get("section_id")
+            f = fixed.get(sid) or {}
+            subj = f.get("subject_25") or {}
+            s_total = int(subj.get("available") or (ts.get("subject_test") or {}).get("available") or 0)
+            s_bands = subj.get("by_band") or {}
+            base = {
+                "exam_slug": exam.get("slug"), "phase_name": ph.get("phase_name"), "phase_id": pid,
+                "section_label": ts.get("label"), "section_id": sid,
+                "section_usable_total": s_total,
+                **{f"section_usable_{b}": int(s_bands.get(b) or 0) for b in BANDS},
+                "section_short_by": max(0, SUBJECT_SIZE - s_total),
+                "section_mix_short": _gap_text(band_gaps(s_bands, SUBJECT_MIX)),
+            }
+            node = {str(t.get("topic_id")): t for t in f.get("topic_10") or []}
+            listed = [(str(t.get("id")), t.get("name"), True) for t in ts.get("topics") or []]
+            seen = {tid for tid, _, _ in listed}
+            for tid in dict.fromkeys(covered.get((pid, sid), [])):
+                if tid not in seen:
+                    listed.append((tid, None, False))
+                    seen.add(tid)
+            if not listed:
+                rows.append({**base, "topic": "", "topic_id": "", "in_picker": ""})
+                continue
+            for tid, name, in_picker in listed:
+                t = node.get(tid) or {}
+                total = int(t.get("available") or 0)
+                bands = t.get("by_band") or {}
+                rows.append({
+                    **base, "topic": name or "", "topic_id": tid, "in_picker": "yes" if in_picker else "no",
+                    "usable_total": total,
+                    **{f"usable_{b}": int(bands.get(b) or 0) for b in BANDS},
+                    "topic_short_by": max(0, TOPIC_SIZE - total),
+                    "mix_short": _gap_text(band_gaps(bands, TOPIC_MIX)),
+                    "_fill": fill_needed(total, bands, TOPIC_SIZE, TOPIC_MIX),
+                })
+    return rows
+
+
+def fixed_summary_lines(rows: list[dict]) -> list[str]:
+    lines = ["MOCK-SIZE-1-FIX1 fixed-test shortfall census", "",
+             "Per exam: topics with fewer than 10 usable questions, and the questions",
+             "needed to fill every one of them to 10 at 3/4/3 (tier rule applied, cooldown",
+             "not). Sections short of the 25-question test or its 8/10/7 mix follow.", ""]
+    by_exam: dict = {}
+    for r in rows:
+        by_exam.setdefault(r.get("exam_slug"), []).append(r)
+    for slug, rs in by_exam.items():
+        topics = [r for r in rs if r.get("topic_id")]
+        short = [r for r in topics if r.get("topic_short_by")]
+        need = sum(int(r.get("_fill") or 0) for r in short)
+        off_mix = [r for r in topics if not r.get("topic_short_by") and r.get("mix_short")]
+        lines.append(f"== {slug}")
+        lines.append(f"   topics short: {len(short)} / {len(topics)}"
+                     f" (not in the picker yet: {sum(1 for r in topics if r.get('in_picker') == 'no')})")
+        lines.append(f"   questions needed to fill every short topic to 10 at 3/4/3: {need}")
+        if off_mix:
+            lines.append(f"   topics with 10+ that miss the 3/4/3 mix: {len(off_mix)}"
+                         f" (questions needed: {sum(int(r.get('_fill') or 0) for r in off_mix)})")
+        sections = {}
+        for r in rs:
+            sections.setdefault((r.get("phase_name"), r.get("section_label")), r)
+        for (phase, label), r in sections.items():
+            if r.get("section_short_by") or r.get("section_mix_short"):
+                lines.append(f"   section {phase} · {label}: {r.get('section_usable_total')} usable,"
+                             f" short by {r.get('section_short_by')}"
+                             f"{' · mix ' + r['section_mix_short'] if r.get('section_mix_short') else ''}")
+        lines.append("")
+    if not by_exam:
+        lines.append("no exams")
+    return lines
+
+
+def locked_coverage_rows(api, exam_id: str) -> list[dict]:
+    return api.offset_pages(f"{CMS}/exam-topic-coverage",
+                            {"exam_id": exam_id, "reviewer_status": "locked"})
+
+
+def run_fixed_tests(api, *, slugs: list[str], every: bool, log=print) -> list[dict]:
+    rows: list[dict] = []
+    for exam in select_exams(api, slugs=slugs, every=every, log=log):
+        log(f"· {exam.get('slug')}")
+        options = api.get(OPTIONS, {"exam_id": exam["id"]}) or {}
+        readiness = api.get(
+            f"{EI}/exams/{exam['id']}/mock-readiness",
+            {"selectable_status": SELECTABLE_STATUS, "min_per_section": MIN_PER_SECTION,
+             "min_locked_coverage": MIN_LOCKED_COVERAGE},
+        ) or {}
+        rows.extend(fixed_test_rows(exam, options, readiness, locked_coverage_rows(api, exam["id"])))
+    return rows
+
+
+def write_fixed_outputs(rows: list[dict], out_dir: Path) -> tuple[Path, Path]:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    csv_path, txt_path = out_dir / "fixed_tests.csv", out_dir / "fixed_tests.txt"
+    with csv_path.open("w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=FIXED_FIELDS, extrasaction="ignore")
+        w.writeheader()
+        for r in rows:
+            w.writerow(r)
+    txt_path.write_text("\n".join(fixed_summary_lines(rows)) + "\n", encoding="utf-8")
+    return csv_path, txt_path
 
 
 # ── Live reads ────────────────────────────────────────────────────────────
@@ -330,6 +512,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out-dir", default=DEFAULT_OUT)
     ap.add_argument("--exam", action="append", default=[], help="exam slug (repeatable)")
     ap.add_argument("--all", action="store_true", help="every exam, not only those with locked coverage")
+    ap.add_argument("--fixed-tests", action="store_true",
+                    help="write the fixed topic (10) / subject (25) shortfall census instead")
     args = ap.parse_args(argv)
     token = os.environ.get("CCP_ADMIN_JWT")
     if not token:
@@ -338,11 +522,15 @@ def main(argv: list[str] | None = None) -> int:
     api = ReadOnlyApi(args.base, token)
     try:
         api.wake()
-        rows = run(api, slugs=args.exam, every=args.all)
+        if args.fixed_tests:
+            rows = run_fixed_tests(api, slugs=args.exam, every=args.all)
+        else:
+            rows = run(api, slugs=args.exam, every=args.all)
     except cr.Stop as exc:
         print(f"STOP: {exc}", file=sys.stderr)
         return 1
-    csv_path, txt_path = write_outputs(rows, Path(args.out_dir))
+    writer = write_fixed_outputs if args.fixed_tests else write_outputs
+    csv_path, txt_path = writer(rows, Path(args.out_dir))
     print(f"wrote {csv_path} and {txt_path} ({len(rows)} rows)")
     return 0
 

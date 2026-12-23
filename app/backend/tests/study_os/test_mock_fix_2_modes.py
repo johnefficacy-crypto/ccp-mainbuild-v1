@@ -141,12 +141,14 @@ def test_floor_one_keeps_a_tiny_section_in_and_the_total_fixed():
 def test_full_targets_are_the_pattern_counts_and_topic_is_one_section():
     sections = _secs([20, 30])
     assert mm.section_targets("full", sections) == {"s0": 20, "s1": 30}
-    assert mm.section_targets("topic", sections, section_id="s1", question_count=20) == {"s1": 20}
+    assert mm.section_targets("topic", sections, section_id="s1", test_kind="subject_25") == {"s1": 25}
+    assert mm.section_targets("topic", sections, section_id="s1", test_kind="topic_10") == {"s1": 10}
 
 
 @pytest.mark.parametrize("kw", [
-    {"section_id": "s9", "question_count": 10},   # not an objective section
-    {"section_id": "s0", "question_count": 15},   # not 10/20/30
+    {"section_id": "s9", "test_kind": "topic_10"},   # not an objective section
+    {"section_id": "s0", "test_kind": "topic_15"},   # not a fixed test
+    {"section_id": "s0"},                            # no test kind
 ])
 def test_topic_targets_refuse_a_bad_request(kw):
     with pytest.raises(mm.ModeRequestInvalid):
@@ -192,18 +194,23 @@ def test_pfrda_phase_2_full_is_duration_missing():
     # Descriptive Paper 1 is excluded; objective Paper 2 has no own duration, so
     # the phase total (which includes Paper 1's time) cannot time the mock.
     paper_2 = _secs([50])
-    for mode, targets in (("full", {"s0": 50}), ("short", {"s0": 13}), ("topic", {"s0": 10})):
+    for mode, targets in (("full", {"s0": 50}), ("short", {"s0": 13})):
         out = mm.time_limit(mode, paper_2, targets, phase_duration_mins=120, has_excluded_sections=True)
         assert out == {"time_limit_mins": None, "section_time_mins": {}, "reasons": ["duration_missing"]}
+    # MOCK-SIZE-1 (M6): a fixed test with no pattern time runs at 1 min per question.
+    for n in (10, 25):
+        out = mm.time_limit("topic", paper_2, {"s0": n}, phase_duration_mins=120, has_excluded_sections=True)
+        assert out == {"time_limit_mins": n, "section_time_mins": {"s0": n}, "reasons": [],
+                       "time_basis": "default_pace"}
 
 
 def test_topic_time_is_the_sections_time_per_question_times_n():
     tpq = mm.time_per_question(SSC_SECS[2], SSC_SECS, phase_duration_mins=60, has_excluded_sections=False)
     assert mm.time_per_question_secs(tpq) == 36.0
-    out = mm.time_limit("topic", SSC_SECS, {"s2": 20}, phase_duration_mins=60, has_excluded_sections=False)
-    assert out["time_limit_mins"] == 12  # 0.6 min × 20
-    assert mm.time_limit("topic", SSC_SECS, {"s2": 30}, phase_duration_mins=60,
-                         has_excluded_sections=False)["time_limit_mins"] == 18
+    out = mm.time_limit("topic", SSC_SECS, {"s2": 10}, phase_duration_mins=60, has_excluded_sections=False)
+    assert out["time_limit_mins"] == 6 and out["time_basis"] == "pattern"  # 0.6 min × 10
+    assert mm.time_limit("topic", SSC_SECS, {"s2": 25}, phase_duration_mins=60,
+                         has_excluded_sections=False)["time_limit_mins"] == 15
 
 
 def test_topic_time_falls_back_to_the_phase_rate():
@@ -285,7 +292,7 @@ def test_a_started_short_mock_persists_the_verdict_it_started_on():
 def test_topic_mock_draws_only_from_the_chosen_topics():
     # 12 quant questions on Percentages, the rest on other topics.
     sb = _sb(bank_over={"subj-quant": lambda i: {"microtopic_id": "t-pct"} if i % 35 < 12 else {}})
-    res = _start(sb, mode="topic", section_id="s-quant", topic_ids=["t-pct"], question_count=10)
+    res = _start(sb, mode="topic", section_id="s-quant", test_kind="topic_10", topic_id="t-pct")
     assert res["outcome"] == "ready" and res["question_count"] == 10
     assert res["time_limit_mins"] == 6
     rows = sb.db["mock_attempt_responses"]
@@ -298,19 +305,21 @@ def test_topic_mock_draws_only_from_the_chosen_topics():
     assert [s["section_label"] for s in snap["sections"]] == ["Quantitative Aptitude"]
 
 
-def test_topic_mock_larger_than_the_topic_pool_is_not_ready():
-    sb = _sb(bank_over={"subj-quant": lambda i: {"microtopic_id": "t-pct"} if i % 35 < 12 else {}})
-    res = _start(sb, mode="topic", section_id="s-quant", topic_ids=["t-pct"], question_count=20)
+def test_topic_test_larger_than_the_topic_pool_is_not_offered():
+    sb = _sb(bank_over={"subj-quant": lambda i: {"microtopic_id": "t-pct"} if i % 35 < 9 else {}})
+    res = _start(sb, mode="topic", section_id="s-quant", test_kind="topic_10", topic_id="t-pct")
     assert res["outcome"] == "thin_bank"
-    assert res["sections"] == [{"section_id": "s-quant", "target": 20, "usable": 12,
-                                "reasons": ["pool_below_target"]}]
+    assert res["sections"] == [{"section_id": "s-quant", "target": 10, "usable": 9,
+                                "reasons": ["needs_10"]}]
+    assert res["test"] == {"kind": "topic_10", "needs": 10, "available": 9}
+    assert not sb.db["mock_attempts"]
 
 
-def test_topic_mock_on_a_whole_section():
+def test_subject_test_on_a_whole_section():
     sb = _sb()
-    res = _start(sb, mode="topic", section_id="s-eng", question_count=30)
-    assert res["outcome"] == "ready" and res["question_count"] == 30
-    assert res["time_limit_mins"] == 18
+    res = _start(sb, mode="topic", section_id="s-eng", test_kind="subject_25")
+    assert res["outcome"] == "ready" and res["question_count"] == 25
+    assert res["time_limit_mins"] == 15
 
 
 def test_pfrda_phase_2_full_mock_is_not_offered_duration_missing():
@@ -342,9 +351,9 @@ def test_unknown_mode_is_422():
 
 def test_topic_ids_outside_the_sections_subjects_are_422():
     # t-idioms belongs to English, not Quantitative Aptitude.
-    r = _post(_sb(), mode="topic", section_id="s-quant", topic_ids=["t-idioms"], question_count=10)
+    r = _post(_sb(), mode="topic", section_id="s-quant", test_kind="topic_10", topic_id="t-idioms")
     assert r.status_code == 422
-    r = _post(_sb(), mode="topic", section_id="s-quant", topic_ids=["t-nope"], question_count=10)
+    r = _post(_sb(), mode="topic", section_id="s-quant", test_kind="topic_10", topic_id="t-nope")
     assert r.status_code == 422
 
 
@@ -352,14 +361,17 @@ def test_a_descriptive_section_id_is_422():
     sections = SSC_TIER_I + [
         _section("s-essay", "subj-eng", "Essay (Descriptive)", 4, mode="descriptive", qc=1, neg=None),
     ]
-    r = _post(_sb(sections), mode="topic", section_id="s-essay", question_count=10)
+    r = _post(_sb(sections), mode="topic", section_id="s-essay", test_kind="subject_25")
     assert r.status_code == 422
 
 
-def test_a_topic_count_outside_10_20_30_is_422_and_more_than_10_topics_too():
-    assert _post(_sb(), mode="topic", section_id="s-quant", question_count=15).status_code == 422
-    r = _post(_sb(), mode="topic", section_id="s-quant", question_count=10,
-              topic_ids=[f"t-{i}" for i in range(11)])
+def test_a_topic_mode_start_that_is_not_one_of_the_two_fixed_tests_is_422():
+    # The free-form length (10/20/30) and the multi-topic picker are gone. (An old
+    # body with topic_ids maps onto the fixed tests: test_mock_size_1, X2.)
+    assert _post(_sb(), mode="topic", section_id="s-quant", test_kind="topic_20").status_code == 422
+    # A topic test needs its one topic; a subject test takes none.
+    assert _post(_sb(), mode="topic", section_id="s-quant", test_kind="topic_10").status_code == 422
+    r = _post(_sb(), mode="topic", section_id="s-quant", test_kind="subject_25", topic_id="t-pct")
     assert r.status_code == 422
 
 
@@ -400,11 +412,17 @@ def test_options_shape_for_a_ready_phase():
     quant = phase["topic_sections"][2]
     assert quant == {
         "section_id": "s-quant", "label": "Quantitative Aptitude", "subject_ids": ["subj-quant"],
-        "usable": 35, "time_per_question_secs": 36.0,
-        "time_limit_mins_by_count": {"10": 6, "20": 12, "30": 18},
-        "question_counts": [10, 20, 30],
+        "time_per_question_secs": 36.0,
+        "subject_test": {
+            "kind": "subject_25", "question_count": 25, "time_limit_mins": 15,
+            "available": 35, "ready": True, "reasons": [], "recent_scores": [],
+        },
+        # Only topics that have questions are listed (the bank rows here carry
+        # no microtopic, so neither Percentages nor Ratio has any).
+        "topics": [],
         "ready": True, "reasons": [],
-        "topics": [{"id": "t-pct", "name": "Percentages"}, {"id": "t-ratio", "name": "Ratio"}],
+        # MOCK-SIZE-1-FIX1 (X2): the old keys, for a cached launcher.
+        "usable": 35, "question_counts": [25], "time_limit_mins_by_count": {"25": 15},
     }
 
 
@@ -414,7 +432,10 @@ def test_options_explain_a_non_ready_mode():
     assert phase["modes"]["full"]["ready"] is False
     assert "thin_mcq_pool" in phase["modes"]["full"]["reasons"]
     assert phase["modes"]["short"]["ready"] is True
-    assert phase["topic_sections"][0]["question_counts"] == [10]
+    # 12 questions: the 25-question subject test is not offered, with the count.
+    subject = phase["topic_sections"][0]["subject_test"]
+    assert (subject["ready"], subject["reasons"], subject["available"]) == (False, ["needs_25"], 12)
+    assert phase["topic_sections"][0]["ready"] is False
 
 
 def test_options_pfrda_phase_2_full_and_short_are_duration_missing():
@@ -430,8 +451,11 @@ def test_options_pfrda_phase_2_full_and_short_are_duration_missing():
         "reasons": ["duration_missing"], "sections": phase["modes"]["full"]["sections"],
     }
     assert phase["modes"]["short"]["reasons"] == ["duration_missing"]
+    # MOCK-SIZE-1 (M6): the fixed tests run at 1 min per question instead.
     (paper_2,) = phase["topic_sections"]
-    assert paper_2["ready"] is False and paper_2["reasons"] == ["duration_missing"]
+    assert paper_2["ready"] is True and paper_2["reasons"] == []
+    assert paper_2["subject_test"]["time_limit_mins"] == 25
+    assert paper_2["time_per_question_secs"] == 60.0
 
 
 def test_options_report_only_the_current_cycles_phases():

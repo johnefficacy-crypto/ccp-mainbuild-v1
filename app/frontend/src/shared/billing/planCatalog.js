@@ -7,7 +7,7 @@ export const FREE_FEATURES = [
   "Exam pages and the PYQ explorer",
   "Study plan for 1 exam, with Today, focus timer and roadmap",
   "Notes, flashcards and revision",
-  "20 practice questions a day",
+  "25 practice questions a day",
   "2 full mocks and 4 short mocks a month",
   "Mock review with answers and explanations",
   "Mistake analysis on your latest mock",

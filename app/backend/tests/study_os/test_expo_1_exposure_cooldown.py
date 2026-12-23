@@ -222,7 +222,7 @@ def test_an_old_correct_answer_is_back_in_the_pool():
 
 def test_topic_mode_honours_cooldown():
     sb = _sb(bank_over={"subj-quant": lambda i: {"microtopic_id": "t-pct"} if i % 35 < 25 else {}})
-    kw = dict(mode="topic", section_id="s-quant", topic_ids=["t-pct"], question_count=10)
+    kw = dict(mode="topic", section_id="s-quant", test_kind="topic_10", topic_id="t-pct")
     first = _start(sb, **kw)
     _submit(sb, first["attempt_id"], correct=False)
     second = _start(sb, **kw)
