@@ -124,21 +124,80 @@ test("the first tracked exam's mock options render", async () => {
   expect(screen.getByTestId("generated-mock-exam")).toHaveValue("exam-ssc");
 });
 
-test("a non-ready card shows its reasons in plain words and no start button", async () => {
+// MOCKS-UX-1 D1 (GAP-06): an option that cannot start is not a card.
+test("gap06_an exam with nothing ready collapses to one line, with no cards or reasons", async () => {
   wire();
   renderLauncher();
   await screen.findByTestId("mock-mode-full");
   fireEvent.change(screen.getByTestId("generated-mock-exam"), { target: { value: "exam-nabard" } });
 
-  const reasons = await screen.findByTestId("mock-mode-full-reasons");
-  expect(reasons).toHaveTextContent("The exam's timing for this paper isn't available yet.");
-  expect(screen.queryByTestId("mock-mode-full-start")).toBeNull();
-  // Two pool codes collapse into one sentence; no counts leak to the learner.
-  const short = screen.getByTestId("mock-mode-short-reasons");
-  expect(within(short).getAllByRole("listitem")).toHaveLength(1);
-  expect(short).toHaveTextContent("Not enough practice questions for this mock yet.");
-  expect(short.textContent).not.toMatch(/\d/);
-  expect(screen.queryByTestId("mock-mode-short-start")).toBeNull();
+  const line = await screen.findByTestId("generated-mock-unavailable");
+  expect(line).toHaveTextContent("Full mocks for NABARD Grade A aren't available yet.");
+  const launcher = screen.getByTestId("generated-mock-launcher");
+  expect(launcher.textContent).not.toMatch(/Not available|timing|marking|Not enough|\d/);
+  expect(screen.queryByTestId("generated-mock-modes")).toBeNull();
+  expect(screen.queryByTestId("mock-mode-full")).toBeNull();
+  expect(screen.queryByTestId("mock-mode-short")).toBeNull();
+  expect(screen.queryByTestId("mock-mode-full-reasons")).toBeNull();
+  expect(within(launcher).queryAllByRole("button")).toHaveLength(0);
+  // The other tracked exam does have mocks, so the way back to it stays.
+  fireEvent.change(screen.getByTestId("generated-mock-exam"), { target: { value: "exam-ssc" } });
+  expect(await screen.findByTestId("mock-mode-full-start")).toBeInTheDocument();
+});
+
+test("gap06_with one tracked exam and nothing ready the launcher is the line alone", async () => {
+  wire({
+    tracked: { items: [{ id: "exam-nabard", slug: "nabard-grade-a", name: "NABARD Grade A" }] },
+  });
+  renderLauncher();
+  const line = await screen.findByTestId("generated-mock-unavailable");
+  expect(screen.getByTestId("generated-mock-launcher").textContent).toBe(line.textContent);
+  expect(screen.queryByTestId("generated-mock-exam")).toBeNull();
+});
+
+test("gap06_only the ready options of a stage render", async () => {
+  const phase = SSC_OPTIONS.phases[0];
+  wire({
+    options: {
+      "exam-ssc": {
+        ...SSC_OPTIONS,
+        phases: [
+          {
+            ...phase,
+            modes: {
+              full: { ready: false, question_count: 100, time_limit_mins: null, reasons: ["duration_missing"] },
+              short: phase.modes.short,
+              adaptive: {
+                ready: false,
+                question_count: 25,
+                time_limit_mins: 17,
+                reasons: ["adaptive_cold_start"],
+                message: "Answer 12 more questions on this exam (a Short mock is a good start)",
+              },
+            },
+            topic_sections: [
+              { ...phase.topic_sections[0], section_id: "s-thin", label: "Reasoning", ready: false, reasons: ["pool_below_target"] },
+              phase.topic_sections[0],
+            ],
+          },
+          { phase_id: "ph-dead", phase_name: "Tier II", modes: { full: { ready: false, reasons: ["marks_missing"] } }, topic_sections: [] },
+        ],
+      },
+    },
+  });
+  renderLauncher();
+
+  const modes = await screen.findByTestId("generated-mock-modes");
+  expect(screen.getByTestId("mock-mode-short-start")).toBeInTheDocument();
+  expect(screen.queryByTestId("mock-mode-full")).toBeNull();
+  expect(screen.queryByTestId("mock-mode-adaptive")).toBeNull();
+  expect(modes.textContent).not.toMatch(/Not available|Answer 12 more|isn't available/);
+  // The topic card offers the ready section only, and it can start.
+  const sections = within(screen.getByTestId("topic-mock-section")).getAllByRole("option");
+  expect(sections.map((o) => o.textContent)).toEqual(["Quantitative Aptitude"]);
+  expect(screen.getByTestId("mock-mode-topic-start")).toBeInTheDocument();
+  // A stage with nothing ready is not offered as a choice.
+  expect(screen.queryByTestId("generated-mock-phase")).toBeNull();
 });
 
 test("starting a mock posts the mode and opens the attempt", async () => {
@@ -306,7 +365,7 @@ test("a ready adaptive card starts an adaptive mock", async () => {
   });
 });
 
-test("a not-ready adaptive card shows the server's plain reason and no start", async () => {
+test("gap06_a not-ready adaptive option is not rendered", async () => {
   wire({
     options: {
       "exam-ssc": withAdaptive({
@@ -321,12 +380,10 @@ test("a not-ready adaptive card shows the server's plain reason and no start", a
   });
   renderLauncher();
 
-  const card = await screen.findByTestId("mock-mode-adaptive");
-  expect(within(card).getByText("Not available")).toBeInTheDocument();
-  expect(within(card).getByTestId("mock-mode-adaptive-reasons")).toHaveTextContent(
-    "Answer 12 more questions on this exam (a Short mock is a good start)",
-  );
-  expect(within(card).queryByTestId("mock-mode-adaptive-start")).toBeNull();
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.queryByTestId("mock-mode-adaptive")).toBeNull();
+  expect(screen.queryByText("Not available")).toBeNull();
+  expect(screen.queryByText(/Answer 12 more/)).toBeNull();
 });
 
 test("no adaptive card when the options carry no adaptive mode", async () => {
