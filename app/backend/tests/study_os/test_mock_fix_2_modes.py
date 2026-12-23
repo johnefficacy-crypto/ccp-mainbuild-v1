@@ -366,8 +366,8 @@ def test_a_descriptive_section_id_is_422():
 
 
 def test_a_topic_mode_start_that_is_not_one_of_the_two_fixed_tests_is_422():
-    # The free-form length (10/20/30) and the multi-topic picker are gone.
-    assert _post(_sb(), mode="topic", section_id="s-quant", question_count=20).status_code == 422
+    # The free-form length (10/20/30) and the multi-topic picker are gone. (An old
+    # body with topic_ids maps onto the fixed tests: test_mock_size_1, X2.)
     assert _post(_sb(), mode="topic", section_id="s-quant", test_kind="topic_20").status_code == 422
     # A topic test needs its one topic; a subject test takes none.
     assert _post(_sb(), mode="topic", section_id="s-quant", test_kind="topic_10").status_code == 422
@@ -421,6 +421,8 @@ def test_options_shape_for_a_ready_phase():
         # no microtopic, so neither Percentages nor Ratio has any).
         "topics": [],
         "ready": True, "reasons": [],
+        # MOCK-SIZE-1-FIX1 (X2): the old keys, for a cached launcher.
+        "usable": 35, "question_counts": [25], "time_limit_mins_by_count": {"25": 15},
     }
 
 

@@ -1133,6 +1133,26 @@ def _adaptive_option(short_option: dict, *, signals, section_pools: dict) -> dic
     return opt
 
 
+def legacy_section_keys(subject_test: dict, topics: list[dict]) -> dict:
+    """The old ``topic_sections`` keys (usable, question_counts,
+    time_limit_mins_by_count) derived from the fixed tests (MOCK-SIZE-1-FIX1)."""
+    topic_mins = next((t.get("time_limit_mins") for t in topics), None)
+    by_count = {}
+    if topics:
+        by_count[str(mock_modes.TEST_QUESTION_COUNT[mock_modes.TEST_TOPIC])] = topic_mins
+    by_count[str(mock_modes.TEST_QUESTION_COUNT[mock_modes.TEST_SUBJECT])] = subject_test.get("time_limit_mins")
+    counts = []
+    if any(t.get("ready") for t in topics):
+        counts.append(mock_modes.TEST_QUESTION_COUNT[mock_modes.TEST_TOPIC])
+    if subject_test.get("ready"):
+        counts.append(mock_modes.TEST_QUESTION_COUNT[mock_modes.TEST_SUBJECT])
+    return {
+        "usable": int(subject_test.get("available") or 0),
+        "question_counts": counts,
+        "time_limit_mins_by_count": by_count,
+    }
+
+
 def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
     """Per phase of the exam's current cycle, which generated-mock modes can
     start and with what size / time (MOCK-FIX-2, F). READ-ONLY.
@@ -1376,6 +1396,11 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
                 # Some fixed test of this section can start.
                 "ready": subject_test["ready"] or any(t["ready"] for t in topics),
                 "reasons": list(blocked),
+                # MOCK-SIZE-1-FIX1 (X2): the pre-MOCK-SIZE-1 keys, kept for a
+                # cached launcher. Its start body maps onto the fixed tests
+                # (one topic -> 10, none -> 25), so it is offered exactly those
+                # sizes, with their times; ``usable`` is the section's pool.
+                **legacy_section_keys(subject_test, topics),
             })
 
         short_option = _mode_option(mock_modes.MODE_SHORT, objective, verdict_by_section, **kw)

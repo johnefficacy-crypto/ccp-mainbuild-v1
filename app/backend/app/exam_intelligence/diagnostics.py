@@ -596,6 +596,9 @@ def selectable_mcq_depth(
     # MOCK-SIZE-1: base rows per topic NODE — a row counts once for its topic
     # and once for its microtopic — the pool a one-topic test draws from.
     node_groups: dict = defaultdict(lambda: [0, 0])
+    # MOCK-SIZE-1-FIX1 (X3): the same per node, split by difficulty band (a
+    # missing or unknown tag counts as medium, as the fixed-test draw does).
+    node_band_groups: dict = defaultdict(lambda: [0, 0])
     base_total = 0
     current_total = 0
     other_total = 0
@@ -608,8 +611,11 @@ def selectable_mcq_depth(
         gkey = (r.get("subject_id"), r.get("topic_id"), r.get("difficulty"))
         is_current = bool(r.get("is_current")) or bool(r.get("is_current_based"))
         if not is_current:
+            tier = 1 if is_other_tier_row(r) else 0
+            row_band = r.get("difficulty") if r.get("difficulty") in _BANDS else "medium"
             for node in {r.get("topic_id"), r.get("microtopic_id")} - {None}:
-                node_groups[(r.get("subject_id"), node)][1 if is_other_tier_row(r) else 0] += 1
+                node_groups[(r.get("subject_id"), node)][tier] += 1
+                node_band_groups[(r.get("subject_id"), node, row_band)][tier] += 1
         if is_current:
             current_groups[gkey] += 1
             current_total += 1
@@ -641,6 +647,13 @@ def selectable_mcq_depth(
         {"subject_id": subject_id, "topic_id": node, "same_tier": same, "other_tier": other}
         for (subject_id, node), (same, other) in sorted(
             node_groups.items(), key=lambda kv: (str(kv[0]),)
+        )
+    ]
+    base["base_node_band_depth"] = [
+        {"subject_id": subject_id, "topic_id": node, "band": row_band,
+         "same_tier": same, "other_tier": other}
+        for (subject_id, node, row_band), (same, other) in sorted(
+            node_band_groups.items(), key=lambda kv: (str(kv[0]),)
         )
     ]
     if other_total:
@@ -1047,6 +1060,13 @@ def readiness_verdict(
     }
 
 
+_BANDS = ("easy", "medium", "hard")
+
+
+def _band_of(value) -> str:
+    return value if value in _BANDS else "medium"
+
+
 def fixed_test_readiness(
     structure: dict, mcq_depth: dict, *, section_subjects: dict | None = None
 ) -> list[dict]:
@@ -1077,16 +1097,38 @@ def fixed_test_readiness(
     nodes_by_subject: dict = defaultdict(list)
     for grp in mcq_depth.get("base_node_depth") or []:
         nodes_by_subject[grp.get("subject_id")].append(grp)
+    # MOCK-SIZE-1-FIX1 (X3): band splits, per subject and per topic node.
+    subject_bands: dict = defaultdict(lambda: [0, 0])
+    for grp in mcq_depth.get("base_depth") or []:
+        subject_bands[(grp.get("subject_id"), _band_of(grp.get("difficulty")))][0] += grp.get("count", 0)
+    for grp in mcq_depth.get("base_other_tier_depth") or []:
+        subject_bands[(grp.get("subject_id"), _band_of(grp.get("difficulty")))][1] += grp.get("count", 0)
+    node_bands: dict = defaultdict(lambda: [0, 0])
+    for grp in mcq_depth.get("base_node_band_depth") or []:
+        key = (grp.get("subject_id"), grp.get("topic_id"), grp.get("band"))
+        node_bands[key][0] += grp.get("same_tier", 0)
+        node_bands[key][1] += grp.get("other_tier", 0)
 
-    def entry(kind: str, same: int, other: int) -> dict:
+    def entry(kind: str, same: int, other: int, bands: dict | None = None) -> dict:
         needs = TEST_QUESTION_COUNT[kind]
         available = usable_pool(same, other, needs)
-        return {
+        out = {
             "needs": needs,
             "available": available,
             "ready": available >= needs,
             "reasons": [] if available >= needs else [TEST_NEEDS_REASON[kind]],
         }
+        if bands is not None:
+            # Rows per band the draw may choose from after TIER-1: the same
+            # tier only while it covers the size, else both tiers (the other
+            # tier then fills up to the size, picked by the mix). Before
+            # cooldown, which never removes a row from the pool.
+            use_other = same < needs
+            out["by_band"] = {
+                b: bands.get(b, [0, 0])[0] + (bands.get(b, [0, 0])[1] if use_other else 0)
+                for b in _BANDS
+            }
+        return out
 
     out = []
     for s in structure.get("sections") or []:
@@ -1099,6 +1141,19 @@ def fixed_test_readiness(
             for grp in nodes_by_subject.get(sid, []):
                 nodes[grp.get("topic_id")][0] += grp.get("same_tier", 0)
                 nodes[grp.get("topic_id")][1] += grp.get("other_tier", 0)
+
+        def bands_for(node=None) -> dict:
+            out_b: dict = {}
+            for b in _BANDS:
+                pair = [0, 0]
+                for sid in mapped:
+                    src = subject_bands.get((sid, b)) if node is None else node_bands.get((sid, node, b))
+                    if src:
+                        pair[0] += src[0]
+                        pair[1] += src[1]
+                out_b[b] = pair
+            return out_b
+
         out.append({
             "section_id": section_id,
             "section_label": s.get("section_label"),
@@ -1106,9 +1161,10 @@ def fixed_test_readiness(
                 TEST_SUBJECT,
                 sum(same_by_subject.get(sid, 0) for sid in mapped),
                 sum(other_by_subject.get(sid, 0) for sid in mapped),
+                bands_for(),
             ),
             TEST_TOPIC: [
-                {"topic_id": node, **entry(TEST_TOPIC, same, other)}
+                {"topic_id": node, **entry(TEST_TOPIC, same, other, bands_for(node))}
                 for node, (same, other) in sorted(nodes.items(), key=lambda kv: str(kv[0]))
             ],
         })

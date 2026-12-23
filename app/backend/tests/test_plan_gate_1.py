@@ -459,7 +459,7 @@ def test_ist_period_keys_and_reset_times():
 
 @pytest.mark.usefixtures("subscriptions_on")
 def test_ten_parallel_consumes_at_limit_minus_one_allow_exactly_one(sb):
-    for _ in range(19):
+    for _ in range(24):
         plan_limits.consume_or_402(USER, "practice_q")
 
     def attempt(_):
@@ -472,7 +472,7 @@ def test_ten_parallel_consumes_at_limit_minus_one_allow_exactly_one(sb):
     with ThreadPoolExecutor(max_workers=10) as pool:
         results = list(pool.map(attempt, range(10)))
     assert results.count(True) == 1
-    assert _used(sb, "practice_q") == 20
+    assert _used(sb, "practice_q") == 25
 
 
 @pytest.mark.usefixtures("subscriptions_on")
@@ -495,7 +495,7 @@ def test_counter_outage_fails_open(sb, monkeypatch):
     assert plan_limits.consume_or_402(USER, "ai_msg") == 0
 
 
-# ─── practice: 20 questions per IST day ───────────────────────────────────────
+# ─── practice: 25 questions per IST day ───────────────────────────────────────
 
 
 @pytest.fixture
@@ -526,19 +526,19 @@ def practice(sb, monkeypatch):
 
 
 @pytest.mark.usefixtures("subscriptions_on")
-def test_21st_practice_question_is_402_and_next_ist_day_resets(sb, practice, monkeypatch):
+def test_26th_practice_question_is_402_and_next_ist_day_resets(sb, practice, monkeypatch):
     day = datetime(2026, 12, 19, 18, 0, tzinfo=UTC)  # 23:30 IST
     monkeypatch.setattr(plan_limits, "_now", lambda: day)
-    for i in range(20):
+    for i in range(25):
         assert practice.check(f"q{i}").status_code == 200
-    detail = _assert_limit(practice.check("q20"), "practice_q", limit=20)
-    assert detail["used"] == 20 and detail["resets_at"] == "2026-12-20T00:00:00+05:30"
+    detail = _assert_limit(practice.check("q25"), "practice_q", limit=25)
+    assert detail["used"] == 25 and detail["resets_at"] == "2026-12-20T00:00:00+05:30"
     # A question already checked is not counted again and is not refused.
     assert practice.check("q0").status_code == 200
-    assert _used(sb, "practice_q") == 20
+    assert _used(sb, "practice_q") == 25
     # 40 minutes later it is the next IST day although still 19 Dec in UTC.
     monkeypatch.setattr(plan_limits, "_now", lambda: day + timedelta(minutes=40))
-    assert practice.check("q20").status_code == 200
+    assert practice.check("q25").status_code == 200
 
 
 @pytest.mark.usefixtures("subscriptions_on")
@@ -568,9 +568,9 @@ def test_submit_counts_unchecked_practice_answers_and_is_never_refused(sb, pract
 
     monkeypatch.setattr(mock_engine, "_submit", fake_submit)
     assert practice.post("/api/study/mocks/attempts/att-p/submit", json={}).status_code == 200
-    assert _used(sb, "practice_q") == 20  # 5 checked + 25 unchecked, capped at the limit
+    assert _used(sb, "practice_q") == 25  # 5 checked + 25 unchecked, capped at the limit
     assert practice.post("/api/study/mocks/attempts/att-p/submit", json={}).status_code == 200
-    assert _used(sb, "practice_q") == 20  # a repeat submit counts nothing
+    assert _used(sb, "practice_q") == 25  # a repeat submit counts nothing
 
 
 @pytest.mark.usefixtures("subscriptions_on")
@@ -660,12 +660,22 @@ def test_adaptive_is_402_for_free_and_works_for_pro(sb, mocks):
 
 
 @pytest.mark.usefixtures("subscriptions_on")
+def test_free_user_can_take_one_subject_test_a_day(sb, mocks):
+    # MOCK-SIZE-1-FIX1 X1: the free daily cap (25) fits exactly one subject test.
+    assert plan_limits.LIMITS["free"]["practice_q"] == 25
+    assert mocks.start("topic", section_id="s", test_kind="subject_25").status_code == 200
+    assert _used(sb, "practice_q") == 25
+    _assert_limit(mocks.start("topic", section_id="s", test_kind="topic_10", topic_id="t"), "practice_q", limit=25)
+    assert _used(sb, "practice_q") == 25
+
+
+@pytest.mark.usefixtures("subscriptions_on")
 def test_topic_mock_larger_than_remaining_practice_is_402_and_consumes_nothing(sb, mocks):
     topic = {"section_id": "s", "test_kind": "topic_10", "topic_id": "t"}
     assert mocks.start("topic", **topic).status_code == 200
     assert _used(sb, "practice_q") == 10
-    # MOCK-SIZE-1: the 25-question subject test needs 25 left of the daily 20.
-    _assert_limit(mocks.start("topic", section_id="s", test_kind="subject_25"), "practice_q", limit=20)
+    # MOCK-SIZE-1-FIX1: 10 used, so the 25-question subject test needs 25 of the 15 left.
+    _assert_limit(mocks.start("topic", section_id="s", test_kind="subject_25"), "practice_q", limit=25)
     assert _used(sb, "practice_q") == 10
     assert mocks.start("topic", **topic).status_code == 200
     assert _used(sb, "practice_q") == 20

@@ -272,15 +272,28 @@ def test_diagnostics_fixed_test_readiness():
             {"subject_id": "subjB", "topic_id": "t2", "same_tier": 20, "other_tier": 9},
         ],
     }
-    a, b = diagnostics.fixed_test_readiness(structure, depth)
-    assert a["subject_25"] == {"needs": 25, "available": 24, "ready": False, "reasons": ["needs_25"]}
-    assert a["topic_10"] == [
-        {"topic_id": "m1", "needs": 10, "available": 9, "ready": False, "reasons": ["needs_10"]},
-        {"topic_id": "t1", "needs": 10, "available": 24, "ready": True, "reasons": []},
+    depth["base_node_band_depth"] = [
+        {"subject_id": "subjA", "topic_id": "t1", "band": "easy", "same_tier": 24, "other_tier": 0},
+        {"subject_id": "subjA", "topic_id": "m1", "band": "easy", "same_tier": 9, "other_tier": 0},
+        {"subject_id": "subjB", "topic_id": "t2", "band": "easy", "same_tier": 20, "other_tier": 0},
+        {"subject_id": "subjB", "topic_id": "t2", "band": "hard", "same_tier": 0, "other_tier": 9},
     ]
-    # Other tier fills the shortfall only: 20 + min(9, 5) = 25.
-    assert b["subject_25"] == {"needs": 25, "available": 25, "ready": True, "reasons": []}
+    a, b = diagnostics.fixed_test_readiness(structure, depth)
+    assert a["subject_25"] == {"needs": 25, "available": 24, "ready": False, "reasons": ["needs_25"],
+                               "by_band": {"easy": 24, "medium": 0, "hard": 0}}
+    assert a["topic_10"] == [
+        {"topic_id": "m1", "needs": 10, "available": 9, "ready": False, "reasons": ["needs_10"],
+         "by_band": {"easy": 9, "medium": 0, "hard": 0}},
+        {"topic_id": "t1", "needs": 10, "available": 24, "ready": True, "reasons": [],
+         "by_band": {"easy": 24, "medium": 0, "hard": 0}},
+    ]
+    # Other tier fills the shortfall only: 20 + min(9, 5) = 25. Its rows are
+    # all choosable, so the band split counts them (X3).
+    assert b["subject_25"] == {"needs": 25, "available": 25, "ready": True, "reasons": [],
+                               "by_band": {"easy": 20, "medium": 0, "hard": 9}}
+    # The topic test is covered by the same tier (20 >= 10): the other tier is not used.
     assert b["topic_10"][0]["available"] == 20
+    assert b["topic_10"][0]["by_band"] == {"easy": 20, "medium": 0, "hard": 0}
 
 
 # ── the real path: start ────────────────────────────────────────────────────
@@ -505,10 +518,14 @@ def test_readiness_report_carries_the_fixed_test_reasons():
     fixed = {f["section_id"]: f for f in report["phases"][0]["fixed_tests"]}
     assert fixed["s-quant"]["subject_25"] == {
         "needs": 25, "available": 24, "ready": False, "reasons": ["needs_25"],
+        "by_band": {"easy": 8, "medium": 8, "hard": 8},
     }
     by_topic = {t["topic_id"]: t for t in fixed["s-quant"]["topic_10"]}
+    pct_bands = Counter(q.get("difficulty") for q in sb.db["mock_question_bank"]
+                        if q["subject_id"] == "subj-quant" and q.get("microtopic_id") == "t-pct")
     assert by_topic["t-pct"] == {"topic_id": "t-pct", "needs": 10, "available": 8,
-                                 "ready": False, "reasons": ["needs_10"]}
+                                 "ready": False, "reasons": ["needs_10"],
+                                 "by_band": {b: pct_bands.get(b, 0) for b in BANDS}}
     on_top_a = sum(1 for q in sb.db["mock_question_bank"]
                    if q["subject_id"] == "subj-quant" and q["topic_id"] == "top-a")
     assert 0 < on_top_a < 10 and by_topic["top-a"]["available"] == on_top_a
@@ -547,3 +564,58 @@ def test_result_reports_the_test_kind_mix_and_band_accuracy():
     _submit(sb, short["attempt_id"])
     other = mock_engine.get_result(sb, USER, short["attempt_id"])
     assert (other["test_kind"], other["difficulty_mix"], other["difficulty_breakdown"]) == (None, None, None)
+
+
+# ── MOCK-SIZE-1-FIX1 X2: the pre-MOCK-SIZE-1 body and options keys still work ──
+
+
+def test_old_body_with_one_topic_id_starts_the_topic_test():
+    sb = _sb(per_subject=90, bank_over=_banded(micro_every=1))
+    r = _post(sb, mode="topic", section_id="s-quant", topic_ids=["t-pct"], question_count=30)
+    assert r.status_code == 200, r.text
+    res = r.json()
+    # question_count is ignored: the kind fixes the length.
+    assert (res["test_kind"], res["question_count"]) == ("topic_10", 10)
+    assert _snap(sb, res["attempt_id"])["topic_filter"] == {"section_id": "s-quant", "topic_ids": ["t-pct"]}
+
+
+@pytest.mark.parametrize("extra", [{}, {"topic_ids": []}, {"topic_ids": None}, {"question_count": 10}])
+def test_old_body_with_no_topic_ids_starts_the_subject_test(extra):
+    sb = _sb(per_subject=90, bank_over=_banded())
+    r = _post(sb, mode="topic", section_id="s-quant", **extra)
+    assert r.status_code == 200, r.text
+    assert (r.json()["test_kind"], r.json()["question_count"]) == ("subject_25", 25)
+
+
+def test_old_body_with_two_or_more_topic_ids_is_422_with_a_clear_message():
+    sb = _sb(per_subject=90, bank_over=_banded())
+    before = len(sb.db.get("mock_attempts") or [])
+    r = _post(sb, mode="topic", section_id="s-quant", topic_ids=["top-a", "t-pct"], question_count=10)
+    assert r.status_code == 422
+    assert r.json()["detail"] == (
+        "A topic test covers one topic. Choose one topic, or none for the whole-subject test."
+    )
+    assert len(sb.db.get("mock_attempts") or []) == before
+
+
+def test_new_body_wins_over_old_keys_and_other_modes_ignore_them():
+    sb = _sb(per_subject=90, bank_over=_banded(micro_every=1))
+    r = _post(sb, mode="topic", section_id="s-quant", test_kind="subject_25", topic_ids=["x", "y"])
+    assert r.status_code == 200 and r.json()["test_kind"] == "subject_25"
+    r = _post(sb, mode="short", topic_ids=["x", "y"], question_count=7)
+    assert r.status_code == 200 and "test_kind" not in r.json()
+
+
+def test_options_keep_the_old_topic_section_keys():
+    sb = _sb(per_subject=90, bank_over=_banded())
+    quant = _quant(sb)
+    assert quant["usable"] == quant["subject_test"]["available"] == 90
+    assert quant["question_counts"] == [10, 25]
+    assert quant["time_limit_mins_by_count"] == {"10": 6, "25": 15}
+    assert all({"id", "name"} <= set(t) for t in quant["topics"])
+    thin = _quant(_sb(per_subject=24, bank_over=_banded()))
+    assert thin["usable"] == 24
+    # Neither the subject test (24 of 25) nor Percentages (8 of 10) can start.
+    assert thin["question_counts"] == []
+    assert thin["time_limit_mins_by_count"] == {"10": 6, "25": 15}
+

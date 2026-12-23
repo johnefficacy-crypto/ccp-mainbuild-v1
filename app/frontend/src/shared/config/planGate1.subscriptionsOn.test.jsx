@@ -43,7 +43,7 @@ const PLANS = {
   ],
 };
 const usage = (over = {}) => ({
-  practice_q: { used: 4, limit: 20, remaining: 16, resets_at: "2026-12-20T00:00:00+05:30" },
+  practice_q: { used: 4, limit: 25, remaining: 21, resets_at: "2026-12-20T00:00:00+05:30" },
   mock_full: { used: 1, limit: 2, remaining: 1, resets_at: "2027-01-01T00:00:00+05:30" },
   mock_short: { used: 0, limit: 4, remaining: 4, resets_at: "2027-01-01T00:00:00+05:30" },
   ai_msg: { used: 2, limit: 5, remaining: 3, resets_at: "2026-12-20T00:00:00+05:30" },
@@ -122,7 +122,7 @@ test("Pricing shows Free vs Pro with the ₹299 / ₹3,000 plans from the API", 
   expect(annual.textContent).toContain("365 days");
   // Only the two Pro plans are sold, whatever else the table holds.
   expect(screen.queryByText(/1,999/)).toBeNull();
-  expect(screen.getByTestId("pricing-card-free").textContent).toContain("20 practice questions a day");
+  expect(screen.getByTestId("pricing-card-free").textContent).toContain("25 practice questions a day");
   expect(screen.getByTestId("pricing-card-pro").textContent).toContain("The adaptive mock");
   // No GST figure anywhere; the page says none is charged.
   const text = screen.getByTestId("pricing-page").textContent;

@@ -7,7 +7,9 @@ POST /api/study/mocks/generated/start
   mode (MOCK-SIZE-1) section_id plus test_kind: "topic_10" (one topic_id, 10
   questions) or "subject_25" (the whole section, 25 questions). Any other field
   (e.g. client-supplied thresholds) is ignored (the service fixes them
-  server-side). A mode request that does not fit the phase is 422. On a ready
+  server-side). MOCK-SIZE-1-FIX1: the old topic body still works —
+  topic_ids with one id is a topic test, empty/absent is the subject test,
+  two or more is 422; question_count is ignored (legacy_topic_request). A mode request that does not fit the phase is 422. On a ready
   outcome it returns {blueprint_id, attempt_id, question_count, outcome, mode,
   time_limit_mins, expires_at, selector_snapshot} (a fixed test adds test_kind
   and difficulty_mix); on a non-ready readiness verdict it returns 409 with the
@@ -58,6 +60,38 @@ class GeneratedStartBody(BaseModel):
     section_id: str | None = None
     test_kind: str | None = None
     topic_id: str | None = None
+    # MOCK-SIZE-1-FIX1 (X2): the pre-MOCK-SIZE-1 topic body, still accepted so
+    # a cached launcher keeps working. ``topic_ids`` maps onto the new shape
+    # (see legacy_topic_request); ``question_count`` is ignored.
+    topic_ids: list[str] | None = None
+    question_count: int | None = None
+
+
+LEGACY_MULTI_TOPIC_MESSAGE = (
+    "A topic test covers one topic. Choose one topic, or none for the whole-subject test."
+)
+
+
+def legacy_topic_request(body: GeneratedStartBody) -> GeneratedStartBody:
+    """Map the old topic-mode body (``topic_ids`` + ``question_count``) onto
+    ``test_kind`` + ``topic_id``. A body that names ``test_kind`` is the new
+    shape and passes through unchanged.
+
+    * exactly one id in ``topic_ids`` -> ``topic_10`` on that topic;
+    * ``topic_ids`` empty or absent   -> ``subject_25``;
+    * two or more ids                 -> 422 (a test covers one topic);
+    * ``question_count`` is ignored: the kind fixes the length.
+    """
+    if body.mode != "topic" or body.test_kind is not None:
+        return body
+    ids = [str(t) for t in (body.topic_ids or []) if str(t).strip()]
+    if body.topic_id and not ids:
+        ids = [str(body.topic_id)]
+    if len(ids) > 1:
+        raise HTTPException(status_code=422, detail=LEGACY_MULTI_TOPIC_MESSAGE)
+    if ids:
+        return body.model_copy(update={"test_kind": "topic_10", "topic_id": ids[0]})
+    return body.model_copy(update={"test_kind": "subject_25", "topic_id": None})
     # Extra fields (e.g. client-supplied thresholds) are ignored by default —
     # thresholds are fixed server-side in persist_and_start and cannot be
     # weakened by the caller.
@@ -72,6 +106,7 @@ async def start_generated(
     # quota at attempt creation; a topic / subject test needs its whole question
     # count left in today's practice quota and takes it; the adaptive mock is Pro.
     # Anything that stops the start below (422, 409, 500) gives the units back.
+    body = legacy_topic_request(body)  # before the quota, so a 422 counts nothing
     if body.mode == "adaptive":
         plan_limits.require_pro(user, plan_limits.MOCK_ADAPTIVE)
     feature, amount = {

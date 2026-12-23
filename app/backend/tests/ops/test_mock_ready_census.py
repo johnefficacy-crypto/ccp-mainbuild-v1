@@ -198,3 +198,103 @@ def test_read_only_client_refuses_writes():
     for method in ("POST", "PATCH", "PUT", "DELETE"):
         with pytest.raises(mrc.cr.Stop):
             api._call(method, "/api/x", body={})
+
+
+# ── MOCK-SIZE-1-FIX1 (X3): --fixed-tests shortfall census ─────────────────
+
+FIXED_OPTIONS = {"phases": [{
+    "phase_id": "p1", "phase_name": "Phase I", "modes": {},
+    "topic_sections": [{
+        "section_id": "s-q", "label": "Quantitative Aptitude",
+        "subject_test": {"available": 22},
+        "topics": [{"id": "t-pct", "name": "Percentages"}, {"id": "t-ratio", "name": "Ratio"}],
+    }, {
+        "section_id": "s-e", "label": "English", "subject_test": {"available": 40}, "topics": [],
+    }],
+}]}
+FIXED_READINESS = {"phases": [{"exam_phase_id": "p1", "fixed_tests": [
+    {"section_id": "s-q",
+     "subject_25": {"available": 22, "by_band": {"easy": 9, "medium": 6, "hard": 7}},
+     "topic_10": [
+         {"topic_id": "t-pct", "available": 12, "by_band": {"easy": 5, "medium": 5, "hard": 2}},
+         {"topic_id": "t-ratio", "available": 7, "by_band": {"easy": 1, "medium": 4, "hard": 2}},
+     ]},
+    {"section_id": "s-e", "subject_25": {"available": 40, "by_band": {"easy": 14, "medium": 14, "hard": 12}},
+     "topic_10": []},
+]}]}
+FIXED_COVERAGE = [
+    {"id": "c1", "exam_phase_id": "p1", "section_id": "s-q", "topic_id": "t-pct"},
+    {"id": "c2", "exam_phase_id": "p1", "section_id": "s-q", "topic_id": "t-time"},  # no questions yet
+    {"id": "c3", "exam_phase_id": "p1", "section_id": None, "topic_id": "t-phase"},  # phase-level: no section
+]
+
+
+class FixedApi(FakeApi):
+    def offset_pages(self, path, params=None, limit=200):
+        self.calls.append(("GET*", path, dict(params or {})))
+        if path.endswith("/exam-topic-coverage"):
+            assert params == {"exam_id": "e-nab", "reviewer_status": "locked"}
+            return list(FIXED_COVERAGE)
+        return [self.exams[0]]
+
+    def get(self, path, params=None):
+        self.calls.append(("GET", path, dict(params or {})))
+        if path == mrc.OPTIONS:
+            return FIXED_OPTIONS
+        if path.endswith("/mock-readiness"):
+            assert params["selectable_status"] == "published"
+            return FIXED_READINESS
+        return super().get(path, params)
+
+
+def test_fixed_tests_rows_measure_each_topic_and_section_against_the_fixed_sizes():
+    rows = mrc.run_fixed_tests(FixedApi(), slugs=["national-nabard-grade-a"], every=False, log=lambda *_: None)
+    by_topic = {(r["section_id"], r["topic_id"]): r for r in rows}
+    pct = by_topic[("s-q", "t-pct")]
+    assert (pct["usable_total"], pct["usable_easy"], pct["usable_medium"], pct["usable_hard"]) == (12, 5, 5, 2)
+    assert (pct["topic_short_by"], pct["mix_short"], pct["in_picker"]) == (0, "hard:1", "yes")
+    ratio = by_topic[("s-q", "t-ratio")]
+    assert (ratio["topic_short_by"], ratio["mix_short"]) == (3, "easy:2;hard:1")
+    # A covered topic with no questions is listed too, as not in the picker.
+    time = by_topic[("s-q", "t-time")]
+    assert (time["in_picker"], time["usable_total"], time["topic_short_by"]) == ("no", 0, 10)
+    assert time["mix_short"] == "easy:3;medium:4;hard:3"
+    assert ("s-q", "t-phase") not in by_topic  # phase-level coverage names no section
+    # Section columns: 22 of 25, and the band gaps against 8 / 10 / 7.
+    assert (pct["section_short_by"], pct["section_mix_short"]) == (3, "medium:4")
+    eng = by_topic[("s-e", "")]
+    assert (eng["section_short_by"], eng["section_mix_short"], eng["topic"]) == (0, "", "")
+
+
+def test_fixed_tests_summary_counts_short_topics_and_the_questions_to_fill_them():
+    rows = mrc.run_fixed_tests(FixedApi(), slugs=["national-nabard-grade-a"], every=False, log=lambda *_: None)
+    txt = "\n".join(mrc.fixed_summary_lines(rows))
+    # Short: Percentages (mix: 1 hard), Ratio (3 to reach 10; easy 2 + hard 1 = 3), Time (10).
+    assert "topics short: 3 / 3 (not in the picker yet: 1)" in txt
+    assert "questions needed to fill every short topic to 10 at 3/4/3: 14" in txt
+    assert "section Phase I · Quantitative Aptitude: 22 usable, short by 3 · mix medium:4" in txt
+    assert "English" not in txt
+
+
+def test_fill_needed_takes_the_larger_of_the_size_and_mix_gaps():
+    assert mrc.fill_needed(10, {"easy": 0, "medium": 10, "hard": 0}, 10, mrc.TOPIC_MIX) == 6
+    assert mrc.fill_needed(4, {"easy": 3, "medium": 1, "hard": 0}, 10, mrc.TOPIC_MIX) == 6
+    assert mrc.fill_needed(30, {"easy": 10, "medium": 10, "hard": 10}, 10, mrc.TOPIC_MIX) == 0
+
+
+def test_fixed_tests_writes_its_own_files_and_reads_only(tmp_path):
+    api = FixedApi()
+    rows = mrc.run_fixed_tests(api, slugs=["national-nabard-grade-a"], every=False, log=lambda *_: None)
+    csv_path, txt_path = mrc.write_fixed_outputs(rows, tmp_path)
+    assert (csv_path.name, txt_path.name) == ("fixed_tests.csv", "fixed_tests.txt")
+    with csv_path.open() as f:
+        got = list(csv.DictReader(f))
+    assert list(got[0]) == mrc.FIXED_FIELDS and "_fill" not in got[0]
+    assert all(c[0] in ("GET", "GET*") for c in api.calls)
+
+
+def test_main_fixed_tests_flag_picks_the_fixed_census(tmp_path, monkeypatch):
+    monkeypatch.setenv("CCP_ADMIN_JWT", "t")
+    monkeypatch.setattr(mrc, "ReadOnlyApi", lambda base, token: FixedApi())
+    assert mrc.main(["--fixed-tests", "--exam", "national-nabard-grade-a", "--out-dir", str(tmp_path)]) == 0
+    assert (tmp_path / "fixed_tests.csv").exists() and not (tmp_path / "census.csv").exists()

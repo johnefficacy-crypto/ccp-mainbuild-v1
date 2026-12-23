@@ -577,7 +577,7 @@ function FAQ() {
     { q: "Is it free?",
       // PLAN-GATE-1: with subscriptions off, nothing on the app can be bought.
       a: SUBSCRIPTIONS_ENABLED
-        ? "Yes, the Free plan stays free: eligibility checks, deadline tracking, a study plan for one exam, notes, revision and community, plus 20 practice questions a day and 2 full mocks a month. Pro removes those limits and adds the adaptive mock. It is a one-time payment and does not renew by itself."
+        ? "Yes, the Free plan stays free: eligibility checks, deadline tracking, a study plan for one exam, notes, revision and community, plus 25 practice questions a day and 2 full mocks a month. Pro removes those limits and adds the adaptive mock. It is a one-time payment and does not renew by itself."
         : "Yes. Eligibility checks, deadline tracking, daily study plans, community, and free resources are all free to use." },
     { q: "Do I need a mentor?",
       a: "No. Most aspirants do well with the daily plan and community. A mentor helps if you are stuck, switching exams, or in your final 60 days." },
