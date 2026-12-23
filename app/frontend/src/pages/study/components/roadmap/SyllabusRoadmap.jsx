@@ -26,6 +26,19 @@ function roadmapPath(examId) {
   return `/api/study/progress/roadmap?exam_id=${encodeURIComponent(examId)}`;
 }
 
+/** JOURNEY-1: `?subject=<group_key>` opens the roadmap on one subject. */
+function subjectFromLocation() {
+  if (typeof window === "undefined") return null;
+  return new URLSearchParams(window.location.search).get("subject") || null;
+}
+
+/** The payload narrowed to one group; unchanged when the key matches none. */
+export function onlySubject(data, groupKey) {
+  const subjects = Array.isArray(data?.subjects) ? data.subjects : [];
+  const match = groupKey ? subjects.filter((s) => (s.group_key || s.subject_id) === groupKey) : [];
+  return match.length ? { ...data, subjects: match } : null;
+}
+
 /** Arrange tab on the plan page, filtered to one topic (SYL-1 L5). */
 export function arrangeHref(topicId) {
   return `${PLAN_PATH}?tab=arrange&topic_id=${encodeURIComponent(topicId)}`;
@@ -522,6 +535,7 @@ export default function SyllabusRoadmap() {
   const [attempt, setAttempt] = useState(0);
   const [examId, setExamId] = useState(null);
   const [exam, setExam] = useState(null);
+  const [subjectKey, setSubjectKey] = useState(subjectFromLocation);
   const { run, busy } = useApiAction();
 
   const retry = useCallback(() => setAttempt((n) => n + 1), []);
@@ -578,6 +592,8 @@ export default function SyllabusRoadmap() {
     };
   }, [attempt]);
 
+  const narrowed = onlySubject(data, subjectKey);
+
   return (
     <section className="space-y-3" aria-labelledby="roadmap-heading" data-testid="syllabus-roadmap">
       <h3 id="roadmap-heading" className="font-heading text-lg font-semibold">
@@ -611,8 +627,16 @@ export default function SyllabusRoadmap() {
           </button>
         </div>
       )}
+      {status === "ready" && narrowed && (
+        <div className="flex flex-wrap items-center gap-3" data-testid="roadmap-subject-filter">
+          <p className="text-sm text-neutral-700">Showing one subject.</p>
+          <button type="button" className="text-sm underline" onClick={() => setSubjectKey(null)}>
+            Show the whole syllabus
+          </button>
+        </div>
+      )}
       {status === "ready" && (
-        <SyllabusRoadmapView data={data} onToggleSelfMark={toggleSelfMark} busy={busy} />
+        <SyllabusRoadmapView data={narrowed || data} onToggleSelfMark={toggleSelfMark} busy={busy} />
       )}
     </section>
   );

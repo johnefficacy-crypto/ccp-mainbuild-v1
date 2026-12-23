@@ -1910,6 +1910,8 @@ def _build_result(
             # Per-question client dwell, so the result Time tab can render a real
             # dwell distribution instead of an empty placeholder chart.
             "time_spent_sec": int((r or {}).get("time_spent_sec") or 0),
+            # MOCK-SIZE-1: the band frozen at start (a missing tag is medium).
+            "difficulty": snap.get("difficulty") or "medium",
         })
 
     summary_rows = _safe(lambda: supabase.table("mock_attempt_summary").select("*").eq("attempt_id", attempt["id"]).limit(1).execute(), default=None)
@@ -1960,8 +1962,32 @@ def _build_result(
         # ADAPT-1: mode + "why these topics" for an adaptive mock.
         "mode": attempt_mode(snap),
         "adaptive_plan": snap.get("adaptive_plan"),
+        # MOCK-SIZE-1: fixed topic / subject test — kind, mix served, and
+        # accuracy per difficulty band (None for every other attempt).
+        "test_kind": snap.get("test_kind"),
+        "difficulty_mix": snap.get("difficulty_mix"),
+        "difficulty_breakdown": _difficulty_breakdown(per_question) if snap.get("test_kind") else None,
     }
 
+
+def _difficulty_breakdown(per_question: list[dict]) -> list[dict]:
+    """Per band, in easy / medium / hard order: questions, correct, wrong,
+    unattempted and accuracy % over the attempted ones (None when none)."""
+    out = []
+    for band in ("easy", "medium", "hard"):
+        rows = [q for q in per_question if (q.get("difficulty") or "medium") == band]
+        correct = sum(1 for q in rows if q.get("is_correct") is True)
+        wrong = sum(1 for q in rows if q.get("is_correct") is False)
+        attempted = correct + wrong
+        out.append({
+            "band": band,
+            "questions": len(rows),
+            "correct": correct,
+            "wrong": wrong,
+            "unattempted": len(rows) - attempted,
+            "accuracy_pct": round(100 * correct / attempted, 1) if attempted else None,
+        })
+    return out
 
 
 

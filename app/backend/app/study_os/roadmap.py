@@ -131,6 +131,8 @@ class RoadmapInputs:
     # the universe: {topic_id: {"pyq", "mock"}} and the self-marked ids.
     practice_sources: dict[str, set[str]] = field(default_factory=dict)
     self_marked: set[str] = field(default_factory=set)
+    # JOURNEY-1: when each self-mark was made ({topic_id: marked_at}).
+    self_marked_at: dict[str, Any] = field(default_factory=dict)
     # SYL-GROUP-1: section_id → paper label / phase, for the covered rows.
     sections: dict[str, PG.SectionInfo] = field(default_factory=dict)
 
@@ -371,7 +373,7 @@ def _with_evidence(
         task_rows += _read_all(
             lambda a, b, ids=chunk: (
                 supabase.table("study_tasks")
-                .select("id, topic_id, subject_id, status")
+                .select("id, topic_id, subject_id, status, completed_at")
                 .eq("user_id", user_id)
                 .eq("status", TASK_COMPLETED)
                 .in_("topic_id", ids)
@@ -402,6 +404,7 @@ def _with_evidence(
         task_rows=task_rows,
         practice_sources=load_practice_sources(supabase, user_id, set(topic_ids)),
         self_marked={str(r["topic_id"]) for r in self_rows if r.get("topic_id")},
+        self_marked_at={str(r["topic_id"]): r.get("marked_at") for r in self_rows if r.get("topic_id")},
     )
 
 

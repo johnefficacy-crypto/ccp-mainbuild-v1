@@ -136,3 +136,23 @@ def with_effective_modes(supabase: Any, rows: list[dict[str, Any]]) -> list[dict
 def only_mode(supabase: Any, rows: list[dict[str, Any]], mode: str = MODE_FULL) -> list[dict[str, Any]]:
     """The ``mock_tests`` rows whose effective mode is ``mode``, order kept."""
     return [r for r in with_effective_modes(supabase, rows) if r["effective_mode"] == mode]
+
+
+def trend_items(rows: Iterable[dict[str, Any]], mode: str) -> list[dict[str, Any]]:
+    """The score-trend points for submitted ``mock_attempts`` rows of one mode,
+    in the order given. Shared by the trend endpoint and JOURNEY-1."""
+    items: list[dict[str, Any]] = []
+    for r in rows:
+        if effective_mode(r) != mode:
+            continue
+        correct = r.get("total_correct") or 0
+        answered = correct + (r.get("total_wrong") or 0)
+        items.append({
+            "attempt_id": r.get("id"),
+            "submitted_at": r.get("submitted_at"),
+            "score_pct": float(r.get("score_percentage") or 0),
+            "accuracy_pct": round(correct / answered * 100, 2) if answered > 0 else 0.0,
+            "time_used_sec": 0,
+            "mode": mode,
+        })
+    return items

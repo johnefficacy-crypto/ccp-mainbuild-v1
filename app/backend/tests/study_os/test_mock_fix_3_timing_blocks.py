@@ -144,7 +144,7 @@ def test_before_migration_342_the_attempt_is_unlocked():
 
 def test_topic_mock_freezes_one_unlocked_block():
     sb = _live()
-    res = base._start(sb, mode="topic", section_id="s-ga", question_count=10)
+    res = base._start(sb, mode="topic", section_id="s-ga", test_kind="subject_25")
     assert res["outcome"] == "ready", res
     plan = sb.db["mock_attempts"][0]["template_snapshot"]["timing_blocks"]
     assert plan["locked"] is False and len(plan["blocks"]) == 1

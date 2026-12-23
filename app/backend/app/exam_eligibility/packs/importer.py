@@ -29,7 +29,7 @@ from pydantic import ValidationError
 from app.common.pagination import in_chunks
 from app.exam_eligibility.packs.linter import REPO_ROOT, SourceFiles, lint_pack, read_sources
 from app.exam_eligibility.packs.models import Pack
-from app.exam_eligibility.packs.text import quote_on_pages
+from app.exam_eligibility.packs.text import WHITESPACE_NORMALISED, quote_match, quote_on_pages
 from app.exam_eligibility.value_json import rule_discriminator
 
 logger = logging.getLogger("career_copilot.exam_eligibility.packs.importer")
@@ -386,6 +386,13 @@ def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
     return failures
 
 
+def whitespace_matches(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
+    """Rules whose quote is on its page(s) only once whitespace is ignored."""
+    return [{"key": r.key, "page_start": r.page_start, "page_end": r.page_end, "match": WHITESPACE_NORMALISED}
+            for r in pack.rules
+            if quote_match(r.evidence_quote, pages, r.page_start, r.page_end) == WHITESPACE_NORMALISED]
+
+
 def _progress(job: dict[str, Any] | None) -> dict[str, Any] | None:
     """Pages stored so far out of the PDF's page count, from the job's metrics."""
     metrics = (job or {}).get("metrics") or {}
@@ -441,11 +448,14 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
         return _save_import(sb, imp, {"report": report})
 
     pack = _pack_of(imp)
-    failures = check_evidence(pack, _server_pages(sb, document_id))
+    pages = _server_pages(sb, document_id)
+    failures = check_evidence(pack, pages)
     job = _latest_extract_job(sb, document_id)
     report["extraction"] = {"document_status": "processed", "checked_at": _now(), "progress": _progress(job)}
     report["evidence"] = {"ok": not failures, "checked_at": _now(), "rules_checked": len(pack.rules),
                           "source": "server_extraction", "failures": failures}
+    if matches := whitespace_matches(pack, pages):
+        report["evidence"]["matches"] = matches
     return _save_import(sb, imp, {"status": "failed" if failures else "ready", "report": report})
 
 

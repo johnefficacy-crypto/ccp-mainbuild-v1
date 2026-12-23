@@ -56,6 +56,7 @@ from uuid import uuid4
 from pydantic import ValidationError
 
 from app.common.pagination import in_chunks
+from app.exam_eligibility.packs.text import WHITESPACE_NORMALISED
 from app.exam_intelligence.authored_scope import is_other_tier_row
 from app.exam_intelligence.diagnostics import usable_pool
 from app.exam_intelligence.pattern_packs.linter import (
@@ -63,6 +64,7 @@ from app.exam_intelligence.pattern_packs.linter import (
     OFFICIAL_DOCUMENT_LABEL,
     SECONDARY_LABEL,
     SourceFiles,
+    evidence_match,
     lint_pack,
     quote_issues,
     read_sources,
@@ -600,6 +602,14 @@ def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
     return failures
 
 
+def whitespace_matches(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
+    """Entries whose quote is on its page(s) only once whitespace is ignored."""
+    return [{"path": f"evidence.{k}", "field_path": ev.field_path, "page_start": ev.page_start,
+             "page_end": ev.page_end, "match": WHITESPACE_NORMALISED}
+            for k, ev in enumerate(pack.evidence)
+            if not ev.is_external and evidence_match(ev, pages) == WHITESPACE_NORMALISED]
+
+
 def _store_plan(sb, imp: dict[str, Any], report: dict[str, Any], patch: dict[str, Any]) -> dict[str, Any]:
     """Build the plan against the live rows and store it, its sha256 and its
     summary on the import (the plan a later commit is bound to)."""
@@ -653,11 +663,14 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
         return _save_import(sb, imp, {"report": report})
 
     pack = _pack_of(imp)
-    failures = check_evidence(pack, _server_pages(sb, document_id))
+    pages = _server_pages(sb, document_id)
+    failures = check_evidence(pack, pages)
     report["extraction"] = {"document_status": "processed", "checked_at": _now()}
     report["evidence"] = {"ok": not failures, "checked_at": _now(), "source": "server_extraction",
                           "entries_checked": sum(1 for ev in pack.evidence if not ev.is_external),
                           "failures": failures}
+    if matches := whitespace_matches(pack, pages):
+        report["evidence"]["matches"] = matches
     report.update(_secondary_report(pack))
     if failures:
         return _save_import(sb, imp, {"status": "failed", "report": report})
