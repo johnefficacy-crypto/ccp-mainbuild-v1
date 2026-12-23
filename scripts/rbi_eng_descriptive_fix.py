@@ -20,7 +20,8 @@ D2  Q301-Q304 get ``metadata.instruction``: the instruction sentence of their
     year's Q1 with "any one of the following topics" read as "this topic".
 D3  ``metadata.word_limit`` is the upper bound of a limit STATED in the text
     ("600-620 words" -> 620, "about 180 words" -> 180). Essay options inherit
-    their year's Q1 limit. No stated limit -> the key is left alone.
+    their year's Q1 limit (after normalisation, below: '~600' stays 600, it
+    is not widened to 620). No stated limit -> the key is left alone.
     ``marks`` is set only where the question's own text states them. A text
     that states several DIFFERENT limits or marks (a comprehension with one per
     sub-question) leaves the key unset and the plan says so as a note.
@@ -32,29 +33,51 @@ D4  One PRIMARY topic tag per practisable row, ``reviewer_status='pending'``,
                        child whose slug or name says "descriptive", if one exists
     The container gets no tag: it is not served. The operator verifies tags
     in review; this script never does.
-D5  ``paper_code = RBI-GB-<year>-P2-ENG`` on each English paper, only where it
-    is NULL.
+D5  ``paper_code = RBI-GB-<year>-P2-ENG`` on an English paper, only where it
+    is NULL and only when EVERY descriptive row on the paper is in an English
+    slot. A combined paper (2022-2024: English Q1-3/Q301-304 plus ESI/FM
+    Q4-Q15 on one paper row) keeps paper_code NULL; the plan says
+    "combined paper — left NULL".
 
-WHICH PAPERS
-------------
-``exams.slug = 'rbi-grade-b'``. A paper is the English paper when its
-paper_code is ``RBI-GB-<year>-P2-ENG``, or, when paper_code is NULL (2022-2024),
-when its descriptive rows carry the English shape: a Q1 essay container and a
-Q2 précis. Two English papers for one year is blocked, not guessed between.
+WHICH ROWS (selected by slot, not by paper)
+-------------------------------------------
+``exams.slug = 'rbi-grade-b'``. A paper carries English rows when its
+paper_code is ``RBI-GB-<year>-P2-ENG``, or, when paper_code is NULL, when its
+descriptive rows carry the English shape: a Q1 essay container or a Q2
+précis. On such a paper the English rows are the descriptive rows in the
+English SLOTS: Q1 (essay container), Q2 (précis), Q3 (comprehension) and
+Q301-Q304 (essay options). A row in an English slot whose text does not match
+the slot is blocked. Every other question number on that paper (the ESI and
+FM questions of a combined paper) is SKIPPED: listed in the plan's
+"skipped (not English)" section with its year, number and reviewer_status,
+and never read for writing or written. Two English papers for one year is
+blocked, not guessed between.
+
+WORD-LIMIT NORMALISATION
+------------------------
+The importer stored some limits as strings ('~600', '600-620', '180-200').
+The surface reads ``word_limit`` as an integer, so a string shows no limit.
+When the stored value is a string whose upper bound equals the limit this
+script derived (from the text, or inherited from Q1), the integer is written
+and the original string is kept in ``metadata.word_limit_text``. A stored
+value that parses to a DIFFERENT bound, or does not parse, is blocked. A
+stored integer equal to the derived limit is unchanged.
 
 BLOCKED (nothing is written if any row is blocked)
 --------------------------------------------------
 * a target topic is missing, or the comprehension child is ambiguous
-* a question number outside {1, 2, 3, 301-304}, or a text that does not match
-  its slot (Q1 not an essay container, Q2 not a précis)
+* a row in an English slot whose text does not match the slot (Q1 not an
+  essay container, Q2 not a précis)
 * a metadata key this script would set already holds a DIFFERENT value
-  (an operator's edit is never overwritten)
+  (an operator's edit is never overwritten); for ``word_limit`` a different
+  BOUND, or an unparseable value; for ``word_limit_text`` a different string
 * the question already has a primary tag on a different topic
 
 WHAT IT NEVER DOES
 ------------------
 Change any reviewer_status, delete a row, verify a tag, guess marks, overwrite
-a non-NULL paper_code, or touch another exam or a non-English paper.
+a non-NULL paper_code, code a combined paper as English, or touch another
+exam, a non-English paper, or a non-English row of a combined paper.
 
     export NEXT_PUBLIC_SUPABASE_URL=... SUPABASE_SERVICE_ROLE_KEY=...
     python scripts/rbi_eng_descriptive_fix.py          # dry run (reads only)
@@ -90,6 +113,7 @@ CONTAINER_NO = 1
 PRECIS_NO = 2
 COMPREHENSION_NO = 3
 OPTION_NOS = (301, 302, 303, 304)
+ENGLISH_SLOTS = frozenset({CONTAINER_NO, PRECIS_NO, COMPREHENSION_NO, *OPTION_NOS})
 
 PAPER_CODE_RE = re.compile(r"^RBI-GB-(\d{4})-P2-ENG$")
 
@@ -139,6 +163,26 @@ def parse_word_limit(text: str | None) -> int | None:
         lo, hi = int(m.group(1)), m.group(2)
         uppers.append(max(lo, int(hi)) if hi else lo)
     return _single(uppers, "word limit")
+
+
+#: A stored limit as the importer wrote it: "~600", "600-620", "180 – 200",
+#: "about 180", "600 words". Nothing else on the line.
+STORED_LIMIT_RE = re.compile(
+    rf"^\s*(?:~|about|approx\.?|approximately|c\.)?\s*{_NUM}"
+    rf"(?:\s*{_DASH}\s*{_NUM})?\s*(?:words?)?\s*$",
+    re.IGNORECASE,
+)
+
+
+def parse_stored_limit(value: Any) -> int | None:
+    """Upper bound of a stored ``word_limit`` string; ``None`` if it does not parse."""
+    if not isinstance(value, str):
+        return None
+    m = STORED_LIMIT_RE.match(value)
+    if not m:
+        return None
+    lo, hi = int(m.group(1)), m.group(2)
+    return max(lo, int(hi)) if hi else lo
 
 
 def parse_marks(text: str | None) -> int | None:
@@ -212,14 +256,25 @@ class PaperPlan:
     year: int | None
     current_code: str | None
     target_code: str | None
-    action: str = "unchanged"  # set | unchanged | kept | blocked
+    action: str = "unchanged"  # set | unchanged | kept | combined | blocked
     reasons: list[str] = field(default_factory=list)
+
+
+@dataclass
+class SkippedRow:
+    """A descriptive row on an English-bearing paper that is not in an English slot."""
+    question_id: str
+    paper_id: str
+    year: int | None
+    number: int | None
+    reviewer_status: str | None
 
 
 @dataclass
 class Plan:
     papers: list[PaperPlan] = field(default_factory=list)
     questions: list[QuestionPlan] = field(default_factory=list)
+    skipped: list[SkippedRow] = field(default_factory=list)
     errors: list[str] = field(default_factory=list)  # plan-wide blocks
 
     @property
@@ -352,7 +407,12 @@ def english_papers(papers: list[dict], questions: list[dict]) -> tuple[list[dict
             continue
         rows = by_paper.get(str(p["id"]), {})
         q1, q2 = rows.get(CONTAINER_NO), rows.get(PRECIS_NO)
-        if q1 and q2 and is_essay_container(q1.get("question_text")) and is_precis(q2.get("question_text")):
+        # Either slot's shape marks the paper as English-bearing, so a row in
+        # the OTHER slot whose text does not match is blocked, not silently
+        # dropped with its whole paper.
+        if (q1 and is_essay_container(q1.get("question_text"))) or (
+            q2 and is_precis(q2.get("question_text"))
+        ):
             chosen.append(p)
 
     errors: list[str] = []
@@ -367,10 +427,50 @@ def english_papers(papers: list[dict], questions: list[dict]) -> tuple[list[dict
     return sorted(chosen, key=lambda p: (p.get("year") or 0, str(p["id"]))), errors
 
 
+def _word_limit_patch(q: QuestionPlan, current: dict, target: int) -> dict[str, Any]:
+    """X3: the keys to write for a derived limit ``target``; block on a conflict.
+
+    absent / null            -> word_limit = target
+    integer == target        -> nothing (unchanged)
+    string whose bound == target
+                             -> word_limit = target, word_limit_text = the string
+                                (unless word_limit_text already holds another)
+    anything else            -> blocked
+    """
+    have = current.get("word_limit")
+    if have is None:
+        return {"word_limit": target}
+    if isinstance(have, int) and not isinstance(have, bool):
+        if have != target:
+            q.block(f"metadata.word_limit is {have!r}; this script would set {target!r}")
+        return {}
+    if isinstance(have, str):
+        bound = parse_stored_limit(have)
+        if bound is None:
+            q.block(f"metadata.word_limit is {have!r}, which does not parse as a limit")
+            return {}
+        if bound != target:
+            q.block(f"metadata.word_limit is {have!r} (bound {bound}); this script would set {target!r}")
+            return {}
+        patch: dict[str, Any] = {"word_limit": target}
+        kept = current.get("word_limit_text")
+        if kept is None:
+            patch["word_limit_text"] = have
+        elif kept != have:
+            q.block(f"metadata.word_limit_text is {kept!r}; normalising {have!r} would set it to {have!r}")
+            return {}
+        return patch
+    q.block(f"metadata.word_limit is {have!r} ({type(have).__name__}); expected an integer or a string")
+    return {}
+
+
 def _merge(q: QuestionPlan, current: dict, wanted: dict) -> None:
     """Set ``q.meta_patch`` to the keys that change; block on a conflicting value."""
     patch: dict[str, Any] = {}
     for key, value in wanted.items():
+        if key == "word_limit":
+            patch.update(_word_limit_patch(q, current, value))
+            continue
         if key not in current or current[key] is None:
             patch[key] = value
         elif current[key] != value:
@@ -397,21 +497,31 @@ def build_plan(
         target = f"RBI-GB-{year}-P2-ENG" if isinstance(year, int) else None
         cur = p.get("paper_code")
         pp = PaperPlan(str(p["id"]), year, cur, target)
+        on_paper = [q for q in questions if str(q["pyq_paper_id"]) == str(p["id"])]
+        combined = any(q.get("question_number") not in ENGLISH_SLOTS for q in on_paper)
         if target is None:
             pp.action = "blocked"
             pp.reasons.append("paper has no year")
         elif cur is None or (isinstance(cur, str) and not cur.strip()):
-            pp.action = "set"
+            # X2: an English code only on an English-only paper.
+            pp.action = "combined" if combined else "set"
         elif cur == target:
             pp.action = "unchanged"
         else:
             pp.action = "kept"  # D5: only where NULL
         plan.papers.append(pp)
 
-        rows = sorted(
-            (q for q in questions if str(q["pyq_paper_id"]) == str(p["id"])),
+        ordered = sorted(
+            on_paper,
             key=lambda q: (q.get("question_number") is None, q.get("question_number") or 0),
         )
+        # X1: English rows by slot; anything else on the paper is skipped, untouched.
+        rows = [q for q in ordered if q.get("question_number") in ENGLISH_SLOTS]
+        plan.skipped += [
+            SkippedRow(str(q["id"]), str(p["id"]), year, q.get("question_number"),
+                       q.get("reviewer_status"))
+            for q in ordered if q.get("question_number") not in ENGLISH_SLOTS
+        ]
         by_no = {q.get("question_number"): q for q in rows}
         container = by_no.get(CONTAINER_NO)
         options = [by_no[n] for n in OPTION_NOS if n in by_no]
@@ -460,8 +570,6 @@ def build_plan(
             elif n == COMPREHENSION_NO:
                 qp.kind = "comprehension"
                 topic = topics.get("comprehension")
-            else:
-                qp.block(f"unexpected question number {n!r} on an English paper")
 
             if qp.kind != "essay_option":
                 try:
@@ -573,7 +681,9 @@ def format_plan(plan: Plan) -> str:
     out = ["papers"]
     out += _table(
         ("paper_id", "year", "paper_code", "action"),
-        [[p.paper_id, str(p.year), f"{p.current_code or 'NULL'} -> {p.target_code}", p.action]
+        [[p.paper_id, str(p.year),
+          "NULL" if p.action == "combined" else f"{p.current_code or 'NULL'} -> {p.target_code}",
+          "combined paper — left NULL" if p.action == "combined" else p.action]
          for p in plan.papers],
     )
     out.append("")
@@ -590,6 +700,16 @@ def format_plan(plan: Plan) -> str:
     for line, reasons in zip(table[2:], notes):
         out.append(line)
         out += reasons
+    out.append("")
+    out.append("skipped (not English)")
+    if plan.skipped:
+        out += _table(
+            ("year", "q", "reviewer_status", "question_id"),
+            [[str(r.year), f"Q{r.number}", str(r.reviewer_status), r.question_id]
+             for r in plan.skipped],
+        )
+    else:
+        out.append("(none)")
     for e in plan.errors:
         out.append(f"BLOCKED: {e}")
     for p in plan.papers:
