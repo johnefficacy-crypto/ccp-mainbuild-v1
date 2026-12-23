@@ -16,6 +16,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator, model_validator
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import plan_limits
@@ -371,7 +372,7 @@ def switch_commits_without_plan(reason: str | None) -> bool:
     return reason in SWITCH_COMMIT_REASONS
 
 
-@router.put("/target-exam")
+@router.put("/target-exam", dependencies=[Depends(limit_user("learner.write"))])
 async def set_target_exam(
     body: SetTargetExamBody,
     confirm_archive: bool = False,
@@ -787,7 +788,7 @@ async def list_tracked_exams(user: dict = Depends(get_current_user)) -> dict[str
     return {"items": items, "primary_exam_id": primary_exam_id}
 
 
-@router.delete("/tracked-exams/{exam_id}")
+@router.delete("/tracked-exams/{exam_id}", dependencies=[Depends(limit_user("learner.write"))])
 async def remove_tracked_exam(
     exam_id: UUID,
     confirm: bool = False,
@@ -1025,7 +1026,7 @@ async def get_plan_prefs(user: dict = Depends(get_current_user)) -> dict[str, An
     return get_plan_preferences(get_supabase_admin(), user.get("id"))
 
 
-@router.put("/plan/preferences")
+@router.put("/plan/preferences", dependencies=[Depends(limit_user("learner.write"))])
 async def put_plan_prefs(
     body: PlanPreferencesBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -1039,7 +1040,7 @@ async def put_plan_prefs(
     return upsert_plan_preferences(get_supabase_admin(), user.get("id"), **fields)
 
 
-@router.post("/plan/generate")
+@router.post("/plan/generate", dependencies=[Depends(limit_user("compute"))])
 async def generate_study_plan(user: dict = Depends(get_current_user)) -> dict[str, Any]:
     """Phase 7 — deterministic plan generation.
 
@@ -1086,7 +1087,7 @@ async def get_plan_draft(user: dict = Depends(get_current_user)) -> dict[str, An
     return out
 
 
-@router.post("/plan/draft")
+@router.post("/plan/draft", dependencies=[Depends(limit_user("compute"))])
 async def post_plan_draft(user: dict = Depends(get_current_user)) -> dict[str, Any]:
     """Same payload as GET /plan/draft — write-style verb for explicit refresh."""
     supabase = get_supabase_admin()
@@ -1118,7 +1119,7 @@ def _apply_plan_envelope(supabase: Any, user_id: str) -> dict[str, Any]:
     return apply_plan(supabase, user_id, expected_exam_id=exam_id)
 
 
-@router.post("/plan/apply")
+@router.post("/plan/apply", dependencies=[Depends(limit_user("compute"))])
 async def post_plan_apply(user: dict = Depends(get_current_user)) -> dict[str, Any]:
     """Apply the deterministic plan candidate to the active plan."""
     user_id = user.get("id")
@@ -1535,7 +1536,7 @@ def _self_mark_scope_or_raise(supabase: Any, user_id: str, topic_key: str) -> No
         raise HTTPException(status_code=404, detail={"reason": "topic_not_in_plan_coverage"})
 
 
-@router.put("/roadmap/topics/{topic_id}/self-mark")
+@router.put("/roadmap/topics/{topic_id}/self-mark", dependencies=[Depends(limit_user("learner.write"))])
 async def put_self_mark(
     topic_id: UUID,
     user: dict = Depends(get_current_user),
@@ -1558,7 +1559,7 @@ async def put_self_mark(
     return {"topic_id": topic_key, "self_marked": True}
 
 
-@router.delete("/roadmap/topics/{topic_id}/self-mark")
+@router.delete("/roadmap/topics/{topic_id}/self-mark", dependencies=[Depends(limit_user("learner.write"))])
 async def delete_self_mark(
     topic_id: UUID,
     user: dict = Depends(get_current_user),
@@ -1795,7 +1796,7 @@ async def weekly_review_read(
         )
 
 
-@router.post("/weekly-review/compute")
+@router.post("/weekly-review/compute", dependencies=[Depends(limit_user("compute"))])
 async def weekly_review_compute(
     user: dict = Depends(get_current_user),
 ) -> dict[str, Any]:
@@ -1828,7 +1829,7 @@ async def report_card_read(
         raise HTTPException(status_code=500, detail="Report card is temporarily unavailable.")
 
 
-@router.post("/report-card/compute")
+@router.post("/report-card/compute", dependencies=[Depends(limit_user("compute"))])
 async def report_card_compute(
     period: str = "weekly",
     date: str | None = None,
@@ -2018,7 +2019,7 @@ async def get_self_assessment(user: dict = Depends(get_current_user)) -> dict[st
     }
 
 
-@router.put("/self-assessment")
+@router.put("/self-assessment", dependencies=[Depends(limit_user("learner.write"))])
 async def put_self_assessment(
     body: SelfAssessmentBody,
     user: dict = Depends(get_current_user),
@@ -2140,7 +2141,7 @@ async def put_self_assessment(
     }
 
 
-@router.post("/self-assessment/skip")
+@router.post("/self-assessment/skip", dependencies=[Depends(limit_user("learner.write"))])
 async def skip_self_assessment(
     body: SkipBody | None = None,
     user: dict = Depends(get_current_user),
@@ -2242,7 +2243,7 @@ async def list_mocks(
     return {"items": items, "trend": mocks_service.mock_trend(items, mode), "trend_mode": mode}
 
 
-@router.post("/mocks")
+@router.post("/mocks", dependencies=[Depends(limit_user("learner.write"))])
 async def create_mock(
     body: MockCreateBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -2284,7 +2285,7 @@ async def get_mock_analysis(
     return bundle
 
 
-@router.patch("/mocks/{mock_id}/review-state")
+@router.patch("/mocks/{mock_id}/review-state", dependencies=[Depends(limit_user("learner.write"))])
 async def set_review_state(
     mock_id: str,
     body: MockReviewStateBody,
@@ -2298,7 +2299,7 @@ async def set_review_state(
         raise HTTPException(status_code=404, detail="Mock not found.")
 
 
-@router.post("/mocks/{mock_id}/correction-tasks")
+@router.post("/mocks/{mock_id}/correction-tasks", dependencies=[Depends(limit_user("compute"))])
 async def draft_correction_tasks(
     mock_id: str, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -2340,7 +2341,7 @@ async def attempt_correction_tasks(
     return {"items": items}
 
 
-@router.post("/mocks/correction-tasks/{correction_id}/apply")
+@router.post("/mocks/correction-tasks/{correction_id}/apply", dependencies=[Depends(limit_user("learner.write"))])
 async def apply_correction_task(
     correction_id: str, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -2355,7 +2356,7 @@ async def apply_correction_task(
         raise HTTPException(status_code=500, detail="Could not apply correction task.")
 
 
-@router.post("/mocks/correction-tasks/{correction_id}/dismiss")
+@router.post("/mocks/correction-tasks/{correction_id}/dismiss", dependencies=[Depends(limit_user("learner.write"))])
 async def dismiss_correction_task(
     correction_id: str, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -2398,7 +2399,7 @@ _VALID_NUDGE_CODES = {
 }
 
 
-@router.post("/nudges/{code}/dismiss")
+@router.post("/nudges/{code}/dismiss", dependencies=[Depends(limit_user("learner.write"))])
 async def dismiss_nudge(
     code: str, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -2490,7 +2491,7 @@ async def get_plan_candidates(user: dict = Depends(get_current_user)) -> dict[st
         raise HTTPException(status_code=500, detail="Topics are temporarily unavailable.")
 
 
-@router.post("/plan/board/tasks")
+@router.post("/plan/board/tasks", dependencies=[Depends(limit_user("learner.write"))])
 async def create_board_task(
     body: BoardCreateBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -2512,7 +2513,7 @@ async def create_board_task(
         raise HTTPException(status_code=500, detail="Couldn't add that task.")
 
 
-@router.patch("/plan/board/tasks/{task_id}/placement")
+@router.patch("/plan/board/tasks/{task_id}/placement", dependencies=[Depends(limit_user("learner.write"))])
 async def move_board_task(
     task_id: str, body: BoardPlacementBody, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -2533,7 +2534,7 @@ async def move_board_task(
         raise HTTPException(status_code=500, detail="Couldn't move that task.")
 
 
-@router.delete("/plan/board/tasks/{task_id}")
+@router.delete("/plan/board/tasks/{task_id}", dependencies=[Depends(limit_user("learner.write"))])
 async def delete_board_task(
     task_id: str, user: dict = Depends(get_current_user)
 ) -> dict[str, Any]:

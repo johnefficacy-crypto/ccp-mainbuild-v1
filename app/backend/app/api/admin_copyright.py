@@ -14,6 +14,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, EmailStr, Field, HttpUrl
 
+from app.core.rate_limit import limit_ip
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 
@@ -130,7 +131,7 @@ class ClaimSubmission(BaseModel):
     signature: str = Field(min_length=2, max_length=200)
 
 
-@public_router.post("/submit")
+@public_router.post("/submit", dependencies=[Depends(limit_ip("public.write"))])
 def submit_claim(body: ClaimSubmission) -> dict:
     if body.claim_type not in CLAIM_TYPES:
         raise HTTPException(status_code=400, detail=f"claim_type must be one of {sorted(CLAIM_TYPES)}")

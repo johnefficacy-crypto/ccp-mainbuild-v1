@@ -184,7 +184,7 @@ test("autosave fires on the interval, carrying the answer and elapsed time", asy
       answer_text: "one two three",
       time_spent_seconds: 10,
       pasted_chars: 0,
-    });
+    }, { autosave: true });
   } finally {
     jest.useRealTimers();
   }
@@ -267,6 +267,7 @@ test("pasted characters are counted and sent, never blocked", async () => {
     expect(mockPatch).toHaveBeenCalledWith(
       "/api/study/descriptive/attempts/att-1",
       expect.objectContaining({ pasted_chars: "a pasted sentence".length }),
+      { autosave: true },
     ),
   );
   // Recorded, not prevented: the text is still there.
@@ -286,6 +287,7 @@ test("successive pastes accumulate", async () => {
     expect(mockPatch).toHaveBeenCalledWith(
       "/api/study/descriptive/attempts/att-1",
       expect.objectContaining({ pasted_chars: 5 }),
+      { autosave: true },
     ),
   );
 });
@@ -443,6 +445,7 @@ test("submitting flushes the answer first", async () => {
     expect(mockPatch).toHaveBeenCalledWith(
       "/api/study/descriptive/attempts/att-1",
       expect.objectContaining({ answer_text: "a last unsaved paragraph" }),
+      { autosave: true },
     ),
   );
 });

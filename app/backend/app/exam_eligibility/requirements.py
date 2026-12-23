@@ -486,13 +486,29 @@ def _posts(ctx: _Ctx, semantic: list[dict[str, Any]], profile: Mapping[str, Any]
     if rule is None:
         return None
     reserved = cs._value(rule)  # noqa: SLF001
-    counts = {k: cs._reserved_for(reserved, k) for k in ("ur", "ews", "obc", "sc", "st", "pwbd")}  # noqa: SLF001
-    cat = cs.user_category(profile)
+    scheme, view = cs.schema2.scheme_view(semantic, profile)
+    cat = cs.user_category(view)
+    if scheme["override"]:
+        # ELIG-FIX-5: under a state category scheme (D20) the row is keyed by the
+        # scheme's own categories; the unreserved one is listed first.
+        codes = sorted(cs._value(scheme["rule"]).get("categories") or [],  # noqa: SLF001
+                       key=lambda c: c not in ("general", "open"))
+        keyed = [(c, c, cs.schema2.category_label(c)) for c in codes if c in reserved]
+        add_field = None if cat else next(iter(scheme["missing"]), "state_category")
+    else:
+        keyed = [(_RESERVED_KEY[c], c, "General (UR)" if c == "general" else _LABEL[c]) for c in CATEGORIES]
+        add_field = None if cat else "category"
+    counts = {k: cs._reserved_for(reserved, k) for k in [*(k for k, _, _ in keyed), "pwbd"]}  # noqa: SLF001
+    mine = next((k for k, c, _ in keyed if c == cat), None)
     return {
         "reserved": counts,
-        "total": sum(counts[k] or 0 for k in ("ur", "ews", "obc", "sc", "st")),
-        "your_category": {"category": cat, "label": _LABEL[cat],
-                          "count": counts[_RESERVED_KEY[cat]]} if cat else None,
+        # The table's rows, in order. ``yours`` marks the aspirant's own.
+        "rows": [{"key": k, "label": label, "count": counts[k], "yours": k == mine} for k, _, label in keyed],
+        "total": sum(counts[k] or 0 for k, _, _ in keyed),
+        "your_category": {"category": cat, "label": cs.schema2.category_label(cat),
+                          "count": counts[mine] if mine else None} if cat else None,
+        # The profile field that would show the aspirant's row.
+        "add_field": add_field,
         "pwbd_count": counts["pwbd"] if cs.is_pwbd(profile) else None,
         "source": ctx.source(rule),
     }

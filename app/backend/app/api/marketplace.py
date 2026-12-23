@@ -20,6 +20,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_ip, limit_user, limit_user_or_ip
 from app.core.auth import get_current_user, get_optional_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import razorpay_client
@@ -106,7 +107,7 @@ def _rows_with_listing_fallback(build) -> list[dict[str, Any]]:
 # ════════════════════════════════════════════════════════════════════════════
 
 
-@router.get("/resources")
+@router.get("/resources", dependencies=[Depends(limit_ip("public.read.marketplace"))])
 async def list_resources(
     exam: str | None = Query(default=None),
     type: str | None = Query(default=None),
@@ -131,7 +132,7 @@ async def list_resources(
     return {"items": [_shape_course(r) for r in rows]}
 
 
-@router.get("/resources/{course_id}")
+@router.get("/resources/{course_id}", dependencies=[Depends(limit_ip("public.read.marketplace"))])
 async def resource_detail(course_id: str):
     sb = get_supabase_admin()
     rows = _safe(
@@ -204,7 +205,7 @@ async def resource_detail(course_id: str):
     return out
 
 
-@router.get("/providers")
+@router.get("/providers", dependencies=[Depends(limit_ip("public.read.marketplace"))])
 async def providers():
     sb = get_supabase_admin()
     rows = _safe(
@@ -235,7 +236,7 @@ async def providers():
     return {"items": items}
 
 
-@router.get("/affiliates")
+@router.get("/affiliates", dependencies=[Depends(limit_ip("public.read.marketplace"))])
 async def affiliates():
     """Surface published courses that carry an affiliate disclosure."""
     sb = get_supabase_admin()
@@ -267,7 +268,7 @@ async def affiliates():
 # Mentors — kept seed-shaped exactly like canonical.py used to render them.
 
 
-@router.get("/mentors")
+@router.get("/mentors", dependencies=[Depends(limit_ip("public.read.marketplace"))])
 async def list_mentors(exam: str | None = Query(default=None)):
     sb = get_supabase_admin()
     rows = _safe(
@@ -304,7 +305,7 @@ async def list_mentors(exam: str | None = Query(default=None)):
     return {"items": items}
 
 
-@router.get("/mentors/{mid}")
+@router.get("/mentors/{mid}", dependencies=[Depends(limit_ip("public.read.marketplace"))])
 async def mentor_detail(mid: str):
     sb = get_supabase_admin()
 
@@ -354,7 +355,7 @@ async def mentor_detail(mid: str):
 # ════════════════════════════════════════════════════════════════════════════
 
 
-@router.post("/listings/{table}/{listing_id}/outbound")
+@router.post("/listings/{table}/{listing_id}/outbound", dependencies=[Depends(limit_user_or_ip("public.write"))])
 async def listing_outbound(table: str, listing_id: str, user: dict | None = Depends(get_optional_user)):
     """Record one "Pay seller directly" click and return the stored seller link.
 
@@ -480,7 +481,7 @@ def _audit(sb, *, actor_id: str | None, action: str, entity_type: str, entity_id
         logger.exception("audit insert failed action=%s entity=%s", action, entity_id)
 
 
-@router.post("/resources/{course_id}/order")
+@router.post("/resources/{course_id}/order", dependencies=[Depends(limit_user("payments.write"))])
 def create_order(course_id: str, body: OrderIn, user: dict = Depends(get_current_user)):
     _ensure_profile(user)
     sb = get_supabase_admin()
@@ -675,7 +676,7 @@ def _settle_paid_order(sb, order: dict[str, Any], *, payment_id: str, actor_id: 
     return {"order": order, "enrollment": enrollment, "already_settled": False}
 
 
-@router.post("/resources/{course_id}/verify", dependencies=[Depends(require_payments_enabled)])
+@router.post("/resources/{course_id}/verify", dependencies=[Depends(require_payments_enabled), Depends(limit_user("payments.write"))])
 def verify_purchase(course_id: str, body: VerifyIn, user: dict = Depends(get_current_user)):
     if not razorpay_client.verify_signature(
         body.razorpay_order_id, body.razorpay_payment_id, body.razorpay_signature
@@ -768,7 +769,7 @@ def my_enrollments(user: dict = Depends(get_current_user)):
     return {"items": rows}
 
 
-@router.post("/resources/{course_id}/refund-request")
+@router.post("/resources/{course_id}/refund-request", dependencies=[Depends(limit_user("payments.write"))])
 def refund_request(course_id: str, body: RefundIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     course = _get_published_course(sb, course_id)
@@ -890,7 +891,7 @@ def _get_access_state(sb, *, user_id: str | None, course_id: str) -> dict[str, A
     return {"state": "not_enrolled"}
 
 
-@router.get("/resources/{course_id}/access")
+@router.get("/resources/{course_id}/access", dependencies=[Depends(limit_user_or_ip("public.read.marketplace"))])
 def access_state(course_id: str, user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     _get_published_course(sb, course_id)
@@ -934,7 +935,7 @@ def _load_lesson(sb, course_id: str, lesson_id: str) -> dict[str, Any]:
     return lesson
 
 
-@router.get("/resources/{course_id}/lessons/{lesson_id}")
+@router.get("/resources/{course_id}/lessons/{lesson_id}", dependencies=[Depends(limit_user_or_ip("public.read.marketplace"))])
 def get_lesson(course_id: str, lesson_id: str, user: dict | None = Depends(get_optional_user)):
     sb = get_supabase_admin()
     _get_published_course(sb, course_id)
@@ -974,7 +975,7 @@ def get_lesson(course_id: str, lesson_id: str, user: dict | None = Depends(get_o
     }
 
 
-@router.put("/resources/{course_id}/lessons/{lesson_id}/progress")
+@router.put("/resources/{course_id}/lessons/{lesson_id}/progress", dependencies=[Depends(limit_user("learner.write"))])
 def update_progress(course_id: str, lesson_id: str, body: ProgressIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     _get_published_course(sb, course_id)
@@ -1017,7 +1018,7 @@ class ReviewIn(BaseModel):
     body: str | None = Field(default=None, max_length=4000)
 
 
-@router.post("/resources/{course_id}/reviews")
+@router.post("/resources/{course_id}/reviews", dependencies=[Depends(limit_user("learner.write"))])
 def submit_review(course_id: str, body: ReviewIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     _get_published_course(sb, course_id)

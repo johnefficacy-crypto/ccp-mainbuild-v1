@@ -383,7 +383,7 @@ function DrillSet({ topic, module, sound, onChecked }) {
   // refusal is success here, never an error shown to the learner.
   const postAnswer = useCallback(
     async (payload) => {
-      const post = tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p));
+      const post = tolerateAnswerLocked((p) => api.post(`${ATTEMPTS}/${attemptId}/answer`, p, { autosave: true }));
       if (!Array.isArray(payload.arrangement)) return post(payload);
       const qid = payload.question_id;
       try {

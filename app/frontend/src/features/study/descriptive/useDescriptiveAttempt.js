@@ -141,7 +141,7 @@ export default function useDescriptiveAttempt(questionId) {
         // that arrives late cannot undo a later one.
         time_spent_seconds: elapsedRef.current,
         pasted_chars: pastedRef.current,
-      });
+      }, { autosave: true });
       dirtyRef.current = false;
       setAttempt(row);
       attemptRef.current = row;

@@ -19,6 +19,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_ip, limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 
@@ -204,7 +205,7 @@ class ReportRequest(BaseModel):
     params: dict[str, Any] = Field(default_factory=dict)
 
 
-@router.get("/types")
+@router.get("/types", dependencies=[Depends(limit_ip("public.read.catalog"))])
 def list_types() -> dict:
     return {
         "report_types": sorted(REPORT_TYPES),
@@ -231,7 +232,7 @@ def list_reports(
     return {"reports": [_shape(r) for r in rows]}
 
 
-@router.post("")
+@router.post("", dependencies=[Depends(limit_user("compute"))])
 def request_report(body: ReportRequest, user: dict = Depends(get_current_user)) -> dict:
     if body.report_type not in REPORT_TYPES:
         raise HTTPException(status_code=400, detail=f"Unknown report_type; expected one of {sorted(REPORT_TYPES)}")
