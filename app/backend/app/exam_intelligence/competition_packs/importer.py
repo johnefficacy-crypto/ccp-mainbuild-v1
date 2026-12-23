@@ -43,10 +43,10 @@ from app.exam_intelligence.competition_packs.linter import (
     REPO_ROOT,
     SourceFiles,
     lint_pack,
-    quote_issues,
     read_sources,
     status_metadata,
 )
+from app.exam_intelligence.competition_packs.evidence import _metric_key, check_evidence
 from app.exam_intelligence.competition_packs.models import Pack
 
 logger = logging.getLogger("career_copilot.exam_intelligence.competition_packs.importer")
@@ -310,10 +310,6 @@ def stage(
 
 # ── plan (dry run) ──────────────────────────────────────────────────────────
 
-def _metric_key(metric) -> str:
-    return ":".join([metric.kind, metric.phase_slug or "-", metric.stream_key or "-"])
-
-
 def _json_number(value: float) -> int | float:
     return int(value) if float(value).is_integer() else value
 
@@ -416,24 +412,6 @@ def _latest_extract_job(sb, document_id: str) -> dict[str, Any] | None:
                  .eq("document_id", document_id).eq("job_type", "text_extract")
                  .order("created_at", desc=True).limit(1))
     return rows[0] if rows else None
-
-
-def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
-    """Evidence entries whose quote (with its number) is not on their cited
-    page(s) of the server's pages, or whose pages were not extracted."""
-    failures: list[dict[str, Any]] = []
-    for i, metric in enumerate(pack.metrics):
-        for j, ev in enumerate(metric.evidence):
-            where = {"metric": _metric_key(metric), "path": f"metrics.{i}.evidence.{j}",
-                     "claim_field": ev.claim_field, "category_code": ev.category_code,
-                     "page_start": ev.page_start, "page_end": ev.page_end}
-            missing = [n for n in range(ev.page_start, ev.page_end + 1) if n not in pages]
-            if missing:
-                failures.append({**where, "reason": "page_not_extracted", "pages": missing})
-                continue
-            for issue in quote_issues(ev, pages, None):
-                failures.append({**where, "reason": issue["code"], "message": issue["message"]})
-    return failures
 
 
 def whitespace_matches(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:

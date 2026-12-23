@@ -84,6 +84,7 @@ from app.exam_intelligence.official_domains import (  # noqa: F401 - re-exported
     domains_for_organization,
     host_allowed,
     single_operator_source_problem,
+    source_host,
 )
 
 logger = logging.getLogger("career_copilot.exam_intelligence.cycle_bulk_import")
@@ -353,6 +354,8 @@ def _parse_row(raw: dict[str, str], *, max_year: int) -> tuple[dict[str, Any], l
         if parts is None or parts.scheme != "https" or not host:
             errors.append("source_url: must be an https URL")
             host = ""
+        else:
+            host = source_host(url)  # a Wayback copy is checked by its original's host (F1-c)
     out["source_url"] = url or None
     out["_host"] = host
 
@@ -621,6 +624,23 @@ def _copy_source(
     return None, ""
 
 
+#: A phase_slug ending in a year (1900-2099), e.g. ``sebi-grade-a-phase-1-2025``.
+_SLUG_YEAR = re.compile(r"-(?:19|20)\d{2}$")
+
+
+def copied_phase_slug(source: dict[str, Any], target_year: int | None) -> str | None:
+    """The phase_slug a phase created from ``source`` gets on a cycle of
+    ``target_year`` (EI-DATA-3-FIX1 F1-b). A slug copied from another cycle's
+    phase that ends in ``-YYYY`` gets ``-<target_year>`` in its place, whatever
+    the source cycle's year. Unchanged: a copy of the exam-level phase (no
+    cycle), a slug with no trailing year, a target cycle with no year."""
+    slug = source.get("phase_slug")
+    if (not isinstance(slug, str) or source.get("exam_cycle_id") is None
+            or target_year is None or not _SLUG_YEAR.search(slug)):
+        return slug
+    return _SLUG_YEAR.sub(f"-{int(target_year)}", slug)
+
+
 def _index_phases(phases: list[dict[str, Any]]) -> tuple[dict[str, dict[str, Any]], set[str]]:
     index: dict[str, dict[str, Any]] = {}
     ambiguous: set[str] = set()
@@ -699,6 +719,9 @@ def _plan_phases(
 
     allowed = _allowed_phase_names(exam_phases)
     own_slugs = {p.get("phase_slug") for p in own}
+    target_year = group["parsed"].get("year")
+    if target_year is None and existing is not None:
+        target_year = existing.get("year")
     exclude = str(existing["id"]) if existing is not None else None
     for r in phase_rows:
         name = r["parsed"]["phase_name"]
@@ -745,15 +768,17 @@ def _plan_phases(
             if source is None:  # the name exists only on this cycle's own cancelled/ambiguous rows
                 r["errors"].append(f"phase_name: '{name}' has no phase to copy its structure from")
                 continue
-            if source.get("phase_slug") in own_slugs:
+            slug = copied_phase_slug(source, target_year)
+            if slug in own_slugs:
                 r["errors"].append(
-                    f"phase_name: '{name}' would reuse phase_slug '{source.get('phase_slug')}', "
+                    f"phase_name: '{name}' would reuse phase_slug '{slug}', "
                     "which another phase of this cycle already holds"
                 )
                 continue
-            own_slugs.add(source.get("phase_slug"))
+            own_slugs.add(slug)
             payload = {f: source.get(f) for f in PHASE_COPY_FIELDS}
             payload.update({
+                "phase_slug": slug,
                 "exam_id": group["exam"]["id"], "phase_start": file_start, "phase_end": file_end,
                 "status": phase_status(file_start, file_end, today, cancelled=cancelled),
             })
@@ -761,7 +786,10 @@ def _plan_phases(
                     "payload": payload, "material": True,
                     "diffs": {f: {"from": None, "to": payload[f]}
                               for f in (*PHASE_DATE_FIELDS, "status") if payload[f] is not None}}
-            group["notes"].append(f"phase '{source.get('phase_name')}' created; structure copied from {origin}")
+            renamed = (f"; slug '{source.get('phase_slug')}' → '{slug}'"
+                       if slug != source.get("phase_slug") else "")
+            group["notes"].append(
+                f"phase '{source.get('phase_name')}' created; structure copied from {origin}{renamed}")
             effective[f"row-{r['row_num']}"] = (file_start, file_end, payload["status"])
         item["row_num"] = r["row_num"]
         item["row"] = r
