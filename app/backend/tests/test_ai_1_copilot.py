@@ -375,6 +375,25 @@ def test_at_the_daily_cap_the_busy_message_is_returned_and_quota_is_unchanged(sb
     assert _used(sb) == 1 and len(model.calls) == 1  # no model call, nothing counted
 
 
+def test_the_cap_counts_replies_in_the_late_evening_utc(sb, model, monkeypatch):
+    # 20:00 UTC is 01:30 IST the next day: the IST day began at 18:30 UTC, so a
+    # reply at 19:30 UTC is today's. (The bound used to be sent as
+    # "…T00:00:00+05:30" and compared wrongly against UTC timestamps.)
+    frozen = datetime(2026, 12, 23, 20, 0, tzinfo=UTC)
+
+    class _Frozen(datetime):
+        @classmethod
+        def now(cls, tz=None):
+            return frozen.astimezone(tz) if tz else frozen
+
+    monkeypatch.setattr(ai, "datetime", _Frozen)
+    monkeypatch.setenv("AI_DAILY_MSG_CAP", "2")
+    _model_replies_today(sb, 2, when=frozen - timedelta(minutes=30))
+    reply = _send().json()["reply"]
+    assert reply["model"] == "scripted-v1" and reply["metadata"]["fallback_reason"] == "daily_cap"
+    assert len(model.calls) == 0
+
+
 def test_the_cap_counts_only_todays_model_replies(sb, model, monkeypatch):
     monkeypatch.setenv("AI_DAILY_MSG_CAP", "3")
     _model_replies_today(sb, 5, when=datetime.now(UTC) - timedelta(days=2))

@@ -254,7 +254,10 @@ def _cap_reached(sb) -> bool:
             .select("id", count="exact")
             .eq("role", "assistant")
             .neq("model", copilot_adapter.SCRIPTED_MODEL)
-            .gte("created_at", day_start.isoformat())
+            # UTC with "Z": the stored created_at values are UTC, and an
+            # India-time bound ("…T00:00:00+05:30") compares wrongly as text
+            # between 18:30 and 24:00 UTC and puts a "+" in the query string.
+            .gte("created_at", day_start.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
             .limit(1)
             .execute()
         )
