@@ -63,8 +63,10 @@ function categoryOrder(k) {
 }
 
 // State-scoped categories (CAT-STATE-1: br_ebc, ka_2a, ...) have no fixed
-// colour; each takes one from this palette by a stable per-code index, so no
-// series is ever drawn without a colour.
+// colour. Each takes one from this palette by its position among the chart's
+// codes that have no fixed colour (compareCategories order), so no series is
+// drawn without a colour and no two on one chart share one: the state guard
+// allows one state's codes per exam, and no state has more than five.
 const STATE_CATEGORY_PALETTE = [
   "#B5704F",
   "#5E7F8C",
@@ -76,14 +78,10 @@ const STATE_CATEGORY_PALETTE = [
   "#9A7B5C",
 ];
 
-function stableIndex(code) {
-  let h = 0;
-  for (let i = 0; i < code.length; i += 1) h = (h * 31 + code.charCodeAt(i)) >>> 0;
-  return h % STATE_CATEGORY_PALETTE.length;
-}
-
-export function categoryColor(k) {
-  return CATEGORY_COLORS[k] || STATE_CATEGORY_PALETTE[stableIndex(String(k))];
+export function categoryColor(k, unfixedCodes = []) {
+  if (CATEGORY_COLORS[k]) return CATEGORY_COLORS[k];
+  const i = Math.max(unfixedCodes.indexOf(k), 0);
+  return STATE_CATEGORY_PALETTE[i % STATE_CATEGORY_PALETTE.length];
 }
 
 // Label order: the API label (reservation_categories, CAT-STATE-1 CS-e),
@@ -525,6 +523,11 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
     const all = [...activeCutoffPhase.categories, ...activeCutoffPhase.qualifyingCategories];
     return Array.from(new Set(all)).sort((a, b) => compareCategories(a, b, categoryLabels));
   }, [activeCutoffPhase, categoryLabels]);
+  // Codes without a fixed colour, in chart order: their palette positions.
+  const unfixedCutoffCategories = useMemo(
+    () => cutoffCategories.filter((c) => !CATEGORY_COLORS[c]),
+    [cutoffCategories]
+  );
   // null = default selection: every vertical category shown, horizontal ones
   // (PwBD, ESM) hidden until picked. All shown when there is no vertical one.
   const [shownCategories, setShownCategories] = useState(null);
@@ -792,7 +795,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                         type="monotone"
                         dataKey={cat}
                         name={categoryLabel(cat, categoryLabels)}
-                        stroke={categoryColor(cat)}
+                        stroke={categoryColor(cat, unfixedCutoffCategories)}
                         strokeWidth={2}
                         dot={{ r: 2 }}
                         connectNulls
@@ -806,7 +809,7 @@ export default function ExamIntelligenceTab({ examSlug, onData }) {
                         type="monotone"
                         dataKey={`${cat}${QUALIFYING_SUFFIX}`}
                         name={`${categoryLabel(cat, categoryLabels)} · qualifying mark`}
-                        stroke={categoryColor(cat)}
+                        stroke={categoryColor(cat, unfixedCutoffCategories)}
                         strokeWidth={1.5}
                         strokeDasharray="4 4"
                         dot={{ r: 2 }}

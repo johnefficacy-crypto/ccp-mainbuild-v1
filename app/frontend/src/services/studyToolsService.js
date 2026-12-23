@@ -96,3 +96,10 @@ export const adminCopyrightService = {
   resolve: (id, body) => api.post(`/api/admin/copyright/${id}/resolve`, body),
   counterNotice: (id, body) => api.post(`/api/admin/copyright/${id}/counter-notice`, body),
 };
+
+// ANALYTICS-1: admin "Product metrics" (first-party events; cached 10 min server-side).
+export const adminProductMetricsService = {
+  funnel: (days = 7) => api.get(`/api/admin/metrics/funnel?days=${days}`),
+  daily: (days = 30) => api.get(`/api/admin/metrics/daily?days=${days}`),
+  retention: (weeks = 8) => api.get(`/api/admin/metrics/retention?weeks=${weeks}`),
+};

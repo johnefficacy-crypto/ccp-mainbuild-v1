@@ -1,4 +1,4 @@
-import React, { useCallback } from "react";
+import React, { useCallback, useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { AlertCircle, ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
 import { useProfileOnboarding } from "./useProfileOnboarding";
@@ -6,6 +6,7 @@ import OnboardingQuestionCard from "./OnboardingQuestionCard";
 import GoogleLinkBanner from "./GoogleLinkBanner";
 import StartFreeButton from "../../components/StartFreeButton";
 import { trackOnboardingEvent } from "./analytics";
+import { eventSlug, track } from "../../lib/track";
 
 // New onboarding shell, driven by the per-profile state stored on the
 // user's row. Anonymous Supabase auth gets the user a JWT from click
@@ -96,6 +97,12 @@ export default function ProfileOnboardingShell() {
       skipped: true,
     });
   }, [question, submit]);
+
+  // ANALYTICS-1: one event each time a step comes into view.
+  const stepKey = question?.question_key;
+  useEffect(() => {
+    if (stepKey) track("onboarding_step_viewed", { step: eventSlug(stepKey) });
+  }, [stepKey]);
 
   const handleSaveForLater = useCallback(async () => {
     try {

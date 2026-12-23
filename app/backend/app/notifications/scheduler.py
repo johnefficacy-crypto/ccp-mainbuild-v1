@@ -170,6 +170,13 @@ def _job_privacy_erase_due_accounts() -> dict[str, Any]:
     return erase_due_accounts(get_supabase_admin())
 
 
+def _job_product_events_purge() -> dict[str, Any]:
+    # ANALYTICS-1 — product events are kept 13 months.
+    from app.analytics.purge import purge_old_events
+
+    return {"deleted": purge_old_events(get_supabase_admin())}
+
+
 def _job_privacy_relock() -> dict[str, Any]:
     # PRIV-1 — re-ban accounts whose 15-minute sign-in-to-cancel window lapsed.
     from app.privacy.deletion import relock_lapsed_windows
@@ -275,6 +282,7 @@ JOBS: dict[str, callable] = {  # type: ignore[type-arg]
     "anon:cleanup": _job_cleanup_anonymous_users,
     "privacy:erase_due_accounts": _job_privacy_erase_due_accounts,
     "privacy:relock": _job_privacy_relock,
+    "analytics:product_events_purge": _job_product_events_purge,
     "mock:sweeper": _job_mock_sweeper,
     "doc:text_extract": _job_text_extract_worker,
     "writing:evaluate": _job_writing_evaluator,
@@ -374,6 +382,15 @@ def start_scheduler() -> BackgroundScheduler | None:
         _wrap("privacy:erase_due_accounts", _job_privacy_erase_due_accounts),
         CronTrigger(hour=3, minute=20, timezone="UTC"),
         id="privacy:erase_due_accounts",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+    )
+    # ANALYTICS-1 — daily 03:40 UTC: delete product events older than 13 months.
+    sched.add_job(
+        _wrap("analytics:product_events_purge", _job_product_events_purge),
+        CronTrigger(hour=3, minute=40, timezone="UTC"),
+        id="analytics:product_events_purge",
         replace_existing=True,
         max_instances=1,
         coalesce=True,

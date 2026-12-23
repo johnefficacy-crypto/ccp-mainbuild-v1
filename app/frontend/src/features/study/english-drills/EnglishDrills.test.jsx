@@ -372,6 +372,10 @@ test("answer saves send increasing cumulative active seconds, not 0 (IPL-9)", as
     fireEvent.click(await screen.findByTestId("ed-module-voc"));
     fireEvent.click(screen.getByText("Start set →"));
     expect(await screen.findByTestId("ed-answering")).toBeInTheDocument();
+    // The shell points the timer at the first question in an effect that runs
+    // after the question first renders. Let it run before moving the clock, or
+    // the 7 seconds below pass before the timer has started and the save says 0.
+    await act(async () => {});
 
     const saves = () =>
       api.post.mock.calls

@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import { RefreshCcw } from "lucide-react";
 import { adminKpiService } from "../../services/studyToolsService";
 
@@ -51,6 +52,7 @@ export default function KPIs() {
           </p>
         </div>
         <div className="flex gap-2">
+          <Link className="btn btn-secondary" to="/admin/kpis/product" data-testid="kpis-product-metrics-link">Product metrics</Link>
           <select className="px-3 py-2 rounded-xl border border-border bg-background" value={days} onChange={(e) => setDays(parseInt(e.target.value, 10))}>
             <option value={7}>7 days</option>
             <option value={14}>14 days</option>

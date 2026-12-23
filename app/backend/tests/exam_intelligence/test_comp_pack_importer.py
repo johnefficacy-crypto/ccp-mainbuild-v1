@@ -298,6 +298,17 @@ def test_a_missing_quote_fails_with_the_entry(ctx):
     assert failure["category_code"] == "obc"
 
 
+def test_a_quote_found_only_without_whitespace_is_ready_and_recorded(ctx):
+    import_id = _stage(ctx).json()["import_id"]
+    pages = split_pages(SERVER_TEXT_BYTES.decode("utf-8"))
+    assert "OBC           91.00" in pages[1]
+    _extract(ctx, import_id, [pages[0], pages[1].replace("OBC           91.00", "O BC 91.00")])
+    body = ctx.client.get(f"{_BASE}/{import_id}").json()
+    assert body["status"] == "ready"
+    (match,) = body["report"]["evidence"]["matches"]
+    assert match["path"] == "metrics.2.evidence.1" and match["match"] == "whitespace_normalised"
+
+
 def test_a_page_the_server_did_not_extract_fails(ctx):
     import_id = _stage(ctx).json()["import_id"]
     _extract(ctx, import_id, split_pages(SERVER_TEXT_BYTES.decode("utf-8"))[:1])

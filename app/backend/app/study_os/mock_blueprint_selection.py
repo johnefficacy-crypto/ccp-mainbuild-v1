@@ -68,7 +68,7 @@ from app.exam_intelligence.diagnostics import (
     section_subject_ids,
     selectable_mcq_depth,  # re-exported for callers/tests that pin pool ≡ readiness
 )
-from app.study_os import mock_exposure
+from app.study_os import mock_exposure, mock_fixed_tests
 from app.study_os.mock_blueprint import build_blueprint_payload
 # Reuse the apportionment LOGIC only — NOT the looser criteria pool (see PARKED).
 from app.study_os.mock_engine import _criteria_difficulty_targets
@@ -685,6 +685,7 @@ def build_blueprint_with_selection(
     seen=None,
     seed: str | None = None,
     adaptive=None,
+    fixed_test: dict | None = None,
 ) -> dict:
     """A-PR1 envelope + A-PR2 section-wise selection, non-mutating.
 
@@ -717,6 +718,13 @@ def build_blueprint_with_selection(
     personalization rung for each section that does not need the TIER-1
     fallback and passes A10 (``_select_adaptive_section``); every other section,
     and every call without ``adaptive``, selects exactly as before.
+
+    MOCK-SIZE-1: ``fixed_test`` (``{"kind": "topic_10" | "subject_25",
+    "topic_order": [...]}``, topic mode only) hands the targeted section to
+    ``mock_fixed_tests.select``: exactly the test's count with its fixed
+    difficulty mix, or nothing when fewer are available. Cooldown and tier
+    order are as above; source-mix ratios do not apply to a fixed test. The
+    section records it under ``fixed_test``. Without it nothing changes.
     """
     from datetime import datetime, timezone
 
@@ -799,6 +807,10 @@ def build_blueprint_with_selection(
                 topic_id=None,
             )
             mix_source = "db_policy" if resolved_mix else "none"
+        if fixed_test is not None:
+            # MOCK-SIZE-1: a fixed test has its own mix; no source-mix ratios.
+            resolved_mix, resolved_constraints, policy_meta = None, None, None
+            mix_source = "not_applied_fixed_test"
 
         # TIER-1. Step 1: today's eligible set — exam-owned rows, untiered and
         # same-tier authored rows. Step 2, only when that set is smaller than the
@@ -808,7 +820,17 @@ def build_blueprint_with_selection(
         same_tier = [r for r in eligible if not is_other_tier_row(r)]
         other_tier = [r for r in eligible if is_other_tier_row(r)]
         tier_fallback_ids: list[str] = []
-        if len(same_tier) < target and other_tier:
+        fixed_record = None
+        if fixed_test is not None:
+            # MOCK-SIZE-1: fixed count + fixed difficulty mix (+ topic spread).
+            chosen_ids, rungs, fixed_record = mock_fixed_tests.select(
+                same_tier, other_tier, kind=fixed_test["kind"],
+                topic_order=fixed_test.get("topic_order"),
+                seen=seen, seed=seed, now=now,
+            )
+            tier_fallback_ids = fixed_record["tier_fallback_ids"]
+            fallback_rungs, adaptive_record = [], None
+        elif len(same_tier) < target and other_tier:
             # Source-mix ratios are a property of the whole section, so each
             # step runs the ladder without them and the policy's caps/minimums
             # are applied once, to the combined selection.
@@ -890,6 +912,8 @@ def build_blueprint_with_selection(
             selector_sections[-1]["pattern_question_count"] = pattern_count
         if adaptive is not None:
             selector_sections[-1]["adaptive"] = adaptive_record
+        if fixed_record is not None:
+            selector_sections[-1]["fixed_test"] = fixed_record
         if seen is not None:
             # EXPO-1: same-tier + fallback-tier rows held back / drawn back.
             cd = [r for r in rungs + fallback_rungs if r.get("rung") == "exposure_cooldown"]

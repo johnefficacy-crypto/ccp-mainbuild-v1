@@ -194,7 +194,7 @@ test("the landing Pro card shows the free trial and the same yearly figures", as
 
 // ─── upgrade prompt ───────────────────────────────────────────────────────────
 
-const DETAIL = { code: "plan_limit", feature: "practice_q", limit: 20, used: 20, upgrade: true };
+const DETAIL = { code: "plan_limit", feature: "practice_q", limit: 25, used: 25, upgrade: true };
 
 function renderHost() {
   const { UpgradePromptHost } = require("./UpgradePrompt");

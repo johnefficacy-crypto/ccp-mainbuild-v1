@@ -27,6 +27,7 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 from supabase import Client
 
+from app.analytics.events import record as record_event
 from app.core.rate_limit import limit_ip, limit_user, limit_user_or_ip
 from app.api.community_seed import (
     COMMUNITY_CHANNEL_RULES as _COMMUNITY_CHANNEL_RULES_SNAPSHOT,
@@ -931,7 +932,9 @@ async def record_profile_consent(body: ConsentIn, user: dict = Depends(get_curre
     """
     supabase = get_supabase_admin()
     _ensure_profile_row(supabase, user["id"], user.get("email"))
-    return {"consent": record_consent(supabase, user["id"], body.version)}
+    consent = record_consent(supabase, user["id"], body.version)
+    record_event(supabase, user["id"], "consent_accepted")
+    return {"consent": consent}
 
 
 @router_profile.put("/me", dependencies=[Depends(limit_user("profile.write"))])

@@ -16,6 +16,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query, Response
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event
 from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -1009,6 +1010,7 @@ def start_trap_drill(
         raise HTTPException(status_code=500, detail="Could not start the trap drill.")
     if result.get("outcome") == "empty_pool":
         raise HTTPException(status_code=409, detail="No trap drill is ready for this exam yet.")
+    record_event(sb, user_id, "practice_started", {"kind": "trap_drill"})
     return {
         "attempt_id": result.get("attempt_id"),
         "question_count": result.get("question_count"),

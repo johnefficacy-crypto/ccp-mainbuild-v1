@@ -22,6 +22,7 @@ import logging
 from datetime import datetime, timedelta, timezone
 from typing import Any
 
+from app.analytics.events import record as record_event
 from app.privacy import store
 from app.privacy.export import _parse_ts
 from app.privacy.user_data_registry import (
@@ -209,6 +210,7 @@ def request_deletion(sb: Any, user: dict[str, Any], token: str | None, confirm: 
     _sign_out_everywhere(sb, token)
     _invalidate(token)
     logger.info("privacy.delete_requested user=%s scheduled_for=%s", user_id, scheduled_for.isoformat())
+    record_event(sb, user_id, "account_deletion_requested")
     return {
         "scheduled": True,
         "requested_at": now.isoformat(),

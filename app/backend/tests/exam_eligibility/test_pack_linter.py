@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -10,7 +11,7 @@ import pytest
 from app.exam_eligibility.packs import lint as lint_cli
 from app.exam_eligibility.packs.linter import REPO_ROOT, SourceFiles, lint_pack, safe_repo_path
 from app.exam_eligibility.packs.models import pack_json_schema
-from app.exam_eligibility.packs.text import normalise, quote_on_pages, split_pages
+from app.exam_eligibility.packs.text import normalise, quote_match, quote_on_pages, same_text, split_pages
 
 FIXTURES = Path(__file__).resolve().parents[1] / "fixtures" / "eligibility_packs"
 PACK_PATH = FIXTURES / "rbi-grade-b-2026.json"
@@ -325,14 +326,14 @@ def test_server_text_page_count_must_match_manifest():
 
 
 def test_quote_in_layout_text_but_not_in_server_text_fails():
-    # pypdf splits a word the layout text keeps whole: "ex-servicemen" -> "ex -servicemen".
+    # The server text words the clause differently: the layout text is no fallback.
     pack = _pack()
     rule = _rule(pack, "attempts-general")
     layout_pages = (FIXTURES / "rbi-grade-b-2026.txt").read_text(encoding="utf-8").split("\f")
     server_pages = (FIXTURES / "rbi-grade-b-2026.server.txt").read_text(encoding="utf-8").split("\f")
     quote = "five years in the case of ex-servicemen including Commissioned Officers"
     layout_pages[rule["page_start"] - 1] += "\nup to a maximum of " + quote + "\n"
-    server_pages[rule["page_start"] - 1] += "\nup to a maximum of " + quote.replace("ex-", "ex -") + "\n"
+    server_pages[rule["page_start"] - 1] += "\nup to a maximum of " + quote.replace("including", "and") + "\n"
     rule["evidence_quote"] = quote
     sources = _sources(text="\f".join(layout_pages).encode("utf-8"),
                        server_text="\f".join(server_pages).encode("utf-8"))
@@ -340,7 +341,10 @@ def test_quote_in_layout_text_but_not_in_server_text_fails():
     assert _codes(report) == {"evidence_quote_not_found"} and len(report["errors"]) == 1
     assert "server text" in report["errors"][0]["message"]
     # The same clause, copied from the server text, passes.
-    rule["evidence_quote"] = quote.replace("ex-", "ex -")
+    rule["evidence_quote"] = quote.replace("including", "and")
+    assert _lint(pack, sources=sources)["ok"]
+    # pypdf versions space "ex-servicemen" differently: spacing alone never fails a quote.
+    rule["evidence_quote"] = quote.replace("including", "and").replace("ex-", "ex -")
     assert _lint(pack, sources=sources)["ok"]
 
 
@@ -408,3 +412,44 @@ def test_server_text_helper_matches_text_extract_on_a_fixture_pdf():
     for quote, start, end, expected in quotes:
         assert quote_on_pages(quote, linter_pages, start, end) is expected, quote
         assert quote_on_pages(quote, server, start, end) is expected, quote
+
+
+# ── DEPS-PY-1: whitespace-normalised match (pypdf 7 spaces words differently) ──
+
+@pytest.mark.parametrize("quote, page, expected", [
+    ("a co -owner of the firm", "He is a co -owner of the firm.", "direct"),
+    ("A  CO -OWNER of the firm", "He is a co -owner of the firm.", "direct"),
+    ("a co -owner of the firm", "He is a co-owner of the firm.", "whitespace_normalised"),
+    ("V olume two", "see Volume\ntwo", "whitespace_normalised"),
+    # Only whitespace is forgiven by the second attempt: not case, punctuation or digits.
+    ("a CO -owner of the firm", "He is a co-owner of the firm.", None),
+    ("a co -owner, of the firm", "He is a co-owner of the firm.", None),
+    ("by 5 years only", "by 3 yearsonly", None),
+    # A gap between two digits is kept: joining numbers would change them.
+    ("Gen eral 5 41", "General 5   41", "whitespace_normalised"),
+    ("Gen eral 5 41", "General 54 1", None),
+    ("Gen eral 5 41", "General 541", None),
+    ("Gen eral 541", "General 5 41", None),
+    ("   ", "anything", None),
+])
+def test_quote_match_reports_how_the_quote_was_found(quote, page, expected):
+    assert quote_match(quote, [page], 1, 1) == expected
+    assert quote_on_pages(quote, [page], 1, 1) is (expected is not None)
+
+
+def test_quote_match_ignores_whitespace_across_a_page_break_and_needs_every_page():
+    assert quote_match("the co -owner clause", ["the co-", "owner clause"], 1, 2) == "whitespace_normalised"
+    assert quote_match("the co -owner clause", {1: "the co-"}, 1, 2) is None
+
+
+def test_same_text_ignores_whitespace_only():
+    assert same_text("Volume two", "V olume  two")
+    assert not same_text("Volume two.", "V olume two")
+    assert not same_text("5 41", "54 1")
+
+
+def test_the_source_script_uses_the_servers_pypdf():
+    root = Path(__file__).resolve().parents[4]
+    pin = re.search(r"^pypdf==(\S+)$", (root / "app/backend/requirements.txt").read_text(encoding="utf-8"), re.M)
+    script = (root / "scripts/elig_source.ps1").read_text(encoding="utf-8")
+    assert re.search(r'^\$PypdfVersion = "([^"]+)"', script, re.M).group(1) == pin.group(1)

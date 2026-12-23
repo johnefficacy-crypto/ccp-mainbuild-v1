@@ -42,6 +42,52 @@ function StatTile({ label, value, testId }) {
   );
 }
 
+const BAND_LABELS = { easy: "Easy", medium: "Medium", hard: "Hard" };
+
+// MOCK-SIZE-1: accuracy per difficulty band for a topic / subject test.
+function DifficultyBreakdown({ bands }) {
+  if (!bands?.length) return null;
+  return (
+    <section className="space-y-2" data-testid="result-difficulty" aria-labelledby="result-difficulty-heading">
+      <h3 id="result-difficulty-heading" className="font-heading text-base font-semibold">
+        Accuracy by difficulty
+      </h3>
+      <div className="grid grid-cols-3 gap-3 sm:max-w-xl">
+        {bands.map((b) => (
+          <div
+            key={b.band}
+            className="rounded-xl bg-clay-50/70 border border-clay-100 p-3"
+            data-testid={`result-difficulty-${b.band}`}
+          >
+            <div className="text-[10px] uppercase tracking-wider text-clay-700">
+              {BAND_LABELS[b.band] || b.band}
+            </div>
+            <div className="font-heading text-2xl font-semibold mt-1">
+              {b.accuracy_pct == null ? "—" : `${Math.round(b.accuracy_pct)}%`}
+            </div>
+            <div className="text-[12px] text-clay-700 mt-1">
+              {b.correct} of {b.questions} correct
+            </div>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+DifficultyBreakdown.propTypes = {
+  bands: PropTypes.arrayOf(
+    PropTypes.shape({
+      band: PropTypes.string.isRequired,
+      questions: PropTypes.number,
+      correct: PropTypes.number,
+      accuracy_pct: PropTypes.number,
+    }),
+  ),
+};
+
+const TEST_KIND_LABELS = { topic_10: "Topic test", subject_25: "Subject test" };
+
 // CORR-1: corrections this attempt opened or added evidence to. Renders
 // nothing until there is at least one.
 function AttemptCorrections({ attemptId }) {
@@ -176,8 +222,11 @@ export default function MockResult() {
             100
           }
           timeUsed={hasTiming ? fmtDuration(timeUsed) : "—"}
+          label={TEST_KIND_LABELS[result.test_kind]}
         />
       </div>
+
+      {result.test_kind ? <DifficultyBreakdown bands={result.difficulty_breakdown} /> : null}
 
       {result.mode === "adaptive" ? <WhyTheseTopics plan={result.adaptive_plan} /> : null}
 

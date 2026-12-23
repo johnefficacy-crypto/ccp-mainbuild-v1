@@ -6,7 +6,7 @@
  * - Self-logged subtitle: "based on the values you entered" (not "extracted").
  * - Platform subtitle: "derived from your platform-scored attempt".
  * - Platform mocks show "Error patterns" with no self-reported copy.
- * - Average stat is scoped: "Average across N logged mocks" (0/1/many).
+ * The stat row is covered by study/__tests__/Mocks.mocksUx1.test.jsx (GAP-08).
  */
 import React from "react";
 import { act, render, screen } from "@testing-library/react";
@@ -183,55 +183,4 @@ test("platform-attempt mock: footer uses tagged-answers copy", async () => {
   await screen.findByTestId("mock-analysis");
 
   expect(document.body.textContent).toContain("pattern weighted in next plan");
-});
-
-// ── average stat scoping ──────────────────────────────────────────────────
-
-test("average stat shows 0 logged mocks when list is empty", async () => {
-  mockGet.mockReset();
-  mockGet.mockImplementation((path) => {
-    if (path === "/api/study/mocks") return Promise.resolve({ items: [], trend: [] });
-    if (path === "/api/recruitments") return Promise.resolve({ items: [] });
-    return Promise.resolve({});
-  });
-  await act(async () => { render(<Mocks />); });
-
-  expect(document.body.textContent).toContain("Average across 0 logged mocks");
-});
-
-test("average stat is labeled 'Average across N logged mocks' (plural)", async () => {
-  primeApi({ item: SELF_LOGGED_ITEM, analysis: SELF_LOGGED_ANALYSIS });
-  await act(async () => { render(<Mocks />); });
-
-  expect(document.body.textContent).toContain("Average across 1 logged mock");
-});
-
-test("average stat uses singular 'mock' for exactly 1 item", async () => {
-  primeApi({ item: SELF_LOGGED_ITEM, analysis: SELF_LOGGED_ANALYSIS });
-  await act(async () => { render(<Mocks />); });
-
-  const text = document.body.textContent || "";
-  expect(text).not.toContain("Average across 1 logged mocks");
-  expect(text).toContain("Average across 1 logged mock");
-});
-
-test("average stat uses plural 'mocks' for multiple items", async () => {
-  const SECOND_ITEM = { ...SELF_LOGGED_ITEM, id: "mock-sl-2", name: "SSC CGL Mock 4" };
-  mockGet.mockReset();
-  mockGet.mockImplementation((path) => {
-    if (path === "/api/study/mocks")
-      return Promise.resolve({ items: [SELF_LOGGED_ITEM, SECOND_ITEM], trend: [] });
-    if (path === "/api/recruitments") return Promise.resolve({ items: [] });
-    return Promise.resolve({});
-  });
-  await act(async () => { render(<Mocks />); });
-
-  expect(document.body.textContent).toContain("Average across 2 logged mocks");
-});
-
-test("average stat label does not say 'Average score'", async () => {
-  primeApi({ item: SELF_LOGGED_ITEM, analysis: SELF_LOGGED_ANALYSIS });
-  await act(async () => { render(<Mocks />); });
-
-  expect(document.body.textContent).not.toContain("Average score");
 });

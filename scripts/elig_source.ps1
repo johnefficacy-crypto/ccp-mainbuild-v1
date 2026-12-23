@@ -12,7 +12,7 @@
       -Url "https://upsc.gov.in/.../Notice-CSP-2027-Engl.pdf"
 
   Requirements: pdftotext/pdfinfo on PATH (winget install oschwartz10612.Poppler). Python on PATH; the
-  script creates a private venv with pypdf==6.13.3 (the backend's version) on first use.
+  script creates a private venv with pypdf==7.4.2 (the backend's version) on first use.
   The PDF itself is never written into the repo (ELIG-D14).
 #>
 param(
@@ -24,7 +24,7 @@ param(
   [string]$Name = ""
 )
 $ErrorActionPreference = "Stop"
-$PypdfVersion = "6.13.3"
+$PypdfVersion = "7.4.2"
 
 if (-not (Test-Path -LiteralPath $Pdf)) { throw "PDF not found: $Pdf" }
 $head = [System.Text.Encoding]::ASCII.GetString([System.IO.File]::ReadAllBytes($Pdf)[0..4])

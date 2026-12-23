@@ -134,7 +134,7 @@ def test_options_time_a_papered_phase_and_leak_no_evidence():
     assert (short["ready"], short["question_count"], short["time_limit_mins"]) == (True, 33, 27)
     ga = next(s for s in phase["topic_sections"] if s["section_id"] == "s-ga")
     assert ga["time_per_question_secs"] == 45.0
-    assert ga["time_limit_mins_by_count"] == {"10": 8, "20": 15, "30": 23}
+    assert ga["subject_test"]["time_limit_mins"] == 19  # 25 × 45 s, rounded up
     _assert_no_leak(phase)
 
 
