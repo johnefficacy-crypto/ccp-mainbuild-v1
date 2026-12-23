@@ -32,7 +32,7 @@ function respond(status, body) {
 
 const tomorrow = () => new Date(Date.now() + 5 * 3600 * 1000).toISOString();
 const limit = (over = {}) => ({
-  detail: { code: "plan_limit", feature: "practice_q", limit: 20, used: 20, resets_at: tomorrow(), upgrade: true, ...over },
+  detail: { code: "plan_limit", feature: "practice_q", limit: 25, used: 25, resets_at: tomorrow(), upgrade: true, ...over },
 });
 
 function host() {
@@ -51,7 +51,7 @@ test("a 402 from any action shows the prompt with what ran out, the reset time a
   expect(error.message).toBe("You've used today's practice questions.");
   const dialog = screen.getByRole("dialog");
   expect(dialog.textContent).toContain("You've used today's practice questions");
-  expect(dialog.textContent).toContain("20 practice questions a day");
+  expect(dialog.textContent).toContain("25 practice questions a day");
   expect(screen.getByTestId("upgrade-prompt-resets").textContent).toBe("Resets at midnight (IST).");
   expect(screen.getByTestId("upgrade-prompt-cta").getAttribute("href")).toBe("/app/pricing");
   // CTA-1: no prices could be read here (every request answers 402), so the

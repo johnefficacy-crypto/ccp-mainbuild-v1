@@ -529,6 +529,32 @@ def test_verdict_ga_still_blocks_on_missing_structure():
     assert "missing_structure" in sec["reasons"]
 
 
+def test_verdict_no_time_anywhere_is_duration_missing_not_missing_structure():
+    # INV-MOCK-READY-01 D5: no section, paper or phase duration blocks the
+    # section as duration_missing (the learner's timing message) only; the
+    # structure report still lists duration_mins as missing.
+    sb = _sb(
+        exam_phases=[{"id": PHASE, "exam_id": EXAM, "duration_mins": None}],
+        exam_phase_sections=[
+            {"id": SEC, "exam_phase_id": PHASE, "subject_id": SUBJ,
+             "section_label": "Quant", "question_count": 25,
+             "marks": 50, "duration_mins": None, "sort_order": 0,
+             "negative_marking": "-0.5000"},
+        ],
+        mock_question_bank=[],
+        exam_topic_coverage=[],
+    )
+    structure, depth, coverage = _chain(sb)
+    assert structure["sections"][0]["missing"] == ["duration_mins"]
+    verdict = readiness_verdict(
+        structure, depth, coverage, min_per_section=30, min_locked_coverage=1
+    )
+    sec = verdict["sections"][0]
+    assert sec["verdict"] == "blocked"
+    assert "duration_missing" in sec["reasons"]
+    assert "missing_structure" not in sec["reasons"]
+
+
 def test_verdict_blocked_when_no_sections():
     sb = _sb(exam_phases=[], exam_phase_sections=[], mock_question_bank=[], exam_topic_coverage=[])
     structure, depth, coverage = _chain(sb)

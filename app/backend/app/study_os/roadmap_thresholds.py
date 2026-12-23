@@ -25,3 +25,8 @@ REVISE_AFTER_DAYS = 14
 
 # Mastery-history points returned per macro topic (most recent, ascending).
 HISTORY_POINTS = 10
+
+# JOURNEY-1: a practice or revision day counts as a new revision of a topic
+# only when it is at least this many days after the previous counted day
+# (the first-study day being day zero).
+REVISION_GAP_DAYS = 7

@@ -23,6 +23,8 @@ from typing import Any, Literal
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field, field_validator
 
+from app.analytics.events import record as record_event, slug as analytics_slug
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import plan_limits
@@ -145,7 +147,7 @@ class StartPracticeBody(BaseModel):
 # ── routes ─────────────────────────────────────────────────────────────────────
 
 
-@router.post("/practice/start")
+@router.post("/practice/start", dependencies=[Depends(limit_user("mock.start"))])
 async def start_practice(
     body: StartPracticeBody,
     user: dict = Depends(get_current_user),
@@ -196,9 +198,13 @@ def _start_practice(body: StartPracticeBody, user: dict) -> dict[str, Any]:
             get_supabase_admin(), mode=body.mode, target_id=body.target_id
         )
         raise HTTPException(status_code=409, detail={"detail": detail, "code": code})
+    if body.mode == "paper":  # a whole PYQ paper is a mock
+        record_event(get_supabase_admin(), user_id, "mock_started", {"kind": "pyq_paper"})
+    else:
+        record_event(get_supabase_admin(), user_id, "practice_started", {"kind": analytics_slug(f"pyq_{body.mode}")})
     return result
 
-@router.post("/attempts/start")
+@router.post("/attempts/start", dependencies=[Depends(limit_user("mock.start"))])
 async def start(
     body: StartAttemptBody,
     user: dict = Depends(get_current_user),
@@ -211,7 +217,9 @@ async def start(
 
 def _start_template_attempt(user_id: str, template_slug: str) -> dict[str, Any]:
     try:
-        return start_attempt(get_supabase_admin(), user_id, template_slug)
+        result = start_attempt(get_supabase_admin(), user_id, template_slug)
+        record_event(get_supabase_admin(), user_id, "mock_started", {"kind": "template"})
+        return result
     except ConflictError as exc:
         raise HTTPException(status_code=409, detail=str(exc))
     except LookupError as exc:
@@ -233,7 +241,7 @@ async def read_attempt(
         raise HTTPException(status_code=404, detail=str(exc))
 
 
-@router.post("/attempts/{attempt_id}/enter-section")
+@router.post("/attempts/{attempt_id}/enter-section", dependencies=[Depends(limit_user("mock.answer"))])
 async def enter_section_route(
     attempt_id: str,
     body: EnterSectionBody,
@@ -248,7 +256,7 @@ async def enter_section_route(
         raise HTTPException(status_code=422, detail=str(exc))
 
 
-@router.post("/attempts/{attempt_id}/answer")
+@router.post("/attempts/{attempt_id}/answer", dependencies=[Depends(limit_user("mock.answer"))])
 async def answer(
     attempt_id: str,
     body: AnswerBody,
@@ -296,7 +304,7 @@ async def answer(
         )
 
 
-@router.post("/attempts/{attempt_id}/questions/{question_id}/check")
+@router.post("/attempts/{attempt_id}/questions/{question_id}/check", dependencies=[Depends(limit_user("mock.answer"))])
 async def check(
     attempt_id: str,
     question_id: str,
@@ -385,7 +393,7 @@ def _check(user: dict, attempt_id: str, question_id: str) -> dict[str, Any]:
         )
 
 
-@router.post("/attempts/{attempt_id}/questions/{question_id}/hint")
+@router.post("/attempts/{attempt_id}/questions/{question_id}/hint", dependencies=[Depends(limit_user("mock.answer"))])
 async def hint(
     attempt_id: str,
     question_id: str,
@@ -411,7 +419,7 @@ async def hint(
         )
 
 
-@router.post("/attempts/{attempt_id}/questions/{question_id}/board-check")
+@router.post("/attempts/{attempt_id}/questions/{question_id}/board-check", dependencies=[Depends(limit_user("mock.answer"))])
 async def board_check_route(
     attempt_id: str,
     question_id: str,
@@ -437,6 +445,23 @@ async def board_check_route(
         )
 
 
+def _record_mock_submitted(sb: Any, user_id: str, attempt_id: str, result: Any) -> None:
+    """ANALYTICS-1: ``mock_submitted`` for a mock, not for a practice attempt
+    (both submit through this route). Never raises."""
+    try:
+        rows = (
+            sb.table("mock_attempts").select("template_snapshot").eq("id", attempt_id)
+            .limit(1).execute().data or []
+        )
+        snapshot = (rows[0].get("template_snapshot") if rows else None) or {}
+        if plan_limits.is_practice_attempt(snapshot):
+            return
+        mode = result.get("mode") if isinstance(result, dict) else None
+        record_event(sb, user_id, "mock_submitted", {"kind": analytics_slug(mode, "full")})
+    except Exception:  # noqa: BLE001
+        logger.warning("mock_submitted analytics skipped attempt=%s", attempt_id)
+
+
 def _attempt_status(sb: Any, attempt_id: str) -> str | None:
     rows = (
         sb.table("mock_attempts")
@@ -450,7 +475,7 @@ def _attempt_status(sb: Any, attempt_id: str) -> str | None:
     return rows[0].get("status") if rows else None
 
 
-@router.post("/attempts/{attempt_id}/submit")
+@router.post("/attempts/{attempt_id}/submit", dependencies=[Depends(limit_user("mock.submit"))])
 async def submit(
     attempt_id: str,
     body: SubmitBody = SubmitBody(),
@@ -487,6 +512,8 @@ async def _submit(attempt_id: str, body: SubmitBody, user: dict) -> dict[str, An
         # REV-LOOP-1: wrong answers → mistake book + revision queue. After
         # scoring, never part of the response, never able to fail the submit.
         _record_mistakes(sb, user_id, attempt_id)
+        if not was_submitted:
+            _record_mock_submitted(sb, user_id, attempt_id, result)
         # Resolve the per-user effective flag, pinned to any existing mastery job
         # so a global FF or allowlist change between submit and a later
         # analytics_retry cannot produce BOTH a live and a shadow mastery job for
@@ -552,7 +579,7 @@ async def _submit(attempt_id: str, body: SubmitBody, user: dict) -> dict[str, An
         raise HTTPException(status_code=500, detail="Could not submit attempt.")
 
 
-@router.post("/attempts/{attempt_id}/blocks/advance")
+@router.post("/attempts/{attempt_id}/blocks/advance", dependencies=[Depends(limit_user("mock.answer"))])
 async def advance_block_route(
     attempt_id: str,
     body: AdvanceBlockBody,

@@ -14,6 +14,12 @@ class _Q:
     def eq(self, *_a, **_k):
         return self
 
+    def or_(self, *_a, **_k):
+        return self
+
+    def in_(self, *_a, **_k):
+        return self
+
     def order(self, *_a, **_k):
         return self
 
@@ -32,7 +38,7 @@ class _SB:
 def test_dispatch_skips_cleanly_when_email_sent_column_missing():
     out = dispatch_pending_alerts(_SB())
 
-    assert out == {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 0}
+    assert out == {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 0, "held": 0, "expired": 0}
 
 
 class _KillExec:
@@ -74,5 +80,5 @@ def test_dispatch_respects_notification_kill_switch():
 
     out = dispatch_pending_alerts(sb)
 
-    assert out == {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 1}
+    assert out == {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 1, "held": 0, "expired": 0}
     assert sb.calls == ["admin_settings"]

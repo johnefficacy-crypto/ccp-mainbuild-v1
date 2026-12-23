@@ -1,5 +1,5 @@
 import React from "react";
-import { render, screen, within } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 
 jest.mock("react-router-dom", () => ({ useNavigate: () => jest.fn() }));
 jest.mock("../../lib/api", () => ({ api: { get: jest.fn(), post: jest.fn() } }));
@@ -76,6 +76,27 @@ async function renderCard(labels = LABELS) {
   return within(await screen.findByTestId("cutoff-trend-card"));
 }
 
+const KA_CODES = ["ka_c1", "ka_2a", "ka_2b", "ka_3a", "ka_3b"];
+
+async function renderKarnataka() {
+  const series = { general: [{ year: 2024, marks: 120, ...PRELIMS }] };
+  KA_CODES.forEach((c, i) => {
+    series[c] = [{ year: 2024, marks: 100 + i, ...PRELIMS }];
+  });
+  api.get.mockReset();
+  api.get.mockResolvedValue({
+    available: true,
+    competition_series: [],
+    cutoff_series: series,
+    vacancy_series: { total: [], by_category: {} },
+    category_labels: {},
+    pyq_papers: [],
+    difficulty_heatmap: { verified_question_count: 0, buckets: [], rows: [] },
+  });
+  render(<ExamIntelligenceTab examSlug="kpsc-kas" />);
+  return within(await screen.findByTestId("cutoff-trend-card"));
+}
+
 describe("state-scoped categories", () => {
   test("the API label renders and the upper-cased code never does", async () => {
     const card = await renderCard();
@@ -84,15 +105,34 @@ describe("state-scoped categories", () => {
     expect(screen.queryByText(/KA_2A/)).not.toBeInTheDocument();
   });
 
-  test("a state code gets a defined colour, on the chart and from the helper", async () => {
+  test("a state code gets a defined colour on the chart", async () => {
     const card = await renderCard();
     expect(card.getByTestId("line-ka_2a").getAttribute("data-stroke")).toMatch(/^#[0-9A-F]{6}$/i);
-    for (const code of ["br_ebc", "rj_mbc", "tn_bcm", "tn_mbc_dc", "hr_bca", "hr_bcb", "wb_obc_a",
-      "wb_obc_b", "ka_c1", "ka_2a", "ka_2b", "ka_3a", "ka_3b"]) {
-      expect(categoryColor(code)).toMatch(/^#[0-9A-F]{6}$/i);
-      expect(categoryColor(code)).toBe(categoryColor(code));
-    }
     expect(categoryColor("general")).toBe("#54794E");
+  });
+
+  test("general plus five Karnataka codes draw six distinct colours", async () => {
+    const card = await renderKarnataka();
+    const strokes = ["general", ...KA_CODES].map((c) =>
+      card.getByTestId(`line-${c}`).getAttribute("data-stroke")
+    );
+    strokes.forEach((s) => expect(s).toMatch(/^#[0-9A-F]{6}$/i));
+    expect(new Set(strokes).size).toBe(6);
+  });
+
+  test("the same input gives the same colours on re-render", async () => {
+    const strokesOf = (card) =>
+      ["general", ...KA_CODES].map((c) => card.getByTestId(`line-${c}`).getAttribute("data-stroke"));
+    const first = strokesOf(await renderKarnataka());
+    cleanup();
+    const second = strokesOf(await renderKarnataka());
+    expect(second).toEqual(first);
+  });
+
+  test("br_ebc never takes a central category's colour", () => {
+    const central = ["general", "obc", "sc", "st", "ews"].map((c) => categoryColor(c));
+    expect(central.includes(categoryColor("br_ebc", ["br_ebc"]))).toBe(false);
+    expect(central.includes(categoryColor("br_ebc"))).toBe(false);
   });
 
   test("central five keep their order; state codes follow, by label", async () => {

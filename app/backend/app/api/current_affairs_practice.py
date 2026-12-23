@@ -14,6 +14,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.current_affairs.attempts import (
     get_current_affairs_attempt,
@@ -47,7 +48,7 @@ def get_ca_attempt(attempt_id: UUID, user: dict = Depends(get_current_user)) -> 
         raise HTTPException(status_code=403, detail="not attempt owner")
 
 
-@router.post("/attempts/{attempt_id}/answer")
+@router.post("/attempts/{attempt_id}/answer", dependencies=[Depends(limit_user("mock.answer"))])
 def save_ca_answer(
     attempt_id: UUID, body: CaAnswerBody, user: dict = Depends(get_current_user)
 ) -> dict:
@@ -67,7 +68,7 @@ def save_ca_answer(
         raise HTTPException(status_code=422, detail=str(exc))
 
 
-@router.post("/attempts/{attempt_id}/submit")
+@router.post("/attempts/{attempt_id}/submit", dependencies=[Depends(limit_user("mock.submit"))])
 def submit_ca_attempt(attempt_id: UUID, user: dict = Depends(get_current_user)) -> dict:
     try:
         result = submit_current_affairs_attempt(

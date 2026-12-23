@@ -1,4 +1,4 @@
-"""Migration 359 — REG-DEDUP-1: retire the non-canonical row of each duplicate
+"""Migration 364 — REG-DEDUP-1: retire the non-canonical row of each duplicate
 exam identity.
 
 Same convention as `test_reg_add_2_migration.py`: CI has no live-DB migration
@@ -24,7 +24,7 @@ import re
 _ROOT = pathlib.Path(__file__).resolve().parents[3]
 MIGRATION_PATH = (
     _ROOT / "app" / "supabase" / "migrations"
-    / "359_reg_dedup_1_retire_duplicate_exam_identities.sql"
+    / "364_reg_dedup_1_retire_duplicate_exam_identities.sql"
 )
 CENSUS_PATH = _ROOT / "workbench" / "sql" / "REG-DEDUP-1_census.sql"
 AUDIT_PATH = _ROOT / "docs" / "audits" / "REG-DEDUP-1.md"
@@ -77,8 +77,8 @@ def _pairs_in(text: str) -> dict[str, str]:
     return dict(re.findall(r"\('([a-z0-9-]+)',\s*'([a-z0-9-]+)'\)", text))
 
 
-def test_transactional_and_numbered_359():
-    assert MIGRATION_PATH.name.startswith("359_")
+def test_transactional_and_numbered_364():
+    assert MIGRATION_PATH.name.startswith("364_")
     assert BODY.startswith("begin;")
     assert BODY.endswith("commit;")
     assert BODY.count("begin;") == 1 and BODY.count("commit;") == 1

@@ -4,7 +4,7 @@
 -- Paste into the Supabase SQL editor or psql over the Session pooler. The whole file runs
 -- inside one READ ONLY transaction and ends in ROLLBACK. No temp tables, no SET, no writes.
 -- Every SELECT is independent; run them one at a time if the editor shows only the last result.
--- Run BEFORE applying 359_reg_dedup_1_retire_duplicate_exam_identities.sql; re-run Query 0 and
+-- Run BEFORE applying 364_reg_dedup_1_retire_duplicate_exam_identities.sql; re-run Query 0 and
 -- Query 5 AFTER. Report and acceptance: docs/audits/REG-DEDUP-1.md.
 --
 -- Counting: the tables that reference an exam are read from the catalog (every single-column
@@ -18,14 +18,14 @@
 --   3  references that carry no FK (user targets, slug text columns)
 --   4  the named counts: user targets, study plans, PYQs, topics, phases, cycles,
 --      eligibility rules, competition metrics
---   5  the decision migration 359 reaches for each pair on this database
+--   5  the decision migration 364 reaches for each pair on this database
 
 BEGIN TRANSACTION READ ONLY;
 
 -- ── Query 0: the registry rows ───────────────────────────────────────────────────────────
--- Expected BEFORE 359: every slug present, is_active = true. A slug with no row here reads
--- "ABSENT" — report it; 359 skips that pair.
--- Expected AFTER 359: role 'retire' rows is_active = false (unless Query 5 said skip), role
+-- Expected BEFORE 364: every slug present, is_active = true. A slug with no row here reads
+-- "ABSENT" — report it; 364 skips that pair.
+-- Expected AFTER 364: role 'retire' rows is_active = false (unless Query 5 said skip), role
 -- 'keep' rows is_active = true, management_mode unchanged on every row.
 WITH slugs(pair, role, slug) AS (VALUES
   ('P1 GPSC Class 1-2',  'retire', 'gujarat-gas-gcs-class-i-ii-combined-competitive-exam'),
@@ -41,10 +41,10 @@ WITH slugs(pair, role, slug) AS (VALUES
   ('P5 RPSC RAS',        'keep',   'rajasthan-rpsc-rajasthan-administrative-service-ras'),
   ('P6 MPPSC SSE',       'retire', 'madhya-pradesh-state-service-examination'),
   ('P6 MPPSC SSE',       'keep',   'madhya-pradesh-mppsc-state-service-exam'),
-  ('S1 RRB (split, not in 359)', 'combined', 'national-rrb-je-alp-technician'),
-  ('S1 RRB (split, not in 359)', 'split',    'national-rrb-junior-engineer-je'),
-  ('S1 RRB (split, not in 359)', 'split',    'national-rrb-assistant-loco-pilot-alp'),
-  ('S1 RRB (split, not in 359)', 'split',    'national-rrb-technician')
+  ('S1 RRB (split, not in 364)', 'combined', 'national-rrb-je-alp-technician'),
+  ('S1 RRB (split, not in 364)', 'split',    'national-rrb-junior-engineer-je'),
+  ('S1 RRB (split, not in 364)', 'split',    'national-rrb-assistant-loco-pilot-alp'),
+  ('S1 RRB (split, not in 364)', 'split',    'national-rrb-technician')
 )
 SELECT s.pair, s.role, s.slug,
        CASE WHEN e.id IS NULL THEN 'ABSENT' ELSE e.id::text END AS exam_id,
@@ -60,7 +60,7 @@ ORDER BY s.pair, s.role DESC, s.slug;
 -- Two ACTIVE exams that share a conducting organization, or the first word of their slug
 -- (the state), and whose names share most of their words. Slugs already listed in Query 0
 -- are left out. Expected: 0 rows. Every row is a candidate, not a verdict: report it with
--- both names; nothing in 359 touches it.
+-- both names; nothing in 364 touches it.
 WITH known(slug) AS (VALUES
   ('gujarat-gas-gcs-class-i-ii-combined-competitive-exam'), ('gujarat-gpsc-class-1-2'),
   ('gujarat-class-iii-deputy-section-officer-mamlatdar-officer-exams'),
@@ -272,13 +272,13 @@ FROM counted
 GROUP BY pair, role, slug, is_active
 ORDER BY pair, role DESC, slug;
 
--- ── Query 5: the decision 359 reaches for each pair ──────────────────────────────────────
+-- ── Query 5: the decision 364 reaches for each pair ──────────────────────────────────────
 -- The same rule as the migration: user = rows in FK tables that have a user_id column, plus
 -- user_exam_goals and profiles.target_exam; content = rows in every other FK table.
--- BEFORE 359, expected: decision = 'retire' on all seven rows. Any 'skip: …' row means the
--- repo's recommendation does not hold on production for that pair: 359 leaves it untouched;
+-- BEFORE 364, expected: decision = 'retire' on all seven rows. Any 'skip: …' row means the
+-- repo's recommendation does not hold on production for that pair: 364 leaves it untouched;
 -- see "When a pair is skipped" in the audit.
--- AFTER 359, expected: 'no-op: already retired' wherever it read 'retire' before.
+-- AFTER 364, expected: 'no-op: already retired' wherever it read 'retire' before.
 WITH pairs(retire_slug, keep_slug) AS (VALUES
   ('gujarat-gas-gcs-class-i-ii-combined-competitive-exam', 'gujarat-gpsc-class-1-2'),
   ('gujarat-class-iii-deputy-section-officer-mamlatdar-officer-exams', 'gujarat-gpsc-dyso-deputy-mamlatdar'),

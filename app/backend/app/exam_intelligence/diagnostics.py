@@ -559,9 +559,9 @@ def selectable_mcq_depth(
     rows = _fetch_all(
         lambda: sb.table("mock_question_bank")
         .select(
-            "id, exam_id, subject_id, topic_id, difficulty, question_type, "
-            "reviewer_status, is_current, is_current_based, valid_until, "
-            "pyq_question_id"
+            "id, exam_id, subject_id, topic_id, microtopic_id, difficulty, "
+            "question_type, reviewer_status, is_current, is_current_based, "
+            "valid_until, pyq_question_id"
         )
         .eq("exam_id", exam_id)
         .in_("reviewer_status", statuses)
@@ -593,6 +593,12 @@ def selectable_mcq_depth(
     base_groups: dict = defaultdict(int)
     current_groups: dict = defaultdict(int)
     other_groups: dict = defaultdict(int)
+    # MOCK-SIZE-1: base rows per topic NODE — a row counts once for its topic
+    # and once for its microtopic — the pool a one-topic test draws from.
+    node_groups: dict = defaultdict(lambda: [0, 0])
+    # MOCK-SIZE-1-FIX1 (X3): the same per node, split by difficulty band (a
+    # missing or unknown tag counts as medium, as the fixed-test draw does).
+    node_band_groups: dict = defaultdict(lambda: [0, 0])
     base_total = 0
     current_total = 0
     other_total = 0
@@ -604,6 +610,12 @@ def selectable_mcq_depth(
             continue
         gkey = (r.get("subject_id"), r.get("topic_id"), r.get("difficulty"))
         is_current = bool(r.get("is_current")) or bool(r.get("is_current_based"))
+        if not is_current:
+            tier = 1 if is_other_tier_row(r) else 0
+            row_band = r.get("difficulty") if r.get("difficulty") in _BANDS else "medium"
+            for node in {r.get("topic_id"), r.get("microtopic_id")} - {None}:
+                node_groups[(r.get("subject_id"), node)][tier] += 1
+                node_band_groups[(r.get("subject_id"), node, row_band)][tier] += 1
         if is_current:
             current_groups[gkey] += 1
             current_total += 1
@@ -631,6 +643,19 @@ def selectable_mcq_depth(
     base["current_depth"] = _emit(current_groups)
     base["base_total"] = base_total
     base["current_total"] = current_total
+    base["base_node_depth"] = [
+        {"subject_id": subject_id, "topic_id": node, "same_tier": same, "other_tier": other}
+        for (subject_id, node), (same, other) in sorted(
+            node_groups.items(), key=lambda kv: (str(kv[0]),)
+        )
+    ]
+    base["base_node_band_depth"] = [
+        {"subject_id": subject_id, "topic_id": node, "band": row_band,
+         "same_tier": same, "other_tier": other}
+        for (subject_id, node, row_band), (same, other) in sorted(
+            node_band_groups.items(), key=lambda kv: (str(kv[0]),)
+        )
+    ]
     if other_total:
         # TIER-1: other-tier authored rows (fallback only), kept OUT of
         # base_depth. Present only when the exam has such rows, so every other
@@ -846,7 +871,7 @@ def readiness_verdict(
     Thresholds are PARAMETERS — there is deliberately no default in the body.
     Emits one verdict per (exam, section):
       - blocked: no_sections | no_objective_sections | missing_structure |
-        no_locked_coverage | mixed_section_unsupported | marks_missing |
+        duration_missing | no_locked_coverage | mixed_section_unsupported | marks_missing |
         negative_marking_missing | marks_per_question_varies |
         negative_marking_invalid
         (MOCK-FIX-1: descriptive sections are EXCLUDED — they are never part of
@@ -888,6 +913,7 @@ def readiness_verdict(
     bucket is this phase's phase-level coverage.
     """
     # Local import (leaf module, stdlib-only), same pattern as the GA policy below.
+    from app.study_os.mock_modes import REASON_DURATION_MISSING
     from app.study_os.marking import (
         REASON_NO_OBJECTIVE_SECTIONS,
         MARKING_REASONS,
@@ -978,8 +1004,14 @@ def readiness_verdict(
         reasons = []
         # Section marks have a phase fallback (resolve_section_marking), so a
         # missing section ``marks`` is judged there (marks_missing), not here.
-        if [f for f in (s.get("missing") or []) if f != "marks"]:
+        # INV-MOCK-READY-01 D5: a section with no time on itself, its paper or
+        # its phase is ``duration_missing`` (the learner's timing message), not
+        # ``missing_structure`` too; the structure report still lists it.
+        missing = s.get("missing") or []
+        if [f for f in missing if f not in ("marks", "duration_mins")]:
             reasons.append("missing_structure")
+        if "duration_mins" in missing:
+            reasons.append(REASON_DURATION_MISSING)
         marking = resolve_section_marking(s)
         reasons.extend(marking["reasons"])
         if not is_bundle_ga:
@@ -988,7 +1020,7 @@ def readiness_verdict(
             if base_pool < min_per_section:
                 reasons.append("thin_mcq_pool")
 
-        blocking = {"missing_structure", "no_locked_coverage", *MARKING_REASONS}
+        blocking = {"missing_structure", REASON_DURATION_MISSING, "no_locked_coverage", *MARKING_REASONS}
         if blocking & set(reasons):
             verdict = "blocked"
         elif "thin_mcq_pool" in reasons:
@@ -1026,6 +1058,117 @@ def readiness_verdict(
         "sections": results,
         "summary": summary,
     }
+
+
+_BANDS = ("easy", "medium", "hard")
+
+
+def _band_of(value) -> str:
+    return value if value in _BANDS else "medium"
+
+
+def fixed_test_readiness(
+    structure: dict, mcq_depth: dict, *, section_subjects: dict | None = None
+) -> list[dict]:
+    """MOCK-SIZE-1 (M8): can each objective section serve the two fixed tests?
+
+    Pure, over the same depth the verdict reads. Per section:
+    ``subject_25`` — ``{needs, available, ready, reasons}`` over the section's
+    whole pool; ``topic_10`` — one such entry per topic node that has at least
+    one question (``topic_id`` is a topic or a microtopic id). ``available`` is
+    ``usable_pool`` (same tier, then the other tier up to the shortfall).
+    Below the size the reason is ``needs_25`` / ``needs_10``. Structure,
+    coverage and marking are judged by ``readiness_verdict``, not here.
+    """
+    from app.study_os.marking import is_descriptive
+    from app.study_os.mock_modes import (
+        TEST_NEEDS_REASON,
+        TEST_QUESTION_COUNT,
+        TEST_SUBJECT,
+        TEST_TOPIC,
+    )
+
+    same_by_subject: dict = defaultdict(int)
+    for grp in mcq_depth.get("base_depth") or []:
+        same_by_subject[grp.get("subject_id")] += grp.get("count", 0)
+    other_by_subject: dict = defaultdict(int)
+    for grp in mcq_depth.get("base_other_tier_depth") or []:
+        other_by_subject[grp.get("subject_id")] += grp.get("count", 0)
+    nodes_by_subject: dict = defaultdict(list)
+    for grp in mcq_depth.get("base_node_depth") or []:
+        nodes_by_subject[grp.get("subject_id")].append(grp)
+    # MOCK-SIZE-1-FIX1 (X3): band splits, per subject and per topic node.
+    subject_bands: dict = defaultdict(lambda: [0, 0])
+    for grp in mcq_depth.get("base_depth") or []:
+        subject_bands[(grp.get("subject_id"), _band_of(grp.get("difficulty")))][0] += grp.get("count", 0)
+    for grp in mcq_depth.get("base_other_tier_depth") or []:
+        subject_bands[(grp.get("subject_id"), _band_of(grp.get("difficulty")))][1] += grp.get("count", 0)
+    node_bands: dict = defaultdict(lambda: [0, 0])
+    for grp in mcq_depth.get("base_node_band_depth") or []:
+        key = (grp.get("subject_id"), grp.get("topic_id"), grp.get("band"))
+        node_bands[key][0] += grp.get("same_tier", 0)
+        node_bands[key][1] += grp.get("other_tier", 0)
+
+    def entry(kind: str, same: int, other: int, bands: dict | None = None) -> dict:
+        needs = TEST_QUESTION_COUNT[kind]
+        available = usable_pool(same, other, needs)
+        out = {
+            "needs": needs,
+            "available": available,
+            "ready": available >= needs,
+            "reasons": [] if available >= needs else [TEST_NEEDS_REASON[kind]],
+        }
+        if bands is not None:
+            # Rows per band the draw may choose from after TIER-1: the same
+            # tier only while it covers the size, else both tiers (the other
+            # tier then fills up to the size, picked by the mix). Before
+            # cooldown, which never removes a row from the pool.
+            use_other = same < needs
+            out["by_band"] = {
+                b: bands.get(b, [0, 0])[0] + (bands.get(b, [0, 0])[1] if use_other else 0)
+                for b in _BANDS
+            }
+        return out
+
+    out = []
+    for s in structure.get("sections") or []:
+        if is_descriptive(s.get("answer_mode")):
+            continue
+        section_id = s.get("section_id")
+        mapped = (section_subjects or {}).get(section_id) or [s.get("subject_id")]
+        nodes: dict = defaultdict(lambda: [0, 0])
+        for sid in mapped:
+            for grp in nodes_by_subject.get(sid, []):
+                nodes[grp.get("topic_id")][0] += grp.get("same_tier", 0)
+                nodes[grp.get("topic_id")][1] += grp.get("other_tier", 0)
+
+        def bands_for(node=None) -> dict:
+            out_b: dict = {}
+            for b in _BANDS:
+                pair = [0, 0]
+                for sid in mapped:
+                    src = subject_bands.get((sid, b)) if node is None else node_bands.get((sid, node, b))
+                    if src:
+                        pair[0] += src[0]
+                        pair[1] += src[1]
+                out_b[b] = pair
+            return out_b
+
+        out.append({
+            "section_id": section_id,
+            "section_label": s.get("section_label"),
+            TEST_SUBJECT: entry(
+                TEST_SUBJECT,
+                sum(same_by_subject.get(sid, 0) for sid in mapped),
+                sum(other_by_subject.get(sid, 0) for sid in mapped),
+                bands_for(),
+            ),
+            TEST_TOPIC: [
+                {"topic_id": node, **entry(TEST_TOPIC, same, other, bands_for(node))}
+                for node, (same, other) in sorted(nodes.items(), key=lambda kv: str(kv[0]))
+            ],
+        })
+    return out
 
 
 def assemble_mock_readiness_report(
@@ -1111,15 +1254,21 @@ def assemble_mock_readiness_report(
                 sb, exam_id, verified_status, exam_phase_id=pid
             )
         if can_verdict:
+            subjects_by_section = section_subject_ids(
+                sb, block["section_structure"].get("sections") or []
+            )
             block["readiness_verdict"] = readiness_verdict(
                 block["section_structure"],
                 mcq_depth,
                 block["locked_coverage"],
                 min_per_section=min_per_section,
                 min_locked_coverage=min_locked_coverage,
-                section_subjects=section_subject_ids(
-                    sb, block["section_structure"].get("sections") or []
-                ),
+                section_subjects=subjects_by_section,
+            )
+            # MOCK-SIZE-1: the fixed topic (10) / subject (25) tests.
+            block["fixed_tests"] = fixed_test_readiness(
+                block["section_structure"], mcq_depth,
+                section_subjects=subjects_by_section,
             )
         report["phases"].append(block)
 

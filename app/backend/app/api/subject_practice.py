@@ -23,6 +23,8 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 
+from app.analytics.events import record as record_event, slug as analytics_slug
+from app.core.rate_limit import limit_user
 from app.api.writing_practice import create_learning_session
 from app.core.auth import get_current_user
 from app.current_affairs.attempts import start_weekly_current_affairs_attempt
@@ -80,7 +82,7 @@ class StartSubjectPracticeRequest(BaseModel):
     presentation_mode: str | None = None
 
 
-@router.post("/{subject_id}/practice/start")
+@router.post("/{subject_id}/practice/start", dependencies=[Depends(limit_user("mock.start"))])
 def start_subject_practice(
     subject_id: UUID,
     body: StartSubjectPracticeRequest,
@@ -145,10 +147,13 @@ def start_subject_practice(
     extra = {"include_other_tier": body.include_other_tier} if handler in _TOPIC_HANDLERS else {}
     if handler is _handle_interactive_practice:
         extra["presentation_mode"] = body.presentation_mode or DEFAULT_PRESENTATION_MODE
-    return handler(
+    outcome = handler(
         supabase, user_id=user_id, subject_id=str(subject_id),
         topic_id=str(body.topic_id) if body.topic_id else None, exam_id=exam_id, **extra,
     )
+    if isinstance(outcome, dict) and outcome.get("route"):  # something actually started
+        record_event(supabase, user_id, "practice_started", {"kind": analytics_slug(body.mode)})
+    return outcome
 
 
 def _handle_english_writing(supabase, *, user_id, subject_id, topic_id, exam_id) -> dict:

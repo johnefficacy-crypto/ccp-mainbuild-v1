@@ -13,6 +13,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments.entitlement import get_entitlement
@@ -129,7 +130,7 @@ def get_note(note_id: str, user: dict = Depends(get_current_user)) -> dict:
     return _shape(row[0])
 
 
-@router.post("")
+@router.post("", dependencies=[Depends(limit_user("study.write"))])
 def create_note(body: NoteUpsert, user: dict = Depends(get_current_user)) -> dict:
     sb = get_supabase_admin()
     payload = body.model_dump()
@@ -144,7 +145,7 @@ def create_note(body: NoteUpsert, user: dict = Depends(get_current_user)) -> dic
     return _shape(inserted[0])
 
 
-@router.patch("/{note_id}")
+@router.patch("/{note_id}", dependencies=[Depends(limit_user("study.write"))])
 def update_note(note_id: str, body: NotePatch, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(note_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -165,7 +166,7 @@ def update_note(note_id: str, body: NotePatch, user: dict = Depends(get_current_
     return _shape(updated[0])
 
 
-@router.delete("/{note_id}")
+@router.delete("/{note_id}", dependencies=[Depends(limit_user("study.write"))])
 def delete_note(note_id: str, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(note_id):
         raise HTTPException(status_code=400, detail="Invalid id")

@@ -20,6 +20,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_ip, limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.privacy import deletion, export
@@ -85,7 +86,7 @@ def deletion_status(user: dict[str, Any] = Depends(get_current_user)) -> dict[st
     return deletion.status(get_supabase_admin(), user)
 
 
-@router.post("/me/delete")
+@router.post("/me/delete", dependencies=[Depends(limit_user("account.write"))])
 def request_deletion(
     body: DeleteRequest, request: Request, user: dict[str, Any] = Depends(get_current_user)
 ) -> dict[str, Any]:
@@ -95,7 +96,7 @@ def request_deletion(
         _raise(exc)
 
 
-@router.post("/me/delete/cancel")
+@router.post("/me/delete/cancel", dependencies=[Depends(limit_user("account.write"))])
 def cancel_deletion(request: Request, user: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
     try:
         return deletion.cancel_deletion(get_supabase_admin(), user, _token(request), _now())
@@ -103,7 +104,7 @@ def cancel_deletion(request: Request, user: dict[str, Any] = Depends(get_current
         _raise(exc)
 
 
-@router.post("/me/delete/relock")
+@router.post("/me/delete/relock", dependencies=[Depends(limit_user("account.write"))])
 def keep_deletion(request: Request, user: dict[str, Any] = Depends(get_current_user)) -> dict[str, Any]:
     try:
         deletion.relock(get_supabase_admin(), user, _token(request))
@@ -112,7 +113,7 @@ def keep_deletion(request: Request, user: dict[str, Any] = Depends(get_current_u
     return {"ok": True}
 
 
-@router.post("/account/deletion/reauth")
+@router.post("/account/deletion/reauth", dependencies=[Depends(limit_ip("public.write"))])
 def open_reauth_window(body: ReauthRequest) -> dict[str, Any]:
     """Public. Always answers the same, so it can't be used to learn whether a
     phone number or email has an account, or a pending deletion."""

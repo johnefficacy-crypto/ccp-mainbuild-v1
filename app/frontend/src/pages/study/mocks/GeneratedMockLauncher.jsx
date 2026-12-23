@@ -1,6 +1,6 @@
 import React, { useEffect, useMemo, useState } from "react";
 import PropTypes from "prop-types";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import { api } from "../../../lib/api";
 import { Pill, SectionHeader, StudyCard } from "../../../shared/ui/studyos";
 import useGeneratedMockStart from "./useGeneratedMockStart";
@@ -9,15 +9,18 @@ import UsageHint, { usageText } from "../../../shared/billing/UsageHint";
 
 // MOCK-FIX-2 — learner entry to the generated mocks of a tracked exam: full,
 // short, adaptive (ADAPT-1: the short shell with a per-aspirant topic mix) and
-// topic practice. Readiness, sizes and times come from
-// GET /api/study/mocks/generated/options; a start posts to
-// /api/study/mocks/generated/start and opens the attempt.
+// the two fixed tests (MOCK-SIZE-1): a subject test (one whole section, 25
+// questions) and a topic test (one topic, 10 questions). Readiness, sizes,
+// times and the last scores come from GET /api/study/mocks/generated/options;
+// a start posts to /api/study/mocks/generated/start and opens the attempt.
 
-const TOPIC_COUNTS = [10, 20, 30];
-const MAX_TOPICS = 10;
+const WHOLE_SUBJECT = "";
+const NEEDS_REASONS = ["needs_10", "needs_25"];
 
-// Reason codes → what the learner can understand. No internal state: no pool
-// counts, coverage or review status — only that the mock is not available yet.
+// Reason codes → what the learner can understand, for a start that the server
+// refuses. No internal state: no pool counts, coverage or review status.
+// MOCKS-UX-1 D1: an option that is not ready is not a card — it is not rendered
+// at all — so these words appear on the start-error path only.
 const REASON_WORDS = {
   pool_below_target: "Not enough practice questions for this mock yet.",
   thin_mcq_pool: "Not enough practice questions for this mock yet.",
@@ -28,8 +31,14 @@ const REASON_WORDS = {
   negative_marking_invalid: "The marking scheme for this paper isn't available yet.",
   marks_per_question_varies: "Marks vary by question in this paper, so it can't be mocked yet.",
   mixed_section_unsupported: "This paper mixes written and objective answers, so it can't be mocked here.",
+  needs_10: "Not enough questions on this topic for a topic test yet.",
+  needs_25: "Not enough questions in this subject for a subject test yet.",
   adaptive_cold_start: "Answer more questions on this exam first (a Short mock is a good start).",
   adaptive_no_eligible_section: "Not enough questions per topic for this exam yet.",
+  // INV-MOCK-READY-01 D1: a section with no locked coverage has nothing a mock
+  // can be built from yet; a phase of written papers only is never mocked here.
+  no_locked_coverage: "Not enough practice questions for this mock yet.",
+  no_objective_sections: "This paper has only written answers, so it can't be mocked here.",
 };
 const FALLBACK_WORDS = "This paper's pattern isn't ready for a mock yet.";
 
@@ -65,42 +74,32 @@ Reasons.propTypes = {
 };
 
 function ModeCard({ title, blurb, option, starting, onStart, testId, pro = false, quota = null }) {
-  const ready = Boolean(option?.ready);
+  if (!option?.ready) return null;
   return (
     <StudyCard data-testid={testId}>
       <div className="flex items-start justify-between gap-3">
         <h3 className="font-heading text-lg">{title}</h3>
         <div className="flex items-center gap-1.5">
           {pro ? <span data-testid={`${testId}-pro`}><Pill tone="ink">Pro</Pill></span> : null}
-          {ready ? <Pill tone="sage">Ready</Pill> : <Pill tone="outline">Not available</Pill>}
+          <Pill tone="sage">Ready</Pill>
         </div>
       </div>
       <p className="text-[13px] text-clay-700 mt-1">{blurb}</p>
       {quota ? (
         <p className="text-[13px] text-clay-700 mt-1" data-testid={`${testId}-quota`}>{quota}</p>
       ) : null}
-      {option ? (
-        <div className="mt-3 text-sm text-clay-900" data-testid={`${testId}-facts`}>
-          {option.question_count} questions · {fmtMins(option.time_limit_mins)}
-        </div>
-      ) : null}
-      {ready ? (
-        <button
-          type="button"
-          className="btn btn-primary mt-4"
-          onClick={onStart}
-          disabled={starting}
-          data-testid={`${testId}-start`}
-        >
-          {starting ? "Starting…" : `Start ${title.toLowerCase()}`}
-        </button>
-      ) : option?.message ? (
-        <p className="mt-3 text-[13px] text-clay-700" data-testid={`${testId}-reasons`}>
-          {option.message}
-        </p>
-      ) : (
-        <Reasons reasons={option?.reasons} testId={`${testId}-reasons`} />
-      )}
+      <div className="mt-3 text-sm text-clay-900" data-testid={`${testId}-facts`}>
+        {option.question_count} questions · {fmtMins(option.time_limit_mins)}
+      </div>
+      <button
+        type="button"
+        className="btn btn-primary mt-4"
+        onClick={onStart}
+        disabled={starting}
+        data-testid={`${testId}-start`}
+      >
+        {starting ? "Starting…" : `Start ${title.toLowerCase()}`}
+      </button>
     </StudyCard>
   );
 }
@@ -111,57 +110,110 @@ ModeCard.propTypes = {
     ready: PropTypes.bool,
     question_count: PropTypes.number,
     time_limit_mins: PropTypes.number,
-    reasons: PropTypes.arrayOf(PropTypes.string),
-    message: PropTypes.string,
   }),
   starting: PropTypes.bool,
   onStart: PropTypes.func.isRequired,
   testId: PropTypes.string.isRequired,
+  pro: PropTypes.bool,
+  quota: PropTypes.node,
 };
 
-function TopicCard({ sections, starting, onStart }) {
-  const [sectionId, setSectionId] = useState(sections[0]?.section_id || "");
-  const [topicIds, setTopicIds] = useState([]);
-  const [count, setCount] = useState(TOPIC_COUNTS[0]);
+function scoreDate(iso) {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime())
+    ? ""
+    : d.toLocaleDateString("en-IN", { day: "numeric", month: "short" });
+}
+
+// M7: the aspirant's last three results for the chosen subject or topic.
+function RecentScores({ scores }) {
+  if (!scores?.length) return null;
+  return (
+    <div className="mt-3" data-testid="fixed-test-scores">
+      <div className="text-[12px] text-clay-700">
+        {scores.length === 1 ? "Your last score" : `Your last ${scores.length} scores`}
+      </div>
+      <ul className="mt-1 flex flex-wrap gap-2 text-[13px] text-clay-900">
+        {scores.map((sc) => (
+          <li key={sc.attempt_id} className="rounded-lg bg-clay-50 px-2 py-1">
+            <span className="font-medium">
+              {sc.score_pct == null ? "—" : `${Math.round(sc.score_pct)}%`}
+            </span>
+            {scoreDate(sc.submitted_at) ? ` · ${scoreDate(sc.submitted_at)}` : ""}
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+const scoreShape = PropTypes.shape({
+  attempt_id: PropTypes.string,
+  score_pct: PropTypes.number,
+  submitted_at: PropTypes.string,
+});
+RecentScores.propTypes = { scores: PropTypes.arrayOf(scoreShape) };
+
+// A subject belongs in the fixed-test card when some test in it can start, or
+// when it is only short of questions: MOCK-SIZE-1 M5 says how many there are and
+// points to practice. A subject blocked for any other reason (marking, timing)
+// is not a choice (MOCKS-UX-1 D1).
+function isFixedTestChoice(section) {
+  if (section?.ready) return true;
+  const reasons = section?.subject_test?.reasons || [];
+  return (
+    !section?.reasons?.length &&
+    reasons.length > 0 &&
+    reasons.every((r) => NEEDS_REASONS.includes(r))
+  );
+}
+
+function firstReadyId(sections) {
+  return (sections.find((s) => s.ready) || sections[0])?.section_id || "";
+}
+
+// MOCK-SIZE-1: one subject, then "whole subject" (25 questions) or one topic
+// (10 questions). The length is fixed; a test that cannot reach it is not
+// offered and the card says how many questions there are. The card opens on a
+// subject that has a test to start.
+function FixedTestCard({ sections, starting, onStart }) {
+  const [sectionId, setSectionId] = useState(() => firstReadyId(sections));
+  const [topicId, setTopicId] = useState(WHOLE_SUBJECT);
   const section = sections.find((s) => s.section_id === sectionId) || sections[0];
 
   useEffect(() => {
-    setSectionId(sections[0]?.section_id || "");
+    setSectionId(firstReadyId(sections));
   }, [sections]);
   useEffect(() => {
-    setTopicIds([]);
-    const counts = section?.question_counts || [];
-    setCount(counts.length ? counts[0] : TOPIC_COUNTS[0]);
+    setTopicId(WHOLE_SUBJECT);
   }, [section]);
 
   if (!section) return null;
-  const counts = section.question_counts || [];
-  const ready = Boolean(section.ready);
-  const toggleTopic = (id) =>
-    setTopicIds((prev) =>
-      prev.includes(id) ? prev.filter((t) => t !== id) : prev.length < MAX_TOPICS ? [...prev, id] : prev,
-    );
-  // The server's exact limit for each size; never recomputed here.
-  const minsFor = (n) => section.time_limit_mins_by_count?.[String(n)] ?? null;
+  const topics = section.topics || [];
+  const topic = topics.find((t) => t.id === topicId) || null;
+  const test = topic || section.subject_test;
+  if (!test) return null;
+  const name = topic ? "Topic test" : "Subject test";
+  const ready = Boolean(test.ready);
 
   return (
     <StudyCard data-testid="mock-mode-topic">
       <div className="flex items-start justify-between gap-3">
-        <h3 className="font-heading text-lg">Topic practice mock</h3>
+        <h3 className="font-heading text-lg">Subject and topic tests</h3>
         {ready ? <Pill tone="sage">Ready</Pill> : <Pill tone="outline">Not available</Pill>}
       </div>
       <p className="text-[13px] text-clay-700 mt-1">
-        One section, timed at the exam's pace. Narrow it to a few topics if you like.
+        A fixed-length test at the exam&apos;s pace, with a set mix of easy, medium and hard
+        questions. New questions every time.
       </p>
-      <label className="block mt-3 text-[12px] text-clay-700" htmlFor="topic-mock-section">
-        Section
+      <label className="block mt-3 text-[12px] text-clay-700" htmlFor="fixed-test-section">
+        Subject
       </label>
       <select
-        id="topic-mock-section"
+        id="fixed-test-section"
         className="input mt-1 w-full"
         value={section.section_id}
         onChange={(e) => setSectionId(e.target.value)}
-        data-testid="topic-mock-section"
+        data-testid="fixed-test-section"
       >
         {sections.map((s) => (
           <option key={s.section_id} value={s.section_id}>
@@ -169,82 +221,82 @@ function TopicCard({ sections, starting, onStart }) {
           </option>
         ))}
       </select>
+      <label className="block mt-3 text-[12px] text-clay-700" htmlFor="fixed-test-pick">
+        Test
+      </label>
+      <select
+        id="fixed-test-pick"
+        className="input mt-1 w-full"
+        value={topic ? topic.id : WHOLE_SUBJECT}
+        onChange={(e) => setTopicId(e.target.value)}
+        data-testid="fixed-test-pick"
+      >
+        <option value={WHOLE_SUBJECT}>
+          Whole subject · {section.subject_test?.question_count ?? 25} questions
+        </option>
+        {topics.map((t) => (
+          <option key={t.id} value={t.id}>
+            {t.name} · {t.question_count} questions
+          </option>
+        ))}
+      </select>
+      <div className="mt-3 text-sm text-clay-900" data-testid="mock-mode-topic-facts">
+        {name} · {test.question_count} questions · {fmtMins(test.time_limit_mins)}
+      </div>
       {ready ? (
-        <>
-          {section.topics?.length ? (
-            <fieldset className="mt-3">
-              <legend className="text-[12px] text-clay-700">
-                Topics (optional, up to {MAX_TOPICS})
-              </legend>
-              <div className="mt-1 flex flex-wrap gap-2">
-                {section.topics.map((t) => (
-                  <label key={t.id} className="inline-flex items-center gap-1 text-[13px]">
-                    <input
-                      type="checkbox"
-                      checked={topicIds.includes(t.id)}
-                      onChange={() => toggleTopic(t.id)}
-                      disabled={!topicIds.includes(t.id) && topicIds.length >= MAX_TOPICS}
-                    />
-                    {t.name}
-                  </label>
-                ))}
-              </div>
-            </fieldset>
-          ) : null}
-          <fieldset className="mt-3">
-            <legend className="text-[12px] text-clay-700">Questions</legend>
-            <div className="mt-1 flex gap-3" role="radiogroup">
-              {TOPIC_COUNTS.map((n) => (
-                <label key={n} className="inline-flex items-center gap-1 text-[13px]">
-                  <input
-                    type="radio"
-                    name="topic-mock-count"
-                    value={n}
-                    checked={count === n}
-                    onChange={() => setCount(n)}
-                    disabled={!counts.includes(n)}
-                  />
-                  {n}
-                </label>
-              ))}
-            </div>
-          </fieldset>
-          <div className="mt-3 text-sm text-clay-900" data-testid="mock-mode-topic-facts">
-            {count} questions · {fmtMins(minsFor(count))}
-          </div>
-          <button
-            type="button"
-            className="btn btn-primary mt-4"
-            onClick={() => onStart({ section_id: section.section_id, topic_ids: topicIds, question_count: count })}
-            disabled={starting}
-            data-testid="mock-mode-topic-start"
-          >
-            {starting ? "Starting…" : "Start topic practice mock"}
-          </button>
-        </>
+        <button
+          type="button"
+          className="btn btn-primary mt-4"
+          onClick={() =>
+            onStart(
+              topic
+                ? { section_id: section.section_id, test_kind: "topic_10", topic_id: topic.id }
+                : { section_id: section.section_id, test_kind: "subject_25" },
+            )
+          }
+          disabled={starting}
+          data-testid="mock-mode-topic-start"
+        >
+          {starting ? "Starting…" : `Start ${name.toLowerCase()}`}
+        </button>
       ) : (
-        <Reasons reasons={section.reasons} testId="mock-mode-topic-reasons" />
+        <p className="mt-3 text-[13px] text-clay-700" data-testid="fixed-test-needs">
+          Needs {test.question_count} questions — {test.available ?? 0} available.{" "}
+          <Link
+            className="underline"
+            to={topic ? `/app/study/topics/${topic.id}` : "/app/study/subjects"}
+            data-testid="fixed-test-practice-link"
+          >
+            {topic ? "Practise this topic instead" : "Practise by topic instead"}
+          </Link>
+        </p>
       )}
+      <RecentScores scores={test.recent_scores} />
     </StudyCard>
   );
 }
-TopicCard.propTypes = {
+const fixedTestShape = {
+  kind: PropTypes.string,
+  question_count: PropTypes.number,
+  time_limit_mins: PropTypes.number,
+  available: PropTypes.number,
+  ready: PropTypes.bool,
+  reasons: PropTypes.arrayOf(PropTypes.string),
+  recent_scores: PropTypes.arrayOf(scoreShape),
+};
+FixedTestCard.propTypes = {
   sections: PropTypes.arrayOf(
     PropTypes.shape({
       section_id: PropTypes.string.isRequired,
       label: PropTypes.string,
-      ready: PropTypes.bool,
-      reasons: PropTypes.arrayOf(PropTypes.string),
-      question_counts: PropTypes.arrayOf(PropTypes.number),
-      time_per_question_secs: PropTypes.number,
-      time_limit_mins_by_count: PropTypes.objectOf(PropTypes.number),
-      topics: PropTypes.arrayOf(PropTypes.shape({ id: PropTypes.string, name: PropTypes.string })),
+      subject_test: PropTypes.shape(fixedTestShape),
+      topics: PropTypes.arrayOf(
+        PropTypes.shape({ id: PropTypes.string, name: PropTypes.string, ...fixedTestShape }),
+      ),
     }),
   ).isRequired,
   starting: PropTypes.bool,
   onStart: PropTypes.func.isRequired,
-  pro: PropTypes.bool,
-  quota: PropTypes.node,
 };
 
 export default function GeneratedMockLauncher() {
@@ -311,7 +363,24 @@ export default function GeneratedMockLauncher() {
     };
   }, [examId]);
 
-  const phases = useMemo(() => options?.phases || [], [options]);
+  // D1: only what can start is offered — a stage with nothing ready is not a
+  // choice, and the fixed-test card needs a subject with a test to start.
+  const phases = useMemo(
+    () =>
+      (options?.phases || [])
+        .map((p) => {
+          const sections = p.topic_sections || [];
+          return {
+            ...p,
+            topic_sections: sections.some((s) => s?.ready) ? sections.filter(isFixedTestChoice) : [],
+          };
+        })
+        .filter(
+          (p) =>
+            Object.values(p.modes || {}).some((m) => m?.ready) || p.topic_sections.length > 0,
+        ),
+    [options],
+  );
   const phase = useMemo(
     () => phases.find((p) => p.phase_id === phaseId) || phases[0] || null,
     [phases, phaseId],
@@ -332,14 +401,55 @@ export default function GeneratedMockLauncher() {
 
   if (exams === null) return null;
 
+  const examSelect = (
+    <>
+      <label className="sr-only" htmlFor="generated-mock-exam">
+        Exam
+      </label>
+      <select
+        id="generated-mock-exam"
+        className="input"
+        value={examId}
+        onChange={(e) => setExamId(e.target.value)}
+        data-testid="generated-mock-exam"
+      >
+        {exams.map((x) => (
+          <option key={x.id} value={x.id}>
+            {x.name}
+          </option>
+        ))}
+      </select>
+    </>
+  );
+
   if (!exams.length) {
     return (
       <StudyCard data-testid="generated-mock-launcher">
         <SectionHeader eyebrow="Mocks · start" title="Take a mock" />
         <p className="text-sm text-clay-700" data-testid="generated-mock-no-exam">
-          Track an exam in your study plan to take full, short and topic mocks for it.
+          Track an exam in your study plan to take full and short mocks and subject and topic tests for it.
         </p>
       </StudyCard>
+    );
+  }
+
+  // D1: nothing can start for this exam, so the launcher is one line. No
+  // reasons, no list of what is missing, no disabled cards. The exam picker
+  // stays when there is another exam to pick, since that one may have mocks.
+  if (options && !loadingOptions && !phase && !err) {
+    const examName = exams.find((x) => x.id === examId)?.name;
+    return (
+      <section
+        className="flex items-center justify-between gap-3 flex-wrap"
+        data-testid="generated-mock-launcher"
+      >
+        <p className="text-sm text-clay-700" data-testid="generated-mock-unavailable">
+          {examName
+            ? `Full mocks for ${examName} aren't available yet.`
+            : "Full mocks for this exam aren't available yet."}
+        </p>
+        {exams.length > 1 ? examSelect : null}
+      </section>
     );
   }
 
@@ -351,22 +461,7 @@ export default function GeneratedMockLauncher() {
         sub="Built from the exam's own pattern: same sections, marking and pace."
         right={
           <div className="flex items-center gap-2 flex-wrap">
-            <label className="sr-only" htmlFor="generated-mock-exam">
-              Exam
-            </label>
-            <select
-              id="generated-mock-exam"
-              className="input"
-              value={examId}
-              onChange={(e) => setExamId(e.target.value)}
-              data-testid="generated-mock-exam"
-            >
-              {exams.map((x) => (
-                <option key={x.id} value={x.id}>
-                  {x.name}
-                </option>
-              ))}
-            </select>
+            {examSelect}
             {phases.length > 1 ? (
               <>
                 <label className="sr-only" htmlFor="generated-mock-phase">
@@ -438,19 +533,13 @@ export default function GeneratedMockLauncher() {
             />
           ) : null}
           {phase.topic_sections?.length ? (
-            <TopicCard
+            <FixedTestCard
               sections={phase.topic_sections}
               starting={starting === "topic"}
               onStart={(extra) => start("topic", extra)}
             />
           ) : null}
         </div>
-      ) : options ? (
-        <StudyCard>
-          <p className="text-sm text-clay-700" data-testid="generated-mock-no-phase">
-            No mocks are available for this exam yet.
-          </p>
-        </StudyCard>
       ) : null}
     </section>
   );

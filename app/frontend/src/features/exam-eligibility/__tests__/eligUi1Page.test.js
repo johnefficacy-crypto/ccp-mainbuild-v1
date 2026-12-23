@@ -177,6 +177,36 @@ describe("smart marks check (L3)", () => {
   });
 });
 
+describe("posts table under a state category scheme (ELIG-FIX-5)", () => {
+  beforeEach(() => mockGet.mockReset());
+  const ROWS = [["general", "General", 87], ["sc", "SC", 15], ["st", "ST", 32], ["sebc", "SEBC", 57], ["ews", "EWS", 21]];
+  const statePosts = (mine, addField = null) => ({
+    reserved: { general: 87, sc: 15, st: 32, sebc: 57, ews: 21, pwbd: 8 }, total: 212, pwbd_count: null, source: SRC,
+    rows: ROWS.map(([key, label, count]) => ({ key, label, count, yours: key === mine })),
+    your_category: mine ? { category: mine, label: mine, count: 57 } : null, add_field: addField,
+  });
+
+  test("shows the published categories and marks the aspirant's own row", async () => {
+    mount(requirements({ posts: statePosts("sebc") }));
+    const posts = await screen.findByTestId("posts-table");
+    expect(within(posts).getByTestId("posts-general")).toHaveTextContent("87");
+    expect(within(posts).getByTestId("posts-row-sebc")).toHaveTextContent("SEBC · you57");
+    expect(within(posts).getByTestId("posts-row-total")).toHaveTextContent("212");
+    expect(within(posts).queryByTestId("posts-row-obc")).toBeNull();
+    expect(screen.queryByTestId("elig-add-category-posts")).toBeNull();
+  });
+
+  test.each([
+    ["domicile_state", "Add your state of domicile to see your row"],
+    ["state_category", "Add your state reservation category to see your row"],
+  ])("asks for %s when that is what is missing", async (field, text) => {
+    mount(requirements({ posts: statePosts(null, field) }));
+    const line = await screen.findByTestId("elig-add-category-posts");
+    expect(line).toHaveTextContent(text);
+    expect(within(line).getByRole("link")).toHaveAttribute("href", expect.stringContaining(`field=${field}`));
+  });
+});
+
 describe("verdict wording", () => {
   beforeEach(() => mockGet.mockReset());
 

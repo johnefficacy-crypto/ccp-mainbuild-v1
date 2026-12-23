@@ -1,0 +1,3 @@
+order,exam_slug,year,cycle_name,official_url,pdf_filename
+1,maharashtra-mpsc-rajyaseva-maharashtra-civil-services,2026,MPSC Rajyaseva 2026,https://mpsc.gov.in/web/api/v1/downloadFile/english/12414,mpsc-rajyaseva-2025-ocr.pdf
+2,maharashtra-maharashtra-non-gazetted-group-b-services,2026,MPSC Group B 2026,https://mpsc.gov.in/web/api/v1/downloadFile/english/13068,mpsc-group-b-2026-ocr.pdf

@@ -75,7 +75,7 @@ export default function MockAttemptShell() {
 
   // ── answer sync (data-loss prevention) ─────────────────────────────────────
   const postAnswer = useCallback(
-    (payload) => api.post(`/api/study/mocks/attempts/${attemptId}/answer`, payload),
+    (payload) => api.post(`/api/study/mocks/attempts/${attemptId}/answer`, payload, { autosave: true }),
     [attemptId],
   );
   const emitSyncEvent = useCallback((type, payload) => {

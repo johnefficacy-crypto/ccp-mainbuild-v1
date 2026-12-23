@@ -14,6 +14,7 @@ const SHALLOW = new Set([
   "/app/study/plan",
   "/app/study/learning",
   "/app/study/progress",
+  "/app/study/journey",
 ]);
 
 // Each entry: { pattern (RegExp), ancestors, fallbackLabel }

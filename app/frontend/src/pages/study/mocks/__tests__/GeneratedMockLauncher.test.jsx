@@ -39,16 +39,42 @@ const SSC_OPTIONS = {
           section_id: "s-quant",
           label: "Quantitative Aptitude",
           subject_ids: ["subj-quant"],
-          usable: 120,
           time_per_question_secs: 36,
-          time_limit_mins_by_count: { 10: 6, 20: 12, 30: 18 },
-          question_counts: [10, 20, 30],
           ready: true,
           reasons: [],
+          subject_test: {
+            kind: "subject_25", question_count: 25, time_limit_mins: 15,
+            available: 120, ready: true, reasons: [], recent_scores: [],
+          },
           topics: [
-            { id: "t-pct", name: "Percentages" },
-            { id: "t-ratio", name: "Ratio" },
+            {
+              id: "t-pct", name: "Percentages", kind: "topic_10", question_count: 10,
+              time_limit_mins: 6, available: 40, ready: true, reasons: [],
+              recent_scores: [
+                { attempt_id: "a3", score_pct: 72, submitted_at: "2026-12-20T10:00:00+00:00" },
+                { attempt_id: "a2", score_pct: 61.4, submitted_at: "2026-12-14T10:00:00+00:00" },
+                { attempt_id: "a1", score_pct: 55, submitted_at: "2026-12-02T10:00:00+00:00" },
+              ],
+            },
+            {
+              id: "t-ratio", name: "Ratio", kind: "topic_10", question_count: 10,
+              time_limit_mins: 6, available: 7, ready: false, reasons: ["needs_10"],
+              recent_scores: [],
+            },
           ],
+        },
+        {
+          section_id: "s-eng",
+          label: "English Comprehension",
+          subject_ids: ["subj-eng"],
+          time_per_question_secs: 36,
+          ready: false,
+          reasons: [],
+          subject_test: {
+            kind: "subject_25", question_count: 25, time_limit_mins: 15,
+            available: 18, ready: false, reasons: ["needs_25"], recent_scores: [],
+          },
+          topics: [],
         },
       ],
     },
@@ -120,25 +146,84 @@ test("the first tracked exam's mock options render", async () => {
   expect(api.get).toHaveBeenCalledWith("/api/study/mocks/generated/options?exam_id=exam-ssc");
   expect(within(full).getByTestId("mock-mode-full-facts")).toHaveTextContent("100 questions · 1 h");
   expect(screen.getByTestId("mock-mode-short-facts")).toHaveTextContent("25 questions · 17 min");
-  expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("10 questions · 6 min");
+  expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("Subject test · 25 questions · 15 min");
   expect(screen.getByTestId("generated-mock-exam")).toHaveValue("exam-ssc");
 });
 
-test("a non-ready card shows its reasons in plain words and no start button", async () => {
+// MOCKS-UX-1 D1 (GAP-06): an option that cannot start is not a card.
+test("gap06_an exam with nothing ready collapses to one line, with no cards or reasons", async () => {
   wire();
   renderLauncher();
   await screen.findByTestId("mock-mode-full");
   fireEvent.change(screen.getByTestId("generated-mock-exam"), { target: { value: "exam-nabard" } });
 
-  const reasons = await screen.findByTestId("mock-mode-full-reasons");
-  expect(reasons).toHaveTextContent("The exam's timing for this paper isn't available yet.");
-  expect(screen.queryByTestId("mock-mode-full-start")).toBeNull();
-  // Two pool codes collapse into one sentence; no counts leak to the learner.
-  const short = screen.getByTestId("mock-mode-short-reasons");
-  expect(within(short).getAllByRole("listitem")).toHaveLength(1);
-  expect(short).toHaveTextContent("Not enough practice questions for this mock yet.");
-  expect(short.textContent).not.toMatch(/\d/);
-  expect(screen.queryByTestId("mock-mode-short-start")).toBeNull();
+  const line = await screen.findByTestId("generated-mock-unavailable");
+  expect(line).toHaveTextContent("Full mocks for NABARD Grade A aren't available yet.");
+  const launcher = screen.getByTestId("generated-mock-launcher");
+  expect(launcher.textContent).not.toMatch(/Not available|timing|marking|Not enough|\d/);
+  expect(screen.queryByTestId("generated-mock-modes")).toBeNull();
+  expect(screen.queryByTestId("mock-mode-full")).toBeNull();
+  expect(screen.queryByTestId("mock-mode-short")).toBeNull();
+  expect(screen.queryByTestId("mock-mode-full-reasons")).toBeNull();
+  expect(within(launcher).queryAllByRole("button")).toHaveLength(0);
+  // The other tracked exam does have mocks, so the way back to it stays.
+  fireEvent.change(screen.getByTestId("generated-mock-exam"), { target: { value: "exam-ssc" } });
+  expect(await screen.findByTestId("mock-mode-full-start")).toBeInTheDocument();
+});
+
+test("gap06_with one tracked exam and nothing ready the launcher is the line alone", async () => {
+  wire({
+    tracked: { items: [{ id: "exam-nabard", slug: "nabard-grade-a", name: "NABARD Grade A" }] },
+  });
+  renderLauncher();
+  const line = await screen.findByTestId("generated-mock-unavailable");
+  expect(screen.getByTestId("generated-mock-launcher").textContent).toBe(line.textContent);
+  expect(screen.queryByTestId("generated-mock-exam")).toBeNull();
+});
+
+test("gap06_only the ready options of a stage render", async () => {
+  const phase = SSC_OPTIONS.phases[0];
+  wire({
+    options: {
+      "exam-ssc": {
+        ...SSC_OPTIONS,
+        phases: [
+          {
+            ...phase,
+            modes: {
+              full: { ready: false, question_count: 100, time_limit_mins: null, reasons: ["duration_missing"] },
+              short: phase.modes.short,
+              adaptive: {
+                ready: false,
+                question_count: 25,
+                time_limit_mins: 17,
+                reasons: ["adaptive_cold_start"],
+                message: "Answer 12 more questions on this exam (a Short mock is a good start)",
+              },
+            },
+            topic_sections: [
+              { ...phase.topic_sections[0], section_id: "s-thin", label: "Reasoning", ready: false, reasons: ["pool_below_target"] },
+              phase.topic_sections[0],
+            ],
+          },
+          { phase_id: "ph-dead", phase_name: "Tier II", modes: { full: { ready: false, reasons: ["marks_missing"] } }, topic_sections: [] },
+        ],
+      },
+    },
+  });
+  renderLauncher();
+
+  const modes = await screen.findByTestId("generated-mock-modes");
+  expect(screen.getByTestId("mock-mode-short-start")).toBeInTheDocument();
+  expect(screen.queryByTestId("mock-mode-full")).toBeNull();
+  expect(screen.queryByTestId("mock-mode-adaptive")).toBeNull();
+  expect(modes.textContent).not.toMatch(/Not available|Answer 12 more|isn't available/);
+  // The topic card offers the ready section only, and it can start.
+  const sections = within(screen.getByTestId("fixed-test-section")).getAllByRole("option");
+  expect(sections.map((o) => o.textContent)).toEqual(["Quantitative Aptitude"]);
+  expect(screen.getByTestId("mock-mode-topic-start")).toBeInTheDocument();
+  // A stage with nothing ready is not offered as a choice.
+  expect(screen.queryByTestId("generated-mock-phase")).toBeNull();
 });
 
 test("starting a mock posts the mode and opens the attempt", async () => {
@@ -155,15 +240,34 @@ test("starting a mock posts the mode and opens the attempt", async () => {
   });
 });
 
-test("a topic mock sends the section, topics and question count", async () => {
+// ── MOCK-SIZE-1: the subject (25) and topic (10) tests ───────────────────────
+
+function pickTest(value) {
+  fireEvent.change(screen.getByTestId("fixed-test-pick"), { target: { value } });
+}
+
+test("the picker offers the whole subject or one topic, and nothing else", async () => {
+  wire();
+  renderLauncher();
+  const card = await screen.findByTestId("mock-mode-topic");
+  const options = within(screen.getByTestId("fixed-test-pick")).getAllByRole("option");
+  expect(options.map((o) => o.textContent)).toEqual([
+    "Whole subject · 25 questions",
+    "Percentages · 10 questions",
+    "Ratio · 10 questions",
+  ]);
+  // The free-form length and the multi-topic picker are gone.
+  expect(within(card).queryAllByRole("checkbox")).toHaveLength(0);
+  expect(within(card).queryAllByRole("radio")).toHaveLength(0);
+});
+
+test("a subject test sends the section and its kind", async () => {
   wire();
   api.post.mockResolvedValue({ attempt_id: "att-2", outcome: "ready" });
   renderLauncher();
 
   await screen.findByTestId("mock-mode-topic");
-  fireEvent.click(screen.getByLabelText("Percentages"));
-  fireEvent.click(screen.getByLabelText("20"));
-  expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("20 questions · 12 min");
+  expect(screen.getByTestId("mock-mode-topic-start")).toHaveTextContent("Start subject test");
   fireEvent.click(screen.getByTestId("mock-mode-topic-start"));
 
   await screen.findByTestId("attempt-route");
@@ -172,9 +276,123 @@ test("a topic mock sends the section, topics and question count", async () => {
     exam_phase_id: "ph-1",
     mode: "topic",
     section_id: "s-quant",
-    topic_ids: ["t-pct"],
-    question_count: 20,
+    test_kind: "subject_25",
   });
+});
+
+test("a topic test sends the section, its kind and the one topic", async () => {
+  wire();
+  api.post.mockResolvedValue({ attempt_id: "att-2", outcome: "ready" });
+  renderLauncher();
+
+  await screen.findByTestId("mock-mode-topic");
+  pickTest("t-pct");
+  expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("Topic test · 10 questions · 6 min");
+  fireEvent.click(screen.getByTestId("mock-mode-topic-start"));
+
+  await screen.findByTestId("attempt-route");
+  expect(api.post).toHaveBeenCalledWith("/api/study/mocks/generated/start", {
+    exam_id: "exam-ssc",
+    exam_phase_id: "ph-1",
+    mode: "topic",
+    section_id: "s-quant",
+    test_kind: "topic_10",
+    topic_id: "t-pct",
+  });
+});
+
+test("a topic below 10 questions is not offered and says how many there are", async () => {
+  wire();
+  renderLauncher();
+  await screen.findByTestId("mock-mode-topic");
+  pickTest("t-ratio");
+
+  expect(screen.getByTestId("fixed-test-needs")).toHaveTextContent("Needs 10 questions — 7 available.");
+  expect(screen.getByTestId("fixed-test-practice-link")).toHaveAttribute("href", "/app/study/topics/t-ratio");
+  expect(screen.queryByTestId("mock-mode-topic-start")).toBeNull();
+  expect(within(screen.getByTestId("mock-mode-topic")).getByText("Not available")).toBeInTheDocument();
+});
+
+test("a subject below 25 questions is not offered and points to topic practice", async () => {
+  wire();
+  renderLauncher();
+  await screen.findByTestId("mock-mode-topic");
+  fireEvent.change(screen.getByTestId("fixed-test-section"), { target: { value: "s-eng" } });
+
+  expect(screen.getByTestId("fixed-test-needs")).toHaveTextContent("Needs 25 questions — 18 available.");
+  expect(screen.getByTestId("fixed-test-practice-link")).toHaveAttribute("href", "/app/study/subjects");
+  expect(screen.queryByTestId("mock-mode-topic-start")).toBeNull();
+});
+
+test("the card shows the last three scores for the chosen subject or topic", async () => {
+  wire();
+  renderLauncher();
+  await screen.findByTestId("mock-mode-topic");
+  // No subject-test history yet.
+  expect(screen.queryByTestId("fixed-test-scores")).toBeNull();
+
+  pickTest("t-pct");
+  const scores = screen.getByTestId("fixed-test-scores");
+  expect(scores).toHaveTextContent("Your last 3 scores");
+  const items = within(scores).getAllByRole("listitem");
+  expect(items.map((li) => li.textContent)).toEqual(["72% · 20 Dec", "61% · 14 Dec", "55% · 2 Dec"]);
+});
+
+test("changing the subject resets the picker to the whole subject", async () => {
+  wire();
+  renderLauncher();
+  await screen.findByTestId("mock-mode-topic");
+  pickTest("t-pct");
+  fireEvent.change(screen.getByTestId("fixed-test-section"), { target: { value: "s-eng" } });
+  expect(screen.getByTestId("fixed-test-pick")).toHaveValue("");
+  expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("Subject test · 25 questions");
+});
+
+// MOCKS-UX-1 D1: blocked for a reason other than the question count.
+test("a subject whose marking is missing is not in the card, and alone it leaves no card", async () => {
+  const section = {
+    ...SSC_OPTIONS.phases[0].topic_sections[0],
+    ready: false,
+    reasons: ["negative_marking_missing"],
+    subject_test: {
+      ...SSC_OPTIONS.phases[0].topic_sections[0].subject_test,
+      ready: false,
+      reasons: ["negative_marking_missing"],
+    },
+  };
+  wire({
+    options: {
+      "exam-ssc": { ...SSC_OPTIONS, phases: [{ ...SSC_OPTIONS.phases[0], topic_sections: [section] }] },
+    },
+  });
+  renderLauncher();
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.queryByTestId("mock-mode-topic")).toBeNull();
+  expect(screen.queryByText(/marking scheme/)).toBeNull();
+});
+
+test("subjects that are all short of questions leave no card (D1)", async () => {
+  const phase = SSC_OPTIONS.phases[0];
+  wire({
+    options: { "exam-ssc": { ...SSC_OPTIONS, phases: [{ ...phase, topic_sections: [phase.topic_sections[1]] }] } },
+  });
+  renderLauncher();
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.queryByTestId("mock-mode-topic")).toBeNull();
+  expect(screen.queryByText(/Needs 25/)).toBeNull();
+});
+
+test("the card opens on a subject with a test to start, not on a short one", async () => {
+  const phase = SSC_OPTIONS.phases[0];
+  wire({
+    options: {
+      "exam-ssc": { ...SSC_OPTIONS, phases: [{ ...phase, topic_sections: [...phase.topic_sections].reverse() }] },
+    },
+  });
+  renderLauncher();
+  await screen.findByTestId("mock-mode-topic");
+  expect(screen.getByTestId("fixed-test-section")).toHaveValue("s-quant");
+  expect(screen.getByTestId("mock-mode-topic-start")).toBeInTheDocument();
 });
 
 test("an active-attempt conflict shows the existing message", async () => {
@@ -196,7 +414,8 @@ test("a not-ready 409 at start explains why in plain words", async () => {
     data: {
       detail: {
         outcome: "thin_bank",
-        sections: [{ section_id: "s-quant", target: 20, usable: 12, reasons: ["pool_below_target"] }],
+        test: { kind: "subject_25", needs: 25, available: 12 },
+        sections: [{ section_id: "s-quant", target: 25, usable: 12, reasons: ["needs_25"] }],
         time_reasons: [],
       },
     },
@@ -205,8 +424,7 @@ test("a not-ready 409 at start explains why in plain words", async () => {
 
   fireEvent.click(await screen.findByTestId("mock-mode-topic-start"));
   const reasons = await screen.findByTestId("generated-mock-start-reasons");
-  expect(reasons).toHaveTextContent("Not enough practice questions for this mock yet.");
-  expect(reasons.textContent).not.toMatch(/12|20/);
+  expect(reasons).toHaveTextContent("Not enough questions in this subject for a subject test yet.");
 });
 
 test("without a tracked exam it points to the study plan", async () => {
@@ -221,8 +439,17 @@ test("without a tracked exam it points to the study plan", async () => {
 });
 
 test("reasonWords maps unknown codes to one plain fallback", () => {
-  expect(reasonWords(["no_locked_coverage", "missing_structure"])).toEqual([
+  expect(reasonWords(["missing_structure", "no_sections"])).toEqual([
     "This paper's pattern isn't ready for a mock yet.",
+  ]);
+});
+
+test("reasonWords words missing coverage and written-only phases (INV-MOCK-READY-01 D1)", () => {
+  expect(reasonWords(["no_locked_coverage", "pool_below_target"])).toEqual([
+    "Not enough practice questions for this mock yet.",
+  ]);
+  expect(reasonWords(["no_objective_sections"])).toEqual([
+    "This paper has only written answers, so it can't be mocked here.",
   ]);
 });
 
@@ -244,7 +471,8 @@ test("a retired tracked exam is not offered", async () => {
   expect(api.get).not.toHaveBeenCalledWith("/api/study/mocks/generated/options?exam_id=exam-old");
 });
 
-test("the topic card shows the server's limit for each size, not a client estimate", async () => {
+test("the test's time is the server's limit, not a client estimate", async () => {
+  const section = SSC_OPTIONS.phases[0].topic_sections[0];
   wire({
     options: {
       "exam-ssc": {
@@ -253,9 +481,9 @@ test("the topic card shows the server's limit for each size, not a client estima
           {
             ...SSC_OPTIONS.phases[0],
             topic_sections: [
-              // 0.1 s rounding would put 30 × 42.9 s at 22 min; the server says 21.
-              { ...SSC_OPTIONS.phases[0].topic_sections[0], time_per_question_secs: 42.9,
-                time_limit_mins_by_count: { 10: 8, 20: 15, 30: 21 } },
+              // 0.1 s rounding would put 25 × 42.9 s at 18 min; the server says 17.
+              { ...section, time_per_question_secs: 42.9,
+                subject_test: { ...section.subject_test, time_limit_mins: 17 } },
             ],
           },
         ],
@@ -264,8 +492,7 @@ test("the topic card shows the server's limit for each size, not a client estima
   });
   renderLauncher();
   await screen.findByTestId("mock-mode-topic");
-  fireEvent.click(screen.getByLabelText("30"));
-  expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("30 questions · 21 min");
+  expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("25 questions · 17 min");
 });
 
 // ── ADAPT-1: the adaptive card ───────────────────────────────────────────────
@@ -297,7 +524,7 @@ test("a ready adaptive card starts an adaptive mock", async () => {
   });
 });
 
-test("a not-ready adaptive card shows the server's plain reason and no start", async () => {
+test("gap06_a not-ready adaptive option is not rendered", async () => {
   wire({
     options: {
       "exam-ssc": withAdaptive({
@@ -312,12 +539,10 @@ test("a not-ready adaptive card shows the server's plain reason and no start", a
   });
   renderLauncher();
 
-  const card = await screen.findByTestId("mock-mode-adaptive");
-  expect(within(card).getByText("Not available")).toBeInTheDocument();
-  expect(within(card).getByTestId("mock-mode-adaptive-reasons")).toHaveTextContent(
-    "Answer 12 more questions on this exam (a Short mock is a good start)",
-  );
-  expect(within(card).queryByTestId("mock-mode-adaptive-start")).toBeNull();
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.queryByTestId("mock-mode-adaptive")).toBeNull();
+  expect(screen.queryByText("Not available")).toBeNull();
+  expect(screen.queryByText(/Answer 12 more/)).toBeNull();
 });
 
 test("no adaptive card when the options carry no adaptive mode", async () => {

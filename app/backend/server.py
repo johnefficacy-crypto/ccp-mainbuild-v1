@@ -23,13 +23,14 @@ from dotenv import load_dotenv
 # Load .env before importing anything that reads settings.
 load_dotenv(Path(__file__).resolve().parent / ".env")
 
+from app.core.rate_limit import limit_ip
 from app.core.observability import init_sentry
 
 # OBS-1: Sentry error monitoring. A no-op unless SENTRY_DSN is set; must run
 # before the app is built so its FastAPI/Starlette integrations attach.
 init_sentry()
 
-from fastapi import APIRouter, FastAPI, HTTPException, Request
+from fastapi import APIRouter, Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from httpx import ConnectError, RemoteProtocolError
@@ -59,6 +60,8 @@ from app.api.admin_copyright import (
     admin_router as admin_copyright_router,
 )
 from app.api.admin_kpis import router as admin_kpis_router
+from app.api.admin_metrics import router as admin_metrics_router
+from app.api.events import router as events_router
 from app.api.admin_ops import router as admin_ops_router
 
 from app.api.blogs import router as blogs_router, admin_router as admin_blogs_router
@@ -332,7 +335,7 @@ async def health() -> Health:
     )
 
 
-@api.get("/db-health", response_model=DbHealth)
+@api.get("/db-health", response_model=DbHealth, dependencies=[Depends(limit_ip("public.read.health"))])
 async def db_health() -> DbHealth:
     settings = get_settings()
     supabase_status = "unreachable"
@@ -448,6 +451,8 @@ api.include_router(reports_router)
 api.include_router(moderation_router)  # /moderation/report, /moderation/my-reports
 api.include_router(admin_moderation_router)  # /admin/moderation/...
 api.include_router(admin_kpis_router)  # /admin/kpis/...
+api.include_router(admin_metrics_router)  # ANALYTICS-1 /admin/metrics/...
+api.include_router(events_router)  # ANALYTICS-1 POST /events
 api.include_router(blogs_router)  # /blogs public list/detail
 api.include_router(admin_blogs_router)  # /admin/blogs CRUD
 api.include_router(copyright_public_router)  # /copyright/submit (public DMCA intake)

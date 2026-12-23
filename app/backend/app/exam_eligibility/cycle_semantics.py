@@ -933,8 +933,7 @@ def evaluate_cycle_stream(
     semantic, legacy = split_rules(cycle_rules, baseline_rules)
     # ELIG-SCHEMA-2 D20: the category scheme, resolved once for this cycle,
     # before age relaxation and reserved posts.
-    scheme = schema2.resolve_scheme(semantic, profile)
-    scheme_profile = schema2.with_scheme(profile, scheme)
+    scheme, scheme_profile = schema2.scheme_view(semantic, profile)
 
     marks_policy = _value(_one(semantic, "marks_policy")) or None
     as_on = _as_date(_value(_one(semantic, "qualification_as_on")).get("date"))

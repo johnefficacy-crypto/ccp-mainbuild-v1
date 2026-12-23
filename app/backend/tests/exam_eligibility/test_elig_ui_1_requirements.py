@@ -149,6 +149,12 @@ def _stream_rules(pack, key):
     return merge_cycle_rules(wide, own)
 
 
+def _state_scheme(pack):
+    """The home state of a pack with a state category scheme (D20), else None."""
+    v = next((r["value_json"] for r in pack["rules"] if r["rule_type"] == "category_scheme"), {})
+    return v.get("state_code") if v.get("scheme") == "state" else None
+
+
 @pytest.mark.parametrize("pack_id", pack_ids())
 def test_reserved_posts_only_relaxation_never_applies_with_zero_posts(pack_id):
     pack = load_pack(pack_id)
@@ -156,16 +162,18 @@ def test_reserved_posts_only_relaxation_never_applies_with_zero_posts(pack_id):
     for key in _streams(pack):
         rules = _stream_rules(pack, key)
         reserved = next((r["value_json"] for r in rules if r["rule_type"] == "reserved_posts"), None)
-        for cat in ("ews", "obc", "sc", "st"):
+        state = _state_scheme(pack)
+        for cat in ("ews", "obc", "sebc", "sc", "st"):
             row = next((r["value_json"] for r in rules if r["rule_type"] == "age_relaxation"
                         and r["value_json"].get("kind") == "category"
                         and r["value_json"].get("category") == cat), None)
             if not row or not row.get("requires_reserved_posts") or reserved is None:
                 continue
-            if int(reserved.get(_RESERVED_KEY[cat]) or 0) != 0:
+            if int(reserved.get(_RESERVED_KEY.get(cat, cat)) or 0) != 0:
                 continue
             checked += 1
-            out = requirements_for(pack, person(cat, "1990-01-01"), key)
+            home = {"profile": {"domicile_state": state}, "reservations": {"state_category": cat}} if state else {}
+            out = requirements_for(pack, person("obc" if cat == "sebc" else cat, "1990-01-01", **home), key)
             age = out["age"]
             assert age["relaxation_years"] == 0, (pack_id, key, cat)
             assert age["born_on_or_after"] == age["window"]["born_on_or_after"]
@@ -173,8 +181,9 @@ def test_reserved_posts_only_relaxation_never_applies_with_zero_posts(pack_id):
             refused = [a for a in age["not_applied"] if a["kind"] == "category"]
             assert refused and "so the General limit applies" in refused[0]["reason"]
             assert refused[0]["source"]["clause_ref"] and refused[0]["source"]["page_start"]
-            case = next(c for c in out["cases"] if c["category"] == cat and not c["pwbd"])
-            assert case["age"]["relaxation_years"] == 0
+            case = next((c for c in out["cases"] if c["category"] == cat and not c["pwbd"]), None)
+            assert (case is None) == (cat == "sebc")  # the cases table lists the central categories
+            assert case is None or case["age"]["relaxation_years"] == 0
     if pack_id in (RBI, "pfrda-grade-a/2026", "sebi-grade-a/2025", "ifsca-grade-a/2025"):
         assert checked > 0
 
@@ -203,21 +212,27 @@ def test_missing_category_never_adds_eligible(pack_id):
     pack = load_pack(pack_id)
     ctx = requirements._Ctx(public_rules.load_verified(SBStub(pack_db(pack)), pack["exam_slug"]))  # noqa: SLF001
     seen = 0
+    # Under a state category scheme (D20) the state category is the one read.
+    asked = "state_category" if _state_scheme(pack) else "category"
     for entry in GOLDEN[pack_id].values():
         rows = dict(entry["who"])
         rows["profiles"] = [{**rows["profiles"][0], "category": None}]
+        if asked == "state_category":
+            rows["profiles"][0]["domicile_state"] = _state_scheme(pack)
+            rows["aspirant_reservations"] = [{**r, "category": None, "state_category": None}
+                                             for r in rows["aspirant_reservations"]]
         out = requirements_for(pack, rows, entry["stream"])
         fields = [m["field"] for m in out["missing_inputs"]]
         # Eligible only where the evaluator itself says so: a missing category
         # is asked for but never turns another verdict into "eligible".
         if out["verdict"]["status"] == "eligible":
             assert out["verdict"]["evaluator_status"] == "eligible", (pack_id, entry["stream"])
-            assert [f for f in fields if f != "category"] == [], (pack_id, entry["stream"])
+            assert [f for f in fields if f != asked] == [], (pack_id, entry["stream"])
         assert len(out["cases"]) == 10
         # Asked for wherever a rule of the stream turns on category.
         stream = next((s for s in ctx.streams if s["stream_key"] == entry["stream"]), None)
-        assert ("category" in fields) == requirements._category_matters(ctx, stream)[0]  # noqa: SLF001
-        seen += "category" in fields
+        assert (asked in fields) == requirements._category_matters(ctx, stream)[0]  # noqa: SLF001
+        seen += asked in fields
     # A pack with no category-dependent rule (UPSC NDA & NA, CDS) never asks for it.
     assert seen or not any(requirements._category_matters(ctx, s)[0]  # noqa: SLF001
                            for s in (ctx.streams or [None]))

@@ -4,13 +4,13 @@ _Date: 2026-12-23. Closes the registry question COV-WAVES-1 parked as INV-REG-DU
 
 Written from the repo only. **No production access:** every statement about production rows
 below is either from a repo file (named) or marked "census". The operator runs
-`workbench/sql/REG-DEDUP-1_census.sql` before applying migration 359.
+`workbench/sql/REG-DEDUP-1_census.sql` before applying migration 364.
 
 ## What this does
 
 - Lists every pair of exam rows in the registry that are the same exam under two slugs.
 - Recommends which slug to keep.
-- Migration `359_reg_dedup_1_retire_duplicate_exam_identities.sql` sets `is_active = false`
+- Migration `364_reg_dedup_1_retire_duplicate_exam_identities.sql` sets `is_active = false`
   on the other row. Nothing else: no row removed, no data moved, no slug or name edited,
   `management_mode` untouched (retire ≠ archive).
 
@@ -26,7 +26,7 @@ held, competition packs / sources, phases, sql), `docs/`, `app/backend/app`,
 Three of the six slugs in the ticket's known pairs are not in the repo at all. So the list
 below is every pair the repo can show; **census Query 1 finds the rest on production** (two
 active exams with the same conducting body or state, names sharing most of their words).
-Expected 0 rows; any row is a new candidate for a follow-up, not covered by 359.
+Expected 0 rows; any row is a new candidate for a follow-up, not covered by 364.
 
 ## Pairs
 
@@ -52,7 +52,7 @@ its two stages. Stages are phases of one exam, not exams.
 
 One row split three ways. The split rows are canonical: JE, ALP and Technician are separate
 CENs with different stages and different eligibility, and each already has its own pack.
-**The combined row is not retired by 359.** It holds every JE / ALP / Technician cycle from
+**The combined row is not retired by 364.** It holds every JE / ALP / Technician cycle from
 2024 to 2026 (below); the split rows hold only their own 2026 cycle. Retiring it now would
 hide that history from aspirants with nothing to replace it, and
 `workbench/cycles/CYC-DATA-5_report.md` already records the order: re-point its cycles, then
@@ -113,12 +113,12 @@ No exam id of any of these rows is recorded in the repo.
 
 | Query | Shows | Expected |
 |---|---|---|
-| 0 | The 17 registry rows: id, name, active, lane, conducting body | Before 359: all present and active |
+| 0 | The 17 registry rows: id, name, active, lane, conducting body | Before 364: all present and active |
 | 1 | Other look-alike pairs | 0 rows |
 | 2 | Rows per slug in every table with an FK onto `public.exams` (read from the catalog) | — |
 | 3 | References with no FK: `user_exam_goals`, `profiles.target_exam`, `aspirant_preferences.target_exams`, the `exam_slug` text columns | — |
 | 4 | One row per slug: user targets, study plans, mock tests, PYQ papers and questions, topics covered, phases, cycles, eligibility rules, pack imports, competition metrics | — |
-| 5 | The decision 359 reaches for each pair | `retire` × 7 |
+| 5 | The decision 364 reaches for each pair | `retire` × 7 |
 
 ## Recommendation
 
@@ -138,7 +138,7 @@ table.** Before writing, it counts both rows of each pair on the database it run
 skips the pair when the retire row holds more user data, or equal user data and more
 registry content. Census Query 5 shows the same decision in advance.
 
-## Migration 359
+## Migration 364
 
 For each pair, in one transaction:
 
@@ -154,14 +154,14 @@ For each pair, in one transaction:
 A self-check fails the transaction if any exam's slug, name, lane or conducting body changed,
 if any other exam's `is_active` changed, or if a row was added or removed.
 
-Number 359 is the next free number in the repo. `schema_migrations` on production was not
+Numbered 364: 359-362 are on `main` and PACK-SEL-1 takes 363, so apply 363 first. `schema_migrations` on production was not
 read; confirm before apply.
 
 ### Operator steps
 
 1. Run the census. Query 0: all rows present and active. Query 1: no rows. Query 5: read the
    decision column.
-2. Apply 359. Read the NOTICE / WARNING lines; they repeat Query 5.
+2. Apply 364. Read the NOTICE / WARNING lines; they repeat Query 5.
 3. Re-run Query 0 (retire rows inactive, keep rows active, lanes unchanged) and Query 5
    (`no-op: already retired`).
 4. Record the three outputs as evidence on gate `reg-dedup-1-duplicate-exam-identities`.
@@ -169,9 +169,9 @@ read; confirm before apply.
 Undo for one pair: set `is_active = true` on the retired row in the admin console. Nothing
 else was changed.
 
-### After 359: what a retired row still holds
+### After 364: what a retired row still holds
 
-359 moves nothing. Whatever Queries 2–4 show on a retired row stays on it and is hidden from
+364 moves nothing. Whatever Queries 2–4 show on a retired row stays on it and is hidden from
 aspirants with the exam. An aspirant whose target or plan points at a retired row keeps that
 row until the follow-up moves them. If Query 4 shows user targets or study plans on a retire
 row and Query 5 still says `retire` (the keep row has more), move those users before or right
@@ -203,7 +203,7 @@ and nothing else; its cycles are production rows, re-pointed by exam id.
 
 ## Checks run
 
-- 359 applied twice on a scratch PostgreSQL 16 with a minimal copy of the tables it reads
+- 364 applied twice on a scratch PostgreSQL 16 with a minimal copy of the tables it reads
   (`exams`, `organizations`, `exam_cycles`, `exam_phases`, `study_plans`, `user_exam_goals`,
   `profiles`, `admin_audit_logs`): a database with none of the slugs (no change), and a
   seeded one covering every branch (retire, already retired, keep row inactive, different

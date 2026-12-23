@@ -7,6 +7,10 @@ User endpoints:
     GET  /api/notifications/preferences/me
     PUT  /api/notifications/preferences/me
 
+Public (no login; EMAIL-1):
+    POST /api/notifications/unsubscribe?t=     — RFC 8058 one-click target
+    GET  /api/notifications/unsubscribe?t=     — redirects to the app's /unsubscribe page
+
 Admin endpoints:
     GET  /api/admin/notifications              — overview + kill switch state
     POST /api/admin/notifications/kill-switch  — toggle paused on/off
@@ -17,17 +21,23 @@ from __future__ import annotations
 
 import logging
 from datetime import datetime, timezone
+import os
 from typing import Any
+from urllib.parse import quote
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, Field
 
+from app.core import rate_limit
 from app.core.auth import get_current_user, require_admin, require_permission
+from app.core.rate_limit import limit_user
 from app.db.supabase_client import get_supabase_admin
 from app.notifications.dispatcher import (
     kill_switch_enabled,
     set_kill_switch,
 )
+from app.notifications import unsubscribe as unsub
 from app.notifications.next_actions import generate_next_actions_for_user
 from app.notifications.scheduler import JOB_PERMISSIONS, JOBS, list_jobs, run_job_now
 from app.scraping.alerts import (
@@ -87,7 +97,7 @@ class MarkReadBody(BaseModel):
     alert_ids: list[str] | None = None
 
 
-@router.post("/notifications/me/read")
+@router.post("/notifications/me/read", dependencies=[Depends(limit_user("learner.write"))])
 def my_mark_read(
     body: MarkReadBody = MarkReadBody(),
     user: dict = Depends(get_current_user),
@@ -142,13 +152,75 @@ def get_prefs(user: dict = Depends(get_current_user)) -> dict[str, Any]:
     }
 
 
-@router.put("/notifications/preferences/me")
+@router.put("/notifications/preferences/me", dependencies=[Depends(limit_user("learner.write"))])
 def update_prefs(body: Prefs, user: dict = Depends(get_current_user)) -> dict[str, Any]:
     patch = {k: v for k, v in body.model_dump(exclude_none=True).items()}
     payload = {"user_id": user["id"], **patch, "updated_at": datetime.now(timezone.utc).isoformat()}
     sb = get_supabase_admin()
     sb.table("notification_preferences").upsert(payload, on_conflict="user_id").execute()
     return get_prefs(user)
+
+
+# ─── Unsubscribe (public, token-authenticated; EMAIL-1) ──────────────────────
+
+# Per-IP guard. Generous because mail providers send one-click POSTs from
+# shared addresses: a 429 here would leave someone subscribed.
+_UNSUB_ROUTE = "notifications.unsubscribe"
+rate_limit.configure(_UNSUB_ROUTE, per_minute=120, burst=120)
+
+
+def _set_email_disabled(user_id: str) -> None:
+    """email_enabled=false for this user. Idempotent; creates no row for a
+    user that no longer exists."""
+    sb = get_supabase_admin()
+    now = datetime.now(timezone.utc).isoformat()
+    updated = (
+        sb.table("notification_preferences")
+        .update({"email_enabled": False, "updated_at": now})
+        .eq("user_id", user_id)
+        .execute()
+        .data
+        or []
+    )
+    if updated:
+        return
+    try:
+        found = sb.auth.admin.get_user_by_id(user_id)
+        exists = bool(getattr(found, "user", None) or None)
+    except Exception:  # noqa: BLE001 — unknown or deleted user: nothing to email
+        exists = False
+    if exists:
+        sb.table("notification_preferences").upsert(
+            {"user_id": user_id, "email_enabled": False, "updated_at": now},
+            on_conflict="user_id",
+        ).execute()
+
+
+@router.post("/notifications/unsubscribe")
+def one_click_unsubscribe(request: Request, t: str = Query(default="")) -> Response:
+    """RFC 8058 one-click unsubscribe. 200 with an empty body; idempotent."""
+    rate_limit.enforce_ip(request, _UNSUB_ROUTE)
+    try:
+        claims = unsub.verify_token(t)
+    except RuntimeError:
+        logger.warning("unsubscribe refused: EMAIL_UNSUB_SECRET is not set")
+        raise HTTPException(status_code=503, detail={"code": "unsubscribe_unavailable"})
+    except unsub.InvalidToken:
+        raise HTTPException(status_code=400, detail={"code": "invalid_unsubscribe_token"})
+    _set_email_disabled(claims["user_id"])
+    logger.info("email unsubscribe: user=%s scope=%s", claims["user_id"], claims["scope"])
+    return Response(status_code=200)
+
+
+@router.get("/notifications/unsubscribe")
+def unsubscribe_landing(request: Request, t: str = Query(default="")) -> RedirectResponse:
+    """A link click: send the browser to the app's public page, which shows
+    the result. GET changes nothing (mail scanners follow links)."""
+    rate_limit.enforce_ip(request, _UNSUB_ROUTE)
+    app_base = os.environ.get("PUBLIC_APP_URL", "").strip().rstrip("/")
+    if not app_base:
+        raise HTTPException(status_code=503, detail={"code": "unsubscribe_unavailable"})
+    return RedirectResponse(f"{app_base}/unsubscribe?t={quote(t[:512], safe='')}", status_code=303)
 
 
 # ─── Admin: kill switch + job control ───────────────────────────────────────
@@ -158,14 +230,26 @@ def update_prefs(body: Prefs, user: dict = Depends(get_current_user)) -> dict[st
 def admin_notifications(_admin: dict = Depends(require_admin)) -> dict[str, Any]:
     sb = get_supabase_admin()
     paused = kill_switch_enabled(sb)
-    pending = (
-        sb.table("notification_alerts")
-        .select("id", count="exact")
-        .eq("email_sent", False)
-        .execute()
-        .count
-        or 0
-    )
+    # "Pending" is what the dispatcher will still act on; skipped and expired
+    # alerts are settled even though no email went out (NOTIF-FIX-1).
+    try:
+        pending = (
+            sb.table("notification_alerts")
+            .select("id", count="exact")
+            .in_("email_status", ["pending", "held", "digest"])
+            .execute()
+            .count
+            or 0
+        )
+    except Exception:  # noqa: BLE001 — email_status not migrated yet
+        pending = (
+            sb.table("notification_alerts")
+            .select("id", count="exact")
+            .eq("email_sent", False)
+            .execute()
+            .count
+            or 0
+        )
     sent_24h = 0
     try:
         from datetime import timedelta as _td
@@ -279,7 +363,7 @@ class GenerateNextActionsBody(BaseModel):
     dry_run: bool = False
 
 
-@router.post("/notifications/generate-next-actions")
+@router.post("/notifications/generate-next-actions", dependencies=[Depends(limit_user("compute"))])
 async def generate_next_actions(
     body: GenerateNextActionsBody,
     actor: dict = Depends(require_permission("notifications.manage")),

@@ -188,6 +188,7 @@ REGISTRY: tuple[Entry, ...] = (
     Entry("persona_recompute_queue", ("user_id",), DELETE, "profile"),
     Entry("personal_notes", ("user_id",), DELETE, "notes_flashcards"),
     Entry("plan_usage", ("user_id",), DELETE, "study"),
+    Entry("product_events", ("user_id",), DELETE, "activity", note="ANALYTICS-1 product events: event name, time and a small props object; no text or contact details"),
     Entry("profile_merge_audit", ("anonymous_user_id", "permanent_user_id",), DELETE, "profile"),
     Entry("quant_performance_signals", ("user_id",), DELETE, "attempts"),
     Entry("reminders", ("user_id",), DELETE, "notifications"),

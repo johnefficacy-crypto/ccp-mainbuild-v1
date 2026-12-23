@@ -16,6 +16,7 @@ const RefundPolicy = lazy(() => import("../pages/legal/RefundPolicy"));
 const LegalContact = lazy(() => import("../pages/legal/Contact"));
 const PublicHelpPage = lazy(() => import("../features/help/PublicHelpPage"));
 const Sell = lazy(() => import("../pages/Sell"));
+const Unsubscribe = lazy(() => import("../pages/Unsubscribe"));
 
 const PrototypeRoutes = process.env.REACT_APP_ENABLE_PROTOTYPE === "true"
   ? lazy(() => import("./prototypeRoutes"))
@@ -35,6 +36,7 @@ export const publicRouteElements = (
     <Route path="/contact" element={<LegalContact />} />
     <Route path="/help" element={<PublicHelpPage />} />
     <Route path="/sell" element={<Sell />} />
+    <Route path="/unsubscribe" element={<Unsubscribe />} />
     <Route path="/app/onboarding/chat" element={<OnboardingChat />} />
     <Route path="/blog" element={<Blogs />} />
     <Route path="/blog/:slug" element={<BlogDetail />} />
