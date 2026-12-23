@@ -734,6 +734,32 @@
           ]
         },
         {
+          "id": "reg-dedup-1-duplicate-exam-identities",
+          "title": "REG-DEDUP-1 retire duplicate exam identities (migration 359)",
+          "status": "operator_pending",
+          "summary": "Migration 359 sets is_active=false on the non-canonical row of seven duplicate exam pairs (two Gujarat, two Maharashtra, UP, Rajasthan, Madhya Pradesh), re-checking each pair against production counts and skipping any pair where the row to retire holds more user data or content. Code landed; the census has not been run and 359 has not been applied on production.",
+          "updated_at": "2026-12-23",
+          "review_by": "2027-01-06T18:00:00Z",
+          "next_action": "Run workbench/sql/REG-DEDUP-1_census.sql (Query 1 expects 0 rows, Query 5 shows the decision per pair), apply 359, re-run Queries 0 and 5, and record the outputs as one evidence file per docs/audits/REG-DEDUP-1.md.",
+          "implementation_refs": [
+            "app/supabase/migrations/359_reg_dedup_1_retire_duplicate_exam_identities.sql",
+            "workbench/sql/REG-DEDUP-1_census.sql",
+            "docs/audits/REG-DEDUP-1.md"
+          ],
+          "runbook": "docs/audits/REG-DEDUP-1.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Production census and apply of migration 359 are operator-only; the canonical choice was made from the repo without production counts.",
+            "Three of the slugs to retire and all exam ids are recorded nowhere in the repo; census Query 0 must show every row before apply.",
+            "The combined national-rrb-je-alp-technician row is not retired: its 2024-2026 cycles must be re-pointed to the split RRB rows first (follow-up)."
+          ],
+          "depends_on": [
+            "reg-add-2-wave-5-exam-identities"
+          ]
+        },
+        {
           "id": "sec-fix-1-client-lockdown",
           "title": "SEC-FIX-1 client lockdown (migration 311)",
           "status": "partial_pass",
