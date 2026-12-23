@@ -36,6 +36,7 @@ from app.api.community_seed import (
     COMMUNITY_THREADS as _COMMUNITY_THREADS_SNAPSHOT,
     COMMUNITY_USERS as _COMMUNITY_USERS_SNAPSHOT,
 )
+from app.common.pagination import in_chunks
 from app.core.auth import get_current_user, get_current_user_required_permanent, get_optional_user
 from app.core.errors import DatabaseError
 from app.db.supabase_client import get_supabase_admin
@@ -268,11 +269,13 @@ async def saved_recruitments(user: dict = Depends(get_current_user)):
         return {"items": []}
     rec_ids = [r["recruitment_id"] for r in saved_rows]
     rows = _safe(
-        lambda: supabase.table("recruitments")
-        .select(_REC_SELECT)
-        .in_("id", rec_ids)
-        .execute()
-        .data,
+        lambda: in_chunks(rec_ids, lambda batch: (
+            supabase.table("recruitments")
+            .select(_REC_SELECT)
+            .in_("id", batch)
+            .execute()
+            .data
+        )),
         default=[],
     ) or []
     saved_ids = set(rec_ids)

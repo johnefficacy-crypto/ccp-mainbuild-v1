@@ -17,6 +17,8 @@ import hashlib
 import logging
 from typing import Any
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger("career_copilot.admin.pyq_mock_projection")
 
 
@@ -695,11 +697,13 @@ def get_paper_projection_status(sb: Any, paper_id: str) -> dict:
     projections: list[dict] = []
     if question_ids:
         projections = (
-            sb.table("pyq_mock_question_projections")
-            .select("pyq_question_id, mock_question_id, sync_status, updated_at, last_sync_result")
-            .in_("pyq_question_id", question_ids)
-            .execute()
-            .data
+            in_chunks(question_ids, lambda batch: (
+                sb.table("pyq_mock_question_projections")
+                .select("pyq_question_id, mock_question_id, sync_status, updated_at, last_sync_result")
+                .in_("pyq_question_id", batch)
+                .execute()
+                .data
+            ))
         ) or []
 
     projection_map = {p["pyq_question_id"]: p for p in projections}

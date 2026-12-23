@@ -19,6 +19,7 @@ import logging
 from datetime import datetime, timezone
 from typing import Any, Callable
 
+from app.common.pagination import in_chunks
 from app.utils.safe import safe_required
 
 logger = logging.getLogger("career_copilot.study_os.mastery")
@@ -117,15 +118,17 @@ def _load_user_mock_breakdowns(
 
     breakdowns = _safe(
         lambda: (
-            supabase.table("mock_topic_breakdowns")
-            .select(
-                "mock_test_id, subject_id, topic_id, total_questions, "
-                "correct_answers, wrong_answers, avg_time_sec, error_types"
-            )
-            .in_("mock_test_id", list(mock_meta.keys()))
-            .limit(20000)
-            .execute()
-            .data
+            in_chunks(mock_meta.keys(), lambda batch: (
+                supabase.table("mock_topic_breakdowns")
+                .select(
+                    "mock_test_id, subject_id, topic_id, total_questions, "
+                    "correct_answers, wrong_answers, avg_time_sec, error_types"
+                )
+                .in_("mock_test_id", batch)
+                .limit(20000)
+                .execute()
+                .data
+            ))
         ),
         default=[],
     ) or []

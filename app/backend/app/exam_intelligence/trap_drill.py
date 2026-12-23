@@ -28,6 +28,8 @@ import uuid
 from datetime import datetime, timedelta, timezone
 from typing import Any, Callable
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger("career_copilot.exam_intelligence.trap_drill")
 
 # How far back the adaptive ranker looks when deciding whether the user
@@ -142,14 +144,16 @@ def _adaptive_history(
     ).isoformat()
     rows = _safe(
         lambda: (
-            sb.table("user_trap_drill_attempts")
-            .select("question_id, is_correct, attempted_at")
-            .eq("user_id", user_id)
-            .in_("question_id", question_ids)
-            .gte("attempted_at", cutoff)
-            .limit(20000)
-            .execute()
-            .data
+            in_chunks(question_ids, lambda batch: (
+                sb.table("user_trap_drill_attempts")
+                .select("question_id, is_correct, attempted_at")
+                .eq("user_id", user_id)
+                .in_("question_id", batch)
+                .gte("attempted_at", cutoff)
+                .limit(20000)
+                .execute()
+                .data
+            ))
         ),
         default=[],
     ) or []
@@ -243,13 +247,15 @@ def build_trap_drill(
 
     question_rows = _safe(
         lambda: (
-            sb.table("pyq_questions")
-            .select("id, pyq_paper_id, question_text, reviewer_status")
-            .in_("pyq_paper_id", paper_ids)
-            .eq("reviewer_status", "verified")
-            .limit(20000)
-            .execute()
-            .data
+            in_chunks(paper_ids, lambda batch: (
+                sb.table("pyq_questions")
+                .select("id, pyq_paper_id, question_text, reviewer_status")
+                .in_("pyq_paper_id", batch)
+                .eq("reviewer_status", "verified")
+                .limit(20000)
+                .execute()
+                .data
+            ))
         ),
         default=[],
     ) or []
@@ -261,14 +267,16 @@ def build_trap_drill(
     if topic_id:
         tag_rows = _safe(
             lambda: (
-                sb.table("pyq_question_topic_tags")
-                .select("question_id")
-                .in_("question_id", question_ids)
-                .eq("topic_id", topic_id)
-                .eq("reviewer_status", "verified")
-                .limit(20000)
-                .execute()
-                .data
+                in_chunks(question_ids, lambda batch: (
+                    sb.table("pyq_question_topic_tags")
+                    .select("question_id")
+                    .in_("question_id", batch)
+                    .eq("topic_id", topic_id)
+                    .eq("reviewer_status", "verified")
+                    .limit(20000)
+                    .execute()
+                    .data
+                ))
             ),
             default=[],
         ) or []
@@ -292,12 +300,14 @@ def build_trap_drill(
 
     option_rows = _safe(
         lambda: (
-            sb.table("pyq_options")
-            .select("id, question_id, option_label, option_text, is_correct")
-            .in_("question_id", question_ids)
-            .limit(80000)
-            .execute()
-            .data
+            in_chunks(question_ids, lambda batch: (
+                sb.table("pyq_options")
+                .select("id, question_id, option_label, option_text, is_correct")
+                .in_("question_id", batch)
+                .limit(80000)
+                .execute()
+                .data
+            ))
         ),
         default=[],
     ) or []
@@ -315,13 +325,15 @@ def build_trap_drill(
     if options_by_id:
         pattern_rows = _safe(
             lambda: (
-                sb.table("pyq_option_patterns")
-                .select("option_id, pattern_type, metadata")
-                .in_("option_id", list(options_by_id))
-                .in_("pattern_type", ["common_trap", "elimination_pattern", "repeated_value"])
-                .limit(40000)
-                .execute()
-                .data
+                in_chunks(options_by_id, lambda batch: (
+                    sb.table("pyq_option_patterns")
+                    .select("option_id, pattern_type, metadata")
+                    .in_("option_id", batch)
+                    .in_("pattern_type", ["common_trap", "elimination_pattern", "repeated_value"])
+                    .limit(40000)
+                    .execute()
+                    .data
+                ))
             ),
             default=[],
         ) or []

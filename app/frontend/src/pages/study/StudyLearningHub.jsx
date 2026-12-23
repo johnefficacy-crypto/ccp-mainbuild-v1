@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { api } from "../../lib/api";
 import DisabledCard from "../../shared/components/DisabledCard";
+import { ENGLISH_TAB_ROUTE } from "../../features/study/english-drills/englishSubject";
 
 // PR10: Learning hub renders a card grid over direct routes that
 // already exist. Direct routes (`/app/notes`, `/app/study/mocks`, etc.)
@@ -66,10 +67,11 @@ const LIVE_CARDS = [
     icon: PenLine,
   },
   {
+    // PRACTICE-1: English drills now live in Practice's English tab.
     key: "english-drills",
-    title: "English drills",
-    description: "Past-paper parajumbles, error spotting, cloze and vocab from your exam.",
-    to: "/app/study/english-drills",
+    title: "English practice",
+    description: "English topics from your exam's syllabus, plus the Daily mix.",
+    to: ENGLISH_TAB_ROUTE,
     icon: Languages,
   },
   {
@@ -80,10 +82,11 @@ const LIVE_CARDS = [
     icon: XCircle,
   },
   {
+    // PRACTICE-1: the Subjects hub became Practice.
     key: "subjects",
-    title: "Subjects",
-    description: "Subject tree with mastery + topic priority.",
-    to: "/app/study/subjects",
+    title: "Practice",
+    description: "Practise any subject by topic or whole section.",
+    to: "/app/study/practice",
     icon: LineChart,
   },
 ];

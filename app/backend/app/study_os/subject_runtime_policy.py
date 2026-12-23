@@ -183,16 +183,12 @@ WIRED_RUNTIME_MODES: dict[str, RuntimeModeAdapter] = {
             },
         ),
     ),
+    # PRACTICE-1: no "Mock section practice" companion. The Practice page's
+    # "Practise the whole section" set replaces it; Mocks keeps full and
+    # generated mocks only.
     MODE_TOPIC_PYQ: RuntimeModeAdapter(
         mode=MODE_TOPIC_PYQ,
         label="Topic PYQ practice",
-        companion_modes=(
-            {
-                "type": "mock_section", "label": "Mock section practice",
-                "target_topic_id": None, "route_type": "client_route",
-                "route": "/app/study/mocks",
-            },
-        ),
     ),
     # GQR-R10: same server-owned topic-PYQ assembly as topic_pyq, but the launch
     # freezes a server-owned countdown (duration_sec) onto the attempt. Reuses the
@@ -219,18 +215,12 @@ WIRED_RUNTIME_MODES: dict[str, RuntimeModeAdapter] = {
     # TOPIC-ROUTE-1 (GAP-14): the hub's single "Practice" entry for English, Quant
     # and Reasoning. The hub posts no presentation_mode, so the launch defaults to
     # ``practise`` and the learner switches Learn / Practise / Timed in the IPL-3
-    # shell. It carries the "Mock section practice" companion that topic_pyq
-    # carried for those families.
+    # shell. PRACTICE-1: the Practice page starts it through the setup sheet
+    # (topic, mode, count, band); this entry's target is the first "Suggested"
+    # topic. The "Mock section practice" companion is gone (see topic_pyq).
     MODE_INTERACTIVE_PRACTICE: RuntimeModeAdapter(
         mode=MODE_INTERACTIVE_PRACTICE,
         label="Practice",
-        companion_modes=(
-            {
-                "type": "mock_section", "label": "Mock section practice",
-                "target_topic_id": None, "route_type": "client_route",
-                "route": "/app/study/mocks",
-            },
-        ),
     ),
 }
 
@@ -240,17 +230,23 @@ def is_wired_mode(mode: str) -> bool:
     return mode in WIRED_RUNTIME_MODES
 
 
-def _weakest_available_topic(ctx: InventoryContext) -> Any:
-    """Weakest projected topic first: lowest mastery, then error-flagged, stable
-    tiebreak. Identical ordering to the prior ``subjects._subject_practice``."""
+def weakest_first(topic_ids, mastery, error_topics) -> list[Any]:
+    """``topic_ids`` weakest first: lowest mastery, then error-flagged, stable
+    tiebreak. Identical ordering to the prior ``subjects._subject_practice``;
+    PRACTICE-1's "Suggested" topics are its first three."""
     return sorted(
-        ctx.available_topic_ids,
+        topic_ids,
         key=lambda t: (
-            ctx.mastery.get(t) if ctx.mastery.get(t) is not None else 999.0,
-            0 if t in ctx.error_topics else 1,
+            mastery.get(t) if mastery.get(t) is not None else 999.0,
+            0 if t in error_topics else 1,
             str(t),
         ),
-    )[0]
+    )
+
+
+def _weakest_available_topic(ctx: InventoryContext) -> Any:
+    """Weakest projected topic first (:func:`weakest_first`)."""
+    return weakest_first(ctx.available_topic_ids, ctx.mastery, ctx.error_topics)[0]
 
 
 def _emit_english_writing(ctx: InventoryContext) -> list[dict[str, Any]]:

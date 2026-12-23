@@ -1,8 +1,9 @@
-// PYQ-NAV-1 (N4): each subject card links to that subject's past papers in the
-// target exam's PYQ Explorer, only when there is a target exam slug.
+// PYQ-NAV-1 (N4), kept by PRACTICE-1: each Practice subject tab's header links
+// to that subject's past papers in the target exam's PYQ Explorer, only when
+// there is a target exam slug.
 import React from "react";
 import { MemoryRouter } from "react-router-dom";
-import { render, screen, waitFor, within } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor } from "@testing-library/react";
 
 const mockGet = jest.fn();
 jest.mock("../../lib/api", () => ({
@@ -15,12 +16,11 @@ jest.mock("../../shared/config/env", () => ({
   BACKEND_URL: "http://test.local",
   API_TIMEOUT_MS: 15000,
 }));
-jest.mock("./components/reports", () => ({ __esModule: true, TopicRadarChart: () => null }));
 
 // eslint-disable-next-line import/first
 import ToastProvider from "../../shared/ui/ToastProvider";
 // eslint-disable-next-line import/first
-import Subjects from "./Subjects";
+import Practice from "./Practice";
 
 const CA_ID = "00000000-0000-0000-0000-0000000000ca";
 const SUBJECTS = [
@@ -53,7 +53,11 @@ const SUBJECTS = [
 
 function mockApi(target) {
   mockGet.mockImplementation((url) => {
-    if (url.startsWith("/api/study/subjects")) return Promise.resolve({ items: SUBJECTS, count: 2 });
+    if (url === "/api/study/subjects") return Promise.resolve({ items: SUBJECTS, count: 2 });
+    if (url.endsWith("/practice/topics")) {
+      return Promise.resolve({ topics: [], section: { practicable: true, bands: [] }, suggested: [] });
+    }
+    if (url.endsWith("/topics")) return Promise.resolve({ topics: [] });
     if (url === "/api/study/target-exam") {
       return target instanceof Error ? Promise.reject(target) : Promise.resolve(target);
     }
@@ -65,14 +69,14 @@ const renderPage = () =>
   render(
     <MemoryRouter>
       <ToastProvider>
-        <Subjects />
+        <Practice />
       </ToastProvider>
     </MemoryRouter>,
   );
 
 beforeEach(() => mockGet.mockReset());
 
-test("a subject card links to its past papers in the target exam's PYQ Explorer", async () => {
+test("a subject tab links to its past papers in the target exam's PYQ Explorer", async () => {
   mockApi({ selected_exam: { id: "e1", slug: "sbi-po", name: "SBI PO", is_active: true } });
   renderPage();
   const link = await screen.findByTestId("subject-past-papers-sub-quant");
@@ -81,9 +85,8 @@ test("a subject card links to its past papers in the target exam's PYQ Explorer"
   expect(link.getAttribute("href")).toBe(
     "/app/exam-intelligence/exams/sbi-po?subject=sub-quant#pyq-explorer",
   );
-  // Secondary to the primary Practice action: a text link, not a button.
-  const card = screen.getByTestId("subject-card-sub-quant");
-  expect(within(card).getByRole("button", { name: "Practice" })).toBeTruthy();
+  // Secondary to the primary practice action: a text link, not a button.
+  expect(await screen.findByTestId("practice-section-sub-quant")).toBeTruthy();
   expect(link.className).not.toMatch(/\bbtn\b/);
   // No PYQ read decides whether to show it.
   expect(mockGet.mock.calls.map((c) => c[0]).some((u) => u.includes("pyq"))).toBe(false);
@@ -93,6 +96,8 @@ test("the current-affairs virtual subject gets no Past papers link", async () =>
   mockApi({ selected_exam: { id: "e1", slug: "sbi-po", name: "SBI PO", is_active: true } });
   renderPage();
   await screen.findByTestId("subject-past-papers-sub-quant");
+  fireEvent.click(screen.getByTestId(`practice-tab-${CA_ID}`));
+  await screen.findByTestId(`practice-panel-${CA_ID}`);
   expect(screen.queryByTestId(`subject-past-papers-${CA_ID}`)).toBeNull();
 });
 
@@ -103,7 +108,7 @@ test.each([
 ])("%s: no Past papers link", async (_label, target) => {
   mockApi(target);
   renderPage();
-  await screen.findByTestId("subject-card-sub-quant");
+  await screen.findByTestId("practice-panel-sub-quant");
   await waitFor(() =>
     expect(mockGet.mock.calls.map((c) => c[0])).toContain("/api/study/target-exam"),
   );

@@ -13,6 +13,8 @@ from typing import Any
 
 from supabase import Client
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger("career_copilot.scraping.alerts")
 
 
@@ -154,14 +156,11 @@ def get_unread_alert_count(user_id: str, supabase: Client) -> int:
 
 
 def mark_alerts_read(user_id: str, supabase: Client, *, alert_ids: list[str] | None = None) -> int:
-    q = (
-        supabase.table("notification_alerts")
-        .update({"is_read": True, "read_at": _now()})
-        .eq("user_id", user_id)
-    )
+    patch = {"is_read": True, "read_at": _now()}
+
+    def _update():
+        return supabase.table("notification_alerts").update(patch).eq("user_id", user_id)
+
     if alert_ids:
-        q = q.in_("id", alert_ids)
-    else:
-        q = q.eq("is_read", False)
-    res = q.execute()
-    return len(res.data or [])
+        return len(in_chunks(alert_ids, lambda batch: _update().in_("id", batch).execute()))
+    return len(_update().eq("is_read", False).execute().data or [])

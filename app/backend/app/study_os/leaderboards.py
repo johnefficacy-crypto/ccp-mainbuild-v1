@@ -18,6 +18,8 @@ import logging
 from datetime import date, datetime, timedelta, timezone
 from typing import Any, Callable
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger("career_copilot.study_os.leaderboards")
 
 
@@ -170,15 +172,17 @@ def build_leaderboard(
     # Settings — only write opt-in rows.
     settings_rows = _safe(
         lambda: (
-            supabase.table("study_comparison_settings")
-            .select("user_id, public_leaderboard_enabled, solo_mode")
-            .in_("user_id", user_ids)
-            .execute()
+            in_chunks(user_ids, lambda batch: (
+                supabase.table("study_comparison_settings")
+                .select("user_id, public_leaderboard_enabled, solo_mode")
+                .in_("user_id", batch)
+                .execute()
+            ))
         ),
         default=None,
     )
     settings_by_user = {
-        r["user_id"]: r for r in (getattr(settings_rows, "data", None) or [])
+        r["user_id"]: r for r in (settings_rows or [])
     }
 
     raw_scores: list[tuple[str, float]] = []

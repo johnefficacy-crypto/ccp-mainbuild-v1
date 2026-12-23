@@ -127,7 +127,7 @@ def test_english_family_emits_writing_and_practice():
         ctx=_ctx(eng=True, topics=["t-1"]),
     )
     types = [m["type"] for m in modes]
-    assert types == ["english_writing", "error_lab", "interactive_practice", "mock_section"]
+    assert types == ["english_writing", "error_lab", "interactive_practice"]
     assert next(m for m in modes if m["type"] == "interactive_practice")["target_topic_id"] == "t-1"
 
 
@@ -156,7 +156,7 @@ def test_quant_family_emits_practice_and_calculation_gym():
         slug="quantitative-aptitude", subject_group="numerical",
         ctx=_ctx(eng=True, topics=["t-9"]),  # eng signal present but Quant policy omits writing
     )
-    assert [m["type"] for m in modes] == ["interactive_practice", "mock_section", "calculation_gym"]
+    assert [m["type"] for m in modes] == ["interactive_practice", "calculation_gym"]
 
 
 def test_quant_calculation_gym_does_not_require_projected_topics():
@@ -188,7 +188,7 @@ def test_unknown_subject_falls_back_to_generic_pyq():
     modes = srp.resolve_subject_modes(
         slug="upsc-polity", subject_group="gs", ctx=_ctx(topics=["t-3"]),
     )
-    assert [m["type"] for m in modes] == ["topic_pyq", "mock_section"]
+    assert [m["type"] for m in modes] == ["topic_pyq"]
 
 
 def test_weakest_topic_selection_is_preserved():

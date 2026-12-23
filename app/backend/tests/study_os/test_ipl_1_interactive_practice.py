@@ -83,13 +83,14 @@ _FULL_CTX = srp.InventoryContext(
 # Hub inventory per family, for a context where every mode is eligible.
 # TOPIC-ROUTE-1 switched the hub on: English, Quant and Reasoning show one
 # "Practice" (interactive_practice) entry in place of topic_pyq / timed_practice;
-# GA and the generic policy are unchanged.
+# GA and the generic policy are unchanged. PRACTICE-1 removed the
+# "Mock section practice" (mock_section) companion everywhere.
 _HUB_SNAPSHOT = {
-    srp.FAMILY_ENGLISH: ["english_writing", "error_lab", "interactive_practice", "mock_section"],
-    srp.FAMILY_QUANT: ["interactive_practice", "mock_section", "calculation_gym"],
-    srp.FAMILY_REASONING: ["interactive_practice", "mock_section"],
+    srp.FAMILY_ENGLISH: ["english_writing", "error_lab", "interactive_practice"],
+    srp.FAMILY_QUANT: ["interactive_practice", "calculation_gym"],
+    srp.FAMILY_REASONING: ["interactive_practice"],
     srp.FAMILY_GENERAL_AWARENESS: ["weekly_current_affairs"],
-    None: ["english_writing", "error_lab", "topic_pyq", "mock_section"],
+    None: ["english_writing", "error_lab", "topic_pyq"],
 }
 
 

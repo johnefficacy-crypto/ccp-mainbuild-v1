@@ -31,6 +31,8 @@ from __future__ import annotations
 import logging
 from typing import Any, Iterable
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger(__name__)
 
 MODE_FULL = "full"
@@ -107,11 +109,13 @@ def resolve_attempt_snapshots(supabase: Any, rows: Iterable[dict[str, Any]]) -> 
         return {}
     try:
         data = (
-            supabase.table("mock_attempts")
-            .select("id, template_snapshot")
-            .in_("id", ids)
-            .execute()
-            .data
+            in_chunks(ids, lambda batch: (
+                supabase.table("mock_attempts")
+                .select("id, template_snapshot")
+                .in_("id", batch)
+                .execute()
+                .data
+            ))
             or []
         )
     except Exception as exc:  # noqa: BLE001

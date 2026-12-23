@@ -15,6 +15,7 @@ from datetime import datetime, timedelta, timezone
 from decimal import Decimal
 from typing import Any
 
+from app.common.pagination import in_chunks
 from app.study_os.mock_trend_mode import attempt_mode
 from app.study_os import interaction_meta
 from app.study_os import stimulus_media
@@ -121,13 +122,15 @@ def _load_questions_for_template(supabase: Any, template: dict) -> list[dict]:
     now_iso = datetime.now(timezone.utc).isoformat()
 
     _SELECTABLE = ["verified", "published", "live"]
-    q_exec = supabase.table("mock_question_bank") \
-        .select("*") \
-        .in_("id", question_ids) \
-        .in_("reviewer_status", _SELECTABLE) \
-        .or_(f"valid_until.is.null,valid_until.gt.{now_iso}") \
+    q_exec = in_chunks(question_ids, lambda batch: (
+        supabase.table("mock_question_bank")
+        .select("*")
+        .in_("id", batch)
+        .in_("reviewer_status", _SELECTABLE)
+        .or_(f"valid_until.is.null,valid_until.gt.{now_iso}")
         .execute()
-    questions = {r["id"]: r for r in (q_exec.data or [])}
+    ))
+    questions = {r["id"]: r for r in q_exec}
 
     # Active-lineage guard (belt-and-suspenders): exclude PYQ-derived questions
     # whose projection has gone stale or blocked since template creation.
@@ -163,13 +166,15 @@ def _load_questions_for_template(supabase: Any, template: dict) -> list[dict]:
             f"{sorted(missing)}"
         )
 
-    opt_exec = supabase.table("mock_question_options") \
-        .select("*") \
-        .in_("question_id", question_ids) \
-        .order("option_index") \
+    opt_exec = in_chunks(question_ids, lambda batch: (
+        supabase.table("mock_question_options")
+        .select("*")
+        .in_("question_id", batch)
+        .order("option_index")
         .execute()
+    ))
     opts_by_q: dict[str, list[dict]] = {}
-    for o in (opt_exec.data or []):
+    for o in opt_exec:
         opts_by_q.setdefault(o["question_id"], []).append(o)
 
     # Fail closed: if any selected question is PYQ-derived, the passage read must
@@ -207,14 +212,13 @@ def _load_stimuli_for_questions(
     if not question_ids:
         return {}
     try:
-        res = (
+        rows = in_chunks(question_ids, lambda batch: (
             supabase.table("mock_question_stimuli")
             .select("*")
-            .in_("mock_question_id", question_ids)
+            .in_("mock_question_id", batch)
             .order("display_order")
             .execute()
-        )
-        rows = getattr(res, "data", None) or []
+        ))
     except Exception as exc:  # noqa: BLE001 - distinguish read failure from empty
         if required:
             raise LookupError(
@@ -666,15 +670,17 @@ def select_questions_for_template(supabase: Any, template_id: str, user_id: str)
     _now_iso = datetime.now(timezone.utc).isoformat()
     _SELECTABLE = ["verified", "published", "live"]
     q_rows = _safe(
-        lambda: supabase.table("mock_question_bank")
-        .select("*")
-        .in_("id", ordered)
-        .in_("reviewer_status", _SELECTABLE)
-        .or_(f"valid_until.is.null,valid_until.gt.{_now_iso}")
-        .execute(),
+        lambda: in_chunks(ordered, lambda batch: (
+            supabase.table("mock_question_bank")
+            .select("*")
+            .in_("id", batch)
+            .in_("reviewer_status", _SELECTABLE)
+            .or_(f"valid_until.is.null,valid_until.gt.{_now_iso}")
+            .execute()
+        )),
         default=None,
     )
-    by_id = {r["id"]: r for r in (getattr(q_rows, "data", None) or [])}
+    by_id = {r["id"]: r for r in (q_rows or [])}
 
     # Active-lineage guard: exclude PYQ-derived questions with non-active projections.
     pyq_ids = [qid for qid, q in by_id.items() if q.get("pyq_question_id")]
@@ -723,15 +729,17 @@ def select_questions_for_template(supabase: Any, template_id: str, user_id: str)
     # Attach options (ordered by option_index) — without these the frozen
     # snapshot has no options and the attempt renders no answer choices.
     opt_rows = _safe(
-        lambda: supabase.table("mock_question_options")
-        .select("*")
-        .in_("question_id", ordered)
-        .order("option_index")
-        .execute(),
+        lambda: in_chunks(ordered, lambda batch: (
+            supabase.table("mock_question_options")
+            .select("*")
+            .in_("question_id", batch)
+            .order("option_index")
+            .execute()
+        )),
         default=None,
     )
     opts_by_q: dict[str, list[dict]] = {}
-    for o in (getattr(opt_rows, "data", None) or []):
+    for o in (opt_rows or []):
         opts_by_q.setdefault(o["question_id"], []).append(o)
     return [
         {

@@ -31,6 +31,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from app.common.pagination import in_chunks
+
 _LINKS = "content_card_links"
 _CARDS = "content_cards"
 _QUESTIONS = "mock_question_bank"
@@ -103,15 +105,15 @@ def _dto(card: dict, section_key: str | None, section_title: str | None, match: 
 def _eligible_cards(supabase: Any, column: str, values: list[str]) -> list[dict]:
     if not values:
         return []
-    return _rows(
+    return in_chunks(values, lambda batch: _rows(
         supabase.table(_CARDS)
         .select(_CARD_COLUMNS)
-        .in_(column, values)
+        .in_(column, batch)
         .eq("content_type", _CONTENT_TYPE)
         .eq("reviewer_status", "verified")
         .eq("is_active", True)
         .execute()
-    )
+    ))
 
 
 def notes_for_questions(supabase: Any, question_ids: list[str]) -> dict[str, list[dict]]:
@@ -122,13 +124,13 @@ def notes_for_questions(supabase: Any, question_ids: list[str]) -> dict[str, lis
         return out
 
     # 1. Verified links from these questions (any card type; filtered by card below).
-    links = _rows(
+    links = in_chunks(ids, lambda batch: _rows(
         supabase.table(_LINKS)
         .select("question_id,card_id,section_key")
-        .in_("question_id", ids)
+        .in_("question_id", batch)
         .eq("reviewer_status", "verified")
         .execute()
-    )
+    ))
     link_card_ids = sorted({str(l["card_id"]) for l in links if l.get("card_id")})
     cards_by_id = {str(c["id"]): c for c in _eligible_cards(supabase, "id", link_card_ids) if c.get("id")}
 
@@ -149,12 +151,12 @@ def notes_for_questions(supabase: Any, question_ids: list[str]) -> dict[str, lis
     if need:
         questions = {
             str(r["id"]): r
-            for r in _rows(
+            for r in in_chunks(need, lambda batch: _rows(
                 supabase.table(_QUESTIONS)
                 .select("id,topic_id,microtopic_id")
-                .in_("id", need)
+                .in_("id", batch)
                 .execute()
-            )
+            ))
             if r.get("id")
         }
         micro_ids = sorted({str(q["microtopic_id"]) for q in questions.values() if q.get("microtopic_id")})

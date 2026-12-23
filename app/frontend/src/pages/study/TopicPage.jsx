@@ -7,20 +7,19 @@
  *
  * Source of truth: GET /api/study/topics/{id}/note (useTopicNote). Header:
  * breadcrumb, the roadmap state chip + Weak / Revise flags, "Practice this
- * topic" (interactive topic practice when `practice.kind` is `pyq_topic`, via
- * the useTopicPracticeStart data-layer hook; disabled with a note otherwise).
+ * topic" (PRACTICE-1: when `practice.kind` is `pyq_topic` it opens the Practice
+ * page's setup sheet for this topic — /app/study/practice?subject=…&topic=… —
+ * and never starts a set itself; disabled with a note otherwise).
  * No generated topic mock here: the Mocks page starts those. Body: the Learn view when the server
  * lists it in `views_available`, else a quiet empty state. A macro topic lists
  * its subtopics as links. Reading never records progress.
  */
 import React from "react";
 import PropTypes from "prop-types";
-import { Link, useLocation, useNavigate, useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import useTopicNote from "../../features/study/topic-note/useTopicNote";
 import LearnView from "../../features/study/topic-note/LearnView";
 import { topicHref } from "../../features/study/topic-note/paths";
-import useTopicPracticeStart from "../../features/study/topic-note/useTopicPracticeStart";
-import { setAttemptReturnContext } from "./mocks/attemptReturnContext";
 import { FlagBadge, StateChip } from "./components/roadmap/SyllabusRoadmap";
 import ExamNotReady from "../../features/study/components/ExamNotReady";
 
@@ -30,59 +29,44 @@ export const EMPTY_NOTE_COPY = "Notes for this topic are being prepared.";
 
 export const PRACTICE_NONE_COPY =
   "Practice for this topic opens once its questions are mapped to your exam's papers.";
-export const PRACTICE_ERROR_COPY = "Couldn't start practice. Try again.";
+
+/** The Practice page's setup sheet for one topic (PRACTICE-1). */
+export function practiceSheetHref(subjectId, topicId) {
+  const q = new URLSearchParams({ subject: subjectId, topic: topicId });
+  return `/app/study/practice?${q.toString()}`;
+}
 
 /**
- * "Practice this topic", by `practice.kind` (NOTES-3-FIX, TOPIC-ROUTE-1):
- *   pyq_topic → start interactive topic practice, open the attempt;
+ * "Practice this topic", by `practice.kind` (NOTES-3-FIX, TOPIC-ROUTE-1,
+ * PRACTICE-1):
+ *   pyq_topic → a link to the Practice page, which opens the setup sheet for
+ *               this topic (mode, size, difficulty) — nothing starts here;
  *   none      → disabled, one line under it; no navigation.
- * A failed start shows an inline error and stays on the page. Never falls
- * back to the mocks list.
  */
-export function PracticeButton({ practice, testId = "topic-practice" }) {
-  const navigate = useNavigate();
-  const location = useLocation();
-  const { start, starting } = useTopicPracticeStart();
-  const [error, setError] = React.useState("");
+export function PracticeButton({ practice, topicId = null, subjectId = null, testId = "topic-practice" }) {
   const kind = practice?.kind;
-  const startable = kind === "pyq_topic";
-
-  async function onClick() {
-    if (!startable || starting) return;
-    setError("");
-    const out = await start(practice);
-    if (out.ok) {
-      setAttemptReturnContext(out.attemptId, {
-        return_to: `${location.pathname}${location.hash || ""}`,
-        source_label: "Back to topic",
-      });
-      navigate(`/app/study/mocks/attempts/${out.attemptId}`);
-      return;
-    }
-    setError(PRACTICE_ERROR_COPY);
-  }
-
+  const startable = kind === "pyq_topic" && Boolean(topicId && subjectId);
   const noteId = `${testId}-note`;
   return (
     <div data-practice-kind={kind || "none"}>
-      <button
-        type="button"
-        className="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
-        onClick={onClick}
-        disabled={!startable || starting}
-        aria-describedby={!startable ? noteId : undefined}
-        data-testid={testId}
-      >
-        {starting ? "Starting…" : "Practice this topic"}
-      </button>
+      {startable ? (
+        <Link to={practiceSheetHref(subjectId, topicId)} className="btn btn-primary" data-testid={testId}>
+          Practice this topic
+        </Link>
+      ) : (
+        <button
+          type="button"
+          className="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
+          disabled
+          aria-describedby={noteId}
+          data-testid={testId}
+        >
+          Practice this topic
+        </button>
+      )}
       {!startable ? (
         <p id={noteId} className="mt-2 text-[13px] text-clay-700" data-testid={noteId}>
           {PRACTICE_NONE_COPY}
-        </p>
-      ) : null}
-      {error ? (
-        <p className="mt-2 text-[13px] text-clay-700" role="alert" data-testid={`${testId}-error`}>
-          {error}
         </p>
       ) : null}
     </div>
@@ -94,6 +78,8 @@ PracticeButton.propTypes = {
     launch: PropTypes.object,
     reason: PropTypes.string,
   }),
+  topicId: PropTypes.string,
+  subjectId: PropTypes.string,
   testId: PropTypes.string,
 };
 
@@ -166,7 +152,7 @@ export function TopicPageView({ data }) {
           {state?.weak ? <FlagBadge testId="topic-weak-badge">Weak</FlagBadge> : null}
           {state?.revise ? <FlagBadge testId="topic-revise-badge">Revise</FlagBadge> : null}
         </div>
-        <PracticeButton practice={practice} />
+        <PracticeButton practice={practice} topicId={topic.id} subjectId={topic.subject?.id} />
       </header>
 
       <ViewSwitcher views={views} value="learn" />
@@ -176,7 +162,12 @@ export function TopicPageView({ data }) {
           notes={notes}
           footer={
             <div className="border-t border-[#E7DECB] pt-4">
-              <PracticeButton practice={practice} testId="topic-practice-footer" />
+              <PracticeButton
+                practice={practice}
+                topicId={topic.id}
+                subjectId={topic.subject?.id}
+                testId="topic-practice-footer"
+              />
             </div>
           }
         />

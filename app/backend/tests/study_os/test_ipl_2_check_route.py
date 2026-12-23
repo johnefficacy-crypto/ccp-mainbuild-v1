@@ -466,7 +466,8 @@ def test_launched_interactive_practise_attempt_checks():
     out = svc.check_answer(sb, "u1", aid, "a-1")
     assert out["is_correct"] is True
     assert out["correct_option_id"] == "opt-a-1-1"
-    assert "a-2" not in json.dumps(out)
+    # The attempt id is a random UUID, which can itself contain "a-2".
+    assert "a-2" not in json.dumps(out).replace(aid, "")
 
 
 def test_launched_interactive_timed_attempt_refuses_check():

@@ -28,6 +28,7 @@ from __future__ import annotations
 import logging
 from dataclasses import dataclass, field
 
+from app.common.pagination import in_chunks
 from app.study_os.response_shape import ANSWER_COLUMNS, response_answered
 
 logger = logging.getLogger("career_copilot.study_os.adaptive_signals")
@@ -189,7 +190,10 @@ def load_signals(sb, user_id: str, exam_id: str, *, with_roadmap: bool = True) -
         tpl_exam = {
             str(t["id"]): t.get("exam_id")
             for t in (
-                sb.table("mock_templates").select("id, exam_id").in_("id", sorted(template_ids)).execute().data
+                in_chunks(
+                    sorted(template_ids),
+                    lambda batch: sb.table("mock_templates").select("id, exam_id").in_("id", batch).execute().data,
+                )
                 or []
             )
         }

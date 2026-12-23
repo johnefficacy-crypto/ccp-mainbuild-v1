@@ -31,7 +31,7 @@ jest.mock("../../../../pages/study/components/reports", () => ({
 const { default: ExamNotReady, ExamNotReadyGate, worksTodayLinks } = require("../ExamNotReady");
 const ToastProvider = require("../../../../shared/ui/ToastProvider").default;
 const TopicPage = require("../../../../pages/study/TopicPage").default;
-const Subjects = require("../../../../pages/study/Subjects").default;
+const Subjects = require("../../../../pages/study/Practice").default;
 const SyllabusRoadmap = require("../../../../pages/study/components/roadmap/SyllabusRoadmap").default;
 
 const TARGET = { id: "e-target", slug: "rrb-ntpc", name: "RRB NTPC", is_active: true };

@@ -35,6 +35,7 @@ import logging
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
 
+from app.common.pagination import IN_CHUNK, in_chunks
 from app.db.utils import execute_or_raise
 from app.exam_intelligence.authored_scope import (
     apply_authored_filters,
@@ -91,25 +92,35 @@ def find_orphan_questions(
     if not paper_map:
         return []
 
-    q_query = (
-        sb.table("pyq_questions")
-        .select("id, pyq_paper_id, question_number, created_at")
-        .order("created_at", desc=True)
-        .limit(limit)
-    )
+    def _newest_questions():
+        return (
+            sb.table("pyq_questions")
+            .select("id, pyq_paper_id, question_number, created_at")
+            .order("created_at", desc=True)
+            .limit(limit)
+        )
+
     if exam_id:
-        q_query = q_query.in_("pyq_paper_id", list(paper_map.keys()))
-    questions = q_query.execute().data or []
+        # The newest ``limit`` of each batch, then the newest ``limit`` overall.
+        questions = in_chunks(
+            paper_map, lambda batch: _newest_questions().in_("pyq_paper_id", batch).execute()
+        )
+        questions.sort(key=lambda q: str(q.get("created_at") or ""), reverse=True)
+        questions = questions[:limit]
+    else:
+        questions = _newest_questions().execute().data or []
     if not questions:
         return []
 
     q_ids = [q["id"] for q in questions]
     opts = (
-        sb.table("pyq_options")
-        .select("question_id")
-        .in_("question_id", q_ids)
-        .execute()
-        .data
+        in_chunks(q_ids, lambda batch: (
+            sb.table("pyq_options")
+            .select("question_id")
+            .in_("question_id", batch)
+            .execute()
+            .data
+        ))
         or []
     )
     has_options = {o["question_id"] for o in opts}
@@ -308,7 +319,7 @@ def section_subject_ids(sb, sections: list[dict]) -> dict:
     return out
 
 
-def _chunked(items: list, size: int = 500) -> list[list]:
+def _chunked(items: list, size: int = IN_CHUNK) -> list[list]:
     """Split an id list into chunks so a large ``in_(...)`` filter does not
     exceed PostgREST's URL length limit. Empty input yields no chunks.
     """

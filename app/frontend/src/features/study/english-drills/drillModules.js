@@ -22,7 +22,9 @@
  *   - Direct → indirect narration has one question; it is a topic inside
  *     Sentence construction, not a module.
  */
-export const ENGLISH_SUBJECT_ID = "55555555-5555-5555-5555-555555555552";
+import { ENGLISH_SUBJECT_ID } from "./englishSubject";
+
+export { ENGLISH_SUBJECT_ID };
 
 /**
  * IPL-1: launch drill sets as `interactive_practice` (presentation `practise`).

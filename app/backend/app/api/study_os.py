@@ -17,6 +17,7 @@ from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator, model_validator
 
 from app.analytics.events import record as record_event, record_daily
+from app.common.pagination import in_chunks
 from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -182,12 +183,14 @@ def _locked_coverage_counts(supabase: Any, exam_ids: list[str]) -> dict[str, int
     read failed. One bulk read — the exam drawer and the roadmap share it."""
     coverage_rows = _safe(
         lambda: (
-            supabase.table("exam_topic_coverage")
-            .select("exam_id")
-            .in_("exam_id", exam_ids)
-            .eq("reviewer_status", "locked")
-            .execute()
-            .data
+            in_chunks(exam_ids, lambda batch: (
+                supabase.table("exam_topic_coverage")
+                .select("exam_id")
+                .in_("exam_id", batch)
+                .eq("reviewer_status", "locked")
+                .execute()
+                .data
+            ))
         ),
         default=None,
     )
@@ -267,14 +270,16 @@ async def list_study_exams(
     next_cycles: dict[str, dict[str, Any]] = {}
     cycle_rows = _safe(
         lambda: (
-            supabase.table("exam_cycles")
-            .select("id,exam_id,year,cycle_name,exam_start")
-            .in_("exam_id", exam_ids)
-            .eq("reviewer_status", "verified")  # trust gate (migration 261)
-            .gte("exam_start", today_iso)
-            .order("exam_start")
-            .execute()
-            .data
+            in_chunks(exam_ids, lambda batch: (
+                supabase.table("exam_cycles")
+                .select("id,exam_id,year,cycle_name,exam_start")
+                .in_("exam_id", batch)
+                .eq("reviewer_status", "verified")  # trust gate (migration 261)
+                .gte("exam_start", today_iso)
+                .order("exam_start")
+                .execute()
+                .data
+            ))
         ),
         default=None,
     )
@@ -721,11 +726,13 @@ async def list_tracked_exams(user: dict = Depends(get_current_user)) -> dict[str
     exam_lookup: dict[str, dict[str, Any]] = {}
     if tracked_slugs:
         rows = (
-            supabase.table("exams")
-            .select("id,slug,name,is_active")
-            .in_("slug", tracked_slugs)
-            .execute()
-            .data
+            in_chunks(tracked_slugs, lambda batch: (
+                supabase.table("exams")
+                .select("id,slug,name,is_active")
+                .in_("slug", batch)
+                .execute()
+                .data
+            ))
             or []
         )
         for r in rows:
@@ -760,13 +767,15 @@ async def list_tracked_exams(user: dict = Depends(get_current_user)) -> dict[str
     locked_exam_ids: set[str] = set()
     if exam_ids:
         cov_rows = (
-            supabase.table("exam_topic_coverage")
-            .select("exam_id")
-            .in_("exam_id", exam_ids)
-            .eq("reviewer_status", "locked")
-            .limit(len(exam_ids) * 500)
-            .execute()
-            .data
+            in_chunks(exam_ids, lambda batch: (
+                supabase.table("exam_topic_coverage")
+                .select("exam_id")
+                .in_("exam_id", batch)
+                .eq("reviewer_status", "locked")
+                .limit(len(exam_ids) * 500)
+                .execute()
+                .data
+            ))
             or []
         )
         locked_exam_ids = {str(r["exam_id"]) for r in cov_rows if r.get("exam_id")}
@@ -1465,7 +1474,10 @@ async def reports_topic_recovery(days: int = 90, user: dict = Depends(get_curren
     topic_ids = sorted({r.get("topic_id") for r in rows if r.get("topic_id")})
     names: dict[str, Any] = {}
     if topic_ids:
-        topic_rows = sb.table("topics").select("id, name").in_("id", topic_ids).execute().data or []
+        topic_rows = in_chunks(
+            topic_ids,
+            lambda batch: sb.table("topics").select("id, name").in_("id", batch).execute().data,
+        ) or []
         names = {t.get("id"): t.get("name") for t in topic_rows}
     by = {}
     for r in rows:

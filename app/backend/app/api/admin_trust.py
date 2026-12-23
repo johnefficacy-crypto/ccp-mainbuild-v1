@@ -8,6 +8,7 @@ import requests
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, field_validator
 
+from app.common.pagination import IN_CHUNK, chunks
 from app.core.auth import require_permission
 from app.db.supabase_client import get_supabase_admin
 from app.eligibility.engine import RULES_VERSION
@@ -896,14 +897,15 @@ def eligibility_ops(_admin: dict = Depends(require_permission("scraper.manage"))
             if r.get("id")
         ]
         if pub_ids:
-            published_awaiting = (
+            published_awaiting = sum(
                 sb.table("eligibility_recompute_queue")
                 .select("recruitment_id", count="exact")
-                .in_("recruitment_id", pub_ids)
+                .in_("recruitment_id", batch)
                 .eq("status", "pending")
                 .execute()
                 .count
                 or 0
+                for batch in chunks(pub_ids, IN_CHUNK)
             )
     except Exception:
         published_awaiting = 0

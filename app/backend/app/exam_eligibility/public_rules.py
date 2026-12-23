@@ -30,6 +30,7 @@ from urllib.parse import urlparse
 
 logger = logging.getLogger(__name__)
 
+from app.common.pagination import in_chunks
 from app.exam_eligibility import schema2  # noqa: E402
 from app.exam_eligibility.cycle_selection import (  # noqa: E402
     CURRENT_CYCLE_STATUSES,
@@ -232,7 +233,10 @@ def load_verified(sb: Any, slug: str) -> dict[str, Any] | None:
     doc_ids = sorted({str(r["source_document_id"]) for r in [*baseline, *cycle_rules] if r.get("source_document_id")})
     titles: dict[str, str | None] = {}
     if doc_ids:
-        for d in _rows(lambda: sb.table("document_assets").select("id, title").in_("id", doc_ids).execute().data):
+        for d in _rows(lambda: in_chunks(
+            doc_ids,
+            lambda batch: sb.table("document_assets").select("id, title").in_("id", batch).execute().data,
+        )):
             titles[str(d.get("id"))] = d.get("title")
     return {"exam": exams[0], "baseline": baseline, "cycle": cycle, "basis": basis,
             "cycle_rules": cycle_rules, "previous": previous, "diff": diff,
@@ -290,8 +294,10 @@ def linked_document(sb: Any, document_id: str) -> dict[str, Any] | None:
     url = next((u for u in (official_url(r.get("source_url")) for r in rows) if u), None)
     if url is None and cycle_rows:
         cycle_ids = sorted({str(r["exam_cycle_id"]) for r in cycle_rows if r.get("exam_cycle_id")})
-        for c in _rows(lambda: sb.table("exam_cycles").select("id, source_url, reviewer_status")
-                       .in_("id", cycle_ids).eq("reviewer_status", "verified").execute().data):
+        for c in _rows(lambda: in_chunks(cycle_ids, lambda batch: (
+            sb.table("exam_cycles").select("id, source_url, reviewer_status")
+            .in_("id", batch).eq("reviewer_status", "verified").execute().data
+        ))):
             url = url or official_url(c.get("source_url"))
     return {"original_url": url}
 
