@@ -16,8 +16,10 @@ import UsageHint, { usageText } from "../../../shared/billing/UsageHint";
 const TOPIC_COUNTS = [10, 20, 30];
 const MAX_TOPICS = 10;
 
-// Reason codes → what the learner can understand. No internal state: no pool
-// counts, coverage or review status — only that the mock is not available yet.
+// Reason codes → what the learner can understand, for a start that the server
+// refuses. No internal state: no pool counts, coverage or review status.
+// MOCKS-UX-1 D1: an option that is not ready is not a card — it is not rendered
+// at all — so these words appear on the start-error path only.
 const REASON_WORDS = {
   pool_below_target: "Not enough practice questions for this mock yet.",
   thin_mcq_pool: "Not enough practice questions for this mock yet.",
@@ -65,42 +67,32 @@ Reasons.propTypes = {
 };
 
 function ModeCard({ title, blurb, option, starting, onStart, testId, pro = false, quota = null }) {
-  const ready = Boolean(option?.ready);
+  if (!option?.ready) return null;
   return (
     <StudyCard data-testid={testId}>
       <div className="flex items-start justify-between gap-3">
         <h3 className="font-heading text-lg">{title}</h3>
         <div className="flex items-center gap-1.5">
           {pro ? <span data-testid={`${testId}-pro`}><Pill tone="ink">Pro</Pill></span> : null}
-          {ready ? <Pill tone="sage">Ready</Pill> : <Pill tone="outline">Not available</Pill>}
+          <Pill tone="sage">Ready</Pill>
         </div>
       </div>
       <p className="text-[13px] text-clay-700 mt-1">{blurb}</p>
       {quota ? (
         <p className="text-[13px] text-clay-700 mt-1" data-testid={`${testId}-quota`}>{quota}</p>
       ) : null}
-      {option ? (
-        <div className="mt-3 text-sm text-clay-900" data-testid={`${testId}-facts`}>
-          {option.question_count} questions · {fmtMins(option.time_limit_mins)}
-        </div>
-      ) : null}
-      {ready ? (
-        <button
-          type="button"
-          className="btn btn-primary mt-4"
-          onClick={onStart}
-          disabled={starting}
-          data-testid={`${testId}-start`}
-        >
-          {starting ? "Starting…" : `Start ${title.toLowerCase()}`}
-        </button>
-      ) : option?.message ? (
-        <p className="mt-3 text-[13px] text-clay-700" data-testid={`${testId}-reasons`}>
-          {option.message}
-        </p>
-      ) : (
-        <Reasons reasons={option?.reasons} testId={`${testId}-reasons`} />
-      )}
+      <div className="mt-3 text-sm text-clay-900" data-testid={`${testId}-facts`}>
+        {option.question_count} questions · {fmtMins(option.time_limit_mins)}
+      </div>
+      <button
+        type="button"
+        className="btn btn-primary mt-4"
+        onClick={onStart}
+        disabled={starting}
+        data-testid={`${testId}-start`}
+      >
+        {starting ? "Starting…" : `Start ${title.toLowerCase()}`}
+      </button>
     </StudyCard>
   );
 }
@@ -111,12 +103,12 @@ ModeCard.propTypes = {
     ready: PropTypes.bool,
     question_count: PropTypes.number,
     time_limit_mins: PropTypes.number,
-    reasons: PropTypes.arrayOf(PropTypes.string),
-    message: PropTypes.string,
   }),
   starting: PropTypes.bool,
   onStart: PropTypes.func.isRequired,
   testId: PropTypes.string.isRequired,
+  pro: PropTypes.bool,
+  quota: PropTypes.node,
 };
 
 function TopicCard({ sections, starting, onStart }) {
@@ -311,7 +303,18 @@ export default function GeneratedMockLauncher() {
     };
   }, [examId]);
 
-  const phases = useMemo(() => options?.phases || [], [options]);
+  // D1: only what can start is offered — a stage with nothing ready is not a
+  // choice, and a section that is not ready is not in the topic card.
+  const phases = useMemo(
+    () =>
+      (options?.phases || [])
+        .map((p) => ({ ...p, topic_sections: (p.topic_sections || []).filter((s) => s?.ready) }))
+        .filter(
+          (p) =>
+            Object.values(p.modes || {}).some((m) => m?.ready) || p.topic_sections.length > 0,
+        ),
+    [options],
+  );
   const phase = useMemo(
     () => phases.find((p) => p.phase_id === phaseId) || phases[0] || null,
     [phases, phaseId],
@@ -332,6 +335,27 @@ export default function GeneratedMockLauncher() {
 
   if (exams === null) return null;
 
+  const examSelect = (
+    <>
+      <label className="sr-only" htmlFor="generated-mock-exam">
+        Exam
+      </label>
+      <select
+        id="generated-mock-exam"
+        className="input"
+        value={examId}
+        onChange={(e) => setExamId(e.target.value)}
+        data-testid="generated-mock-exam"
+      >
+        {exams.map((x) => (
+          <option key={x.id} value={x.id}>
+            {x.name}
+          </option>
+        ))}
+      </select>
+    </>
+  );
+
   if (!exams.length) {
     return (
       <StudyCard data-testid="generated-mock-launcher">
@@ -343,6 +367,26 @@ export default function GeneratedMockLauncher() {
     );
   }
 
+  // D1: nothing can start for this exam, so the launcher is one line. No
+  // reasons, no list of what is missing, no disabled cards. The exam picker
+  // stays when there is another exam to pick, since that one may have mocks.
+  if (options && !loadingOptions && !phase && !err) {
+    const examName = exams.find((x) => x.id === examId)?.name;
+    return (
+      <section
+        className="flex items-center justify-between gap-3 flex-wrap"
+        data-testid="generated-mock-launcher"
+      >
+        <p className="text-sm text-clay-700" data-testid="generated-mock-unavailable">
+          {examName
+            ? `Full mocks for ${examName} aren't available yet.`
+            : "Full mocks for this exam aren't available yet."}
+        </p>
+        {exams.length > 1 ? examSelect : null}
+      </section>
+    );
+  }
+
   return (
     <section className="space-y-4" data-testid="generated-mock-launcher">
       <SectionHeader
@@ -351,22 +395,7 @@ export default function GeneratedMockLauncher() {
         sub="Built from the exam's own pattern: same sections, marking and pace."
         right={
           <div className="flex items-center gap-2 flex-wrap">
-            <label className="sr-only" htmlFor="generated-mock-exam">
-              Exam
-            </label>
-            <select
-              id="generated-mock-exam"
-              className="input"
-              value={examId}
-              onChange={(e) => setExamId(e.target.value)}
-              data-testid="generated-mock-exam"
-            >
-              {exams.map((x) => (
-                <option key={x.id} value={x.id}>
-                  {x.name}
-                </option>
-              ))}
-            </select>
+            {examSelect}
             {phases.length > 1 ? (
               <>
                 <label className="sr-only" htmlFor="generated-mock-phase">
@@ -445,12 +474,6 @@ export default function GeneratedMockLauncher() {
             />
           ) : null}
         </div>
-      ) : options ? (
-        <StudyCard>
-          <p className="text-sm text-clay-700" data-testid="generated-mock-no-phase">
-            No mocks are available for this exam yet.
-          </p>
-        </StudyCard>
       ) : null}
     </section>
   );

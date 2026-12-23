@@ -94,6 +94,9 @@ def _serialise_mock(row: dict[str, Any], breakdowns: Iterable[dict[str, Any]] | 
         "id": row.get("id"),
         "name": row.get("test_name") or row.get("title") or "Mock",
         "exam_slug": row.get("exam_name") or "",
+        # MOCKS-UX-1: resolved by list_mocks (_with_exam_refs); never the slug.
+        "exam_id": row.get("resolved_exam_id") or row.get("exam_id"),
+        "exam_name": row.get("resolved_exam_name"),
         "score": scored,
         "max_score": total,
         "percentage": _percentage(scored, total) or 0,
@@ -128,12 +131,17 @@ def _serialise_breakdown(row: dict[str, Any]) -> dict[str, Any]:
 
 
 def _serialise_correction(row: dict[str, Any]) -> dict[str, Any]:
+    topic = row.get("topic")
     return {
         "id": row.get("id"),
         "mock_id": row.get("mock_test_id"),
         "category": row.get("category"),
         "title": row.get("title"),
-        "topic": row.get("topic"),
+        "topic": topic,
+        # MOCKS-UX-1: a manual mock's topic is the label the learner typed and is
+        # already a name; a platform attempt's is a topic id, which the analysis
+        # bundle resolves (_with_topic_names). An id is never a name.
+        "topic_name": None if (_looks_like_uuid(topic) or not topic) else str(topic),
         "source_questions": list(row.get("source_questions") or []),
         "state": row.get("state") or "drafted",
         "study_task_id": row.get("study_task_id"),
@@ -177,8 +185,75 @@ def list_mocks(supabase: Any, user_id: str, limit: int = 50) -> list[dict[str, A
         for b in (getattr(breakdowns, "data", None) or []):
             breakdown_map.setdefault(b["mock_test_id"], []).append(b)
 
-    items = with_effective_modes(supabase, items)
+    items = _with_exam_refs(supabase, with_effective_modes(supabase, items))
     return [_serialise_mock(r, breakdown_map.get(r["id"], [])) for r in items]
+
+
+def _data(call: Callable[[], Any]) -> list[dict[str, Any]]:
+    return getattr(_safe(call, default=None), "data", None) or []
+
+
+def _with_exam_refs(supabase: Any, rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """``rows`` (``mock_tests``) with ``resolved_exam_id`` / ``resolved_exam_name``.
+
+    MOCKS-UX-1. A mock's exam, in order: the row's own ``exam_id``; the linked
+    attempt's ``template_snapshot.exam_id`` (platform attempts); the logged slug
+    as an exam-master slug; the logged slug as a recruitment slug, through
+    ``recruitments.exam_id`` (migration 049). The name is the exam's, else the
+    recruitment's; a slug is never a name. Batched: at most four reads for the
+    whole list, each failing soft to "unknown".
+    """
+    if not rows:
+        return rows
+    attempt_ids = sorted({str(r["mock_attempt_id"]) for r in rows if r.get("mock_attempt_id") and not r.get("exam_id")})
+    snap_exam: dict[str, Any] = {}
+    if attempt_ids:
+        for a in _data(lambda: supabase.table("mock_attempts").select("id, template_snapshot").in_("id", attempt_ids).execute()):
+            snap = a.get("template_snapshot")
+            if isinstance(snap, dict) and snap.get("exam_id"):
+                snap_exam[str(a.get("id"))] = snap["exam_id"]
+
+    exam_of: dict[str, Any] = {}
+    for r in rows:
+        exam_of[r["id"]] = r.get("exam_id") or snap_exam.get(str(r.get("mock_attempt_id")))
+
+    slugs = sorted({str(r["exam_name"]) for r in rows if not exam_of.get(r["id"]) and r.get("exam_name")})
+    exam_names: dict[str, str] = {}
+    slug_exam: dict[str, Any] = {}
+    slug_label: dict[str, str] = {}
+    if slugs:
+        for e in _data(lambda: supabase.table("exams").select("id, slug, name").in_("slug", slugs).execute()):
+            slug_exam[str(e.get("slug"))] = e.get("id")
+            if e.get("name"):
+                exam_names[str(e.get("id"))] = e["name"]
+        left = [s for s in slugs if s not in slug_exam]
+        if left:
+            for rec in _data(lambda: supabase.table("recruitments").select("slug, name, exam_id").in_("slug", left).execute()):
+                slug = str(rec.get("slug"))
+                if rec.get("exam_id"):
+                    slug_exam[slug] = rec["exam_id"]
+                if rec.get("name"):
+                    slug_label[slug] = rec["name"]
+        for r in rows:
+            if not exam_of.get(r["id"]):
+                exam_of[r["id"]] = slug_exam.get(str(r.get("exam_name")))
+
+    missing = sorted({str(v) for v in exam_of.values() if v and str(v) not in exam_names})
+    if missing:
+        for e in _data(lambda: supabase.table("exams").select("id, name").in_("id", missing).execute()):
+            if e.get("name"):
+                exam_names[str(e.get("id"))] = e["name"]
+
+    out = []
+    for r in rows:
+        exam_id = exam_of.get(r["id"])
+        name = exam_names.get(str(exam_id)) if exam_id else None
+        out.append({
+            **r,
+            "resolved_exam_id": exam_id,
+            "resolved_exam_name": name or slug_label.get(str(r.get("exam_name"))) or None,
+        })
+    return out
 
 
 def get_mock(supabase: Any, user_id: str, mock_id: str) -> dict[str, Any] | None:
@@ -353,14 +428,29 @@ def list_attempt_correction_drafts(
     return out
 
 
-def mock_trend(mocks: list[dict[str, Any]], mode: str = MODE_FULL) -> list[dict[str, Any]]:
+ALL_EXAMS: Any = object()
+# "Change since first" is a direction, and two points do not make one.
+CHANGE_MIN_MOCKS = 3
+
+
+def mock_trend(
+    mocks: list[dict[str, Any]],
+    mode: str = MODE_FULL,
+    exam_id: Any = ALL_EXAMS,
+) -> list[dict[str, Any]]:
     """Reverse-chronological list → ordered trend points of one ``mode``.
 
     TREND-1: a trend compares like with like, so only mocks whose effective
     mode (set by ``list_mocks``) is ``mode`` — ``full`` by default — are points.
     A mock with no resolved mode counts as ``full``.
+
+    MOCKS-UX-1: pass ``exam_id`` (the learner's target exam) to keep only that
+    exam's mocks, platform and self-logged alike. ``None`` — no target exam —
+    is no points; the default is every exam, for callers with no exam in hand.
     """
     ordered = list(reversed(mocks or []))
+    if exam_id is not ALL_EXAMS:
+        ordered = [m for m in ordered if exam_id and str(m.get("exam_id")) == str(exam_id)]
     return [
         {
             "id": m.get("id"),
@@ -371,6 +461,26 @@ def mock_trend(mocks: list[dict[str, Any]], mode: str = MODE_FULL) -> list[dict[
         for m in ordered
         if (m.get("mode") or MODE_FULL) == mode
     ]
+
+
+def trend_summary(trend: list[dict[str, Any]], exam_name: str | None) -> dict[str, Any] | None:
+    """The stat row for one trend (MOCKS-UX-1): the same points, nothing else.
+
+    ``None`` with no points — the page then shows no stat row and no chart.
+    ``change_since_first`` is ``None`` below ``CHANGE_MIN_MOCKS`` points.
+    """
+    scores = [float(p["percentage"]) for p in trend or [] if p.get("percentage") is not None]
+    if not scores:
+        return None
+    return {
+        "exam_name": exam_name or None,
+        "count": len(scores),
+        "average": round(sum(scores) / len(scores)),
+        "best": round(max(scores)),
+        "change_since_first": (
+            round(scores[-1] - scores[0]) if len(scores) >= CHANGE_MIN_MOCKS else None
+        ),
+    }
 
 
 # ─────────────────────────── write operations ───────────────────────────────
@@ -843,7 +953,7 @@ def get_mock_analysis(
     mock = get_mock(supabase, user_id, mock_id)
     if not mock:
         return None
-    corrections = list_correction_tasks(supabase, user_id, mock_id)
+    corrections = _with_topic_names(supabase, list_correction_tasks(supabase, user_id, mock_id))
     return {
         "mock": mock,
         "subject_breakdown": mock.get("subject_breakdown") or [],
@@ -852,6 +962,25 @@ def get_mock_analysis(
         "review_state": mock.get("review_state") or "unreviewed",
         "correction_tasks": corrections,
     }
+
+
+def _with_topic_names(supabase: Any, corrections: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Fill ``topic_name`` for corrections whose ``topic`` is a topic id.
+
+    One batched read for the whole list. An id that does not resolve leaves
+    ``topic_name`` None, so the learner never sees it.
+    """
+    ids = sorted({str(c["topic"]) for c in corrections if _looks_like_uuid(c.get("topic"))})
+    if not ids:
+        return corrections
+    names = {
+        str(r.get("id")): r.get("name")
+        for r in _data(lambda: supabase.table("topics").select("id, name").in_("id", ids).execute())
+    }
+    return [
+        {**c, "topic_name": names.get(str(c["topic"])) or None} if _looks_like_uuid(c.get("topic")) else c
+        for c in corrections
+    ]
 
 
 # ─── Subject-breakdown recompute service ─────────────────────────────────

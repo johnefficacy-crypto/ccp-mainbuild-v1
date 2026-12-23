@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React, { useEffect, useState } from "react";
 import { Plus, Trophy } from "lucide-react";
 import { api } from "../../lib/api";
 import {
@@ -38,14 +38,39 @@ const STATE_PILL = {
   correction_drafted: { tone: "sage", label: "corrected" },
 };
 
-const TRUST_BADGE = {
-  platform_verified: { tone: "sage", label: "Platform Attempt" },
-  self_reported: { tone: "outline", label: "Self-Logged" },
-  admin_verified: { tone: "dusk", label: "Admin Verified" },
+// Where an attempt came from, in the learner's words (MOCKS-UX-1 D2).
+const SOURCE_PILL = {
+  platform_attempt: { tone: "sage", label: "Taken here" },
+  manual_log: { tone: "outline", label: "Logged by you" },
 };
 
-function pct(m) {
-  return Number(m?.percentage ?? 0);
+// An id is never a label. Anything carrying a UUID is dropped, not shown.
+const UUID_RE = /[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i;
+export function safeLabel(value) {
+  if (typeof value !== "string") return null;
+  const text = value.trim();
+  return text && !UUID_RE.test(text) ? text : null;
+}
+
+const DAY_FORMAT = new Intl.DateTimeFormat("en-GB", {
+  day: "numeric",
+  month: "short",
+  timeZone: "Asia/Kolkata",
+});
+// "12 Dec", or null when the mock carries no usable date.
+export function formatDay(iso) {
+  const d = iso ? new Date(iso) : null;
+  return d && !Number.isNaN(d.getTime()) ? DAY_FORMAT.format(d) : null;
+}
+
+function signed(n) {
+  return `${n > 0 ? "+" : ""}${n}%`;
+}
+
+function mocksEyebrow(summary) {
+  const count = `${summary.count} mock${summary.count === 1 ? "" : "s"}`;
+  const exam = safeLabel(summary.exam_name);
+  return exam ? `${exam} · ${count}` : count;
 }
 
 // Fallback list used only if both `/api/recruitments` and the exam
@@ -63,6 +88,9 @@ const EXAM_SLUG_FALLBACK = [
 export default function Mocks() {
   const [items, setItems] = useState([]);
   const [trend, setTrend] = useState([]);
+  // The stat row, computed by the server from the same points as `trend`: the
+  // target exam's mocks only. Null when there are none.
+  const [summary, setSummary] = useState(null);
   const [selectedId, setSelectedId] = useState(null);
   const [analysis, setAnalysis] = useState(null);
   const [loadingAnalysis, setLoadingAnalysis] = useState(false);
@@ -97,6 +125,7 @@ export default function Mocks() {
       const list = Array.isArray(d?.items) ? d.items : [];
       setItems(list);
       setTrend(Array.isArray(d?.trend) ? d.trend : []);
+      setSummary(d?.trend_summary?.count ? d.trend_summary : null);
       setSelectedId((prev) => prev ?? (list[0]?.id ?? null));
     } catch (e) {
       setErr("Could not load mocks.");
@@ -277,7 +306,7 @@ export default function Mocks() {
             ? {
                 ...a,
                 correction_tasks: (a.correction_tasks || []).map((c) =>
-                  c.id === correctionId ? updated : c,
+                  c.id === correctionId ? mergeCorrection(c, updated) : c,
                 ),
               }
             : a,
@@ -297,7 +326,7 @@ export default function Mocks() {
             ? {
                 ...a,
                 correction_tasks: (a.correction_tasks || []).map((c) =>
-                  c.id === correctionId ? updated : c,
+                  c.id === correctionId ? mergeCorrection(c, updated) : c,
                 ),
               }
             : a,
@@ -306,15 +335,6 @@ export default function Mocks() {
       errorMessage: "Couldn't dismiss correction — try again.",
     });
   }
-
-  const avg = items.length
-    ? Math.round(items.reduce((a, b) => a + pct(b), 0) / items.length)
-    : 0;
-  const best = items.length ? Math.max(...items.map(pct)) : 0;
-  const drift = useMemo(() => {
-    if (!trend || trend.length < 2) return null;
-    return Math.round((trend[trend.length - 1]?.percentage ?? 0) - (trend[0]?.percentage ?? 0));
-  }, [trend]);
 
   return (
     <div className="space-y-6" data-testid="mocks-page">
@@ -343,19 +363,18 @@ export default function Mocks() {
 
       <GeneratedMockLauncher />
 
-      <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-        <Stat label="Mocks logged" value={items.length} />
-        <Stat
-          label={`Average across ${items.length} logged mock${items.length === 1 ? "" : "s"}`}
-          value={`${avg}%`}
-        />
-        <Stat label="Best" value={items.length ? `${best}%` : "—"} />
-        <Stat
-          label="Drift"
-          value={drift === null ? "—" : `${drift > 0 ? "+" : ""}${drift}%`}
-          foot={drift === null ? "Log 2+ mocks" : "First → latest"}
-        />
-      </div>
+      {summary ? (
+        <section data-testid="mock-stats" aria-label="Mock scores">
+          <Eyebrow>{mocksEyebrow(summary)}</Eyebrow>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mt-2">
+            <Stat label="Average" value={`${summary.average}%`} />
+            <Stat label="Best" value={`${summary.best}%`} />
+            {summary.change_since_first != null ? (
+              <Stat label="Change since first" value={signed(summary.change_since_first)} />
+            ) : null}
+          </div>
+        </section>
+      ) : null}
 
       {/* Trap practice for the target exam. The drill runs across all topics —
           this page has no topic context — and the distractor card renders only
@@ -408,7 +427,7 @@ export default function Mocks() {
                 </p>
               </StudyCard>
             )}
-            <MockScoreTrend points={trend} />
+            {summary ? <MockScoreTrend points={trend} summary={summary} /> : null}
           </div>
         </div>
       )}
@@ -435,17 +454,16 @@ function MockList({ items, activeId, onPick }) {
   return (
     <StudyCard padded={false}>
       <div className="px-5 pt-5 pb-3">
-        <Eyebrow>Mock log · last {items.length}</Eyebrow>
-        <h2 className="font-heading text-[18px] mt-1">
-          best {items.length ? Math.max(...items.map(pct)) : 0}%
-        </h2>
+        <h2 className="font-heading text-[18px]">Your mocks</h2>
       </div>
       <div className="hairline mx-5" />
       <ul className="px-3 py-3">
         {items.map((m) => {
           const active = m.id === activeId;
           const state = STATE_PILL[m.review_state] || STATE_PILL.unreviewed;
-          const trust = TRUST_BADGE[m.trust_level] || TRUST_BADGE.self_reported;
+          const source = SOURCE_PILL[m.source_type];
+          const day = formatDay(m.attempted_at);
+          const exam = safeLabel(m.exam_name);
           return (
             <li key={m.id}>
               <button
@@ -457,24 +475,20 @@ function MockList({ items, activeId, onPick }) {
                 }`}
                 data-testid={`mock-row-${m.id}`}
               >
-                <div className="flex items-center justify-between gap-2">
-                  <span className={`font-heading text-[15px] ${active ? "" : "text-clay-900"}`}>
-                    {m.name}
+                <div className="flex items-baseline justify-between gap-2">
+                  <span className="font-heading text-[15px] text-clay-900">{m.name}</span>
+                  <span className="num-mono text-[11.5px] text-clay-700 shrink-0">
+                    {m.score ?? "—"}/{m.max_score || "—"}
                   </span>
-                  <div className="flex items-center gap-1">
-                    <Pill tone={trust.tone}>{trust.label}</Pill>
-                    <Pill tone={state.tone}>{state.label}</Pill>
-                  </div>
                 </div>
-                <div
-                  className={`flex items-center justify-between mt-1 text-[11.5px] ${
-                    active ? "text-clay-700" : "text-clay-700"
-                  }`}
-                >
-                  <span className="num-mono">{m.exam_slug || "—"}</span>
-                  <span className="num-mono">
-                    {m.score || "—"}/{m.max_score || "—"}
-                  </span>
+                {day || exam ? (
+                  <div className="mt-1 text-[11.5px] text-clay-700" data-testid={`mock-row-meta-${m.id}`}>
+                    {[day, exam].filter(Boolean).join(" · ")}
+                  </div>
+                ) : null}
+                <div className="flex items-center gap-1 mt-1.5 flex-wrap">
+                  {source ? <Pill tone={source.tone}>{source.label}</Pill> : null}
+                  <Pill tone={state.tone}>{state.label}</Pill>
                 </div>
               </button>
             </li>
@@ -486,30 +500,90 @@ function MockList({ items, activeId, onPick }) {
 }
 
 // ── Analysis main card ───────────────────────────────────────────────────
+function ReviewControl({ reviewState, onChangeReviewState }) {
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => onChangeReviewState("reviewed")}
+        className="px-3.5 py-1.5 rounded-full border border-[#E7DECB] text-clay-700 font-semibold text-[12px]"
+      >
+        Mark reviewed
+      </button>
+      {reviewState !== "unreviewed" ? (
+        <button
+          type="button"
+          onClick={() => onChangeReviewState("unreviewed")}
+          className="px-3.5 py-1.5 rounded-full border border-[#E7DECB] text-clay-700 font-semibold text-[12px]"
+        >
+          Reset to unreviewed
+        </button>
+      ) : null}
+    </>
+  );
+}
+
+// MOCKS-UX-1 D4: a panel with no data does not render. No empty chart, no
+// zero-filled bar; with nothing at all, one line and the review control.
 function MockAnalysis({ bundle, onChangeReviewState, onDraftCorrections }) {
   const m = bundle.mock || {};
-  const subjectBreakdown = bundle.subject_breakdown || [];
+  const subjectRows = (bundle.subject_breakdown || []).filter(
+    (r) => Number(r.total_questions || 0) > 0,
+  );
   const errors = bundle.error_patterns || {};
+  const errorRows = ERROR_ROWS.filter((r) => Number(errors[r.k] || 0) > 0);
   const totalErrors = Object.values(errors).reduce((a, b) => a + Number(b || 0), 0);
+  const weakTopics = (Array.isArray(m.weak_topics) ? m.weak_topics : [])
+    .map(safeLabel)
+    .filter(Boolean);
   const reviewState = bundle.review_state || "unreviewed";
   const isSelfReported = m.trust_level === "self_reported" || m.source_type === "manual_log";
+  const hasSubjects = subjectRows.length > 0;
+  const hasErrors = errorRows.length > 0;
+  const hasBreakdown = hasSubjects || hasErrors || weakTopics.length > 0;
+  const day = formatDay(m.attempted_at);
+
+  const header = (
+    <SectionHeader
+      eyebrow={day ? `Mock · ${day}` : "Mock"}
+      title={`${m.name} · ${m.score ?? "—"}/${m.max_score ?? "—"}`}
+      sub={
+        !hasBreakdown
+          ? undefined
+          : isSelfReported
+            ? "Subject breakdown and error patterns are based on the values you entered."
+            : "Subject breakdown and error patterns are derived from your platform-scored attempt."
+      }
+      right={
+        <Pill tone={STATE_PILL[reviewState]?.tone || "amber"}>
+          {STATE_PILL[reviewState]?.label || reviewState}
+        </Pill>
+      }
+    />
+  );
+
+  if (!hasBreakdown) {
+    return (
+      <StudyCard data-testid="mock-analysis">
+        {header}
+        <div
+          className="flex items-center justify-between gap-3 flex-wrap"
+          data-testid="mock-analysis-empty"
+        >
+          <p className="text-[13px] text-clay-700">
+            No breakdown for this mock yet. Mark it reviewed and tag your errors to build one.
+          </p>
+          <div className="flex gap-2 flex-wrap items-center">
+            <ReviewControl reviewState={reviewState} onChangeReviewState={onChangeReviewState} />
+          </div>
+        </div>
+      </StudyCard>
+    );
+  }
 
   return (
     <StudyCard data-testid="mock-analysis">
-      <SectionHeader
-        eyebrow={`Mock · ${(m.attempted_at || "").slice(0, 10) || "logged"}`}
-        title={`${m.name} · ${m.score ?? "—"}/${m.max_score ?? "—"}`}
-        sub={
-          isSelfReported
-            ? "Subject breakdown and error patterns are based on the values you entered."
-            : "Subject breakdown and error patterns are derived from your platform-scored attempt."
-        }
-        right={
-          <Pill tone={STATE_PILL[reviewState]?.tone || "amber"}>
-            {STATE_PILL[reviewState]?.label || reviewState}
-          </Pill>
-        }
-      />
+      {header}
       {isSelfReported && (
         <div
           className="mb-4 rounded-lg border border-[#D9C7A7] bg-[#FBF6EE] px-3.5 py-2.5 text-[12.5px] text-clay-700"
@@ -521,70 +595,74 @@ function MockAnalysis({ bundle, onChangeReviewState, onDraftCorrections }) {
         </div>
       )}
 
-      <div className="grid md:grid-cols-[1fr_240px] gap-6">
-        <div>
-          <Eyebrow>Subject breakdown</Eyebrow>
-          {subjectBreakdown.length ? (
-            <ul className="mt-2 space-y-2">
-              {subjectBreakdown.map((r, i) => {
-                const total = Number(r.total_questions || 0);
-                const correct = Number(r.correct_answers || 0);
-                const accuracy = total > 0 ? correct / total : 0;
-                const weak = accuracy < 0.6;
-                return (
-                  <li
-                    key={`${r.subject}-${i}`}
-                    className="grid grid-cols-[100px_1fr_60px_70px] gap-3 items-center text-[12.5px]"
-                  >
-                    <span>{r.subject}</span>
-                    <div className="h-[6px] bg-[#EFE2C9] rounded-full overflow-hidden">
-                      <div
-                        className="h-full"
-                        style={{
-                          width: `${Math.round(accuracy * 100)}%`,
-                          background: accuracy >= 0.6 ? "#54794E" : "#A68057",
-                        }}
-                      />
-                    </div>
-                    <span className="num-mono text-[11.5px] text-clay-700 text-right">
-                      {correct}/{total || "—"}
-                    </span>
-                    <Pill tone={weak ? "rose" : "sage"}>{weak ? "weak" : "ok"}</Pill>
-                  </li>
-                );
-              })}
-            </ul>
-          ) : (
-            <p className="mt-2 text-[12.5px] text-clay-700">
-              No subject-level breakdown logged for this mock.
-            </p>
-          )}
-        </div>
+      {hasSubjects || hasErrors ? (
+        <div className={hasSubjects && hasErrors ? "grid md:grid-cols-[1fr_240px] gap-6" : ""}>
+          {hasSubjects ? (
+            <div data-testid="mock-analysis-subjects">
+              <Eyebrow>Subject breakdown</Eyebrow>
+              <ul className="mt-2 space-y-2">
+                {subjectRows.map((r, i) => {
+                  const total = Number(r.total_questions || 0);
+                  const correct = Number(r.correct_answers || 0);
+                  const accuracy = correct / total;
+                  const weak = accuracy < 0.6;
+                  return (
+                    <li
+                      key={`${r.subject}-${i}`}
+                      className="grid grid-cols-[100px_1fr_60px_70px] gap-3 items-center text-[12.5px]"
+                    >
+                      <span>{r.subject}</span>
+                      <div className="h-[6px] bg-[#EFE2C9] rounded-full overflow-hidden">
+                        <div
+                          className="h-full"
+                          style={{
+                            width: `${Math.round(accuracy * 100)}%`,
+                            background: accuracy >= 0.6 ? "#54794E" : "#A68057",
+                          }}
+                        />
+                      </div>
+                      <span className="num-mono text-[11.5px] text-clay-700 text-right">
+                        {correct}/{total}
+                      </span>
+                      <Pill tone={weak ? "rose" : "sage"}>{weak ? "weak" : "ok"}</Pill>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          ) : null}
 
-        <div>
-          <Eyebrow>
-            {isSelfReported ? "Self-reported error patterns" : "Error patterns"}
-          </Eyebrow>
-          <ErrorPatternPanel errors={errors} total={totalErrors} isSelfReported={isSelfReported} />
+          {hasErrors ? (
+            <div data-testid="mock-analysis-errors">
+              <Eyebrow>
+                {isSelfReported ? "Self-reported error patterns" : "Error patterns"}
+              </Eyebrow>
+              <ErrorPatternPanel
+                rows={errorRows}
+                errors={errors}
+                total={totalErrors}
+                isSelfReported={isSelfReported}
+              />
+            </div>
+          ) : null}
         </div>
-      </div>
+      ) : null}
 
-      <div className="rule mt-5 pt-3">
-        <Eyebrow>Weak topics surfaced</Eyebrow>
-        {Array.isArray(m.weak_topics) && m.weak_topics.length ? (
+      {weakTopics.length ? (
+        <div
+          className={hasSubjects || hasErrors ? "rule mt-5 pt-3" : ""}
+          data-testid="mock-analysis-weak-topics"
+        >
+          <Eyebrow>Weak topics surfaced</Eyebrow>
           <div className="mt-2 flex flex-wrap gap-2">
-            {m.weak_topics.map((w, i) => (
+            {weakTopics.map((w, i) => (
               <Pill key={`${w}-${i}`} tone="rose">
                 {w}
               </Pill>
             ))}
           </div>
-        ) : (
-          <p className="mt-2 text-[12.5px] text-clay-700">
-            No weak topics tagged for this mock.
-          </p>
-        )}
-      </div>
+        </div>
+      ) : null}
 
       <div className="rule mt-4 pt-3 flex gap-2 flex-wrap items-center">
         <button
@@ -594,31 +672,16 @@ function MockAnalysis({ bundle, onChangeReviewState, onDraftCorrections }) {
         >
           Draft correction tasks
         </button>
-        <button
-          type="button"
-          onClick={() => onChangeReviewState("reviewed")}
-          className="px-3.5 py-1.5 rounded-full border border-[#E7DECB] text-clay-700 font-semibold text-[12px]"
-        >
-          Mark reviewed
-        </button>
-        {reviewState !== "unreviewed" ? (
-          <button
-            type="button"
-            onClick={() => onChangeReviewState("unreviewed")}
-            className="px-3.5 py-1.5 rounded-full border border-[#E7DECB] text-clay-700 font-semibold text-[12px]"
-          >
-            Reset to unreviewed
-          </button>
-        ) : null}
+        <ReviewControl reviewState={reviewState} onChangeReviewState={onChangeReviewState} />
       </div>
     </StudyCard>
   );
 }
 
-function ErrorPatternPanel({ errors, total, isSelfReported }) {
+function ErrorPatternPanel({ rows, errors, total, isSelfReported }) {
   return (
     <div className="mt-2 space-y-1.5">
-      {ERROR_ROWS.map((r) => {
+      {rows.map((r) => {
         const v = Number(errors[r.k] || 0);
         return (
           <div
@@ -673,6 +736,12 @@ function ReviewNudge() {
 }
 
 // ── Correction tasks list ────────────────────────────────────────────────
+// Apply and dismiss answer with the bare row; the name the analysis bundle
+// resolved for it stays with the task.
+function mergeCorrection(prev, updated) {
+  return { ...prev, ...updated, topic_name: updated?.topic_name ?? prev.topic_name };
+}
+
 function CorrectionTasks({ items, onApply, onDismiss }) {
   if (!items || !items.length) return null;
   return (
@@ -688,6 +757,8 @@ function CorrectionTasks({ items, onApply, onDismiss }) {
           const meta = CORRECTION_LABEL[c.category] || { label: c.category, tone: "outline" };
           const applied = c.state === "applied";
           const dismissed = c.state === "dismissed";
+          // MOCKS-UX-1 D5: the server's resolved name, or no topic line at all.
+          const topic = safeLabel(c.topic_name);
           return (
             <li
               key={c.id}
@@ -695,8 +766,10 @@ function CorrectionTasks({ items, onApply, onDismiss }) {
             >
               <div>
                 <div className="text-[13px]">{c.title}</div>
-                {c.topic ? (
-                  <div className="num-mono text-[10.5px] text-clay-700 mt-1">topic · {c.topic}</div>
+                {topic ? (
+                  <div className="text-[11.5px] text-clay-700 mt-1" data-testid={`correction-topic-${c.id}`}>
+                    {topic}
+                  </div>
                 ) : null}
               </div>
               <Pill tone={meta.tone}>{meta.label}</Pill>
@@ -733,7 +806,7 @@ function CorrectionTasks({ items, onApply, onDismiss }) {
 }
 
 // ── Score trend SVG ──────────────────────────────────────────────────────
-function MockScoreTrend({ points }) {
+function MockScoreTrend({ points, summary }) {
   const data = Array.isArray(points) ? points : [];
   const max = 100; // percentage scale
   if (!data.length) return null;
@@ -743,17 +816,9 @@ function MockScoreTrend({ points }) {
     .filter((p) => p.percentage != null)
     .map((p, i) => xy(i, p.percentage).join(","))
     .join(" ");
-  const drift =
-    data.length >= 2
-      ? Math.round((data[data.length - 1].percentage || 0) - (data[0].percentage || 0))
-      : null;
   return (
-    <StudyCard>
-      <SectionHeader
-        eyebrow={`Score trend · last ${data.length}`}
-        title={drift === null ? "Log more mocks to see a trend." : `Drift ${drift >= 0 ? "+" : ""}${drift}% across ${data.length} mocks.`}
-        right={<StatusDot state="live" label="" />}
-      />
+    <StudyCard data-testid="mock-score-trend">
+      <SectionHeader eyebrow={mocksEyebrow(summary)} title="Score trend" />
       <svg
         viewBox="0 0 600 160"
         className="w-full h-[160px]"
