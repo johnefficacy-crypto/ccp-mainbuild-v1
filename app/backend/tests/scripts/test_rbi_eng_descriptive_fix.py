@@ -367,10 +367,26 @@ def test_a_missing_target_topic_blocks(capsys):
     assert "precis-writing (top level): found 0, need 1" in _blocked(db, capsys)
 
 
-def test_an_unexpected_question_number_blocks(capsys):
+def test_a_non_english_number_is_skipped_not_blocked(capsys):
     db = _seed()
     db["pyq_questions"].append(_q("2022-q4", "eng-2022", 4, "Write a letter."))
-    assert "unexpected question number 4" in _blocked(db, capsys)
+    code, sb = _run(db)
+    out = capsys.readouterr().out
+    assert code == 0
+    assert "unexpected question number" not in out
+    assert "2022  Q4  pending" in out
+
+
+def test_a_slot_row_whose_text_does_not_match_is_still_blocked(capsys):
+    db = _seed()
+    _by_id(db, "pyq_questions", "2023-q2")["question_text"] = "Write a letter to the editor."
+    assert "Q2 does not say 'précis'" in _blocked(db, capsys)
+
+
+def test_a_q1_that_is_not_an_essay_container_blocks_on_a_null_code_paper(capsys):
+    db = _live_seed(years=(2022,))
+    _by_id(db, "pyq_questions", "2022-q1")["question_text"] = "Write a letter to the editor."
+    assert "Q1 is not an essay container" in _blocked(db, capsys)
 
 
 def test_two_english_papers_for_one_year_block(capsys):
@@ -405,3 +421,196 @@ def test_ambiguous_sub_question_limits_leave_word_limit_unset_with_a_note():
     assert not plan.blocked
     assert "word_limit" not in row.meta_patch
     assert row.notes and "word_limit left unset" in row.notes[0]
+
+
+# ── DESC-RBI-1-FIX1: combined papers (X1, X2) and string limits (X3, X4) ──
+#
+# Built from the operator's live dry run of 2026-12-24:
+#   * 2022-2024 are COMBINED papers: English Q1-3 + Q301-304 (pending) and the
+#     ESI/FM Q4-Q15 (verified) on one paper row, paper_code NULL.
+#   * 2025 is separate: RBI-GB-2025-P2-ENG holds only the English rows.
+#   * The importer stored word_limit as strings: '~600' / '~180' (2022, 2023),
+#     '600-620' / '180-200' (2024, 2025).
+
+_LIVE_ESSAY = {
+    2022: "Write an essay of about 600 words on any one of the following topics:",
+    2023: "Write an essay in about 600 words on any one of the following topics:",
+    2024: "Write an essay of about 600-620 words on any one of the following topics:",
+    2025: "Write an essay of about 600-620 words on any one of the following topics:",
+}
+_LIVE_PRECIS = {
+    2022: "Write a précis of the following passage in about 180 words. " + "Lorem ipsum. " * 400,
+    2023: "Make a précis of the passage in about 180 words. " + "Lorem ipsum. " * 400,
+    2024: "Write a précis of the following passage in 180-200 words. " + "Lorem ipsum. " * 400,
+    2025: "Write a précis of the following passage in 180-200 words. " + "Lorem ipsum. " * 400,
+}
+_STORED_ESSAY = {2022: "~600", 2023: "~600", 2024: "600-620", 2025: "600-620"}
+_STORED_PRECIS = {2022: "~180", 2023: "~180", 2024: "180-200", 2025: "180-200"}
+
+
+def _live_seed(years=(2022, 2023, 2024, 2025)) -> dict:
+    db = _seed()
+    db["pyq_papers"] = [p for p in db["pyq_papers"] if not p["id"].startswith("eng-")]
+    db["pyq_questions"] = [q for q in db["pyq_questions"] if not q["pyq_paper_id"].startswith("eng-")]
+    for y in years:
+        pid = f"p2-{y}"
+        db["pyq_papers"].append({"id": pid, "exam_id": EXAM, "year": y, "metadata": {},
+                                 "paper_code": "RBI-GB-2025-P2-ENG" if y == 2025 else None})
+        db["pyq_questions"] += [
+            _q(f"{y}-q1", pid, 1, _LIVE_ESSAY[y] + " (a) A (b) B (c) C (d) D",
+               word_limit=_STORED_ESSAY[y]),
+            _q(f"{y}-q2", pid, 2, _LIVE_PRECIS[y], word_limit=_STORED_PRECIS[y]),
+            _q(f"{y}-q3", pid, 3, "Read the passage and answer. " + "Lorem. " * 400),
+        ] + [
+            _q(f"{y}-q{n}", pid, n, f"Essay option {n} of {y}", word_limit=_STORED_ESSAY[y])
+            for n in OPTION_NOS
+        ]
+        if y != 2025:  # combined: the ESI/FM rows share the paper row
+            db["pyq_questions"] += [
+                _q(f"{y}-q{n}", pid, n, f"ESI/FM question {n} of {y} in about 200 words.",
+                   status="verified", marks=15)
+                for n in range(4, 16)
+            ]
+    return db
+
+
+OPTION_NOS = fix.OPTION_NOS
+
+
+def _plan(db):
+    sb = SBStub(db)
+    papers = fix.read_papers(sb, EXAM)
+    questions = fix.read_descriptive(sb, [p["id"] for p in papers])
+    topics, errors = fix.read_topics(sb)
+    tags = fix.read_primary_tags(sb, [q["id"] for q in questions])
+    return fix.build_plan(papers, questions, topics, tags, errors)
+
+
+def test_combined_paper_skips_esi_fm_rows_and_plans_the_english_ones():
+    plan = _plan(_live_seed())
+
+    assert not plan.blocked, [q.reasons for q in plan.questions if q.reasons] + plan.errors
+    planned = {q.question_id for q in plan.questions}
+    assert planned == {f"{y}-q{n}" for y in (2022, 2023, 2024, 2025) for n in (1, 2, 3, *OPTION_NOS)}
+    assert len(planned) == 28
+
+    skipped = {(r.year, r.number, r.reviewer_status) for r in plan.skipped}
+    assert skipped == {(y, n, "verified") for y in (2022, 2023, 2024) for n in range(4, 16)}
+    assert len(plan.skipped) == 36
+
+
+def test_combined_paper_keeps_paper_code_null_separate_2025_unchanged():
+    plan = _plan(_live_seed())
+    assert {p.paper_id: p.action for p in plan.papers} == {
+        "p2-2022": "combined", "p2-2023": "combined", "p2-2024": "combined",
+        "p2-2025": "unchanged",
+    }
+    text = fix.format_plan(plan)
+    assert "p2-2022   2022  NULL" in text or "p2-2022  2022  NULL" in text
+    assert text.count("combined paper — left NULL") == 3
+
+
+def test_an_english_only_null_paper_still_gets_its_code():
+    db = _live_seed(years=(2022,))
+    db["pyq_questions"] = [q for q in db["pyq_questions"]
+                           if q["question_number"] in fix.ENGLISH_SLOTS or q["pyq_paper_id"] != "p2-2022"]
+    plan = _plan(db)
+    assert {p.paper_id: p.action for p in plan.papers} == {"p2-2022": "set"}
+
+
+def test_live_on_combined_papers_leaves_esi_fm_rows_and_paper_code_untouched():
+    db = _live_seed()
+    before = {q["id"]: copy.deepcopy(q) for q in db["pyq_questions"]}
+    assert _run(db, "--live")[0] == 0
+
+    for y in (2022, 2023, 2024):
+        assert _by_id(db, "pyq_papers", f"p2-{y}")["paper_code"] is None
+        for n in range(4, 16):
+            assert _by_id(db, "pyq_questions", f"{y}-q{n}") == before[f"{y}-q{n}"]
+    assert _by_id(db, "pyq_papers", "p2-2025")["paper_code"] == "RBI-GB-2025-P2-ENG"
+    tagged = {t["question_id"] for t in db["pyq_question_topic_tags"]}
+    assert not any(qid.endswith(tuple(f"-q{n}" for n in range(4, 16))) for qid in tagged)
+    assert len(tagged) == 24
+
+
+@pytest.mark.parametrize("qid, limit, text", [
+    ("2022-q1", 600, "~600"),
+    ("2022-q2", 180, "~180"),
+    ("2023-q303", 600, "~600"),
+    ("2024-q1", 620, "600-620"),
+    ("2024-q2", 200, "180-200"),
+    ("2025-q304", 620, "600-620"),
+])
+def test_string_limits_are_normalised_and_the_original_kept(qid, limit, text):
+    row = next(q for q in _plan(_live_seed()).questions if q.question_id == qid)
+    assert row.meta_patch["word_limit"] == limit
+    assert row.meta_patch["word_limit_text"] == text
+    assert not row.reasons
+
+
+def test_essay_options_inherit_600_in_a_2022_shaped_paper():
+    rows = {q.question_id: q for q in _plan(_live_seed(years=(2022,))).questions}
+    for n in OPTION_NOS:
+        assert rows[f"2022-q{n}"].meta_patch["word_limit"] == 600  # never 620
+    # ...and they inherit it even with no stored value of their own.
+    db = _live_seed(years=(2022,))
+    for n in OPTION_NOS:
+        _by_id(db, "pyq_questions", f"2022-q{n}")["metadata"] = {}
+    rows = {q.question_id: q for q in _plan(db).questions}
+    assert rows["2022-q301"].meta_patch == {
+        "instruction": "Write an essay of about 600 words on this topic.", "word_limit": 600}
+
+
+def test_a_stored_limit_with_another_bound_is_blocked(capsys):
+    db = _live_seed(years=(2024,))
+    _by_id(db, "pyq_questions", "2024-q1")["metadata"]["word_limit"] = "500"
+    out = _blocked(db, capsys)
+    assert "metadata.word_limit is '500' (bound 500); this script would set 620" in out
+
+
+def test_an_unparseable_stored_limit_is_blocked(capsys):
+    db = _live_seed(years=(2024,))
+    _by_id(db, "pyq_questions", "2024-q2")["metadata"]["word_limit"] = "one-third"
+    assert "'one-third', which does not parse as a limit" in _blocked(db, capsys)
+
+
+def test_a_different_word_limit_text_is_blocked(capsys):
+    db = _live_seed(years=(2024,))
+    _by_id(db, "pyq_questions", "2024-q2")["metadata"]["word_limit_text"] = "180 to 200"
+    assert "metadata.word_limit_text is '180 to 200'" in _blocked(db, capsys)
+
+
+def test_an_equal_integer_limit_is_unchanged():
+    db = _live_seed(years=(2024,))
+    _by_id(db, "pyq_questions", "2024-q2")["metadata"]["word_limit"] = 200
+    row = next(q for q in _plan(db).questions if q.question_id == "2024-q2")
+    assert "word_limit" not in row.meta_patch and "word_limit_text" not in row.meta_patch
+    assert not row.reasons
+
+
+@pytest.mark.parametrize("raw, bound", [
+    ("~600", 600), ("~180", 180), ("600-620", 620), ("180-200", 200), ("180 – 200", 200),
+    ("about 180", 180), ("600 words", 600), ("600", 600),
+    ("one-third", None), ("", None), ("600-620 words, or less", None), (600, None),
+])
+def test_parse_stored_limit(raw, bound):
+    assert fix.parse_stored_limit(raw) == bound
+
+
+def test_a_rerun_after_live_on_combined_papers_is_all_unchanged(capsys):
+    db = _live_seed()
+    assert _run(db, "--live")[0] == 0
+    assert _by_id(db, "pyq_questions", "2022-q1")["metadata"]["word_limit"] == 600
+    assert _by_id(db, "pyq_questions", "2022-q1")["metadata"]["word_limit_text"] == "~600"
+    snapshot = copy.deepcopy(db)
+    capsys.readouterr()
+
+    code, sb = _run(db, "--live")
+    out = capsys.readouterr().out
+    assert code == 0
+    assert sb.writes == []
+    assert db == snapshot
+    plan = _plan(db)
+    assert {q.meta_action for q in plan.questions} == {"unchanged"}
+    assert {q.tag_action for q in plan.questions} <= {"unchanged", "-"}
+    assert "metadata updated on 0, primary tags inserted 0, paper codes set 0" in out
