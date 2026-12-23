@@ -501,7 +501,7 @@ def section_structure_completeness(
                 **({"paper_label": sec_meta.get("paper_label"), "paper_duration_mins": paper_dur}
                    if sec_meta.get("paper_label") is not None else {}),
                 # PACK-SEL-1: only on elective / qualifying sections (migrations
-                # 287 / 363); a compulsory section reads exactly as before.
+                # 287 / 364); a compulsory section reads exactly as before.
                 **({"selection_kind": s.get("selection_kind"), "elective_group": s.get("elective_group")}
                    if s.get("selection_kind") in ("elective", "qualifying") else {}),
                 "missing": missing,

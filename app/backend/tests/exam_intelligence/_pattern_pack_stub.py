@@ -92,7 +92,7 @@ class PatternPackSB(PackSB):
                     meta["negative_marking_source"] = sec["negative_marking_source"]
                 if sec.get("marks_per_question_varies"):
                     meta["marks_per_question_varies"] = True
-                # PACK-SEL-1 (migration 363): only a plan section that names
+                # PACK-SEL-1 (migration 364): only a plan section that names
                 # selection_kind writes it; a pack elective is chosen per mock.
                 names_kind = "selection_kind" in sec
                 if sec.get("selection_kind") == "elective":

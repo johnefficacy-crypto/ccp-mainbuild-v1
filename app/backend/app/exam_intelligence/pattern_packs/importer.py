@@ -36,7 +36,7 @@ in place and reported ``orphan_elective``.
 
 PACK-SEL-1 (E1): a pack section that names ``selection_kind`` carries it (and
 its ``elective_group``) in the plan and the summary, and ``commit_pattern_pack``
-(migration 363) writes both to the section. A section that does not name it has
+(migration 364) writes both to the section. A section that does not name it has
 neither key in the plan — so the plan of a pack without selection kinds, and its
 sha256, is exactly what it was — and the commit leaves the live values alone.
 
@@ -433,7 +433,7 @@ def _paper_fields(phase: PackPhase, section: PackSection) -> dict[str, Any]:
 
 def _selection_fields(section: PackSection) -> dict[str, Any]:
     """PACK-SEL-1: ``selection_kind`` / ``elective_group`` of a section whose
-    pack entry names ``selection_kind`` (commit_pattern_pack, 363, writes them
+    pack entry names ``selection_kind`` (commit_pattern_pack, 364, writes them
     to the section). Absent otherwise, so the plan of a pack without selection
     kinds — and its sha256 — is exactly what it was before."""
     if not section.names_selection:

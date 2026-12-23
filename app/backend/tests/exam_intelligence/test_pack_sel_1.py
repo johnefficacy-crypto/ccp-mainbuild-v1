@@ -3,7 +3,7 @@
 Model + linter (kinds, the group rules, the totals of a paper with a choice),
 the importer plan (the fields ride in the plan only for a section that names
 ``selection_kind``) and the commit (the in-memory ``PatternPackSB`` mirrors
-migration 363). The SQL itself: ``tests/test_pack_sel_1_migration.py``.
+migration 364). The SQL itself: ``tests/test_pack_sel_1_migration.py``.
 """
 from __future__ import annotations
 

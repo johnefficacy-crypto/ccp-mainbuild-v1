@@ -1,6 +1,6 @@
-"""Behavioural integration test for migration 363 (PACK-SEL-1) on Postgres.
+"""Behavioural integration test for migration 364 (PACK-SEL-1) on Postgres.
 
-Two databases built from the 327 stub: ``pack_sel_1_it`` has 327, 333 then 363
+Two databases built from the 327 stub: ``pack_sel_1_it`` has 327, 333 then 364
 (applied twice: idempotent); ``pack_sel_1_base`` has 327 and 333 only. Proves:
 
 * the selection_kind check takes the three kinds and nothing else, and only an
@@ -35,7 +35,7 @@ _TOTALS = ("total_questions", "total_marks", "negative_marking")
 
 @pytest.fixture(scope="module", autouse=True)
 def _databases():
-    for db, migrations in ((_IT, ("327", "333", "363", "363")), (_BASE, ("327", "333"))):
+    for db, migrations in ((_IT, ("327", "333", "364", "364")), (_BASE, ("327", "333"))):
         base._psql(f"drop database if exists {db}")
         base._psql(f"create database {db}")
         base._psql(base._STUB, db=db)

@@ -1,4 +1,4 @@
--- 363_pack_sel_1_selection_kind.sql
+-- 364_pack_sel_1_selection_kind.sql
 --
 -- PACK-SEL-1 — elective and qualifying sections in pattern packs and mocks.
 --

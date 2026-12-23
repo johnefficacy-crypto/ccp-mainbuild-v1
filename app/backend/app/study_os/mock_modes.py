@@ -97,7 +97,7 @@ class ModeRequestInvalid(ValueError):
 
 # ── A. Selection kinds (PACK-SEL-1, E1–E3) ──────────────────────────────────
 #
-# ``exam_phase_sections.selection_kind`` (migrations 287 / 363), carried on a
+# ``exam_phase_sections.selection_kind`` (migrations 287 / 364), carried on a
 # section dict only when it is not ``compulsory``:
 #   * ``elective``   — the candidate sits ONE section of the phase's elective
 #                      group. A full / short / adaptive mock serves exactly one,

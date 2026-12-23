@@ -606,7 +606,7 @@ def _in_scope_section_ids(
             )[0]
         )
     # PACK-SEL-1 (E6): a pattern-pack elective (metadata.elective_choice =
-    # 'per_mock', migration 363) is chosen at mock start, not recorded as a
+    # 'per_mock', migration 364) is chosen at mock start, not recorded as a
     # study choice — every section of its group stays in scope, exactly as if
     # it were compulsory. Only the study-choice electives of 287 scope here.
     elective = [s for s in sections if _is_study_choice_elective(s)]
