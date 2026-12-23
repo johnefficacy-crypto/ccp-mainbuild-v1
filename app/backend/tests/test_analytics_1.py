@@ -232,8 +232,11 @@ def test_the_endpoint_is_rate_limited_per_caller(client, sb):
     for _ in range(60):
         assert client.post("/api/events", json={"event": "otp_requested"}).status_code == 204
     assert client.post("/api/events", json={"event": "otp_requested"}).status_code == 429
-    # Another address still gets through.
-    ok = client.post("/api/events", json={"event": "otp_requested"}, headers={"X-Forwarded-For": "203.0.113.9"})
+    # A faked X-Forwarded-For does not get a fresh allowance (RATE-1's shared client IP) ...
+    faked = client.post("/api/events", json={"event": "otp_requested"}, headers={"X-Forwarded-For": "203.0.113.9"})
+    assert faked.status_code == 429
+    # ... another real address does.
+    ok = client.post("/api/events", json={"event": "otp_requested"}, headers={"True-Client-IP": "203.0.113.9"})
     assert ok.status_code == 204
 
 

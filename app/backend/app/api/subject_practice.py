@@ -24,6 +24,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 
 from app.analytics.events import record as record_event, slug as analytics_slug
+from app.core.rate_limit import limit_user
 from app.api.writing_practice import create_learning_session
 from app.core.auth import get_current_user
 from app.current_affairs.attempts import start_weekly_current_affairs_attempt
@@ -81,7 +82,7 @@ class StartSubjectPracticeRequest(BaseModel):
     presentation_mode: str | None = None
 
 
-@router.post("/{subject_id}/practice/start")
+@router.post("/{subject_id}/practice/start", dependencies=[Depends(limit_user("mock.start"))])
 def start_subject_practice(
     subject_id: UUID,
     body: StartSubjectPracticeRequest,

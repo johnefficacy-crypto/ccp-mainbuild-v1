@@ -17,6 +17,7 @@ from uuid import UUID, uuid5, NAMESPACE_URL
 from fastapi import APIRouter, Depends, HTTPException
 
 from app.analytics.events import record as record_event
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.db.utils import maybe_single
@@ -55,7 +56,7 @@ def _owned_task(supabase: Any, user_id: str, study_task_id: str) -> dict:
     return task
 
 
-@router.post("/{study_task_id}/launch-pyq-practice")
+@router.post("/{study_task_id}/launch-pyq-practice", dependencies=[Depends(limit_user("mock.start"))])
 def launch_pyq_practice(study_task_id: UUID, user: dict = Depends(get_current_user)) -> dict:
     """Server-owned planner task -> PYQ practice launch (PYQ-PR9 unit A).
 

@@ -28,6 +28,7 @@ from pydantic import BaseModel, ConfigDict, Field, field_validator, model_valida
 from supabase import Client
 
 from app.analytics.events import record as record_event
+from app.core.rate_limit import limit_ip, limit_user, limit_user_or_ip
 from app.api.community_seed import (
     COMMUNITY_CHANNEL_RULES as _COMMUNITY_CHANNEL_RULES_SNAPSHOT,
     COMMUNITY_FLAIRS as _COMMUNITY_FLAIRS_SNAPSHOT,
@@ -178,7 +179,7 @@ def _eligibility_summary(supabase: Client, user_id: str) -> dict[str, dict[str, 
     return by_rec
 
 
-@router_recruitments.get("")
+@router_recruitments.get("", dependencies=[Depends(limit_user_or_ip("public.read.catalog"))])
 async def list_recruitments(
     status: str | None = None,
     q: str | None = None,
@@ -284,7 +285,7 @@ async def saved_recruitments(user: dict = Depends(get_current_user)):
     return {"items": items}
 
 
-@router_recruitments.post("/{rec_ref}/save")
+@router_recruitments.post("/{rec_ref}/save", dependencies=[Depends(limit_user("learner.write"))])
 async def toggle_save(rec_ref: str, user: dict = Depends(get_current_user)):
     """Toggle save by recruitment id OR slug ending in -<8-char-id>."""
     supabase = get_supabase_admin()
@@ -921,7 +922,7 @@ class ConsentIn(BaseModel):
     version: str = Field(max_length=32)
 
 
-@router_profile.post("/consent")
+@router_profile.post("/consent", dependencies=[Depends(limit_user("profile.write"))])
 async def record_profile_consent(body: ConsentIn, user: dict = Depends(get_current_user_required_permanent)):
     """LEGAL-1: record Terms + Privacy consent for a permanent account.
 
@@ -936,7 +937,7 @@ async def record_profile_consent(body: ConsentIn, user: dict = Depends(get_curre
     return {"consent": consent}
 
 
-@router_profile.put("/me")
+@router_profile.put("/me", dependencies=[Depends(limit_user("profile.write"))])
 async def update_profile(body: ProfileUpdate, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     _ensure_profile_row(supabase, user["id"], user.get("email"))
@@ -1161,7 +1162,7 @@ async def list_certifications(user: dict = Depends(get_current_user)):
     return {"items": rows}
 
 
-@router_profile.post("/certifications")
+@router_profile.post("/certifications", dependencies=[Depends(limit_user("profile.write"))])
 async def create_certification(body: CertificationIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     payload = {**body.model_dump(), "user_id": user["id"]}
@@ -1170,7 +1171,7 @@ async def create_certification(body: CertificationIn, user: dict = Depends(get_c
     return {"item": (row or [payload])[0]}
 
 
-@router_profile.put("/certifications/{cid}")
+@router_profile.put("/certifications/{cid}", dependencies=[Depends(limit_user("profile.write"))])
 async def update_certification(cid: str, body: CertificationIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     existing = _safe(lambda: sb.table("aspirant_certifications").select("id").eq("id", cid).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
@@ -1181,7 +1182,7 @@ async def update_certification(cid: str, body: CertificationIn, user: dict = Dep
     return {"item": (row or [{}])[0]}
 
 
-@router_profile.delete("/certifications/{cid}")
+@router_profile.delete("/certifications/{cid}", dependencies=[Depends(limit_user("profile.write"))])
 async def delete_certification(cid: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     existing = _safe(lambda: sb.table("aspirant_certifications").select("id").eq("id", cid).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
@@ -1204,7 +1205,7 @@ async def list_experience(user: dict = Depends(get_current_user)):
     return {"items": rows}
 
 
-@router_profile.post("/experience")
+@router_profile.post("/experience", dependencies=[Depends(limit_user("profile.write"))])
 async def create_experience(body: ExperienceIn, user: dict = Depends(get_current_user)):
     _validate_date_order(body.start_date, body.end_date)
     sb = get_supabase_admin()
@@ -1214,7 +1215,7 @@ async def create_experience(body: ExperienceIn, user: dict = Depends(get_current
     return {"item": (row or [payload])[0]}
 
 
-@router_profile.put("/experience/{eid}")
+@router_profile.put("/experience/{eid}", dependencies=[Depends(limit_user("profile.write"))])
 async def update_experience(eid: str, body: ExperienceIn, user: dict = Depends(get_current_user)):
     _validate_date_order(body.start_date, body.end_date)
     sb = get_supabase_admin()
@@ -1226,7 +1227,7 @@ async def update_experience(eid: str, body: ExperienceIn, user: dict = Depends(g
     return {"item": (row or [{}])[0]}
 
 
-@router_profile.delete("/experience/{eid}")
+@router_profile.delete("/experience/{eid}", dependencies=[Depends(limit_user("profile.write"))])
 async def delete_experience(eid: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     existing = _safe(lambda: sb.table("aspirant_experience").select("id").eq("id", eid).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
@@ -1267,7 +1268,7 @@ async def list_education(user: dict = Depends(get_current_user)):
     return {"items": rows}
 
 
-@router_profile.post("/education")
+@router_profile.post("/education", dependencies=[Depends(limit_user("profile.write"))])
 async def create_education(body: EducationIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     _check_formula(sb, body.cgpa_formula_id)
@@ -1277,7 +1278,7 @@ async def create_education(body: EducationIn, user: dict = Depends(get_current_u
     return {"item": (row or [payload])[0]}
 
 
-@router_profile.put("/education/{edu_id}")
+@router_profile.put("/education/{edu_id}", dependencies=[Depends(limit_user("profile.write"))])
 async def update_education(edu_id: str, body: EducationIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     existing = _safe(lambda: sb.table("aspirant_education").select("id").eq("id", edu_id).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
@@ -1289,7 +1290,7 @@ async def update_education(edu_id: str, body: EducationIn, user: dict = Depends(
     return {"item": (row or [{}])[0]}
 
 
-@router_profile.delete("/education/{edu_id}")
+@router_profile.delete("/education/{edu_id}", dependencies=[Depends(limit_user("profile.write"))])
 async def delete_education(edu_id: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     existing = _safe(lambda: sb.table("aspirant_education").select("id").eq("id", edu_id).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
@@ -1396,7 +1397,7 @@ async def get_eligibility_details(user: dict = Depends(get_current_user)):
     return {"item": item}
 
 
-@router_profile.put("/eligibility-details")
+@router_profile.put("/eligibility-details", dependencies=[Depends(limit_user("profile.write"))])
 async def update_eligibility_details(body: EligibilityDetailsIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     data = body.model_dump(mode="json")
@@ -1505,7 +1506,7 @@ class SubjectsIn(BaseModel):
     duration_years: float | None = Field(default=None, gt=0, le=10)
 
 
-@router_profile.put("/education/{edu_id}/subjects")
+@router_profile.put("/education/{edu_id}/subjects", dependencies=[Depends(limit_user("profile.write"))])
 async def update_education_subjects(edu_id: str, body: SubjectsIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     existing = _safe(lambda: sb.table("aspirant_education").select("id").eq("id", edu_id)
@@ -1549,7 +1550,7 @@ async def get_physical(user: dict = Depends(get_current_user)):
     return {"item": rows[0] if rows else None}
 
 
-@router_profile.put("/physical")
+@router_profile.put("/physical", dependencies=[Depends(limit_user("profile.write"))])
 async def update_physical(body: PhysicalIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     payload = {**body.model_dump(), "updated_at": datetime.now(timezone.utc).isoformat()}
@@ -1594,7 +1595,7 @@ async def list_languages(user: dict = Depends(get_current_user)):
     return {"items": rows}
 
 
-@router_profile.put("/languages")
+@router_profile.put("/languages", dependencies=[Depends(limit_user("profile.write"))])
 async def replace_languages(body: LanguagesIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     now = datetime.now(timezone.utc).isoformat()
@@ -1672,7 +1673,7 @@ def _resolve_exam_ref_id(supabase: Client, raw: Any) -> str | None:
     return rows[0]["id"] if rows else None
 
 
-@router_profile.post("/exam-attempts")
+@router_profile.post("/exam-attempts", dependencies=[Depends(limit_user("profile.write"))])
 async def create_exam_attempt(body: ExamAttemptIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     exam_ref_id = _resolve_exam_ref_id(sb, body.exam_id)
@@ -1688,7 +1689,7 @@ async def create_exam_attempt(body: ExamAttemptIn, user: dict = Depends(get_curr
     return {"item": (row or [payload])[0]}
 
 
-@router_profile.put("/exam-attempts/{aid}")
+@router_profile.put("/exam-attempts/{aid}", dependencies=[Depends(limit_user("profile.write"))])
 async def update_exam_attempt(aid: str, body: ExamAttemptIn, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     existing = _safe(lambda: sb.table("aspirant_exam_attempts").select("id").eq("id", aid).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
@@ -1703,7 +1704,7 @@ async def update_exam_attempt(aid: str, body: ExamAttemptIn, user: dict = Depend
     return {"item": (row or [{}])[0]}
 
 
-@router_profile.delete("/exam-attempts/{aid}")
+@router_profile.delete("/exam-attempts/{aid}", dependencies=[Depends(limit_user("profile.write"))])
 async def delete_exam_attempt(aid: str, user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     existing = _safe(lambda: sb.table("aspirant_exam_attempts").select("id").eq("id", aid).eq("user_id", user["id"]).limit(1).execute().data, default=[]) or []
@@ -1714,7 +1715,7 @@ async def delete_exam_attempt(aid: str, user: dict = Depends(get_current_user)):
     return {"ok": True}
 
 
-@router_profile.post("/recompute-eligibility")
+@router_profile.post("/recompute-eligibility", dependencies=[Depends(limit_user("eligibility.recompute"))])
 async def enqueue_recompute(user: dict = Depends(get_current_user)):
     sb = get_supabase_admin()
     row = enqueue_eligibility_recompute(sb, user["id"], "manual.profile_recompute")
@@ -1815,7 +1816,7 @@ async def list_tracker(user: dict = Depends(get_current_user)):
     return {"items": [_shape_tracker(r) for r in rows]}
 
 
-@router_tracker.post("")
+@router_tracker.post("", dependencies=[Depends(limit_user("learner.write"))])
 async def add_tracker(body: TrackerCreate, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     rec_id = body.recruitment_id or (
@@ -1835,7 +1836,7 @@ async def add_tracker(body: TrackerCreate, user: dict = Depends(get_current_user
     return _shape_tracker(inserted[0]) if inserted else payload
 
 
-@router_tracker.put("/{item_id}")
+@router_tracker.put("/{item_id}", dependencies=[Depends(limit_user("learner.write"))])
 async def update_tracker(
     item_id: str, body: TrackerCreate, user: dict = Depends(get_current_user)
 ):
@@ -1859,7 +1860,7 @@ async def update_tracker(
     return _shape_tracker(res[0])
 
 
-@router_tracker.delete("/{item_id}")
+@router_tracker.delete("/{item_id}", dependencies=[Depends(limit_user("learner.write"))])
 async def delete_tracker(item_id: str, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     supabase.table("user_recruitment_applications").delete().eq("id", item_id).eq(
@@ -1897,7 +1898,7 @@ async def my_applications(user: dict = Depends(get_current_user)):
     return {"items": items}
 
 
-@router_applications.put("/{recruitment_id}")
+@router_applications.put("/{recruitment_id}", dependencies=[Depends(limit_user("learner.write"))])
 async def upsert_application(recruitment_id: str, body: ApplicationUpsert, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     payload = {k: v for k, v in body.model_dump(exclude_none=True).items()}
@@ -1912,7 +1913,7 @@ async def upsert_application(recruitment_id: str, body: ApplicationUpsert, user:
     return rows[0] if rows else {"ok": True}
 
 
-@router_applications.post("/{recruitment_id}/clicked-apply")
+@router_applications.post("/{recruitment_id}/clicked-apply", dependencies=[Depends(limit_user("learner.write"))])
 async def clicked_apply(recruitment_id: str, user: dict = Depends(get_current_user)):
     return await upsert_application(
         recruitment_id,
@@ -2102,7 +2103,7 @@ async def my_recommendations(user: dict = Depends(get_current_user)):
 router_community = APIRouter(prefix="/community", tags=["community"])
 
 
-@router_community.get("/categories")
+@router_community.get("/categories", dependencies=[Depends(limit_ip("public.read.community"))])
 async def categories():
     supabase = get_supabase_admin()
     rows = _safe(
@@ -2163,7 +2164,7 @@ def _shape_thread(row: dict[str, Any], with_body: bool = False) -> dict[str, Any
     return out
 
 
-@router_community.get("/threads")
+@router_community.get("/threads", dependencies=[Depends(limit_ip("public.read.community"))])
 async def list_threads(
     category: str | None = Query(default=None),
     sort: str = Query(default="hot"),
@@ -2200,7 +2201,7 @@ async def list_threads(
     return {"items": [_shape_thread(r) for r in rows]}
 
 
-@router_community.get("/threads/{post_id}")
+@router_community.get("/threads/{post_id}", dependencies=[Depends(limit_ip("public.read.community"))])
 async def thread_detail(post_id: str):
     supabase = get_supabase_admin()
     rows = _safe(
@@ -2251,7 +2252,7 @@ class ThreadCreate(BaseModel):
     tag: str | None = Field(default=None, max_length=24)
 
 
-@router_community.post("/threads")
+@router_community.post("/threads", dependencies=[Depends(limit_user("community.post"))])
 async def create_thread(body: ThreadCreate, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     cat_rows = _safe(
@@ -2287,7 +2288,7 @@ class PostCreate(BaseModel):
     body: str = Field(min_length=1, max_length=4000)
 
 
-@router_community.post("/threads/{post_id}/posts")
+@router_community.post("/threads/{post_id}/posts", dependencies=[Depends(limit_user("community.post"))])
 async def add_comment(post_id: str, body: PostCreate, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     inserted = (
@@ -2315,7 +2316,7 @@ async def add_comment(post_id: str, body: PostCreate, user: dict = Depends(get_c
     }
 
 
-@router_community.post("/threads/{post_id}/vote")
+@router_community.post("/threads/{post_id}/vote", dependencies=[Depends(limit_user("community.vote"))])
 async def vote_thread(post_id: str, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     existing = _safe(
@@ -2570,7 +2571,7 @@ class PlanToggle(BaseModel):
 TASK_STATES = {"planned", "in_progress", "completed", "skipped", "missed", "rescheduled", "carried_forward"}
 
 
-@router_study.post("/plan/toggle")
+@router_study.post("/plan/toggle", dependencies=[Depends(limit_user("learner.write"))])
 async def toggle_task(body: PlanToggle, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     # Scope by user_id: the service-role client bypasses RLS, so ownership
@@ -2593,7 +2594,7 @@ class TaskPatch(BaseModel):
     day_label: str | None = None
 
 
-@router_study.put("/tasks/{task_id}")
+@router_study.put("/tasks/{task_id}", dependencies=[Depends(limit_user("learner.write"))])
 async def update_task(task_id: str, body: TaskPatch, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     patch = {k: v for k, v in body.model_dump(exclude_none=True).items()}
@@ -2610,12 +2611,12 @@ async def update_task(task_id: str, body: TaskPatch, user: dict = Depends(get_cu
     return rows[0]
 
 
-@router_study.post("/tasks/{task_id}/complete")
+@router_study.post("/tasks/{task_id}/complete", dependencies=[Depends(limit_user("learner.write"))])
 async def complete_task(task_id: str, user: dict = Depends(get_current_user)):
     return await update_task(task_id, TaskPatch(status="completed"), user)
 
 
-@router_study.post("/tasks/{task_id}/skip")
+@router_study.post("/tasks/{task_id}/skip", dependencies=[Depends(limit_user("learner.write"))])
 async def skip_task(task_id: str, user: dict = Depends(get_current_user)):
     return await update_task(task_id, TaskPatch(status="skipped"), user)
 
@@ -2625,12 +2626,12 @@ class RescheduleBody(BaseModel):
     day_label: str | None = None
 
 
-@router_study.post("/tasks/{task_id}/reschedule")
+@router_study.post("/tasks/{task_id}/reschedule", dependencies=[Depends(limit_user("learner.write"))])
 async def reschedule_task(task_id: str, body: RescheduleBody, user: dict = Depends(get_current_user)):
     return await update_task(task_id, TaskPatch(status="rescheduled", scheduled_date=body.scheduled_date, day_label=body.day_label), user)
 
 
-@router_study.post("/tasks/carry-forward")
+@router_study.post("/tasks/carry-forward", dependencies=[Depends(limit_user("learner.write"))])
 async def carry_forward_tasks(user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     today = datetime.now(timezone.utc).date().isoformat()
@@ -2651,7 +2652,7 @@ class FocusStart(BaseModel):
     topic: str | None = None
 
 
-@router_study.post("/focus/start")
+@router_study.post("/focus/start", dependencies=[Depends(limit_user("learner.write"))])
 async def focus_start(body: FocusStart, user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     inserted = (
@@ -2678,7 +2679,7 @@ class FocusStop(BaseModel):
     notes: str | None = None
 
 
-@router_study.post("/focus/stop")
+@router_study.post("/focus/stop", dependencies=[Depends(limit_user("learner.write"))])
 async def focus_stop(body: FocusStop = FocusStop(), user: dict = Depends(get_current_user)):
     supabase = get_supabase_admin()
     if body.session_id:
@@ -2881,7 +2882,7 @@ def _scoped_update_diagnostic(
     )
 
 
-@router_study.post("/mocks/{mock_id}/review")
+@router_study.post("/mocks/{mock_id}/review", dependencies=[Depends(limit_user("learner.write"))])
 async def review_mock(
     mock_id: str,
     body: MockReviewBody,
@@ -3116,7 +3117,7 @@ async def review_mock(
 from app.api.study_os import weekly_review_read as weekly_review  # noqa: E402
 
 
-@router_metadata.get("/certifications")
+@router_metadata.get("/certifications", dependencies=[Depends(limit_ip("public.read.catalog"))])
 async def metadata_certifications():
     # Schema audit (2026-05-19): the ``certifications`` table has only the
     # five baseline columns ``id, name, issuing_body, is_active, created_at``.

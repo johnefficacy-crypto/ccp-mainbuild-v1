@@ -31,6 +31,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
 from app.analytics.events import record as record_event, slug as analytics_slug
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import plan_limits
@@ -58,7 +59,7 @@ class GeneratedStartBody(BaseModel):
     # weakened by the caller.
 
 
-@router.post("/start")
+@router.post("/start", dependencies=[Depends(limit_user("mock.start"))])
 async def start_generated(
     body: GeneratedStartBody,
     user: dict = Depends(get_current_user),

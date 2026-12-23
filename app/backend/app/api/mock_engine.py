@@ -24,6 +24,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field, field_validator
 
 from app.analytics.events import record as record_event, slug as analytics_slug
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.payments import plan_limits
@@ -146,7 +147,7 @@ class StartPracticeBody(BaseModel):
 # ── routes ─────────────────────────────────────────────────────────────────────
 
 
-@router.post("/practice/start")
+@router.post("/practice/start", dependencies=[Depends(limit_user("mock.start"))])
 async def start_practice(
     body: StartPracticeBody,
     user: dict = Depends(get_current_user),
@@ -203,7 +204,7 @@ def _start_practice(body: StartPracticeBody, user: dict) -> dict[str, Any]:
         record_event(get_supabase_admin(), user_id, "practice_started", {"kind": analytics_slug(f"pyq_{body.mode}")})
     return result
 
-@router.post("/attempts/start")
+@router.post("/attempts/start", dependencies=[Depends(limit_user("mock.start"))])
 async def start(
     body: StartAttemptBody,
     user: dict = Depends(get_current_user),
@@ -240,7 +241,7 @@ async def read_attempt(
         raise HTTPException(status_code=404, detail=str(exc))
 
 
-@router.post("/attempts/{attempt_id}/enter-section")
+@router.post("/attempts/{attempt_id}/enter-section", dependencies=[Depends(limit_user("mock.answer"))])
 async def enter_section_route(
     attempt_id: str,
     body: EnterSectionBody,
@@ -255,7 +256,7 @@ async def enter_section_route(
         raise HTTPException(status_code=422, detail=str(exc))
 
 
-@router.post("/attempts/{attempt_id}/answer")
+@router.post("/attempts/{attempt_id}/answer", dependencies=[Depends(limit_user("mock.answer"))])
 async def answer(
     attempt_id: str,
     body: AnswerBody,
@@ -303,7 +304,7 @@ async def answer(
         )
 
 
-@router.post("/attempts/{attempt_id}/questions/{question_id}/check")
+@router.post("/attempts/{attempt_id}/questions/{question_id}/check", dependencies=[Depends(limit_user("mock.answer"))])
 async def check(
     attempt_id: str,
     question_id: str,
@@ -392,7 +393,7 @@ def _check(user: dict, attempt_id: str, question_id: str) -> dict[str, Any]:
         )
 
 
-@router.post("/attempts/{attempt_id}/questions/{question_id}/hint")
+@router.post("/attempts/{attempt_id}/questions/{question_id}/hint", dependencies=[Depends(limit_user("mock.answer"))])
 async def hint(
     attempt_id: str,
     question_id: str,
@@ -418,7 +419,7 @@ async def hint(
         )
 
 
-@router.post("/attempts/{attempt_id}/questions/{question_id}/board-check")
+@router.post("/attempts/{attempt_id}/questions/{question_id}/board-check", dependencies=[Depends(limit_user("mock.answer"))])
 async def board_check_route(
     attempt_id: str,
     question_id: str,
@@ -474,7 +475,7 @@ def _attempt_status(sb: Any, attempt_id: str) -> str | None:
     return rows[0].get("status") if rows else None
 
 
-@router.post("/attempts/{attempt_id}/submit")
+@router.post("/attempts/{attempt_id}/submit", dependencies=[Depends(limit_user("mock.submit"))])
 async def submit(
     attempt_id: str,
     body: SubmitBody = SubmitBody(),
@@ -578,7 +579,7 @@ async def _submit(attempt_id: str, body: SubmitBody, user: dict) -> dict[str, An
         raise HTTPException(status_code=500, detail="Could not submit attempt.")
 
 
-@router.post("/attempts/{attempt_id}/blocks/advance")
+@router.post("/attempts/{attempt_id}/blocks/advance", dependencies=[Depends(limit_user("mock.answer"))])
 async def advance_block_route(
     attempt_id: str,
     body: AdvanceBlockBody,

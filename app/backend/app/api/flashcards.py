@@ -13,6 +13,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.services.srs import schedule as srs_schedule, DEFAULT_EASE
@@ -132,7 +133,7 @@ def list_decks(user: dict = Depends(get_current_user)) -> dict:
     return {"decks": [_shape_deck(r) for r in rows]}
 
 
-@router.post("/decks")
+@router.post("/decks", dependencies=[Depends(limit_user("study.write"))])
 def create_deck(body: DeckUpsert, user: dict = Depends(get_current_user)) -> dict:
     sb = get_supabase_admin()
     payload = body.model_dump()
@@ -147,7 +148,7 @@ def create_deck(body: DeckUpsert, user: dict = Depends(get_current_user)) -> dic
     return _shape_deck(row[0])
 
 
-@router.patch("/decks/{deck_id}")
+@router.patch("/decks/{deck_id}", dependencies=[Depends(limit_user("study.write"))])
 def update_deck(deck_id: str, body: DeckUpsert, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(deck_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -170,7 +171,7 @@ def update_deck(deck_id: str, body: DeckUpsert, user: dict = Depends(get_current
     return _shape_deck(updated[0])
 
 
-@router.delete("/decks/{deck_id}")
+@router.delete("/decks/{deck_id}", dependencies=[Depends(limit_user("study.write"))])
 def delete_deck(deck_id: str, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(deck_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -199,7 +200,7 @@ def list_cards(
     return {"cards": [_shape_card(r) for r in rows]}
 
 
-@router.post("/decks/{deck_id}/cards")
+@router.post("/decks/{deck_id}/cards", dependencies=[Depends(limit_user("study.write"))])
 def create_card(deck_id: str, body: CardUpsert, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(deck_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -224,7 +225,7 @@ def create_card(deck_id: str, body: CardUpsert, user: dict = Depends(get_current
     return _shape_card(row[0])
 
 
-@router.patch("/cards/{card_id}")
+@router.patch("/cards/{card_id}", dependencies=[Depends(limit_user("study.write"))])
 def update_card(card_id: str, body: CardPatch, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(card_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -245,7 +246,7 @@ def update_card(card_id: str, body: CardPatch, user: dict = Depends(get_current_
     return _shape_card(updated[0])
 
 
-@router.delete("/cards/{card_id}")
+@router.delete("/cards/{card_id}", dependencies=[Depends(limit_user("study.write"))])
 def delete_card(card_id: str, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(card_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -268,7 +269,7 @@ def delete_card(card_id: str, user: dict = Depends(get_current_user)) -> dict:
 # ───────────────────────────── Review ─────────────────────────────
 
 
-@router.post("/cards/{card_id}/review")
+@router.post("/cards/{card_id}/review", dependencies=[Depends(limit_user("study.write"))])
 def review_card(card_id: str, body: ReviewBody, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(card_id):
         raise HTTPException(status_code=400, detail="Invalid id")

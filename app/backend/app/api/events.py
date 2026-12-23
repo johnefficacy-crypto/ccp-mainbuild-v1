@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from typing import Any
 
-from fastapi import APIRouter, Depends, HTTPException, Request, Response
+from fastapi import APIRouter, Depends, HTTPException, Response
 from pydantic import BaseModel, Field
 
 from app.analytics.events import CLIENT_EVENTS, clean_props, record
@@ -31,16 +31,10 @@ class EventBody(BaseModel):
     props: dict[str, Any] | None = None
 
 
-def _caller_key(request: Request, user: dict | None) -> str:
-    if user and user.get("id"):
-        return f"u:{user['id']}"
-    forwarded = (request.headers.get("x-forwarded-for") or "").split(",")[0].strip()
-    return "ip:" + (forwarded or (request.client.host if request.client else "") or "unknown")[:64]
-
-
-@router.post("", status_code=204)
-def track(body: EventBody, request: Request, user: dict | None = Depends(get_optional_user)) -> Response:
-    rate_limit.enforce(_caller_key(request, user), RATE_ROUTE)
+# 60 a minute per learner, or per IP when signed out. The IP is RATE-1's
+# shared ``client_ip`` (it ignores X-Forwarded-For).
+@router.post("", status_code=204, dependencies=[Depends(rate_limit.limit_user_or_ip(RATE_ROUTE))])
+def track(body: EventBody, user: dict | None = Depends(get_optional_user)) -> Response:
     if body.event not in CLIENT_EVENTS:
         raise HTTPException(status_code=422, detail={"code": "event_not_allowed"})
     try:

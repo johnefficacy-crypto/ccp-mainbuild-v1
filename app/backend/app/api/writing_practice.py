@@ -19,6 +19,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
 from app.analytics.events import record as record_event
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.db.utils import maybe_single
@@ -314,7 +315,7 @@ def _create_learning_session(
 create_learning_session = _create_learning_session
 
 
-@router.post("/sessions")
+@router.post("/sessions", dependencies=[Depends(limit_user("mock.start"))])
 def create_session(body: CreateSessionRequest, user: dict = Depends(get_current_user)) -> dict:
     user_id = user.get("id")
     # EWP-2 ships learning mode only; the exam-session runtime (§9.2/§9.3 —
@@ -470,7 +471,7 @@ def _mark_task_started(supabase: Any, study_task_id: str, user_id: str) -> None:
         logger.warning("failed to mark launched writing task in_progress: %s", exc)
 
 
-@tasks_router.post("/{study_task_id}/launch-writing")
+@tasks_router.post("/{study_task_id}/launch-writing", dependencies=[Depends(limit_user("mock.start"))])
 def launch_writing(study_task_id: UUID, user: dict = Depends(get_current_user)) -> dict:
     """Server-owned planner task -> writing-session launch (EWP-SP3).
 
@@ -522,7 +523,7 @@ def launch_writing(study_task_id: UUID, user: dict = Depends(get_current_user)) 
     return _launch_response(session.get("id"))
 
 
-@router.post("/learner-text/launch")
+@router.post("/learner-text/launch", dependencies=[Depends(limit_user("mock.start"))])
 def launch_learner_text(
     body: LearnerTextLaunchRequest, user: dict = Depends(get_current_user)
 ) -> dict:
@@ -560,7 +561,7 @@ def get_session(session_id: UUID, user: dict = Depends(get_current_user)) -> dic
     return _session_payload(supabase, session)
 
 
-@router.post("/sessions/{session_id}/units/{unit_number}/submit")
+@router.post("/sessions/{session_id}/units/{unit_number}/submit", dependencies=[Depends(limit_user("mock.answer"))])
 def submit_unit(
     session_id: UUID, unit_number: int, body: SubmitUnitRequest,
     user: dict = Depends(get_current_user),
@@ -652,7 +653,7 @@ def submit_unit(
     }
 
 
-@router.post("/sessions/{session_id}/units/{unit_id}/reopen")
+@router.post("/sessions/{session_id}/units/{unit_id}/reopen", dependencies=[Depends(limit_user("mock.answer"))])
 def reopen_unit(
     session_id: UUID, unit_id: UUID, body: ReopenUnitRequest,
     user: dict = Depends(get_current_user),
