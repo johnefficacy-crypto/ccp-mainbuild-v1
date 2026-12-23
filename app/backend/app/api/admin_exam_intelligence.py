@@ -2873,7 +2873,10 @@ def exam_placement_structure(
 def exam_mock_readiness(
     exam_id: str,
     exam_phase_id: str | None = Query(default=None),
-    selectable_status: list[str] = Query(default=["verified", "published"]),
+    # INV-MOCK-READY-01 D4: default to the pool a generated mock draws from
+    # (generated_mock_attempt._SELECTABLE_STATUSES), so admin readiness matches
+    # what learners see; pass selectable_status to inspect a wider pool.
+    selectable_status: list[str] = Query(default=["published"]),
     verified_status: str = Query(default="verified"),
     min_per_section: int = Query(default=30, ge=0),
     min_locked_coverage: int = Query(default=1, ge=0),
