@@ -846,7 +846,7 @@ def readiness_verdict(
     Thresholds are PARAMETERS — there is deliberately no default in the body.
     Emits one verdict per (exam, section):
       - blocked: no_sections | no_objective_sections | missing_structure |
-        no_locked_coverage | mixed_section_unsupported | marks_missing |
+        duration_missing | no_locked_coverage | mixed_section_unsupported | marks_missing |
         negative_marking_missing | marks_per_question_varies |
         negative_marking_invalid
         (MOCK-FIX-1: descriptive sections are EXCLUDED — they are never part of
@@ -888,6 +888,7 @@ def readiness_verdict(
     bucket is this phase's phase-level coverage.
     """
     # Local import (leaf module, stdlib-only), same pattern as the GA policy below.
+    from app.study_os.mock_modes import REASON_DURATION_MISSING
     from app.study_os.marking import (
         REASON_NO_OBJECTIVE_SECTIONS,
         MARKING_REASONS,
@@ -978,8 +979,14 @@ def readiness_verdict(
         reasons = []
         # Section marks have a phase fallback (resolve_section_marking), so a
         # missing section ``marks`` is judged there (marks_missing), not here.
-        if [f for f in (s.get("missing") or []) if f != "marks"]:
+        # INV-MOCK-READY-01 D5: a section with no time on itself, its paper or
+        # its phase is ``duration_missing`` (the learner's timing message), not
+        # ``missing_structure`` too; the structure report still lists it.
+        missing = s.get("missing") or []
+        if [f for f in missing if f not in ("marks", "duration_mins")]:
             reasons.append("missing_structure")
+        if "duration_mins" in missing:
+            reasons.append(REASON_DURATION_MISSING)
         marking = resolve_section_marking(s)
         reasons.extend(marking["reasons"])
         if not is_bundle_ga:
@@ -988,7 +995,7 @@ def readiness_verdict(
             if base_pool < min_per_section:
                 reasons.append("thin_mcq_pool")
 
-        blocking = {"missing_structure", "no_locked_coverage", *MARKING_REASONS}
+        blocking = {"missing_structure", REASON_DURATION_MISSING, "no_locked_coverage", *MARKING_REASONS}
         if blocking & set(reasons):
             verdict = "blocked"
         elif "thin_mcq_pool" in reasons:
