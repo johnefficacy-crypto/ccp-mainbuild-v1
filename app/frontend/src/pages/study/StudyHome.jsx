@@ -615,6 +615,13 @@ export default function StudyHome() {
         onRetry={() => setReloadKey((k) => k + 1)}
       />
       <ExamJourneyCard correction={nextCorrection} />
+      <Link
+        to="/app/study/journey"
+        data-testid="study-home-journey-link"
+        className="inline-block text-[13px] font-semibold link-under text-clay-700"
+      >
+        My preparation: the big picture across your exams →
+      </Link>
       <CardShell
         testId="study-home-cycle"
         eyebrow="Exam cycle"

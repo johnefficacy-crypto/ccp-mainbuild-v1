@@ -30,7 +30,7 @@ from app.study_os.planner import apply_plan, compute_draft_plan, generate_plan
 from app.study_os import calibration
 from app.study_os import exam_availability as exam_availability_service
 from app.study_os import mocks as mocks_service
-from app.study_os.mock_trend_mode import effective_mode, parse_trend_mode
+from app.study_os.mock_trend_mode import parse_trend_mode, trend_items
 from app.study_os import plan_by_subject as plan_by_subject_service
 from app.study_os import planner_board as planner_board_service
 from app.study_os import plan_timeline as plan_timeline_service
@@ -1255,20 +1255,7 @@ async def reports_mock_trend(
               .limit(100)
               .execute()
               .data or [])
-    items = []
-    for r in rows:
-        if effective_mode(r) != mode:
-            continue
-        total_ans = (r.get("total_correct") or 0) + (r.get("total_wrong") or 0)
-        accuracy = round((r.get("total_correct") or 0) / total_ans * 100, 2) if total_ans > 0 else 0.0
-        items.append({
-            "attempt_id": r.get("id"),
-            "submitted_at": r.get("submitted_at"),
-            "score_pct": float(r.get("score_percentage") or 0),
-            "accuracy_pct": accuracy,
-            "time_used_sec": 0,
-            "mode": mode,
-        })
+    items = trend_items(rows, mode)
     return {"items": items, "mode": mode}
 
 @router.get("/on-track")
@@ -1481,6 +1468,34 @@ async def reports_subject_mastery(user: dict = Depends(get_current_user)) -> dic
     sb = get_supabase_admin(); user_id = user.get("id")
     rows = (sb.table("subject_mastery_snapshots").select("subject_id, subject_name, topic_id, topic_name, mastery, mastery_delta, attempt_volume").eq("user_id", user_id).order("attempt_volume", desc=True).limit(100).execute().data or [])
     return {"items": rows}
+
+# ─────────────────────────── My preparation ─────────────────────────────────
+@router.get("/journey")
+async def my_preparation(
+    exam: str | None = None,
+    user: dict = Depends(get_current_user),
+) -> dict[str, Any]:
+    """JOURNEY-1 — the big picture across every tracked exam (read-only).
+
+    The strip for all tracked exams plus the full detail for the focused one
+    (``?exam=<slug>``, default the primary). Every section fails soft
+    (``{"available": false}``); cached per user for 5 minutes.
+    """
+    from app.study_os import journey as journey_service
+
+    user_id = user.get("id")
+    add_tile = False
+    if plan_limits.subscriptions_enabled():
+        add_tile = plan_limits.TRACKED_EXAMS_CAP[plan_limits.tier_of(user)] <= 1
+    return journey_service.get_journey(
+        get_supabase_admin(),
+        user_id,
+        focus_slug=(exam or "").strip() or None,
+        add_exam_tile=add_tile,
+        locked_counts=_locked_coverage_counts,
+        is_planner_ready=_is_planner_ready,
+    )
+
 
 # ─────────────────────────── Syllabus roadmap ───────────────────────────────
 @router.get("/progress/roadmap")

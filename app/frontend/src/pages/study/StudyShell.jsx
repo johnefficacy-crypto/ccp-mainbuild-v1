@@ -7,6 +7,7 @@ const TABS = [
   { to: "/app/study/plan", label: "Plan", testId: "study-tab-plan" },
   { to: "/app/study/learning", label: "Learning", testId: "study-tab-learning" },
   { to: "/app/study/progress", label: "Progress", testId: "study-tab-progress" },
+  { to: "/app/study/journey", label: "My preparation", testId: "study-tab-journey" },
 ];
 
 export default function StudyShell() {

@@ -157,7 +157,7 @@ function arrangeLinkFromLocation() {
   if (typeof window === "undefined") return null;
   const params = new URLSearchParams(window.location.search);
   if (params.get("tab") !== "arrange") return null;
-  return { topicId: params.get("topic_id") || null };
+  return { topicId: params.get("topic_id") || null, subjectId: params.get("subject_id") || null };
 }
 
 export default function StudyPlan() {
@@ -198,6 +198,8 @@ export default function StudyPlan() {
   const [arrangeLink] = useState(arrangeLinkFromLocation);
   const [tab, setTab] = useState(arrangeLink ? "arrange" : "plan");
   const [arrangeTopicId, setArrangeTopicId] = useState(arrangeLink?.topicId || null);
+  // JOURNEY-1: `&subject_id=<uuid>` narrows Arrange to one subject.
+  const [arrangeSubjectId, setArrangeSubjectId] = useState(arrangeLink?.subjectId || null);
   const { run: runTaskAction } = useApiAction();
   const { run: runApply } = useApiAction();
   const {
@@ -889,7 +891,11 @@ export default function StudyPlan() {
         >
           <PlannerBoard
             topicId={arrangeTopicId}
-            onClearTopic={() => setArrangeTopicId(null)}
+            subjectId={arrangeSubjectId}
+            onClearTopic={() => {
+              setArrangeTopicId(null);
+              setArrangeSubjectId(null);
+            }}
             noPlanMessage={noPlanMessage}
           />
         </Suspense>

@@ -21,6 +21,12 @@ export default function OnTrackCard() {
       </article>
     );
   }
+  return <OnTrackVerdictView data={data} />;
+}
+
+// The verdict card itself, for a verdict already in hand (JOURNEY-1 shows one
+// per tracked exam from its own read).
+export function OnTrackVerdictView({ data }) {
   const label = verdictStyle(data.status).label;
   const cutoff = data.cutoff;
   return (
