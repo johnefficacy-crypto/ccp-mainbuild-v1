@@ -66,6 +66,9 @@ class GeneratedStartBody(BaseModel):
     # (see legacy_topic_request); ``question_count`` is ignored.
     topic_ids: list[str] | None = None
     question_count: int | None = None
+    # Extra fields (e.g. client-supplied thresholds) are ignored by default —
+    # thresholds are fixed server-side in persist_and_start and cannot be
+    # weakened by the caller.
 
 
 LEGACY_MULTI_TOPIC_MESSAGE = (
@@ -93,9 +96,6 @@ def legacy_topic_request(body: GeneratedStartBody) -> GeneratedStartBody:
     if ids:
         return body.model_copy(update={"test_kind": "topic_10", "topic_id": ids[0]})
     return body.model_copy(update={"test_kind": "subject_25", "topic_id": None})
-    # Extra fields (e.g. client-supplied thresholds) are ignored by default —
-    # thresholds are fixed server-side in persist_and_start and cannot be
-    # weakened by the caller.
 
 
 @router.post("/start", dependencies=[Depends(limit_user("mock.start"))])

@@ -58,8 +58,10 @@ and it writes, instead of census.csv / census.txt:
                    A band count includes the other tier whenever the same tier
                    alone is below the size (the draw may then pick any of
                    those rows), so the bands can add up to more than the total.
-  fixed_tests.txt  per exam: topics short / topics listed, and the questions
-                   needed to bring every short topic to 10 with a 3 / 4 / 3 mix.
+  fixed_tests.txt  per exam: topics short (topic_short_by > 0) / topics listed,
+                   and the questions needed to bring every short topic to 10
+                   with a 3 / 4 / 3 mix. Topics that reach 10 (so are offered)
+                   but miss the mix are counted on their own line.
 
 Usage (PowerShell, after `. D:\\GovtExamAgent\\Set-CcpToken.ps1; Set-CcpToken`):
 
@@ -387,20 +389,24 @@ def fixed_test_rows(exam: dict, options: dict, readiness: dict, coverage: list[d
 
 def fixed_summary_lines(rows: list[dict]) -> list[str]:
     lines = ["MOCK-SIZE-1-FIX1 fixed-test shortfall census", "",
-             "Per exam: topics short of a 10-question test with a 3/4/3 mix, and the",
-             "questions needed to fill every short topic (size and mix gaps; tier rule",
-             "applied, cooldown not). Sections short of the 25-question test follow.", ""]
+             "Per exam: topics with fewer than 10 usable questions, and the questions",
+             "needed to fill every one of them to 10 at 3/4/3 (tier rule applied, cooldown",
+             "not). Sections short of the 25-question test or its 8/10/7 mix follow.", ""]
     by_exam: dict = {}
     for r in rows:
         by_exam.setdefault(r.get("exam_slug"), []).append(r)
     for slug, rs in by_exam.items():
         topics = [r for r in rs if r.get("topic_id")]
-        short = [r for r in topics if r.get("_fill")]
+        short = [r for r in topics if r.get("topic_short_by")]
         need = sum(int(r.get("_fill") or 0) for r in short)
+        off_mix = [r for r in topics if not r.get("topic_short_by") and r.get("mix_short")]
         lines.append(f"== {slug}")
         lines.append(f"   topics short: {len(short)} / {len(topics)}"
                      f" (not in the picker yet: {sum(1 for r in topics if r.get('in_picker') == 'no')})")
         lines.append(f"   questions needed to fill every short topic to 10 at 3/4/3: {need}")
+        if off_mix:
+            lines.append(f"   topics with 10+ that miss the 3/4/3 mix: {len(off_mix)}"
+                         f" (questions needed: {sum(int(r.get('_fill') or 0) for r in off_mix)})")
         sections = {}
         for r in rs:
             sections.setdefault((r.get("phase_name"), r.get("section_label")), r)

@@ -274,9 +274,11 @@ def test_fixed_tests_rows_measure_each_topic_and_section_against_the_fixed_sizes
 def test_fixed_tests_summary_counts_short_topics_and_the_questions_to_fill_them():
     rows = mrc.run_fixed_tests(FixedApi(), slugs=["national-nabard-grade-a"], every=False, log=lambda *_: None)
     txt = "\n".join(mrc.fixed_summary_lines(rows))
-    # Short: Percentages (mix: 1 hard), Ratio (3 to reach 10; easy 2 + hard 1 = 3), Time (10).
-    assert "topics short: 3 / 3 (not in the picker yet: 1)" in txt
-    assert "questions needed to fill every short topic to 10 at 3/4/3: 14" in txt
+    # Short: Ratio (3 to reach 10; easy 2 + hard 1 = 3) and Time (10). Percentages
+    # has 12, so it is offered; it only misses the mix, by 1 hard.
+    assert "topics short: 2 / 3 (not in the picker yet: 1)" in txt
+    assert "questions needed to fill every short topic to 10 at 3/4/3: 13" in txt
+    assert "topics with 10+ that miss the 3/4/3 mix: 1 (questions needed: 1)" in txt
     assert "section Phase I · Quantitative Aptitude: 22 usable, short by 3 · mix medium:4" in txt
     assert "English" not in txt
 
