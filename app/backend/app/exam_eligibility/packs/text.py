@@ -3,8 +3,9 @@
 Both sides compare an evidence quote with page text after the same
 normalisation: NFKC, lower-case, dashes and quotes unified, whitespace
 collapsed. A quote that does not match that way is tried once more with all
-whitespace removed from both sides and nothing else changed (no case,
-punctuation or digit folding): pypdf versions place spaces differently
+whitespace removed from both sides, except that a gap between two digits stays
+a gap ("5 41" is not "54 1"), and nothing else changed (no case, punctuation or
+digit folding): pypdf versions place spaces differently
 ("co -owner" / "co-owner"). Such a match is reported as
 ``WHITESPACE_NORMALISED``. Nothing else is forgiven — a quote that is not on the
 cited pages does not match.
@@ -27,6 +28,7 @@ _SINGLE = dict.fromkeys(map(ord, "‘’‚‛′`´"), "'")
 _DOUBLE = dict.fromkeys(map(ord, "“”„‟″«»"), '"')
 _TABLE = {**_DASHES, **_SINGLE, **_DOUBLE, 0x00AD: None}
 _WS = re.compile(r"\s+")
+_DIGIT_GAP = re.compile(r"(?<=\d)\s+(?=\d)")
 
 
 def normalise(text: str) -> str:
@@ -50,8 +52,9 @@ def split_pages(text: str) -> list[str]:
 
 
 def strip_whitespace(text: str) -> str:
-    """``text`` without any whitespace; every other character is unchanged."""
-    return _WS.sub("", text or "")
+    """``text`` without whitespace, except one space where whitespace separates
+    two digits; every other character is unchanged."""
+    return " ".join(_WS.sub("", part) for part in _DIGIT_GAP.split(text or ""))
 
 
 def same_text(a: str, b: str) -> bool:

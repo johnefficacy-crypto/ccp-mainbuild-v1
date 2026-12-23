@@ -425,6 +425,11 @@ def test_server_text_helper_matches_text_extract_on_a_fixture_pdf():
     ("a CO -owner of the firm", "He is a co-owner of the firm.", None),
     ("a co -owner, of the firm", "He is a co-owner of the firm.", None),
     ("by 5 years only", "by 3 yearsonly", None),
+    # A gap between two digits is kept: joining numbers would change them.
+    ("Gen eral 5 41", "General 5   41", "whitespace_normalised"),
+    ("Gen eral 5 41", "General 54 1", None),
+    ("Gen eral 5 41", "General 541", None),
+    ("Gen eral 541", "General 5 41", None),
     ("   ", "anything", None),
 ])
 def test_quote_match_reports_how_the_quote_was_found(quote, page, expected):
@@ -440,6 +445,7 @@ def test_quote_match_ignores_whitespace_across_a_page_break_and_needs_every_page
 def test_same_text_ignores_whitespace_only():
     assert same_text("Volume two", "V olume  two")
     assert not same_text("Volume two.", "V olume two")
+    assert not same_text("5 41", "54 1")
 
 
 def test_the_source_script_uses_the_servers_pypdf():
