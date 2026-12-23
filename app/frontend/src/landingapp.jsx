@@ -22,6 +22,7 @@ import {
 } from "./landingart";
 import usePublicPageHead from "./shared/seo/publicPageHead";
 import "./landing.css";
+import { track } from "./lib/track";
 
 // For `/app/*` deep links, send guests through signup with a `next` param so
 // the CTA never dead-ends on a protected route; authed users go straight in.
@@ -156,7 +157,7 @@ function Nav() {
         <div className="nav-spacer" />
         <div className="nav-cta">
           <Link className="btn btn-ghost btn-sm" to="/login" onMouseDown={rippleHandler}>Log in</Link>
-          <button className="btn btn-primary btn-sm" onMouseDown={rippleHandler} onClick={() => navigate(startTarget)}>
+          <button className="btn btn-primary btn-sm" onMouseDown={rippleHandler} onClick={() => { track("landing_cta_clicked", { cta: "nav_start" }); navigate(startTarget); }}>
             {auth.isAuthed ? "Open my dashboard" : "Start free"}
           </button>
         </div>
@@ -217,12 +218,13 @@ function Hero() {
               onClick={(e) => {
                 const r = e.currentTarget.getBoundingClientRect();
                 burstConfetti(r.left + r.width / 2, r.top + r.height / 2);
+                track("landing_cta_clicked", { cta: "hero_eligibility" });
                 navigate(guestSafe("/app/eligibility", auth.isAuthed));
               }}>
               Check my eligibility <span className="arrow">→</span>
             </button>
             <button className="btn btn-secondary" onMouseDown={rippleHandler}
-              onClick={() => navigate(guestSafe("/app/study/plan", auth.isAuthed))}>
+              onClick={() => { track("landing_cta_clicked", { cta: "hero_study_plan" }); navigate(guestSafe("/app/study/plan", auth.isAuthed)); }}>
               Start my study plan
             </button>
           </div>

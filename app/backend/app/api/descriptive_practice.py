@@ -15,6 +15,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event
 from app.core.auth import get_current_user, get_current_user_required_permanent
 from app.db.supabase_client import get_supabase_admin
 from app.study_os import answer_structures as structures
@@ -225,7 +226,7 @@ def submit_attempt(
 ) -> dict[str, Any]:
     """Close the attempt with the aspirant's own six-criterion rubric."""
     try:
-        return service.submit_attempt(
+        submitted = service.submit_attempt(
             get_supabase_admin(),
             user.get("id"),
             attempt_id,
@@ -234,6 +235,8 @@ def submit_attempt(
             time_spent_seconds=body.time_spent_seconds,
             pasted_chars=body.pasted_chars,
         )
+        record_event(get_supabase_admin(), user.get("id"), "answer_submitted", {"kind": "descriptive"})
+        return submitted
     except service.DescriptiveError as exc:
         raise _fail(exc) from None
     except Exception:  # noqa: BLE001

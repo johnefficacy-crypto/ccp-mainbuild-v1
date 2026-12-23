@@ -151,7 +151,8 @@ def test_a_free_trial_is_not_paid_pro(monkeypatch):
 
 def test_cancel_within_seven_days_restores_and_unbans(ctx):
     client, sb, clock, _who = ctx
-    before = {t: list(map(dict, rows)) for t, rows in sb.db.items() if t not in ("profiles", "account_deletion_log")}
+    before = {t: list(map(dict, rows)) for t, rows in sb.db.items() if t not in ("profiles", "account_deletion_log", "product_events")}
+    events_before = len(sb.db.get("product_events", []))
     client.post("/api/me/delete", json={"confirm": "DELETE"})
     clock["now"] = NOW + timedelta(days=6, hours=23)
     resp = client.post("/api/me/delete/cancel")
@@ -164,6 +165,9 @@ def test_cancel_within_seven_days_restores_and_unbans(ctx):
     assert row["cancelled_at"] == clock["now"].isoformat() and row.get("erased_at") is None
     # Fully restored: every row is exactly as it was.
     assert {t: rows for t, rows in sb.db.items() if t in before} == before
+    # ANALYTICS-1: the request itself is the one new row (an event, no content).
+    new_events = sb.db.get("product_events", [])[events_before:]
+    assert [(e["event"], e["user_id"], e["props"]) for e in new_events] == [("account_deletion_requested", U1, {})]
 
     # A cancelled request is never erased.
     assert deletion.erase_due_accounts(sb, NOW + timedelta(days=30))["due"] == 0

@@ -59,6 +59,8 @@ from app.api.admin_copyright import (
     admin_router as admin_copyright_router,
 )
 from app.api.admin_kpis import router as admin_kpis_router
+from app.api.admin_metrics import router as admin_metrics_router
+from app.api.events import router as events_router
 from app.api.admin_ops import router as admin_ops_router
 
 from app.api.blogs import router as blogs_router, admin_router as admin_blogs_router
@@ -448,6 +450,8 @@ api.include_router(reports_router)
 api.include_router(moderation_router)  # /moderation/report, /moderation/my-reports
 api.include_router(admin_moderation_router)  # /admin/moderation/...
 api.include_router(admin_kpis_router)  # /admin/kpis/...
+api.include_router(admin_metrics_router)  # ANALYTICS-1 /admin/metrics/...
+api.include_router(events_router)  # ANALYTICS-1 POST /events
 api.include_router(blogs_router)  # /blogs public list/detail
 api.include_router(admin_blogs_router)  # /admin/blogs CRUD
 api.include_router(copyright_public_router)  # /copyright/submit (public DMCA intake)

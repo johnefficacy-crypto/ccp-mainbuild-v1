@@ -22,6 +22,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event
 from app.core.auth import get_current_user
 from app.ai import copilot_adapter
 from app.db.supabase_client import get_supabase_admin
@@ -476,6 +477,7 @@ def _chat(body: ChatBody, user: dict) -> dict:
         .data
     )
     _bump_counts(sb, conv_id, increment=2)
+    record_event(sb, user["id"], "ai_message_sent", {"mode": "model" if fallback is None else "limited"})
 
     return {
         "conversation_id": conv_id,

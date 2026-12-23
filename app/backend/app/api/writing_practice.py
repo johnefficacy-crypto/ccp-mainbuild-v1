@@ -18,6 +18,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.db.utils import maybe_single
@@ -619,6 +620,7 @@ def submit_unit(
         ).data
     except Exception as exc:  # PostgREST surfaces the RAISE message
         raise _rpc_error(exc)
+    record_event(supabase, user.get("id"), "answer_submitted", {"kind": "writing"})
 
     # The submission (version + evaluation + job + unit transition) has already
     # committed atomically AND rolled the session up in-transaction inside the

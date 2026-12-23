@@ -26,6 +26,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event
 from app.core.auth import get_current_user, get_optional_user
 from app.db.supabase_client import get_supabase_admin
 from app.onboarding_unified.answer_validator import (
@@ -503,6 +504,8 @@ async def complete(
 
     if session.get("status") != "completed":
         mark_session_completed(supabase, session["id"])
+        if user_id:
+            record_event(supabase, user_id, "onboarding_completed")
         if eligibility_eligible:
             _enqueue_eligibility_recompute(supabase, user_id)
 

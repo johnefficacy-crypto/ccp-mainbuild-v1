@@ -16,6 +16,7 @@ from uuid import UUID, uuid5, NAMESPACE_URL
 
 from fastapi import APIRouter, Depends, HTTPException
 
+from app.analytics.events import record as record_event
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.db.utils import maybe_single
@@ -95,4 +96,5 @@ def launch_pyq_practice(study_task_id: UUID, user: dict = Depends(get_current_us
             status_code=409,
             detail="No projected PYQ questions available for this topic yet.",
         )
+    record_event(supabase, user_id, "practice_started", {"kind": "pyq_topic"})
     return result
