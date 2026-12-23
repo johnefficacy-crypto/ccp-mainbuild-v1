@@ -64,6 +64,7 @@ __all__ = ["REPO_ROOT", "SourceFiles", "lint_pack", "pack_sha256", "read_sources
 
 #: The placeholder cycle id of ``metric_create_payload``.
 _PACK_CYCLE = "pack-cycle"
+#: Its placeholder exam id when the pack's ``exam_slug`` is not known.
 _PACK_EXAM = "pack-exam"
 
 MIN_QUOTE_WORDS = 2
@@ -123,9 +124,11 @@ def status_metadata(metric: PackMetric) -> dict[str, Any]:
     return {k: getattr(metric, k) for k in STATUS_KEYS if getattr(metric, k) is not None}
 
 
-def metric_create_payload(metric: PackMetric) -> dict[str, Any]:
-    """The metric's values as a CMS create payload (scope ids are placeholders)."""
-    payload: dict[str, Any] = {"exam_id": _PACK_EXAM, "exam_cycle_id": _PACK_CYCLE,
+def metric_create_payload(metric: PackMetric, exam_ref: str | None = None) -> dict[str, Any]:
+    """The metric's values as a CMS create payload (scope ids are placeholders;
+    the exam's is ``exam_ref``, the pack's ``exam_slug``, so validator messages
+    name the exam)."""
+    payload: dict[str, Any] = {"exam_id": exam_ref or _PACK_EXAM, "exam_cycle_id": _PACK_CYCLE,
                                "score_basis": metric.score_basis}
     if metric.kind == "phase_cutoff":
         payload["exam_phase_id"] = "pack-phase"
@@ -142,6 +145,7 @@ def metric_create_payload(metric: PackMetric) -> dict[str, Any]:
 def metric_value_errors(
     metric: PackMetric, category_codes: Iterable[str], phase_slugs: Iterable[str] | None = None,
     *, category_states: Mapping[str, str] | None = None, exam_org_state: str | None = None,
+    exam_ref: str | None = None,
 ) -> list[dict[str, str]]:
     """The CMS create contract on the metric's values (VC-D5 shape, category
     codes, score_basis, field ownership, status keys, derived metric_kind).
@@ -149,18 +153,20 @@ def metric_value_errors(
     None leaves them unchecked. ``category_states`` (``{code: state}`` of the
     state-scoped codes) with ``exam_org_state`` (the pack exam's organization
     state, None = no state) turns the CAT-STATE-1 state-scope check on; None
-    leaves it to the database trigger at commit."""
+    leaves it to the database trigger at commit. ``exam_ref`` (the pack's
+    ``exam_slug``) names the exam in messages."""
     from fastapi import HTTPException
 
     from app.api.admin_exam_intel_cms import _prepare_competition_create
 
     cache = {"_reservation_category_codes": set(category_codes),
              f"_cycle_phase_slugs:{_PACK_CYCLE}": set(phase_slugs) if phase_slugs is not None else None}
+    exam_ref = exam_ref or _PACK_EXAM
     if category_states is not None:
         cache["_reservation_category_states"] = dict(category_states)
-        cache[f"_exam_org_state:{_PACK_EXAM}"] = exam_org_state
+        cache[f"_exam_org_state:{exam_ref}"] = exam_org_state
     try:
-        prepared = _prepare_competition_create(None, metric_create_payload(metric), cache,
+        prepared = _prepare_competition_create(None, metric_create_payload(metric, exam_ref), cache,
                                                source_kind="bulk_import")
     except HTTPException as exc:
         detail = exc.detail
@@ -260,7 +266,8 @@ def lint_pack(
         codes = category_codes if category_codes is not None else {
             *(metric.vacancy_by_category or {}), *(metric.cutoff_by_category or {})}
         for err in metric_value_errors(metric, codes, phase_slugs,
-                                       category_states=category_states, exam_org_state=exam_org_state):
+                                       category_states=category_states, exam_org_state=exam_org_state,
+                                       exam_ref=pack.exam_slug):
             path = f"{base}.{err['path']}" if err["path"] else base
             errors.append(_issue(err["code"], path, err["message"]))
         errors.extend(_cutoffs_status_conflicts(pack, i, metric))
