@@ -15,12 +15,18 @@ const SHALLOW = new Set([
   "/app/study/learning",
   "/app/study/progress",
   "/app/study/journey",
+  "/app/study/practice",
 ]);
 
 // Each entry: { pattern (RegExp), ancestors, fallbackLabel }
 // ancestors: [{ label, to }] — the non-leaf links left-to-right.
 // to in ancestors uses the literal path string (not the matched pathname).
 const TRAIL_DEFS = [
+  {
+    pattern: /^\/app\/study\/practice\/drills$/,
+    ancestors: [{ label: "Practice", to: "/app/study/practice" }],
+    fallbackLabel: "Daily mix",
+  },
   {
     pattern: /^\/app\/eligibility\/exams\/[^/]+$/,
     ancestors: [

@@ -3,6 +3,7 @@ import { Navigate, Route } from "react-router-dom";
 import RouteErrorBoundary from "../components/RouteErrorBoundary";
 import { ProtectedRoute } from "../lib/ProtectedRoute";
 import { SUBSCRIPTIONS_ENABLED } from "../shared/config/env";
+import { EnglishDrillsToPractice, SubjectsToPractice } from "./practiceRedirects";
 
 const CommunityScreen = lazy(() => import("../features/community/CommunityScreen"));
 const StudyGroupsScreen = lazy(() => import("../features/community/StudyGroupsScreen"));
@@ -29,7 +30,7 @@ const EnglishDrills = lazy(() => import("../pages/study/EnglishDrills"));
 const CurrentAffairsAttemptShell = lazy(() => import("../pages/study/CurrentAffairsAttemptShell"));
 const CalculationGymShell = lazy(() => import("../pages/study/CalculationGymShell"));
 const ImprovementLab = lazy(() => import("../pages/study/ImprovementLab"));
-const Subjects = lazy(() => import("../pages/study/Subjects"));
+const Practice = lazy(() => import("../pages/study/Practice"));
 const EssayIdeaCanvas = lazy(() => import("../pages/study/EssayIdeaCanvas"));
 const AnswerWriting = lazy(() => import("../pages/study/AnswerWriting"));
 const WeeklyReview = lazy(() => import("../pages/study/WeeklyReview"));
@@ -147,11 +148,12 @@ export const appRouteElements = (
             no-new-surface rule. Entered from the Learning hub, beside Mocks,
             the same pattern as Improvement Lab / Essay canvas. */}
         <Route path="answer-writing" element={<AnswerWriting />} />
-        {/* English verbal drills (parajumbles, error spotting, cloze, vocab,
-            parts of speech, sentence construction + a timed daily mix):
-            mounted UNDER StudyShell and inside RouteErrorBoundary, ABSENT from
-            the sidebar (no-new-surface rule). Entered from the Learning hub. */}
-        <Route path="english-drills" element={<EnglishDrills />} />
+        {/* English verbal drills, unchanged: PRACTICE-1 mounts them as the
+            English tab's "Daily mix" tool at practice/drills (under StudyShell,
+            inside RouteErrorBoundary, absent from the sidebar). The old route
+            redirects to Practice's English tab. */}
+        <Route path="practice/drills" element={<EnglishDrills />} />
+        <Route path="english-drills" element={<EnglishDrillsToPractice />} />
         {/* Topic page (NOTES-3, N4-a): one topic's state, practice launch and
             Learn view. Mounted UNDER StudyShell and inside RouteErrorBoundary,
             ABSENT from the sidebar (no-new-surface rule). Entered from the
@@ -166,7 +168,9 @@ export const appRouteElements = (
       <Route path="/app/study/mocks/attempts/:attemptId" element={<AttemptShellRouter />} />
       <Route path="/app/study/mocks/attempts/:attemptId/result" element={<MockResult />} />
       <Route path="/app/study/mocks/attempts/:attemptId/review" element={<MockReview />} />
-      <Route path="/app/study/subjects" element={<Subjects />} />
+      {/* PRACTICE-1: one Practice surface, in the Subjects sidebar slot. */}
+      <Route path="/app/study/practice" element={<Practice />} />
+      <Route path="/app/study/subjects" element={<SubjectsToPractice />} />
       <Route path="/app/study/review" element={<WeeklyReview />} />
       <Route path="/app/study/compare" element={<StudyCompare />} />
       <Route path="/app/study/essay/spine/:themeId?" element={<EssaySpine />} />

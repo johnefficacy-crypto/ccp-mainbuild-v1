@@ -19,7 +19,7 @@ const DASH_NAV_PATHS = [
   "/app/eligibility",
   "/app/exam-intelligence",
   "/app/study",
-  "/app/study/subjects",
+  "/app/study/practice",
   "/app/notes",
   "/app/flashcards",
   "/app/study/revision",
@@ -71,7 +71,10 @@ const APP_ROUTE_PATHS = new Set([
   "/app/study/mocks/attempts/:attemptId",
   "/app/study/mocks/attempts/:attemptId/result",
   "/app/study/mocks/attempts/:attemptId/review",
+  "/app/study/practice",
+  "/app/study/practice/drills",
   "/app/study/subjects",
+  "/app/study/english-drills",
   "/app/study/review",
   "/app/study/compare",
   "/app/study/mistakes",
@@ -236,5 +239,28 @@ describe("Prototype route gate", () => {
     // REACT_APP_ENABLE_PROTOTYPE === "true". Verify the toggle is guarded.
     const enabled = process.env.REACT_APP_ENABLE_PROTOTYPE === "true";
     expect(enabled).toBe(false);
+  });
+});
+
+// ── PRACTICE-1: Practice replaces Subjects in the same sidebar slot ─────────
+describe("PRACTICE-1 Practice slot", () => {
+  const fs = require("fs");
+  const path = require("path");
+  const read = (rel) => fs.readFileSync(path.join(__dirname, rel), "utf8");
+
+  test("the Learning section's first item is Practice at /app/study/practice", () => {
+    const shell = read("../pages/DashShell.jsx");
+    const learning = shell.slice(shell.indexOf('label: "Learning"'), shell.indexOf('label: "Progress"'));
+    const items = [...learning.matchAll(/\{ to: "([^"]+)", label: "([^"]+)"/g)].map((m) => [m[1], m[2]]);
+    expect(items[0]).toEqual(["/app/study/practice", "Practice"]);
+    expect(shell).not.toMatch(/label: "Subjects"/);
+    expect(shell).not.toMatch(/"\/app\/study\/subjects"/);
+  });
+
+  test("the old routes redirect into Practice", () => {
+    const routes = read("./appRoutes.jsx");
+    expect(routes).toMatch(/path="\/app\/study\/subjects" element=\{<SubjectsToPractice \/>\}/);
+    expect(routes).toMatch(/path="english-drills" element=\{<EnglishDrillsToPractice \/>\}/);
+    expect(routes).toMatch(/path="\/app\/study\/practice" element=\{<Practice \/>\}/);
   });
 });

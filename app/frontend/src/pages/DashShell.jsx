@@ -41,7 +41,7 @@ const SECTIONS = [
     collapsible: true,
     defaultOpen: false,
     items: [
-      { to: "/app/study/subjects", label: "Subjects", icon: LineChart, testId: "sidebar-subjects" },
+      { to: "/app/study/practice", label: "Practice", icon: LineChart, testId: "sidebar-practice" },
       { to: "/app/notes", label: "Notes", icon: NotebookPen, testId: "sidebar-notes" },
       { to: "/app/flashcards", label: "Flashcards", icon: Layers, testId: "sidebar-flashcards" },
       { to: "/app/study/revision", label: "Revision", icon: RotateCw, testId: "sidebar-revision" },

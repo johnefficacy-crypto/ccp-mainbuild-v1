@@ -254,10 +254,10 @@ def test_subjects_server_launch_modes_appear_when_content_launchable():
     assert eng_modes["error_lab"]["route"] == "/app/study/improvement-lab"
 
     # Quant (s1) has an actively-projected PYQ on t1 → "Practice" (interactive_practice,
-    # server; TOPIC-ROUTE-1) + mock_section (client).
+    # server; TOPIC-ROUTE-1). PRACTICE-1: no mock_section companion.
     assert quant["practice"]["available"] is True
     q_modes = {m["type"]: m for m in quant["practice"]["modes"]}
     assert q_modes["interactive_practice"]["route_type"] == "server_launch"
     assert q_modes["interactive_practice"]["launch_mode"] == "interactive_practice"
     assert q_modes["interactive_practice"]["target_topic_id"] == "t1"
-    assert q_modes["mock_section"]["route"] == "/app/study/mocks"
+    assert "mock_section" not in q_modes
