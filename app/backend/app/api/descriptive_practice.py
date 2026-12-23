@@ -15,6 +15,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user, get_current_user_required_permanent
 from app.db.supabase_client import get_supabase_admin
 from app.study_os import answer_structures as structures
@@ -177,7 +178,7 @@ def get_coverage(
         raise HTTPException(status_code=500, detail="Coverage is temporarily unavailable.")
 
 
-@router.post("/attempts")
+@router.post("/attempts", dependencies=[Depends(limit_user("mock.start"))])
 def create_attempt(
     body: AttemptCreate,
     user: dict = Depends(get_current_user_required_permanent),
@@ -194,7 +195,7 @@ def create_attempt(
         raise HTTPException(status_code=500, detail="Couldn't start that attempt.")
 
 
-@router.patch("/attempts/{attempt_id}")
+@router.patch("/attempts/{attempt_id}", dependencies=[Depends(limit_user("mock.answer"))])
 def patch_attempt(
     attempt_id: str,
     body: AttemptPatch,
@@ -217,7 +218,7 @@ def patch_attempt(
         raise HTTPException(status_code=500, detail="Couldn't save that answer.")
 
 
-@router.post("/attempts/{attempt_id}/submit")
+@router.post("/attempts/{attempt_id}/submit", dependencies=[Depends(limit_user("mock.submit"))])
 def submit_attempt(
     attempt_id: str,
     body: AttemptSubmit,
@@ -329,7 +330,7 @@ class CoverageBody(BaseModel):
     covered_point_ids: list[str] = Field(default_factory=list, max_length=50)
 
 
-@router.put("/attempts/{attempt_id}/coverage")
+@router.put("/attempts/{attempt_id}/coverage", dependencies=[Depends(limit_user("mock.answer"))])
 def put_attempt_coverage(
     attempt_id: str,
     body: CoverageBody,
@@ -362,7 +363,7 @@ class PageUploadRequest(BaseModel):
     size_bytes: int
 
 
-@router.put("/attempts/{attempt_id}/answer-mode")
+@router.put("/attempts/{attempt_id}/answer-mode", dependencies=[Depends(limit_user("mock.answer"))])
 def set_answer_mode(
     attempt_id: str,
     body: AnswerModeBody,
@@ -402,7 +403,7 @@ def get_attempt_pages(
         raise HTTPException(status_code=500, detail="Your pages are temporarily unavailable.")
 
 
-@router.post("/attempts/{attempt_id}/pages")
+@router.post("/attempts/{attempt_id}/pages", dependencies=[Depends(limit_user("upload"))])
 def create_page_upload(
     attempt_id: str,
     body: PageUploadRequest,
@@ -429,7 +430,7 @@ def create_page_upload(
         raise HTTPException(status_code=500, detail="Couldn't start that upload.")
 
 
-@router.delete("/attempts/{attempt_id}/pages/{page_no}")
+@router.delete("/attempts/{attempt_id}/pages/{page_no}", dependencies=[Depends(limit_user("mock.answer"))])
 def remove_attempt_page(
     attempt_id: str,
     page_no: int,
