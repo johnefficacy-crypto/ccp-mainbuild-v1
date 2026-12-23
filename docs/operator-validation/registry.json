@@ -737,6 +737,32 @@
           ]
         },
         {
+          "id": "reg-add-3-mpsc-cycles",
+          "title": "REG-ADD-3 MPSC official domains and CYC-DATA-6 cycles",
+          "status": "operator_pending",
+          "summary": "CYC-DATA-6 adds one 2026 cycle each for MPSC Rajyaseva and MPSC Group B, and holds their Prelims dates in a second file. The importer's allowlist now accepts the two MPSC domains. Code and data landed; nothing has been imported on production.",
+          "updated_at": "2026-12-23",
+          "review_by": "2027-01-06T18:00:00Z",
+          "next_action": "Deploy the backend (official-domain allowlist), then dry-run and commit CYC-DATA-6_cycles.csv, do the same with CYC-DATA-6_held_phases.csv, check both notices, verify per workbench/cycles/CYC-DATA-6_report.md and record one evidence file.",
+          "implementation_refs": [
+            "app/backend/app/exam_intelligence/official_domains.py",
+            "workbench/cycles/CYC-DATA-6_cycles.csv",
+            "workbench/cycles/CYC-DATA-6_held_phases.csv",
+            "workbench/cycles/CYC-DATA-6_report.md"
+          ],
+          "runbook": "workbench/cycles/CYC-DATA-6_report.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "The CYC-DATA-6 import and verification are operator-only.",
+            "Dates, statuses and source URLs came from the operator; the two notices were not opened while preparing the files and must be checked before verifying."
+          ],
+          "depends_on": [
+            "reg-fix-1-registry-data"
+          ]
+        },
+        {
           "id": "sec-fix-1-client-lockdown",
           "title": "SEC-FIX-1 client lockdown (migrations 311 and 316)",
           "status": "passed",
