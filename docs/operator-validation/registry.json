@@ -204,7 +204,7 @@
           "id": "v1-p1-migration-chain",
           "title": "P1 full staging-to-production migration-chain reconciliation",
           "status": "operator_pending",
-          "summary": "Individual migrations were validated, but the contiguous repository-to-staging-to-production migration proof was not performed.",
+          "summary": "Individual migrations were validated, but the contiguous repository-to-staging-to-production migration proof was not performed. On 2026-12-23 the production ledger ran to 358 with 336 as the only gap; the gap is expected, because SEC-FIX-1c was renumbered from 335 to 337 (PR #1335, commit 917413c8) and no 336 file exists. Staging has not been checked.",
           "updated_at": "2026-12-23",
           "review_by": "2027-01-06T18:00:00Z",
           "next_action": "Recalculate the intended migration head, run the approved migration runner through staging and production, and preserve both ledgers plus no-hole/divergence evidence.",
