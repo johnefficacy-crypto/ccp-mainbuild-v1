@@ -10,6 +10,7 @@ import RegeneratePreview from "./RegeneratePreview";
 import {
   applyMove,
   describePlacement,
+  filterBoardBySubject,
   filterBoardByTopic,
   findTask,
   insertCard,
@@ -52,7 +53,7 @@ import {
  */
 export const NO_PLAN_FALLBACK_MESSAGE = "No active plan yet.";
 
-export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessage = "" }) {
+export default function PlannerBoard({ topicId = null, subjectId = null, onClearTopic, noPlanMessage = "" }) {
   const [board, setBoard] = useState(null);
   const [candidates, setCandidates] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -82,10 +83,14 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
   const noPlan = Boolean(noPlanMessage) || board?.plan_id === null;
   const noPlanText = noPlanMessage || NO_PLAN_FALLBACK_MESSAGE;
 
-  const view = useMemo(() => filterBoardByTopic(board, topicId), [board, topicId]);
+  const filtered = !!(topicId || subjectId);
+  const view = useMemo(
+    () => filterBoardBySubject(filterBoardByTopic(board, topicId), subjectId),
+    [board, topicId, subjectId],
+  );
   const toBoardIndex = useCallback(
-    (date, index) => (topicId ? viewIndexToBoardIndex(board, view, date, index) : index),
-    [board, view, topicId],
+    (date, index) => (filtered ? viewIndexToBoardIndex(board, view, date, index) : index),
+    [board, view, filtered],
   );
 
   const loadBoard = useCallback(async () => {
@@ -354,12 +359,14 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
         {announcement}
       </p>
 
-      {topicId && (
+      {filtered && (
         <div
           className="flex flex-wrap items-center gap-3 rounded-xl border border-sky-200 bg-sky-50 px-4 py-2"
           data-testid="board-topic-filter"
         >
-          <p className="text-[12.5px] text-[#2E2218]">Showing blocks for one topic.</p>
+          <p className="text-[12.5px] text-[#2E2218]">
+            {topicId ? "Showing blocks for one topic." : "Showing blocks for one subject."}
+          </p>
           {onClearTopic && (
             <button
               type="button"
@@ -433,7 +440,7 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
               onDropAt={noPlan ? undefined : handleDropAt}
               busy={busy || noPlan}
               // A filtered day shows a subset, so its count is not the day's load.
-              maxTasks={topicId ? undefined : board?.max_tasks_per_day ?? undefined}
+              maxTasks={filtered ? undefined : board?.max_tasks_per_day ?? undefined}
             />
           ))}
         </div>
@@ -478,6 +485,7 @@ export default function PlannerBoard({ topicId = null, onClearTopic, noPlanMessa
 
 PlannerBoard.propTypes = {
   topicId: PropTypes.string,
+  subjectId: PropTypes.string,
   onClearTopic: PropTypes.func,
   /** Non-empty when the user has no active plan; disables every board write. */
   noPlanMessage: PropTypes.string,

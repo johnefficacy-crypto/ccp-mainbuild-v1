@@ -56,6 +56,7 @@ const StudyShell = lazy(() => import("../pages/study/StudyShell"));
 const StudyHome = lazy(() => import("../pages/study/StudyHome"));
 const StudyLearningHub = lazy(() => import("../pages/study/StudyLearningHub"));
 const StudyProgressHub = lazy(() => import("../pages/study/StudyProgressHub"));
+const Journey = lazy(() => import("../pages/study/Journey"));
 const AttemptShellRouter = lazy(() => import("../pages/study/mocks/AttemptShellRouter"));
 const MockResult = lazy(() => import("../pages/study/mocks/MockResult"));
 const MockReview = lazy(() => import("../pages/study/mocks/MockReview"));
@@ -111,6 +112,7 @@ export const appRouteElements = (
         <Route path="plan" element={<StudyPlan />} />
         <Route path="learning" element={<StudyLearningHub />} />
         <Route path="progress" element={<StudyProgressHub />} />
+        <Route path="journey" element={<Journey />} />
         {/* English Writing Practice (EWP-3): mounted UNDER StudyShell + inside
             RouteErrorBoundary per the design lock. Entered via planner tasks; not
             an attempt-shell route; absent from the sidebar (no-new-surface rule). */}
