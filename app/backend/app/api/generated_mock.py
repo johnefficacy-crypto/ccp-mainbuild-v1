@@ -37,6 +37,7 @@ from typing import Any, Literal
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel
 
+from app.analytics.events import record as record_event, slug as analytics_slug
 from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -150,6 +151,7 @@ def _start_generated(body: GeneratedStartBody, user: dict) -> dict[str, Any]:
         # READY-GATE: nothing was started; surface the verdict to the caller.
         raise HTTPException(status_code=409, detail=result)
 
+    record_event(get_supabase_admin(), user_id, "mock_started", {"kind": analytics_slug(result.get("mode"), "full")})
     return {
         # MOCK-SIZE-1: a fixed test also returns its kind and difficulty mix.
         **{k: result[k] for k in ("test_kind", "difficulty_mix") if k in result},

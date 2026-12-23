@@ -31,6 +31,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, status
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event
 from app.core.rate_limit import limit_ip
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -407,6 +408,8 @@ async def onboarding_answer(
             onboarding_step=None,
             onboarding_completed=True,
         )
+        if not profile.get("onboarding_completed"):
+            record_event(supabase, user_id, "onboarding_completed")
         # Persona snapshot recompute is best-effort and never blocks.
         try:
             enqueue_persona_recompute(
