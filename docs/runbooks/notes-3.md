@@ -59,8 +59,8 @@ Commands are for PowerShell 5.1. Set `$env:CCP_API_BASE` and a learner `$env:CCP
    - the breadcrumb shows subject › topic;
    - the state chip matches that row in the roadmap, with Weak/Revise flags shown only where the roadmap shows them;
    - "Practice this topic" is shown, and it never sends you to the mocks list:
-     - with `pyq_topic`, clicking it opens the new interactive practice attempt;
-     - if a start fails, the page stays put and reads "Couldn't start practice. Try again.";
+     - with `pyq_topic`, clicking it opens the Practice page with the setup sheet for this topic (PRACTICE-1); nothing starts until you press Start, which opens the interactive practice attempt;
+     - if a start fails, the setup sheet stays open and an error reads "Couldn't start practice. Please try again.";
      - with `none`, the button is disabled and the line under it reads "Practice for this topic opens once its questions are mapped to your exam's papers.";
    - the body reads "Notes for this topic are being prepared.";
    - a macro topic lists its subtopics as links;
@@ -72,7 +72,7 @@ Commands are for PowerShell 5.1. Set `$env:CCP_API_BASE` and a learner `$env:CCP
 1. **PFRDA, RBI Act 1934.** Set the learner's target exam to `pfrda-grade-a` and open topic `e90b6cb0-1226-414f-b605-43e6c68067a4` (Reserve Bank of India Act, 1934).
    - `practice.kind` is never `topic_mock` (TOPIC-ROUTE-1), whether or not its coverage rows name a section.
    - Record which kind you see:
-     - `pyq_topic`: the topic or a descendant has practicable PYQ or authored questions for PFRDA. Clicking the button opens an interactive practice attempt.
+     - `pyq_topic`: the topic or a descendant has practicable PYQ or authored questions for PFRDA. Clicking the button opens the Practice page's setup sheet; Start opens an interactive practice attempt.
      - `none`: nothing is practicable. The button is disabled, with the one line under it, and clicking does nothing.
 2. **Multi-note page.** Open a macro topic that shows more than one note, for example the RBI Act macro, whose two notes both have a `how-asked` section.
    - The "Sections" index is grouped under each note's title, and each title links to `#n-<card_code>`.
