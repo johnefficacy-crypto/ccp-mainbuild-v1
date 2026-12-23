@@ -1,0 +1,1411 @@
+{
+  "pack_version": 1,
+  "exam_slug": "maharashtra-mpsc-rajyaseva-maharashtra-civil-services",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "MPSC Rajyaseva 2026",
+    "expected_notification_date": "2025-12-24"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/maharashtra-mpsc-rajyaseva-maharashtra-civil-services/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/maharashtra-mpsc-rajyaseva-maharashtra-civil-services/2026.txt",
+    "title": "Maharashtra Public Service Commission, Advertisement No. 132/2025, Maharashtra Civil Services Gazetted Group-A and Group-B Combined Preliminary Examination 2026",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "dy-ceo-bdo",
+      "availability": "offered",
+      "vacancy_count": 13,
+      "create_if_missing": {
+        "name": "Deputy Chief Executive Officer / Block Development Officer (Higher Grade), Group-A",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "asst-director-mfas",
+      "availability": "offered",
+      "vacancy_count": 32,
+      "create_if_missing": {
+        "name": "Assistant Director, Maharashtra Finance and Accounts Service, Group-A",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "asst-bdo",
+      "availability": "offered",
+      "vacancy_count": 30,
+      "create_if_missing": {
+        "name": "Assistant Block Development Officer, Group-B",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "udyog-adhikari-technical",
+      "availability": "offered",
+      "vacancy_count": 4,
+      "create_if_missing": {
+        "name": "Udyog Adhikari (Industries Officer) (Technical), Group-B",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "veterinary-officer",
+      "availability": "offered",
+      "vacancy_count": 8,
+      "create_if_missing": {
+        "name": "Veterinary Officer, Group-A",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "category_scheme",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "category_scheme",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "scheme": "state",
+        "state_code": "MH",
+        "categories": [
+          "open",
+          "sc",
+          "st",
+          "vj_a",
+          "nt_b",
+          "nt_c",
+          "nt_d",
+          "sbc",
+          "obc",
+          "sebc",
+          "ews"
+        ],
+        "non_domicile_category": "open"
+      },
+      "is_knockout": true,
+      "page_start": 2,
+      "page_end": 2,
+      "evidence_quote": "कोणत्याही प्रकारच्या आरक्षणाचा लाभ हा केवळ महाराष्ट्राचे सर्वसाधारण रहिवासी असणाऱ्या उमेदवारांना अनुज्ञेय आहे",
+      "clause_ref": "Para 6.22, p 2",
+      "explainer": "The benefit of any reservation is only for candidates ordinarily resident in Maharashtra. Everyone else, including reserved-category candidates of other States, is treated as Open. Backward classes other than SC and ST also need a non-creamy-layer certificate for 2025-26, and EWS candidates an EWS certificate for 2025-26.",
+      "worked_example": "Ravi, SC with a caste certificate from Karnataka, competes as Open; Asha, SC of Maharashtra, gets the higher age limit."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "पात्रता :- \n७.१ भारतीय नागरिकत्व \n७.२ वयोमर्यादा",
+      "clause_ref": "Para 7.1, p 4",
+      "explainer": "You must be a citizen of India.",
+      "worked_example": "Pema, a subject of Nepal, cannot apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1988-04-02",
+        "born_on_or_before": "2008-04-01",
+        "age_as_on": "2026-04-01"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Paras 7.2.1(1) and 7.2.1 age table, p 4",
+      "explainer": "Age is counted on 1 April 2026. The upper limit for the Open category is 38 and the lowest minimum age is 18: born from 2 April 1988 to 1 April 2008. The advertisement gives the minimum as 18/19 for all posts and does not say which posts need 19, so check the service rules if you are 18.",
+      "worked_example": "Anil, Open, born 2 April 1988, is within the limit; born 1 April 1988 he turned 38 on the cut-off date."
+    },
+    {
+      "key": "dob_window_udyog-adhikari-technical",
+      "layer": "cycle",
+      "stream_key": "udyog-adhikari-technical",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1988-01-21",
+        "born_on_or_before": "2008-01-20",
+        "age_as_on": "2026-01-20"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Paras 7.2.1(2) and 7.2.1 age table, p 4",
+      "explainer": "For Udyog Adhikari (Technical) age is counted on 20 January 2026, not 1 April. The upper limit for the Open category is 38 and the lowest minimum age is 18: born from 21 January 1988 to 20 January 2008. The advertisement gives the minimum as 18/19 and does not say which posts need 19.",
+      "worked_example": "Anil, Open, born 21 January 1988, is within the limit for this post; born 20 January 1988 he is not."
+    },
+    {
+      "key": "dob_window_veterinary-officer",
+      "layer": "cycle",
+      "stream_key": "veterinary-officer",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1988-01-21",
+        "born_on_or_before": "2008-01-20",
+        "age_as_on": "2026-01-20"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Paras 7.2.1(2) and 7.2.1 age table, p 4",
+      "explainer": "For Veterinary Officer age is counted on 20 January 2026, not 1 April. The upper limit for the Open category is 38 and the lowest minimum age is 18: born from 21 January 1988 to 20 January 2008. The advertisement gives the minimum as 18/19 and does not say which posts need 19.",
+      "worked_example": "Anil, Open, born 21 January 1988, is within the limit for this post; born 20 January 1988 he is not."
+    },
+    {
+      "key": "relax_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for SC candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you.",
+      "worked_example": "Asha, SC of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for ST candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you.",
+      "worked_example": "Asha, ST of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_vj_a",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "vj_a"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for VJ(A) candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you. You need a non-creamy-layer certificate for 2025-26.",
+      "worked_example": "Asha, VJ(A) of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_nt_b",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_b"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for NT(B) candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you. You need a non-creamy-layer certificate for 2025-26.",
+      "worked_example": "Asha, NT(B) of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_nt_c",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_c"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for NT(C) candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you. You need a non-creamy-layer certificate for 2025-26.",
+      "worked_example": "Asha, NT(C) of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_nt_d",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_d"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for NT(D) candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you. You need a non-creamy-layer certificate for 2025-26.",
+      "worked_example": "Asha, NT(D) of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_sbc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sbc"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for SBC candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you. You need a non-creamy-layer certificate for 2025-26.",
+      "worked_example": "Asha, SBC of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for OBC candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you. You need a non-creamy-layer certificate for 2025-26.",
+      "worked_example": "Asha, OBC of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_sebc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sebc"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for SEBC candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you. You need a non-creamy-layer certificate for 2025-26.",
+      "worked_example": "Asha, SEBC of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for EWS candidates of Maharashtra is 43, five years above the Open limit. Only one relaxation counts, the highest that applies to you. You need the EWS certificate for 2025-26.",
+      "worked_example": "Asha, EWS of Maharashtra, born 2 April 1983, is within the limit for posts counted on 1 April 2026."
+    },
+    {
+      "key": "relax_orphan",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "orphan",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : अराखीव (खुला) ३८ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for orphans is 43. You need the orphan certificate and a Maharashtra domicile certificate. Your profile can't show this, so check it yourself. Only one relaxation counts, the highest that applies to you.",
+      "worked_example": "Kiran, Open, an orphan of Maharashtra, born 2 April 1983, may apply with the certificate."
+    },
+    {
+      "key": "relax_sports",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "meritorious sportsperson",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : प्राविण्य प्राप्त खेळाडू - अराखीव (खुला) ४३ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for meritorious sportspersons is 43, in every category. Your sports certificate must be verified, or sent for verification, by the last date for applications. Your profile can't show this, so check it yourself.",
+      "worked_example": "Meera, Open, a State-level player, born 2 April 1983, may apply with a verified certificate."
+    },
+    {
+      "key": "relax_ex_servicemen",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "कमाल वय : माजी सैनिक, आणिबाणी व अल्पसेवा राजदिष्ट अधिकारी - अराखीव (खुला) ४३ ; मागासवर्गीय/ आ.दु.घ./ अनाथ ४३",
+      "clause_ref": "Para 7.2.1, age table, p 4",
+      "explainer": "The upper limit for ex-servicemen, emergency commissioned officers and short service commissioned officers is 43, in every category. It is a fixed limit; the years are not added to a category relaxation.",
+      "worked_example": "Farhan, Open, an ex-serviceman of Maharashtra, born 2 April 1983, is within the limit."
+    },
+    {
+      "key": "relax_pwbd",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 7,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 4,
+      "page_end": 4,
+      "evidence_quote": "[CCP-TRANSCRIBED TABLE p4 para 7.2.1] कमाल वय : दिव्यांग उमेदवार ४५",
+      "clause_ref": "Para 7.2.1, age table, p 4; para 6.26, p 3",
+      "explainer": "The upper limit for persons with a benchmark disability (at least 40%) is 45, in every category. The post must be identified as suitable for your disability.",
+      "worked_example": "Nisha, Open, with one leg affected (OL), born 2 April 1981, is within the limit for the Block Development Officer post."
+    },
+    {
+      "key": "pwbd_suitability_dy-ceo-bdo",
+      "layer": "cycle",
+      "stream_key": "dy-ceo-bdo",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OL",
+          "BL",
+          "OA",
+          "OAL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "(3) OL BL, OA, BA, OAL, BLOA, BLA, SD, SI,",
+      "clause_ref": "Para 6.26.2 and Appendix 2, p 10",
+      "explainer": "The higher age limit for persons with disabilities applies to this post only for the listed disabilities, at 40% or more. The notice also lists BA, BLOA, BLA, SD, SI and MDy, which the profile cannot record.",
+      "worked_example": "Kiran, with one leg affected (OL), gets the higher limit for this post."
+    },
+    {
+      "key": "pwbd_suitability_asst-director-mfas",
+      "layer": "cycle",
+      "stream_key": "asst-director-mfas",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "CP",
+          "LC",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "(3) OA,BA, OL, OAL,BL, BLA, SD, SI, CP, LC,",
+      "clause_ref": "Para 6.26.2 and Appendix 2, p 10",
+      "explainer": "The higher age limit for persons with disabilities applies to this post only for the listed disabilities, at 40% or more. The end of this list is not readable in the scan, so other disabilities may also be suitable: check Appendix 2.",
+      "worked_example": "Kiran, with one leg affected (OL), gets the higher limit for this post."
+    },
+    {
+      "key": "pwbd_suitability_asst-bdo",
+      "layer": "cycle",
+      "stream_key": "asst-bdo",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OL",
+          "BL",
+          "OA",
+          "OAL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "(3) OL, BL, OA, BA, OAL, BLOA, BLA, SD, SI,",
+      "clause_ref": "Para 6.26.2 and Appendix 2, p 10",
+      "explainer": "The higher age limit for persons with disabilities applies to this post only for the listed disabilities, at 40% or more. One group of this list is not readable in the scan, so other disabilities may also be suitable: check Appendix 2.",
+      "worked_example": "Kiran, with one leg affected (OL), gets the higher limit for this post."
+    },
+    {
+      "key": "pwbd_suitability_udyog-adhikari-technical",
+      "layer": "cycle",
+      "stream_key": "udyog-adhikari-technical",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "(3) OA, OL, BL, OAL, SD, SI, CP, LC, Dw, AAV",
+      "clause_ref": "Para 6.26.2 and Appendix 2, p 10",
+      "explainer": "The higher age limit for persons with disabilities applies to this post only for the listed disabilities, at 40% or more. One group of this list is not readable in the scan, so other disabilities may also be suitable: check Appendix 2.",
+      "worked_example": "Kiran, with one leg affected (OL), gets the higher limit for this post."
+    },
+    {
+      "key": "pwbd_suitability_veterinary-officer",
+      "layer": "cycle",
+      "stream_key": "veterinary-officer",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "DW",
+          "AAV"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 10,
+      "page_end": 10,
+      "evidence_quote": "पशुवैद्यकीय अधिकारी , गट-अ शासन निर्णय, महसूल व वन विभाग, क्रमांक : एफएसटी- Dw, AAV",
+      "clause_ref": "Para 6.26.2 and Appendix 2, p 10",
+      "explainer": "The higher age limit for persons with disabilities applies to this post only for the listed disabilities, at 40% or more. Only dwarfism and acid attack victims are listed.",
+      "worked_example": "Kiran, a dwarf with 40% disability, gets the higher limit."
+    },
+    {
+      "key": "qualification",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "मान्यताप्राप्त विद्यापीठाची पदवी किंवा महाराष्ट्र शासनाने पदवीस समतुल्य म्हणून मान्य केलेली",
+      "clause_ref": "Para 7.5.1(1), p 5",
+      "explainer": "You need a degree in any subject from a recognised university, or a qualification the Maharashtra Government treats as equal to a degree. Assistant Director, Udyog Adhikari (Technical) and Veterinary Officer have their own requirements.",
+      "worked_example": "Kiran, B.A., qualifies for the Block Development Officer posts."
+    },
+    {
+      "key": "qualification_asst-director-mfas",
+      "layer": "cycle",
+      "stream_key": "asst-director-mfas",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "commerce"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "b.com"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bcom"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bachelor of commerce"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "m.com"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mcom"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "master of commerce"
+                  }
+                ]
+              },
+              {
+                "rule_type": "min_percentage",
+                "value_num": 55
+              }
+            ]
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "certification",
+                "value_text": "ca"
+              }
+            ]
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "certification",
+                "value_text": "cma"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "icwa"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "icwai"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "cost accountancy"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "cost and works accountant"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "commerce"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "m.com"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mcom"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "master of commerce"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "post_graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mba"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "m.b.a"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "master of business administration"
+                  }
+                ]
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "finance"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "financial management"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "(१) सांविधिक विदयापीठाची, किमान ५५ टक्क्यांसह वाणिज्य शाखेची स्नातक पदवी, किंवा",
+      "clause_ref": "Para 7.5.1(2), Assistant Director, p 5",
+      "explainer": "You need one of these: a commerce degree with at least 55%; the final examination of the Institute of Chartered Accountants of India; the final examination in cost accountancy; a master's degree in commerce; or an MBA in finance from an AICTE-approved institute. The approval of the institute is not checked here.",
+      "worked_example": "Kiran, B.Com with 55%, qualifies; with 54% she does not, unless she is a CA, a cost accountant, or holds an M.Com or an MBA in finance."
+    },
+    {
+      "key": "qualification_udyog-adhikari-technical",
+      "layer": "cycle",
+      "stream_key": "udyog-adhikari-technical",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "or",
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "engineering"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "b.e"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "be"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "b.tech"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "btech"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bachelor of engineering"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bachelor of technology"
+                  }
+                ]
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechanical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electrical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electronics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "telecommunication"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "telecommunications"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "electronics and telecommunication"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "communication"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer science"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "computer engineering"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "information technology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "software"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "artificial intelligence"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "data science"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "instrumentation"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "control"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "production"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "industrial"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "manufacturing"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mechatronics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "robotics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "automation"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "automobile"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "automotive"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "aeronautical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "aerospace"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "marine"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "mining"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "metallurgy"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "metallurgical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "materials"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "chemical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "petrochemical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "petroleum"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "polymer"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "plastic"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "plastics"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "rubber"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "oil"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "paint"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "paints"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "ceramic"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "textile"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "textiles"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "printing"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "leather"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "biomedical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bio-medical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "biotechnology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "food"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "agricultural"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "agriculture"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "dairy"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "power"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "energy"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "nuclear"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "pharmaceutical"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "chemical technology"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "packaging"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "fire"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "cse"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "ece"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "eee"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "it"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "entc"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "extc"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "e&tc"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "b.sc"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bsc"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "b. sc"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bachelor of science"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "(१) सांविधिक विदयापीठाची अभियांत्रिको मधील पदवी (स्थापत्य अभियांत्रिको तसेच",
+      "clause_ref": "Para 7.5.1(2), Udyog Adhikari (Technical), p 5",
+      "explainer": "You need an engineering degree, other than civil engineering and its allied subjects such as architecture and town planning, or a degree in technology, or a science (B.Sc.) degree. Your branch is matched against a list of engineering and technology subjects; if yours is missing, check this yourself.",
+      "worked_example": "Ravi, B.E. in Mechanical Engineering, qualifies; with B.E. in Civil Engineering he does not."
+    },
+    {
+      "key": "qualification_veterinary-officer",
+      "layer": "cycle",
+      "stream_key": "veterinary-officer",
+      "scope": "all",
+      "rule_type": "qualification_combination",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "op": "and",
+        "cross_record": true,
+        "clauses": [
+          {
+            "op": "and",
+            "clauses": [
+              {
+                "rule_type": "education_min_level",
+                "value_text": "graduation"
+              },
+              {
+                "op": "or",
+                "clauses": [
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "veterinary"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "b.v.sc"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bvsc"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bvsc & ah"
+                  },
+                  {
+                    "rule_type": "discipline",
+                    "value_text": "bachelor of veterinary science"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "or",
+            "clauses": [
+              {
+                "rule_type": "certification",
+                "value_text": "veterinary council"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "veterinary registration"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "veterinary practitioner"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "registered veterinary practitioner"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "msvc"
+              },
+              {
+                "rule_type": "certification",
+                "value_text": "ivpr"
+              }
+            ]
+          }
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पशुवैद्यकीय विज्ञान आणि पशुसंवर्धन स्नातक विषयातीतल सांविधिक विद्यापीठाची विज्ञान शाखेची पदवी",
+      "clause_ref": "Para 7.5.2, p 5",
+      "explainer": "You need a bachelor's degree in veterinary science and animal husbandry, and registration under the Maharashtra Veterinary Practitioners Act, 1971, or the veterinary practitioners law in force. Add your registration under certifications, for example 'State Veterinary Council registration'.",
+      "worked_example": "Hetal, B.V.Sc. & A.H. and registered with the State Veterinary Council, qualifies; without the registration she does not."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "with_mains_application"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पदवीच्या शेवटच्या वर्षाच्या परीक्षेस बसलेले उमेदवार पूर्व परीक्षेच्या प्रवेशासाठी पात्र असतील",
+      "clause_ref": "Paras 7.5.4, 7.5.5 and 7.6, p 5",
+      "explainer": "You may apply for the Preliminary Examination if you have appeared for the final year of the degree. You must have passed by the last date for submitting the Main Examination application, and finished any compulsory internship by then.",
+      "worked_example": "Nisha, awaiting her final B.A. result, may apply; she must have passed when the Main Examination applications close."
+    },
+    {
+      "key": "language_marathi",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "marathi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "मराठी भाषेचे ज्ञान आवश्यक. \n७.५. ४ पदवीच्या शेवटच्या वर्षाच्या",
+      "clause_ref": "Para 7.5.3, p 5",
+      "explainer": "Knowledge of Marathi is required. It is read here as being able to read, write and speak Marathi.",
+      "worked_example": "Kiran reads, writes and speaks Marathi and meets this condition."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Paras 7.2.1 and 7.2.2, p 4",
+      "page": 4,
+      "summary": "The minimum age is 18/19 for all posts; a post's own service rules prevail.",
+      "reason": "The notice does not say which posts need 19. 18 is authored for every post and the explainer says so."
+    },
+    {
+      "clause_ref": "Appendix 1, p 9",
+      "page": 9,
+      "summary": "Vacancies per category, women, sportspersons, PwBD and orphans.",
+      "reason": "The bordered tables did not survive OCR and were not transcribed. No age limit depends on them. The total per post is legible and is on the stream."
+    },
+    {
+      "clause_ref": "Appendix 2, p 10",
+      "page": 10,
+      "summary": "Suitable disabilities: BA, BLOA, BLA, SD, SI and MDy; one group of the list is unreadable for three posts and the end of the locomotor group for the Assistant Director.",
+      "reason": "The profile has no code for the first; unreadable codes are left out. Such a candidate gets no PwBD relaxation here (fails closed)."
+    },
+    {
+      "clause_ref": "Paras 6.10-6.12, p 2",
+      "page": 2,
+      "summary": "Posts reserved for women, with domicile and non-creamy-layer conditions.",
+      "reason": "No women key in `reserved_posts`, and no age relaxation for women is stated."
+    },
+    {
+      "clause_ref": "Paras 6.16, 6.18, 6.19, 6.23, p 2",
+      "page": 2,
+      "summary": "Non-creamy-layer and EWS certificates for 2025-26, dated before the last date for applications.",
+      "reason": "A document check; the state category entered is taken as given. Stated in the explainers."
+    },
+    {
+      "clause_ref": "Paras 6.26.8-6.26.13, pp 3-4",
+      "page": 3,
+      "summary": "New-format disability certificate, UDID card and validation on the MPSC portal before applying.",
+      "reason": "A document check at application."
+    },
+    {
+      "clause_ref": "Para 7.5.5, p 5",
+      "page": 5,
+      "summary": "Compulsory internship or workshop experience must be complete by the Main Examination application date.",
+      "reason": "Internship status is not captured. Stated in the result-awaited explainer."
+    },
+    {
+      "clause_ref": "Paras 7.8-7.11, p 5",
+      "page": 5,
+      "summary": "Medical examination and physical measurements for posts that need them.",
+      "reason": "No standard is printed in this advertisement."
+    },
+    {
+      "clause_ref": "Paras 6.2-6.5 and 7.12, pp 1, 5",
+      "page": 1,
+      "summary": "Posts and services (for example Deputy Collector, Maharashtra Forest Service) may be added before the preliminary result.",
+      "reason": "Not offered in this advertisement. A corrigendum needs a new pack version."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 6)",
+    "authored_at": "2026-12-23"
+  }
+}

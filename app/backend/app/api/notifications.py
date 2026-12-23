@@ -230,14 +230,26 @@ def unsubscribe_landing(request: Request, t: str = Query(default="")) -> Redirec
 def admin_notifications(_admin: dict = Depends(require_admin)) -> dict[str, Any]:
     sb = get_supabase_admin()
     paused = kill_switch_enabled(sb)
-    pending = (
-        sb.table("notification_alerts")
-        .select("id", count="exact")
-        .eq("email_sent", False)
-        .execute()
-        .count
-        or 0
-    )
+    # "Pending" is what the dispatcher will still act on; skipped and expired
+    # alerts are settled even though no email went out (NOTIF-FIX-1).
+    try:
+        pending = (
+            sb.table("notification_alerts")
+            .select("id", count="exact")
+            .in_("email_status", ["pending", "held", "digest"])
+            .execute()
+            .count
+            or 0
+        )
+    except Exception:  # noqa: BLE001 — email_status not migrated yet
+        pending = (
+            sb.table("notification_alerts")
+            .select("id", count="exact")
+            .eq("email_sent", False)
+            .execute()
+            .count
+            or 0
+        )
     sent_24h = 0
     try:
         from datetime import timedelta as _td

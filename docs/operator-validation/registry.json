@@ -926,6 +926,39 @@
           "depends_on": [
             "sec-fix-1d"
           ]
+        },
+        {
+          "id": "db-tidy-1",
+          "title": "DB-TIDY-1 Supabase advisor clean-up before launch (migration 361)",
+          "status": "operator_pending",
+          "summary": "DB-TIDY-1 (migration 361) clears the advisor findings of the 2026-12-24 live check: drops the six learner write policies RLS-FIX-1 missed on study_nudge_dismissals, user_study_plan_preferences and user_topic_error_patterns (owner SELECT kept; all writers use the service role), drops seven duplicate indexes, revokes EXECUTE from PUBLIC/anon/authenticated on SECURITY DEFINER trigger functions, and adds up to 33 indexes on unindexed foreign keys of learner hot-path tables. The three tables join the CI guard's learner set. Code landed; not yet applied on production.",
+          "updated_at": "2026-12-24",
+          "review_by": "2027-01-07T18:00:00Z",
+          "next_action": "Note the Advisors counts, apply migration 361 in the SQL editor (self-check passed, 33 FK indexes created), re-run Advisors and note the counts, smoke-test per docs/runbooks/db-tidy-1.md, and record one evidence file.",
+          "implementation_refs": [
+            "app/supabase/migrations/361_db_tidy_1_advisor_cleanup.sql",
+            "app/backend/tests/test_db_tidy_1_migration.py",
+            "app/backend/tests/test_rls_guard.py"
+          ],
+          "runbook": "docs/runbooks/db-tidy-1.md",
+          "evidence": [],
+          "defects_found": [
+            {
+              "id": "db-tidy-1-learner-direct-write",
+              "summary": "Six owner INSERT/UPDATE policies on study_nudge_dismissals, user_study_plan_preferences and user_topic_error_patterns let a signed-in learner write directly through PostgREST, bypassing FastAPI validation and rate limits."
+            },
+            {
+              "id": "db-tidy-1-trigger-execute",
+              "summary": "Seven SECURITY DEFINER trigger functions are executable by PUBLIC, anon and authenticated. Postgres refuses to call a trigger function outside a trigger, so this is hygiene, not an exploitable hole."
+            }
+          ],
+          "defects_fixed": [],
+          "blockers": [
+            "Production apply of migration 361 is operator-only."
+          ],
+          "depends_on": [
+            "rls-fix-1"
+          ]
         }
       ]
     },

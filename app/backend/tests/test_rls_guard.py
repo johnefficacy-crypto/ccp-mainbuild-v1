@@ -51,6 +51,9 @@ LEARNER_TABLES = frozenset({
     "user_topic_mastery", "revision_items", "flashcards", "mistake_entries",
     # SEC-FIX-1d (344)
     "mock_attempts", "mock_attempt_responses",
+    # DB-TIDY-1 (361)
+    "study_nudge_dismissals", "user_study_plan_preferences",
+    "user_topic_error_patterns",
 })
 
 # Client write policies that may exist on a learner table: (table, policy),
@@ -253,6 +256,14 @@ def test_non_public_tables_are_ignored(sql):
      "using (true);", ("personal_notes", "p", "update")),
     ("do $$ begin create policy p on public.reminders for delete to public using (true); end $$;",
      ("reminders", "p", "delete")),
+    # DB-TIDY-1: the three tables 361 closed
+    ("create policy study_nudge_dismissals_owner_insert on public.study_nudge_dismissals "
+     "for insert to authenticated with check (auth.uid() = user_id);",
+     ("study_nudge_dismissals", "study_nudge_dismissals_owner_insert", "insert")),
+    ("create policy p on public.user_study_plan_preferences for update to authenticated "
+     "using (auth.uid() = user_id);", ("user_study_plan_preferences", "p", "update")),
+    ("create policy p on public.user_topic_error_patterns for all using (true);",
+     ("user_topic_error_patterns", "p", "all")),
 ])
 def test_client_write_policy_on_learner_table_is_flagged(sql, expected):
     assert client_write_policies(sql) == [expected]
