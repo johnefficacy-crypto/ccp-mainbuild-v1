@@ -157,6 +157,8 @@ def _relaxation_view(ctx: _Ctx, relax: Mapping[str, Any] | None) -> dict[str, An
 
 def _age(ctx: _Ctx, semantic: list[dict[str, Any]], profile: Mapping[str, Any],
          stream: Mapping[str, Any] | None) -> dict[str, Any] | None:
+    # ELIG-FIX-4: the category of the cycle's own scheme (D20), as the verdict.
+    _, profile = cs.schema2.scheme_view(semantic, profile)
     req = cs.age_requirement(semantic, profile, basis=ctx.basis, cycle=ctx.cycle,
                              stream_name=stream.get("name") if stream else None)
     if req is None:
@@ -532,8 +534,14 @@ def _missing_inputs(ctx: _Ctx, stream: Mapping[str, Any] | None, profile: Mappin
     category_matters, pwbd_matters = _category_matters(ctx, stream)
     if sections["age"] is not None and not (profile.get("date_of_birth") or profile.get("dob")):
         fields.append("date_of_birth")
-    if category_matters and cs.user_category(profile) is None:
-        fields.append("category")
+    # ELIG-FIX-4: under a state category scheme (D20) the category comes from
+    # the aspirant's domicile and state category, so those are asked for.
+    crules, baseline = ctx.rules_for(stream)
+    scheme = cs.schema2.resolve_scheme(cs.split_rules(crules, baseline)[0], profile)
+    category_fields = scheme["missing"] if scheme["override"] else (
+        ["category"] if cs.user_category(profile) is None else [])
+    if category_matters:
+        fields.extend(category_fields)
     if pwbd_matters and profile.get("pwbd_status") is None:
         fields.append("pwbd_status")
     if sections["education"]["paths"] and not (
@@ -543,7 +551,7 @@ def _missing_inputs(ctx: _Ctx, stream: Mapping[str, Any] | None, profile: Mappin
     # the evaluator judged on the unrelaxed limits, and a category can only add
     # relaxations. The page says so instead ("Your category may add
     # relaxations").
-    blocking = any(f != "category" for f in fields)
+    blocking = any(f not in category_fields for f in fields)
     edu = sections["education"]
     needs_certificate = not edu["any_path_passes"] and any(
         p["cgpa_basis"] == "conversion_certificate" for p in edu["paths"])
@@ -652,6 +660,8 @@ def build_requirements(data: Mapping[str, Any], profile: Mapping[str, Any],
     status = "conditional" if verdict["status"] == "eligible" and blocking else verdict["status"]
     cases = [
         _case(_sections(ctx, stream, {**profile, "category": c, "sub_category": None,
+                                      # Read only under a state category scheme (D20).
+                                      "state_category": c,
                                       "pwbd_status": "yes" if p else "none"}), c, p)
         for c in CATEGORIES for p in (False, True)
     ]

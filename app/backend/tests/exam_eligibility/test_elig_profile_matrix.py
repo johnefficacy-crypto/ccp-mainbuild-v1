@@ -228,6 +228,7 @@ def _age_status(pack_id: str, key: str | None, profile: dict[str, Any]) -> str |
     ctx = _ctx(pack_id)
     _, semantic, _ = _rules(pack_id, key)
     stream = _stream(pack_id, key)
+    _, profile = cs.schema2.scheme_view(semantic, profile)  # D20, as the verdict does
     age = cs.evaluate_age(semantic, profile, basis=ctx.basis, cycle=ctx.cycle,
                           stream_name=stream.get("name") if stream else None)
     return (age or {}).get("status")
@@ -239,6 +240,7 @@ def _pending_first_edge(pack_id: str, key: str | None, profile: dict[str, Any], 
     ctx = _ctx(pack_id)
     _, semantic, _ = _rules(pack_id, key)
     stream = _stream(pack_id, key)
+    _, profile = cs.schema2.scheme_view(semantic, profile)  # D20, as the verdict does
     req = cs.age_requirement(semantic, _dob(profile, edge), basis=ctx.basis, cycle=ctx.cycle,
                              stream_name=stream.get("name") if stream else None)
     lower = ((req or {}).get("relaxation") or {}).get("pending_lower")
@@ -282,6 +284,9 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
     category, sub, pwbd, gender = who
     creamy = sub == "creamy_layer"
     effective = "general" if creamy else category
+    # The code the pack's age and reserved-post rows use for this category.
+    state = _scheme_state(pack_id) is not None
+    code = _STATE_CATEGORY.get(effective, effective) if state else effective
     ur_who: Who = ("general", None, pwbd, gender)          # same PwBD status, category UR
     plain_who: Who = (category, sub, False, gender)        # same category, no PwBD
     base = _person(pack_id, key, who)
@@ -329,7 +334,8 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
             v = rule.get("value_json") or {}
             if not v.get("requires_reserved_posts") or reserved is None:
                 continue
-            rkey = "pwbd" if v.get("kind") == "pwbd" else _RESERVED_KEY.get(v.get("category") or effective)
+            rkey = "pwbd" if v.get("kind") == "pwbd" else (
+                    (v.get("category") or code) if state else _RESERVED_KEY.get(v.get("category") or code))
             if int(reserved.get(rkey) or 0) == 0:
                 out.append(("I2", f"{item['label']} relaxation not applied ({rkey} posts = 0)",
                             f"applied: {item['years']} years"))
@@ -338,10 +344,10 @@ def check(pack_id: str, key: str | None, profile_id: str) -> list[tuple[str, str
         relax = [r.get("value_json") or {} for r in crules if r.get("rule_type") == "age_relaxation"]
         if pwbd:
             pw = [v for v in relax if v.get("kind") == "pwbd"]
-            pw_row = next((v for v in pw if v.get("category") == effective), None) or next(
+            pw_row = next((v for v in pw if v.get("category") == code), None) or next(
                 (v for v in pw if v.get("category") is None), None)
             cat_years = max([int(v.get("years") or 0) for v in relax
-                             if v.get("kind") == "category" and v.get("category") == effective] or [0])
+                             if v.get("kind") == "category" and v.get("category") == code] or [0])
             cap = max(int((pw_row or {}).get("years") or 0), cat_years)
             for v in relax:  # a women's relaxation is stated separately from the PwBD one
                 if v.get("kind") == "gender" and gender in (v.get("genders") or []):
@@ -431,25 +437,6 @@ FINDINGS: dict[tuple[str, str | None, str], str] = {
     ("national-ugc-net/2026", "jrf", "T-EWS-NOPWD"): _I6_EWS_THIRD_GENDER,
     ("national-ugc-net/2026", "phd-only", "T-EWS-NOPWD"): _I6_EWS_THIRD_GENDER,
 }
-# The requirements page works out the age window from the central category and is
-# not given the cycle's state category scheme (``schema2.with_scheme`` is applied
-# by the verdict only), so an SEBC aspirant is shown the General window while the
-# verdict gives the SEBC relaxation.
-_I5_STATE_SCHEME = ("I5: the requirements page shows an SEBC aspirant the General age window; the verdict "
-                    "applies the state category scheme (D20). Engine gap, not a pack error.")
-_SEBC = tuple(f"{g}-OBCNCL-N-NOPWD" for g in "MFT")
-_SEBC_NO_PWBD_ROW = _SEBC + tuple(f"{g}-OBCNCL-N-PWD" for g in "MFT")  # no PwBD relaxation to hide it
-for _pack, _keys in {
-    "gujarat-civil-judge/2025": ("civil-judge",),
-    "gujarat-gpsc-class-1-2/2026": (
-        "dysp", "govt-labour-officer", "asst-district-registrar", "superintendent-prohibition-excise",
-        "social-welfare-officer", "asst-director-food-civil-supply", "asst-director-information",
-        "chief-officer"),
-    "gujarat-gpsc-dyso-deputy-mamlatdar/2025": ("dso-secretariat", "dso-vidhansabha", "dso-gpsc"),
-}.items():
-    for _key in _keys:
-        for _profile in (_SEBC_NO_PWBD_ROW if _key == "dysp" else _SEBC):
-            FINDINGS[(_pack, _key, _profile)] = _I5_STATE_SCHEME
 
 
 def _finding(pack_id: str, key: str | None, profile_id: str) -> str | None:
