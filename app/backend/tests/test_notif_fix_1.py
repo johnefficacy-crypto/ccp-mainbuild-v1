@@ -10,7 +10,7 @@ Added to NOTIF-QUIET-1 (quiet hours and digests) in the same PR:
       never picked up again.
 
 The rule tests are pure. The dispatcher tests run on a real Postgres with
-migration 361 applied (CI's backend job sets EWP_PG_DSN; skipped otherwise),
+migration 362 applied (CI's backend job sets EWP_PG_DSN; skipped otherwise),
 through a small stand-in for the Supabase client that turns the dispatcher's
 calls into SQL, so the ``email_status`` filter is the real one. Only the HTTP
 send is faked.
@@ -38,7 +38,7 @@ pytestmark = pytest.mark.shared_postgres
 
 _PATH = (
     pathlib.Path(__file__).resolve().parents[2]
-    / "supabase" / "migrations" / "361_notif_quiet_1_email_hold_until.sql"
+    / "supabase" / "migrations" / "362_notif_quiet_1_email_hold_until.sql"
 )
 SQL = _PATH.read_text(encoding="utf-8")
 BODY = re.sub(r"\s+", " ", "\n".join(line.split("--", 1)[0] for line in SQL.lower().splitlines())).strip()
@@ -162,7 +162,7 @@ R_OPEN = "00000000-0000-0000-0000-0000000000b1"    # apply window closes 2026-12
 R_TODAY = "00000000-0000-0000-0000-0000000000b2"   # closes today
 R_PAST = "00000000-0000-0000-0000-0000000000b3"    # closed yesterday
 
-_PRE_361 = """
+_PRE_362 = """
 CREATE TABLE public.organizations (id uuid primary key default gen_random_uuid(), name text);
 CREATE TABLE public.recruitments (
   id uuid primary key, name text, apply_start_date date, apply_end_date date,
@@ -300,7 +300,7 @@ def db():
     _psql(_DSN, f"DROP DATABASE IF EXISTS {_DB}")
     _psql(_DSN, f"CREATE DATABASE {_DB}")
     dsn = _DSN.rsplit("/", 1)[0] + f"/{_DB}"
-    _psql(dsn, _PRE_361)
+    _psql(dsn, _PRE_362)
     _psql(dsn, SQL)
     _psql(dsn, SQL)  # idempotent
     yield dsn

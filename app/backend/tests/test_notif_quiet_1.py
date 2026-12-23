@@ -177,7 +177,7 @@ class _Sb:
 
 def _sent_ids(sb):
     """Alerts marked as emailed: email_sent with its timestamp (and, once
-    migration 361 is applied, email_status = sent)."""
+    migration 362 is applied, email_status = sent)."""
     return [row_id for row_id, u in sb.updates if u.get("email_sent") is True and u.get("email_sent_at")]
 
 
