@@ -5,7 +5,7 @@
 import React from "react";
 import { act, fireEvent, render, screen, within } from "@testing-library/react";
 
-import Mocks, { formatDay, safeLabel } from "../Mocks";
+import Mocks, { formatDay, ownTopicText, safeLabel } from "../Mocks";
 
 const mockGet = jest.fn();
 const mockPost = jest.fn();
@@ -79,7 +79,7 @@ const EMPTY_ANALYSIS = {
 function wire({ items = [PLATFORM, LOGGED], trend = [], summary = null, analysis = {} } = {}) {
   mockGet.mockImplementation((path) => {
     if (path === "/api/study/mocks")
-      return Promise.resolve({ items, trend, trend_summary: summary });
+      return Promise.resolve({ items, trend, stats: summary });
     const m = path.match(/^\/api\/study\/mocks\/([^/]+)\/analysis$/);
     if (m) {
       const mock = items.find((i) => i.id === m[1]);
@@ -147,11 +147,12 @@ const TREND = [
 test("gap08_stats and trend are the server's target-exam summary, named in the eyebrow", async () => {
   wire({
     trend: TREND,
-    summary: { exam_name: "RBI Grade B", count: 3, average: 53, best: 70, change_since_first: 30 },
+    summary: { kind: "full", exam_name: "RBI Grade B", count: 3, average: 53, best: 70, change_since_first: 30 },
   });
   await renderPage();
 
   const stats = screen.getByTestId("mock-stats");
+  expect(within(stats).getByRole("heading", { name: "Full mocks" })).toBeInTheDocument();
   expect(stats).toHaveTextContent("RBI Grade B · 3 mocks");
   expect(stats).toHaveTextContent("Average53%");
   expect(stats).toHaveTextContent("Best70%");
@@ -163,7 +164,7 @@ test("gap08_stats and trend are the server's target-exam summary, named in the e
 test("gap08_change since first is omitted, not dashed, below three mocks", async () => {
   wire({
     trend: TREND.slice(0, 2),
-    summary: { exam_name: "RBI Grade B", count: 2, average: 45, best: 50, change_since_first: null },
+    summary: { kind: "full", exam_name: "RBI Grade B", count: 2, average: 45, best: 50, change_since_first: null },
   });
   await renderPage();
 
@@ -186,11 +187,28 @@ test("gap08_with no target-exam mocks the stat row and the trend card are hidden
 test("gap08_one mock reads '1 mock'", async () => {
   wire({
     trend: TREND.slice(0, 1),
-    summary: { exam_name: "RBI Grade B", count: 1, average: 40, best: 40, change_since_first: null },
+    summary: { kind: "full", exam_name: "RBI Grade B", count: 1, average: 40, best: 40, change_since_first: null },
   });
   await renderPage();
   expect(screen.getByTestId("mock-stats")).toHaveTextContent("RBI Grade B · 1 mock");
   expect(screen.getByTestId("mock-stats").textContent).not.toContain("1 mocks");
+});
+
+test("gap08_no full mocks shows the topic and subject row, in accuracy, with no chart", async () => {
+  wire({
+    trend: [],
+    summary: { kind: "practice", exam_name: "RBI Grade B", count: 3, average: 60, best: 80, change_since_first: 40 },
+  });
+  await renderPage();
+
+  const stats = screen.getByTestId("mock-stats");
+  expect(within(stats).getByRole("heading", { name: "Topic & subject tests" })).toBeInTheDocument();
+  expect(within(stats).queryByRole("heading", { name: "Full mocks" })).toBeNull();
+  expect(stats).toHaveTextContent("RBI Grade B · 3 tests");
+  expect(stats).toHaveTextContent("Average accuracy60%");
+  expect(stats).toHaveTextContent("Best accuracy80%");
+  expect(stats).toHaveTextContent("Change since first+40%");
+  expect(screen.queryByTestId("mock-score-trend")).toBeNull();
 });
 
 // ── GAP-09 ─────────────────────────────────────────────────────────────────
@@ -281,6 +299,34 @@ test("gap10_the topic name survives adding the task to the plan", async () => {
   expect(screen.getByText("Added to plan")).toBeInTheDocument();
   expect(screen.getByTestId("correction-topic-c-named").textContent).toBe("Monetary policy");
   expect(document.body.textContent).not.toMatch(UUID);
+});
+
+test("gap10_a self-logged topic is the learner's own text: labelled, trimmed, not a link", async () => {
+  const long = "Interest rate corridors and liquidity adjustment facility numericals from class";
+  const task = (id, text) => ({
+    id, category: "concept_gap", title: "Close the concept gap", topic: text, topic_name: text, topic_is_own_label: true, state: "drafted",
+  });
+  wire({
+    items: [LOGGED],
+    analysis: { "m-log": { correction_tasks: [task("c-own", "Polity"), task("c-long", long), task("c-url", "https://example.com/polity")] } },
+  });
+  await renderPage();
+
+  expect(screen.getByTestId("correction-topic-c-own").textContent).toBe("Your topic: Polity");
+  const shown = screen.getByTestId("correction-topic-c-long").textContent.replace("Your topic: ", "");
+  expect(shown.length).toBeLessThanOrEqual(60);
+  expect(shown).toMatch(/…$/);
+  expect(long.startsWith(shown.slice(0, -1))).toBe(true);
+  const url = screen.getByTestId("correction-topic-c-url");
+  expect(url.textContent).toBe("Your topic: https://example.com/polity");
+  expect(within(url).queryByRole("link")).toBeNull();
+});
+
+test("gap10_ownTopicText keeps 60 characters and shortens 61", () => {
+  expect(ownTopicText("a".repeat(60))).toBe("a".repeat(60));
+  expect(ownTopicText("a".repeat(61))).toBe(`${"a".repeat(59)}…`);
+  expect(ownTopicText("  ")).toBeNull();
+  expect(ownTopicText(TOPIC_ID)).toBeNull();
 });
 
 test("gap10_safeLabel drops anything carrying a UUID", () => {

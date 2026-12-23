@@ -2238,7 +2238,8 @@ async def list_mocks(
         mode = parse_trend_mode(mode)
     except ValueError as exc:
         raise HTTPException(status_code=422, detail=str(exc)) from exc
-    # MOCKS-UX-1: the trend and its stat row are the target exam's mocks only.
+    # MOCKS-UX-1: the trend and the stat row are the target exam's mocks only.
+    # The stat row does not follow ``mode``: see ``mocks_service.stat_row``.
     from app.study_os.planner import _resolve_target_exam
 
     sb = get_supabase_admin()
@@ -2252,7 +2253,7 @@ async def list_mocks(
         "items": items,
         "trend": trend,
         "trend_mode": mode,
-        "trend_summary": mocks_service.trend_summary(trend, exam.get("name")),
+        "stats": mocks_service.stat_row(items, exam.get("id"), exam.get("name")),
     }
 
 

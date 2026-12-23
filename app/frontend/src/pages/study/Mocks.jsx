@@ -67,8 +67,31 @@ function signed(n) {
   return `${n > 0 ? "+" : ""}${n}%`;
 }
 
+// A topic the learner typed is shown as theirs, at most this many characters.
+const OWN_TOPIC_MAX = 60;
+export function ownTopicText(value) {
+  const chars = Array.from(safeLabel(value) || "");
+  if (!chars.length) return null;
+  return chars.length > OWN_TOPIC_MAX
+    ? `${chars.slice(0, OWN_TOPIC_MAX - 1).join("").trimEnd()}…`
+    : chars.join("");
+}
+
+// The stat row's two kinds, never mixed: score over full mocks, or accuracy
+// over part-paper tests when there is no full mock.
+const STAT_COPY = {
+  full: { title: "Full mocks", noun: "mock", average: "Average", best: "Best" },
+  practice: {
+    title: "Topic & subject tests",
+    noun: "test",
+    average: "Average accuracy",
+    best: "Best accuracy",
+  },
+};
+
 function mocksEyebrow(summary) {
-  const count = `${summary.count} mock${summary.count === 1 ? "" : "s"}`;
+  const { noun } = STAT_COPY[summary.kind] || STAT_COPY.full;
+  const count = `${summary.count} ${noun}${summary.count === 1 ? "" : "s"}`;
   const exam = safeLabel(summary.exam_name);
   return exam ? `${exam} · ${count}` : count;
 }
@@ -88,8 +111,8 @@ const EXAM_SLUG_FALLBACK = [
 export default function Mocks() {
   const [items, setItems] = useState([]);
   const [trend, setTrend] = useState([]);
-  // The stat row, computed by the server from the same points as `trend`: the
-  // target exam's mocks only. Null when there are none.
+  // The stat row, computed by the server for the target exam: its full mocks,
+  // or its topic and short tests when there are none. Null with neither.
   const [summary, setSummary] = useState(null);
   const [selectedId, setSelectedId] = useState(null);
   const [analysis, setAnalysis] = useState(null);
@@ -125,7 +148,7 @@ export default function Mocks() {
       const list = Array.isArray(d?.items) ? d.items : [];
       setItems(list);
       setTrend(Array.isArray(d?.trend) ? d.trend : []);
-      setSummary(d?.trend_summary?.count ? d.trend_summary : null);
+      setSummary(d?.stats?.count ? d.stats : null);
       setSelectedId((prev) => prev ?? (list[0]?.id ?? null));
     } catch (e) {
       setErr("Could not load mocks.");
@@ -336,6 +359,8 @@ export default function Mocks() {
     });
   }
 
+  const statCopy = STAT_COPY[summary?.kind] || STAT_COPY.full;
+
   return (
     <div className="space-y-6" data-testid="mocks-page">
       <header className="flex items-end justify-between gap-6 flex-wrap">
@@ -364,11 +389,12 @@ export default function Mocks() {
       <GeneratedMockLauncher />
 
       {summary ? (
-        <section data-testid="mock-stats" aria-label="Mock scores">
+        <section data-testid="mock-stats" aria-label={statCopy.title}>
           <Eyebrow>{mocksEyebrow(summary)}</Eyebrow>
+          <h2 className="font-heading text-[18px] mt-1">{statCopy.title}</h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-3 mt-2">
-            <Stat label="Average" value={`${summary.average}%`} />
-            <Stat label="Best" value={`${summary.best}%`} />
+            <Stat label={statCopy.average} value={`${summary.average}%`} />
+            <Stat label={statCopy.best} value={`${summary.best}%`} />
             {summary.change_since_first != null ? (
               <Stat label="Change since first" value={signed(summary.change_since_first)} />
             ) : null}
@@ -758,7 +784,11 @@ function CorrectionTasks({ items, onApply, onDismiss }) {
           const applied = c.state === "applied";
           const dismissed = c.state === "dismissed";
           // MOCKS-UX-1 D5: the server's resolved name, or no topic line at all.
-          const topic = safeLabel(c.topic_name);
+          // A self-logged mock's topic is the learner's text and is labelled so.
+          const own = c.topic_is_own_label ? ownTopicText(c.topic_name) : null;
+          const topic = c.topic_is_own_label
+            ? own && `Your topic: ${own}`
+            : safeLabel(c.topic_name);
           return (
             <li
               key={c.id}

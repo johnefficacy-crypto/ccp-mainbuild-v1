@@ -120,7 +120,8 @@ def test_gap08_trend_is_the_target_exams_full_mocks_platform_and_logged(client):
     body = c.get("/api/study/mocks").json()
     assert len(body["items"]) == len(MIXED)  # the log is still every mock
     assert [p["id"] for p in body["trend"]] == ["plat-a", "log-a", "slug-a"]
-    assert body["trend_summary"] == {
+    assert body["stats"] == {
+        "kind": "full",
         "exam_name": "RBI Grade B",
         "count": 3,
         "average": 53,
@@ -132,7 +133,7 @@ def test_gap08_trend_is_the_target_exams_full_mocks_platform_and_logged(client):
 def test_gap08_change_since_first_needs_three_mocks(client):
     c, state = client
     state["sb"] = _sb(MIXED[:2])
-    summary = c.get("/api/study/mocks").json()["trend_summary"]
+    summary = c.get("/api/study/mocks").json()["stats"]
     assert summary["count"] == 2
     assert summary["average"] == 45
     assert summary["change_since_first"] is None
@@ -144,7 +145,7 @@ def test_gap08_no_target_exam_mocks_means_no_trend_and_no_summary(client):
     body = c.get("/api/study/mocks").json()
     assert len(body["items"]) == 2
     assert body["trend"] == []
-    assert body["trend_summary"] is None
+    assert body["stats"] is None
 
 
 def test_gap08_no_target_exam_means_no_trend(client):
@@ -152,14 +153,55 @@ def test_gap08_no_target_exam_means_no_trend(client):
     state["sb"] = _sb(MIXED, target=None)
     body = c.get("/api/study/mocks").json()
     assert body["trend"] == []
-    assert body["trend_summary"] is None
+    assert body["stats"] is None
 
 
 def test_gap08_mock_trend_without_an_exam_keeps_every_exam():
     items = mocks_service.list_mocks(_sb(MIXED), USER)
     assert len(mocks_service.mock_trend(items)) == 6  # all full-mode mocks
     assert mocks_service.mock_trend(items, exam_id=None) == []
-    assert mocks_service.trend_summary([], "RBI Grade B") is None
+    assert mocks_service.stat_row([], EXAM_A, "RBI Grade B") is None
+
+
+def _part(mid, day, mode, correct, wrong, **extra):
+    # Score is deliberately far from accuracy, so using the wrong one shows.
+    return _mock(mid, 5, day, mode=mode, exam_id=EXAM_A,
+                 correct_answers=correct, wrong_answers=wrong, **extra)
+
+
+PARTS = [
+    _part("topic-1", 1, "topic", 4, 6),
+    _part("short-1", 2, "short", 6, 4),
+    _part("topic-2", 3, "topic", 8, 2),
+]
+
+
+def test_gap08_no_full_mocks_falls_back_to_accuracy_of_part_paper_tests(client):
+    c, state = client
+    state["sb"] = _sb([
+        *PARTS,
+        _part("blank", 4, "topic", 0, 0),       # nothing attempted: no accuracy
+        {**_part("other", 5, "topic", 10, 0), "exam_id": EXAM_B},
+        MIXED[3],                               # another exam's full mock
+    ])
+    body = c.get("/api/study/mocks").json()
+    assert body["stats"] == {
+        "kind": "practice",
+        "exam_name": "RBI Grade B",
+        "count": 3,
+        "average": 60,
+        "best": 80,
+        "change_since_first": 40,
+    }
+    assert body["trend"] == []  # the chart stays full mocks only
+
+
+def test_gap08_one_full_mock_keeps_the_row_on_full_mocks(client):
+    c, state = client
+    state["sb"] = _sb([*PARTS, _mock("full-1", 48, 9, exam_id=EXAM_A, mode="full")])
+    for url in ("/api/study/mocks", "/api/study/mocks?mode=topic"):
+        stats = c.get(url).json()["stats"]
+        assert (stats["kind"], stats["count"], stats["average"]) == ("full", 1, 48)
 
 
 # ── GAP-10 ──────────────────────────────────────────────────────────────────
@@ -193,6 +235,8 @@ def test_gap10_analysis_resolves_topic_names_in_one_read():
         "c4": "Polity",
         "c5": None,
     }
+    own = {c["id"]: c["topic_is_own_label"] for c in bundle["correction_tasks"]}
+    assert own == {"c1": False, "c2": False, "c3": False, "c4": True, "c5": False}
     assert calls.count("topics") == 1
     for value in names.values():
         assert not mocks_service._looks_like_uuid(value)

@@ -142,6 +142,8 @@ def _serialise_correction(row: dict[str, Any]) -> dict[str, Any]:
         # already a name; a platform attempt's is a topic id, which the analysis
         # bundle resolves (_with_topic_names). An id is never a name.
         "topic_name": None if (_looks_like_uuid(topic) or not topic) else str(topic),
+        # The learner's own words, not a topic of ours: the page says so.
+        "topic_is_own_label": bool(topic) and not _looks_like_uuid(topic),
         "source_questions": list(row.get("source_questions") or []),
         "state": row.get("state") or "drafted",
         "study_task_id": row.get("study_task_id"),
@@ -463,16 +465,39 @@ def mock_trend(
     ]
 
 
-def trend_summary(trend: list[dict[str, Any]], exam_name: str | None) -> dict[str, Any] | None:
-    """The stat row for one trend (MOCKS-UX-1): the same points, nothing else.
+def stat_row(mocks: list[dict[str, Any]], exam_id: Any, exam_name: str | None) -> dict[str, Any] | None:
+    """The stat row for the target exam (MOCKS-UX-1), from ``list_mocks`` items.
 
-    ``None`` with no points — the page then shows no stat row and no chart.
-    ``change_since_first`` is ``None`` below ``CHANGE_MIN_MOCKS`` points.
+    ``kind="full"``: score % over the full mocks — the points of the default
+    trend. Only when there are none, ``kind="practice"``: accuracy % (correct of
+    attempted) over the exam's short, topic and other part-paper tests, whose
+    scores are not comparable with a full paper's. The two are never mixed.
+    A test with nothing attempted has no accuracy and is not counted.
+
+    ``None`` when there is neither. ``change_since_first`` is ``None`` below
+    ``CHANGE_MIN_MOCKS`` tests.
     """
-    scores = [float(p["percentage"]) for p in trend or [] if p.get("percentage") is not None]
+    if not exam_id:
+        return None
+    kind = "full"
+    scores = [
+        float(p["percentage"])
+        for p in mock_trend(mocks, MODE_FULL, exam_id=exam_id)
+        if p.get("percentage") is not None
+    ]
+    if not scores:
+        kind = "practice"
+        scores = [
+            100 * float(m.get("correct") or 0) / float(m["attempted"])
+            for m in reversed(mocks or [])
+            if str(m.get("exam_id")) == str(exam_id)
+            and (m.get("mode") or MODE_FULL) != MODE_FULL
+            and m.get("attempted")
+        ]
     if not scores:
         return None
     return {
+        "kind": kind,
         "exam_name": exam_name or None,
         "count": len(scores),
         "average": round(sum(scores) / len(scores)),
