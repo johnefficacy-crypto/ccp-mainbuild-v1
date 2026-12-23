@@ -51,6 +51,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
+from app.analytics.events import record as record_event, slug as analytics_slug
 from app.core.rate_limit import limit_ip, limit_user
 from app.core.auth import (
     get_current_user,
@@ -158,6 +159,9 @@ def _activate_subscription(sb, sub: dict[str, Any], plan: dict[str, Any] | None,
         or []
     )
     entitlement.invalidate(user_id)
+    if updated:  # verify and the webhook both land here; only the winner updates
+        record_event(sb, user_id, "payment_succeeded",
+                     {"plan": analytics_slug(_external_plan_id(plan or {}) or sub.get("plan_id"))})
     return bool(updated)
 
 
@@ -508,7 +512,10 @@ def trial_start(user: dict = Depends(get_current_user)):
     """
     require_subscriptions_enabled()
     try:
-        return trial.start(user)
+        started = trial.start(user)
+        if isinstance(started, dict) and started.get("started"):
+            record_event(get_supabase_admin(), user["id"], "trial_started")
+        return started
     except trial.TrialUnavailable:
         raise HTTPException(status_code=503, detail=dict(SUBSCRIPTIONS_DISABLED_DETAIL))
     except trial.TrialNotEligible as exc:
@@ -587,6 +594,7 @@ def create_order(body: OrderIn, user: dict = Depends(get_current_user_required_p
             "raw_event": {"order": rzp_order},
         }
     ).execute()
+    record_event(sb, user["id"], "checkout_started", {"plan": analytics_slug(_external_plan_id(plan) or plan["id"])})
 
     settings = get_settings()
     return {

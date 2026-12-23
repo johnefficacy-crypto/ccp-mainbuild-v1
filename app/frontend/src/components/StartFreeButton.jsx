@@ -2,6 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import TurnstileWidget from "./TurnstileWidget";
 import { useAuth } from "../lib/authContext";
+import { track } from "../lib/track";
 
 // Anonymous sign-in entry point. Renders an (optionally invisible) Cloudflare
 // Turnstile widget when REACT_APP_TURNSTILE_SITE_KEY is set; without it the
@@ -109,6 +110,7 @@ const handleError = useCallback((code) => {
       if (captchaRequired) {
         captchaToken = await waitForCaptchaToken();
       }
+      track("signup_started", { method: "guest" });
       await signInAnonymously({ captchaToken });
       navigate(redirectTo);
     } catch (e) {

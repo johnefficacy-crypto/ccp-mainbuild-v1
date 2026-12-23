@@ -16,6 +16,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator, model_validator
 
+from app.analytics.events import record as record_event, record_daily
 from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
@@ -616,6 +617,7 @@ async def set_target_exam(
 
     if created:
         rollback_ops.clear()
+        record_event(supabase, user_id, "plan_generated")
         plan_outcome: dict[str, Any] = {"created": True, "reason": None}
     elif switch_commits_without_plan(reason):
         # The one gate the USER can clear — and only if the switch stands.
@@ -661,6 +663,7 @@ async def set_target_exam(
             },
         )
 
+    record_event(supabase, user_id, "target_exam_set")
     logger.info(
         "target-exam switch user=%s old_exam=%s new_exam=%s archived_plan=%s "
         "plan_created=%s reason=%s",
@@ -877,6 +880,7 @@ async def get_regulatory_overlap(user: dict = Depends(get_current_user)) -> dict
 async def mission_control(user: dict = Depends(get_current_user)) -> dict[str, Any]:
     user_id = user.get("id")
     supabase = get_supabase_admin()
+    record_daily(supabase, user_id, "today_opened")
     try:
         # Async path: independent sub-loaders run via asyncio.gather +
         # to_thread so the sync supabase client's blocking calls overlap.
@@ -1062,7 +1066,10 @@ async def generate_study_plan(user: dict = Depends(get_current_user)) -> dict[st
         raise HTTPException(
             status_code=500, detail="Plan generation is temporarily unavailable."
         )
-    return _raise_for_plan_failure(result)
+    result = _raise_for_plan_failure(result)
+    if result.get("generated"):
+        record_event(supabase, user_id, "plan_generated")
+    return result
 
 
 # ───────────────────────── Plan draft / apply / changelog ──────────────────
@@ -1137,7 +1144,10 @@ async def post_plan_apply(user: dict = Depends(get_current_user)) -> dict[str, A
         # NOT in _PLAN_UNPROCESSABLE_REASONS, so routing it through
         # _raise_for_plan_failure would turn a 200 interstitial into a 500.
         return result
-    return _raise_for_plan_failure(result)
+    result = _raise_for_plan_failure(result)
+    if result.get("applied"):
+        record_event(supabase, user_id, "plan_generated")
+    return result
 
 
 @router.get("/plan/timeline")

@@ -10,6 +10,7 @@ import { useTurnstileChallenge } from "../../lib/useTurnstileChallenge";
 import { normalizePhoneE164 } from "../../lib/phone";
 import ConsentCheckbox from "../../features/legal/ConsentCheckbox";
 import { recordPendingConsent, stashPendingConsent } from "../../features/legal/consent";
+import { track } from "../../lib/track";
 
 const SIGNUP_DEFAULT = "/app/onboarding/chat?mode=discovery";
 
@@ -57,6 +58,7 @@ export default function Signup() {
     setError(null);
     setBannerError(null);
     try {
+      track("signup_started", { method: "google" });
       await auth.loginWithGoogle({ redirectTo });
     } catch (err) {
       setError(err.message || "Unable to continue with Google");
@@ -91,6 +93,7 @@ export default function Signup() {
     try {
       const captchaToken = await getCaptcha();
       stashPendingConsent();
+      track("signup_started", { method: "phone" });
       await auth.requestPhoneOtp(e164, {
         captchaToken,
         data: { name: name.trim(), ...(email.trim() ? { email: email.trim() } : {}) },

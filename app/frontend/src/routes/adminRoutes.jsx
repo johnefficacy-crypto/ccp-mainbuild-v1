@@ -28,6 +28,7 @@ const AdminEligibilityPacks = lazy(() => import("../pages/admin/EligibilityPacks
 const AdminEligibilityPackDetail = lazy(() => import("../pages/admin/EligibilityPackDetail"));
 const AdminModerationQueue = lazy(() => import("../pages/admin/ModerationQueue"));
 const AdminKPIs = lazy(() => import("../pages/admin/KPIs"));
+const AdminProductMetrics = lazy(() => import("../pages/admin/ProductMetrics"));
 const AdminCopyright = lazy(() => import("../pages/admin/Copyright"));
 const AdminBlogs = lazy(() => import("../pages/admin/Blogs"));
 const AdminUserStudyInspector = lazy(() => import("../pages/admin/studyos/UserStudyInspector"));
@@ -118,6 +119,7 @@ export const adminRouteElements = (
     </Route>
     <Route path="/admin/moderation" element={<AdminModerationQueue />} />
     <Route path="/admin/kpis" element={<AdminKPIs />} />
+    <Route path="/admin/kpis/product" element={<AdminProductMetrics />} />
     <Route path="/admin/copyright" element={<AdminCopyright />} />
     <Route path="/admin/blogs" element={<AdminBlogs />} />
     <Route path="/admin/study-os" element={<AdminUserStudyInspector />} />

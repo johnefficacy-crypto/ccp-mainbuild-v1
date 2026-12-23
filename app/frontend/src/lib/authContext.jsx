@@ -12,6 +12,7 @@ import { auth as authApi } from "./api";
 import { setUserId } from "./observability";
 import { ADMIN_ROLES, ROLES } from "./rbac";
 import { supabase } from "./supabase";
+import { otpFailureReason, track } from "./track";
 
 const AuthCtx = createContext(null);
 
@@ -201,7 +202,11 @@ export function AuthProvider({ children }) {
           ...(captchaToken ? { captchaToken } : {}),
         },
       });
-      if (error) throw new Error(error.message || "Unable to send code");
+      if (error) {
+        track("otp_failed", { reason: otpFailureReason(error) });
+        throw new Error(error.message || "Unable to send code");
+      }
+      track("otp_requested");
       return { ok: true };
     },
     []
@@ -215,7 +220,11 @@ export function AuthProvider({ children }) {
         token,
         type: "sms",
       });
-      if (error) throw new Error(error.message || "Invalid or expired code");
+      if (error) {
+        track("otp_failed", { reason: otpFailureReason(error) });
+        throw new Error(error.message || "Invalid or expired code");
+      }
+      track("otp_verified");
       // Return the BACKEND-hydrated user so role-based redirects use the
       // authoritative role, not client-writable session metadata. If the
       // backend is unreachable, hydrate() returns null → caller treats the
