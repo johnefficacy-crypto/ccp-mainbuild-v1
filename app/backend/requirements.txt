@@ -99,9 +99,7 @@ PyJWT==2.15.0
 pyparsing==3.3.2
 pyroaring==1.1.0
 pytest==9.0.3
-# pypdf is held at 6.16.1: from 6.17.0 extract_text() changes word spacing, and
-# eligibility-pack evidence quotes stop matching the server text (DEPS-PY-1).
-pypdf==6.16.1
+pypdf==7.4.2
 pytest-cov==7.0.0
 pytest-xdist==3.9.0
 python-dateutil==2.9.0.post0

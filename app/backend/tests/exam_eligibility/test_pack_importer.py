@@ -258,6 +258,22 @@ def test_a_quote_missing_from_the_servers_pages_fails_the_import_without_falling
     assert r.status_code == 409 and r.json()["detail"]["code"] == "IMPORT_NOT_READY"
 
 
+def test_a_quote_found_only_without_whitespace_is_ready_recorded_and_stored_as_authored(ctx):
+    import_id = _stage(ctx).json()["import_id"]
+    pages = split_pages(TEXT_BYTES.decode("utf-8"))
+    assert "2nd April 1996" in pages[0]
+    pages[0] = pages[0].replace("2nd April 1996", "2nd Ap ril 1996")
+    _extract(ctx, import_id, pages)
+    body = ctx.client.get(f"{_BASE}/{import_id}").json()
+    assert body["status"] == "ready"
+    evidence = body["report"]["evidence"]
+    assert evidence["failures"] == []
+    assert evidence["matches"] == [
+        {"key": "dob-window", "page_start": 1, "page_end": 1, "match": "whitespace_normalised"}]
+    quote = next(r["evidence_quote"] for r in body["rules"] if r["key"] == "dob-window")
+    assert "2nd April 1996" in quote
+
+
 def test_a_cited_page_the_server_did_not_extract_fails_the_import(ctx):
     import_id = _stage(ctx).json()["import_id"]
     _extract(ctx, import_id, split_pages(TEXT_BYTES.decode("utf-8"))[:2])

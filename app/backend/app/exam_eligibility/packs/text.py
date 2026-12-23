@@ -2,8 +2,12 @@
 
 Both sides compare an evidence quote with page text after the same
 normalisation: NFKC, lower-case, dashes and quotes unified, whitespace
-collapsed. Nothing else is forgiven — a quote that is not on the cited pages
-does not match.
+collapsed. A quote that does not match that way is tried once more with all
+whitespace removed from both sides and nothing else changed (no case,
+punctuation or digit folding): pypdf versions place spaces differently
+("co -owner" / "co-owner"). Such a match is reported as
+``WHITESPACE_NORMALISED``. Nothing else is forgiven — a quote that is not on the
+cited pages does not match.
 """
 from __future__ import annotations
 
@@ -13,6 +17,10 @@ from typing import Mapping, Sequence
 
 MIN_QUOTE_WORDS = 6
 MAX_QUOTE_WORDS = 40
+
+#: ``quote_match`` results.
+DIRECT = "direct"
+WHITESPACE_NORMALISED = "whitespace_normalised"
 
 _DASHES = dict.fromkeys(map(ord, "‐‑‒–—―−﹘﹣－"), "-")
 _SINGLE = dict.fromkeys(map(ord, "‘’‚‛′`´"), "'")
@@ -41,13 +49,24 @@ def split_pages(text: str) -> list[str]:
     return pages
 
 
-def quote_on_pages(quote: str, pages: Mapping[int, str] | Sequence[str],
-                   page_start: int, page_end: int) -> bool:
-    """True when ``quote`` occurs within pages ``page_start..page_end``
-    (1-based, inclusive). A quote may run across a page break."""
+def strip_whitespace(text: str) -> str:
+    """``text`` without any whitespace; every other character is unchanged."""
+    return _WS.sub("", text or "")
+
+
+def same_text(a: str, b: str) -> bool:
+    """Two extractions of one page agree under the rules ``quote_match`` uses."""
+    return normalise(a) == normalise(b) or strip_whitespace(a) == strip_whitespace(b)
+
+
+def quote_match(quote: str, pages: Mapping[int, str] | Sequence[str],
+                page_start: int, page_end: int) -> str | None:
+    """How ``quote`` occurs within pages ``page_start..page_end`` (1-based,
+    inclusive): ``DIRECT``, ``WHITESPACE_NORMALISED`` (only with whitespace
+    removed from both sides) or ``None``. A quote may run across a page break."""
     needle = normalise(quote)
     if not needle:
-        return False
+        return None
     parts: list[str] = []
     for number in range(page_start, page_end + 1):
         if isinstance(pages, Mapping):
@@ -55,6 +74,15 @@ def quote_on_pages(quote: str, pages: Mapping[int, str] | Sequence[str],
         else:
             page = pages[number - 1] if 1 <= number <= len(pages) else None
         if page is None:
-            return False
+            return None
         parts.append(page)
-    return needle in normalise(" ".join(parts))
+    text = " ".join(parts)
+    if needle in normalise(text):
+        return DIRECT
+    return WHITESPACE_NORMALISED if strip_whitespace(quote) in strip_whitespace(text) else None
+
+
+def quote_on_pages(quote: str, pages: Mapping[int, str] | Sequence[str],
+                   page_start: int, page_end: int) -> bool:
+    """True when ``quote_match`` finds the quote, either way."""
+    return quote_match(quote, pages, page_start, page_end) is not None

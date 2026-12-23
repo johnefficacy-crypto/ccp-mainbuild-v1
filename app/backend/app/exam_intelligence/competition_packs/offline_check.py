@@ -31,7 +31,7 @@ from typing import Any
 
 from pydantic import ValidationError
 
-from app.exam_eligibility.packs.text import normalise, split_pages
+from app.exam_eligibility.packs.text import same_text, split_pages
 from app.exam_intelligence.competition_packs.importer import check_evidence
 from app.exam_intelligence.competition_packs.linter import REPO_ROOT, lint_pack
 from app.exam_intelligence.competition_packs.models import Pack
@@ -85,8 +85,7 @@ def check_pack(raw: Any, pdf_bytes: bytes, *, repo_root: Path = REPO_ROOT) -> di
         committed = None  # the linter has already reported the missing file
     if committed is not None:
         drift = [n for n in range(1, max(len(committed), max(pages, default=0)) + 1)
-                 if normalise(committed[n - 1] if n <= len(committed) else "")
-                 != normalise(pages.get(n, ""))]
+                 if not same_text(committed[n - 1] if n <= len(committed) else "", pages.get(n, ""))]
         if drift:
             errors.append(_issue("server_text_drift", "manifest.server_text_path",
                                  f"committed server text differs from the PDF's extraction on page(s) {drift}"))
