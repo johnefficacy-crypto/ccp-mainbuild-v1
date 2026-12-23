@@ -71,6 +71,9 @@ OFFICIAL_DOMAINS: tuple[dict[str, tuple[str, ...]], ...] = (
      "domains": ("gpsc.gujarat.gov.in", "gpsc-ojas.gujarat.gov.in")},
     {"names": ("State Examination Board, Gujarat", "State Examination Board"),
      "domains": ("sebexam.org",)},
+    # REG-ADD-3.
+    {"names": ("Maharashtra Public Service Commission", "MPSC"),
+     "domains": ("mpsc.gov.in", "mpsconline.gov.in")},
 )
 
 
