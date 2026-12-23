@@ -678,11 +678,11 @@
         {
           "id": "reg-add-1-national-exam-identities",
           "title": "REG-ADD-1 national exam identities (migration 329) and CYC-DATA-4 cycles",
-          "status": "operator_pending",
-          "summary": "Migration 329 adds IBPS SO, SSC JE and SSC Stenographer exam rows with phase templates; CYC-DATA-4 adds 12 cycles. Code and data landed; neither has been applied or imported on production.",
-          "updated_at": "2026-12-07",
-          "review_by": "2026-12-21T18:00:00Z",
-          "next_action": "Run REG-ADD-1_verify.sql Query 0, apply 329, run Queries 1-4, then dry-run, commit and verify CYC-DATA-4_cycles.csv per workbench/cycles/CYC-DATA-4_report.md and record one evidence file.",
+          "status": "passed",
+          "summary": "Migration 329 and the CYC-DATA-4 import are live on production. On 2026-12-23 verify Queries 1-5 matched: 3 exams under the correct organizations, 7 phase templates, no duplicate organizations, the expected audit rows, and all 12 cycles verified.",
+          "updated_at": "2026-12-23",
+          "review_by": null,
+          "next_action": "None for this gate. The held SBI PO / IBPS PO phase file was not checked; run Query 6 before importing it.",
           "implementation_refs": [
             "app/supabase/migrations/329_reg_add_1_national_exam_identities.sql",
             "workbench/sql/REG-ADD-1_verify.sql",
@@ -691,13 +691,16 @@
             "workbench/cycles/CYC-DATA-4_report.md"
           ],
           "runbook": "workbench/cycles/CYC-DATA-4_report.md",
-          "evidence": [],
+          "evidence": [
+            {
+              "path": "docs/operator-validation/evidence/2026-12-23-reg-add-1-national-exam-identities-validation.md",
+              "recorded_at": "2026-12-23",
+              "result": "passed"
+            }
+          ],
           "defects_found": [],
           "defects_fixed": [],
-          "blockers": [
-            "Production apply of migration 329 and the CYC-DATA-4 import are operator-only.",
-            "sbi-po / ibps-po production phase names are not recorded in the repo; the held phase file needs Query 6 before import."
-          ],
+          "blockers": [],
           "depends_on": [
             "reg-fix-1-registry-data"
           ]
