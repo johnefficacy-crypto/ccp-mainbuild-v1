@@ -77,6 +77,47 @@ class ModeRequestInvalid(ValueError):
     """A start request whose mode fields do not fit the phase (→ HTTP 422)."""
 
 
+# ── A. Selection kinds (PACK-SEL-1, E1–E3) ──────────────────────────────────
+#
+# ``exam_phase_sections.selection_kind`` (migrations 287 / 359), carried on a
+# section dict only when it is not ``compulsory``:
+#   * ``elective``   — the candidate sits ONE section of the phase's elective
+#                      group. A full / short / adaptive mock serves exactly one,
+#                      chosen at mock start; a topic mock is one section anyway.
+#                      v1: every elective section of a phase is one group.
+#   * ``qualifying`` — sat by everyone, so it is in every mode like any other
+#                      section; its marks are kept out of the attempt's total
+#                      (``mock_engine`` / ``attempt_analytics.scoring``).
+
+KIND_ELECTIVE = "elective"
+KIND_QUALIFYING = "qualifying"
+REASON_ELECTIVE_REQUIRED = "elective_section_required"
+
+
+def is_elective(section: dict) -> bool:
+    return (section or {}).get("selection_kind") == KIND_ELECTIVE
+
+
+def is_qualifying(section: dict) -> bool:
+    return (section or {}).get("selection_kind") == KIND_QUALIFYING
+
+
+def elective_sections(sections: list[dict]) -> list[dict]:
+    """The phase's elective sections, in the order given."""
+    return [s for s in sections or [] if is_elective(s)]
+
+
+def scope_sections(sections: list[dict], elective_section_id) -> list[dict]:
+    """``sections`` as one candidate sits them: every non-elective section plus
+    the chosen elective. The SAME list object when the phase has no elective
+    section, so a phase without electives is untouched. With electives and no
+    (or an unknown) choice, no elective section is kept."""
+    if not any(is_elective(s) for s in sections or []):
+        return sections
+    chosen = None if elective_section_id is None else str(elective_section_id)
+    return [s for s in sections if not is_elective(s) or str(s.get("section_id")) == chosen]
+
+
 def _int(value) -> int:
     try:
         return max(0, int(value))

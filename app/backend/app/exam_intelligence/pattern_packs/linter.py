@@ -58,6 +58,21 @@ COV-WAVES-1-FIX1:
   field; the one pack that predates the rule (upsc-cse/2026-prelims) is listed by the
   authored-pack tests.
 
+PACK-SEL-1 (E1; a pack without ``selection_kind`` lints exactly as before):
+
+  elective_group_missing       an elective section without elective_group
+  elective_group_unexpected    elective_group on a compulsory / qualifying section
+  elective_group_multiple      a phase with more than one elective group (v1: one)
+  elective_group_single        an elective group with only one section (no choice)
+  elective_group_unequal       the phase states a total and the group's sections
+                               differ in question_count / marks, so the total has
+                               no single value
+  Totals of a phase with selection kinds: a candidate sits every compulsory and
+  qualifying section and ONE section of the elective group, so the sums count the
+  group once. A qualifying section is outside the merit total in some notices and
+  inside the paper total in others: the sum may include or leave out the
+  qualifying sections.
+
 Vulgar fractions (F2): a duration in minutes also matches "N½ hours" / "N ¼ hour"
 / "N ¾ hrs" (½ ¼ ¾, with or without a space): "2½ Hours" proves 150.
   duplicate_paper              two papers of a phase share a label
@@ -102,6 +117,8 @@ from app.exam_eligibility.packs.models import Manifest
 from app.exam_eligibility.packs.text import normalise, quote_on_pages, split_pages, word_count
 from app.exam_intelligence.competition_packs.linter import number_in_quote
 from app.exam_intelligence.pattern_packs.models import (
+    KIND_ELECTIVE,
+    KIND_QUALIFYING,
     NONE_CLAIM,
     AbsoluteMarking,
     FractionMarking,
@@ -462,16 +479,58 @@ def _structure_errors(pack: Pack, phase_slugs: set[str] | None) -> list[dict[str
                 errors.append(_issue("paper_unused", f"{base}.papers.{k}",
                                      f"no section belongs to paper '{phase.papers[k].label}'"))
 
-        counts = [s.question_count for s in phase.sections]
-        if phase.total_questions is not None and all(c is not None for c in counts) \
-                and sum(counts) != phase.total_questions:
-            errors.append(_issue("question_count_sum_mismatch", f"{base}.total_questions",
-                                 f"sections sum to {sum(counts)}, phase says {phase.total_questions}"))
-        marks = [s.marks for s in phase.sections]
-        if phase.total_marks is not None and all(m is not None for m in marks) \
-                and _decimal(sum(marks)) != _decimal(phase.total_marks):
-            errors.append(_issue("marks_sum_mismatch", f"{base}.total_marks",
-                                 f"sections sum to {sum(marks):g}, phase says {phase.total_marks:g}"))
+        group_keys: dict[str, int] = {}
+        electives: list = []
+        for j, section in enumerate(phase.sections):
+            sbase = f"{base}.sections.{j}"
+            if section.selection_kind == KIND_ELECTIVE:
+                electives.append(section)
+                if section.elective_group is None:
+                    errors.append(_issue("elective_group_missing", f"{sbase}.elective_group",
+                                         "an elective section needs elective_group"))
+                else:
+                    group_keys.setdefault(section.elective_group, j)
+            elif section.elective_group is not None:
+                errors.append(_issue("elective_group_unexpected", f"{sbase}.elective_group",
+                                     f"a {section.selection_kind} section has no elective_group"))
+        if len(group_keys) > 1:
+            errors.append(_issue("elective_group_multiple", f"{base}.sections",
+                                 f"a phase has at most one elective group; found {sorted(group_keys)}"))
+        for group, j in group_keys.items():
+            if sum(1 for s in electives if s.elective_group == group) < 2:
+                errors.append(_issue("elective_group_single", f"{base}.sections.{j}.elective_group",
+                                     f"elective group '{group}' has one section: nothing to choose"))
+
+        errors.extend(_sum_errors(phase, base, electives))
+    return errors
+
+
+def _sum_errors(phase, base: str, electives: list) -> list[dict[str, str]]:
+    """Section sums against the phase totals. Without selection kinds: every
+    section, exactly as before. With them: the elective group once, and the
+    qualifying sections either in or out (see the module docstring)."""
+    errors: list[dict[str, str]] = []
+    qualifying = [s for s in phase.sections if s.selection_kind == KIND_QUALIFYING]
+    for field, total, code in (("question_count", phase.total_questions, "question_count_sum_mismatch"),
+                               ("marks", phase.total_marks, "marks_sum_mismatch")):
+        values = [getattr(s, field) for s in phase.sections]
+        if total is None or any(v is None for v in values):
+            continue
+        path = f"{base}.total_questions" if field == "question_count" else f"{base}.total_marks"
+        counted = [s for s in phase.sections if s.selection_kind != KIND_ELECTIVE]
+        if electives:
+            if len({_decimal(getattr(s, field)) for s in electives}) > 1:
+                errors.append(_issue("elective_group_unequal", path,
+                                     f"the elective sections differ in {field}, so the phase total has no "
+                                     "single value: leave the total out"))
+                continue
+            counted = counted + [electives[0]]
+        full = sum(getattr(s, field) for s in counted)
+        accepted = {_decimal(full)}
+        if qualifying:
+            accepted.add(_decimal(full - sum(getattr(s, field) for s in qualifying)))
+        if _decimal(total) not in accepted:
+            errors.append(_issue(code, path, f"sections sum to {full:g}, phase says {total:g}"))
     return errors
 
 

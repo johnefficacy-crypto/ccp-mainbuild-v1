@@ -349,3 +349,125 @@ test("a refused adaptive start shows the server message", async () => {
     "Not enough questions per topic for this exam yet",
   );
 });
+
+// ── PACK-SEL-1: a paper with a choice of sections (SSC JE branches) ─────────
+
+const JE_OPTIONS = {
+  exam_id: "exam-je",
+  phases: [
+    {
+      phase_id: "ph-je-1",
+      phase_name: "Paper I",
+      modes: {
+        full: { ...READY, question_count: 200, time_limit_mins: 120 },
+        short: { ...READY, question_count: 50, time_limit_mins: 30 },
+      },
+      elective: {
+        group: "branch",
+        default_section_id: "s-elec",
+        sections: [
+          {
+            section_id: "s-civil",
+            label: "Part-A General Engineering (Civil & Structural)",
+            modes: {
+              full: { ...READY, question_count: 200, time_limit_mins: 120 },
+              short: { ready: false, question_count: 50, time_limit_mins: 30, reasons: ["pool_below_target"] },
+            },
+          },
+          {
+            section_id: "s-elec",
+            label: "Part-B General Engineering (Electrical)",
+            modes: {
+              full: { ...READY, question_count: 200, time_limit_mins: 120 },
+              short: { ...READY, question_count: 50, time_limit_mins: 30 },
+            },
+          },
+        ],
+      },
+      topic_sections: SSC_OPTIONS.phases[0].topic_sections,
+    },
+  ],
+};
+
+const JE_TRACKED = { items: [{ id: "exam-je", slug: "ssc-je", name: "SSC JE", is_primary: true }] };
+
+test("a paper without a choice of sections shows no section picker", async () => {
+  wire();
+  renderLauncher();
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.queryByTestId("generated-mock-elective")).toBeNull();
+  api.post.mockResolvedValue({ attempt_id: "att-0" });
+  fireEvent.click(screen.getByTestId("mock-mode-full-start"));
+  await screen.findByTestId("attempt-route");
+  expect(api.post.mock.calls[0][1]).not.toHaveProperty("elective_section_id");
+});
+
+test("the section picker lists the offered sections and opens on the last one used", async () => {
+  wire({ tracked: JE_TRACKED, options: { "exam-je": JE_OPTIONS } });
+  renderLauncher();
+  const select = await screen.findByTestId("generated-mock-elective-select");
+  expect(select).toHaveValue("s-elec");
+  expect(within(select).getAllByRole("option").map((o) => o.textContent)).toEqual([
+    "Part-A General Engineering (Civil & Structural)",
+    "Part-B General Engineering (Electrical)",
+  ]);
+  expect(screen.getByLabelText("Your section for this paper")).toBe(select);
+});
+
+test("a full mock starts with the chosen section, and the cards follow the choice", async () => {
+  wire({ tracked: JE_TRACKED, options: { "exam-je": JE_OPTIONS } });
+  api.post.mockResolvedValue({ attempt_id: "att-je" });
+  renderLauncher();
+  const select = await screen.findByTestId("generated-mock-elective-select");
+  expect(screen.getByTestId("mock-mode-short-start")).toBeInTheDocument();
+
+  fireEvent.change(select, { target: { value: "s-civil" } });
+  // Civil's short mock is not ready: its card says so, in plain words.
+  expect(screen.queryByTestId("mock-mode-short-start")).toBeNull();
+  expect(screen.getByTestId("mock-mode-short-reasons")).toHaveTextContent(
+    "Not enough practice questions for this mock yet.",
+  );
+
+  fireEvent.click(screen.getByTestId("mock-mode-full-start"));
+  await screen.findByTestId("attempt-route");
+  expect(api.post).toHaveBeenCalledWith("/api/study/mocks/generated/start", {
+    exam_id: "exam-je",
+    exam_phase_id: "ph-je-1",
+    mode: "full",
+    elective_section_id: "s-civil",
+  });
+});
+
+test("a topic mock on a paper with a choice of sections sends no section choice", async () => {
+  wire({ tracked: JE_TRACKED, options: { "exam-je": JE_OPTIONS } });
+  api.post.mockResolvedValue({ attempt_id: "att-je-t" });
+  renderLauncher();
+  await screen.findByTestId("generated-mock-elective-select");
+  fireEvent.click(screen.getByTestId("mock-mode-topic-start"));
+  await screen.findByTestId("attempt-route");
+  expect(api.post.mock.calls[0][1]).toEqual({
+    exam_id: "exam-je",
+    exam_phase_id: "ph-je-1",
+    mode: "topic",
+    section_id: "s-quant",
+    topic_ids: [],
+    question_count: 10,
+  });
+});
+
+test("no picker when no section of the choice group is ready", async () => {
+  const none = {
+    ...JE_OPTIONS,
+    phases: [
+      {
+        ...JE_OPTIONS.phases[0],
+        modes: { full: { ready: false, question_count: 200, time_limit_mins: 120, reasons: ["thin_mcq_pool"] } },
+        elective: { group: "branch", default_section_id: null, sections: [] },
+      },
+    ],
+  };
+  wire({ tracked: JE_TRACKED, options: { "exam-je": none } });
+  renderLauncher();
+  await screen.findByTestId("mock-mode-full-reasons");
+  expect(screen.queryByTestId("generated-mock-elective")).toBeNull();
+});

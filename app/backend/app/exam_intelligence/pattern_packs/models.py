@@ -55,6 +55,22 @@ COV-WAVES-1 (D5) adds, optional:
                          it cites (the manifest's ``cycle_year``). The source
                          document is stored with the note "pattern from <year>
                          notice"; re-check the pack when the later notice lands.
+
+PACK-SEL-1 (E1) adds, optional (a pack without them reads exactly as before):
+
+  section ``selection_kind``  ``compulsory`` (the default: every candidate sits
+                         it), ``elective`` (the candidate sits ONE section of
+                         its ``elective_group``; a generated mock serves exactly
+                         one, chosen at mock start) or ``qualifying`` (sat by
+                         everyone, scored and shown separately, excluded from
+                         the total score).
+  section ``elective_group``  the choice an elective section belongs to (e.g.
+                         ``branch``). Required on an elective section, refused
+                         on any other. A phase has at most one group in v1.
+
+Both are stored on ``exam_phase_sections`` (columns from migration 287, kinds
+widened by 359). The commit writes them only for a section whose pack entry
+names ``selection_kind``; a section that does not keeps its live value.
 """
 from __future__ import annotations
 
@@ -73,6 +89,10 @@ Page = Annotated[int, Field(ge=1)]
 Sha256 = Annotated[str, Field(pattern=r"^[0-9a-fA-F]{64}$")]
 Slug = Annotated[str, Field(pattern=r"^[a-z0-9][a-z0-9_-]{0,127}$")]
 AnswerMode = Literal["objective", "descriptive", "mixed"]
+SelectionKind = Literal["compulsory", "elective", "qualifying"]
+KIND_COMPULSORY = "compulsory"
+KIND_ELECTIVE = "elective"
+KIND_QUALIFYING = "qualifying"
 
 #: ``negative_marking`` claim values: the fraction ("1/3"), the absolute marks
 #: ("0.50") or the literal "none".
@@ -180,7 +200,16 @@ class PackSection(_Strict):
     replaces_section_label: Annotated[str, Field(min_length=1, max_length=200)] | None = None
     #: The label of the phase paper (``PackPhase.papers``) this section belongs to.
     paper: Annotated[str, Field(min_length=1, max_length=200)] | None = None
+    #: PACK-SEL-1 (E1): who sits the section. Absent = compulsory.
+    selection_kind: SelectionKind = KIND_COMPULSORY
+    #: The choice an elective section belongs to; only on elective sections.
+    elective_group: Slug | None = None
     subjects: Annotated[list[SubjectRef], Field(min_length=1)]
+
+    @property
+    def names_selection(self) -> bool:
+        """The pack entry states ``selection_kind`` (so the commit writes it)."""
+        return "selection_kind" in self.model_fields_set
 
 
 class PackPhase(_Strict):

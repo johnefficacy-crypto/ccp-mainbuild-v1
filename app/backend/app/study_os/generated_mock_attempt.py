@@ -326,6 +326,7 @@ def _build_attempt_payload(
                 f"({meta.get('marking_reasons') or 'marks not resolved'})"
             )
         section_name = sel.get("section_label") or meta.get("section_label") or "General"
+        qualifying = mock_modes.is_qualifying(meta)
         # TIER-1: ids the selector drew from the other tier to fill a short section.
         tier_fallback = {str(i) for i in (sel.get("tier_fallback_ids") or [])}
 
@@ -351,6 +352,9 @@ def _build_attempt_payload(
                 bad_snapshot_ids.append(qid)
             if str(qid) in tier_fallback:
                 snapshot["tier_fallback"] = True
+            if qualifying:
+                # PACK-SEL-1 (E3): graded, shown apart, outside the total.
+                snapshot["qualifying"] = True
             response_rows.append(
                 {
                     "question_id": qid,
@@ -371,6 +375,9 @@ def _build_attempt_payload(
                 "duration_mins": meta.get("duration_mins"),
                 "marks_per_correct": per_q_correct,
                 "marks_per_wrong": per_q_wrong,
+                # PACK-SEL-1: only on elective / qualifying sections.
+                **({"selection_kind": meta.get("selection_kind")}
+                   if meta.get("selection_kind") is not None else {}),
             }
         )
 
@@ -562,6 +569,71 @@ def _adaptive_plan(sb, selector_sections: list[dict], signals) -> list[dict]:
     return plan
 
 
+def last_elective_choice(sb, user_id: str | None, exam_id: str) -> str | None:
+    """PACK-SEL-1 (E2): the elective section the user's latest full / short /
+    adaptive mock on this exam was started with (``template_snapshot.elective``),
+    or None. It is only a default for the picker, so a failed read is None."""
+    if not user_id:
+        return None
+    try:
+        rows = (
+            sb.table("mock_attempts")
+            .select("elective:template_snapshot->elective, started_at")
+            .eq("user_id", user_id)
+            .eq("template_snapshot->>exam_id", str(exam_id))
+            .not_.is_("template_snapshot->elective", "null")
+            .order("started_at", desc=True)
+            .limit(20)
+            .execute()
+            .data
+            or []
+        )
+    except Exception as exc:  # noqa: BLE001 — a default, never a gate
+        logger.warning("last elective choice unavailable user=%s exam=%s: %s", user_id, exam_id, exc)
+        return None
+    for row in rows:
+        chosen = row.get("elective")
+        if not isinstance(chosen, dict):
+            snap = row.get("template_snapshot")
+            chosen = snap.get("elective") if isinstance(snap, dict) else None
+        if isinstance(chosen, dict) and chosen.get("section_id"):
+            return str(chosen["section_id"])
+    return None
+
+
+def _resolve_elective(
+    sb, *, user_id: str, exam_id: str, mode: str, group: list[dict],
+    requested: str | None, topic_section_id: str | None,
+) -> dict:
+    """The one elective section of ``group`` this mock serves (E2).
+
+    full / short / adaptive: the request's ``elective_section_id``, else the
+    user's last choice on this exam; neither → ``ModeRequestInvalid`` (422).
+    topic: the mock is one section, so nothing is asked — the topic section
+    itself when it is elective, else the requested or first section of the
+    group (it only sets the paper the pace is read from).
+    """
+    by_id = {str(s.get("section_id")): s for s in group}
+    if mode == mock_modes.MODE_TOPIC:
+        for candidate in (topic_section_id, requested):
+            if candidate is not None and str(candidate) in by_id:
+                return by_id[str(candidate)]
+        return group[0]
+    if requested is not None:
+        if str(requested) not in by_id:
+            raise mock_modes.ModeRequestInvalid(
+                "elective_section_id is not an elective section of this phase"
+            )
+        return by_id[str(requested)]
+    last = last_elective_choice(sb, user_id, exam_id)
+    if last not in by_id:
+        raise mock_modes.ModeRequestInvalid(
+            f"{mock_modes.REASON_ELECTIVE_REQUIRED}: this paper has a choice of sections; "
+            "send elective_section_id"
+        )
+    return by_id[last]
+
+
 def persist_and_start(
     sb,
     *,
@@ -573,8 +645,14 @@ def persist_and_start(
     section_id: str | None = None,
     topic_ids: list[str] | None = None,
     question_count: int | None = None,
+    elective_section_id: str | None = None,
 ) -> dict:
     """Build a generated blueprint and atomically start an attempt from it.
+
+    PACK-SEL-1 (E2): on a phase with an elective group, a full / short /
+    adaptive mock serves exactly one of its sections — ``elective_section_id``,
+    else the user's last choice on this exam, else a 422. The choice is frozen
+    as ``template_snapshot.elective``. Ignored on a phase without electives.
 
     ``mode`` (MOCK-FIX-2): ``full`` (every objective section at its pattern
     count), ``short`` (D2-M2 25% split) or ``topic`` (one objective
@@ -625,6 +703,21 @@ def persist_and_start(
             )
         return targets
 
+    elective: dict = {}
+
+    def _elective_for(group: list[dict]):
+        chosen = _resolve_elective(
+            sb, user_id=user_id, exam_id=exam_id, mode=mode, group=group,
+            requested=elective_section_id, topic_section_id=section_id,
+        )
+        if mode != mock_modes.MODE_TOPIC:
+            elective.update({
+                "group": chosen.get("elective_group"),
+                "section_id": chosen.get("section_id"),
+                "section_label": chosen.get("section_label"),
+            })
+        return chosen.get("section_id")
+
     # EXPO-1: the blueprint id is minted HERE (not by the RPC) so it can seed the
     # question order before selection. A blueprint backs exactly one attempt
     # (the RPC returns the existing in_progress attempt for a reused id), so it
@@ -661,6 +754,7 @@ def persist_and_start(
         seen=seen,
         seed=blueprint_id,
         adaptive=signals,
+        elective_for=_elective_for,
     )
     objective_sections = objective.get("sections")
     if objective_sections is None:
@@ -798,6 +892,10 @@ def persist_and_start(
     if adaptive_plan is not None:
         # ADAPT-1: per section, the topics picked and why (A6 chips).
         mode_record["adaptive_plan"] = adaptive_plan
+    if elective:
+        # PACK-SEL-1 (E2): the section of the elective group this mock serves;
+        # the default for the user's next mock on this exam.
+        mode_record["elective"] = dict(elective)
     template_snapshot.update(mode_record)
     cooldown_by_section = {
         s.get("section_id"): {
@@ -1111,6 +1209,11 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
 
     adaptive_state = {"signals": _signals, "pools": _pools}
 
+    def _last_choice():
+        if "last_elective" not in cache:
+            cache["last_elective"] = last_elective_choice(sb, user_id, exam_id)
+        return cache["last_elective"]
+
     for ph in phase_rows:
         pid = ph["id"]
         sections = [s for s in all_sections if s.get("exam_phase_id") == pid]
@@ -1130,9 +1233,56 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
         verdict_by_section = {vs.get("section_id"): vs for vs in verdict.get("sections") or []}
         kw = {"phase_duration_mins": ph.get("duration_mins"), "has_excluded": has_excluded}
 
+        def _modes(paper: list[dict]) -> dict:
+            """full / short / adaptive over the sections one candidate sits."""
+            short_option = _mode_option(mock_modes.MODE_SHORT, paper, verdict_by_section, **kw)
+            short_ready = bool(short_option.get("ready"))
+            return {
+                mock_modes.MODE_FULL: _mode_option(mock_modes.MODE_FULL, paper, verdict_by_section, **kw),
+                mock_modes.MODE_SHORT: short_option,
+                mock_modes.MODE_ADAPTIVE: _adaptive_option(
+                    _mode_option(mock_modes.MODE_ADAPTIVE, paper, verdict_by_section, **kw),
+                    signals=adaptive_state["signals"]() if short_ready else None,
+                    section_pools=adaptive_state["pools"](paper) if short_ready else {},
+                ),
+            }
+
+        # PACK-SEL-1 (E2 / E6): a phase with an elective group is offered once
+        # per section of the group; the picker lists the sections some mode is
+        # ready for, and the phase's own cards are the default section's.
+        group = mock_modes.elective_sections(objective)
+        elective_block = None
+        default_elective = None
+        if group:
+            per_section = [
+                (e, _modes(mock_modes.scope_sections(objective, e.get("section_id")))) for e in group
+            ]
+            offered = [(e, m) for e, m in per_section if any(o.get("ready") for o in m.values())]
+            last = _last_choice() if offered else None
+            default_elective, modes = next(
+                ((e, m) for e, m in offered if str(e.get("section_id")) == last),
+                (offered or per_section)[0],
+            )
+            elective_block = {
+                "group": default_elective.get("elective_group"),
+                "default_section_id": default_elective.get("section_id") if offered else None,
+                "sections": [
+                    {"section_id": e.get("section_id"), "label": e.get("section_label"), "modes": m}
+                    for e, m in offered
+                ],
+            }
+        else:
+            modes = _modes(objective)
+
         topic_sections = []
         max_count = max(mock_modes.TOPIC_QUESTION_COUNTS)
         for s in objective:
+            # The paper this section is timed in: with an elective group, the
+            # section's own branch (or the default one for a compulsory section).
+            paper = objective if not group else mock_modes.scope_sections(
+                objective,
+                s.get("section_id") if mock_modes.is_elective(s) else default_elective.get("section_id"),
+            )
             vs = verdict_by_section.get(s.get("section_id"))
             same, other = _pool_counts(vs)
             smallest = min(mock_modes.TOPIC_QUESTION_COUNTS)
@@ -1140,7 +1290,7 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
                 vs, mode=mock_modes.MODE_TOPIC, target=smallest, same_tier=same, other_tier=other,
             )
             tpq = mock_modes.time_per_question(
-                s, objective, phase_duration_mins=kw["phase_duration_mins"],
+                s, paper, phase_duration_mins=kw["phase_duration_mins"],
                 has_excluded_sections=has_excluded,
             )
             reasons = list(st["reasons"])
@@ -1156,7 +1306,7 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
                 # The exact limit start will use for each size (mock_modes.time_limit).
                 "time_limit_mins_by_count": {
                     str(n): mock_modes.time_limit(
-                        mock_modes.MODE_TOPIC, objective, {s.get("section_id"): n},
+                        mock_modes.MODE_TOPIC, paper, {s.get("section_id"): n},
                         phase_duration_mins=kw["phase_duration_mins"],
                         has_excluded_sections=has_excluded,
                     )["time_limit_mins"]
@@ -1170,21 +1320,11 @@ def build_mode_options(sb, *, exam_id: str, user_id: str | None = None) -> dict:
                 "topics": [t for sid in subject_ids_s for t in topics_by_subject.get(str(sid), [])],
             })
 
-        short_option = _mode_option(mock_modes.MODE_SHORT, objective, verdict_by_section, **kw)
-        short_ready = bool(short_option.get("ready"))
-        adaptive_option = _adaptive_option(
-            _mode_option(mock_modes.MODE_ADAPTIVE, objective, verdict_by_section, **kw),
-            signals=adaptive_state["signals"]() if short_ready else None,
-            section_pools=adaptive_state["pools"](objective) if short_ready else {},
-        )
         out["phases"].append({
             "phase_id": pid,
             "phase_name": ph.get("phase_name"),
-            "modes": {
-                mock_modes.MODE_FULL: _mode_option(mock_modes.MODE_FULL, objective, verdict_by_section, **kw),
-                mock_modes.MODE_SHORT: short_option,
-                mock_modes.MODE_ADAPTIVE: adaptive_option,
-            },
+            "modes": modes,
             "topic_sections": topic_sections,
+            **({"elective": elective_block} if elective_block is not None else {}),
         })
     return out

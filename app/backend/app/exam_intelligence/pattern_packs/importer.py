@@ -34,6 +34,12 @@ section as a duplicate — until the pack names it in ``replaces_section_label``
 which updates that row in place; an elective section (migration 287) is left
 in place and reported ``orphan_elective``.
 
+PACK-SEL-1 (E1): a pack section that names ``selection_kind`` carries it (and
+its ``elective_group``) in the plan and the summary, and ``commit_pattern_pack``
+(migration 359) writes both to the section. A section that does not name it has
+neither key in the plan — so the plan of a pack without selection kinds, and its
+sha256, is exactly what it was — and the commit leaves the live values alone.
+
 The live pool size per section is the generated-mock selector's base pool
 (``mock_blueprint_selection._exam_base_pool``, authored exam_id-NULL rows
 included) read once per exam and filtered to the section's mapped subjects. A
@@ -343,6 +349,7 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
             subject_ids = [str(m["id"]) for m in mapped]
             planned_sections.append({
                 **_paper_fields(phase, section),
+                **_selection_fields(section),
                 "key": _section_key(phase.phase_slug, section.section_label),
                 "section_id": str(match["id"]) if match else None,
                 "section_label": section.section_label,
@@ -369,6 +376,7 @@ def _plan(sb, pack: Pack, exam_id: str, cycle_id: str, *,
                 "negative_marking": nm,
                 "marks_per_question_varies": varies,
                 **_paper_fields(phase, section),
+                **_selection_fields(section),
                 **_pool_split(pool, wanted, section.question_count,
                               needs_pool and section.answer_mode in ("objective", "mixed"), split),
             })
@@ -419,6 +427,16 @@ def _paper_fields(phase: PackPhase, section: PackSection) -> dict[str, Any]:
     if paper is not None and paper.duration_mins is not None:
         out["paper_duration_mins"] = paper.duration_mins
     return out
+
+
+def _selection_fields(section: PackSection) -> dict[str, Any]:
+    """PACK-SEL-1: ``selection_kind`` / ``elective_group`` of a section whose
+    pack entry names ``selection_kind`` (commit_pattern_pack, 359, writes them
+    to the section). Absent otherwise, so the plan of a pack without selection
+    kinds — and its sha256 — is exactly what it was before."""
+    if not section.names_selection:
+        return {}
+    return {"selection_kind": section.selection_kind, "elective_group": section.elective_group}
 
 
 def _blocking(summary: dict[str, Any]) -> list[dict[str, Any]]:

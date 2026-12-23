@@ -142,8 +142,9 @@ def test_waves_data_file_loads_with_its_ticket():
     assert cat.exams and all(e.topics for e in cat.exams)
 
 
-def test_ssc_je_is_held_out_of_the_waves_file_until_pack_sel_1():
-    """D2 (2026-12-14): SSC JE coverage loads after PACK-SEL-1, from its own file and the same ticket."""
+def test_ssc_je_loads_from_its_own_file_after_pack_sel_1():
+    """D2 (2026-12-14) held SSC JE out of the waves file; PACK-SEL-1 (E5) made its list a normal data file
+    with its own ticket (COV-SSC-JE-1), rows unchanged."""
     cat = cs.load_catalogue(WAVES)
     assert [e.slug for e in cat.exams] == [
         "national-ctet-central-teacher-eligibility-test",
@@ -153,10 +154,15 @@ def test_ssc_je_is_held_out_of_the_waves_file_until_pack_sel_1():
         "national-upsc-indian-forest-service",
         "national-ugc-net",  # COV-WAVES-1-FIX1 F5: D7 lifted, topics from the UGC Paper-I syllabus
     ]
-    held = cs.load_catalogue(WAVES.parent / "cov_waves_1_held_ssc_je.json")
-    assert held.ticket == "COV-WAVES-1"
-    assert [e.slug for e in held.exams] == ["national-ssc-junior-engineer-je"]
-    assert sum(len(v) for e in held.exams for v in e.topics.values()) == 49
+    assert not (WAVES.parent / "cov_waves_1_held_ssc_je.json").exists()
+    je = cs.load_catalogue(WAVES.parent / "cov_ssc_je_1_topics.json")
+    assert je.ticket == "COV-SSC-JE-1" and je.reason.startswith("COV-SSC-JE-1:")
+    assert [e.slug for e in je.exams] == ["national-ssc-junior-engineer-je"]
+    # GIR 7 + GA 7 on Paper I; Civil 13 / Electrical 11 / Mechanical 11 on each paper's branch section (84 rows).
+    assert {k: len(v) for k, v in je.exams[0].topics.items()} == {
+        "general-intelligence-reasoning": 7, "general-knowledge": 7,
+        "civil-engineering": 13, "electrical-engineering": 11, "mechanical-engineering": 11,
+    }
 
 
 def test_every_secondary_web_line_is_tagged_and_listed_in_the_audit():

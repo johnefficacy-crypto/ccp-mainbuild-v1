@@ -256,6 +256,13 @@ function Write-Plan($plan) {
       $label = [string](Get-Prop $s 'section_label')
       $replaces = Get-Prop $s 'replaces_section_label'
       if ($null -ne $replaces) { $label = "{0} (replaces '{1}')" -f $label, $replaces }
+      # PACK-SEL-1: shown only for a section whose pack entry names selection_kind.
+      $kind = Get-Prop $s 'selection_kind'
+      if ($null -ne $kind) {
+        $group = Get-Prop $s 'elective_group'
+        if ($null -ne $group) { $kind = "{0}, group {1}" -f $kind, $group }
+        $label = "{0} <{1}>" -f $label, $kind
+      }
       $count = Get-Prop $s 'question_count'
       if ($null -eq $count) { $count = '-' }
       $penalty = Get-Prop $s 'negative_marking'

@@ -16,7 +16,10 @@ def _first_set(*values):
 
 def compute_scoring(attempt: dict, responses: list[dict], dwell_by_q: dict[str, int]):
     snap = attempt.get("template_snapshot") or {}
-    total_q = len(responses)
+    # PACK-SEL-1 (E3): a qualifying section keeps its own section row but is
+    # outside the attempt's score and counts (question_snapshot.qualifying).
+    all_q = len(responses)
+    total_q = sum(1 for r in responses if (r.get("question_snapshot") or {}).get("qualifying") is not True)
     c = w = u = m = 0
     score = Decimal("0")
     sec_map: dict[int, dict] = {}
@@ -38,12 +41,13 @@ def compute_scoring(attempt: dict, responses: list[dict], dwell_by_q: dict[str, 
         # and, critically, keeps a typed-but-ungradeable answer OUT of the wrong
         # bucket so negative marking never penalizes a fail-closed response.
         ic = r.get("is_correct")
+        n = 0 if q.get("qualifying") is True else 1
         if ic is True:
-            c += 1; sec["correct"] += 1; score += marks; sec["marks"] += marks
+            c += n; sec["correct"] += 1; score += marks * n; sec["marks"] += marks
         elif ic is False:
-            w += 1; sec["wrong"] += 1; score -= neg; sec["marks"] -= neg
+            w += n; sec["wrong"] += 1; score -= neg * n; sec["marks"] -= neg
         else:
-            u += 1; sec["unattempted"] += 1
+            u += n; sec["unattempted"] += 1
         if r.get("is_marked_for_review"):
             m += 1
         sec["time_used_sec"] += int(dwell_by_q.get(r["question_id"], 0))
@@ -62,7 +66,7 @@ def compute_scoring(attempt: dict, responses: list[dict], dwell_by_q: dict[str, 
         "accuracy_pct": (D(c) / D(attempted) * D("100")) if attempted else D("0"),
         "time_used_sec": used,
         "time_remaining_sec": max(0, duration - used),
-        "avg_time_per_q_sec": (D(used) / D(total_q)) if total_q else D("0"),
+        "avg_time_per_q_sec": (D(used) / D(all_q)) if all_q else D("0"),
     }
     sections = []
     for _, sec in sorted(sec_map.items()):

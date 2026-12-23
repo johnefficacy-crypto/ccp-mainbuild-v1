@@ -52,6 +52,10 @@ class GeneratedStartBody(BaseModel):
     section_id: str | None = None
     topic_ids: list[str] = Field(default_factory=list, max_length=MAX_TOPIC_IDS)
     question_count: int | None = None
+    # PACK-SEL-1 (E2): the section of the phase's elective group this mock
+    # serves (full / short / adaptive). Omitted → the user's last choice on
+    # this exam; ignored on a phase without electives.
+    elective_section_id: str | None = None
     # Extra fields (e.g. client-supplied thresholds) are ignored by default —
     # thresholds are fixed server-side in persist_and_start and cannot be
     # weakened by the caller.
@@ -92,6 +96,7 @@ def _start_generated(body: GeneratedStartBody, user: dict) -> dict[str, Any]:
             section_id=body.section_id,
             topic_ids=body.topic_ids,
             question_count=body.question_count,
+            elective_section_id=body.elective_section_id,
         )
     except ValueError as exc:
         # Unsupported source (e.g. 'personalized' is A-PR5), or mode fields that

@@ -138,13 +138,13 @@ group by 1, 2, 3 having count(*) > 1;
 7. **Re-runs after more packs load** (CTET once PACK-SEL-1 lands and its 2026 (II) pack is authored; CAPF and IFoS when their 2027
    notices replace the carried-forward packs). Repeat steps 2–6. Only the newly placeable topics are planned.
 
-## SSC JE (after PACK-SEL-1)
+## SSC JE (COV-SSC-JE-1, after PACK-SEL-1)
 
-Held by D2. Once PACK-SEL-1 has landed and the JE packs (re-authored with elective branch sections, from
-`workbench/pattern/held/`) are committed and reviewed, run steps 2–6 with
-`--data workbench\catalogs\cov_waves_1_held_ssc_je.json`. Expected: GIR 7 and General Awareness 7 on Paper I, and
-civil 13, electrical 11 and mechanical 11 on each paper's branch section (84 rows), if the branch sections keep
-their subjects.
+Was held by D2. PACK-SEL-1 moved the JE packs to `workbench/pattern/packs/` with elective branch sections and the
+topic list to `workbench/catalogs/cov_ssc_je_1_topics.json` (ticket `COV-SSC-JE-1`, rows unchanged). Follow
+`docs/runbooks/pack-sel-1.md`: once both JE packs are committed and reviewed, run steps 2–6 with
+`--data workbench\catalogs\cov_ssc_je_1_topics.json`. Expected: GIR 7 and General Awareness 7 on Paper I, and
+civil 13, electrical 11 and mechanical 11 on each paper's branch section (84 rows).
 
 ## RBI Grade B: placing the 170 rows (after its pack)
 

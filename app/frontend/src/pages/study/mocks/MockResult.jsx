@@ -11,6 +11,7 @@ import { errorTypeLabel } from "./errorTypeLabels";
 import useAttemptCorrections, { correctionWhy } from "./useAttemptCorrections";
 import UpgradePrompt from "../../../shared/billing/UpgradePrompt";
 import WhyTheseTopics from "./WhyTheseTopics";
+import QualifyingSections from "./QualifyingSections";
 const AccuracyHeatmap = lazy(() => import("../components/reports/AccuracyHeatmap"));
 const TimeDistributionChart = lazy(() => import("../components/reports/TimeDistributionChart"));
 const ErrorTypeDonut = lazy(() => import("../components/reports/ErrorTypeDonut"));
@@ -152,6 +153,9 @@ export default function MockResult() {
   const timeUsed = Number(result.time_used_sec || 0);
   const avgPerQ = Number(result.avg_time_per_q_sec || 0);
   const hasTiming = timeUsed > 0;
+  // PACK-SEL-1 (E3): qualifying sections are shown apart from the scored ones.
+  const qualifying = result.qualifying_sections || [];
+  const qualifyingIdx = new Set(qualifying.map((s) => s.section_index));
 
   return (
     <div className="p-4 space-y-4" data-testid="result-page">
@@ -182,13 +186,15 @@ export default function MockResult() {
       {result.mode === "adaptive" ? <WhyTheseTopics plan={result.adaptive_plan} /> : null}
 
       <SectionBreakdownBars
-        data={(result.section_breakdown || []).map((s) => ({
+        data={(result.section_breakdown || []).filter((s) => !qualifyingIdx.has(s.section_index)).map((s) => ({
           section: s.section_name || `Section ${s.section_index + 1}`,
           correct: s.correct,
           wrong: s.wrong,
           unattempted: s.unattempted,
         }))}
       />
+
+      <QualifyingSections sections={qualifying} />
 
       <AttemptCorrections attemptId={attemptId} />
 
