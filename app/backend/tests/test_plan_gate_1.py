@@ -680,6 +680,7 @@ def test_topic_mock_larger_than_remaining_practice_is_402_and_consumes_nothing(s
 @pytest.mark.usefixtures("subscriptions_on")
 def test_sixth_ai_message_is_402_and_pro_gets_fifty(sb, monkeypatch):
     from app.api import ai
+    from app.core import rate_limit  # RATE-1: a day's messages, not a minute's
 
     monkeypatch.setattr(ai, "_chat", lambda body, user: {"reply": "ok"})
     client = _client(ai.router)
@@ -691,7 +692,9 @@ def test_sixth_ai_message_is_402_and_pro_gets_fifty(sb, monkeypatch):
     assert _used(sb, "ai_msg") == 5
     _make_pro(sb)
     for _ in range(45):
+        rate_limit.reset()
         assert client.post("/api/ai/chat", json={"message": "hi"}).status_code == 200
+    rate_limit.reset()
     _assert_limit(client.post("/api/ai/chat", json={"message": "hi"}), "ai_msg", limit=50)
 
 
@@ -808,6 +811,7 @@ def test_plan_manual_override_is_pro_only(sb, planner):
 @pytest.mark.usefixtures("subscriptions_off")
 def test_flag_off_enforces_no_limit_anywhere(sb, practice, mocks, analysis, planner, monkeypatch):
     from app.api import ai
+    from app.core import rate_limit
 
     monkeypatch.setattr(ai, "_chat", lambda body, user: {"reply": "ok"})
     chat = _client(ai.router)
@@ -815,6 +819,7 @@ def test_flag_off_enforces_no_limit_anywhere(sb, practice, mocks, analysis, plan
         assert practice.check(f"q{i}").status_code == 200
     for _ in range(4):
         assert mocks.start("full").status_code == 200
+    rate_limit.reset()  # RATE-1: a month's mock starts, not a minute's
     for _ in range(6):
         assert mocks.start("short").status_code == 200
     assert mocks.start("adaptive").status_code == 200

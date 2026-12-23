@@ -21,6 +21,7 @@ from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel
 
 from app.core.auth import get_current_user
+from app.core.rate_limit import enforce as rate_limit_enforce
 from app.core.config import get_settings
 from app.core.errors import DatabaseError, ValidationError
 from app.db.supabase_client import get_supabase_admin, get_supabase_admin_async
@@ -106,6 +107,8 @@ async def recompute(
                 detail="Unauthorized — provide a Supabase access token or service-role key",
             )
         target_user_id = user["id"]
+        # RATE-1: learners only; the service-role path above is not limited.
+        rate_limit_enforce(str(user["id"]), "eligibility.recompute")
         actor_id = user.get("id")
         actor_email = user.get("email")
         mode = "user_token"

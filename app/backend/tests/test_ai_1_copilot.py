@@ -15,6 +15,7 @@ from fastapi.testclient import TestClient
 
 from app.ai import copilot_adapter
 from app.api import ai
+from app.core import rate_limit
 from app.core.auth import get_current_user
 from app.payments import entitlement, plan_limits
 from tests.persona_questions._stub import SBStub, _RpcCall
@@ -394,6 +395,7 @@ def test_default_cap_is_2000(monkeypatch):
 def test_sixth_message_is_402_for_free_and_fifty_is_the_pro_limit(sb, model):
     for _ in range(5):
         assert _send().status_code == 200
+    rate_limit.reset()  # RATE-1: these are a day's messages, not a minute's
     res = _send()
     assert res.status_code == 402
     detail = res.json()["detail"]
@@ -405,7 +407,9 @@ def test_sixth_message_is_402_for_free_and_fifty_is_the_pro_limit(sb, model):
         "current_period_end": (datetime.now(UTC) + timedelta(days=5)).isoformat()})
     entitlement.invalidate()
     for _ in range(45):
+        rate_limit.reset()
         assert _send().status_code == 200
+    rate_limit.reset()
     res = _send()
     assert res.status_code == 402 and res.json()["detail"]["limit"] == 50
     assert _used(sb) == 50

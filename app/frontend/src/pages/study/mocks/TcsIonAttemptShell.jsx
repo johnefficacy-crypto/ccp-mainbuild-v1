@@ -32,7 +32,7 @@ export default function TcsIonAttemptShell() {
   const onBlockClosedRef = useRef(null);
 
   const postAnswer = useCallback(
-    (payload) => api.post(`/api/study/mocks/attempts/${attemptId}/answer`, payload),
+    (payload) => api.post(`/api/study/mocks/attempts/${attemptId}/answer`, payload, { autosave: true }),
     [attemptId],
   );
   const onBlockClosed = useCallback((detail) => onBlockClosedRef.current?.(detail), []);

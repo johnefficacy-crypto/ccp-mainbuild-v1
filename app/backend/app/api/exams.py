@@ -14,6 +14,7 @@ from typing import Any, Literal
 
 from fastapi import APIRouter, Depends, HTTPException, Query
 
+from app.core.rate_limit import limit_user_or_ip
 from app.core.auth import get_current_user, get_optional_user
 from app.db.supabase_client import get_supabase_admin
 from app.exam_eligibility.evaluator import summarize_user_eligibility
@@ -211,7 +212,7 @@ async def get_exam_by_slug(slug: str, user: dict = Depends(get_current_user)) ->
     return {"exam": _shape_exam(row, overlay)}
 
 
-@router.get("/{slug}/timeline")
+@router.get("/{slug}/timeline", dependencies=[Depends(limit_user_or_ip("public.read.catalog"))])
 async def get_exam_timeline(
     slug: str,
     _user: dict | None = Depends(get_optional_user),
