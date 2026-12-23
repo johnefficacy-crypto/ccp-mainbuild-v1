@@ -52,6 +52,8 @@ _MOCK_FIX_1_KEYS = {
     # MOCK-SIZE-1, also purely additive on the readiness report: the per-topic
     # depth and the fixed topic / subject test readiness.
     "base_node_depth", "fixed_tests",
+    # MOCK-SIZE-1-FIX1 (X3), additive the same way: the per-topic band split.
+    "base_node_band_depth",
 }
 
 
