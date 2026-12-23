@@ -13,6 +13,11 @@ the `rls-fix-1` gate in `docs/operator-validation/registry.json`.
   `lesson_progress_owner_select`).
 - Revokes INSERT, UPDATE, DELETE and TRUNCATE from `anon` on every table in
   `public`, and from the default privileges for future tables.
+- Enables RLS on any table in `public` that has it off. Production has none
+  (OPS-RLS-1, Query 1), so this is a no-op there; a database built from the
+  repo migrations has 87, which become service-role only as on production. A
+  notice `rls-fix-1: enabled RLS on public.<table>` on production is
+  unexpected: record it in the evidence file.
 - Ends with a self-check that raises, and so rolls everything back, if a
   dropped policy remains, a table in `public` has RLS off, or `anon` still
   holds a write grant.

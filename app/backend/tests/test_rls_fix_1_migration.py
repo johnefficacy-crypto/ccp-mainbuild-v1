@@ -6,7 +6,8 @@ Two layers, as for the other SEC-FIX migrations:
   * behaviour: on a real Postgres (CI's backend job sets EWP_PG_DSN; skipped
     otherwise), builds the 18 tables with their pre-359 policies and the
     Supabase-default grants, shows a client CAN write there (control), applies
-    359 twice, and shows that a client then only reads its own rows, anon gets
+    359 twice, and shows that a client then only reads its own rows, a table
+    built without RLS gets it, anon gets
     "permission denied", the service role still writes, and a table created
     afterwards gives anon no write grant. It then runs the operator file
     app/supabase/tests/regression_359_rls_fix_1.sql against the same database.
@@ -172,10 +173,19 @@ def test_single_transaction():
 @pytest.mark.parametrize("forbidden", [
     "drop table", "disable row level security", "delete from", "update public.",
     "insert into", "create or replace function", "create function", "create table",
-    "alter table",
+    "add column", "drop column", "alter column",
 ])
 def test_policy_and_grants_only(forbidden):
     assert forbidden not in BODY
+
+
+def test_enables_rls_only_where_it_is_off():
+    # The only ALTER TABLE is the dynamic ENABLE for tables with RLS off.
+    assert BODY.count("alter table") == 1
+    assert "execute format('alter table public.%i enable row level security', v_table);" in BODY
+    loop = BODY[BODY.index("for v_table in"):BODY.index("execute format('alter table")]
+    assert "not c.relrowsecurity" in loop and "n.nspname = 'public'" in loop
+    assert BODY.index("execute format('alter table") < BODY.rindex("do $$")
 
 
 def test_regression_file_runs_in_the_sql_editor():
@@ -317,22 +327,32 @@ def test_behaviour_before_and_after_359(db):
         _psql(db, _as_anon(_insert("ai_messages", _U1)))
     assert _psql(db, "SELECT has_table_privilege('anon', 'public.ai_messages', 'INSERT')") == "t"
 
-    # A table with RLS off makes the self-check abort the whole migration.
+    # A table built without RLS (as 87 are on a database built from the repo).
     _psql(db, "CREATE TABLE public.rls_off_probe (id int)")
-    failed = _psql_file(db, _PATH)
-    assert failed.returncode != 0
-    assert "tables in public with RLS off: rls_off_probe" in failed.stderr
-    assert _psql(db, "SELECT count(*) FROM pg_policies WHERE policyname = 'aim_owner_all'") == "1"
-    _psql(db, "DROP TABLE public.rls_off_probe")
+    _psql(db, "INSERT INTO public.rls_off_probe VALUES (1)")
+    assert _last(_psql(db, _as_client(_U1, "SELECT count(*) FROM public.rls_off_probe"))) == "1"
 
     out = _psql_file(db, _PATH)
     assert out.returncode == 0, out.stderr
     assert "rls-fix-1 self-check: passed" in out.stderr
 
-    # Idempotent re-run.
+    assert "rls-fix-1: enabled RLS on public.rls_off_probe" in out.stderr
+
+    # Idempotent re-run: nothing left to enable.
     again = _psql_file(db, _PATH)
     assert again.returncode == 0, again.stderr
     assert "rls-fix-1 self-check: passed" in again.stderr
+    assert "enabled RLS on" not in again.stderr
+
+    # RLS is now on everywhere in public; the probe is service-role only.
+    assert _psql(db, """
+        SELECT count(*) FROM pg_class c JOIN pg_namespace n ON n.oid = c.relnamespace
+         WHERE n.nspname = 'public' AND c.relkind IN ('r', 'p') AND NOT c.relrowsecurity
+    """) == "0"
+    assert _last(_psql(db, _as_client(_U1, "SELECT count(*) FROM public.rls_off_probe"))) == "0"
+    assert _last(_psql(
+        db, "BEGIN; SET LOCAL ROLE service_role; SELECT count(*) FROM public.rls_off_probe; COMMIT;",
+    )) == "1"
 
     # No client write policy is left on any of the 18 tables.
     assert _psql(db, f"""

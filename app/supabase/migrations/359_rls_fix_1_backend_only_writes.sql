@@ -1,8 +1,8 @@
 -- Migration 359: RLS-FIX-1 — learner writes go through the backend only; anon
 -- holds no write grant on any table in public.
 --
--- DATABASE POLICY AND GRANTS ONLY. No table, view, function or row is created,
--- altered or removed.
+-- DATABASE POLICY, GRANTS AND THE RLS FLAG ONLY. No table, view, function or row
+-- is created or removed, and no column changes.
 --
 -- Principle: SEC-FIX-1 (migration 311) — clients read only their own rows and
 -- every write goes through FastAPI on the service role. Locked by John,
@@ -38,6 +38,12 @@
 --      not touched.
 --   3. INSERT, UPDATE, DELETE and TRUNCATE are revoked from anon on every table
 --      in public, and from the default privileges for future tables.
+--   4. RLS is enabled on any table in public that has it off. Production has
+--      none (OPS-RLS-1, Query 1: no rows), so this changes nothing there. A
+--      database built from this directory (fresh, CI, e2e, local) has 87 such
+--      tables, because production's RLS on them was never written into a
+--      migration; this brings those databases to the production state. No
+--      policy is added: the tables become service-role only, as on production.
 --
 -- Deliberately untouched:
 --   * profiles.profiles_update_own. Its privileged columns are pinned by
@@ -165,6 +171,26 @@ BEGIN
         RAISE NOTICE 'rls-fix-1: default privileges of role % not changed (insufficient privilege)', v_role;
       END;
     END IF;
+  END LOOP;
+END $$;
+
+-- ── 3. RLS on every table in public ──────────────────────────────────────────
+-- A no-op on production. Each table changed is named in a notice.
+DO $$
+DECLARE
+  v_table text;
+BEGIN
+  FOR v_table IN
+    SELECT c.relname
+      FROM pg_class c
+      JOIN pg_namespace n ON n.oid = c.relnamespace
+     WHERE n.nspname = 'public'
+       AND c.relkind IN ('r', 'p')
+       AND NOT c.relrowsecurity
+     ORDER BY c.relname
+  LOOP
+    EXECUTE format('ALTER TABLE public.%I ENABLE ROW LEVEL SECURITY', v_table);
+    RAISE NOTICE 'rls-fix-1: enabled RLS on public.%', v_table;
   END LOOP;
 END $$;
 

@@ -865,7 +865,7 @@
           "id": "rls-fix-1",
           "title": "RLS-FIX-1 learner writes via backend only; no anon writes (migration 359)",
           "status": "operator_pending",
-          "summary": "RLS-FIX-1 (migration 359) drops the 26 learner write policies found by OPS-RLS-1 (2026-12-23) on 18 tables, replaces six FOR ALL owner policies with owner SELECT policies so reads are unchanged, and revokes INSERT/UPDATE/DELETE/TRUNCATE from anon on every table in public and from default privileges. profiles_update_own is kept. All writers use the service role. A CI guard (tests/test_rls_guard.py) covers later migrations. Code landed; not yet applied on production.",
+          "summary": "RLS-FIX-1 (migration 359) drops the 26 learner write policies found by OPS-RLS-1 (2026-12-23) on 18 tables, replaces six FOR ALL owner policies with owner SELECT policies so reads are unchanged, and revokes INSERT/UPDATE/DELETE/TRUNCATE from anon on every table in public and from default privileges. profiles_update_own is kept. It also enables RLS on any public table that has it off: none on production, 87 on a database built from the repo migrations. All writers use the service role. A CI guard (tests/test_rls_guard.py) covers later migrations. Code landed; not yet applied on production.",
           "updated_at": "2026-12-23",
           "review_by": "2027-01-06T18:00:00Z",
           "next_action": "Apply migration 359 in the SQL editor, run app/supabase/tests/regression_359_rls_fix_1.sql (all PASS), smoke-test AI chat, tracking a recruitment, a flashcard review and the notification settings per docs/runbooks/rls-fix-1.md, and record one evidence file.",
