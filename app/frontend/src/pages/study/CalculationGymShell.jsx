@@ -129,8 +129,8 @@ export default function CalculationGymShell() {
             : `${currentIndex + 1}/${items.length} · ${formatClock(remaining)} remaining`}
       />
 
-      <Link className="text-sm text-emerald-700 underline" to="/app/study/subjects">
-        Back to Subject practice hub
+      <Link className="text-sm text-emerald-700 underline" to="/app/study/practice">
+        Back to Practice
       </Link>
 
       {submitted ? (

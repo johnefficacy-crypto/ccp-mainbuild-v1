@@ -69,13 +69,13 @@ exports[`fetches the topic note endpoint and renders the full fixture note 1`] =
     <div
       data-practice-kind="pyq_topic"
     >
-      <button
-        class="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
+      <a
+        class="btn btn-primary"
         data-testid="topic-practice"
-        type="button"
+        href="/app/study/practice?subject=sub-fin&topic=aaaaaaaa-0000-0000-0000-000000000002"
       >
         Practice this topic
-      </button>
+      </a>
     </div>
   </header>
   <div
@@ -913,13 +913,13 @@ exports[`fetches the topic note endpoint and renders the full fixture note 1`] =
         <div
           data-practice-kind="pyq_topic"
         >
-          <button
-            class="btn btn-primary disabled:cursor-not-allowed disabled:opacity-60"
+          <a
+            class="btn btn-primary"
             data-testid="topic-practice-footer"
-            type="button"
+            href="/app/study/practice?subject=sub-fin&topic=aaaaaaaa-0000-0000-0000-000000000002"
           >
             Practice this topic
-          </button>
+          </a>
         </div>
       </div>
     </div>

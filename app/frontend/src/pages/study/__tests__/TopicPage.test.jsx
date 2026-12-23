@@ -18,7 +18,7 @@ jest.mock("../mocks/components/questions/shared/MathRenderer", () => {
 });
 
 // eslint-disable-next-line import/first
-import TopicPage, { EMPTY_NOTE_COPY, PRACTICE_ERROR_COPY, PRACTICE_NONE_COPY } from "../TopicPage";
+import TopicPage, { EMPTY_NOTE_COPY, PRACTICE_NONE_COPY } from "../TopicPage";
 // eslint-disable-next-line import/first
 import SubjectTopicTree from "../../../features/study/components/SubjectTopicTree";
 // eslint-disable-next-line import/first
@@ -32,6 +32,7 @@ function renderAt(url) {
       <Routes>
         <Route path="/app/study/topics/:topicId" element={<TopicPage />} />
         <Route path="/app/study/mocks/attempts/:attemptId" element={<div data-testid="attempt-page" />} />
+        <Route path="/app/study/practice" element={<div data-testid="practice-page-stub" />} />
       </Routes>
     </MemoryRouter>,
   );
@@ -114,20 +115,24 @@ const ROLLUP = {
 test.each([
   ["topic", PYQ],
   ["topic_rollup", ROLLUP],
-])("pyq_topic (%s): the primary Practice starts /practice/start and opens the attempt", async (_mode, practice) => {
+])("pyq_topic (%s): Practice opens the Practice page's setup sheet, never a direct start", async (_mode, practice) => {
   mockGet.mockResolvedValue({ ...page, practice });
-  mockPost.mockResolvedValue({ attempt_id: "att-pyq" });
+  renderAt(`/app/study/topics/${TOPIC}`);
+  const link = await screen.findByTestId("topic-practice");
+  expect(link.tagName).toBe("A");
+  expect(link).toHaveAccessibleName("Practice this topic");
+  expect(link.getAttribute("href")).toBe(`/app/study/practice?subject=sub-fin&topic=${TOPIC}`);
+  fireEvent.click(link);
+  await screen.findByTestId("practice-page-stub");
+  expect(mockPost).not.toHaveBeenCalled();
+});
+
+test("pyq_topic without a subject cannot open the sheet and says so", async () => {
+  mockGet.mockResolvedValue({ ...page, practice: PYQ, topic: { ...page.topic, subject: null } });
   renderAt(`/app/study/topics/${TOPIC}`);
   const btn = await screen.findByTestId("topic-practice");
-  expect(btn).toHaveAccessibleName("Practice this topic");
-  expect(btn.disabled).toBe(false);
-  expect(btn.getAttribute("aria-describedby")).toBeNull();
-  fireEvent.click(btn);
-  await screen.findByTestId("attempt-page");
-  expect(mockPost).toHaveBeenCalledTimes(1);
-  // The launch body exactly as served: no presentation_mode (IPL-1 default).
-  expect(mockPost).toHaveBeenCalledWith("/api/study/mocks/practice/start", practice.launch);
-  expect(mockPost.mock.calls[0][1]).not.toHaveProperty("presentation_mode");
+  expect(btn.disabled).toBe(true);
+  expect(screen.getByTestId("topic-practice-note").textContent).toBe(PRACTICE_NONE_COPY);
 });
 
 test("the page offers no generated topic mock and no secondary practice link", async () => {
@@ -135,9 +140,10 @@ test("the page offers no generated topic mock and no secondary practice link", a
   renderAt(`/app/study/topics/${TOPIC}`);
   await screen.findByTestId("topic-practice");
   // Header and footer render the same single control; nothing else offers practice.
-  const buttons = screen.getAllByRole("button", { name: /practice|mock/i });
-  expect(buttons.map((b) => b.dataset.testid).sort()).toEqual(["topic-practice", "topic-practice-footer"]);
-  buttons.forEach((b) => expect(b).toHaveAccessibleName("Practice this topic"));
+  const controls = screen.getAllByRole("link", { name: /practice|mock/i });
+  expect(controls.map((b) => b.dataset.testid).sort()).toEqual(["topic-practice", "topic-practice-footer"]);
+  controls.forEach((b) => expect(b).toHaveAccessibleName("Practice this topic"));
+  expect(screen.queryAllByRole("button", { name: /practice|mock/i })).toEqual([]);
   const hrefs = screen.queryAllByRole("link").map((l) => l.getAttribute("href"));
   expect(hrefs.filter((h) => h && h.startsWith("/app/study/mocks"))).toEqual([]);
 });
@@ -163,21 +169,6 @@ test("none: Practice is disabled with one line under it and never navigates", as
   expect(mockPost).not.toHaveBeenCalled();
   expect(screen.queryByTestId("attempt-page")).toBeNull();
   expect(screen.queryAllByRole("link").map((l) => l.getAttribute("href"))).not.toContain("/app/study/mocks");
-});
-
-test.each([
-  ["topic", PYQ],
-  ["topic_rollup", ROLLUP],
-])("pyq_topic (%s): a failed start shows the inline error and stays on the page", async (_mode, practice) => {
-  mockGet.mockResolvedValue({ ...page, practice });
-  mockPost.mockRejectedValue(Object.assign(new Error("x"), { status: 409 }));
-  renderAt(`/app/study/topics/${TOPIC}`);
-  fireEvent.click(await screen.findByTestId("topic-practice"));
-  const err = await screen.findByTestId("topic-practice-error");
-  expect(err.textContent).toBe(PRACTICE_ERROR_COPY);
-  expect(screen.getByTestId("topic-page")).toBeTruthy();
-  expect(screen.queryByTestId("attempt-page")).toBeNull();
-  expect(err.querySelector("a")).toBeNull();
 });
 
 // ─── multi-note anchors ─────────────────────────────────────────────────────

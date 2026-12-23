@@ -264,7 +264,7 @@ function FixedTestCard({ sections, starting, onStart }) {
           Needs {test.question_count} questions — {test.available ?? 0} available.{" "}
           <Link
             className="underline"
-            to={topic ? `/app/study/topics/${topic.id}` : "/app/study/subjects"}
+            to={topic ? `/app/study/topics/${topic.id}` : "/app/study/practice"}
             data-testid="fixed-test-practice-link"
           >
             {topic ? "Practise this topic instead" : "Practise by topic instead"}

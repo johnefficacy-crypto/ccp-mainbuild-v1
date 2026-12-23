@@ -349,11 +349,6 @@ function ModuleView({ scope, tab, setTab, sound, onChecked }) {
       {active && active.verified > 0 && (
         <DrillSet key={active.id} topic={active} module={m} sound={sound} onChecked={onChecked} />
       )}
-      {scope.locked.length > 0 && scope.notLocked.length > 0 && (
-        <p className="ed-kicker" style={{ marginTop: 18, textTransform: "none", letterSpacing: 0 }} data-testid="ed-not-locked">
-          Not in your exam’s coverage: {names(scope.notLocked)}.
-        </p>
-      )}
     </div>
   );
 }

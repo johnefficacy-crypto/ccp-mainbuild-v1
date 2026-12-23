@@ -6,7 +6,7 @@ import NavSection from "./NavSection";
 
 const ITEMS = [
   { to: "/app/study/mocks", label: "Mocks", icon: Activity, testId: "sidebar-mocks" },
-  { to: "/app/study/subjects", label: "Subjects", icon: LineChart, testId: "sidebar-subjects" },
+  { to: "/app/study/practice", label: "Practice", icon: LineChart, testId: "sidebar-practice" },
 ];
 
 const ITEMS_END = [
@@ -39,8 +39,8 @@ test("auto-opens when a child route matches on initial render", () => {
 });
 
 test("auto-opens on nested child route (prefix match)", () => {
-  renderSection("/app/study/subjects/biology");
-  expect(screen.getByTestId("sidebar-subjects")).toBeTruthy();
+  renderSection("/app/study/practice/drills");
+  expect(screen.getByTestId("sidebar-practice")).toBeTruthy();
 });
 
 test("end:true items only match exact path", () => {

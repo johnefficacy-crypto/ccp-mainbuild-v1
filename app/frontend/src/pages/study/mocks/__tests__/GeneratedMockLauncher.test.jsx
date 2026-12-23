@@ -320,7 +320,7 @@ test("a subject below 25 questions is not offered and points to topic practice",
   fireEvent.change(screen.getByTestId("fixed-test-section"), { target: { value: "s-eng" } });
 
   expect(screen.getByTestId("fixed-test-needs")).toHaveTextContent("Needs 25 questions — 18 available.");
-  expect(screen.getByTestId("fixed-test-practice-link")).toHaveAttribute("href", "/app/study/subjects");
+  expect(screen.getByTestId("fixed-test-practice-link")).toHaveAttribute("href", "/app/study/practice");
   expect(screen.queryByTestId("mock-mode-topic-start")).toBeNull();
 });
 

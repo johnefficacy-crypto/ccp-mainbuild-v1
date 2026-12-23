@@ -233,7 +233,9 @@ test("a locked topic with zero verified questions says so", async () => {
   render(<EnglishDrills />);
   fireEvent.click(await screen.findByTestId("ed-module-voc"));
   expect(screen.getByTestId("ed-topic-empty")).toHaveTextContent("No reviewed questions yet for “Antonyms”");
-  expect(screen.getByTestId("ed-not-locked")).toHaveTextContent("Synonyms");
+  // PRACTICE-1: the "Not in your exam's coverage" line is gone.
+  expect(screen.queryByTestId("ed-not-locked")).toBeNull();
+  expect(screen.queryByText(/Not in your exam.s coverage/)).toBeNull();
 });
 
 test("launch goes through the subject practice endpoint; 409 is an empty state, not an error", async () => {

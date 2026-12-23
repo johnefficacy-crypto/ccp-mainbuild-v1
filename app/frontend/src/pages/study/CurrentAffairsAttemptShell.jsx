@@ -237,10 +237,10 @@ export default function CurrentAffairsAttemptShell() {
 
       <div className="mt-2">
         <Link
-          to="/app/study/subjects"
+          to="/app/study/practice"
           className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-3 py-1.5 text-sm font-medium text-slate-600 hover:bg-slate-50"
         >
-          Back to Subject practice hub
+          Back to Practice
         </Link>
       </div>
 

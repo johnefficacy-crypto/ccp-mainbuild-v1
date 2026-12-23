@@ -1028,7 +1028,7 @@ function ExploreScreens() {
   const screens = [
     { tag: "Aspirant", title: "Today", sub: "Plan + reasoning trace per task", to: "/app/today", glyph: "◐" },
     { tag: "Aspirant", title: "Study Plan", sub: "Timeline + before/after adaptation", to: "/app/study/plan", glyph: "▤" },
-    { tag: "Aspirant", title: "Subjects", sub: "Topic tree · locked priority · mastery", to: "/app/study/subjects", glyph: "❖" },
+    { tag: "Aspirant", title: "Practice", sub: "Topic tree · mastery · set up a practice set", to: "/app/study/practice", glyph: "❖" },
     { tag: "Aspirant", title: "Focus", sub: "25/50/90m timer · reflection drawer", to: "/app/study/focus", glyph: "◍" },
     { tag: "Aspirant", title: "Mocks", sub: "Error patterns → correction tasks", to: "/app/study/mocks", glyph: "△" },
     { tag: "Aspirant", title: "Report Card", sub: "Honest read · next-week preview", to: "/app/study/review", glyph: "↻" },
@@ -1578,7 +1578,7 @@ function Footer() {
           links={[
             { l: "Today", to: "/app/today" },
             { l: "Study Plan", to: "/app/study/plan" },
-            { l: "Subjects", to: "/app/study/subjects" },
+            { l: "Practice", to: "/app/study/practice" },
             { l: "Eligibility matches", to: "/app/eligibility/exams" },
             { l: "Report Card", to: "/app/study/review" },
             { l: "Admin · Exam Intelligence", to: "/admin/exam-intelligence" },

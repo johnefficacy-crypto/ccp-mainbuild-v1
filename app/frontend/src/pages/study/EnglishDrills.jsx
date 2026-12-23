@@ -1,9 +1,10 @@
 /**
- * English verbal drills — route /app/study/english-drills.
+ * English verbal drills — route /app/study/practice/drills (PRACTICE-1: the
+ * English tab's "Daily mix" tool; /app/study/english-drills redirects to the
+ * English tab).
  *
  * Mounted UNDER StudyShell + inside RouteErrorBoundary and ABSENT from the
- * sidebar (no-new-surface rule); entered from the Learning hub card, the same
- * drill-in pattern as Improvement Lab / Essay canvas / Answer writing.
+ * sidebar (no-new-surface rule).
  * Client-only: sample question bank + localStorage progress, no API calls.
  */
 import React from "react";

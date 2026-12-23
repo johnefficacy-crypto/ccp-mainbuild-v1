@@ -23,7 +23,7 @@ const SECTIONS = [
     collapsible: true,
     defaultOpen: false,
     items: [
-      { to: "/app/study/subjects", label: "Subjects", icon: LineChart, testId: "sidebar-subjects" },
+      { to: "/app/study/practice", label: "Practice", icon: LineChart, testId: "sidebar-practice" },
     ],
   },
   {
@@ -64,8 +64,8 @@ test("does not show the legacy primary items in the sidebar", () => {
 
 test("secondary section items are hidden when section is collapsed by default", () => {
   renderSidebar();
-  // Subjects lives under collapsed "Learning" group, so it shouldn't render until expanded.
-  expect(screen.queryByTestId("sidebar-subjects")).toBeNull();
+  // Practice lives under collapsed "Learning" group, so it shouldn't render until expanded.
+  expect(screen.queryByTestId("sidebar-practice")).toBeNull();
   // The group label itself is still visible as an expand toggle.
   expect(screen.getByText("Learning")).toBeTruthy();
 });
