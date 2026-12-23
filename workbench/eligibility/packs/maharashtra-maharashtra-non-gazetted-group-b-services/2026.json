@@ -1,0 +1,1035 @@
+{
+  "pack_version": 1,
+  "exam_slug": "maharashtra-maharashtra-non-gazetted-group-b-services",
+  "cycle": {
+    "year": 2026,
+    "cycle_name": "MPSC Group B 2026",
+    "expected_notification_date": "2026-04-09"
+  },
+  "source": {
+    "manifest_path": "workbench/eligibility/sources/maharashtra-maharashtra-non-gazetted-group-b-services/2026.manifest.json",
+    "text_path": "workbench/eligibility/sources/maharashtra-maharashtra-non-gazetted-group-b-services/2026.txt",
+    "title": "Maharashtra Public Service Commission, Advertisement No. 011/2026, Maharashtra Group-B (Non-Gazetted) Services Combined Preliminary Examination 2026",
+    "document_kind": "notification"
+  },
+  "streams": [
+    {
+      "stream_key": "aso",
+      "availability": "offered",
+      "vacancy_count": 6,
+      "create_if_missing": {
+        "name": "Assistant Section Officer, Group-B (Non-Gazetted)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "sti",
+      "availability": "offered",
+      "vacancy_count": 236,
+      "create_if_missing": {
+        "name": "State Tax Inspector, Group-B (Non-Gazetted)",
+        "unit": "post"
+      }
+    },
+    {
+      "stream_key": "psi",
+      "availability": "offered",
+      "vacancy_count": 310,
+      "create_if_missing": {
+        "name": "Police Sub-Inspector, Group-B (Non-Gazetted)",
+        "unit": "post"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "key": "category_scheme",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "category_scheme",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "scheme": "state",
+        "state_code": "MH",
+        "categories": [
+          "open",
+          "sc",
+          "st",
+          "vj_a",
+          "nt_b",
+          "nt_c",
+          "nt_d",
+          "sbc",
+          "obc",
+          "sebc",
+          "ews"
+        ],
+        "non_domicile_category": "open"
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "कोणत्याही प्रकारच्या आरक्षणाचा लाभ हा केवळ महाराष्ट्राचे सर्वसाधारण रहिवासी असणाऱ्या उमेदवारांना अनुज्ञेय आहे",
+      "clause_ref": "Para 4.21, p 3",
+      "explainer": "The benefit of any reservation is only for candidates ordinarily resident in Maharashtra. Everyone else, including reserved-category candidates of other States, is treated as Open. Backward classes other than SC and ST also need a non-creamy-layer certificate, and EWS candidates an EWS certificate, for 2025-26 or 2026-27, issued by 30 April 2026.",
+      "worked_example": "Ravi, SC with a caste certificate from Karnataka, competes as Open; Asha, SC of Maharashtra, gets the higher age limit."
+    },
+    {
+      "key": "nationality_set",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "nationality_set",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": [
+          "indian_citizen"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पात्रता :- \n६.९ भारतीय नागरिकत्व. \n६.२ वयोमर्यादा",
+      "clause_ref": "Para 6.1, p 5",
+      "explainer": "You must be a citizen of India.",
+      "worked_example": "Pema, a subject of Nepal, cannot apply."
+    },
+    {
+      "key": "dob_window",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1988-08-02",
+        "born_on_or_before": "2008-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "For Assistant Section Officer and State Tax Inspector you must be 18 to 38 on 1 August 2026 in the Open category: born from 2 August 1988 to 1 August 2008. Police Sub-Inspector has its own limits.",
+      "worked_example": "Anil, Open, born 2 August 1988, is within the limit; born 1 August 1988 he turned 38 on the cut-off date."
+    },
+    {
+      "key": "dob_window_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "dob_window",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "born_on_or_after": "1995-08-02",
+        "born_on_or_before": "2007-08-01",
+        "age_as_on": "2026-08-01"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "For Police Sub-Inspector you must be 19 to 31 on 1 August 2026 in the Open category: born from 2 August 1995 to 1 August 2007. Candidates with a disability are not eligible for this post (para 4.25.2).",
+      "worked_example": "Anil, Open, born 2 August 1995, is within the limit; born 1 August 1995 he turned 31 on the cut-off date."
+    },
+    {
+      "key": "relax_sc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for SC candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector.",
+      "worked_example": "Asha, SC of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_sc_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sc"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for SC candidates of Maharashtra is 34 for Police Sub-Inspector.",
+      "worked_example": "Asha, SC of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_st",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for ST candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector.",
+      "worked_example": "Asha, ST of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_st_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "st"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for ST candidates of Maharashtra is 34 for Police Sub-Inspector.",
+      "worked_example": "Asha, ST of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_vj_a",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "vj_a"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for VJ(A) candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, VJ(A) of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_vj_a_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "vj_a"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for VJ(A) candidates of Maharashtra is 34 for Police Sub-Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, VJ(A) of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_nt_b",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_b"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for NT(B) candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, NT(B) of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_nt_b_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_b"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for NT(B) candidates of Maharashtra is 34 for Police Sub-Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, NT(B) of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_nt_c",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_c"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for NT(C) candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, NT(C) of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_nt_c_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_c"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for NT(C) candidates of Maharashtra is 34 for Police Sub-Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, NT(C) of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_nt_d",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_d"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for NT(D) candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, NT(D) of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_nt_d_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "nt_d"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for NT(D) candidates of Maharashtra is 34 for Police Sub-Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, NT(D) of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_sbc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sbc"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for SBC candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, SBC of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_sbc_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sbc"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for SBC candidates of Maharashtra is 34 for Police Sub-Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, SBC of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_obc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for OBC candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, OBC of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_obc_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "obc"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for OBC candidates of Maharashtra is 34 for Police Sub-Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, OBC of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_sebc",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sebc"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for SEBC candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, SEBC of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_sebc_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "sebc"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for SEBC candidates of Maharashtra is 34 for Police Sub-Inspector. You need a non-creamy-layer certificate.",
+      "worked_example": "Asha, SEBC of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_ews",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for EWS candidates of Maharashtra is 43 for Assistant Section Officer and State Tax Inspector. You need an EWS certificate.",
+      "worked_example": "Asha, EWS of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_ews_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "category",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "category": "ews"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for EWS candidates of Maharashtra is 34 for Police Sub-Inspector. You need an EWS certificate.",
+      "worked_example": "Asha, EWS of Maharashtra, born 2 August 1992, is within the limit."
+    },
+    {
+      "key": "relax_orphan",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "orphan",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "किमान वय अमागास / मागासवर्गीय/ आ. दु. घ. १८ ; कमाल वय अमागास ३८ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for orphans is 43 for Assistant Section Officer and State Tax Inspector. You need the orphan certificate and a Maharashtra domicile certificate. Your profile can't show this, so check it yourself.",
+      "worked_example": "Kiran, Open, an orphan of Maharashtra, born 2 August 1983, may apply with the certificate."
+    },
+    {
+      "key": "relax_orphan_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 3,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "orphan",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : वयोमर्यादा गणण्याचा दिनांक ०१ ऑगस्ट, २०२६ ; किमान वय १९ ; कमाल वय अमागास ३१ ; कमाल वय मागासवर्गीय/ अनाथ/आ.दु. घ. ३४",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for orphans is 34 for Police Sub-Inspector. You need the orphan certificate and a Maharashtra domicile certificate. Your profile can't show this, so check it yourself.",
+      "worked_example": "Kiran, Open, an orphan of Maharashtra, born 2 August 1992, may apply with the certificate."
+    },
+    {
+      "key": "relax_sports",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "meritorious sportsperson",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "प्राविण्य प्राप्त खेळाडू - अमागास ४३ ; मागासवर्गीय/ आ. दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for meritorious sportspersons is 43 for Assistant Section Officer and State Tax Inspector, in every category. Your profile can't show this, so check it yourself.",
+      "worked_example": "Meera, Open, a State-level player, born 2 August 1983, may apply with a verified certificate."
+    },
+    {
+      "key": "relax_sports_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "other",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "label": "meritorious sportsperson",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पोलीस उपनिरीक्षक : प्राविण्य प्राप्त खेळाडू - अमागास ३६ ; मागासवर्गीय/ आ. दु. घ. ३६",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for meritorious sportspersons is 36 for Police Sub-Inspector, in every category. Your profile can't show this, so check it yourself.",
+      "worked_example": "Meera, Open, a State-level player, born 2 August 1990, may apply with a verified certificate."
+    },
+    {
+      "key": "relax_ex_servicemen",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "माजी सैनिक, आणिबाणी व अल्पसेवा राजदिष्ट अधिकारी - अमागास ४३ ; मागासवर्गीय/ आ. दु. घ. ४३",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for ex-servicemen, emergency commissioned officers and short service commissioned officers is 43 for Assistant Section Officer and State Tax Inspector, in every category. It is a fixed limit; the years are not added to a category relaxation.",
+      "worked_example": "Farhan, Open, an ex-serviceman of Maharashtra, born 2 August 1983, is within the limit."
+    },
+    {
+      "key": "relax_ex_servicemen_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "ex_serviceman",
+        "years": 5,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "माजी सैनिक, आणिबाणी व अल्पसेवा राजदिष्ट अधिकारी - अमागास ३६ ; मागासवर्गीय/ आ. दु. घ. ३६",
+      "clause_ref": "Para 6.2.1, age table, p 5",
+      "explainer": "The upper limit for ex-servicemen, emergency commissioned officers and short service commissioned officers is 36 for Police Sub-Inspector, in every category. It is a fixed limit; the years are not added to a category relaxation.",
+      "worked_example": "Farhan, Open, an ex-serviceman of Maharashtra, born 2 August 1990, is within the limit."
+    },
+    {
+      "key": "relax_pwbd_aso",
+      "layer": "cycle",
+      "stream_key": "aso",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 7,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "मागासवर्गीय/ आ. दु. घ. ४३ ; दिव्यांग उमेदवार वयाच्या ४५ वर्षापर्यंत",
+      "clause_ref": "Para 6.2.1, age table, p 5; para 4.25, p 3",
+      "explainer": "The upper limit for persons with a benchmark disability (at least 40%) is 45 for Assistant Section Officer, in every category. The post must be identified as suitable for your disability.",
+      "worked_example": "Nisha, Open, with one leg affected (OL), born 2 August 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_aso",
+      "layer": "cycle",
+      "stream_key": "aso",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "(3) OA, BA, OL, BL, OAL, SD, SI, CP,",
+      "clause_ref": "Para 4.25.2, table, p 3",
+      "explainer": "The higher age limit for persons with disabilities applies to this post only for the listed disabilities, at 40% or more. The notice also lists BA, SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), gets the higher limit for this post."
+    },
+    {
+      "key": "relax_pwbd_sti",
+      "layer": "cycle",
+      "stream_key": "sti",
+      "scope": "all",
+      "rule_type": "age_relaxation",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "kind": "pwbd",
+        "years": 7,
+        "requires_reserved_posts": false,
+        "cumulative_with_category": false,
+        "method": "standard",
+        "region": "MH"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "मागासवर्गीय/ आ. दु. घ. ४३ ; दिव्यांग उमेदवार वयाच्या ४५ वर्षापर्यंत",
+      "clause_ref": "Para 6.2.1, age table, p 5; para 4.25, p 3",
+      "explainer": "The upper limit for persons with a benchmark disability (at least 40%) is 45 for State Tax Inspector, in every category. The post must be identified as suitable for your disability.",
+      "worked_example": "Nisha, Open, with one leg affected (OL), born 2 August 1981, is within the limit."
+    },
+    {
+      "key": "pwbd_suitability_sti",
+      "layer": "cycle",
+      "stream_key": "sti",
+      "scope": "all",
+      "rule_type": "pwbd_suitability",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "suitable": [
+          "B",
+          "LV",
+          "D",
+          "HH",
+          "OA",
+          "OL",
+          "OAL",
+          "BL",
+          "CP",
+          "LC",
+          "DW",
+          "AAV",
+          "SLD",
+          "MI",
+          "MD"
+        ]
+      },
+      "is_knockout": true,
+      "page_start": 3,
+      "page_end": 3,
+      "evidence_quote": "राज्य दिनांक २५ फेब्रुवारी. (3) OA, BA, OL, BL, OAL, SD, SI,",
+      "clause_ref": "Para 4.25.2, table, p 3",
+      "explainer": "The higher age limit for persons with disabilities applies to this post only for the listed disabilities, at 40% or more. The notice also lists BA, SD and SI, which the profile cannot record; check this yourself.",
+      "worked_example": "Kiran, with one leg affected (OL), gets the higher limit for this post."
+    },
+    {
+      "key": "qualification",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "education_min_level",
+      "value_num": null,
+      "value_text": "graduation",
+      "value_json": null,
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "सांविधिक विद्यापीठाची पदवी किंवा तिच्याशी समतुल्य असणारी शासनाने घोषित केलेली इतर कोणतीही तत्सम",
+      "clause_ref": "Para 6.3.1(1), p 5",
+      "explainer": "You need a degree in any subject from a statutory university, or a qualification the Government has declared equal to it. No minimum marks are stated.",
+      "worked_example": "Kiran, B.A., qualifies; with a diploma after Class 10 alone she does not."
+    },
+    {
+      "key": "result_awaited_policy",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "result_awaited_policy",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "allowed": true,
+        "proof_by": "with_mains_application"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "पदवी परीक्षेस बसलेले उमेदवार प्रस्तुत संयुक्त पूर्व परीक्षेस तात्पुरते पात्र असतील",
+      "clause_ref": "Paras 6.3.1(2)-(3) and 6.3.3, p 5",
+      "explainer": "You may apply for the Preliminary Examination if you have appeared for the degree examination. You must have passed by the last date for the Main Examination application, and finished any compulsory internship by then.",
+      "worked_example": "Nisha, awaiting her final B.Sc. result, may apply; she must have passed when the Main Examination applications close."
+    },
+    {
+      "key": "language_marathi",
+      "layer": "cycle",
+      "stream_key": null,
+      "scope": "all",
+      "rule_type": "language_requirement",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "language": "marathi",
+        "mode": "read_write_speak"
+      },
+      "is_knockout": true,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "६.३.२ मराठी भाषेचे ज्ञान आवश्यक. \n६.३.२. शारीरिक पात्रता",
+      "clause_ref": "Para 6.3.2, p 5",
+      "explainer": "Knowledge of Marathi is required. It is read here as being able to read, write and speak Marathi.",
+      "worked_example": "Kiran reads, writes and speaks Marathi and meets this condition."
+    },
+    {
+      "key": "physical_standard_psi",
+      "layer": "cycle",
+      "stream_key": "psi",
+      "scope": "all",
+      "rule_type": "physical_standard",
+      "value_num": null,
+      "value_text": null,
+      "value_json": {
+        "stage": "PST",
+        "rows": [
+          {
+            "gender": "male",
+            "min_height_cm": 165,
+            "min_chest_cm": 79,
+            "chest_expansion_cm": 5
+          },
+          {
+            "gender": "female",
+            "min_height_cm": 157
+          },
+          {
+            "gender": "transgender",
+            "min_height_cm": 157
+          }
+        ]
+      },
+      "is_knockout": false,
+      "page_start": 5,
+      "page_end": 5,
+      "evidence_quote": "(१) उंची - १६५ सें. मी. (अनवाणी) (कमीत कमी) (२) छाती - न फुगविता ७९ से.मी. फुगविण्याची क्षमता किमान ५ से.मी. आवश्यक",
+      "clause_ref": "Para 6.3.2, physical table, p 5",
+      "explainer": "Men, and transgender candidates who identify as men, need a height of 165 cm barefoot and a chest of 79 cm that expands by at least 5 cm. Women, and transgender candidates who identify as women or as transgender, need a height of 157 cm barefoot. This is measured before appointment and does not decide whether you may apply.",
+      "worked_example": "Ravi, 166 cm tall with a chest of 80 cm that expands to 86 cm, meets the standard."
+    }
+  ],
+  "not_modelled": [
+    {
+      "clause_ref": "Para 4.25.2, p 3; para 6.2.1, p 5",
+      "page": 3,
+      "summary": "Candidates with a disability are not eligible for Police Sub-Inspector.",
+      "reason": "No rule type bars PwBD candidates, and `pwbd_suitability` cannot be empty. No PwBD relaxation is authored for this post, but a PwBD candidate inside the ordinary limit still reads `eligible`. The age explainer states the bar."
+    },
+    {
+      "clause_ref": "Para 2, p 1",
+      "page": 1,
+      "summary": "Vacancies per category, women, sportspersons, PwBD and orphans.",
+      "reason": "The bordered tables did not survive OCR and were not transcribed. No age limit depends on them. The total per post is legible and is on the stream."
+    },
+    {
+      "clause_ref": "Para 4.25.2, p 3",
+      "page": 3,
+      "summary": "BA, SD and SI are also suitable for Assistant Section Officer and State Tax Inspector.",
+      "reason": "The profile has no code for them. Such a candidate gets no PwBD relaxation here (fails closed)."
+    },
+    {
+      "clause_ref": "Para 6.3.2, p 5",
+      "page": 5,
+      "summary": "Transgender candidates who identify as men follow the men's standard.",
+      "reason": "The profile records transgender only, so the 157 cm row is used; the explainer states the other case. Advisory (D18)."
+    },
+    {
+      "clause_ref": "Paras 8.2-8.4, p 5",
+      "page": 5,
+      "summary": "Physical test of 100 marks for Police Sub-Inspector, 60% to qualify.",
+      "reason": "A selection stage, not an eligibility condition."
+    },
+    {
+      "clause_ref": "Paras 4.9-4.11, p 2",
+      "page": 2,
+      "summary": "Posts reserved for women, with domicile and non-creamy-layer conditions.",
+      "reason": "No women key in `reserved_posts`, and no age relaxation for women is stated."
+    },
+    {
+      "clause_ref": "Paras 4.15, 4.17, 4.18, 4.22, pp 2-3",
+      "page": 2,
+      "summary": "Non-creamy-layer and EWS certificates for 2025-26 or 2026-27, dated on or before 30 April 2026.",
+      "reason": "A document check; the state category entered is taken as given. Stated in the explainers."
+    },
+    {
+      "clause_ref": "Para 6.3.1(3), p 5",
+      "page": 5,
+      "summary": "Compulsory internship or workshop experience must be complete by the Main Examination application date.",
+      "reason": "Internship status is not captured. Stated in the result-awaited explainer."
+    }
+  ],
+  "authoring": {
+    "authored_by": "claude-code (ELIG-PACK-WAVE wave 6)",
+    "authored_at": "2026-12-23"
+  }
+}
