@@ -9,6 +9,7 @@ import App from "./App";
 import { AuthProvider } from "./lib/authContext";
 import { queryClient } from "./shared/api/queryClient";
 import { ToastProvider } from "./shared/ui/core";
+import RateLimitToastHost from "./shared/ui/RateLimitToastHost";
 import { initSentry } from "./lib/observability";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
@@ -18,6 +19,7 @@ root.render(
       <BrowserRouter>
         <AuthProvider>
           <ToastProvider>
+            <RateLimitToastHost />
             <App />
           </ToastProvider>
         </AuthProvider>

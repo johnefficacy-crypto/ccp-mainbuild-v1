@@ -22,6 +22,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user, require_admin, require_permission
 from app.db.supabase_client import get_supabase_admin
 from app.notifications.dispatcher import (
@@ -87,7 +88,7 @@ class MarkReadBody(BaseModel):
     alert_ids: list[str] | None = None
 
 
-@router.post("/notifications/me/read")
+@router.post("/notifications/me/read", dependencies=[Depends(limit_user("learner.write"))])
 def my_mark_read(
     body: MarkReadBody = MarkReadBody(),
     user: dict = Depends(get_current_user),
@@ -142,7 +143,7 @@ def get_prefs(user: dict = Depends(get_current_user)) -> dict[str, Any]:
     }
 
 
-@router.put("/notifications/preferences/me")
+@router.put("/notifications/preferences/me", dependencies=[Depends(limit_user("learner.write"))])
 def update_prefs(body: Prefs, user: dict = Depends(get_current_user)) -> dict[str, Any]:
     patch = {k: v for k, v in body.model_dump(exclude_none=True).items()}
     payload = {"user_id": user["id"], **patch, "updated_at": datetime.now(timezone.utc).isoformat()}
@@ -279,7 +280,7 @@ class GenerateNextActionsBody(BaseModel):
     dry_run: bool = False
 
 
-@router.post("/notifications/generate-next-actions")
+@router.post("/notifications/generate-next-actions", dependencies=[Depends(limit_user("compute"))])
 async def generate_next_actions(
     body: GenerateNextActionsBody,
     actor: dict = Depends(require_permission("notifications.manage")),

@@ -16,6 +16,7 @@ from typing import Any
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user, require_permission
 from app.core.permissions import MOCK_QUESTIONS_PUBLISH
 from app.db.supabase_client import get_supabase_admin
@@ -82,7 +83,7 @@ def _assert_attempt_accepts_events(attempt: dict) -> None:
 
 # ── routes ─────────────────────────────────────────────────────────────────────
 
-@router.post("/{attempt_id}/events")
+@router.post("/{attempt_id}/events", dependencies=[Depends(limit_user("mock.answer"))])
 async def post_events(
     attempt_id: str,
     body: PostEventsBody,

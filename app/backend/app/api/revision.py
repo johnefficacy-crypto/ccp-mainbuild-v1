@@ -13,6 +13,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.services.srs import schedule as srs_schedule
@@ -121,7 +122,7 @@ def today(user: dict = Depends(get_current_user)) -> dict:
     return {"date": today_.isoformat(), "items": [_shape(r) for r in rows]}
 
 
-@router.post("")
+@router.post("", dependencies=[Depends(limit_user("study.write"))])
 def create_revision(body: RevisionUpsert, user: dict = Depends(get_current_user)) -> dict:
     if body.source_kind not in SOURCE_KINDS:
         raise HTTPException(status_code=400, detail=f"source_kind must be one of {sorted(SOURCE_KINDS)}")
@@ -151,7 +152,7 @@ def create_revision(body: RevisionUpsert, user: dict = Depends(get_current_user)
     return _shape(row[0])
 
 
-@router.post("/{item_id}/complete")
+@router.post("/{item_id}/complete", dependencies=[Depends(limit_user("study.write"))])
 def complete(item_id: str, body: CompleteBody, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(item_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -202,7 +203,7 @@ def complete(item_id: str, body: CompleteBody, user: dict = Depends(get_current_
     return {"completed": item_id, "next": _shape(nxt[0]) if nxt else None}
 
 
-@router.post("/{item_id}/skip")
+@router.post("/{item_id}/skip", dependencies=[Depends(limit_user("study.write"))])
 def skip(item_id: str, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(item_id):
         raise HTTPException(status_code=400, detail="Invalid id")
@@ -220,7 +221,7 @@ def skip(item_id: str, user: dict = Depends(get_current_user)) -> dict:
     return _shape(updated[0])
 
 
-@router.delete("/{item_id}")
+@router.delete("/{item_id}", dependencies=[Depends(limit_user("study.write"))])
 def cancel(item_id: str, user: dict = Depends(get_current_user)) -> dict:
     if not _is_uuid(item_id):
         raise HTTPException(status_code=400, detail="Invalid id")

@@ -12,6 +12,7 @@ from uuid import UUID
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
+from app.core.rate_limit import limit_user
 from app.core.auth import get_current_user
 from app.db.supabase_client import get_supabase_admin
 from app.study_os.calc_gym import get_session, submit_session
@@ -39,7 +40,7 @@ def get_calc_gym_session(session_id: UUID, user: dict = Depends(get_current_user
         raise HTTPException(status_code=404, detail="session not found")
 
 
-@router.post("/sessions/{session_id}/submit")
+@router.post("/sessions/{session_id}/submit", dependencies=[Depends(limit_user("mock.submit"))])
 def submit_calc_gym_session(
     session_id: UUID,
     body: CalcGymSubmitBody,
