@@ -169,20 +169,6 @@ _UNSUB_ROUTE = "notifications.unsubscribe"
 rate_limit.configure(_UNSUB_ROUTE, per_minute=120, burst=120)
 
 
-def _client_ip(request: Request) -> str:
-    # Render's proxy appends the address it saw as the last X-Forwarded-For
-    # entry; earlier entries are whatever the client sent.
-    forwarded = request.headers.get("x-forwarded-for", "")
-    hops = [h.strip() for h in forwarded.split(",") if h.strip()]
-    if hops:
-        return hops[-1]
-    return request.client.host if request.client else "unknown"
-
-
-def _guard(request: Request) -> None:
-    rate_limit.enforce(f"ip:{_client_ip(request)}", _UNSUB_ROUTE)
-
-
 def _set_email_disabled(user_id: str) -> None:
     """email_enabled=false for this user. Idempotent; creates no row for a
     user that no longer exists."""
@@ -213,7 +199,7 @@ def _set_email_disabled(user_id: str) -> None:
 @router.post("/notifications/unsubscribe")
 def one_click_unsubscribe(request: Request, t: str = Query(default="")) -> Response:
     """RFC 8058 one-click unsubscribe. 200 with an empty body; idempotent."""
-    _guard(request)
+    rate_limit.enforce_ip(request, _UNSUB_ROUTE)
     try:
         claims = unsub.verify_token(t)
     except RuntimeError:
@@ -230,7 +216,7 @@ def one_click_unsubscribe(request: Request, t: str = Query(default="")) -> Respo
 def unsubscribe_landing(request: Request, t: str = Query(default="")) -> RedirectResponse:
     """A link click: send the browser to the app's public page, which shows
     the result. GET changes nothing (mail scanners follow links)."""
-    _guard(request)
+    rate_limit.enforce_ip(request, _UNSUB_ROUTE)
     app_base = os.environ.get("PUBLIC_APP_URL", "").strip().rstrip("/")
     if not app_base:
         raise HTTPException(status_code=503, detail={"code": "unsubscribe_unavailable"})

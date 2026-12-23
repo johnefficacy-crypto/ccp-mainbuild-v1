@@ -136,12 +136,19 @@ def enforce(user_id: str, route: str) -> None:
 
 
 def client_ip(request: Request) -> str:
-    """The caller's IP: the first ``X-Forwarded-For`` hop (Render's proxy puts
-    the client there), else the socket peer."""
-    forwarded = request.headers.get("x-forwarded-for") or ""
-    first = forwarded.split(",")[0].strip()
-    if first:
-        return first[:64]
+    """The caller's IP, for every per-IP limit.
+
+    Production is Cloudflare -> Render -> uvicorn. Cloudflare sets
+    ``True-Client-IP`` (and ``CF-Connecting-IP``) from the real connection,
+    overwriting anything the caller sent; the socket peer is the fallback for
+    local runs. ``X-Forwarded-For`` is deliberately ignored: Render only
+    appends to it, so its first entry can be faked by the caller and its last
+    is a Cloudflare edge shared by many callers.
+    """
+    for header in ("true-client-ip", "cf-connecting-ip"):
+        value = (request.headers.get(header) or "").strip()
+        if value:
+            return value[:64]
     return (request.client.host if request.client else "") or ""
 
 

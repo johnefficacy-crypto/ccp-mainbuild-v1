@@ -105,23 +105,36 @@ def test_unknown_route_or_missing_user_is_not_limited(clock):
         rate_limit.enforce("", "ai.chat")
 
 
-def test_enforce_ip_keys_by_the_first_forwarded_hop(clock):
+def test_two_true_client_ips_get_separate_buckets(clock):
     rate_limit.configure("t.ip", per_minute=2)
-    a = {"X-Forwarded-For": "203.0.113.7, 10.1.1.1, 10.2.2.2"}
-    rate_limit.enforce_ip(_request(a), "t.ip")
-    # Same client through a different proxy chain, and a different socket peer.
-    rate_limit.enforce_ip(_request({"X-Forwarded-For": "203.0.113.7,10.9.9.9"}, peer="10.0.0.1"), "t.ip")
+    a = {"True-Client-IP": "203.0.113.7"}
+    rate_limit.enforce_ip(_request(a, peer="10.0.0.1"), "t.ip")
+    rate_limit.enforce_ip(_request(a, peer="10.0.0.2"), "t.ip")  # another proxy, same client
     err = _limited(lambda: rate_limit.enforce_ip(_request(a), "t.ip"))
     assert err.detail["code"] == "rate_limited" and "Retry-After" in err.headers
-    # Another client behind the same proxies is not affected.
-    rate_limit.enforce_ip(_request({"X-Forwarded-For": "198.51.100.4, 10.1.1.1"}), "t.ip")
-    assert rate_limit.client_ip(_request(a)) == "203.0.113.7"
+    # Another client behind the same proxy is not affected.
+    rate_limit.enforce_ip(_request({"True-Client-IP": "198.51.100.4"}), "t.ip")
 
 
-def test_enforce_ip_falls_back_to_the_socket_peer(clock):
+def test_a_faked_x_forwarded_for_does_not_change_the_bucket(clock):
+    rate_limit.configure("t.spoof", per_minute=2)
+    real = {"True-Client-IP": "203.0.113.7"}
+    for i in range(2):
+        rate_limit.enforce_ip(_request({**real, "X-Forwarded-For": f"192.0.2.{i}, 104.22.17.40"}), "t.spoof")
+    _limited(lambda: rate_limit.enforce_ip(_request({**real, "X-Forwarded-For": "192.0.2.99"}), "t.spoof"))
+
+    # Nor when it is the only header: the socket peer is the key.
+    for i in range(2):
+        rate_limit.enforce_ip(_request({"X-Forwarded-For": f"192.0.2.{i}"}), "t.spoof")
+    _limited(lambda: rate_limit.enforce_ip(_request({"X-Forwarded-For": "192.0.2.99"}), "t.spoof"))
+
+
+def test_client_ip_order_is_true_client_ip_then_cf_connecting_ip_then_peer(clock):
+    both = {"True-Client-IP": "203.0.113.7", "CF-Connecting-IP": "203.0.113.8"}
+    assert rate_limit.client_ip(_request(both)) == "203.0.113.7"
+    assert rate_limit.client_ip(_request({"CF-Connecting-IP": "203.0.113.8"})) == "203.0.113.8"
+    assert rate_limit.client_ip(_request({"True-Client-IP": " "}, peer="192.0.2.5")) == "192.0.2.5"
     rate_limit.configure("t.peer", per_minute=1)
-    assert rate_limit.client_ip(_request(peer="192.0.2.5")) == "192.0.2.5"
-    assert rate_limit.client_ip(_request({"X-Forwarded-For": " , "}, peer="192.0.2.5")) == "192.0.2.5"
     rate_limit.enforce_ip(_request(peer="192.0.2.5"), "t.peer")
     _limited(lambda: rate_limit.enforce_ip(_request(peer="192.0.2.5"), "t.peer"))
     rate_limit.enforce_ip(_request(peer="192.0.2.6"), "t.peer")
@@ -133,7 +146,7 @@ def test_enforce_ip_falls_back_to_the_socket_peer(clock):
 def test_a_user_id_and_an_ip_never_share_a_bucket(clock):
     rate_limit.configure("t.mix", per_minute=1)
     rate_limit.enforce("203.0.113.7", "t.mix")
-    rate_limit.enforce_ip(_request({"X-Forwarded-For": "203.0.113.7"}), "t.mix")
+    rate_limit.enforce_ip(_request({"True-Client-IP": "203.0.113.7"}), "t.mix")
 
 
 def test_idle_buckets_are_evicted_on_a_lazy_sweep(clock):
@@ -250,14 +263,14 @@ IP_ROUTES = [
 @pytest.mark.parametrize("group,limit,method,path,body", IP_ROUTES, ids=[f"{g[0]}:{g[3].split('?')[0]}" for g in IP_ROUTES])
 def test_signed_out_routes_are_limited_per_ip(app, clock, group, limit, method, path, body):
     anon = TestClient(app, raise_server_exceptions=False)
-    mine = {"X-Forwarded-For": "203.0.113.50, 10.0.0.1"}
+    mine = {"True-Client-IP": "203.0.113.50"}
     for i in range(limit):
         assert anon.request(method, path, json=body, headers=mine).status_code != 429, i
     res = anon.request(method, path, json=body, headers=mine)
     assert res.status_code == 429
     assert res.json()["detail"]["code"] == "rate_limited" and res.headers["Retry-After"]
     # Someone else, behind the same proxy, is not affected.
-    other = {"X-Forwarded-For": "198.51.100.77, 10.0.0.1"}
+    other = {"True-Client-IP": "198.51.100.77"}
     assert anon.request(method, path, json=body, headers=other).status_code != 429
 
 
