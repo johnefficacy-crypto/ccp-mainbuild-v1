@@ -53,8 +53,8 @@ def test_cycles_file_holds_the_two_cycles_without_phases():
     got = {(r["exam_slug"], r["year"], r["cycle_name"], r["status"], r["notification_date"], r["source_url"])
            for r in _rows(MAIN)}
     assert got == {
-        (RAJYASEVA, "2026", "MPSC Rajyaseva 2026", "completed", "2025-12-24", URL + "12414"),
-        (GROUP_B, "2026", "MPSC Group B 2026", "completed", "2026-04-09", URL + "13068"),
+        (RAJYASEVA, "2026", "MPSC Rajyaseva 2026", "active", "2025-12-24", URL + "12414"),
+        (GROUP_B, "2026", "MPSC Group B 2026", "active", "2026-04-09", URL + "13068"),
     }
     assert not any(r[c] for r in _rows(MAIN) for c in importer.PHASE_COLUMNS)
 
