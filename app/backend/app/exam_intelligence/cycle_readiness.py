@@ -16,7 +16,7 @@ from typing import Any
 
 from app.exam_intelligence.document_policy import evaluate_required_phases_complete
 from app.exam_intelligence.pyq_readiness import aggregate_pyq_evidence
-from app.common.pagination import paginate
+from app.common.pagination import in_chunks, paginate
 
 logger = logging.getLogger("career_copilot.exam_intelligence.cycle_readiness")
 
@@ -156,12 +156,14 @@ def _latest_jobs_by_doc(sb, doc_ids: list[str], job_type: str) -> dict[str, str]
     if not doc_ids:
         return {}
     all_jobs = (
-        sb.table("document_processing_jobs")
-        .select("id, document_id, status, created_at")
-        .eq("job_type", job_type)
-        .in_("document_id", doc_ids)
-        .execute()
-        .data
+        in_chunks(doc_ids, lambda batch: (
+            sb.table("document_processing_jobs")
+            .select("id, document_id, status, created_at")
+            .eq("job_type", job_type)
+            .in_("document_id", batch)
+            .execute()
+            .data
+        ))
         or []
     )
     # Group by document_id, keep latest by (created_at, id) descending.
@@ -520,21 +522,25 @@ def compute_cycle_readiness(
     tags: list[dict] = []
     if paper_ids:
         questions = (
-            sb.table("pyq_questions")
-            .select("id, pyq_paper_id, reviewer_status")
-            .in_("pyq_paper_id", paper_ids)
-            .execute()
-            .data
+            in_chunks(paper_ids, lambda batch: (
+                sb.table("pyq_questions")
+                .select("id, pyq_paper_id, reviewer_status")
+                .in_("pyq_paper_id", batch)
+                .execute()
+                .data
+            ))
             or []
         )
         q_ids = [q["id"] for q in questions if q.get("id")]
         if q_ids:
             tags = (
-                sb.table("pyq_question_topic_tags")
-                .select("id, question_id, reviewer_status")
-                .in_("question_id", q_ids)
-                .execute()
-                .data
+                in_chunks(q_ids, lambda batch: (
+                    sb.table("pyq_question_topic_tags")
+                    .select("id, question_id, reviewer_status")
+                    .in_("question_id", batch)
+                    .execute()
+                    .data
+                ))
                 or []
             )
 

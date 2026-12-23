@@ -48,7 +48,7 @@ from app.exam_intelligence.score_snapshots import (
 )
 from app.study_os.mission_control import invalidate_per_exam_intelligence
 from app.study_os.plan_impact import compute_plan_impact, record_plan_impact_decision
-from app.common.pagination import paginate
+from app.common.pagination import in_chunks, paginate
 
 logger = logging.getLogger("career_copilot.api.admin_exam_intelligence")
 
@@ -2162,13 +2162,15 @@ def _fetch_option_universe(
 
     question_rows = _safe(
         lambda: (
-            sb.table("pyq_questions")
-            .select("id, pyq_paper_id, reviewer_status")
-            .in_("pyq_paper_id", paper_ids)
-            .eq("reviewer_status", "verified")
-            .limit(20000)
-            .execute()
-            .data
+            in_chunks(paper_ids, lambda batch: (
+                sb.table("pyq_questions")
+                .select("id, pyq_paper_id, reviewer_status")
+                .in_("pyq_paper_id", batch)
+                .eq("reviewer_status", "verified")
+                .limit(20000)
+                .execute()
+                .data
+            ))
         ),
         default=[],
     ) or []
@@ -2183,13 +2185,15 @@ def _fetch_option_universe(
 
     tag_rows = _safe(
         lambda: (
-            sb.table("pyq_question_topic_tags")
-            .select("question_id, topic_id, tag_role, reviewer_status")
-            .in_("question_id", question_ids)
-            .eq("reviewer_status", "verified")
-            .limit(40000)
-            .execute()
-            .data
+            in_chunks(question_ids, lambda batch: (
+                sb.table("pyq_question_topic_tags")
+                .select("question_id, topic_id, tag_role, reviewer_status")
+                .in_("question_id", batch)
+                .eq("reviewer_status", "verified")
+                .limit(40000)
+                .execute()
+                .data
+            ))
         ),
         default=[],
     ) or []
@@ -2210,16 +2214,18 @@ def _fetch_option_universe(
 
     options = _safe(
         lambda: (
-            sb.table("pyq_options")
-            .select(
-                "id, question_id, option_label, option_text, "
-                "normalized_option_hash, normalized_value, is_correct, "
-                "reviewer_status"
-            )
-            .in_("question_id", question_ids)
-            .limit(80000)
-            .execute()
-            .data
+            in_chunks(question_ids, lambda batch: (
+                sb.table("pyq_options")
+                .select(
+                    "id, question_id, option_label, option_text, "
+                    "normalized_option_hash, normalized_value, is_correct, "
+                    "reviewer_status"
+                )
+                .in_("question_id", batch)
+                .limit(80000)
+                .execute()
+                .data
+            ))
         ),
         default=[],
     ) or []
@@ -2486,11 +2492,13 @@ def recompute_option_analytics(
     option_ids = [o["id"] for o in options if o.get("id")]
     if option_ids:
         _safe(
-            lambda: sb.table("pyq_option_patterns")
-            .delete()
-            .in_("option_id", option_ids)
-            .execute()
-            .data,
+            lambda: in_chunks(option_ids, lambda batch: (
+                sb.table("pyq_option_patterns")
+                .delete()
+                .in_("option_id", batch)
+                .execute()
+                .data
+            )),
             default=[],
         )
 
@@ -2564,12 +2572,14 @@ def backfill_option_hashes(
 
     question_rows = _safe(
         lambda: (
-            sb.table("pyq_questions")
-            .select("id, question_text, normalized_question_hash")
-            .in_("pyq_paper_id", paper_ids)
-            .limit(20000)
-            .execute()
-            .data
+            in_chunks(paper_ids, lambda batch: (
+                sb.table("pyq_questions")
+                .select("id, question_text, normalized_question_hash")
+                .in_("pyq_paper_id", batch)
+                .limit(20000)
+                .execute()
+                .data
+            ))
         ),
         default=[],
     ) or []
@@ -2579,12 +2589,14 @@ def backfill_option_hashes(
     if question_ids:
         options = _safe(
             lambda: (
-                sb.table("pyq_options")
-                .select("id, question_id, option_text, normalized_option_hash")
-                .in_("question_id", question_ids)
-                .limit(80000)
-                .execute()
-                .data
+                in_chunks(question_ids, lambda batch: (
+                    sb.table("pyq_options")
+                    .select("id, question_id, option_text, normalized_option_hash")
+                    .in_("question_id", batch)
+                    .limit(80000)
+                    .execute()
+                    .data
+                ))
             ),
             default=[],
         ) or []

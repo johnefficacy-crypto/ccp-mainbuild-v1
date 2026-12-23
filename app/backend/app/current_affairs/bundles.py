@@ -16,6 +16,8 @@ import logging
 from datetime import datetime, timezone
 from typing import Any
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger("career_copilot.current_affairs.bundles")
 
 # Bank reviewer_status values that are learner-visible (RLS read gate parity).
@@ -97,8 +99,10 @@ def _rows(supabase: Any, table: str, cols: str, col: str, vals: list) -> list[di
     if not vals:
         return []
     return (
-        supabase.table(table).select(cols).in_(col, list(dict.fromkeys(vals)))
-        .execute().data
+        in_chunks(dict.fromkeys(vals), lambda batch: (
+            supabase.table(table).select(cols).in_(col, batch)
+            .execute().data
+        ))
     ) or []
 
 
@@ -176,11 +180,13 @@ def eligible_bundle_question_ids(
     if not ordered:
         return []
     bank = (
-        supabase.table("mock_question_bank")
-        .select("id,reviewer_status,source_kind,is_current_based,valid_from,valid_until,current_affairs_item_id")
-        .in_("id", ordered)
-        .execute()
-        .data
+        in_chunks(ordered, lambda batch: (
+            supabase.table("mock_question_bank")
+            .select("id,reviewer_status,source_kind,is_current_based,valid_from,valid_until,current_affairs_item_id")
+            .in_("id", batch)
+            .execute()
+            .data
+        ))
     ) or []
     base_ok = {
         str(r["id"]) for r in bank

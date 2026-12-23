@@ -19,6 +19,7 @@ from __future__ import annotations
 import logging
 from typing import Any, Callable
 
+from app.common.pagination import in_chunks
 from app.study_os.subject_runtime_policy import FAMILY_QUANT, family_for_subject
 
 logger = logging.getLogger("career_copilot.study_os.quant_heuristics")
@@ -184,17 +185,19 @@ def heuristics_for_questions(
         return out
 
     link_rows = _read(
-        lambda: supabase.table(_LINKS)
-        .select(
-            "question_id,card_id,relevance,"
-            "question:mock_question_bank!inner(topic_id,microtopic_id)"
-        )
-        .in_("question_id", ids)
-        .eq("reviewer_status", "verified")
-        .execute(),
+        lambda: in_chunks(ids, lambda batch: (
+            supabase.table(_LINKS)
+            .select(
+                "question_id,card_id,relevance,"
+                "question:mock_question_bank!inner(topic_id,microtopic_id)"
+            )
+            .in_("question_id", batch)
+            .eq("reviewer_status", "verified")
+            .execute()
+        )),
         strict,
     )
-    links = getattr(link_rows, "data", None) or []
+    links = link_rows or []
     if not links:
         return out
 
@@ -209,18 +212,20 @@ def heuristics_for_questions(
         return out
 
     heur_rows = _read(
-        lambda: supabase.table(_HEURISTICS)
-        .select(_HEURISTIC_FIELDS)
-        .in_("id", heuristic_ids)
-        .eq("content_type", _CONTENT_TYPE)
-        .eq("reviewer_status", "verified")
-        .eq("is_active", True)
-        .execute(),
+        lambda: in_chunks(heuristic_ids, lambda batch: (
+            supabase.table(_HEURISTICS)
+            .select(_HEURISTIC_FIELDS)
+            .in_("id", batch)
+            .eq("content_type", _CONTENT_TYPE)
+            .eq("reviewer_status", "verified")
+            .eq("is_active", True)
+            .execute()
+        )),
         strict,
     )
     heur_by_id = {
         row["id"]: row
-        for row in (getattr(heur_rows, "data", None) or [])
+        for row in (heur_rows or [])
         if isinstance(row, dict) and row.get("id")
     }
 

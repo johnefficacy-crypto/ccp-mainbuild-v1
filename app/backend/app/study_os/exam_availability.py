@@ -21,6 +21,8 @@ from __future__ import annotations
 import logging
 from typing import Any, Callable
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger(__name__)
 
 RELATED_LIMIT = 3
@@ -59,12 +61,14 @@ def _popularity(supabase: Any, exam_ids: list[str]) -> dict[str, int]:
     if not exam_ids:
         return {}
     rows = (
-        supabase.table("profiles")
-        .select("target_exam")
-        .in_("target_exam", exam_ids)
-        .limit(_POPULARITY_ROW_CAP)
-        .execute()
-        .data
+        in_chunks(exam_ids, lambda batch: (
+            supabase.table("profiles")
+            .select("target_exam")
+            .in_("target_exam", batch)
+            .limit(_POPULARITY_ROW_CAP)
+            .execute()
+            .data
+        ))
         or []
     )
     counts: dict[str, int] = {}

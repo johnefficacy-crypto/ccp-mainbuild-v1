@@ -45,6 +45,7 @@ from app.core.permissions import (
 )
 from app.db.supabase_client import get_supabase_admin
 from app.api.admin_scrape import build_effective_extracted_data
+from app.common.pagination import in_chunks
 from app.core.errors import PromotionError
 from app.scraping.promotion_gate import (
     check_gateway_promotion,
@@ -225,31 +226,38 @@ def list_verification_reports(
     else:
         source_queue_ids = None
 
-    q = (
-        supabase.table("recruitment_verification_reports")
-        .select(
-            "id, scrape_queue_id, recruitment_id, lifecycle_status, "
-            "staleness_status, criticality_tier, exam_family_key, "
-            "recommended_action, trigger_reason, report_version, "
-            "chain_root_id, created_at, updated_at"
+    def _reports():
+        q = (
+            supabase.table("recruitment_verification_reports")
+            .select(
+                "id, scrape_queue_id, recruitment_id, lifecycle_status, "
+                "staleness_status, criticality_tier, exam_family_key, "
+                "recommended_action, trigger_reason, report_version, "
+                "chain_root_id, created_at, updated_at"
+            )
+            .order("created_at", desc=True)
         )
-        .order("created_at", desc=True)
-        .range(offset, offset + limit - 1)
-    )
-    if not include_superseded:
-        q = q.is_("superseded_by", None)
-    if lifecycle is not None:
-        q = q.eq("lifecycle_status", lifecycle)
-    if tier is not None:
-        q = q.eq("criticality_tier", tier)
-    if recommended_action is not None:
-        q = q.eq("recommended_action", recommended_action)
-    if staleness_status is not None:
-        q = q.eq("staleness_status", staleness_status)
-    if source_queue_ids is not None:
-        q = q.in_("scrape_queue_id", source_queue_ids)
+        if not include_superseded:
+            q = q.is_("superseded_by", None)
+        if lifecycle is not None:
+            q = q.eq("lifecycle_status", lifecycle)
+        if tier is not None:
+            q = q.eq("criticality_tier", tier)
+        if recommended_action is not None:
+            q = q.eq("recommended_action", recommended_action)
+        if staleness_status is not None:
+            q = q.eq("staleness_status", staleness_status)
+        return q
 
-    rows = q.execute().data or []
+    if source_queue_ids is None:
+        rows = _reports().range(offset, offset + limit - 1).execute().data or []
+    else:
+        # Each batch's newest ``offset + limit`` rows contain its share of the page.
+        rows = in_chunks(source_queue_ids, lambda batch: (
+            _reports().in_("scrape_queue_id", batch).range(0, offset + limit - 1).execute()
+        ))
+        rows.sort(key=lambda r: str(r.get("created_at") or ""), reverse=True)
+        rows = rows[offset : offset + limit]
     items = [VerificationReportListItem(**r) for r in rows]
     return VerificationReportListResponse(items=items, limit=limit, offset=offset)
 
@@ -708,11 +716,13 @@ def bulk_dry_run(
         )
     supabase = get_supabase_admin()
     rows = (
-        supabase.table("recruitment_verification_reports")
-        .select("*")
-        .in_("id", list(payload.selected_ids))
-        .execute()
-        .data
+        in_chunks(payload.selected_ids, lambda batch: (
+            supabase.table("recruitment_verification_reports")
+            .select("*")
+            .in_("id", batch)
+            .execute()
+            .data
+        ))
         or []
     )
     by_id = {r["id"]: r for r in rows}

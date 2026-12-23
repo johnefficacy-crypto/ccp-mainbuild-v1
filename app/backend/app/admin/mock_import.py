@@ -71,6 +71,7 @@ from typing import Any
 
 from app.admin import authored_content as authored
 from app.admin.mock_questions import _write_log
+from app.common.pagination import in_chunks
 
 logger = logging.getLogger("career_copilot.admin.mock_import")
 
@@ -394,11 +395,13 @@ def _fetch_id_map(supabase: Any, table: str, ids: set[str], select_cols: str) ->
         return {}
     try:
         rows = (
-            supabase.table(table)
-            .select(select_cols)
-            .in_("id", sorted(ids))
-            .execute()
-            .data
+            in_chunks(sorted(ids), lambda batch: (
+                supabase.table(table)
+                .select(select_cols)
+                .in_("id", batch)
+                .execute()
+                .data
+            ))
         ) or []
         return {r["id"]: r for r in rows if r.get("id")}
     except Exception as exc:  # noqa: BLE001
@@ -476,11 +479,13 @@ def dry_run(
     if all_fps:
         try:
             rows = (
-                supabase.table("mock_question_bank")
-                .select("question_fingerprint")
-                .in_("question_fingerprint", all_fps)
-                .execute()
-                .data
+                in_chunks(all_fps, lambda batch: (
+                    supabase.table("mock_question_bank")
+                    .select("question_fingerprint")
+                    .in_("question_fingerprint", batch)
+                    .execute()
+                    .data
+                ))
             ) or []
             existing_fps = {r["question_fingerprint"] for r in rows}
         except Exception as exc:  # noqa: BLE001
@@ -492,14 +497,14 @@ def dry_run(
     if external_ids:
         try:
             # We store external_id in sources table; check there
-            rows = (
+            rows = in_chunks([f"ext_id:{eid}" for eid in external_ids], lambda batch: (
                 supabase.table("mock_question_sources")
                 .select("evidence_text")
                 .eq("source_kind", "authored")
-                .in_("evidence_text", [f"ext_id:{eid}" for eid in external_ids])
+                .in_("evidence_text", batch)
                 .execute()
                 .data
-            ) or []
+            ))
             existing_ext_ids = {
                 r["evidence_text"].replace("ext_id:", "")
                 for r in rows

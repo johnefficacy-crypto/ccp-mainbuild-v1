@@ -45,6 +45,7 @@ from app.api.admin_exam_intel_cms import (
     _TOPIC_FIELDS,
     _TOPIC_LEVELS,
 )
+from app.common.pagination import in_chunks
 from app.core.auth import get_current_user, require_permission
 from app.core.permissions import EXAM_INTELLIGENCE_MANAGE
 from app.db.supabase_client import get_supabase_admin
@@ -135,11 +136,13 @@ def _exam_subject_ids(supabase, exam_id: str) -> set[str]:
     if not topic_ids:
         return set()
     topics = (
-        supabase.table("topics")
-        .select("id, subject_id")
-        .in_("id", topic_ids)
-        .execute()
-        .data
+        in_chunks(topic_ids, lambda batch: (
+            supabase.table("topics")
+            .select("id, subject_id")
+            .in_("id", batch)
+            .execute()
+            .data
+        ))
         or []
     )
     return {t["subject_id"] for t in topics if t.get("subject_id")}
@@ -596,7 +599,7 @@ def list_topic_prerequisites(
     names: dict[str, str] = {}
     if ids:
         trows = (
-            supabase.table("topics").select("id, name").in_("id", ids).execute().data or []
+            in_chunks(ids, lambda batch: supabase.table("topics").select("id, name").in_("id", batch).execute().data) or []
         )
         names = {t["id"]: t.get("name") for t in trows}
     for r in items:

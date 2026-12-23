@@ -24,6 +24,7 @@ from typing import Any
 
 from supabase import AsyncClient, Client
 
+from app.common.pagination import in_chunks
 from app.core.error_utils import log_warning_with_context
 from app.core.errors import DatabaseError
 from app.db.utils import require_select, safe_select
@@ -174,11 +175,13 @@ def _load_certification_criteria(
         return []
     try:
         criteria_rows = (
-            supabase.table("certification_criteria")
-            .select("post_id, certification_name, required")
-            .in_("post_id", post_ids)
-            .execute()
-            .data
+            in_chunks(post_ids, lambda batch: (
+                supabase.table("certification_criteria")
+                .select("post_id, certification_name, required")
+                .in_("post_id", batch)
+                .execute()
+                .data
+            ))
             or []
         )
     except Exception as exc:  # noqa: BLE001
@@ -192,11 +195,13 @@ def _load_certification_criteria(
     if names:
         try:
             cert_rows = (
-                supabase.table("certifications")
-                .select("name, issuing_body")
-                .in_("name", names)
-                .execute()
-                .data
+                in_chunks(names, lambda batch: (
+                    supabase.table("certifications")
+                    .select("name, issuing_body")
+                    .in_("name", batch)
+                    .execute()
+                    .data
+                ))
                 or []
             )
             cert_by_name = {c["name"]: c for c in cert_rows if c.get("name")}
@@ -270,7 +275,10 @@ def _load_active_posts_with_criteria(supabase: Client) -> list[dict[str, Any]]:
                 ("attempt_limits", "post_id, category, max_attempts, attempt_scope"),
             ):
                 try:
-                    rows = supabase.table(table).select(select_cols).in_("post_id", post_ids_inner).execute().data or []
+                    rows = in_chunks(
+                        post_ids_inner,
+                        lambda batch: supabase.table(table).select(select_cols).in_("post_id", batch).execute().data,
+                    ) or []
                 except Exception as inner_exc:  # noqa: BLE001
                     # Fail closed: only treat a *genuinely missing table* as
                     # "no criteria". A transient failure must re-raise —
@@ -468,11 +476,13 @@ def run_eligibility_for_user(
     if rec_ids:
         try:
             req_rows = (
-                supabase.table("recruitment_required_exam_credentials")
-                .select("recruitment_id, exam_key")
-                .in_("recruitment_id", rec_ids)
-                .execute()
-                .data
+                in_chunks(rec_ids, lambda batch: (
+                    supabase.table("recruitment_required_exam_credentials")
+                    .select("recruitment_id, exam_key")
+                    .in_("recruitment_id", batch)
+                    .execute()
+                    .data
+                ))
                 or []
             )
             for r in req_rows:
@@ -571,11 +581,13 @@ def run_eligibility_for_user(
         rec_meta_rows: list[dict[str, Any]] = []
         try:
             rec_meta_rows = (
-                supabase.table("recruitments")
-                .select("id, name, organizations(type)")
-                .in_("id", list(eligible_by_rec.keys()))
-                .execute()
-                .data
+                in_chunks(eligible_by_rec.keys(), lambda batch: (
+                    supabase.table("recruitments")
+                    .select("id, name, organizations(type)")
+                    .in_("id", batch)
+                    .execute()
+                    .data
+                ))
                 or []
             )
         except Exception as exc:  # noqa: BLE001

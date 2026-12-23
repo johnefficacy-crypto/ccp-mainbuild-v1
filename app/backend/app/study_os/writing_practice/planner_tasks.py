@@ -30,6 +30,7 @@ from __future__ import annotations
 import logging
 from typing import Any, Callable, Iterable
 
+from app.common.pagination import in_chunks
 from app.study_os.writing_practice import applicability
 from app.study_os.writing_practice.launch import LAUNCH_ENGLISH_WRITING_SESSION
 
@@ -116,7 +117,7 @@ def resolve_writing_eligible_topic_ids(
         # prompts without subject scoping.
         return set()
 
-    def _query() -> list[dict[str, Any]]:
+    def _query(topic_batch: list[str] | None = None) -> list[dict[str, Any]]:
         q = (
             supabase.table("writing_prompts")
             .select("id,exercise_type,topic_id,metadata")
@@ -124,8 +125,8 @@ def resolve_writing_eligible_topic_ids(
             .eq("is_active", True)
             .eq("subject_id", subject_id)
         )
-        if candidates is not None:
-            q = q.in_("topic_id", candidates)
+        if topic_batch is not None:
+            q = q.in_("topic_id", topic_batch)
         return q.limit(2000).execute().data
 
     ready_types = _runtime_ready_types(supabase)
@@ -139,7 +140,9 @@ def resolve_writing_eligible_topic_ids(
     # from the allowlist must stop generation, not emit non-launchable tasks).
     if WRITING_EXERCISE_TYPE not in ready_types:
         return set()
-    rows = _safe(_query, default=[]) or []
+    rows = _safe(
+        lambda: _query() if candidates is None else in_chunks(candidates, _query), default=[]
+    ) or []
     # prompt_id -> topic_id for sentence_construction, topic-pinned prompts only.
     ready: list[tuple[str, str]] = [
         (str(r["id"]), str(r["topic_id"]))

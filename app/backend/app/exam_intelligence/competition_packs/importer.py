@@ -37,6 +37,7 @@ from uuid import uuid4
 
 from pydantic import ValidationError
 
+from app.common.pagination import in_chunks
 from app.exam_intelligence.competition_packs.linter import (
     REPO_ROOT,
     SourceFiles,
@@ -487,8 +488,11 @@ def _live_metrics(sb, imp: dict[str, Any]) -> dict[str, dict[str, Any]]:
     ids = [str(e["id"]) for e in _committed_metrics(imp)]
     if not ids:
         return {}
-    return {str(r["id"]): r for r in _rows(
-        sb.table("exam_competition_metrics").select(_METRIC_COLS).in_("id", ids).limit(5000))}
+    return {str(r["id"]): r for r in in_chunks(
+        ids,
+        lambda batch: _rows(
+            sb.table("exam_competition_metrics").select(_METRIC_COLS).in_("id", batch).limit(5000)),
+    )}
 
 
 def detail(sb, imp: dict[str, Any]) -> dict[str, Any]:

@@ -31,7 +31,7 @@ from typing import Any
 
 from app.db.utils import execute_or_raise
 from app.exam_intelligence.pyq_readiness import aggregate_pyq_evidence
-from app.common.pagination import paginate
+from app.common.pagination import IN_CHUNK, paginate
 
 logger = logging.getLogger("career_copilot.exam_intelligence.readiness")
 
@@ -158,8 +158,8 @@ def load_doc_extraction_counts(
 
     # Batch-load latest text_extract job per asset — no per-asset N+1 queries.
     all_jobs: list[dict] = []
-    for i in range(0, len(asset_ids), 500):
-        batch = asset_ids[i : i + 500]
+    for i in range(0, len(asset_ids), IN_CHUNK):
+        batch = asset_ids[i : i + IN_CHUNK]
         if strict:
             jobs = _doc_pages_strict(
                 sb,
@@ -238,8 +238,8 @@ def load_first_failing_doc_strict(sb, exam_id: str, cycle_id: str | None = None)
         return None
     asset_ids = [r["id"] for r in assets]
     all_jobs: list[dict] = []
-    for i in range(0, len(asset_ids), 500):
-        batch = asset_ids[i : i + 500]
+    for i in range(0, len(asset_ids), IN_CHUNK):
+        batch = asset_ids[i : i + IN_CHUNK]
         all_jobs.extend(
             _doc_pages_strict(
                 sb,
@@ -426,8 +426,8 @@ def _pyq_workbench(sb, exam_id: str, cycle_id: str | None) -> dict:
 
     # Restore options_total count-only query (fail-soft, not required for trust gates).
     options_total = 0
-    for i in range(0, len(question_ids), 500):
-        batch = question_ids[i : i + 500]
+    for i in range(0, len(question_ids), IN_CHUNK):
+        batch = question_ids[i : i + IN_CHUNK]
         cnt = _safe(
             lambda b=batch: (
                 sb.table("pyq_options")

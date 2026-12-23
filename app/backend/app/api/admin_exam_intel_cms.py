@@ -36,6 +36,7 @@ from typing import Any, Literal
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import BaseModel, Field
 
+from app.common.pagination import in_chunks
 from app.core.auth import require_permission
 from app.core.config import get_settings
 from app.db.supabase_client import get_supabase_admin
@@ -2580,11 +2581,13 @@ def delete_pyq_stimulus(
     verified_question_ids: list[str] = []
     if linked_question_ids:
         q_rows = (
-            supabase.table("pyq_questions")
-            .select("id, reviewer_status")
-            .in_("id", linked_question_ids)
-            .execute()
-            .data
+            in_chunks(linked_question_ids, lambda batch: (
+                supabase.table("pyq_questions")
+                .select("id, reviewer_status")
+                .in_("id", batch)
+                .execute()
+                .data
+            ))
             or []
         )
         verified_question_ids = [
@@ -3682,13 +3685,19 @@ def _subject_ids_for_exam_family(supabase, exam_family_id: str) -> list[str]:
     if not exam_ids:
         return []
     coverage_rows = (
-        supabase.table("exam_topic_coverage").select("topic_id").in_("exam_id", exam_ids).execute().data or []
+        in_chunks(
+            exam_ids,
+            lambda batch: supabase.table("exam_topic_coverage").select("topic_id").in_("exam_id", batch).execute().data,
+        ) or []
     )
     topic_ids = sorted({r["topic_id"] for r in coverage_rows if r.get("topic_id")})
     if not topic_ids:
         return []
     topic_rows = (
-        supabase.table("topics").select("subject_id").in_("id", topic_ids).execute().data or []
+        in_chunks(
+            topic_ids,
+            lambda batch: supabase.table("topics").select("subject_id").in_("id", batch).execute().data,
+        ) or []
     )
     return sorted({r["subject_id"] for r in topic_rows if r.get("subject_id")})
 

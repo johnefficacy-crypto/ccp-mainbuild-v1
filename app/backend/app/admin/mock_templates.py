@@ -3,6 +3,8 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from typing import Any
 
+from app.common.pagination import in_chunks
+
 MOCK_PUBLISHER_PERMISSION = "mock.publisher"
 
 
@@ -41,7 +43,10 @@ def preview_selection(supabase: Any, template_id: str, user_id: str | None = Non
         gaps: list[dict] = []
         if selector.get("mode") == "fixed":
             qids = selector.get("question_ids") or []
-            rows = supabase.table("mock_question_bank").select("id,reviewer_status").in_("id", qids).eq("reviewer_status", "published").execute().data or []
+            rows = in_chunks(qids, lambda batch: (
+                supabase.table("mock_question_bank").select("id,reviewer_status")
+                .in_("id", batch).eq("reviewer_status", "published").execute().data
+            ))
             available = len(rows)
             if available < requested:
                 gaps.append({"reason": "fixed_unpublished", "needed": requested, "available": available})

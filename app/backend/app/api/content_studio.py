@@ -49,6 +49,7 @@ from pydantic import (
 )
 
 from app.api.admin_exam_intel_cms import WriteEnvelope, _flag_enabled, _safe_select
+from app.common.pagination import in_chunks
 from app.study_os.writing_practice.deterministic import tokenize_words as _tokenize_words
 from app.core.auth import get_current_user, require_permission
 from app.core.permissions import (
@@ -435,8 +436,8 @@ def _batch_name_map(supabase, table: str, ids, field: str = "name") -> dict:
     uniq = sorted({str(i) for i in ids if i})
     if not uniq:
         return {}
-    res = supabase.table(table).select(f"id,{field}").in_("id", uniq).execute()
-    return {r.get("id"): r.get(field) for r in (res.data or [])}
+    res = in_chunks(uniq, lambda batch: supabase.table(table).select(f"id,{field}").in_("id", batch).execute())
+    return {r.get("id"): r.get(field) for r in res}
 
 
 def _enrich_prompt_labels_batch(supabase, items: list) -> list:

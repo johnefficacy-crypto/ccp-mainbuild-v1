@@ -40,7 +40,7 @@ from app.core.auth import get_current_user, require_permission
 from app.core.permissions import EXAM_INTELLIGENCE_MANAGE, EXAM_INTELLIGENCE_REVIEW
 from app.db.supabase_client import get_supabase_admin
 from app.exam_intelligence.document_policy import evaluate_required_phases_complete
-from app.common.pagination import paginate
+from app.common.pagination import in_chunks, paginate
 
 logger = logging.getLogger("career_copilot.api.admin_exam_intel_evidence")
 
@@ -168,12 +168,14 @@ def _roles_for(sb, evidence_ids: list[str]) -> dict[str, list[dict]]:
     if not evidence_ids:
         return by_ev
     rows = (
-        sb.table("exam_document_evidence_roles")
-        .select("id, document_evidence_id, evidence_kind, exam_cycle_id, exam_phase_id")
-        .in_("document_evidence_id", evidence_ids)
-        .limit(2000)
-        .execute()
-        .data
+        in_chunks(evidence_ids, lambda batch: (
+            sb.table("exam_document_evidence_roles")
+            .select("id, document_evidence_id, evidence_kind, exam_cycle_id, exam_phase_id")
+            .in_("document_evidence_id", batch)
+            .limit(2000)
+            .execute()
+            .data
+        ))
         or []
     )
     for r in rows:
@@ -187,12 +189,14 @@ def _assets_for(sb, asset_ids: list[str]) -> dict[str, dict]:
     if not ids:
         return {}
     rows = (
-        sb.table("document_assets")
-        .select("id, title, original_filename, document_kind, status")
-        .in_("id", ids)
-        .limit(2000)
-        .execute()
-        .data
+        in_chunks(ids, lambda batch: (
+            sb.table("document_assets")
+            .select("id, title, original_filename, document_kind, status")
+            .in_("id", batch)
+            .limit(2000)
+            .execute()
+            .data
+        ))
         or []
     )
     return {r["id"]: r for r in rows if r.get("id")}

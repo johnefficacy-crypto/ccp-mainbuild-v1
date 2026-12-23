@@ -16,6 +16,7 @@ from __future__ import annotations
 
 from typing import Any
 
+from app.common.pagination import in_chunks
 from app.content.hint_ladder_validator import CONTENT_TYPE, SCHEMA_ID, ladder_hints
 
 _CARDS = "content_cards"
@@ -31,26 +32,30 @@ def ladders_for_questions(supabase: Any, question_ids: list[str]) -> dict[str, l
     if not ids:
         return {}
     links = (
-        supabase.table(_LINKS)
-        .select("question_id,card_id,relevance")
-        .in_("question_id", ids)
-        .eq("reviewer_status", "verified")
-        .execute()
-        .data
+        in_chunks(ids, lambda batch: (
+            supabase.table(_LINKS)
+            .select("question_id,card_id,relevance")
+            .in_("question_id", batch)
+            .eq("reviewer_status", "verified")
+            .execute()
+            .data
+        ))
         or []
     )
     card_ids = sorted({lk.get("card_id") for lk in links if isinstance(lk, dict) and lk.get("card_id")})
     if not card_ids:
         return {}
     cards = (
-        supabase.table(_CARDS)
-        .select("id,card_code,body,body_schema")
-        .in_("id", card_ids)
-        .eq("content_type", CONTENT_TYPE)
-        .eq("reviewer_status", "verified")
-        .eq("is_active", True)
-        .execute()
-        .data
+        in_chunks(card_ids, lambda batch: (
+            supabase.table(_CARDS)
+            .select("id,card_code,body,body_schema")
+            .in_("id", batch)
+            .eq("content_type", CONTENT_TYPE)
+            .eq("reviewer_status", "verified")
+            .eq("is_active", True)
+            .execute()
+            .data
+        ))
         or []
     )
     servable: dict[str, tuple[str, list[dict]]] = {}

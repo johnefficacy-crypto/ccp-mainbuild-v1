@@ -28,6 +28,8 @@ import hashlib
 import logging
 from typing import Any
 
+from app.common.pagination import in_chunks
+
 logger = logging.getLogger(__name__)
 
 
@@ -199,12 +201,14 @@ def resolve_required_subjects(
 
     topic_rows, ok = _read(
         lambda: (
-            supabase.table("topics")
-            .select("id, subject_id")
-            .in_("id", topic_ids)
-            .limit(5000)
-            .execute()
-            .data
+            in_chunks(topic_ids, lambda batch: (
+                supabase.table("topics")
+                .select("id, subject_id")
+                .in_("id", batch)
+                .limit(5000)
+                .execute()
+                .data
+            ))
         )
     )
     if not ok:

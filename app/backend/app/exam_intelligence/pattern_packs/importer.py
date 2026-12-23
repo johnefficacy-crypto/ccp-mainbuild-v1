@@ -55,6 +55,7 @@ from uuid import uuid4
 
 from pydantic import ValidationError
 
+from app.common.pagination import in_chunks
 from app.exam_intelligence.authored_scope import is_other_tier_row
 from app.exam_intelligence.diagnostics import usable_pool
 from app.exam_intelligence.pattern_packs.linter import (
@@ -189,10 +190,16 @@ def _resolve_subjects(sb, pack: Pack) -> dict[str, dict[str, Any]]:
                     if s.subject_slug is not None})
     out: dict[str, dict[str, Any]] = {}
     if ids:
-        for row in _rows(sb.table("subjects").select("id, slug, name").in_("id", ids).limit(1000)):
+        for row in in_chunks(
+            ids,
+            lambda batch: _rows(sb.table("subjects").select("id, slug, name").in_("id", batch).limit(1000)),
+        ):
             out[str(row["id"])] = row
     if slugs:
-        for row in _rows(sb.table("subjects").select("id, slug, name").in_("slug", slugs).limit(1000)):
+        for row in in_chunks(
+            slugs,
+            lambda batch: _rows(sb.table("subjects").select("id, slug, name").in_("slug", batch).limit(1000)),
+        ):
             out[f"slug:{row['slug']}"] = row
     missing = [i for i in ids if i not in out] + [s for s in slugs if f"slug:{s}" not in out]
     if missing:
@@ -253,7 +260,10 @@ def _references(sb, section_ids: list[str]) -> dict[str, list[str]]:
     if not section_ids:
         return out
     for table in SECTION_REFERENCES:
-        for row in _rows(sb.table(table).select("section_id").in_("section_id", section_ids).limit(10000)):
+        for row in in_chunks(
+            section_ids,
+            lambda batch: _rows(sb.table(table).select("section_id").in_("section_id", batch).limit(10000)),
+        ):
             sid = str(row.get("section_id"))
             if table not in out.setdefault(sid, []):
                 out[sid].append(table)
