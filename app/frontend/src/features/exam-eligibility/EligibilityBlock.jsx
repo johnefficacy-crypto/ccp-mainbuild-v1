@@ -180,14 +180,19 @@ export function BlockTable({ caption, columns, children, testid }) {
 }
 BlockTable.propTypes = { caption: PropTypes.string.isRequired, columns: PropTypes.array.isRequired, children: PropTypes.node, testid: PropTypes.string };
 
-export function AddCategoryLine({ id }) {
+const ADD_ROW_TEXT = {
+  domicile_state: "Add your state of domicile to see your row",
+  state_category: "Add your state reservation category to see your row",
+};
+
+export function AddCategoryLine({ id, field = "category" }) {
   return (
     <p className="elig-secondary" data-testid={`elig-add-category-${id}`}>
-      <Link to={profileFieldHref("category")} className="elig-link">{ADD_CATEGORY_ROW}</Link>
+      <Link to={profileFieldHref(field)} className="elig-link">{ADD_ROW_TEXT[field] || ADD_CATEGORY_ROW}</Link>
     </p>
   );
 }
-AddCategoryLine.propTypes = { id: PropTypes.string.isRequired };
+AddCategoryLine.propTypes = { id: PropTypes.string.isRequired, field: PropTypes.string };
 
 /** A block's rows: sentences, then one table (or a sentence for a single row). */
 export function BlockRows({ id, title, rules, cycleName = null, applied = null, hasCategory = true, tableTestid = null }) {

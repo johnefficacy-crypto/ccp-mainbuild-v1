@@ -38,6 +38,16 @@ def _digest(value: Any) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+def _requirements(*args: Any, **kwargs: Any) -> dict[str, Any]:
+    """The requirements view without the two display fields ELIG-FIX-5 added to
+    ``posts`` after the capture; every captured field is still compared."""
+    out = requirements_for(*args, **kwargs)
+    for added in ("rows", "add_field"):
+        if out["posts"]:
+            del out["posts"][added]
+    return out
+
+
 def compute() -> dict[str, Any]:
     out: dict[str, Any] = {}
     with mock.patch("app.exam_eligibility.evaluator.date") as fake_date:
@@ -55,7 +65,7 @@ def compute() -> dict[str, Any]:
                           **{k: v for k, v in who.items() if not k.startswith("_")}}
                     summary = summarize_user_eligibility(SBStub(db), USER)
                     summary.pop("evaluated_at", None)
-                    reqs = {str(k): _digest(requirements_for(pack, who, k, cycle_status=status))
+                    reqs = {str(k): _digest(_requirements(pack, who, k, cycle_status=status))
                             for k in keys}
                     out[f"{pack_id}#{n}@{status}"] = {"summary": _digest(summary), "requirements": reqs}
             for status in ("open", "completed"):

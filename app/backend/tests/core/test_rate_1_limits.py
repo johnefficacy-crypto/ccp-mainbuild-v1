@@ -307,6 +307,8 @@ EXEMPT = {
     ("POST", "/api/exam-intelligence/exams/{slug}/trap-drill/attempts"): "retired, always 410",
     ("POST", "/api/community/spaces/{space_id}/channels"): "3 per 7 days (COMM-1)",
     ("POST", "/api/community/groups"): "3 per 7 days (COMM-1)",
+    ("POST", "/api/notifications/unsubscribe"): "own per-IP guard, 120/min (EMAIL-1)",
+    ("GET", "/api/notifications/unsubscribe"): "own per-IP guard, 120/min (EMAIL-1)",
     ("POST", "/api/eligibility/recompute"): "enforce() inline, after the service-role branch",
     ("POST", "/api/essay-brainstorm-blocks"): "enforce() inline (essay_blocks.write)",
     ("PATCH", "/api/essay-brainstorm-blocks/{block_id}"): "enforce() inline (essay_blocks.write)",
