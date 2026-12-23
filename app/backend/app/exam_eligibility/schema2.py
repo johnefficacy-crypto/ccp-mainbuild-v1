@@ -199,6 +199,15 @@ def with_scheme(profile: Mapping[str, Any], scheme: Mapping[str, Any]) -> Mappin
             "_scheme_missing": list(scheme.get("missing") or []) or ["category"]}
 
 
+def scheme_view(rules: list[dict[str, Any]],
+                profile: Mapping[str, Any]) -> tuple[dict[str, Any], Mapping[str, Any]]:
+    """``(scheme, profile)`` for the age rules of one cycle (D20). The verdict
+    and the requirements page both call this, so the category a relaxation is
+    judged on cannot differ between them (ELIG-FIX-4)."""
+    scheme = resolve_scheme(rules, profile)
+    return scheme, with_scheme(profile, scheme)
+
+
 # ── reserved posts by region (D19) ──────────────────────────────────────────
 
 def reserved_row(rules: list[dict[str, Any]], profile: Mapping[str, Any]) -> tuple[dict[str, Any] | None, bool]:
