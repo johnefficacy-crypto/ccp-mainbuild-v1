@@ -1822,3 +1822,128 @@ def test_cli_report_shows_cycle_block_phases_and_row_errors():
                             mode="dry_run", committed=False)
     out = cli.format_report(bad)
     assert "line 2: ERROR  pfrda-grade-a / PFRDA Grade A 2026 / Viva" in out and "allowed: Draft Only Phase, Phase I" in out
+
+
+# ── EI-DATA-3-FIX1 F1-b: a copied phase_slug takes the target cycle's year ──
+
+V25 = "a0a0a0a0-0000-4000-8000-0000000000a4"   # verified 2025 cycle with year-suffixed slugs
+P18 = "a0a0a0a0-0000-4000-8000-0000000000a5"   # an existing 2018 cycle
+
+
+def _year_row(year: int, phase: str = "Phase I") -> dict[str, str]:
+    return {"year": str(year), "cycle_name": f"PFRDA Grade A {year}", "status": "completed",
+            "notification_date": f"{year}-06-23", "phase_name": phase,
+            "phase_start": f"{year}-09-06", "phase_end": f"{year}-09-06"}
+
+
+def _created(sb, year: int) -> list[dict]:
+    new = next(c for c in sb.db["exam_cycles"] if c["cycle_name"] == f"PFRDA Grade A {year}")
+    return _phases_of(sb, new["id"])
+
+
+def test_copied_slug_from_a_verified_2025_cycle_takes_the_new_cycles_year():
+    """SEBI-shaped: the latest verified cycle (2025) holds x-phase-1-2025."""
+    sb = _SB(_pworld(_pcycle(V25, 2025), phases=[
+        _phase("v25-1", V25, "Phase I", 1, phase_slug="x-phase-1-2025")]))
+    rep = _pcommit(sb, _pcsv(_year_row(2018)))
+    (created,) = _created(sb, 2018)
+    assert created["phase_slug"] == "x-phase-1-2018"
+    note = rep["cycles"][0]["notes"][0]
+    assert "verified cycle 'PFRDA Grade A 2025' (2025)" in note
+    assert note.endswith("; slug 'x-phase-1-2025' → 'x-phase-1-2018'")
+    assert next(p for p in sb.db["exam_phases"] if p["id"] == "v25-1")["phase_slug"] == "x-phase-1-2025"
+
+
+def test_copied_slug_year_is_replaced_whatever_the_source_cycles_year():
+    """PFRDA-shaped: the latest verified cycle is 2026 but carries x-phase-1-2025."""
+    sb = _SB(_pworld(_pcycle(P26, 2026), phases=[
+        _phase("p26-1", P26, "Phase I", 1, phase_slug="x-phase-1-2025")]))
+    _pcommit(sb, _pcsv(_year_row(2017)))
+    (created,) = _created(sb, 2017)
+    assert created["phase_slug"] == "x-phase-1-2017"
+
+
+@pytest.mark.parametrize("slug", ["phase-1", "tier-i", "prelims", "x-phase-1-2100", "x-2025-phase"])
+def test_copied_slug_without_a_trailing_year_is_unchanged(slug):
+    sb = _SB(_pworld(_pcycle(V25, 2025), phases=[_phase("v25-1", V25, "Phase I", 1, phase_slug=slug)]))
+    rep = _pcommit(sb, _pcsv(_year_row(2018)))
+    (created,) = _created(sb, 2018)
+    assert created["phase_slug"] == slug
+    assert "slug '" not in rep["cycles"][0]["notes"][0]
+
+
+def test_copy_of_the_exam_level_phase_keeps_its_slug():
+    sb = _SB(_pworld(phases=[_phase("tmpl-y", None, "Yearly Phase", 4, phase_slug="x-yearly-2025")]))
+    rep = _pcommit(sb, _pcsv(_year_row(2018, "Yearly Phase")))
+    (created,) = _created(sb, 2018)
+    assert created["phase_slug"] == "x-yearly-2025"
+    assert "copied from the exam-level phase" in rep["cycles"][0]["notes"][0]
+
+
+def test_existing_phase_is_never_renamed():
+    sb = _SB(_pworld(_pcycle(V25, 2025), _pcycle(P18, 2018, exam_start="2018-09-06", exam_end="2018-09-06"),
+                     phases=[_phase("v25-1", V25, "Phase I", 1, phase_slug="x-phase-1-2025"),
+                             _phase("p18-1", P18, "Phase I", 1, phase_slug="x-phase-1-2025",
+                                    phase_start="2018-09-06", phase_end="2018-09-06")]))
+    row = {**_year_row(2018), "cycle_id": P18, "phase_end": "2018-09-07"}
+    rep = _pcommit(sb, _pcsv(row))
+    assert [p["action"] for p in rep["cycles"][0]["phases"]] == ["update"]
+    stored = next(p for p in sb.db["exam_phases"] if p["id"] == "p18-1")
+    assert stored["phase_slug"] == "x-phase-1-2025" and stored["phase_end"] == "2018-09-07"
+
+
+def test_rewritten_slug_colliding_with_an_own_slug_is_a_row_error():
+    sb = _SB(_pworld(_pcycle(V25, 2025), _pcycle(P18, 2018, reviewer_status="draft"),
+                     phases=[_phase("v25-1", V25, "Phase I", 1, phase_slug="x-phase-1-2025"),
+                             _phase("p18-odd", P18, "Preliminary", 1, phase_slug="x-phase-1-2018")]))
+    plan = _plan(sb, _pcsv({**_year_row(2018), "cycle_id": P18}))
+    assert not plan["ok"]
+    assert "would reuse phase_slug 'x-phase-1-2018'" in plan["rows"][0]["errors"][0]
+
+
+@pytest.mark.parametrize(("source", "year", "expected"), [
+    ({"phase_slug": "x-phase-1-2025", "exam_cycle_id": "c"}, 2018, "x-phase-1-2018"),
+    ({"phase_slug": "x-phase-1-1999", "exam_cycle_id": "c"}, 2026, "x-phase-1-2026"),
+    ({"phase_slug": "x-phase-1-2025", "exam_cycle_id": "c"}, None, "x-phase-1-2025"),
+    ({"phase_slug": "x-phase-1-2025", "exam_cycle_id": None}, 2018, "x-phase-1-2025"),
+    ({"phase_slug": "x-phase-1-1899", "exam_cycle_id": "c"}, 2018, "x-phase-1-1899"),
+    ({"phase_slug": "phase-2025-x", "exam_cycle_id": "c"}, 2018, "phase-2025-x"),
+    ({"phase_slug": None, "exam_cycle_id": "c"}, 2018, None),
+])
+def test_copied_phase_slug_rule(source, year, expected):
+    assert svc.copied_phase_slug(source, year) == expected
+
+
+# ── EI-DATA-3-FIX1 F1-c: Wayback copies of official pages (VC-D26) ──────────
+
+_SSC_2018_WAYBACK = ("https://web.archive.org/web/20180508021456id_/http://ssc.nic.in/"
+                     "SSC_WEBSITE_LATEST/notice/notice_pdf/CGLE_Notice_2018_05.05.2018.pdf")
+
+
+def test_wayback_copy_of_an_official_page_passes_the_commit_check():
+    rep = _dry_errors({"source_url": _SSC_2018_WAYBACK})
+    assert rep["ok"] is True, rep["rows"][0]["errors"]
+
+
+def test_wayback_source_url_is_stored_as_given():
+    sb = _SB(_world())
+    plan = svc.build_plan(sb, ADMIN, _csv({"source_url": _SSC_2018_WAYBACK}), reviewer="R. Reviewer",
+                          mode="commit", today=TODAY)
+    assert plan["ok"], [r["errors"] for r in plan["rows"]]
+    svc.apply_plan(sb, ADMIN, plan)
+    (new,) = [c for c in sb.db["exam_cycles"] if c["cycle_name"] == "SSC CGL 2025"]
+    assert new["source_url"] == _SSC_2018_WAYBACK
+
+
+@pytest.mark.parametrize("url, fragment", [
+    ("https://web.archive.org/web/20180508021456id_/http://ssc-results.example.com/a.pdf",
+     "host 'ssc-results.example.com' is not an official domain"),
+    ("https://web.archive.org/", "host 'web.archive.org' is not an official domain"),
+    ("http://web.archive.org/web/20180508021456id_/http://ssc.nic.in/a.pdf", "must be an https URL"),
+    ("https://web.archive.org/web/20180508021456*/http://ssc.nic.in/a.pdf",
+     "host 'web.archive.org' is not an official domain"),
+])
+def test_other_archive_urls_are_refused(url, fragment):
+    rep = _dry_errors({"source_url": url})
+    assert rep["ok"] is False
+    assert fragment in " | ".join(rep["rows"][0]["errors"])

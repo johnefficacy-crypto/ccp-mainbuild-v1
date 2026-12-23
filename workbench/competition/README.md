@@ -35,7 +35,7 @@ Never put synthetic packs here.
 | `source.title`, `source.manifest_path`, `source.text_path` | title shown as the evidence label; repo-relative paths |
 | `streams[]` | `{stream_key, name}` for every stream a metric names. An existing `stream_key` of the exam is reused; a missing one is created active (VC-D13). Never duplicated. |
 | `metrics[].kind` | `cycle_summary` (vacancies) or `phase_cutoff` (cut-offs) |
-| `metrics[].phase_slug` | required iff `phase_cutoff`; resolves among the cycle's own phases (the stream's phase when phases are per stream) |
+| `metrics[].phase_slug` | required iff `phase_cutoff`; resolves among the cycle's own phases (the stream's phase when phases are per stream). Use the live slug, even when its year is not the cycle's: PFRDA 2020 Phase I is `pfrda-grade-a-phase-1-2025` (EI-DATA-3-FIX1 F1-d; live slugs are not renamed) |
 | `metrics[].stream_key?` | omit for an exam without streams |
 | `metrics[].score_basis` | `raw` (default) or `normalised` |
 | `vacancy_total`, `vacancy_by_category`, `breakdown_complete` | cycle_summary values |
@@ -120,13 +120,19 @@ fetch  →  agent writes packs  →  report  →  run  →  sign-off  →  publi
    outside the repository: PDFs never live in the repo. Every host
    (redirects included) must end in `.gov.in` / `.nic.in` or be (a subdomain of)
    a domain in `sources/official_domains.txt`; the response must be
-   `Content-Type: application/pdf` **and** start with `%PDF-`. An existing file
-   is never overwritten: same bytes → `exists`; different bytes → the download
-   is kept as `<file_name>.conflict` and the row is `conflict`; an earlier
-   conflict file is never replaced (new bytes go to `<file_name>.conflict.<n>`). One request at a
-   time, browser User-Agent, 3 attempts with backoff. Results (status, bytes,
-   sha256) go to `<list.csv>.result.csv`; the exit code is 1 if any row was not
-   downloaded. Add a conducting body to `official_domains.txt` only when it is
+   `Content-Type: application/pdf` **and** start with `%PDF-`. A row whose
+   target file already exists is **not requested**: it is reported `exists`
+   with the local file's size and sha256 (the row's own checks still run).
+   `--refetch` downloads it again and compares: same bytes → `exists`;
+   different bytes → the download is kept as `<file_name>.conflict` and the
+   row is `conflict`; an earlier conflict file is never replaced (new bytes go
+   to `<file_name>.conflict.<n>`). An existing file is never overwritten. One
+   request at a time, browser User-Agent, 3 attempts; a retryable failure
+   (network error, HTTP 5xx, 429) backs off 2 s then 4 s (15 s then 30 s for
+   `web.archive.org`), or waits a 429/503 `Retry-After` when that is longer,
+   up to 300 s. Requests to `web.archive.org` are spaced at least 5 s apart.
+   Results (status, bytes, sha256) go to `<list.csv>.result.csv`; the exit
+   code is 1 if any row was not downloaded or present. Add a conducting body to `official_domains.txt` only when it is
    the official site of the body that conducts the exam.
 
    **Wayback copies (VC-D26).** When the official site no longer serves a
