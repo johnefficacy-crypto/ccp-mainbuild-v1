@@ -252,31 +252,41 @@ python scripts/mock_ready_census.py --exam national-nabard-grade-a --exam rbi-gr
 | NABARD Grade A | Phase I: the fallback until every objective section has locked coverage (section 4). Phase II (`2025-phase-ii.json`): one objective section (30 questions, own 30 min, 1/4) among descriptive sections. It is timed by its own duration; it needs locked coverage on that section. | Phase I: `locked_coverage` = 0 on which section. Phase II: same column. |
 | Regulatory (RBI Grade B, SEBI, PFRDA, IFSCA, …) | RBI Grade B Phase I has no committed section pattern: `missing_structure` + `negative_marking_missing` + `duration_missing`, 0 questions, on all four cards. SEBI Phase I uses paper timing (`mock_modes.py:21-34`) and is expected to resolve its time. | Per exam, which of the three pattern codes appear; `question_count` 0 marks a missing pattern. |
 
-## 7. Fix options: decisions to lock
+## 7. Decisions (locked 2026-12-23)
 
-Each is a single choice, with a recommendation. None of them is in this PR.
+John locked all seven as recommended on 2026-12-23. None is implemented in this PR; each is carried out by the follow-up ticket named in the table at the end of this section.
 
 1. **Wording for codes that have none.** Add `REASON_WORDS` entries:
    - `no_locked_coverage` → "Not enough practice questions for this mock yet."
    - `no_objective_sections` → "This paper has only written answers, so it can't be mocked here."
    - `missing_structure` and `no_sections` keep the fallback.
 
-   *Recommend: lock.* The fallback then means only "the pattern itself is incomplete", which is true. This is a frontend-only change.
+   **Locked.** The fallback then means only "the pattern itself is incomplete", which is true. This is a frontend-only change.
 2. **NABARD Phase I GA.** Lock coverage rows on the NABARD Phase I General Awareness section through a COV ticket, using the same rules as COV-BANK-1.
 
-   *Recommend: lock this, not the alternative.* The alternative is mapping `general-knowledge` to the GA family. That would exempt the section from coverage, but the GA family means bundle-sourced current affairs, which static GK is not.
+   **Locked: lock coverage on the section, not the alternative.** The alternative is mapping `general-knowledge` to the GA family. That would exempt the section from coverage, but the GA family means bundle-sourced current affairs, which static GK is not.
 3. **All-or-nothing full and short mocks.** Keep it: one blocked section blocks the full, short and adaptive mocks (`mock_modes.py:364-373`). Topic practice stays the per-section route.
 
-   *Recommend: keep.*
+   **Locked: keep.**
 4. **Admin readiness pool status.** Change the default `selectable_status` of `GET /api/admin/exam-intelligence/exams/{exam}/mock-readiness` from `["verified", "published"]` (`app/backend/app/api/admin_exam_intelligence.py:2876`) to `["published"]`. That matches what the learner path draws (`generated_mock_attempt.py:54`); today the admin console can say ready while learners see "Not enough practice questions".
 
-   *Recommend: lock.*
+   **Locked.**
 5. **Double message for a missing duration.** Stop adding `duration_mins` to `missing` (`diagnostics.py:465-467`). A section with no time anywhere then shows only the timing message, because `duration_missing` already blocks it (`mock_modes.py:367`).
 
-   *Recommend: lock.*
+   **Locked.**
 6. **RBI Grade B Phase I pattern.** Commit its section pattern pack (counts, marks, 1/4 negative marking, timing) through the existing pattern-pack flow, as a separate ticket.
 
-   *Recommend: lock.*
+   **Locked.**
 7. **Adaptive cold start.** Keep the 30-answer rule (A5) and the explicit message.
 
-   *Recommend: keep.*
+   **Locked: keep.**
+
+| Decision | Follow-up | Kind |
+|---|---|---|
+| 1 | Add `REASON_WORDS` entries for `no_locked_coverage` and `no_objective_sections` | Frontend copy |
+| 2 | COV ticket: lock coverage on the NABARD Phase I General Awareness section | Coverage data (operator) |
+| 3 | None: current behaviour stays | — |
+| 4 | Change the admin mock-readiness default `selectable_status` to `["published"]` | Backend read default |
+| 5 | Drop `duration_mins` from `missing` in `section_structure_completeness`, which only `duration_missing` then reports | Backend readiness |
+| 6 | Pattern-pack ticket for RBI Grade B Phase I | Pattern data |
+| 7 | None: current behaviour stays | — |
