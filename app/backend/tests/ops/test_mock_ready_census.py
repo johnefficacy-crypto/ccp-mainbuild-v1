@@ -123,8 +123,9 @@ def test_reason_words_mirror_the_launcher():
 
 
 def test_learner_messages_fallback_and_explicit_message():
-    assert mrc.learner_messages(["no_locked_coverage", "missing_structure"]) == [FALLBACK]
-    assert mrc.learner_messages(["pool_below_target", "thin_mcq_pool", "no_locked_coverage"]) == [
+    assert mrc.learner_messages(["missing_structure", "no_sections"]) == [FALLBACK]
+    # MOCK-READY-FIX-1 (D1): no_locked_coverage now has learner wording.
+    assert mrc.learner_messages(["pool_below_target", "no_locked_coverage", "missing_structure"]) == [
         "Not enough practice questions for this mock yet.", FALLBACK]
     assert mrc.learner_messages(["adaptive_cold_start"], "Answer 30 more") == ["Answer 30 more"]
     assert mrc.unmapped(["duration_missing", "no_sections"]) == ["no_sections"]
@@ -137,15 +138,18 @@ def test_run_scopes_to_locked_coverage_and_reads_only():
     assert all(c[0] in ("GET", "GET*") for c in api.calls)
 
 
-def test_nabard_rows_show_fallback_on_marked_modes_and_topic_ready():
+def test_nabard_rows_show_coverage_wording_and_topic_ready():
     rows = mrc.census_rows({"id": "e-nab", "slug": "national-nabard-grade-a"}, NABARD_OPTIONS, NABARD_READINESS)
     modes = {r["mode"]: r for r in rows if r["row"] == "mode"}
     assert set(modes) == {"full", "short", "adaptive"}
-    assert all(not m["offered"] and m["fallback"] for m in modes.values())
-    assert FALLBACK in modes["full"]["learner_message"]
+    # After D1 a section with no locked coverage reads as "not enough questions",
+    # not the pattern fallback.
+    assert all(not m["offered"] and not m["fallback"] for m in modes.values())
+    assert modes["full"]["learner_message"] == "Not enough practice questions for this mock yet."
     topic = {r["section_label"]: r for r in rows if r["mode"] == "topic"}
     assert topic["Test of Reasoning"]["offered"] is True
-    assert topic["General Awareness"]["fallback"] is True
+    assert topic["General Awareness"]["offered"] is False
+    assert topic["General Awareness"]["fallback"] is False
     ga = next(r for r in rows if r["row"] == "section" and r["mode"] == "full" and r["section_id"] == "s-ga")
     assert ga["locked_coverage"] == 0 and ga["negative_marking"] == "1/4" and ga["duration_source"] == "phase"
 
@@ -155,7 +159,7 @@ def test_rbi_rows_carry_marking_timing_and_fallback():
     full = next(r for r in rows if r["mode"] == "full")
     msgs = full["learner_message"].split(" | ")
     assert msgs == [FALLBACK, "The marking scheme for this paper isn't available yet.",
-                    "The exam's timing for this paper isn't available yet."]
+                    "Not enough practice questions for this mock yet.", "The exam's timing for this paper isn't available yet."]
     assert full["question_count"] == 0
 
 
@@ -189,8 +193,9 @@ def test_write_outputs(tmp_path):
         got = list(csv.DictReader(f))
     assert got and set(got[0]) == set(mrc.CSV_FIELDS)
     txt = txt_path.read_text()
-    assert "no_locked_coverage" in txt and "<- no learner wording" in txt
-    assert "national-nabard-grade-a · Phase I · full: no_locked_coverage" in txt
+    assert "missing_structure" in txt and "<- no learner wording" in txt
+    assert "rbi-grade-b · Phase I · full: missing_structure" in txt
+    assert "national-nabard-grade-a · Phase I · full:" not in txt.split("fallback", 1)[-1]
 
 
 def test_read_only_client_refuses_writes():
