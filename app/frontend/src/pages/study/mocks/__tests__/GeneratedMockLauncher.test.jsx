@@ -219,7 +219,7 @@ test("gap06_only the ready options of a stage render", async () => {
   expect(screen.queryByTestId("mock-mode-adaptive")).toBeNull();
   expect(modes.textContent).not.toMatch(/Not available|Answer 12 more|isn't available/);
   // The topic card offers the ready section only, and it can start.
-  const sections = within(screen.getByTestId("topic-mock-section")).getAllByRole("option");
+  const sections = within(screen.getByTestId("fixed-test-section")).getAllByRole("option");
   expect(sections.map((o) => o.textContent)).toEqual(["Quantitative Aptitude"]);
   expect(screen.getByTestId("mock-mode-topic-start")).toBeInTheDocument();
   // A stage with nothing ready is not offered as a choice.
@@ -348,7 +348,8 @@ test("changing the subject resets the picker to the whole subject", async () => 
   expect(screen.getByTestId("mock-mode-topic-facts")).toHaveTextContent("Subject test · 25 questions");
 });
 
-test("a subject whose marking is missing shows the plain reason, not a count", async () => {
+// MOCKS-UX-1 D1: blocked for a reason other than the question count.
+test("a subject whose marking is missing is not in the card, and alone it leaves no card", async () => {
   const section = {
     ...SSC_OPTIONS.phases[0].topic_sections[0],
     ready: false,
@@ -365,12 +366,33 @@ test("a subject whose marking is missing shows the plain reason, not a count", a
     },
   });
   renderLauncher();
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.queryByTestId("mock-mode-topic")).toBeNull();
+  expect(screen.queryByText(/marking scheme/)).toBeNull();
+});
+
+test("subjects that are all short of questions leave no card (D1)", async () => {
+  const phase = SSC_OPTIONS.phases[0];
+  wire({
+    options: { "exam-ssc": { ...SSC_OPTIONS, phases: [{ ...phase, topic_sections: [phase.topic_sections[1]] }] } },
+  });
+  renderLauncher();
+  await screen.findByTestId("mock-mode-full");
+  expect(screen.queryByTestId("mock-mode-topic")).toBeNull();
+  expect(screen.queryByText(/Needs 25/)).toBeNull();
+});
+
+test("the card opens on a subject with a test to start, not on a short one", async () => {
+  const phase = SSC_OPTIONS.phases[0];
+  wire({
+    options: {
+      "exam-ssc": { ...SSC_OPTIONS, phases: [{ ...phase, topic_sections: [...phase.topic_sections].reverse() }] },
+    },
+  });
+  renderLauncher();
   await screen.findByTestId("mock-mode-topic");
-  expect(screen.getByTestId("mock-mode-topic-reasons")).toHaveTextContent(
-    "The marking scheme for this paper isn't available yet.",
-  );
-  expect(screen.queryByTestId("fixed-test-needs")).toBeNull();
-  expect(screen.queryByTestId("mock-mode-topic-start")).toBeNull();
+  expect(screen.getByTestId("fixed-test-section")).toHaveValue("s-quant");
+  expect(screen.getByTestId("mock-mode-topic-start")).toBeInTheDocument();
 });
 
 test("an active-attempt conflict shows the existing message", async () => {

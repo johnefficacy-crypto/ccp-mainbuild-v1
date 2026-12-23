@@ -153,16 +153,35 @@ const scoreShape = PropTypes.shape({
 });
 RecentScores.propTypes = { scores: PropTypes.arrayOf(scoreShape) };
 
+// A subject belongs in the fixed-test card when some test in it can start, or
+// when it is only short of questions: MOCK-SIZE-1 M5 says how many there are and
+// points to practice. A subject blocked for any other reason (marking, timing)
+// is not a choice (MOCKS-UX-1 D1).
+function isFixedTestChoice(section) {
+  if (section?.ready) return true;
+  const reasons = section?.subject_test?.reasons || [];
+  return (
+    !section?.reasons?.length &&
+    reasons.length > 0 &&
+    reasons.every((r) => NEEDS_REASONS.includes(r))
+  );
+}
+
+function firstReadyId(sections) {
+  return (sections.find((s) => s.ready) || sections[0])?.section_id || "";
+}
+
 // MOCK-SIZE-1: one subject, then "whole subject" (25 questions) or one topic
 // (10 questions). The length is fixed; a test that cannot reach it is not
-// offered and the card says how many questions there are.
+// offered and the card says how many questions there are. The card opens on a
+// subject that has a test to start.
 function FixedTestCard({ sections, starting, onStart }) {
-  const [sectionId, setSectionId] = useState(sections[0]?.section_id || "");
+  const [sectionId, setSectionId] = useState(() => firstReadyId(sections));
   const [topicId, setTopicId] = useState(WHOLE_SUBJECT);
   const section = sections.find((s) => s.section_id === sectionId) || sections[0];
 
   useEffect(() => {
-    setSectionId(sections[0]?.section_id || "");
+    setSectionId(firstReadyId(sections));
   }, [sections]);
   useEffect(() => {
     setTopicId(WHOLE_SUBJECT);
@@ -175,9 +194,6 @@ function FixedTestCard({ sections, starting, onStart }) {
   if (!test) return null;
   const name = topic ? "Topic test" : "Subject test";
   const ready = Boolean(test.ready);
-  const reasons = test.reasons || [];
-  const needs = reasons.some((r) => NEEDS_REASONS.includes(r));
-  const otherReasons = reasons.filter((r) => !NEEDS_REASONS.includes(r));
 
   return (
     <StudyCard data-testid="mock-mode-topic">
@@ -244,23 +260,16 @@ function FixedTestCard({ sections, starting, onStart }) {
           {starting ? "Starting…" : `Start ${name.toLowerCase()}`}
         </button>
       ) : (
-        <>
-          {needs ? (
-            <p className="mt-3 text-[13px] text-clay-700" data-testid="fixed-test-needs">
-              Needs {test.question_count} questions — {test.available ?? 0} available.{" "}
-              <Link
-                className="underline"
-                to={topic ? `/app/study/topics/${topic.id}` : "/app/study/subjects"}
-                data-testid="fixed-test-practice-link"
-              >
-                {topic ? "Practise this topic instead" : "Practise by topic instead"}
-              </Link>
-            </p>
-          ) : null}
-          {otherReasons.length ? (
-            <Reasons reasons={otherReasons} testId="mock-mode-topic-reasons" />
-          ) : null}
-        </>
+        <p className="mt-3 text-[13px] text-clay-700" data-testid="fixed-test-needs">
+          Needs {test.question_count} questions — {test.available ?? 0} available.{" "}
+          <Link
+            className="underline"
+            to={topic ? `/app/study/topics/${topic.id}` : "/app/study/subjects"}
+            data-testid="fixed-test-practice-link"
+          >
+            {topic ? "Practise this topic instead" : "Practise by topic instead"}
+          </Link>
+        </p>
       )}
       <RecentScores scores={test.recent_scores} />
     </StudyCard>
@@ -355,11 +364,17 @@ export default function GeneratedMockLauncher() {
   }, [examId]);
 
   // D1: only what can start is offered — a stage with nothing ready is not a
-  // choice, and a section that is not ready is not in the topic card.
+  // choice, and the fixed-test card needs a subject with a test to start.
   const phases = useMemo(
     () =>
       (options?.phases || [])
-        .map((p) => ({ ...p, topic_sections: (p.topic_sections || []).filter((s) => s?.ready) }))
+        .map((p) => {
+          const sections = p.topic_sections || [];
+          return {
+            ...p,
+            topic_sections: sections.some((s) => s?.ready) ? sections.filter(isFixedTestChoice) : [],
+          };
+        })
         .filter(
           (p) =>
             Object.values(p.modes || {}).some((m) => m?.ready) || p.topic_sections.length > 0,
