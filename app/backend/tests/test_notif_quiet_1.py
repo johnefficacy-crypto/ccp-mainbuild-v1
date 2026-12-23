@@ -175,6 +175,12 @@ class _Sb:
         return _Table(self, name)
 
 
+def _sent_ids(sb):
+    """Alerts marked as emailed: email_sent with its timestamp (and, once
+    migration 360 is applied, email_status = sent)."""
+    return [row_id for row_id, u in sb.updates if u.get("email_sent") is True and u.get("email_sent_at")]
+
+
 def _alert(aid, *, priority=3, hold=None, name="CGL 2026"):
     return {
         "id": aid,
@@ -222,7 +228,7 @@ def test_normal_alert_in_quiet_hours_is_held_not_sent(monkeypatch, sent):
     out = dispatcher.dispatch_pending_alerts(sb)
     assert sent == []
     assert out["held"] == 1 and out["emailed"] == 0
-    assert sb.updates == [("a1", {"email_hold_until": "2026-12-24T01:30:00Z"})]
+    assert sb.updates == [("a1", {"email_status": "held", "email_hold_until": "2026-12-24T01:30:00Z"})]
 
 
 def test_urgent_alert_goes_out_during_quiet_hours(monkeypatch, sent):
@@ -230,7 +236,7 @@ def test_urgent_alert_goes_out_during_quiet_hours(monkeypatch, sent):
     sb = _Sb([_alert("a1", priority=4)], prefs=QUIET)
     out = dispatcher.dispatch_pending_alerts(sb)
     assert out["emailed"] == 1 and len(sent) == 1
-    assert ("a1", {"email_sent": True}) in sb.updates
+    assert _sent_ids(sb) == ["a1"]
 
 
 def test_digest_learner_gets_one_email_for_released_alerts(monkeypatch, sent):
@@ -248,7 +254,7 @@ def test_digest_learner_gets_one_email_for_released_alerts(monkeypatch, sent):
     assert "CGL 2026" in payload["text"] and "CHSL 2026" in payload["text"]
     assert "Unsubscribe from all emails:" in payload["text"]
     assert payload["headers"]["List-Unsubscribe-Post"] == "List-Unsubscribe=One-Click"
-    assert ("a1", {"email_sent": True}) in sb.updates and ("a2", {"email_sent": True}) in sb.updates
+    assert _sent_ids(sb) == ["a1", "a2"]
 
 
 def test_fresh_alert_of_a_digest_learner_is_held_to_the_digest(monkeypatch, sent):
@@ -256,7 +262,7 @@ def test_fresh_alert_of_a_digest_learner_is_held_to_the_digest(monkeypatch, sent
     sb = _Sb([_alert("a1")], prefs={"digest_preference": "weekly"})
     out = dispatcher.dispatch_pending_alerts(sb)
     assert sent == [] and out["held"] == 1
-    assert sb.updates == [("a1", {"email_hold_until": dw.iso_z(ist(2026, 12, 28, 8))})]
+    assert sb.updates == [("a1", {"email_status": "digest", "email_hold_until": dw.iso_z(ist(2026, 12, 28, 8))})]
 
 
 def test_digest_is_not_sent_without_an_unsubscribe_link(monkeypatch, sent):
@@ -267,7 +273,7 @@ def test_digest_is_not_sent_without_an_unsubscribe_link(monkeypatch, sent):
     sb = _Sb([_alert("a1", hold=released)], prefs={"digest_preference": "daily"})
     out = dispatcher.dispatch_pending_alerts(sb)
     assert sent == [] and out["emailed"] == 0
-    assert ("a1", {"email_sent": True}) not in sb.updates
+    assert _sent_ids(sb) == []
 
 
 def test_missing_hold_column_falls_back_to_sending_at_once(monkeypatch, sent, caplog):
@@ -275,7 +281,7 @@ def test_missing_hold_column_falls_back_to_sending_at_once(monkeypatch, sent, ca
     sb = _Sb([_alert("a1")], prefs=QUIET, hold_missing=True)
     out = dispatcher.dispatch_pending_alerts(sb)
     assert out["emailed"] == 1 and out["held"] == 0
-    assert any("email_hold_until is missing" in r.getMessage() for r in caplog.records)
+    assert any("email_hold_until / email_status is missing" in r.getMessage() for r in caplog.records)
 
 
 def test_instant_learner_outside_quiet_hours_is_unchanged(monkeypatch, sent):

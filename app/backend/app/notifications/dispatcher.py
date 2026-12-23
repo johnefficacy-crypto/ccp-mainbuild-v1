@@ -30,7 +30,7 @@ from app.notifications import delivery_window, unsubscribe
 
 def _looks_like_missing_hold_column(exc: Exception) -> bool:
     text = str(exc)
-    return "email_hold_until" in text and (
+    return ("email_hold_until" in text or "email_status" in text) and (
         "does not exist" in text
         or "PGRST204" in text
         or "schema cache" in text
@@ -99,10 +99,9 @@ _PRIORITY_RANK: dict[str, int] = {"low": 1, "normal": 2, "medium": 2, "high": 3,
 def _allowed_for_user(prefs: dict[str, Any] | None, channel: str, alert: dict[str, Any]) -> bool:
     p = prefs or {}
     if channel == "email":
-        if not p.get("email_enabled", True):
-            return False
-        floor = _PRIORITY_RANK.get(p.get("min_priority_email") or "normal", 2)
-    elif channel == "in_app":
+        # NOTIF-FIX-1: one rule for email, shared with the dispatcher loop.
+        return delivery_window.email_skip_reason(prefs, alert) is None
+    if channel == "in_app":
         if not p.get("in_app_enabled", True):
             return False
         floor = _PRIORITY_RANK.get(p.get("min_priority_in_app") or "low", 1)
@@ -242,21 +241,40 @@ def _send_email(
 
 
 _ALERT_COLUMNS = (
-    "id, user_id, recruitment_id, alert_type, is_read, priority, email_sent, "
+    "id, user_id, recruitment_id, alert_type, is_read, priority, email_sent, sent_at, "
     "recruitment:recruitments ( name, apply_start_date, apply_end_date, "
     "organization:organizations ( name ) )"
 )
 
+# NOTIF-FIX-1 (D7): email_status values. The first three are still open; the
+# dispatcher reads only those, so a sent, skipped or expired alert is never
+# picked up again.
+STATUS_PENDING = "pending"
+STATUS_HELD = "held"
+STATUS_DIGEST = "digest"
+STATUS_SENT = "sent"
+STATUS_SKIPPED = "skipped"
+STATUS_EXPIRED = "expired"
+OPEN_STATUSES = (STATUS_PENDING, STATUS_HELD, STATUS_DIGEST)
+
+# One WARNING per process while the email provider is not configured.
+_WARNED_NO_PROVIDER = False
+
 
 def _pending_rows(supabase: Client, *, limit: int, now: datetime, with_hold: bool) -> list[dict[str, Any]]:
-    """Alerts whose email is unsent and, with ``with_hold``, not held past now."""
+    """Alerts whose email is still open and not held past now.
+
+    ``with_hold=False`` is the pre-migration-360 read: unsent rows only.
+    """
     query = supabase.table("notification_alerts").select(
-        _ALERT_COLUMNS + (", email_hold_until" if with_hold else "")
-    ).eq("email_sent", False)
+        _ALERT_COLUMNS + (", email_hold_until, email_status, metadata" if with_hold else "")
+    )
     if with_hold:
-        query = query.or_(
+        query = query.in_("email_status", list(OPEN_STATUSES)).or_(
             f"email_hold_until.is.null,email_hold_until.lte.{delivery_window.iso_z(now)}"
         )
+    else:
+        query = query.eq("email_sent", False)
     return (
         query.order("priority", desc=True)
         .order("sent_at", desc=False, nullsfirst=False)
@@ -267,6 +285,18 @@ def _pending_rows(supabase: Client, *, limit: int, now: datetime, with_hold: boo
     )
 
 
+def _settle(supabase: Client, alert: dict[str, Any], status: str, reason: str, now: datetime) -> None:
+    """Close an alert's email without sending it; the reason goes in ``metadata.email``."""
+    metadata = dict(alert["metadata"]) if isinstance(alert.get("metadata"), dict) else {}
+    metadata["email"] = {"status": status, "reason": reason, "at": delivery_window.iso_z(now)}
+    try:
+        supabase.table("notification_alerts").update(
+            {"email_status": status, "metadata": metadata}
+        ).eq("id", alert["id"]).execute()
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("alert email_status update failed for %s: %s", alert.get("id"), exc)
+
+
 def dispatch_pending_alerts(
     supabase: Client,
     *,
@@ -274,13 +304,19 @@ def dispatch_pending_alerts(
 ) -> dict[str, int]:
     """Pick up unread + email-not-yet-sent alerts and send them.
 
-    Returns ``{checked, in_app, emailed, skipped, failed, killed, held}``.
+    Returns ``{checked, in_app, emailed, skipped, failed, killed, held, expired}``.
+
+    NOTIF-FIX-1: only alerts whose ``email_status`` is still open are read. A
+    learner's settings can skip the email (``skipped``), and an alert whose
+    deadline has passed or that has waited over 72 hours is ``expired``;
+    both carry the reason in ``metadata.email`` and are never read again.
+    ``email_sent`` / ``email_sent_at`` are set only when an email goes out.
 
     NOTIF-QUIET-1: an email the learner's quiet hours or digest setting defers
     is *held* (``email_hold_until``) and not re-read until that time; a
     learner's released digest alerts go out together in one email.
     """
-    global _LAST_KILL_STATE
+    global _LAST_KILL_STATE, _WARNED_NO_PROVIDER
     killed_now = kill_switch_enabled(supabase)
     if killed_now != _LAST_KILL_STATE:
         # State transition — surface once at INFO so operators see the
@@ -295,7 +331,7 @@ def dispatch_pending_alerts(
         # Repeat skips are routine while paused; keep them at DEBUG so a
         # 5-minute idle window doesn't print ~30 INFO lines.
         logger.debug("notification dispatch skipped: kill_reason=notifications_paused")
-        return {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 1, "held": 0}
+        return {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 1, "held": 0, "expired": 0}
 
     now = datetime.now(timezone.utc)
     hold_supported = True
@@ -307,8 +343,8 @@ def dispatch_pending_alerts(
                 raise
             # Migration 360 not applied yet: behave as before (send at once).
             logger.warning(
-                "notification_alerts.email_hold_until is missing; "
-                "quiet hours and digests are not applied"
+                "notification_alerts.email_hold_until / email_status is missing; "
+                "quiet hours, digests and expiry are not applied"
             )
             hold_supported = False
             rows = _pending_rows(supabase, limit=limit, now=now, with_hold=False)
@@ -316,9 +352,9 @@ def dispatch_pending_alerts(
         if not _looks_like_missing_email_sent(exc):
             raise
         logger.warning("notification email dispatch skipped; notification_alerts.email_sent is missing")
-        return {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 0, "held": 0}
+        return {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 0, "held": 0, "expired": 0}
     if not rows:
-        return {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 0, "held": 0}
+        return {"checked": 0, "in_app": 0, "emailed": 0, "skipped": 0, "failed": 0, "killed": 0, "held": 0, "expired": 0}
 
     user_ids = list({a["user_id"] for a in rows if a.get("user_id")})
 
@@ -335,7 +371,11 @@ def dispatch_pending_alerts(
             ):
                 prefs_map[p["user_id"]] = p
         except Exception as exc:  # noqa: BLE001
-            logger.warning("prefs lookup failed: %s", exc)
+            # Without the settings we cannot tell who opted out or who is in
+            # quiet hours, so no email goes out on this run.
+            logger.warning("prefs lookup failed; no email sent this run: %s", exc)
+            return {"checked": len(rows), "in_app": 0, "emailed": 0, "skipped": len(rows),
+                    "failed": 0, "killed": 0, "held": 0, "expired": 0}
 
     # Resolve user emails via the auth admin API (one call per user).
     emails_map: dict[str, str | None] = {}
@@ -348,18 +388,32 @@ def dispatch_pending_alerts(
             logger.warning("auth admin lookup failed for %s: %s", uid, exc)
             emails_map[uid] = None
 
-    in_app = emailed = skipped = failed = held = 0
+    in_app = emailed = skipped = failed = held = expired = 0
+    # With no provider key nothing can go out, so nothing is marked sent: the
+    # alert stays open and expires on its own if the key stays unset.
+    provider_ready = bool(os.environ.get("RESEND_API_KEY", "").strip())
+    if provider_ready:
+        _WARNED_NO_PROVIDER = False
     warned_no_unsub = False
     digests: dict[str, list[dict[str, Any]]] = {}
 
     def _mark_sent(alert_ids: list[str]) -> None:
+        patch: dict[str, Any] = {"email_sent": True, "email_sent_at": delivery_window.iso_z(now)}
+        if hold_supported:
+            patch["email_status"] = STATUS_SENT
         for alert_id in alert_ids:
             try:
-                supabase.table("notification_alerts").update(
-                    {"email_sent": True}
-                ).eq("id", alert_id).execute()
+                supabase.table("notification_alerts").update(patch).eq("id", alert_id).execute()
             except Exception as exc:  # noqa: BLE001
                 logger.warning("mark email_sent failed: %s", exc)
+
+    def _no_provider(count: int) -> None:
+        nonlocal skipped
+        global _WARNED_NO_PROVIDER
+        if not _WARNED_NO_PROVIDER:
+            logger.warning("notification email not sent: RESEND_API_KEY is not set")
+            _WARNED_NO_PROVIDER = True
+        skipped += count
 
     for alert in rows:
         uid = alert["user_id"]
@@ -370,22 +424,35 @@ def dispatch_pending_alerts(
         else:
             in_app += 1  # already in DB; we just count it as "delivered to in-app"
 
-        if not _allowed_for_user(prefs, "email", alert):
-            # Mark it sent=True to stop re-checking. The user opted out.
-            try:
-                supabase.table("notification_alerts").update(
-                    {"email_sent": True}
-                ).eq("id", alert["id"]).execute()
-            except Exception:
-                pass
+        skip_reason = delivery_window.email_skip_reason(prefs, alert)
+        if skip_reason:
+            if hold_supported:
+                # The learner's settings say no email: settled, never re-read.
+                _settle(supabase, alert, STATUS_SKIPPED, skip_reason, now)
+            else:
+                # Before migration 360 the only way to stop re-checking.
+                try:
+                    supabase.table("notification_alerts").update(
+                        {"email_sent": True}
+                    ).eq("id", alert["id"]).execute()
+                except Exception:
+                    pass
             continue
 
         if hold_supported:
+            expiry = delivery_window.expiry_reason(alert, now)
+            if expiry:
+                _settle(supabase, alert, STATUS_EXPIRED, expiry, now)
+                expired += 1
+                continue
             action, until = delivery_window.decide(alert, prefs, now)
             if action == "hold":
                 try:
                     supabase.table("notification_alerts").update(
-                        {"email_hold_until": delivery_window.iso_z(until)}
+                        {
+                            "email_status": delivery_window.hold_status(alert, prefs, now),
+                            "email_hold_until": delivery_window.iso_z(until),
+                        }
                     ).eq("id", alert["id"]).execute()
                     held += 1
                 except Exception as exc:  # noqa: BLE001
@@ -397,6 +464,9 @@ def dispatch_pending_alerts(
                 digests.setdefault(uid, []).append(alert)
                 continue
 
+        if not provider_ready:
+            _no_provider(1)
+            continue
         to = emails_map.get(uid)
         if not to:
             skipped += 1
@@ -429,6 +499,9 @@ def dispatch_pending_alerts(
 
     # One digest email per learner for their released digest alerts.
     for uid, alerts in digests.items():
+        if not provider_ready:
+            _no_provider(len(alerts))
+            continue
         to = emails_map.get(uid)
         extras = unsubscribe.notification_email_extras(uid) if to else None
         if not to or extras is None:
@@ -462,4 +535,5 @@ def dispatch_pending_alerts(
         "failed": failed,
         "killed": 0,
         "held": held,
+        "expired": expired,
     }

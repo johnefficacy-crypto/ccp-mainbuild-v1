@@ -17,7 +17,7 @@ settings page asks for plain hours, so the hours are read as India time.
 """
 from __future__ import annotations
 
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, time, timedelta, timezone
 from typing import Any, Literal
 from zoneinfo import ZoneInfo
 
@@ -25,6 +25,22 @@ IST = ZoneInfo("Asia/Kolkata")
 DIGEST_HOUR = 8          # 08:00 IST
 WEEKLY_DIGEST_WEEKDAY = 0  # Monday
 URGENT_PRIORITY = 4
+
+# NOTIF-FIX-1 (D5): an email nobody can use any more is expired, not sent.
+STALE_AFTER_HOURS = 72
+# Alert types whose email is about the recruitment's apply window; their
+# deadline is the end of the apply-end day (India time).
+DEADLINE_ALERT_TYPES = frozenset({"new_match", "deadline_3day", "deadline_1day"})
+
+# NOTIF-FIX-1 (D2): why a learner's settings stop an email.
+SKIP_EMAIL_OFF = "email_off"
+SKIP_EVENT_MUTED = "event_muted"
+SKIP_EMAIL_TYPE_OFF = "email_type_off"
+SKIP_BELOW_MIN_PRIORITY = "below_min_priority"
+EXPIRE_DEADLINE_PASSED = "deadline_passed"
+EXPIRE_STALE = "older_than_72h"
+
+_PRIORITY_RANK: dict[str, int] = {"low": 1, "normal": 2, "medium": 2, "high": 3, "critical": 4}
 
 Decision = tuple[Literal["send", "hold", "digest"], datetime | None]
 
@@ -97,6 +113,77 @@ def _parse_ts(value: Any) -> datetime | None:
     except ValueError:
         return None
     return parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
+
+
+def email_skip_reason(prefs: dict[str, Any] | None, alert: dict[str, Any]) -> str | None:
+    """Why the learner's settings stop this alert's email, or None to go on.
+
+    No settings row means email is on (D1). An alert is emailed only if its
+    type is in neither ``event_types_muted`` (muted on every channel) nor
+    ``email_types_disabled`` (the per-type email switches on the settings
+    page). Urgency does not bypass any of this.
+    """
+    p = prefs or {}
+    if not p.get("email_enabled", True):
+        return SKIP_EMAIL_OFF
+    alert_type = alert.get("alert_type")
+    if alert_type in (p.get("event_types_muted") or []):
+        return SKIP_EVENT_MUTED
+    if alert_type in (p.get("email_types_disabled") or []):
+        return SKIP_EMAIL_TYPE_OFF
+    floor = _PRIORITY_RANK.get(p.get("min_priority_email") or "normal", 2)
+    # alert.priority is a smallint where higher = more urgent (1..4 used in repo)
+    if int(alert.get("priority") or 1) < floor:
+        return SKIP_BELOW_MIN_PRIORITY
+    return None
+
+
+def alert_deadline(alert: dict[str, Any]) -> datetime | None:
+    """When the alert stops being useful, or None when it has no deadline.
+
+    An explicit ``metadata.deadline_at`` wins. Otherwise an apply-window alert
+    takes the recruitment's apply-end date, which runs to the end of that day.
+    """
+    meta = alert.get("metadata") if isinstance(alert.get("metadata"), dict) else {}
+    explicit = _parse_ts(meta.get("deadline_at"))
+    if explicit:
+        return explicit
+    if alert.get("alert_type") not in DEADLINE_ALERT_TYPES:
+        return None
+    rec = alert.get("recruitment")
+    raw = rec.get("apply_end_date") if isinstance(rec, dict) else None
+    if not raw:
+        return None
+    try:
+        day = date.fromisoformat(str(raw)[:10])
+    except ValueError:
+        return None
+    return datetime.combine(day + timedelta(days=1), time(0), tzinfo=IST)
+
+
+def expiry_reason(alert: dict[str, Any], now: datetime) -> str | None:
+    """Why this alert's email is too late to send (D5), or None.
+
+    Too late means its deadline has passed, or it has waited more than 72
+    hours. The wait runs from when the alert was created, or from the end of
+    its hold when it was held on purpose: an alert held for Monday's weekly
+    digest is not thrown away for being four days old.
+    """
+    deadline = alert_deadline(alert)
+    if deadline is not None and deadline <= now:
+        return EXPIRE_DEADLINE_PASSED
+    since = [t for t in (_parse_ts(alert.get("sent_at")), _parse_ts(alert.get("email_hold_until"))) if t]
+    if since and now - max(since) > timedelta(hours=STALE_AFTER_HOURS):
+        return EXPIRE_STALE
+    return None
+
+
+def hold_status(alert: dict[str, Any], prefs: dict[str, Any] | None, now: datetime) -> str:
+    """``email_status`` for an alert ``decide`` holds: waiting for its digest
+    (``digest``) or for quiet hours to end (``held``)."""
+    held_until = _parse_ts(alert.get("email_hold_until"))
+    released = held_until is not None and held_until <= now
+    return "digest" if (not released and digest_mode(prefs)) else "held"
 
 
 def is_urgent(alert: dict[str, Any]) -> bool:
