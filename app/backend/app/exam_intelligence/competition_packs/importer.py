@@ -37,6 +37,7 @@ from uuid import uuid4
 
 from pydantic import ValidationError
 
+from app.exam_eligibility.packs.text import WHITESPACE_NORMALISED, quote_match
 from app.exam_intelligence.competition_packs.linter import (
     REPO_ROOT,
     SourceFiles,
@@ -434,6 +435,14 @@ def check_evidence(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
     return failures
 
 
+def whitespace_matches(pack: Pack, pages: dict[int, str]) -> list[dict[str, Any]]:
+    """Entries whose quote is on its page(s) only once whitespace is ignored."""
+    return [{"metric": _metric_key(metric), "path": f"metrics.{i}.evidence.{j}", "page_start": ev.page_start,
+             "page_end": ev.page_end, "match": WHITESPACE_NORMALISED}
+            for i, metric in enumerate(pack.metrics) for j, ev in enumerate(metric.evidence)
+            if quote_match(ev.quote, pages, ev.page_start, ev.page_end) == WHITESPACE_NORMALISED]
+
+
 def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
     """Move ``awaiting_extraction`` on once the server has extracted the PDF:
     every quote found -> ``ready``; any failure -> ``failed`` with the entries.
@@ -458,11 +467,14 @@ def refresh(sb, imp: dict[str, Any]) -> dict[str, Any]:
         return _save_import(sb, imp, {"report": report})
 
     pack = _pack_of(imp)
-    failures = check_evidence(pack, _server_pages(sb, document_id))
+    pages = _server_pages(sb, document_id)
+    failures = check_evidence(pack, pages)
     report["extraction"] = {"document_status": "processed", "checked_at": _now()}
     report["evidence"] = {"ok": not failures, "checked_at": _now(), "source": "server_extraction",
                           "entries_checked": sum(len(m.evidence) for m in pack.metrics),
                           "failures": failures}
+    if matches := whitespace_matches(pack, pages):
+        report["evidence"]["matches"] = matches
     return _save_import(sb, imp, {"status": "failed" if failures else "ready", "report": report})
 
 
