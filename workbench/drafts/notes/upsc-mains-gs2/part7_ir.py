@@ -169,7 +169,7 @@ Comment: 'reformed multilateralism'; wants what India means and how it pursues i
 """,
         PRE="pre-sci-ir-united-nations-system-and-principal-organs", ANGLE="Reform debate and India's position; the Prelims note holds organs, agencies and membership facts.",
         FIGS="""
-p-sg | UN Secretary-General | António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026 | 2026-12-04 | 2027-01-31 | United Nations
+p-sg | UN Secretary-General | No successor agreed; Security Council recommended Catherine Pollard as caretaker for January-February 2027 | 2026-12-21 | 2027-01-31 | United Nations
 p-unsc | Members elected to the Security Council for 2027-28 | Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe | 2026-06-03 | 2027-06-01 | United Nations General Assembly
 """))
 
@@ -503,7 +503,7 @@ Comment: India's outreach to Pacific island States; wants FIPIC and strategic lo
 Examine: India's Arctic policy; wants interests and pillars.
 """,
         FIGS="""
-p-eu-fta | India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; entry into force awaited | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry
+p-eu-fta | India-EU Free Trade Agreement | Concluded 27 January 2026; signed at Brussels on 16 December 2026; entry into force awaited | 2026-12-16 | 2027-03-31 | Ministry of Commerce and Industry
 p-uk | India-UK Comprehensive Economic and Trade Agreement | Signed 24 July 2025; in force from July 2026 | 2026-07-15 | 2027-03-31 | Ministry of Commerce and Industry
 """))
 
@@ -674,7 +674,7 @@ Comment: Quad and India's strategic autonomy; wants what Quad is and is not.
         PRE="pre-sci-ir-india-and-major-powers", ANGLE="Assessment of each relationship; the Prelims note holds agreements, designations and trade figures.",
         CONTESTED="India-US trade dispute; Russia policy; China policy.",
         FIGS="""
-p-us-trade | India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18% | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry
+p-us-trade | India-US trade arrangement | Interim framework February 2026 (US tariff 18%); interim agreement concluded December 2026 (17%) | 2026-12-15 | 2027-03-31 | Ministry of Commerce and Industry
 p-russia | India-Russia annual summit | 23rd summit, New Delhi, 4-5 December 2025; trade target USD 100 billion by 2030 | 2025-12-05 | 2027-03-31 | Ministry of External Affairs
 p-china | India-China leader-level contact in 2026 | President Xi Jinping attended the BRICS summit in New Delhi, September 2026 | 2026-09-13 | 2027-03-31 | Ministry of External Affairs
 """))
@@ -760,7 +760,7 @@ Comment: India-led coalitions such as ISA and CDRI; wants purpose and effectiven
         PRE=["pre-sci-ir-plurilateral-and-strategic-groupings", "pre-sci-ir-regional-groupings-and-economic-blocs"], ANGLE="India's strategy across groups; the Prelims notes hold membership, founding dates and summits.",
         FIGS="""
 p-brics-2026 | 18th BRICS summit | New Delhi, 12-13 September 2026, under India's chairship; no new members announced | 2026-09-13 | 2027-03-31 | Ministry of External Affairs
-p-g20-2026 | G20 presidency for 2026 | United States; summit scheduled at Miami, 14-15 December 2026 | 2026-12-13 | 2027-03-31 | G20; Ministry of External Affairs
+p-g20-2026 | G20 presidency for 2026 | United States; Miami summit, 14-15 December 2026, adopted the Doral Declaration; UK presides in 2027 | 2026-12-15 | 2027-03-31 | G20; Ministry of External Affairs
 p-iora | IORA chair | India, 2025-27 | 2025-11-01 | 2027-06-01 | Indian Ocean Rim Association
 """))
 

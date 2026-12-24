@@ -209,7 +209,7 @@
               "claim": "NFHS-6 (2023-24), children under five",
               "value": "Stunted 29.3%; wasted 19.0%; institutional deliveries 90.6% (fact sheets, May 2026)",
               "as_of": "2026-05-29",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Health and Family Welfare"
             },
@@ -218,7 +218,7 @@
               "claim": "TB incidence in India",
               "value": "187 per lakh in 2024, a 21% fall from 237 in 2015; the 2026 WHO report withheld India's estimate",
               "as_of": "2026-11-12",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "World Health Organization"
             },
@@ -227,7 +227,7 @@
               "claim": "Maternal mortality ratio (SRS 2021-23)",
               "value": "88 per lakh live births (97 in 2018-20)",
               "as_of": "2025-09-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Office of the Registrar General of India"
             },
@@ -236,7 +236,7 @@
               "claim": "Out-of-pocket share of total health expenditure",
               "value": "39.4% in 2021-22 (64.2% in 2013-14)",
               "as_of": "2026-05-27",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Health and Family Welfare"
             },
@@ -245,7 +245,7 @@
               "claim": "Measles and rubella elimination target",
               "value": "2026; WHO assessments in 2026 indicated it would be missed",
               "as_of": "2026-11-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "World Health Organization"
             },
@@ -254,7 +254,7 @@
               "claim": "GST on individual health and life insurance premiums",
               "value": "Exempt from 22 September 2025 (18% earlier)",
               "as_of": "2025-09-22",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "GST Council"
             },
@@ -263,7 +263,7 @@
               "claim": "Fortified rice supply",
               "value": "Continued to December 2028 with full Central funding of about ₹17,082 crore",
               "as_of": "2024-10-09",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Food and Public Distribution"
             }

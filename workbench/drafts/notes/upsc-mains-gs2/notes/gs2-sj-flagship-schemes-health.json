@@ -215,7 +215,7 @@
               "claim": "Ayushman Arogya Mandirs operational",
               "value": "More than 1.7 lakh",
               "as_of": "2024-12-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-04-30",
               "institution": "Ministry of Health and Family Welfare"
             },
@@ -224,7 +224,7 @@
               "claim": "TB incidence trend in India",
               "value": "Down about 18% between 2015 and 2023, to roughly 195 per lakh population",
               "as_of": "2024-10-29",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "WHO Global Tuberculosis Report; Central TB Division"
             }

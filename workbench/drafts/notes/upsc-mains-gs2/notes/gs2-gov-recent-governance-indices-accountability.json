@@ -209,7 +209,7 @@
               "claim": "Corruption Perceptions Index 2025",
               "value": "India 91 of 182, score 39",
               "as_of": "2026-02-10",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Transparency International (non-official)"
             },
@@ -218,7 +218,7 @@
               "claim": "World Press Freedom Index 2026",
               "value": "India 157 of 180 (151 in 2025)",
               "as_of": "2026-04-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reporters Without Borders (non-official)"
             },
@@ -227,7 +227,7 @@
               "claim": "Human Development Report 2026",
               "value": "India 127 of 193; HDI 0.700, 'high' category for the first time",
               "as_of": "2026-12-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-06-01",
               "institution": "United Nations Development Programme"
             },
@@ -236,7 +236,7 @@
               "claim": "Global Hunger Index 2026",
               "value": "India 100 of 122, score 24.1",
               "as_of": "2026-10-14",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Concern Worldwide and Welthungerhilfe (non-official)"
             },
@@ -245,7 +245,7 @@
               "claim": "Global Innovation Index 2025; Global Gender Gap Index 2025",
               "value": "38 of 139; 131 of 148",
               "as_of": "2025-09-16",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "WIPO; World Economic Forum (non-official)"
             },
@@ -254,7 +254,7 @@
               "claim": "Sustainable Development Report 2025",
               "value": "India 99 of 167, its first entry into the top 100",
               "as_of": "2025-06-24",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "UN Sustainable Development Solutions Network (non-official)"
             },
@@ -263,7 +263,7 @@
               "claim": "Chairperson of the Lokpal",
               "value": "Justice A. M. Khanwilkar, since 10 March 2024",
               "as_of": "2024-03-10",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Lokpal of India"
             }

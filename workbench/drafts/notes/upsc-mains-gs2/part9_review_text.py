@@ -1,6 +1,26 @@
 """Hand-written part of REVIEW.md (no notes here)."""
 
 REVIEW_EXTRA = """
+## Verification pass (2026-12-25, web search)
+
+Scope: the 61 notes that were on `hold.txt` (listed in `verified-2026-12-25.txt`). The 23 notes already live are unchanged in this pass. About 30 volatile claims were checked against official and news sources.
+
+**Corrected in the notes (13 notes):**
+
+- **132nd Amendment Bill is now law.** Ratified by 14 States on 11 December 2026; assent and commencement 12 December 2026 as the Constitution (107th Amendment) Act, 2026. Five figures and one bullet said "ratification and assent awaited".
+- **UN Secretary-General.** No successor agreed; the Security Council on 21 December 2026 recommended Catherine Pollard as caretaker for January-February 2027.
+- **G20 Miami summit** was held on 14-15 December 2026 and adopted the Doral Declaration (Brazil did not endorse); the United Kingdom presides in 2027. Notes said "scheduled".
+- **India-EU FTA** was signed at Brussels on 16 December 2026; entry into force still awaited.
+- **India-US trade.** Interim agreement concluded December 2026 (17%), after the February 2026 framework (18%).
+- **Quad.** Leaders' summit held at Manila on 17 November 2026; the note said none since Wilmington.
+- **Justice Yashwant Varma** resigned in April 2026; the inquiry report finding all three charges proved was tabled on 12 August 2026.
+- **Jan Vishwas.** The 2025 Bill was withdrawn; the Jan Vishwas (Amendment of Provisions) Bill, 2026 was passed on 2 April 2026 (79 Acts, 717 provisions decriminalised).
+
+**Confirmed as drafted:** 131st Amendment Bill defeated April 2026; Lok Sabha and Rajya Sabha passage of the 132nd Bill (1 and 3 December 2026); Supreme Court strength 38 (Ordinance 16 May 2026, Act assented 11 August 2026); Data Protection Board has no chairperson or members; Jammu and Kashmir statehood not restored; Ladakh demands not granted, talks continuing; 129th and 130th Amendment Bills still with joint committees; Deputy Speaker's office vacant; Ganga Water Treaty expired 12 December 2026 with no successor; BRICS summit at New Delhi, 12-13 September 2026, President Xi attended, China chairs in 2027; COP31 ended without a cover decision; Global Hunger Index 2026 (100 of 122, score 24.1); India-UK CETA in force 15 July 2026; Indus Waters Treaty award of 31 August 2026 rejected by India; Sixteenth Finance Commission 41%; labour-code rules 8 May 2026; VB-G RAM G Act from 1 July 2026; HDR 2026.
+
+**Not re-checked in this pass (dated before July 2026 and carried from verified Prelims notes):** neighbours' elections (Bangladesh, Nepal, Myanmar), Iran conflict dates, NPT Review Conference, Security Council elections, Corruption Perceptions Index 2025, World Press Freedom Index 2026, NFHS-6 fact sheets, TB and measles lines, Chabahar waiver, Chagos treaty, Overseas Mobility Bill, Telecommunications Act commencement, Census 2027 schedule.
+
+
 ### B. Facts outside figure blocks that were written from memory
 
 These are dated facts in tables or bullets that do not change yearly, so they are not in `figures` blocks, but they were recalled without web access and should be checked once against the named document.

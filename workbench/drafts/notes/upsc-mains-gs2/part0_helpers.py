@@ -1,3 +1,4 @@
+import pathlib
 """UPSC Mains GS2 notes: shared helpers (no notes here).
 
 N(...) turns compact pipe- and colon-delimited text into the fixed Mains sections of guide 9.2.
@@ -15,6 +16,9 @@ NOTES_DIR = REPO / "workbench" / "drafts" / "notes"
 REG = {"overlap": [], "contested": [], "figs": [], "defect": []}
 CONST = "Constitution of India"
 STALE = "2027-06-01"
+
+
+RECHECKED = set((pathlib.Path(__file__).resolve().parent / 'verified-2026-12-25.txt').read_text().split())
 
 
 def _lines(s):
@@ -105,7 +109,10 @@ def N(tag, slug, unit, title, one_line, src, R, CORE, DIM, VAL, ISS, WF, Q, STEP
         items = []
         for k, claim, value, as_of, stale, inst in _rows(FIGS, 6):
             assert len(value) <= 120, f"{code} fig {k}: value {len(value)} chars"
-            items.append(fig(k, claim, value, as_of=as_of, stale_by=stale, inst=inst))
+            d = fig(k, claim, value, as_of=as_of, stale_by=stale, inst=inst)
+            if code in RECHECKED:
+                d['revised_at'] = '2026-12-25T10:00:00+05:30'  # web re-check of the held notes
+            items.append(d)
             REG["figs"].append((code, ("**(P)** " if k.startswith("p-") else "") + claim, value, as_of, stale, inst))
         vals.append(FIG(*items))
     if SVGB:

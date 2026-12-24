@@ -226,9 +226,9 @@
             {
               "key": "p-us-trade",
               "claim": "India-US trade arrangement",
-              "value": "Interim framework announced February 2026, US tariff cut to 18%",
-              "as_of": "2026-02-20",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Interim framework February 2026 (US tariff 18%); interim agreement concluded December 2026 (17%)",
+              "as_of": "2026-12-15",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Commerce and Industry"
             },
@@ -237,7 +237,7 @@
               "claim": "India-Russia annual summit",
               "value": "23rd summit, New Delhi, 4-5 December 2025; trade target USD 100 billion by 2030",
               "as_of": "2025-12-05",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of External Affairs"
             },
@@ -246,7 +246,7 @@
               "claim": "India-China leader-level contact in 2026",
               "value": "President Xi Jinping attended the BRICS summit in New Delhi, September 2026",
               "as_of": "2026-09-13",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of External Affairs"
             }

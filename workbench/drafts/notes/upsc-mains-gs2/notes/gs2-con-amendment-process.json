@@ -220,16 +220,16 @@
               "claim": "Latest Constitution Amendment Act in force",
               "value": "106th Amendment Act, 2023 (women's reservation)",
               "as_of": "2023-09-28",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Legislative Department, Ministry of Law and Justice"
             },
             {
               "key": "p-132",
               "claim": "Constitution (132nd Amendment) Bill, 2026",
-              "value": "Passed by both Houses in December 2026; State ratification and assent awaited",
-              "as_of": "2026-12-03",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Now the Constitution (107th Amendment) Act, 2026: ratified by 14 States; in force 12 December 2026",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-25T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Lok Sabha Secretariat"
             }
