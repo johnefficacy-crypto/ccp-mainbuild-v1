@@ -49,7 +49,7 @@ Use this order unless the unit clearly needs another. Every note ends with `how-
 5. **`faq`** (optional, 1–2 items) for a real doubt a learner would have.
 6. **`how-asked`**: a `mcq_angles` block with 5 angles, each one line: the fact and the typical distractors.
 
-Block types available: `paragraph`, `bullets`, `key_terms`, `table`, `formula` (LaTeX, for finance/accounts/costing/economics), `worked_example`, `mcq_angles`, `confusion_pair`, `figures`, `faq`. Markdown bold is allowed in `text` fields; nothing else.
+Block types available: `paragraph`, `bullets`, `key_terms`, `table`, `formula` (LaTeX, for finance/accounts/costing/economics), `worked_example`, `mcq_angles`, `confusion_pair`, `figures`, `faq`, and `svg_figure` (UPSC Mains only, §9.8). Markdown bold is allowed in `text` fields; nothing else.
 
 ## 5. Dated facts and figures
 
@@ -85,6 +85,8 @@ workbench/drafts/notes/<subject-slug>/
 
 Commit all four. The PR is a draft and is never merged by you.
 
+UPSC Mains folders also commit `visuals.csv` (§9.8; header only if there are no requests) and must pass `python workbench/notes-gen/check_mains.py workbench/drafts/notes/<folder>` with 0 errors.
+
 ## 9. UPSC Civil Services General Studies (subjects `upsc-cse-*`)
 
 Five subjects: `upsc-cse-prelims-gs` (246 units), `upsc-cse-mains-gs1` (166), `-gs2` (84), `-gs3` (109), `-gs4` (67). `units('<subject-slug>', topics=[...])` returns only the topics your run owns.
@@ -100,13 +102,33 @@ Five subjects: `upsc-cse-prelims-gs` (246 units), `upsc-cse-mains-gs1` (166), `-
 - One `worked_example` that walks through eliminating options on a statement-type question for the unit.
 - Where maps matter (rivers, straits, national parks, passes), give a table with State or neighbouring country and one locating fact.
 
-### 9.2 Mains notes (`-gs1`, `-gs2`, `-gs3`)
+### 9.2 Mains notes (`-gs1`, `-gs2`, `-gs3`): a revision sheet for answer writing
 
-- Purpose: material for a 150- or 250-word analytical answer. Section order: (1) context and definition, with the constitutional, legal or historical anchor; (2) dimensions (a table works: social, economic, political, administrative, environmental, as relevant); (3) issues and challenges; (4) what has been done: Acts, schemes, committees, judgments, with years; (5) way forward, attributed to a named committee, court or policy wherever possible; (6) `how-asked`.
-- The `worked_example` is an answer skeleton for one likely question: the prompt in UPSC wording with a directive (discuss, examine, critically analyse), steps = introduction line, three or four body heads with the one fact that belongs under each, conclusion line; `answer` = the one-sentence thesis.
-- `how-asked` (`mcq_angles` block) lists five likely question framings, each with its directive word and what the question is really asking for.
-- For GS1 history and culture units the dimensions table may be replaced by a chronology or a features table; keep the answer skeleton.
-- §7's limit on case law is relaxed for GS2: up to five landmark judgments per note, each with year and the point decided.
+Every block must be something the aspirant can lift into an answer. No narration of NCERT basics. 700–1,000 words; no paragraph over 60 words. Exemplar: `exemplars/gs2-gov-citizens-charters.json`. `check_mains.py` enforces the floors below.
+
+Fixed sections, with these exact keys, in this order:
+
+| key | Title | Content | Floor |
+|---|---|---|---|
+| `core` | Core | Definition and the constitutional, legal or historical anchor: exact article, Act and year, or period. Labelled bullets, at most one short paragraph. | — |
+| `dimensions` | Dimensions | A `table`: dimension, the point, one supporting fact. | 5 rows |
+| `value-adds` | Value-adds for answers | A `table` of committees, judgments, reports, data, schemes, examples: item, year, what to use it for. | 8 rows |
+| `issues` | Issues and challenges | Labelled `bullets`, keyword first, one line each. | 5 |
+| `way-forward` | Measures and way forward | Labelled `bullets`: what has been done, then recommendations, the label naming the source (committee, court, policy). | 5 |
+| `answer` | Answer skeleton | One `worked_example`: a likely 15-mark question with its directive; steps = intro, 3–4 body heads each with its fact, conclusion, and a last step on cutting it to 10 marks; `answer` = the one-sentence thesis. | 5 steps |
+| `how-asked` | How it is asked | `mcq_angles`: five framings, each with directive word and what it really wants. | exactly 5 |
+
+`remember`: 6–8 items. `one_line`: the thesis, at most 40 words. Name the matching Prelims note in one sentence where one exists (§9.5).
+
+Variations (keys stay the same):
+
+- **History:** `dimensions` is a chronology or a causes–course–consequences table; `value-adds` holds historians' views, sources, turning points.
+- **Culture:** `dimensions` is a features table (period, patron, features, example site); add a `confusion_pair` for the two styles most often compared.
+- **Geography:** `dimensions` may be a factors or regions table; mechanisms get a drawn figure and one line saying what to draw in the exam (§9.8).
+- **Society:** each debate with both sides and who holds them; data from Census, NFHS, PLFS with year.
+- **GS2 polity:** articles; up to five landmark judgments with year and the point decided (§7's limit is relaxed).
+- **GS2 international relations:** `dimensions` is cooperation, friction, milestones with dates; India's stated position.
+- **GS3:** every number in a `figures` block with `as_of` and `stale_by`; technology units give applications and concerns; security and disaster units give framework (law, agency, doctrine), threat pattern, gaps, reforms.
 
 ### 9.3 Ethics notes (`-gs4`)
 
@@ -115,6 +137,7 @@ Five subjects: `upsc-cse-prelims-gs` (246 units), `upsc-cse-mains-gs1` (166), `-
 - "Case studies:" units: the `worked_example` is a full case: a short fact pattern, then steps = stakeholders, ethical issues, options with merits and demerits, chosen course of action with the values it upholds. Add a reusable answer frame in a table.
 - Quotations only where you are sure of wording and author; otherwise paraphrase and attribute.
 - Few dated facts are needed; do not force a `figures` block where nothing can change.
+- Floors (`check_mains.py`): 6–8 `remember` items; `how-asked` with five framings; one `worked_example` (theory units: an administrative dilemma resolved with the concept; case units: the case, at least four steps); theory units carry a `key_terms` block. 700–1,000 words.
 
 ### 9.4 "Recent developments:" and "in news" units
 
@@ -133,6 +156,21 @@ Many units are politically contested (communalism, secularism, reservation, fede
 - `upsc-cse-mains-gs1`, Modern Indian History, id `5fbcda9e-…`: the unit name is cut off ("East India Company's administrative expansions (Regulating Act 1773"). Cover the Regulating Act 1773 through the Charter Acts to 1853.
 - `upsc-cse-mains-gs2`, Union and State Executive…: two units named "Constitutional bodies" (`a2c93b38-…`) and "Constitutional Bodies" (`e957f7b7-…`). Write the first on the Election Commission, UPSC and State PSCs, and Finance Commission; the second on the CAG, Attorney General and Advocate General, the National Commissions for SCs, STs and Backward Classes, and the GST Council. Flag both in `REVIEW.md`.
 - `upsc-cse-mains-gs3`, Internal Security: "Data protection, trafficking and the credit cycle" mixes three subjects; cover data protection and human/drug trafficking as security issues and treat the credit cycle in one short section. Flag it.
+
+### 9.8 Visuals (decision 2026-12-24): small, and only in support
+
+A note must read complete with every visual removed. A visual earns its place only if the aspirant would draw it in an answer or needs it to recognise a place or style.
+
+- **Allowance:** 0–2 visuals per note, drawn and requested together; 3 for the two geography topics. None for GS4 except a decision frame in case units. Never the first block of a note; put it in the section it supports.
+- **Drawn figures (`SVG(key, svg, alt, caption)`):** flowcharts, timelines, cross-sections, mechanism diagrams (plate boundaries, monsoon, jet streams, pressure belts, ocean currents, cyclone structure, El Niño), structure charts, labelled schematics (parts of a Nagara or Dravida temple, a stupa), small charts from official data. One `<svg viewBox="…">` element, at most 15,000 characters and 12 labels, two colours plus grey, no fixed width. Allowed tags: `svg g path line polyline polygon rect circle ellipse text tspan title desc defs marker`. No `style`, `href`, images or scripts. `caption` says what to notice; `alt` describes the figure.
+- **Never draw the outline of India, a State or any international boundary.** Maps are built later on Survey of India boundary data. Request them.
+- **Requests (`visual(card_code, section_key, kind, shows, source, caption)` then `write_visuals(folder)`):** for a `photo` (a temple, stupa, cave, fort, painting, sculpture, site) or a `map` (rivers, passes, soils, minerals, parks, hazard zones). `shows` names exactly what must be visible or marked; `source` names the official body to take it from (Archaeological Survey of India, Ministry of Culture, Indian Culture portal, National Museum, Survey of India, ISRO, IMD, NDMA, Forest Survey of India). You have no web access: do not fetch, embed or link images.
+- The note's text must not depend on a requested visual ("as the photo shows" is wrong): requests may arrive later or be dropped.
+- No images of living people. No NCERT figures: cite the book, redraw the idea.
+
+### 9.9 Sources for Mains notes
+
+`source_refs` names official documents only, each precisely: the Constitution (articles) and Acts; NCERT (class, book, chapter); Economic Survey and Union Budget (year); PIB releases; ministry, NITI Aayog, Law Commission and ARC reports (number and year); Supreme Court judgments (case and year); RBI, Census, NFHS, PLFS, ISRO, IMD, NDMA, ASI, Survey of India; UN and treaty texts for international topics. No coaching sites, news blogs or Wikipedia. A fact you cannot tie to such a source goes in `REVIEW.md` under "Facts to verify", not in the note.
 
 ## 10. Wave 3 subjects (decision C11): banking, teaching aptitude, CTET
 
