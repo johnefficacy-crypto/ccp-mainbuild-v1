@@ -216,7 +216,7 @@
               "claim": "Total foodgrain production, Final Estimates 2025-26",
               "value": "3,785.38 lakh tonnes (2024-25: 3,577.32 lakh tonnes)",
               "as_of": "2026-11-26",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Department of Agriculture and Farmers Welfare"
             },
@@ -225,7 +225,7 @@
               "claim": "Pulses and oilseeds, Final Estimates 2025-26",
               "value": "Pulses 272.40 lakh tonnes; oilseeds 432.55 lakh tonnes",
               "as_of": "2026-11-26",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Department of Agriculture and Farmers Welfare"
             },
@@ -234,7 +234,7 @@
               "claim": "MSP: paddy (kharif 2026-27) and wheat (rabi 2027-28)",
               "value": "Paddy common ₹2,441; wheat ₹2,610 a quintal",
               "as_of": "2026-09-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Cabinet Committee on Economic Affairs"
             },
@@ -243,7 +243,7 @@
               "claim": "Rural employment guarantee law",
               "value": "VB-G RAM G Act, 2025 in force from 1 July 2026; cost sharing 60:40 for most States",
               "as_of": "2026-07-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Rural Development"
             },
@@ -252,7 +252,7 @@
               "claim": "Farmer IDs under AgriStack",
               "value": "About 11.64 crore generated",
               "as_of": "2026-11-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Department of Agriculture and Farmers Welfare"
             },
@@ -261,7 +261,7 @@
               "claim": "Ministry of Agriculture and Farmers Welfare, Budget Estimates 2026-27",
               "value": "₹1,40,529 crore",
               "as_of": "2026-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Finance"
             }

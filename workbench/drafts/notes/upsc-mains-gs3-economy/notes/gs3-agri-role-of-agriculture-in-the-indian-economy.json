@@ -221,7 +221,7 @@
               "claim": "Share of agriculture and allied activities in GVA",
               "value": "About 18% at current prices",
               "as_of": "2026-01-29",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Economic Survey; NSO"
             },
@@ -230,7 +230,7 @@
               "claim": "Total foodgrain production",
               "value": "357.73 million tonnes in 2024-25 (Final Estimates)",
               "as_of": "2025-11-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Agriculture and Farmers Welfare"
             },
@@ -239,7 +239,7 @@
               "claim": "Growth of agriculture and allied GVA, 2025-26",
               "value": "3.1% (First Advance Estimates)",
               "as_of": "2026-01-07",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "NSO, MoSPI"
             }

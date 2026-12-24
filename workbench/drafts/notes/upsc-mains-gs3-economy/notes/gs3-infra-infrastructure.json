@@ -226,7 +226,7 @@
               "claim": "Central capital expenditure, Budget 2026-27",
               "value": "₹12.2 lakh crore, about 3.1% of GDP",
               "as_of": "2026-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Finance"
             },
@@ -235,7 +235,7 @@
               "claim": "Non-fossil installed power capacity",
               "value": "300.5 GW of about 552 GW total on 31 July 2026 (over 54%)",
               "as_of": "2026-07-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Central Electricity Authority; MNRE"
             }

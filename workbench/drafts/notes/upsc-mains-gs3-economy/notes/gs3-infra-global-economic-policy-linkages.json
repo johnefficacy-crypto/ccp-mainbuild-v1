@@ -223,18 +223,18 @@
             {
               "key": "fdi",
               "claim": "FDI inflows, 2025-26",
-              "value": "Gross inflow about US$94.5 billion; equity inflow about US$58.8 billion",
+              "value": "Gross inflow about US$94.8 billion; equity inflow about US$58.8 billion",
               "as_of": "2026-05-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "DPIIT; Reserve Bank of India"
             },
             {
               "key": "ftas",
               "claim": "Trade agreements",
-              "value": "EU FTA talks concluded January 2026; New Zealand FTA signed 27 April 2026; US talks continuing",
-              "as_of": "2026-09-11",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "EU FTA concluded 27 January 2026; New Zealand FTA signed 27 April 2026; US interim deal concluded 14 December 2026",
+              "as_of": "2026-12-15",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Department of Commerce"
             },
@@ -243,7 +243,7 @@
               "claim": "S&P Global rating of India",
               "value": "BBB, stable outlook (raised from BBB- on 14 August 2025)",
               "as_of": "2025-08-14",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "S&P Global Ratings"
             }

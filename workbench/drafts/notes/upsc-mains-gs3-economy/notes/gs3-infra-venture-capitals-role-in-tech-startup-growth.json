@@ -226,9 +226,9 @@
             {
               "key": "recognised",
               "claim": "DPIIT-recognised start-ups",
-              "value": "About 1.59 lakh, over 73,000 with at least one woman director (January 2025)",
-              "as_of": "2025-01-15",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "value": "Over 2.35 lakh, with about 24 lakh direct jobs reported (June 2026)",
+              "as_of": "2026-06-10",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "DPIIT"
             },
@@ -237,7 +237,7 @@
               "claim": "India in the Global Innovation Index 2026",
               "value": "Rank 38 of 139 economies",
               "as_of": "2026-09-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "World Intellectual Property Organization"
             }

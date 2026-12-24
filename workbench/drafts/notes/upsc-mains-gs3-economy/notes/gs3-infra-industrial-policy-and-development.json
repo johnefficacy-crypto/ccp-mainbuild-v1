@@ -230,7 +230,7 @@
               "claim": "PLI schemes",
               "value": "14 sectors; total outlay ₹1.97 lakh crore",
               "as_of": "2021-09-30",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "DPIIT; NITI Aayog"
             },
@@ -239,7 +239,7 @@
               "claim": "MSME classification from 1 April 2025",
               "value": "Investment up to ₹2.5, 25 and 125 crore; turnover up to ₹10, 100 and 500 crore",
               "as_of": "2025-04-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of MSME"
             },
@@ -248,7 +248,7 @@
               "claim": "Labour codes",
               "value": "All four in force from 21 November 2025; central rules notified 8 May 2026",
               "as_of": "2026-05-08",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Ministry of Labour and Employment"
             }

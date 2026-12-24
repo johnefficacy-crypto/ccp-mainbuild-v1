@@ -225,7 +225,7 @@
               "claim": "GST rate structure",
               "value": "Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025",
               "as_of": "2025-09-22",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "GST Council"
             },
@@ -234,7 +234,7 @@
               "claim": "Income-tax relief in the new regime",
               "value": "No tax on income up to ₹12 lakh (₹12.75 lakh for salaried taxpayers), from 2025-26",
               "as_of": "2025-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Finance"
             },
@@ -243,7 +243,7 @@
               "claim": "GST compensation cess",
               "value": "Ended for most goods in September 2025; tobacco products moved to new central levies in 2026",
               "as_of": "2026-02-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of Finance; GST Council"
             }

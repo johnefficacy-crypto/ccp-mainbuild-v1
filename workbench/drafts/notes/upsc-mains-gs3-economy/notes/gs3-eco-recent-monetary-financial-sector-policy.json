@@ -226,7 +226,7 @@
               "claim": "Policy rates after the December 2026 review",
               "value": "Repo 6.00%; SDF 5.75%; MSF and Bank Rate 6.25%",
               "as_of": "2026-12-04",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             },
@@ -235,7 +235,7 @@
               "claim": "Next MPC meeting",
               "value": "3-5 February 2027",
               "as_of": "2026-12-04",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             },
@@ -244,7 +244,7 @@
               "claim": "Reserve ratios",
               "value": "CRR 3.00%; SLR 18.00%",
               "as_of": "2025-11-29",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Reserve Bank of India"
             },
@@ -253,7 +253,7 @@
               "claim": "Status of the Securities Markets Code, 2025",
               "value": "Introduced 18 December 2025; Standing Committee report 23 July 2026; not enacted",
               "as_of": "2026-12-13",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Parliament of India"
             },
@@ -262,16 +262,16 @@
               "claim": "NBFCs in the Upper Layer, 2026-27 list",
               "value": "17 entities named on 6 August 2026 (15 earlier)",
               "as_of": "2026-08-06",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "Reserve Bank of India"
             },
             {
               "key": "upi",
               "claim": "UPI volume, 2025-26",
-              "value": "About 218.6 billion transactions in the year",
+              "value": "About 241.6 billion transactions worth about ₹314 lakh crore",
               "as_of": "2026-03-31",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "NPCI"
             },
@@ -280,7 +280,7 @@
               "claim": "Deposit insurance premium",
               "value": "Risk-based premium for insured banks from 1 April 2026",
               "as_of": "2026-04-01",
-              "revised_at": "2026-12-13T10:00:00+05:30",
+              "revised_at": "2026-12-24T10:00:00+05:30",
               "stale_by": "2027-06-15",
               "institution": "DICGC; Reserve Bank of India"
             }

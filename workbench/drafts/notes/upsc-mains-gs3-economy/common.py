@@ -19,7 +19,9 @@ HALF = "2027-06-15"
 
 def F(key, claim, value, as_of, inst, stale_by=SOON):
     assert len(value) <= 120, f"figure {key}: value is {len(value)} chars"
-    return fig(key, claim, value, as_of=as_of, stale_by=stale_by, inst=inst)
+    d = fig(key, claim, value, as_of=as_of, stale_by=stale_by, inst=inst)
+    d['revised_at'] = '2026-12-24T10:00:00+05:30'  # folder re-checked against web sources on this date
+    return d
 
 
 def M(code, title, unit, one, src, rem, core, dims, vals, figs, issues, wf, q, steps, thesis, asked,
