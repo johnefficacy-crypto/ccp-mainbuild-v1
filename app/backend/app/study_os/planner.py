@@ -552,6 +552,15 @@ def _canonical_coverage_rows(
     return [r for index, r in enumerate(rows) if index in keep]
 
 
+def _is_study_choice_elective(section: dict[str, Any]) -> bool:
+    """An elective section the user enrols in through ``user_exam_electives``
+    (287) — not one picked per mock (PACK-SEL-1, ``elective_choice='per_mock'``)."""
+    if section.get("selection_kind") != "elective":
+        return False
+    meta = section.get("metadata")
+    return not (isinstance(meta, dict) and meta.get("elective_choice") == "per_mock")
+
+
 def _in_scope_section_ids(
     supabase: Any,
     user_id: str | None,
@@ -584,7 +593,7 @@ def _in_scope_section_ids(
                 lambda from_n, to_n, ids=chunk: (
                     supabase.table("exam_phase_sections")
                     .select(
-                        "id, subject_id, selection_kind, elective_group, exam_phase_id",
+                        "id, subject_id, selection_kind, elective_group, exam_phase_id, metadata",
                         count="exact",
                     )
                     .in_("exam_phase_id", ids)
@@ -596,7 +605,11 @@ def _in_scope_section_ids(
                 op=f"exam_phase_sections(exam={exam_id})",
             )[0]
         )
-    elective = [s for s in sections if s.get("selection_kind") == "elective"]
+    # PACK-SEL-1 (E6): a pattern-pack elective (metadata.elective_choice =
+    # 'per_mock', migration 364) is chosen at mock start, not recorded as a
+    # study choice — every section of its group stays in scope, exactly as if
+    # it were compulsory. Only the study-choice electives of 287 scope here.
+    elective = [s for s in sections if _is_study_choice_elective(s)]
     if not elective:
         return None
 
@@ -604,7 +617,7 @@ def _in_scope_section_ids(
         str(s["id"]) for s in sections
         # Fail safe on an unrecognised value: anything not explicitly marked
         # elective stays visible rather than silently disappearing.
-        if s.get("id") and s.get("selection_kind") != "elective"
+        if s.get("id") and not _is_study_choice_elective(s)
     }
 
     chosen = _paginate_all(

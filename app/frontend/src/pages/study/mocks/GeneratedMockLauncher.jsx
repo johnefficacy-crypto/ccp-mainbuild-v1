@@ -318,6 +318,8 @@ export default function GeneratedMockLauncher() {
   };
   const [err, setErr] = useState("");
   const [startReasons, setStartReasons] = useState([]);
+  // PACK-SEL-1 (E2): the section of the paper's choice group this mock serves.
+  const [electiveId, setElectiveId] = useState("");
 
   useEffect(() => {
     let cancelled = false;
@@ -386,11 +388,25 @@ export default function GeneratedMockLauncher() {
     [phases, phaseId],
   );
 
+  // The picker lists only the sections a mock is ready for (server-decided);
+  // it opens on the one the aspirant last used for this exam.
+  const electives = useMemo(() => phase?.elective?.sections || [], [phase]);
+  useEffect(() => {
+    setElectiveId(phase?.elective?.default_section_id || "");
+  }, [phase]);
+  const elective =
+    electives.find((s) => s.section_id === electiveId) ||
+    electives.find((s) => s.section_id === phase?.elective?.default_section_id) ||
+    electives[0] ||
+    null;
+  const modes = elective?.modes || phase?.modes;
+
   async function start(mode, extra = {}) {
     if (!phase) return;
     setErr("");
     setStartReasons([]);
-    const out = await startMock({ exam_id: examId, exam_phase_id: phase.phase_id, mode, ...extra });
+    const choice = elective && mode !== "topic" ? { elective_section_id: elective.section_id } : {};
+    const out = await startMock({ exam_id: examId, exam_phase_id: phase.phase_id, mode, ...choice, ...extra });
     if (out.ok) {
       navigate(`/app/study/mocks/attempts/${out.data.attempt_id}`);
       return;
@@ -497,6 +513,34 @@ export default function GeneratedMockLauncher() {
         </div>
       ) : null}
 
+      {!loadingOptions && elective ? (
+        <div className="flex items-center gap-2 flex-wrap" data-testid="generated-mock-elective">
+          <label className="text-[13px] text-clay-700" htmlFor="generated-mock-elective-select">
+            Your section for this paper
+          </label>
+          <select
+            id="generated-mock-elective-select"
+            className="input"
+            value={elective.section_id}
+            onChange={(e) => {
+              setElectiveId(e.target.value);
+              setErr("");
+              setStartReasons([]);
+            }}
+            data-testid="generated-mock-elective-select"
+          >
+            {electives.map((s) => (
+              <option key={s.section_id} value={s.section_id}>
+                {s.label}
+              </option>
+            ))}
+          </select>
+          <span className="text-[13px] text-clay-700">
+            Full, short and adaptive mocks include this section only.
+          </span>
+        </div>
+      ) : null}
+
       {loadingOptions ? (
         <StudyCard>
           <div className="h-24 bg-clay-50 rounded animate-pulse" data-testid="generated-mock-loading" />
@@ -506,7 +550,7 @@ export default function GeneratedMockLauncher() {
           <ModeCard
             title="Full mock"
             blurb="The whole paper, every section, at the real length and time."
-            option={phase.modes?.full}
+            option={modes?.full}
             starting={starting === "full"}
             onStart={() => start("full")}
             testId="mock-mode-full"
@@ -515,17 +559,17 @@ export default function GeneratedMockLauncher() {
           <ModeCard
             title="Short mock"
             blurb="A quarter of the paper across every section, with time to match."
-            option={phase.modes?.short}
+            option={modes?.short}
             starting={starting === "short"}
             onStart={() => start("short")}
             testId="mock-mode-short"
             quota={mockUsage("mock_short", "short mocks")}
           />
-          {phase.modes?.adaptive ? (
+          {modes?.adaptive ? (
             <ModeCard
               title="Adaptive mock"
               blurb="A short mock built around you: weak topics, topics due for revision and a few new ones."
-              option={phase.modes.adaptive}
+              option={modes.adaptive}
               starting={starting === "adaptive"}
               onStart={() => start("adaptive")}
               testId="mock-mode-adaptive"

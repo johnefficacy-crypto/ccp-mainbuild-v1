@@ -30,6 +30,7 @@ from typing import Any
 
 from app.study_os.plan_preferences import get_plan_preferences
 from app.study_os.planner import (
+    _is_study_choice_elective,
     _SIZE_MINUTES,
     _DEFAULT_SIZE,
     _active_plan,
@@ -313,7 +314,7 @@ def _section_kinds(supabase: Any, section_ids: list[str]) -> dict[str, str]:
         rows = _safe(
             lambda c=chunk: (
                 supabase.table("exam_phase_sections")
-                .select("id, selection_kind")
+                .select("id, selection_kind, metadata")
                 .in_("id", c)
                 .limit(len(c))
                 .execute()
@@ -323,7 +324,12 @@ def _section_kinds(supabase: Any, section_ids: list[str]) -> dict[str, str]:
         ) or []
         for r in rows:
             if r.get("id"):
-                out[str(r["id"])] = str(r.get("selection_kind") or "compulsory")
+                # PACK-SEL-1: only a study-choice elective (287) is "the
+                # optional you chose"; a per-mock elective or a qualifying
+                # section is a paper everybody prepares for.
+                out[str(r["id"])] = (
+                    "elective" if _is_study_choice_elective(r) else "compulsory"
+                )
     return out
 
 

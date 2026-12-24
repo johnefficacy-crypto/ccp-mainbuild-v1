@@ -92,17 +92,27 @@ class PatternPackSB(PackSB):
                     meta["negative_marking_source"] = sec["negative_marking_source"]
                 if sec.get("marks_per_question_varies"):
                     meta["marks_per_question_varies"] = True
+                # PACK-SEL-1 (migration 364): only a plan section that names
+                # selection_kind writes it; a pack elective is chosen per mock.
+                names_kind = "selection_kind" in sec
+                if sec.get("selection_kind") == "elective":
+                    meta["elective_choice"] = "per_mock"
                 if row is None:
                     row = {"id": str(uuid.uuid4()), "exam_phase_id": phase["id"],
                            "subject_id": sec["primary_subject_id"], "section_label": sec["section_label"],
-                           "stream_id": stream, "selection_kind": "compulsory", **fields, "metadata": meta}
+                           "stream_id": stream, "selection_kind": sec.get("selection_kind") or "compulsory",
+                           "elective_group": sec.get("elective_group"), **fields, "metadata": meta}
                     sections.append(row)
                     in_phase.append(row)
                     action = "inserted"
                 else:
                     row.update(fields, section_label=sec["section_label"], subject_id=sec["primary_subject_id"])
+                    if names_kind:
+                        row.update(selection_kind=sec["selection_kind"], elective_group=sec.get("elective_group"))
+                    dropped = ("negative_marking_source", "marks_per_question_varies",
+                               *(("elective_choice",) if names_kind else ()))
                     row["metadata"] = {**{k: v for k, v in (row.get("metadata") or {}).items()
-                                          if k not in ("negative_marking_source", "marks_per_question_varies")},
+                                          if k not in dropped},
                                        **meta}
                     action = "replaced" if replaces else "updated"
                 mapping[:] = [m for m in mapping if m["section_id"] != row["id"]]

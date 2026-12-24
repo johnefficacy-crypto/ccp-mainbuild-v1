@@ -1,9 +1,9 @@
 {
- "ticket": "COV-WAVES-1",
- "reason": "COV-WAVES-1: official syllabus coverage on the paper's section",
+ "ticket": "COV-SSC-JE-1",
+ "reason": "COV-SSC-JE-1: official syllabus coverage on the paper's section",
  "source": "docs/audits/COV-WAVES-1-sources.md",
- "notes": "HELD (COV-WAVES-1 D2, 2026-12-14): SSC JE coverage loads after PACK-SEL-1 re-authors the JE packs with elective branch sections. Run with --data on this file then; same ticket.",
- "review_notes": "COV-WAVES-1 2026-12-14",
+ "notes": "COV-SSC-JE-1: SSC JE syllabus coverage, held by COV-WAVES-1 D2 until PACK-SEL-1 made the three General Engineering sections electives (group branch). Topic lists unchanged from the held file. Run cov_ssc_1.py --data on this file after both JE packs are committed and reviewed (docs/runbooks/pack-sel-1.md).",
+ "review_notes": "COV-SSC-JE-1 2026-12-23",
  "reject_notes": {},
  "subjects": {
   "general-knowledge": "cf18392b-3ee8-4046-b6bf-8a0b415bf209",

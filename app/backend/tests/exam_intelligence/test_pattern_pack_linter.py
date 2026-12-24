@@ -275,7 +275,7 @@ def test_the_authored_packs_are_the_expected_set():
         "pfrda-grade-a/2026-phase-i.json", "pfrda-grade-a/2026-phase-ii.json",
         "sebi-grade-a/2025-phase-i.json", "sebi-grade-a/2025-phase-ii.json",
         "upsc-cse/2026-mains.json", "upsc-cse/2026-prelims.json",
-    ] + _PATTERN_DATA_5)
+    ] + _PATTERN_DATA_5 + _PACK_SEL_1)
 
 
 #: PATTERN-DATA-5 (2026-12-14): notices with a local official PDF and a structure the format can state.
@@ -302,8 +302,13 @@ _PATTERN_DATA_5 = [
     "national-ugc-net/2026-cbt.json",
 ]
 
-#: Held out of staging (workbench/pattern/held, see its README): SSC JE until PACK-SEL-1 (D2). UGC NET's D7 hold
-#: lifted in COV-WAVES-1-FIX1. They must still lint clean.
+#: PACK-SEL-1 (E5): the D2 hold lifts; the Civil / Electrical / Mechanical sections are electives, group "branch".
+_PACK_SEL_1 = [
+    "national-ssc-junior-engineer-je/2026-paper-i.json", "national-ssc-junior-engineer-je/2026-paper-ii.json",
+]
+
+#: Held out of staging (workbench/pattern/held, see its README). Nothing is held now: UGC NET's D7 hold lifted
+#: in COV-WAVES-1-FIX1 and SSC JE's D2 hold in PACK-SEL-1. A held pack must still lint clean.
 _HELD = sorted(WORKBENCH.parent.glob("held/*/*.json"))
 
 
@@ -376,8 +381,10 @@ def test_nabard_phase_ii_objective_paper_is_never_averaged():
 
 #: Subjects CAT-WAVES-1 creates (not live when PATTERN-DATA-5 was written): a pack may name only these by
 #: slug, and the importer resolves them at stage time (422 subject_not_resolved until CAT-WAVES-1 has run).
-_SLUG_SUBJECTS_ALLOWED = {"mathematics-senior-secondary", "teaching-research-aptitude"}
-_HELD_SLUG_SUBJECTS_ALLOWED = {"civil-engineering", "mechanical-engineering", "electrical-engineering"}
+#: PACK-SEL-1: the SSC JE branch subjects (also resolved by slug at stage time) joined them when its hold lifted.
+_SLUG_SUBJECTS_ALLOWED = {"mathematics-senior-secondary", "teaching-research-aptitude",
+                          "civil-engineering", "mechanical-engineering", "electrical-engineering"}
+_HELD_SLUG_SUBJECTS_ALLOWED: set[str] = set()
 
 
 def test_no_authored_pack_names_a_subject_by_slug():
@@ -394,9 +401,7 @@ def test_no_authored_pack_names_a_subject_by_slug():
 
 
 def test_held_packs_are_the_expected_set_and_lint_clean():
-    assert [f"{p.parent.name}/{p.name}" for p in _HELD] == [
-        "national-ssc-junior-engineer-je/2026-paper-i.json", "national-ssc-junior-engineer-je/2026-paper-ii.json",
-    ]
+    assert [f"{p.parent.name}/{p.name}" for p in _HELD] == []
     for path in _HELD:
         report = lint_file(path, repo_root=REPO_ROOT)
         assert report["ok"], (path.name, report["errors"])

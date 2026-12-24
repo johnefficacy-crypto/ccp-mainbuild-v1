@@ -57,6 +57,7 @@ from __future__ import annotations
 
 import logging
 
+from app.study_os import mock_modes
 from app.study_os.marking import is_descriptive, resolve_section_marking
 from app.exam_intelligence.diagnostics import (
     _fetch_all,
@@ -78,6 +79,17 @@ _SUPPORTED_SOURCES = (_EXAM_REALISTIC, PERSONALIZED)
 # (not redefined) here so the per-section shortfall list mirrors exactly what
 # readiness_verdict flagged — the vocabulary stays owned by diagnostics.
 _THIN_REASON = "thin_mcq_pool"
+
+
+def _scoped_verdict(verdict: dict, dropped_ids: set) -> dict:
+    """``verdict`` without the sections in ``dropped_ids`` (the elective
+    sections this mock does not serve), its summary recounted."""
+    kept = [vs for vs in verdict.get("sections") or [] if vs.get("section_id") not in dropped_ids]
+    summary = {"ready": 0, "thin_bank": 0, "blocked": 0, "structural_only": 0}
+    for vs in kept:
+        if vs.get("verdict") in summary:
+            summary[vs["verdict"]] += 1
+    return {**verdict, "sections": kept, "summary": summary}
 
 
 def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
@@ -146,6 +158,9 @@ def _structural_envelope(sb, *, exam_id: str, exam_phase_id: str) -> dict:
                 # PAPER-TIME-1: only on papered sections (others unchanged).
                 **({"paper_label": s.get("paper_label"), "paper_duration_mins": s.get("paper_duration_mins")}
                    if s.get("paper_label") is not None else {}),
+                # PACK-SEL-1: only on elective / qualifying sections.
+                **({"selection_kind": s.get("selection_kind"), "elective_group": s.get("elective_group")}
+                   if s.get("selection_kind") is not None else {}),
                 "weightage_percent": extra.get("weightage_percent"),
                 "difficulty_level": extra.get("difficulty_level"),
                 "sort_order": extra.get("sort_order"),
@@ -257,8 +272,18 @@ def build_blueprint_payload(
     verified_status,
     min_per_section,
     min_locked_coverage,
+    elective_for=None,
 ) -> dict:
     """Assemble (non-mutating) the exam-realistic blueprint payload for a phase.
+
+    PACK-SEL-1 (E2): ``elective_for`` — called ONLY when the phase has elective
+    sections, with those (objective) sections in pattern order — returns the
+    ``section_id`` of the one this mock serves. The other elective sections are
+    dropped from the envelope and from the verdict (recorded under
+    ``structural_envelope.excluded_elective_sections``), so everything built on
+    the payload — selection, targets, timing, the outcome — sees the paper one
+    candidate sits. Without the callback, or for a phase without electives, the
+    payload is exactly what it was.
 
     Inputs:
       * exam_id / exam_phase_id — the phase to blueprint.
@@ -319,6 +344,18 @@ def build_blueprint_payload(
         min_locked_coverage=min_locked_coverage,
     )
     verdict = _phase_verdict(report, exam_phase_id)
+
+    electives = mock_modes.elective_sections(envelope.get("sections") or [])
+    if electives and elective_for is not None:
+        chosen = elective_for(electives)
+        dropped = [s for s in electives if str(s.get("section_id")) != str(chosen)]
+        envelope["sections"] = mock_modes.scope_sections(envelope["sections"], chosen)
+        envelope["sections_missing_structure"] = sum(1 for s in envelope["sections"] if s["missing"])
+        envelope["excluded_elective_sections"] = [
+            {"section_id": s.get("section_id"), "section_label": s.get("section_label")} for s in dropped
+        ]
+        if verdict is not None:
+            verdict = _scoped_verdict(verdict, {s.get("section_id") for s in dropped})
 
     if verdict is None:
         # Phase id resolves to no exam_phases row → there is nothing to scope a

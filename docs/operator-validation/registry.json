@@ -1098,6 +1098,41 @@
           "depends_on": [
             "mock-fix-2-live-modes"
           ]
+        },
+        {
+          "id": "pack-sel-1",
+          "title": "PACK-SEL-1 elective and qualifying sections in pattern packs and mocks; SSC JE load",
+          "status": "validation_pending",
+          "summary": "PACK-SEL-1 lets a pattern-pack section name selection_kind (compulsory, elective with an elective_group, qualifying). Migration 364 widens the exam_phase_sections.selection_kind check from migration 287 and makes commit_pattern_pack write the two fields; no column is added. A full, short or adaptive generated mock for a phase with an elective group holds exactly one section of the group, picked at mock start and remembered per exam on the attempt; qualifying sections are scored and shown apart from the total. Both SSC JE 2026 packs leave workbench/pattern/held with the three General Engineering sections as electives (group branch), and their coverage list becomes ticket COV-SSC-JE-1. Nothing was run against the live environment.",
+          "updated_at": "2026-12-23",
+          "review_by": "2026-12-30T12:00:00Z",
+          "next_action": "Apply migration 364, merge and deploy, then run docs/runbooks/pack-sel-1.md (validation SQL, stage/status/commit/review both SSC JE packs, COV-SSC-JE-1 dry run expecting 84 rows then live, launcher and attempt smoke with a test learner) and attach one evidence record.",
+          "implementation_refs": [
+            "app/supabase/migrations/364_pack_sel_1_selection_kind.sql",
+            "app/backend/app/exam_intelligence/pattern_packs/models.py",
+            "app/backend/app/exam_intelligence/pattern_packs/linter.py",
+            "app/backend/app/exam_intelligence/pattern_packs/importer.py",
+            "app/backend/app/study_os/mock_modes.py",
+            "app/backend/app/study_os/mock_blueprint.py",
+            "app/backend/app/study_os/generated_mock_attempt.py",
+            "app/backend/app/study_os/mock_engine.py",
+            "app/backend/app/study_os/attempt_analytics/scoring.py",
+            "app/frontend/src/pages/study/mocks/GeneratedMockLauncher.jsx",
+            "app/frontend/src/pages/study/mocks/QualifyingSections.jsx",
+            "workbench/pattern/packs/national-ssc-junior-engineer-je/2026-paper-i.json",
+            "workbench/pattern/packs/national-ssc-junior-engineer-je/2026-paper-ii.json",
+            "workbench/catalogs/cov_ssc_je_1_topics.json"
+          ],
+          "runbook": "docs/runbooks/pack-sel-1.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Needs migration 364 applied, the deployed backend and frontend, an admin token, the SSC JE 2026 notice PDF and a test learner against the live environment."
+          ],
+          "depends_on": [
+            "mock-fix-3"
+          ]
         }
       ]
     },
