@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-nuclear-energy",
+  "title": "Nuclear energy: three-stage programme, liability and the 100 GW goal",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "e5a48674-f4fb-436d-8ba3-39bdbc39f5dd",
+    "microtopic_name": "Nuclear energy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Atomic Energy Act, 1962; Civil Liability for Nuclear Damage Act, 2010",
+    "Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act, 2025",
+    "Department of Atomic Energy, Annual Report 2024-25",
+    "Union Budget 2025-26, Budget Speech (Nuclear Energy Mission)"
+  ],
+  "one_line": "Nuclear gives about 3% of India's electricity; the 100 GW by 2047 goal depends on fast breeders, imported and small reactors, and a liability and regulatory law investors accept.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "stage",
+      "prompt": "State the three stages of India's nuclear programme.",
+      "answer": "PHWRs on natural uranium; fast breeder reactors on plutonium; thorium-based reactors using uranium-233.",
+      "section_key": "core"
+    },
+    {
+      "key": "why",
+      "prompt": "Why did Bhabha design a three-stage programme?",
+      "answer": "India has little uranium but about a quarter of the world's thorium, which is fertile, not fissile.",
+      "section_key": "core"
+    },
+    {
+      "key": "clnd",
+      "prompt": "What is distinctive about Section 17(b) of the 2010 liability Act?",
+      "answer": "It gave the operator a right of recourse against the supplier for defective equipment or services.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nsg",
+      "prompt": "When did India get the NSG waiver?",
+      "answer": "September 2008, after the India-US civil nuclear agreement; India is not an NPT party.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "aerb",
+      "prompt": "What is the status of the Atomic Energy Regulatory Board?",
+      "answer": "Set up in 1983 by executive order under the 1962 Act; long criticised as not independent of the DAE.",
+      "section_key": "issues"
+    },
+    {
+      "key": "goal",
+      "prompt": "What nuclear capacity target did Budget 2025-26 announce?",
+      "answer": "100 GW by 2047, with a Rs 20,000 crore mission for small modular reactors.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's civil nuclear programme began with the **Atomic Energy Commission (1948)** and the **Department of Atomic Energy (1954)**. Homi Bhabha's **three-stage plan** aims to use domestic **thorium**. Nuclear supplies about **3%** of electricity."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stage 1",
+              "text": "Pressurised heavy water reactors on natural uranium; produce plutonium."
+            },
+            {
+              "label": "Stage 2",
+              "text": "Fast breeder reactors on plutonium; breed uranium-233 from thorium. Prototype: **500 MWe PFBR**, Kalpakkam."
+            },
+            {
+              "label": "Stage 3",
+              "text": "Thorium-uranium-233 reactors such as the Advanced Heavy Water Reactor."
+            },
+            {
+              "label": "Law",
+              "text": "Atomic Energy Act **1962**; liability Act **2010**; both replaced by the **SHANTI Act 2025**, which opens the sector to private operators."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Nuclear energy technology' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Energy security",
+              "Firm, low-carbon base-load to pair with solar and wind",
+              "Net zero 2070; 100 GW by 2047"
+            ],
+            [
+              "Technology",
+              "Indigenous 700 MWe PHWRs; imported light water reactors; small modular reactors",
+              "Kakrapar 3 and 4; Kudankulam with Russia"
+            ],
+            [
+              "Liability",
+              "Supplier liability deterred foreign vendors",
+              "Section 17(b), Act of 2010"
+            ],
+            [
+              "Safety and regulation",
+              "Regulator's independence; emergency preparedness",
+              "CAG Report 2012 on AERB"
+            ],
+            [
+              "Diplomacy",
+              "Access to fuel and technology outside the NPT",
+              "123 Agreement and NSG waiver 2008"
+            ],
+            [
+              "Social and environmental",
+              "Land acquisition, coastal ecology, waste",
+              "Protests at Kudankulam and Jaitapur"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "stages",
+          "svg": "<svg viewBox=\"0 0 400 84\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"flow diagram\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"10\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"62\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Stage 1: PHWR</text><text x=\"62\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">natural uranium</text><line x1=\"114\" y1=\"46\" x2=\"130\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"132\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"184\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Stage 2: FBR</text><text x=\"184\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">plutonium fuel</text><line x1=\"236\" y1=\"46\" x2=\"252\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"254\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"306\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Stage 3: Thorium</text><text x=\"306\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">uranium-233</text></svg>",
+          "alt": "Three boxes joined by arrows: pressurised heavy water reactors on natural uranium, fast breeder reactors on plutonium, thorium reactors on uranium-233.",
+          "caption": "Each stage makes the fuel for the next; India is at the threshold of stage two."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Apsara research reactor",
+              "1956",
+              "Asia's first research reactor"
+            ],
+            [
+              "Atomic Energy Act",
+              "1962",
+              "State monopoly on nuclear power"
+            ],
+            [
+              "Pokhran-I; Pokhran-II",
+              "1974; 1998",
+              "Sanctions and technology denial"
+            ],
+            [
+              "India-US 123 Agreement; NSG waiver",
+              "2008",
+              "End of nuclear isolation; separation of civil and military facilities"
+            ],
+            [
+              "Civil Liability for Nuclear Damage Act",
+              "2010",
+              "Operator liability cap of Rs 1,500 crore; supplier recourse"
+            ],
+            [
+              "Fukushima accident",
+              "2011",
+              "Safety reviews; public opposition"
+            ],
+            [
+              "CAG performance audit of AERB",
+              "2012",
+              "Called for a statutory, independent regulator"
+            ],
+            [
+              "Kakrapar-3 (first 700 MWe PHWR) commercial operation",
+              "2023",
+              "Indigenous scale-up"
+            ],
+            [
+              "Nuclear Energy Mission",
+              "2025",
+              "Small modular reactors; private participation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "cap",
+              "claim": "Installed nuclear capacity",
+              "value": "8,780 MW from 24 operating reactors",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Nuclear Power Corporation of India; DAE"
+            },
+            {
+              "key": "pfbr",
+              "claim": "Prototype Fast Breeder Reactor, Kalpakkam",
+              "value": "First criticality on 6 April 2026; commercial operation to follow",
+              "as_of": "2026-04-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Atomic Energy; BHAVINI"
+            },
+            {
+              "key": "shanti",
+              "claim": "SHANTI Act, 2025",
+              "value": "Assent 20 December 2025; commencement of all provisions to be confirmed",
+              "as_of": "2025-12-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Gazette of India; Department of Atomic Energy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Slow build",
+              "text": "Capacity targets have been missed repeatedly; projects take over a decade."
+            },
+            {
+              "label": "Fuel and technology",
+              "text": "Limited uranium; fast-breeder stage long delayed."
+            },
+            {
+              "label": "Regulator",
+              "text": "AERB reported to the body it regulates; a 2011 Bill for a statutory authority lapsed."
+            },
+            {
+              "label": "Cost",
+              "text": "High capital cost against falling solar and storage prices."
+            },
+            {
+              "label": "Waste and decommissioning",
+              "text": "Long-lived waste and end-of-life costs."
+            },
+            {
+              "label": "Public acceptance",
+              "text": "Local opposition over safety, livelihoods and displacement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Fleet-mode approval of ten 700 MWe PHWRs (2017); joint ventures of NPCIL with NTPC."
+            },
+            {
+              "label": "Done",
+              "text": "SHANTI Act 2025: private and joint-venture operators, revised liability, statutory regulator."
+            },
+            {
+              "label": "Budget 2025-26",
+              "text": "Five indigenous small modular reactors by 2033; Bharat Small Reactors for captive use."
+            },
+            {
+              "label": "CAG 2012",
+              "text": "Give the safety regulator statutory independence and rule-making power."
+            },
+            {
+              "label": "Closed fuel cycle",
+              "text": "Reprocess spent fuel to cut waste volume and feed stage two."
+            },
+            {
+              "label": "Public trust",
+              "text": "Open safety data, local benefit sharing and off-site emergency drills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the role of nuclear energy in India's energy transition. What constraints must be overcome to reach 100 GW by 2047? (15 marks)",
+          "steps": [
+            "Intro: about 3% of generation today; 100 GW goal; three-stage programme.",
+            "Why nuclear: firm low-carbon power, small land footprint, thorium resource, complements renewables.",
+            "Constraints: slow construction, cost, fuel, liability, regulator independence, public acceptance.",
+            "Recent reforms: fleet mode, SMR mission, SHANTI Act 2025 opening the sector.",
+            "Way forward: independent regulator, standard designs, financing, breeder and thorium R&D, transparency.",
+            "Conclusion: a necessary but not sufficient part of net zero.",
+            "For 10 marks: merge reforms into the way forward."
+          ],
+          "answer": "Nuclear can supply firm clean power, but only if India builds faster, regulates independently and settles liability and public trust."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: nuclear power in the energy mix; wants role, record and constraints."
+            },
+            {
+              "angle": "Explain: three-stage programme; wants logic, status and the thorium link."
+            },
+            {
+              "angle": "Critically examine: nuclear liability regime; wants 2010 Act, its effects and the 2025 change."
+            },
+            {
+              "angle": "Discuss: small modular reactors; wants advantages, risks and India's plan."
+            },
+            {
+              "angle": "Analyse: safety and regulation after Fukushima; wants AERB question."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-internal-security-challenges",
+  "title": "Internal security challenges: threat map, legal framework and architecture",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "054aa525-7ef7-41fa-be69-d3778ce887de",
+    "microtopic_name": "Internal security challenges"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Article 355; Seventh Schedule, List I Entries 2 and 2A, List II Entries 1 and 2",
+    "Unlawful Activities (Prevention) Act, 1967; National Investigation Agency Act, 2008",
+    "Group of Ministers Report on Reforming the National Security System (2001)",
+    "Second Administrative Reforms Commission, 5th Report: Public Order (2007)"
+  ],
+  "one_line": "India's internal security threats are plural (terrorism, insurgency, extremism, cyber, organised crime) and often externally aided; the response is split between Union and States and lacks a single doctrine.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "a355",
+      "prompt": "What duty does Article 355 place on the Union?",
+      "answer": "To protect every State against external aggression and internal disturbance, and ensure governance per the Constitution.",
+      "section_key": "core"
+    },
+    {
+      "key": "list",
+      "prompt": "Where do 'public order' and 'police' sit in the Seventh Schedule?",
+      "answer": "State List, Entries 1 and 2; Union List Entry 2A allows deployment of Union armed forces in aid of civil power.",
+      "section_key": "core"
+    },
+    {
+      "key": "kaut",
+      "prompt": "What four kinds of threat did Kautilya list?",
+      "answer": "Internal, external, externally-aided internal and internally-aided external.",
+      "section_key": "core"
+    },
+    {
+      "key": "nia",
+      "prompt": "When was the NIA created and why?",
+      "answer": "By the NIA Act 2008, after the 26/11 Mumbai attacks, as a central agency for scheduled offences such as terrorism.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gom",
+      "prompt": "What did the Group of Ministers (2001) recommend on borders?",
+      "answer": "'One border, one force', and reforms of intelligence, border and internal security management after Kargil.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nsc",
+      "prompt": "When was the National Security Council set up?",
+      "answer": "1998, with the National Security Adviser, a Strategic Policy Group and an Advisory Board.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Internal security** is the security of people and institutions within the borders from violence, subversion and breakdown of order. Public order and police are **State subjects**; the Union acts through **Article 355**, central forces and agencies, and laws such as the **UAPA 1967**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Threat theatres",
+              "text": "Jammu and Kashmir, Left Wing Extremism, the North-East, hinterland terrorism; plus cyber, organised crime, communal and border threats."
+            },
+            {
+              "label": "Laws",
+              "text": "UAPA; NIA Act **2008**; National Security Act 1980; AFSPA **1958**; Bharatiya Nyaya Sanhita **2023** (Section 113, terrorist act)."
+            },
+            {
+              "label": "Architecture",
+              "text": "MHA; NSC and NSA (**1998**); Intelligence Bureau and Multi Agency Centre; NIA; NATGRID; CAPFs; State police."
+            },
+            {
+              "label": "Nature",
+              "text": "Many threats are externally aided: cross-border terrorism, safe havens, funding, arms and drugs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Internal security forces and paramilitary' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Federal",
+              "Policing is with States; threats cross State lines",
+              "NCTC proposal (2012) stalled on federal objections"
+            ],
+            [
+              "External link",
+              "Hostile neighbours and non-State actors use proxies",
+              "26/11 (2008); cross-border infiltration"
+            ],
+            [
+              "Socio-economic",
+              "Grievance, inequality and identity feed mobilisation",
+              "Planning Commission Expert Group (2008) on extremist areas"
+            ],
+            [
+              "Technological",
+              "Encrypted apps, drones, crypto, deepfakes change tactics",
+              "Drone drops of arms and drugs on the western border"
+            ],
+            [
+              "Legal",
+              "Security laws must meet rights tests",
+              "Bail limits under UAPA Section 43D(5); *Watali* (2019), *K. A. Najeeb* (2021)"
+            ],
+            [
+              "Capacity",
+              "Police strength, intelligence and forensics are thin",
+              "Vacancies of about one-fifth in State police"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kargil Review Committee",
+              "1999",
+              "Intelligence and border-management failures"
+            ],
+            [
+              "Group of Ministers Report",
+              "2001",
+              "Blueprint: one border one force; MAC; DIA"
+            ],
+            [
+              "ARC 5th Report",
+              "2007",
+              "Public order as a shared responsibility; police reform"
+            ],
+            [
+              "ARC 8th Report",
+              "2008",
+              "Comprehensive anti-terror law with safeguards"
+            ],
+            [
+              "NIA Act; UAPA amendments",
+              "2008",
+              "Federal investigation; stronger terror law"
+            ],
+            [
+              "Punchhi Commission",
+              "2010",
+              "Localised emergency; Union deployment with State consultation"
+            ],
+            [
+              "UAPA Amendment",
+              "2019",
+              "Individuals can be designated terrorists"
+            ],
+            [
+              "Bharatiya Nyaya Sanhita",
+              "2023",
+              "Terrorism and organised crime defined in general criminal law"
+            ],
+            [
+              "Naresh Chandra Task Force",
+              "2012",
+              "Review of national security management; mostly unpublished"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No declared strategy",
+              "text": "India has no published national security strategy to align agencies."
+            },
+            {
+              "label": "Coordination",
+              "text": "Many agencies, overlapping mandates, uneven State participation in intelligence sharing."
+            },
+            {
+              "label": "State capacity",
+              "text": "Under-staffed, under-trained police; dependence on central forces."
+            },
+            {
+              "label": "Rights concerns",
+              "text": "Low conviction rates and long pre-trial custody under special laws draw criticism."
+            },
+            {
+              "label": "Hybrid threats",
+              "text": "Terror, crime, drugs and cyber networks overlap."
+            },
+            {
+              "label": "Root causes",
+              "text": "Governance deficits in tribal, border and conflict areas persist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NIA with wider jurisdiction (2019); NATGRID; MAC and subsidiary centres; CCTNS and ICJS; modernisation of police forces scheme."
+            },
+            {
+              "label": "Done",
+              "text": "Peace accords in the North-East; development and security push in extremism-affected districts."
+            },
+            {
+              "label": "ARC 5th and 8th Reports",
+              "text": "Treat some offences as 'federal crimes'; legal safeguards and review committees for special laws."
+            },
+            {
+              "label": "GoM 2001",
+              "text": "Integrated intelligence and border management."
+            },
+            {
+              "label": "Punchhi Commission",
+              "text": "Clear protocol for Union deployment; cooperative federalism in security."
+            },
+            {
+              "label": "Experts",
+              "text": "A written national security strategy and a Parliamentary oversight mechanism for intelligence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's internal security challenges are increasingly hybrid and externally linked, but the response remains fragmented between the Centre and States. Examine. (15 marks)",
+          "steps": [
+            "Intro: define internal security; Article 355; police and public order with States.",
+            "Hybrid, externally linked threats: cross-border terror, narco-terror, drones, cyber, funding.",
+            "Fragmented response: federal division, many agencies, NCTC stalled, weak State police.",
+            "What has improved: NIA, MAC, NATGRID, accords, decline of violence in LWE and North-East.",
+            "Way forward: ARC and Punchhi proposals, strategy document, police reform, intelligence oversight, development.",
+            "Conclusion: security as a shared Union-State function within constitutional limits.",
+            "For 10 marks: merge 'what has improved' into the way forward."
+          ],
+          "answer": "Threats have converged faster than institutions; cooperative federalism, capable State police and intelligence integration are the core of the answer."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: Centre-State coordination in internal security; wants constitutional scheme and institutional gaps."
+            },
+            {
+              "angle": "Discuss: external State and non-State actors; wants forms of support and India's response."
+            },
+            {
+              "angle": "Critically analyse: special security laws such as UAPA or AFSPA; wants need and rights safeguards."
+            },
+            {
+              "angle": "Analyse: technology as threat and tool; wants drones, cyber, surveillance."
+            },
+            {
+              "angle": "Suggest: a national security strategy; wants what it would settle."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

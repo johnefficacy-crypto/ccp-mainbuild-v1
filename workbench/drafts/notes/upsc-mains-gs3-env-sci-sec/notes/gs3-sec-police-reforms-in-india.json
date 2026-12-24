@@ -1,0 +1,332 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-police-reforms-in-india",
+  "title": "Police reforms in India: Prakash Singh directives and the capacity gap",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "ec897cca-d0c9-4ec2-9386-ca3ea6f6a92e",
+    "microtopic_name": "Police reforms in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prakash Singh v. Union of India (2006)",
+    "National Police Commission Reports (1979-1981); Model Police Act, 2006 (Soli Sorabjee Committee)",
+    "Second Administrative Reforms Commission, 5th Report: Public Order (2007)",
+    "Bureau of Police Research and Development, Data on Police Organizations (2023)"
+  ],
+  "one_line": "Policing still runs on the 1861 model; the 2006 Prakash Singh directives on autonomy and accountability are only partly implemented, and staffing, training and forensics are short.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "Which colonial law still frames policing in most States?",
+      "answer": "The Police Act 1861, enacted after the 1857 revolt to give the executive control over the police.",
+      "section_key": "core"
+    },
+    {
+      "key": "seven",
+      "prompt": "How many directives did Prakash Singh (2006) issue?",
+      "answer": "Seven: six to States and one to the Union.",
+      "section_key": "core"
+    },
+    {
+      "key": "ssc",
+      "prompt": "What is a State Security Commission for?",
+      "answer": "To shield the police from unwarranted government pressure, lay down policy and evaluate performance.",
+      "section_key": "core"
+    },
+    {
+      "key": "dgp",
+      "prompt": "How is a DGP to be chosen under the directives?",
+      "answer": "From the three senior-most officers empanelled by the UPSC, with a minimum tenure of two years.",
+      "section_key": "core"
+    },
+    {
+      "key": "ratio",
+      "prompt": "What is India's police-population ratio?",
+      "answer": "About 153 police per lakh people in position, against about 196 sanctioned (BPRD); the UN-cited norm is 222.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "basu",
+      "prompt": "Which case laid down arrest and detention safeguards?",
+      "answer": "D. K. Basu v. State of West Bengal (1997).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Police' is a **State subject** (List II, Entry 2). Most forces still work under the **Police Act 1861**, built for control, not service. In **Prakash Singh (2006)** the Supreme Court issued **seven directives** to insulate the police from illegitimate pressure and make it accountable."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Directives 1-3",
+              "text": "State Security Commission; merit-based DGP with two-year tenure; two-year tenure for officers on operational duty."
+            },
+            {
+              "label": "Directives 4-6",
+              "text": "Separate investigation from law and order; Police Establishment Board for transfers; Police Complaints Authorities at State and district level."
+            },
+            {
+              "label": "Directive 7",
+              "text": "National Security Commission to select chiefs of central forces."
+            },
+            {
+              "label": "New laws",
+              "text": "Bharatiya Nagarik Suraksha Sanhita **2023**: forensic visit for offences punishable with seven years or more; e-FIR and zero FIR."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Autonomy",
+              "Transfers and postings used as levers of control",
+              "Short average tenures of district police chiefs"
+            ],
+            [
+              "Accountability",
+              "Internal inquiries lack credibility; independent bodies are weak",
+              "Complaints authorities not set up or not empowered in many States"
+            ],
+            [
+              "Capacity",
+              "Vacancies, long hours, constabulary-heavy structure",
+              "About one-fifth of posts vacant; constables are about 85% of strength"
+            ],
+            [
+              "Investigation",
+              "Poor forensics and training lower conviction",
+              "Too few forensic labs and experts"
+            ],
+            [
+              "Rights",
+              "Custodial violence, illegal arrests",
+              "*D. K. Basu* (1997); *Arnesh Kumar* (2014)"
+            ],
+            [
+              "Inclusion",
+              "Low share of women and minorities",
+              "Women about 12% of police; advisories seek 33%"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Police Act",
+              "1861",
+              "Colonial framework"
+            ],
+            [
+              "National Police Commission",
+              "1977-81",
+              "Eight reports; model Police Bill"
+            ],
+            [
+              "Ribeiro; Padmanabhaiah Committees",
+              "1998; 2000",
+              "Follow-up on reform"
+            ],
+            [
+              "Malimath Committee",
+              "2003",
+              "Criminal justice reform; separate investigation wing"
+            ],
+            [
+              "Prakash Singh judgment",
+              "2006",
+              "Seven binding directives"
+            ],
+            [
+              "Model Police Act (Sorabjee)",
+              "2006",
+              "Template for State laws"
+            ],
+            [
+              "ARC 5th Report",
+              "2007",
+              "Outsource non-core functions; crime investigation agency"
+            ],
+            [
+              "SMART policing concept",
+              "2014",
+              "Strict and sensitive, modern and mobile, alert and accountable, reliable and responsive, tech-savvy and trained"
+            ],
+            [
+              "Paramvir Singh Saini v. Baljit Singh",
+              "2020",
+              "CCTV in every police station and central agency office"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ratio",
+              "claim": "Police per lakh population",
+              "value": "About 153 in position against about 196 sanctioned (1 January 2022)",
+              "as_of": "2023-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Bureau of Police Research and Development"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Partial compliance",
+              "text": "States passed laws that dilute the directives; commissions are advisory or government-dominated."
+            },
+            {
+              "label": "Political control",
+              "text": "Frequent transfers and informal orders persist."
+            },
+            {
+              "label": "Under-resourcing",
+              "text": "Police spending is about 3% of State budgets; modernisation funds are under-used."
+            },
+            {
+              "label": "Workload",
+              "text": "Constables work long shifts without weekly off; housing is short."
+            },
+            {
+              "label": "Public trust",
+              "text": "Low registration of complaints, perceived bias and custodial deaths."
+            },
+            {
+              "label": "New crimes",
+              "text": "Cyber and financial crime outpace skills."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "CCTNS and ICJS; Modernisation of Police Forces scheme; forensic campuses; new criminal laws from 1 July 2024."
+            },
+            {
+              "label": "Done",
+              "text": "Commissionerate system in more cities; women help desks; cyber police stations."
+            },
+            {
+              "label": "Prakash Singh",
+              "text": "Implement all directives in letter and spirit; binding State Security Commissions."
+            },
+            {
+              "label": "ARC 5th Report",
+              "text": "Separate crime investigation; independent complaints authority; municipal and traffic functions to local bodies."
+            },
+            {
+              "label": "Malimath Committee",
+              "text": "Raise forensic capacity and training; witness protection."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Fill vacancies, raise women's share, incentivise States through reform-linked grants."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Why have police reforms remained elusive despite the Supreme Court's directives in Prakash Singh (2006)? Suggest a way forward. (15 marks)",
+          "steps": [
+            "Intro: 1861 Act; State subject; seven directives of 2006.",
+            "What the directives sought: autonomy (commission, tenure, board), accountability (complaints authority), professionalism (separate investigation).",
+            "Why elusive: State reluctance to cede control, diluted laws, no enforcement, resource limits.",
+            "Capacity side: vacancies, 153 per lakh, training, forensics, working conditions.",
+            "Way forward: Model Police Act, reform-linked central grants, technology, community policing, judicial monitoring.",
+            "Conclusion: a people's police needs both insulation and accountability.",
+            "For 10 marks: merge capacity into the 'why elusive' head."
+          ],
+          "answer": "Reform stalls because control over police is a political asset; progress needs State laws true to the directives, backed by money for capacity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: reasons for non-implementation; wants federal and political economy factors."
+            },
+            {
+              "angle": "Discuss: Prakash Singh directives; wants content and status."
+            },
+            {
+              "angle": "Analyse: custodial violence and accountability; wants case law and mechanisms."
+            },
+            {
+              "angle": "Evaluate: effect of the new criminal laws on policing; wants forensics, timelines, capacity."
+            },
+            {
+              "angle": "Suggest measures: SMART policing; wants concrete steps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

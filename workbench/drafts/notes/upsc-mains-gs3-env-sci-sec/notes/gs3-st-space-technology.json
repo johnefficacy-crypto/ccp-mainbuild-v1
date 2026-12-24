@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-space-technology",
+  "title": "Space technology: applications, commercial reforms and governance gaps",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "cb41e1de-d76d-4969-a19a-34668a10b355",
+    "microtopic_name": "Space technology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Space Policy, 2023 (Department of Space)",
+    "Outer Space Treaty (1967) and Liability Convention (1972)",
+    "Department of Space, Annual Report 2024-25",
+    "Press Note 1 (2024 Series), DPIIT: FDI policy in the space sector"
+  ],
+  "one_line": "India's space programme has moved from applications for development to exploration and a private-sector market; a space law, launch cadence and debris rules are the gaps.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "policy",
+      "prompt": "What roles does the Indian Space Policy 2023 assign?",
+      "answer": "ISRO: research and new technology; NSIL: commercial operations; IN-SPACe: authorising and promoting private players.",
+      "section_key": "core"
+    },
+    {
+      "key": "fdi",
+      "prompt": "What FDI limits apply in space since 2024?",
+      "answer": "Up to 74% for satellites, 49% for launch vehicles and 100% for components under the automatic route.",
+      "section_key": "core"
+    },
+    {
+      "key": "ost",
+      "prompt": "What does Article VI of the Outer Space Treaty require?",
+      "answer": "States bear international responsibility for national space activities, including those of private entities, which need authorisation and supervision.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "first",
+      "prompt": "Which was India's first privately built rocket to fly?",
+      "answer": "Vikram-S of Skyroot Aerospace, a sub-orbital flight in November 2022.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ch3",
+      "prompt": "What did Chandrayaan-3 achieve?",
+      "answer": "A soft landing near the lunar south pole on 23 August 2023; India was the fourth country to soft-land on the Moon.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "target",
+      "prompt": "What is the space-economy target?",
+      "answer": "About 44 billion dollars by 2033, from about 8 billion dollars (2% of the world market).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's programme began with **INCOSPAR (1962)** and **ISRO (1969)**, under Vikram Sarabhai's idea of space for national development. Reforms of **2020** and the **Indian Space Policy 2023** opened all activities to private entities."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Institutions",
+              "text": "Department of Space (**1972**); ISRO; **NSIL** (2019); **IN-SPACe** (2020), a single-window authoriser."
+            },
+            {
+              "label": "Launchers",
+              "text": "PSLV, GSLV, LVM3, SSLV; Next Generation Launch Vehicle approved in 2024."
+            },
+            {
+              "label": "Satellites",
+              "text": "Remote sensing (Resourcesat, Cartosat, RISAT), communication (GSAT), weather (INSAT-3D series), navigation (**NavIC**)."
+            },
+            {
+              "label": "Treaties",
+              "text": "India is party to the Outer Space Treaty **1967**, Rescue, Liability and Registration agreements; signed the Artemis Accords in **2023**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Space technology and launch vehicles' and 'Satellites and navigation' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Development",
+              "Crop forecasts, fishing-zone advisories, tele-medicine, disaster warning",
+              "FASAL; potential fishing zone advisories by INCOIS"
+            ],
+            [
+              "Economy",
+              "Small share of a fast-growing market; start-ups rising",
+              "About 2% of the global space economy"
+            ],
+            [
+              "Strategic",
+              "Surveillance, secure communication, navigation independence",
+              "Mission Shakti ASAT test 2019; Defence Space Agency"
+            ],
+            [
+              "Exploration",
+              "Moon, Sun, Mars and human spaceflight build capability and prestige",
+              "Chandrayaan-3, Aditya-L1, Gaganyaan"
+            ],
+            [
+              "Legal",
+              "No national space law; liability for private launches rests on the State",
+              "Outer Space Treaty Article VI and VII"
+            ],
+            [
+              "Sustainability",
+              "Debris and congestion in low Earth orbit",
+              "Debris Free Space Missions goal by 2030"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Aryabhata; SLV-3",
+              "1975; 1980",
+              "First satellite; first indigenous launch"
+            ],
+            [
+              "Chandrayaan-1",
+              "2008",
+              "Evidence of water molecules on the Moon"
+            ],
+            [
+              "Mars Orbiter Mission",
+              "2013-14",
+              "Success in first attempt at low cost"
+            ],
+            [
+              "PSLV-C37",
+              "2017",
+              "104 satellites in one launch"
+            ],
+            [
+              "NSIL; IN-SPACe",
+              "2019; 2020",
+              "Commercial arm and regulator-promoter"
+            ],
+            [
+              "Vikram-S (Skyroot); Agnibaan SOrTeD (Agnikul)",
+              "2022; 2024",
+              "Private launch capability"
+            ],
+            [
+              "Indian Space Policy",
+              "2023",
+              "Clear roles; non-government entities in end-to-end activities"
+            ],
+            [
+              "Chandrayaan-3; Aditya-L1",
+              "2023",
+              "Lunar south-pole landing; solar observatory at L1"
+            ],
+            [
+              "SpaDeX docking",
+              "2025",
+              "India the fourth country to dock in orbit"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "econ",
+              "claim": "India's space economy and target",
+              "value": "About 8.4 billion dollars (about 2% of world); target 44 billion dollars by 2033",
+              "as_of": "2023-10-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IN-SPACe Decadal Vision"
+            },
+            {
+              "key": "gag",
+              "claim": "Gaganyaan first uncrewed orbital flight",
+              "value": "Not flown as of mid-December 2026; crewed flight targeted for 2027",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ISRO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No space law",
+              "text": "The Space Activities Bill (draft 2017) is pending; policy lacks statutory force."
+            },
+            {
+              "label": "Low launch cadence",
+              "text": "A handful of launches a year against scores by the United States and China."
+            },
+            {
+              "label": "Funding",
+              "text": "Budget is a small fraction of NASA's or China's; private capital is early-stage."
+            },
+            {
+              "label": "Dual role",
+              "text": "ISRO is operator, supplier and de facto standard-setter for its competitors."
+            },
+            {
+              "label": "Debris and traffic",
+              "text": "Growing constellations raise collision risk; rules are voluntary."
+            },
+            {
+              "label": "Technology gaps",
+              "text": "Reusable launchers, heavy lift, semi-cryogenic engines still in development."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IN-SPACe authorisations; Rs 1,000 crore venture fund for space start-ups (2024); liberalised FDI."
+            },
+            {
+              "label": "Done",
+              "text": "Third launch pad at Sriharikota approved (2025); second spaceport at Kulasekarapattinam."
+            },
+            {
+              "label": "Space Policy 2023",
+              "text": "ISRO to move out of routine manufacturing and focus on advanced R&D."
+            },
+            {
+              "label": "Legislation",
+              "text": "Enact a space activities law covering licensing, liability, insurance and debris."
+            },
+            {
+              "label": "Space Vision 2047",
+              "text": "Bharatiya Antariksh Station by 2035 and an Indian on the Moon by 2040."
+            },
+            {
+              "label": "Diplomacy",
+              "text": "Shape norms on debris and space traffic at UN COPUOS; use NavIC and NISAR-type partnerships."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss how the opening of India's space sector to private players can change the country's space programme. What regulatory gaps remain? (15 marks)",
+          "steps": [
+            "Intro: Sarabhai's vision; reforms of 2020 and Space Policy 2023.",
+            "Promise: more launches, capital and innovation; ISRO freed for R&D; target of 44 billion dollars by 2033.",
+            "Early evidence: Skyroot, Agnikul, satellite makers; FDI rules 2024; venture fund.",
+            "Gaps: no statute, liability under Article VI, ISRO's dual role, debris, spectrum.",
+            "Way forward: space activities law, independent regulator, insurance norms, anchor demand from government.",
+            "Conclusion: public capability plus private scale.",
+            "For 10 marks: merge early evidence into promise."
+          ],
+          "answer": "Private entry can multiply India's launch and satellite capacity, provided a space law fixes licensing, liability and debris obligations."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: privatisation of the space sector; wants institutions, gains and gaps."
+            },
+            {
+              "angle": "Examine: space technology for development; wants applications with schemes."
+            },
+            {
+              "angle": "Analyse: need for a national space law; wants treaty duties and domestic vacuum."
+            },
+            {
+              "angle": "Evaluate: cost-effectiveness of ISRO's exploration missions; wants benefits beyond prestige."
+            },
+            {
+              "angle": "Comment: militarisation and debris; wants ASAT, norms and India's stand."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

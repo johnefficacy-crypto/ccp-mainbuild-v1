@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-terrorism-threat-to-india",
+  "title": "Terrorism threat to India: patterns, law and counter-terror architecture",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "e5704894-15e4-4497-aab1-946239e3550c",
+    "microtopic_name": "Terrorism threat to India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Unlawful Activities (Prevention) Act, 1967 (Section 15 and Chapters IV to VI)",
+    "Second Administrative Reforms Commission, 8th Report: Combating Terrorism (2008)",
+    "UN Security Council Resolutions 1267 (1999) and 1373 (2001)",
+    "Delhi Declaration of the UN Security Council Counter-Terrorism Committee (October 2022)"
+  ],
+  "one_line": "India faces cross-border, home-grown and technology-enabled terrorism; its response joins law (UAPA), agencies (NIA, NSG, MAC), border action and diplomacy against safe havens and financing.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "s15",
+      "prompt": "Which provision defines a 'terrorist act' in Indian law?",
+      "answer": "Section 15 of the UAPA; Section 113 of the Bharatiya Nyaya Sanhita 2023 adds a parallel offence.",
+      "section_key": "core"
+    },
+    {
+      "key": "ccit",
+      "prompt": "What is the CCIT?",
+      "answer": "The Comprehensive Convention on International Terrorism, proposed by India at the UN in 1996; stalled over the definition of terrorism.",
+      "section_key": "core"
+    },
+    {
+      "key": "s-1267",
+      "prompt": "What do UNSC Resolutions 1267 and 1373 do?",
+      "answer": "1267 runs the sanctions list for Al-Qaida and ISIL-linked persons; 1373 obliges all States to criminalise terror financing.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s-2611",
+      "prompt": "Name three reforms after 26/11.",
+      "answer": "NIA (2008), NSG regional hubs, Multi Agency Centre strengthening, coastal security scheme, NATGRID.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s-2019",
+      "prompt": "What did the 2019 UAPA amendment add?",
+      "answer": "Power to designate individuals as terrorists and for NIA officers of Inspector rank to investigate.",
+      "section_key": "core"
+    },
+    {
+      "key": "tada",
+      "prompt": "Which earlier anti-terror laws lapsed or were repealed?",
+      "answer": "TADA (1985-1995) and POTA (2002-2004), amid complaints of misuse.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Terrorism** is the use or threat of violence against civilians to coerce a government or society for political ends; there is **no agreed UN definition**. Indian law defines a 'terrorist act' in **Section 15, UAPA**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Patterns",
+              "text": "Cross-border terrorism in Jammu and Kashmir; urban attacks in the hinterland; insurgent terror; lone actors; narco-terror."
+            },
+            {
+              "label": "Law",
+              "text": "UAPA **1967** (amended 2004, 2008, 2012, **2019**); NIA Act **2008**; PMLA for financing."
+            },
+            {
+              "label": "Agencies",
+              "text": "NIA, NSG, Intelligence Bureau with Multi Agency Centre, NATGRID, State anti-terror squads."
+            },
+            {
+              "label": "Diplomacy",
+              "text": "CCIT (**1996**); UNSC 1267 listings; FATF; bilateral and Quad working groups."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Internal security forces and paramilitary' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "State sponsorship",
+              "Safe havens, training and funding across the border",
+              "26/11 investigation; UN-listed groups"
+            ],
+            [
+              "Technology",
+              "Encrypted messaging, drones, online radicalisation, virtual assets",
+              "Delhi Declaration 2022"
+            ],
+            [
+              "Financing",
+              "Hawala, counterfeit currency, drugs, charities, crypto",
+              "FATF standards; 'No Money for Terror' conference, New Delhi 2022"
+            ],
+            [
+              "Legal",
+              "Stringent bail and long trials against liberty",
+              "*K. A. Najeeb* (2021): bail when trial is unduly delayed"
+            ],
+            [
+              "Response doctrine",
+              "From restraint to calibrated cross-border action",
+              "Surgical strikes 2016; Balakot 2019; Operation Sindoor 2025"
+            ],
+            [
+              "Social",
+              "Radicalisation and counter-radicalisation; community trust",
+              "De-radicalisation programmes in Maharashtra and Kerala"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Mumbai serial blasts",
+              "1993",
+              "Organised crime-terror nexus"
+            ],
+            [
+              "CCIT proposal",
+              "1996",
+              "India's long-standing diplomatic initiative"
+            ],
+            [
+              "Parliament attack; UNSCR 1373",
+              "2001",
+              "Global and national hardening"
+            ],
+            [
+              "Mumbai attacks (26/11)",
+              "2008",
+              "Coastal gap; NIA; NSG hubs"
+            ],
+            [
+              "ARC 8th Report",
+              "2008",
+              "Comprehensive law with safeguards; federal agency"
+            ],
+            [
+              "Pathankot and Uri attacks",
+              "2016",
+              "Base security; surgical strikes"
+            ],
+            [
+              "Pulwama attack",
+              "2019",
+              "Balakot air strike; UAPA amendment"
+            ],
+            [
+              "UNSC CTC meeting in India",
+              "2022",
+              "Delhi Declaration on new technologies"
+            ],
+            [
+              "Pahalgam attack",
+              "2025",
+              "Attack on tourists, 22 April; Operation Sindoor in May"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sindoor",
+              "claim": "Operation Sindoor",
+              "value": "Indian military strikes of 7-10 May 2025, after the Pahalgam attack of 22 April 2025",
+              "as_of": "2025-05-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Defence; Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cross-border sanctuaries",
+              "text": "Groups and handlers beyond India's legal reach."
+            },
+            {
+              "label": "Intelligence gaps",
+              "text": "Actionable, local human intelligence and inter-agency sharing remain uneven."
+            },
+            {
+              "label": "Soft targets",
+              "text": "Tourists, pilgrims and crowded places are hard to protect."
+            },
+            {
+              "label": "Misuse and delay",
+              "text": "Earlier laws (TADA, POTA) were criticised for misuse; UAPA trials are long."
+            },
+            {
+              "label": "New tools",
+              "text": "Drones, 3D-printed weapons, crypto and AI-made propaganda."
+            },
+            {
+              "label": "Definition deadlock",
+              "text": "No global consensus on who is a terrorist blocks the CCIT."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NIA with overseas jurisdiction; designation of individuals; NATGRID; anti-drone systems; smart fencing."
+            },
+            {
+              "label": "Done",
+              "text": "Listings at the UNSC 1267 Committee; use of FATF processes; joint working groups on counter-terrorism."
+            },
+            {
+              "label": "ARC 8th Report",
+              "text": "Special fast-track courts; oversight to prevent misuse; witness protection."
+            },
+            {
+              "label": "Standing Committee on Home Affairs",
+              "text": "Strengthen State special branches and police-intelligence links."
+            },
+            {
+              "label": "India's stated position",
+              "text": "Zero tolerance; no distinction between terrorists and their sponsors; adoption of the CCIT."
+            },
+            {
+              "label": "Prevention",
+              "text": "Counter-radicalisation with community policing and online content removal under law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Analyse the changing nature of the terrorist threat to India and assess the adequacy of India's counter-terrorism architecture. (15 marks)",
+          "steps": [
+            "Intro: no UN definition; Section 15 UAPA; decades of cross-border terrorism.",
+            "Changing nature: from organised cross-border groups to hybrid, technology-enabled, lone-actor and narco-linked terror.",
+            "Architecture: UAPA, NIA, NSG, MAC, NATGRID, coastal and border measures after 26/11.",
+            "Gaps: intelligence coordination, State police capacity, slow trials, rights concerns, no NCTC.",
+            "External track: CCIT, UNSC listings, FATF; calibrated military response since 2016.",
+            "Conclusion: prevention through intelligence and legitimacy through due process.",
+            "For 10 marks: merge external track into architecture."
+          ],
+          "answer": "The threat has become networked and tech-enabled; India's post-26/11 architecture is stronger but needs better intelligence fusion, faster trials and global consensus."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: evolving terror threat; wants patterns and technology."
+            },
+            {
+              "angle": "Assess: counter-terror architecture; wants agencies, laws, gaps."
+            },
+            {
+              "angle": "Critically examine: UAPA; wants necessity, safeguards, court rulings."
+            },
+            {
+              "angle": "Discuss: terror financing; wants channels and FATF and domestic tools."
+            },
+            {
+              "angle": "Examine: India's diplomatic efforts against terrorism; wants CCIT, UNSC, limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

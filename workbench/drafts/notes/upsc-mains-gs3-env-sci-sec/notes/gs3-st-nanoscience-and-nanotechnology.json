@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-nanoscience-and-nanotechnology",
+  "title": "Nanoscience and nanotechnology: applications, risks and regulation",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "d07227df-974f-4268-bbc4-a59fb80b38bb",
+    "microtopic_name": "Nanoscience and nanotechnology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Science and Technology, Mission on Nano Science and Technology (Nano Mission), 2007",
+    "Guidelines for Evaluation of Nanopharmaceuticals in India (DBT, ICMR, CDSCO, 2019)",
+    "Guidelines for Evaluation of Nano-based Agri-input and Food Products in India (DBT, 2020)",
+    "Fertiliser (Control) Order, 1985: notifications on nano urea (2021) and nano DAP (2023)"
+  ],
+  "one_line": "Materials behave differently at 1-100 nanometres, enabling targeted drugs, nano fertiliser and better filters; toxicity is uncertain and India regulates by guideline, not statute.",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "scale",
+      "prompt": "What size range defines the nanoscale?",
+      "answer": "1 to 100 nanometres in at least one dimension; a nanometre is a billionth of a metre.",
+      "section_key": "core"
+    },
+    {
+      "key": "why",
+      "prompt": "Why do properties change at the nanoscale?",
+      "answer": "Very high surface-area-to-volume ratio and quantum effects alter reactivity, colour, strength and conductivity.",
+      "section_key": "core"
+    },
+    {
+      "key": "feynman",
+      "prompt": "Whose 1959 lecture is taken as the origin of the idea?",
+      "answer": "Richard Feynman, 'There's Plenty of Room at the Bottom'; Norio Taniguchi coined the term in 1974.",
+      "section_key": "core"
+    },
+    {
+      "key": "mission",
+      "prompt": "When was India's Nano Mission launched?",
+      "answer": "2007, by the Department of Science and Technology, following the 2001 Nano Science and Technology Initiative.",
+      "section_key": "core"
+    },
+    {
+      "key": "urea",
+      "prompt": "When was nano urea notified?",
+      "answer": "February 2021, under the Fertiliser (Control) Order; nano DAP followed in March 2023.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "qd",
+      "prompt": "Which Nobel Prize recognised quantum dots?",
+      "answer": "Chemistry 2023: Bawendi, Brus and Ekimov.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Nanotechnology** is the design and use of structures of **1-100 nm**. At this scale the high **surface-to-volume ratio** and **quantum effects** change a material's optical, electrical and chemical behaviour. India's programme is the **Nano Mission (2007)** of DST."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Materials",
+              "text": "Carbon nanotubes, graphene, fullerenes, quantum dots, nano-silver, nano-titania, dendrimers, liposomes."
+            },
+            {
+              "label": "Approaches",
+              "text": "Top-down (lithography, milling) and bottom-up (self-assembly, chemical synthesis)."
+            },
+            {
+              "label": "Institutions",
+              "text": "Institute of Nano Science and Technology, Mohali; centres at IISc and the IITs."
+            },
+            {
+              "label": "Regulation",
+              "text": "No dedicated law; guidelines of **2019** (nanopharmaceuticals) and **2020** (agri-inputs and food)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Nanotechnology' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Health",
+              "Targeted drug delivery, imaging agents, rapid diagnostics, wound dressings",
+              "Liposomal and nanoparticle cancer drugs; lipid nanoparticles in mRNA vaccines"
+            ],
+            [
+              "Agriculture",
+              "Nano fertilisers and pesticides; sensors",
+              "Nano urea (2021), nano DAP (2023) by IFFCO"
+            ],
+            [
+              "Water and environment",
+              "Adsorbent filters, catalytic clean-up",
+              "IIT Madras nanomaterial filter for arsenic removal"
+            ],
+            [
+              "Energy",
+              "Quantum-dot and perovskite solar cells, battery electrodes, hydrogen catalysts",
+              "Higher efficiency per unit of material"
+            ],
+            [
+              "Electronics and defence",
+              "Smaller transistors, stealth coatings, light armour, sensors",
+              "Semiconductor nodes below 10 nm"
+            ],
+            [
+              "Risk",
+              "Particles cross biological barriers; fate in soil and water is poorly known",
+              "Nanotoxicology; precautionary principle"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Feynman lecture",
+              "1959",
+              "Conceptual origin"
+            ],
+            [
+              "Fullerenes discovered",
+              "1985",
+              "Nobel 1996; start of carbon nanomaterials"
+            ],
+            [
+              "Carbon nanotubes (Iijima)",
+              "1991",
+              "Strength and conductivity"
+            ],
+            [
+              "Graphene isolated (Geim, Novoselov)",
+              "2004",
+              "Nobel 2010; two-dimensional materials"
+            ],
+            [
+              "Nano Mission",
+              "2007",
+              "Research funding, centres, human resources"
+            ],
+            [
+              "Nanopharmaceutical guidelines",
+              "2019",
+              "Case-by-case safety evaluation"
+            ],
+            [
+              "Nano agri-input guidelines",
+              "2020",
+              "Evaluation of nano fertilisers and pesticides"
+            ],
+            [
+              "Nano urea notified",
+              "2021",
+              "First nano fertiliser under the Control Order"
+            ],
+            [
+              "Nobel Prize in Chemistry: quantum dots",
+              "2023",
+              "Size-dependent properties in displays and imaging"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Toxicity uncertain",
+              "text": "Long-term effects on lungs, cells and ecosystems are not established."
+            },
+            {
+              "label": "Regulatory gap",
+              "text": "Guidelines are advisory; no labelling or exposure limits for workers."
+            },
+            {
+              "label": "Efficacy questions",
+              "text": "Field evidence on nano urea yield is contested by some agricultural scientists and a parliamentary committee asked for more trials."
+            },
+            {
+              "label": "Lab to market",
+              "text": "Many publications, few products; weak industry linkage."
+            },
+            {
+              "label": "Cost and access",
+              "text": "Characterisation equipment and fabrication facilities are expensive."
+            },
+            {
+              "label": "Dual use",
+              "text": "Military and surveillance applications raise ethical concerns."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Nano Mission centres and fellowships; national guidelines of 2019 and 2020; nano fertiliser plants."
+            },
+            {
+              "label": "Done",
+              "text": "Bureau of Indian Standards work on nanotechnology standards."
+            },
+            {
+              "label": "Nano Mission review",
+              "text": "Shift from basic research to application-oriented, industry-linked projects."
+            },
+            {
+              "label": "Precaution",
+              "text": "Life-cycle risk assessment and a registry of nanomaterials in commerce."
+            },
+            {
+              "label": "Standing Committee on Chemicals and Fertilizers",
+              "text": "Independent long-term trials before scaling nano fertilisers."
+            },
+            {
+              "label": "Skills",
+              "text": "Interdisciplinary courses and shared fabrication facilities for start-ups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "What is nanotechnology? Discuss its applications in health and agriculture, and the concerns it raises for regulation in India. (15 marks)",
+          "steps": [
+            "Intro: 1-100 nm; surface area and quantum effects; Nano Mission 2007.",
+            "Health: targeted delivery, lipid nanoparticles, diagnostics, antimicrobial coatings.",
+            "Agriculture: nano urea and DAP, slow-release inputs, sensors; subsidy-saving aim.",
+            "Concerns: toxicity, environmental fate, contested field efficacy, no binding law.",
+            "Way forward: risk assessment, standards and labelling, independent trials, lab-to-market support.",
+            "Conclusion: promote with precaution.",
+            "For 10 marks: drop one application head."
+          ],
+          "answer": "Nanotechnology's promise in drugs and farm inputs is real; India needs binding safety standards and independent evidence to scale it responsibly."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: applications of nanotechnology; wants sector-wise examples from India."
+            },
+            {
+              "angle": "Examine: health and environmental risks of nanomaterials; wants mechanism and regulatory response."
+            },
+            {
+              "angle": "Evaluate: nano urea; wants claimed benefits and the evidence debate."
+            },
+            {
+              "angle": "Explain: why materials behave differently at the nanoscale; wants two reasons with examples."
+            },
+            {
+              "angle": "Comment: Nano Mission; wants achievements and gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

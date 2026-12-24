@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-linkage-development-and-extremism",
+  "title": "Linkage between development and extremism: the Left Wing Extremism case",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "61f632ee-31af-4e38-99fb-d1040785acd5",
+    "microtopic_name": "Linkage between development and extremism"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Planning Commission, Report of the Expert Group on Development Challenges in Extremist Affected Areas (2008)",
+    "Ministry of Home Affairs, National Policy and Action Plan to address Left Wing Extremism (2015)",
+    "Panchayats (Extension to Scheduled Areas) Act, 1996; Forest Rights Act, 2006",
+    "Nandini Sundar v. State of Chhattisgarh (2011)"
+  ],
+  "one_line": "Extremism grows where governance, land and forest rights and justice fail; India's response pairs security operations with roads, rights and services, and violence has fallen sharply.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "naxal",
+      "prompt": "Where and when did the Naxalite movement begin?",
+      "answer": "Naxalbari, Darjeeling district, West Bengal, 1967.",
+      "section_key": "core"
+    },
+    {
+      "key": "cpi",
+      "prompt": "When was the CPI (Maoist) formed?",
+      "answer": "2004, by merger of the People's War Group and the Maoist Communist Centre; banned under the UAPA in 2009.",
+      "section_key": "core"
+    },
+    {
+      "key": "eg",
+      "prompt": "What did the 2008 Expert Group conclude?",
+      "answer": "Extremism feeds on land alienation, displacement, forest-rights denial and governance failure; it needs a development and rights response.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "samadhan",
+      "prompt": "What is SAMADHAN?",
+      "answer": "The 2017 MHA doctrine: smart leadership, aggressive strategy, motivation, actionable intelligence, dashboard KPIs, harnessing technology, action plan, no access to financing.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "salwa",
+      "prompt": "What did Nandini Sundar (2011) hold?",
+      "answer": "Arming tribal youth as Special Police Officers (Salwa Judum) was unconstitutional, violating Articles 14 and 21.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pesa",
+      "prompt": "Why is PESA 1996 relevant?",
+      "answer": "It gives gram sabhas in Fifth Schedule areas control over land, minor forest produce and local resources.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The **development-extremism link** holds that armed movements take root where the State is absent or unjust. **Left Wing Extremism** began at **Naxalbari (1967)**; the **CPI (Maoist)** formed in **2004**. Its base lay in forested, tribal, mineral-rich districts of central and eastern India."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Causes named by the Expert Group",
+              "text": "Land alienation, displacement without rehabilitation, denial of forest rights, usury, poor services, social oppression."
+            },
+            {
+              "label": "Reverse link",
+              "text": "Extremists destroy roads, schools and towers, extort contractors and block development."
+            },
+            {
+              "label": "Policy",
+              "text": "National Policy and Action Plan **2015**: security, development, rights and entitlements, perception management."
+            },
+            {
+              "label": "Safeguards",
+              "text": "**Fifth Schedule**; **PESA 1996**; **FRA 2006**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Internal security forces and paramilitary' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Governance deficit",
+              "Few officials, courts or services in remote districts",
+              "Aspirational Districts overlap with affected areas"
+            ],
+            [
+              "Land and forest",
+              "Rights unrecognised; mining and dams displace",
+              "FRA 2006 claims pending or rejected in large numbers"
+            ],
+            [
+              "Security",
+              "State-led police with central support works best",
+              "Greyhounds of undivided Andhra Pradesh (1989)"
+            ],
+            [
+              "Connectivity",
+              "Roads and mobile towers shrink insurgent space",
+              "Road Requirement Plan; Road Connectivity Project (2016)"
+            ],
+            [
+              "Rights",
+              "Excesses by any side prolong alienation",
+              "*Nandini Sundar* (2011)"
+            ],
+            [
+              "Ideology and finance",
+              "Extortion from mining and contracts funds cadres",
+              "Demonetisation and NIA cases on funding"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Naxalbari uprising",
+              "1967",
+              "Origin"
+            ],
+            [
+              "PESA",
+              "1996",
+              "Self-rule in Scheduled Areas"
+            ],
+            [
+              "Formation of CPI (Maoist)",
+              "2004",
+              "Unified command; peak violence around 2010"
+            ],
+            [
+              "Forest Rights Act",
+              "2006",
+              "Redress of 'historical injustice'"
+            ],
+            [
+              "Expert Group report (D. Bandyopadhyay)",
+              "2008",
+              "Development and rights diagnosis"
+            ],
+            [
+              "ARC 7th Report",
+              "2008",
+              "Negotiation, capacity building, land reform"
+            ],
+            [
+              "Nandini Sundar judgment",
+              "2011",
+              "Limits on vigilante strategies"
+            ],
+            [
+              "National Policy and Action Plan",
+              "2015",
+              "Multi-pronged approach"
+            ],
+            [
+              "SAMADHAN; Aspirational Districts",
+              "2017; 2018",
+              "Security doctrine; development focus"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lwe",
+              "claim": "Left Wing Extremism status",
+              "value": "Government announced its 31 March 2026 deadline as met; official count of affected districts reported as nil",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "lwe24",
+              "claim": "LWE-affected districts before the final phase",
+              "value": "126 in 2018 reduced to 38 in April 2024 (MHA)",
+              "as_of": "2024-04-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs, LWE Division"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Implementation gaps",
+              "text": "PESA rules and FRA titles lag; gram sabha consent is bypassed."
+            },
+            {
+              "label": "Displacement",
+              "text": "Mining and infrastructure in Scheduled Areas without adequate rehabilitation."
+            },
+            {
+              "label": "Trust deficit",
+              "text": "Allegations of fake encounters and of Maoist killings of 'informers' leave civilians caught between."
+            },
+            {
+              "label": "Inter-State gaps",
+              "text": "Cadres exploit tri-junctions between States."
+            },
+            {
+              "label": "Sustaining gains",
+              "text": "Vacuum after security clearance if administration does not follow."
+            },
+            {
+              "label": "Rehabilitation",
+              "text": "Surrender policies need livelihoods and safety to hold."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Security Related Expenditure and Special Central Assistance schemes; fortified police stations; forward camps."
+            },
+            {
+              "label": "Done",
+              "text": "Roads, mobile towers, Eklavya schools, banks and post offices in affected districts; surrender and rehabilitation policy."
+            },
+            {
+              "label": "Expert Group 2008",
+              "text": "Implement PESA and FRA in spirit; land to the tiller; fair rehabilitation; end indebtedness."
+            },
+            {
+              "label": "ARC 7th Report",
+              "text": "Keep the door open for talks; strengthen local police and administration; time-bound development."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Counter-insurgency within constitutional limits; no arming of civilians."
+            },
+            {
+              "label": "After clearance",
+              "text": "Hold-and-build: panchayat elections, forest-produce value chains, health and schooling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Left Wing Extremism is a development problem with a security dimension, not the other way round.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: Naxalbari 1967; CPI (Maoist) 2004; tribal, forested, mineral belt.",
+            "Development view: Expert Group 2008 on land, forest rights, displacement, governance vacuum.",
+            "Security view: armed overthrow of the State as stated aim; extortion; destruction of infrastructure; need for area domination.",
+            "India's blend: 2015 Policy, SAMADHAN, roads and towers, Aspirational Districts; sharp fall in violence and affected districts.",
+            "Unfinished: PESA and FRA implementation, rehabilitation, justice delivery, trust.",
+            "Conclusion: security opens space; rights and governance keep it.",
+            "For 10 marks: merge the two views into one head."
+          ],
+          "answer": "Security operations have shrunk the insurgency; lasting peace depends on delivering land, forest and governance rights the 2008 Expert Group identified."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: development versus security approach; wants both, then the blend."
+            },
+            {
+              "angle": "Discuss: causes of Left Wing Extremism; wants structural factors with sources."
+            },
+            {
+              "angle": "Evaluate: Government strategy against LWE; wants components and results."
+            },
+            {
+              "angle": "Examine: role of PESA and FRA in addressing extremism; wants provisions and implementation."
+            },
+            {
+              "angle": "Comment: why extremism also obstructs development; wants the reverse link."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

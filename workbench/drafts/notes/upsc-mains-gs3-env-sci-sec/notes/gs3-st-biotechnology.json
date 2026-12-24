@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-biotechnology",
+  "title": "Biotechnology: applications, biosafety regulation and the GM debate",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "cdee37b0-c5ff-4304-abb8-a463ced823e3",
+    "microtopic_name": "Biotechnology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Rules for the Manufacture, Use, Import, Export and Storage of Hazardous Micro-organisms, Genetically Engineered Organisms or Cells, 1989 (under the Environment (Protection) Act, 1986)",
+    "BioE3 (Biotechnology for Economy, Environment and Employment) Policy, Department of Biotechnology (2024)",
+    "Cartagena Protocol on Biosafety (2000)",
+    "Parliamentary Standing Committee on Science and Technology, Environment and Forests, 301st Report: Genetically Modified Crops and their Impact on Environment (2017)"
+  ],
+  "one_line": "Biotechnology offers gains in health, farming and industry; India's choices turn on biosafety regulation, the stalled GM food-crop decision and who owns the benefits.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "geac",
+      "prompt": "Which body approves environmental release of GM organisms?",
+      "answer": "The Genetic Engineering Appraisal Committee under MoEFCC, set up by the 1989 Rules.",
+      "section_key": "core"
+    },
+    {
+      "key": "bt",
+      "prompt": "Which is India's only commercially grown GM crop?",
+      "answer": "Bt cotton, approved in 2002.",
+      "section_key": "core"
+    },
+    {
+      "key": "brinjal",
+      "prompt": "What happened to Bt brinjal?",
+      "answer": "GEAC cleared it in 2009; the Environment Minister imposed an indefinite moratorium in February 2010.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sdn",
+      "prompt": "How are genome-edited plants regulated since 2022?",
+      "answer": "SDN-1 and SDN-2 products free of foreign DNA are exempt from GM biosafety rules (March 2022 memorandum).",
+      "section_key": "core"
+    },
+    {
+      "key": "cart",
+      "prompt": "What does the Cartagena Protocol regulate?",
+      "answer": "Transboundary movement of living modified organisms, on the precautionary approach; India ratified in 2003.",
+      "section_key": "core"
+    },
+    {
+      "key": "colour",
+      "prompt": "What do red, green, white and blue biotechnology mean?",
+      "answer": "Medical, agricultural, industrial and marine applications respectively.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Biotechnology** uses living systems or their components to make products: recombinant DNA, cell culture, genome editing (**CRISPR-Cas9**), fermentation. The Department of Biotechnology dates from **1986**; biosafety is regulated by the **1989 Rules** under the Environment (Protection) Act."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regulators",
+              "text": "IBSC at institutions, **RCGM** (DBT) for research, **GEAC** (MoEFCC) for release; FSSAI for GM food."
+            },
+            {
+              "label": "Status",
+              "text": "**Bt cotton (2002)** is the only GM crop grown; GM mustard DMH-11 cleared by GEAC in October 2022 and under challenge."
+            },
+            {
+              "label": "Genome editing",
+              "text": "SDN-1 and SDN-2 exempted in **2022**; two genome-edited rice varieties announced in 2025."
+            },
+            {
+              "label": "Treaties",
+              "text": "Cartagena Protocol **2000**; Nagoya Protocol **2010** on access and benefit sharing."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Biotechnology and its applications' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Health",
+              "Recombinant insulin and vaccines, biosimilars, gene and cell therapy",
+              "NexCAR19, India's first CAR-T therapy (2023)"
+            ],
+            [
+              "Agriculture",
+              "Pest resistance, stress tolerance, biofortification",
+              "Bt cotton covers over 90% of cotton area"
+            ],
+            [
+              "Industry and environment",
+              "Enzymes, biofuels, bioplastics, bioremediation",
+              "BioE3 Policy 2024: biomanufacturing hubs"
+            ],
+            [
+              "Economy",
+              "Bioeconomy as a growth sector; start-ups through BIRAC",
+              "Target of 300 billion dollars by 2030"
+            ],
+            [
+              "Biosafety",
+              "Gene flow, resistance in pests, effects on non-target species",
+              "Pink bollworm resistance to Bt cotton"
+            ],
+            [
+              "Ethics and law",
+              "Germline editing, genetic privacy, patents on life forms",
+              "ICMR guidelines bar germline editing; Section 3(j) Patents Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Diamond v. Chakrabarty (US Supreme Court)",
+              "1980",
+              "Patentability of engineered organisms"
+            ],
+            [
+              "Department of Biotechnology",
+              "1986",
+              "Institutional start"
+            ],
+            [
+              "Bt cotton approval",
+              "2002",
+              "Success and later resistance"
+            ],
+            [
+              "Bt brinjal moratorium",
+              "2010",
+              "Precaution and public consultation"
+            ],
+            [
+              "Technical Expert Committee of the Supreme Court",
+              "2013",
+              "Majority advised moratorium on field trials of GM food crops"
+            ],
+            [
+              "Standing Committee 301st Report",
+              "2017",
+              "No GM crop without biosafety and socio-economic evaluation"
+            ],
+            [
+              "Genome-edited plant exemption",
+              "2022",
+              "Lighter regulation for SDN-1 and SDN-2"
+            ],
+            [
+              "Supreme Court split verdict on GM mustard",
+              "2024",
+              "Centre told to frame a national policy on GM crops"
+            ],
+            [
+              "BioE3 Policy",
+              "2024",
+              "Biomanufacturing, bio-AI hubs, biofoundries"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dmh",
+              "claim": "Status of GM mustard DMH-11",
+              "value": "Supreme Court split verdict of 23 July 2024; larger bench decision awaited",
+              "as_of": "2024-07-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Supreme Court of India; GEAC minutes"
+            },
+            {
+              "key": "ge-rice",
+              "claim": "Genome-edited rice varieties announced",
+              "value": "Two on 4 May 2025: DRR Dhan 100 (Kamala) and Pusa DST Rice 1",
+              "as_of": "2025-05-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ICAR; Ministry of Agriculture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regulatory credibility",
+              "text": "GEAC sits in a ministry, relies on developer data and lacks statutory independence."
+            },
+            {
+              "label": "Policy paralysis",
+              "text": "No GM food crop approved in two decades; illegal HT cotton and Bt brinjal spread meanwhile."
+            },
+            {
+              "label": "Resistance",
+              "text": "Pink bollworm has overcome Bt cotton; refuge norms were ignored."
+            },
+            {
+              "label": "Seed costs and IP",
+              "text": "Trait fees and dependence on few firms; price-control disputes."
+            },
+            {
+              "label": "Federal veto",
+              "text": "Agriculture is a State subject; States must consent to field trials."
+            },
+            {
+              "label": "Ethics",
+              "text": "Genetic data, embryo editing and dual-use research outpace law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "BioE3 and Bio-RIDE schemes; BIRAC funding; biotech parks; GenomeIndia database."
+            },
+            {
+              "label": "Done",
+              "text": "Guidelines for genome-edited plants (2022) and for gene therapy products (ICMR, 2019)."
+            },
+            {
+              "label": "Swaminathan Task Force 2004",
+              "text": "An autonomous, professional National Biotechnology Regulatory Authority."
+            },
+            {
+              "label": "Standing Committee 2017",
+              "text": "Long-term, independent biosafety studies and labelling before any approval."
+            },
+            {
+              "label": "Supreme Court 2024",
+              "text": "A national GM policy after consulting States, farmers and experts."
+            },
+            {
+              "label": "Public sector",
+              "text": "Publicly bred traits with open licensing to lower seed cost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's indecision on GM crops reflects a failure of regulation more than a failure of science.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: GM regulation under the 1989 Rules; only Bt cotton since 2002.",
+            "Case for GM: yield and pest protection, edible-oil imports, climate-stress traits; DMH-11 developed in the public sector.",
+            "Case for caution: biosafety and resistance, herbicide tolerance, honey bees, seed dependence; TEC 2013, Standing Committee 2017.",
+            "Regulatory weakness: GEAC's independence, data transparency, State consent, illegal spread.",
+            "Way forward: statutory independent regulator, national GM policy (Supreme Court 2024), labelling, genome-editing route.",
+            "Conclusion: decisions case by case on evidence, with public trust built by open data.",
+            "For 10 marks: put both cases under one head."
+          ],
+          "answer": "The science exists on both sides of the GM question; what India lacks is an independent, transparent regulator whose decisions command trust."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: GM crop policy; wants both cases and the regulatory gap."
+            },
+            {
+              "angle": "Discuss: applications of biotechnology in health or agriculture; wants Indian examples."
+            },
+            {
+              "angle": "Explain: genome editing and how it differs from transgenics; wants regulation too."
+            },
+            {
+              "angle": "Analyse: ethical issues in biotechnology; wants germline editing, privacy, patents."
+            },
+            {
+              "angle": "Evaluate: BioE3 Policy; wants aims and constraints."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # UPSC Mains GS3: Environment, Science and Technology, Internal Security, Disaster Management — notes for review
 
-Run `MAINS-GS3-ENV`, drafted 2026-12-24. 22 of 68 catalogue units written; total 19,462 words. All notes are unverified drafts in the fixed Mains shape (guide 9.2).
+Run `MAINS-GS3-ENV`, drafted 2026-12-24. 40 of 68 catalogue units written; total 34,578 words. All notes are unverified drafts in the fixed Mains shape (guide 9.2).
 
 **No web access.** Every dated fact sits in a `figures` block with `stale_by` 2027-05-31 and is listed below. Rows marked *Prelims* were carried from the neighbouring Prelims notes (which used web research) so the two trees agree; this run could not confirm them.
 
@@ -30,6 +30,24 @@ Run `MAINS-GS3-ENV`, drafted 2026-12-24. 22 of 68 catalogue units written; total
 | gs3-env-urbanization-and-climate | Urbanization and climate | 833 | 6 | 0 |
 | gs3-env-waste-management | Waste management | 862 | 6 | 1 |
 | gs3-env-water-resource-degradation | Water-resource degradation | 881 | 6 | 0 |
+| gs3-st-biotechnology | Biotechnology | 854 | 6 | 0 |
+| gs3-st-nanoscience-and-nanotechnology | Nanoscience and nanotechnology | 744 | 5 | 0 |
+| gs3-st-nuclear-energy | Nuclear energy | 869 | 6 | 1 |
+| gs3-st-space-technology | Space technology | 866 | 6 | 0 |
+| gs3-st-robotics-and-ai | Robotics and AI | 847 | 6 | 0 |
+| gs3-st-defence-technology | Defence technology | 844 | 6 | 0 |
+| gs3-st-electronics-and-telecommunications | Electronics and telecommunications | 871 | 6 | 0 |
+| gs3-st-foundational-science | Foundational science | 891 | 6 | 0 |
+| gs3-st-human-health-and-diseases | Human health and diseases | 867 | 6 | 0 |
+| gs3-st-institutions-and-st-policy | Institutions and S&T policy | 792 | 6 | 0 |
+| gs3-st-intellectual-property-rights | Intellectual Property Rights | 822 | 6 | 0 |
+| gs3-sec-internal-security-challenges | Internal security challenges | 861 | 6 | 0 |
+| gs3-sec-linkage-development-and-extremism | Linkage between development and extremism | 831 | 6 | 1 |
+| gs3-sec-insurgency-in-the-north-east | Insurgency in the North-East | 885 | 6 | 1 |
+| gs3-sec-terrorism-threat-to-india | Terrorism threat to India | 797 | 6 | 0 |
+| gs3-sec-security-challenges-in-border-areas | Security challenges in border areas | 861 | 6 | 1 |
+| gs3-sec-security-forces-and-their-mandate | Various security forces and their mandate | 802 | 6 | 0 |
+| gs3-sec-police-reforms-in-india | Police reforms in India | 812 | 6 | 0 |
 
 ## Facts to verify
 
@@ -60,6 +78,32 @@ Run `MAINS-GS3-ENV`, drafted 2026-12-24. 22 of 68 catalogue units written; total
 | gs3-env-waste-management | India's rank among e-waste generators | Third, after China and the United States (Global E-waste Monitor 2024) | 2024-03-20 | UNITAR and ITU, Global E-waste Monitor | this run |
 | gs3-env-water-resource-degradation | Groundwater extraction, national stage and over-exploited units | About 60% stage of extraction; about 11% of assessment units over-exploited | 2024-12-31 | Central Ground Water Board | this run |
 | gs3-env-water-resource-degradation | Water bodies in the first census | About 24.24 lakh; about 97% rural | 2023-04-21 | Ministry of Jal Shakti | Prelims |
+| gs3-st-biotechnology | Status of GM mustard DMH-11 | Supreme Court split verdict of 23 July 2024; larger bench decision awaited | 2024-07-23 | Supreme Court of India; GEAC minutes | this run |
+| gs3-st-biotechnology | Genome-edited rice varieties announced | Two on 4 May 2025: DRR Dhan 100 (Kamala) and Pusa DST Rice 1 | 2025-05-04 | ICAR; Ministry of Agriculture | Prelims |
+| gs3-st-nuclear-energy | Installed nuclear capacity | 8,780 MW from 24 operating reactors | 2026-11-30 | Nuclear Power Corporation of India; DAE | Prelims |
+| gs3-st-nuclear-energy | Prototype Fast Breeder Reactor, Kalpakkam | First criticality on 6 April 2026; commercial operation to follow | 2026-04-06 | Department of Atomic Energy; BHAVINI | Prelims |
+| gs3-st-nuclear-energy | SHANTI Act, 2025 | Assent 20 December 2025; commencement of all provisions to be confirmed | 2025-12-20 | Gazette of India; Department of Atomic Energy | Prelims |
+| gs3-st-space-technology | India's space economy and target | About 8.4 billion dollars (about 2% of world); target 44 billion dollars by 2033 | 2023-10-10 | IN-SPACe Decadal Vision | this run |
+| gs3-st-space-technology | Gaganyaan first uncrewed orbital flight | Not flown as of mid-December 2026; crewed flight targeted for 2027 | 2026-12-10 | ISRO | Prelims |
+| gs3-st-robotics-and-ai | IndiaAI Mission outlay | Rs 10,372 crore over five years | 2024-03-07 | Ministry of Electronics and Information Technology | this run |
+| gs3-st-robotics-and-ai | India AI Impact Summit | New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies | 2026-02-21 | MeitY; Ministry of External Affairs | Prelims |
+| gs3-st-defence-technology | Defence production and exports, 2024-25 | Production Rs 1.51 lakh crore; exports Rs 23,622 crore | 2025-08-09 | Ministry of Defence | Prelims |
+| gs3-st-defence-technology | Defence budget, 2026-27 | About Rs 7.85 lakh crore; capital outlay about Rs 2.19 lakh crore | 2026-02-01 | Union Budget documents | Prelims |
+| gs3-st-electronics-and-telecommunications | India Semiconductor Mission 2.0 | Approved 15 July 2026 with an outlay of about Rs 1.27 lakh crore | 2026-07-15 | MeitY; Cabinet press release | Prelims |
+| gs3-st-electronics-and-telecommunications | Wireless telephone subscribers | About 1,300 million (June 2026) | 2026-06-30 | Telecom Regulatory Authority of India | Prelims |
+| gs3-st-foundational-science | Gross expenditure on R&D | About 0.64% of GDP (2020-21) | 2023-03-31 | Department of Science and Technology, R&D Statistics | this run |
+| gs3-st-foundational-science | Research, Development and Innovation scheme | Rs 1 lakh crore corpus approved by the Cabinet on 1 July 2025 | 2025-07-01 | Department of Science and Technology; PIB | this run |
+| gs3-st-human-health-and-diseases | Government health expenditure and out-of-pocket share, 2021-22 | GHE 1.84% of GDP; out-of-pocket 39.4% of total health expenditure | 2024-09-25 | National Health Accounts, MoHFW | this run |
+| gs3-st-human-health-and-diseases | India's tuberculosis incidence | 187 per lakh (2024, last WHO figure); 2025 elimination target not met | 2025-12-31 | WHO Global TB Report; Central TB Division | Prelims |
+| gs3-st-institutions-and-st-policy | India in the Global Innovation Index | 38th of 139 economies in 2025 (39th in 2024) | 2025-09-16 | World Intellectual Property Organization | this run |
+| gs3-st-institutions-and-st-policy | National Quantum Mission outlay | Rs 6,003.65 crore for 2023-24 to 2030-31 | 2023-04-19 | Department of Science and Technology | this run |
+| gs3-sec-linkage-development-and-extremism | Left Wing Extremism status | Government announced its 31 March 2026 deadline as met; official count of affected districts reported as nil | 2026-03-31 | Ministry of Home Affairs | Prelims |
+| gs3-sec-linkage-development-and-extremism | LWE-affected districts before the final phase | 126 in 2018 reduced to 38 in April 2024 (MHA) | 2024-04-30 | Ministry of Home Affairs, LWE Division | this run |
+| gs3-sec-insurgency-in-the-north-east | AFSPA 'disturbed areas' from 1 October 2026 | Manipur except 13 police-station areas; nine districts of Nagaland; Tirap, Changlang, Longding | 2026-10-01 | Ministry of Home Affairs notifications | Prelims |
+| gs3-sec-insurgency-in-the-north-east | President's Rule in Manipur | Imposed 13 February 2025; revoked 4 February 2026 | 2026-02-04 | Ministry of Home Affairs; Gazette of India | Prelims |
+| gs3-sec-terrorism-threat-to-india | Operation Sindoor | Indian military strikes of 7-10 May 2025, after the Pahalgam attack of 22 April 2025 | 2025-05-10 | Ministry of Defence; Ministry of External Affairs | Prelims |
+| gs3-sec-security-challenges-in-border-areas | Vibrant Villages Programme-II | Approved April 2025 for villages on other international land borders; outlay Rs 6,839 crore | 2025-04-04 | Ministry of Home Affairs; PIB | this run |
+| gs3-sec-police-reforms-in-india | Police per lakh population | About 153 in position against about 196 sanctioned (1 January 2022) | 2023-03-31 | Bureau of Police Research and Development | this run |
 
 ## Contested units
 
@@ -77,11 +121,22 @@ These need a neutrality read (guide 9.6).
 | gs3-env-international-environmental-governance | North-South burden sharing and trade measures: developed- and developing-country positions both stated. |
 | gs3-env-impact-of-agriculture-on-climate | Methane pledge and farm-subsidy reform: India's stated position and the reform case are both given. |
 | gs3-env-minerals-and-environmental-degradation | Mining in forest and tribal areas: development and rights positions both stated. |
+| gs3-st-biotechnology | GM food crops: the case for and against are both stated with their sources. |
+| gs3-st-nuclear-energy | Nuclear expansion and private entry: the energy-security case and safety and liability objections are both given. |
+| gs3-st-electronics-and-telecommunications | Telecommunications Act 2023 powers: Government's security rationale and privacy objections both stated. |
+| gs3-st-intellectual-property-rights | Patent protection versus access to medicines: innovator and public-health positions both stated. |
+| gs3-sec-internal-security-challenges | Special security laws (UAPA, AFSPA, NSA): the security rationale and rights criticism are both stated, with court rulings. |
+| gs3-sec-linkage-development-and-extremism | Root-cause versus security-first readings of Left Wing Extremism; both are given with their sources. The 2026 'LWE-free' claim is an official announcement and needs checking. |
+| gs3-sec-insurgency-in-the-north-east | AFSPA, the Naga settlement and the Manipur conflict: positions of the State, security forces and communities are described without attribution of blame. |
+| gs3-sec-terrorism-threat-to-india | Cross-border terrorism and anti-terror law: India's official position, court rulings and rights criticism are stated without comment on other States beyond official findings. |
+| gs3-sec-security-challenges-in-border-areas | Fencing, Free Movement Regime and BSF jurisdiction: Union, State and community positions are each stated. |
+| gs3-sec-police-reforms-in-india | Political control of police: State governments' and reformers' positions are both noted. |
 
 ## Catalogue defects and scope notes
 
 | note | note for reviewer |
 |---|---|
+| gs3-st-foundational-science | Unit name is broad ('Foundational science'). Written as basic research, everyday applications and Indian contributions, matching the UPSC syllabus line; confirm scope. |
 
 ## Overlaps
 
@@ -116,6 +171,28 @@ These need a neutrality read (guide 9.6).
 | gs3-env-waste-management | pre-geo-env-plastic-waste-and-microplastics | Why delivery fails and what works; the Prelims notes keep rule provisions and categories. |
 | gs3-env-water-resource-degradation | pre-geo-env-water-pollution-and-its-control | Scarcity and governance reform; the Prelims notes keep pollution parameters and water-body facts. |
 | gs3-env-water-resource-degradation | pre-geo-env-degradation-of-lakes-inland-water-bodies | Scarcity and governance reform; the Prelims notes keep pollution parameters and water-body facts. |
+| gs3-st-biotechnology | pre-sci-biotechnology-and-its-applications | Regulation and the GM debate; the Prelims note keeps techniques and terms. |
+| gs3-st-nanoscience-and-nanotechnology | pre-sci-nanotechnology | Applications against risk and regulation; the Prelims note keeps materials and terms. |
+| gs3-st-nuclear-energy | pre-sci-nuclear-energy-technology | Role in the energy transition, liability and regulation; the Prelims note keeps reactor types and sites. |
+| gs3-st-space-technology | pre-sci-space-technology-and-launch-vehicles | Reform, applications and governance gaps; the Prelims notes keep launchers, orbits and satellites. |
+| gs3-st-space-technology | pre-sci-satellites-and-navigation | Reform, applications and governance gaps; the Prelims notes keep launchers, orbits and satellites. |
+| gs3-st-robotics-and-ai | pre-sci-artificial-intelligence-and-machine-learning | Applications, labour and regulation debate; the Prelims note keeps terms and milestones. |
+| gs3-st-defence-technology | pre-sci-defence-hardware-and-platforms | Indigenisation and the innovation base; the Prelims notes keep platforms and missiles. |
+| gs3-st-defence-technology | pre-sci-missile-systems-and-strategic-weapons | Indigenisation and the innovation base; the Prelims notes keep platforms and missiles. |
+| gs3-st-electronics-and-telecommunications | pre-sci-telecom-and-networks | Manufacturing depth and telecom-law debate; the Prelims notes keep generations, spectrum and chip terms. |
+| gs3-st-electronics-and-telecommunications | pre-sci-emerging-technologies | Manufacturing depth and telecom-law debate; the Prelims notes keep generations, spectrum and chip terms. |
+| gs3-st-foundational-science | pre-sci-atoms-and-nuclei | Why basic science matters and India's research ecosystem; the Prelims notes keep the concepts themselves. |
+| gs3-st-foundational-science | pre-sci-waves-sound-and-optics | Why basic science matters and India's research ecosystem; the Prelims notes keep the concepts themselves. |
+| gs3-st-human-health-and-diseases | pre-sci-human-health-and-disease | Burden and health-system policy; the Prelims notes keep pathogens, diseases and vaccines. |
+| gs3-st-human-health-and-diseases | pre-sci-immunity-and-vaccines | Burden and health-system policy; the Prelims notes keep pathogens, diseases and vaccines. |
+| gs3-st-institutions-and-st-policy | pre-sci-emerging-technologies | Policy evolution and institutional design; the Prelims note keeps the technologies and missions. |
+| gs3-sec-internal-security-challenges | pre-sci-internal-security-forces-and-paramilitary | Threat map and architecture; the Prelims note keeps the forces and agencies. |
+| gs3-sec-linkage-development-and-extremism | pre-sci-internal-security-forces-and-paramilitary | Causation debate and policy mix; the Prelims note keeps forces and current status. |
+| gs3-sec-insurgency-in-the-north-east | pre-sci-internal-security-forces-and-paramilitary | Causes, accords and unresolved issues; the Prelims note keeps forces and AFSPA coverage. |
+| gs3-sec-terrorism-threat-to-india | pre-sci-internal-security-forces-and-paramilitary | Threat pattern, law and doctrine; the Prelims note keeps agencies and forces. |
+| gs3-sec-security-challenges-in-border-areas | pre-sci-ir-relations-with-neighbouring-countries | Border management as internal security; the Prelims note keeps bilateral treaties and river and boundary facts. |
+| gs3-sec-security-forces-and-their-mandate | pre-sci-internal-security-forces-and-paramilitary | Overlaps, over-deployment and reform; the Prelims notes keep raising dates, roles and ranks. |
+| gs3-sec-security-forces-and-their-mandate | pre-sci-armed-forces-structure-and-ranks | Overlaps, over-deployment and reform; the Prelims notes keep raising dates, roles and ranks. |
 
 ## Not written
 
@@ -137,33 +214,15 @@ These need a neutrality read (guide 9.6).
 | Basics of cyber security | out of budget |
 | Cyber warfare | out of budget |
 | Data protection, trafficking and the credit cycle | out of budget |
-| Insurgency in the North-East | out of budget |
-| Internal security challenges | out of budget |
-| Linkage between development and extremism | out of budget |
 | Money laundering and black money | out of budget |
 | Organized crime | out of budget |
-| Police reforms in India | out of budget |
 | Recent developments: border & territorial security | out of budget |
 | Recent developments: cyber & information security | out of budget |
 | Recent developments: defence preparedness & terror financing | out of budget |
 | Recent developments: internal conflict & law-and-order | out of budget |
 | Recent developments: maritime & space security | out of budget |
-| Security challenges in border areas | out of budget |
 | Social media and internal-security threats | out of budget |
-| Terrorism threat to India | out of budget |
-| Various security forces and their mandate | out of budget |
-| Biotechnology | out of budget |
-| Defence technology | out of budget |
-| Electronics and telecommunications | out of budget |
-| Foundational science | out of budget |
-| Human health and diseases | out of budget |
-| Institutions and S&T policy | out of budget |
-| Intellectual Property Rights | out of budget |
-| Nanoscience and nanotechnology | out of budget |
-| Nuclear energy | out of budget |
 | Recent developments: AI, digital technology & recognition | out of budget |
 | Recent developments: biotechnology & medical science | out of budget |
 | Recent developments: frontier physics & materials science | out of budget |
 | Recent developments: space missions & policy | out of budget |
-| Robotics and AI | out of budget |
-| Space technology | out of budget |

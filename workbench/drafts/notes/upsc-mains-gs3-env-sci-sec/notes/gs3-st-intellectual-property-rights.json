@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-intellectual-property-rights",
+  "title": "Intellectual Property Rights: TRIPS flexibilities, access and innovation",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "c958a86a-c4f3-40be-b491-35160c646f7e",
+    "microtopic_name": "Intellectual Property Rights"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Patents Act, 1970, as amended in 2005 (Sections 3(d), 84, 92)",
+    "WTO Agreement on Trade-Related Aspects of Intellectual Property Rights (1995) and Doha Declaration on TRIPS and Public Health (2001)",
+    "National Intellectual Property Rights Policy, 2016 (DPIIT)",
+    "Novartis AG v. Union of India (2013)"
+  ],
+  "one_line": "India's patent law uses TRIPS flexibilities (Section 3(d), compulsory licensing) to protect access to medicines while the 2016 IPR Policy pushes awareness, speed and commercialisation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "s-3d",
+      "prompt": "What does Section 3(d) of the Patents Act bar?",
+      "answer": "Patents on new forms of known substances unless they show significantly enhanced efficacy: a check on evergreening.",
+      "section_key": "core"
+    },
+    {
+      "key": "novartis",
+      "prompt": "What did Novartis v. Union of India (2013) decide?",
+      "answer": "The Supreme Court upheld Section 3(d) and refused a patent for the beta-crystalline form of imatinib (Glivec).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cl",
+      "prompt": "When was India's first compulsory licence granted?",
+      "answer": "2012, to Natco for Bayer's cancer drug sorafenib (Nexavar), under Section 84.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "term",
+      "prompt": "What are the terms of a patent and of copyright in India?",
+      "answer": "Patent: 20 years from filing. Copyright: author's life plus 60 years.",
+      "section_key": "core"
+    },
+    {
+      "key": "gi",
+      "prompt": "Which was India's first registered geographical indication?",
+      "answer": "Darjeeling tea, in 2004, under the 1999 Act.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ppvfr",
+      "prompt": "Why is the PPVFR Act 2001 called sui generis?",
+      "answer": "It protects breeders' rights and also farmers' rights to save, use, exchange and sell farm-saved seed.",
+      "section_key": "core"
+    },
+    {
+      "key": "policy",
+      "prompt": "Which department is the nodal body for IPR since 2016?",
+      "answer": "DPIIT, Ministry of Commerce and Industry; CIPAM handles promotion.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Intellectual property rights** give creators time-limited exclusive rights in return for disclosure. India's laws were made **TRIPS-compliant** by 2005, when product patents for medicines returned; the law kept safeguards for public health."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Statutes",
+              "text": "Patents Act **1970**; Copyright Act 1957; Trade Marks Act 1999; Designs Act 2000; GI Act **1999**; PPVFR Act **2001**; Semiconductor Layout-Design Act 2000."
+            },
+            {
+              "label": "Flexibilities",
+              "text": "**Section 3(d)**; pre- and post-grant opposition; compulsory licence (**Sections 84, 92**); Bolar exemption."
+            },
+            {
+              "label": "Policy",
+              "text": "National IPR Policy **2016**: 'Creative India; Innovative India'; seven objectives."
+            },
+            {
+              "label": "Traditional knowledge",
+              "text": "Traditional Knowledge Digital Library (**2001**) as prior-art defence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Public health",
+              "Generic industry keeps medicine prices low at home and abroad",
+              "India as 'pharmacy of the developing world'"
+            ],
+            [
+              "Innovation",
+              "Patents reward R&D; weak protection said to deter investment",
+              "US Special 301 'priority watch list'"
+            ],
+            [
+              "Agriculture",
+              "Farmers' rights against breeders' and seed-company rights",
+              "PepsiCo FC5 potato variety registration revoked (2021)"
+            ],
+            [
+              "Traditional knowledge",
+              "Biopiracy and misappropriation",
+              "Turmeric (1997), neem (2000) and basmati patents challenged"
+            ],
+            [
+              "Trade",
+              "TRIPS-plus demands in free trade agreements",
+              "Data exclusivity, patent-term extension"
+            ],
+            [
+              "Administration",
+              "Pendency, examiner shortage, enforcement",
+              "IPAB abolished in 2021; cases moved to High Courts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Patents Act",
+              "1970",
+              "Process patents only for drugs; rise of generics"
+            ],
+            [
+              "TRIPS Agreement",
+              "1995",
+              "Minimum global standards"
+            ],
+            [
+              "Doha Declaration",
+              "2001",
+              "TRIPS does not prevent measures to protect public health"
+            ],
+            [
+              "Patents (Amendment) Act",
+              "2005",
+              "Product patents with Section 3(d)"
+            ],
+            [
+              "Natco v. Bayer",
+              "2012",
+              "First compulsory licence"
+            ],
+            [
+              "Novartis judgment",
+              "2013",
+              "Section 3(d) upheld"
+            ],
+            [
+              "National IPR Policy",
+              "2016",
+              "Awareness, commercialisation, enforcement"
+            ],
+            [
+              "WTO MC12 decision",
+              "2022",
+              "Limited waiver for COVID-19 vaccine patents"
+            ],
+            [
+              "WIPO Treaty on IP, Genetic Resources and Associated Traditional Knowledge",
+              "2024",
+              "Disclosure of origin in patent applications"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Access versus incentive",
+              "text": "Balancing affordable medicine with returns to innovators."
+            },
+            {
+              "label": "Low domestic patenting",
+              "text": "Many filings are by foreign entities; universities commercialise little."
+            },
+            {
+              "label": "Pendency and quality",
+              "text": "Examination backlogs; concerns about quality of grants as disposal speeds up."
+            },
+            {
+              "label": "Enforcement",
+              "text": "Piracy and counterfeiting; slow commercial litigation."
+            },
+            {
+              "label": "Traditional knowledge",
+              "text": "Oral and community knowledge falls outside conventional IP categories."
+            },
+            {
+              "label": "New technology",
+              "text": "AI-generated works, digital copying and gene patents test old statutes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "More examiners; expedited examination for start-ups and women applicants; fee cuts for MSMEs and educational institutions."
+            },
+            {
+              "label": "Done",
+              "text": "TKDL access agreements with patent offices; GI promotion; IP divisions in High Courts."
+            },
+            {
+              "label": "IPR Policy 2016",
+              "text": "IP awareness, generation, legal framework, administration, commercialisation, enforcement, human capital."
+            },
+            {
+              "label": "Standing Committee on Commerce, 161st Report (2021)",
+              "text": "Review the IPR policy; examine AI and IP; strengthen enforcement."
+            },
+            {
+              "label": "India's trade stance",
+              "text": "No TRIPS-plus commitments that weaken Section 3(d) or compulsory licensing."
+            },
+            {
+              "label": "Global",
+              "text": "Use the 2024 WIPO treaty to require disclosure of genetic resources and traditional knowledge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's patent regime balances its TRIPS obligations with public health needs.\" Critically examine with reference to Section 3(d) and compulsory licensing. (15 marks)",
+          "steps": [
+            "Intro: 1970 Act, 2005 amendment; TRIPS with Doha flexibilities.",
+            "Safeguards: Section 3(d) (*Novartis*, 2013), opposition system, compulsory licence (*Natco*, 2012), Bolar provision.",
+            "Benefits: affordable generics for India and the Global South; lawful under TRIPS.",
+            "Criticism: innovators and trading partners see weak protection; only one compulsory licence; low domestic R&D.",
+            "Way forward: faster, better examination; incentives for research; hold flexibilities in trade deals; protect traditional knowledge.",
+            "Conclusion: the balance is defensible; innovation capacity must now rise.",
+            "For 10 marks: merge benefits into safeguards."
+          ],
+          "answer": "India's law is TRIPS-compliant and health-protective; its next task is to turn a strong generics base into original innovation without giving up flexibilities."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: Section 3(d) and compulsory licensing; wants case law and both views."
+            },
+            {
+              "angle": "Discuss: National IPR Policy 2016; wants objectives and assessment."
+            },
+            {
+              "angle": "Examine: protection of traditional knowledge; wants biopiracy cases, TKDL and treaty."
+            },
+            {
+              "angle": "Analyse: farmers' rights against breeders' rights; wants PPVFR Act and the potato case."
+            },
+            {
+              "angle": "Comment: TRIPS-plus provisions in trade agreements; wants what they are and India's stance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
