@@ -9,6 +9,7 @@ import AnswerSyncIndicator from "./AnswerSyncIndicator";
 import WhyTheseTopics from "./WhyTheseTopics";
 import QuestionStem from "./components/questions/shared/QuestionStem";
 import QuestionStimuli from "./components/questions/shared/QuestionStimuli";
+import MathRenderer from "./components/questions/shared/MathRenderer";
 import QuestionSourceLabel from "./components/questions/shared/QuestionSourceLabel";
 import { getAttemptReturnContext } from "./attemptReturnContext";
 import { formatOptionLabel } from "./optionLabels";
@@ -911,7 +912,7 @@ export default function MockAttemptShell() {
                   of collapsing into one flat paragraph. */}
               <QuestionStimuli stimuli={q.stimuli} />
               <div style={styles.qText} data-testid="attempt-question-body">
-                <QuestionStem text={q.question_text} images={q.images} />
+                <QuestionStem text={q.question_text} images={q.images} afterStimulus={(q.stimuli || []).length > 0} />
               </div>
               {q.question_type === "integer" ? (
                 <div style={styles.options}>
@@ -949,7 +950,7 @@ export default function MockAttemptShell() {
                         }}
                       >
                         <span style={styles.optIndex}>{formatOptionLabel(opt, optIdx)}</span>
-                        {opt.option_text}
+                        <MathRenderer text={opt.option_text || ""} inline className="qtext-option" />
                       </button>
                     );
                   })}
@@ -1198,7 +1199,8 @@ const styles = {
   qMetaRow: { display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, marginBottom: 10 },
   qMeta: { fontSize: 13, color: "#6b7280" },
   qSource: { fontSize: 11, letterSpacing: "0.06em", textTransform: "uppercase", color: "#9ca3af", marginBottom: 10 },
-  qText: { fontSize: 17, lineHeight: 1.6, marginBottom: 20, color: "#f3f4f6" },
+  // Size, measure and line-height come from the shared reading style (READ-1).
+  qText: { marginBottom: 4, color: "#f3f4f6" },
   options: { display: "flex", flexDirection: "column", gap: 10 },
   optBtn: { padding: "12px 16px", borderRadius: 8, color: "#f9fafb", cursor: "pointer", textAlign: "left", fontSize: 15, display: "flex", gap: 10, alignItems: "flex-start" },
   optIndex: { fontWeight: 700, minWidth: 20, color: "#9ca3af" },

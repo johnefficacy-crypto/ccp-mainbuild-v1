@@ -215,8 +215,9 @@
   margin-top: 14px; padding: 14px 16px; border: 1px solid var(--color-divider); border-radius: var(--radius-md);
   font-size: 15px; line-height: 1.6; background: transparent;
 }
-.ed-stem { font-size: clamp(18px, 2.6vw, 21px); line-height: 1.55; margin-bottom: 20px; text-wrap: pretty; }
-.ed-passage-text { font-size: 15.5px; line-height: 1.7; text-align: justify; hyphens: auto; }
+/* READ-1: size, measure and line-height come from the shared reading style
+   (questions/shared/questionText.css); no justification, no hyphenation. */
+.ed-stem { margin-bottom: 20px; }
 .ed-btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
 .ed-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: space-between; align-items: center; margin-top: 16px; }

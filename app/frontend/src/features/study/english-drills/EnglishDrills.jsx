@@ -37,6 +37,7 @@ import useApiAction from "../../../lib/hooks/useApiAction";
 import useApiCollection from "../../../lib/hooks/useApiCollection";
 import useAnswerSync, { SYNC } from "../../../pages/study/mocks/useAnswerSync";
 import MathRenderer from "../../../pages/study/mocks/components/questions/shared/MathRenderer";
+import QuestionStem from "../../../pages/study/mocks/components/questions/shared/QuestionStem";
 import PyqExplanationPanel from "../../../pages/study/mocks/components/questions/shared/PyqExplanationPanel";
 import { formatOptionLabel } from "../../../pages/study/mocks/optionLabels";
 import PracticeShell from "../practice/PracticeShell";
@@ -720,7 +721,9 @@ function Passage({ stimuli }) {
     <div className="ed-stack" style={{ gap: 8, maxHeight: 420, overflow: "auto", paddingRight: 6, marginBottom: 20 }} data-testid="ed-passage">
       <span className="ed-kicker">Passage</span>
       {text.map((t, i) => (
-        <MathRenderer key={i} text={t} className="ed-passage-text" />
+        <div key={i} className="qtext qtext--stimulus ed-passage-text" dir="auto">
+          <MathRenderer text={t} />
+        </div>
       ))}
     </div>
   );
@@ -742,7 +745,7 @@ function QuestionBody({ q, selected, onChoose, onArrange, arrangement, refusedOr
       ) : (
         <>
           <div className="ed-stem" data-testid="ed-stem">
-            <MathRenderer text={q.question_text} />
+            <QuestionStem text={q.question_text} topic={q.topic_name} subject="english" />
           </div>
           {sequenceModule && (
             <p className="ed-kicker" style={{ textTransform: "none", letterSpacing: 0, margin: "0 0 12px" }} data-testid="ed-mcq-fallback">
@@ -789,7 +792,7 @@ function Options({ options, selected, onChoose, verdict, locked }) {
             <span className="ed-key" style={{ width: 30, height: 26, fontSize: 14, borderColor: border }}>
               {formatOptionLabel(o, pos)}
             </span>
-            <MathRenderer text={o.option_text || ""} inline />
+            <MathRenderer text={o.option_text || ""} inline className="qtext-option" />
           </button>
         );
       })}
@@ -948,7 +951,7 @@ function ReviewWalk({ review, idx, setIdx, sound, onNewSet, topic, checkedIds })
             </div>
           ) : (
             <div className="ed-stem">
-              <MathRenderer text={snap.question_text} />
+              <QuestionStem text={snap.question_text} topic={snap.topic_name} subject="english" afterStimulus={(snap.stimuli || []).length > 0} />
             </div>
           )}
           <Options options={snap.options} selected={it.selected_option_id} verdict={{ correct: snap.correct_option_id }} />

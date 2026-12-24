@@ -1,0 +1,74 @@
+/*
+ * READ-1 — one reading style for question text, on every surface.
+ *
+ * Stem 16px, stimulus 15.5px, options 15px; line-height 1.65; a 68ch measure;
+ * 0.6em between paragraphs and 0.25em between list items. Ragged right: no
+ * justification, no hyphenation. Colour is inherited, so the light study
+ * surfaces and the dark mock canvas read the same way.
+ */
+.qtext {
+  max-width: 68ch;
+  line-height: 1.65;
+  text-align: start;
+  text-wrap: pretty;
+  -webkit-hyphens: manual;
+  hyphens: manual;
+  overflow-wrap: break-word;
+}
+.qtext--stem { font-size: 16px; }
+.qtext--stimulus { font-size: 15.5px; }
+.qtext-option {
+  font-size: 15px;
+  line-height: 1.65;
+  text-align: start;
+  text-wrap: pretty;
+  -webkit-hyphens: manual;
+  hyphens: manual;
+}
+
+/* Paragraph and list rhythm. Beats the sanitiser's utility margins (mb-2). */
+.qtext p,
+.qtext ul,
+.qtext ol { margin: 0 0 0.6em; }
+.qtext p:last-child,
+.qtext ul:last-child,
+.qtext ol:last-child { margin-bottom: 0; }
+.qtext ul { list-style: disc; padding-left: 1.25em; }
+.qtext ol { list-style: decimal; padding-left: 1.5em; }
+.qtext li + li { margin-top: 0.25em; }
+.qtext strong { font-weight: 600; }
+
+/* Display-time structure keeps each item's printed marker ("I.", "(a)", "P:")
+   as text, so the list's own numbering is hidden and the marker hangs. */
+.qtext--structured ol { list-style: none; padding-left: 0; }
+.qtext--structured ol > li { padding-left: 2.2em; text-indent: -2.2em; }
+
+/* "Passage" / "Caselet" / "Question" kickers. */
+.qtext-kicker {
+  display: block;
+  margin: 0 0 0.4em;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  opacity: 0.68;
+}
+
+/* The stem block: a clear gap before the options, and a rule when a stimulus
+   sits above it so the three parts read stimulus → question → options. */
+.qstem { margin-bottom: 1rem; }
+.qstem--after-stimulus {
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(127, 127, 127, 0.28);
+}
+
+/* Stimulus panel: its own surface, distinct from the stem on every shell. */
+.qstim {
+  margin: 0 0 1rem;
+  padding: 14px 16px;
+  border: 1px solid rgba(127, 127, 127, 0.32);
+  border-radius: 10px;
+  background: rgba(127, 127, 127, 0.07);
+}
+.qstem.qstem--flush { margin-bottom: 0; }

@@ -1,4 +1,7 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import QuestionStem from "./components/questions/shared/QuestionStem";
+import QuestionStimuli from "./components/questions/shared/QuestionStimuli";
+import MathRenderer from "./components/questions/shared/MathRenderer";
 import { useNavigate, useParams } from "react-router-dom";
 import { api } from "../../../lib/api";
 import useAnswerSync from "./useAnswerSync";
@@ -259,7 +262,16 @@ export default function TcsIonAttemptShell() {
         {blockNotice ? <div role="status" data-testid="tcs-block-notice">{blockNotice}</div> : null}
         <QuestionPalette items={paletteItems} />
         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12 }}>
-          <div data-testid="tcs-question">{q?.question_text || "No question"}</div>
+          <div data-testid="tcs-question" style={{ flex: 1, minWidth: 0 }}>
+            {q ? (
+              <>
+                <QuestionStimuli stimuli={q.stimuli} />
+                <QuestionStem text={q.question_text} images={q.images} afterStimulus={(q.stimuli || []).length > 0} />
+              </>
+            ) : (
+              "No question"
+            )}
+          </div>
           <AnswerSyncIndicator
             entry={answerSync.syncStates[q?.question_id]}
             onRetry={() => q && answerSync.retryNow(q.question_id)}
@@ -276,7 +288,7 @@ export default function TcsIonAttemptShell() {
               disabled={qReadOnly}
               onClick={() => selectOption(q.question_id, opt.id)}
             >
-              {opt.option_text}
+              <MathRenderer text={opt.option_text || ""} inline className="qtext-option" />
             </button>
           ))}
         </div>

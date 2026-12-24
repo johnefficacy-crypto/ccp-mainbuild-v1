@@ -6,17 +6,18 @@ exports[`text stimuli render as before and fetch nothing 1`] = `
   data-testid="question-stimuli"
 >
   <figure
-    class="mb-3 rounded border border-gray-200 bg-gray-50 px-3 py-2"
+    class="qstim"
     data-testid="question-stimulus-0"
     dir="auto"
   >
     <figcaption
-      class="text-xs font-medium uppercase tracking-wide text-gray-500"
+      class="qtext-kicker"
     >
       Passage
     </figcaption>
     <div
-      class="mt-1 text-sm text-gray-800"
+      class="qtext qtext--stimulus mt-1"
+      dir="auto"
     >
       <span
         dir="auto"
@@ -26,17 +27,18 @@ exports[`text stimuli render as before and fetch nothing 1`] = `
     </div>
   </figure>
   <figure
-    class="mb-3 rounded border border-gray-200 bg-gray-50 px-3 py-2"
+    class="qstim"
     data-testid="question-stimulus-1"
     dir="auto"
   >
     <figcaption
-      class="text-xs font-medium uppercase tracking-wide text-gray-500"
+      class="qtext-kicker"
     >
       Table
     </figcaption>
     <div
-      class="mt-1 text-sm text-gray-800"
+      class="qtext qtext--stimulus mt-1"
+      dir="auto"
     >
       <span
         dir="auto"

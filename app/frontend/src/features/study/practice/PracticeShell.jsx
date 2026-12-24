@@ -404,6 +404,7 @@ export default function PracticeShell({
                 onFocusCapture={() => setTimedQid(q.question_id)}
               >
                 {isSet && <div className="ps-kicker ps-num">Question {unit.start + k + 1}</div>}
+                {!isSet && hasStimulus && <div className="ps-kicker">Question</div>}
                 {renderQuestion(q, {
                   secondsSpent: () => secondsSpent(q.question_id),
                   locked,

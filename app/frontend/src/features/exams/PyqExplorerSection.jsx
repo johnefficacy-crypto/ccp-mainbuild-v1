@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useState } from "react";
+import QuestionStem from "../../pages/study/mocks/components/questions/shared/QuestionStem";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { ChevronDown, ChevronUp, Search } from "lucide-react";
 import { api, getApiErrorMessage } from "../../lib/api";
@@ -70,7 +71,11 @@ function QuestionCard({ q, onPractice, practicing, practiceDisabled }) {
         </button>
       </div>
 
-      <p className="text-sm leading-relaxed">{q.question_text || "—"}</p>
+      {q.question_text ? (
+        <QuestionStem text={q.question_text} topic={topicPills[0]?.name} subject={q.subject_name} className="qstem--flush" />
+      ) : (
+        <p className="text-sm leading-relaxed">—</p>
+      )}
 
       {q.paper_id ? (
         <div className="pt-0.5">

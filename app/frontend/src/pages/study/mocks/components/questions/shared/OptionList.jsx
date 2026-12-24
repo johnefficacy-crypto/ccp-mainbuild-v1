@@ -1,5 +1,6 @@
 import React from "react";
 import MathRenderer from "./MathRenderer";
+import "./questionText.css";
 import { formatOptionLabel } from "../../../optionLabels";
 
 // Projected printed order: display_order asc (NULLs last). Array#sort is stable,
@@ -40,7 +41,7 @@ export default function OptionList({ options = [], selected = [], onSelect, mult
         const label = formatOptionLabel(o, i);
         return (
           <button key={o.id} type="button" onClick={() => onSelect(o.id)} onKeyDown={(e) => onKey(e, i, o.id)} disabled={disabled} dir="auto">
-            <strong>{label}</strong> <MathRenderer text={o.option_text || ""} inline />
+            <strong>{label}</strong> <MathRenderer text={o.option_text || ""} inline className="qtext-option" />
             {multiple && active ? " ✓" : ""}
           </button>
         );
