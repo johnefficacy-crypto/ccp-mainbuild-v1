@@ -89,8 +89,8 @@ DEFAULT_TIMEOUT = 120
 _MAX_PAGES = 2000
 SOURCE = "scripts/backfill_sequence_order.py"
 
-# The parajumble microtopics — MUST equal the `pj` module's topics in
-# app/frontend/src/features/study/english-drills/drillModules.js (a test
+# The parajumble microtopics — MUST equal PARAJUMBLE_ALIAS.topicIds in
+# app/frontend/src/features/study/practice-hub/englishTopicGroups.js (a test
 # enforces it).
 PARAJUMBLE_TOPIC_IDS = (
     "8d10db27-adf4-21de-1e30-ac69023ab650",  # Sentence rearrangement (para jumble), migration 306

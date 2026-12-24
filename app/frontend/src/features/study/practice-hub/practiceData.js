@@ -7,7 +7,8 @@
  *                                                           up to 3 suggested (no counts)
  *   start     POST /api/study/subjects/:id/practice/start   interactive_practice with
  *                                                           presentation_mode, question_count,
- *                                                           band, scope
+ *                                                           band, scope (topic | subject |
+ *                                                           topics + topic_ids | daily_mix)
  *   tools     the same POST for the subject's other server-launch modes
  *             (Sentence practice, Calculation Gym, weekly current affairs)
  *
@@ -62,17 +63,26 @@ export function toolModes(subject) {
   return modes.filter((m) => !SHEET_MODES.has(m.type) && !RETIRED_MODES.has(m.type));
 }
 
-/** The POST body for a sheet start. Mixed sends no band; whole-section sends no topic. */
-export function startBody({ topicId, scope, mode, count, band }) {
-  return {
+/**
+ * The POST body for a sheet start. Mixed sends no band; whole-section sends no
+ * topic; a multi-topic set (ENG-HUB-1: an English group or alias row) sends
+ * its topic ids instead of one topic.
+ */
+export function startBody({ topicId, topicIds, scope, mode, count, band }) {
+  const body = {
     mode: "interactive_practice",
-    topic_id: scope === "subject" ? null : topicId,
+    topic_id: scope === "topic" ? topicId : null,
     scope,
     presentation_mode: mode,
     question_count: count,
     band: band === MIXED ? null : band,
   };
+  if (scope === "topics") body.topic_ids = [...(topicIds || [])];
+  return body;
 }
+
+/** ENG-HUB-1 (E4): the English Daily mix. The server owns size, recipe and mode. */
+export const DAILY_MIX_BODY = Object.freeze({ mode: "interactive_practice", scope: "daily_mix" });
 
 /**
  * Tree + readiness for one subject tab. Both reads run together and are

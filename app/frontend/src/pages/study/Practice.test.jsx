@@ -26,7 +26,7 @@ jest.mock("react-router-dom", () => ({
 import ToastProvider from "../../shared/ui/ToastProvider";
 import Practice from "./Practice";
 import { EnglishDrillsToPractice, SubjectsToPractice } from "../../routes/practiceRedirects";
-import { ENGLISH_SUBJECT_ID } from "../../features/study/english-drills/englishSubject";
+import { ENGLISH_SUBJECT_ID } from "../../features/study/practice-hub/englishSubject";
 /* eslint-enable import/first */
 
 const QUANT = "sub-quant";
@@ -274,7 +274,7 @@ test("?topic for a topic that cannot start opens nothing", async () => {
   expect(screen.queryByRole("dialog")).toBeNull();
 });
 
-test("tools: Calculation Gym on Quant, Improvement Lab everywhere, Daily mix on English; no Mock section practice", async () => {
+test("tools: Calculation Gym on Quant, Improvement Lab everywhere; no Daily mix tool (it lives in the English tab); no Mock section practice", async () => {
   renderAt();
   const tools = await screen.findByTestId(`practice-tools-${QUANT}`);
   expect(within(tools).getByTestId("practice-tool-calculation_gym")).toHaveTextContent("Calculation Gym");
@@ -284,7 +284,7 @@ test("tools: Calculation Gym on Quant, Improvement Lab everywhere, Daily mix on 
 
   fireEvent.click(screen.getByTestId(`practice-tab-${ENG}`));
   const eng = await screen.findByTestId(`practice-tools-${ENG}`);
-  expect(within(eng).getByTestId("practice-tool-daily-mix")).toHaveAttribute("href", "/app/study/practice/drills");
+  expect(within(eng).queryByTestId("practice-tool-daily-mix")).toBeNull();
   expect(within(eng).getByTestId("practice-tool-improvement-lab")).toBeTruthy();
   expect(screen.queryByText(/Not in your exam/)).toBeNull();
 });

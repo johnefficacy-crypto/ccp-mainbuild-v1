@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import {
   BellRing,
   BookOpen,
-  Languages,
   Layers,
   LineChart,
   NotebookPen,
@@ -15,7 +14,6 @@ import {
 } from "lucide-react";
 import { api } from "../../lib/api";
 import DisabledCard from "../../shared/components/DisabledCard";
-import { ENGLISH_TAB_ROUTE } from "../../features/study/english-drills/englishSubject";
 
 // PR10: Learning hub renders a card grid over direct routes that
 // already exist. Direct routes (`/app/notes`, `/app/study/mocks`, etc.)
@@ -60,19 +58,14 @@ const LIVE_CARDS = [
   {
     // Beside Mocks on purpose: the mock engine is MCQ-only, so a Mains
     // aspirant looking for practice lands on it and finds nothing they sit.
+    // ENG-HUB-1 kept this card: Answer writing serves GS and optional papers
+    // too, and this is their only way in. The English tab links to it as
+    // well, but only for exams with descriptive English questions.
     key: "answer-writing",
     title: "Answer writing",
     description: "Write past Mains questions and review your own answer.",
     to: "/app/study/answer-writing",
     icon: PenLine,
-  },
-  {
-    // PRACTICE-1: English drills now live in Practice's English tab.
-    key: "english-drills",
-    title: "English practice",
-    description: "English topics from your exam's syllabus, plus the Daily mix.",
-    to: ENGLISH_TAB_ROUTE,
-    icon: Languages,
   },
   {
     key: "mistakes",
@@ -82,7 +75,9 @@ const LIVE_CARDS = [
     icon: XCircle,
   },
   {
-    // PRACTICE-1: the Subjects hub became Practice.
+    // PRACTICE-1: the Subjects hub became Practice. ENG-HUB-1: English
+    // practice (topics, Daily mix, writing) lives in its English tab, so the
+    // hub no longer carries a separate English card.
     key: "subjects",
     title: "Practice",
     description: "Practise any subject by topic or whole section.",

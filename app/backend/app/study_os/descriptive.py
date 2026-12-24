@@ -822,6 +822,29 @@ def _exam_corpus(
     return papers, questions
 
 
+def has_verified_english_descriptive(supabase: Any, exam_id: str | None) -> bool:
+    """ENG-HUB-1 (E5): does this exam have at least one served, verified
+    descriptive question catalogued under an English subject?
+
+    A presence check, never a count: it reads the same cached corpus the
+    catalogue reads (:func:`_exam_corpus`, ``CORPUS_TTL_SECONDS``), so the
+    English tab's Answer writing card costs nothing extra while the corpus is
+    warm. The subject is the catalogue's own (:func:`subject_of`). Fails
+    closed: no exam or an unreadable corpus answers ``False``."""
+    if not exam_id:
+        return False
+    corpus = _exam_corpus(supabase, str(exam_id))
+    if corpus is None:
+        return False
+    papers, questions = corpus
+    by_id = {str(p.get("id")): p for p in papers if p.get("id")}
+    for q in questions:
+        name = subject_of(q, by_id.get(str(q.get("pyq_paper_id"))))
+        if name and "english" in name.lower():
+            return True
+    return False
+
+
 def _primary_topics_cached(
     supabase: Any, exam_id: str, question_ids: list[str]
 ) -> dict[str, dict[str, Any]]:

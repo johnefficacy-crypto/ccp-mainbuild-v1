@@ -33,10 +33,10 @@ describe("StudyLearningHub (PR10)", () => {
     expect(screen.getByTestId("learning-card-mocks").getAttribute("href")).toBe("/app/study/mocks");
     expect(screen.getByTestId("learning-card-mistakes").getAttribute("href")).toBe("/app/study/mistakes");
     expect(screen.getByTestId("learning-card-subjects").getAttribute("href")).toBe("/app/study/practice");
-    // PRACTICE-1: English drills point into Practice's English tab.
-    expect(screen.getByTestId("learning-card-english-drills").getAttribute("href")).toBe(
-      "/app/study/practice?subject=55555555-5555-5555-5555-555555555552",
-    );
+    // ENG-HUB-1: English practice lives in Practice's English tab only; Answer
+    // writing stays here because GS and optional papers reach it nowhere else.
+    expect(screen.queryByTestId("learning-card-english-drills")).toBeNull();
+    expect(screen.getByTestId("learning-card-answer-writing").getAttribute("href")).toBe("/app/study/answer-writing");
   });
 
   test("Reminders is a disabled card — no href, no onClick, aria-disabled, tabIndex=-1", () => {
