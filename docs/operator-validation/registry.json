@@ -763,6 +763,33 @@
           ]
         },
         {
+          "id": "reg-dedup-2-duplicate-and-umbrella-exams",
+          "title": "REG-DEDUP-2 hide duplicate and umbrella exam rows (migration 366)",
+          "status": "operator_pending",
+          "summary": "Migration 366 sets is_active=false on two duplicate exam rows (Bihar, Rajasthan) and four umbrella rows, re-checking each against production and skipping a duplicate that holds more data than its kept row, or an umbrella row that a learner uses or that holds published content. Code landed; the census has not been run and 366 has not been applied on production.",
+          "updated_at": "2026-12-24",
+          "review_by": "2027-01-07T18:00:00Z",
+          "next_action": "Run workbench/sql/REG-DEDUP-2_census.sql block by block; stop if block 3 shows a learner on a row block 5 marks hide. Otherwise apply 366, run workbench/sql/REG-DEDUP-2_verify.sql, and record the outputs as one evidence file per docs/audits/REG-DEDUP-2.md.",
+          "implementation_refs": [
+            "app/supabase/migrations/366_reg_dedup_2_hide_duplicate_and_umbrella_exams.sql",
+            "workbench/sql/REG-DEDUP-2_census.sql",
+            "workbench/sql/REG-DEDUP-2_verify.sql",
+            "docs/audits/REG-DEDUP-2.md"
+          ],
+          "runbook": "docs/audits/REG-DEDUP-2.md",
+          "evidence": [],
+          "defects_found": [],
+          "defects_fixed": [],
+          "blockers": [
+            "Production census and apply of migration 366 are operator-only.",
+            "No re-point step exists for a learner who targets a hidden row; census block 3 must be read before apply.",
+            "The combined national-rrb-je-alp-technician row stays active until its cycles and competition rows are re-pointed (follow-up steps in the runbook)."
+          ],
+          "depends_on": [
+            "reg-dedup-1-duplicate-exam-identities"
+          ]
+        },
+        {
           "id": "reg-add-3-mpsc-cycles",
           "title": "REG-ADD-3 MPSC official domains and CYC-DATA-6 cycles",
           "status": "operator_pending",
