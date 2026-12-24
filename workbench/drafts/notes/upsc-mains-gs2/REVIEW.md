@@ -1,6 +1,6 @@
 # REVIEW: UPSC Mains GS2 revision notes (run MAINS-GS2)
 
-Built 2026-12-24. 76 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
+Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
 
 ## Notes
 
@@ -82,12 +82,20 @@ Built 2026-12-24. 76 of 84 units written. No web access in this run: every fact 
 | `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | Recent developments: delivery mechanisms & sectoral missions | 848 | 6 | 0 |
 | `gs2-gov-recent-digital-governance-information-regimes` | Recent developments: digital governance & information regimes | 946 | 7 | 0 |
 | `gs2-gov-recent-governance-indices-accountability` | Recent developments: governance indices & accountability | 861 | 6 | 0 |
+| `gs2-sj-recent-digital-economy-platform-regulation` | Recent developments: digital-economy & platform regulation | 945 | 7 | 0 |
+| `gs2-sj-recent-governance-infrastructure-consumer-welfare` | Recent developments: governance, infrastructure & consumer welfare | 888 | 6 | 0 |
+| `gs2-sj-recent-health-nutrition-welfare` | Recent developments: health & nutrition welfare | 929 | 7 | 0 |
+| `gs2-sj-recent-marginalised-community-rights-based-welfare` | Recent developments: marginalised-community & rights-based welfare | 927 | 7 | 0 |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | Recent developments: connectivity, security & new-frontier diplomacy | 932 | 7 | 0 |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | Recent developments: global governance & multilateral institutions | 931 | 7 | 0 |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | Recent developments: india's neighbourhood & regional diplomacy | 936 | 7 | 0 |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | Recent developments: strategic partnerships & major-power relations | 953 | 7 | 0 |
 
 ## Facts to verify
 
 ### A. Figure blocks
 
-122 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
+175 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
 
 | note | claim | value written | as_of | stale_by | check with |
 |---|---|---|---|---|---|
@@ -213,6 +221,59 @@ Built 2026-12-24. 76 of 84 units written. No web access in this run: every fact 
 | `gs2-gov-recent-governance-indices-accountability` | **(P)** Global Innovation Index 2025; Global Gender Gap Index 2025 | 38 of 139; 131 of 148 | 2025-09-16 | 2027-03-31 | WIPO; World Economic Forum (non-official) |
 | `gs2-gov-recent-governance-indices-accountability` | Sustainable Development Report 2025 | India 99 of 167, its first entry into the top 100 | 2025-06-24 | 2027-03-31 | UN Sustainable Development Solutions Network (non-official) |
 | `gs2-gov-recent-governance-indices-accountability` | **(P)** Chairperson of the Lokpal | Justice A. M. Khanwilkar, since 10 March 2024 | 2024-03-10 | 2027-03-31 | Lokpal of India |
+| `gs2-sj-recent-digital-economy-platform-regulation` | **(P)** Code on Social Security, 2020 | In force from 21 November 2025; central rules finalised 8 May 2026 | 2026-05-08 | 2027-03-31 | Ministry of Labour and Employment |
+| `gs2-sj-recent-digital-economy-platform-regulation` | Budget 2025-26 announcement for platform workers | Identity cards, e-Shram registration and PM-JAY health cover for about 1 crore gig workers | 2025-02-01 | 2027-03-31 | Ministry of Finance |
+| `gs2-sj-recent-digital-economy-platform-regulation` | Promotion and Regulation of Online Gaming Act, 2025 | Passed August 2025; in force from 1 October 2025; challenges pending in the Supreme Court | 2025-10-01 | 2027-03-31 | Ministry of Electronics and Information Technology |
+| `gs2-sj-recent-digital-economy-platform-regulation` | Karnataka Platform Based Gig Workers (Social Security and Welfare) Act, 2025 | Enacted 2025; welfare fee of 1% to 5% on each transaction | 2025-09-12 | 2027-03-31 | Government of Karnataka |
+| `gs2-sj-recent-digital-economy-platform-regulation` | Draft Digital Competition Bill, 2024 | Not introduced in Parliament; Government has said it needs further study | 2025-08-31 | 2027-03-31 | Ministry of Corporate Affairs |
+| `gs2-sj-recent-digital-economy-platform-regulation` | **(P)** DPDP Rules, 2025 (including verifiable parental consent) | Notified 14 November 2025; phased over 18 months | 2025-11-14 | 2027-03-31 | Ministry of Electronics and Information Technology |
+| `gs2-sj-recent-governance-infrastructure-consumer-welfare` | Jal Jeevan Mission | Extended to 2028 in the 2025-26 Budget; about 81% of rural households with tap connections | 2025-12-31 | 2027-03-31 | Ministry of Jal Shakti |
+| `gs2-sj-recent-governance-infrastructure-consumer-welfare` | Urban Challenge Fund | ₹1 lakh crore announced in the 2025-26 Budget for cities as growth hubs and redevelopment | 2025-02-01 | 2027-03-31 | Ministry of Housing and Urban Affairs |
+| `gs2-sj-recent-governance-infrastructure-consumer-welfare` | **(P)** GST rate changes | Two main slabs of 5% and 18% from 22 September 2025; individual health and life insurance exempt | 2025-09-22 | 2027-03-31 | GST Council |
+| `gs2-sj-recent-governance-infrastructure-consumer-welfare` | e-Jagriti platform | Launched January 2025 as the single portal for filing and hearing consumer cases | 2025-01-01 | 2027-03-31 | Department of Consumer Affairs |
+| `gs2-sj-recent-governance-infrastructure-consumer-welfare` | PM Surya Ghar: Muft Bijli Yojana | Target of 1 crore households; 10 lakh installations crossed in March 2025 | 2025-03-10 | 2027-03-31 | Ministry of New and Renewable Energy |
+| `gs2-sj-recent-governance-infrastructure-consumer-welfare` | Jan Vishwas (Amendment of Provisions) Bill, 2025 | Introduced August 2025 to decriminalise minor offences in 16 Central Acts; referred to a Select Committee | 2025-08-18 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-sj-recent-health-nutrition-welfare` | **(P)** NFHS-6 (2023-24), children under five | Stunted 29.3%; wasted 19.0%; institutional deliveries 90.6% (fact sheets, May 2026) | 2026-05-29 | 2027-03-31 | Ministry of Health and Family Welfare |
+| `gs2-sj-recent-health-nutrition-welfare` | **(P)** TB incidence in India | 187 per lakh in 2024, a 21% fall from 237 in 2015; the 2026 WHO report withheld India's estimate | 2026-11-12 | 2027-03-31 | World Health Organization |
+| `gs2-sj-recent-health-nutrition-welfare` | Maternal mortality ratio (SRS 2021-23) | 88 per lakh live births (97 in 2018-20) | 2025-09-30 | 2027-03-31 | Office of the Registrar General of India |
+| `gs2-sj-recent-health-nutrition-welfare` | **(P)** Out-of-pocket share of total health expenditure | 39.4% in 2021-22 (64.2% in 2013-14); check the 2022-23 National Health Accounts | 2026-05-27 | 2027-03-31 | Ministry of Health and Family Welfare |
+| `gs2-sj-recent-health-nutrition-welfare` | **(P)** Measles and rubella elimination target | 2026; WHO assessments in 2026 indicated it would be missed | 2026-11-30 | 2027-03-31 | World Health Organization |
+| `gs2-sj-recent-health-nutrition-welfare` | **(P)** GST on individual health and life insurance premiums | Exempt from 22 September 2025 (18% earlier) | 2025-09-22 | 2027-03-31 | GST Council |
+| `gs2-sj-recent-health-nutrition-welfare` | Fortified rice supply | Continued to December 2028 with full Central funding of about ₹17,082 crore | 2024-10-09 | 2027-03-31 | Department of Food and Public Distribution |
+| `gs2-sj-recent-marginalised-community-rights-based-welfare` | **(P)** Caste enumeration | To be done in the population phase of Census 2027 (reference date 1 March 2027) | 2026-01-07 | 2027-03-31 | Office of the Registrar General of India |
+| `gs2-sj-recent-marginalised-community-rights-based-welfare` | Waqf (Amendment) Act, 2025 | In force April 2025; Supreme Court interim order of 15 September 2025 stayed some provisions | 2025-09-15 | 2027-03-31 | Supreme Court of India |
+| `gs2-sj-recent-marginalised-community-rights-based-welfare` | Uniform Civil Code, Uttarakhand | In force from 27 January 2025 | 2025-01-27 | 2027-03-31 | Government of Uttarakhand |
+| `gs2-sj-recent-marginalised-community-rights-based-welfare` | Dharti Aaba Janjatiya Gram Utkarsh Abhiyan | Launched 2 October 2024; ₹79,156 crore; about 63,000 tribal-majority villages | 2024-10-02 | 2027-03-31 | Ministry of Tribal Affairs |
+| `gs2-sj-recent-marginalised-community-rights-based-welfare` | **(P)** Rural employment guarantee | VB-G RAM G Act, 2025 replaced MGNREGA from 1 July 2026; 125 days | 2026-07-01 | 2027-03-31 | Ministry of Rural Development |
+| `gs2-sj-recent-marginalised-community-rights-based-welfare` | **(P)** Women's reservation | 132nd Amendment Bill (passed December 2026) links it to the first delimitation under it; ratification awaited | 2026-12-03 | 2027-03-31 | Ministry of Law and Justice |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** Indus Waters Treaty | Held in abeyance by India since 23 April 2025; India did not accept the August 2026 Court of Arbitration award | 2026-08-31 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026; later position to be checked | 2026-04-26 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** Conflict involving Iran, 2026 | Strikes from 28 February; ceasefire on 8 April 2026; shipping through Hormuz disrupted | 2026-04-08 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** New START (US-Russia) | Expired 5 February 2026 with no successor | 2026-02-05 | 2027-03-31 | United Nations Office for Disarmament Affairs |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** NPT Review Conference, 2026 | Ended 22 May 2026 without a consensus document | 2026-05-22 | 2027-03-31 | United Nations |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** BBNJ Agreement | In force from 17 January 2026 | 2026-01-17 | 2027-03-31 | United Nations |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** India AI Impact Summit | New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies | 2026-02-21 | 2027-03-31 | Ministry of Electronics and Information Technology |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** UN Secretary-General | António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026 | 2026-12-04 | 2027-01-31 | United Nations |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** Elected to the Security Council for 2027-28 | Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe | 2026-06-03 | 2027-03-31 | United Nations General Assembly |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** 18th BRICS summit | New Delhi, 12-13 September 2026, India in the chair; no new members announced; China chairs in 2027 | 2026-09-13 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** G20, 2026 | United States presidency; summit scheduled at Miami, 14-15 December 2026; outcome to be checked | 2026-12-13 | 2027-03-31 | G20 |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** WTO 14th Ministerial Conference | E-commerce customs-duty moratorium lapsed on 30 March 2026, the first lapse since 1998 | 2026-03-30 | 2027-03-31 | World Trade Organization |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** COP31 | Antalya, November 2026, with Australia leading negotiations; ended without a cover decision | 2026-11-22 | 2027-03-31 | UNFCCC |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** WHO Pandemic Agreement | Adopted 20 May 2025; not open for signature until the pathogen access and benefit-sharing annex is agreed | 2026-05-31 | 2027-03-31 | World Health Organization |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Bangladesh | BNP won the election of 12 February 2026; Tarique Rahman Prime Minister from 17 February | 2026-02-17 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Nepal | Rastriya Swatantra Party won the election of 5 March 2026; Balendra Shah Prime Minister from 27 March | 2026-03-27 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Myanmar | Min Aung Hlaing became President on 3 April 2026 after military-run elections | 2026-04-03 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Indus Waters Treaty | In abeyance since 23 April 2025; India did not accept the August 2026 Court of Arbitration award | 2026-08-31 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Ganga Water Treaty | Thirty-year term ended 12 December 2026; no successor arrangement reported | 2026-12-12 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Pakistan and Afghanistan | Clashes in October 2025; open fighting from late February 2026; truces short-lived | 2026-05-03 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** India-China leader-level contact | President Xi Jinping attended the BRICS summit in New Delhi, September 2026, and met the Prime Minister | 2026-09-13 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18%; later changes after a US court ruling to be checked | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-Russia 23rd annual summit | New Delhi, 4-5 December 2025; trade target of USD 100 billion by 2030 | 2025-12-05 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; signature and entry into force to be confirmed | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-UK CETA | Signed 24 July 2025; in force from July 2026 | 2026-07-15 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** Quad Leaders' Summit | Reported held at Manila in November 2026; India had been due to host in 2025; venue and date to be checked | 2026-11-17 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** US H-1B visa | September 2025 proclamation set a USD 100,000 payment for new petitions; Indians hold about 70% of these visas | 2025-09-21 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** Largest trading partners, 2024-25 | United States about USD 132 billion; China about USD 128 billion | 2025-04-15 | 2027-03-31 | Ministry of Commerce and Industry |
 
 
 
@@ -255,6 +316,11 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | VB-G RAM G Act replacing MGNREGA. |
 | `gs2-gov-recent-digital-governance-information-regimes` | RTI amendment through the DPDP Act; takedown regime and synthetic-media rules. |
 | `gs2-gov-recent-governance-indices-accountability` | Global perception indices (press freedom, democracy, hunger, corruption). |
+| `gs2-sj-recent-digital-economy-platform-regulation` | Online money gaming ban; employee status of gig workers; ex-ante digital competition regulation. |
+| `gs2-sj-recent-marginalised-community-rights-based-welfare` | Sub-classification and creamy layer; caste enumeration; Waqf (Amendment) Act, 2025; uniform civil code; VB-G RAM G Act. |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | Operation Sindoor and India-Pakistan hostilities; Iran sanctions. |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | India-Pakistan hostilities of 2025; Indus Waters Treaty; Bangladesh developments. |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | India-US tariff dispute; purchases of Russian oil; China normalisation. |
 
 ## Overlaps
 
@@ -312,6 +378,12 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-inst-recent-federalism-reservation-constitutional-status` | `pre-pol-special-provisions-for-states-and-areas` | Developments of 2023-26 in federal practice; Prelims notes hold the articles. |
 | `gs2-inst-recent-judiciary-rights-rule-of-law` | `pre-pol-supreme-court-jurisdiction-and-composition` | Developments since 2023; the Prelims note holds jurisdiction and appointments. |
 | `gs2-gov-recent-digital-governance-information-regimes` | `pre-sci-data-protection-and-digital-governance` | Developments since 2023 and the RTI-privacy debate; the Prelims note holds the DPDP provisions. |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | `pre-sci-ir-connectivity-and-development-partnerships` | Developments of 2025-26; the Prelims note holds routes and project facts. |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | `pre-sci-ir-united-nations-system-and-principal-organs` | Developments of 2025-26; static structure is in the Prelims notes and the 'Global institutions' sheet. |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | `pre-sci-ir-global-summits-declarations-and-compacts` | Developments of 2025-26; static structure is in the Prelims notes and the 'Global institutions' sheet. |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | `pre-sci-ir-relations-with-neighbouring-countries` | Developments of 2024-26; the static assessment is in 'India and neighbours'. |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | `pre-sci-ir-political-instability-coups-and-transitions` | Developments of 2024-26; the static assessment is in 'India and neighbours'. |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | `pre-sci-ir-india-and-major-powers` | Developments of 2025-26; static assessment is in 'Major powers'. |
 
 ## Catalogue defects handled (guide 9.7)
 
@@ -324,11 +396,4 @@ Notes that need John's neutrality read (guide 9.6).
 
 ## Not written
 
-- Recent developments: connectivity, security & new-frontier diplomacy (c84a04cf-d06b-44cf-a39b-2d1d233835da): not reached in this run.
-- Recent developments: global governance & multilateral institutions (7fe26c02-6058-4722-96df-1d695713e41d): not reached in this run.
-- Recent developments: india's neighbourhood & regional diplomacy (eb9512da-20be-4f9a-ba53-22b93a6f176d): not reached in this run.
-- Recent developments: strategic partnerships & major-power relations (086fcfd4-93cf-4440-967d-5af19b5cdad4): not reached in this run.
-- Recent developments: digital-economy & platform regulation (77b22ac6-87d4-4d8b-a8f9-2d35cbc80206): not reached in this run.
-- Recent developments: governance, infrastructure & consumer welfare (2872c823-a067-4f07-98a6-2cafca7bc16c): not reached in this run.
-- Recent developments: health & nutrition welfare (c7fe32a5-b647-47a2-bfd6-b35571412589): not reached in this run.
-- Recent developments: marginalised-community & rights-based welfare (ef75955e-b8c2-4243-929e-22d91c8568f7): not reached in this run.
+None. All 84 units have a note.

@@ -1,0 +1,401 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-recent-neighbourhood-regional-diplomacy",
+  "title": "Recent developments: India's neighbourhood and regional diplomacy",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "eb9512da-20be-4f9a-ba53-22b93a6f176d",
+    "microtopic_name": "Recent developments: india's neighbourhood & regional diplomacy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "Indus Waters Treaty (1960); Treaty on Sharing of the Ganga Waters at Farakka (1996)",
+    "BIMSTEC Charter (2022) and Bangkok Vision 2030 (Sixth BIMSTEC Summit, April 2025)",
+    "India-China Agreement on Political Parameters and Guiding Principles for the Settlement of the Boundary Question (2005)"
+  ],
+  "one_line": "Governments have changed in Bangladesh, Nepal, Sri Lanka and Myanmar since 2024, ties with Pakistan are frozen after the 2025 crisis, and relations with China are being repaired step by step.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pahalgam",
+      "prompt": "What triggered the 2025 India-Pakistan crisis?",
+      "answer": "The terror attack at Pahalgam on 22 April 2025 that killed 26 people; India responded with diplomatic steps and Operation Sindoor on 7 May.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "steps",
+      "prompt": "What steps did India announce on 23 April 2025?",
+      "answer": "Indus Waters Treaty held in abeyance, Attari check-post closed, visas cancelled, mission strength cut.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "china",
+      "prompt": "What marked the India-China thaw?",
+      "answer": "Patrolling arrangement (October 2024), leaders' meetings at Kazan and Tianjin, resumed Kailash Manasarovar Yatra and direct flights in 2025.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nepal",
+      "prompt": "What happened in Nepal in September 2025?",
+      "answer": "Youth-led protests brought down the Oli government; former Chief Justice Sushila Karki headed an interim government until elections.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lanka",
+      "prompt": "What help did India give Sri Lanka in late 2025?",
+      "answer": "Operation Sagar Bandhu after Cyclone Ditwah: relief, engineers and a reconstruction package.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bimstec",
+      "prompt": "What did the Sixth BIMSTEC Summit adopt?",
+      "answer": "Bangkok Vision 2030 and a maritime transport cooperation agreement, April 2025.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Standing frame: **Neighbourhood First**, non-reciprocity, connectivity and crisis response, with firm lines on terrorism and territorial integrity. Smaller neighbours balance India and China; domestic politics there often turns on the India question."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Instruments",
+              "text": "Lines of credit, grants, power trade, rail and port links, currency swaps, disaster relief."
+            },
+            {
+              "label": "Regional forums",
+              "text": "BIMSTEC active; SAARC without a summit since 2014."
+            },
+            {
+              "label": "Water",
+              "text": "Treaties with Pakistan (1960) and Bangladesh (1996) are both at inflection points."
+            },
+            {
+              "label": "Security",
+              "text": "Border management, insurgent sanctuaries, refugee flows from Myanmar, maritime presence of extra-regional navies."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Relations with neighbouring countries: borders, treaties, rivers and current status' and 'Political instability, coups and transitions: terms, the Sahel coups and recent changes of government'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "Bhutan: hydropower and rail links; Gelephu project support",
+              "Punatsangchhu-II commissioned 2025"
+            ],
+            [
+              "Cooperation",
+              "Sri Lanka and Maldives: finance, defence cooperation, disaster relief",
+              "Prime Minister's visits in April and July 2025"
+            ],
+            [
+              "Cooperation",
+              "Afghanistan: humanitarian aid and upgraded mission",
+              "Taliban Foreign Minister's visit, October 2025"
+            ],
+            [
+              "Friction",
+              "Pakistan: no dialogue; treaty in abeyance; airspace and trade closed",
+              "Since April-May 2025"
+            ],
+            [
+              "Friction",
+              "Bangladesh: extradition request for Sheikh Hasina; minority safety; trade curbs",
+              "After August 2024"
+            ],
+            [
+              "Friction",
+              "China: border de-escalation incomplete; dams on the Yarlung Tsangpo; export curbs",
+              "Mega-dam work began July 2025"
+            ],
+            [
+              "Friction",
+              "Myanmar: conflict on the border; fencing and movement regime",
+              "Military-run elections, 2025-26"
+            ],
+            [
+              "India's position",
+              "Engage the government of the day; terrorism and talks cannot go together; borders settled bilaterally",
+              "MEA statements"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Indus Waters Treaty",
+              "1960",
+              "River sharing"
+            ],
+            [
+              "Simla Agreement",
+              "1972",
+              "Bilateralism"
+            ],
+            [
+              "Ganga Water Treaty",
+              "1996",
+              "Thirty-year term"
+            ],
+            [
+              "Political Parameters Agreement with China",
+              "2005",
+              "Boundary settlement principles"
+            ],
+            [
+              "Land Boundary Agreement",
+              "2015",
+              "Bangladesh border"
+            ],
+            [
+              "BIMSTEC Charter",
+              "2022",
+              "Legal personality from 2024"
+            ],
+            [
+              "India-Maldives vision document",
+              "2024",
+              "Economic and maritime security partnership"
+            ],
+            [
+              "India-Sri Lanka defence cooperation MoU",
+              "2025",
+              "First such umbrella pact"
+            ],
+            [
+              "Bangkok Vision 2030",
+              "2025",
+              "BIMSTEC road map"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-bd",
+              "claim": "Bangladesh",
+              "value": "BNP won the election of 12 February 2026; Tarique Rahman Prime Minister from 17 February",
+              "as_of": "2026-02-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-np",
+              "claim": "Nepal",
+              "value": "Rastriya Swatantra Party won the election of 5 March 2026; Balendra Shah Prime Minister from 27 March",
+              "as_of": "2026-03-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-mm",
+              "claim": "Myanmar",
+              "value": "Min Aung Hlaing became President on 3 April 2026 after military-run elections",
+              "as_of": "2026-04-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-iwt",
+              "claim": "Indus Waters Treaty",
+              "value": "In abeyance since 23 April 2025; India did not accept the August 2026 Court of Arbitration award",
+              "as_of": "2026-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-ganga",
+              "claim": "Ganga Water Treaty",
+              "value": "Thirty-year term ended 12 December 2026; no successor arrangement reported",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-pakafg",
+              "claim": "Pakistan and Afghanistan",
+              "value": "Clashes in October 2025; open fighting from late February 2026; truces short-lived",
+              "as_of": "2026-05-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-china",
+              "claim": "India-China leader-level contact",
+              "value": "President Xi Jinping attended the BRICS summit in New Delhi, September 2026, and met the Prime Minister",
+              "as_of": "2026-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pakistan",
+              "text": "India holds that Pakistan must end support for terrorism before talks; Pakistan denies involvement and has taken the water issue to international forums."
+            },
+            {
+              "label": "Bangladesh",
+              "text": "Reset with a new elected government while concerns on minorities, border killings and river sharing persist on both sides."
+            },
+            {
+              "label": "China",
+              "text": "Trade dependence and the unsettled boundary limit normalisation."
+            },
+            {
+              "label": "Regime change next door",
+              "text": "Rapid shifts in Nepal, Bangladesh and Sri Lanka test India's links across parties."
+            },
+            {
+              "label": "Water treaties",
+              "text": "Climate stress and upstream projects sharpen disputes."
+            },
+            {
+              "label": "Regional void",
+              "text": "No working South Asian forum for crisis management."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stated policy",
+              "text": "Keep projects and people-to-people ties insulated from political change."
+            },
+            {
+              "label": "Water",
+              "text": "Negotiate modernised arrangements that reflect climate data and basin management."
+            },
+            {
+              "label": "China",
+              "text": "Complete de-escalation; early harvest on boundary delimitation; trade diversification."
+            },
+            {
+              "label": "BIMSTEC",
+              "text": "Implement the connectivity master plan and maritime agreement."
+            },
+            {
+              "label": "Security",
+              "text": "Smart border management with humane treatment of civilians."
+            },
+            {
+              "label": "Capacity",
+              "text": "Faster project delivery and a rapid-response disaster and finance window for neighbours."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Political transitions across South Asia have made India's neighbourhood policy a test of adaptability.\" Discuss with recent examples. (15 marks)",
+          "steps": [
+            "Intro: Neighbourhood First; the scale of change since 2024.",
+            "Transitions: Bangladesh, Nepal, Sri Lanka, Myanmar; what each changed for India.",
+            "Hard cases: Pakistan after 2025; China's managed thaw.",
+            "What worked: crisis finance, disaster relief, engagement across parties, Bhutan and Maldives resets.",
+            "What is strained: water treaties, trade access, perception.",
+            "Way forward: insulated projects, modernised treaties, BIMSTEC.",
+            "Conclusion: steadiness and delivery over personalities.",
+            "For 10 marks: three transitions, two hard cases, two measures."
+          ],
+          "answer": "India cannot choose its neighbours' governments; its policy works when cooperation is institutional enough to survive their changes."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: India-Bangladesh relations after 2024; wants reset and irritants."
+            },
+            {
+              "angle": "Analyse: India-Pakistan relations after Operation Sindoor; wants doctrine and treaty status."
+            },
+            {
+              "angle": "Examine: normalisation with China; wants steps taken and limits."
+            },
+            {
+              "angle": "Evaluate: future of water-sharing treaties in South Asia; wants Indus and Ganga."
+            },
+            {
+              "angle": "Comment: BIMSTEC's revival; wants summit outcomes and gaps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,401 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-recent-strategic-partnerships-major-power-relations",
+  "title": "Recent developments: strategic partnerships and major-power relations",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "086fcfd4-93cf-4440-967d-5af19b5cdad4",
+    "microtopic_name": "Recent developments: strategic partnerships & major-power relations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "India-US Joint Leaders' Statement (13 February 2025)",
+    "India-UK Comprehensive Economic and Trade Agreement (signed 24 July 2025)",
+    "India-Russia Joint Statement, 23rd Annual Summit (December 2025)"
+  ],
+  "one_line": "A tariff dispute tested the India-US partnership, ties with Russia held, relations with China thawed cautiously and long-pending trade pacts with the UK and the EU were concluded; together they show multi-alignment under pressure.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "compact",
+      "prompt": "What did the February 2025 India-US statement launch?",
+      "answer": "The COMPACT initiative, the TRUST technology track, a target of $500 billion trade by 2030 and talks on a bilateral trade agreement.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tariff",
+      "prompt": "What tariffs did the US impose on India in August 2025?",
+      "answer": "A 25% 'reciprocal' tariff plus a 25% penalty linked to purchases of Russian oil: 50% on many goods.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ceta",
+      "prompt": "What does the India-UK CETA provide?",
+      "answer": "Duty-free access for about 99% of Indian exports by tariff line, phased cuts on whisky and cars, and a social-security contributions convention.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "eu",
+      "prompt": "What accompanies the India-EU trade deal?",
+      "answer": "A security and defence partnership and a strategic agenda adopted around the January 2026 summit.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "japan",
+      "prompt": "What did the August 2025 India-Japan summit set?",
+      "answer": "A joint vision for the next decade, a security cooperation declaration and a ten-trillion-yen private investment target.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "defence",
+      "prompt": "What frames India-US defence ties now?",
+      "answer": "A ten-year framework for the Major Defence Partnership signed in October 2025, successor to the 2015 framework.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A 'strategic partnership' is a long-term, multi-sector relationship without a mutual-defence obligation. India has more than thirty, at graded levels: 'comprehensive', 'special', 'global'."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method",
+              "text": "Multi-alignment; decisions by national interest; no alliances."
+            },
+            {
+              "label": "Economic turn",
+              "text": "Trade agreements as strategic tools after leaving RCEP in 2019: UAE and Australia (2022), EFTA (2024), UK (2025), EU (2026)."
+            },
+            {
+              "label": "Defence turn",
+              "text": "Co-production and diversification away from single-supplier dependence."
+            },
+            {
+              "label": "Energy",
+              "text": "Russian crude became the largest source after 2022, drawing Western pressure."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'India and major powers: partnerships with the United States, Russia, China, Japan, France, the UK and the EU'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "United States: defence framework, technology, energy purchases",
+              "February and October 2025 documents"
+            ],
+            [
+              "Cooperation",
+              "Russia: annual summit resumed in India; trade and mobility programme",
+              "December 2025"
+            ],
+            [
+              "Cooperation",
+              "Europe: trade pacts with the UK and EU; defence industrial ties with France and Germany",
+              "2025-26"
+            ],
+            [
+              "Cooperation",
+              "Japan and Australia: investment, critical minerals, defence exercises",
+              "2025 summits"
+            ],
+            [
+              "Friction",
+              "United States: tariffs, visa fees, remarks on mediation with Pakistan",
+              "From mid-2025"
+            ],
+            [
+              "Friction",
+              "Russia: sanctions on oil majors; payment and delivery issues",
+              "Late 2025"
+            ],
+            [
+              "Friction",
+              "China: deficit, export restrictions, boundary",
+              "Thaw remains partial"
+            ],
+            [
+              "India's position",
+              "Energy choices are sovereign; trade deals must protect farmers and small producers; disputes with Pakistan are bilateral",
+              "Official statements"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "India-Russia Strategic Partnership",
+              "2000",
+              "Annual summits"
+            ],
+            [
+              "India-US 123 Agreement",
+              "2008",
+              "Turning point"
+            ],
+            [
+              "India-Japan Special Strategic and Global Partnership",
+              "2014",
+              "Investment and Indo-Pacific"
+            ],
+            [
+              "India-France Horizon 2047",
+              "2023",
+              "Defence and space roadmap"
+            ],
+            [
+              "India-EFTA TEPA",
+              "2024",
+              "In force 1 October 2025"
+            ],
+            [
+              "India-US COMPACT",
+              "2025",
+              "Reset of the agenda"
+            ],
+            [
+              "India-UK Vision 2035",
+              "2025",
+              "Adopted with CETA"
+            ],
+            [
+              "India-Philippines Strategic Partnership",
+              "2025",
+              "Indo-Pacific defence ties"
+            ],
+            [
+              "India-Canada reset",
+              "2025",
+              "High Commissioners restored"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-us",
+              "claim": "India-US trade arrangement",
+              "value": "Interim framework announced February 2026, US tariff cut to 18%; later changes after a US court ruling to be checked",
+              "as_of": "2026-02-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            },
+            {
+              "key": "p-ru",
+              "claim": "India-Russia 23rd annual summit",
+              "value": "New Delhi, 4-5 December 2025; trade target of USD 100 billion by 2030",
+              "as_of": "2025-12-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-eu",
+              "claim": "India-EU Free Trade Agreement",
+              "value": "Negotiations concluded 27 January 2026; signature and entry into force to be confirmed",
+              "as_of": "2026-12-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            },
+            {
+              "key": "p-uk",
+              "claim": "India-UK CETA",
+              "value": "Signed 24 July 2025; in force from July 2026",
+              "as_of": "2026-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            },
+            {
+              "key": "p-quad",
+              "claim": "Quad Leaders' Summit",
+              "value": "Reported held at Manila in November 2026; India had been due to host in 2025; venue and date to be checked",
+              "as_of": "2026-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-h1b",
+              "claim": "US H-1B visa",
+              "value": "September 2025 proclamation set a USD 100,000 payment for new petitions; Indians hold about 70% of these visas",
+              "as_of": "2025-09-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-partners",
+              "claim": "Largest trading partners, 2024-25",
+              "value": "United States about USD 132 billion; China about USD 128 billion",
+              "as_of": "2025-04-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Commerce and Industry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tariff episode",
+              "text": "Washington linked duties to trade imbalances and Russian oil; India called them unjustified and pointed to others' larger purchases. An interim deal followed; durability is uncertain."
+            },
+            {
+              "label": "Russia balance",
+              "text": "Cheap energy and legacy arms against sanctions exposure."
+            },
+            {
+              "label": "China",
+              "text": "Economic interdependence without strategic trust."
+            },
+            {
+              "label": "Trade-pact trade-offs",
+              "text": "Market access gains against competition for domestic agriculture, dairy and small firms, and carbon-border costs."
+            },
+            {
+              "label": "Quad momentum",
+              "text": "Summit timing slipped amid bilateral strains."
+            },
+            {
+              "label": "Credibility",
+              "text": "Partners on each side question how far India will align in a crisis."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stated policy",
+              "text": "Diversify partners; conclude a balanced trade agreement with the United States."
+            },
+            {
+              "label": "Economy",
+              "text": "Use new trade pacts to plug into supply chains; raise competitiveness at home."
+            },
+            {
+              "label": "Energy",
+              "text": "Wider sourcing to reduce sanction risk."
+            },
+            {
+              "label": "Defence",
+              "text": "Joint development with the US, France, Japan and Russia while indigenising."
+            },
+            {
+              "label": "China",
+              "text": "Step-by-step normalisation tied to border peace."
+            },
+            {
+              "label": "Institutional depth",
+              "text": "2+2 dialogues and technology councils to steady ties through political swings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The events of 2025-26 show that strategic partnerships do not shield a country from economic coercion.\" Discuss in the context of India's relations with the major powers. (15 marks)",
+          "steps": [
+            "Intro: meaning of strategic partnership; multi-alignment.",
+            "The US case: convergence in defence and technology; tariff shock; interim framework.",
+            "Hedging responses: trade pacts with the UK, EU and others; Russia summit; cautious China thaw.",
+            "Assessment: partnerships gave options but not immunity; costs to exporters.",
+            "Lessons: diversification, domestic competitiveness, institutional ties.",
+            "Way forward: balanced US deal, supply-chain integration, energy diversification.",
+            "Conclusion: autonomy rests on economic resilience.",
+            "For 10 marks: US case, two hedges, two lessons."
+          ],
+          "answer": "Partnerships widen India's choices; they do not remove the need for a competitive economy and diversified trade, which are what blunt coercion."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: India-US ties after the tariff dispute; wants convergence and friction."
+            },
+            {
+              "angle": "Evaluate: India-EU free trade agreement; wants gains and sensitivities."
+            },
+            {
+              "angle": "Analyse: India-Russia relations under sanctions pressure; wants energy, defence, summit."
+            },
+            {
+              "angle": "Critically examine: trade agreements as strategic tools; wants recent pacts and trade-offs."
+            },
+            {
+              "angle": "Comment: cautious normalisation with China; wants steps and limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

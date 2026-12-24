@@ -1,0 +1,401 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-recent-global-governance-multilateral-institutions",
+  "title": "Recent developments: global governance and multilateral institutions",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "7fe26c02-6058-4722-96df-1d695713e41d",
+    "microtopic_name": "Recent developments: global governance & multilateral institutions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (1945)",
+    "Pact for the Future (UN General Assembly resolution 79/1, September 2024)",
+    "G20 New Delhi Leaders' Declaration (September 2023)",
+    "Ministry of External Affairs, Annual Report 2024-25"
+  ],
+  "one_line": "Multilateral bodies face a funding squeeze, great-power withdrawal and deadlock just as leadership changes fall due; India, chairing BRICS in 2026, presents itself as a bridge and presses for reform.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "sg",
+      "prompt": "How is the UN Secretary-General chosen?",
+      "answer": "Appointed by the General Assembly on the Security Council's recommendation (Article 97); any permanent member can veto; five-year term by convention.",
+      "section_key": "core"
+    },
+    {
+      "key": "pact",
+      "prompt": "What did the Pact for the Future contain?",
+      "answer": "Commitments on Security Council reform, financial-architecture reform, a Global Digital Compact and a Declaration on Future Generations.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "icj",
+      "prompt": "What did the ICJ say on climate in 2025?",
+      "answer": "Advisory opinion of 23 July 2025: States have legal obligations to protect the climate system, and breach can entail responsibility.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "moratorium",
+      "prompt": "What is the WTO e-commerce moratorium?",
+      "answer": "A practice since 1998 of not levying customs duties on electronic transmissions, renewed at each Ministerial Conference; India has questioned its revenue cost.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "troika",
+      "prompt": "What is the G20 troika for 2026?",
+      "answer": "South Africa (2025), the United States (2026) and the United Kingdom (2027).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ffd",
+      "prompt": "What was FfD4?",
+      "answer": "The Fourth International Conference on Financing for Development at Seville, mid-2025, which adopted the 'Compromiso de Sevilla'.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Global governance is the set of institutions and rules through which States manage shared problems. Its present strain has three sources: **rivalry among major powers, unilateral action by the largest funder, and under-representation of the Global South**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India's position",
+              "text": "'Reformed multilateralism'; permanent Security Council seat; development-first agenda."
+            },
+            {
+              "label": "India's platforms",
+              "text": "G20 (presidency 2023), BRICS (chair 2026), Voice of Global South summits, G4, L.69."
+            },
+            {
+              "label": "Funding model",
+              "text": "Assessed contributions for the regular budget; voluntary funds for agencies."
+            },
+            {
+              "label": "Rule-making shift",
+              "text": "From universal treaties to clubs and coalitions."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'United Nations system and principal organs: Charter, organs, agencies and India's role' and 'Global summits, declarations and compacts: landmark conferences and their outcomes'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "Development and debt: G20 common framework, bank reform",
+              "New Delhi (2023) and Johannesburg (2025) declarations"
+            ],
+            [
+              "Cooperation",
+              "Health: first pandemic treaty text",
+              "World Health Assembly, May 2025"
+            ],
+            [
+              "Cooperation",
+              "Oceans and climate law",
+              "High-seas treaty; ICJ advisory opinion (2025)"
+            ],
+            [
+              "Friction",
+              "US withdrawal from bodies and agreements; unpaid dues",
+              "WHO, Paris Agreement, UNESCO notices in 2025"
+            ],
+            [
+              "Friction",
+              "Security Council deadlock on major wars",
+              "Repeated vetoes on Ukraine and Gaza"
+            ],
+            [
+              "Friction",
+              "Trade system without appellate review",
+              "Since December 2019"
+            ],
+            [
+              "Milestone",
+              "UN at 80; 'UN80' restructuring to cut costs",
+              "Launched March 2025"
+            ],
+            [
+              "India's position",
+              "Text-based negotiations on Council reform; Global South voice in finance",
+              "General Assembly statements"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UN Charter",
+              "1945",
+              "Article 108 amendment bar"
+            ],
+            [
+              "Inter-Governmental Negotiations",
+              "2009",
+              "Council reform track"
+            ],
+            [
+              "Paris Agreement",
+              "2015",
+              "Climate regime"
+            ],
+            [
+              "African Union in the G20",
+              "2023",
+              "India's presidency"
+            ],
+            [
+              "Pact for the Future",
+              "2024",
+              "Reform commitments"
+            ],
+            [
+              "COP29 finance goal",
+              "2024",
+              "At least $300 billion a year by 2035 for developing countries"
+            ],
+            [
+              "WHO Pandemic Agreement",
+              "2025",
+              "Adopted 20 May 2025"
+            ],
+            [
+              "ICJ advisory opinion on climate",
+              "2025",
+              "Legal obligations of States"
+            ],
+            [
+              "COP30, Belem",
+              "2025",
+              "Tenth anniversary of Paris"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-sg",
+              "claim": "UN Secretary-General",
+              "value": "António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "United Nations"
+            },
+            {
+              "key": "p-unsc",
+              "claim": "Elected to the Security Council for 2027-28",
+              "value": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe",
+              "as_of": "2026-06-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "United Nations General Assembly"
+            },
+            {
+              "key": "p-brics",
+              "claim": "18th BRICS summit",
+              "value": "New Delhi, 12-13 September 2026, India in the chair; no new members announced; China chairs in 2027",
+              "as_of": "2026-09-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-g20",
+              "claim": "G20, 2026",
+              "value": "United States presidency; summit scheduled at Miami, 14-15 December 2026; outcome to be checked",
+              "as_of": "2026-12-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "G20"
+            },
+            {
+              "key": "p-mc14",
+              "claim": "WTO 14th Ministerial Conference",
+              "value": "E-commerce customs-duty moratorium lapsed on 30 March 2026, the first lapse since 1998",
+              "as_of": "2026-03-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Trade Organization"
+            },
+            {
+              "key": "p-cop31",
+              "claim": "COP31",
+              "value": "Antalya, November 2026, with Australia leading negotiations; ended without a cover decision",
+              "as_of": "2026-11-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "UNFCCC"
+            },
+            {
+              "key": "p-who",
+              "claim": "WHO Pandemic Agreement",
+              "value": "Adopted 20 May 2025; not open for signature until the pathogen access and benefit-sharing annex is agreed",
+              "as_of": "2026-05-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "World Health Organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Funding crisis",
+              "text": "Arrears and aid cuts force job and programme reductions across the UN system."
+            },
+            {
+              "label": "Withdrawal",
+              "text": "The United States calls several bodies wasteful or biased; others see a retreat that weakens common action and opens space for rivals."
+            },
+            {
+              "label": "Legitimacy",
+              "text": "The Council's composition and veto; quota shares at the IMF."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "G7, BRICS and regional blocs set competing norms."
+            },
+            {
+              "label": "Climate finance",
+              "text": "Developing countries, India among them, call pledged sums inadequate."
+            },
+            {
+              "label": "Leadership",
+              "text": "Selection of the next Secretary-General tests whether the permanent members can agree."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "G4 and L.69",
+              "text": "Time-bound, text-based talks on expanding both categories of Council seats."
+            },
+            {
+              "label": "G20 expert group (2023)",
+              "text": "Bigger and better development banks."
+            },
+            {
+              "label": "India",
+              "text": "Use BRICS and G20 roles for consensus on debt, digital public infrastructure and climate finance."
+            },
+            {
+              "label": "WTO",
+              "text": "Restore dispute settlement; settle public stockholding."
+            },
+            {
+              "label": "Funding",
+              "text": "Wider base of contributors; predictable core funding."
+            },
+            {
+              "label": "Secretary-General",
+              "text": "Transparent selection with regional rotation and gender balance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Multilateralism is in crisis, yet no country can do without it.\" Examine the recent stresses on global institutions and India's response. (15 marks)",
+          "steps": [
+            "Intro: UN at 80; why multilateralism matters to a developing power.",
+            "Stresses: funding, withdrawals, veto deadlock, trade-system paralysis, weak climate outcomes.",
+            "What still works: pandemic agreement, oceans treaty, ICJ opinion, G20 declarations.",
+            "India's response: reformed multilateralism, Global South voice, BRICS chair, issue coalitions.",
+            "Limits: Charter amendment bar; rival blocs.",
+            "Way forward: reform coalitions, bank reform, restored dispute settlement.",
+            "Conclusion: reform, not replacement.",
+            "For 10 marks: three stresses, three responses."
+          ],
+          "answer": "Institutions are weakened but still produce rules no club can; India's interest lies in keeping them working while widening who decides."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: crisis of multilateralism; wants causes and examples."
+            },
+            {
+              "angle": "Discuss: India's BRICS chairship; wants priorities and constraints."
+            },
+            {
+              "angle": "Critically analyse: UN funding and reform; wants UN80 and Council reform."
+            },
+            {
+              "angle": "Evaluate: outcomes of recent climate conferences for developing countries; wants finance and equity."
+            },
+            {
+              "angle": "Comment: selection of the UN Secretary-General; wants process and reform demands."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

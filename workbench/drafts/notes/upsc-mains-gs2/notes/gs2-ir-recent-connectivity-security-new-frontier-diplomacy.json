@@ -1,0 +1,401 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-recent-connectivity-security-new-frontier-diplomacy",
+  "title": "Recent developments: connectivity, security and new-frontier diplomacy",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "c84a04cf-d06b-44cf-a39b-2d1d233835da",
+    "microtopic_name": "Recent developments: connectivity, security & new-frontier diplomacy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "Memorandum of Understanding on the India-Middle East-Europe Economic Corridor (September 2023)",
+    "Agreement under UNCLOS on Marine Biological Diversity of Areas beyond National Jurisdiction (2023)",
+    "Artemis Accords (signed by India, June 2023)"
+  ],
+  "one_line": "India's diplomacy now covers corridors, critical minerals, AI, space and the seabed alongside older security concerns; recent shocks include war in West Asia, the end of US-Russia arms control and sanctions pressure on connectivity projects.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "imec",
+      "prompt": "Who signed the IMEC memorandum?",
+      "answer": "India, the United States, Saudi Arabia, the UAE, France, Germany, Italy and the European Union, at New Delhi in September 2023.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "instc",
+      "prompt": "What is the INSTC?",
+      "answer": "A 7,200-kilometre ship, rail and road route from India through Iran to Russia and Europe, under a 2000 agreement.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sindoor",
+      "prompt": "What was Operation Sindoor?",
+      "answer": "India's strikes of 7 May 2025 on terror infrastructure in Pakistan and Pakistan-occupied territory after the Pahalgam attack of 22 April; hostilities stopped on 10 May.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bbnj",
+      "prompt": "What does the BBNJ ('High Seas') treaty cover?",
+      "answer": "Marine genetic resources and benefit-sharing, area-based tools such as protected areas, environmental impact assessment and capacity-building beyond national jurisdiction.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "artemis",
+      "prompt": "What are the Artemis Accords?",
+      "answer": "Non-binding US-led principles for civil exploration of the Moon and beyond; India signed in June 2023.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nofirst",
+      "prompt": "What are India's long-standing disarmament positions?",
+      "answer": "No first use; outside the NPT and CTBT as discriminatory; supports a universal, verifiable nuclear weapons convention and a fissile-material treaty.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'New frontiers' are domains where rules are still being written: **critical and emerging technology, outer space, cyberspace, the deep seabed, polar regions and critical minerals**. Connectivity is their physical counterpart."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Connectivity doctrine",
+              "text": "Projects must respect sovereignty, be transparent and financially sustainable (India's stated objection to the Belt and Road Initiative since 2017)."
+            },
+            {
+              "label": "Security doctrine",
+              "text": "Zero tolerance for terrorism; no distinction between terrorists and their sponsors."
+            },
+            {
+              "label": "Technology diplomacy",
+              "text": "Bilateral tracks (US, EU, Japan), Quad working groups, Global Partnership on AI."
+            },
+            {
+              "label": "Resource diplomacy",
+              "text": "KABIL (2019) for overseas mineral assets; Minerals Security Partnership (joined 2023)."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Connectivity and development partnerships: corridors, ports and India's development assistance'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "Westward corridors: IMEC and INSTC-Chabahar",
+              "Ten-year Chabahar contract, May 2024"
+            ],
+            [
+              "Cooperation",
+              "Eastward links: Kaladan project and Trilateral Highway",
+              "Sittwe port operational 2023"
+            ],
+            [
+              "Cooperation",
+              "Technology: semiconductors, AI, telecom with trusted partners",
+              "India-US iCET (2023), renamed TRUST (2025)"
+            ],
+            [
+              "Cooperation",
+              "Space: human spaceflight and joint missions",
+              "Axiom-4 and NISAR, 2025"
+            ],
+            [
+              "Friction",
+              "Sanctions on Iran and war in West Asia disrupt routes",
+              "Red Sea attacks from 2023; Hormuz risk"
+            ],
+            [
+              "Friction",
+              "Arms-control decay and nuclear signalling",
+              "Treaties lapsing without successors"
+            ],
+            [
+              "Friction",
+              "Cross-border terrorism and its escalation risks",
+              "Pahalgam and Operation Sindoor, 2025"
+            ],
+            [
+              "India's position",
+              "Rules for new domains should be inclusive and development-oriented",
+              "Statements at the UN and G20"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Outer Space Treaty",
+              "1967",
+              "Basic space law"
+            ],
+            [
+              "UNCLOS",
+              "1982",
+              "Oceans and seabed"
+            ],
+            [
+              "INSTC agreement",
+              "2000",
+              "North-South route"
+            ],
+            [
+              "KABIL",
+              "2019",
+              "Overseas critical minerals"
+            ],
+            [
+              "Artemis Accords",
+              "2023",
+              "India joined"
+            ],
+            [
+              "IMEC",
+              "2023",
+              "Announced at the G20"
+            ],
+            [
+              "BBNJ Agreement",
+              "2023",
+              "Adopted June 2023"
+            ],
+            [
+              "India-EFTA TEPA",
+              "2024",
+              "Investment-linked trade pact"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "2025",
+              "Domestic and overseas sourcing"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-iwt",
+              "claim": "Indus Waters Treaty",
+              "value": "Held in abeyance by India since 23 April 2025; India did not accept the August 2026 Court of Arbitration award",
+              "as_of": "2026-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-chabahar",
+              "claim": "US sanctions waiver for Chabahar",
+              "value": "Revoked September 2025; a temporary waiver ran to April 2026; later position to be checked",
+              "as_of": "2026-04-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-iran",
+              "claim": "Conflict involving Iran, 2026",
+              "value": "Strikes from 28 February; ceasefire on 8 April 2026; shipping through Hormuz disrupted",
+              "as_of": "2026-04-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-start",
+              "claim": "New START (US-Russia)",
+              "value": "Expired 5 February 2026 with no successor",
+              "as_of": "2026-02-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "United Nations Office for Disarmament Affairs"
+            },
+            {
+              "key": "p-npt",
+              "claim": "NPT Review Conference, 2026",
+              "value": "Ended 22 May 2026 without a consensus document",
+              "as_of": "2026-05-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "United Nations"
+            },
+            {
+              "key": "p-bbnj",
+              "claim": "BBNJ Agreement",
+              "value": "In force from 17 January 2026",
+              "as_of": "2026-01-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "United Nations"
+            },
+            {
+              "key": "p-ai",
+              "claim": "India AI Impact Summit",
+              "value": "New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies",
+              "as_of": "2026-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Corridors on hold",
+              "text": "IMEC depends on stability between Israel and the Gulf; Chabahar on US sanctions policy."
+            },
+            {
+              "label": "China's lead",
+              "text": "Belt and Road projects, rare-earth processing and port presence outpace alternatives."
+            },
+            {
+              "label": "Response to terrorism",
+              "text": "India states that strikes were measured and non-escalatory and that terror and talks cannot go together; Pakistan disputes India's account. Third-party mediation claims are rejected by India."
+            },
+            {
+              "label": "Technology access",
+              "text": "Export controls and tariffs complicate trusted-partner arrangements."
+            },
+            {
+              "label": "Rule gaps",
+              "text": "No binding rules on military AI, space debris or seabed mining exploitation."
+            },
+            {
+              "label": "Nuclear order",
+              "text": "Lapse of bilateral limits raises arms-race risks in Asia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stated policy",
+              "text": "Diversify routes; keep Chabahar and INSTC alive through engagement with Iran, Russia and Central Asia."
+            },
+            {
+              "label": "Minerals",
+              "text": "Overseas acquisitions, recycling and processing capacity under the national mission."
+            },
+            {
+              "label": "Norms",
+              "text": "Shape AI, space and seabed rules through the G20, Quad, BRICS and the UN."
+            },
+            {
+              "label": "Deterrence",
+              "text": "Stronger intelligence, air defence and indigenous capability."
+            },
+            {
+              "label": "Maritime",
+              "text": "Ratify and implement ocean agreements; build domain awareness."
+            },
+            {
+              "label": "Partnerships",
+              "text": "Co-development over purchase in defence and technology."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Connectivity and technology have become the new instruments of India's foreign policy, but both remain hostage to geopolitics.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: from territory to corridors, chips and minerals.",
+            "Connectivity initiatives: IMEC, INSTC-Chabahar, eastward projects.",
+            "Technology and frontier tracks: AI summit, space cooperation, critical minerals, ocean treaty.",
+            "Geopolitical constraints: West Asian conflict, sanctions, tariffs and export controls, China's lead.",
+            "Security backdrop: terrorism and the 2025 crisis; arms-control decay.",
+            "Way forward: diversification, capability, norm-shaping.",
+            "Conclusion: resilience through multiple routes and partners.",
+            "For 10 marks: two initiatives each, three constraints."
+          ],
+          "answer": "India is investing in corridors and technology partnerships to reduce dependence; their pay-off depends on conflicts and sanctions it does not control, which argues for redundancy."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: prospects of IMEC and INSTC; wants routes and obstacles."
+            },
+            {
+              "angle": "Discuss: critical minerals in India's diplomacy; wants mission and partnerships."
+            },
+            {
+              "angle": "Analyse: India's response to cross-border terrorism since 2025; wants doctrine and diplomacy."
+            },
+            {
+              "angle": "Evaluate: India's role in global AI governance; wants summit and positions."
+            },
+            {
+              "angle": "Comment: collapse of arms control and India's interests; wants treaties and doctrine."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
