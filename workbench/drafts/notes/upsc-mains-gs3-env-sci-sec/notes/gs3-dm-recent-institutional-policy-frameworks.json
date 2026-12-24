@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-dm-recent-institutional-policy-frameworks",
+  "title": "Recent developments: institutional and policy frameworks",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Disaster Management",
+    "topic_id": "91d9414b-72dc-4d2a-9848-0687e9eec7f6",
+    "microtopic_id": "6df12641-44c4-4eba-9743-651614015436",
+    "microtopic_name": "Recent developments: institutional & policy frameworks"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Disaster Management Act, 2005 and Disaster Management (Amendment) Act, 2025",
+    "Report of the Fifteenth Finance Commission for 2021-26, Chapter on Disaster Risk Management",
+    "Political Declaration of the High-Level Meeting on the Midterm Review of the Sendai Framework (UN General Assembly, May 2023)",
+    "G20 New Delhi Leaders' Declaration (2023): Disaster Risk Reduction Working Group"
+  ],
+  "one_line": "The 2025 amendment to the Disaster Management Act, the 15th Finance Commission's mitigation funds and India's CDRI leadership have reshaped the framework; critics see centralisation and thin local capacity.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "udma",
+      "prompt": "What new body does the 2025 amendment create for cities?",
+      "answer": "Urban Disaster Management Authorities for State capitals and cities with municipal corporations, chaired by the Municipal Commissioner.",
+      "section_key": "core"
+    },
+    {
+      "key": "stat",
+      "prompt": "Which bodies got statutory status in 2025?",
+      "answer": "The National Crisis Management Committee and the High Level Committee; States may also raise State Disaster Response Forces.",
+      "section_key": "core"
+    },
+    {
+      "key": "plans",
+      "prompt": "Who prepares disaster plans after the amendment?",
+      "answer": "The NDMA and SDMAs themselves, instead of the National and State Executive Committees.",
+      "section_key": "core"
+    },
+    {
+      "key": "xvfc",
+      "prompt": "How did the 15th Finance Commission restructure disaster funds?",
+      "answer": "National and State Disaster Risk Management Funds, split 80% response and 20% mitigation.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cdri",
+      "prompt": "What is the CDRI?",
+      "answer": "Coalition for Disaster Resilient Infrastructure, launched by India in 2019 at the UN Climate Action Summit; secretariat in New Delhi.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ndrf",
+      "prompt": "Under which provision is the NDRF constituted, and how large is it?",
+      "answer": "Section 44 of the 2005 Act; 16 battalions drawn from the Central Armed Police Forces.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** The **Disaster Management Act 2005** created the NDMA (Prime Minister), SDMAs (Chief Ministers), DDMAs (Collectors), NDRF and NIDM. The **National Policy 2009** and **National Plan 2016/2019** align with the **Sendai Framework 2015-30** and the Prime Minister's **Ten-Point Agenda (2016)**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Finance",
+              "text": "SDRF and NDRF for response; mitigation funds operational since 2021 on Finance Commission recommendation."
+            },
+            {
+              "label": "2025 amendment",
+              "text": "Urban authorities, national and State disaster databases, wider NDMA functions, statutory NCMC."
+            },
+            {
+              "label": "Global",
+              "text": "CDRI (2019); G20 working group on disaster risk reduction (2023); Sendai midterm review (2023)."
+            },
+            {
+              "label": "Emerging risks",
+              "text": "Heat, lightning, GLOF, urban floods and climate-driven compound events."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Centre-State balance",
+              "More planning and guideline power with NDMA; States seek fiscal certainty",
+              "Opposition criticism during the 2024-25 debate"
+            ],
+            [
+              "Urban governance",
+              "City-level authority fills a gap; overlap with district authority possible",
+              "UDMAs"
+            ],
+            [
+              "Data",
+              "Statutory disaster databases at national and State level",
+              "Databases mandated by the 2025 Act"
+            ],
+            [
+              "Finance",
+              "Mitigation fund is new; utilisation and project pipelines are slow",
+              "NDMF and SDMF"
+            ],
+            [
+              "Relief norms",
+              "No legal category of 'national disaster'; aid depends on assessment by central team",
+              "Wayanad, Himachal and Tamil Nadu requests"
+            ],
+            [
+              "International",
+              "India as convenor on resilient infrastructure and small-island support",
+              "CDRI; IRIS programme"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Disaster Management Act",
+              "2005",
+              "Statutory three-tier structure"
+            ],
+            [
+              "National Policy on Disaster Management",
+              "2009",
+              "Prevention and mitigation approach"
+            ],
+            [
+              "Sendai Framework",
+              "2015",
+              "Four priorities, seven targets"
+            ],
+            [
+              "Prime Minister's Ten-Point Agenda",
+              "2016",
+              "Local capacity, women's leadership, risk coverage"
+            ],
+            [
+              "CDRI",
+              "2019",
+              "Infrastructure resilience coalition"
+            ],
+            [
+              "15th Finance Commission award",
+              "2021-26",
+              "Rs 1.6 lakh crore for States' risk management funds"
+            ],
+            [
+              "G20 Disaster Risk Reduction Working Group",
+              "2023",
+              "Created under India's presidency"
+            ],
+            [
+              "Disaster Management (Amendment) Act",
+              "2025",
+              "Urban authorities; statutory NCMC"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "amend",
+              "claim": "Disaster Management (Amendment) Act, 2025",
+              "value": "Passed by Rajya Sabha on 25 March 2025; assent 29 March 2025",
+              "as_of": "2025-03-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs; Gazette of India"
+            },
+            {
+              "key": "cdri",
+              "claim": "CDRI membership",
+              "value": "Around 50 member countries and international organisations",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Coalition for Disaster Resilient Infrastructure"
+            },
+            {
+              "key": "gp",
+              "claim": "Global Platform for Disaster Risk Reduction 2025",
+              "value": "Geneva, 2-6 June 2025",
+              "as_of": "2025-06-06",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Office for Disaster Risk Reduction"
+            },
+            {
+              "key": "xvi",
+              "claim": "16th Finance Commission",
+              "value": "Report for 2026-31 submitted November 2025; it sets disaster-fund size and sharing for the award period",
+              "as_of": "2025-11-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Finance Commission of India; Ministry of Finance"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Centralisation",
+              "text": "Critics say the amendment adds bodies at the top without devolving funds or powers; Government says it clarifies roles."
+            },
+            {
+              "label": "District and local tier",
+              "text": "DDMAs lack staff; panchayats and municipalities have no assured disaster funds."
+            },
+            {
+              "label": "Fund release",
+              "text": "States allege delay and discretion in NDRF assistance."
+            },
+            {
+              "label": "Mitigation spending",
+              "text": "Projects are few; funds risk being used as extra relief."
+            },
+            {
+              "label": "Overlap",
+              "text": "NDMA, NEC, NCMC and MHA roles can blur in a crisis."
+            },
+            {
+              "label": "No enforceable standards",
+              "text": "Relief minimums are guidelines, not rights."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "2025 amendment; mitigation funds; NDRF expanded to 16 battalions; Aapda Mitra volunteer scheme."
+            },
+            {
+              "label": "Done",
+              "text": "National programmes for GLOF, landslide, urban flood and forest-fire mitigation funded from the NDMF."
+            },
+            {
+              "label": "ARC 3rd Report",
+              "text": "Stronger local authorities and a larger role for municipal bodies in urban disasters."
+            },
+            {
+              "label": "15th Finance Commission",
+              "text": "Recovery and reconstruction windows; preparedness and capacity-building share."
+            },
+            {
+              "label": "Sendai midterm review 2023",
+              "text": "Risk-informed public investment and disaggregated loss data."
+            },
+            {
+              "label": "16th Finance Commission",
+              "text": "Its award for 2026-31 resets fund size and Centre-State sharing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Critically examine the changes made to India's disaster management framework by the Disaster Management (Amendment) Act, 2025. (15 marks)",
+          "steps": [
+            "Intro: 2005 Act structure; reasons for revision: urban risk, climate, data, 15th Finance Commission funds.",
+            "Key changes: UDMAs, statutory NCMC and HLC, plans by NDMA and SDMAs, databases, State response forces.",
+            "Merits: urban focus, clearer apex roles, data for planning.",
+            "Criticisms: centralisation, no added fiscal devolution, DDMA and local bodies still weak, relief not a right.",
+            "Way forward: fund and staff local tiers, transparent NDRF norms, mitigation pipeline, community role.",
+            "Conclusion: a framework for mitigation must reach the district and the ward.",
+            "For 10 marks: three changes, two merits, two criticisms."
+          ],
+          "answer": "The amendment modernises the apex and adds a city tier; without funds and capacity lower down, it risks changing the organogram more than outcomes."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: 2025 amendment; wants changes, merits, criticisms."
+            },
+            {
+              "angle": "Discuss: financing of disaster management; wants response and mitigation funds."
+            },
+            {
+              "angle": "Evaluate: role of NDMA; wants record and limits."
+            },
+            {
+              "angle": "Examine: India's leadership in global disaster resilience; wants CDRI and G20."
+            },
+            {
+              "angle": "Suggest measures: strengthening local disaster governance; wants DDMA, urban bodies, panchayats."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

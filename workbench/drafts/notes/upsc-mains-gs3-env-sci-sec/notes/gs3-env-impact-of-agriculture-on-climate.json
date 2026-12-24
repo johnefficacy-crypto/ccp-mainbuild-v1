@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-impact-of-agriculture-on-climate",
+  "title": "Impact of agriculture on climate: emissions, trade-offs and climate-smart farming",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "2ac88e2a-dfd4-448c-8a88-bc5d4a0e9f92",
+    "microtopic_name": "Impact of agriculture on climate"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India's Fourth Biennial Update Report to the UNFCCC (December 2024), national greenhouse gas inventory",
+    "IPCC Special Report on Climate Change and Land (2019)",
+    "National Mission for Sustainable Agriculture (NAPCC); National Innovations in Climate Resilient Agriculture (ICAR, 2011)",
+    "Economic Survey 2017-18, Chapter 6 (Climate, Climate Change and Agriculture)"
+  ],
+  "one_line": "Agriculture gives about 13-14% of India's greenhouse gases, chiefly methane from cattle and paddy and nitrous oxide from fertiliser; mitigation must protect smallholder incomes.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What is agriculture's share of India's greenhouse gas emissions?",
+      "answer": "About 13-14% of gross emissions; energy is about three-quarters.",
+      "section_key": "core"
+    },
+    {
+      "key": "sources",
+      "prompt": "Which are the three largest farm sources of emissions in India?",
+      "answer": "Enteric fermentation in livestock (over half), rice cultivation, and fertilised agricultural soils.",
+      "section_key": "core"
+    },
+    {
+      "key": "ch4",
+      "prompt": "What is methane's 100-year warming potential?",
+      "answer": "About 28 times carbon dioxide (IPCC AR6); its atmospheric life is about 12 years.",
+      "section_key": "core"
+    },
+    {
+      "key": "pledge",
+      "prompt": "Did India sign the Global Methane Pledge (2021)?",
+      "answer": "No; India cited the 'survival' nature of emissions from small farmers' livestock and paddy.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "awd",
+      "prompt": "What does alternate wetting and drying do?",
+      "answer": "Periodic draining of paddy fields cuts methane by roughly a third or more and saves water.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "es",
+      "prompt": "What farm-income loss did Economic Survey 2017-18 estimate from climate change?",
+      "answer": "15-18% on average, and 20-25% in unirrigated areas.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Farming is both a **source** and a **victim** of climate change. In India's inventory, agriculture contributes about **13-14%** of gross emissions: methane (CH4) from **enteric fermentation** and **flooded paddy**, nitrous oxide (N2O) from **fertilised soils**, plus manure and residue burning."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Livestock",
+              "text": "Over half of farm emissions; India has the world's largest bovine population."
+            },
+            {
+              "label": "Rice",
+              "text": "Anaerobic decomposition in standing water releases methane."
+            },
+            {
+              "label": "Fertiliser",
+              "text": "Excess urea raises N2O (about **273** times CO2) and upstream factory emissions."
+            },
+            {
+              "label": "Energy and land",
+              "text": "Diesel and subsidised power for pumping; residue burning; land-use change. Policy anchor: National Mission for Sustainable Agriculture."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Sustainable agriculture practices' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Equity",
+              "Farm emissions are 'survival' not 'luxury' emissions; per-capita levels are low",
+              "India stayed out of the Global Methane Pledge"
+            ],
+            [
+              "Food security",
+              "Mitigation must not cut output of rice and milk",
+              "Rice is the staple for over half the population"
+            ],
+            [
+              "Water-energy link",
+              "Free power drives groundwater pumping and emissions together",
+              "Punjab-Haryana paddy belt"
+            ],
+            [
+              "Vulnerability",
+              "Agriculture also loses from heat and erratic rain",
+              "Economic Survey 2017-18: income loss 15-18%"
+            ],
+            [
+              "Soil carbon",
+              "Soils can store carbon through residue retention and agroforestry",
+              "'4 per 1000' initiative (2015)"
+            ],
+            [
+              "Trade and markets",
+              "Carbon credits and low-emission labels can pay farmers",
+              "Voluntary carbon market framework for agriculture (2024)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Sub-Mission on Agroforestry; National Agroforestry Policy",
+              "2014",
+              "Trees on farms as sink and income"
+            ],
+            [
+              "Neem-coated urea",
+              "2015",
+              "Lower N2O and urea use"
+            ],
+            [
+              "NICRA (ICAR)",
+              "2011",
+              "Climate-resilient villages; stress-tolerant varieties"
+            ],
+            [
+              "Koronivia Joint Work on Agriculture (COP23)",
+              "2017",
+              "Agriculture formally in UNFCCC work"
+            ],
+            [
+              "Crop residue management scheme",
+              "2018",
+              "Happy Seeder and balers against stubble burning"
+            ],
+            [
+              "PM-KUSUM",
+              "2019",
+              "Solar pumps replacing diesel"
+            ],
+            [
+              "Harit Dhara (ICAR-NIANP)",
+              "2021",
+              "Feed supplement that cuts cattle methane by about 17-20%"
+            ],
+            [
+              "International Year of Millets",
+              "2023",
+              "Low-water, low-emission cereals"
+            ],
+            [
+              "National Mission on Natural Farming",
+              "2024",
+              "Chemical-free farming on a cluster basis"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "agshare",
+              "claim": "Agriculture's share of India's gross greenhouse gas emissions",
+              "value": "About 13.7% in the 2020 inventory (Fourth Biennial Update Report)",
+              "as_of": "2024-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC"
+            },
+            {
+              "key": "nmnf",
+              "claim": "Outlay of the National Mission on Natural Farming",
+              "value": "Rs 2,481 crore up to 2025-26",
+              "as_of": "2024-11-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Agriculture and Farmers Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy distortions",
+              "text": "Assured procurement, free power and cheap urea lock farmers into paddy-wheat."
+            },
+            {
+              "label": "Smallholder constraint",
+              "text": "Tiny holdings cannot afford new machines or bear yield risk."
+            },
+            {
+              "label": "Measurement",
+              "text": "Emissions vary field to field; monitoring for carbon credits is costly."
+            },
+            {
+              "label": "Livestock numbers",
+              "text": "Large unproductive cattle population with low milk yield per animal."
+            },
+            {
+              "label": "Residue burning",
+              "text": "Short turnaround between crops makes burning the cheapest option."
+            },
+            {
+              "label": "Extension gap",
+              "text": "Direct seeding, AWD and precision nutrient use need advice that reaches few farmers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Micro-irrigation (Per Drop More Crop), Soil Health Cards, nano urea, GOBARdhan biogas, PM-PRANAM."
+            },
+            {
+              "label": "Done",
+              "text": "Direct-seeded rice incentives in Punjab and Haryana; crop diversification schemes."
+            },
+            {
+              "label": "ICAR",
+              "text": "Scale up AWD, direct seeding, system of rice intensification and balanced rations with methane-reducing feed."
+            },
+            {
+              "label": "Shanta Kumar Committee 2015",
+              "text": "Reform procurement and move fertiliser subsidy to direct cash transfer."
+            },
+            {
+              "label": "IPCC Land Report 2019",
+              "text": "Soil-carbon management, agroforestry and reduced food loss as low-cost options."
+            },
+            {
+              "label": "Finance",
+              "text": "Pay for ecosystem services and aggregate smallholders through FPOs for carbon markets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Agriculture is both a contributor to and a casualty of climate change. Discuss how India can reduce farm emissions without compromising food security and farmers' incomes. (15 marks)",
+          "steps": [
+            "Intro: about 13-14% of emissions; methane and nitrous oxide sources.",
+            "Contributor: livestock, paddy, urea, power subsidy and pumping, residue burning.",
+            "Casualty: Economic Survey 2017-18 income loss; heat, erratic monsoon.",
+            "Constraints: survival emissions, smallholders, food security; India outside the Methane Pledge.",
+            "Measures with co-benefits: AWD and direct seeding, feed supplements, neem and nano urea, solar pumps, millets, agroforestry; subsidy reform.",
+            "Conclusion: climate-smart agriculture raises resilience and lowers emissions together.",
+            "For 10 marks: shorten 'casualty' to one line in the intro."
+          ],
+          "answer": "Farm emissions can fall through water, nutrient and feed efficiency that also cuts costs; subsidy reform is the lever, not output cuts."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: agriculture as source and victim of climate change; wants both directions with data."
+            },
+            {
+              "angle": "Examine: India's stand on methane; wants equity argument and available options."
+            },
+            {
+              "angle": "Analyse: paddy-wheat system and environment; wants water, air and climate costs and diversification."
+            },
+            {
+              "angle": "Explain: climate-smart agriculture; wants practices and schemes."
+            },
+            {
+              "angle": "Suggest measures: reducing emissions from livestock; wants feed, breed and manure management."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

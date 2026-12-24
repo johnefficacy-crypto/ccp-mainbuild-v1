@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-institutions-and-st-policy",
+  "title": "Institutions and S&T policy: from the 1958 Resolution to the ANRF",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "0228683a-38b5-4b1a-93de-96c424296cc7",
+    "microtopic_name": "Institutions and S&T policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Scientific Policy Resolution, 1958; Science, Technology and Innovation Policy, 2013",
+    "Anusandhan National Research Foundation Act, 2023",
+    "Draft Science, Technology and Innovation Policy, 2020 (DST)",
+    "WIPO Global Innovation Index 2025"
+  ],
+  "one_line": "India's S&T policy has moved from State-led science (1958) to innovation ecosystems; the ANRF and private R&D funds aim to fix low spending and weak university-industry links.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "Name India's four notified S&T policies with years.",
+      "answer": "Scientific Policy Resolution 1958; Technology Policy Statement 1983; Science and Technology Policy 2003; STI Policy 2013.",
+      "section_key": "core"
+    },
+    {
+      "key": "psa",
+      "prompt": "When was the office of the Principal Scientific Adviser created?",
+      "answer": "1999; it services the PM's Science, Technology and Innovation Advisory Council (2018).",
+      "section_key": "core"
+    },
+    {
+      "key": "anrf",
+      "prompt": "Who heads the ANRF's Governing Board?",
+      "answer": "The Prime Minister, with the Ministers for Science and Technology and Education as vice-presidents.",
+      "section_key": "core"
+    },
+    {
+      "key": "csir",
+      "prompt": "When was CSIR founded?",
+      "answer": "1942, as an autonomous society; it runs a network of national laboratories.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gii",
+      "prompt": "What is India's rank in the Global Innovation Index?",
+      "answer": "38th in 2025, up from 81st in 2015.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nqm",
+      "prompt": "What is the outlay and period of the National Quantum Mission?",
+      "answer": "About Rs 6,003 crore for 2023-24 to 2030-31.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "S&T policy sets how the State funds, organises and uses research. India has had four policies: **1958, 1983, 2003, 2013**; a fifth (draft **STIP 2020**) is unnotified. The **Anusandhan National Research Foundation Act 2023** is the main recent reform."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Apex advice",
+              "text": "Principal Scientific Adviser (**1999**); PM-STIAC (**2018**) with national missions."
+            },
+            {
+              "label": "Departments",
+              "text": "DST (1971), DBT (1986), DSIR-CSIR (1942), plus strategic departments: Atomic Energy (1954), Space (1972), DRDO (1958)."
+            },
+            {
+              "label": "Sectoral councils",
+              "text": "ICAR (1929) for agriculture; ICMR (1911, renamed 1949) for medical research."
+            },
+            {
+              "label": "ANRF",
+              "text": "Replaces SERB (2008); to seed research in universities and draw industry money."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Emerging technologies' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "1958 Resolution",
+              "Science as the basis of national development; cultivate scientists",
+              "Nehru era; national laboratories"
+            ],
+            [
+              "1983 Statement",
+              "Technological self-reliance and indigenous capability",
+              "After technology-denial regimes"
+            ],
+            [
+              "2003 Policy",
+              "Join science with technology; raise R&D to 2% of GDP",
+              "Target not met"
+            ],
+            [
+              "2013 Policy",
+              "Innovation for inclusive growth; private R&D",
+              "'Science, technology and innovation for the people'"
+            ],
+            [
+              "Draft STIP 2020",
+              "Open science, equity and inclusion, STI observatory",
+              "One Nation One Subscription idea realised in 2024"
+            ],
+            [
+              "Mission mode",
+              "Targeted national missions",
+              "Quantum (2023), supercomputing (2015), deep ocean (2021), green hydrogen (2023)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "CSIR",
+              "1942",
+              "Laboratory network; generic-drug processes"
+            ],
+            [
+              "Scientific Policy Resolution",
+              "1958",
+              "First policy"
+            ],
+            [
+              "Technology Policy Statement",
+              "1983",
+              "Self-reliance"
+            ],
+            [
+              "Technology Development Board",
+              "1996",
+              "Commercialisation finance"
+            ],
+            [
+              "Office of the PSA",
+              "1999",
+              "Cross-ministry coordination"
+            ],
+            [
+              "STI Policy",
+              "2013",
+              "Innovation ecosystem"
+            ],
+            [
+              "Atal Innovation Mission",
+              "2016",
+              "Tinkering labs and incubators"
+            ],
+            [
+              "ANRF Act",
+              "2023",
+              "Apex research funder"
+            ],
+            [
+              "National Quantum Mission",
+              "2023",
+              "Frontier technology mission"
+            ],
+            [
+              "Vigyan Dhara",
+              "2024",
+              "Merged DST schemes for capacity, research and innovation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gii",
+              "claim": "India in the Global Innovation Index",
+              "value": "38th of 139 economies in 2025 (39th in 2024)",
+              "as_of": "2025-09-16",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Intellectual Property Organization"
+            },
+            {
+              "key": "nqm",
+              "claim": "National Quantum Mission outlay",
+              "value": "Rs 6,003.65 crore for 2023-24 to 2030-31",
+              "as_of": "2023-04-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Science and Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low GERD",
+              "text": "About 0.64% of GDP; no policy target has been met."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "Many departments and councils with overlapping mandates and separate budgets."
+            },
+            {
+              "label": "Lab-university divide",
+              "text": "Research sits in stand-alone laboratories; teaching universities do little."
+            },
+            {
+              "label": "Procedural drag",
+              "text": "Delayed grants, rigid procurement and audit rules slow projects."
+            },
+            {
+              "label": "Weak industry link",
+              "text": "Few patents are licensed; public labs and firms rarely co-develop."
+            },
+            {
+              "label": "ANRF concerns",
+              "text": "Most of its corpus is expected from non-government sources that are not assured."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "ANRF; RDI fund for private R&D; One Nation One Subscription; relaxed procurement rules for research (2024-25)."
+            },
+            {
+              "label": "Done",
+              "text": "National missions on quantum, AI, semiconductors, critical minerals."
+            },
+            {
+              "label": "Draft STIP 2020",
+              "text": "Double researchers and GERD in five years; open-access data; STI units in States."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Research-intensive multidisciplinary universities."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "States and private sector to raise their R&D share."
+            },
+            {
+              "label": "Evaluation",
+              "text": "Independent review of laboratories and schemes against outcomes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the evolution of India's science and technology policy since 1958. How far does the Anusandhan National Research Foundation address the weaknesses of the research system? (15 marks)",
+          "steps": [
+            "Intro: four policies 1958 to 2013; draft 2020; shift from science to innovation.",
+            "Evolution: nation-building science (1958), self-reliance (1983), S&T integration (2003), innovation and private R&D (2013).",
+            "Persistent weaknesses: GERD 0.64%, fragmentation, weak universities, poor translation.",
+            "ANRF: apex board under the PM, university focus, industry co-funding; replaces SERB.",
+            "Limits and needs: uncertain private money, centralisation worry, procedures; State role.",
+            "Conclusion: policy intent is sound; funding and autonomy decide results.",
+            "For 10 marks: compress evolution into the intro."
+          ],
+          "answer": "Policy has travelled from State science to innovation ecosystems; the ANRF is the right vehicle only if money and autonomy actually reach universities."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trace: evolution of S&T policy; wants four policies with their emphasis."
+            },
+            {
+              "angle": "Evaluate: ANRF; wants structure, promise and concerns."
+            },
+            {
+              "angle": "Examine: why India under-invests in R&D; wants public and private causes."
+            },
+            {
+              "angle": "Discuss: mission-mode programmes; wants examples and whether they work."
+            },
+            {
+              "angle": "Suggest measures: strengthening the innovation ecosystem; wants university-industry links."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

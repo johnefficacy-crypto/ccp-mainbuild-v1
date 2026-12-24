@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-recent-cyber-and-information-security",
+  "title": "Recent developments: cyber and information security",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "deb8d50c-856e-4569-9e26-111749b4a24a",
+    "microtopic_name": "Recent developments: cyber & information security"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Digital Personal Data Protection Rules, 2025",
+    "Telecommunications (Telecom Cyber Security) Rules, 2024",
+    "United Nations Convention against Cybercrime (General Assembly Resolution 79/243, 2024)",
+    "CERT-In Directions of 28 April 2022 under Section 70B(6) of the Information Technology Act, 2000"
+  ],
+  "one_line": "Cyber fraud, ransomware and AI-made misinformation have grown faster than India's 2013-era policy; recent steps include data-protection rules, telecom cyber rules and a UN cybercrime treaty.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "digarr",
+      "prompt": "What is a 'digital arrest' scam?",
+      "answer": "Fraudsters posing as police or agency officers hold victims on video call under threat of arrest and extort money; no such procedure exists in law.",
+      "section_key": "core"
+    },
+    {
+      "key": "tcs",
+      "prompt": "What do the Telecom Cyber Security Rules 2024 require?",
+      "answer": "Telecom entities must adopt security policies, report incidents within six hours and act on directions about misused identifiers.",
+      "section_key": "core"
+    },
+    {
+      "key": "uncc",
+      "prompt": "Which is the first UN treaty on cyber crime?",
+      "answer": "The UN Convention against Cybercrime, adopted in December 2024 and opened for signature at Hanoi in October 2025.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "crowd",
+      "prompt": "What did the July 2024 CrowdStrike incident show?",
+      "answer": "A faulty security update crashed millions of Windows systems worldwide: concentration and supply-chain risk without any attack.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gaming",
+      "prompt": "What does the 2025 online gaming law do?",
+      "answer": "The Promotion and Regulation of Online Gaming Act 2025 bans online money games and their advertising and payments, citing fraud and addiction.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "i4c",
+      "prompt": "Which body coordinates action against cyber crime?",
+      "answer": "The Indian Cyber Crime Coordination Centre (I4C) under the MHA, with the 1930 helpline and reporting portal.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Cyber security is governed by the **IT Act 2000**, the **National Cyber Security Policy 2013**, CERT-In, NCIIPC and I4C. Information security adds the problems of **misinformation, deepfakes and data breaches**, governed by intermediary rules and the DPDP Act 2023."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Crime",
+              "text": "Investment, loan-app and 'digital arrest' frauds; mule accounts; scam compounds in South-East Asia."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "Ransomware on hospitals, airlines, utilities; State-linked intrusions."
+            },
+            {
+              "label": "Information",
+              "text": "AI-generated audio and video; coordinated inauthentic behaviour during crises and elections."
+            },
+            {
+              "label": "Law in motion",
+              "text": "DPDP Rules (2025); telecom cyber rules (2024); proposed labelling duty for synthetic media."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Cybersecurity and cyber threats' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Fraud at scale",
+              "Losses reported on the national portal run to thousands of crore a year",
+              "I4C data; Supreme Court took up 'digital arrest' cases in 2025"
+            ],
+            [
+              "Telecom layer",
+              "SIM and device identifiers policed; fraud numbers blocked",
+              "Telecom Cyber Security Rules 2024; Sanchar Saathi"
+            ],
+            [
+              "Data protection",
+              "Breach notification and consent duties phased in",
+              "DPDP Rules 2025"
+            ],
+            [
+              "Conflict",
+              "Surge in hacktivist and disinformation activity during military crises",
+              "Fact-checks and blocking orders during Operation Sindoor, 2025"
+            ],
+            [
+              "Global rules",
+              "UN treaty on cyber crime with cross-border evidence sharing",
+              "Hanoi signing, 2025"
+            ],
+            [
+              "Platform regulation",
+              "Money gaming banned; synthetic-media labelling under discussion",
+              "Online Gaming Act 2025"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Cyber Security Policy",
+              "2013",
+              "Still the operative policy"
+            ],
+            [
+              "CERT-In Directions",
+              "2022",
+              "Six-hour incident reporting"
+            ],
+            [
+              "AIIMS ransomware attack",
+              "2022",
+              "Health-sector vulnerability"
+            ],
+            [
+              "DPDP Act",
+              "2023",
+              "Data-protection statute"
+            ],
+            [
+              "Telecommunications Act",
+              "2023",
+              "Basis for telecom cyber rules"
+            ],
+            [
+              "CrowdStrike outage",
+              "2024",
+              "Supply-chain concentration"
+            ],
+            [
+              "UN Convention against Cybercrime",
+              "2024",
+              "Global cooperation framework"
+            ],
+            [
+              "Promotion and Regulation of Online Gaming Act",
+              "2025",
+              "Ban on online money games"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "uncc",
+              "claim": "UN Convention against Cybercrime",
+              "value": "Adopted 24 December 2024; opened for signature at Hanoi on 25 October 2025; 40 ratifications needed",
+              "as_of": "2025-10-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Office on Drugs and Crime"
+            },
+            {
+              "key": "unind",
+              "claim": "India and the UN Convention against Cybercrime",
+              "value": "Signed in New York in late September 2026; not yet in force",
+              "as_of": "2026-09-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of External Affairs; UN Treaty Collection"
+            },
+            {
+              "key": "dpdp",
+              "claim": "DPDP Rules, 2025",
+              "value": "Notified 14 November 2025; phased over 18 months",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY"
+            },
+            {
+              "key": "tcs",
+              "claim": "Telecom Cyber Security Rules",
+              "value": "Notified November 2024 under the Telecommunications Act, 2023",
+              "as_of": "2024-11-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Telecommunications"
+            },
+            {
+              "key": "game",
+              "claim": "Promotion and Regulation of Online Gaming Act, 2025",
+              "value": "Passed by Parliament and assented to in August 2025",
+              "as_of": "2025-08-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY; Gazette of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy lag",
+              "text": "No updated national cyber security strategy."
+            },
+            {
+              "label": "Cross-border crime",
+              "text": "Call centres and servers abroad; slow mutual legal assistance."
+            },
+            {
+              "label": "Mule accounts",
+              "text": "Banking and SIM weaknesses let proceeds vanish within minutes."
+            },
+            {
+              "label": "Deepfakes",
+              "text": "Detection lags generation; labelling rules untested."
+            },
+            {
+              "label": "Rights balance",
+              "text": "Critics of the UN treaty and of domestic interception powers fear over-broad surveillance; governments cite investigation needs."
+            },
+            {
+              "label": "Capacity",
+              "text": "State police lack cyber forensic staff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "I4C's fraud-reporting system and suspect registry; blocking of fraudulent SIMs and devices; telecom cyber rules; DPDP Rules."
+            },
+            {
+              "label": "Done",
+              "text": "Samanvaya platform for inter-State coordination; cyber commandos training programme."
+            },
+            {
+              "label": "Standing Committee on Finance 2023",
+              "text": "Single cyber protection authority; compensation framework for fraud victims."
+            },
+            {
+              "label": "Supreme Court 2025",
+              "text": "Coordinated investigation of 'digital arrest' networks across States."
+            },
+            {
+              "label": "RBI",
+              "text": "Stronger authentication, mule-account detection, and bank liability rules."
+            },
+            {
+              "label": "International",
+              "text": "Use the UN convention and bilateral channels for evidence and extradition, with human-rights safeguards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Cyber fraud and information manipulation have emerged as everyday security threats. Discuss recent developments and India's response. (15 marks)",
+          "steps": [
+            "Intro: IT Act and 2013 policy; scale of digital adoption.",
+            "Threat trends: 'digital arrest' and investment scams, ransomware, deepfakes, crisis-time disinformation, supply-chain failures.",
+            "Response: I4C tools, telecom cyber rules 2024, DPDP Rules 2025, gaming law 2025, UN convention.",
+            "Gaps: policy lag, cross-border reach, mule accounts, forensics, rights safeguards.",
+            "Way forward: updated strategy, apex authority, bank and telecom accountability, State capacity, awareness.",
+            "Conclusion: trust in digital public infrastructure is itself a security asset.",
+            "For 10 marks: merge gaps into the way forward."
+          ],
+          "answer": "The threat has moved from systems to citizens; India's response is active but piecemeal, and needs a current strategy and cross-border reach."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: rise of cyber fraud; wants typology, causes, response."
+            },
+            {
+              "angle": "Examine: UN Convention against Cybercrime; wants provisions, India's interest, criticism."
+            },
+            {
+              "angle": "Analyse: deepfakes and information security; wants threat and regulation."
+            },
+            {
+              "angle": "Evaluate: DPDP Rules or telecom cyber rules; wants obligations and concerns."
+            },
+            {
+              "angle": "Suggest measures: protecting citizens from online financial crime; wants banks, telecom, police, awareness."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

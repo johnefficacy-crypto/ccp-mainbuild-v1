@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-security-forces-and-their-mandate",
+  "title": "Various security forces and their mandate: roles, overlaps and reform",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "243bf6ae-b278-4d32-8111-1223941a25bc",
+    "microtopic_name": "Various security forces and their mandate"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Border Security Force Act, 1968; Central Reserve Police Force Act, 1949; Central Industrial Security Force Act, 1968",
+    "National Security Guard Act, 1986; Assam Rifles Act, 2006",
+    "Ministry of Home Affairs, Annual Report 2023-24",
+    "Parliamentary Standing Committee on Home Affairs, 215th Report: Working Conditions in Border Guarding Forces (2018)"
+  ],
+  "one_line": "The Army, seven central armed police forces, State police and intelligence agencies have distinct mandates; over-deployment, cadre disputes and weak coordination are the reform agenda.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "capf",
+      "prompt": "Name the central armed police forces under the MHA.",
+      "answer": "BSF, CRPF, CISF, ITBP, SSB; plus Assam Rifles (administrative control) and the NSG.",
+      "section_key": "core"
+    },
+    {
+      "key": "ar",
+      "prompt": "Who controls the Assam Rifles?",
+      "answer": "Dual control: administrative control with the MHA, operational control with the Army (Ministry of Defence).",
+      "section_key": "core"
+    },
+    {
+      "key": "crpf",
+      "prompt": "What is the CRPF's main role?",
+      "answer": "Internal security: law and order, counter-insurgency and anti-Maoist operations; CoBRA is its jungle-warfare unit.",
+      "section_key": "core"
+    },
+    {
+      "key": "cisf",
+      "prompt": "What does the CISF guard?",
+      "answer": "Airports, the Delhi Metro, nuclear and space installations, ports, public-sector and some private industrial units.",
+      "section_key": "core"
+    },
+    {
+      "key": "nsg",
+      "prompt": "When and why was the NSG raised?",
+      "answer": "1984, after Operation Blue Star, as a federal contingency force for counter-terrorism and hijack response.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "intel",
+      "prompt": "Which agencies handle internal and external intelligence?",
+      "answer": "Intelligence Bureau (internal) and the Research and Analysis Wing (external, 1968); NTRO handles technical intelligence.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India's security forces fall into three groups: the **armed forces** (Ministry of Defence), the **central armed police forces** (MHA) and **State police**. CAPFs are raised under Union List **Entry 2** and deployed in States under **Entry 2A**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Border guarding",
+              "text": "**BSF** (1965), **ITBP** (1962), **SSB** (1963), **Assam Rifles** (1835)."
+            },
+            {
+              "label": "Internal security",
+              "text": "**CRPF** (1939; Act of 1949) with RAF and CoBRA; **CISF** (1969); **NSG** (1984)."
+            },
+            {
+              "label": "Others",
+              "text": "Coast Guard (1978, Defence); Railway Protection Force; Special Protection Group; NDRF (2006)."
+            },
+            {
+              "label": "Intelligence and investigation",
+              "text": "IB, R&AW, NTRO, Defence Intelligence Agency; NIA, CBI, Enforcement Directorate, Narcotics Control Bureau."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Internal security forces and paramilitary' and 'Armed forces structure and ranks' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Mandate creep",
+              "Border forces used for elections, law and order and counter-insurgency",
+              "BSF and ITBP battalions on internal duty"
+            ],
+            [
+              "Federal",
+              "States depend on CAPFs instead of building their own armed police",
+              "Standing Committee has flagged over-reliance"
+            ],
+            [
+              "Leadership",
+              "Top posts held by IPS officers on deputation; cadre officers seek parity",
+              "Organised Group 'A' Service status upheld by the Supreme Court (2019)"
+            ],
+            [
+              "Welfare",
+              "Long deployment, housing shortage, stress",
+              "Suicides and voluntary retirements reported in MHA data"
+            ],
+            [
+              "Dual control",
+              "Split authority weakens accountability",
+              "Assam Rifles; Coast Guard and Marine Police"
+            ],
+            [
+              "Oversight",
+              "Intelligence agencies have no statutory charter",
+              "Created by executive orders; no parliamentary committee"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Assam Rifles raised (as Cachar Levy)",
+              "1835",
+              "Oldest paramilitary force"
+            ],
+            [
+              "CRPF",
+              "1939",
+              "Largest CAPF"
+            ],
+            [
+              "BSF raised after the 1965 war",
+              "1965",
+              "Specialised border guarding"
+            ],
+            [
+              "R&AW separated from the IB",
+              "1968",
+              "External intelligence"
+            ],
+            [
+              "NSG",
+              "1984",
+              "Counter-terror strike force"
+            ],
+            [
+              "Kargil Review Committee; GoM",
+              "1999-2001",
+              "One border one force; DIA; NTRO"
+            ],
+            [
+              "NDRF under the Disaster Management Act",
+              "2006",
+              "Specialised disaster response from CAPF battalions"
+            ],
+            [
+              "NIA",
+              "2009",
+              "Federal terror investigation"
+            ],
+            [
+              "Standing Committee 215th Report",
+              "2018",
+              "Working conditions of border guarding forces"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Over-stretch",
+              "text": "Back-to-back deployments leave little time for rest and training."
+            },
+            {
+              "label": "Cadre management",
+              "text": "Stagnation in promotions; friction between cadre and deputationist officers."
+            },
+            {
+              "label": "Coordination",
+              "text": "Different forces and State police operate with separate communications and intelligence."
+            },
+            {
+              "label": "Equipment and housing",
+              "text": "Shortfalls in protective gear, mine-protected vehicles and family accommodation."
+            },
+            {
+              "label": "Legal vacuum",
+              "text": "Intelligence agencies lack statutory basis and oversight."
+            },
+            {
+              "label": "Coastal layers",
+              "text": "Navy, Coast Guard and Marine Police need tighter integration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Modernisation plans for CAPFs; air support and CoBRA units; Ayushman CAPF health cover; quota for ex-Agniveers."
+            },
+            {
+              "label": "Done",
+              "text": "Multi Agency Centre for intelligence sharing; NATGRID; joint training."
+            },
+            {
+              "label": "GoM 2001",
+              "text": "Dedicated force for each border; keep border forces off routine internal duty."
+            },
+            {
+              "label": "Standing Committee 2018",
+              "text": "Rotation policy, housing, grievance redress and timely promotions."
+            },
+            {
+              "label": "ARC 5th Report",
+              "text": "States to raise and train their own armed police; CAPFs as last resort."
+            },
+            {
+              "label": "Experts",
+              "text": "Statutory charter and legislative oversight for intelligence agencies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the mandate of India's central armed police forces. What problems arise from their frequent use beyond their primary role? (15 marks)",
+          "steps": [
+            "Intro: three groups of forces; CAPFs under the MHA; Entry 2A.",
+            "Mandates: BSF, ITBP, SSB, Assam Rifles for borders; CRPF for internal security; CISF for installations; NSG for counter-terror.",
+            "Use beyond role: elections, riots, counter-insurgency, VIP security, disaster duty.",
+            "Problems: over-stretch, weaker border vigil, State dependence, morale, cadre disputes, coordination.",
+            "Reforms: GoM 2001, Standing Committee 2018, State armed police capacity, welfare, clear command.",
+            "Conclusion: specialised forces should do specialised jobs; States must carry routine order.",
+            "For 10 marks: list mandates in one line each."
+          ],
+          "answer": "CAPFs were designed as specialist forces; routine use as a general reserve strains them and lets States under-invest in their own police."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: mandates of CAPFs; wants force-wise roles."
+            },
+            {
+              "angle": "Examine: over-deployment and its effects; wants evidence and reform."
+            },
+            {
+              "angle": "Analyse: dual control of Assam Rifles or coastal security layers; wants accountability problem."
+            },
+            {
+              "angle": "Comment: need for a legal framework for intelligence agencies; wants oversight models."
+            },
+            {
+              "angle": "Evaluate: role of central forces in a federal polity; wants Entry 2A and State concerns."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

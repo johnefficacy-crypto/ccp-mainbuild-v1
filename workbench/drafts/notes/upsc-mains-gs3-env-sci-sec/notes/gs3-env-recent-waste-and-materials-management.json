@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-recent-waste-and-materials-management",
+  "title": "Recent developments: waste and materials management",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "4f5f8547-4be1-4a90-8459-0b5cf2bed568",
+    "microtopic_name": "Recent developments: waste & materials management"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Solid Waste Management Rules, 2026; Construction and Demolition Waste Management Rules, 2025",
+    "Environment Protection (End-of-Life Vehicles) Rules, 2025",
+    "E-Waste (Management) Rules, 2022; Battery Waste Management Rules, 2022",
+    "NITI Aayog, Circular Economy action plans (2021)"
+  ],
+  "one_line": "India is rewriting its waste rules around producer responsibility and circularity: new solid waste, construction waste and vehicle rules, and incentives to recycle critical minerals.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "epr",
+      "prompt": "What is the common principle of the new waste rules?",
+      "answer": "Extended producer responsibility: producers meet recovery or recycling targets, evidenced by certificates on a CPCB portal.",
+      "section_key": "core"
+    },
+    {
+      "key": "circ",
+      "prompt": "What is a circular economy?",
+      "answer": "A system that keeps materials in use through design, reuse, repair and recycling, instead of take-make-dispose.",
+      "section_key": "core"
+    },
+    {
+      "key": "elv",
+      "prompt": "Whom do the End-of-Life Vehicles Rules 2025 make responsible?",
+      "answer": "Vehicle producers, who must meet steel-scrapping targets through registered scrapping facilities.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "urban",
+      "prompt": "What is 'urban mining'?",
+      "answer": "Recovering metals such as gold, copper, lithium and cobalt from e-waste, batteries and scrap.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bhopal",
+      "prompt": "What happened to the Union Carbide waste in 2025?",
+      "answer": "About 337 tonnes were moved from Bhopal to Pithampur in January 2025 and incinerated there under High Court supervision.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "four",
+      "prompt": "How many streams must households segregate under the 2026 solid waste rules?",
+      "answer": "Four: wet, dry, sanitary and special-care waste.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Waste rules are made under the **Environment (Protection) Act 1986**. The **2016** rules for solid, plastic, hazardous, bio-medical, construction and e-waste set segregation and producer duties. Since **2022** the Centre has been replacing them stream by stream with **EPR-based** rules."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "EPR streams",
+              "text": "Plastic packaging (2022), e-waste (2022), batteries (2022), waste tyres (2022), used oil (2023), end-of-life vehicles (2025)."
+            },
+            {
+              "label": "Municipal",
+              "text": "Swachh Bharat Mission-Urban 2.0: legacy-dump remediation and processing capacity."
+            },
+            {
+              "label": "Materials security",
+              "text": "Recycling of critical minerals from batteries and electronics."
+            },
+            {
+              "label": "Global",
+              "text": "Basel, Stockholm and Minamata Conventions; plastics-treaty negotiations since 2022."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Solid wastes, bio-medical waste and e-waste' and 'Plastic waste and microplastics' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Municipal waste",
+              "New rules with four-way segregation and bulk-generator duties",
+              "Solid Waste Management Rules 2026"
+            ],
+            [
+              "Construction waste",
+              "Producer responsibility and recycled-content use in large projects",
+              "C&D Rules 2025, in force April 2026"
+            ],
+            [
+              "Vehicles",
+              "Scrapping targets for manufacturers",
+              "ELV Rules 2025"
+            ],
+            [
+              "Critical minerals",
+              "Incentive scheme for recycling capacity",
+              "Rs 1,500 crore scheme, 2025"
+            ],
+            [
+              "Hazardous legacy",
+              "Disposal of Bhopal waste after four decades",
+              "Pithampur incineration, 2025"
+            ],
+            [
+              "Plastics",
+              "Global treaty stalled; domestic EPR and labelling tightened",
+              "Geneva talks, August 2025"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Six waste rules",
+              "2016",
+              "First comprehensive set"
+            ],
+            [
+              "NITI Aayog circular-economy action plans",
+              "2021",
+              "Eleven focus streams"
+            ],
+            [
+              "Single-use plastic ban",
+              "2022",
+              "Low-utility items"
+            ],
+            [
+              "E-waste and battery rules",
+              "2022",
+              "Certificate-based EPR"
+            ],
+            [
+              "End-of-Life Vehicles Rules",
+              "2025",
+              "EPR for automobiles"
+            ],
+            [
+              "C&D Waste Rules",
+              "2025",
+              "EPR for large construction projects"
+            ],
+            [
+              "Critical-mineral recycling incentive",
+              "2025",
+              "Urban mining capacity"
+            ],
+            [
+              "Solid Waste Management Rules",
+              "2026",
+              "Replace the 2016 Rules"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "swm",
+              "claim": "Solid Waste Management Rules, 2026",
+              "value": "Notified January 2026; in force 1 April 2026; replace the 2016 Rules",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC Gazette notification"
+            },
+            {
+              "key": "elv",
+              "claim": "End-of-Life Vehicles Rules, 2025",
+              "value": "Notified January 2025; in force 1 April 2025",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC Gazette notification"
+            },
+            {
+              "key": "cd",
+              "claim": "C&D Waste Management Rules, 2025",
+              "value": "In force 1 April 2026; EPR for projects with built-up area of 20,000 sq m and above",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC Gazette notification"
+            },
+            {
+              "key": "cmr",
+              "claim": "Critical-mineral recycling incentive scheme",
+              "value": "Rs 1,500 crore, approved September 2025 under the National Critical Mineral Mission",
+              "as_of": "2025-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Mines; PIB"
+            },
+            {
+              "key": "plastic",
+              "claim": "Global plastics treaty talks",
+              "value": "Geneva session (August 2025) ended without agreed text",
+              "as_of": "2025-08-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNEP Intergovernmental Negotiating Committee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Portal integrity",
+              "text": "Fake or inflated recycling certificates undermine EPR."
+            },
+            {
+              "label": "Informal sector",
+              "text": "Most collection and dismantling is informal and unsafe; formalisation is slow."
+            },
+            {
+              "label": "Municipal capacity",
+              "text": "New duties without new money or staff."
+            },
+            {
+              "label": "Recycling quality",
+              "text": "Down-cycling and low recovery of critical metals."
+            },
+            {
+              "label": "Legacy sites",
+              "text": "Dumpsites and contaminated industrial sites await remediation; local opposition to disposal."
+            },
+            {
+              "label": "Global gap",
+              "text": "No binding plastics treaty; waste trade leakages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "New rules for solid, construction and vehicle waste; EPR portals; critical-mineral recycling scheme; Bhopal waste disposed."
+            },
+            {
+              "label": "Done",
+              "text": "Mandatory recycled content for plastic packaging in stages; right-to-repair portal."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Design for recyclability, secondary-material markets and public procurement of recycled products."
+            },
+            {
+              "label": "CPCB audits",
+              "text": "Third-party verification of recyclers and environmental compensation for false certificates."
+            },
+            {
+              "label": "Inclusion",
+              "text": "Register and train informal collectors as part of producer take-back systems."
+            },
+            {
+              "label": "Global",
+              "text": "Support a plastics instrument that covers the life cycle with finance for developing countries, as India has argued."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's waste policy is shifting from disposal to circularity. Examine recent regulatory changes and the conditions for their success. (15 marks)",
+          "steps": [
+            "Intro: 2016 rules; move to EPR and circular economy since 2022.",
+            "Recent changes: SWM Rules 2026, C&D Rules 2025, ELV Rules 2025, e-waste and battery rules, critical-mineral recycling.",
+            "Why circularity: resource security, import dependence, landfill and pollution costs.",
+            "Conditions for success: credible EPR audit, informal-sector integration, municipal finance, markets for recycled material.",
+            "Global context: stalled plastics treaty; Basel rules; India's stance.",
+            "Conclusion: rules are in place; verification and markets will decide outcomes.",
+            "For 10 marks: drop the global context."
+          ],
+          "answer": "The rulebook now covers most waste streams through producer responsibility; honest certificates, formalised recyclers and funded municipalities will make it work."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: shift to circular economy in waste rules; wants changes and logic."
+            },
+            {
+              "angle": "Evaluate: EPR as the main instrument; wants strengths and leakages."
+            },
+            {
+              "angle": "Discuss: critical-mineral recycling; wants link to energy transition."
+            },
+            {
+              "angle": "Comment: disposal of legacy hazardous waste (Bhopal); wants lessons."
+            },
+            {
+              "angle": "Analyse: failure of plastics-treaty talks; wants fault lines and India's position."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

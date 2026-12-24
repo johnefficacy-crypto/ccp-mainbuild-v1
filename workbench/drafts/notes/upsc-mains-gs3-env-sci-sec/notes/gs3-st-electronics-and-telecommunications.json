@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-electronics-and-telecommunications",
+  "title": "Electronics and telecommunications: manufacturing push, networks and the 2023 Act",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "d08a6995-9703-4913-9e85-977f3d639281",
+    "microtopic_name": "Electronics and telecommunications"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Telecommunications Act, 2023",
+    "National Policy on Electronics, 2019 (MeitY)",
+    "National Digital Communications Policy, 2018 (DoT)",
+    "Programme for Development of Semiconductors and Display Manufacturing Ecosystem in India (India Semiconductor Mission, 2021)"
+  ],
+  "one_line": "India has become a large assembler of phones and a low-cost data market; the next step is components and chips, universal broadband and a telecom law that balances security with rights.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "Which laws did the Telecommunications Act 2023 replace?",
+      "answer": "The Indian Telegraph Act 1885 and the Indian Wireless Telegraphy Act 1933.",
+      "section_key": "core"
+    },
+    {
+      "key": "spec",
+      "prompt": "How is spectrum assigned under the 2023 Act?",
+      "answer": "By auction as the rule; administrative assignment for uses listed in the First Schedule, including satellite services.",
+      "section_key": "core"
+    },
+    {
+      "key": "ism",
+      "prompt": "What is the outlay of the India Semiconductor Mission (2021)?",
+      "answer": "Rs 76,000 crore, offering fiscal support of 50% of project cost for fabs and assembly units.",
+      "section_key": "core"
+    },
+    {
+      "key": "dbn",
+      "prompt": "What replaced the Universal Service Obligation Fund?",
+      "answer": "Digital Bharat Nidhi, under the 2023 Act, to fund rural, remote and research connectivity.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bhasin",
+      "prompt": "What did Anuradha Bhasin v. Union of India (2020) hold on internet shutdowns?",
+      "answer": "Suspension orders must be published, proportionate and temporary; access to the internet for speech and trade is protected.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s-5g",
+      "prompt": "When were 5G services launched in India?",
+      "answer": "October 2022; the Bharat 6G Vision (2023) targets 6G by 2030.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Electronics and telecom are the hardware and network base of the digital economy. Policy rests on the **National Policy on Electronics 2019**, **production-linked incentives (2020)**, the **India Semiconductor Mission (2021)** and the **Telecommunications Act 2023**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regulators",
+              "text": "DoT and MeitY as ministries; **TRAI** (Act of **1997**); TDSAT for disputes."
+            },
+            {
+              "label": "2023 Act",
+              "text": "Authorisation instead of licences; auction and listed administrative spectrum; right of way; interception and suspension powers; Digital Bharat Nidhi."
+            },
+            {
+              "label": "Manufacturing",
+              "text": "PLI for large-scale electronics and IT hardware; component scheme (2025); semiconductor fabs and assembly units under ISM."
+            },
+            {
+              "label": "Networks",
+              "text": "BharatNet optical fibre to gram panchayats (since 2011); 5G (**2022**); indigenous 4G stack for BSNL."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Telecom and networks' and 'Emerging technologies' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Economy",
+              "Electronics is a large import item after oil; assembly has shifted to India",
+              "India is the second-largest mobile-phone maker by volume"
+            ],
+            [
+              "Value addition",
+              "Assembly adds little; components, displays and chips are imported",
+              "Electronics Component Manufacturing Scheme 2025"
+            ],
+            [
+              "Strategic",
+              "Chip supply is concentrated in East Asia; trusted telecom gear matters for security",
+              "Trusted sources directive (2021)"
+            ],
+            [
+              "Inclusion",
+              "Cheap data widened access, but rural, gender and device gaps persist",
+              "Rural teledensity well below urban"
+            ],
+            [
+              "Rights",
+              "Interception and shutdown powers need safeguards",
+              "*Anuradha Bhasin* (2020); *PUCL* (1997) on tapping"
+            ],
+            [
+              "Sector health",
+              "Few private operators; debt and AGR dues",
+              "Supreme Court AGR judgment 2019"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "TRAI Act",
+              "1997",
+              "Independent tariff and quality regulation"
+            ],
+            [
+              "New Telecom Policy",
+              "1999",
+              "Revenue-share regime; growth of mobile"
+            ],
+            [
+              "PUCL v. Union of India",
+              "1997",
+              "Procedural safeguards for telephone tapping"
+            ],
+            [
+              "BharatNet (as NOFN)",
+              "2011",
+              "Rural broadband backbone"
+            ],
+            [
+              "TRAI differential-pricing regulation",
+              "2016",
+              "Net neutrality: no discriminatory tariffs for data"
+            ],
+            [
+              "National Policy on Electronics",
+              "2019",
+              "Design-led manufacturing; export hub"
+            ],
+            [
+              "PLI schemes",
+              "2020",
+              "Scale in phones and IT hardware"
+            ],
+            [
+              "India Semiconductor Mission",
+              "2021",
+              "Fabs, displays, assembly and design-linked incentive"
+            ],
+            [
+              "5G launch; Telecommunications Act",
+              "2022; 2023",
+              "New networks and new law"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ism2",
+              "claim": "India Semiconductor Mission 2.0",
+              "value": "Approved 15 July 2026 with an outlay of about Rs 1.27 lakh crore",
+              "as_of": "2026-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY; Cabinet press release"
+            },
+            {
+              "key": "subs",
+              "claim": "Wireless telephone subscribers",
+              "value": "About 1,300 million (June 2026)",
+              "as_of": "2026-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Telecom Regulatory Authority of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Import content",
+              "text": "High share of imported components keeps domestic value addition low."
+            },
+            {
+              "label": "Chip ecosystem",
+              "text": "Fabs need water, power, ultra-pure chemicals, skilled staff and long gestation."
+            },
+            {
+              "label": "Digital divide",
+              "text": "Uneven fibre reach, slow BharatNet roll-out, low female phone ownership."
+            },
+            {
+              "label": "Market structure",
+              "text": "Near-duopoly in private mobile; weak public operator."
+            },
+            {
+              "label": "Privacy",
+              "text": "Broad definitions and interception powers in the 2023 Act draw rights concerns."
+            },
+            {
+              "label": "E-waste",
+              "text": "Shorter device life raises waste; informal recycling dominates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "PLI and component schemes; first chip assembly and fab projects approved; design-linked incentive for start-ups."
+            },
+            {
+              "label": "Done",
+              "text": "Amended BharatNet (2023) for last-mile fibre; 4G saturation of uncovered villages; Sanchar Saathi against fraud."
+            },
+            {
+              "label": "NDCP 2018",
+              "text": "Broadband for all, fibre-first approach, recognition of spectrum as a natural resource."
+            },
+            {
+              "label": "TRAI",
+              "text": "Ease right-of-way, share infrastructure, promote public Wi-Fi (PM-WANI)."
+            },
+            {
+              "label": "Safeguards",
+              "text": "Independent review of interception and suspension orders, as *PUCL* and *Bhasin* require."
+            },
+            {
+              "label": "Skills and R&D",
+              "text": "Chips-to-Startup programme; 6G test beds; standards work at 3GPP and ITU."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India has succeeded in assembling electronics but not yet in making them. Examine, and evaluate the policy measures taken to build a semiconductor and component ecosystem. (15 marks)",
+          "steps": [
+            "Intro: second-largest phone maker; electronics a top import; NPE 2019.",
+            "Assembly success: PLI 2020, global firms shifting lines, export growth.",
+            "Why value addition is low: imported components, no fabs, design IP abroad, scale and logistics costs.",
+            "Measures: ISM 2021 (50% support), assembly and fab projects, design-linked incentive, component scheme 2025.",
+            "Constraints and way forward: infrastructure, talent, long horizons; focus on mature nodes, compound semiconductors, design.",
+            "Conclusion: move up the chain from assembly to components to chips and design.",
+            "For 10 marks: merge assembly success into the intro."
+          ],
+          "answer": "Assembly has scaled; durable gains need a component and chip base, universal broadband and a telecom regime that protects both security and rights."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: assembly versus manufacturing; wants value-addition argument and schemes."
+            },
+            {
+              "angle": "Discuss: India Semiconductor Mission; wants rationale, incentives and hurdles."
+            },
+            {
+              "angle": "Critically examine: Telecommunications Act 2023; wants reforms and privacy concerns."
+            },
+            {
+              "angle": "Analyse: digital divide; wants access data and BharatNet record."
+            },
+            {
+              "angle": "Comment: 5G and 6G for development; wants use cases and readiness."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

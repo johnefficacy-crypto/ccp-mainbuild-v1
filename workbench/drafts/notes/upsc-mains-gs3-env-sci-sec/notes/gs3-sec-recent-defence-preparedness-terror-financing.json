@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-recent-defence-preparedness-terror-financing",
+  "title": "Recent developments: defence preparedness and terror financing",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "01e8ce53-5baa-4562-becf-6b729e965ab5",
+    "microtopic_name": "Recent developments: defence preparedness & terror financing"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Defence, Year End Review 2025 and Annual Report 2024-25",
+    "Inter-Services Organisations (Command, Control and Discipline) Act, 2023",
+    "FATF, Mutual Evaluation Report of India (September 2024)",
+    "FATF, Comprehensive Update on Terrorist Financing Risks (July 2025)"
+  ],
+  "one_line": "Defence production and exports are at record levels and jointness reforms are under way, while India uses FATF and UN channels to press action on terror financing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "iso",
+      "prompt": "What does the Inter-Services Organisations Act 2023 enable?",
+      "answer": "Commanders of tri-service organisations can exercise disciplinary and administrative powers over personnel of all three services.",
+      "section_key": "core"
+    },
+    {
+      "key": "fatf",
+      "prompt": "What did FATF's 2024 evaluation say of India?",
+      "answer": "India was placed in 'regular follow-up', with high technical compliance; it was advised to speed up prosecutions.",
+      "section_key": "core"
+    },
+    {
+      "key": "tf",
+      "prompt": "What did FATF's July 2025 report on terror financing note?",
+      "answer": "Continued risks from State sponsorship, and misuse of e-commerce and online payment services, with Indian case studies.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "chakra",
+      "prompt": "What is Mission Sudarshan Chakra?",
+      "answer": "A national air- and missile-defence shield for strategic and civilian sites, announced on 15 August 2025 with a 2035 horizon.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nmft",
+      "prompt": "What is the 'No Money for Terror' conference?",
+      "answer": "A ministerial series on countering terror financing; India hosted the third edition in New Delhi in November 2022.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "targets",
+      "prompt": "What are the 2029 defence industry targets?",
+      "answer": "Rs 3 lakh crore of production and Rs 50,000 crore of exports.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Defence preparedness depends on **force structure** (CDS and Department of Military Affairs since 2019-20; theatre commands proposed), **equipment** (DAP 2020, indigenisation) and **budget**. Terror financing is countered through the **UAPA**, **PMLA**, FIU-IND, NIA and the **FATF** standards."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reforms",
+              "text": "Agnipath recruitment (2022); corporatised ordnance factories (2021); ISO Act (2023); 2025 declared 'Year of Reforms' by the Ministry of Defence."
+            },
+            {
+              "label": "Capability",
+              "text": "Air defence, drones and counter-drone systems, long-range precision strike, space-based surveillance."
+            },
+            {
+              "label": "Terror finance channels",
+              "text": "Hawala, cash couriers, narcotics, charities, crowdfunding, virtual assets, e-commerce."
+            },
+            {
+              "label": "Forums",
+              "text": "FATF, UNSC 1267 Committee, No Money for Terror, bilateral working groups."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Armed forces structure and ranks' and 'Defence hardware and platforms' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Lessons of 2025",
+              "Integrated air defence, drones and precision weapons were central",
+              "Operation Sindoor, May 2025"
+            ],
+            [
+              "Industry",
+              "Record production and exports; private share rising",
+              "Rs 1.51 lakh crore and Rs 23,622 crore in 2024-25"
+            ],
+            [
+              "Jointness",
+              "Legal basis for joint commands; theatre commands pending",
+              "ISO Act rules notified 2025"
+            ],
+            [
+              "Fighter and engine gap",
+              "Squadron strength below sanction; deliveries delayed",
+              "Tejas Mk-1A orders of 2021 and 2025"
+            ],
+            [
+              "FATF track",
+              "India rated well; pushes for scrutiny of cross-border sponsorship",
+              "Mutual evaluation 2024; July 2025 report"
+            ],
+            [
+              "New channels",
+              "Online marketplaces, payment apps and crypto in terror logistics",
+              "FATF 2025 case studies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Pakistan on FATF grey list",
+              "2018-22",
+              "Leverage and its limits"
+            ],
+            [
+              "Chief of Defence Staff created",
+              "2019",
+              "Jointness"
+            ],
+            [
+              "DAP 2020",
+              "2020",
+              "Indigenous-first procurement"
+            ],
+            [
+              "Agnipath scheme",
+              "2022",
+              "Four-year enlistment; 25% retention"
+            ],
+            [
+              "No Money for Terror conference, New Delhi",
+              "2022",
+              "India's proposal for a permanent secretariat"
+            ],
+            [
+              "ISO Act",
+              "2023",
+              "Tri-service command powers"
+            ],
+            [
+              "Agni-5 MIRV test (Mission Divyastra)",
+              "2024",
+              "Multiple-warhead capability"
+            ],
+            [
+              "FATF mutual evaluation of India",
+              "2024",
+              "Regular follow-up category"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "prod",
+              "claim": "Defence production and exports, 2024-25",
+              "value": "Production Rs 1.51 lakh crore; exports Rs 23,622 crore",
+              "as_of": "2025-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "budget",
+              "claim": "Defence budget, 2026-27",
+              "value": "About Rs 7.85 lakh crore; capital outlay about Rs 2.19 lakh crore",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Union Budget documents"
+            },
+            {
+              "key": "theatre",
+              "claim": "Integrated theatre commands",
+              "value": "None created yet; proposal awaits approval of the Cabinet Committee on Security",
+              "as_of": "2026-12-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "iso",
+              "claim": "ISO Act rules",
+              "value": "Inter-Services Organisations (Command, Control and Discipline) Rules notified May 2025",
+              "as_of": "2025-05-27",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "fatf25",
+              "claim": "FATF report on terrorist financing risks",
+              "value": "Published July 2025; cites State sponsorship and misuse of e-commerce platforms",
+              "as_of": "2025-07-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Financial Action Task Force"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Capital budget",
+              "text": "Pay and pensions limit modernisation; defence spending is under 2% of GDP excluding pensions by several estimates."
+            },
+            {
+              "label": "Delays",
+              "text": "Fighters, submarines and engines behind schedule."
+            },
+            {
+              "label": "Theatre commands",
+              "text": "Inter-service differences on structure and control of air assets."
+            },
+            {
+              "label": "Agnipath",
+              "text": "Supporters cite a younger profile and lower pension bill; critics cite training time, cohesion and post-service prospects."
+            },
+            {
+              "label": "Terror finance",
+              "text": "Small-value, digital and cross-border flows are hard to trace; convictions are few."
+            },
+            {
+              "label": "Sanctions politics",
+              "text": "UNSC listings are blocked or delayed by holds from permanent members."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Record domestic procurement share; positive indigenisation lists; emergency procurement powers; integrated air-defence network."
+            },
+            {
+              "label": "Done",
+              "text": "NIA terror-funding cells; attachment under UAPA and PMLA; crypto platforms under PMLA reporting."
+            },
+            {
+              "label": "Shekatkar Committee",
+              "text": "Redeploy non-combat manpower; integrate logistics and training."
+            },
+            {
+              "label": "Standing Committee on Defence",
+              "text": "Raise capital outlay and R&D share; time-bound acquisitions."
+            },
+            {
+              "label": "FATF 2024",
+              "text": "Conclude money-laundering and terror-financing trials faster; protect non-profits from abuse with a risk-based approach."
+            },
+            {
+              "label": "Diplomacy",
+              "text": "Press for objective UNSC listings and for accountability of States that sponsor or shelter terrorists, as India has stated."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Recent events have tested both India's military preparedness and its campaign against terror financing. Discuss the reforms under way and the gaps that remain. (15 marks)",
+          "steps": [
+            "Intro: preparedness as structure, equipment and budget; terror finance as the enabling network.",
+            "Preparedness reforms: CDS, ISO Act, indigenisation, record production and exports; lessons of May 2025.",
+            "Gaps: fighter strength, engines, theatre commands, capital budget, Agnipath debate.",
+            "Terror financing: channels old and new; FATF 2024 evaluation and 2025 risk report; domestic tools.",
+            "Way forward: assured capital funding, joint structures, faster trials, tracing digital flows, multilateral pressure.",
+            "Conclusion: deterrence needs both capable forces and choked funding.",
+            "For 10 marks: merge gaps into the way forward."
+          ],
+          "answer": "Capability and jointness are improving but unevenly; cutting terror finance needs faster trials at home and consistent pressure abroad."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: recent defence reforms; wants structure, industry, gaps."
+            },
+            {
+              "angle": "Examine: theatre commands; wants rationale and inter-service concerns."
+            },
+            {
+              "angle": "Evaluate: India's use of FATF against terror financing; wants gains and limits."
+            },
+            {
+              "angle": "Analyse: new channels of terror financing; wants digital and trade-based routes."
+            },
+            {
+              "angle": "Critically examine: Agnipath; wants both views and evidence so far."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

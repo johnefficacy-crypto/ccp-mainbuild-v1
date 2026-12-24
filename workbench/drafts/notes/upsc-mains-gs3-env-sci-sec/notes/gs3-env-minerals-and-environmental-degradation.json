@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-minerals-and-environmental-degradation",
+  "title": "Minerals and environmental degradation: mining impacts, law and just transition",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "e99332aa-0545-4ab5-b851-1845c178f47f",
+    "microtopic_name": "Minerals and environmental degradation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mines and Minerals (Development and Regulation) Act, 1957, as amended in 2015, 2021 and 2023",
+    "National Mineral Policy, 2019",
+    "Goa Foundation v. Union of India (2014); Common Cause v. Union of India (2017)",
+    "Sustainable Sand Mining Management Guidelines (2016) and Enforcement and Monitoring Guidelines for Sand Mining (2020)"
+  ],
+  "one_line": "Mining sustains industry but degrades land, water and forests in tribal districts; the law now pairs auctions with District Mineral Foundations, yet closure and restoration lag.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "dmf",
+      "prompt": "Which section created the District Mineral Foundation and when?",
+      "answer": "Section 9B of the MMDR Act, inserted in 2015; funds are spent under PMKKKY.",
+      "section_key": "core"
+    },
+    {
+      "key": "goa",
+      "prompt": "What did Goa Foundation (2014) contribute?",
+      "answer": "Inter-generational equity in mining: a cap on extraction and a permanent fund for future generations.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cc",
+      "prompt": "What did Common Cause (2017) order on illegal mining in Odisha?",
+      "answer": "Recovery of 100% of the price of mineral mined without or beyond environmental and forest clearances.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "samatha",
+      "prompt": "What did Samatha v. State of Andhra Pradesh (1997) hold?",
+      "answer": "Government land in Scheduled Areas cannot be leased to non-tribals or private companies for mining.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rathole",
+      "prompt": "When did the NGT ban rat-hole coal mining in Meghalaya?",
+      "answer": "April 2014; the Supreme Court upheld the ban in 2019.",
+      "section_key": "issues"
+    },
+    {
+      "key": "minor",
+      "prompt": "Who regulates minor minerals such as sand?",
+      "answer": "State Governments, under Section 15 of the MMDR Act.",
+      "section_key": "core"
+    },
+    {
+      "key": "nmp",
+      "prompt": "Which policy speaks of inter-generational equity in minerals?",
+      "answer": "National Mineral Policy 2019.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Minerals are finite and site-bound; India's reserves lie under forests and Scheduled Areas of central and eastern States. Regulation is under the **MMDR Act 1957**: major minerals by the Centre's framework, **minor minerals** by States (Section 15)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "2015 amendment",
+              "text": "Auctions replace discretionary grant; **District Mineral Foundation** (Section 9B) and National Mineral Exploration Trust."
+            },
+            {
+              "label": "2023 amendment",
+              "text": "Central auction of **critical minerals**; exploration licences for deep-seated minerals."
+            },
+            {
+              "label": "Clearances",
+              "text": "Mining plan with progressive and final closure plan; environmental and forest clearance; gram sabha consent under PESA and FRA."
+            },
+            {
+              "label": "Policy",
+              "text": "National Mineral Policy **2019**: sustainable mining, inter-generational equity, exclusive mining zones."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Toxic metals and industrial pollution' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Land",
+              "Open-cast pits, overburden dumps and subsidence",
+              "Jharia coalfield fires burning for about a century"
+            ],
+            [
+              "Water",
+              "Acid mine drainage, siltation, falling water tables",
+              "Rivers turning acidic in Meghalaya coal areas"
+            ],
+            [
+              "Air",
+              "Dust and haulage emissions around mines and stockyards",
+              "Critically polluted clusters such as Singrauli and Korba"
+            ],
+            [
+              "Forest and wildlife",
+              "Diversion fragments dense forest and corridors",
+              "Hasdeo Arand coal blocks; Saranda iron ore"
+            ],
+            [
+              "Social",
+              "Displacement and health burden in tribal districts: the resource curse",
+              "DMF districts rank low on human development"
+            ],
+            [
+              "Rivers and coast",
+              "Sand mining alters channels; beach-sand mining erodes coasts",
+              "Deepak Kumar (2012): clearance for small leases too"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Samatha judgment",
+              "1997",
+              "Tribal land and mining in Scheduled Areas"
+            ],
+            [
+              "Kudremukh closure",
+              "2005",
+              "Supreme Court ended iron-ore mining inside a national park"
+            ],
+            [
+              "Justice M. B. Shah Commission",
+              "2010-13",
+              "Illegal iron and manganese mining in Goa, Odisha, Karnataka"
+            ],
+            [
+              "Deepak Kumar v. State of Haryana",
+              "2012",
+              "Environmental clearance for minor minerals"
+            ],
+            [
+              "Niyamgiri judgment",
+              "2013",
+              "Gram sabha decides on bauxite mining"
+            ],
+            [
+              "Goa Foundation",
+              "2014",
+              "Inter-generational equity; permanent fund"
+            ],
+            [
+              "MMDR Amendment; PMKKKY",
+              "2015",
+              "Auctions; DMF for affected people"
+            ],
+            [
+              "Common Cause",
+              "2017",
+              "100% compensation for illegal mining"
+            ],
+            [
+              "National Mineral Policy",
+              "2019",
+              "Sustainability framework"
+            ],
+            [
+              "Critical minerals list (30 minerals)",
+              "2023",
+              "Lithium, cobalt, rare earths; new mining pressure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Illegal mining",
+              "text": "Extraction beyond lease limits and without clearances, especially sand and iron ore."
+            },
+            {
+              "label": "Poor closure",
+              "text": "Abandoned and orphan mines are left unreclaimed; closure funds are inadequate."
+            },
+            {
+              "label": "DMF spending",
+              "text": "Money goes to construction far from affected villages; gram sabhas have little say."
+            },
+            {
+              "label": "Rat-hole mining",
+              "text": "Unscientific coal mining in Meghalaya continues despite the ban."
+            },
+            {
+              "label": "Cumulative impact",
+              "text": "Clusters of mines are cleared lease by lease."
+            },
+            {
+              "label": "Energy transition",
+              "text": "Critical-mineral demand and deep-sea mining open new frontiers of damage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Star rating of mines; Mining Surveillance System using satellites; revised PMKKKY guidelines (2024)."
+            },
+            {
+              "label": "Done",
+              "text": "Sand-mining guidelines 2016 and 2020: district survey reports, replenishment studies, monitoring."
+            },
+            {
+              "label": "Goa Foundation",
+              "text": "Cap extraction and save part of revenue in a future-generations fund."
+            },
+            {
+              "label": "National Mineral Policy 2019",
+              "text": "Declare 'no-go' areas; adopt the Sustainable Development Framework."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Just-transition plans for coal districts using DMF and reclamation of closed mines."
+            },
+            {
+              "label": "Circularity",
+              "text": "Urban mining and recycling of critical minerals; manufactured sand to replace river sand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Mining-rich districts of India remain among its poorest and most degraded. Examine the causes and assess the measures taken to make mining sustainable. (15 marks)",
+          "steps": [
+            "Intro: mineral belt overlaps forest and Scheduled Areas; MMDR Act framework.",
+            "Environmental costs: land, water, air, forest; Jharia, Meghalaya, Singrauli.",
+            "Social costs: displacement, health, weak local benefit: resource curse.",
+            "Legal response: Samatha 1997, Goa Foundation 2014, Common Cause 2017; DMF and PMKKKY 2015; NMP 2019.",
+            "Gaps and reform: closure, illegal mining, DMF governance; no-go areas, future fund, just transition.",
+            "Conclusion: treat minerals as shared inheritance; mine less, recycle more, restore fully.",
+            "For 10 marks: merge environmental and social costs."
+          ],
+          "answer": "Minerals are a one-time inheritance; lawful extraction, real local benefit and full restoration decide whether mining develops or degrades a region."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: paradox of mineral-rich but poor districts; wants environmental and governance causes."
+            },
+            {
+              "angle": "Discuss: environmental impact of sand or coal mining; wants specific mechanisms and regulation."
+            },
+            {
+              "angle": "Evaluate: District Mineral Foundation; wants purpose, spending pattern and reform."
+            },
+            {
+              "angle": "Critically examine: critical-minerals push; wants strategic need against ecological cost."
+            },
+            {
+              "angle": "Explain: inter-generational equity in mining; wants Goa Foundation and policy use."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

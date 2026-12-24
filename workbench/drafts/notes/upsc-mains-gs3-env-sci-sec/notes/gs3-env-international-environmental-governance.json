@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-international-environmental-governance",
+  "title": "International environmental governance: regimes, principles and India's role",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "60d47fe4-ba4e-426e-af16-ed440ae63a1b",
+    "microtopic_name": "International environmental governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Stockholm Declaration (1972) and Rio Declaration on Environment and Development (1992)",
+    "UNFCCC, Convention on Biological Diversity and UN Convention to Combat Desertification (texts)",
+    "Montreal Protocol (1987) and Kigali Amendment (2016)",
+    "Kunming-Montreal Global Biodiversity Framework (CBD decision 15/4, 2022)"
+  ],
+  "one_line": "From Stockholm 1972 to the 2022 biodiversity framework, global regimes rest on consent and differentiated duties; finance, compliance and fragmentation remain the weak points.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "p21",
+      "prompt": "What does Stockholm Principle 21 state?",
+      "answer": "States have the sovereign right to exploit their resources and the duty not to damage the environment beyond their borders.",
+      "section_key": "core"
+    },
+    {
+      "key": "rio",
+      "prompt": "Which three conventions came from the Rio process?",
+      "answer": "UNFCCC, CBD (both opened at Rio 1992) and UNCCD (adopted 1994).",
+      "section_key": "core"
+    },
+    {
+      "key": "kigali",
+      "prompt": "What does India owe under the Kigali Amendment?",
+      "answer": "Phase-down of HFCs from 2032, reaching an 85% cut by 2047; ratified 2021.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gef",
+      "prompt": "Which body is the financial mechanism for several conventions?",
+      "answer": "The Global Environment Facility (1991), serving CBD, UNFCCC, UNCCD, Stockholm and Minamata conventions.",
+      "section_key": "core"
+    },
+    {
+      "key": "gbf",
+      "prompt": "What is the headline target of the Kunming-Montreal Framework?",
+      "answer": "Conserve 30% of land, inland waters and sea by 2030; 23 targets in all.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "isa",
+      "prompt": "Which treaty-based bodies has India initiated?",
+      "answer": "International Solar Alliance (2015), Coalition for Disaster Resilient Infrastructure (2019), International Big Cat Alliance (2023).",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**International environmental governance** is the set of treaties, institutions and funds through which States manage shared environmental problems. It began with the **Stockholm Conference 1972** (which created UNEP) and took its present shape at **Rio 1992**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Principles",
+              "text": "Sovereignty with no-harm duty (Stockholm **Principle 21**); CBDR (Rio **Principle 7**); precaution (**15**); polluter pays (**16**)."
+            },
+            {
+              "label": "Institutions",
+              "text": "UNEP, Nairobi; UN Environment Assembly (2012); conferences of the parties; IPCC and IPBES as science bodies."
+            },
+            {
+              "label": "Finance",
+              "text": "Global Environment Facility (**1991**); Green Climate Fund (**2010**); Multilateral Fund of the Montreal Protocol."
+            },
+            {
+              "label": "Clusters",
+              "text": "Climate; biodiversity (CBD, CITES, Ramsar, CMS); chemicals and waste (Basel, Rotterdam, Stockholm, Minamata); oceans (UNCLOS, BBNJ)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Climate treaties, institutions and initiatives' and 'Ozone depletion and the Montreal Protocol' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Success case",
+              "Binding schedule, funding and trade measures together",
+              "Montreal Protocol: universal ratification; ozone layer recovering"
+            ],
+            [
+              "Climate",
+              "Moved from binding targets to pledges with review",
+              "Kyoto 1997 to Paris 2015"
+            ],
+            [
+              "Biodiversity",
+              "Targets without enforcement",
+              "Aichi targets missed; 2022 Framework adds monitoring"
+            ],
+            [
+              "North-South",
+              "Who pays and who cuts first",
+              "CBDR-RC; finance and technology transfer"
+            ],
+            [
+              "Trade linkage",
+              "Unilateral measures act as environmental policy",
+              "EU carbon border adjustment and deforestation regulation"
+            ],
+            [
+              "India's role",
+              "From defensive negotiator to institution builder",
+              "ISA, CDRI, Global Biofuels Alliance (2023), LiFE"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Stockholm Conference",
+              "1972",
+              "UNEP; Indira Gandhi's speech linking poverty and environment"
+            ],
+            [
+              "Montreal Protocol",
+              "1987",
+              "Model of an effective treaty"
+            ],
+            [
+              "Basel Convention",
+              "1989",
+              "Transboundary movement of hazardous waste"
+            ],
+            [
+              "Rio Earth Summit",
+              "1992",
+              "Three conventions; Agenda 21; Rio principles"
+            ],
+            [
+              "Stockholm Convention on POPs",
+              "2001",
+              "Elimination of persistent organic pollutants"
+            ],
+            [
+              "Minamata Convention",
+              "2013",
+              "Mercury"
+            ],
+            [
+              "Paris Agreement; 2030 Agenda",
+              "2015",
+              "NDCs; SDGs"
+            ],
+            [
+              "Kigali Amendment",
+              "2016",
+              "HFC phase-down; avoids up to 0.5 degrees C warming"
+            ],
+            [
+              "Kunming-Montreal Framework",
+              "2022",
+              "30 by 30; 200 billion dollars a year by 2030"
+            ],
+            [
+              "BBNJ Agreement (High Seas Treaty)",
+              "2023",
+              "Marine protected areas beyond national jurisdiction"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "bbnj",
+              "claim": "High Seas Treaty (BBNJ Agreement)",
+              "value": "Adopted June 2023; 60 ratifications reached September 2025; in force January 2026",
+              "as_of": "2026-01-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Treaty Collection; Ministry of Earth Sciences"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fragmentation",
+              "text": "Hundreds of agreements with separate secretariats and overlapping reporting."
+            },
+            {
+              "label": "Weak compliance",
+              "text": "Most regimes lack sanctions; they rely on reporting and peer pressure."
+            },
+            {
+              "label": "Finance shortfall",
+              "text": "Pledges lag needs; much climate finance is loans."
+            },
+            {
+              "label": "Unilateralism",
+              "text": "Border carbon taxes and import rules shift costs to developing exporters."
+            },
+            {
+              "label": "Withdrawal risk",
+              "text": "Major emitters leaving or rejoining agreements weakens trust."
+            },
+            {
+              "label": "UNEP's status",
+              "text": "A programme, not a specialised agency, with a small and voluntary budget."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done by India",
+              "text": "Ratified Kigali (2021); hosted UNCCD COP14 (2019) and CMS COP13 (2020); launched ISA, CDRI, IBCA."
+            },
+            {
+              "label": "Done globally",
+              "text": "Loss and Damage Fund (2023); Global Biodiversity Framework Fund (2023); BBNJ Agreement."
+            },
+            {
+              "label": "Rio+20 outcome",
+              "text": "Strengthen UNEP with universal membership: UNEA created."
+            },
+            {
+              "label": "India's position",
+              "text": "Equity, CBDR-RC, grant finance and technology access as conditions for higher ambition."
+            },
+            {
+              "label": "Synergy",
+              "text": "Joint action across the three Rio conventions through nature-based solutions."
+            },
+            {
+              "label": "Trade",
+              "text": "Resolve border measures in the WTO and UNFCCC, not unilaterally."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Why did the Montreal Protocol succeed where climate and biodiversity regimes have struggled? What lessons follow for global environmental governance? (15 marks)",
+          "steps": [
+            "Intro: Stockholm 1972 to Rio 1992; consent-based regimes.",
+            "Montreal's design: clear science, few producers, substitutes available, binding schedule, Multilateral Fund, trade restrictions on non-parties.",
+            "Climate and biodiversity: economy-wide stakes, many actors, pledges without enforcement, finance gaps (Aichi missed).",
+            "North-South fault line: CBDR-RC, finance, technology; rise of unilateral trade measures.",
+            "Lessons: differentiated but binding duties, dedicated funds, monitoring; India's institution building (ISA, CDRI).",
+            "Conclusion: effective regimes pair obligation with support.",
+            "For 10 marks: merge the North-South head into lessons."
+          ],
+          "answer": "Regimes work when duties are differentiated, financed and monitored; Montreal had all three, climate and biodiversity regimes still lack them."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: success of Montreal against climate regime; wants design features compared."
+            },
+            {
+              "angle": "Discuss: CBDR and its evolution; wants Rio, Kyoto, Paris."
+            },
+            {
+              "angle": "Examine: India's role in global environmental governance; wants positions and initiatives."
+            },
+            {
+              "angle": "Critically examine: unilateral trade measures such as CBAM; wants environmental logic and equity objection."
+            },
+            {
+              "angle": "Evaluate: Kunming-Montreal Framework; wants targets, finance and India's commitments."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

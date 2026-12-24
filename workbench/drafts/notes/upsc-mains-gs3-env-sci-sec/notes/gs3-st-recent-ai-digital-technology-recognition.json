@@ -1,0 +1,376 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-recent-ai-digital-technology-recognition",
+  "title": "Recent developments: AI, digital technology and recognition",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "9ce1866d-2cc2-47d6-bb43-1ae9cc09c24b",
+    "microtopic_name": "Recent developments: AI, digital technology & recognition"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Cabinet approval of the IndiaAI Mission (March 2024); India AI Governance Guidelines (MeitY, November 2025)",
+    "Digital Personal Data Protection Act, 2023 and Digital Personal Data Protection Rules, 2025",
+    "G20 New Delhi Leaders' Declaration (2023), G20 Framework for Systems of Digital Public Infrastructure",
+    "Ministry of Home Affairs notification instituting the Rashtriya Vigyan Puraskar (2023)"
+  ],
+  "one_line": "India is building public AI compute, data-protection rules and chip capacity on top of its digital public infrastructure, while science prizes of 2024 marked AI's arrival in mainstream research.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "dpi",
+      "prompt": "What are the three layers of India Stack?",
+      "answer": "Identity (Aadhaar), payments (UPI) and data exchange (DigiLocker, Account Aggregator) on open, interoperable rails.",
+      "section_key": "core"
+    },
+    {
+      "key": "pillars",
+      "prompt": "Name four pillars of the IndiaAI Mission.",
+      "answer": "Compute capacity, AIKosh datasets platform, innovation centre for foundation models, FutureSkills, start-up financing, application development, safe and trusted AI.",
+      "section_key": "core"
+    },
+    {
+      "key": "nobel24",
+      "prompt": "Why were the 2024 science Nobels notable for AI?",
+      "answer": "Physics went to Hopfield and Hinton for neural networks; Chemistry to Baker, Hassabis and Jumper for protein design and structure prediction.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rvp",
+      "prompt": "What is the Rashtriya Vigyan Puraskar?",
+      "answer": "National science awards instituted in 2023 in four categories: Vigyan Ratna, Vigyan Shri, Vigyan Yuva-Shanti Swarup Bhatnagar and Vigyan Team.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "guide",
+      "prompt": "What approach do India's 2025 AI governance guidelines take?",
+      "answer": "No separate AI law for now: rely on existing statutes, with risk-based, sector-led oversight and an AI governance group.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "frt",
+      "prompt": "What legal test applies to facial recognition by the State?",
+      "answer": "The Puttaswamy test: a law, a legitimate aim, and proportionality with safeguards.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** India's digital strategy rests on **digital public infrastructure** (Aadhaar 2009, UPI 2016, DigiLocker, ONDC), the **IT Act 2000**, the **DPDP Act 2023** and missions on AI, semiconductors and quantum. 'Recognition' here covers both honours for science and machine recognition of faces and speech."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "AI",
+              "text": "NITI Aayog strategy (2018); **IndiaAI Mission (2024)**; AI Safety Institute; summit series from Bletchley (2023) to New Delhi (2026)."
+            },
+            {
+              "label": "Data",
+              "text": "DPDP Act **2023**, with Rules notified in **2025**."
+            },
+            {
+              "label": "Hardware",
+              "text": "India Semiconductor Mission (**2021**); National Supercomputing Mission (2015)."
+            },
+            {
+              "label": "Honours",
+              "text": "Rashtriya Vigyan Puraskar replaced a large number of departmental science awards from 2024."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Artificial intelligence and machine learning' and 'Data protection and digital governance' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Public compute",
+              "Subsidised GPU access for researchers and start-ups",
+              "IndiaAI compute portal"
+            ],
+            [
+              "Governance",
+              "Guidelines instead of a statute; labelling of synthetic media under intermediary rules",
+              "AI Governance Guidelines, November 2025"
+            ],
+            [
+              "Global role",
+              "Host of the fourth AI summit; voice for the Global South on access",
+              "AI Impact Summit, February 2026"
+            ],
+            [
+              "DPI export",
+              "India Stack modules offered to partner countries",
+              "G20 DPI framework 2023; UPI links abroad"
+            ],
+            [
+              "Machine recognition",
+              "Face and voice recognition in airports, policing and welfare",
+              "Digi Yatra; Bhashini; privacy concerns under *Puttaswamy*"
+            ],
+            [
+              "Scientific recognition",
+              "AI work honoured by Nobel committees; new national awards",
+              "Nobel Prizes 2024; Rashtriya Vigyan Puraskar"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Aadhaar; UPI",
+              "2009; 2016",
+              "Identity and payment rails"
+            ],
+            [
+              "Puttaswamy judgment",
+              "2017",
+              "Privacy test for digital systems"
+            ],
+            [
+              "India Semiconductor Mission",
+              "2021",
+              "Chip fabrication and design"
+            ],
+            [
+              "Bhashini",
+              "2022",
+              "Language AI for Indian languages"
+            ],
+            [
+              "DPDP Act",
+              "2023",
+              "Data-protection statute"
+            ],
+            [
+              "IndiaAI Mission",
+              "2024",
+              "Public AI infrastructure"
+            ],
+            [
+              "Nobel Prizes in Physics and Chemistry",
+              "2024",
+              "AI methods at the centre of science"
+            ],
+            [
+              "EU AI Act",
+              "2024",
+              "Risk-based comparator"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "summit",
+              "claim": "India AI Impact Summit",
+              "value": "New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies",
+              "as_of": "2026-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY; Ministry of External Affairs"
+            },
+            {
+              "key": "gpu",
+              "claim": "GPUs available under the IndiaAI compute pillar",
+              "value": "Over 38,000",
+              "as_of": "2026-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY, IndiaAI Mission"
+            },
+            {
+              "key": "rules",
+              "claim": "DPDP Rules, 2025",
+              "value": "Notified 14 November 2025; phased over 18 months",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY"
+            },
+            {
+              "key": "guide",
+              "claim": "India AI Governance Guidelines",
+              "value": "Released by MeitY in November 2025",
+              "as_of": "2025-11-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY, IndiaAI Mission"
+            },
+            {
+              "key": "ism2",
+              "claim": "India Semiconductor Mission 2.0",
+              "value": "Approved 15 July 2026; outlay about Rs 1.27 lakh crore",
+              "as_of": "2026-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY; Cabinet press release"
+            },
+            {
+              "key": "rvp",
+              "claim": "First Rashtriya Vigyan Puraskar",
+              "value": "Conferred August 2024; Vigyan Ratna to G. Padmanabhan; Vigyan Team award to the Chandrayaan-3 team",
+              "as_of": "2024-08-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Rashtrapati Bhavan; Ministry of Science and Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dependence",
+              "text": "Frontier models, GPUs and cloud are foreign-owned."
+            },
+            {
+              "label": "Regulatory gap",
+              "text": "No binding rules on high-risk AI, liability or audits."
+            },
+            {
+              "label": "Deepfakes and fraud",
+              "text": "Synthetic media and voice cloning in scams and elections."
+            },
+            {
+              "label": "Privacy",
+              "text": "Facial recognition and data-sharing run ahead of safeguards; DPDP exemptions are debated."
+            },
+            {
+              "label": "Jobs",
+              "text": "IT services employment exposed to automation."
+            },
+            {
+              "label": "Energy and water",
+              "text": "Data centres add to power and cooling demand."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IndiaAI compute and AIKosh; DPDP Rules; semiconductor units under construction; AI summit hosted."
+            },
+            {
+              "label": "Done",
+              "text": "National awards rationalised into the Rashtriya Vigyan Puraskar."
+            },
+            {
+              "label": "AI Governance Guidelines 2025",
+              "text": "Risk classification, incident reporting, techno-legal tools such as content provenance."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "Institutions for skilling and social protection as AI spreads."
+            },
+            {
+              "label": "Standing Committee on Communications and IT",
+              "text": "Legal framework for deepfakes and platform accountability."
+            },
+            {
+              "label": "Sovereign capability",
+              "text": "Indigenous foundation models in Indian languages; domestic chips and data centres."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine recent steps taken by India to build capability and governance in artificial intelligence and digital technology. Are they adequate to the risks? (15 marks)",
+          "steps": [
+            "Intro: DPI base; IndiaAI Mission 2024; DPDP Act and Rules.",
+            "Capability: public compute, datasets, language models, semiconductor mission, summit diplomacy.",
+            "Governance: guidelines of 2025, intermediary-rule duties, DPDP consent regime; no AI statute.",
+            "Risks: deepfakes, privacy and facial recognition, bias, jobs, foreign dependence.",
+            "Adequacy and way forward: binding duties for high-risk uses, audits, skilling, sovereign compute.",
+            "Conclusion: innovation-first approach needs accountability to keep trust.",
+            "For 10 marks: merge capability and governance."
+          ],
+          "answer": "India has moved fast on capacity and lightly on regulation; binding safeguards for high-risk uses are the missing complement."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: India's AI capability and governance; wants mission, rules, gaps."
+            },
+            {
+              "angle": "Discuss: digital public infrastructure as a development model; wants components and export."
+            },
+            {
+              "angle": "Critically examine: facial recognition by the State; wants uses and privacy test."
+            },
+            {
+              "angle": "Comment: AI in scientific discovery; wants Nobel 2024 examples."
+            },
+            {
+              "angle": "Analyse: DPDP Rules 2025; wants obligations, timeline, concerns."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

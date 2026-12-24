@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-recent-internal-conflict-law-and-order",
+  "title": "Recent developments: internal conflict and law-and-order",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "baae92c1-8cdc-4c91-b529-3da4945c393d",
+    "microtopic_name": "Recent developments: internal conflict & law-and-order"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Home Affairs, Annual Report 2024-25",
+    "Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam, 2023 (in force 1 July 2024)",
+    "In Re: Article 370 of the Constitution (Supreme Court, 11 December 2023)",
+    "Armed Forces (Special Powers) Act, 1958: MHA notifications of disturbed areas"
+  ],
+  "one_line": "Violence from Left Wing Extremism and North-East insurgency has fallen to historic lows, new criminal codes are in force, and Manipur, Jammu and Kashmir and Ladakh remain the unsettled theatres.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "codes",
+      "prompt": "Which laws replaced the IPC, CrPC and Evidence Act, and when?",
+      "answer": "Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita and Bharatiya Sakshya Adhiniyam, from 1 July 2024.",
+      "section_key": "core"
+    },
+    {
+      "key": "s152",
+      "prompt": "What replaced the sedition offence?",
+      "answer": "Section 152 of the BNS: acts endangering the sovereignty, unity and integrity of India; Section 124A IPC stands repealed.",
+      "section_key": "core"
+    },
+    {
+      "key": "a370",
+      "prompt": "What did the Supreme Court hold on Article 370 in December 2023?",
+      "answer": "It upheld the 2019 abrogation and asked for restoration of statehood and for Assembly elections by September 2024.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "manipur",
+      "prompt": "When did ethnic violence begin in Manipur?",
+      "answer": "3 May 2023, between Meitei and Kuki-Zo communities, after a tribal solidarity march over the Scheduled Tribe demand.",
+      "section_key": "core"
+    },
+    {
+      "key": "lwe",
+      "prompt": "What deadline did the Union Government set for ending Left Wing Extremism?",
+      "answer": "31 March 2026.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ulfa",
+      "prompt": "Which accord was signed with the pro-talks ULFA faction?",
+      "answer": "A tripartite memorandum of settlement on 29 December 2023 with the Centre and Assam.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Internal conflict in India has three long-running theatres: **Jammu and Kashmir**, **Left Wing Extremism** in central India and the **North-East**. Public order is a State subject; the Union acts under **Article 355**, through CAPFs, the NIA and special laws."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "New criminal codes in force from **1 July 2024**: terrorism (Section 113), organised crime (111) and mob lynching (103(2)) defined in the BNS."
+            },
+            {
+              "label": "LWE",
+              "text": "National Policy 2015 and SAMADHAN; affected districts fell from 126 (2018) to 38 (2024)."
+            },
+            {
+              "label": "North-East",
+              "text": "Peace accords 2019-24; AFSPA areas reduced; Manipur conflict since 2023."
+            },
+            {
+              "label": "J&K and Ladakh",
+              "text": "Union Territories since 2019; Assembly elected in 2024; statehood and Sixth Schedule demands."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Internal security forces and paramilitary' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Left Wing Extremism",
+              "Leadership losses, surrenders and area domination shrank the movement",
+              "Deadline of 31 March 2026 declared met by the Government"
+            ],
+            [
+              "Manipur",
+              "Ethnic segregation, buffer zones, displaced people; President's Rule for a year",
+              "13 February 2025 to 4 February 2026"
+            ],
+            [
+              "Jammu and Kashmir",
+              "Elected government returned; terror shifted to Jammu hills and soft targets",
+              "Assembly elections 2024; Pahalgam attack 2025"
+            ],
+            [
+              "Ladakh",
+              "Demand for statehood and Sixth Schedule safeguards",
+              "Leh protests turned violent in September 2025"
+            ],
+            [
+              "Criminal justice",
+              "Timelines, forensics and digital evidence in new codes; capacity lags",
+              "BNSS forensic mandate for offences of seven years or more"
+            ],
+            [
+              "North-East accords",
+              "Groups joining the mainstream",
+              "ULFA pro-talks faction 2023; Tripura groups 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "AFSPA",
+              "1958",
+              "Special powers in disturbed areas"
+            ],
+            [
+              "Prakash Singh judgment",
+              "2006",
+              "Police reform directives"
+            ],
+            [
+              "National Policy and Action Plan on LWE",
+              "2015",
+              "Security plus development"
+            ],
+            [
+              "J&K Reorganisation Act",
+              "2019",
+              "Two Union Territories"
+            ],
+            [
+              "Bodo and Karbi accords",
+              "2020-21",
+              "Territorial councils"
+            ],
+            [
+              "Article 370 judgment",
+              "2023",
+              "Abrogation upheld; statehood to be restored"
+            ],
+            [
+              "ULFA settlement",
+              "2023",
+              "Oldest Assam insurgent group's main faction"
+            ],
+            [
+              "New criminal codes in force",
+              "2024",
+              "Replaced colonial-era laws"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lwe",
+              "claim": "Left Wing Extremism",
+              "value": "Government announced the 31 March 2026 deadline as met",
+              "as_of": "2026-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "pr",
+              "claim": "President's Rule in Manipur",
+              "value": "Imposed 13 February 2025; revoked 4 February 2026 when a Chief Minister was sworn in",
+              "as_of": "2026-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "afspa",
+              "claim": "AFSPA 'disturbed areas' from 1 October 2026",
+              "value": "Manipur except 13 police-station areas; nine districts of Nagaland; three districts of Arunachal Pradesh",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs notifications"
+            },
+            {
+              "key": "jk",
+              "claim": "Jammu and Kashmir Assembly",
+              "value": "Elections held September-October 2024, the first since 2014; statehood not yet restored",
+              "as_of": "2024-10-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Election Commission of India; Ministry of Home Affairs"
+            },
+            {
+              "key": "leh",
+              "claim": "Ladakh",
+              "value": "Protests over statehood and Sixth Schedule status turned violent in Leh on 24 September 2025",
+              "as_of": "2025-09-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs; Ladakh administration"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "After the guns",
+              "text": "Cleared areas need courts, schools, land rights and jobs to prevent relapse."
+            },
+            {
+              "label": "Manipur reconciliation",
+              "text": "Return of displaced people, disarmament and a political settlement acceptable to both communities."
+            },
+            {
+              "label": "Statehood questions",
+              "text": "Timelines for Jammu and Kashmir; safeguards for Ladakh."
+            },
+            {
+              "label": "Code implementation",
+              "text": "Forensic labs, training and digital systems are uneven across States."
+            },
+            {
+              "label": "Civil liberties",
+              "text": "Preventive detention, internet shutdowns and Section 152 BNS draw criticism; Government cites security needs."
+            },
+            {
+              "label": "Police capacity",
+              "text": "Vacancies and dependence on central forces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Forward camps, roads and towers in LWE areas; surrender policy; peace accords; AFSPA rollback in parts of the North-East."
+            },
+            {
+              "label": "Done",
+              "text": "New criminal codes; e-Sakshya and ICJS 2.0; elections in Jammu and Kashmir."
+            },
+            {
+              "label": "ARC 7th Report",
+              "text": "Political dialogue and stronger local institutions in conflict areas."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Committee-supervised relief and investigation in Manipur (2023); statehood for Jammu and Kashmir 'at the earliest'."
+            },
+            {
+              "label": "Expert Group 2008",
+              "text": "Rights and governance agenda in former LWE districts."
+            },
+            {
+              "label": "Police reform",
+              "text": "Fill vacancies, raise forensic capacity and train for the new codes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Internal conflict in India has declined in scale but changed in character. Examine with reference to recent developments. (15 marks)",
+          "steps": [
+            "Intro: three theatres; MHA data on falling violence.",
+            "Decline: LWE districts and incidents, North-East accords, AFSPA rollback.",
+            "Changed character: ethnic conflict in Manipur, targeted terror in Jammu and Kashmir, constitutional-status agitations in Ladakh.",
+            "Legal shift: new criminal codes, Section 113 and 152 BNS; capacity and liberty questions.",
+            "Way forward: hold-and-build in cleared areas, reconciliation in Manipur, political road maps, police and forensic capacity.",
+            "Conclusion: from counter-insurgency to governance and reconciliation.",
+            "For 10 marks: merge the legal shift into the way forward."
+          ],
+          "answer": "Organised insurgency has receded; identity conflict and governance deficits now drive unrest, calling for political settlement more than force."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: changing character of internal conflict; wants decline and new forms."
+            },
+            {
+              "angle": "Discuss: end-state for Left Wing Extremism; wants security gains and governance agenda."
+            },
+            {
+              "angle": "Analyse: Manipur; wants causes, State response, way to reconciliation, without blame."
+            },
+            {
+              "angle": "Evaluate: new criminal codes and internal security; wants provisions and readiness."
+            },
+            {
+              "angle": "Comment: statehood and safeguards in Jammu and Kashmir and Ladakh; wants constitutional positions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

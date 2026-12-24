@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-ecology-fundamentals",
+  "title": "Ecology fundamentals: ecosystem functions and services in planning",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "292b17cb-303e-4adb-9847-f54c6727fe18",
+    "microtopic_name": "Ecology fundamentals"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Biology, Chapter 12 (Ecosystem) and Chapter 11 (Organisms and Populations)",
+    "Millennium Ecosystem Assessment, Synthesis Report (2005)",
+    "Western Ghats Ecology Expert Panel Report (2011)",
+    "IPBES Global Assessment Report on Biodiversity and Ecosystem Services (2019)"
+  ],
+  "one_line": "Ecosystems run on one-way energy flow and cyclic nutrients; planning that ignores carrying capacity and ecosystem services turns development into disaster risk.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "tansley",
+      "prompt": "Who coined 'ecosystem' and when?",
+      "answer": "A. G. Tansley, 1935.",
+      "section_key": "core"
+    },
+    {
+      "key": "ten",
+      "prompt": "What is Lindeman's ten per cent law?",
+      "answer": "Only about 10% of energy passes from one trophic level to the next (Lindeman, 1942).",
+      "section_key": "core"
+    },
+    {
+      "key": "mea",
+      "prompt": "Which four classes of ecosystem services did the Millennium Ecosystem Assessment (2005) list?",
+      "answer": "Provisioning, regulating, supporting and cultural.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "keystone",
+      "prompt": "Who proposed the keystone species concept?",
+      "answer": "Robert Paine, 1969, from starfish removal experiments.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "decade",
+      "prompt": "Which years form the UN Decade on Ecosystem Restoration?",
+      "answer": "2021 to 2030, led by UNEP and FAO.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art",
+      "prompt": "Which articles anchor ecological protection in the Constitution?",
+      "answer": "Article 48A (State's duty), Article 51A(g) (citizen's duty) and Article 21 as read by the Supreme Court.",
+      "section_key": "core"
+    },
+    {
+      "key": "teeb",
+      "prompt": "What is TEEB?",
+      "answer": "The Economics of Ecosystems and Biodiversity (2010): a study that puts economic value on nature's services.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "An **ecosystem** is a community of organisms interacting with its physical environment as one functional unit. Its two working rules are **unidirectional energy flow** and **cyclic movement of nutrients**; every policy argument about limits flows from these."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Terms",
+              "text": "Ecology: Haeckel, **1866**. Ecosystem: Tansley, **1935**. Ten per cent law: Lindeman, **1942**."
+            },
+            {
+              "label": "Functions",
+              "text": "Productivity, decomposition, energy flow, nutrient cycling, succession and homeostasis."
+            },
+            {
+              "label": "Planning concepts",
+              "text": "Carrying capacity, ecological niche, ecotone and edge effect, keystone and indicator species, resilience."
+            },
+            {
+              "label": "Constitutional anchor",
+              "text": "**Article 48A**, **Article 51A(g)**; right to a healthy environment under **Article 21** (*Subhash Kumar v. State of Bihar*, 1991)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Ecosystems' and 'Energy flow, food chains and ecological pyramids' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Economic",
+              "Ecosystem services are unpriced inputs to farming, fisheries, water supply and tourism",
+              "TEEB (2010); pollination and soil fertility as free inputs"
+            ],
+            [
+              "Disaster risk",
+              "Intact mangroves, wetlands and slopes buffer cyclones, floods and landslides",
+              "Mangrove belts reduced damage in the 2004 tsunami"
+            ],
+            [
+              "Social",
+              "Forest-dwelling and fishing communities depend directly on local ecosystems",
+              "Forest Rights Act 2006 recognises community forest resource rights"
+            ],
+            [
+              "Legal",
+              "Courts treat ecological limits as part of the right to life",
+              "Precautionary and polluter-pays principles, *Vellore Citizens* (1996)"
+            ],
+            [
+              "Climate",
+              "Healthy ecosystems are both sinks and adaptation assets",
+              "NDC target of 2.5 to 3 billion tonnes additional sink by 2030"
+            ],
+            [
+              "Ethical",
+              "Inter-generational equity: present use must not close future options",
+              "Brundtland Report (1987)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Tansley: ecosystem concept",
+              "1935",
+              "Definition in the introduction"
+            ],
+            [
+              "Lindeman: trophic-dynamic view",
+              "1942",
+              "Why long food chains and meat-heavy diets cost more energy"
+            ],
+            [
+              "Paine: keystone species",
+              "1969",
+              "Tiger, elephant or fig as the species that holds a system together"
+            ],
+            [
+              "Brundtland Report",
+              "1987",
+              "Sustainable development and inter-generational equity"
+            ],
+            [
+              "Millennium Ecosystem Assessment",
+              "2005",
+              "Four classes of services; about 60% of services assessed were degraded"
+            ],
+            [
+              "Planetary boundaries (Rockstrom and others)",
+              "2009",
+              "Nine limits of a safe operating space"
+            ],
+            [
+              "TEEB",
+              "2010",
+              "Valuation of natural capital; 'GDP of the poor'"
+            ],
+            [
+              "Gadgil panel (WGEEP)",
+              "2011",
+              "Graded ecologically sensitive zones for the Western Ghats"
+            ],
+            [
+              "Kasturirangan group",
+              "2013",
+              "About 37% of the Western Ghats as ecologically sensitive area"
+            ],
+            [
+              "IPBES Global Assessment",
+              "2019",
+              "About one million species at risk; 75% of land surface significantly altered"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fragmentation",
+              "text": "Linear projects cut habitats into patches too small to hold viable populations."
+            },
+            {
+              "label": "Carrying capacity ignored",
+              "text": "Hill towns and pilgrimage routes expand beyond what slopes and water can bear; Joshimath subsidence, 2023."
+            },
+            {
+              "label": "Invasive species",
+              "text": "*Lantana camara* and *Prosopis juliflora* displace native vegetation and fodder."
+            },
+            {
+              "label": "Trophic disruption",
+              "text": "Loss of top predators or pollinators cascades through the food web."
+            },
+            {
+              "label": "Valuation gap",
+              "text": "National accounts record timber sold but not the watershed or carbon service lost."
+            },
+            {
+              "label": "Fragmented governance",
+              "text": "Forests, water, land and wildlife sit in separate departments and lists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Eco-sensitive zones around protected areas; Green India Mission; CAMPA funds under the Compensatory Afforestation Fund Act, 2016."
+            },
+            {
+              "label": "Done",
+              "text": "MoSPI's EnviStats compiles environmental accounts on the UN SEEA framework."
+            },
+            {
+              "label": "Gadgil panel",
+              "text": "Graded zoning with gram sabha consent for projects in sensitive zones."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Carrying-capacity studies for Himalayan States before further expansion of hill towns."
+            },
+            {
+              "label": "TEEB",
+              "text": "Put ecosystem values into cost-benefit analysis and green accounting of State domestic product."
+            },
+            {
+              "label": "Kunming-Montreal Framework 2022",
+              "text": "Restore 30% of degraded ecosystems and protect 30% of land and sea by 2030."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Development planning in India treats ecosystems as free and limitless.\" Examine, and suggest how ecological principles can be built into planning. (15 marks)",
+          "steps": [
+            "Intro: define ecosystem and ecosystem services (MEA 2005); Articles 48A and 51A(g).",
+            "Evidence of neglect: carrying capacity exceeded in hill towns (Joshimath 2023); wetlands built over in cities; services absent from accounts.",
+            "Why it matters: disaster buffering, livelihoods, climate sink; IPBES 2019 on altered land.",
+            "What exists: EIA, eco-sensitive zones, CAMPA, EnviStats; limits of each.",
+            "Way forward: carrying-capacity based zoning, natural capital accounting (TEEB), landscape planning, gram sabha role (Gadgil).",
+            "Conclusion: ecology sets the boundary within which the economy grows; inter-generational equity.",
+            "For 10 marks: drop the 'what exists' head and give two examples only."
+          ],
+          "answer": "Ecosystems are productive assets with limits; pricing their services and planning within carrying capacity makes growth durable."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: neglect of ecological limits in planning; wants examples and the service lost."
+            },
+            {
+              "angle": "Discuss: ecosystem services and their valuation; wants MEA classes, TEEB and one Indian illustration."
+            },
+            {
+              "angle": "Explain with examples: keystone species or carrying capacity; wants the concept applied to a policy choice."
+            },
+            {
+              "angle": "Critically analyse: Gadgil versus Kasturirangan approach; wants conservation and livelihood arguments both."
+            },
+            {
+              "angle": "Suggest measures: integrating ecology into infrastructure decisions; wants instruments, not slogans."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

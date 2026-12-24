@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-recent-border-and-territorial-security",
+  "title": "Recent developments: border and territorial security",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "b91fb326-e3f0-4e78-a2fa-33cbe5ed4a6c",
+    "microtopic_name": "Recent developments: border & territorial security"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Home Affairs, Annual Report 2024-25, Chapter on Border Management",
+    "Ministry of External Affairs statements of 21 October 2024 (India-China patrolling arrangements) and 7 May 2025 (Operation Sindoor)",
+    "Vibrant Villages Programme guidelines (MHA, 2023) and Cabinet approval of Vibrant Villages Programme-II (April 2025)",
+    "Group of Ministers Report on Reforming the National Security System (2001)"
+  ],
+  "one_line": "Since 2024 India has disengaged at the last LAC friction points, tightened the Myanmar border, struck across the western border after Pahalgam, and widened border-village development.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "lac",
+      "prompt": "What was agreed with China in October 2024?",
+      "answer": "Patrolling arrangements leading to disengagement at Depsang and Demchok, the last friction points of the 2020 stand-off in eastern Ladakh.",
+      "section_key": "core"
+    },
+    {
+      "key": "galwan",
+      "prompt": "When was the Galwan clash?",
+      "answer": "15 June 2020; the first fatal clash on the LAC in 45 years.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "fmr",
+      "prompt": "What was the Free Movement Regime with Myanmar?",
+      "answer": "Visa-free movement for border tribes within 16 km of either side (2018); India announced its scrapping and full fencing in February 2024.",
+      "section_key": "core"
+    },
+    {
+      "key": "vvp",
+      "prompt": "What do the two Vibrant Villages Programmes cover?",
+      "answer": "VVP-I (2023): northern-border villages. VVP-II (2025): strategic villages on other international land borders.",
+      "section_key": "core"
+    },
+    {
+      "key": "sindoor",
+      "prompt": "What was Operation Sindoor?",
+      "answer": "Indian strikes on terror infrastructure in Pakistan and Pakistan-occupied Jammu and Kashmir from 7 May 2025, after the Pahalgam attack.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "drone",
+      "prompt": "Why are drones a border problem in Punjab?",
+      "answer": "They carry narcotics, arms and ammunition across the fence at night, beyond the reach of conventional patrols.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** India's land borders run about **15,107 km**: disputed and militarised with Pakistan (LoC) and China (LAC), fenced with Bangladesh, open with Nepal and Bhutan, and tribal with Myanmar. The **'one border, one force'** rule (2001) assigns BSF, ITBP, SSB and Assam Rifles."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "North",
+              "text": "LAC is undemarcated; 2020 stand-off led to a build-up on both sides and a long disengagement process."
+            },
+            {
+              "label": "West",
+              "text": "Ceasefire understanding of February 2021 on the LoC; infiltration, tunnels and drones persist."
+            },
+            {
+              "label": "East",
+              "text": "Myanmar's civil war since 2021 pushed refugees, arms and drugs towards Mizoram and Manipur."
+            },
+            {
+              "label": "Tools",
+              "text": "Fencing, CIBMS, anti-drone systems, border roads and tunnels, Vibrant Villages."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Relations with neighbouring countries' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "China",
+              "Disengagement complete; de-escalation and de-induction still to follow",
+              "October 2024 understanding; flights and Kailash Mansarovar Yatra resumed in 2025"
+            ],
+            [
+              "Pakistan",
+              "Terror attack answered by cross-border strikes; treaty leverage used",
+              "Pahalgam, Operation Sindoor, Indus Waters Treaty in abeyance (2025)"
+            ],
+            [
+              "Myanmar",
+              "Open border being closed and fenced; hill communities object",
+              "1,643 km fencing decision, 2024"
+            ],
+            [
+              "Bangladesh",
+              "Political change in Dhaka in August 2024 strained border coordination",
+              "Disputes over fencing near the zero line, early 2025"
+            ],
+            [
+              "Technology",
+              "Drones as threat and tool; smart fencing",
+              "Anti-drone deployments on the western border"
+            ],
+            [
+              "Border population",
+              "Development to hold people in frontier villages",
+              "VVP-I and VVP-II"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kargil Review Committee; GoM",
+              "1999; 2001",
+              "Border-management reforms"
+            ],
+            [
+              "Land Boundary Agreement with Bangladesh",
+              "2015",
+              "Enclaves exchanged"
+            ],
+            [
+              "Doklam stand-off",
+              "2017",
+              "Tri-junction sensitivity near the Siliguri corridor"
+            ],
+            [
+              "Galwan clash",
+              "2020",
+              "Trigger for the present LAC posture"
+            ],
+            [
+              "LoC ceasefire reaffirmation",
+              "2021",
+              "Fewer firing incidents"
+            ],
+            [
+              "Vibrant Villages Programme",
+              "2023",
+              "Reverse out-migration on the northern border"
+            ],
+            [
+              "India-China patrolling understanding",
+              "2024",
+              "Depsang and Demchok"
+            ],
+            [
+              "Sela Tunnel",
+              "2024",
+              "All-weather link to Tawang"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "lac",
+              "claim": "India-China LAC understanding",
+              "value": "Announced 21 October 2024: patrolling arrangements for Depsang and Demchok; disengagement completed",
+              "as_of": "2024-10-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "sindoor",
+              "claim": "Operation Sindoor",
+              "value": "Strikes of 7-10 May 2025, after the Pahalgam attack of 22 April 2025",
+              "as_of": "2025-05-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Defence; Ministry of External Affairs"
+            },
+            {
+              "key": "fmr",
+              "claim": "Myanmar border",
+              "value": "February 2024: decision to scrap the Free Movement Regime and fence the 1,643 km border",
+              "as_of": "2024-02-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "vvp2",
+              "claim": "Vibrant Villages Programme-II",
+              "value": "Approved April 2025; outlay Rs 6,839 crore up to 2028-29",
+              "as_of": "2025-04-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs; PIB"
+            },
+            {
+              "key": "kmy",
+              "claim": "Kailash Mansarovar Yatra",
+              "value": "Resumed in June 2025 after a gap since 2020",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trust deficit on the LAC",
+              "text": "Buffer zones limit patrolling; forces remain forward-deployed."
+            },
+            {
+              "label": "Escalation risk in the west",
+              "text": "Terror attacks can trigger military exchange between nuclear-armed neighbours."
+            },
+            {
+              "label": "Community impact",
+              "text": "Fencing and ending free movement divide Naga, Kuki-Zo and Mizo kin groups."
+            },
+            {
+              "label": "Riverine and difficult terrain",
+              "text": "Gaps in fencing on the Bangladesh and Pakistan borders."
+            },
+            {
+              "label": "Drones",
+              "text": "Cheap, numerous and hard to intercept."
+            },
+            {
+              "label": "Infrastructure asymmetry",
+              "text": "China's roads, villages and airfields near the LAC still outpace India's."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Disengagement at friction points; resumed boundary talks at Special Representative level; anti-drone systems; new tunnels and roads."
+            },
+            {
+              "label": "Done",
+              "text": "Vibrant Villages I and II; decision to fence the Myanmar border; integrated check posts."
+            },
+            {
+              "label": "GoM 2001",
+              "text": "Single force and clear accountability on each border."
+            },
+            {
+              "label": "Parliamentary Standing Committee on Home Affairs",
+              "text": "Close fencing gaps with technology; improve conditions of border guards."
+            },
+            {
+              "label": "India's stated position on China",
+              "text": "Peace and tranquillity on the border as the basis for the wider relationship."
+            },
+            {
+              "label": "People-centric",
+              "text": "Regulated crossing points and border passes for cross-border communities; livelihoods in frontier villages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess recent developments on India's land borders and what they imply for border management. (15 marks)",
+          "steps": [
+            "Intro: varied borders; one border one force.",
+            "North: Galwan 2020 to the October 2024 understanding; disengagement without full de-escalation.",
+            "West: drones, infiltration; Pahalgam attack and Operation Sindoor; Indus treaty in abeyance.",
+            "East: Myanmar conflict, end of free movement and fencing; Bangladesh after August 2024.",
+            "Implications: technology and infrastructure, border-village development, diplomacy with deterrence, community sensitivity.",
+            "Conclusion: stable borders need capability, communication channels and inhabited frontiers.",
+            "For 10 marks: take two borders in detail."
+          ],
+          "answer": "Each frontier moved in 2024-25: calmer on the LAC, sharper in the west, harder in the east; management must combine deterrence, technology and people."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: recent border developments; wants frontier-wise facts and implications."
+            },
+            {
+              "angle": "Examine: India-China disengagement; wants what was agreed and what remains."
+            },
+            {
+              "angle": "Discuss: ending the Free Movement Regime; wants security and community views."
+            },
+            {
+              "angle": "Analyse: drones in border security; wants threat and counter-measures."
+            },
+            {
+              "angle": "Evaluate: Vibrant Villages Programme; wants aim, coverage and early issues."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

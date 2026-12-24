@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-insurgency-in-the-north-east",
+  "title": "Insurgency in the North-East: causes, accords and the unfinished agenda",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "1a9b4adf-04a4-421a-895a-b97bdf52104c",
+    "microtopic_name": "Insurgency in the North-East"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Home Affairs, Annual Report 2023-24, Chapter on North East",
+    "Second Administrative Reforms Commission, 7th Report: Capacity Building for Conflict Resolution (2008), Chapter 12 (Conflicts in the North East)",
+    "Constitution of India: Sixth Schedule; Articles 371A, 371B, 371C, 371G, 371H",
+    "Armed Forces (Special Powers) Act, 1958; Naga People's Movement of Human Rights v. Union of India (1997)"
+  ],
+  "one_line": "North-East insurgencies arose from identity, autonomy and migration grievances in a region joined by a narrow corridor; accords and development have cut violence, but ethnic fault lines remain.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "corr",
+      "prompt": "How wide is the Siliguri corridor?",
+      "answer": "About 22 km at its narrowest; it is the only land link between the North-East and the rest of India.",
+      "section_key": "core"
+    },
+    {
+      "key": "mizo",
+      "prompt": "Which accord is cited as the most successful?",
+      "answer": "The Mizo Accord of 1986 with the Mizo National Front; Mizoram became a State in 1987.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "naga",
+      "prompt": "What are the key Naga milestones?",
+      "answer": "Nagaland State 1963; Shillong Accord 1975; NSCN (IM) ceasefire 1997; Framework Agreement, 3 August 2015.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "afspa",
+      "prompt": "What did the Supreme Court hold on AFSPA in 1997?",
+      "answer": "It upheld the Act but required periodic review of 'disturbed area' status and adherence to the Army's dos and don'ts.",
+      "section_key": "core"
+    },
+    {
+      "key": "a371a",
+      "prompt": "What does Article 371A protect?",
+      "answer": "Naga religious and social practices, customary law, and ownership of land and resources, unless the State Assembly decides otherwise.",
+      "section_key": "core"
+    },
+    {
+      "key": "ilp",
+      "prompt": "What is the Inner Line Permit and its legal source?",
+      "answer": "A travel document for outsiders under the Bengal Eastern Frontier Regulation 1873; applies in Arunachal Pradesh, Nagaland, Mizoram and Manipur.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The eight North-Eastern States have over **98%** of their boundary as international border and reach the mainland through the **Siliguri corridor (about 22 km)**. Insurgencies since the **1950s** have ranged from secession (Naga, Mizo, ULFA) to demands for autonomy or ethnic homelands."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Roots",
+              "text": "Distinct histories and identities; late integration; migration and demographic anxiety; tribe-tribe and hill-valley rivalries; neglect."
+            },
+            {
+              "label": "Constitutional tools",
+              "text": "**Sixth Schedule** autonomous councils; **Articles 371A-371H**; Inner Line Permit."
+            },
+            {
+              "label": "Security law",
+              "text": "**AFSPA 1958** in notified disturbed areas, progressively reduced since 2022."
+            },
+            {
+              "label": "External factor",
+              "text": "Camps and arms routes through Myanmar and, earlier, Bangladesh and Bhutan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Internal security forces and paramilitary' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Naga",
+              "Oldest insurgency; sovereignty then 'shared sovereignty', flag and constitution issues",
+              "Framework Agreement 2015 not yet a final accord"
+            ],
+            [
+              "Assam",
+              "Anti-foreigner movement; ULFA; Bodo and Karbi demands",
+              "Assam Accord 1985; Bodo Accord 2020; ULFA pro-talks accord 2023"
+            ],
+            [
+              "Manipur",
+              "Valley-based groups, Naga and Kuki-Zo groups; hill-valley land question",
+              "Ethnic violence from 3 May 2023"
+            ],
+            [
+              "Mizoram and Tripura",
+              "Settled by accords and political accommodation",
+              "Mizo Accord 1986; Tripura accords 1988, 2019, 2024"
+            ],
+            [
+              "Borders",
+              "Porous Myanmar border; drugs from the Golden Triangle",
+              "Free Movement Regime curtailed in 2024"
+            ],
+            [
+              "Development",
+              "Connectivity as integration",
+              "Act East Policy; Kaladan project; North East Special Infrastructure Development Scheme"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Sixth Schedule; AFSPA",
+              "1950; 1958",
+              "Autonomy and security instruments"
+            ],
+            [
+              "Shillong Accord",
+              "1975",
+              "Split the Naga movement; NSCN formed 1980"
+            ],
+            [
+              "Assam Accord",
+              "1985",
+              "Cut-off date of 24 March 1971; Clause 6 safeguards"
+            ],
+            [
+              "Mizo Accord",
+              "1986",
+              "Model of a negotiated settlement"
+            ],
+            [
+              "Naga People's Movement of Human Rights",
+              "1997",
+              "AFSPA upheld with safeguards"
+            ],
+            [
+              "Jeevan Reddy Committee",
+              "2005",
+              "Recommended repeal of AFSPA; provisions to move to the UAPA"
+            ],
+            [
+              "EEVFAM v. Union of India",
+              "2016",
+              "No absolute immunity; alleged fake encounters to be investigated"
+            ],
+            [
+              "Naga Framework Agreement",
+              "2015",
+              "Basis for final settlement talks"
+            ],
+            [
+              "Bodo, Bru-Reang and Karbi accords",
+              "2020-21",
+              "Territorial councils, rehabilitation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "afspa",
+              "claim": "AFSPA 'disturbed areas' from 1 October 2026",
+              "value": "Manipur except 13 police-station areas; nine districts of Nagaland; Tirap, Changlang, Longding",
+              "as_of": "2026-10-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs notifications"
+            },
+            {
+              "key": "pr",
+              "claim": "President's Rule in Manipur",
+              "value": "Imposed 13 February 2025; revoked 4 February 2026",
+              "as_of": "2026-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs; Gazette of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Overlapping homelands",
+              "text": "Competing territorial claims: 'Greater Nagalim' against Manipur, Assam and Arunachal Pradesh."
+            },
+            {
+              "label": "Ethnic polarisation",
+              "text": "Manipur violence since 2023 displaced tens of thousands and hardened hill-valley divisions."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "Splinter groups continue extortion after accords."
+            },
+            {
+              "label": "AFSPA debate",
+              "text": "Security forces see it as necessary cover; civil society cites abuses and alienation."
+            },
+            {
+              "label": "Illegal migration and citizenship",
+              "text": "NRC and CAA reopened identity anxieties in Assam."
+            },
+            {
+              "label": "Narcotics and arms",
+              "text": "Trafficking across the Myanmar border funds armed groups."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Peace accords with Bodo, Karbi, Dimasa, Tripura and ULFA (pro-talks) groups; AFSPA withdrawn from most of Assam, Nagaland and Manipur valley areas since 2022."
+            },
+            {
+              "label": "Done",
+              "text": "Road, rail and air links; 10% gross budgetary support of ministries for the region; PM-DevINE (2022)."
+            },
+            {
+              "label": "ARC 7th Report",
+              "text": "Political dialogue, stronger autonomous councils with direct funding, and local policing."
+            },
+            {
+              "label": "Jeevan Reddy Committee",
+              "text": "Repeal AFSPA and write safeguards into the general law."
+            },
+            {
+              "label": "Bezbaruah Committee 2014",
+              "text": "Measures against discrimination faced by North-Eastern people elsewhere."
+            },
+            {
+              "label": "Border",
+              "text": "Regulated movement and fencing on the Myanmar border with safeguards for cross-border tribes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Peace accords have reduced insurgency in the North-East but not resolved its underlying causes. Discuss. (15 marks)",
+          "steps": [
+            "Intro: region's geography; insurgencies since the 1950s; sharp fall in incidents in the last decade.",
+            "What accords achieved: Mizo 1986 as model; Bodo, Karbi, Tripura, ULFA settlements; AFSPA rollback.",
+            "Why they succeeded: political accommodation, statehood or councils, rehabilitation, fatigue.",
+            "Unresolved: Naga final settlement, overlapping homelands, Manipur's ethnic conflict, migration, drugs, splinter groups.",
+            "Way forward: inclusive dialogue, empowered councils, border management, development with local ownership.",
+            "Conclusion: from conflict management to reconciliation.",
+            "For 10 marks: merge the 'why' head into achievements."
+          ],
+          "answer": "Accords bought peace by accommodating armed groups; durable stability needs settlement of competing ethnic claims and trustworthy local governance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: effectiveness of peace accords; wants successes, limits and reasons."
+            },
+            {
+              "angle": "Examine: causes of insurgency in the North-East; wants historical, ethnic, economic, external."
+            },
+            {
+              "angle": "Critically examine: AFSPA; wants legal position, committees, both views."
+            },
+            {
+              "angle": "Analyse: Manipur conflict; wants structural causes without blame."
+            },
+            {
+              "angle": "Evaluate: Act East and connectivity as security policy; wants link between development and peace."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

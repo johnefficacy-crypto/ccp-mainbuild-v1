@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-human-health-and-diseases",
+  "title": "Human health and diseases: burden, technology and health-system gaps",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "9e56d20d-e4af-41bc-8901-3e386b5b55e9",
+    "microtopic_name": "Human health and diseases"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Health Policy, 2017",
+    "National Health Accounts Estimates for India 2021-22 (NHSRC, MoHFW)",
+    "National Family Health Survey-5 (2019-21)",
+    "National Action Plan on Antimicrobial Resistance (2017-2021); WHO Global Tuberculosis Report 2024"
+  ],
+  "one_line": "India faces a triple burden of infections, non-communicable disease and new outbreaks; technology helps only when primary care, public spending and surveillance are strong.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "nhp",
+      "prompt": "What public health-spending target does NHP 2017 set?",
+      "answer": "2.5% of GDP by 2025, with two-thirds of it for primary care.",
+      "section_key": "core"
+    },
+    {
+      "key": "oope",
+      "prompt": "What is out-of-pocket expenditure as a share of total health expenditure?",
+      "answer": "About 39.4% in 2021-22, down from over 60% a decade earlier (National Health Accounts).",
+      "section_key": "core"
+    },
+    {
+      "key": "ncd",
+      "prompt": "What share of deaths in India is due to non-communicable diseases?",
+      "answer": "Over 60%: mainly cardiovascular disease, chronic respiratory disease, cancer and diabetes.",
+      "section_key": "core"
+    },
+    {
+      "key": "tb",
+      "prompt": "What was India's TB elimination target?",
+      "answer": "2025, five years ahead of the SDG date of 2030; India has about a quarter of the world's cases.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "amr",
+      "prompt": "What is the Red Line campaign?",
+      "answer": "A red line on antibiotic packs to discourage sale without prescription; part of India's response to antimicrobial resistance.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pmjay",
+      "prompt": "What cover does PM-JAY give?",
+      "answer": "Rs 5 lakh per family per year for secondary and tertiary hospital care; extended in 2024 to all aged 70 and above.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India carries a **triple burden**: persisting communicable disease (TB, malaria, dengue), rising **non-communicable diseases** (over **60%** of deaths), and emerging infections (COVID-19, Nipah). Health is a **State subject**; the **National Health Policy 2017** sets direction."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Spending",
+              "text": "Government health expenditure about **1.84%** of GDP (2021-22); target **2.5%** by 2025."
+            },
+            {
+              "label": "Architecture",
+              "text": "National Health Mission; **Ayushman Bharat (2018)**: Ayushman Arogya Mandirs for primary care and PM-JAY for hospital cover."
+            },
+            {
+              "label": "Surveillance",
+              "text": "IDSP and IHIP; National Centre for Disease Control; ICMR laboratory network."
+            },
+            {
+              "label": "Right",
+              "text": "Health as part of Article 21 (*Paschim Banga Khet Mazdoor Samity*, 1996); Article 47."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Human health and disease' and 'Immunity and vaccines' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Communicable",
+              "TB, vector-borne disease and diarrhoea persist",
+              "About a quarter of global TB cases"
+            ],
+            [
+              "Non-communicable",
+              "Diabetes, hypertension, cancer rising with urban lifestyles",
+              "About 101 million with diabetes (ICMR-INDIAB 2023)"
+            ],
+            [
+              "Nutrition",
+              "Stunting and anaemia weaken immunity and learning",
+              "NFHS-5: 35.5% of under-fives stunted; 57% of women anaemic"
+            ],
+            [
+              "Antimicrobial resistance",
+              "Misuse in people, livestock and poor effluent control",
+              "National Action Plan 2017; Kerala's State plan"
+            ],
+            [
+              "Technology",
+              "Vaccines, genomics, point-of-care tests, telemedicine, AI screening",
+              "eSanjeevani; Ayushman Bharat Digital Mission (2021)"
+            ],
+            [
+              "One Health",
+              "Most new infections come from animals",
+              "National One Health Mission; Nipah outbreaks in Kerala"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bhore Committee",
+              "1946",
+              "Three-tier public system; primary care first"
+            ],
+            [
+              "Universal Immunisation Programme",
+              "1985",
+              "One of the largest in the world"
+            ],
+            [
+              "National Rural Health Mission",
+              "2005",
+              "ASHA workers; fall in maternal and infant mortality"
+            ],
+            [
+              "High Level Expert Group on Universal Health Coverage",
+              "2011",
+              "Tax-financed UHC; free essential medicines"
+            ],
+            [
+              "National Health Policy",
+              "2017",
+              "2.5% of GDP; assurance-based care"
+            ],
+            [
+              "Mental Healthcare Act",
+              "2017",
+              "Rights-based mental health care; decriminalised suicide attempt"
+            ],
+            [
+              "Ayushman Bharat",
+              "2018",
+              "Primary care centres plus insurance"
+            ],
+            [
+              "PM-ABHIM",
+              "2021",
+              "Rs 64,180 crore for labs, critical-care blocks, surveillance"
+            ],
+            [
+              "National Sickle Cell Anaemia Elimination Mission",
+              "2023",
+              "Screening in tribal areas; target 2047"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ghe",
+              "claim": "Government health expenditure and out-of-pocket share, 2021-22",
+              "value": "GHE 1.84% of GDP; out-of-pocket 39.4% of total health expenditure",
+              "as_of": "2024-09-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Health Accounts, MoHFW"
+            },
+            {
+              "key": "tbinc",
+              "claim": "India's tuberculosis incidence",
+              "value": "187 per lakh (2024, last WHO figure); 2025 elimination target not met",
+              "as_of": "2025-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "WHO Global TB Report; Central TB Division"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low public spending",
+              "text": "Among the lowest in the G20 as a share of GDP."
+            },
+            {
+              "label": "Weak primary care",
+              "text": "Shortage of specialists at community health centres; urban primary care thin."
+            },
+            {
+              "label": "Regional inequity",
+              "text": "Large gaps between States in doctors, beds and outcomes."
+            },
+            {
+              "label": "Hospital bias",
+              "text": "Insurance covers admission, not outpatient care and medicines, where most spending occurs."
+            },
+            {
+              "label": "Regulation",
+              "text": "Uneven quality and pricing in a dominant private sector."
+            },
+            {
+              "label": "Preparedness",
+              "text": "Surveillance and laboratories were stretched by COVID-19."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Ayushman Arogya Mandirs; PM-JAY; Jan Aushadhi stores; price caps on stents and essential drugs."
+            },
+            {
+              "label": "Done",
+              "text": "Mission Indradhanush; indigenous vaccines; Ni-kshay Poshan Yojana for TB patients."
+            },
+            {
+              "label": "15th Finance Commission",
+              "text": "Health grants through local bodies; States to spend over 8% of budgets on health by 2022."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Cover the 'missing middle' with affordable insurance; strengthen district hospitals."
+            },
+            {
+              "label": "NHP 2017",
+              "text": "Two-thirds of resources to primary care; public health management cadre."
+            },
+            {
+              "label": "AMR plan",
+              "text": "Curb over-the-counter antibiotics, regulate use in livestock, treat pharmaceutical effluent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's health challenge is shifting from infectious to lifestyle diseases even as the old burden persists. Examine the implications for health policy. (15 marks)",
+          "steps": [
+            "Intro: triple burden; NCDs over 60% of deaths; TB still the leading infectious killer.",
+            "Old burden: TB, vector-borne disease, undernutrition (NFHS-5).",
+            "New burden: diabetes, hypertension, cancer, mental illness; AMR and zoonoses.",
+            "System gaps: 1.84% of GDP, out-of-pocket 39.4%, weak primary care, hospital-centred insurance.",
+            "Policy response: Ayushman Bharat's two arms, PM-ABHIM, digital mission, One Health; more spending and screening.",
+            "Conclusion: comprehensive primary care is the common answer to all three burdens.",
+            "For 10 marks: merge the two burden heads."
+          ],
+          "answer": "A triple disease burden needs strong primary care and higher public spending; insurance and technology add value only on that base."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: epidemiological transition; wants data and policy implications."
+            },
+            {
+              "angle": "Discuss: antimicrobial resistance; wants causes, One Health and action plan."
+            },
+            {
+              "angle": "Evaluate: Ayushman Bharat; wants both components, gains and gaps."
+            },
+            {
+              "angle": "Analyse: lessons of COVID-19 for health security; wants surveillance and capacity."
+            },
+            {
+              "angle": "Comment: role of technology in health care; wants telemedicine, genomics, limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

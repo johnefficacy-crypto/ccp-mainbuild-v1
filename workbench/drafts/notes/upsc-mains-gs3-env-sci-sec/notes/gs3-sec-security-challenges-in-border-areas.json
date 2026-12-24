@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-security-challenges-in-border-areas",
+  "title": "Security challenges in border areas: management, infrastructure and people",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "d9481625-b7ce-4ad6-9fb4-b3b1d9d6dd14",
+    "microtopic_name": "Security challenges in border areas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Group of Ministers Report on Reforming the National Security System (2001), Chapter on Border Management",
+    "Ministry of Home Affairs, Annual Report 2023-24, Chapter on Border Management",
+    "Constitution (One Hundredth Amendment) Act, 2015",
+    "Vibrant Villages Programme guidelines (MHA, 2023)"
+  ],
+  "one_line": "India guards over 15,000 km of varied land border; challenges differ by neighbour, and the answer is technology, infrastructure and settled, prosperous border villages.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "len",
+      "prompt": "What is the length of India's land border and which is the longest?",
+      "answer": "About 15,106.7 km; the border with Bangladesh is the longest at about 4,096.7 km.",
+      "section_key": "core"
+    },
+    {
+      "key": "force",
+      "prompt": "Which force guards which border?",
+      "answer": "BSF: Pakistan and Bangladesh. ITBP: China. SSB: Nepal and Bhutan. Assam Rifles: Myanmar.",
+      "section_key": "core"
+    },
+    {
+      "key": "lba",
+      "prompt": "What did the 100th Amendment (2015) do?",
+      "answer": "Gave effect to the 1974 Land Boundary Agreement with Bangladesh: exchange of enclaves and adverse possessions.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "vvp",
+      "prompt": "What is the Vibrant Villages Programme?",
+      "answer": "A 2023 scheme to develop villages on the northern border in Arunachal Pradesh, Sikkim, Uttarakhand, Himachal Pradesh and Ladakh.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bsf",
+      "prompt": "What changed in BSF jurisdiction in 2021?",
+      "answer": "Its search, seizure and arrest powers were set at 50 km from the border in Punjab, West Bengal and Assam.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cibms",
+      "prompt": "What is CIBMS?",
+      "answer": "Comprehensive Integrated Border Management System: sensors, cameras, radars and command centres for stretches where fencing is not feasible.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India has about **15,107 km** of land border with seven countries and a coastline of about **7,500 km**. **Border management** covers guarding, regulation of movement and trade, and development of border areas. The GoM (**2001**) set the rule of **'one border, one force'**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Forces",
+              "text": "BSF (Pakistan, Bangladesh), ITBP (China), SSB (Nepal, Bhutan), Assam Rifles (Myanmar); Army on the LoC and LAC."
+            },
+            {
+              "label": "Types",
+              "text": "Disputed and militarised (LoC, LAC); fenced (Pakistan, Bangladesh); open (Nepal, Bhutan); regulated tribal movement (Myanmar)."
+            },
+            {
+              "label": "Programmes",
+              "text": "Border Area Development Programme (**1986-87**); Border Infrastructure and Management scheme; Vibrant Villages (**2023**)."
+            },
+            {
+              "label": "Institutions",
+              "text": "Department of Border Management, MHA (2004); Border Roads Organisation; Land Ports Authority of India (2012)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Relations with neighbouring countries' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Pakistan",
+              "Infiltration, ceasefire violations, tunnels, drones with arms and drugs",
+              "Drone recoveries in Punjab; riverine and creek gaps"
+            ],
+            [
+              "China",
+              "Undefined LAC; infrastructure asymmetry; face-offs",
+              "Galwan 2020; disengagement understanding of October 2024"
+            ],
+            [
+              "Bangladesh",
+              "Illegal migration, cattle and currency smuggling, riverine stretches",
+              "Land Boundary Agreement 2015; unfenced patches"
+            ],
+            [
+              "Nepal and Bhutan",
+              "Open border misused by criminals and third-country agents",
+              "1950 Treaty of Peace and Friendship with Nepal"
+            ],
+            [
+              "Myanmar",
+              "Insurgent camps, drugs, refugees after the 2021 coup",
+              "Free Movement Regime curtailed; fencing announced 2024"
+            ],
+            [
+              "People",
+              "Out-migration from border villages weakens the first line of watch",
+              "Vibrant Villages Programme"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Border Area Development Programme",
+              "1986-87",
+              "Development as a security tool"
+            ],
+            [
+              "Kargil Review Committee; GoM",
+              "1999; 2001",
+              "One border one force; border-management department"
+            ],
+            [
+              "Land Ports Authority of India",
+              "2012",
+              "Integrated check posts"
+            ],
+            [
+              "100th Constitutional Amendment",
+              "2015",
+              "Settled the Bangladesh boundary"
+            ],
+            [
+              "Madhukar Gupta Committee",
+              "2016",
+              "Gaps on the Pakistan border; technology solutions"
+            ],
+            [
+              "Shekatkar Committee (border roads)",
+              "2016",
+              "Faster road building; BRO reform"
+            ],
+            [
+              "BOLD-QIT smart fence, Dhubri",
+              "2019",
+              "Technology on riverine border"
+            ],
+            [
+              "Atal Tunnel; Sela Tunnel",
+              "2020; 2024",
+              "All-weather access to forward areas"
+            ],
+            [
+              "Vibrant Villages Programme",
+              "2023",
+              "Reverse out-migration on the northern border"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "vvp2",
+              "claim": "Vibrant Villages Programme-II",
+              "value": "Approved April 2025 for villages on other international land borders; outlay Rs 6,839 crore",
+              "as_of": "2025-04-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs; PIB"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Terrain",
+              "text": "Deserts, marshes, rivers that shift course, dense forest and high mountains defeat fencing."
+            },
+            {
+              "label": "Multiplicity",
+              "text": "Many forces and ministries; split command between MHA and Defence on active borders."
+            },
+            {
+              "label": "Infrastructure gap",
+              "text": "Roads, bridges and airfields on the northern border lagged for decades."
+            },
+            {
+              "label": "Cross-border ethnic ties",
+              "text": "Communities straddle the Myanmar, Nepal and Bangladesh borders."
+            },
+            {
+              "label": "Trans-border crime",
+              "text": "Drugs from the Golden Crescent and Golden Triangle, fake currency, human trafficking."
+            },
+            {
+              "label": "Federal friction",
+              "text": "States objected to wider BSF jurisdiction; fencing meets local resistance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Fencing and floodlighting; CIBMS pilots; anti-drone systems; higher BRO budgets; strategic tunnels and bridges."
+            },
+            {
+              "label": "Done",
+              "text": "Integrated check posts; border haats; Vibrant Villages; coastal radar chain."
+            },
+            {
+              "label": "GoM 2001",
+              "text": "Single force per border, accountable to one ministry; better intelligence at the border."
+            },
+            {
+              "label": "Madhukar Gupta Committee",
+              "text": "Lasers, sensors and patrol technology for riverine and marsh gaps."
+            },
+            {
+              "label": "Standing Committee on Home Affairs",
+              "text": "Complete fencing gaps and improve living conditions of border guards."
+            },
+            {
+              "label": "Diplomacy",
+              "text": "Boundary talks and coordinated patrols; joint mechanisms with neighbours on crime."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's border management has to address very different challenges on each frontier. Examine, and suggest how technology and border-area development can help. (15 marks)",
+          "steps": [
+            "Intro: about 15,107 km with seven countries; one border one force (GoM 2001).",
+            "West and north: infiltration and drones (Pakistan); undefined LAC and infrastructure race (China).",
+            "East: migration and smuggling (Bangladesh); insurgency, drugs and refugees (Myanmar); open borders (Nepal, Bhutan).",
+            "Technology: CIBMS, smart fence, anti-drone, satellite and radar surveillance; limits in terrain and maintenance.",
+            "People and infrastructure: BADP, Vibrant Villages, roads and tunnels, check posts and haats.",
+            "Conclusion: borders are secured by presence, prosperity and partnerships as much as by fences.",
+            "For 10 marks: merge the two frontier heads."
+          ],
+          "answer": "Each border needs its own mix; smart surveillance, all-weather infrastructure and inhabited, developed border villages form the common base."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: border-specific challenges; wants a frontier-wise treatment."
+            },
+            {
+              "angle": "Discuss: technology in border management; wants CIBMS and its limits."
+            },
+            {
+              "angle": "Evaluate: Border Area Development and Vibrant Villages; wants intent and results."
+            },
+            {
+              "angle": "Analyse: open-border and Free Movement Regime questions; wants security and community views."
+            },
+            {
+              "angle": "Comment: BSF jurisdiction and federalism; wants Union and State positions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

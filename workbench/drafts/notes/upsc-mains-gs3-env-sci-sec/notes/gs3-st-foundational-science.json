@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-foundational-science",
+  "title": "Foundational science: basic research, everyday applications and Indian contributions",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "6a6a5724-f2a2-47f3-8acd-6bc4fdac23d5",
+    "microtopic_name": "Foundational science"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India, Article 51A(h)",
+    "Department of Science and Technology, Research and Development Statistics 2022-23",
+    "Anusandhan National Research Foundation Act, 2023",
+    "NCERT Class X, Science; Class XII, Physics and Biology (applications of concepts)"
+  ],
+  "one_line": "Basic science is the seed of later technology; India has a strong tradition and low-cost successes but spends about 0.64% of GDP on R&D, mostly public.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "temper",
+      "prompt": "Which article lists scientific temper as a fundamental duty?",
+      "answer": "Article 51A(h): to develop the scientific temper, humanism and the spirit of inquiry and reform.",
+      "section_key": "core"
+    },
+    {
+      "key": "raman",
+      "prompt": "For what did C. V. Raman win the 1930 Nobel Prize?",
+      "answer": "The Raman effect: scattering of light by molecules with a change in wavelength, discovered 28 February 1928.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gerd",
+      "prompt": "What is India's gross expenditure on R&D?",
+      "answer": "About 0.64% of GDP; the world average is about 1.8% and Israel and South Korea spend over 4%.",
+      "section_key": "core"
+    },
+    {
+      "key": "anrf",
+      "prompt": "What does the ANRF Act 2023 do?",
+      "answer": "Sets up the Anusandhan National Research Foundation, replacing SERB, to fund and steer research with a planned Rs 50,000 crore over five years.",
+      "section_key": "core"
+    },
+    {
+      "key": "gps",
+      "prompt": "Which basic theory makes satellite navigation accurate?",
+      "answer": "Einstein's relativity: satellite clocks are corrected for special and general relativistic effects.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bose",
+      "prompt": "What is S. N. Bose known for?",
+      "answer": "Bose-Einstein statistics (1924); bosons are named after him.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Foundational (basic) science** seeks understanding without an immediate use; **applied science** and **technology** turn it into products. The UPSC syllabus asks for developments, their **applications in everyday life**, and **achievements of Indians**. Article **51A(h)** makes scientific temper a duty."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pipeline",
+              "text": "Basic research to applied research to development to deployment; decades can pass between steps."
+            },
+            {
+              "label": "Spending",
+              "text": "GERD about **0.64%** of GDP; Government funds over half; business share about 36%."
+            },
+            {
+              "label": "Institutions",
+              "text": "IISc, TIFR, IISERs, IITs, CSIR laboratories; **ANRF (2023)** as apex funder."
+            },
+            {
+              "label": "Mega-science",
+              "text": "India in CERN (associate member, 2017), ITER, the Square Kilometre Array, LIGO-India."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Atoms and nuclei' and 'Waves, sound and optics' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Physics to devices",
+              "Quantum mechanics gave semiconductors, lasers, LEDs and MRI",
+              "Transistor (1947) from solid-state physics"
+            ],
+            [
+              "Relativity to navigation",
+              "Clock corrections make GPS and NavIC work",
+              "Errors of kilometres a day without correction"
+            ],
+            [
+              "Chemistry to food",
+              "Ammonia synthesis underlies fertiliser",
+              "Haber-Bosch process"
+            ],
+            [
+              "Biology to medicine",
+              "DNA structure led to recombinant drugs, PCR tests and mRNA vaccines",
+              "COVID-19 vaccines built on decades of basic work"
+            ],
+            [
+              "Mathematics to computing",
+              "Number theory secures digital payments; linear algebra runs AI",
+              "RSA encryption; Ramanujan's legacy"
+            ],
+            [
+              "Society",
+              "Scientific temper counters superstition and misinformation",
+              "Article 51A(h); National Science Day, 28 February"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "J. C. Bose: millimetre-wave experiments",
+              "1895",
+              "Pioneer of radio science; plant physiology"
+            ],
+            [
+              "Srinivasa Ramanujan elected FRS",
+              "1918",
+              "Number theory; National Mathematics Day, 22 December"
+            ],
+            [
+              "Meghnad Saha: ionisation equation",
+              "1920",
+              "Foundation of stellar astrophysics"
+            ],
+            [
+              "S. N. Bose: Bose-Einstein statistics",
+              "1924",
+              "Quantum statistics"
+            ],
+            [
+              "C. V. Raman: Nobel Prize",
+              "1930",
+              "First Asian science Nobel; Raman spectroscopy in drug and material testing"
+            ],
+            [
+              "Scientific Policy Resolution",
+              "1958",
+              "State commitment to science under Nehru"
+            ],
+            [
+              "Har Gobind Khorana: Nobel Prize",
+              "1968",
+              "Genetic code"
+            ],
+            [
+              "S. Chandrasekhar: Nobel Prize",
+              "1983",
+              "Chandrasekhar limit for white dwarfs"
+            ],
+            [
+              "Venkatraman Ramakrishnan: Nobel Prize",
+              "2009",
+              "Structure of the ribosome"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gerd",
+              "claim": "Gross expenditure on R&D",
+              "value": "About 0.64% of GDP (2020-21)",
+              "as_of": "2023-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Science and Technology, R&D Statistics"
+            },
+            {
+              "key": "rdi",
+              "claim": "Research, Development and Innovation scheme",
+              "value": "Rs 1 lakh crore corpus approved by the Cabinet on 1 July 2025",
+              "as_of": "2025-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Science and Technology; PIB"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low investment",
+              "text": "R&D spending has stayed below 1% of GDP for decades."
+            },
+            {
+              "label": "Weak university research",
+              "text": "Most students are in State universities with little research funding."
+            },
+            {
+              "label": "Few researchers",
+              "text": "About 260 researchers per million people, far below China or OECD levels."
+            },
+            {
+              "label": "Private share",
+              "text": "Industry contributes just over a third of R&D, against two-thirds or more in leading economies."
+            },
+            {
+              "label": "Brain drain and gender gap",
+              "text": "Top talent leaves; women are under a fifth of researchers."
+            },
+            {
+              "label": "Translation gap",
+              "text": "Publications grow faster than patents and products."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "ANRF; One Nation One Subscription (2024) for journal access; INSPIRE and PM Research Fellowships."
+            },
+            {
+              "label": "Done",
+              "text": "Research, Development and Innovation fund of Rs 1 lakh crore for private R&D (2025)."
+            },
+            {
+              "label": "Economic Survey 2017-18",
+              "text": "Double R&D spending, with more from States and industry; mission-driven research."
+            },
+            {
+              "label": "National Education Policy 2020",
+              "text": "Multidisciplinary research universities; National Research Foundation."
+            },
+            {
+              "label": "STIP 2013",
+              "text": "Raise GERD to 2% of GDP with equal private contribution."
+            },
+            {
+              "label": "Diaspora and inclusion",
+              "text": "VAIBHAV fellowships; WISE-KIRAN for women scientists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Investment in basic science is not a luxury for a developing country.\" Discuss with examples of how fundamental research has shaped everyday technology, and assess India's research ecosystem. (15 marks)",
+          "steps": [
+            "Intro: basic versus applied science; Article 51A(h).",
+            "From theory to daily life: quantum mechanics to semiconductors and LEDs; relativity to GPS; DNA to vaccines; number theory to encryption.",
+            "India's tradition: Raman, Bose, Saha, Ramanujan; SPR 1958; low-cost space and vaccine successes.",
+            "Ecosystem today: GERD 0.64%, public-dominated, weak universities, few researchers.",
+            "Reform: ANRF 2023, ONOS, RDI fund, NEP 2020; raise private share and university research.",
+            "Conclusion: future industries depend on today's curiosity-driven work.",
+            "For 10 marks: trim the tradition head to one line."
+          ],
+          "answer": "Every major technology rests on earlier basic science; India must lift R&D spending and university research to stay a producer, not just a user."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: importance of basic research; wants theory-to-application examples."
+            },
+            {
+              "angle": "Examine: state of R&D in India; wants spending data and structural causes."
+            },
+            {
+              "angle": "Evaluate: Anusandhan National Research Foundation; wants design and concerns."
+            },
+            {
+              "angle": "Comment: scientific temper as a duty; wants Article 51A(h) and social relevance."
+            },
+            {
+              "angle": "Enumerate and explain: contributions of Indian scientists; wants work and its present-day use."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

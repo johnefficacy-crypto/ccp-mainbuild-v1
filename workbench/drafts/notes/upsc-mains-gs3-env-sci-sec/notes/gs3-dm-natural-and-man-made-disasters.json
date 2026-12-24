@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-dm-natural-and-man-made-disasters",
+  "title": "Natural and man-made disasters: India's hazard profile and vulnerability",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Disaster Management",
+    "topic_id": "91d9414b-72dc-4d2a-9848-0687e9eec7f6",
+    "microtopic_id": "e23504b3-750a-486a-957d-0d2ce4557721",
+    "microtopic_name": "Natural and man-made disasters"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Disaster Management Act, 2005, Section 2(d)",
+    "National Disaster Management Plan (NDMA, 2016; revised 2019), Chapter 1 (hazard risks and vulnerability)",
+    "Report of the High Powered Committee on Disaster Management (2001)",
+    "NDMA Guidelines: Chemical Disasters (2007); Managing Crowd at Events and Venues of Mass Gathering (2014)"
+  ],
+  "one_line": "Disaster risk is hazard multiplied by vulnerability and exposure; India is multi-hazard prone, and many 'natural' disasters are made worse by land use, unsafe building and weak regulation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "How does the DM Act define a disaster?",
+      "answer": "A catastrophe, mishap, calamity or grave occurrence from natural or man-made causes, beyond the coping capacity of the affected community.",
+      "section_key": "core"
+    },
+    {
+      "key": "risk",
+      "prompt": "State the risk relationship.",
+      "answer": "Risk rises with hazard, exposure and vulnerability, and falls with capacity.",
+      "section_key": "core"
+    },
+    {
+      "key": "eq",
+      "prompt": "What share of India's land is earthquake-prone?",
+      "answer": "About 59% is prone to moderate to very high intensity earthquakes.",
+      "section_key": "core"
+    },
+    {
+      "key": "flood",
+      "prompt": "How much of India is flood-prone and drought-prone?",
+      "answer": "About 12% of land (over 40 million hectares) is flood-prone; about 68% of cultivable area is drought-prone.",
+      "section_key": "core"
+    },
+    {
+      "key": "hpc",
+      "prompt": "How did the High Powered Committee (2001) classify disasters?",
+      "answer": "Five groups: water and climate; geological; chemical, industrial and nuclear; accident-related; biological.",
+      "section_key": "core"
+    },
+    {
+      "key": "notified",
+      "prompt": "How many disasters are on the national notified list for relief funds?",
+      "answer": "Twelve, including cyclone, drought, earthquake, fire, flood, tsunami, hailstorm, landslide, avalanche, cloudburst, pest attack, and frost and cold wave.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "covid",
+      "prompt": "When was the DM Act first invoked nationwide?",
+      "answer": "March 2020, for COVID-19, treated as a 'notified disaster'.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **hazard** becomes a **disaster** when it meets a vulnerable, exposed population (DM Act, **Section 2(d)**). Disasters are **natural** (geophysical, hydro-meteorological, biological) or **man-made** (industrial, chemical, nuclear, accidents, fires, stampedes); the line between them is blurring."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Earthquake",
+              "text": "About **59%** of land in moderate to very high risk zones; Himalaya, North-East, Kutch."
+            },
+            {
+              "label": "Flood and drought",
+              "text": "About **12%** flood-prone; about **68%** of cultivable area drought-prone."
+            },
+            {
+              "label": "Coast",
+              "text": "About **5,700 km** of the 7,500 km coast exposed to cyclones and tsunamis."
+            },
+            {
+              "label": "Man-made",
+              "text": "Bhopal **1984**; industrial fires; building and bridge collapses; stampedes; oil spills; forest fires."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Hydro-meteorological",
+              "Floods, cyclones, heatwaves, cloudbursts are the most frequent and rising",
+              "IMD records more frequent severe cyclones in the Arabian Sea"
+            ],
+            [
+              "Geological",
+              "Earthquakes, landslides, glacial lake outburst floods",
+              "Bhuj 2001; Sikkim 2011 and 2023"
+            ],
+            [
+              "Industrial and chemical",
+              "Hazardous units near dense settlements",
+              "Bhopal 1984; Visakhapatnam styrene leak 2020"
+            ],
+            [
+              "Human-induced 'natural'",
+              "Encroached floodplains, slope cutting, drained wetlands",
+              "Kedarnath 2013; Chennai 2015; Wayanad 2024"
+            ],
+            [
+              "Crowd and structure",
+              "Stampedes, fires and collapses from poor regulation",
+              "Morbi bridge collapse 2022"
+            ],
+            [
+              "Notification and funds",
+              "Only notified disasters draw NDRF and SDRF by default",
+              "Heatwave and lightning are outside the national list"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bhopal gas disaster",
+              "1984",
+              "Environment (Protection) Act 1986; Public Liability Insurance Act 1991"
+            ],
+            [
+              "Latur earthquake",
+              "1993",
+              "Non-engineered buildings kill; retrofitting"
+            ],
+            [
+              "Odisha super cyclone",
+              "1999",
+              "Trigger for institutional reform"
+            ],
+            [
+              "Bhuj earthquake",
+              "2001",
+              "Gujarat's disaster authority and reconstruction model"
+            ],
+            [
+              "Indian Ocean tsunami",
+              "2004",
+              "Tsunami early warning centre at INCOIS (2007)"
+            ],
+            [
+              "Kedarnath floods",
+              "2013",
+              "Himalayan carrying capacity; unregulated construction"
+            ],
+            [
+              "Drought Manual",
+              "2016",
+              "Scientific indices for drought declaration"
+            ],
+            [
+              "COVID-19 under the DM Act",
+              "2020",
+              "Biological disaster; limits of a centralised statute"
+            ],
+            [
+              "Chemical accident rules (MSIHC 1989; EPPR 1996)",
+              "1989; 1996",
+              "On-site and off-site emergency plans"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exposure rising",
+              "text": "Urbanisation and infrastructure in hazard zones raise losses even when deaths fall."
+            },
+            {
+              "label": "Unsafe building",
+              "text": "National Building Code is advisory unless States adopt it; enforcement is weak."
+            },
+            {
+              "label": "Regulatory failure",
+              "text": "Industrial safety audits, fire clearances and crowd plans are often paper exercises."
+            },
+            {
+              "label": "Climate change",
+              "text": "More intense rain, heat and cyclones; compound and cascading events."
+            },
+            {
+              "label": "Poverty",
+              "text": "The poor live on marginal land and recover slowest."
+            },
+            {
+              "label": "Uncounted hazards",
+              "text": "Lightning and heat kill thousands a year yet sit outside the notified list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Seismic zoning and codes; cyclone shelters; chemical disaster guidelines; hazard maps; State-level notification of local disasters with 10% of SDRF."
+            },
+            {
+              "label": "Done",
+              "text": "Tsunami and cyclone warning systems; NDRF units trained for chemical, biological, radiological and nuclear events."
+            },
+            {
+              "label": "High Powered Committee",
+              "text": "Plan for all five groups of disaster; culture of prevention."
+            },
+            {
+              "label": "ARC 3rd Report",
+              "text": "Techno-legal regime: building byelaws, zoning, safety audit; long-term mitigation."
+            },
+            {
+              "label": "NDMA guidelines",
+              "text": "Off-site emergency plans for hazardous industry; crowd-management plans for mass gatherings."
+            },
+            {
+              "label": "Insurance",
+              "text": "Risk transfer for households, crops and public assets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"There is no such thing as a purely natural disaster.\" Examine with examples from India. (15 marks)",
+          "steps": [
+            "Intro: hazard against disaster; risk relationship; India's multi-hazard profile.",
+            "Natural triggers: earthquake, cyclone, extreme rain; share of land exposed.",
+            "Human amplification: floodplain and slope encroachment, unsafe building, deforestation (Kedarnath, Chennai, Wayanad).",
+            "Purely man-made: Bhopal, Visakhapatnam, Morbi, stampedes; regulatory failure.",
+            "Policy implication: reduce vulnerability and exposure through codes, zoning, audits, early warning.",
+            "Conclusion: hazards are natural, disasters are largely a result of choices.",
+            "For 10 marks: merge the natural-trigger head into the intro."
+          ],
+          "answer": "Hazards are given, but exposure and vulnerability are made by land use, construction and regulation, which is where policy can cut disaster risk."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: human role in 'natural' disasters; wants examples and mechanism."
+            },
+            {
+              "angle": "Discuss: India's vulnerability profile; wants hazard-wise data and regions."
+            },
+            {
+              "angle": "Analyse: industrial and chemical disaster preparedness; wants rules and gaps."
+            },
+            {
+              "angle": "Comment: adding heatwaves or lightning to the notified list; wants case for and against."
+            },
+            {
+              "angle": "Explain: hazard, vulnerability, exposure and risk; wants definitions applied to a case."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

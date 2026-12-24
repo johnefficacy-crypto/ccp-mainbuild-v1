@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-recent-wetlands-and-water-security",
+  "title": "Recent developments: wetlands and water security",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "7a8e7992-b648-4226-8356-8c203e260ca7",
+    "microtopic_name": "Recent developments: wetlands & water security"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Convention on Wetlands (Ramsar, 1971); Wetlands (Conservation and Management) Rules, 2017",
+    "Jal Jeevan Mission Operational Guidelines (2019); Union Budget 2025-26 Speech",
+    "Indus Waters Treaty (1960); Treaty on Sharing of the Ganga Waters at Farakka (1996)",
+    "Central Ground Water Board, Dynamic Ground Water Resources of India (2024)"
+  ],
+  "one_line": "India has the most Ramsar sites in Asia and has extended its tap-water mission, while wetland loss, groundwater stress and transboundary water questions keep water security uncertain.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "wise",
+      "prompt": "What is the Ramsar principle of 'wise use'?",
+      "answer": "Maintaining a wetland's ecological character through sustainable use for the benefit of people and nature.",
+      "section_key": "core"
+    },
+    {
+      "key": "rules",
+      "prompt": "Which authorities do the 2017 Wetland Rules create?",
+      "answer": "State and Union Territory Wetlands Authorities, with a National Wetlands Committee to advise.",
+      "section_key": "core"
+    },
+    {
+      "key": "city",
+      "prompt": "Which were India's first Ramsar-accredited wetland cities?",
+      "answer": "Indore and Udaipur, accredited in January 2025.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "jjm",
+      "prompt": "To which year was the Jal Jeevan Mission extended?",
+      "answer": "2028, announced in Budget 2025-26, with focus on quality and maintenance of infrastructure.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "iwt",
+      "prompt": "What did India do with the Indus Waters Treaty in April 2025?",
+      "answer": "Held it 'in abeyance' after the Pahalgam attack, citing cross-border terrorism.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ganga",
+      "prompt": "When does the 1996 Ganga water-sharing treaty with Bangladesh run out?",
+      "answer": "It was signed on 12 December 1996 for thirty years, so it is due for renewal in December 2026.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Wetlands store floods, recharge aquifers and hold biodiversity. India joined the **Ramsar Convention** in **1982**; domestic protection is through the **Wetlands Rules 2017**. Water security rests on groundwater (about **60%** extraction), rivers shared with neighbours and missions such as **Jal Jeevan (2019)**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wetland schemes",
+              "text": "National Plan for Conservation of Aquatic Ecosystems; **Amrit Dharohar** (2023) for Ramsar sites; Mission Amrit Sarovar (2022)."
+            },
+            {
+              "label": "Supply missions",
+              "text": "Jal Jeevan Mission; AMRUT 2.0; Atal Bhujal Yojana; river interlinking."
+            },
+            {
+              "label": "Treaties",
+              "text": "Indus Waters Treaty **1960**; Ganga Treaty **1996**; Mahakali Treaty 1996."
+            },
+            {
+              "label": "Data",
+              "text": "First Census of Water Bodies (2023); annual groundwater assessment."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Wetlands and Ramsar sites' and 'Degradation of lakes and inland water bodies' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Ramsar network",
+              "Rapid growth in designated sites",
+              "100 sites by mid-2026"
+            ],
+            [
+              "Urban wetlands",
+              "Recognition of cities; continuing encroachment",
+              "Indore and Udaipur accredited; Bengaluru and Chennai lake loss"
+            ],
+            [
+              "Drinking water",
+              "Coverage up; functionality and source sustainability in question",
+              "JJM extended to 2028"
+            ],
+            [
+              "River linking",
+              "First link under the national perspective plan started",
+              "Ken-Betwa project, foundation December 2024"
+            ],
+            [
+              "Transboundary",
+              "Treaties under strain or due for renewal",
+              "Indus (2025); Ganga (2026)"
+            ],
+            [
+              "Himalayan risk",
+              "Glacial lakes expanding with warming",
+              "National GLOF risk mitigation programme, 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ramsar Convention",
+              "1971",
+              "Wise use; Montreux Record for threatened sites"
+            ],
+            [
+              "Indus Waters Treaty",
+              "1960",
+              "Eastern rivers to India, western to Pakistan, with limited Indian use"
+            ],
+            [
+              "Wetlands Rules",
+              "2017",
+              "State authorities; prohibited activities"
+            ],
+            [
+              "Jal Jeevan Mission",
+              "2019",
+              "55 litres per person a day through household taps"
+            ],
+            [
+              "Amrit Dharohar",
+              "2023",
+              "Livelihood and tourism value of Ramsar sites"
+            ],
+            [
+              "Ken-Betwa Link foundation",
+              "2024",
+              "Interlinking; Panna Tiger Reserve submergence concern"
+            ],
+            [
+              "Wetland City accreditation",
+              "2025",
+              "Urban wetland stewardship"
+            ],
+            [
+              "Ramsar COP15, Victoria Falls",
+              "2025",
+              "India's resolution on sustainable lifestyles for wise use"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ramsar",
+              "claim": "Ramsar sites in India",
+              "value": "100 by mid-2026 (26 in 2014); most in Asia",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ramsar Sites Information Service; MoEFCC"
+            },
+            {
+              "key": "city",
+              "claim": "Wetland City accreditation",
+              "value": "Indore and Udaipur, January 2025: first Indian cities on the list",
+              "as_of": "2025-01-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ramsar Convention Secretariat; MoEFCC"
+            },
+            {
+              "key": "jjm",
+              "claim": "Jal Jeevan Mission",
+              "value": "Extended to 2028 in Budget 2025-26",
+              "as_of": "2025-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Union Budget 2025-26; Ministry of Jal Shakti"
+            },
+            {
+              "key": "iwt",
+              "claim": "Indus Waters Treaty",
+              "value": "Held in abeyance by India from 23 April 2025",
+              "as_of": "2025-04-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "ganga",
+              "claim": "Ganga Waters Treaty with Bangladesh",
+              "value": "Thirty-year term from 12 December 1996, ending December 2026",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of External Affairs; Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Designation without management",
+              "text": "Ramsar status does not itself bring budgets or integrated plans."
+            },
+            {
+              "label": "Unnotified wetlands",
+              "text": "Most wetlands are yet to be notified under the 2017 Rules; small ones are unprotected."
+            },
+            {
+              "label": "Slipback",
+              "text": "Tap connections without assured source or quality lose function."
+            },
+            {
+              "label": "Ecological cost of links",
+              "text": "Forest submergence and altered flows."
+            },
+            {
+              "label": "Treaty uncertainty",
+              "text": "Suspension and renewal talks add strategic and hydrological risk for both sides."
+            },
+            {
+              "label": "Groundwater",
+              "text": "Over-extraction continues in north-western and southern blocks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Rise in Ramsar sites; Amrit Dharohar; wetland health cards; water-bodies census; JJM extension."
+            },
+            {
+              "label": "Done",
+              "text": "Glacial lake monitoring and early-warning pilots; Atal Bhujal water budgeting."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Ground-truthing and notification of wetlands identified in the national inventory."
+            },
+            {
+              "label": "National Water Policy 2012",
+              "text": "Basin-level planning and demand management."
+            },
+            {
+              "label": "Parliamentary Standing Committee on Water Resources",
+              "text": "Source sustainability and operation and maintenance funding for rural water supply."
+            },
+            {
+              "label": "Diplomacy",
+              "text": "Data sharing and renegotiation on the basis of present-day hydrology and needs, as India has sought for the Indus treaty."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Despite a rising count of Ramsar sites, India's wetlands and water security remain under stress. Examine recent developments. (15 marks)",
+          "steps": [
+            "Intro: wetlands' services; Ramsar 1971; India at 100 sites.",
+            "Positive developments: site growth, wetland cities, Amrit Dharohar, JJM extension, census of water bodies.",
+            "Stress points: urban wetland loss, unnotified wetlands, groundwater draft, slipback in tap supply.",
+            "Transboundary and climate: Indus treaty in abeyance, Ganga treaty renewal, glacial lakes.",
+            "Way forward: notify and manage wetlands, source sustainability, basin planning, data-based diplomacy.",
+            "Conclusion: labels must become management plans; water security needs wetlands.",
+            "For 10 marks: merge transboundary into stress points."
+          ],
+          "answer": "Designation and coverage numbers have risen faster than protection and sustainability; management on the ground is the missing step."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: wetlands and water security; wants gains and stresses."
+            },
+            {
+              "angle": "Evaluate: Jal Jeevan Mission extension; wants coverage, functionality, sustainability."
+            },
+            {
+              "angle": "Discuss: Ramsar designation and its limits; wants wise use and domestic rules."
+            },
+            {
+              "angle": "Analyse: India's transboundary water treaties today; wants Indus and Ganga positions neutrally."
+            },
+            {
+              "angle": "Comment: river interlinking; wants benefits and ecological costs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

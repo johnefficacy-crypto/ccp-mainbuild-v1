@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-institutions-and-schemes",
+  "title": "Environment-related institutions and schemes: who does what and how well",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "ae2c59af-df41-4d43-9cf3-a987c576516f",
+    "microtopic_name": "Environment-related institutions and schemes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Water (Prevention and Control of Pollution) Act, 1974 (Sections 3 and 4); National Green Tribunal Act, 2010",
+    "Commission for Air Quality Management in NCR and Adjoining Areas Act, 2021",
+    "National Action Plan on Climate Change (2008)",
+    "CAG Report 39 of 2017 on Rejuvenation of River Ganga (Namami Gange)"
+  ],
+  "one_line": "A ministry, statutory boards, authorities and a tribunal run India's environmental schemes; capacity gaps in State boards and under-spending are the recurring findings.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cpcb",
+      "prompt": "Under which Act was the CPCB constituted?",
+      "answer": "The Water (Prevention and Control of Pollution) Act 1974; it also acts under the Air Act 1981.",
+      "section_key": "core"
+    },
+    {
+      "key": "caqm",
+      "prompt": "What gives the CAQM overriding authority in the NCR?",
+      "answer": "The 2021 Act: its orders prevail over those of State governments and pollution boards on air quality.",
+      "section_key": "core"
+    },
+    {
+      "key": "napcc",
+      "prompt": "Name four of the eight NAPCC missions.",
+      "answer": "Solar, Enhanced Energy Efficiency, Sustainable Habitat, Water, Himalayan Ecosystem, Green India, Sustainable Agriculture, Strategic Knowledge.",
+      "section_key": "core"
+    },
+    {
+      "key": "nmcg",
+      "prompt": "What is the legal status of the National Mission for Clean Ganga?",
+      "answer": "An authority under the Environment (Protection) Act since the 2016 River Ganga order; Namami Gange began in 2014.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ncap",
+      "prompt": "What is the NCAP target?",
+      "answer": "Up to 40% reduction in PM10, or meeting national standards, by 2025-26 over 2017-18, in 131 cities.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "statutory",
+      "prompt": "Which of these are statutory: NTCA, NBA, CZA, WCCB?",
+      "answer": "All four: NTCA, CZA and WCCB under the Wild Life (Protection) Act; NBA under the Biological Diversity Act.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Environmental administration is led by the **MoEFCC** (a department since 1980, ministry since **1985**). Around it sit **statutory regulators**, **scientific bodies** and **mission-mode schemes** funded by the Centre and executed by States."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regulators",
+              "text": "CPCB and State boards (**1974**); CAQM (**2021**); NGT (**2010**); coastal zone authorities."
+            },
+            {
+              "label": "Wildlife and biodiversity",
+              "text": "NTCA, Central Zoo Authority, Wildlife Crime Control Bureau; National Biodiversity Authority, Chennai."
+            },
+            {
+              "label": "Scientific",
+              "text": "Forest Survey of India, Botanical and Zoological Surveys, Wildlife Institute of India, ICFRE, NCSCM."
+            },
+            {
+              "label": "Missions",
+              "text": "NAPCC (**2008**) with eight missions; NCAP (2019); Namami Gange (2014); Green India Mission; CAMPA."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Environment (Protection) Act, 1986, pollution control boards and the NGT' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Pollution control",
+              "Standards from the Centre, enforcement by State boards",
+              "NCAP covers 131 cities"
+            ],
+            [
+              "Rivers",
+              "Sewage treatment and riverfront works under one authority",
+              "Namami Gange; National River Conservation Plan for other rivers"
+            ],
+            [
+              "Forests and wildlife",
+              "Species projects and afforestation funds",
+              "CAMPA; Project Tiger; Green India Mission"
+            ],
+            [
+              "Climate",
+              "Missions plus State Action Plans and an adaptation fund",
+              "National Adaptation Fund for Climate Change (2015), NABARD as implementing entity"
+            ],
+            [
+              "Behaviour change",
+              "Citizen-facing programmes",
+              "Mission LiFE (2022); Ek Ped Maa Ke Naam (2024)"
+            ],
+            [
+              "Accountability",
+              "Tribunal, CAG and parliamentary committees review delivery",
+              "CAG on Ganga (2017); Standing Committee reports on NCAP fund use"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Botanical Survey of India; Zoological Survey of India",
+              "1890; 1916",
+              "Oldest scientific bodies"
+            ],
+            [
+              "Central Pollution Control Board",
+              "1974",
+              "Apex technical regulator"
+            ],
+            [
+              "Forest Survey of India",
+              "1981",
+              "Biennial ISFR"
+            ],
+            [
+              "National Action Plan on Climate Change",
+              "2008",
+              "Eight missions"
+            ],
+            [
+              "National Green Tribunal",
+              "2010",
+              "Specialised adjudication"
+            ],
+            [
+              "Namami Gange",
+              "2014",
+              "Integrated river mission; second phase to 2026"
+            ],
+            [
+              "National Clean Air Programme",
+              "2019",
+              "City action plans; performance-linked grants"
+            ],
+            [
+              "CAQM Act",
+              "2021",
+              "Airshed-level regulator for NCR"
+            ],
+            [
+              "Mission LiFE",
+              "2022",
+              "Lifestyle for Environment"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ncap",
+              "claim": "NCAP coverage and target",
+              "value": "131 cities; up to 40% PM10 reduction by 2025-26 on 2017-18",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC; CPCB PRANA portal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "State board capacity",
+              "text": "Large vacancies, non-technical chairs and dependence on consent fees."
+            },
+            {
+              "label": "Under-spending",
+              "text": "Parliamentary committees have flagged low use of NCAP and Ganga funds in several years."
+            },
+            {
+              "label": "Overlap",
+              "text": "Many bodies with thin coordination: CPCB, CAQM, State boards, municipal bodies."
+            },
+            {
+              "label": "Output focus",
+              "text": "Schemes count plants built or saplings planted, not river quality or survival."
+            },
+            {
+              "label": "Urban local bodies",
+              "text": "Sewage and waste are municipal duties without matching funds or staff."
+            },
+            {
+              "label": "Independence",
+              "text": "Regulators report to the ministry that also promotes projects."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "15th Finance Commission performance grants for air quality in million-plus cities; PRANA portal for NCAP."
+            },
+            {
+              "label": "Done",
+              "text": "Hybrid annuity model and 'one city, one operator' for sewage plants under Namami Gange."
+            },
+            {
+              "label": "CAG 2017",
+              "text": "Time-bound plans, use of funds and river-basin management plans for the Ganga."
+            },
+            {
+              "label": "Supreme Court and NGT",
+              "text": "Fill vacancies in State boards with qualified persons; fixed tenure for chairs."
+            },
+            {
+              "label": "Subramanian Committee 2014",
+              "text": "Full-time national and State environment management authorities."
+            },
+            {
+              "label": "Outcome budgeting",
+              "text": "Pay States for measured improvement in air and river quality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Assess the performance of India's pollution control institutions. Why have flagship programmes for clean air and clean rivers delivered less than promised? (15 marks)",
+          "steps": [
+            "Intro: CPCB and State boards (1974), CAQM (2021), NGT (2010); NCAP and Namami Gange.",
+            "Gains: monitoring network, city action plans, sewage capacity on the Ganga main stem, legal oversight.",
+            "Shortfalls: board vacancies, fund under-use, municipal weakness, output-based targets (CAG 2017).",
+            "Structural causes: overlap, lack of airshed and basin approach, regulator dependence.",
+            "Way forward: performance grants, professional boards, outcome targets, independent regulator.",
+            "Conclusion: institutions with capacity matter more than new schemes.",
+            "For 10 marks: merge shortfalls and structural causes."
+          ],
+          "answer": "Programmes are well designed on paper; delivery fails where State boards and city bodies lack staff, money and outcome accountability."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: pollution control boards; wants mandate, capacity data and reform."
+            },
+            {
+              "angle": "Evaluate: NCAP or Namami Gange; wants targets, progress and audit findings."
+            },
+            {
+              "angle": "Discuss: role of the CAQM; wants airshed logic and limits."
+            },
+            {
+              "angle": "Examine: NAPCC missions; wants achievements and relevance after updated NDC."
+            },
+            {
+              "angle": "Suggest measures: strengthening environmental institutions; wants committee recommendations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

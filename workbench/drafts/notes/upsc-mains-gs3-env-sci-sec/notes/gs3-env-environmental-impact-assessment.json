@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-environmental-impact-assessment",
+  "title": "Environmental Impact Assessment: process, weaknesses and reform",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "8a59db20-4195-4abc-abed-90993b8a8dac",
+    "microtopic_name": "Environmental Impact Assessment"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "EIA Notification, 2006 (S.O. 1533(E)) under the Environment (Protection) Act, 1986",
+    "Draft EIA Notification, 2020",
+    "Alembic Pharmaceuticals Ltd v. Rohit Prajapati (2020); Lafarge Umiam Mining v. Union of India (2011)",
+    "CAG Performance Audit Report 39 of 2016 on Environmental Clearance and Post Clearance Monitoring"
+  ],
+  "one_line": "EIA under the 2006 Notification screens, scopes, consults and appraises projects before clearance; poor reports, thin consultation and post-facto approvals weaken it.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "stages",
+      "prompt": "What are the four stages of environmental clearance?",
+      "answer": "Screening, scoping, public consultation and appraisal.",
+      "section_key": "core"
+    },
+    {
+      "key": "cat",
+      "prompt": "Who appraises Category A and Category B projects?",
+      "answer": "Category A: Centre, through Expert Appraisal Committees. Category B: State Environment Impact Assessment Authority, through State committees.",
+      "section_key": "core"
+    },
+    {
+      "key": "first",
+      "prompt": "When was EIA first made mandatory in India?",
+      "answer": "By the 1994 Notification under the Environment (Protection) Act; replaced in 2006.",
+      "section_key": "core"
+    },
+    {
+      "key": "alembic",
+      "prompt": "What did Alembic Pharmaceuticals (2020) hold?",
+      "answer": "Ex post facto environmental clearance is alien to environmental jurisprudence and the EIA Notification.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "b2",
+      "prompt": "Which projects skip EIA report and public hearing?",
+      "answer": "Category B2 projects, appraised on the application form alone.",
+      "section_key": "core"
+    },
+    {
+      "key": "valid",
+      "prompt": "How long is a clearance valid for mining projects?",
+      "answer": "Up to 30 years under the 2006 Notification; river valley projects 10 years (extended by later amendment).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**EIA** predicts the environmental and social effects of a project before a decision is taken, and prescribes mitigation. It became mandatory in **1994**; the **EIA Notification 2006** now governs it under Section 3 of the 1986 Act."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Categories",
+              "text": "**A** (Centre, Expert Appraisal Committee) and **B** (State authority); B splits into **B1** (EIA needed) and **B2** (not needed)."
+            },
+            {
+              "label": "Stages",
+              "text": "Screening (B only), scoping (terms of reference), public consultation (hearing plus written comments), appraisal."
+            },
+            {
+              "label": "After clearance",
+              "text": "Six-monthly compliance reports by the proponent; monitoring by regional offices."
+            },
+            {
+              "label": "Global anchor",
+              "text": "Rio Declaration **Principle 17**; Espoo Convention 1991 for transboundary EIA."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Democratic",
+              "Public hearing is the only statutory voice for affected people",
+              "Conducted by the State board; exempted for several project types"
+            ],
+            [
+              "Scientific",
+              "Quality of baseline data decides the outcome",
+              "Consultants are paid by the proponent; NABET accreditation since 2010"
+            ],
+            [
+              "Legal",
+              "Clearance is a precondition; violations draw NGT scrutiny",
+              "*Alembic* (2020) against post-facto clearance"
+            ],
+            [
+              "Economic",
+              "Predictable, time-bound appraisal lowers project risk",
+              "PARIVESH single window since 2018"
+            ],
+            [
+              "Federal",
+              "State authorities appraise most projects",
+              "Capacity of State committees is uneven"
+            ],
+            [
+              "Strategic",
+              "Project-level EIA misses cumulative and policy-level effects",
+              "Strategic environmental assessment absent in law"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "eia",
+          "svg": "<svg viewBox=\"0 0 552 118\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"flow diagram\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"10\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"56\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Screening</text><text x=\"56\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">B1 or B2</text><line x1=\"102\" y1=\"46\" x2=\"118\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"120\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"166\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Scoping</text><text x=\"166\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">terms of reference</text><line x1=\"212\" y1=\"46\" x2=\"228\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"230\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"276\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Consultation</text><text x=\"276\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">hearing, comments</text><line x1=\"322\" y1=\"46\" x2=\"338\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"340\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"386\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Appraisal</text><text x=\"386\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">EAC or SEAC</text><line x1=\"432\" y1=\"46\" x2=\"448\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"450\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"496\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Monitoring</text><text x=\"496\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">six-monthly</text><path d=\"M496,70 L496,94 L56,94 L56,72\" fill=\"none\" stroke=\"#555\" stroke-dasharray=\"4 3\" marker-end=\"url(#a)\"/><text x=\"276\" y=\"110\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">weakest link: compliance findings rarely feed back</text></svg>",
+          "alt": "Five boxes in a row: screening, scoping, public consultation, appraisal, post-clearance monitoring, with a dashed return arrow.",
+          "caption": "The four statutory stages plus monitoring; draw this as the intro of any EIA answer."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "First EIA Notification",
+              "1994",
+              "Mandatory clearance for listed projects"
+            ],
+            [
+              "EIA Notification",
+              "2006",
+              "Categories A and B; decentralisation; four stages"
+            ],
+            [
+              "Lafarge Umiam Mining v. Union of India",
+              "2011",
+              "Call for an independent national regulator"
+            ],
+            [
+              "Deepak Kumar v. State of Haryana",
+              "2012",
+              "Clearance needed even for minor-mineral leases under 5 ha"
+            ],
+            [
+              "Niyamgiri judgment",
+              "2013",
+              "Gram sabha consent; cultural and religious rights"
+            ],
+            [
+              "T. S. R. Subramanian Committee",
+              "2014",
+              "'Utmost good faith' declarations; fast-track"
+            ],
+            [
+              "CAG Report 39",
+              "2016",
+              "Delays at every stage; poor post-clearance monitoring"
+            ],
+            [
+              "Notification on violation cases",
+              "2017",
+              "Window for post-facto appraisal"
+            ],
+            [
+              "Draft EIA Notification",
+              "2020",
+              "Proposed shorter hearing notice, more exemptions; not finalised"
+            ],
+            [
+              "Alembic Pharmaceuticals",
+              "2020",
+              "Post-facto clearance contrary to law"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "postfacto",
+              "claim": "Supreme Court on ex post facto clearances",
+              "value": "Vanashakti (May 2025) struck down the 2017 and 2021 instruments; recalled for rehearing in November 2025",
+              "as_of": "2025-11-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Supreme Court of India judgments and orders"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conflict of interest",
+              "text": "The proponent hires and pays the EIA consultant; copied or deficient reports recur."
+            },
+            {
+              "label": "Thin consultation",
+              "text": "Summaries not in local language, short notice, hearings far from the site, many exemptions."
+            },
+            {
+              "label": "Post-facto clearance",
+              "text": "Regularising violations rewards starting work without approval."
+            },
+            {
+              "label": "No cumulative view",
+              "text": "Several dams or mines in one basin are assessed separately."
+            },
+            {
+              "label": "Weak monitoring",
+              "text": "Conditions are generic; regional offices cannot verify compliance reports."
+            },
+            {
+              "label": "Fragmented approvals",
+              "text": "Forest, wildlife, coastal and environmental clearances run on separate tracks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "PARIVESH portal; accreditation of consultants; standard terms of reference; online compliance reports."
+            },
+            {
+              "label": "Supreme Court in *Lafarge*",
+              "text": "Independent regulator to appraise, monitor and penalise."
+            },
+            {
+              "label": "CAG 2016",
+              "text": "Fix timelines by stage, make conditions project-specific and measurable, strengthen regional offices."
+            },
+            {
+              "label": "Subramanian Committee",
+              "text": "National and State environment management authorities with full-time experts."
+            },
+            {
+              "label": "Good practice",
+              "text": "Fund consultants through a common pool; carry out basin-level cumulative and strategic assessments."
+            },
+            {
+              "label": "Participation",
+              "text": "Full reports in local languages and social audit of compliance by gram sabhas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"EIA in India has become a procedural formality instead of a decision-making tool.\" Critically examine and suggest reforms. (15 marks)",
+          "steps": [
+            "Intro: purpose of EIA; 2006 Notification; four stages.",
+            "Design strengths: categorisation, mandatory hearing, expert appraisal, PARIVESH.",
+            "Why it is seen as a formality: consultant conflict, weak hearings, exemptions, post-facto clearance (*Alembic*), CAG 2016 findings.",
+            "The 2020 draft: Government's ease-of-compliance aim; objections on hearings and violations.",
+            "Reforms: independent regulator (*Lafarge*), cumulative assessment, pooled funding of consultants, local-language disclosure.",
+            "Conclusion: credible EIA reduces litigation and delay; it is not anti-development.",
+            "For 10 marks: drop the 2020 draft head."
+          ],
+          "answer": "EIA's law is sound but its incentives are not; independence of assessment, real consultation and monitoring would make it a decision tool."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: effectiveness of EIA; wants process, defects with evidence, reform."
+            },
+            {
+              "angle": "Discuss: the Draft EIA Notification 2020; wants what it proposed and both readings."
+            },
+            {
+              "angle": "Analyse: post-facto environmental clearance; wants the legal position and the regulatory dilemma."
+            },
+            {
+              "angle": "Examine: public participation in environmental decisions; wants hearing design and Niyamgiri."
+            },
+            {
+              "angle": "Suggest: an independent environmental regulator; wants functions and safeguards."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

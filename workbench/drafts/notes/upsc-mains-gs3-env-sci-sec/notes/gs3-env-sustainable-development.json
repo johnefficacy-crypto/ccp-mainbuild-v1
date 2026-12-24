@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-sustainable-development",
+  "title": "Sustainable development: concept, SDGs and India's record",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "b8013abc-2cf1-4592-ac83-498f8b2942f2",
+    "microtopic_name": "Sustainable development"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the World Commission on Environment and Development, Our Common Future (1987)",
+    "UN General Assembly Resolution 70/1, Transforming our World: the 2030 Agenda (2015)",
+    "NITI Aayog, SDG India Index 2023-24",
+    "Vellore Citizens' Welfare Forum v. Union of India (1996)"
+  ],
+  "one_line": "Sustainable development joins growth, inclusion and ecology; India's composite SDG score has risen to 71, but hunger, gender and inequality goals lag and financing is short.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "How did the Brundtland Report define sustainable development?",
+      "answer": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs.",
+      "section_key": "core"
+    },
+    {
+      "key": "sdg",
+      "prompt": "How many goals and targets does the 2030 Agenda have?",
+      "answer": "17 goals and 169 targets, adopted September 2015.",
+      "section_key": "core"
+    },
+    {
+      "key": "idx",
+      "prompt": "What was India's composite score in the SDG India Index 2023-24?",
+      "answer": "71, up from 66 in 2020-21 and 57 in 2018.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "niti",
+      "prompt": "Which body coordinates SDG implementation in India?",
+      "answer": "NITI Aayog; MoSPI maintains the National Indicator Framework.",
+      "section_key": "core"
+    },
+    {
+      "key": "vellore",
+      "prompt": "Which judgment made sustainable development part of Indian law?",
+      "answer": "Vellore Citizens' Welfare Forum v. Union of India (1996).",
+      "section_key": "core"
+    },
+    {
+      "key": "weak",
+      "prompt": "Distinguish weak and strong sustainability.",
+      "answer": "Weak: natural capital can be replaced by man-made capital. Strong: critical natural capital has no substitute.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rio20",
+      "prompt": "Which conference launched the SDG process?",
+      "answer": "Rio+20 (2012), with the outcome document 'The Future We Want'.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Sustainable development** is development that meets present needs without compromising future generations (**Brundtland, 1987**). It rests on three pillars: economic, social and environmental. The **2030 Agenda** (2015) turns it into **17 SDGs and 169 targets**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Principles",
+              "text": "Inter- and intra-generational equity, precaution, polluter pays, integration of environment into decisions."
+            },
+            {
+              "label": "India",
+              "text": "NITI Aayog coordinates; National Indicator Framework (MoSPI); SDG India Index since **2018**; Voluntary National Reviews in 2017, 2020 and 2025."
+            },
+            {
+              "label": "Law",
+              "text": "*Vellore Citizens* (**1996**); *Narmada Bachao Andolan* (2000) on balancing development and environment."
+            },
+            {
+              "label": "Ideas",
+              "text": "Weak versus strong sustainability; doughnut economics; circular economy; Mission LiFE."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Economic",
+              "Growth that keeps natural capital intact",
+              "Green GDP and natural-capital accounts (MoSPI EnviStats)"
+            ],
+            [
+              "Social",
+              "Poverty, health, education and gender goals",
+              "Multidimensional poverty fell from 29.2% to 11.3% between 2013-14 and 2022-23 (NITI)"
+            ],
+            [
+              "Environmental",
+              "Climate, water, land and biodiversity goals",
+              "SDG 13 and 7 show strong gains in the Index"
+            ],
+            [
+              "Federal",
+              "States and districts deliver most SDGs",
+              "State and district indicator frameworks; North-Eastern Region District SDG Index"
+            ],
+            [
+              "Finance",
+              "Large annual investment gap",
+              "Sovereign green bonds; CSR; blended finance"
+            ],
+            [
+              "Global",
+              "Partnership, technology and trade rules",
+              "SDG 17; India's G20 presidency action plan on SDGs (2023)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Stockholm Conference",
+              "1972",
+              "Environment enters the global agenda"
+            ],
+            [
+              "Brundtland Report",
+              "1987",
+              "Definition"
+            ],
+            [
+              "Rio Earth Summit: Agenda 21",
+              "1992",
+              "Blueprint for sustainable development"
+            ],
+            [
+              "Vellore judgment",
+              "1996",
+              "Legal status in India"
+            ],
+            [
+              "Millennium Development Goals",
+              "2000-15",
+              "Eight goals; predecessor"
+            ],
+            [
+              "Rio+20",
+              "2012",
+              "Start of SDG negotiations; green economy"
+            ],
+            [
+              "2030 Agenda; Addis Ababa Action Agenda",
+              "2015",
+              "Goals and financing framework"
+            ],
+            [
+              "SDG India Index (first)",
+              "2018",
+              "Cooperative and competitive federalism"
+            ],
+            [
+              "SDG India Index 2023-24",
+              "2024",
+              "Score 71; Kerala and Uttarakhand lead at 79"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "idx",
+              "claim": "SDG India Index composite score",
+              "value": "71 in 2023-24 (66 in 2020-21; 57 in 2018); Kerala and Uttarakhand top at 79",
+              "as_of": "2024-07-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NITI Aayog"
+            },
+            {
+              "key": "mpi",
+              "claim": "Multidimensional poverty headcount",
+              "value": "29.17% in 2013-14 to 11.28% in 2022-23 (NITI Aayog discussion paper)",
+              "as_of": "2024-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NITI Aayog"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Uneven progress",
+              "text": "Zero hunger, gender equality and reduced inequalities trail other goals in the Index."
+            },
+            {
+              "label": "Data gaps",
+              "text": "Indicators lack recent or disaggregated data, more so after the delayed Census."
+            },
+            {
+              "label": "Financing",
+              "text": "State budgets are not tagged to SDGs; private capital is small."
+            },
+            {
+              "label": "Trade-offs",
+              "text": "Energy access and industrial growth against climate and biodiversity goals."
+            },
+            {
+              "label": "Regional disparity",
+              "text": "Eastern and central States score well below southern and western ones."
+            },
+            {
+              "label": "Localisation",
+              "text": "Panchayats and municipalities lack funds and capacity for SDG planning."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Aspirational Districts (2018) and Blocks (2023) programmes; SDG-linked budgeting in several States."
+            },
+            {
+              "label": "Done",
+              "text": "Localisation of SDGs in panchayats through nine themes (Ministry of Panchayati Raj)."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Whole-of-government and whole-of-society approach; rank States to spur competition."
+            },
+            {
+              "label": "Voluntary National Review",
+              "text": "Improve data, finance and partnerships; leave no one behind."
+            },
+            {
+              "label": "Circular economy",
+              "text": "Resource efficiency policy and extended producer responsibility."
+            },
+            {
+              "label": "Global",
+              "text": "Reform of development finance and technology access under SDG 17."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India holds the key to global achievement of the SDGs.\" Assess India's progress and the obstacles to meeting the 2030 Agenda. (15 marks)",
+          "steps": [
+            "Intro: Brundtland definition; 17 goals; one-sixth of humanity lives in India.",
+            "Progress: Index score 57 (2018) to 71 (2023-24); gains in poverty, energy, water and sanitation, climate action.",
+            "Lagging goals: hunger, gender, inequality; regional gaps.",
+            "Obstacles: data, finance, trade-offs, weak local capacity.",
+            "Way forward: localisation, SDG budgeting, Aspirational Blocks, circular economy, green finance.",
+            "Conclusion: convergence of schemes and cooperative federalism; LiFE as India's contribution.",
+            "For 10 marks: merge lagging goals into obstacles."
+          ],
+          "answer": "India has institutionalised SDG monitoring and improved its score; closing hunger, gender and regional gaps needs finance and local capacity."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Assess: India's SDG progress; wants Index data, leaders and laggards."
+            },
+            {
+              "angle": "Discuss: concept and principles of sustainable development; wants definition, pillars, case law."
+            },
+            {
+              "angle": "Examine: trade-off between growth and sustainability; wants examples and reconciling tools."
+            },
+            {
+              "angle": "Analyse: localisation of SDGs; wants federal design and panchayat role."
+            },
+            {
+              "angle": "Comment: Mission LiFE or circular economy as a development model; wants substance beyond slogan."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

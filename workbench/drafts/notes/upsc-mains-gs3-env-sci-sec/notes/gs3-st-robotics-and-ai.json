@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-robotics-and-ai",
+  "title": "Robotics and AI: applications, labour effects and governance",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "ff3d38cc-6d02-4e15-82c5-e078f7c14ba9",
+    "microtopic_name": "Robotics and AI"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NITI Aayog, National Strategy for Artificial Intelligence (2018) and Principles for Responsible AI (2021)",
+    "Cabinet approval of the IndiaAI Mission (March 2024), Ministry of Electronics and IT",
+    "Economic Survey 2024-25, Chapter 13 (Labour in the AI Era)",
+    "UNESCO Recommendation on the Ethics of Artificial Intelligence (2021)"
+  ],
+  "one_line": "AI and robotics can raise productivity in health, farming and governance; India backs adoption through the IndiaAI Mission while relying on existing law to manage bias, jobs and deepfakes.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "strategy",
+      "prompt": "Which five sectors did NITI Aayog's 2018 AI strategy prioritise?",
+      "answer": "Healthcare, agriculture, education, smart cities and infrastructure, and smart mobility.",
+      "section_key": "core"
+    },
+    {
+      "key": "mission",
+      "prompt": "What is the outlay of the IndiaAI Mission?",
+      "answer": "About Rs 10,372 crore over five years, approved March 2024; it funds compute, datasets, skills and start-ups.",
+      "section_key": "core"
+    },
+    {
+      "key": "euact",
+      "prompt": "How does the EU AI Act regulate?",
+      "answer": "By risk tier: unacceptable uses banned, high-risk uses regulated, limited-risk uses subject to transparency.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bletchley",
+      "prompt": "What was the Bletchley Declaration?",
+      "answer": "The November 2023 statement of 28 countries and the EU, India included, on managing risks of frontier AI.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gen",
+      "prompt": "What is generative AI?",
+      "answer": "Models that produce new text, images, audio or code from patterns learned in training data; large language models are one type.",
+      "section_key": "core"
+    },
+    {
+      "key": "laws",
+      "prompt": "What are LAWS?",
+      "answer": "Lethal autonomous weapon systems that select and engage targets without human control; discussed under the Convention on Certain Conventional Weapons.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Artificial intelligence** is the ability of machines to perform tasks that need human-like perception, reasoning or language. **Machine learning** learns patterns from data; **generative AI** creates content. **Robotics** joins sensing, computation and actuation in a physical machine."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Strategy",
+              "text": "NITI Aayog **2018**: 'AI for All', five priority sectors; Responsible AI principles **2021**."
+            },
+            {
+              "label": "Programme",
+              "text": "**IndiaAI Mission (2024)**: public compute, datasets platform, foundation models, skilling, safe and trusted AI."
+            },
+            {
+              "label": "Law",
+              "text": "No AI statute; IT Act 2000 and intermediary rules, DPDP Act 2023, consumer and criminal law apply."
+            },
+            {
+              "label": "Global",
+              "text": "GPAI (India a founding member, 2020); Bletchley 2023; EU AI Act 2024."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Artificial intelligence and machine learning' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Health",
+              "Screening of retinal, TB and cancer images; drug discovery",
+              "AI-read chest X-rays in the TB programme"
+            ],
+            [
+              "Agriculture",
+              "Pest and weather advisories, yield estimation",
+              "Kisan e-Mitra chatbot; satellite-based crop assessment"
+            ],
+            [
+              "Governance",
+              "Language translation, grievance sorting, fraud detection",
+              "Bhashini (2022); facial authentication pilots"
+            ],
+            [
+              "Industry and robotics",
+              "Automation in factories, warehouses, surgery, hazardous work",
+              "Bandicoot robot for manhole cleaning"
+            ],
+            [
+              "Labour",
+              "Routine cognitive tasks exposed; new skills in demand",
+              "Economic Survey 2024-25 on AI and labour"
+            ],
+            [
+              "Regulatory models",
+              "Risk-based law (EU), sectoral rules (US), light-touch guidelines (India)",
+              "India AI Governance Guidelines 2025"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Turing test",
+              "1950",
+              "Origin of the machine-intelligence question"
+            ],
+            [
+              "NITI Aayog AI strategy",
+              "2018",
+              "AI for All; sectoral focus"
+            ],
+            [
+              "Justice K. S. Puttaswamy v. Union of India",
+              "2017",
+              "Privacy test for AI-driven surveillance: legality, necessity, proportionality"
+            ],
+            [
+              "UNESCO ethics recommendation",
+              "2021",
+              "Human rights-based global standard"
+            ],
+            [
+              "Bletchley Declaration",
+              "2023",
+              "International cooperation on frontier AI risk"
+            ],
+            [
+              "Digital Personal Data Protection Act",
+              "2023",
+              "Consent and purpose limits on training data"
+            ],
+            [
+              "IndiaAI Mission",
+              "2024",
+              "Public compute and datasets"
+            ],
+            [
+              "EU AI Act",
+              "2024",
+              "First comprehensive AI law"
+            ],
+            [
+              "Nobel Prizes in Physics and Chemistry",
+              "2024",
+              "Neural networks (Hopfield, Hinton); protein structure prediction (AlphaFold)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mission",
+              "claim": "IndiaAI Mission outlay",
+              "value": "Rs 10,372 crore over five years",
+              "as_of": "2024-03-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "summit",
+              "claim": "India AI Impact Summit",
+              "value": "New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies",
+              "as_of": "2026-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY; Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Jobs",
+              "text": "Automation of services work threatens India's IT and BPO employment model."
+            },
+            {
+              "label": "Bias and exclusion",
+              "text": "Models trained on skewed data misjudge by caste, gender, language or skin tone."
+            },
+            {
+              "label": "Deepfakes and misinformation",
+              "text": "Synthetic media in elections, fraud and harassment."
+            },
+            {
+              "label": "Accountability",
+              "text": "Opaque models make it hard to assign liability for harm."
+            },
+            {
+              "label": "Concentration",
+              "text": "Compute, chips and frontier models are held by a few foreign firms."
+            },
+            {
+              "label": "Autonomous weapons",
+              "text": "LAWS raise questions of human control and humanitarian law."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IndiaAI compute capacity, AIKosh datasets platform, AI Safety Institute, advisories on labelling synthetic content."
+            },
+            {
+              "label": "Done",
+              "text": "Bhashini for Indian languages; centres of excellence in health, agriculture, sustainable cities."
+            },
+            {
+              "label": "NITI Aayog 2021",
+              "text": "Principles of safety, equality, inclusivity, privacy, transparency, accountability."
+            },
+            {
+              "label": "Economic Survey 2024-25",
+              "text": "Build 'enabling, insuring and stewarding' institutions; reskill workers at scale."
+            },
+            {
+              "label": "AI Governance Guidelines 2025",
+              "text": "Use existing laws first; risk-based, sector-led oversight; no separate AI Act for now."
+            },
+            {
+              "label": "Global",
+              "text": "Shape norms through GPAI and the AI summit series; push for access to compute for the Global South."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"AI offers India a productivity leap but also a labour-market shock.\" Discuss, and examine whether India's regulatory approach is adequate. (15 marks)",
+          "steps": [
+            "Intro: define AI and generative AI; NITI 2018 'AI for All'; IndiaAI Mission 2024.",
+            "Productivity: health screening, farm advisories, Bhashini, manufacturing and services.",
+            "Labour shock: routine services jobs, skill polarisation (Economic Survey 2024-25).",
+            "Other risks: bias, deepfakes, privacy (Puttaswamy), concentration.",
+            "Regulation: existing-law approach against the EU's risk-based Act; guidelines 2025; gaps in liability and audit.",
+            "Conclusion: adoption with skilling and accountable deployment.",
+            "For 10 marks: merge other risks into the regulation head."
+          ],
+          "answer": "India's bet is rapid adoption under existing law; it will hold only with large-scale reskilling and clear liability for high-risk uses."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: AI and employment; wants sectors exposed and policy response."
+            },
+            {
+              "angle": "Examine: applications of AI in governance or health; wants real deployments."
+            },
+            {
+              "angle": "Critically examine: need for an AI law; wants EU model against India's approach."
+            },
+            {
+              "angle": "Analyse: ethical issues: bias, deepfakes, surveillance; wants safeguards."
+            },
+            {
+              "angle": "Comment: autonomous weapons; wants humanitarian-law concern and India's position."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

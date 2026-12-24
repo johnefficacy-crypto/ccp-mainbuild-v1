@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-recent-forest-and-land-degradation",
+  "title": "Recent developments: forest and land degradation",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "747557b5-a1f6-4742-b2a0-fcc7c4e467f3",
+    "microtopic_name": "Recent developments: forest & land degradation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Forest Survey of India, India State of Forest Report 2023",
+    "Forest (Conservation) Amendment Act, 2023; Supreme Court interim order of 19 February 2024 in Ashok Kumar Sharma v. Union of India",
+    "Space Applications Centre, Desertification and Land Degradation Atlas of India (2021)",
+    "UNCCD COP16 (Riyadh, December 2024) decisions"
+  ],
+  "one_line": "ISFR 2023 shows a small rise in green cover driven by trees outside forests; the live disputes are the 2023 forest-law amendment, the definition of the Aravallis and how to restore degraded land.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "isfr",
+      "prompt": "What did ISFR 2023 report?",
+      "answer": "Forest and tree cover of 8,27,357 sq km (25.17%), up 1,445 sq km over 2021, mostly from tree cover.",
+      "section_key": "core"
+    },
+    {
+      "key": "ldn",
+      "prompt": "What is land degradation neutrality?",
+      "answer": "No net loss of healthy, productive land: degradation is avoided, reduced or offset by restoration (SDG target 15.3).",
+      "section_key": "core"
+    },
+    {
+      "key": "bonn",
+      "prompt": "What is India's restoration pledge?",
+      "answer": "Restore 26 million hectares of degraded land by 2030, announced at UNCCD COP14 in 2019.",
+      "section_key": "core"
+    },
+    {
+      "key": "interim",
+      "prompt": "What did the Supreme Court order in February 2024 on the forest-law amendment?",
+      "answer": "States must keep applying the Godavarman 'dictionary meaning' of forest until deemed forests are recorded.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cop16",
+      "prompt": "Where was UNCCD COP16 and what did it launch?",
+      "answer": "Riyadh, December 2024; the Riyadh Global Drought Resilience Partnership. A binding drought regime was not agreed.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gim",
+      "prompt": "What is the Green India Mission?",
+      "answer": "One of eight NAPCC missions (2014 start): improve quality of forest cover and restore ecosystems on about 10 million hectares.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Forest policy targets **33%** cover (1988 Policy); the Forest (Conservation) Act **1980** controls diversion. Land degradation affects **29.77%** of India (SAC Atlas, 2018-19 data). India has pledged to restore **26 million hectares** by 2030 and to reach land degradation neutrality."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Measurement",
+              "text": "Biennial ISFR; SAC Atlas for degradation; both rely on satellite data and definitions that critics question."
+            },
+            {
+              "label": "Law",
+              "text": "2023 amendment narrowed the Act's coverage and added exemptions; under challenge."
+            },
+            {
+              "label": "Programmes",
+              "text": "Green India Mission, CAMPA, Nagar Van, watershed development (PMKSY-WDC)."
+            },
+            {
+              "label": "Global",
+              "text": "UNCCD (**1994**); Bonn Challenge; UN Decade on Ecosystem Restoration **2021-30**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Deforestation and afforestation' and 'Forest laws and forest rights' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Cover trend",
+              "Net gain comes from plantations and trees outside forests; some hill and North-Eastern States lost cover",
+              "ISFR 2023"
+            ],
+            [
+              "Legal",
+              "Meaning of 'forest' after the 2023 amendment",
+              "Supreme Court interim order, February 2024"
+            ],
+            [
+              "Aravallis",
+              "Mining and urban growth against a green-wall restoration plan",
+              "Aravalli Green Wall Project; definition litigation in 2025"
+            ],
+            [
+              "Degradation",
+              "Water erosion, vegetation loss and wind erosion lead",
+              "SAC Atlas 2021"
+            ],
+            [
+              "Drought",
+              "Global regime debated at Riyadh",
+              "UNCCD COP16"
+            ],
+            [
+              "Large projects",
+              "Forest diversion for infrastructure in sensitive regions",
+              "Great Nicobar project and Hasdeo coal blocks under legal and public scrutiny"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Forest Policy",
+              "1988",
+              "33% target"
+            ],
+            [
+              "Godavarman judgment",
+              "1996",
+              "Wide meaning of forest"
+            ],
+            [
+              "UNCCD COP14, New Delhi",
+              "2019",
+              "26 million hectare pledge"
+            ],
+            [
+              "SAC Atlas",
+              "2021",
+              "97.85 million hectares degrading"
+            ],
+            [
+              "Forest (Conservation) Amendment Act",
+              "2023",
+              "Coverage and exemptions"
+            ],
+            [
+              "Supreme Court interim order",
+              "2024",
+              "Dictionary meaning continues"
+            ],
+            [
+              "ISFR 2023",
+              "2024",
+              "Latest cover, carbon and fire data"
+            ],
+            [
+              "UNCCD COP16, Riyadh",
+              "2024",
+              "Drought resilience partnership"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "isfr",
+              "claim": "ISFR 2023 headline",
+              "value": "8,27,357 sq km (25.17%); net gain of 1,445 sq km over ISFR 2021",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "fra25",
+              "claim": "India in FAO Global Forest Resources Assessment 2025",
+              "value": "Ninth in total forest area; third in annual net gain",
+              "as_of": "2025-10-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "FAO; MoEFCC"
+            },
+            {
+              "key": "aravalli",
+              "claim": "Definition of the Aravalli hills",
+              "value": "Supreme Court accepted a 100 m elevation criterion in November 2025, then kept it in abeyance in December 2025",
+              "as_of": "2025-12-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Supreme Court of India orders"
+            },
+            {
+              "key": "gim",
+              "claim": "Revised Green India Mission document",
+              "value": "Released June 2025; priority landscapes include the Aravallis, Western Ghats and Himalayas",
+              "as_of": "2025-06-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC"
+            },
+            {
+              "key": "degr",
+              "claim": "Land undergoing degradation",
+              "value": "97.85 million hectares, 29.77% of area (2018-19)",
+              "as_of": "2021-06-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Space Applications Centre, ISRO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Quality versus quantity",
+              "text": "Plantations and orchards count as cover; dense natural forest is being lost in places."
+            },
+            {
+              "label": "Definition disputes",
+              "text": "Deemed forests and hill ranges risk exclusion from protection by definition."
+            },
+            {
+              "label": "Restoration design",
+              "text": "Monoculture planting on grasslands and commons can degrade ecosystems."
+            },
+            {
+              "label": "Fire and pests",
+              "text": "Fire-prone area is large; climate stress is rising."
+            },
+            {
+              "label": "Tenure",
+              "text": "Unsettled community forest rights weaken local stewardship."
+            },
+            {
+              "label": "Finance and monitoring",
+              "text": "CAMPA money is under-used and survival of plantations is poorly audited."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Aravalli Green Wall plan for a 5 km buffer; revised Green India Mission; Ek Ped Maa Ke Naam drive; fire alert system."
+            },
+            {
+              "label": "Done",
+              "text": "Green Credit Programme rules revised to stress canopy outcomes after criticism."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Identify and record deemed forests through State expert committees."
+            },
+            {
+              "label": "UNCCD",
+              "text": "Land degradation neutrality targets with drought early warning and resilient land use."
+            },
+            {
+              "label": "Ecologists",
+              "text": "Assisted natural regeneration and native species; protect grasslands and scrub as ecosystems."
+            },
+            {
+              "label": "Forest Rights Act",
+              "text": "Community forest resource management plans as restoration vehicles."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Recent data show India's green cover rising even as disputes over forest definition and land degradation intensify. Analyse. (15 marks)",
+          "steps": [
+            "Intro: ISFR 2023 at 25.17%; 29.77% of land degrading; 26 million hectare pledge.",
+            "Reading the gain: tree cover outside forests, plantations; losses in some natural forests.",
+            "Definition disputes: 2023 amendment and the 2024 interim order; Aravalli definition litigation.",
+            "Degradation and drought: SAC Atlas drivers; COP16 Riyadh outcome.",
+            "Way forward: quality metrics, deemed-forest records, native restoration, community rights, CAMPA audit.",
+            "Conclusion: protect what is irreplaceable, restore what is degraded, count both honestly.",
+            "For 10 marks: merge degradation and drought into the intro."
+          ],
+          "answer": "Cover statistics and legal definitions are now the battleground; credible data and protection of natural forest decide whether restoration targets mean anything."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: ISFR 2023 findings; wants headline and what lies beneath."
+            },
+            {
+              "angle": "Critically examine: redefinition of forests and hill ranges; wants legal stakes and both readings."
+            },
+            {
+              "angle": "Discuss: land degradation neutrality; wants concept, India's pledge, progress."
+            },
+            {
+              "angle": "Evaluate: Green India Mission or Aravalli Green Wall; wants design and risks."
+            },
+            {
+              "angle": "Comment: UNCCD COP16; wants what was agreed and what was not."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

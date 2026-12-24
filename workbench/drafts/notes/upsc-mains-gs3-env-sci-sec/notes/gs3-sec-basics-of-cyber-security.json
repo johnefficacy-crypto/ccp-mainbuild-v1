@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-basics-of-cyber-security",
+  "title": "Basics of cyber security: threats, legal framework and institutional response",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "3e04d631-ba39-4ae4-967b-288ed3a8ddb2",
+    "microtopic_name": "Basics of cyber security"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Information Technology Act, 2000 (as amended in 2008): Sections 43, 66, 66F, 69, 69A, 70, 70A, 70B",
+    "National Cyber Security Policy, 2013",
+    "CERT-In Directions under Section 70B(6) of the IT Act (28 April 2022)",
+    "Parliamentary Standing Committee on Finance, Report on Cyber Security and Rising Incidence of Cyber/White Collar Crimes (2023)"
+  ],
+  "one_line": "Cyber security protects confidentiality, integrity and availability of systems; India has the IT Act, CERT-In, NCIIPC and I4C, but still works on a 2013 policy with a skills and coordination gap.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cia",
+      "prompt": "What is the CIA triad?",
+      "answer": "Confidentiality, integrity and availability: the three goals of information security.",
+      "section_key": "core"
+    },
+    {
+      "key": "certin",
+      "prompt": "Which body is the national agency for incident response?",
+      "answer": "CERT-In, under Section 70B of the IT Act; operational since 2004, under MeitY.",
+      "section_key": "core"
+    },
+    {
+      "key": "nciipc",
+      "prompt": "What does NCIIPC protect?",
+      "answer": "Critical information infrastructure such as power, banking, telecom, transport and government; set up in 2014 under Section 70A, within NTRO.",
+      "section_key": "core"
+    },
+    {
+      "key": "six",
+      "prompt": "What reporting rule did CERT-In set in 2022?",
+      "answer": "Cyber incidents must be reported within six hours; logs kept for 180 days in India.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s-66f",
+      "prompt": "Which section punishes cyber terrorism?",
+      "answer": "Section 66F of the IT Act, with imprisonment up to life.",
+      "section_key": "core"
+    },
+    {
+      "key": "s-1930",
+      "prompt": "What are 1930 and cybercrime.gov.in?",
+      "answer": "The national helpline and reporting portal for cyber fraud, run by the Indian Cyber Crime Coordination Centre (I4C).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "buda",
+      "prompt": "Is India party to the Budapest Convention on Cybercrime?",
+      "answer": "No; India did not take part in its drafting and has backed a UN convention instead.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Cyber security** is the protection of computers, networks, programmes and data from unauthorised access, damage or disruption. Its goals are the **CIA triad**. The legal base is the **IT Act 2000**; the policy base is the **National Cyber Security Policy 2013**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Threats",
+              "text": "Malware and ransomware, phishing, denial of service, data theft, supply-chain compromise, financial fraud, attacks on critical infrastructure."
+            },
+            {
+              "label": "Institutions",
+              "text": "**CERT-In** (response), **NCIIPC** (critical infrastructure), **I4C** under MHA (cyber crime), National Cyber Security Coordinator in the NSCS."
+            },
+            {
+              "label": "Law",
+              "text": "Sections **43, 66** (damage, hacking), **66F** (cyber terrorism), **69A** (blocking), **70** (protected systems); DPDP Act 2023."
+            },
+            {
+              "label": "Federal",
+              "text": "Police and public order are State subjects; cyber police stations and State cyber cells investigate."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Cybersecurity and cyber threats' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Economic",
+              "Digital payments and services widen the attack surface",
+              "UPI-scale transactions; rising fraud complaints on the 1930 helpline"
+            ],
+            [
+              "Critical infrastructure",
+              "Power grids, hospitals, banks and ports are targets",
+              "AIIMS Delhi ransomware (2022); Kudankulam administrative network malware (2019)"
+            ],
+            [
+              "National security",
+              "Espionage and pre-positioning by State-backed groups",
+              "Reports on intrusions into power-sector systems (2020-21)"
+            ],
+            [
+              "Citizen",
+              "Identity theft, sextortion, 'digital arrest' scams",
+              "I4C advisories; Jamtara-type fraud hubs"
+            ],
+            [
+              "International",
+              "Jurisdiction and evidence lie abroad",
+              "India outside the Budapest Convention; mutual legal assistance is slow"
+            ],
+            [
+              "Capacity",
+              "Shortage of trained professionals and forensic labs",
+              "Standing Committee on Finance (2023)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "IT Act",
+              "2000; 2008",
+              "Legal recognition and offences"
+            ],
+            [
+              "CERT-In operational",
+              "2004",
+              "National incident response"
+            ],
+            [
+              "National Cyber Security Policy",
+              "2013",
+              "Vision of a secure cyberspace; 500,000 professionals target"
+            ],
+            [
+              "NCIIPC",
+              "2014",
+              "Critical information infrastructure protection"
+            ],
+            [
+              "Shreya Singhal v. Union of India",
+              "2015",
+              "Section 66A struck down; Section 69A upheld with safeguards"
+            ],
+            [
+              "Cyber Swachhta Kendra",
+              "2017",
+              "Botnet cleaning and malware analysis"
+            ],
+            [
+              "I4C",
+              "2018-20",
+              "Coordination on cyber crime; reporting portal"
+            ],
+            [
+              "CERT-In Directions",
+              "2022",
+              "Six-hour reporting; log retention; VPN customer records"
+            ],
+            [
+              "UN Convention against Cybercrime",
+              "2024",
+              "First global treaty on cyber crime"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "uncc",
+              "claim": "UN Convention against Cybercrime",
+              "value": "Adopted 24 December 2024; opened for signature at Hanoi, 25 October 2025; 40 ratifications needed",
+              "as_of": "2025-10-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UN Office on Drugs and Crime; UN Treaty Collection"
+            },
+            {
+              "key": "ncsp",
+              "claim": "National cyber security policy in force",
+              "value": "National Cyber Security Policy, 2013; no successor strategy notified",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY; National Security Council Secretariat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Outdated policy",
+              "text": "The 2013 policy predates ransomware, cloud and AI threats; a new strategy drafted in 2020 is not notified."
+            },
+            {
+              "label": "Fragmented mandate",
+              "text": "MeitY, MHA, NSCS, Defence, RBI and sector regulators each hold a part."
+            },
+            {
+              "label": "Skills gap",
+              "text": "Too few trained investigators, auditors and incident responders."
+            },
+            {
+              "label": "Import dependence",
+              "text": "Foreign hardware and software raise supply-chain risk."
+            },
+            {
+              "label": "Low conviction",
+              "text": "Cross-border evidence, anonymity and weak forensics."
+            },
+            {
+              "label": "Awareness",
+              "text": "First-time digital users are easy targets for social engineering."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Sectoral CERTs (finance, power); National Cyber Coordination Centre; Citizen Financial Cyber Fraud Reporting System; Sanchar Saathi."
+            },
+            {
+              "label": "Done",
+              "text": "Cyber crisis management plan for ministries; security audits by empanelled auditors."
+            },
+            {
+              "label": "Standing Committee on Finance 2023",
+              "text": "A centralised cyber protection authority and uniform regulation of digital ecosystem players."
+            },
+            {
+              "label": "Gulshan Rai Committee",
+              "text": "Stronger cyber-crime investigation capacity and a coordination centre: the origin of I4C."
+            },
+            {
+              "label": "Strategy",
+              "text": "Notify an updated national cyber security strategy with budgets and metrics."
+            },
+            {
+              "label": "Capacity",
+              "text": "Cyber forensic labs in every State; training of police, prosecutors and judges; public awareness."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "With rapid digitalisation, cyber threats have become a core internal security concern. Examine India's preparedness and suggest measures. (15 marks)",
+          "steps": [
+            "Intro: define cyber security; CIA triad; scale of digital adoption.",
+            "Threat picture: financial fraud, ransomware on hospitals and utilities, espionage, critical-infrastructure risk.",
+            "Framework: IT Act, 2013 Policy, CERT-In, NCIIPC, I4C, 2022 directions, DPDP Act.",
+            "Gaps: dated policy, fragmented mandate, skills, import dependence, cross-border evidence.",
+            "Measures: updated strategy, apex coordination, State forensic capacity, indigenous products, international cooperation.",
+            "Conclusion: security by design for Digital India.",
+            "For 10 marks: merge threat picture into the intro."
+          ],
+          "answer": "India has the basic institutions, but needs an updated strategy, unified coordination and trained people to match its digital scale."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: preparedness against cyber threats; wants institutions, gaps, reform."
+            },
+            {
+              "angle": "Discuss: types of cyber threats; wants categories with Indian incidents."
+            },
+            {
+              "angle": "Evaluate: National Cyber Security Policy 2013; wants aims and why it is dated."
+            },
+            {
+              "angle": "Analyse: protection of critical information infrastructure; wants NCIIPC and sector risks."
+            },
+            {
+              "angle": "Suggest measures: tackling cyber fraud; wants I4C, banks, telecom and awareness."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

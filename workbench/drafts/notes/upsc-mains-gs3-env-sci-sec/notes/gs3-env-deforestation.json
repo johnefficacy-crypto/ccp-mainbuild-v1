@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-deforestation",
+  "title": "Deforestation: drivers, forest law and the diversion debate",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "76275c64-e3b7-4f00-89d5-1721a461d8ab",
+    "microtopic_name": "Deforestation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Forest (Conservation) Act, 1980, as amended by the Forest (Conservation) Amendment Act, 2023 (Van (Sanrakshan Evam Samvardhan) Adhiniyam)",
+    "National Forest Policy, 1988",
+    "Forest Survey of India, India State of Forest Report 2023",
+    "T. N. Godavarman Thirumulpad v. Union of India (1996)"
+  ],
+  "one_line": "India reports rising forest and tree cover, yet natural forest is being diverted and degraded; the debate turns on how 'forest' is defined, compensated and governed.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "policy",
+      "prompt": "What forest and tree cover does the National Forest Policy 1988 aim for?",
+      "answer": "One-third of the country's area overall, and two-thirds in hill and mountain regions.",
+      "section_key": "core"
+    },
+    {
+      "key": "fca",
+      "prompt": "What does Section 2 of the 1980 Act require?",
+      "answer": "Prior approval of the Central Government before forest land is de-reserved or used for non-forest purposes.",
+      "section_key": "core"
+    },
+    {
+      "key": "goda",
+      "prompt": "What did Godavarman (1996) hold on the meaning of 'forest'?",
+      "answer": "It covers any area that is forest by dictionary meaning or in any government record, whoever owns it.",
+      "section_key": "core"
+    },
+    {
+      "key": "amend",
+      "prompt": "Name one exemption added by the 2023 amendment.",
+      "answer": "Strategic linear projects within 100 km of international borders or the LAC and LoC; also security infrastructure up to 10 ha.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "campa",
+      "prompt": "What does the Compensatory Afforestation Fund Act 2016 do?",
+      "answer": "It sets up national and State funds; 90% of money goes to States for afforestation and forest management.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "isfr",
+      "prompt": "What is India's forest and tree cover per ISFR 2023?",
+      "answer": "About 8.27 lakh sq km, 25.17% of the geographical area.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cover",
+      "prompt": "How does FSI define forest cover?",
+      "answer": "All land of one hectare or more with tree canopy density of 10% or above, whatever the ownership or species.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Deforestation** is permanent conversion of forest to other land use; **degradation** is loss of canopy and function without conversion. Forests are in the **Concurrent List** (42nd Amendment, 1976). Diversion needs Central approval under **Section 2, Forest (Conservation) Act 1980**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy",
+              "text": "National Forest Policy **1988**: 33% of area under forest and tree cover (66% in hills); ecology before revenue."
+            },
+            {
+              "label": "Judicial",
+              "text": "*Godavarman* (**1996**): dictionary meaning of forest; Central Empowered Committee; net present value."
+            },
+            {
+              "label": "2023 amendment",
+              "text": "Act applies to notified and recorded forests; exempts specified border, security and roadside uses; renamed."
+            },
+            {
+              "label": "Rights",
+              "text": "Forest Rights Act **2006**: gram sabha consent linked to diversion (*Niyamgiri*, 2013)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Deforestation and afforestation' and 'Forest laws and forest rights' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Drivers",
+              "Mining, dams, highways, railways, encroachment, shifting cultivation, fuelwood",
+              "Diversion approvals run to several thousand hectares a year"
+            ],
+            [
+              "Measurement",
+              "Cover counts plantations and orchards with natural forest",
+              "FSI: 1 ha and 10% canopy, any species or ownership"
+            ],
+            [
+              "Ecological",
+              "Loss of watershed, carbon stock and corridors; plantations do not replace old growth",
+              "Carbon stock about 7,285 million tonnes (ISFR 2023)"
+            ],
+            [
+              "Legal",
+              "2023 amendment narrows coverage and adds exemptions",
+              "100 km border belt for strategic linear projects"
+            ],
+            [
+              "Livelihood",
+              "About 275 million people depend on forests for part of their living",
+              "FRA 2006 community rights"
+            ],
+            [
+              "Climate",
+              "Forest sink is one of three NDC targets",
+              "2.5-3 billion tonnes additional sink by 2030"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Indian Forest Act",
+              "1927",
+              "Reserved, protected and village forests"
+            ],
+            [
+              "Forest (Conservation) Act",
+              "1980",
+              "Central approval for diversion"
+            ],
+            [
+              "National Forest Policy",
+              "1988",
+              "33% target; people's needs first"
+            ],
+            [
+              "Joint Forest Management circular",
+              "1990",
+              "Community participation in protection"
+            ],
+            [
+              "Godavarman judgment",
+              "1996",
+              "Wide meaning of forest; continuing mandamus"
+            ],
+            [
+              "Orissa Mining Corporation v. MoEF (Niyamgiri)",
+              "2013",
+              "Gram sabha decides on rights before diversion"
+            ],
+            [
+              "Compensatory Afforestation Fund Act",
+              "2016",
+              "CAMPA funds; 90% to States"
+            ],
+            [
+              "Forest (Conservation) Amendment Act",
+              "2023",
+              "Scope and exemptions"
+            ],
+            [
+              "Supreme Court interim order on the 2023 amendment",
+              "2024",
+              "States to keep following the Godavarman meaning of forest pending final hearing"
+            ],
+            [
+              "ISFR 2023",
+              "2024",
+              "Cover, carbon stock, fire data"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "isfr",
+              "claim": "Forest and tree cover (ISFR 2023)",
+              "value": "8,27,357 sq km, 25.17% of geographical area: forest cover 21.76%, tree cover 3.41%",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Forest Survey of India"
+            },
+            {
+              "key": "cstock",
+              "claim": "Carbon stock of India's forests (ISFR 2023)",
+              "value": "About 7,285 million tonnes",
+              "as_of": "2024-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Forest Survey of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Canopy-based cover masks loss of natural forest behind gains in plantations and trees outside forest."
+            },
+            {
+              "label": "Compensatory afforestation",
+              "text": "Land is scarce; plantations are monocultures far from the forest lost."
+            },
+            {
+              "label": "Diversion pressure",
+              "text": "Mining and linear projects concentrate in dense forests of central India."
+            },
+            {
+              "label": "North-East decline",
+              "text": "Shifting cultivation, logging and development have reduced cover in several hill States."
+            },
+            {
+              "label": "Forest fire",
+              "text": "Large areas are fire-prone; fire lines and staff are short."
+            },
+            {
+              "label": "Rights conflict",
+              "text": "Slow recognition of community forest rights and diversion without consent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "CAMPA; Green India Mission; Nagar Van Yojana; Trees Outside Forests initiative; real-time fire alerts by FSI."
+            },
+            {
+              "label": "Done",
+              "text": "Bonn Challenge pledge to restore 26 million hectares of degraded land by 2030."
+            },
+            {
+              "label": "Draft National Forest Policy 2018",
+              "text": "Public-private participation and climate focus; not finalised."
+            },
+            {
+              "label": "Joint Parliamentary Committee on the 2023 Bill",
+              "text": "Endorsed the Bill; dissent notes sought protection for deemed forests and the North-East."
+            },
+            {
+              "label": "T. S. R. Subramanian Committee 2014",
+              "text": "Identify 'no-go' forest areas with canopy above 70% and protected areas."
+            },
+            {
+              "label": "Ecological restoration",
+              "text": "Assisted natural regeneration with native species and gram sabha management instead of block plantations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Increase in forest cover does not necessarily mean healthier forests.\" Examine in the light of ISFR data and the 2023 amendment to the forest law. (15 marks)",
+          "steps": [
+            "Intro: ISFR 2023 puts forest and tree cover at 25.17%; policy target 33%.",
+            "What the number hides: definition of cover, plantations, trees outside forest, decline in North-East hill States and dense natural forest.",
+            "Diversion and law: Section 2 approvals; 2023 amendment exemptions; Supreme Court interim order of 2024.",
+            "Compensation limits: CAMPA plantations versus old-growth function; fire and degradation.",
+            "Way forward: 'no-go' areas, native-species restoration, community forest rights, transparent cover data.",
+            "Conclusion: measure quality and function, not canopy alone.",
+            "For 10 marks: merge the law and compensation heads."
+          ],
+          "answer": "Canopy statistics can rise while natural forest falls; the law should guard irreplaceable forest and restoration should rebuild function, not just cover."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: forest cover data against forest health; wants definition critique with ISFR facts."
+            },
+            {
+              "angle": "Critically analyse: Forest (Conservation) Amendment Act 2023; wants security and green-cover rationale against deemed-forest concerns."
+            },
+            {
+              "angle": "Discuss: compensatory afforestation and CAMPA; wants design and field record."
+            },
+            {
+              "angle": "Explain: causes and consequences of deforestation in the North-East or central India; wants region-specific drivers."
+            },
+            {
+              "angle": "Suggest measures: reaching the 33% target; wants restoration, agroforestry and community role."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

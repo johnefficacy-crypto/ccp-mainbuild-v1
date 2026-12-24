@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-recent-frontier-physics-materials-science",
+  "title": "Recent developments: frontier physics and materials science",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "168c3918-75a9-4941-8be8-38afce9e706f",
+    "microtopic_name": "Recent developments: frontier physics & materials science"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Cabinet approval of the National Quantum Mission (April 2023), Department of Science and Technology",
+    "Cabinet approval of the LIGO-India project (April 2023), Department of Atomic Energy and DST",
+    "Nobel Prize in Physics and in Chemistry, press releases of the Royal Swedish Academy of Sciences (2023, 2024, 2025)",
+    "UN General Assembly Resolution 78/287: International Year of Quantum Science and Technology, 2025"
+  ],
+  "one_line": "Quantum technology, gravitational-wave astronomy, fusion and new materials are moving from laboratories to missions; India has funded a quantum mission and LIGO-India and joined global facilities.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "qubit",
+      "prompt": "How does a qubit differ from a bit?",
+      "answer": "A qubit can exist in a superposition of 0 and 1 and be entangled with others, allowing certain calculations to scale far faster.",
+      "section_key": "core"
+    },
+    {
+      "key": "nqm",
+      "prompt": "What are the four verticals of the National Quantum Mission?",
+      "answer": "Quantum computing, quantum communication, quantum sensing and metrology, and quantum materials and devices.",
+      "section_key": "core"
+    },
+    {
+      "key": "ligo",
+      "prompt": "Where is LIGO-India being built?",
+      "answer": "In Hingoli district, Maharashtra; a third detector of the LIGO network, improving sky localisation of sources.",
+      "section_key": "core"
+    },
+    {
+      "key": "p25",
+      "prompt": "What did the 2025 Nobel Prize in Physics recognise?",
+      "answer": "Clarke, Devoret and Martinis: macroscopic quantum tunnelling and energy quantisation in an electric circuit.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mof",
+      "prompt": "What are metal-organic frameworks?",
+      "answer": "Porous crystalline materials of metal ions linked by organic molecules; used to capture gases and harvest water. Chemistry Nobel 2025.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "fusion",
+      "prompt": "What milestone did the US National Ignition Facility reach in December 2022?",
+      "answer": "Fusion ignition: more energy out of the fuel than the laser energy delivered to it.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Frontier physics today centres on the **second quantum revolution** (using superposition and entanglement), **gravitational-wave** and neutrino astronomy, **fusion**, and designer **materials** (2D materials, perovskites, metal-organic frameworks, high-temperature superconductors)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India's missions",
+              "text": "National Quantum Mission (**2023-31**); National Supercomputing Mission (2015); LIGO-India (approved **2023**)."
+            },
+            {
+              "label": "Global facilities",
+              "text": "CERN (associate member 2017), ITER (member 2005), Square Kilometre Array (2024), Thirty Metre Telescope."
+            },
+            {
+              "label": "Materials",
+              "text": "Semiconductors, battery chemistries, rare-earth magnets, quantum dots."
+            },
+            {
+              "label": "Institutions",
+              "text": "TIFR, RRI, IISc, IUCAA, Institute for Plasma Research, IITs and IISERs."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Emerging technologies' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Quantum computing",
+              "Superconducting, ion-trap and photonic qubits; error correction is the hurdle",
+              "Mission target: 50-1,000 physical qubits in eight years"
+            ],
+            [
+              "Quantum communication",
+              "Quantum key distribution over fibre and satellite",
+              "Mission target: 2,000 km secure links"
+            ],
+            [
+              "Security",
+              "Quantum computers threaten present public-key encryption",
+              "Post-quantum cryptography standards (NIST, 2024)"
+            ],
+            [
+              "Astronomy",
+              "Gravitational waves open a new window on black holes and neutron stars",
+              "First detection 2015; Nobel 2017"
+            ],
+            [
+              "Energy",
+              "Fusion progress in ignition and in tokamaks; long road to power plants",
+              "ITER schedule revised to the 2030s"
+            ],
+            [
+              "Materials",
+              "Tailored porosity, conductivity and optical properties",
+              "Quantum dots (Nobel 2023); MOFs (Nobel 2025)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Higgs boson discovery at CERN",
+              "2012",
+              "Completion of the Standard Model"
+            ],
+            [
+              "First gravitational-wave detection",
+              "2015",
+              "LIGO; Indian scientists in the collaboration"
+            ],
+            [
+              "NIF fusion ignition",
+              "2022",
+              "Proof of principle for inertial fusion"
+            ],
+            [
+              "National Quantum Mission",
+              "2023",
+              "Rs 6,003.65 crore; four thematic hubs"
+            ],
+            [
+              "LIGO-India approval",
+              "2023",
+              "Rs 2,600 crore; mega-science facility"
+            ],
+            [
+              "Nobel Prizes: attosecond pulses; quantum dots",
+              "2023",
+              "Ultrafast physics; nanomaterials"
+            ],
+            [
+              "PARAM Rudra supercomputers",
+              "2024",
+              "Indigenous high-performance computing"
+            ],
+            [
+              "International Year of Quantum Science and Technology",
+              "2025",
+              "Centenary of quantum mechanics"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nqm",
+              "claim": "National Quantum Mission",
+              "value": "Rs 6,003.65 crore for 2023-24 to 2030-31; four thematic hubs set up in 2024",
+              "as_of": "2024-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Science and Technology"
+            },
+            {
+              "key": "ligo",
+              "claim": "LIGO-India schedule",
+              "value": "Construction under way at Hingoli; first observations targeted for 2030",
+              "as_of": "2026-04-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Atomic Energy; LIGO-India"
+            },
+            {
+              "key": "p25",
+              "claim": "Nobel Prize in Physics, 2025",
+              "value": "John Clarke, Michel Devoret and John Martinis",
+              "as_of": "2025-10-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Royal Swedish Academy of Sciences"
+            },
+            {
+              "key": "c25",
+              "claim": "Nobel Prize in Chemistry, 2025",
+              "value": "Susumu Kitagawa, Richard Robson and Omar Yaghi, for metal-organic frameworks",
+              "as_of": "2025-10-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Royal Swedish Academy of Sciences"
+            },
+            {
+              "key": "sc",
+              "claim": "PARAM Rudra supercomputers",
+              "value": "Three systems dedicated in September 2024 at Pune, Delhi and Kolkata",
+              "as_of": "2024-09-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MeitY; Department of Science and Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hardware dependence",
+              "text": "Dilution refrigerators, lasers and chips are imported and export-controlled."
+            },
+            {
+              "label": "Talent",
+              "text": "Few trained quantum engineers; retention against overseas offers."
+            },
+            {
+              "label": "Project delays",
+              "text": "India-based Neutrino Observatory stalled over clearances and local opposition; LIGO-India took years to approve."
+            },
+            {
+              "label": "Low private R&D",
+              "text": "Deep-tech start-ups lack patient capital."
+            },
+            {
+              "label": "Hype risk",
+              "text": "Unverified claims (such as room-temperature superconductivity in 2023) distort priorities."
+            },
+            {
+              "label": "Security transition",
+              "text": "Government and banking systems must migrate to quantum-safe encryption."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Quantum mission hubs at IISc, IIT Madras, IIT Bombay and IIT Delhi; quantum key distribution demonstrations by DRDO and ISRO."
+            },
+            {
+              "label": "Done",
+              "text": "LIGO-India construction; SKA membership; supercomputers under the national mission."
+            },
+            {
+              "label": "National Quantum Mission",
+              "text": "Indigenous qubits, satellite-based secure links and quantum sensors by 2031."
+            },
+            {
+              "label": "ANRF and RDI fund",
+              "text": "Finance deep-tech translation with industry."
+            },
+            {
+              "label": "Standards",
+              "text": "Adopt post-quantum cryptography across critical systems."
+            },
+            {
+              "label": "Mega-science policy",
+              "text": "Time-bound clearances and local engagement for large facilities."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "What is meant by the 'second quantum revolution'? Discuss India's recent initiatives in frontier physics and the challenges in realising them. (15 marks)",
+          "steps": [
+            "Intro: first revolution gave lasers and transistors; second uses superposition and entanglement directly.",
+            "Applications: computing, secure communication, sensing; threat to encryption.",
+            "India's initiatives: National Quantum Mission 2023, hubs, LIGO-India, SKA, supercomputing.",
+            "Wider frontier: fusion (ITER, NIF), new materials (quantum dots, MOFs) and recent Nobels.",
+            "Challenges: hardware imports, talent, delays (INO), private R&D; way forward.",
+            "Conclusion: early investment buys strategic autonomy in the next technology cycle.",
+            "For 10 marks: drop the wider-frontier head."
+          ],
+          "answer": "Frontier physics is becoming strategic technology; India's missions are well aimed but need hardware capability, talent and faster execution."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: second quantum revolution; wants concept and applications."
+            },
+            {
+              "angle": "Evaluate: National Quantum Mission; wants targets and hurdles."
+            },
+            {
+              "angle": "Discuss: significance of LIGO-India; wants science and spin-offs."
+            },
+            {
+              "angle": "Comment: recent Nobel Prizes in physics or chemistry; wants the science and its use."
+            },
+            {
+              "angle": "Examine: why mega-science projects stall in India; wants INO and remedies."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

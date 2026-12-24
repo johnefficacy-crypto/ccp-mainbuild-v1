@@ -1,0 +1,352 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-waste-management",
+  "title": "Waste management: rules, circular economy and the municipal gap",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "9682524e-fadc-404a-b0c0-d5eed2092c10",
+    "microtopic_name": "Waste management"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Solid Waste Management Rules, 2016 (and the 2026 Rules replacing them) under the Environment (Protection) Act, 1986",
+    "Plastic Waste Management Rules, 2016, as amended in 2021 and 2022",
+    "E-Waste (Management) Rules, 2022; Battery Waste Management Rules, 2022",
+    "Swachh Bharat Mission-Urban 2.0 Operational Guidelines (MoHUA, 2021)"
+  ],
+  "one_line": "India's waste rules follow segregation at source, producer responsibility and the waste hierarchy; weak municipal capacity, legacy dumps and an unrecognised informal sector hold back results.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "hier",
+      "prompt": "State the waste hierarchy in order.",
+      "answer": "Prevent, reduce, reuse, recycle, recover energy, and dispose as the last resort.",
+      "section_key": "core"
+    },
+    {
+      "key": "epr",
+      "prompt": "What is extended producer responsibility?",
+      "answer": "The producer, importer or brand owner must collect and recycle a set share of the product or packaging it puts on the market.",
+      "section_key": "core"
+    },
+    {
+      "key": "sup",
+      "prompt": "From when were identified single-use plastic items banned?",
+      "answer": "1 July 2022, under the 2021 amendment to the Plastic Waste Management Rules.",
+      "section_key": "core"
+    },
+    {
+      "key": "ewaste",
+      "prompt": "When did the E-Waste (Management) Rules 2022 take effect?",
+      "answer": "1 April 2023; they cover over 100 items and rest on registered recyclers and EPR certificates.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "almitra",
+      "prompt": "Which case led to India's first municipal solid waste rules?",
+      "answer": "Almitra H. Patel v. Union of India; the Rules came in 2000.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sbm2",
+      "prompt": "What is the goal of Swachh Bharat Mission-Urban 2.0?",
+      "answer": "Garbage-free cities by 2026: full segregation, processing and remediation of legacy dumpsites.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Waste rules are notified under the **Environment (Protection) Act 1986**. The 2016 set covers solid, plastic, bio-medical, hazardous, e-waste and construction waste; all follow the **waste hierarchy** and the **polluter pays** principle."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Solid waste",
+              "text": "Segregation at source, user fees, duties of bulk generators, processing before landfill; local bodies are responsible."
+            },
+            {
+              "label": "Plastic",
+              "text": "Minimum thickness **120 microns** for carry bags; single-use items banned from **1 July 2022**; EPR guidelines 2022."
+            },
+            {
+              "label": "E-waste and batteries",
+              "text": "EPR targets with tradable certificates on CPCB portals (2022 Rules)."
+            },
+            {
+              "label": "Constitution",
+              "text": "Solid waste and sanitation are in the **Twelfth Schedule**; public health is a State subject."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Solid wastes, bio-medical waste and e-waste' and 'Plastic waste and microplastics' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Scale",
+              "Urban India generates well over 1.5 lakh tonnes of solid waste a day",
+              "CPCB annual reports; SBM-Urban dashboard"
+            ],
+            [
+              "Legacy waste",
+              "Old dumpsites emit methane, catch fire and pollute groundwater",
+              "Ghazipur, Deonar, Brahmapuram fire (2023)"
+            ],
+            [
+              "Circular economy",
+              "Waste as resource: compost, bio-CNG, recycled material",
+              "GOBARdhan; SATAT (2018) for compressed biogas"
+            ],
+            [
+              "Informal sector",
+              "Waste pickers recover most recyclables without recognition",
+              "2016 Rules ask local bodies to integrate them"
+            ],
+            [
+              "Technology choice",
+              "Waste-to-energy struggles with wet, low-calorific mixed waste",
+              "Several plants closed or under-performing"
+            ],
+            [
+              "Federal",
+              "Rules from the Centre; delivery by under-funded municipalities",
+              "User charges rarely cover cost"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "hierarchy",
+          "svg": "<svg viewBox=\"0 0 552 84\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"flow diagram\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"10\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"56\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Prevent</text><text x=\"56\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">most preferred</text><line x1=\"102\" y1=\"46\" x2=\"118\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"120\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"166\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Reuse</text><text x=\"166\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">repair, refill</text><line x1=\"212\" y1=\"46\" x2=\"228\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"230\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"276\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Recycle</text><text x=\"276\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">material</text><line x1=\"322\" y1=\"46\" x2=\"338\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"340\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"386\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Recover</text><text x=\"386\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">compost, energy</text><line x1=\"432\" y1=\"46\" x2=\"448\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"450\" y=\"24\" width=\"92\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"496\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Dispose</text><text x=\"496\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">last resort</text></svg>",
+          "alt": "Five boxes in order of preference: prevent, reuse, recycle, recover, dispose.",
+          "caption": "The waste hierarchy; in an answer draw it as an inverted pyramid with prevention widest."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Municipal Solid Wastes Rules (after Almitra Patel)",
+              "2000",
+              "First national framework"
+            ],
+            [
+              "Six waste rules",
+              "2016",
+              "Segregation, EPR, bulk generators"
+            ],
+            [
+              "Indore model",
+              "2017 onwards",
+              "100% door-to-door segregated collection; bio-CNG plant"
+            ],
+            [
+              "SATAT",
+              "2018",
+              "Compressed biogas from organic waste"
+            ],
+            [
+              "Single-use plastic ban",
+              "2022",
+              "Identified low-utility items"
+            ],
+            [
+              "EPR for plastic packaging",
+              "2022",
+              "Recycling and reuse targets by category"
+            ],
+            [
+              "E-Waste and Battery Waste Rules",
+              "2022",
+              "Certificate-based EPR"
+            ],
+            [
+              "SBM-Urban 2.0",
+              "2021-26",
+              "Garbage-free cities; dumpsite remediation"
+            ],
+            [
+              "Global E-waste Monitor",
+              "2024",
+              "62 million tonnes worldwide in 2022; India third largest generator"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "swm26",
+              "claim": "Solid Waste Management Rules, 2026",
+              "value": "Notified January 2026, in force 1 April 2026; four-stream segregation: wet, dry, sanitary, special care",
+              "as_of": "2026-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC Gazette notification"
+            },
+            {
+              "key": "ewaste",
+              "claim": "India's rank among e-waste generators",
+              "value": "Third, after China and the United States (Global E-waste Monitor 2024)",
+              "as_of": "2024-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "UNITAR and ITU, Global E-waste Monitor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Segregation",
+              "text": "Mixed waste defeats composting and recycling; household compliance is patchy."
+            },
+            {
+              "label": "Municipal capacity",
+              "text": "Shortage of funds, staff and land for processing plants."
+            },
+            {
+              "label": "Legacy dumps",
+              "text": "Biomining is slow; fresh waste keeps arriving at the same sites."
+            },
+            {
+              "label": "EPR integrity",
+              "text": "Fraudulent certificates and weak audit of recyclers."
+            },
+            {
+              "label": "Informal workers",
+              "text": "No social security or safety gear; excluded when collection is privatised."
+            },
+            {
+              "label": "Plastic ban enforcement",
+              "text": "Banned items remain on sale; alternatives cost more."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "SBM-Urban 2.0 funding for processing and biomining; star rating of garbage-free cities; Swachh Survekshan."
+            },
+            {
+              "label": "Done",
+              "text": "CPCB EPR portals for plastic, e-waste, batteries and tyres."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Circular-economy action plans for eleven streams, including municipal and electronic waste."
+            },
+            {
+              "label": "NGT orders",
+              "text": "Environmental compensation on States for untreated waste and sewage; time-bound remediation."
+            },
+            {
+              "label": "Decentralisation",
+              "text": "Ward-level composting and material-recovery facilities, as in Alappuzha and Ambikapur."
+            },
+            {
+              "label": "Inclusion",
+              "text": "Register waste pickers and contract their cooperatives, as Pune did with SWaCH."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Despite comprehensive rules since 2016, Indian cities continue to struggle with solid waste. Analyse the reasons and suggest a way forward. (15 marks)",
+          "steps": [
+            "Intro: waste hierarchy; 2016 rules under the 1986 Act; municipal duty under the Twelfth Schedule.",
+            "What the rules require: segregation, bulk-generator duty, processing, EPR, landfill only for residue.",
+            "Why delivery lags: segregation, municipal finance and land, legacy dumps, technology misfit, EPR leakage.",
+            "What works: Indore, Ambikapur, Pune's SWaCH; decentralised processing; bio-CNG.",
+            "Way forward: user fees and capacity, circular economy, informal-sector integration, strict EPR audit.",
+            "Conclusion: waste is a governance problem before it is a technology problem.",
+            "For 10 marks: drop the 'what the rules require' head."
+          ],
+          "answer": "The rules are adequate; results depend on segregation, municipal capacity and credible producer responsibility, as the best-run cities show."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Analyse: why solid waste management fails; wants institutional causes and working models."
+            },
+            {
+              "angle": "Discuss: extended producer responsibility; wants design across plastic, e-waste, batteries."
+            },
+            {
+              "angle": "Examine: legacy dumpsites and waste-to-energy; wants environmental and technical issues."
+            },
+            {
+              "angle": "Evaluate: single-use plastic ban; wants enforcement record and alternatives."
+            },
+            {
+              "angle": "Explain: circular economy in waste; wants hierarchy and Indian initiatives."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
