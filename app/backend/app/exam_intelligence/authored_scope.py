@@ -104,7 +104,31 @@ BODY_AGNOSTIC_SUBJECTS: frozenset[str] = frozenset({
     # SCOPE-BANK-1 (K1): shared like QRE/GK; which exams draw it is still decided
     # by the sections that map it (never by EXAM_AGNOSTIC_SUBJECTS).
     "computer-knowledge",
+    # SCOPE-UPSC-1 (U2): subjects created by CAT-WAVES-1 (2026-12-15). Their
+    # topics carry no metadata.exams key, so before this no exam drew them.
+    # Which exams draw them is still decided by the sections that map them.
+    "teaching-research-aptitude",      # UGC NET Paper I
+    "mathematics-senior-secondary",    # NDA Mathematics
+    "child-development-pedagogy",      # CTET
+    "environmental-studies",           # CTET
+    "civil-engineering",               # SSC JE / RRB JE
+    "electrical-engineering",          # SSC JE / RRB JE
+    "mechanical-engineering",          # SSC JE / RRB JE
 })
+
+#: SCOPE-UPSC-1 (U1): UPSC CSE's Prelims subjects, shared by every exam that
+#: sits the CSE Prelims paper (IFoS) or a paper on the same syllabus (CAPF AC).
+UPSC_PRELIMS_SUBJECTS: frozenset[str] = frozenset({"upsc-cse-prelims-gs", "upsc-csat"})
+
+#: exam slug -> (source exam slug, subject slugs). The exam's generated-mock
+#: base pool also reads the source exam's own rows (``exam_id`` = source; its
+#: PYQ projections and exam-scoped authored rows) on those subjects only, as if
+#: they were its own. Explicit per slug, like EXAM_TOPIC_KEYS; no other exam
+#: reads another exam's rows, and the source exam's own pool is unchanged.
+SHARED_POOL_SOURCES: dict[str, tuple[str, frozenset[str]]] = {
+    "national-upsc-indian-forest-service": ("upsc-cse", UPSC_PRELIMS_SUBJECTS),
+    "national-upsc-capf-assistant-commandant": ("upsc-cse", UPSC_PRELIMS_SUBJECTS),
+}
 
 EXAM_TIER_VALUES = ("foundation", "officer")
 
@@ -233,6 +257,28 @@ def _exam_slug(sb: Any, exam_id: str | None, *, strict: bool = False) -> str | N
         strict=strict, default=[], context=f"exam={exam_id}",
     )
     return rows[0].get("slug") if rows else None
+
+
+def shared_pool_source(sb: Any, exam_id: str | None, *, strict: bool = False) -> tuple[str, list[str]] | None:
+    """``(source_exam_id, subject_ids)`` whose rows the exam's base pool also
+    reads (:data:`SHARED_POOL_SOURCES`), or ``None`` — for every exam not
+    listed, and when the source exam or none of its subjects exists. A failed
+    read raises when ``strict``, else yields ``None`` (fail closed)."""
+    slug = _exam_slug(sb, exam_id, strict=strict)
+    entry = SHARED_POOL_SOURCES.get(_norm_slug(slug)) if slug else None
+    if not entry:
+        return None
+    source_slug, subject_slugs = entry
+
+    def read() -> tuple[str, list[str]] | None:
+        src = sb.table("exams").select("id,slug").eq("slug", source_slug).limit(1).execute().data or []
+        if not src or not src[0].get("id") or str(src[0]["id"]) == str(exam_id):
+            return None
+        subs = sb.table("subjects").select("id,slug").in_("slug", sorted(subject_slugs)).execute().data or []
+        ids = sorted(str(r["id"]) for r in subs if r.get("id") and _norm_slug(r.get("slug")) in subject_slugs)
+        return (str(src[0]["id"]), ids) if ids else None
+
+    return _scope_read("shared pool source", read, strict=strict, default=None, context=f"exam={exam_id}")
 
 
 def configured_agnostic_subjects(slug: str | None) -> frozenset[str]:
