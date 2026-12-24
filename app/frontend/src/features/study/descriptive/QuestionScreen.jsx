@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from "react";
+import QuestionStem from "../../../pages/study/mocks/components/questions/shared/QuestionStem";
 import PropTypes from "prop-types";
 
 import { api } from "../../../lib/api";
@@ -148,7 +149,7 @@ export default function QuestionScreen({ question, onNext, hasNext }) {
             {question.instruction}
           </p>
         )}
-        <p className="text-base leading-relaxed">{question.text}</p>
+        <QuestionStem text={question.text || ""} className="qstem--flush" />
         {/* Subject · Paper · Section · Topic, then where it came from. Each
             level is omitted when unknown rather than blanked. */}
         {question.breadcrumb?.trail?.length > 0 && (

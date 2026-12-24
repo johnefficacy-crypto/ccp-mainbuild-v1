@@ -1,19 +1,41 @@
-import React from "react";
+import React, { useMemo } from "react";
 import PropTypes from "prop-types";
 import { useParams } from "react-router-dom";
 import MathRenderer from "./MathRenderer";
 import StimulusMedia, { MediaAltText } from "./StimulusMedia";
+import { structureQuestion } from "./structureQuestionText";
+import "./questionText.css";
 
 const TYPE_LABEL = {
   passage: "Passage",
   caselet: "Caselet",
   table: "Table",
+  directions: "Directions",
   image: "Image",
   chart: "Chart",
   diagram: "Diagram",
 };
 
 const MEDIA_TYPES = new Set(["image", "chart", "diagram"]);
+
+// READ-1: how a text stimulus is given display-time structure. A table is
+// left exactly as written (a flattened table is a data gap, not ours to rebuild).
+const STRUCTURE_KIND = { passage: "passage", caselet: "caselet", directions: "default" };
+
+function StimulusText({ type, text }) {
+  const kind = STRUCTURE_KIND[type];
+  const { markdown, structured } = useMemo(
+    () => (kind ? structureQuestion(text, { kind }) : { markdown: text, structured: false }),
+    [kind, text]
+  );
+  return (
+    <div className={`qtext qtext--stimulus mt-1${structured ? " qtext--structured" : ""}`} dir="auto">
+      <MathRenderer text={markdown} />
+    </div>
+  );
+}
+
+StimulusText.propTypes = { type: PropTypes.string, text: PropTypes.string };
 
 /**
  * Renders the shared stimuli projected for a PYQ. Frozen into the attempt
@@ -43,11 +65,11 @@ export default function QuestionStimuli({ stimuli = [], attemptId }) {
         return (
           <figure
             key={s.id || i}
-            className="mb-3 rounded border border-gray-200 bg-gray-50 px-3 py-2"
+            className="qstim"
             data-testid={`question-stimulus-${i}`}
             dir="auto"
           >
-            <figcaption className="text-xs font-medium uppercase tracking-wide text-gray-500">
+            <figcaption className="qtext-kicker">
               {TYPE_LABEL[s.stimulus_type] || "Reference"}
             </figcaption>
             {isMedia && s.media?.ref && mediaAttemptId ? (
@@ -65,9 +87,7 @@ export default function QuestionStimuli({ stimuli = [], attemptId }) {
               // the reference is never blank or unreadable by assistive tech.
               <MediaAltText alt={altText} index={i} />
             ) : (
-              <div className="mt-1 text-sm text-gray-800">
-                <MathRenderer text={s.content_text || ""} />
-              </div>
+              <StimulusText type={s.stimulus_type} text={s.content_text || ""} />
             )}
           </figure>
         );

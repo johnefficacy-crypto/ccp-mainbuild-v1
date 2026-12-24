@@ -48,7 +48,7 @@
    them in this tenant's type instead. */
 .ps-stimulus .question-stimuli figure { background: transparent; border: 0; padding: 0; margin: 8px 0 0; }
 .ps-stimulus .question-stimuli figcaption { display: none; }
-.ps-stimulus .question-stimuli .text-sm { font-size: 15.5px; line-height: 1.7; color: var(--color-text); }
+.ps-stimulus .question-stimuli .qtext--stimulus { color: var(--color-text); }
 
 /* Wide: the stimulus sits beside its questions and stays in view. */
 @container (min-width: 760px) {

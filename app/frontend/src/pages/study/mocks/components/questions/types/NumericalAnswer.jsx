@@ -28,7 +28,7 @@ export default function NumericalAnswer({
     const hasAnswer = learner !== null && learner !== undefined && learner !== "";
     return (
       <div>
-        <QuestionStem text={question.question_text} images={question.images} />
+        <QuestionStem text={question.question_text} images={question.images} afterStimulus={(question.stimuli || []).length > 0} />
         <div className="mt-2 space-y-1 text-sm" data-testid="review-numeric">
           <div data-testid="review-numeric-your">
             Your answer: {hasAnswer ? String(learner) : <span className="text-muted-foreground">— not answered</span>}
@@ -47,7 +47,7 @@ export default function NumericalAnswer({
 
   return (
     <div>
-      <QuestionStem text={question.question_text} images={question.images} />
+      <QuestionStem text={question.question_text} images={question.images} afterStimulus={(question.stimuli || []).length > 0} />
       <input
         type="text"
         inputMode="decimal"

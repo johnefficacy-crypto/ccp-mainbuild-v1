@@ -6,6 +6,7 @@ import { api } from "../../lib/api";
 import useApiAction from "../../lib/hooks/useApiAction";
 import useAnswerSync, { SYNC } from "../../pages/study/mocks/useAnswerSync";
 import MathRenderer from "../../pages/study/mocks/components/questions/shared/MathRenderer";
+import QuestionStem from "../../pages/study/mocks/components/questions/shared/QuestionStem";
 import { formatOptionLabel } from "../../pages/study/mocks/optionLabels";
 import PracticeShell from "../study/practice/PracticeShell";
 import { tolerateAnswerLocked } from "../study/practice/practiceSets";
@@ -52,7 +53,7 @@ function Options({ q, selected, locked, verdict, onChoose }) {
             data-testid={`trap-drill-option-${o.id}`}
           >
             <span className="font-semibold shrink-0">{formatOptionLabel(o, pos)}</span>
-            <MathRenderer text={o.option_text} />
+            <MathRenderer text={o.option_text} className="qtext-option" />
           </button>
         );
       })}
@@ -285,8 +286,8 @@ export default function TrapDrillModal({
                 }
                 renderQuestion={(q, { locked, verdict, secondsSpent }) => (
                   <>
-                    <div className="text-sm mb-3" data-testid="trap-drill-stem">
-                      <MathRenderer text={q.question_text} />
+                    <div className="mb-3" data-testid="trap-drill-stem">
+                      <QuestionStem text={q.question_text} />
                     </div>
                     <Options
                       q={q}

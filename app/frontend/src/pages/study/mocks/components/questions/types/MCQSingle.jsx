@@ -42,7 +42,7 @@ export default function MCQSingle({
   const correct = showCorrect ? resolveCorrectOption(question.options, question.correct_option_id) : null;
   return (
     <div>
-      <QuestionStem text={question.question_text} images={question.images} />
+      <QuestionStem text={question.question_text} images={question.images} afterStimulus={(question.stimuli || []).length > 0} />
       <OptionList
         options={question.options}
         selected={value?.selected_option_id ? [value.selected_option_id] : []}
