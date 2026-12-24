@@ -259,7 +259,7 @@ Comment: mental health as a public-health priority; wants law and services.
 p-nfhs6 | NFHS-6 (2023-24), children under five | Stunted 29.3%; wasted 19.0%; institutional deliveries 90.6% (fact sheets, May 2026) | 2026-05-29 | {S} | Ministry of Health and Family Welfare
 p-tb | TB incidence in India | 187 per lakh in 2024, a 21% fall from 237 in 2015; the 2026 WHO report withheld India's estimate | 2026-11-12 | {S} | World Health Organization
 mmr | Maternal mortality ratio (SRS 2021-23) | 88 per lakh live births (97 in 2018-20) | 2025-09-30 | {S} | Office of the Registrar General of India
-p-oope | Out-of-pocket share of total health expenditure | 39.4% in 2021-22 (64.2% in 2013-14); check the 2022-23 National Health Accounts | 2026-05-27 | {S} | Ministry of Health and Family Welfare
+p-oope | Out-of-pocket share of total health expenditure | 39.4% in 2021-22 (64.2% in 2013-14) | 2026-05-27 | {S} | Ministry of Health and Family Welfare
 p-mr | Measles and rubella elimination target | 2026; WHO assessments in 2026 indicated it would be missed | 2026-11-30 | {S} | World Health Organization
 p-ins | GST on individual health and life insurance premiums | Exempt from 22 September 2025 (18% earlier) | 2025-09-22 | {S} | GST Council
 fort | Fortified rice supply | Continued to December 2028 with full Central funding of about ₹17,082 crore | 2024-10-09 | {S} | Department of Food and Public Distribution
@@ -430,7 +430,7 @@ Comment: collapse of arms control and India's interests; wants treaties and doct
         CONTESTED="Operation Sindoor and India-Pakistan hostilities; Iran sanctions.",
         FIGS=f"""
 p-iwt | Indus Waters Treaty | Held in abeyance by India since 23 April 2025; India did not accept the August 2026 Court of Arbitration award | 2026-08-31 | {S} | Ministry of External Affairs
-p-chabahar | US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026; later position to be checked | 2026-04-26 | {S} | Ministry of External Affairs
+p-chabahar | US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026 | 2026-04-26 | {S} | Ministry of External Affairs
 p-iran | Conflict involving Iran, 2026 | Strikes from 28 February; ceasefire on 8 April 2026; shipping through Hormuz disrupted | 2026-04-08 | {S} | Ministry of External Affairs
 p-start | New START (US-Russia) | Expired 5 February 2026 with no successor | 2026-02-05 | {S} | United Nations Office for Disarmament Affairs
 p-npt | NPT Review Conference, 2026 | Ended 22 May 2026 without a consensus document | 2026-05-22 | {S} | United Nations
@@ -519,7 +519,7 @@ Comment: selection of the UN Secretary-General; wants process and reform demands
 p-sg | UN Secretary-General | António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026 | 2026-12-04 | 2027-01-31 | United Nations
 p-unsc | Elected to the Security Council for 2027-28 | Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe | 2026-06-03 | {S} | United Nations General Assembly
 p-brics | 18th BRICS summit | New Delhi, 12-13 September 2026, India in the chair; no new members announced; China chairs in 2027 | 2026-09-13 | {S} | Ministry of External Affairs
-p-g20 | G20, 2026 | United States presidency; summit scheduled at Miami, 14-15 December 2026; outcome to be checked | 2026-12-13 | {S} | G20
+p-g20 | G20, 2026 | United States presidency; summit scheduled at Miami, 14-15 December 2026 | 2026-12-13 | {S} | G20
 p-mc14 | WTO 14th Ministerial Conference | E-commerce customs-duty moratorium lapsed on 30 March 2026, the first lapse since 1998 | 2026-03-30 | {S} | World Trade Organization
 p-cop31 | COP31 | Antalya, November 2026, with Australia leading negotiations; ended without a cover decision | 2026-11-22 | {S} | UNFCCC
 p-who | WHO Pandemic Agreement | Adopted 20 May 2025; not open for signature until the pathogen access and benefit-sharing annex is agreed | 2026-05-31 | {S} | World Health Organization
@@ -608,7 +608,7 @@ p-bd | Bangladesh | BNP won the election of 12 February 2026; Tarique Rahman Pri
 p-np | Nepal | Rastriya Swatantra Party won the election of 5 March 2026; Balendra Shah Prime Minister from 27 March | 2026-03-27 | {S} | Ministry of External Affairs
 p-mm | Myanmar | Min Aung Hlaing became President on 3 April 2026 after military-run elections | 2026-04-03 | {S} | Ministry of External Affairs
 p-iwt | Indus Waters Treaty | In abeyance since 23 April 2025; India did not accept the August 2026 Court of Arbitration award | 2026-08-31 | {S} | Ministry of External Affairs
-p-ganga | Ganga Water Treaty | Thirty-year term ended 12 December 2026; no successor arrangement reported | 2026-12-12 | {S} | Ministry of External Affairs
+p-ganga | Ganga Water Treaty | Thirty-year term ended 12 December 2026; no successor announced by the expiry date | 2026-12-12 | {S} | Ministry of External Affairs
 p-pakafg | Pakistan and Afghanistan | Clashes in October 2025; open fighting from late February 2026; truces short-lived | 2026-05-03 | {S} | Ministry of External Affairs
 p-china | India-China leader-level contact | President Xi Jinping attended the BRICS summit in New Delhi, September 2026, and met the Prime Minister | 2026-09-13 | {S} | Ministry of External Affairs
 """))
@@ -692,11 +692,11 @@ Comment: cautious normalisation with China; wants steps and limits.
         PRE="pre-sci-ir-india-and-major-powers", ANGLE="Developments of 2025-26; static assessment is in 'Major powers'.",
         CONTESTED="India-US tariff dispute; purchases of Russian oil; China normalisation.",
         FIGS=f"""
-p-us | India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18%; later changes after a US court ruling to be checked | 2026-02-20 | {S} | Ministry of Commerce and Industry
+p-us | India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18% | 2026-02-20 | {S} | Ministry of Commerce and Industry
 p-ru | India-Russia 23rd annual summit | New Delhi, 4-5 December 2025; trade target of USD 100 billion by 2030 | 2025-12-05 | {S} | Ministry of External Affairs
-p-eu | India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; signature and entry into force to be confirmed | 2026-12-01 | {S} | Ministry of Commerce and Industry
+p-eu | India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; entry into force awaited | 2026-12-01 | {S} | Ministry of Commerce and Industry
 p-uk | India-UK CETA | Signed 24 July 2025; in force from July 2026 | 2026-07-15 | {S} | Ministry of Commerce and Industry
-p-quad | Quad Leaders' Summit | Reported held at Manila in November 2026; India had been due to host in 2025; venue and date to be checked | 2026-11-17 | {S} | Ministry of External Affairs
+quad | Quad Leaders' Summit | Sixth summit at Wilmington, 21 September 2024; India was the next host; no summit was held in 2025 | 2025-12-31 | {S} | Ministry of External Affairs
 p-h1b | US H-1B visa | September 2025 proclamation set a USD 100,000 payment for new petitions; Indians hold about 70% of these visas | 2025-09-21 | {S} | Ministry of External Affairs
 p-partners | Largest trading partners, 2024-25 | United States about USD 132 billion; China about USD 128 billion | 2025-04-15 | {S} | Ministry of Commerce and Industry
 """))

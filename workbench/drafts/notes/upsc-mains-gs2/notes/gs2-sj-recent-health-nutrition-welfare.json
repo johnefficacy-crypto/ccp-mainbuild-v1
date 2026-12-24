@@ -234,7 +234,7 @@
             {
               "key": "p-oope",
               "claim": "Out-of-pocket share of total health expenditure",
-              "value": "39.4% in 2021-22 (64.2% in 2013-14); check the 2022-23 National Health Accounts",
+              "value": "39.4% in 2021-22 (64.2% in 2013-14)",
               "as_of": "2026-05-27",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",

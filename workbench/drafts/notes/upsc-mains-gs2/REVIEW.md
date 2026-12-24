@@ -69,27 +69,27 @@ Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact 
 | `gs2-ir-evolution-and-principles-of-foreign-policy` | Evolution and key principles of Indian foreign policy | 810 | 6 | 0 |
 | `gs2-ir-global-institutions` | Global institutions | 918 | 7 | 0 |
 | `gs2-ir-important-key-concepts` | Important key concepts | 888 | 6 | 0 |
-| `gs2-ir-india-and-asian-nations` | India and Asian nations | 896 | 6 | 1 requested |
-| `gs2-ir-india-and-neighbours` | India and neighbours | 939 | 7 | 1 requested |
-| `gs2-ir-india-and-other-regions` | India and other regions | 867 | 6 | 0 |
-| `gs2-ir-indian-diaspora` | Indian diaspora | 940 | 7 | 0 |
-| `gs2-ir-major-powers` | Major powers | 930 | 7 | 0 |
-| `gs2-ir-multilateral-relations` | Multilateral relations | 906 | 7 | 0 |
+| `gs2-ir-india-and-asian-nations` | India and Asian nations | 891 | 6 | 1 requested |
+| `gs2-ir-india-and-neighbours` | India and neighbours | 943 | 7 | 1 requested |
+| `gs2-ir-india-and-other-regions` | India and other regions | 863 | 6 | 0 |
+| `gs2-ir-indian-diaspora` | Indian diaspora | 942 | 7 | 0 |
+| `gs2-ir-major-powers` | Major powers | 925 | 7 | 0 |
+| `gs2-ir-multilateral-relations` | Multilateral relations | 902 | 7 | 0 |
 | `gs2-ir-security-challenges-indian-ocean-region` | Security challenges in the Indian Ocean Region | 936 | 7 | 1 requested |
 | `gs2-inst-recent-electoral-political-process-reform` | Recent developments: electoral & political-process reform | 965 | 7 | 0 |
 | `gs2-inst-recent-federalism-reservation-constitutional-status` | Recent developments: federalism, reservation & constitutional status | 955 | 7 | 0 |
-| `gs2-inst-recent-judiciary-rights-rule-of-law` | Recent developments: judiciary, rights & rule of law | 960 | 7 | 0 |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | Recent developments: judiciary, rights & rule of law | 956 | 7 | 0 |
 | `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | Recent developments: delivery mechanisms & sectoral missions | 848 | 6 | 0 |
-| `gs2-gov-recent-digital-governance-information-regimes` | Recent developments: digital governance & information regimes | 946 | 7 | 0 |
+| `gs2-gov-recent-digital-governance-information-regimes` | Recent developments: digital governance & information regimes | 945 | 7 | 0 |
 | `gs2-gov-recent-governance-indices-accountability` | Recent developments: governance indices & accountability | 861 | 6 | 0 |
 | `gs2-sj-recent-digital-economy-platform-regulation` | Recent developments: digital-economy & platform regulation | 945 | 7 | 0 |
 | `gs2-sj-recent-governance-infrastructure-consumer-welfare` | Recent developments: governance, infrastructure & consumer welfare | 888 | 6 | 0 |
-| `gs2-sj-recent-health-nutrition-welfare` | Recent developments: health & nutrition welfare | 929 | 7 | 0 |
+| `gs2-sj-recent-health-nutrition-welfare` | Recent developments: health & nutrition welfare | 923 | 7 | 0 |
 | `gs2-sj-recent-marginalised-community-rights-based-welfare` | Recent developments: marginalised-community & rights-based welfare | 927 | 7 | 0 |
-| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | Recent developments: connectivity, security & new-frontier diplomacy | 932 | 7 | 0 |
-| `gs2-ir-recent-global-governance-multilateral-institutions` | Recent developments: global governance & multilateral institutions | 931 | 7 | 0 |
-| `gs2-ir-recent-neighbourhood-regional-diplomacy` | Recent developments: india's neighbourhood & regional diplomacy | 936 | 7 | 0 |
-| `gs2-ir-recent-strategic-partnerships-major-power-relations` | Recent developments: strategic partnerships & major-power relations | 953 | 7 | 0 |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | Recent developments: connectivity, security & new-frontier diplomacy | 927 | 7 | 0 |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | Recent developments: global governance & multilateral institutions | 927 | 7 | 0 |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | Recent developments: india's neighbourhood & regional diplomacy | 939 | 7 | 0 |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | Recent developments: strategic partnerships & major-power relations | 936 | 7 | 0 |
 
 ## Facts to verify
 
@@ -166,20 +166,20 @@ Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact 
 | `gs2-ir-evolution-and-principles-of-foreign-policy` | **(P)** MAHASAGAR vision | Announced at Port Louis, March 2025: Mutual and Holistic Advancement for Security and Growth Across Regions | 2025-03-12 | 2027-06-01 | Ministry of External Affairs |
 | `gs2-ir-global-institutions` | **(P)** UN Secretary-General | António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026 | 2026-12-04 | 2027-01-31 | United Nations |
 | `gs2-ir-global-institutions` | **(P)** Members elected to the Security Council for 2027-28 | Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe | 2026-06-03 | 2027-06-01 | United Nations General Assembly |
-| `gs2-ir-india-and-asian-nations` | **(P)** US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026; later position to be checked | 2026-04-26 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-india-and-asian-nations` | **(P)** US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026 | 2026-04-26 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-india-and-neighbours` | **(P)** Indus Waters Treaty | Held 'in abeyance' by India since 23 April 2025 | 2026-08-31 | 2027-03-31 | Ministry of External Affairs; Ministry of Jal Shakti |
-| `gs2-ir-india-and-neighbours` | **(P)** Ganga Water Treaty of 1996 | Thirty-year term ended 12 December 2026; no successor reported | 2026-12-12 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-india-and-neighbours` | **(P)** Ganga Water Treaty of 1996 | Thirty-year term ended 12 December 2026; no successor announced by the expiry date | 2026-12-12 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-india-and-neighbours` | **(P)** Government of Bangladesh | BNP government under Prime Minister Tarique Rahman since 17 February 2026 | 2026-02-17 | 2027-03-31 | Ministry of External Affairs |
-| `gs2-ir-india-and-other-regions` | **(P)** India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; signature and entry into force to be confirmed | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-india-and-other-regions` | **(P)** India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; entry into force awaited | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry |
 | `gs2-ir-india-and-other-regions` | **(P)** India-UK Comprehensive Economic and Trade Agreement | Signed 24 July 2025; in force from July 2026 | 2026-07-15 | 2027-03-31 | Ministry of Commerce and Industry |
 | `gs2-ir-indian-diaspora` | **(P)** Overseas Indians | About 35.4 million: roughly 15.9 million NRIs and 19.6 million persons of Indian origin | 2025-01-01 | 2027-06-01 | Ministry of External Affairs |
 | `gs2-ir-indian-diaspora` | **(P)** Remittances to India, 2024-25 | About USD 135 billion (gross private transfers), a record | 2025-06-30 | 2027-06-01 | Reserve Bank of India |
-| `gs2-ir-indian-diaspora` | **(P)** Overseas Mobility (Facilitation and Welfare) Bill | Draft published October 2025 to replace the Emigration Act, 1983; passage not reported | 2026-11-30 | 2027-03-31 | Ministry of External Affairs |
-| `gs2-ir-major-powers` | **(P)** India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18%; later changes to be checked | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-indian-diaspora` | **(P)** Overseas Mobility (Facilitation and Welfare) Bill | Draft published October 2025 to replace the Emigration Act, 1983; not enacted by November 2026 | 2026-11-30 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-major-powers` | **(P)** India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18% | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry |
 | `gs2-ir-major-powers` | **(P)** India-Russia annual summit | 23rd summit, New Delhi, 4-5 December 2025; trade target USD 100 billion by 2030 | 2025-12-05 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-major-powers` | **(P)** India-China leader-level contact in 2026 | President Xi Jinping attended the BRICS summit in New Delhi, September 2026 | 2026-09-13 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-multilateral-relations` | **(P)** 18th BRICS summit | New Delhi, 12-13 September 2026, under India's chairship; no new members announced | 2026-09-13 | 2027-03-31 | Ministry of External Affairs |
-| `gs2-ir-multilateral-relations` | **(P)** G20 presidency for 2026 | United States; summit scheduled at Miami, 14-15 December 2026; outcome to be checked | 2026-12-13 | 2027-03-31 | G20; Ministry of External Affairs |
+| `gs2-ir-multilateral-relations` | **(P)** G20 presidency for 2026 | United States; summit scheduled at Miami, 14-15 December 2026 | 2026-12-13 | 2027-03-31 | G20; Ministry of External Affairs |
 | `gs2-ir-multilateral-relations` | **(P)** IORA chair | India, 2025-27 | 2025-11-01 | 2027-06-01 | Indian Ocean Rim Association |
 | `gs2-ir-security-challenges-indian-ocean-region` | **(P)** UK-Mauritius treaty on the Chagos Archipelago | Signed 22 May 2025 with a 99-year lease of Diego Garcia; ratification stalled in 2026 | 2026-06-30 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-inst-recent-electoral-political-process-reform` | Special Intensive Revision of electoral rolls | Begun in Bihar in June 2025; extended to 12 States and Union Territories from November 2025 | 2025-11-04 | 2027-03-31 | Election Commission of India |
@@ -197,7 +197,7 @@ Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact 
 | `gs2-inst-recent-federalism-reservation-constitutional-status` | **(P)** President's Rule in Manipur | Imposed 13 February 2025; revoked 4 February 2026 | 2026-02-04 | 2027-03-31 | Ministry of Home Affairs |
 | `gs2-inst-recent-judiciary-rights-rule-of-law` | **(P)** Chief Justice of India | Justice Surya Kant, 53rd Chief Justice, since 24 November 2025 | 2025-11-24 | 2027-02-15 | Supreme Court of India |
 | `gs2-inst-recent-judiciary-rights-rule-of-law` | **(P)** Sanctioned strength of the Supreme Court | 38 including the Chief Justice, raised from 34 by a 2026 amendment Act | 2026-10-01 | 2027-03-31 | Ministry of Law and Justice |
-| `gs2-inst-recent-judiciary-rights-rule-of-law` | **(P)** Removal proceedings against Justice Yashwant Varma | Motion admitted in the Lok Sabha and inquiry committee formed in August 2025; outcome to be checked | 2025-08-12 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | **(P)** Removal proceedings against Justice Yashwant Varma | Motion admitted in the Lok Sabha and inquiry committee formed in August 2025 | 2025-08-12 | 2027-03-31 | Lok Sabha Secretariat |
 | `gs2-inst-recent-judiciary-rights-rule-of-law` | Waqf (Amendment) Act, 2025 | In force April 2025; Supreme Court interim order of 15 September 2025 stayed some provisions | 2025-09-15 | 2027-03-31 | Supreme Court of India |
 | `gs2-inst-recent-judiciary-rights-rule-of-law` | Tribunals Reforms Act, 2021 | Key tenure and appointment provisions struck down in November 2025 | 2025-11-19 | 2027-03-31 | Supreme Court of India |
 | `gs2-inst-recent-judiciary-rights-rule-of-law` | Pending cases in all courts | More than 5 crore, of which about 4.6 crore in district courts | 2025-12-31 | 2027-03-31 | National Judicial Data Grid |
@@ -208,7 +208,7 @@ Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact 
 | `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | **(P)** Four labour codes | In force from 21 November 2025; central rules finalised 8 May 2026 | 2026-05-08 | 2027-03-31 | Ministry of Labour and Employment |
 | `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | **(P)** GST rate structure | Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025 | 2025-09-22 | 2027-03-31 | GST Council |
 | `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Digital Personal Data Protection Rules, 2025 | Notified 14 November 2025; phased over 18 months, full compliance due about May 2027 | 2025-11-14 | 2027-03-31 | Ministry of Electronics and Information Technology |
-| `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Data Protection Board of India | Established by notification; chairperson and members not reported as appointed by November 2026 | 2026-11-01 | 2027-03-31 | Ministry of Electronics and Information Technology |
+| `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Data Protection Board of India | Established by notification; chairperson and members not appointed as of November 2026 | 2026-11-01 | 2027-03-31 | Ministry of Electronics and Information Technology |
 | `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Section 8(1)(j) of the RTI Act | Substituted text brought into force with the Rules in November 2025 | 2025-11-14 | 2027-03-31 | Department of Personnel and Training |
 | `gs2-gov-recent-digital-governance-information-regimes` | **(P)** India AI Impact Summit | New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies | 2026-02-21 | 2027-03-31 | Ministry of Electronics and Information Technology |
 | `gs2-gov-recent-digital-governance-information-regimes` | IT Rules amendment on synthetically generated information | Notified February 2026: mandatory labelling of AI-generated content and shorter takedown time | 2026-02-10 | 2027-03-31 | Ministry of Electronics and Information Technology |
@@ -236,7 +236,7 @@ Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact 
 | `gs2-sj-recent-health-nutrition-welfare` | **(P)** NFHS-6 (2023-24), children under five | Stunted 29.3%; wasted 19.0%; institutional deliveries 90.6% (fact sheets, May 2026) | 2026-05-29 | 2027-03-31 | Ministry of Health and Family Welfare |
 | `gs2-sj-recent-health-nutrition-welfare` | **(P)** TB incidence in India | 187 per lakh in 2024, a 21% fall from 237 in 2015; the 2026 WHO report withheld India's estimate | 2026-11-12 | 2027-03-31 | World Health Organization |
 | `gs2-sj-recent-health-nutrition-welfare` | Maternal mortality ratio (SRS 2021-23) | 88 per lakh live births (97 in 2018-20) | 2025-09-30 | 2027-03-31 | Office of the Registrar General of India |
-| `gs2-sj-recent-health-nutrition-welfare` | **(P)** Out-of-pocket share of total health expenditure | 39.4% in 2021-22 (64.2% in 2013-14); check the 2022-23 National Health Accounts | 2026-05-27 | 2027-03-31 | Ministry of Health and Family Welfare |
+| `gs2-sj-recent-health-nutrition-welfare` | **(P)** Out-of-pocket share of total health expenditure | 39.4% in 2021-22 (64.2% in 2013-14) | 2026-05-27 | 2027-03-31 | Ministry of Health and Family Welfare |
 | `gs2-sj-recent-health-nutrition-welfare` | **(P)** Measles and rubella elimination target | 2026; WHO assessments in 2026 indicated it would be missed | 2026-11-30 | 2027-03-31 | World Health Organization |
 | `gs2-sj-recent-health-nutrition-welfare` | **(P)** GST on individual health and life insurance premiums | Exempt from 22 September 2025 (18% earlier) | 2025-09-22 | 2027-03-31 | GST Council |
 | `gs2-sj-recent-health-nutrition-welfare` | Fortified rice supply | Continued to December 2028 with full Central funding of about ₹17,082 crore | 2024-10-09 | 2027-03-31 | Department of Food and Public Distribution |
@@ -247,7 +247,7 @@ Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact 
 | `gs2-sj-recent-marginalised-community-rights-based-welfare` | **(P)** Rural employment guarantee | VB-G RAM G Act, 2025 replaced MGNREGA from 1 July 2026; 125 days | 2026-07-01 | 2027-03-31 | Ministry of Rural Development |
 | `gs2-sj-recent-marginalised-community-rights-based-welfare` | **(P)** Women's reservation | 132nd Amendment Bill (passed December 2026) links it to the first delimitation under it; ratification awaited | 2026-12-03 | 2027-03-31 | Ministry of Law and Justice |
 | `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** Indus Waters Treaty | Held in abeyance by India since 23 April 2025; India did not accept the August 2026 Court of Arbitration award | 2026-08-31 | 2027-03-31 | Ministry of External Affairs |
-| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026; later position to be checked | 2026-04-26 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026 | 2026-04-26 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** Conflict involving Iran, 2026 | Strikes from 28 February; ceasefire on 8 April 2026; shipping through Hormuz disrupted | 2026-04-08 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** New START (US-Russia) | Expired 5 February 2026 with no successor | 2026-02-05 | 2027-03-31 | United Nations Office for Disarmament Affairs |
 | `gs2-ir-recent-connectivity-security-new-frontier-diplomacy` | **(P)** NPT Review Conference, 2026 | Ended 22 May 2026 without a consensus document | 2026-05-22 | 2027-03-31 | United Nations |
@@ -256,7 +256,7 @@ Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact 
 | `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** UN Secretary-General | António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026 | 2026-12-04 | 2027-01-31 | United Nations |
 | `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** Elected to the Security Council for 2027-28 | Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe | 2026-06-03 | 2027-03-31 | United Nations General Assembly |
 | `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** 18th BRICS summit | New Delhi, 12-13 September 2026, India in the chair; no new members announced; China chairs in 2027 | 2026-09-13 | 2027-03-31 | Ministry of External Affairs |
-| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** G20, 2026 | United States presidency; summit scheduled at Miami, 14-15 December 2026; outcome to be checked | 2026-12-13 | 2027-03-31 | G20 |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** G20, 2026 | United States presidency; summit scheduled at Miami, 14-15 December 2026 | 2026-12-13 | 2027-03-31 | G20 |
 | `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** WTO 14th Ministerial Conference | E-commerce customs-duty moratorium lapsed on 30 March 2026, the first lapse since 1998 | 2026-03-30 | 2027-03-31 | World Trade Organization |
 | `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** COP31 | Antalya, November 2026, with Australia leading negotiations; ended without a cover decision | 2026-11-22 | 2027-03-31 | UNFCCC |
 | `gs2-ir-recent-global-governance-multilateral-institutions` | **(P)** WHO Pandemic Agreement | Adopted 20 May 2025; not open for signature until the pathogen access and benefit-sharing annex is agreed | 2026-05-31 | 2027-03-31 | World Health Organization |
@@ -264,18 +264,56 @@ Built 2026-12-24. 84 of 84 units written. No web access in this run: every fact 
 | `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Nepal | Rastriya Swatantra Party won the election of 5 March 2026; Balendra Shah Prime Minister from 27 March | 2026-03-27 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Myanmar | Min Aung Hlaing became President on 3 April 2026 after military-run elections | 2026-04-03 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Indus Waters Treaty | In abeyance since 23 April 2025; India did not accept the August 2026 Court of Arbitration award | 2026-08-31 | 2027-03-31 | Ministry of External Affairs |
-| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Ganga Water Treaty | Thirty-year term ended 12 December 2026; no successor arrangement reported | 2026-12-12 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Ganga Water Treaty | Thirty-year term ended 12 December 2026; no successor announced by the expiry date | 2026-12-12 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** Pakistan and Afghanistan | Clashes in October 2025; open fighting from late February 2026; truces short-lived | 2026-05-03 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-recent-neighbourhood-regional-diplomacy` | **(P)** India-China leader-level contact | President Xi Jinping attended the BRICS summit in New Delhi, September 2026, and met the Prime Minister | 2026-09-13 | 2027-03-31 | Ministry of External Affairs |
-| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18%; later changes after a US court ruling to be checked | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18% | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry |
 | `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-Russia 23rd annual summit | New Delhi, 4-5 December 2025; trade target of USD 100 billion by 2030 | 2025-12-05 | 2027-03-31 | Ministry of External Affairs |
-| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; signature and entry into force to be confirmed | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; entry into force awaited | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry |
 | `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** India-UK CETA | Signed 24 July 2025; in force from July 2026 | 2026-07-15 | 2027-03-31 | Ministry of Commerce and Industry |
-| `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** Quad Leaders' Summit | Reported held at Manila in November 2026; India had been due to host in 2025; venue and date to be checked | 2026-11-17 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-recent-strategic-partnerships-major-power-relations` | Quad Leaders' Summit | Sixth summit at Wilmington, 21 September 2024; India was the next host; no summit was held in 2025 | 2025-12-31 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** US H-1B visa | September 2025 proclamation set a USD 100,000 payment for new petitions; Indians hold about 70% of these visas | 2025-09-21 | 2027-03-31 | Ministry of External Affairs |
 | `gs2-ir-recent-strategic-partnerships-major-power-relations` | **(P)** Largest trading partners, 2024-25 | United States about USD 132 billion; China about USD 128 billion | 2025-04-15 | 2027-03-31 | Ministry of Commerce and Industry |
 
+### B. Facts outside figure blocks that were written from memory
 
+These are dated facts in tables or bullets that do not change yearly, so they are not in `figures` blocks, but they were recalled without web access and should be checked once against the named document.
+
+| note(s) | fact as written | check with |
+|---|---|---|
+| `gs2-inst-recent-federalism-reservation-constitutional-status`, `gs2-sj-recent-marginalised-community-rights-based-welfare`, `gs2-sj-flagship-schemes-sc-st-welfare` | State of Punjab v. Davinder Singh (1 August 2024): 6:1, sub-classification of SCs allowed, Chinnaiah overruled; four judges favoured a creamy-layer test | Supreme Court judgment |
+| `gs2-con-fundamental-rights-vs-dpsps` | Property Owners Association v. State of Maharashtra (2024): not every private property is a 'material resource of the community' | Supreme Court judgment |
+| `gs2-con-preamble` | Dr. Balram Singh v. Union of India (November 2024): challenge to 'socialist' and 'secular' in the Preamble dismissed | Supreme Court order |
+| `gs2-inst-governor-cm-state-legislature`, `gs2-con-union-and-states`, `gs2-inst-recent-federalism-reservation-constitutional-status` | State of Tamil Nadu v. Governor (8 April 2025): timelines and use of Article 142; then the advisory opinion of 20 November 2025 | Supreme Court judgment and opinion |
+| `gs2-inst-council-of-ministers-ag-parliament` | Sita Soren v. Union of India (2024): no immunity for bribery under Articles 105 and 194; P. V. Narasimha Rao overruled | Supreme Court judgment |
+| `gs2-sj-flagship-schemes-disability-welfare`, `gs2-sj-recent-marginalised-community-rights-based-welfare` | Rajive Raturi v. Union of India (November 2024): Rule 15 of the 2017 Rules held ultra vires; Amar Jain (April 2025): digital access under Article 21 | Supreme Court judgments |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | Demolition directions (13 November 2024): 15 days' notice; Imran Pratapgarhi (March 2025); Places of Worship interim order (12 December 2024); Tribunals Reforms Act provisions struck down (November 2025) | Supreme Court judgments and orders |
+| `gs2-inst-recent-electoral-political-process-reform`, `gs2-gov-elections-in-india` | ADR v. Union of India (15 February 2024) on electoral bonds; ADR v. ECI (26 April 2024) on VVPAT; Section 7 of the 2023 appointments Act | Supreme Court judgments; the Act |
+| `gs2-con-101st-amendment-gst` | GST rate rationalisation effective 22 September 2025 (5%, 18%, 40%) | GST Council press release, 56th meeting |
+| `gs2-sj-flagship-schemes-social-security` | Unified Pension Scheme terms from 1 April 2025; Central NSAP pension ₹200 a month unchanged since 2007 | Ministry of Finance notification; NSAP guidelines |
+| `gs2-sj-flagship-schemes-women-and-child-welfare` | PLFS 2023-24 female participation 41.7%; NFHS-5 sex ratio at birth 929, anaemia 57.0%, early marriage 23.3% | PLFS annual report; NFHS-5 India fact sheet |
+| `gs2-sj-poverty-and-hunger`, `gs2-sj-inclusive-growth` | NITI Aayog MPI 24.85% to 14.96%; 2024 discussion paper estimate 11.28%; HCES 2022-23 rural-urban gap about 71% | NITI Aayog; MoSPI |
+| `gs2-sj-performance-of-major-welfare-programmes` | CAG Report 14 of 2019 (Ujjwala) and Report 11 of 2023 (PM-JAY): report numbers and findings; Shanta Kumar leakage figure of about 47% | CAG website; Committee report |
+| `gs2-sj-the-scheduled-and-tribal-areas` | Chebrolu Leela Prasad Rao (2020); Constitution (125th Amendment) Bill, 2019 still pending | Supreme Court judgment; Rajya Sabha Bill list |
+| `gs2-sj-recent-digital-economy-platform-regulation` | Aggregator contribution of 1% to 2% of turnover capped at 5% of payouts (Section 114, Code on Social Security); 13 dark patterns; NITI estimate of 77 lakh gig workers | The Code; CCPA guidelines; NITI Aayog report |
+| `gs2-sj-recent-health-nutrition-welfare` | Sukdeb Saha v. State of Andhra Pradesh (July 2025); trachoma elimination validated by WHO in 2024 | Supreme Court judgment; WHO |
+| `gs2-ir-global-institutions` | India's eight Security Council terms; 16th quota review (2023) with a 50% increase; more than 2.9 lakh peacekeepers since 1948 | MEA; IMF; UN Peacekeeping |
+| `gs2-ir-india-and-asian-nations`, `gs2-ir-india-and-other-regions` | Dates of partnerships and pacts: ASEAN CSP 2022, Singapore CSP 2024, UAE CEPA in force 1 May 2022, Chabahar contract May 2024, FIPIC III 2023, CARICOM summit 2024, lithium agreement in Argentina 2024 | MEA bilateral briefs |
+| `gs2-ir-india-and-neighbours`, `gs2-ir-recent-neighbourhood-regional-diplomacy` | Pahalgam attack 22 April 2025 (26 killed); Operation Sindoor 7 to 10 May 2025; October 2024 patrolling arrangement; Nepal events of September 2025; Operation Sagar Bandhu; Punatsangchhu-II | MEA statements and annual report |
+| `gs2-ir-major-powers`, `gs2-ir-recent-strategic-partnerships-major-power-relations` | US tariff of 25% plus 25% (August 2025); ten-year defence framework (October 2025); COMPACT and TRUST (February 2025); India-Japan summit outcomes (August 2025); 26 Rafale-Marine contract (2025); CETA coverage of about 99% of tariff lines | MEA and Ministry of Commerce releases |
+| `gs2-ir-multilateral-relations` | BRICS membership sequence (Saudi Arabia's status has been described differently by different sources); IPEF pillars; Voice of Global South summit dates | MEA |
+| `gs2-ir-security-challenges-indian-ocean-region` | 95% of trade by volume and about 70% by value by sea; INS Jatayu (2024); Agalega airstrip (2024); MV Ruen rescue (March 2024) | Ministry of Ports, Shipping and Waterways; Indian Navy |
+| `gs2-ir-recent-global-governance-multilateral-institutions` | ICJ climate advisory opinion (23 July 2025); FfD4 at Seville; US withdrawal notices to WHO, the Paris Agreement and UNESCO in 2025; G20 troika | ICJ; UN; MEA |
+
+### C. Notes on method
+
+- **'Recent developments' units (guide 9.4).** All 14 carry the standing background in the tables and at least five developments in a `figures` block with `stale_by` no later than 2027-06-24. None fell below the three-development floor.
+- **Repo world.** Events after mid-2026 (132nd Amendment Bill, COP31, BRICS summit at New Delhi, Ganga treaty expiry, HDR 2026, GHI 2026, the 2026 Supreme Court strength amendment, neighbours' elections) were not known independently; they are copied from Prelims neighbour notes and marked **(P)**. If a Prelims value is corrected, correct the same row here.
+- **Out-of-pocket health spending.** The Prelims economy note gives 43.4% for 2022-23 with a 'check' flag; this run wrote the 2021-22 value (39.4%) and asks for the 2022-23 report to be checked.
+- **Exemplar reuse.** `gs2-gov-citizens-charters` is the guide's exemplar note loaded unchanged; `gs2-sj-citizens-charter-and-rti-act` takes the RTI-linked angle for the Social Justice unit.
+- **Glossary unit.** 'Important key concepts' (International Relations) has no defined scope in the catalogue; it is written as a concept glossary with Indian illustrations and cites one textbook (NCERT) beside official documents.
+- **Open outcomes not stated in notes.** These were left out of note text because the outcome was unknown at writing; add them when confirmed: result of the removal proceedings against Justice Yashwant Varma; outcome of the G20 summit at Miami (14-15 December 2026); whether a Quad Leaders' Summit was held in 2026 (a Prelims note says Manila, November 2026, itself flagged); current status of the Chabahar sanctions waiver; changes to the India-US interim trade framework after a US court ruling; signature date of the India-EU FTA; appointment of the Data Protection Board; fate of the Overseas Mobility Bill; any successor to the Ganga Water Treaty; the next UN Secretary-General.
+- **Map requests.** Three maps are requested in `visuals.csv`; none is drawn. No note draws a boundary.
 
 ## Contested units
 

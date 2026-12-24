@@ -216,7 +216,7 @@
             {
               "key": "p-us",
               "claim": "India-US trade arrangement",
-              "value": "Interim framework announced February 2026, US tariff cut to 18%; later changes after a US court ruling to be checked",
+              "value": "Interim framework announced February 2026, US tariff cut to 18%",
               "as_of": "2026-02-20",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -234,7 +234,7 @@
             {
               "key": "p-eu",
               "claim": "India-EU Free Trade Agreement",
-              "value": "Negotiations concluded 27 January 2026; signature and entry into force to be confirmed",
+              "value": "Negotiations concluded 27 January 2026; entry into force awaited",
               "as_of": "2026-12-01",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
@@ -250,10 +250,10 @@
               "institution": "Ministry of Commerce and Industry"
             },
             {
-              "key": "p-quad",
+              "key": "quad",
               "claim": "Quad Leaders' Summit",
-              "value": "Reported held at Manila in November 2026; India had been due to host in 2025; venue and date to be checked",
-              "as_of": "2026-11-17",
+              "value": "Sixth summit at Wilmington, 21 September 2024; India was the next host; no summit was held in 2025",
+              "as_of": "2025-12-31",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-03-31",
               "institution": "Ministry of External Affairs"

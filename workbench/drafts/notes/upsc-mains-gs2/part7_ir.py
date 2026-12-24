@@ -333,7 +333,7 @@ Comment: India's decision to stay out of RCEP; wants reasons and costs.
 """,
         PRE="pre-sci-ir-connectivity-and-development-partnerships", ANGLE="Sub-regional strategy and constraints; the Prelims note holds corridor routes and port facts.",
         FIGS="""
-p-chabahar | US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026; later position to be checked | 2026-04-26 | 2027-03-31 | Ministry of External Affairs
+p-chabahar | US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026 | 2026-04-26 | 2027-03-31 | Ministry of External Affairs
 """))
     visual("gs2-ir-india-and-asian-nations", "dimensions", "map", "Routes of the International North-South Transport Corridor (Mumbai-Bandar Abbas/Chabahar-Caspian-Russia) and the India-Middle East-Europe Economic Corridor (Indian west-coast ports-UAE-Saudi Arabia-Jordan-Haifa-Europe), with Chabahar, Bandar Abbas, Jebel Ali and Haifa marked", "Survey of India base map; Ministry of External Affairs and Ministry of Ports, Shipping and Waterways corridor descriptions", "The two westward corridors: INSTC through Iran to Eurasia and IMEC through the Gulf to Europe.")
 
@@ -419,7 +419,7 @@ Comment: India's role as first responder in the region; wants instances and stra
         CONTESTED="Pakistan and China policy; developments in Bangladesh; Katchatheevu.",
         FIGS="""
 p-iwt | Indus Waters Treaty | Held 'in abeyance' by India since 23 April 2025 | 2026-08-31 | 2027-03-31 | Ministry of External Affairs; Ministry of Jal Shakti
-p-ganga | Ganga Water Treaty of 1996 | Thirty-year term ended 12 December 2026; no successor reported | 2026-12-12 | 2027-03-31 | Ministry of External Affairs
+p-ganga | Ganga Water Treaty of 1996 | Thirty-year term ended 12 December 2026; no successor announced by the expiry date | 2026-12-12 | 2027-03-31 | Ministry of External Affairs
 p-bd | Government of Bangladesh | BNP government under Prime Minister Tarique Rahman since 17 February 2026 | 2026-02-17 | 2027-03-31 | Ministry of External Affairs
 """))
     visual("gs2-ir-india-and-neighbours", "dimensions", "map", "India and its seven land neighbours with the length of each border, the Line of Control and Line of Actual Control sectors (western, middle, eastern), and the Siliguri Corridor, Doklam, Kalapani and the Farakka Barrage marked", "Survey of India political map; Ministry of Home Affairs (Department of Border Management) border lengths", "Borders and friction points referred to in neighbourhood answers.")
@@ -503,7 +503,7 @@ Comment: India's outreach to Pacific island States; wants FIPIC and strategic lo
 Examine: India's Arctic policy; wants interests and pillars.
 """,
         FIGS="""
-p-eu-fta | India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; signature and entry into force to be confirmed | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry
+p-eu-fta | India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; entry into force awaited | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry
 p-uk | India-UK Comprehensive Economic and Trade Agreement | Signed 24 July 2025; in force from July 2026 | 2026-07-15 | 2027-03-31 | Ministry of Commerce and Industry
 """))
 
@@ -589,7 +589,7 @@ Comment: voting rights for overseas Indians; wants law and proposals.
         FIGS="""
 p-size | Overseas Indians | About 35.4 million: roughly 15.9 million NRIs and 19.6 million persons of Indian origin | 2025-01-01 | 2027-06-01 | Ministry of External Affairs
 p-remit | Remittances to India, 2024-25 | About USD 135 billion (gross private transfers), a record | 2025-06-30 | 2027-06-01 | Reserve Bank of India
-p-bill | Overseas Mobility (Facilitation and Welfare) Bill | Draft published October 2025 to replace the Emigration Act, 1983; passage not reported | 2026-11-30 | 2027-03-31 | Ministry of External Affairs
+p-bill | Overseas Mobility (Facilitation and Welfare) Bill | Draft published October 2025 to replace the Emigration Act, 1983; not enacted by November 2026 | 2026-11-30 | 2027-03-31 | Ministry of External Affairs
 """))
 
     n.append(N("ir", "major-powers", "Major powers",
@@ -674,7 +674,7 @@ Comment: Quad and India's strategic autonomy; wants what Quad is and is not.
         PRE="pre-sci-ir-india-and-major-powers", ANGLE="Assessment of each relationship; the Prelims note holds agreements, designations and trade figures.",
         CONTESTED="India-US trade dispute; Russia policy; China policy.",
         FIGS="""
-p-us-trade | India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18%; later changes to be checked | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry
+p-us-trade | India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18% | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry
 p-russia | India-Russia annual summit | 23rd summit, New Delhi, 4-5 December 2025; trade target USD 100 billion by 2030 | 2025-12-05 | 2027-03-31 | Ministry of External Affairs
 p-china | India-China leader-level contact in 2026 | President Xi Jinping attended the BRICS summit in New Delhi, September 2026 | 2026-09-13 | 2027-03-31 | Ministry of External Affairs
 """))
@@ -760,7 +760,7 @@ Comment: India-led coalitions such as ISA and CDRI; wants purpose and effectiven
         PRE=["pre-sci-ir-plurilateral-and-strategic-groupings", "pre-sci-ir-regional-groupings-and-economic-blocs"], ANGLE="India's strategy across groups; the Prelims notes hold membership, founding dates and summits.",
         FIGS="""
 p-brics-2026 | 18th BRICS summit | New Delhi, 12-13 September 2026, under India's chairship; no new members announced | 2026-09-13 | 2027-03-31 | Ministry of External Affairs
-p-g20-2026 | G20 presidency for 2026 | United States; summit scheduled at Miami, 14-15 December 2026; outcome to be checked | 2026-12-13 | 2027-03-31 | G20; Ministry of External Affairs
+p-g20-2026 | G20 presidency for 2026 | United States; summit scheduled at Miami, 14-15 December 2026 | 2026-12-13 | 2027-03-31 | G20; Ministry of External Affairs
 p-iora | IORA chair | India, 2025-27 | 2025-11-01 | 2027-06-01 | Indian Ocean Rim Association
 """))
 

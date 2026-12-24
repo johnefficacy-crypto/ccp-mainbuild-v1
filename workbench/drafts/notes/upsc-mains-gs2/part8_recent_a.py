@@ -248,7 +248,7 @@ Comment: pendency and access to justice; wants data and remedies.
         FIGS=f"""
 p-cji | Chief Justice of India | Justice Surya Kant, 53rd Chief Justice, since 24 November 2025 | 2025-11-24 | 2027-02-15 | Supreme Court of India
 p-strength | Sanctioned strength of the Supreme Court | 38 including the Chief Justice, raised from 34 by a 2026 amendment Act | 2026-10-01 | {S} | Ministry of Law and Justice
-p-varma | Removal proceedings against Justice Yashwant Varma | Motion admitted in the Lok Sabha and inquiry committee formed in August 2025; outcome to be checked | 2025-08-12 | {S} | Lok Sabha Secretariat
+p-varma | Removal proceedings against Justice Yashwant Varma | Motion admitted in the Lok Sabha and inquiry committee formed in August 2025 | 2025-08-12 | {S} | Lok Sabha Secretariat
 waqf | Waqf (Amendment) Act, 2025 | In force April 2025; Supreme Court interim order of 15 September 2025 stayed some provisions | 2025-09-15 | {S} | Supreme Court of India
 tribunal | Tribunals Reforms Act, 2021 | Key tenure and appointment provisions struck down in November 2025 | 2025-11-19 | {S} | Supreme Court of India
 pendency | Pending cases in all courts | More than 5 crore, of which about 4.6 crore in district courts | 2025-12-31 | {S} | National Judicial Data Grid
@@ -417,7 +417,7 @@ Comment: surveillance and the proportionality test; wants law and safeguards.
         CONTESTED="RTI amendment through the DPDP Act; takedown regime and synthetic-media rules.",
         FIGS=f"""
 p-rules | Digital Personal Data Protection Rules, 2025 | Notified 14 November 2025; phased over 18 months, full compliance due about May 2027 | 2025-11-14 | {S} | Ministry of Electronics and Information Technology
-p-board | Data Protection Board of India | Established by notification; chairperson and members not reported as appointed by November 2026 | 2026-11-01 | {S} | Ministry of Electronics and Information Technology
+p-board | Data Protection Board of India | Established by notification; chairperson and members not appointed as of November 2026 | 2026-11-01 | {S} | Ministry of Electronics and Information Technology
 p-rti | Section 8(1)(j) of the RTI Act | Substituted text brought into force with the Rules in November 2025 | 2025-11-14 | {S} | Department of Personnel and Training
 p-ai | India AI Impact Summit | New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies | 2026-02-21 | {S} | Ministry of Electronics and Information Technology
 sgi | IT Rules amendment on synthetically generated information | Notified February 2026: mandatory labelling of AI-generated content and shorter takedown time | 2026-02-10 | {S} | Ministry of Electronics and Information Technology
