@@ -1244,7 +1244,7 @@
           "review_by": "2026-12-31T12:00:00Z",
           "next_action": "After merge and deploy, run docs/runbooks/notes-img-1.md (OPS-NOTES-IMG-1): apply migration 365 and record the bucket row and the storage.objects policy list; upload one prepared image with the service role and record the loader dry run before and after; once a note with an image is verified and active, record the learner read, the 404 guards and URL expiry; attach one evidence record.",
           "implementation_refs": [
-            "app/supabase/migrations/365_notes_img_1_topic_note_media_bucket.sql",
+            "app/supabase/migrations/365_notes_img_1_note_media_bucket.sql",
             "app/backend/app/content/schemas/topic_note.v1.json",
             "app/backend/app/content/topic_note_validator.py",
             "app/backend/app/study_os/topic_note_media.py",

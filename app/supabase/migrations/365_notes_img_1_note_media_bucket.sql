@@ -1,4 +1,4 @@
--- 365_notes_img_1_topic_note_media_bucket.sql
+-- 365_notes_img_1_note_media_bucket.sql
 --
 -- NOTES-IMG-1 — storage for the photos and maps inside topic notes.
 --

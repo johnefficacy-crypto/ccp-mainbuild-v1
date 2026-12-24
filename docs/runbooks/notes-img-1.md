@@ -13,7 +13,7 @@ Do not mark the gate passed from this document. Attach an evidence record with t
 
 ## 1. Bucket (Supabase SQL editor)
 
-1. Apply `app/supabase/migrations/365_notes_img_1_topic_note_media_bucket.sql`.
+1. Apply `app/supabase/migrations/365_notes_img_1_note_media_bucket.sql`.
 2. Check the bucket:
 
    ```sql

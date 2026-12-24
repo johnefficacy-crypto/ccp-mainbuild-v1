@@ -17,7 +17,7 @@ _FLAT = " ".join(_CODE.lower().split())
 
 
 def test_file_name_and_single_transaction():
-    assert _PATH.name == "365_notes_img_1_topic_note_media_bucket.sql"
+    assert _PATH.name == "365_notes_img_1_note_media_bucket.sql"
     assert _CODE.strip().startswith("BEGIN;") and _CODE.strip().endswith("COMMIT;")
 
 
