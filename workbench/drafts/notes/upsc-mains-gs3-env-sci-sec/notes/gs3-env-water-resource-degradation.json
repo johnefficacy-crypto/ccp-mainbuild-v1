@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-water-resource-degradation",
+  "title": "Water-resource degradation: scarcity, quality and governance reform",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "f993f545-1bfb-4e7b-b76b-8b21885c842a",
+    "microtopic_name": "Water-resource degradation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Central Ground Water Board, National Compilation on Dynamic Ground Water Resources of India (2024)",
+    "NITI Aayog, Composite Water Management Index (2018)",
+    "National Water Policy, 2012; Mihir Shah Committee Report, A 21st Century Institutional Architecture for India's Water Reforms (2016)",
+    "Constitution of India: State List Entry 17, Union List Entry 56, Article 262"
+  ],
+  "one_line": "India has 18% of the world's people and 4% of its fresh water; over-drawn aquifers, polluted rivers and supply-side management call for demand-side, basin-level governance.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "share",
+      "prompt": "What share of world population and freshwater does India have?",
+      "answer": "About 18% of people and about 4% of freshwater resources.",
+      "section_key": "core"
+    },
+    {
+      "key": "falk",
+      "prompt": "What are the Falkenmark thresholds?",
+      "answer": "Below 1,700 cubic metres per person a year is water stress; below 1,000 is water scarcity.",
+      "section_key": "core"
+    },
+    {
+      "key": "gw",
+      "prompt": "What is India's stage of groundwater extraction?",
+      "answer": "About 60% nationally (CGWB 2024); about 11% of assessment units are over-exploited.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cwmi",
+      "prompt": "What did NITI Aayog's CWMI (2018) warn?",
+      "answer": "About 600 million people face high to extreme water stress.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "list",
+      "prompt": "Where does water sit in the Seventh Schedule?",
+      "answer": "State List Entry 17, subject to Union List Entry 56 on inter-State rivers; Article 262 bars courts from disputes if Parliament so provides.",
+      "section_key": "core"
+    },
+    {
+      "key": "abhy",
+      "prompt": "What is Atal Bhujal Yojana?",
+      "answer": "A 2019 World Bank-aided scheme of Rs 6,000 crore for community-led groundwater management in seven States.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "easement",
+      "prompt": "Why can landowners pump groundwater freely?",
+      "answer": "The Indian Easements Act 1882 ties groundwater rights to land ownership.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "India supports about **18%** of the world's people on about **4%** of its fresh water. Per-capita availability has fallen below the **1,700 cubic metre** stress line. Degradation has two faces: **quantity** (falling aquifers, drying rivers) and **quality** (sewage, industrial effluent, arsenic, fluoride, nitrate)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Use pattern",
+              "text": "Irrigation takes about **80-85%**; India is the largest groundwater user in the world."
+            },
+            {
+              "label": "Constitution",
+              "text": "Water: **State List Entry 17**; inter-State rivers: **Union Entry 56**; **Article 262**."
+            },
+            {
+              "label": "Policy",
+              "text": "National Water Policy **2012**; Jal Shakti Ministry formed **2019**; Dam Safety Act **2021**."
+            },
+            {
+              "label": "Right",
+              "text": "Safe drinking water is part of Article 21 (*Subhash Kumar*, 1991)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Water pollution and its control' and 'Degradation of lakes and inland water bodies' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Groundwater",
+              "Extraction exceeds recharge in the north-west, Rajasthan and parts of the south",
+              "About 11% of units over-exploited (CGWB 2024)"
+            ],
+            [
+              "Surface water",
+              "Polluted stretches, reduced environmental flow, shrinking water bodies",
+              "311 polluted stretches (CPCB 2022)"
+            ],
+            [
+              "Agriculture",
+              "Water-intensive crops in dry regions; flood irrigation",
+              "Paddy in Punjab, sugarcane in Maharashtra"
+            ],
+            [
+              "Quality and health",
+              "Geogenic and man-made contamination",
+              "Arsenic in the Ganga-Brahmaputra plains; fluoride in many States"
+            ],
+            [
+              "Climate",
+              "Erratic monsoon, glacier retreat, more intense spells",
+              "Fewer rainy days with heavier rain"
+            ],
+            [
+              "Federal",
+              "River disputes and fragmented institutions",
+              "Inter-State River Water Disputes Act 1956; Cauvery, Krishna tribunals"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Water Policy",
+              "2012",
+              "Water as economic good after basic needs; basin approach"
+            ],
+            [
+              "Mihir Shah Committee",
+              "2016",
+              "Merge CWC and CGWB into a National Water Commission"
+            ],
+            [
+              "Model Groundwater (Sustainable Management) Bill",
+              "2017",
+              "Groundwater as common-pool resource held in public trust"
+            ],
+            [
+              "NITI Aayog CWMI",
+              "2018",
+              "State ranking; 600 million under stress"
+            ],
+            [
+              "Jal Jeevan Mission",
+              "2019",
+              "Functional tap connection to every rural household"
+            ],
+            [
+              "Atal Bhujal Yojana",
+              "2019",
+              "Water budgeting by gram panchayats"
+            ],
+            [
+              "Jal Shakti Abhiyan: Catch the Rain",
+              "2019; 2021",
+              "Rainwater harvesting campaign"
+            ],
+            [
+              "First Census of Water Bodies",
+              "2023",
+              "About 24.24 lakh water bodies; 97% rural"
+            ],
+            [
+              "CGWB dynamic groundwater assessment",
+              "2024",
+              "Annual status of units"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gw",
+              "claim": "Groundwater extraction, national stage and over-exploited units",
+              "value": "About 60% stage of extraction; about 11% of assessment units over-exploited",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Central Ground Water Board"
+            },
+            {
+              "key": "wb",
+              "claim": "Water bodies in the first census",
+              "value": "About 24.24 lakh; about 97% rural",
+              "as_of": "2023-04-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Jal Shakti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Free power and MSP",
+              "text": "Incentives favour deep pumping and thirsty crops."
+            },
+            {
+              "label": "Legal gap",
+              "text": "The 1882 Easements Act lets landowners draw without limit; State groundwater laws are weak."
+            },
+            {
+              "label": "Supply bias",
+              "text": "Spending goes to dams and canals; irrigation efficiency stays near 35-40%."
+            },
+            {
+              "label": "Sewage",
+              "text": "Cities treat a fraction of what they generate; reuse is negligible."
+            },
+            {
+              "label": "Fragmented institutions",
+              "text": "Surface and groundwater, quantity and quality are run by separate bodies."
+            },
+            {
+              "label": "Data",
+              "text": "Water accounts and real-time abstraction data are missing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Jal Jeevan Mission, Atal Bhujal, PMKSY micro-irrigation, Namami Gange, Amrit Sarovar."
+            },
+            {
+              "label": "Done",
+              "text": "CGWA guidelines (2020) for groundwater abstraction by industry and infrastructure."
+            },
+            {
+              "label": "Mihir Shah Committee",
+              "text": "National Water Commission; participatory aquifer management; river-basin organisations."
+            },
+            {
+              "label": "National Water Policy 2012",
+              "text": "Pricing that reflects scarcity; water regulatory authorities in States."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Reuse of treated wastewater; crop diversification away from paddy and cane in stressed blocks."
+            },
+            {
+              "label": "Model Bill 2017",
+              "text": "Treat groundwater as a public trust with local aquifer plans."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's water crisis is more a crisis of management than of availability. Critically examine. (15 marks)",
+          "steps": [
+            "Intro: 18% of people on 4% of water; per-capita availability under the stress line.",
+            "Availability limits: monsoon concentration, regional variation, climate change.",
+            "Management failures: groundwater over-draft (CGWB), free power and cropping pattern, low irrigation efficiency, untreated sewage.",
+            "Institutional and legal gaps: Easements Act 1882, State subject, CWC-CGWB split, river disputes.",
+            "Reform: Mihir Shah Committee, Model Bill 2017, Atal Bhujal, pricing, reuse, crop diversification.",
+            "Conclusion: demand management and aquifer-level governance; water as a common-pool resource.",
+            "For 10 marks: merge availability limits into the intro."
+          ],
+          "answer": "Scarcity is made worse by incentives to over-use; pricing, crop choice and community aquifer management matter more than new storage."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: management versus availability; wants data on both and a balanced judgment."
+            },
+            {
+              "angle": "Discuss: groundwater depletion; wants causes in policy and legal framework, and remedies."
+            },
+            {
+              "angle": "Analyse: water as a federal issue; wants constitutional entries and dispute mechanisms."
+            },
+            {
+              "angle": "Evaluate: Jal Jeevan Mission or Atal Bhujal; wants design, progress and source sustainability."
+            },
+            {
+              "angle": "Suggest measures: demand-side water management; wants agriculture, cities and industry."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

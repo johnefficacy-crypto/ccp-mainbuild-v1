@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-climate-change-basics",
+  "title": "Climate change basics: science, equity and India's position",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "c6cd8a05-f639-4616-a446-29427819ed0d",
+    "microtopic_name": "Climate change basics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IPCC Sixth Assessment Report, Synthesis Report (2023)",
+    "UNFCCC (1992) and Paris Agreement (2015), Articles 2, 4, 6 and 9",
+    "India's Updated First Nationally Determined Contribution (August 2022)",
+    "India's Fourth Biennial Update Report to the UNFCCC (December 2024)"
+  ],
+  "one_line": "Warming of about 1.1 degrees C is human-caused; India argues from equity and CBDR-RC while pledging net zero by 2070 and a 45% cut in emission intensity by 2030.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "warm",
+      "prompt": "How much has the world warmed, per IPCC AR6?",
+      "answer": "About 1.1 degrees C in 2011-2020 over 1850-1900, unequivocally caused by human activity.",
+      "section_key": "core"
+    },
+    {
+      "key": "cbdr",
+      "prompt": "What does CBDR-RC stand for and where is it stated?",
+      "answer": "Common but differentiated responsibilities and respective capabilities; UNFCCC Article 3.",
+      "section_key": "core"
+    },
+    {
+      "key": "paris",
+      "prompt": "What is the Paris temperature goal?",
+      "answer": "Hold warming well below 2 degrees C and pursue efforts to limit it to 1.5 degrees C (Article 2).",
+      "section_key": "core"
+    },
+    {
+      "key": "ndc",
+      "prompt": "What are India's three quantified 2030 NDC targets?",
+      "answer": "45% lower emission intensity than 2005; 50% of installed power capacity non-fossil; 2.5-3 billion tonnes additional carbon sink.",
+      "section_key": "core"
+    },
+    {
+      "key": "nz",
+      "prompt": "When did India announce net zero and for which year?",
+      "answer": "At COP26 Glasgow, 2021, for 2070 (Panchamrit).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ranjit",
+      "prompt": "Which judgment recognised a right against adverse effects of climate change?",
+      "answer": "M. K. Ranjitsinh v. Union of India (2024), reading Articles 14 and 21.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ncqg",
+      "prompt": "What finance goal did COP29 set?",
+      "answer": "At least 300 billion dollars a year by 2035 from developed countries, replacing the 100 billion goal.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Climate change** is a long-term shift in temperature and weather patterns; since the 1800s the main driver is greenhouse gases from fossil fuels and land use. IPCC AR6 puts warming at about **1.1 degrees C**. The regime rests on **UNFCCC 1992**, **Kyoto 1997** and **Paris 2015**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Principles",
+              "text": "Equity and **CBDR-RC** (UNFCCC Article 3); nationally determined contributions with a five-year ratchet (Paris Article 4)."
+            },
+            {
+              "label": "India's NDC (2022)",
+              "text": "**45%** emission-intensity cut by 2030 on 2005; **50%** non-fossil power capacity; sink of 2.5-3 billion tonnes CO2e; LiFE."
+            },
+            {
+              "label": "Long term",
+              "text": "**Net zero by 2070**; Long-Term Low Emission Development Strategy submitted at COP27 (2022)."
+            },
+            {
+              "label": "Domestic frame",
+              "text": "NAPCC **2008** with eight missions; State Action Plans; Energy Conservation (Amendment) Act **2022**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Greenhouse effect and global warming' and 'Climate treaties, institutions and initiatives' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Science",
+              "Every increment of warming raises extremes; 1.5 degrees C needs about 43% lower emissions by 2030 on 2019",
+              "IPCC AR6 Synthesis 2023"
+            ],
+            [
+              "Equity",
+              "Historical and per-capita emissions are unequal; carbon budget is nearly used up",
+              "India: about 17% of people, about 4% of cumulative emissions"
+            ],
+            [
+              "Vulnerability",
+              "Monsoon variability, heat stress, glacier retreat, sea-level rise on a 7,500 km coast",
+              "MoES Assessment of Climate Change over the Indian Region (2020)"
+            ],
+            [
+              "Economy",
+              "Transition needs capital and affects coal regions; inaction costs output",
+              "Coal still supplies most electricity generated"
+            ],
+            [
+              "Finance",
+              "Mitigation and adaptation need far exceeds flows",
+              "NCQG: 300 billion dollars a year by 2035 (COP29)"
+            ],
+            [
+              "Legal",
+              "Climate harm now read into fundamental rights",
+              "*M. K. Ranjitsinh* (2024)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UNFCCC",
+              "1992",
+              "Framework; CBDR-RC; Annex I distinction"
+            ],
+            [
+              "Kyoto Protocol",
+              "1997",
+              "Binding targets for developed countries; CDM"
+            ],
+            [
+              "NAPCC",
+              "2008",
+              "Eight national missions"
+            ],
+            [
+              "Paris Agreement",
+              "2015",
+              "Bottom-up NDCs; 1.5 and 2 degree goals"
+            ],
+            [
+              "COP26 Glasgow: Panchamrit",
+              "2021",
+              "Net zero 2070; 500 GW non-fossil by 2030; 'phase down' of coal"
+            ],
+            [
+              "Updated NDC",
+              "2022",
+              "45% intensity cut; 50% non-fossil capacity"
+            ],
+            [
+              "COP28 Dubai: first Global Stocktake",
+              "2023",
+              "'Transitioning away from fossil fuels'; Loss and Damage Fund operationalised"
+            ],
+            [
+              "COP29 Baku",
+              "2024",
+              "New collective quantified goal on finance; Article 6 rules completed"
+            ],
+            [
+              "Fourth Biennial Update Report",
+              "2024",
+              "Emission intensity of GDP fell 36% between 2005 and 2020"
+            ],
+            [
+              "ICJ advisory opinion on climate obligations",
+              "2025",
+              "States have legal duties to protect the climate system"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nf50",
+              "claim": "Share of non-fossil sources in installed power capacity",
+              "value": "Crossed 50% in mid-2025, five years ahead of the 2030 NDC target",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of New and Renewable Energy; Central Electricity Authority"
+            },
+            {
+              "key": "bur4",
+              "claim": "Fall in emission intensity of GDP, 2005 to 2020",
+              "value": "36% (Fourth Biennial Update Report)",
+              "as_of": "2024-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "MoEFCC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ambition gap",
+              "text": "Current pledges put the world well above 2 degrees C (UNEP Emissions Gap Reports)."
+            },
+            {
+              "label": "Finance gap",
+              "text": "The 100 billion dollar goal was met late; much of it came as loans."
+            },
+            {
+              "label": "Coal dependence",
+              "text": "Energy security and jobs in eastern States tie India to coal for now."
+            },
+            {
+              "label": "Adaptation deficit",
+              "text": "Farmers, coastal and urban poor face losses with little insurance or planning."
+            },
+            {
+              "label": "Trade measures",
+              "text": "The EU's carbon border adjustment taxes embedded carbon in steel and aluminium exports."
+            },
+            {
+              "label": "Federal capacity",
+              "text": "State Action Plans are under-funded and seldom tied to budgets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Non-fossil share of installed power capacity crossed 50% in 2025, ahead of the 2030 target."
+            },
+            {
+              "label": "Done",
+              "text": "Carbon Credit Trading Scheme 2023; National Green Hydrogen Mission 2023; PLI for solar modules and batteries."
+            },
+            {
+              "label": "India at COPs",
+              "text": "Press for equitable carbon budget, grant-based finance and technology transfer under CBDR-RC."
+            },
+            {
+              "label": "Long-term strategy 2022",
+              "text": "Low-carbon electricity, transport, urban design and industry; nuclear and hydrogen as options."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "A just-transition plan for coal districts using District Mineral Foundation funds."
+            },
+            {
+              "label": "Adaptation",
+              "text": "Climate-proof agriculture (NICRA), heat action plans, resilient infrastructure through CDRI."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's climate policy seeks to balance development space with global responsibility.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: AR6 warming of 1.1 degrees C; India's low per-capita and historical emissions.",
+            "Development space: energy poverty, coal dependence, CBDR-RC and equity arguments at UNFCCC.",
+            "Responsibility accepted: updated NDC 2022, net zero 2070, 36% intensity fall by 2020, 50% non-fossil capacity reached.",
+            "Tensions: finance gap (NCQG 2024), CBAM, adaptation deficit, coal regions.",
+            "Way forward: just transition, carbon market, green hydrogen, adaptation finance, State capacity.",
+            "Conclusion: low-carbon growth is India's interest; equity must shape the global bargain.",
+            "For 10 marks: drop the tensions head and fold finance into the way forward."
+          ],
+          "answer": "India has moved faster than its fair share requires while insisting on equity; finance and a just transition decide how far it can go."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: India's balance of growth and climate commitments; wants NDC facts and equity argument."
+            },
+            {
+              "angle": "Discuss: CBDR-RC and its relevance after Paris; wants evolution from Kyoto to NDCs."
+            },
+            {
+              "angle": "Critically analyse: outcome of a recent COP; wants gains, gaps and India's stand."
+            },
+            {
+              "angle": "Explain: vulnerability of India to climate change; wants sector and region wise impacts."
+            },
+            {
+              "angle": "Comment: climate litigation and rights; wants *Ranjitsinh* and its limits."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

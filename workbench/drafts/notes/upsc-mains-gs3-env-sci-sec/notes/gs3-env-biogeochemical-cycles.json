@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-biogeochemical-cycles",
+  "title": "Biogeochemical cycles: human disruption of carbon, nitrogen and phosphorus",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "59490cb7-50ee-49b3-83f5-4c3289379c8e",
+    "microtopic_name": "Biogeochemical cycles"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Biology, Chapter 12 (Ecosystem): nutrient cycling",
+    "IPCC Sixth Assessment Report, Working Group I (2021)",
+    "Indian Nitrogen Assessment (Indian Nitrogen Group, 2017)",
+    "UNEP Frontiers Report 2018-19: The Nitrogen Fix"
+  ],
+  "one_line": "Human activity has pushed the carbon, nitrogen and phosphorus cycles out of balance; the policy response is to cut fossil carbon, raise nutrient-use efficiency and recycle.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "What are the two types of nutrient cycle?",
+      "answer": "Gaseous (reservoir in the atmosphere: carbon, nitrogen) and sedimentary (reservoir in the crust: phosphorus, sulphur).",
+      "section_key": "core"
+    },
+    {
+      "key": "haber",
+      "prompt": "Which industrial process fixes atmospheric nitrogen for fertiliser?",
+      "answer": "The Haber-Bosch process, which makes ammonia from nitrogen and hydrogen.",
+      "section_key": "core"
+    },
+    {
+      "key": "n2o",
+      "prompt": "Why is nitrous oxide a climate concern?",
+      "answer": "It has a global warming potential of about 273 over 100 years (IPCC AR6) and also depletes ozone.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "neem",
+      "prompt": "Since when is all urea in India neem-coated?",
+      "answer": "Since 2015; the coating slows nitrification and cuts diversion.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "phos",
+      "prompt": "Why is phosphorus a strategic concern for India?",
+      "answer": "It has no atmospheric phase and no substitute; India imports most of its rock phosphate.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "eutro",
+      "prompt": "What does excess nitrogen and phosphorus do to water bodies?",
+      "answer": "Eutrophication: algal bloom, oxygen depletion and dead zones.",
+      "section_key": "issues"
+    },
+    {
+      "key": "nbs",
+      "prompt": "What is the Nutrient Based Subsidy scheme?",
+      "answer": "A 2010 scheme fixing subsidy per kilogram of N, P, K and S in non-urea fertilisers; urea stays outside it.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **biogeochemical cycle** is the movement of an element between living organisms and the atmosphere, water and rock. Cycles are **gaseous** (carbon, nitrogen) or **sedimentary** (phosphorus, sulphur). Fossil fuels and synthetic fertiliser now move more carbon and reactive nitrogen than natural processes do."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Carbon",
+              "text": "Photosynthesis and respiration, ocean exchange, burial as fossil fuel; combustion returns it in decades instead of millions of years."
+            },
+            {
+              "label": "Nitrogen",
+              "text": "Fixation, nitrification, assimilation, ammonification, denitrification; **Haber-Bosch** adds industrial fixation."
+            },
+            {
+              "label": "Phosphorus",
+              "text": "Weathering of rock to soil to organisms to sediment; **no gaseous phase**, so losses to the sea are not returned."
+            },
+            {
+              "label": "Policy anchor",
+              "text": "Fertiliser Control Order **1985**; Nutrient Based Subsidy **2010**; India's NDC under the Paris Agreement."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Nutrient cycles and decomposition' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Climate",
+              "Carbon cycle imbalance drives warming; nitrous oxide from fertilised soils adds to it",
+              "CO2 about 50% above the pre-industrial level (WMO)"
+            ],
+            [
+              "Agriculture",
+              "Low nitrogen-use efficiency: much applied urea is lost to air and water",
+              "Indian Nitrogen Assessment 2017: cereals use roughly a third of applied nitrogen"
+            ],
+            [
+              "Water",
+              "Nitrate in groundwater and eutrophication of lakes and coasts",
+              "CGWB reports nitrate above 45 mg/l in many districts"
+            ],
+            [
+              "Health",
+              "Nitrate in drinking water; ammonia and NOx form secondary PM2.5",
+              "'Blue baby' syndrome (methaemoglobinaemia)"
+            ],
+            [
+              "Resource security",
+              "Phosphate rock is finite and concentrated in a few countries",
+              "India is import-dependent for rock phosphate and DAP"
+            ],
+            [
+              "Fiscal",
+              "Urea priced far below other nutrients skews the N:P:K ratio",
+              "Recommended ratio 4:2:1; actual use is far more nitrogen-heavy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Haber-Bosch process",
+              "1909-13",
+              "Start of large-scale human nitrogen fixation"
+            ],
+            [
+              "Keeling Curve (Mauna Loa)",
+              "1958",
+              "Continuous record of rising atmospheric CO2"
+            ],
+            [
+              "Nutrient Based Subsidy",
+              "2010",
+              "Why urea is overused: it was left out of the scheme"
+            ],
+            [
+              "Planetary boundaries study",
+              "2009",
+              "Nitrogen and phosphorus flows listed as boundaries already crossed"
+            ],
+            [
+              "Neem-coated urea (100%)",
+              "2015",
+              "Slower release, less diversion"
+            ],
+            [
+              "Soil Health Card scheme",
+              "2015",
+              "Field-level nutrient recommendation"
+            ],
+            [
+              "Indian Nitrogen Assessment",
+              "2017",
+              "First national assessment of reactive nitrogen"
+            ],
+            [
+              "UNEA resolution on sustainable nitrogen management (India-led)",
+              "2019",
+              "India's leadership; Colombo Declaration aim to halve nitrogen waste by 2030"
+            ],
+            [
+              "Nano urea (liquid) notified",
+              "2021",
+              "Foliar application to cut bulk urea use"
+            ],
+            [
+              "PM-PRANAM",
+              "2023",
+              "Incentive to States that reduce chemical fertiliser consumption"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "n2o-gwp",
+              "claim": "Global warming potential of nitrous oxide over 100 years",
+              "value": "About 273 times carbon dioxide (IPCC AR6)",
+              "as_of": "2021-08-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "IPCC"
+            },
+            {
+              "key": "npk",
+              "claim": "Ideal N:P:K use ratio cited in Indian policy documents",
+              "value": "4:2:1",
+              "as_of": "2023-01-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Fertilizers; Economic Survey"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fertiliser imbalance",
+              "text": "Cheap urea distorts nutrient ratios and degrades soil organic carbon."
+            },
+            {
+              "label": "Eutrophication",
+              "text": "Run-off of nitrogen and phosphorus causes algal blooms and coastal dead zones."
+            },
+            {
+              "label": "Nitrous oxide",
+              "text": "A long-lived greenhouse gas with no end-of-pipe fix; agriculture is the main source."
+            },
+            {
+              "label": "Ocean acidification",
+              "text": "Oceans absorb about a quarter of emitted CO2, lowering pH and harming corals and shellfish."
+            },
+            {
+              "label": "Phosphorus loss",
+              "text": "Phosphate mined once is flushed to the sea through sewage and erosion; little is recovered."
+            },
+            {
+              "label": "Data gaps",
+              "text": "No national nitrogen budget or regular monitoring of reactive nitrogen flows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Neem coating, Soil Health Cards, nano urea, PM-PRANAM and promotion of natural farming."
+            },
+            {
+              "label": "Done",
+              "text": "Sulphur-coated urea (Urea Gold) approved in 2023 to address sulphur deficiency."
+            },
+            {
+              "label": "Indian Nitrogen Assessment",
+              "text": "Raise nitrogen-use efficiency through precision application, legumes in rotation and manure management."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "Bring urea into nutrient-based pricing and move to direct transfer of subsidy to farmers."
+            },
+            {
+              "label": "Circular economy",
+              "text": "Recover phosphorus and nitrogen from sewage sludge, food waste and crop residue."
+            },
+            {
+              "label": "UNEA 2019 resolution",
+              "text": "Adopt a national nitrogen policy that joins agriculture, water, air and climate targets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Human interference in biogeochemical cycles has become an environmental and economic problem for India. Discuss with reference to the nitrogen cycle. (15 marks)",
+          "steps": [
+            "Intro: define the cycle; Haber-Bosch means humans now fix more nitrogen than nature on land.",
+            "Scale in India: urea subsidy, skewed N:P:K against 4:2:1, low use efficiency (Indian Nitrogen Assessment 2017).",
+            "Environmental costs: nitrate in groundwater, eutrophication, nitrous oxide (GWP about 273), ammonia and PM2.5.",
+            "Economic costs: subsidy burden, import dependence, falling fertiliser response of crops.",
+            "Measures: neem coating, Soil Health Card, nano urea, PM-PRANAM; pricing reform and nutrient recycling.",
+            "Conclusion: closing nutrient loops serves soil, water, climate and the exchequer together.",
+            "For 10 marks: merge the two cost heads and cut the scheme list to three."
+          ],
+          "answer": "Reactive nitrogen is India's least-noticed pollutant: fixing fertiliser pricing and use efficiency restores the cycle and saves subsidy."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: human alteration of the nitrogen or carbon cycle; wants pathway, effect and Indian data."
+            },
+            {
+              "angle": "Explain: eutrophication or ocean acidification; wants the cycle link, then the consequence."
+            },
+            {
+              "angle": "Examine: fertiliser subsidy and nutrient imbalance; wants the GS3 agriculture and environment link."
+            },
+            {
+              "angle": "Analyse: phosphorus as a resource-security question; wants import dependence and recycling."
+            },
+            {
+              "angle": "Suggest measures: sustainable nitrogen management; wants named schemes and one reform."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

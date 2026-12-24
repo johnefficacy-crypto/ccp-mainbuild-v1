@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-environmental-governance-instruments",
+  "title": "Environmental governance instruments: regulation, markets and information",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "dd5e3bfc-1a94-48dc-9c8e-19d7c87599e1",
+    "microtopic_name": "Environmental governance instruments"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Energy Conservation (Amendment) Act, 2022 and Carbon Credit Trading Scheme, 2023",
+    "Green Credit Rules, 2023 under the Environment (Protection) Act, 1986",
+    "SEBI circular on Business Responsibility and Sustainability Reporting (2021)",
+    "Framework for Sovereign Green Bonds, Ministry of Finance (2022)"
+  ],
+  "one_line": "India is adding market and disclosure tools (carbon credits, green credits, EPR, green bonds) to command-and-control regulation; design and verification decide whether they work.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "Name the four families of environmental policy instrument.",
+      "answer": "Command-and-control regulation, market-based instruments, information and disclosure tools, and voluntary or community approaches.",
+      "section_key": "core"
+    },
+    {
+      "key": "pat",
+      "prompt": "What is the PAT scheme?",
+      "answer": "Perform, Achieve and Trade (2012): energy-intensity targets for designated consumers with tradable energy saving certificates.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ccts",
+      "prompt": "Which law enables India's carbon market?",
+      "answer": "The Energy Conservation (Amendment) Act 2022; the Carbon Credit Trading Scheme was notified in June 2023.",
+      "section_key": "core"
+    },
+    {
+      "key": "gcp",
+      "prompt": "How does a green credit differ from a carbon credit?",
+      "answer": "Green credits reward voluntary actions such as tree plantation and water conservation; they are not measured in tonnes of CO2.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sgb",
+      "prompt": "When did India first issue sovereign green bonds?",
+      "answer": "January 2023, in two tranches of Rs 8,000 crore each.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "brsr",
+      "prompt": "Which companies must file BRSR?",
+      "answer": "The top 1,000 listed companies by market capitalisation, from 2022-23 (SEBI).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pigou",
+      "prompt": "What is a Pigouvian tax?",
+      "answer": "A tax equal to the external damage of an activity, making the polluter bear the social cost.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Environmental governance instruments** are the tools a State uses to change polluter behaviour. India has relied on **command-and-control** (standards, consents, bans); since 2012 it has added **market-based**, **fiscal** and **disclosure** tools."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regulation",
+              "text": "Emission and effluent standards, consent, EIA, bans (single-use plastic, **1 July 2022**)."
+            },
+            {
+              "label": "Markets",
+              "text": "PAT (**2012**), renewable energy certificates, Carbon Credit Trading Scheme (**2023**), extended producer responsibility."
+            },
+            {
+              "label": "Fiscal",
+              "text": "Coal cess (2010, merged into GST compensation cess), fuel excise, sovereign green bonds, subsidies for clean technology."
+            },
+            {
+              "label": "Information",
+              "text": "Eco-mark, star labels of the Bureau of Energy Efficiency, BRSR disclosure, star rating of industries."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Carbon markets and climate metrics' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Efficiency",
+              "Markets cut pollution where it is cheapest; regulation gives certainty",
+              "PAT cycles saved energy at designated consumers"
+            ],
+            [
+              "Carbon market",
+              "Compliance segment with intensity targets plus a voluntary offset segment",
+              "Bureau of Energy Efficiency administers; power exchanges trade"
+            ],
+            [
+              "Green credits",
+              "Tradable credits for plantation, water and other voluntary actions",
+              "Green Credit Rules 2023; ICFRE administers"
+            ],
+            [
+              "Producer responsibility",
+              "Producers must collect and recycle a share of what they sell",
+              "Plastic, e-waste, battery, tyre and used-oil rules"
+            ],
+            [
+              "Finance",
+              "Green bonds and taxonomy steer capital",
+              "Sovereign green bonds since 2023; RBI green deposit framework 2023"
+            ],
+            [
+              "Judicial",
+              "Environmental compensation applies polluter pays case by case",
+              "NGT and CPCB compensation formulae"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Eco-mark scheme",
+              "1991; revised 2024",
+              "Voluntary labelling of green products"
+            ],
+            [
+              "Clean energy cess on coal",
+              "2010",
+              "India's implicit carbon tax; later merged into GST cess"
+            ],
+            [
+              "Perform, Achieve and Trade",
+              "2012",
+              "First large market-based scheme"
+            ],
+            [
+              "Surat emissions trading scheme for particulates",
+              "2019",
+              "World's first market for particulate pollution"
+            ],
+            [
+              "BRSR (SEBI)",
+              "2021",
+              "Mandatory sustainability disclosure"
+            ],
+            [
+              "Energy Conservation (Amendment) Act",
+              "2022",
+              "Legal base for carbon trading"
+            ],
+            [
+              "Sovereign green bonds",
+              "2023",
+              "Budget-linked green finance"
+            ],
+            [
+              "Green Credit Programme",
+              "2023",
+              "Incentive for voluntary environmental action"
+            ],
+            [
+              "Paris Agreement Article 6",
+              "2015; rules 2021-24",
+              "Link to international carbon markets"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ccts",
+              "claim": "First emission-intensity targets under the Carbon Credit Trading Scheme",
+              "value": "Notified in 2025 for sectors including aluminium, cement, chlor-alkali, pulp and paper; start of trading to be checked",
+              "as_of": "2025-10-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Bureau of Energy Efficiency; MoEFCC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Measurement and verification",
+              "text": "Credits are only as good as monitoring; baseline inflation and double counting are risks."
+            },
+            {
+              "label": "Weak price signal",
+              "text": "Loose targets left PAT certificates over-supplied and cheap."
+            },
+            {
+              "label": "Green credit concerns",
+              "text": "Plantation on 'degraded' land may harm grasslands; fungibility with forest-diversion obligations is questioned."
+            },
+            {
+              "label": "Greenwashing",
+              "text": "Disclosure without assurance lets firms overstate performance."
+            },
+            {
+              "label": "EPR leakage",
+              "text": "Fake recycling certificates and an informal sector outside the system."
+            },
+            {
+              "label": "Regulator capacity",
+              "text": "Pollution boards lack staff and data to run markets or audit claims."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Indian Carbon Market framework; first sectoral intensity targets notified in 2025; BRSR Core with assurance."
+            },
+            {
+              "label": "Done",
+              "text": "CPCB online EPR portals; Environment Audit Rules 2025 for third-party audit."
+            },
+            {
+              "label": "Economic Survey",
+              "text": "Move from subsidising clean options to pricing carbon, with revenue recycled to vulnerable groups."
+            },
+            {
+              "label": "RBI and Ministry of Finance",
+              "text": "A national climate-finance taxonomy to define what counts as green."
+            },
+            {
+              "label": "Design lesson from Surat",
+              "text": "Continuous emission monitoring is the precondition for any cap-and-trade."
+            },
+            {
+              "label": "Safeguards",
+              "text": "Keep ecological criteria for green credits; no offsetting of natural forest loss with plantation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Market-based instruments are increasingly preferred over command-and-control regulation in India's environmental policy. Evaluate their promise and limits. (15 marks)",
+          "steps": [
+            "Intro: four families of instrument; shift since PAT 2012.",
+            "Promise: least-cost abatement, innovation, revenue; PAT, Surat scheme, EPR, carbon market 2023.",
+            "Limits: monitoring, weak prices, greenwashing, EPR leakage, ecological concerns on green credits.",
+            "Why regulation stays: toxic and local pollutants need standards; courts apply polluter pays.",
+            "Way forward: tight targets, continuous monitoring, taxonomy, third-party audit, capacity in boards.",
+            "Conclusion: a mix, with markets riding on strong regulation and data.",
+            "For 10 marks: merge the 'why regulation stays' head into limits."
+          ],
+          "answer": "Markets lower the cost of clean-up only when caps are tight and data are trusted; they complement regulation and do not replace it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Evaluate: market-based instruments; wants examples, results and design flaws."
+            },
+            {
+              "angle": "Discuss: India's carbon market; wants legal base, structure and challenges."
+            },
+            {
+              "angle": "Critically examine: Green Credit Programme; wants intent and ecological concerns."
+            },
+            {
+              "angle": "Explain: extended producer responsibility; wants mechanism across waste streams."
+            },
+            {
+              "angle": "Comment: ESG and sustainability disclosure; wants BRSR and greenwashing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

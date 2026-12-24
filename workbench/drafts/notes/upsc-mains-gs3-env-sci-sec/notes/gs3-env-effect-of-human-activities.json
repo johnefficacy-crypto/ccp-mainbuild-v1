@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-effect-of-human-activities",
+  "title": "Effect of human activities on the environment: drivers, limits and responses",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "55c53ad8-cdf0-45ea-a874-65aea7779aed",
+    "microtopic_name": "Effect of human activities on the environment"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "IPBES Global Assessment Report on Biodiversity and Ecosystem Services (2019)",
+    "UNEP Global Environment Outlook 6 (2019)",
+    "Space Applications Centre (ISRO), Desertification and Land Degradation Atlas of India (2021)",
+    "NCERT Class XII, Biology, Chapter 13; Class XI, India: Physical Environment, Chapter 5"
+  ],
+  "one_line": "Population, consumption and technology together decide human impact; six of nine planetary boundaries are crossed, so the task is to decouple growth from resource use.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ipat",
+      "prompt": "What does the IPAT identity state?",
+      "answer": "Impact = Population x Affluence x Technology (Ehrlich and Holdren, 1971).",
+      "section_key": "core"
+    },
+    {
+      "key": "hardin",
+      "prompt": "Who wrote 'The Tragedy of the Commons' and when?",
+      "answer": "Garrett Hardin, 1968: open-access resources are overused because costs are shared and gains are private.",
+      "section_key": "core"
+    },
+    {
+      "key": "limits",
+      "prompt": "Which 1972 report warned of limits to growth?",
+      "answer": "The Limits to Growth, by the Club of Rome (Meadows and others).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pb",
+      "prompt": "How many planetary boundaries are assessed as crossed?",
+      "answer": "Six of nine in the 2023 assessment, including climate, biosphere integrity, land-system change and nutrient flows.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "land",
+      "prompt": "How much of India's land is degrading, per the SAC Atlas?",
+      "answer": "About 97.85 million hectares, 29.77% of the area, in 2018-19.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ekc",
+      "prompt": "What does the Environmental Kuznets Curve claim?",
+      "answer": "Pollution rises with income at first and falls after a turning point; evidence is weak for carbon and biodiversity.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Human impact on the environment grows with numbers, consumption and the technology used: the **IPAT** identity. Geologists use **Anthropocene** informally for the period in which humans became the main force shaping land, water, air and climate."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pathways",
+              "text": "Land-use change, resource extraction, pollution, climate change, and movement of species."
+            },
+            {
+              "label": "Concepts",
+              "text": "Tragedy of the commons (Hardin, **1968**); ecological footprint; carrying capacity; planetary boundaries (**2009**)."
+            },
+            {
+              "label": "Indian law",
+              "text": "**Articles 48A and 51A(g)**; Environment (Protection) Act **1986**; public trust doctrine (*M. C. Mehta v. Kamal Nath*, 1997)."
+            },
+            {
+              "label": "Scale",
+              "text": "IPBES 2019: **75%** of land surface and **66%** of ocean area significantly altered."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Loss of biodiversity' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Land",
+              "Deforestation, mining, urban sprawl and over-grazing degrade soil",
+              "29.77% of India's land degrading (SAC 2021)"
+            ],
+            [
+              "Water",
+              "Over-extraction, dams and effluent change flow and quality",
+              "India is the largest user of groundwater"
+            ],
+            [
+              "Air and climate",
+              "Fossil fuel use and biomass burning raise particulates and greenhouse gases",
+              "Warming of about 1.1 degrees C (IPCC AR6)"
+            ],
+            [
+              "Biodiversity",
+              "Habitat loss, over-harvest and invasives drive extinction",
+              "About one million species at risk (IPBES)"
+            ],
+            [
+              "Economic view",
+              "Growth may lower some local pollutants but not carbon or waste",
+              "Environmental Kuznets Curve debate"
+            ],
+            [
+              "Equity",
+              "Rich households and countries have far larger footprints; the poor bear the damage",
+              "Per-capita emission gap; environmental justice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Silent Spring (Rachel Carson)",
+              "1962",
+              "Pesticides and the start of modern environmentalism"
+            ],
+            [
+              "Tragedy of the Commons",
+              "1968",
+              "Why open-access resources collapse"
+            ],
+            [
+              "Limits to Growth; Stockholm Conference",
+              "1972",
+              "First global recognition of limits"
+            ],
+            [
+              "Chipko movement",
+              "1973",
+              "Community resistance to commercial felling"
+            ],
+            [
+              "Bhopal gas disaster",
+              "1984",
+              "Industrial risk; led to the 1986 Act"
+            ],
+            [
+              "Brundtland Report",
+              "1987",
+              "Sustainable development"
+            ],
+            [
+              "Planetary boundaries",
+              "2009; 2023",
+              "Nine limits; six crossed"
+            ],
+            [
+              "Elinor Ostrom: Nobel for commons governance",
+              "2009",
+              "Communities can manage commons without State or market"
+            ],
+            [
+              "IPBES Global Assessment",
+              "2019",
+              "Scale of alteration of land and sea"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Over-consumption",
+              "text": "Material use is rising faster than population; waste systems cannot keep up."
+            },
+            {
+              "label": "Himalayan fragility",
+              "text": "Roads, hydropower and tourism on unstable slopes; Joshimath subsidence 2023."
+            },
+            {
+              "label": "Sand and river mining",
+              "text": "Unregulated extraction lowers river beds and water tables."
+            },
+            {
+              "label": "Externalities",
+              "text": "Polluters do not pay full costs; prices of water, power and fertiliser encourage waste."
+            },
+            {
+              "label": "Weak enforcement",
+              "text": "Pollution control boards are short of staff and penalties are low."
+            },
+            {
+              "label": "Cumulative impact",
+              "text": "Projects are cleared one at a time without basin-level assessment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "EIA Notification 2006; eco-sensitive zones; National Green Tribunal; Mission LiFE (2022) on lifestyle change."
+            },
+            {
+              "label": "Done",
+              "text": "Extended producer responsibility for plastic, e-waste, batteries and tyres."
+            },
+            {
+              "label": "Ostrom",
+              "text": "Back community management of commons: forests, tanks, grazing land."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Circular economy action plans for eleven material streams."
+            },
+            {
+              "label": "SDG 12",
+              "text": "Decouple growth from resource use; halve food waste by 2030."
+            },
+            {
+              "label": "Supreme Court",
+              "text": "Carrying-capacity and cumulative-impact studies before projects in fragile regions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The environmental crisis is a crisis of consumption as much as of population.\" Discuss with reference to India. (15 marks)",
+          "steps": [
+            "Intro: IPAT identity; Anthropocene; six of nine planetary boundaries crossed.",
+            "Population pressure: land fragmentation, groundwater draft, urban sprawl.",
+            "Consumption and technology: rising material and energy use, waste, inequality of footprints.",
+            "Evidence: 29.77% land degrading, polluted rivers, air quality, biodiversity loss.",
+            "Responses: LiFE, EPR, circular economy, EIA, community commons (Ostrom).",
+            "Conclusion: decouple well-being from resource use; equity within and between countries.",
+            "For 10 marks: merge population and consumption into one head."
+          ],
+          "answer": "Impact depends on how much each person consumes and with what technology; India's path lies in efficient, circular, low-waste growth."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: population versus consumption as driver; wants IPAT applied to India."
+            },
+            {
+              "angle": "Examine: human-induced land degradation or Himalayan fragility; wants causes and examples."
+            },
+            {
+              "angle": "Explain: tragedy of the commons with Indian cases; wants groundwater, fisheries or grazing land."
+            },
+            {
+              "angle": "Critically examine: the Environmental Kuznets Curve; wants what it explains and what it misses."
+            },
+            {
+              "angle": "Suggest measures: sustainable consumption; wants LiFE, EPR and pricing reform."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

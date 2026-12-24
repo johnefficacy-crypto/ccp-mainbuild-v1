@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-biomes-and-aquatic-life-zones",
+  "title": "Biomes and aquatic life zones: distribution, services and threats",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "11da5d95-25f2-4f55-880f-f9caf1a06c7c",
+    "microtopic_name": "Biomes and aquatic life zones"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 15 (Life on the Earth)",
+    "NCERT Class XII, Biology, Chapter 12 (Ecosystem)",
+    "Champion and Seth, A Revised Survey of the Forest Types of India (1968)",
+    "Forest Survey of India, India State of Forest Report 2023"
+  ],
+  "one_line": "Biomes are climate-defined life zones; forests, grasslands, deserts, wetlands and oceans each give distinct services, and India's neglected biomes are grasslands and coasts.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "What decides the distribution of terrestrial biomes?",
+      "answer": "Mainly temperature and precipitation, modified by altitude, latitude and soil.",
+      "section_key": "core"
+    },
+    {
+      "key": "cs",
+      "prompt": "How many forest type groups does the Champion and Seth classification give for India?",
+      "answer": "Sixteen major type groups (1968).",
+      "section_key": "core"
+    },
+    {
+      "key": "npp",
+      "prompt": "Which ecosystems have the highest net primary productivity per unit area?",
+      "answer": "Tropical rainforests, estuaries, swamps and coral reefs; open ocean and deserts are lowest.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "photic",
+      "prompt": "What is the photic zone?",
+      "answer": "The sunlit upper layer of water, to about 200 m, where photosynthesis occurs.",
+      "section_key": "core"
+    },
+    {
+      "key": "estuary",
+      "prompt": "Why are estuaries highly productive?",
+      "answer": "Rivers bring nutrients, tides mix them, and shallow water lets light reach the bottom.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "grass",
+      "prompt": "Which Indian grassland types are often classed as wasteland?",
+      "answer": "Semi-arid grasslands such as the Banni (Kutch) and Deccan grasslands; sholas-grassland mosaics are also under pressure.",
+      "section_key": "issues"
+    },
+    {
+      "key": "upwell",
+      "prompt": "Why are upwelling zones rich fishing grounds?",
+      "answer": "Cold, nutrient-rich deep water rises to the surface and supports plankton.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "A **biome** is a large region with a characteristic climate and the plant and animal community adapted to it. **Aquatic life zones** are classed by salinity, depth and light instead of climate. The exam use is to link each zone to its service and its specific threat."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Terrestrial biomes",
+              "text": "Tundra, taiga, temperate forest, tropical rainforest, savanna, temperate grassland, desert."
+            },
+            {
+              "label": "Aquatic zones",
+              "text": "Freshwater: lotic (rivers), lentic (lakes), wetlands. Marine: littoral, neritic, pelagic, benthic; photic and aphotic layers."
+            },
+            {
+              "label": "India",
+              "text": "Champion and Seth (**1968**): **16** forest type groups; ten biogeographic zones (Rodgers and Panwar, **1988**)."
+            },
+            {
+              "label": "Transitional",
+              "text": "Estuaries, mangroves and lagoons are ecotones with high productivity."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Ecosystems' and 'Marine ecosystems and coral reefs' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Tropical forest",
+              "Highest terrestrial diversity and carbon stock, but thin soils",
+              "Western Ghats, North-East, Andaman and Nicobar"
+            ],
+            [
+              "Grassland and savanna",
+              "Support pastoralism and species such as the Great Indian Bustard",
+              "No dedicated grassland policy; often recorded as wasteland"
+            ],
+            [
+              "Desert and cold desert",
+              "Low productivity, high endemism, fragile to water and land-use change",
+              "Thar; Ladakh and Spiti cold desert"
+            ],
+            [
+              "Wetland and estuary",
+              "Flood storage, groundwater recharge, fish nurseries",
+              "Chilika, Sundarbans, Vembanad"
+            ],
+            [
+              "Coastal and reef",
+              "Coral reefs and mangroves protect shores and fisheries",
+              "Gulf of Mannar, Lakshadweep, Gulf of Kutch, Andamans"
+            ],
+            [
+              "Open ocean",
+              "Low productivity per area but vast; upwelling zones feed fisheries",
+              "Seasonal upwelling off Kerala and Somalia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Champion and Seth classification",
+              "1968",
+              "Sixteen forest type groups of India"
+            ],
+            [
+              "Rodgers and Panwar",
+              "1988",
+              "Ten biogeographic zones used for protected-area planning"
+            ],
+            [
+              "Ramsar Convention",
+              "1971",
+              "Wetlands of international importance; wise use"
+            ],
+            [
+              "Wetlands (Conservation and Management) Rules",
+              "2017",
+              "Statutory protection through State wetland authorities"
+            ],
+            [
+              "Task Force on Grasslands and Deserts (Planning Commission)",
+              "2006",
+              "Called for a national grazing and grassland policy"
+            ],
+            [
+              "National Wetland Inventory and Assessment (SAC-ISRO)",
+              "2011",
+              "Baseline extent of wetlands"
+            ],
+            [
+              "India State of Forest Report 2023",
+              "2023",
+              "Forest cover, mangrove cover, carbon stock"
+            ],
+            [
+              "IPCC Special Report on Ocean and Cryosphere",
+              "2019",
+              "Warming, acidification and deoxygenation of oceans"
+            ],
+            [
+              "UN Decade of Ocean Science",
+              "2021-30",
+              "Global frame for ocean research"
+            ],
+            [
+              "Kunming-Montreal Framework Target 3",
+              "2022",
+              "30% of land, inland water and sea conserved by 2030"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Biome shift",
+              "text": "Warming moves vegetation belts upslope and poleward; alpine and coral systems have nowhere to go."
+            },
+            {
+              "label": "Grassland neglect",
+              "text": "Afforestation drives and solar parks are sited on grasslands treated as wasteland."
+            },
+            {
+              "label": "Wetland loss",
+              "text": "Urban expansion and encroachment fill lakes and floodplains; Chennai and Bengaluru floods."
+            },
+            {
+              "label": "Coral bleaching",
+              "text": "Marine heatwaves bleach reefs; the fourth global event was declared in 2024."
+            },
+            {
+              "label": "Over-extraction",
+              "text": "Overfishing, sand mining and river regulation alter aquatic food webs."
+            },
+            {
+              "label": "Pollution",
+              "text": "Nutrient run-off and plastic debris create dead zones and harm marine life."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Protected-area network; wetland rules 2017; CRZ Notification 2019; MISHTI for mangroves (2023); Amrit Dharohar for Ramsar sites (2023)."
+            },
+            {
+              "label": "Done",
+              "text": "Project-based protection of biome flagships: tiger, elephant, snow leopard, dolphin, Great Indian Bustard."
+            },
+            {
+              "label": "Task Force 2006",
+              "text": "Notify a grassland policy and stop classing natural grasslands as wasteland."
+            },
+            {
+              "label": "National Wildlife Action Plan 2017-31",
+              "text": "Landscape-level planning with climate adaptation built in."
+            },
+            {
+              "label": "Kunming-Montreal Framework",
+              "text": "Extend effective conservation to 30% of land and sea, including other effective area-based measures."
+            },
+            {
+              "label": "Research",
+              "text": "Long-term ecological monitoring sites across biomes to track shifts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's conservation effort is forest-centric. Examine the case for giving grasslands, wetlands and marine systems equal policy attention. (15 marks)",
+          "steps": [
+            "Intro: biome as climate-defined life zone; India's range from cold desert to coral reef.",
+            "Forest-centric record: Forest (Conservation) Act 1980, ISFR, tree-cover targets; little for open ecosystems.",
+            "Neglected systems and their services: grasslands (pastoralism, bustard), wetlands (flood storage), reefs and mangroves (coastal protection).",
+            "Threats specific to each: 'wasteland' classification, encroachment, bleaching, overfishing.",
+            "Measures: grassland policy (Task Force 2006), wetland rules 2017, MISHTI, 30 by 30 target.",
+            "Conclusion: conserve by ecosystem function, not tree count.",
+            "For 10 marks: take two neglected systems instead of three."
+          ],
+          "answer": "Each biome gives a different service; policy measured only in forest cover misses grasslands, wetlands and seas that protect livelihoods and coasts."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: forest bias in conservation; wants non-forest biomes and what is lost."
+            },
+            {
+              "angle": "Discuss: productivity and services of estuaries, mangroves or reefs; wants mechanism then value."
+            },
+            {
+              "angle": "Explain: effect of climate change on biome distribution; wants shift, examples and consequence."
+            },
+            {
+              "angle": "Comment: grasslands as 'wastelands'; wants ecological and pastoral arguments."
+            },
+            {
+              "angle": "Suggest measures: protecting aquatic life zones; wants law, scheme and target."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-environmental-laws",
+  "title": "Environmental laws: statutes, principles and the decriminalisation shift",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "db07b148-7c7f-4c3b-abbe-8ccd63ea324e",
+    "microtopic_name": "Environmental laws"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Environment (Protection) Act, 1986; Water (Prevention and Control of Pollution) Act, 1974; Air (Prevention and Control of Pollution) Act, 1981",
+    "National Green Tribunal Act, 2010",
+    "Jan Vishwas (Amendment of Provisions) Act, 2023 and Water (Prevention and Control of Pollution) Amendment Act, 2024",
+    "Vellore Citizens' Welfare Forum v. Union of India (1996); M. C. Mehta v. Union of India (1987)"
+  ],
+  "one_line": "India's environmental law is a set of 1970s-80s statutes enlarged by Article 21 jurisprudence; recent amendments replace criminal prosecution with adjudicated penalties.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art253",
+      "prompt": "Under which article were the Air Act 1981 and the Environment (Protection) Act 1986 enacted?",
+      "answer": "Article 253, to give effect to the Stockholm Conference of 1972; the Water Act itself used Article 252.",
+      "section_key": "core"
+    },
+    {
+      "key": "abs",
+      "prompt": "Which case laid down absolute liability?",
+      "answer": "M. C. Mehta v. Union of India (Oleum gas leak), 1987: no exceptions for hazardous industry.",
+      "section_key": "core"
+    },
+    {
+      "key": "vellore",
+      "prompt": "Which principles did Vellore Citizens (1996) make part of Indian law?",
+      "answer": "The precautionary principle and the polluter pays principle, as elements of sustainable development.",
+      "section_key": "core"
+    },
+    {
+      "key": "trust",
+      "prompt": "Which case introduced the public trust doctrine?",
+      "answer": "M. C. Mehta v. Kamal Nath (1997): the State holds natural resources as trustee.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ngt",
+      "prompt": "How many laws are in Schedule I of the NGT Act?",
+      "answer": "Seven; the Wild Life (Protection) Act 1972 and the Forest Rights Act are not among them.",
+      "section_key": "core"
+    },
+    {
+      "key": "jv",
+      "prompt": "What did the Jan Vishwas Act 2023 change in the Environment (Protection) Act?",
+      "answer": "It replaced imprisonment for most contraventions with penalties imposed by adjudicating officers.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "epa",
+      "prompt": "Why is the 1986 Act called umbrella legislation?",
+      "answer": "Section 3 lets the Centre take any measure to protect the environment; most rules and notifications issue under it.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Environmental law in India combines **statutes**, **constitutional provisions** added by the 42nd Amendment (**Articles 48A, 51A(g)**) and **judge-made principles** under Article 21. The Environment (Protection) Act **1986**, passed after Bhopal, is the umbrella law."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pollution laws",
+              "text": "Water Act **1974** (created the pollution control boards); Air Act **1981**; EPA **1986**; Public Liability Insurance Act **1991**."
+            },
+            {
+              "label": "Resource laws",
+              "text": "Wild Life (Protection) Act 1972; Forest (Conservation) Act 1980; Biological Diversity Act 2002."
+            },
+            {
+              "label": "Forum",
+              "text": "National Green Tribunal Act **2010**: civil cases under seven Schedule I laws; disposal within six months."
+            },
+            {
+              "label": "Principles",
+              "text": "Absolute liability (1987), polluter pays and precautionary (1996), public trust (1997), inter-generational equity."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Environment (Protection) Act, 1986, pollution control boards and the NGT' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Constitutional",
+              "Right to a clean environment is part of Article 21",
+              "*Subhash Kumar* (1991); *M. K. Ranjitsinh* (2024)"
+            ],
+            [
+              "Regulatory",
+              "Consent, standards and clearances administered by boards and the Ministry",
+              "Consent to establish and operate under the 1974 and 1981 Acts"
+            ],
+            [
+              "Liability",
+              "Hazardous enterprise bears absolute liability; polluter pays for restoration",
+              "*Indian Council for Enviro-Legal Action* (1996), Bichhri"
+            ],
+            [
+              "Decriminalisation",
+              "Jail terms replaced by penalties and an Environmental Protection Fund",
+              "Jan Vishwas Act 2023; Water Amendment Act 2024"
+            ],
+            [
+              "Federal",
+              "Central laws executed largely by State boards",
+              "Water is a State subject; Parliament acted on State resolutions"
+            ],
+            [
+              "Access to justice",
+              "PIL and NGT opened standing to any aggrieved person",
+              "NGT benches at Delhi, Bhopal, Pune, Kolkata, Chennai"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Stockholm Conference",
+              "1972",
+              "Trigger for Indian legislation"
+            ],
+            [
+              "42nd Amendment",
+              "1976",
+              "Articles 48A, 51A(g); forests and wildlife to the Concurrent List"
+            ],
+            [
+              "Rural Litigation and Entitlement Kendra v. State of UP",
+              "1985",
+              "Doon valley quarrying; first major environmental PIL"
+            ],
+            [
+              "M. C. Mehta (Oleum gas leak)",
+              "1987",
+              "Absolute liability"
+            ],
+            [
+              "Vellore Citizens' Welfare Forum",
+              "1996",
+              "Precautionary and polluter pays principles"
+            ],
+            [
+              "M. C. Mehta v. Kamal Nath",
+              "1997",
+              "Public trust doctrine"
+            ],
+            [
+              "National Green Tribunal Act",
+              "2010",
+              "Specialised forum; replaced the National Environment Appellate Authority"
+            ],
+            [
+              "T. S. R. Subramanian Committee",
+              "2014",
+              "Proposed an umbrella law and national and State environment management authorities"
+            ],
+            [
+              "Jan Vishwas Act",
+              "2023",
+              "Decriminalised offences in the EPA and Air Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Weak boards",
+              "text": "State pollution control boards have large vacancies and depend on consent fees."
+            },
+            {
+              "label": "Low deterrence",
+              "text": "Penalties are small against project value; prosecution was rare even before decriminalisation."
+            },
+            {
+              "label": "Fragmentation",
+              "text": "Separate laws for air, water, forest and wildlife with different authorities."
+            },
+            {
+              "label": "Executive rule-making",
+              "text": "Key regimes such as EIA and CRZ rest on notifications that can be changed without Parliament."
+            },
+            {
+              "label": "NGT limits",
+              "text": "Vacancies, few benches, and no jurisdiction over wildlife and forest-rights statutes."
+            },
+            {
+              "label": "Compliance monitoring",
+              "text": "Clearance conditions are seldom checked after approval."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Online consent and clearances through PARIVESH; continuous emission monitoring for highly polluting industries."
+            },
+            {
+              "label": "Done",
+              "text": "Environment Audit Rules 2025 create certified third-party auditors."
+            },
+            {
+              "label": "Subramanian Committee 2014",
+              "text": "A single environmental management law and full-time expert authorities."
+            },
+            {
+              "label": "Supreme Court in *Lafarge* (2011)",
+              "text": "An independent national environment regulator for appraisal and monitoring."
+            },
+            {
+              "label": "Law Commission, 186th Report (2003)",
+              "text": "Environment courts with technical members: the idea behind the NGT."
+            },
+            {
+              "label": "Penalty design",
+              "text": "Link penalties to damage and turnover, and spend the Fund on restoration in the affected area."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Indian environmental jurisprudence is strong on principle but weak on enforcement.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: statutes of 1974-86 plus Article 21; 42nd Amendment provisions.",
+            "Strength of principle: absolute liability (1987), precautionary and polluter pays (1996), public trust (1997), NGT 2010.",
+            "Enforcement gap: board vacancies, low penalties, post-clearance monitoring, notification-based regimes.",
+            "Recent shift: Jan Vishwas 2023 and Water Amendment 2024; ease of doing business versus deterrence.",
+            "Reform: independent regulator (*Lafarge*), Subramanian Committee, damage-linked penalties, stronger NGT.",
+            "Conclusion: principles need institutions with capacity and independence.",
+            "For 10 marks: merge the recent shift into the enforcement head."
+          ],
+          "answer": "Courts supplied the doctrine; the gap is in regulators' capacity and penalty design, which recent decriminalisation must not widen."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: enforcement of environmental law; wants institutions and data, not only cases."
+            },
+            {
+              "angle": "Discuss: role of the judiciary in environmental protection; wants principles with cases and the overreach critique."
+            },
+            {
+              "angle": "Evaluate: the National Green Tribunal; wants record, limits and reform."
+            },
+            {
+              "angle": "Analyse: decriminalisation of environmental offences; wants rationale and risk."
+            },
+            {
+              "angle": "Explain: polluter pays and precautionary principles; wants case law and application."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

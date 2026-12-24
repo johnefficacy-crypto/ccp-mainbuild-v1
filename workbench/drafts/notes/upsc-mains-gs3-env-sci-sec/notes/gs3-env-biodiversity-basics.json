@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-biodiversity-basics",
+  "title": "Biodiversity basics: levels, value, hotspots and drivers of loss",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "8aa3a974-de63-4a96-9232-9b504fbb6057",
+    "microtopic_name": "Biodiversity basics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Biology, Chapter 13 (Biodiversity and Conservation)",
+    "Convention on Biological Diversity (1992), Articles 1 and 2",
+    "IPBES Global Assessment Report (2019)",
+    "India's Sixth National Report to the Convention on Biological Diversity (2018)"
+  ],
+  "one_line": "India is a megadiverse country with four global hotspots; habitat loss, over-exploitation, invasives, pollution and climate change are eroding a resource that underpins food and health security.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "levels",
+      "prompt": "What are the three levels of biodiversity?",
+      "answer": "Genetic, species and ecosystem diversity.",
+      "section_key": "core"
+    },
+    {
+      "key": "share",
+      "prompt": "What share of the world's land and recorded species does India hold?",
+      "answer": "About 2.4% of land area and 7 to 8% of recorded species.",
+      "section_key": "core"
+    },
+    {
+      "key": "hot",
+      "prompt": "Which four global biodiversity hotspots include Indian territory?",
+      "answer": "Himalaya, Indo-Burma, Western Ghats and Sri Lanka, and Sundaland (Nicobar Islands).",
+      "section_key": "core"
+    },
+    {
+      "key": "criteria",
+      "prompt": "What are the two criteria for a hotspot?",
+      "answer": "At least 1,500 endemic vascular plant species and loss of at least 70% of original habitat (Norman Myers).",
+      "section_key": "core"
+    },
+    {
+      "key": "evil",
+      "prompt": "What is the 'evil quartet'?",
+      "answer": "Habitat loss and fragmentation, over-exploitation, alien species invasion and co-extinction.",
+      "section_key": "issues"
+    },
+    {
+      "key": "alpha",
+      "prompt": "Distinguish alpha, beta and gamma diversity.",
+      "answer": "Alpha: within a community; beta: change between communities; gamma: across a whole landscape (Whittaker).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ipbes",
+      "prompt": "What did IPBES (2019) estimate about extinction risk?",
+      "answer": "About one million species face extinction, many within decades.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Biodiversity** is the variability among living organisms at the **genetic, species and ecosystem** levels (CBD, Article 2). India is one of **17 megadiverse countries**, with about **2.4%** of the world's land and **7-8%** of recorded species."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hotspots",
+              "text": "**Four**: Himalaya, Indo-Burma, Western Ghats-Sri Lanka, Sundaland. Criteria (Myers): 1,500 endemic plants and 70% habitat lost."
+            },
+            {
+              "label": "Measures",
+              "text": "Alpha, beta and gamma diversity; species richness and evenness; endemism."
+            },
+            {
+              "label": "Patterns",
+              "text": "Diversity rises towards the tropics (latitudinal gradient) and with area (species-area relationship, Humboldt)."
+            },
+            {
+              "label": "Legal anchor",
+              "text": "CBD **1992**; Biological Diversity Act **2002**; Wild Life (Protection) Act **1972**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Loss of biodiversity' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Ecological",
+              "Diverse systems are more stable and productive",
+              "Tilman's plot experiments; Ehrlich's rivet-popper hypothesis"
+            ],
+            [
+              "Economic",
+              "Source of food, medicine, fibre and bioprospecting value",
+              "About a quarter of modern medicines derive from plants"
+            ],
+            [
+              "Food security",
+              "Crop wild relatives and landraces hold traits for drought and pest tolerance",
+              "India is a Vavilov centre: rice, pigeon pea, mango"
+            ],
+            [
+              "Cultural",
+              "Sacred groves and community-conserved areas protect biodiversity outside reserves",
+              "Law Kyntang in Meghalaya; Orans in Rajasthan"
+            ],
+            [
+              "Health",
+              "Habitat disturbance raises spill-over of zoonotic diseases",
+              "Nipah linked to fruit bats and land-use change; One Health approach"
+            ],
+            [
+              "Ethical",
+              "Every species has intrinsic value apart from its use",
+              "Deep ecology; Article 51A(g) compassion for living creatures"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Norman Myers: hotspot concept",
+              "1988",
+              "Prioritising conservation spending"
+            ],
+            [
+              "Convention on Biological Diversity",
+              "1992",
+              "Three objectives: conservation, sustainable use, fair benefit sharing"
+            ],
+            [
+              "Biological Diversity Act",
+              "2002",
+              "NBA, State boards, Biodiversity Management Committees"
+            ],
+            [
+              "Nagoya Protocol",
+              "2010",
+              "Access and benefit sharing"
+            ],
+            [
+              "Aichi Targets",
+              "2010",
+              "Twenty targets to 2020; none fully met globally (GBO-5)"
+            ],
+            [
+              "IPBES Global Assessment",
+              "2019",
+              "One million species at risk; five direct drivers ranked"
+            ],
+            [
+              "Kunming-Montreal Global Biodiversity Framework",
+              "2022",
+              "Four goals, 23 targets, 30 by 30"
+            ],
+            [
+              "Biological Diversity (Amendment) Act",
+              "2023",
+              "Decriminalised offences; eased access for AYUSH practitioners and codified knowledge"
+            ],
+            [
+              "National Biodiversity Strategy and Action Plan (updated)",
+              "2024",
+              "India's 23 national targets aligned to the Framework"
+            ],
+            [
+              "Living Planet Report (WWF)",
+              "2024",
+              "73% average decline in monitored wildlife populations since 1970"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Habitat loss",
+              "text": "Conversion and fragmentation of forests, grasslands and wetlands; the first driver on land (IPBES)."
+            },
+            {
+              "label": "Over-exploitation",
+              "text": "Unsustainable harvest, poaching and illegal wildlife trade; the first driver at sea."
+            },
+            {
+              "label": "Invasive alien species",
+              "text": "*Lantana*, water hyacinth, *Prosopis*, African catfish; a major factor in recorded extinctions."
+            },
+            {
+              "label": "Climate change",
+              "text": "Range shifts, coral bleaching, mismatched flowering and pollinator timing."
+            },
+            {
+              "label": "Genetic erosion",
+              "text": "A few high-yielding varieties replace thousands of landraces."
+            },
+            {
+              "label": "Knowledge gap",
+              "text": "Large parts of invertebrate, fungal and marine diversity remain undescribed; People's Biodiversity Registers are uneven."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Protected areas, biosphere reserves, species projects; National Biodiversity Authority and benefit-sharing guidelines."
+            },
+            {
+              "label": "Done",
+              "text": "Updated NBSAP (2024) with 23 national targets; National Mission on Biodiversity and Human Well-being proposed."
+            },
+            {
+              "label": "Kunming-Montreal Framework",
+              "text": "Protect 30% of land and sea, restore 30% of degraded ecosystems, halve invasive introductions by 2030."
+            },
+            {
+              "label": "IPBES",
+              "text": "Mainstream biodiversity into agriculture, fisheries, infrastructure and finance decisions."
+            },
+            {
+              "label": "National Wildlife Action Plan 2017-31",
+              "text": "Conserve outside protected areas: corridors, community reserves, agro-biodiversity."
+            },
+            {
+              "label": "Biodiversity finance",
+              "text": "Close the funding gap through CAMPA, CSR and the Global Biodiversity Framework Fund."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Biodiversity loss is as serious a threat as climate change, yet draws far less policy attention.\" Discuss in the Indian context. (15 marks)",
+          "steps": [
+            "Intro: define biodiversity (CBD); India megadiverse, four hotspots.",
+            "Why it matters: ecosystem stability, food and health security, livelihoods of forest and fishing communities.",
+            "Drivers: evil quartet plus climate change; IPBES ranking; Indian examples.",
+            "Why attention is lower: no single metric like tonnes of CO2, diffuse costs, weak finance.",
+            "Response: Biological Diversity Act 2002 (amended 2023), NBSAP 2024, Kunming-Montreal targets.",
+            "Conclusion: climate and biodiversity goals must be pursued together (nature-based solutions).",
+            "For 10 marks: drop the 'why attention is lower' head."
+          ],
+          "answer": "Biodiversity is natural capital for food, health and resilience; India must mainstream it across sectors, not confine it to protected areas."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: value of biodiversity; wants ecological, economic and ethical heads with examples."
+            },
+            {
+              "angle": "Examine: causes of biodiversity loss in India; wants drivers ranked with evidence."
+            },
+            {
+              "angle": "Explain: hotspot concept and India's hotspots; wants criteria and conservation relevance."
+            },
+            {
+              "angle": "Critically examine: the 2023 amendment to the Biological Diversity Act; wants ease of research against benefit-sharing concerns."
+            },
+            {
+              "angle": "Comment: link between biodiversity loss and zoonotic disease; wants One Health."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

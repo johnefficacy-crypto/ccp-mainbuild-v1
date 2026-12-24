@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-environmental-pollution",
+  "title": "Environmental pollution: sources, health burden and control strategy",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "d20495ee-0240-41d2-a358-f39354d32d4d",
+    "microtopic_name": "Environmental pollution"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Ambient Air Quality Standards, 2009 (CPCB notification)",
+    "CPCB, Polluted River Stretches for Restoration of Water Quality (2022)",
+    "WHO Global Air Quality Guidelines (2021)",
+    "M. C. Mehta v. Union of India (Taj Trapezium, 1996; Delhi vehicular pollution, 1998)"
+  ],
+  "one_line": "Air, water and soil pollution cost India lives and output; control needs airshed and river-basin management, clean fuel and transport, and enforcement beyond city boundaries.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "naaqs",
+      "prompt": "What are India's annual standards for PM2.5 and PM10?",
+      "answer": "40 and 60 micrograms per cubic metre (NAAQS 2009); WHO 2021 guidelines are 5 and 15.",
+      "section_key": "core"
+    },
+    {
+      "key": "aqi",
+      "prompt": "How many pollutants does the National Air Quality Index cover?",
+      "answer": "Eight: PM10, PM2.5, NO2, SO2, CO, O3, NH3 and lead; launched 2014.",
+      "section_key": "core"
+    },
+    {
+      "key": "bod",
+      "prompt": "What BOD level marks a polluted river stretch for CPCB?",
+      "answer": "Biochemical oxygen demand above 3 mg/l.",
+      "section_key": "core"
+    },
+    {
+      "key": "bs6",
+      "prompt": "When did BS-VI fuel and vehicle norms apply nationwide?",
+      "answer": "1 April 2020, leapfrogging BS-V.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "taj",
+      "prompt": "What did the Taj Trapezium judgment order?",
+      "answer": "Industries in the zone to shift to natural gas or relocate (1996).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "noise",
+      "prompt": "Under which rules is noise regulated?",
+      "answer": "Noise Pollution (Regulation and Control) Rules 2000: 55 dB day and 45 dB night in residential areas.",
+      "section_key": "core"
+    },
+    {
+      "key": "sec",
+      "prompt": "What is secondary particulate matter?",
+      "answer": "Particles formed in the air from gases such as SO2, NOx and ammonia; a large share of winter PM2.5.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Pollution** is the addition of substances or energy to air, water or land at a rate that harms health or ecosystems. Standards are set by the CPCB: **NAAQS 2009** for twelve air pollutants, designated-best-use classes for water."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Air",
+              "text": "PM2.5 **40** and PM10 **60** micrograms per cubic metre (annual); AQI (**2014**) with eight pollutants and six bands."
+            },
+            {
+              "label": "Water",
+              "text": "Polluted stretch: BOD above **3 mg/l**; main cause is untreated municipal sewage."
+            },
+            {
+              "label": "Other",
+              "text": "Noise Rules **2000**; soil contamination from pesticides, heavy metals and landfill leachate; light and thermal pollution."
+            },
+            {
+              "label": "Right",
+              "text": "Pollution-free air and water are part of Article 21 (*Subhash Kumar*, 1991)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Air pollution and its control' and 'Water pollution and its control' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Sources of air pollution",
+              "Vehicles, industry, power plants, dust, biomass and waste burning",
+              "Shares differ by city; source-apportionment studies guide plans"
+            ],
+            [
+              "Regional character",
+              "Indo-Gangetic airshed traps pollutants in winter; stubble smoke adds episodically",
+              "CAQM and GRAP in the NCR"
+            ],
+            [
+              "Water",
+              "Sewage generation far exceeds treatment capacity",
+              "311 polluted stretches on 279 rivers (CPCB 2022)"
+            ],
+            [
+              "Health",
+              "Respiratory, cardiac and child-development harm",
+              "About 1.67 million deaths linked to air pollution in 2019 (Lancet study)"
+            ],
+            [
+              "Economic",
+              "Lost workdays, health spending, lower crop yields",
+              "Loss put at about 1.4% of GDP in 2019"
+            ],
+            [
+              "Equity",
+              "Outdoor workers, children and the poor are most exposed",
+              "Household air pollution from solid fuels"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "M. C. Mehta (Ganga tanneries)",
+              "1987",
+              "Closure of polluting units; duty of municipalities"
+            ],
+            [
+              "Taj Trapezium judgment",
+              "1996",
+              "Shift to clean fuel around a monument"
+            ],
+            [
+              "Delhi CNG orders",
+              "1998-2002",
+              "Court-driven fuel switch for public transport"
+            ],
+            [
+              "NAAQS",
+              "2009",
+              "Twelve pollutants; uniform standards"
+            ],
+            [
+              "Pradhan Mantri Ujjwala Yojana",
+              "2016",
+              "LPG to cut household air pollution"
+            ],
+            [
+              "National Clean Air Programme",
+              "2019",
+              "City plans; PM10 target"
+            ],
+            [
+              "BS-VI norms",
+              "2020",
+              "Cleaner fuel and vehicles"
+            ],
+            [
+              "CAQM Act",
+              "2021",
+              "Airshed regulator for NCR"
+            ],
+            [
+              "WHO Air Quality Guidelines",
+              "2021",
+              "PM2.5 annual guideline cut to 5"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "deaths",
+              "claim": "Deaths attributable to air pollution in India, 2019",
+              "value": "About 1.67 million; economic loss about 1.36% of GDP (Lancet Planetary Health study)",
+              "as_of": "2020-12-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ICMR; India State-Level Disease Burden Initiative"
+            },
+            {
+              "key": "rivers",
+              "claim": "Polluted river stretches",
+              "value": "311 stretches on 279 rivers (2022 assessment)",
+              "as_of": "2022-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Central Pollution Control Board"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "City-bound plans",
+              "text": "Pollution crosses municipal and State lines; plans stop at city limits."
+            },
+            {
+              "label": "Stubble burning",
+              "text": "Short window between paddy harvest and wheat sowing; machines and alternatives under-used."
+            },
+            {
+              "label": "Sewage gap",
+              "text": "Treatment plants are fewer than needed and many run below capacity."
+            },
+            {
+              "label": "Power plants",
+              "text": "Deadlines for flue-gas desulphurisation have been repeatedly extended."
+            },
+            {
+              "label": "Monitoring",
+              "text": "Sparse stations outside big cities; few real-time water monitors."
+            },
+            {
+              "label": "Enforcement",
+              "text": "Boards rarely close or fine repeat violators."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "BS-VI, Ujjwala, FAME and PM E-DRIVE for electric vehicles, crop-residue machinery subsidy, GRAP."
+            },
+            {
+              "label": "Done",
+              "text": "Namami Gange sewage plants; zero-liquid-discharge norms for some industries."
+            },
+            {
+              "label": "NCAP review",
+              "text": "Move to PM2.5 targets and airshed-level management across States."
+            },
+            {
+              "label": "15th Finance Commission",
+              "text": "Performance-linked air-quality grants for million-plus cities."
+            },
+            {
+              "label": "NITI Aayog",
+              "text": "Reuse of treated wastewater and decentralised treatment for small towns."
+            },
+            {
+              "label": "WHO 2021",
+              "text": "Tighten national standards in stages towards the interim targets."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Air pollution in North India is a regional and year-round problem, yet the response remains city-centric and seasonal. Examine. (15 marks)",
+          "steps": [
+            "Intro: NAAQS against WHO guideline; health burden of about 1.67 million deaths (2019).",
+            "Regional and perennial nature: Indo-Gangetic airshed, secondary particles, multiple sources through the year.",
+            "Response so far: NCAP city plans, GRAP, BS-VI, Ujjwala, CAQM.",
+            "Why it falls short: municipal boundaries, PM10 focus, episodic bans, weak enforcement, stubble economics.",
+            "Way forward: airshed management, PM2.5 targets, clean transport and industry fuel, farm alternatives.",
+            "Conclusion: treat clean air as a public-health goal with regional institutions.",
+            "For 10 marks: merge response and shortfall."
+          ],
+          "answer": "Pollution follows airsheds and river basins, not city limits; durable control comes from source-wise action and regional institutions."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: regional nature of air pollution; wants airshed concept and institutional gap."
+            },
+            {
+              "angle": "Discuss: health and economic burden of pollution; wants data and vulnerable groups."
+            },
+            {
+              "angle": "Analyse: stubble burning; wants causes in cropping pattern and realistic solutions."
+            },
+            {
+              "angle": "Evaluate: river pollution control; wants sewage gap and programme record."
+            },
+            {
+              "angle": "Suggest measures: beyond NCAP; wants PM2.5 targets, transport, industry."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-env-biodiversity-conservation",
+  "title": "Biodiversity conservation: in-situ, ex-situ, law and community models",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Environment, Ecology and Bio-diversity",
+    "topic_id": "a139fb79-c0d6-4006-a918-07f4b3179e07",
+    "microtopic_id": "2249ea6e-b3b7-4831-a28d-742bf66d939e",
+    "microtopic_name": "Biodiversity conservation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Wild Life (Protection) Act, 1972, as amended by Act 18 of 2022",
+    "Biological Diversity Act, 2002, as amended in 2023",
+    "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+    "National Wildlife Action Plan 2017-2031 (MoEFCC)"
+  ],
+  "one_line": "India conserves through protected areas, species projects and a three-tier biodiversity law; the unfinished tasks are corridors, coexistence with people and benefit sharing.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "insitu",
+      "prompt": "Distinguish in-situ and ex-situ conservation.",
+      "answer": "In-situ protects species in natural habitat (parks, reserves); ex-situ protects them outside it (zoos, seed banks, cryopreservation).",
+      "section_key": "core"
+    },
+    {
+      "key": "sched",
+      "prompt": "How many schedules does the Wild Life (Protection) Act have after the 2022 amendment?",
+      "answer": "Four, down from six; Schedule IV lists CITES specimens.",
+      "section_key": "core"
+    },
+    {
+      "key": "pa",
+      "prompt": "Name the four categories of protected area under the 1972 Act.",
+      "answer": "National park, wildlife sanctuary, conservation reserve and community reserve.",
+      "section_key": "core"
+    },
+    {
+      "key": "cwh",
+      "prompt": "What is a critical wildlife habitat?",
+      "answer": "An area of a park or sanctuary kept inviolate under the Forest Rights Act 2006, after a scientific and consultative process.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nba",
+      "prompt": "What are the three tiers under the Biological Diversity Act?",
+      "answer": "National Biodiversity Authority (Chennai), State Biodiversity Boards and local Biodiversity Management Committees.",
+      "section_key": "core"
+    },
+    {
+      "key": "godavarman",
+      "prompt": "Which case began continuing judicial oversight of forests?",
+      "answer": "T. N. Godavarman Thirumulpad v. Union of India (1996 onwards).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ncf",
+      "prompt": "What did Centre for Environmental Law, WWF v. Union of India (2013) decide?",
+      "answer": "Asiatic lions should get a second home at Kuno; it stressed an eco-centric, species-best-interest standard.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Conservation is **in-situ** (protected areas, biosphere reserves, sacred groves) or **ex-situ** (zoos, botanical gardens, gene and seed banks). India's frame is the **Wild Life (Protection) Act 1972**, the **Biological Diversity Act 2002** and the **Forest Rights Act 2006**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Protected areas",
+              "text": "National parks, sanctuaries, conservation reserves and community reserves; tiger reserves under Chapter IVB (NTCA, **2006**)."
+            },
+            {
+              "label": "2022 amendment",
+              "text": "Schedules cut from six to **four**; CITES implemented; management plans for sanctuaries."
+            },
+            {
+              "label": "Biodiversity law",
+              "text": "NBA, State Boards, BMCs; access and benefit sharing; Biodiversity Heritage Sites (Section 37)."
+            },
+            {
+              "label": "Ex-situ",
+              "text": "Central Zoo Authority; NBPGR national gene bank, New Delhi; conservation breeding of vultures, bustard, gharial."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'In-situ conservation' and 'Wild Life (Protection) Act, 1972 and its 2022 amendment' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Protected-area model",
+              "Core areas work for large mammals but cover a small share of land",
+              "Protected areas are about 5% of India's area"
+            ],
+            [
+              "Landscape and corridors",
+              "Most elephants and many tigers range outside reserves",
+              "Elephant corridors identified by Project Elephant; Kaziranga-Karbi Anglong"
+            ],
+            [
+              "People and rights",
+              "Conservation must be squared with forest rights and relocation consent",
+              "FRA 2006: critical wildlife habitat; voluntary relocation"
+            ],
+            [
+              "Human-wildlife conflict",
+              "Crop loss and deaths erode local support",
+              "Elephant conflict causes about 500 human deaths a year"
+            ],
+            [
+              "Community models",
+              "Community reserves, sacred groves, joint forest management",
+              "Bishnoi and Khonoma examples; JFM since 1990"
+            ],
+            [
+              "Benefit sharing",
+              "Bioresource users owe a share to conserving communities",
+              "Kani tribe-Jeevani model; Nagoya Protocol 2010"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Wild Life (Protection) Act",
+              "1972",
+              "Protected areas, schedules, hunting ban"
+            ],
+            [
+              "Project Tiger",
+              "1973",
+              "Flagship species approach; core-buffer strategy"
+            ],
+            [
+              "Project Elephant",
+              "1992",
+              "Elephant reserves and corridors"
+            ],
+            [
+              "T. N. Godavarman case",
+              "1996",
+              "'Forest' by dictionary meaning; continuing mandamus"
+            ],
+            [
+              "Biological Diversity Act",
+              "2002",
+              "Three-tier structure; benefit sharing"
+            ],
+            [
+              "Forest Rights Act",
+              "2006",
+              "Community forest resource rights; gram sabha role"
+            ],
+            [
+              "Centre for Environmental Law, WWF v. Union of India",
+              "2013",
+              "Eco-centric approach; second home for lions"
+            ],
+            [
+              "National Wildlife Action Plan",
+              "2017-31",
+              "Landscape approach; climate change integrated"
+            ],
+            [
+              "Wild Life (Protection) Amendment Act",
+              "2022",
+              "CITES, four schedules, invasive species power"
+            ],
+            [
+              "M. K. Ranjitsinh v. Union of India",
+              "2024",
+              "Bustard habitat versus power lines; right against adverse effects of climate change"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "tiger",
+              "claim": "Tiger population of India (2022 estimate)",
+              "value": "3,682 (range 3,167 to 3,925)",
+              "as_of": "2023-07-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Tiger Conservation Authority"
+            },
+            {
+              "key": "tr",
+              "claim": "Tiger reserves in India",
+              "value": "58; Madhav (Madhya Pradesh) notified March 2025",
+              "as_of": "2025-03-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "National Tiger Conservation Authority"
+            },
+            {
+              "key": "pa",
+              "claim": "National parks and wildlife sanctuaries",
+              "value": "106 national parks and 573 wildlife sanctuaries",
+              "as_of": "2023-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Wildlife Institute of India ENVIS; MoEFCC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Island reserves",
+              "text": "Many reserves are small and isolated; corridors lack legal status."
+            },
+            {
+              "label": "Conflict",
+              "text": "Rising encounters with elephants, leopards and wild pigs; compensation is slow and low."
+            },
+            {
+              "label": "Rights versus fortress",
+              "text": "Relocation from core areas and slow recognition of community forest rights cause friction."
+            },
+            {
+              "label": "Linear infrastructure",
+              "text": "Roads, railways, canals and power lines cut habitats; bustard deaths on power lines."
+            },
+            {
+              "label": "Poaching and trade",
+              "text": "Organised trade in pangolin, tiger parts, turtles and red sanders."
+            },
+            {
+              "label": "Weak BMCs",
+              "text": "Biodiversity Management Committees and People's Biodiversity Registers exist on paper in many places."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Species projects for tiger, elephant, snow leopard, dolphin and lion; Wildlife Crime Control Bureau (2007)."
+            },
+            {
+              "label": "Done",
+              "text": "Guidelines on eco-friendly linear infrastructure; animal underpasses on NH-44 through Pench."
+            },
+            {
+              "label": "National Wildlife Action Plan",
+              "text": "Secure corridors and manage whole landscapes with people inside them."
+            },
+            {
+              "label": "Standing Committee on the 2021 Bill",
+              "text": "Clearer criteria for species in each schedule and a stronger role for State wildlife boards."
+            },
+            {
+              "label": "FRA 2006",
+              "text": "Recognise community forest resource rights so that gram sabhas become conservation partners."
+            },
+            {
+              "label": "Conflict policy",
+              "text": "Early warning, crop insurance and quick ex gratia; treat conflict as a notified disaster where States choose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Evaluate India's protected-area based approach to conservation. How can it be reconciled with the rights of forest-dwelling communities? (15 marks)",
+          "steps": [
+            "Intro: in-situ conservation under the 1972 Act; protected areas about 5% of land.",
+            "Achievements: tiger recovery (3,682 in 2022), expansion of reserves, species projects.",
+            "Limits: islands without corridors, conflict, linear projects, species outside reserves.",
+            "Rights question: FRA 2006, critical wildlife habitat, voluntary relocation; community reserves.",
+            "Reconciliation: landscape approach (NWAP 2017-31), community forest rights, benefit sharing, conflict compensation.",
+            "Conclusion: coexistence, with inviolate cores where science requires them.",
+            "For 10 marks: merge achievements and limits into one head."
+          ],
+          "answer": "Protected areas saved flagship species, but durable conservation needs corridors, community rights and benefit sharing beyond reserve boundaries."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Evaluate: protected-area model; wants gains, limits and alternatives."
+            },
+            {
+              "angle": "Discuss: human-wildlife conflict; wants causes, data and mitigation."
+            },
+            {
+              "angle": "Critically examine: Wild Life (Protection) Amendment Act 2022; wants CITES compliance against concerns on schedules and elephants."
+            },
+            {
+              "angle": "Examine: role of communities and FRA in conservation; wants both the rights and the wildlife-first views."
+            },
+            {
+              "angle": "Compare: in-situ and ex-situ methods; wants when each is used, with examples."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
