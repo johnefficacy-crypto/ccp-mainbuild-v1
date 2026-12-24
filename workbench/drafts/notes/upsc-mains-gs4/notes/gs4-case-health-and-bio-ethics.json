@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-health-and-bio-ethics",
+  "title": "Health and bio-ethics: case studies",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "85fbd12a-cb0c-49f2-8462-2b87d07d6b56",
+    "microtopic_name": "Health & bio-ethics (case studies)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Transplantation of Human Organs and Tissues Act, 1994 (as amended 2011)",
+    "Samira Kohli v. Dr Prabha Manchanda (Supreme Court, 2008)",
+    "Indian Council of Medical Research, National Ethical Guidelines for Biomedical and Health Research involving Human Participants (2017)",
+    "Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations, 2002"
+  ],
+  "one_line": "Medical cases are argued on four principles: autonomy, beneficence, non-maleficence and justice; when they conflict, informed consent and the patient's interest lead, inside limits set by law to prevent exploitation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "Name the four principles of medical ethics.",
+      "answer": "Autonomy, beneficence, non-maleficence, justice.",
+      "section_key": "core"
+    },
+    {
+      "key": "consent",
+      "prompt": "What did Samira Kohli (2008) lay down?",
+      "answer": "Consent must be real, informed and specific to the procedure; consent for diagnosis is not consent for surgery, except to save life in emergency.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "thota",
+      "prompt": "Who clears an organ donation by a non-relative?",
+      "answer": "The Authorisation Committee under the 1994 Act, after satisfying itself that there is no commercial dealing.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty for commercial dealing in organs?",
+      "answer": "Imprisonment of five to ten years and fine of ₹20 lakh to ₹1 crore.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "conf",
+      "prompt": "When may medical confidentiality be broken?",
+      "answer": "With consent, under legal requirement, or to protect an identifiable third person from serious harm (Mr X v. Hospital Z, 1998).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mtp",
+      "prompt": "Up to what stage may pregnancy be terminated under the 2021 amendment?",
+      "answer": "Up to 20 weeks on one doctor's opinion; 20 to 24 weeks for specified categories on two doctors' opinion; beyond that for substantial foetal abnormality with a Medical Board.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "double",
+      "prompt": "What is the doctrine of double effect?",
+      "answer": "An act with a good aim and a foreseen but unintended bad effect may be permissible if proportionate, for example pain relief that may shorten life.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Autonomy",
+              "definition": "The patient's right to decide about his own body, on full information."
+            },
+            {
+              "term": "Beneficence and non-maleficence",
+              "definition": "Act for the patient's good; above all do no harm."
+            },
+            {
+              "term": "Justice",
+              "definition": "Fair distribution of care and of risk; no exploitation of the poor."
+            },
+            {
+              "term": "Informed consent",
+              "definition": "Voluntary agreement by a competent person who understands risks, benefits and alternatives."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Respect for the patient with protection of the vulnerable; honesty with families; resisting money and influence in medicine."
+            },
+            {
+              "label": "Settings",
+              "text": "Organ donation, consent, confidentiality, end of life, scarce beds, clinical trials, private hospital billing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Medical facts",
+              "Condition, prognosis, urgency, alternatives",
+              "One line, no jargon"
+            ],
+            [
+              "2. Stakeholders",
+              "Patient, family, donor or third party, doctors, hospital, other patients",
+              "The absent third party counts"
+            ],
+            [
+              "3. Principles in conflict",
+              "Which of the four pull apart",
+              "Name them"
+            ],
+            [
+              "4. Law",
+              "Consent, statute, professional regulations",
+              "Cite one provision"
+            ],
+            [
+              "5. Options",
+              "With merits and demerits",
+              "Include the compassionate but unlawful one"
+            ],
+            [
+              "6. Decision",
+              "Whose consent, what procedure, what safeguards",
+              "Document; second opinion; committee"
+            ],
+            [
+              "7. Care",
+              "Counselling, alternatives for the party who loses",
+              "Shows compassion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Nuremberg Code; Declaration of Helsinki",
+              "1947; 1964",
+              "Consent in research"
+            ],
+            [
+              "Medical Termination of Pregnancy Act",
+              "1971; 2021",
+              "Gestation limits"
+            ],
+            [
+              "Transplantation of Human Organs and Tissues Act",
+              "1994; 2011",
+              "Donation by relatives; no commerce"
+            ],
+            [
+              "Mr X v. Hospital Z",
+              "1998",
+              "Limits of confidentiality"
+            ],
+            [
+              "Indian Medical Council ethics regulations",
+              "2002",
+              "Duties of doctors"
+            ],
+            [
+              "Samira Kohli v. Dr Prabha Manchanda",
+              "2008",
+              "Informed consent"
+            ],
+            [
+              "Clinical Establishments (Registration and Regulation) Act",
+              "2010",
+              "Standards for hospitals"
+            ],
+            [
+              "Mental Healthcare Act",
+              "2017",
+              "Capacity; advance directives in mental health"
+            ],
+            [
+              "Common Cause v. Union of India",
+              "2018",
+              "Refusal of treatment; living will"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Paternalism",
+              "text": "Deciding for a competent patient 'for his good'."
+            },
+            {
+              "label": "Compassion over law",
+              "text": "Approving an illegal act because the patient will die otherwise."
+            },
+            {
+              "label": "Ignoring the weak party",
+              "text": "The poor donor, surrogate or trial participant."
+            },
+            {
+              "label": "Family as decision-maker",
+              "text": "Overriding the patient's own wish."
+            },
+            {
+              "label": "No alternatives",
+              "text": "Refusing without showing another lawful route."
+            },
+            {
+              "label": "Money left out",
+              "text": "Silence on commercial incentives of hospitals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You chair a hospital's Authorisation Committee for organ transplants. A 45-year-old businessman with kidney failure will not survive long on dialysis. The proposed donor is a 24-year-old man described as a 'family friend'; documents are in order, but he is a daily-wage worker from another State, hesitant in the interview, and an agent appears to have brought him. The patient's wife pleads; the hospital management, which earns from the surgery, urges quick approval.",
+          "steps": [
+            "Stakeholders: patient and family; the donor and his dependants; hospital and surgeons; patients on the deceased-donor waiting list; integrity of the transplant system.",
+            "Issues: saving a life against likely commercial exploitation of a poor man; voluntariness of consent; institutional conflict of interest; your statutory duty.",
+            "Principles: beneficence to the patient conflicts with justice and non-maleficence to the donor; autonomy is doubtful if consent is bought or pressed.",
+            "Option 1, approve on documents: saves the patient; likely abets an offence and harms the donor.",
+            "Option 2, reject outright on suspicion: protects the donor; may wrong a genuine altruistic donor and leaves the patient without a path.",
+            "Option 3, inquire: interview the donor alone in his language; verify the relationship, income and money trail; inform him of risks and his right to refuse; refer suspected trafficking to the police.",
+            "Decision: if commerce is established or consent is not free, refuse with reasons; help the patient through dialysis support, registration for a deceased-donor organ, and screening of near relatives or a swap donation.",
+            "Values: justice, integrity, compassion, respect for persons, independence from the hospital's interest."
+          ],
+          "answer": "A life may not be saved by buying a poor man's organ: test consent independently, refuse a commercial donation, and open every lawful alternative for the patient."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Identify the ethical issues': wants the four principles applied by name."
+            },
+            {
+              "angle": "'What are your options as chairperson or doctor?': wants inquiry before decision."
+            },
+            {
+              "angle": "'How will you respond to the family's plea?': wants compassion with alternatives."
+            },
+            {
+              "angle": "'What systemic steps?': wants deceased-donor programmes, oversight of hospitals."
+            },
+            {
+              "angle": "Variants: HIV status and spouse, minor's pregnancy, costly drug for one against vaccines for many, doctor's error to be disclosed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

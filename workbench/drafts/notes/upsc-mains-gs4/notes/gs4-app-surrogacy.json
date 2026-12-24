@@ -1,0 +1,364 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-surrogacy",
+  "title": "Surrogacy: ethics and the 2021 law",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "39c39d4d-682a-45e9-b2a2-e32c7eef7e0e",
+    "microtopic_name": "Surrogacy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Surrogacy (Regulation) Act, 2021 and Surrogacy (Regulation) Rules, 2022",
+    "Assisted Reproductive Technology (Regulation) Act, 2021",
+    "Baby Manji Yamada v. Union of India (Supreme Court, 2008)",
+    "Law Commission of India, 228th Report (2009)"
+  ],
+  "one_line": "India permits only altruistic gestational surrogacy for eligible couples and certain single women, and bans commercial surrogacy; the ethical debate is between preventing exploitation and commodification, and respecting reproductive autonomy and the right to earn.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "Altruistic versus commercial surrogacy?",
+      "answer": "Altruistic: no payment beyond medical expenses and insurance. Commercial: payment or reward to the surrogate; prohibited.",
+      "section_key": "core"
+    },
+    {
+      "key": "gest",
+      "prompt": "Which form of surrogacy does the Act allow?",
+      "answer": "Gestational only: the surrogate has no genetic link to the child.",
+      "section_key": "core"
+    },
+    {
+      "key": "couple",
+      "prompt": "Who may be an intending couple?",
+      "answer": "A legally married Indian man (26 to 55) and woman (23 to 50) with a medical indication for surrogacy and a certificate of essentiality and eligibility.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "single",
+      "prompt": "Which single women may commission surrogacy?",
+      "answer": "An Indian widow or divorcee aged 35 to 45.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mother",
+      "prompt": "Who may be a surrogate?",
+      "answer": "A willing, ever-married woman aged 25 to 35 with a child of her own; only once in her life.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty for commercial surrogacy?",
+      "answer": "Imprisonment up to ten years and fine up to ₹10 lakh.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "manji",
+      "prompt": "What did the Baby Manji case (2008) expose?",
+      "answer": "A child born to an Indian surrogate for a Japanese couple who divorced: questions of parentage and nationality in an unregulated market.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Surrogacy",
+              "definition": "A woman carries and delivers a child for another person or couple."
+            },
+            {
+              "term": "Gestational surrogacy",
+              "definition": "Embryo created by IVF; surrogate not genetically related."
+            },
+            {
+              "term": "Altruistic surrogacy",
+              "definition": "Without monetary reward."
+            },
+            {
+              "term": "Commodification",
+              "definition": "Treating a body, a pregnancy or a child as a market good."
+            },
+            {
+              "term": "Reproductive autonomy",
+              "definition": "A person's right to decide on matters of reproduction."
+            },
+            {
+              "term": "Best interests of the child",
+              "definition": "The child's welfare as the paramount consideration."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Framework",
+              "text": "National and State boards; registered clinics; insurance cover for the surrogate for 36 months; child deemed the biological child of the intending parents, who may not abandon it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Debates, both sides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "One view",
+            "Other view",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Ban on commercial surrogacy",
+              "Poor women were exploited by clinics and agents; wombs rented under economic compulsion",
+              "Paid surrogacy with safeguards respects women's agency and labour; a ban drives it underground",
+              "Law Commission, 228th Report; Parliamentary Standing Committee, 102nd Report (2017) favoured compensation"
+            ],
+            [
+              "Altruistic model",
+              "Removes the profit motive",
+              "Shifts pressure to women within the family; unpaid labour",
+              "Select Committee (2020) removed the 'close relative' condition"
+            ],
+            [
+              "Eligibility",
+              "Limits protect the child and prevent misuse",
+              "Excluding single men, unmarried women, live-in and same-sex couples is discriminatory",
+              "Challenges pending in the Supreme Court; Article 14 and 21"
+            ],
+            [
+              "Donor gametes",
+              "Genetic link to parents protects the child's identity",
+              "Medical need may require a donor",
+              "Rules amended 2023 and 2024"
+            ],
+            [
+              "Child's interests",
+              "Clear parentage; no abandonment",
+              "Right to know origins is not addressed",
+              "Baby Manji (2008); Jan Balaz (Gujarat High Court, 2009)"
+            ],
+            [
+              "Kantian view",
+              "Persons must not be used merely as means",
+              "Free, informed, fairly treated surrogate is not 'merely' a means",
+              "Dignity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Baby Manji Yamada v. Union of India",
+              "2008",
+              "Parentage and nationality"
+            ],
+            [
+              "Law Commission, 228th Report",
+              "2009",
+              "Prohibit commercial, allow altruistic surrogacy"
+            ],
+            [
+              "Ban on surrogacy for foreign nationals",
+              "2015",
+              "End of cross-border commissioning"
+            ],
+            [
+              "Parliamentary Standing Committee, 102nd Report",
+              "2017",
+              "Compensated surrogacy; wider eligibility"
+            ],
+            [
+              "Rajya Sabha Select Committee",
+              "2020",
+              "'Willing woman' in place of 'close relative'; insurance for 36 months"
+            ],
+            [
+              "Surrogacy (Regulation) Act",
+              "2021",
+              "In force 25 January 2022"
+            ],
+            [
+              "ART (Regulation) Act",
+              "2021",
+              "Clinics and gamete banks"
+            ],
+            [
+              "K. S. Puttaswamy v. Union of India",
+              "2017",
+              "Decisional autonomy in intimate matters"
+            ],
+            [
+              "Suchita Srivastava v. Chandigarh Administration",
+              "2009",
+              "Reproductive choice under Article 21"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "donor-gamete",
+              "claim": "Use of donor gametes in surrogacy",
+              "value": "One donor gamete allowed if a District Medical Board certifies medical need; single women must use own eggs",
+              "as_of": "2024-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Health and Family Welfare"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exploitation risk",
+              "text": "Informal payments and coercion may continue outside the law."
+            },
+            {
+              "label": "Access",
+              "text": "Few willing altruistic surrogates; long procedures."
+            },
+            {
+              "label": "Exclusion",
+              "text": "Marital status and orientation as conditions."
+            },
+            {
+              "label": "Surrogate's health",
+              "text": "Physical and emotional costs; post-delivery care."
+            },
+            {
+              "label": "Enforcement",
+              "text": "Monitoring clinics; cross-border arrangements."
+            },
+            {
+              "label": "Child",
+              "text": "Disability, multiple births, or parents' separation during pregnancy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Safeguards",
+              "text": "Independent counselling, informed consent, insurance and legal aid for the surrogate."
+            },
+            {
+              "label": "Review eligibility",
+              "text": "In light of constitutional challenges and committee views."
+            },
+            {
+              "label": "Fair compensation debate",
+              "text": "Consider regulated reimbursement for lost wages and care."
+            },
+            {
+              "label": "Oversight",
+              "text": "Functional State boards; registry of clinics; audit."
+            },
+            {
+              "label": "Child's rights",
+              "text": "Clear citizenship and records; no abandonment."
+            },
+            {
+              "label": "Alternatives",
+              "text": "Simplify adoption."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A childless couple asks the husband's younger brother's wife, a homemaker with two children, to be their surrogate. She tells the counsellor at the district hospital, in private, that she cannot refuse her in-laws. As member of the board issuing certificates, what do you do? (15 marks)",
+          "steps": [
+            "Intro: the law allows altruistic surrogacy; its ethical basis is the surrogate's free consent.",
+            "Stakeholders: the woman, her children and husband, the intending couple, the future child.",
+            "Issues: voluntariness under family pressure; her health; the couple's wish for a child; confidentiality of her disclosure.",
+            "Options: issue the certificate on paper compliance; refuse and reveal her statement (exposes her); defer, counsel separately and decide on true consent.",
+            "Course: independent counselling without family present; explain her right to refuse; if consent is not free, decline on medical or procedural grounds without exposing her; guide the couple to other lawful options including adoption.",
+            "Conclusion: 'altruistic' must mean freely given.",
+            "For 10 marks: merge stakeholders and issues."
+          ],
+          "answer": "Surrogacy is ethically acceptable only where the surrogate's consent is free and informed, her welfare is secured and the child's interests come first."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in surrogacy; wants exploitation, commodification, autonomy, child's interest."
+            },
+            {
+              "angle": "Critically examine: the ban on commercial surrogacy; wants both positions and committee views."
+            },
+            {
+              "angle": "Analyse: eligibility conditions under the 2021 Act; wants equality arguments and the State's reasons."
+            },
+            {
+              "angle": "Comment: reproductive rights of women; wants surrogate and intending mother both."
+            },
+            {
+              "angle": "Case study: pressure on a relative; clinic arranging hidden payment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

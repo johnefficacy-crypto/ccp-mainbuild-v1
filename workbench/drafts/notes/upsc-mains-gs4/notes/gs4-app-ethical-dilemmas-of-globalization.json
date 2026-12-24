@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-ethical-dilemmas-of-globalization",
+  "title": "Ethical dilemmas of globalisation",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "62cda1e2-891a-4ec6-ba9f-727f5b926980",
+    "microtopic_name": "Ethical dilemmas of globalization"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UN Guiding Principles on Business and Human Rights (2011)",
+    "ILO Declaration on Fundamental Principles and Rights at Work (1998)",
+    "WTO, Doha Declaration on the TRIPS Agreement and Public Health (2001)",
+    "OECD/G20 Inclusive Framework, Statement on a Two-Pillar Solution (October 2021)"
+  ],
+  "one_line": "Globalisation has raised incomes and spread knowledge while widening gaps and weakening local control; its ethical questions are about fair terms: for workers, for poor countries, for cultures and for the environment.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define globalisation.",
+      "answer": "Growing integration of economies and societies through flows of goods, services, capital, people, technology and ideas.",
+      "section_key": "core"
+    },
+    {
+      "key": "race",
+      "prompt": "What is the 'race to the bottom'?",
+      "answer": "Countries lowering labour, tax or environmental standards to attract mobile capital.",
+      "section_key": "core"
+    },
+    {
+      "key": "rana",
+      "prompt": "What happened at Rana Plaza?",
+      "answer": "A garment factory building near Dhaka collapsed in April 2013, killing over 1,100 workers who supplied global brands.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "doha",
+      "prompt": "What did the Doha Declaration (2001) affirm?",
+      "answer": "TRIPS should not prevent members from protecting public health; they may use compulsory licences.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "tax",
+      "prompt": "What is the global minimum tax?",
+      "answer": "A 15% minimum effective corporate tax on large multinationals, agreed in 2021 under the OECD/G20 framework.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ungp",
+      "prompt": "Three pillars of the UN Guiding Principles?",
+      "answer": "Protect, respect, remedy.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "glocal",
+      "prompt": "What is cultural homogenisation?",
+      "answer": "Erosion of local languages, foods and arts under dominant global brands and media.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Globalisation",
+              "definition": "Cross-border integration of markets and societies."
+            },
+            {
+              "term": "Race to the bottom",
+              "definition": "Competitive lowering of standards."
+            },
+            {
+              "term": "Sweatshop",
+              "definition": "Workplace with very low pay, long hours and unsafe conditions."
+            },
+            {
+              "term": "Tax haven",
+              "definition": "Jurisdiction with low tax and secrecy used to shift profits."
+            },
+            {
+              "term": "Global justice",
+              "definition": "Fairness in the terms on which nations and peoples deal with one another."
+            },
+            {
+              "term": "Cosmopolitanism",
+              "definition": "View that moral duties extend to all humans, not only compatriots."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dilemmas, both sides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "One view",
+            "Other view",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Labour",
+              "Low-wage export jobs exploit workers",
+              "Such jobs are a ladder out of poverty and better than alternatives",
+              "ILO core standards; Rana Plaza"
+            ],
+            [
+              "Inequality",
+              "Gains go to capital and the skilled; gaps widen within countries",
+              "Hundreds of millions lifted from poverty in Asia",
+              "Stiglitz (2002); Bhagwati (2004)"
+            ],
+            [
+              "Patents and health",
+              "Monopoly prices deny medicines to the poor",
+              "Patents fund innovation",
+              "Doha Declaration; section 3(d), Patents Act; Novartis v. Union of India (2013)"
+            ],
+            [
+              "Tax",
+              "Profit shifting starves public budgets",
+              "Tax competition disciplines governments",
+              "Global minimum tax (2021)"
+            ],
+            [
+              "Culture",
+              "Homogenisation; loss of languages",
+              "Exchange enriches; local cultures adapt",
+              "UNESCO Convention on Cultural Diversity (2005)"
+            ],
+            [
+              "Environment",
+              "Pollution and waste exported to poor countries",
+              "Trade spreads clean technology",
+              "Basel Convention (1989)"
+            ],
+            [
+              "Migration",
+              "Brain drain from poor countries' health systems",
+              "Remittances; individual freedom to move",
+              "WHO Global Code on recruitment of health personnel (2010)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Basel Convention",
+              "1989",
+              "Control of hazardous waste movement"
+            ],
+            [
+              "WTO established",
+              "1995",
+              "Rules-based trade; TRIPS"
+            ],
+            [
+              "ILO Declaration",
+              "1998",
+              "Freedom of association; no forced or child labour; no discrimination"
+            ],
+            [
+              "Seattle WTO protests",
+              "1999",
+              "Popular backlash"
+            ],
+            [
+              "Doha Declaration",
+              "2001",
+              "Health over patents"
+            ],
+            [
+              "Stiglitz, Globalization and Its Discontents",
+              "2002",
+              "Critique of how globalisation was managed"
+            ],
+            [
+              "Bhagwati, In Defense of Globalization",
+              "2004",
+              "Case for openness"
+            ],
+            [
+              "UN Guiding Principles",
+              "2011",
+              "Corporate responsibility across borders"
+            ],
+            [
+              "Sustainable Development Goals",
+              "2015",
+              "'Leave no one behind'"
+            ],
+            [
+              "OECD/G20 two-pillar tax deal",
+              "2021",
+              "15% minimum tax"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Accountability gap",
+              "text": "Multinationals operate across borders; regulators do not."
+            },
+            {
+              "label": "Unequal bargaining",
+              "text": "Poor countries accept terms set by capital and by rich States."
+            },
+            {
+              "label": "Losers at home",
+              "text": "Displaced workers and small producers bear adjustment costs."
+            },
+            {
+              "label": "Vaccine and technology inequity",
+              "text": "Access follows purchasing power."
+            },
+            {
+              "label": "Digital dominance",
+              "text": "A few platforms control data and markets."
+            },
+            {
+              "label": "Sovereignty",
+              "text": "Investor arbitration and conditionality narrow policy space."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Corporate due diligence",
+              "text": "Human-rights and environmental checks through the supply chain (UN Guiding Principles)."
+            },
+            {
+              "label": "Labour",
+              "text": "Ratify and enforce ILO core standards; social security for migrants."
+            },
+            {
+              "label": "Trade rules",
+              "text": "Use TRIPS flexibilities; special and differential treatment for developing countries."
+            },
+            {
+              "label": "Tax",
+              "text": "Implement the minimum tax; exchange of information."
+            },
+            {
+              "label": "Domestic cushions",
+              "text": "Skilling, safety nets and support for those displaced."
+            },
+            {
+              "label": "Voice",
+              "text": "More say for developing countries in the WTO, IMF and World Bank."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "As Labour Commissioner you find that a garment exporter employing 3,000 women meets its orders through forced overtime and locked fire exits. The owner warns that strict enforcement will send the foreign buyer to another country and the jobs will go. What do you do? (15 marks)",
+          "steps": [
+            "Intro: the race-to-the-bottom dilemma: jobs against dignity and safety.",
+            "Stakeholders: workers and families, owner, foreign brand, State revenue, other compliant exporters.",
+            "Non-negotiable: life and safety (Article 21; factory safety law); forced labour is barred by Article 23.",
+            "Options: ignore (Rana Plaza risk; complicity); close the unit (jobs lost); enforce in phases with a compliance plan.",
+            "Course: fire exits and safety fixed at once; overtime brought within law on a short timeline; engage the buyer, whose own code and due-diligence duty require compliance; involve workers' committee; prosecute if defaults continue.",
+            "Conclusion: competitiveness built on unsafe work is neither ethical nor durable.",
+            "For 10 marks: merge stakeholders and the non-negotiable."
+          ],
+          "answer": "The ethical test of globalisation is whether its gains are shared and its costs are not dumped on the weakest."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues raised by globalisation; wants labour, inequality, culture, environment."
+            },
+            {
+              "angle": "Examine: has globalisation helped or hurt the poor; wants evidence on both sides."
+            },
+            {
+              "angle": "Analyse: responsibility of multinational corporations; wants the UN Guiding Principles."
+            },
+            {
+              "angle": "Comment: patents versus public health; wants TRIPS flexibilities and Indian law."
+            },
+            {
+              "angle": "Case study: export unit, foreign investor seeking relaxations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

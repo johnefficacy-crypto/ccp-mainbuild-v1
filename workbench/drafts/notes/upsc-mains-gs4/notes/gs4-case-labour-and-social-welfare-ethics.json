@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-labour-and-social-welfare-ethics",
+  "title": "Labour and social-welfare ethics: case studies",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "083f1cbd-ab44-4404-8ae6-4139c0bcf72e",
+    "microtopic_name": "Labour & social-welfare ethics (case studies)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 21, 23, 24, 39 and 43",
+    "Bonded Labour System (Abolition) Act, 1976",
+    "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 (as amended 2016)",
+    "People's Union for Democratic Rights v. Union of India (Supreme Court, 1982)"
+  ],
+  "one_line": "Labour cases set workers' dignity and statutory rights against employers' viability and the workers' own fear of losing work; forced and child labour are constitutional red lines, and rescue without rehabilitation fails the worker twice.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art23",
+      "prompt": "What does Article 23 prohibit?",
+      "answer": "Traffic in human beings, begar and other forms of forced labour.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pudr",
+      "prompt": "What did PUDR v. Union of India (1982) hold?",
+      "answer": "Work for less than the minimum wage is forced labour under Article 23.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bonded",
+      "prompt": "What does the 1976 Act do?",
+      "answer": "Abolishes bonded labour, extinguishes the debt, and places identification, release and rehabilitation on the District Magistrate, with vigilance committees.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "child",
+      "prompt": "What does the 2016 amendment provide?",
+      "answer": "No employment of children below 14 in any occupation; adolescents of 14 to 18 barred from hazardous occupations.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art24",
+      "prompt": "What does Article 24 prohibit?",
+      "answer": "Employment of children below 14 in factories, mines or other hazardous employment.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ms",
+      "prompt": "What compensation did the Supreme Court fix for sewer deaths in 2023?",
+      "answer": "₹30 lakh (Balram Singh v. Union of India), up from ₹10 lakh fixed in 2014.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rehab",
+      "prompt": "Why is rehabilitation part of rescue?",
+      "answer": "Without income, housing and schooling the released worker returns to the same bondage.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Bonded labour",
+              "definition": "Work extracted against a debt or advance, with loss of freedom to leave or to sell one's labour."
+            },
+            {
+              "term": "Decent work",
+              "definition": "Productive work in conditions of freedom, equity, security and dignity (ILO)."
+            },
+            {
+              "term": "Social security",
+              "definition": "Protection against sickness, injury, old age, maternity and unemployment."
+            },
+            {
+              "term": "Informal worker",
+              "definition": "One without written contract or social security; the large majority of India's workforce."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Enforcing the law against a powerful employer, hearing the workers' own fears, and planning what happens to them next."
+            },
+            {
+              "label": "Settings",
+              "text": "Brick kilns, construction sites, garment units, domestic work, sewer cleaning, gig platforms, plantations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Violation",
+              "What right is denied, to whom, how many",
+              "Name the red line: Articles 23, 24"
+            ],
+            [
+              "2. Stakeholders",
+              "Workers and children, employer, contractors, local economy, officials",
+              "Workers' fear is a fact"
+            ],
+            [
+              "3. Issues",
+              "Dignity and freedom against livelihood; law against local power",
+              "State both honestly"
+            ],
+            [
+              "4. Law",
+              "Statute and the authority responsible",
+              "The District Magistrate's duty under the 1976 Act"
+            ],
+            [
+              "5. Options",
+              "Ignore; warn; rescue only; rescue with rehabilitation and prosecution",
+              "Merits and demerits"
+            ],
+            [
+              "6. Decision",
+              "Rescue, release certificates, relief, prosecution, schooling",
+              "Sequence and departments"
+            ],
+            [
+              "7. Prevention",
+              "Registration, inspection, portability of benefits, source-area work",
+              "Close the loop"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Articles 23 and 24",
+              "1950",
+              "Forced and child labour"
+            ],
+            [
+              "Bonded Labour System (Abolition) Act",
+              "1976",
+              "Release and rehabilitation"
+            ],
+            [
+              "PUDR v. Union of India",
+              "1982",
+              "Minimum wage and forced labour"
+            ],
+            [
+              "Bandhua Mukti Morcha v. Union of India",
+              "1984",
+              "State's duty to identify, release and rehabilitate"
+            ],
+            [
+              "M. C. Mehta v. State of Tamil Nadu",
+              "1996",
+              "Child labour rehabilitation fund"
+            ],
+            [
+              "Building and Other Construction Workers Act",
+              "1996",
+              "Cess-funded welfare boards"
+            ],
+            [
+              "Prohibition of Employment as Manual Scavengers and their Rehabilitation Act",
+              "2013",
+              "Ban and rehabilitation"
+            ],
+            [
+              "Child labour amendment",
+              "2016",
+              "Complete ban below 14"
+            ],
+            [
+              "e-Shram portal",
+              "2021",
+              "National database of unorganised workers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Economy as excuse",
+              "text": "'The kiln gives employment' offered to tolerate bondage."
+            },
+            {
+              "label": "Raid and leave",
+              "text": "Rescue with no release certificate, wages or rehabilitation."
+            },
+            {
+              "label": "Speaking for workers",
+              "text": "Never asking what they want and fear."
+            },
+            {
+              "label": "Only the owner",
+              "text": "Contractors, agents and source-area recruiters left out."
+            },
+            {
+              "label": "Children as numbers",
+              "text": "No bridge schooling or care plan."
+            },
+            {
+              "label": "No coordination",
+              "text": "Labour, revenue, police, education and source State not linked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "On inspection as Sub-Divisional Magistrate you find 35 migrant families at a brick kiln. They took advances from an agent in their home State, are paid far below the minimum wage 'after adjustment', cannot leave till the season ends, and children of eight to twelve mould bricks. The owner, a major donor to local causes, says the families came willingly and the kiln supports 300 local jobs. The workers, frightened, say they want to finish the season to clear the advance.",
+          "steps": [
+            "Stakeholders: the 35 families and their children; other kiln workers; owner and agent; local economy; administration; the source district.",
+            "Issues: bonded and child labour (Articles 23, 24) against livelihood claims; workers' apparent consent; owner's influence; what becomes of the families after rescue.",
+            "On 'consent': agreement under debt and restricted movement is not free; the debt is extinguished by the 1976 Act.",
+            "Option 1, look away or only warn: keeps peace; continues an offence and childhoods lost.",
+            "Option 2, rescue and send home: lawful; without money or work they return to the agent.",
+            "Option 3, rescue with rehabilitation: record statements away from the owner; release certificates; recover wage arrears at minimum wage; immediate assistance under the rehabilitation scheme; children to school or bridge courses; prosecute owner and agent.",
+            "Coordinate: inform the home district for housing, ration, job cards and follow-up; option of lawful work here at full wages for those who wish.",
+            "Kiln: allowed to run only in compliance; register all workers. Values: dignity, compassion, rule of law, courage, follow-through."
+          ],
+          "answer": "Bondage is not cured by a raid: release the workers, recover their wages, school the children, prosecute the employer and agent, and secure a livelihood so that they do not return."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Identify the ethical issues': wants constitutional red lines and the livelihood argument both."
+            },
+            {
+              "angle": "'What options are available?': wants rescue with and without rehabilitation distinguished."
+            },
+            {
+              "angle": "'How will you deal with the influential owner?': wants even-handed enforcement and record."
+            },
+            {
+              "angle": "'What long-term measures?': wants registration, portability, source-area development."
+            },
+            {
+              "angle": "Variants: sewer death, domestic worker abuse, unsafe factory, gig workers' accident, withheld wages at a public works site."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

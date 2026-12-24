@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-thk-western-philosophers-as-anchors",
+  "title": "Western moral philosophers: ideas to anchor an ethics answer",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Human Values — Contributions of Moral Thinkers and Administrative Thinkers",
+    "topic_id": "f672a317-4a6e-479c-a2ff-ef70a3caa7c1",
+    "microtopic_id": "a4a8c1e1-108a-4040-8df0-ed5104f2a464",
+    "microtopic_name": "Western philosophers used as ethics-paper anchors"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Plato, Apology and Republic",
+    "Aristotle, Nicomachean Ethics",
+    "Immanuel Kant, Groundwork of the Metaphysics of Morals (1785)",
+    "John Rawls, A Theory of Justice (1971)"
+  ],
+  "one_line": "Seven anchors cover most answers: Socrates on the examined life, Plato on cardinal virtues, Aristotle on the mean, Kant on duty and dignity, Bentham and Mill on utility, Rawls on justice as fairness.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "socrates",
+      "prompt": "What is the Socratic position on virtue?",
+      "answer": "Virtue is knowledge: no one does wrong knowingly; the unexamined life is not worth living.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "plato",
+      "prompt": "Name Plato's four cardinal virtues.",
+      "answer": "Wisdom, courage, temperance and justice (Republic).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mean",
+      "prompt": "What is Aristotle's doctrine of the mean?",
+      "answer": "Virtue lies between excess and deficiency: courage between rashness and cowardice; found by practical wisdom (phronesis).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kant",
+      "prompt": "Kant's two best-known formulas?",
+      "answer": "Universal law (act on a maxim you can will for all) and humanity (persons as ends, never merely means).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rawls",
+      "prompt": "State Rawls's two principles of justice.",
+      "answer": "Equal basic liberties for all; inequalities only with fair equality of opportunity and to the greatest benefit of the least advantaged (difference principle).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "veil",
+      "prompt": "What is the veil of ignorance?",
+      "answer": "Rawls's device: choose principles without knowing your own class, talent or beliefs, so that the choice is fair.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "contract",
+      "prompt": "Hobbes, Locke, Rousseau: one phrase each?",
+      "answer": "Hobbes: order through an absolute sovereign. Locke: natural rights and consent. Rousseau: general will.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Virtue ethics",
+              "definition": "Morality as character; the right act is what a virtuous person would do."
+            },
+            {
+              "term": "Eudaimonia",
+              "definition": "Aristotle's highest good: flourishing through a life of reason and virtue."
+            },
+            {
+              "term": "Categorical imperative",
+              "definition": "Kant's unconditional command of reason, as against a hypothetical 'if you want X, do Y'."
+            },
+            {
+              "term": "Utility",
+              "definition": "The balance of happiness over suffering an act produces."
+            },
+            {
+              "term": "Social contract",
+              "definition": "Legitimate authority rests on the consent of the governed."
+            },
+            {
+              "term": "Justice as fairness",
+              "definition": "Rawls's theory that just rules are those chosen under fair conditions."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "How to use",
+              "text": "One thinker per argument, idea stated in a clause, then the administrative application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Seven anchors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Thinker",
+            "Core idea",
+            "Use it in an answer on",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Socrates (470 to 399 BCE)",
+              "Examined life; virtue is knowledge; accepted death rather than break the law of Athens",
+              "Conscience, courage of conviction, rule of law",
+              "Knowing the good does not ensure doing it"
+            ],
+            [
+              "Plato",
+              "Cardinal virtues; rulers must be wise and own no private property",
+              "Integrity of rulers, conflict of interest",
+              "Elitist; distrusts democracy"
+            ],
+            [
+              "Aristotle",
+              "Golden mean; habituation; practical wisdom",
+              "Character building, discretion, balance in enforcement",
+              "The mean is vague in hard cases"
+            ],
+            [
+              "Kant (1724 to 1804)",
+              "Duty for duty's sake; dignity",
+              "Human rights, custodial conduct, truthfulness",
+              "Rigid; no guide when duties clash"
+            ],
+            [
+              "Bentham (1748 to 1832)",
+              "Greatest happiness of the greatest number",
+              "Cost-benefit, welfare schemes",
+              "Ignores minorities and distribution"
+            ],
+            [
+              "J. S. Mill (1806 to 1873)",
+              "Quality of pleasure; harm principle",
+              "Liberty, free speech, limits of State coercion",
+              "'Harm' is contested"
+            ],
+            [
+              "Rawls (1921 to 2002)",
+              "Veil of ignorance; difference principle",
+              "Reservation, targeting the poorest, inclusive policy",
+              "Abstract; critics (Nozick, Sen) question it"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Plato, Apology",
+              "4th c. BCE",
+              "Trial of Socrates: integrity over life"
+            ],
+            [
+              "Aristotle, Nicomachean Ethics",
+              "4th c. BCE",
+              "Virtue as habit"
+            ],
+            [
+              "Hobbes, Leviathan",
+              "1651",
+              "Why the State and law are needed"
+            ],
+            [
+              "Locke, Two Treatises of Government",
+              "1689",
+              "Rights limit government; trust"
+            ],
+            [
+              "Rousseau, The Social Contract",
+              "1762",
+              "General will; popular sovereignty"
+            ],
+            [
+              "Kant, Groundwork",
+              "1785",
+              "Dignity; persons as ends"
+            ],
+            [
+              "Mill, On Liberty",
+              "1859",
+              "Harm principle"
+            ],
+            [
+              "Rawls, A Theory of Justice",
+              "1971",
+              "'Justice is the first virtue of social institutions'"
+            ],
+            [
+              "Hannah Arendt, Eichmann in Jerusalem",
+              "1963",
+              "'Banality of evil': thoughtless obedience"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Common faults in answers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Name-dropping",
+              "text": "Thinker cited without the idea or the application."
+            },
+            {
+              "label": "Misattribution",
+              "text": "Popular quotations wrongly assigned."
+            },
+            {
+              "label": "One-theory answers",
+              "text": "Utilitarian reasoning alone, ignoring rights."
+            },
+            {
+              "label": "Western-only",
+              "text": "No Indian counterpart given where one fits (Gita, Gandhi, Kautilya)."
+            },
+            {
+              "label": "No limitation",
+              "text": "Examiner rewards awareness of where a theory fails."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "How to deploy thinkers",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pair theories",
+              "text": "Outcome (Mill) checked by dignity (Kant) and fairness (Rawls)."
+            },
+            {
+              "label": "Add character",
+              "text": "Aristotle for the kind of officer who decides well."
+            },
+            {
+              "label": "Indian parallel",
+              "text": "Nishkama karma with Kant; sarvodaya and antyodaya with Rawls."
+            },
+            {
+              "label": "Apply",
+              "text": "End each reference with what the officer does differently because of it."
+            },
+            {
+              "label": "Keep it short",
+              "text": "One line of theory, two of application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A State must choose 100 villages for piped water from 400 eligible ones this year. Legislators want their constituencies; engineers want the cheapest to connect. Using moral thinkers, propose a principle of selection. (15 marks)",
+          "steps": [
+            "Intro: allocation of a scarce good is a question of justice.",
+            "Bentham and Mill: maximise persons served per rupee; favours dense, easy villages.",
+            "Rawls: behind a veil of ignorance one would protect the worst-off; give priority to villages with the worst water quality and longest fetching distance, often SC and ST hamlets.",
+            "Kant: no village is used merely as a means; publish criteria so each can see it was treated as an equal.",
+            "Aristotle: practical wisdom to combine the criteria; a weighted, published index; a small share for cost-efficiency.",
+            "Conclusion: need first, efficiency second, patronage not at all; reasons on record.",
+            "For 10 marks: drop Kant or merge with Rawls."
+          ],
+          "answer": "Thinkers earn marks when each supplies a distinct reason for the same decision: welfare, fairness, dignity and good judgement."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Comment on a quotation: from Socrates, Aristotle, Kant or Mill; wants meaning, present relevance, example."
+            },
+            {
+              "angle": "Apply: Rawls's theory to a policy such as reservation or welfare targeting; wants the two principles."
+            },
+            {
+              "angle": "Compare: Kant and Mill; wants duty against consequence with an administrative case."
+            },
+            {
+              "angle": "Discuss: relevance of virtue ethics to civil servants; wants character and habit."
+            },
+            {
+              "angle": "Case study: allocation, coercion or truth-telling, with a named ethical basis for the choice."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

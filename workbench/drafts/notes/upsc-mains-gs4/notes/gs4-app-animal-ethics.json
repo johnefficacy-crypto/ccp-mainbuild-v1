@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-animal-ethics",
+  "title": "Animal ethics",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "3334ecfa-e5d0-47f0-af26-e762a1325a38",
+    "microtopic_name": "Animal ethics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prevention of Cruelty to Animals Act, 1960 (sections 3, 11 and 28)",
+    "Constitution of India: Articles 48, 48A and 51A(g)",
+    "Animal Welfare Board of India v. A. Nagaraja (Supreme Court, 2014)",
+    "Animal Welfare Board of India v. Union of India (Supreme Court, Constitution Bench, 2023)"
+  ],
+  "one_line": "Animal ethics asks what humans owe to sentient creatures; Indian law takes a welfare position: use of animals is allowed, unnecessary pain is not, and compassion is a Fundamental Duty.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "bentham",
+      "prompt": "What is Bentham's test for moral concern?",
+      "answer": "'The question is not, Can they reason? nor, Can they talk? but, Can they suffer?' (1789).",
+      "section_key": "core"
+    },
+    {
+      "key": "welfare-rights",
+      "prompt": "Animal welfare versus animal rights?",
+      "answer": "Welfare: animals may be used if unnecessary suffering is avoided. Rights: animals are not ours to use at all (Regan).",
+      "section_key": "core"
+    },
+    {
+      "key": "five",
+      "prompt": "Name the five freedoms.",
+      "answer": "Freedom from hunger and thirst; from discomfort; from pain, injury and disease; from fear and distress; and to express normal behaviour.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "duty",
+      "prompt": "Which Fundamental Duty covers animals?",
+      "answer": "Article 51A(g): to protect the natural environment and to have compassion for living creatures.",
+      "section_key": "core"
+    },
+    {
+      "key": "nagaraja",
+      "prompt": "What did A. Nagaraja (2014) hold?",
+      "answer": "Jallikattu and bullock-cart races violated the 1960 Act; the five freedoms were read into sections 3 and 11.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y2023",
+      "prompt": "What did the 2023 Constitution Bench decide?",
+      "answer": "It upheld State amendments by Tamil Nadu, Karnataka and Maharashtra permitting jallikattu, kambala and bullock-cart races with safeguards.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "three-r",
+      "prompt": "What are the 3Rs of animal experimentation?",
+      "answer": "Replacement, reduction, refinement (Russell and Burch, 1959).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Sentience",
+              "definition": "Capacity to feel pain and pleasure; the usual ground of moral concern for animals."
+            },
+            {
+              "term": "Speciesism",
+              "definition": "Preferring the interests of one's own species merely because it is one's own (Ryder; Singer)."
+            },
+            {
+              "term": "Animal welfare",
+              "definition": "Humane treatment within continued human use."
+            },
+            {
+              "term": "Animal rights",
+              "definition": "Animals as 'subjects of a life' with inherent value, not resources (Regan, 1983)."
+            },
+            {
+              "term": "Anthropocentrism",
+              "definition": "Valuing nature only for human ends."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indian anchors",
+              "text": "Ahimsa in Jain and Buddhist thought; Ashoka's Pillar Edict V protecting listed species; Articles 48, 48A, 51A(g)."
+            },
+            {
+              "label": "Statute",
+              "text": "Prevention of Cruelty to Animals Act, 1960; Animal Welfare Board of India set up in 1962."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Debates, both sides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "One view",
+            "Other view",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Traditional sports with animals",
+              "Cruelty; animals cannot consent; A. Nagaraja (2014)",
+              "Cultural heritage and conservation of native breeds; regulated by State law",
+              "2023 Constitution Bench upheld the State amendments"
+            ],
+            [
+              "Food and slaughter",
+              "Killing sentient beings for taste is unjustified (Singer)",
+              "Livelihood, nutrition and culture; humane slaughter rules suffice",
+              "Section 11(3) and section 28 of the 1960 Act; Article 48"
+            ],
+            [
+              "Experiments",
+              "Suffering imposed without benefit to the animal",
+              "Medical progress saves human and animal lives",
+              "3Rs; committee under section 15 of the 1960 Act"
+            ],
+            [
+              "Stray dogs",
+              "Public safety, rabies, children's right to life",
+              "Sterilise, vaccinate and return is humane and effective",
+              "Animal Birth Control Rules, 2023"
+            ],
+            [
+              "Wildlife and conflict",
+              "Protect species even at local cost",
+              "Farmers bear crop and life losses",
+              "Wild Life (Protection) Act, 1972"
+            ],
+            [
+              "Zoos, circuses, entertainment",
+              "Captivity denies natural behaviour",
+              "Conservation breeding and education",
+              "Central Zoo Authority; ban on listed performing animals"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ashoka, Pillar Edict V",
+              "3rd c. BCE",
+              "Early State protection of animals"
+            ],
+            [
+              "Bentham, Principles of Morals and Legislation",
+              "1789",
+              "Capacity to suffer"
+            ],
+            [
+              "Russell and Burch, 3Rs",
+              "1959",
+              "Humane experimental technique"
+            ],
+            [
+              "Prevention of Cruelty to Animals Act",
+              "1960",
+              "Core statute; section 11 lists cruelty"
+            ],
+            [
+              "Singer, Animal Liberation",
+              "1975",
+              "Equal consideration of interests"
+            ],
+            [
+              "Regan, The Case for Animal Rights",
+              "1983",
+              "Inherent value"
+            ],
+            [
+              "State of Gujarat v. Mirzapur Moti Kureshi Kassab Jamat",
+              "2005",
+              "Upheld ban on slaughter of cow progeny"
+            ],
+            [
+              "A. Nagaraja",
+              "2014",
+              "Five freedoms; dignity of animals"
+            ],
+            [
+              "Ban on testing cosmetics on animals",
+              "2014",
+              "Drugs and Cosmetics Rules amended"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "stray-dogs",
+              "claim": "Supreme Court directions on stray dogs (three-judge Bench)",
+              "value": "Sterilise, vaccinate and return dogs to the same area; feeding only at designated places",
+              "as_of": "2025-08-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low penalties",
+              "text": "Fines under section 11 of the 1960 Act remain nominal."
+            },
+            {
+              "label": "Culture and livelihood",
+              "text": "Reform touches food, faith, festivals and incomes."
+            },
+            {
+              "label": "Human-animal conflict",
+              "text": "Costs fall on poor rural households."
+            },
+            {
+              "label": "Enforcement",
+              "text": "Few inspectors; weak State boards."
+            },
+            {
+              "label": "Selective compassion",
+              "text": "Concern for pets and charismatic species, not farm or laboratory animals."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "Raise penalties through the pending amendment to the 1960 Act."
+            },
+            {
+              "label": "Welfare standards",
+              "text": "Five freedoms in transport, slaughter and dairy rules."
+            },
+            {
+              "label": "Science",
+              "text": "Validate non-animal test methods; strict ethics committees."
+            },
+            {
+              "label": "Conflict",
+              "text": "Prompt compensation, early warning, habitat corridors."
+            },
+            {
+              "label": "Education",
+              "text": "Compassion as civic duty under Article 51A(g); community participation in birth control and vaccination."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "In your town a child has died of rabies after a dog bite. Residents demand that all street dogs be removed or killed; animal welfare groups threaten litigation. As Municipal Commissioner, what will you do? (15 marks)",
+          "steps": [
+            "Intro: a conflict between public safety (Article 21) and compassion for living creatures (Article 51A(g)), within the law.",
+            "Stakeholders: children and the elderly, bereaved family, feeders and welfare groups, municipal staff, the dogs.",
+            "Law: culling is not permitted; Animal Birth Control Rules and court directions require sterilisation and vaccination.",
+            "Options: mass removal (illegal, ineffective as new dogs move in); do nothing (unsafe); intensive sterilisation and vaccination with waste control.",
+            "Course: ward-wise drive with targets, anti-rabies vaccine and immunoglobulin in every health centre, designated feeding spots, garbage management, compensation to the family, public data.",
+            "Conclusion: human safety first, achieved by humane and lawful means.",
+            "For 10 marks: merge stakeholders and law."
+          ],
+          "answer": "Indian law does not ask a choice between people and animals: it asks that human needs be met without unnecessary suffering."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in the use of animals for food, research or sport; wants welfare and rights views."
+            },
+            {
+              "angle": "Examine: tradition versus animal welfare; wants 2014 and 2023 rulings and both arguments."
+            },
+            {
+              "angle": "Comment: 'the greatness of a nation is judged by how it treats its animals' (attributed to Gandhi); wants application."
+            },
+            {
+              "angle": "Analyse: human-animal conflict as an ethical dilemma; wants distribution of costs."
+            },
+            {
+              "angle": "Case study: stray dogs, wildlife conflict, festival using animals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

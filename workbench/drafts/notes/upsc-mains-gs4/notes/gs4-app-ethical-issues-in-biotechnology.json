@@ -1,0 +1,375 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-ethical-issues-in-biotechnology",
+  "title": "Ethical issues in biotechnology",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "8209acd6-972d-4b58-b1db-ea3e504ed1a8",
+    "microtopic_name": "Ethical issues in biotechnology"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Council of Medical Research, National Ethical Guidelines for Biomedical and Health Research involving Human Participants (2017)",
+    "Rules for the Manufacture, Use, Import, Export and Storage of Hazardous Micro-organisms, Genetically Engineered Organisms or Cells, 1989 (under the Environment (Protection) Act, 1986)",
+    "Cartagena Protocol on Biosafety (2000)",
+    "Biological Diversity Act, 2002"
+  ],
+  "one_line": "Biotechnology can cure disease and feed more people, and it raises questions of safety, consent, equity and the limits of altering life; regulation rests on precaution, informed consent and independent ethical review.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "Name the four principles of biomedical ethics.",
+      "answer": "Autonomy, beneficence, non-maleficence and justice (Beauchamp and Childress, 1979).",
+      "section_key": "core"
+    },
+    {
+      "key": "geac",
+      "prompt": "Which body appraises GM organisms in India?",
+      "answer": "Genetic Engineering Appraisal Committee, under the 1989 Rules of the Environment (Protection) Act.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bt",
+      "prompt": "Which GM crop is commercially grown in India?",
+      "answer": "Only Bt cotton, approved in 2002; Bt brinjal has been under moratorium since 2010.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "germline",
+      "prompt": "Somatic versus germline editing?",
+      "answer": "Somatic changes affect only the patient; germline changes are inherited by descendants and are not permitted in India.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "he",
+      "prompt": "What did He Jiankui announce in 2018?",
+      "answer": "The birth of gene-edited babies using CRISPR; widely condemned for breaching consent and safety norms.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "biopiracy",
+      "prompt": "Give an example of biopiracy.",
+      "answer": "Patents on turmeric's wound-healing use and on neem, revoked after India's challenge; led to the Traditional Knowledge Digital Library (2001).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nuremberg",
+      "prompt": "Which code first required voluntary consent in research?",
+      "answer": "Nuremberg Code, 1947; followed by the Declaration of Helsinki, 1964.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Bioethics",
+              "definition": "Study of moral questions in medicine and the life sciences."
+            },
+            {
+              "term": "Informed consent",
+              "definition": "Voluntary agreement after understanding risks, benefits and alternatives."
+            },
+            {
+              "term": "Genetically modified organism",
+              "definition": "Organism whose genetic material has been altered by recombinant techniques."
+            },
+            {
+              "term": "Genome editing",
+              "definition": "Precise change to DNA, for example by CRISPR-Cas9."
+            },
+            {
+              "term": "Biopiracy",
+              "definition": "Appropriating biological resources or traditional knowledge without consent or benefit-sharing."
+            },
+            {
+              "term": "Precautionary principle",
+              "definition": "Restraint where harm may be serious or irreversible."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indian frame",
+              "text": "GEAC for GM organisms; ICMR guidelines and ethics committees for research; Biological Diversity Act for access and benefit-sharing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Debates, both sides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "One view",
+            "Other view",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "GM food crops",
+              "Risks to health, biodiversity and seed sovereignty; precaution",
+              "Higher yield, less pesticide, climate resilience; decades of safe use elsewhere",
+              "GM mustard: GEAC approval (2022); Supreme Court split verdict (2024)"
+            ],
+            [
+              "Human germline editing",
+              "Unknown risks to future persons who cannot consent; 'designer babies'",
+              "Could end inherited disease",
+              "ICMR guidelines bar it"
+            ],
+            [
+              "Embryonic stem cells and cloning",
+              "Embryo has moral status",
+              "Potential cures; surplus embryos would be discarded",
+              "National Guidelines for Stem Cell Research (2017); reproductive cloning barred"
+            ],
+            [
+              "Clinical trials",
+              "Poor participants bear risk for others' benefit",
+              "Trials needed for new drugs; consent and compensation protect",
+              "New Drugs and Clinical Trials Rules, 2019"
+            ],
+            [
+              "Patents on life",
+              "Commodifies life; raises price",
+              "Rewards innovation",
+              "Patents Act, section 3; Biological Diversity Act"
+            ],
+            [
+              "Genetic data",
+              "Discrimination in insurance and jobs",
+              "Enables precision medicine",
+              "Digital Personal Data Protection Act, 2023"
+            ],
+            [
+              "Sex selection",
+              "Parental choice, claimed by some",
+              "Skews the sex ratio; discriminates against girls",
+              "Banned: PCPNDT Act, 1994"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Nuremberg Code",
+              "1947",
+              "Voluntary consent"
+            ],
+            [
+              "Asilomar Conference",
+              "1975",
+              "Scientists' self-restraint on recombinant DNA"
+            ],
+            [
+              "Belmont Report",
+              "1979",
+              "Respect for persons, beneficence, justice"
+            ],
+            [
+              "Dolly the sheep",
+              "1996",
+              "Cloning of a mammal"
+            ],
+            [
+              "Cartagena Protocol",
+              "2000",
+              "Biosafety of living modified organisms"
+            ],
+            [
+              "Biological Diversity Act",
+              "2002",
+              "Access and benefit-sharing; amended 2023"
+            ],
+            [
+              "Nagoya Protocol",
+              "2010",
+              "Fair sharing of benefits from genetic resources"
+            ],
+            [
+              "ICMR National Ethical Guidelines",
+              "2017",
+              "Ethics committees; vulnerable groups"
+            ],
+            [
+              "Gene-edited babies case",
+              "2018",
+              "Limits of research freedom"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gm-mustard",
+              "claim": "Environmental release of GM mustard (DMH-11)",
+              "value": "Split verdict in July 2024; matter referred to a larger Bench; Centre asked to frame a national policy on GM crops",
+              "as_of": "2024-07-23",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "sdn",
+              "claim": "Genome-edited plants without foreign DNA (SDN-1 and SDN-2)",
+              "value": "Exempted from GM biosafety rules since March 2022",
+              "as_of": "2022-03-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Environment, Forest and Climate Change"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Uncertainty",
+              "text": "Long-term ecological and health effects hard to prove either way."
+            },
+            {
+              "label": "Consent",
+              "text": "Illiterate or poor participants; data and tissue used beyond the purpose agreed."
+            },
+            {
+              "label": "Access",
+              "text": "Costly gene therapies widen health gaps."
+            },
+            {
+              "label": "Regulatory trust",
+              "text": "Conflict of interest alleged in appraisal; data not public."
+            },
+            {
+              "label": "Dual use",
+              "text": "Research that can also create pathogens."
+            },
+            {
+              "label": "Farmers",
+              "text": "Dependence on proprietary seed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regulate by evidence",
+              "text": "Transparent, independent biosafety assessment; publish trial data."
+            },
+            {
+              "label": "Consent and review",
+              "text": "Registered ethics committees; audio-visual consent for vulnerable participants."
+            },
+            {
+              "label": "Equity",
+              "text": "Public-sector research; compulsory licensing where needed; benefit-sharing with communities."
+            },
+            {
+              "label": "Red lines",
+              "text": "No germline editing or reproductive cloning; ban on sex selection enforced."
+            },
+            {
+              "label": "Public engagement",
+              "text": "Farmers, consumers and States consulted before release decisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A private hospital offers to run a gene-therapy trial for a fatal childhood disease in your district hospital, paying for new equipment. Most patients' parents are poor and barely literate. As Chief Medical Officer and ethics committee member, what conditions will you insist on? (15 marks)",
+          "steps": [
+            "Intro: promise of cure, and the duty to protect participants: the four principles.",
+            "Autonomy: informed consent in the local language, with time, an independent witness and audio-visual record; right to withdraw.",
+            "Beneficence and non-maleficence: regulatory approval, registered trial, independent data safety monitoring, stopping rules.",
+            "Justice: fair selection, free care for trial-related injury, compensation, access to the therapy after the trial; equipment offer must not influence approval.",
+            "Options: refuse (denies a chance to dying children); accept as offered (exploitation risk); accept with conditions and monitoring.",
+            "Course: the third; ethics committee oversight throughout.",
+            "For 10 marks: merge beneficence and justice."
+          ],
+          "answer": "Biotechnology is ethical when risks are assessed openly, consent is real and benefits reach those who bore the risk."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in genetic engineering or gene editing; wants safety, consent, equity, limits."
+            },
+            {
+              "angle": "Examine: GM crops and the precautionary principle; wants both positions, no verdict."
+            },
+            {
+              "angle": "Analyse: ethics of clinical trials in developing countries; wants consent and justice."
+            },
+            {
+              "angle": "Comment: 'because we can, should we?'; wants limits on science."
+            },
+            {
+              "angle": "Case study: trial approval, GM field trial, genetic data."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

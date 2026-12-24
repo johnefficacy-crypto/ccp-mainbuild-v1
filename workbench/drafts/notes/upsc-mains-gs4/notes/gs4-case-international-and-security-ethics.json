@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-international-and-security-ethics",
+  "title": "International and security ethics: case studies",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "6d9b8bde-1762-4f64-9809-288cd1a81a7d",
+    "microtopic_name": "International & security ethics (case studies)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "D. K. Basu v. State of West Bengal (Supreme Court, 1997)",
+    "People's Union for Civil Liberties v. State of Maharashtra (Supreme Court, 2014)",
+    "Constitution of India: Articles 20(3), 21 and 22",
+    "Law Commission of India, 273rd Report: Implementation of the UN Convention against Torture (2017)"
+  ],
+  "one_line": "Security cases set urgent protection of many against absolute limits on what the State may do to a person; Indian law bars torture and staged killing whatever the stakes, so answers need lawful alternatives.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "basu",
+      "prompt": "What did D. K. Basu (1997) lay down?",
+      "answer": "Requirements on arrest and detention: identification of officers, arrest memo, information to a relative, medical examination, access to a lawyer.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art20",
+      "prompt": "What does Article 20(3) guarantee?",
+      "answer": "No person accused of an offence shall be compelled to be a witness against himself.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "conf",
+      "prompt": "Is a confession to a police officer admissible?",
+      "answer": "No, as a general rule under the law of evidence; coerced statements have no evidentiary value.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "selvi",
+      "prompt": "What did Selvi v. State of Karnataka (2010) hold?",
+      "answer": "Narco-analysis, polygraph and brain-mapping without consent violate Articles 20(3) and 21.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pucl",
+      "prompt": "What did PUCL v. State of Maharashtra (2014) require?",
+      "answer": "Independent investigation, FIR and magisterial inquiry into every police encounter death.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "uncat",
+      "prompt": "Has India ratified the UN Convention against Torture?",
+      "answer": "No. It signed in 1997; the Law Commission's 273rd Report (2017) recommended ratification and a domestic law.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ticking",
+      "prompt": "What is the ticking-bomb argument?",
+      "answer": "That torture is justified to extract information that would save many lives; rejected in law, and weak in practice because coerced information is unreliable.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Rule of law in security",
+              "definition": "Force used only under law, by authorised persons, and answerable afterwards."
+            },
+            {
+              "term": "Necessity and proportionality",
+              "definition": "Least force needed for a lawful aim."
+            },
+            {
+              "term": "Non-derogable rights",
+              "definition": "Protections, such as freedom from torture, that admit no exception."
+            },
+            {
+              "term": "Command responsibility",
+              "definition": "A superior answers for abuses he ordered or knowingly allowed."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Calm under extreme pressure; knowing the legal red lines; professional skill as the alternative to brutality."
+            },
+            {
+              "label": "Settings",
+              "text": "Custody, encounters, counter-insurgency, border incidents, intelligence, peacekeeping, diplomatic postings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Threat",
+              "Nature, scale, time available, certainty of information",
+              "Question the certainty"
+            ],
+            [
+              "2. Stakeholders",
+              "Potential victims, suspect, force personnel, community, the State's legitimacy",
+              "Suspect is a rights-holder"
+            ],
+            [
+              "3. Issues",
+              "Lives at risk against absolute prohibitions; orders against law",
+              "State the red line"
+            ],
+            [
+              "4. Law",
+              "Constitution, court guidelines, service rules",
+              "Cite one ruling"
+            ],
+            [
+              "5. Options",
+              "Illegal short cut; inaction; lawful intensive action",
+              "Merits and demerits"
+            ],
+            [
+              "6. Decision",
+              "Parallel lawful measures; chain of custody; record",
+              "Show professional competence"
+            ],
+            [
+              "7. Aftermath",
+              "Report, inquiry, care of personnel, community relations",
+              "Accountability"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Articles 20(3), 21, 22",
+              "1950",
+              "Rights of the accused"
+            ],
+            [
+              "Nuremberg Principle IV",
+              "1950",
+              "Superior orders no defence"
+            ],
+            [
+              "D. K. Basu v. State of West Bengal",
+              "1997",
+              "Custodial safeguards"
+            ],
+            [
+              "Naga People's Movement of Human Rights v. Union of India",
+              "1997",
+              "AFSPA upheld with do's and don'ts"
+            ],
+            [
+              "Prakash Singh v. Union of India",
+              "2006",
+              "Police accountability"
+            ],
+            [
+              "Selvi v. State of Karnataka",
+              "2010",
+              "No involuntary narco-analysis"
+            ],
+            [
+              "PUCL v. State of Maharashtra",
+              "2014",
+              "Encounter guidelines"
+            ],
+            [
+              "Extra Judicial Execution Victim Families Association v. Union of India",
+              "2016",
+              "No absolute immunity for excessive force"
+            ],
+            [
+              "Law Commission, 273rd Report",
+              "2017",
+              "Anti-torture law"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Endorsing torture 'in rare cases'",
+              "text": "The law has no such exception."
+            },
+            {
+              "label": "Passivity",
+              "text": "Citing rights and proposing nothing to stop the threat."
+            },
+            {
+              "label": "Blind obedience",
+              "text": "'Seniors asked for results.'"
+            },
+            {
+              "label": "Ignoring evidence value",
+              "text": "Illegally obtained statements can lose the trial."
+            },
+            {
+              "label": "Forgetting personnel",
+              "text": "Stress, fear and anger of the force go unaddressed."
+            },
+            {
+              "label": "No accountability step",
+              "text": "No report or inquiry after force is used."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You are Superintendent of Police. Intelligence says an explosive device has been placed in one of the city's markets and will go off within hours. Your team has detained a man believed to be a courier for the group; he is silent. A senior officer telephones: 'Use any means, I want the location.' Your interrogators are angry after losing a colleague in an earlier blast. Crowds are building in the markets for a festival.",
+          "steps": [
+            "Stakeholders: thousands of shoppers; the detainee, who may be guilty, peripheral or innocent; your officers; the senior; public trust in the police.",
+            "Issues: saving lives against the absolute bar on torture; unlawful oral order; reliability of coerced information; personal and command liability; morale.",
+            "Option 1, third-degree methods: seems fast; illegal (Article 21, D. K. Basu), may yield false leads that waste the hours left, taints the case, makes you criminally liable.",
+            "Option 2, routine procedure only: lawful; inadequate to the urgency.",
+            "Option 3, lawful and intensive, in parallel: evacuate and sweep markets with bomb squads and dogs; public alert without panic; CCTV, phone and location analysis of the detainee's movements; skilled, lawful interrogation using evidence and inducements the law allows; magistrate and medical safeguards kept.",
+            "Order from above: reply that every lawful measure is in motion; ask for instructions in writing; do not pass the oral order down.",
+            "Team: steady them; remove the most agitated from the room; brief on consequences.",
+            "Afterwards: full record, report to the head of the force. Values: rule of law, courage, professionalism, respect for human dignity."
+          ],
+          "answer": "The State protects life by lawful means used fully and fast: evacuation, technology and skilled questioning; torture is illegal, unreliable and corrodes the force that uses it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What are the ethical dilemmas?': wants lives against rights, orders against law."
+            },
+            {
+              "angle": "'Evaluate the options': wants the illegal option rejected with legal and practical reasons."
+            },
+            {
+              "angle": "'How will you respond to your senior?': wants refusal of the illegal part, with record."
+            },
+            {
+              "angle": "'How will you manage your team?': wants leadership and emotional intelligence."
+            },
+            {
+              "angle": "Variants: staged encounter suggested, civilian harm in an operation, diplomat asked to mislead, peacekeeper witnessing abuse."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

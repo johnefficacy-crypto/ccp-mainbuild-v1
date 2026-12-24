@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-prob-code-of-conduct-vs-code-of-ethics",
+  "title": "Code of conduct and code of ethics",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Probity in Governance",
+    "topic_id": "f391012f-2501-43ff-8f7f-9299ec475a24",
+    "microtopic_id": "864d1c11-6f6a-4e72-bab5-1468b24ab6e8",
+    "microtopic_name": "Distinguishing a 'Code of Conduct' from a 'Code of Ethics'"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "All India Services (Conduct) Rules, 1968 (as amended 2014)",
+    "Central Civil Services (Conduct) Rules, 1964",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Draft Public Services Bill, 2007 (Department of Personnel and Training)"
+  ],
+  "one_line": "A code of ethics states an institution's values and guides judgement; a code of conduct lists specific acts required or forbidden and is enforceable. India's civil services have only the latter.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "diff",
+      "prompt": "Code of ethics versus code of conduct in one line?",
+      "answer": "Ethics: broad values and principles, aspirational. Conduct: specific rules of behaviour, enforceable with penalties.",
+      "section_key": "core"
+    },
+    {
+      "key": "india",
+      "prompt": "What do Indian civil servants have?",
+      "answer": "Conduct rules: CCS (Conduct) Rules, 1964 and AIS (Conduct) Rules, 1968; no separate statutory code of ethics.",
+      "section_key": "core"
+    },
+    {
+      "key": "arc",
+      "prompt": "What did the Second ARC recommend?",
+      "answer": "A code of ethics for civil servants, ministers, legislators and the judiciary, with 'public service values' given statutory backing.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "ministers",
+      "prompt": "Is there a code for ministers?",
+      "answer": "A Code of Conduct for Ministers (Centre and States) was adopted in 1964; the Second ARC wanted a code of ethics and an annual report on its observance.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "mps",
+      "prompt": "Which House set up the first ethics committee?",
+      "answer": "Rajya Sabha, in 1997; Lok Sabha followed in 2000.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "judges",
+      "prompt": "What guides judges' conduct?",
+      "answer": "Restatement of Values of Judicial Life (1997) and the Bangalore Principles (2002).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "values",
+      "prompt": "Which values did Rule 3(1A) add in 2014?",
+      "answer": "High ethical standards, political neutrality, merit and fairness, accountability and transparency, responsiveness to weaker sections, courtesy.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Code of ethics",
+              "definition": "A statement of core values and principles that guides decisions where rules are silent."
+            },
+            {
+              "term": "Code of conduct",
+              "definition": "A set of specific do's and don'ts derived from those values, with sanctions."
+            },
+            {
+              "term": "Conduct rules",
+              "definition": "Statutory rules under Article 309 governing civil servants' behaviour."
+            },
+            {
+              "term": "Model Code of Conduct",
+              "definition": "Election Commission's norms for parties and candidates; based on consensus, enforced under Article 324."
+            },
+            {
+              "term": "Professional code",
+              "definition": "Standards a profession sets for its members (medicine, law, accountancy)."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Relation",
+              "text": "Ethics is the 'why', conduct the 'what'; a code of conduct should flow from a code of ethics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "The two compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Code of ethics",
+            "Code of conduct"
+          ],
+          "rows": [
+            [
+              "Content",
+              "Values: integrity, objectivity, compassion",
+              "Rules: gifts, property, political activity, press"
+            ],
+            [
+              "Nature",
+              "General, aspirational",
+              "Specific, prescriptive"
+            ],
+            [
+              "Function",
+              "Guides judgement in new situations",
+              "Draws clear lines for known situations"
+            ],
+            [
+              "Enforcement",
+              "Peer opinion, conscience, leadership",
+              "Disciplinary action"
+            ],
+            [
+              "Tone",
+              "'We shall…'",
+              "'No government servant shall…'"
+            ],
+            [
+              "Length",
+              "Short",
+              "Detailed"
+            ],
+            [
+              "Risk",
+              "Vague; ignored without leadership",
+              "Legalism: 'not prohibited, so permitted'"
+            ],
+            [
+              "Indian example",
+              "Rule 3(1A) of AIS Rules comes closest; draft Public Services Bill, 2007",
+              "CCS (Conduct) Rules, 1964"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Code of Conduct for Ministers",
+              "1964",
+              "Disclosure of assets; no business dealings with government"
+            ],
+            [
+              "CCS (Conduct) Rules",
+              "1964",
+              "Central civil servants"
+            ],
+            [
+              "AIS (Conduct) Rules",
+              "1968",
+              "IAS, IPS, IFoS"
+            ],
+            [
+              "Nolan Committee",
+              "1995",
+              "Seven principles: a code of ethics in miniature"
+            ],
+            [
+              "Rajya Sabha Committee on Ethics",
+              "1997",
+              "First legislative ethics committee"
+            ],
+            [
+              "Restatement of Values of Judicial Life",
+              "1997",
+              "Judges"
+            ],
+            [
+              "Indian Medical Council (Professional Conduct, Etiquette and Ethics) Regulations",
+              "2002",
+              "A professional code"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Code of ethics for all pillars"
+            ],
+            [
+              "Draft Public Services Bill",
+              "2007",
+              "Public service values and code; not enacted"
+            ],
+            [
+              "Rule 3(1A), AIS Rules",
+              "2014",
+              "Values written into conduct rules"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No code of ethics",
+              "text": "Conduct rules list prohibitions; they do not state purpose."
+            },
+            {
+              "label": "Legalism",
+              "text": "Compliance with the letter while defeating the aim."
+            },
+            {
+              "label": "Outdated provisions",
+              "text": "Rules on criticism of government and on the press pre-date RTI and social media."
+            },
+            {
+              "label": "Uneven enforcement",
+              "text": "Minor breaches punished, influential offenders spared."
+            },
+            {
+              "label": "Ministers and legislators",
+              "text": "Codes lack independent enforcement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Second ARC",
+              "text": "Statutory public service values and a code of ethics; violation to be treated as misconduct."
+            },
+            {
+              "label": "Three levels",
+              "text": "Values at the top, a code of ethics for the service, detailed conduct rules by department."
+            },
+            {
+              "label": "Legislators",
+              "text": "Ethics Commissioner; register of interests; code for each House."
+            },
+            {
+              "label": "Ministers",
+              "text": "Code of ethics, with the Prime Minister or Chief Minister responsible for its observance."
+            },
+            {
+              "label": "Living document",
+              "text": "Training with case studies; periodic revision; leaders who model it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A District Collector receives an expensive watch at Diwali from a local industrialist who has no file pending. The gift rule sets a monetary limit and requires reporting; staff say 'everyone accepts'. Use the distinction between code of conduct and code of ethics to decide. (15 marks)",
+          "steps": [
+            "Intro: distinguish the two codes.",
+            "Code of conduct: the gift exceeds the limit in the conduct rules; acceptance without report and sanction is misconduct. That settles the minimum.",
+            "Code of ethics: even within limits, integrity and the appearance of impartiality matter; the industrialist may have matters later.",
+            "Options: accept and report; return with a courteous note; accept and stay silent.",
+            "Course: return it politely, record the fact, tell staff the office accepts no gifts; set the example.",
+            "Conclusion: conduct rules draw the line; ethics tells you to stay well behind it.",
+            "For 10 marks: merge options and course."
+          ],
+          "answer": "A code of conduct tells an official what he must not do; a code of ethics tells him what kind of official to be."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Distinguish: code of ethics and code of conduct; wants content, enforcement, examples."
+            },
+            {
+              "angle": "Discuss: need for a code of ethics for civil servants in India; wants Second ARC and the 2007 Bill."
+            },
+            {
+              "angle": "Examine: are conduct rules sufficient to ensure ethical behaviour; wants legalism and values."
+            },
+            {
+              "angle": "Suggest: a code of ethics for ministers or legislators; wants principles and enforcement."
+            },
+            {
+              "angle": "Case study: gift, hospitality, social media post."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

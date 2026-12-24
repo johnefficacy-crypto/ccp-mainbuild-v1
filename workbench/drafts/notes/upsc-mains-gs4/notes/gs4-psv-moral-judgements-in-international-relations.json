@@ -1,0 +1,347 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-psv-moral-judgements-in-international-relations",
+  "title": "Ethics in international relations and funding",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Public/Civil Service Values and Ethics in Public Administration",
+    "topic_id": "bf56c652-4e0a-4155-9637-3f918cf444a6",
+    "microtopic_id": "dfe79a56-6526-44a0-b568-d7971e7f2a8d",
+    "microtopic_name": "Moral judgements in international relations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Article 51",
+    "Charter of the United Nations (1945), Articles 1, 2(4) and 51",
+    "Universal Declaration of Human Rights (1948)",
+    "2005 World Summit Outcome (UN General Assembly resolution 60/1), paragraphs 138 and 139"
+  ],
+  "one_line": "States pursue interest, yet are judged by moral standards: sovereignty, human rights, fairness between rich and poor, honesty in aid. Realists and idealists disagree on how far morality binds; India's stated tradition combines both.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art51",
+      "prompt": "What does Article 51 direct?",
+      "answer": "Promote international peace and security, just and honourable relations, respect for international law and treaty obligations, and settlement of disputes by arbitration.",
+      "section_key": "core"
+    },
+    {
+      "key": "realism",
+      "prompt": "What is the realist view?",
+      "answer": "States act in national interest defined as power; universal moral rules cannot be applied to them in the abstract (Morgenthau, 1948).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "idealism",
+      "prompt": "What is the idealist or liberal view?",
+      "answer": "Law, institutions and shared morality can and should govern relations among States (Kant, Wilson).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "panchsheel",
+      "prompt": "List the Panchsheel (1954).",
+      "answer": "Mutual respect for sovereignty and territorial integrity, non-aggression, non-interference, equality and mutual benefit, peaceful coexistence.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "r2p",
+      "prompt": "What is the Responsibility to Protect?",
+      "answer": "Each State must protect its people from genocide, war crimes, ethnic cleansing and crimes against humanity; the international community may act through the Security Council if it fails (2005).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cbdr",
+      "prompt": "What is CBDR?",
+      "answer": "Common but differentiated responsibilities: all share the duty to protect the climate, but developed countries bear more (Rio, 1992; UNFCCC).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "funding",
+      "prompt": "What is the ethical issue in international funding?",
+      "answer": "Conditions and tied aid may serve the donor's interest and erode the recipient's sovereignty; transparency and the recipient's priorities are the tests.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Realism",
+              "definition": "International politics as a struggle for power among self-interested States."
+            },
+            {
+              "term": "Idealism (liberalism)",
+              "definition": "Belief that norms, law and institutions can tame power."
+            },
+            {
+              "term": "Sovereignty",
+              "definition": "A State's supreme authority within its territory and independence outside it."
+            },
+            {
+              "term": "Humanitarian intervention",
+              "definition": "Use of force in another State to stop mass atrocities."
+            },
+            {
+              "term": "Tied aid",
+              "definition": "Assistance that must be spent on the donor's goods or services."
+            },
+            {
+              "term": "Global commons",
+              "definition": "Areas beyond national jurisdiction: high seas, atmosphere, outer space, Antarctica."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus",
+              "text": "'Ethical issues in international relations and funding'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Ethical issues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "Moral question",
+            "Illustration",
+            "Competing position"
+          ],
+          "rows": [
+            [
+              "Use of force",
+              "When is war or intervention justified?",
+              "Rwanda (1994) inaction; Kosovo (1999) without Security Council mandate",
+              "Sovereignty versus protection of people"
+            ],
+            [
+              "Human rights",
+              "Universal standard or cultural and political tool?",
+              "Selective criticism of rivals and silence on allies",
+              "Universalism versus non-interference"
+            ],
+            [
+              "Climate",
+              "Who pays for a problem the rich largely caused?",
+              "CBDR; loss and damage fund agreed at COP27 (2022)",
+              "Historical responsibility versus current emitters"
+            ],
+            [
+              "Health and knowledge",
+              "Patents or patients?",
+              "Doha Declaration on TRIPS and Public Health (2001); vaccine inequity in COVID-19",
+              "Innovation incentive versus access"
+            ],
+            [
+              "Aid and funding",
+              "Help or leverage?",
+              "Conditional loans; tied aid; debt distress",
+              "Donor accountability versus recipient sovereignty"
+            ],
+            [
+              "Refugees and migrants",
+              "Duty to strangers",
+              "Non-refoulement",
+              "Security and capacity of host State"
+            ],
+            [
+              "Global commons",
+              "Equity between generations and nations",
+              "High seas, outer space, Arctic",
+              "First-come exploitation versus common heritage"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Thucydides, Melian Dialogue",
+              "5th c. BCE",
+              "'The strong do what they can': the realist text"
+            ],
+            [
+              "Kautilya, Arthashastra (mandala theory)",
+              "—",
+              "Indian realism"
+            ],
+            [
+              "Kant, Perpetual Peace",
+              "1795",
+              "Republics, federation, hospitality"
+            ],
+            [
+              "UN Charter, Article 2(4)",
+              "1945",
+              "Prohibition of the use of force"
+            ],
+            [
+              "UDHR",
+              "1948",
+              "Universal rights"
+            ],
+            [
+              "Panchsheel",
+              "1954",
+              "India-China agreement on Tibet trade; principles of coexistence"
+            ],
+            [
+              "Non-Aligned Movement",
+              "1961",
+              "Autonomy from blocs as a moral stance"
+            ],
+            [
+              "Responsibility to Protect",
+              "2005",
+              "Sovereignty as responsibility"
+            ],
+            [
+              "Vaccine Maitri",
+              "2021",
+              "Supply of vaccines to partner countries"
+            ],
+            [
+              "G20 New Delhi theme",
+              "2023",
+              "'Vasudhaiva Kutumbakam: One Earth, One Family, One Future'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Double standards",
+              "text": "Principles invoked selectively by powerful States."
+            },
+            {
+              "label": "Interest versus value",
+              "text": "Energy, trade and security needs against stated positions on rights and democracy."
+            },
+            {
+              "label": "Weak enforcement",
+              "text": "Veto in the Security Council blocks action against the powerful."
+            },
+            {
+              "label": "Aid dependence",
+              "text": "Conditions shape domestic policy of poor countries."
+            },
+            {
+              "label": "Foreign funding at home",
+              "text": "Balancing civil society's freedom with transparency and security (Foreign Contribution (Regulation) Act, 2010)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India's stated approach",
+              "text": "Strategic autonomy; dialogue and diplomacy; development partnership that is demand-driven and without conditions."
+            },
+            {
+              "label": "Multilateral reform",
+              "text": "More representative Security Council and financial institutions."
+            },
+            {
+              "label": "Fair burden",
+              "text": "Climate finance and technology transfer under CBDR."
+            },
+            {
+              "label": "Humanitarian minimum",
+              "text": "Protect civilians, aid workers and refugees whatever the politics."
+            },
+            {
+              "label": "Transparency",
+              "text": "Open terms for loans and grants, on both the giving and receiving side."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A friendly country that supplies much of India's energy uses force against a neighbour. Western partners ask India to condemn it and cut purchases; prices at home are rising. As a diplomat drafting advice, what ethical considerations should guide the position? (15 marks)",
+          "steps": [
+            "Intro: foreign policy joins interest and principle; Article 51 and the UN Charter are the anchors.",
+            "Principle: sovereignty, territorial integrity, protection of civilians; consistency with positions India has taken before.",
+            "Interest: energy security of the poor at home is itself a moral duty of the State; long-standing partnership.",
+            "Options: condemn and sanction (principle, at cost to citizens and leverage); silence (credibility loss); call for cessation of hostilities and respect for the Charter, send humanitarian aid, keep channels with both sides.",
+            "Course: the third, with public reasons; offer mediation; shield vulnerable consumers.",
+            "Conclusion: a principled position is one that can be stated openly and applied the same way next time.",
+            "For 10 marks: merge principle and interest."
+          ],
+          "answer": "Ethical foreign policy weighs national interest against universal principles openly and applies its stated principles consistently."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in international relations; wants a list with illustrations, both power and principle."
+            },
+            {
+              "angle": "Examine: 'there are no permanent friends, only permanent interests'; wants realism tested against norms."
+            },
+            {
+              "angle": "Analyse: ethics of international funding and aid; wants conditionality, tied aid, sovereignty."
+            },
+            {
+              "angle": "Comment: on climate justice or vaccine equity; wants fairness between nations."
+            },
+            {
+              "angle": "Case study: diplomat or defence official facing interest against principle."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

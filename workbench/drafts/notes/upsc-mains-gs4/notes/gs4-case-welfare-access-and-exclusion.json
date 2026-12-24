@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-welfare-access-and-exclusion",
+  "title": "Case studies: welfare access and exclusion dilemmas",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "9d969b75-3f3f-466b-830b-82c16b295324",
+    "microtopic_name": "Case studies: welfare-access & exclusion dilemmas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Food Security Act, 2013",
+    "Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016, section 7",
+    "Justice K. S. Puttaswamy v. Union of India (Aadhaar judgment, Supreme Court, 2018)",
+    "Mahatma Gandhi National Rural Employment Guarantee Act, 2005"
+  ],
+  "one_line": "Welfare cases turn on two errors: excluding the eligible and including the ineligible. Denying a poor family is the graver error, so use lawful exceptions for the person and correct the list for the system.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "errors",
+      "prompt": "What are the two targeting errors?",
+      "answer": "Exclusion error: an eligible person left out. Inclusion error: an ineligible person let in.",
+      "section_key": "core"
+    },
+    {
+      "key": "worse",
+      "prompt": "Which error is ethically graver in subsistence schemes?",
+      "answer": "Exclusion: it can mean hunger or destitution; inclusion costs money.",
+      "section_key": "core"
+    },
+    {
+      "key": "aadhaar",
+      "prompt": "What did the 2018 Aadhaar judgment say on authentication failure?",
+      "answer": "No one may be denied benefits because authentication fails; alternative means of identification must be accepted.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nfsa",
+      "prompt": "What grievance structure does the National Food Security Act create?",
+      "answer": "District Grievance Redressal Officer and State Food Commission; food security allowance if grain is not supplied.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pucl",
+      "prompt": "Which litigation made food schemes legal entitlements?",
+      "answer": "PUCL v. Union of India (right to food case, orders from 2001).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "audit",
+      "prompt": "Which tool lets beneficiaries check the lists themselves?",
+      "answer": "Social audit by the Gram Sabha, with lists read out and displayed.",
+      "section_key": "frame"
+    },
+    {
+      "key": "onorc",
+      "prompt": "What does One Nation One Ration Card allow?",
+      "answer": "A beneficiary to draw subsidised grain from any fair price shop in the country.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Entitlement",
+              "definition": "A benefit one may claim as of right under law."
+            },
+            {
+              "term": "Exclusion error",
+              "definition": "Eligible person denied."
+            },
+            {
+              "term": "Inclusion error",
+              "definition": "Ineligible person served; leakage."
+            },
+            {
+              "term": "Last-mile delivery",
+              "definition": "The final step from office to the person."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Empathy with rule-following; lawful use of discretion; fixing the system, not only the case in front of you."
+            },
+            {
+              "label": "Values in tension",
+              "text": "Compassion against procedure; efficiency and fraud control against access; uniform rules against unequal lives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Who is harmed",
+              "Name the excluded group and what they lose",
+              "Urgency in days, not months"
+            ],
+            [
+              "2. Why excluded",
+              "Document, technology, list, distance, discrimination",
+              "Diagnose the cause"
+            ],
+            [
+              "3. Stakeholders",
+              "Excluded families, eligible others, staff, ineligible beneficiaries, taxpayers",
+              "Staff fear audit"
+            ],
+            [
+              "4. Issues",
+              "Right to life, equality, rule compliance, leakages",
+              "Name both errors"
+            ],
+            [
+              "5. Options",
+              "Strict rule; ad hoc favour; documented exception plus correction",
+              "Third is usual answer"
+            ],
+            [
+              "6. Immediate relief",
+              "Exception mechanism, interim entitlement, camp",
+              "Cite the provision"
+            ],
+            [
+              "7. System fix",
+              "Survey, grievance officer, social audit, alternate authentication",
+              "Close with prevention"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "PUCL v. Union of India",
+              "2001 onwards",
+              "Right to food under Article 21"
+            ],
+            [
+              "MGNREGA",
+              "2005",
+              "Work on demand; unemployment allowance; social audit"
+            ],
+            [
+              "Socio-Economic and Caste Census",
+              "2011",
+              "Basis of beneficiary lists; now dated"
+            ],
+            [
+              "National Food Security Act",
+              "2013",
+              "Legal entitlement to grain; grievance redress"
+            ],
+            [
+              "Aadhaar Act, section 7",
+              "2016",
+              "Authentication for benefits"
+            ],
+            [
+              "Aadhaar judgment",
+              "2018",
+              "No denial for authentication failure"
+            ],
+            [
+              "Swaraj Abhiyan v. Union of India",
+              "2016",
+              "State's duties in drought"
+            ],
+            [
+              "One Nation One Ration Card",
+              "2019 onwards",
+              "Portability for migrants"
+            ],
+            [
+              "Article 41 and 47",
+              "1950",
+              "Public assistance; nutrition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rule worship",
+              "text": "'No document, no benefit' as the whole answer."
+            },
+            {
+              "label": "Charity instead of right",
+              "text": "Paying from one's pocket and leaving the system as it is."
+            },
+            {
+              "label": "Illegal favour",
+              "text": "Entering false data to help a deserving person."
+            },
+            {
+              "label": "Ignoring leakage",
+              "text": "No action on ineligible names."
+            },
+            {
+              "label": "Blaming front-line staff",
+              "text": "When the design causes exclusion."
+            },
+            {
+              "label": "No grievance route",
+              "text": "Forgetting the statutory redress officers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A rural housing scheme requires proof of land title and a name in the 2011 survey list. In your block, 60 families of a Dalit hamlet living for decades on unrecorded village land are left out; several huts collapsed in the rains. Meanwhile the approved list has names of families with pucca houses, pushed by the village head. The sanction deadline is in three weeks, the district is ranked on 'targets achieved', and staff say correcting the list will invite an inquiry. You are the Block Development Officer.",
+          "steps": [
+            "Stakeholders: the 60 families, especially children and the aged; listed ineligible families; village head; staff; district administration; the scheme's credibility.",
+            "Issues: exclusion of the neediest through a document rule; inclusion by influence; target pressure; staff fear; caste-linked vulnerability.",
+            "Option 1, sanction the list as it is: meets the target; entrenches injustice and leakage.",
+            "Option 2, add the 60 by showing false titles: kind motive, illegal means; exposes them and you.",
+            "Option 3, lawful correction: verify both groups by Gram Sabha and field visit; delete ineligible names with recorded reasons and a hearing; use the scheme's provision for landless beneficiaries: allot homestead plots or regularise occupation through the revenue authorities; seek a short extension from the district with facts.",
+            "Interim: tarpaulins and temporary shelter from disaster relief funds; include them in sanitation and ration coverage.",
+            "System: update the permanent wait-list, display it publicly, grievance day each week; report the pattern to the district.",
+            "Values: compassion, justice, integrity, courage against target pressure, transparency."
+          ],
+          "answer": "Correct both errors by open verification: give the excluded a lawful route to entitlement and remove the ineligible, even if the target slips."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Identify the ethical issues': wants both errors, the rule's purpose, and vulnerability."
+            },
+            {
+              "angle": "'What options do you have?': wants the illegal-favour option named and rejected."
+            },
+            {
+              "angle": "'How will you ensure no deserving person is left out?': wants exception mechanism and grievance redress."
+            },
+            {
+              "angle": "'How will you respond to target pressure?': wants honest reporting upward."
+            },
+            {
+              "angle": "Variants: biometric failure, migrants without local documents, pension stopped as 'dead', scholarship portal errors."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

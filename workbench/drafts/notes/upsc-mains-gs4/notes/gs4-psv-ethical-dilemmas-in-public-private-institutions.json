@@ -1,0 +1,324 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-psv-ethical-dilemmas-in-public-private-institutions",
+  "title": "Ethical concerns and dilemmas in government and private institutions",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Public/Civil Service Values and Ethics in Public Administration",
+    "topic_id": "bf56c652-4e0a-4155-9637-3f918cf444a6",
+    "microtopic_id": "0f1d400b-0f67-4fa2-9333-783c47c7db32",
+    "microtopic_name": "Ethical concerns/dilemmas in public and private institutions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "All India Services (Conduct) Rules, 1968 (as amended 2014)",
+    "Companies Act, 2013, sections 166 and 177"
+  ],
+  "one_line": "An ethical dilemma is a choice between two courses each backed by a moral reason; in government usually rule against compassion, in business profit against responsibility. It is resolved by method, not instinct.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define an ethical dilemma.",
+      "answer": "A situation requiring a choice between two or more courses, each supported by a moral value, where choosing one sacrifices another.",
+      "section_key": "core"
+    },
+    {
+      "key": "not",
+      "prompt": "What is not a dilemma?",
+      "answer": "A choice between right and wrong with a cost attached (temptation); that is a test of integrity, not a dilemma.",
+      "section_key": "core"
+    },
+    {
+      "key": "kidder",
+      "prompt": "Name Kidder's four dilemma paradigms.",
+      "answer": "Truth versus loyalty, individual versus community, short term versus long term, justice versus mercy (1995).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tests",
+      "prompt": "Name three quick tests of a decision.",
+      "answer": "Legality, publicity (would I be comfortable if it were reported?) and universality (what if everyone did this?).",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "status",
+      "prompt": "Which syllabus phrase covers this unit?",
+      "answer": "'Status and problems; ethical concerns and dilemmas in government and private institutions'.",
+      "section_key": "core"
+    },
+    {
+      "key": "posh",
+      "prompt": "Which law governs sexual harassment complaints at work?",
+      "answer": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, following Vishaka (1997).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "steps",
+      "prompt": "List the steps for resolving a dilemma.",
+      "answer": "Facts, stakeholders, values in conflict, options, test each against law and values, choose and justify, mitigate the harm, review.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Ethical concern",
+              "definition": "A feature of an institution's working that raises a moral question."
+            },
+            {
+              "term": "Ethical dilemma",
+              "definition": "A conflict between two right, or two unavoidable, courses."
+            },
+            {
+              "term": "Moral temptation",
+              "definition": "Right against wrong, where the wrong is attractive."
+            },
+            {
+              "term": "Discretion",
+              "definition": "Lawful room to choose; where most dilemmas live."
+            },
+            {
+              "term": "Whistle-blowing",
+              "definition": "Disclosing wrongdoing in one's own organisation in the public interest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Common dilemmas",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dilemma type",
+            "In government",
+            "In private institutions",
+            "Value clash"
+          ],
+          "rows": [
+            [
+              "Rule versus compassion",
+              "Denying a benefit for a missing paper",
+              "Refusing a refund outside policy to a distressed customer",
+              "Justice versus mercy"
+            ],
+            [
+              "Loyalty versus truth",
+              "Reporting a senior's wrongdoing",
+              "Reporting accounting fraud",
+              "Loyalty versus honesty"
+            ],
+            [
+              "Secrecy versus transparency",
+              "Official Secrets Act against RTI",
+              "Trade secrets against product-safety disclosure",
+              "Confidentiality versus public interest"
+            ],
+            [
+              "Individual versus community",
+              "Displacing a few for a public project",
+              "Layoffs to save the firm",
+              "Rights versus aggregate good"
+            ],
+            [
+              "Short versus long term",
+              "Populist spending against fiscal health",
+              "Quarterly profit against safety investment",
+              "Present versus future"
+            ],
+            [
+              "Personal versus professional",
+              "Posting near ailing parents against a hardship posting",
+              "Family time against a crisis at work",
+              "Private duty versus public duty"
+            ],
+            [
+              "Efficiency versus equity",
+              "Targeting schemes by cost-effectiveness",
+              "Closing loss-making rural branches",
+              "Utility versus fairness"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kidder, How Good People Make Tough Choices",
+              "1995",
+              "Four paradigms; right versus right"
+            ],
+            [
+              "Nolan principles",
+              "1995",
+              "Standards for public office"
+            ],
+            [
+              "Vishaka v. State of Rajasthan",
+              "1997",
+              "Workplace harassment guidelines"
+            ],
+            [
+              "RTI Act, section 8(2)",
+              "2005",
+              "Public interest can override secrecy"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Ethical framework for government"
+            ],
+            [
+              "Companies Act, section 177(9)",
+              "2013",
+              "Vigil mechanism"
+            ],
+            [
+              "Whistle Blowers Protection Act",
+              "2014",
+              "Public-sector disclosures"
+            ],
+            [
+              "Gandhi's talisman",
+              "1948",
+              "Tie-breaker: the poorest person affected"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Status and problems",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Government",
+              "text": "Political interference, opaque discretion, fear of vigilance leading to inaction, weak whistle-blower protection."
+            },
+            {
+              "label": "Private",
+              "text": "Profit pressure, incentive-driven mis-selling, data misuse, supply-chain labour abuse."
+            },
+            {
+              "label": "Both",
+              "text": "Conflicts of interest, harassment at work, nepotism in hiring."
+            },
+            {
+              "label": "Blurred boundary",
+              "text": "Public-private partnerships, lobbying and the revolving door."
+            },
+            {
+              "label": "Culture",
+              "text": "'Results at any cost' silences doubt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Resolving dilemmas",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Method",
+              "text": "Facts, stakeholders, values, options, tests, decision, mitigation."
+            },
+            {
+              "label": "Hierarchy of guides",
+              "text": "Constitution and law; rules; public interest; service or professional code; conscience."
+            },
+            {
+              "label": "Tests",
+              "text": "Legality, publicity, universality, and effect on the weakest."
+            },
+            {
+              "label": "Institutions",
+              "text": "Codes of ethics, ethics committees, protected reporting channels."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Reduce discretion, increase transparency, define accountability at each level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Chief Medical Officer has one ventilator free. A 70-year-old retired teacher arrived first; a 30-year-old labourer, sole earner for five, arrives minutes later in worse condition; a legislator telephones for a third patient. How should the dilemma be resolved? (15 marks)",
+          "steps": [
+            "Intro: a right-versus-right dilemma (queue fairness against medical need), plus a temptation (the telephone call).",
+            "Set aside the temptation: influence is not a criterion; log the call.",
+            "Stakeholders and values: three patients, families, staff; equality, need, utility, rule of law.",
+            "Options: first come first served (simple, ignores need); clinical triage by urgency and likely benefit (accepted medical ethics); social worth (discriminatory).",
+            "Course: apply the hospital's written triage protocol, decided by the treating team, documented; arrange transfer or alternative support for the others; inform families honestly.",
+            "Conclusion: a published rule applied impartially is the ethical answer to scarcity.",
+            "For 10 marks: merge stakeholders and options."
+          ],
+          "answer": "Separate temptation from true dilemma, then decide by a declared method that puts law and the most vulnerable first."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Define with examples: ethical dilemma in public service; wants the right-versus-right idea."
+            },
+            {
+              "angle": "Discuss: ethical concerns in private institutions; wants profit pressure and safeguards."
+            },
+            {
+              "angle": "Compare: dilemmas of public and private sector managers; wants similarities and differences."
+            },
+            {
+              "angle": "Explain: process of resolving an ethical dilemma; wants steps and tests."
+            },
+            {
+              "angle": "Case study: every GS4 case; name the dilemma before the options."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

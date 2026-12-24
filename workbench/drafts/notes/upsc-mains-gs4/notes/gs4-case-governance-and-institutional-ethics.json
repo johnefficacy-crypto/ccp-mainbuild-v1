@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-governance-and-institutional-ethics",
+  "title": "Governance and institutional ethics: case studies",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "ce6d93a9-3fb8-4090-b791-52f91efef4af",
+    "microtopic_name": "Governance & institutional ethics (case studies)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 14, 16 and 315 to 320",
+    "Public Examinations (Prevention of Unfair Means) Act, 2024",
+    "T.S.R. Subramanian v. Union of India (Supreme Court, 2013)",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)"
+  ],
+  "one_line": "Institutional cases ask whether you will protect an institution's reputation or its integrity when the two part; admitting failure, fixing responsibility and repairing the process preserves credibility, concealment destroys it.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "core",
+      "prompt": "What is the usual dilemma in institutional cases?",
+      "answer": "Loyalty to the institution's image against its purpose and the people it serves.",
+      "section_key": "core"
+    },
+    {
+      "key": "art16",
+      "prompt": "Which Articles make fair public recruitment a constitutional duty?",
+      "answer": "Articles 14 and 16: equality of opportunity in public employment.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "psc",
+      "prompt": "Which Articles govern Public Service Commissions?",
+      "answer": "Articles 315 to 323; removal of members under Article 317.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pea",
+      "prompt": "What does the Public Examinations (Prevention of Unfair Means) Act, 2024 punish?",
+      "answer": "Leaks, impersonation and tampering in central public examinations: three to five years' imprisonment; organised crime five to ten years with fine of at least ₹1 crore.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "tsr",
+      "prompt": "What did T.S.R. Subramanian (2013) direct?",
+      "answer": "Civil Services Boards, fixed minimum tenure, and recording of oral instructions.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "test",
+      "prompt": "What is the credibility test for an institution in crisis?",
+      "answer": "Speed and honesty of disclosure, an independent inquiry, remedy for those affected, and process reform.",
+      "section_key": "frame"
+    },
+    {
+      "key": "capture",
+      "prompt": "What is institutional capture?",
+      "answer": "An institution serving those it should regulate or select among, rather than the public.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Institutional integrity",
+              "definition": "An institution acting consistently with its declared purpose."
+            },
+            {
+              "term": "Institutional capture",
+              "definition": "Control of an institution by private or partisan interests."
+            },
+            {
+              "term": "Autonomy",
+              "definition": "Freedom to decide within the mandate without outside direction."
+            },
+            {
+              "term": "Collective responsibility",
+              "definition": "A body answering as a whole for decisions it took together."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Candour about failure; fairness to all affected; resisting 'protect the image'; separating the wrongdoer from the institution."
+            },
+            {
+              "label": "Settings",
+              "text": "Recruitment bodies, universities, regulators, cooperatives, local bodies, boards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Purpose",
+              "State what the institution exists to do",
+              "Measure every option against it"
+            ],
+            [
+              "2. What went wrong",
+              "Fact, extent, who knows, what is still unknown",
+              "Do not presume guilt"
+            ],
+            [
+              "3. Stakeholders",
+              "Those served, honest staff, wrongdoers, public trust",
+              "Name the silent majority"
+            ],
+            [
+              "4. Issues",
+              "Integrity against image; fairness; legality; pressure from the head",
+              "Label the conflict"
+            ],
+            [
+              "5. Options",
+              "Conceal; partial fix; full disclosure with remedy",
+              "Merits and demerits"
+            ],
+            [
+              "6. Decision",
+              "Secure evidence, independent inquiry, interim relief, communicate",
+              "Sequence and timelines"
+            ],
+            [
+              "7. Reform",
+              "Process redesign, technology, accountability",
+              "Ends on prevention"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Articles 14 and 16",
+              "1950",
+              "Fair selection"
+            ],
+            [
+              "Articles 315 to 323",
+              "1950",
+              "Public Service Commissions"
+            ],
+            [
+              "Vineet Narain v. Union of India",
+              "1997",
+              "Insulating institutions from interference"
+            ],
+            [
+              "Prakash Singh v. Union of India",
+              "2006",
+              "Police reforms: tenure, boards, complaints authority"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Institutional framework for integrity"
+            ],
+            [
+              "T.S.R. Subramanian v. Union of India",
+              "2013",
+              "Tenure and written orders"
+            ],
+            [
+              "Public Examinations (Prevention of Unfair Means) Act",
+              "2024",
+              "Leaks as organised crime"
+            ],
+            [
+              "RTI Act, section 4",
+              "2005",
+              "Proactive disclosure of procedures and decisions"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Image first",
+              "text": "Recommending silence 'to avoid loss of faith'."
+            },
+            {
+              "label": "Collective punishment",
+              "text": "Cancelling everything without assessing the extent, or punishing all candidates for the acts of some."
+            },
+            {
+              "label": "Scapegoat",
+              "text": "Blaming a clerk while the system and seniors escape."
+            },
+            {
+              "label": "No interim relief",
+              "text": "Ignoring candidates' age limits, fees and time."
+            },
+            {
+              "label": "Overstepping",
+              "text": "Acting beyond your role instead of placing the matter before the full body."
+            },
+            {
+              "label": "No reform",
+              "text": "Ending at inquiry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You are Secretary of a State Public Service Commission. Two days after a recruitment examination taken by 4 lakh candidates, you receive credible material that the question paper reached some candidates at three centres the night before, through a printing-press employee. The Chairperson, six months from retirement, says an admission will 'destroy the Commission's name' and wants results declared quietly. Coaching groups are already circulating screenshots.",
+          "steps": [
+            "Stakeholders: 4 lakh candidates, most of them honest; those who cheated; Commission staff; government departments awaiting recruits; public faith in merit.",
+            "Issues: equality of opportunity (Articles 14, 16); institutional integrity against image; duty to the Chairperson against duty to the Commission and the law; scale of remedy.",
+            "Option 1, declare results: avoids embarrassment now; tainted selection, certain litigation, larger loss of faith later.",
+            "Option 2, cancel the whole examination at once: looks decisive; may be disproportionate if the leak was confined.",
+            "Option 3: secure evidence; place the facts in writing before the full Commission; lodge a police complaint under the law on unfair means; withhold results; forensic analysis of centre-wise performance to find the extent.",
+            "Remedy: re-examination for affected centres or for all, as the evidence shows, within a stated time; no fresh fee; age relaxation for the delay.",
+            "Communication: a public statement of facts and next steps; helpline for candidates.",
+            "Reform: secure printing and digital delivery of papers, randomised sets, audit of vendors. Values: fairness, honesty, courage, accountability."
+          ],
+          "answer": "An institution keeps its name by admitting a breach, finding its extent, remedying it fairly and repairing the process, not by hiding it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What are the ethical issues?': wants integrity against image, fairness to candidates, legality."
+            },
+            {
+              "angle": "'What options do you have as Secretary?': wants options within the role, including placing it before the full body."
+            },
+            {
+              "angle": "'How will you deal with the Chairperson?': wants respect, written advice, institutional route."
+            },
+            {
+              "angle": "'What long-term measures?': wants process and technology reform."
+            },
+            {
+              "angle": "Variants: university marks scandal, regulator under pressure from industry, cooperative bank fraud, urban body's building permissions."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

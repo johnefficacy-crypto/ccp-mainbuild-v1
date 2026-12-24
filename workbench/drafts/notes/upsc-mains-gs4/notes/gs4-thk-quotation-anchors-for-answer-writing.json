@@ -1,0 +1,359 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-thk-quotation-anchors-for-answer-writing",
+  "title": "Quotation anchors for ethics answers",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Human Values — Contributions of Moral Thinkers and Administrative Thinkers",
+    "topic_id": "f672a317-4a6e-479c-a2ff-ef70a3caa7c1",
+    "microtopic_id": "41ad5c1f-7129-4d6e-b241-5c67f84cfb99",
+    "microtopic_name": "Frequently cited quotation-anchors for ethics answer-writing"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "Constituent Assembly Debates, 4 November 1948 (B. R. Ambedkar)",
+    "Mundaka Upanishad 3.1.6; Bhagavad Gita 2.47 and 2.50",
+    "Kautilya, Arthashastra 1.19"
+  ],
+  "one_line": "A short, accurate quotation with author and source lifts an ethics answer; a misquoted or misattributed one costs marks. Learn a dozen with certain wording, paraphrase the rest, and always follow with an application.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "acton",
+      "prompt": "Who wrote 'Power tends to corrupt, and absolute power corrupts absolutely'?",
+      "answer": "Lord Acton, in a letter to Bishop Mandell Creighton, 1887. Note 'tends to'.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "socrates",
+      "prompt": "Source of 'The unexamined life is not worth living'?",
+      "answer": "Socrates at his trial, in Plato's Apology.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "motto",
+      "prompt": "Source of 'Satyameva Jayate'?",
+      "answer": "Mundaka Upanishad (3.1.6); the national motto, inscribed below the State Emblem.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ias",
+      "prompt": "What is 'Yogah karmasu kaushalam'?",
+      "answer": "'Yoga is excellence in action', Bhagavad Gita 2.50; the motto of the Indian Administrative Service.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ambedkar",
+      "prompt": "Complete: 'Constitutional morality is not…'",
+      "answer": "'…a natural sentiment. It has to be cultivated.' Ambedkar, Constituent Assembly, 4 November 1948.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "aristotle",
+      "prompt": "Is 'We are what we repeatedly do' Aristotle's own line?",
+      "answer": "No. It is Will Durant's summary (1926) of Aristotle's view that virtue is formed by habit; cite it as a paraphrase.",
+      "section_key": "issues"
+    },
+    {
+      "key": "bethechange",
+      "prompt": "Did Gandhi say 'Be the change you wish to see in the world'?",
+      "answer": "The line is not found in his writings; it paraphrases his idea that changing ourselves changes the world. Do not put it in quotation marks.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Quotation",
+              "definition": "The author's exact words, in quotation marks, with the name."
+            },
+            {
+              "term": "Paraphrase",
+              "definition": "The idea in your words, attributed without quotation marks; safe when wording is uncertain."
+            },
+            {
+              "term": "Misattribution",
+              "definition": "A line credited to someone who did not say it; common with Gandhi, Einstein, Aristotle and Burke."
+            },
+            {
+              "term": "Anchor",
+              "definition": "A quotation used to open or close an answer and tie the argument to a recognised authority."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Where",
+              "text": "Introduction or conclusion; at most two in an answer."
+            },
+            {
+              "label": "Always",
+              "text": "Follow with one line on what it means for a public servant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Fourteen safe anchors",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Quotation",
+            "Author and source",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "'The unexamined life is not worth living.'",
+              "Socrates, in Plato's Apology",
+              "Self-awareness, conscience"
+            ],
+            [
+              "'Act only according to that maxim whereby you can at the same time will that it should become a universal law.'",
+              "Kant, Groundwork (1785)",
+              "Duty, impartial rules"
+            ],
+            [
+              "'It is better to be Socrates dissatisfied than a fool satisfied.'",
+              "J. S. Mill, Utilitarianism (1863)",
+              "Quality of happiness"
+            ],
+            [
+              "'Justice is the first virtue of social institutions, as truth is of systems of thought.'",
+              "Rawls, A Theory of Justice (1971)",
+              "Social justice"
+            ],
+            [
+              "'Power tends to corrupt, and absolute power corrupts absolutely.'",
+              "Lord Acton (1887)",
+              "Checks and accountability"
+            ],
+            [
+              "'Injustice anywhere is a threat to justice everywhere.'",
+              "Martin Luther King Jr., Letter from Birmingham Jail (1963)",
+              "Rights of the marginalised"
+            ],
+            [
+              "'With malice toward none, with charity for all.'",
+              "Lincoln, Second Inaugural (1865)",
+              "Reconciliation"
+            ],
+            [
+              "'In the happiness of his subjects lies the king's happiness; in their welfare his welfare.'",
+              "Kautilya, Arthashastra 1.19",
+              "Purpose of governance"
+            ],
+            [
+              "'Constitutional morality is not a natural sentiment. It has to be cultivated.'",
+              "Ambedkar (1948)",
+              "Constitutional values"
+            ],
+            [
+              "'Integrity without knowledge is weak and useless, and knowledge without integrity is dangerous and dreadful.'",
+              "Samuel Johnson, Rasselas (1759)",
+              "Integrity and competence"
+            ],
+            [
+              "'Where the mind is without fear and the head is held high.'",
+              "Tagore, Gitanjali",
+              "Freedom, dignity"
+            ],
+            [
+              "'Arise, awake, and stop not till the goal is reached.'",
+              "Vivekananda, after the Katha Upanishad",
+              "Dedication"
+            ],
+            [
+              "'Satyameva Jayate' (truth alone triumphs)",
+              "Mundaka Upanishad",
+              "Honesty, transparency"
+            ],
+            [
+              "'Karmanye vadhikaraste ma phaleshu kadachana' (your right is to action alone, never to its fruits)",
+              "Bhagavad Gita 2.47",
+              "Duty without attachment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Source",
+            "How to use it"
+          ],
+          "rows": [
+            [
+              "Gandhi's talisman",
+              "1948",
+              "Paraphrase: recall the poorest person and ask if the step helps him"
+            ],
+            [
+              "Gandhi's seven social sins",
+              "1925",
+              "List, not a sentence; name two or three relevant ones"
+            ],
+            [
+              "Gandhi on need and greed",
+              "recorded by Pyarelal",
+              "Earth has enough for everyone's need, not for everyone's greed (attributed; paraphrase)"
+            ],
+            [
+              "Nehru, 'Tryst with Destiny'",
+              "14 to 15 August 1947",
+              "Service of India as service of the millions who suffer"
+            ],
+            [
+              "A. P. J. Abdul Kalam",
+              "—",
+              "Father, mother and teacher as the three who can make a corruption-free nation"
+            ],
+            [
+              "Patel to probationers",
+              "1947",
+              "Impartiality and incorruptibility of administration"
+            ],
+            [
+              "Aristotle on anger",
+              "Nicomachean Ethics",
+              "Right person, degree, time, purpose, way: not easy (paraphrase)"
+            ],
+            [
+              "Confucius",
+              "Analects",
+              "Do not impose on others what you do not wish for yourself"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Common errors",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Misattribution",
+              "text": "'Be the change' (Gandhi), 'We are what we repeatedly do' (Aristotle), 'The only thing necessary for the triumph of evil…' (Burke) are not found in those authors' works."
+            },
+            {
+              "label": "Misquotation",
+              "text": "Dropping 'tends to' from Acton changes the meaning."
+            },
+            {
+              "label": "Overuse",
+              "text": "Three quotations in 150 words leave no room for argument."
+            },
+            {
+              "label": "Irrelevance",
+              "text": "A famous line that does not bear on the question."
+            },
+            {
+              "label": "No application",
+              "text": "Quotation left hanging."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "How to use quotations",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Fix wording",
+              "text": "Learn twelve to fifteen lines exactly, with author."
+            },
+            {
+              "label": "Paraphrase otherwise",
+              "text": "'Gandhi held that…' is always safe."
+            },
+            {
+              "label": "Place",
+              "text": "Open with the quotation or close with it; not both."
+            },
+            {
+              "label": "Explain",
+              "text": "One line on meaning, one on application."
+            },
+            {
+              "label": "Balance",
+              "text": "Indian and Western, ancient and modern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "'Power tends to corrupt, and absolute power corrupts absolutely.' What does this quotation convey to you in the present context? (10 marks) Show the structure.",
+          "steps": [
+            "Attribute and state the meaning: Acton (1887): unchecked authority weakens moral restraint; 'tends' signals a tendency, not a law.",
+            "Why it happens: discretion without scrutiny, flattery, distance from consequences.",
+            "Present context: monopoly and discretion in licensing; concentration of office; opaque funding.",
+            "Counter-view: power also enables good (Patel, Sreedharan); character and institutions decide.",
+            "Checks: separation of powers, RTI Act, audit, free press, fixed tenure, conscience.",
+            "Conclusion: power must be made accountable; close with Kautilya on the ruler's welfare lying in the subjects' welfare."
+          ],
+          "answer": "Explain the quotation, test it against a counter-view, apply it to governance, and end with the safeguard."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What does this quotation mean to you?': wants meaning, relevance, example, in about 150 words."
+            },
+            {
+              "angle": "'Present context': wants a current governance illustration, not history."
+            },
+            {
+              "angle": "Three quotations in one question (10 marks each): wants equal, compact treatment."
+            },
+            {
+              "angle": "Quotation with a hidden debate: wants a counter-view before agreement."
+            },
+            {
+              "angle": "Essay or case-study conclusion: a single apt line with author."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-public-safety-and-procurement-under-pressure",
+  "title": "Case studies: public safety and procurement under pressure",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "049901d3-a4a5-41ea-a138-c0eec3f3d0c3",
+    "microtopic_name": "Case studies: public-safety & procurement dilemmas under pressure"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "General Financial Rules, 2017 (Rules 21, 149, 166 and 173)",
+    "Disaster Management Act, 2005, section 50",
+    "Central Vigilance Commission, guidelines on tendering and Integrity Pact",
+    "Prevention of Corruption Act, 1988 (as amended 2018), section 17A"
+  ],
+  "one_line": "When safety demands speed and procurement rules demand process, use the emergency routes the rules themselves provide, never certify what is unsafe, and put reasons, rates and approvals on record.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "r166",
+      "prompt": "When does GFR Rule 166 allow a single tender?",
+      "answer": "When only one source exists, or in an emergency recorded in writing with the competent authority's approval, or for standardisation with existing equipment.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "r21",
+      "prompt": "What does GFR Rule 21 demand?",
+      "answer": "The prudence a person of ordinary care shows with his own money; no spending for one's own advantage.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s50",
+      "prompt": "What does section 50 of the Disaster Management Act permit?",
+      "answer": "Emergency procurement with the tender procedure waived, on a certificate of necessity.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ip",
+      "prompt": "What is an Integrity Pact?",
+      "answer": "Agreement between buyer and bidders not to pay or accept bribes, monitored by Independent External Monitors; promoted by the CVC.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s-17a",
+      "prompt": "How does section 17A protect an honest decision?",
+      "answer": "Prior approval is needed before inquiry into a decision taken in discharge of official duty.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "safety",
+      "prompt": "What is the fixed point in these cases?",
+      "answer": "Never certify, open or continue to use what is unsafe; safety is not traded for schedule or prestige.",
+      "section_key": "core"
+    },
+    {
+      "key": "split",
+      "prompt": "What is splitting of purchases?",
+      "answer": "Breaking a requirement into small orders to stay under a financial limit; prohibited.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Public procurement",
+              "definition": "Purchase of goods, works and services with public money."
+            },
+            {
+              "term": "Single tender",
+              "definition": "Award to one chosen source without competition; an exception needing recorded justification."
+            },
+            {
+              "term": "Conflict of interest",
+              "definition": "A decision-maker's link to a bidder."
+            },
+            {
+              "term": "Standards of financial propriety",
+              "definition": "Economy, legality, no personal advantage (GFR Rule 21)."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Whether you can be fast and clean together; whether you resist a 'helpful' vendor recommended from above; whether safety stays first."
+            },
+            {
+              "label": "Values in tension",
+              "text": "Urgency against due process; obedience against integrity; reputation of the event against risk to life."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Risk",
+              "State the hazard, who is exposed, by when",
+              "Safety first, in the opening line"
+            ],
+            [
+              "2. Stakeholders",
+              "Public at risk, vendors, superiors, staff, auditors",
+              "Honest competitors are stakeholders"
+            ],
+            [
+              "3. Issues",
+              "Life; probity; pressure; personal liability",
+              "Name the conflict of interest if any"
+            ],
+            [
+              "4. Lawful fast routes",
+              "Emergency clause, limited tender, rate contract, GeM, departmental execution",
+              "Cite the rule"
+            ],
+            [
+              "5. Options",
+              "Yield; refuse and stall; fast and documented",
+              "Merits and demerits"
+            ],
+            [
+              "6. Decision",
+              "Interim safety measure plus proper procurement",
+              "Separate 'make safe now' from 'buy properly'"
+            ],
+            [
+              "7. Record and review",
+              "Reasons, quotations, third-party check, post-facto approval",
+              "Protects public and officer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "GFR Rule 166",
+              "2017",
+              "Single tender conditions"
+            ],
+            [
+              "GFR Rule 149",
+              "2017",
+              "Purchase through Government e-Marketplace"
+            ],
+            [
+              "GFR Rule 173",
+              "2017",
+              "Transparency, competition, fairness in procurement"
+            ],
+            [
+              "Disaster Management Act, section 50",
+              "2005",
+              "Emergency procurement"
+            ],
+            [
+              "CVC Integrity Pact",
+              "2007 onwards",
+              "Clean bidding"
+            ],
+            [
+              "Prevention of Corruption Act, section 17A",
+              "2018",
+              "Protection of bona fide decisions"
+            ],
+            [
+              "Centre for Public Interest Litigation v. Union of India (2G)",
+              "2012",
+              "Fair, transparent allocation"
+            ],
+            [
+              "CAG audit (Articles 148 to 151)",
+              "1950",
+              "Accountability after the event"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "False choice",
+              "text": "Treating it as 'rules or lives'; the rules contain emergency routes."
+            },
+            {
+              "label": "Verbal approvals",
+              "text": "Acting on a telephone instruction without record."
+            },
+            {
+              "label": "Vendor capture",
+              "text": "Accepting the recommended contractor because he is 'ready'."
+            },
+            {
+              "label": "Unsafe compromise",
+              "text": "Partial opening or certification to save face."
+            },
+            {
+              "label": "Hero complex",
+              "text": "Bypassing every rule and calling it decisiveness."
+            },
+            {
+              "label": "No aftercare",
+              "text": "No audit, no fixing of responsibility for why the crisis arose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Ten days before an annual fair that brings five lakh pilgrims, an inspection finds the only river bridge to the site structurally unsafe for crowds. Proper repair by tender would take three months. A contractor close to the district's minister offers to 'fix it in a week' at twice the estimated cost, by nomination; the minister's office says the fair must not be disturbed and the bridge must stay open. You are the District Magistrate.",
+          "steps": [
+            "Stakeholders: pilgrims and residents; shopkeepers who depend on the fair; the minister; contractor and other eligible firms; engineers; yourself as accountable officer.",
+            "Issues: public safety against prestige and livelihood; probity in procurement; conflict of interest; pressure; possible criminal liability if the bridge fails.",
+            "Fixed point: an unsafe bridge is not opened to crowds on anyone's instruction.",
+            "Option 1, award to the favoured contractor: quick; double cost, no competition, doubtful quality in a week; reject.",
+            "Option 2, cancel the fair: safe; heavy cost to livelihood and faith; premature.",
+            "Option 3: close the bridge to crowds; technical audit by a government engineering institute; temporary pontoon or Bailey bridge through the public works department or the Army; ferries; regulated crowd flow; emergency limited tender among empanelled firms with recorded reasons and a reasonable rate; permanent repair by open tender later.",
+            "Handling pressure: brief the minister with the engineers' report in writing; offer the safe plan; record any contrary instruction.",
+            "Values: primacy of life, integrity, courage, accountability, problem-solving."
+          ],
+          "answer": "Make it safe at once, buy quickly through the emergency routes with reasons on record, and refuse both the unsafe opening and the nominated contract."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What are the ethical issues?': wants safety, probity, conflict of interest, pressure."
+            },
+            {
+              "angle": "'Evaluate the options': wants the favoured-vendor option examined on cost, quality and legality."
+            },
+            {
+              "angle": "'What will you do and why?': wants interim safety plus lawful procurement, with rule numbers."
+            },
+            {
+              "angle": "'How will you deal with your superior?': wants written advice, alternatives, record."
+            },
+            {
+              "angle": "Variants: fire clearance for a crowded building, emergency medical purchase, substandard material found mid-project."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

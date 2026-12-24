@@ -1,0 +1,357 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-ethics-in-sports",
+  "title": "Ethics in sports",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "c831f1f7-753c-43da-811b-fef058921cf1",
+    "microtopic_name": "Ethics in sports"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "World Anti-Doping Code (World Anti-Doping Agency)",
+    "National Anti-Doping Act, 2022",
+    "Supreme Court Committee on Reforms in Cricket (Justice R. M. Lodha Committee), Report (2016)",
+    "UNESCO International Convention against Doping in Sport (2005)"
+  ],
+  "one_line": "Sport depends on fair play: equal rules, honest effort and respect for opponents. Doping, fixing, age fraud, harassment and poor governance of federations break that trust and are met by codes, law and independent oversight.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "values",
+      "prompt": "Name the three Olympic values.",
+      "answer": "Excellence, respect and friendship.",
+      "section_key": "core"
+    },
+    {
+      "key": "wada",
+      "prompt": "When was WADA set up and what does it publish?",
+      "answer": "1999; the World Anti-Doping Code (in force 2004) and the annual Prohibited List.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nada",
+      "prompt": "Which Indian law gives the anti-doping agency statutory status?",
+      "answer": "National Anti-Doping Act, 2022.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "strict",
+      "prompt": "What is strict liability in doping?",
+      "answer": "The athlete is responsible for any prohibited substance found in the sample, whatever the intent.",
+      "section_key": "core"
+    },
+    {
+      "key": "lodha",
+      "prompt": "What did the Lodha Committee recommend?",
+      "answer": "Age and tenure limits, cooling-off periods, one State one vote, no ministers or civil servants as office-bearers, and conflict-of-interest rules for cricket administration.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fix",
+      "prompt": "Match-fixing versus spot-fixing?",
+      "answer": "Match-fixing rigs the result; spot-fixing rigs a specific event within a game for betting.",
+      "section_key": "core"
+    },
+    {
+      "key": "motto",
+      "prompt": "What is the Olympic motto since 2021?",
+      "answer": "'Faster, Higher, Stronger: Together'.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Fair play",
+              "definition": "Competing within the rules and their spirit, with respect for opponents and officials."
+            },
+            {
+              "term": "Sportsmanship",
+              "definition": "Grace in victory and defeat; valuing the contest over the result."
+            },
+            {
+              "term": "Doping",
+              "definition": "Use of prohibited substances or methods to enhance performance."
+            },
+            {
+              "term": "Match-fixing",
+              "definition": "Manipulating a result or event for gain."
+            },
+            {
+              "term": "Conflict of interest",
+              "definition": "An administrator's private stake in teams, contracts or selection."
+            },
+            {
+              "term": "Safe sport",
+              "definition": "Freedom from harassment and abuse in training and competition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Ethical issues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "Why it is wrong",
+            "Illustration",
+            "Response"
+          ],
+          "rows": [
+            [
+              "Doping",
+              "Unfair advantage; health risk; deceives spectators",
+              "State-sponsored doping exposed by the McLaren report (2016)",
+              "World Anti-Doping Code; National Anti-Doping Act, 2022"
+            ],
+            [
+              "Fixing and betting",
+              "Destroys uncertainty of outcome",
+              "IPL spot-fixing (2013); Mudgal Committee",
+              "Lodha reforms; Law Commission 276th Report (2018) on regulating betting"
+            ],
+            [
+              "Age and identity fraud",
+              "Cheats younger athletes",
+              "Over-age players in junior events",
+              "Medical tests; database"
+            ],
+            [
+              "Governance",
+              "Office held for decades; opaque selection",
+              "Federations run by non-sportspersons",
+              "National Sports Development Code, 2011; court-appointed administrators"
+            ],
+            [
+              "Harassment and abuse",
+              "Violates dignity; power imbalance",
+              "Complaints by women athletes against officials",
+              "Internal committees under the 2013 Act; safe-sport policies"
+            ],
+            [
+              "Gender eligibility",
+              "Fairness to women's category against dignity and privacy of the athlete",
+              "Dutee Chand before the Court of Arbitration for Sport (2015)",
+              "Sport-specific rules; contested"
+            ],
+            [
+              "Commercialisation",
+              "Money over athlete welfare",
+              "Fixture congestion; surrogate advertising",
+              "Athlete representation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "WADA",
+              "1999",
+              "Global anti-doping body"
+            ],
+            [
+              "Match-fixing scandal in cricket",
+              "2000",
+              "Bans on players"
+            ],
+            [
+              "UNESCO Convention against Doping",
+              "2005",
+              "Binds governments"
+            ],
+            [
+              "National Sports Development Code",
+              "2011",
+              "Good-governance norms for federations"
+            ],
+            [
+              "Justice Mudgal Committee",
+              "2014",
+              "IPL betting and spot-fixing inquiry"
+            ],
+            [
+              "Justice Lodha Committee",
+              "2016",
+              "Structural reform of the BCCI; accepted by the Supreme Court"
+            ],
+            [
+              "Law Commission, 276th Report",
+              "2018",
+              "Regulate rather than ban betting"
+            ],
+            [
+              "National Anti-Doping Act",
+              "2022",
+              "Statutory framework; appeal panels"
+            ],
+            [
+              "Pierre de Coubertin",
+              "1896 onwards",
+              "'The important thing is not to win but to take part'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "sports-gov",
+              "claim": "National Sports Governance Act",
+              "value": "Enacted in August 2025: National Sports Board, National Sports Tribunal, norms for federations",
+              "as_of": "2025-08-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Youth Affairs and Sports"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Win-at-all-costs culture",
+              "text": "Rewards and jobs tied only to medals."
+            },
+            {
+              "label": "Ignorance",
+              "text": "Young athletes take supplements on coaches' advice; strict liability falls on them."
+            },
+            {
+              "label": "Capture of federations",
+              "text": "Political and business control; athletes without voice."
+            },
+            {
+              "label": "Weak testing reach",
+              "text": "Few tests at junior and State level."
+            },
+            {
+              "label": "Power imbalance",
+              "text": "Selection controlled by those complained against."
+            },
+            {
+              "label": "Betting economy",
+              "text": "Illegal markets fund fixing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Education",
+              "text": "Anti-doping and integrity modules from junior level."
+            },
+            {
+              "label": "Governance",
+              "text": "Term limits, athlete representation, independent ethics and selection panels."
+            },
+            {
+              "label": "Enforcement",
+              "text": "More testing, intelligence-led; criminal liability for traffickers and fixers, not only athletes."
+            },
+            {
+              "label": "Safe sport",
+              "text": "Independent complaint mechanism; protection from retaliation."
+            },
+            {
+              "label": "Values",
+              "text": "Reward fair play; support athletes' education and post-career life."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You are Director of Sports in a State. A promising 17-year-old sprinter from a poor family tests positive at a State meet; she says her coach gave her 'vitamins'. The coach has produced several medal winners. How will you act? (15 marks)",
+          "steps": [
+            "Intro: strict liability protects fair competition; the athlete is also a minor under an adult's authority.",
+            "Stakeholders: the athlete, clean competitors, the coach and his other trainees, the State's reputation.",
+            "Issues: fairness to others; proportionality to a minor; accountability of the coach; systemic doping.",
+            "Options: hush it up (unfair, illegal); maximum penalty on the athlete alone (ignores the adult); process under anti-doping rules with full inquiry into the coach.",
+            "Course: refer the case to the anti-doping authority; legal and counselling support to the athlete, who may plead reduced fault; suspend and investigate the coach; test his other athletes; education drive.",
+            "Conclusion: punish the system that dopes children, not only the child.",
+            "For 10 marks: merge stakeholders and issues."
+          ],
+          "answer": "Ethics in sport means winning within rules that are the same for all, under administrators who are themselves accountable."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in sports today; wants doping, fixing, governance, harassment."
+            },
+            {
+              "angle": "Examine: doping as an ethical and public-health problem; wants strict liability and the athlete's context."
+            },
+            {
+              "angle": "Analyse: governance of sports federations; wants Lodha principles."
+            },
+            {
+              "angle": "Comment: 'winning is not everything'; wants sportsmanship with examples."
+            },
+            {
+              "angle": "Case study: positive test, selection bias, complaint against a coach."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

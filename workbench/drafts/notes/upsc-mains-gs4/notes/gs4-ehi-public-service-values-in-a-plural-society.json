@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ehi-public-service-values-in-a-plural-society",
+  "title": "Public-service values in a plural society",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Ethics and Human Interface",
+    "topic_id": "a0e0b5e8-61dc-4b6b-9635-7e8715cdb81e",
+    "microtopic_id": "7484e78d-7561-4f06-b68c-78d9138067d4",
+    "microtopic_name": "Public-service values in a plural society"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Preamble, Articles 14 to 16, 25 to 30, 46 and 51A(e)",
+    "S. R. Bommai v. Union of India (Supreme Court, 1994)",
+    "All India Services (Conduct) Rules, 1968 (as amended 2014)",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)"
+  ],
+  "one_line": "In a society of many religions, languages and castes the civil servant's working values are impartiality, tolerance, secular conduct and special care for the weak; the Constitution supplies the standard where group loyalties pull apart.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "secular",
+      "prompt": "Which judgment held secularism to be part of the basic structure?",
+      "answer": "S. R. Bommai v. Union of India (1994).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art15",
+      "prompt": "Which Articles bar discrimination by the State?",
+      "answer": "Article 15 (religion, race, caste, sex, place of birth) and Article 16 (public employment).",
+      "section_key": "core"
+    },
+    {
+      "key": "s-51ae",
+      "prompt": "What does Article 51A(e) require?",
+      "answer": "To promote harmony and the spirit of common brotherhood transcending religious, linguistic and regional diversities, and to renounce practices derogatory to women.",
+      "section_key": "core"
+    },
+    {
+      "key": "impartial",
+      "prompt": "Impartiality versus non-partisanship?",
+      "answer": "Impartiality: no favour among citizens. Non-partisanship: no favour among political parties.",
+      "section_key": "core"
+    },
+    {
+      "key": "tolerance",
+      "prompt": "Define tolerance.",
+      "answer": "Respect for beliefs and practices one does not share, short of accepting harm to others.",
+      "section_key": "core"
+    },
+    {
+      "key": "art46",
+      "prompt": "Which Directive Principle grounds compassion to weaker sections?",
+      "answer": "Article 46: promote educational and economic interests of weaker sections, in particular SCs and STs, and protect them from injustice.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rule",
+      "prompt": "What did the 2014 amendment add to AIS conduct rules?",
+      "answer": "Rule 3(1A): political neutrality, merit, fairness and impartiality, accountability, responsiveness to weaker sections, courtesy.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Pluralism",
+              "definition": "Coexistence of many faiths, languages and ways of life under one political order."
+            },
+            {
+              "term": "Impartiality",
+              "definition": "Decisions on merits alone, without regard to the identity of the person."
+            },
+            {
+              "term": "Non-partisanship",
+              "definition": "Serving the government of the day without leaning to any party."
+            },
+            {
+              "term": "Tolerance",
+              "definition": "Respecting difference; the State's officer goes further and protects it."
+            },
+            {
+              "term": "Compassion towards weaker sections",
+              "definition": "Active concern that turns equal rules into equal outcomes."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Anchor",
+              "text": "Preamble (liberty of belief, fraternity), Articles 14 to 16, 25 to 30, 46, 51A(e) and (f)."
+            },
+            {
+              "label": "Indian secularism",
+              "text": "Equal respect and principled distance, not hostility to religion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "In administration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Value",
+            "What it demands",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Impartiality",
+              "Same rule for every applicant",
+              "Relief distributed by damage assessed, not by community",
+              "Formal equality can ignore unequal starting points"
+            ],
+            [
+              "Secular conduct",
+              "Office kept free of religious preference",
+              "Neutral handling of processions of all faiths under one policy",
+              "Officer's private faith remains his right"
+            ],
+            [
+              "Tolerance",
+              "Protect unpopular speech and custom within law",
+              "Permission for a minority festival despite local objection",
+              "Tolerance ends where harm or coercion begins"
+            ],
+            [
+              "Compassion",
+              "Reach those least able to claim",
+              "Camp at a tribal hamlet for forest-rights claims",
+              "Risks paternalism if people are not heard"
+            ],
+            [
+              "Representativeness",
+              "Administration that reflects society",
+              "Reservation under Article 16(4); local-language staff",
+              "Debate on merit and efficiency (Article 335)"
+            ],
+            [
+              "Constitutional morality",
+              "Constitution above custom or majority feeling",
+              "Protecting an inter-caste couple against community pressure",
+              "Community may see it as imposition"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Secularism as basic structure"
+            ],
+            [
+              "Kesavananda Bharati v. State of Kerala",
+              "1973",
+              "Basic structure itself"
+            ],
+            [
+              "Article 25 to 28",
+              "1950",
+              "Freedom of religion subject to public order, morality, health"
+            ],
+            [
+              "Article 29 and 30",
+              "1950",
+              "Cultural and educational rights of minorities"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3(1A)",
+              "2014",
+              "Statutory list of service values"
+            ],
+            [
+              "Sardar Patel's address to probationers",
+              "21 April 1947",
+              "All-India service as a unifying, impartial frame"
+            ],
+            [
+              "Ashoka's Rock Edict XII",
+              "3rd c. BCE",
+              "Honouring all sects: an Indian root of tolerance"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Values to be put in a code of ethics"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Identity pressure",
+              "text": "Officers pressed by caste, religious or regional groups, including their own."
+            },
+            {
+              "label": "Majoritarian or appeasement charges",
+              "text": "Any decision is read through a communal lens."
+            },
+            {
+              "label": "Political interference",
+              "text": "Transfers used to bend neutral enforcement."
+            },
+            {
+              "label": "Unconscious bias",
+              "text": "Stereotypes shape policing, lending and service delivery."
+            },
+            {
+              "label": "Custom versus rights",
+              "text": "Practices defended as tradition clash with equality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitution as referee",
+              "text": "Decide by Articles 14, 15, 21 and 25, record reasons, apply one standard to all groups."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Statutory code of values; civil service boards for stable tenure."
+            },
+            {
+              "label": "Training",
+              "text": "Sensitisation to local culture, language and bias; field attachment in diverse districts."
+            },
+            {
+              "label": "Dialogue",
+              "text": "Peace committees, early consultation with community elders before flashpoints."
+            },
+            {
+              "label": "Transparency",
+              "text": "Published criteria for relief, permissions and beneficiary lists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Two communities claim the same route for processions on the same day in a town with a history of clashes. As District Magistrate, which values guide you and how? (15 marks)",
+          "steps": [
+            "Intro: in a plural society the officer's neutrality is itself a public good.",
+            "Values: impartiality, secular conduct, tolerance, rule of law, courage.",
+            "Steps: hear both sides together through the peace committee; apply one written policy on routes, timings and sound.",
+            "Offer staggered timings or alternate routes; equal conditions for both; adequate force and videography.",
+            "Record reasons; resist pressure to favour either side; act firmly on any violation whoever commits it.",
+            "Conclusion: fairness seen to be done prevents the next dispute as well as this one.",
+            "For 10 marks: merge the two 'steps' heads."
+          ],
+          "answer": "In a plural society the officer keeps peace by applying one constitutional standard to every group, visibly."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: tolerance and compassion as foundational values; wants definitions with administrative examples."
+            },
+            {
+              "angle": "Examine: impartiality and non-partisanship; wants the difference and why both matter."
+            },
+            {
+              "angle": "Analyse: challenges to neutral administration in a diverse society; wants pressures and safeguards."
+            },
+            {
+              "angle": "Comment: secularism as an administrative value; wants Bommai and conduct, not political debate."
+            },
+            {
+              "angle": "Case study: communal tension, relief distribution or a custom that conflicts with rights."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

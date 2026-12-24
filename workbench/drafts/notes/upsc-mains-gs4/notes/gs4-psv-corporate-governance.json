@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-psv-corporate-governance",
+  "title": "Corporate governance as an ethical question",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Public/Civil Service Values and Ethics in Public Administration",
+    "topic_id": "bf56c652-4e0a-4155-9637-3f918cf444a6",
+    "microtopic_id": "fbe64408-6570-498e-ae35-64133838fe6c",
+    "microtopic_name": "Corporate governance"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013, sections 135, 149, 166, 177 and 245",
+    "SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "SEBI Committee on Corporate Governance (Uday Kotak Committee), Report (2017)",
+    "G20/OECD Principles of Corporate Governance (2023)"
+  ],
+  "one_line": "Corporate governance is the system by which companies are directed and controlled; its ethical core is the fiduciary duty of those who run a company to those whose money and lives depend on it.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cadbury",
+      "prompt": "How did the Cadbury Committee (1992) define corporate governance?",
+      "answer": "The system by which companies are directed and controlled.",
+      "section_key": "core"
+    },
+    {
+      "key": "pillars",
+      "prompt": "Name the four pillars usually cited.",
+      "answer": "Transparency, accountability, fairness and responsibility.",
+      "section_key": "core"
+    },
+    {
+      "key": "s166",
+      "prompt": "What does section 166 require of directors?",
+      "answer": "To act in good faith to promote the objects of the company for the benefit of its members as a whole, and in the best interests of the company, its employees, shareholders, community and environment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "id",
+      "prompt": "What share of the board of a listed public company must be independent directors?",
+      "answer": "At least one-third (section 149(4)); at least one woman director is also required.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vigil",
+      "prompt": "Which section requires a vigil mechanism?",
+      "answer": "Section 177(9): listed companies must have a mechanism for directors and employees to report genuine concerns.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "satyam",
+      "prompt": "What did the Satyam case (2009) expose?",
+      "answer": "Falsified accounts over years, with failure of auditors and independent directors; it shaped the Companies Act, 2013.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nfra",
+      "prompt": "What is NFRA?",
+      "answer": "National Financial Reporting Authority, set up in 2018 under section 132 to oversee auditors of listed and large companies.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Corporate governance",
+              "definition": "Structures and processes for the direction and control of companies."
+            },
+            {
+              "term": "Fiduciary duty",
+              "definition": "Duty of directors to act for the company and its stakeholders, not themselves."
+            },
+            {
+              "term": "Agency problem",
+              "definition": "Managers (agents) may pursue their own interest against owners (principals)."
+            },
+            {
+              "term": "Independent director",
+              "definition": "A non-executive director with no material link to the company or promoters."
+            },
+            {
+              "term": "Related-party transaction",
+              "definition": "A deal between the company and those who control or manage it."
+            },
+            {
+              "term": "Stakeholder theory",
+              "definition": "The firm owes duties to all affected, not only shareholders (Freeman, 1984)."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Neighbour",
+              "text": "The management note on the concept and principles of corporate governance covers the mechanisms; this note takes the ethical angle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "Ethical basis",
+            "Indian provision",
+            "Typical failure"
+          ],
+          "rows": [
+            [
+              "Transparency",
+              "Honesty to those who trust you with money",
+              "Continuous disclosure under LODR",
+              "Cooked books; hidden liabilities"
+            ],
+            [
+              "Accountability",
+              "Power answers for its use",
+              "Audit committee (section 177); auditor rotation (section 139)",
+              "Captive auditors"
+            ],
+            [
+              "Fairness",
+              "Equal treatment of minority shareholders",
+              "Approval of related-party transactions (section 188); class action (section 245)",
+              "Tunnelling to promoter entities"
+            ],
+            [
+              "Responsibility",
+              "Duty to employees, community, environment",
+              "Section 166(2); CSR under section 135",
+              "Externalities ignored"
+            ],
+            [
+              "Independence",
+              "Unbiased oversight",
+              "One-third independent directors; Schedule IV code",
+              "Directors chosen by, and loyal to, promoters"
+            ],
+            [
+              "Integrity of markets",
+              "No trading on private information",
+              "SEBI (Prohibition of Insider Trading) Regulations, 2015",
+              "Insider trading, front-running"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Cadbury Committee (UK)",
+              "1992",
+              "Definition; board and audit reforms"
+            ],
+            [
+              "CII Desirable Corporate Governance Code",
+              "1998",
+              "First Indian code (voluntary)"
+            ],
+            [
+              "Kumar Mangalam Birla Committee",
+              "1999",
+              "Led to Clause 49 of the listing agreement (2000)"
+            ],
+            [
+              "Narayana Murthy Committee",
+              "2003",
+              "Audit committees; whistle-blower policy"
+            ],
+            [
+              "Satyam",
+              "2009",
+              "Audit and board failure"
+            ],
+            [
+              "Companies Act",
+              "2013",
+              "Independent directors, CSR, class actions, NFRA"
+            ],
+            [
+              "SEBI LODR Regulations",
+              "2015",
+              "Replaced the listing agreement"
+            ],
+            [
+              "Uday Kotak Committee",
+              "2017",
+              "Board composition, disclosures, role of chairperson"
+            ],
+            [
+              "IL&FS default",
+              "2018",
+              "Failure of board, auditors and rating agencies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Promoter dominance",
+              "text": "Concentrated ownership makes independence nominal."
+            },
+            {
+              "label": "Auditor capture",
+              "text": "Fee dependence; non-audit services."
+            },
+            {
+              "label": "Passive boards",
+              "text": "Directors approve what they do not examine."
+            },
+            {
+              "label": "Short-termism",
+              "text": "Quarterly results over long-term value and stakeholders."
+            },
+            {
+              "label": "Public sector companies",
+              "text": "Vacant independent-director posts; ministerial directions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Companies Act, 2013; LODR; NFRA; insider-trading rules; stewardship codes for institutional investors."
+            },
+            {
+              "label": "Kotak Committee",
+              "text": "Stronger board evaluation; more disclosure of related-party dealings and auditor credentials."
+            },
+            {
+              "label": "Independence",
+              "text": "Minority shareholders' voice in appointing independent directors."
+            },
+            {
+              "label": "Whistle-blowing",
+              "text": "Protected, anonymous channels reporting to the audit committee."
+            },
+            {
+              "label": "Culture",
+              "text": "Tone at the top; ethics code with consequences for senior executives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "The chief financial officer of a listed company tells you, the company secretary, that the promoter wants a large interest-free loan to a group firm shown as a trade advance so that it avoids shareholder approval. Analyse the governance and ethical issues and your course of action. (15 marks)",
+          "steps": [
+            "Intro: governance protects those who are not in the room: minority shareholders, lenders, employees.",
+            "Issues: disguised related-party transaction; misstatement of accounts; fairness to minority shareholders; your professional duty.",
+            "Law: sections 185 and 188, Companies Act; LODR disclosure; audit committee approval.",
+            "Options: comply (complicity, personal liability); refuse and stay silent (harm continues); refuse and escalate.",
+            "Course: advise in writing that it needs audit committee and shareholder approval with full disclosure; place before the audit committee; use the vigil mechanism or inform the statutory auditor if overridden.",
+            "Conclusion: loyalty is owed to the company, not to the promoter.",
+            "For 10 marks: merge issues and law."
+          ],
+          "answer": "Good corporate governance is the practice of fiduciary honesty: decisions disclosed, checked by independent eyes and fair to those without control."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Define: corporate governance and its principles; wants pillars with provisions."
+            },
+            {
+              "angle": "Examine: why corporate governance fails despite regulation; wants promoter dominance, auditors, culture."
+            },
+            {
+              "angle": "Discuss: role of independent directors and whistle-blowers; wants powers and limits."
+            },
+            {
+              "angle": "Analyse: shareholder versus stakeholder models; wants both positions and section 166."
+            },
+            {
+              "angle": "Case study: accounting manipulation or a related-party deal."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

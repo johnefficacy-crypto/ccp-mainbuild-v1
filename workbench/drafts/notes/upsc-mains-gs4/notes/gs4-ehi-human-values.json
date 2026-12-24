@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ehi-human-values",
+  "title": "Human values: types, sources and role of family, society and school",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Ethics and Human Interface",
+    "topic_id": "a0e0b5e8-61dc-4b6b-9635-7e8715cdb81e",
+    "microtopic_id": "7196e9df-e42c-4bcf-9f4c-e3fe741ad510",
+    "microtopic_name": "Human values"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "Constitution of India: Preamble and Article 51A",
+    "National Education Policy 2020 (Ministry of Education), paragraphs 4.23 and 4.28",
+    "NCERT, Education for Values in Schools: A Framework (2012)"
+  ],
+  "one_line": "Human values are enduring beliefs about what is worth pursuing; family, school and society instil them, and the Preamble and Fundamental Duties state the ones India has chosen as common ground.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define a value.",
+      "answer": "An enduring belief that a particular conduct or end-state is personally or socially preferable.",
+      "section_key": "core"
+    },
+    {
+      "key": "rokeach",
+      "prompt": "What are Rokeach's two kinds of values?",
+      "answer": "Terminal values (desired end-states such as freedom, equality) and instrumental values (modes of conduct such as honesty, courage).",
+      "section_key": "core"
+    },
+    {
+      "key": "agents",
+      "prompt": "Which three institutions does the syllabus name for inculcating values?",
+      "answer": "Family, society and educational institutions.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "duties",
+      "prompt": "Where are citizens' value commitments listed in the Constitution?",
+      "answer": "Article 51A, the eleven Fundamental Duties, added by the 42nd Amendment (1976); the eleventh by the 86th (2002).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nep",
+      "prompt": "What does NEP 2020 say on values?",
+      "answer": "Schools must develop ethical reasoning, constitutional values, empathy, respect for others, cleanliness, courtesy and a spirit of service.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kohlberg",
+      "prompt": "Name Kohlberg's three levels of moral development.",
+      "answer": "Pre-conventional (reward and punishment), conventional (approval, law and order), post-conventional (social contract, universal principles).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "norm",
+      "prompt": "Values versus norms?",
+      "answer": "Values are general standards of the desirable; norms are specific rules of behaviour that follow from them.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Value",
+              "definition": "An enduring belief about what is desirable, guiding choice across situations."
+            },
+            {
+              "term": "Terminal value",
+              "definition": "A preferred end-state of existence: peace, equality, salvation, a comfortable life."
+            },
+            {
+              "term": "Instrumental value",
+              "definition": "A preferred way of acting: honesty, responsibility, courage."
+            },
+            {
+              "term": "Universal human values",
+              "definition": "Truth, love, peace, right conduct, non-violence: held across cultures."
+            },
+            {
+              "term": "Norm",
+              "definition": "A specific social rule derived from a value, backed by approval or sanction."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Features",
+              "text": "Learned, relatively stable, arranged in a hierarchy, carry emotion."
+            },
+            {
+              "label": "Constitutional values",
+              "text": "Justice, liberty, equality, fraternity, dignity of the individual (Preamble)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Who inculcates values",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Agent",
+            "How it instils values",
+            "Illustration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Family",
+              "First model; imitation, affection, discipline",
+              "A child who sees parents return excess change learns honesty",
+              "May pass on prejudice of caste or gender"
+            ],
+            [
+              "School and teachers",
+              "Curriculum, teacher's example, peer life, sport",
+              "Mixed-group projects build cooperation and respect",
+              "Rote moral lessons without practice do not stick"
+            ],
+            [
+              "Society and peers",
+              "Custom, religion, community approval and shame",
+              "Community shramdaan builds a sense of service",
+              "Conformity can enforce regressive norms"
+            ],
+            [
+              "Media and role models",
+              "Stories, public figures, online peers",
+              "Biographies of Kalam or Sreedharan as examples of work ethic",
+              "Consumerism and celebrity culture distort priorities"
+            ],
+            [
+              "State and law",
+              "Constitution, policy, public campaigns",
+              "Swachh Bharat turned cleanliness into a shared value",
+              "Law changes conduct faster than belief"
+            ],
+            [
+              "Workplace",
+              "Organisational culture, leadership",
+              "An office that rewards honest reporting",
+              "Sub-cultures of collusion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Rokeach, The Nature of Human Values",
+              "1973",
+              "Terminal and instrumental values"
+            ],
+            [
+              "Schwartz, theory of basic values",
+              "1992",
+              "Ten values across cultures: benevolence, universalism, security and others"
+            ],
+            [
+              "Kohlberg, stages of moral development",
+              "1958 onwards",
+              "Values mature from fear of punishment to principle"
+            ],
+            [
+              "Article 51A",
+              "1976",
+              "Fundamental Duties as a list of civic values"
+            ],
+            [
+              "Article 51A(k)",
+              "2002",
+              "Parent's duty to provide education to a child of 6 to 14"
+            ],
+            [
+              "NEP 2020",
+              "2020",
+              "Ethics and constitutional values in curriculum"
+            ],
+            [
+              "Gandhi's Nai Talim",
+              "1937",
+              "Education of head, heart and hand through productive work"
+            ],
+            [
+              "Aristotle",
+              "4th c. BCE",
+              "Virtue is acquired by habituation, not by lecture"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Value erosion",
+              "text": "Material success admired regardless of means."
+            },
+            {
+              "label": "Nuclear and busy families",
+              "text": "Less time for transmission by example."
+            },
+            {
+              "label": "Exam-centred schooling",
+              "text": "Marks over character; values taught as a subject."
+            },
+            {
+              "label": "Value conflict",
+              "text": "Tradition against constitutional equality (child marriage, dowry)."
+            },
+            {
+              "label": "Digital influence",
+              "text": "Unfiltered content and anonymity weaken empathy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Family",
+              "text": "Parents model honesty, share chores equally, discuss dilemmas at home."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Experiential learning, community service and discussion of ethical dilemmas in class."
+            },
+            {
+              "label": "Teachers",
+              "text": "Selection and training to stress conduct; the teacher is the curriculum."
+            },
+            {
+              "label": "Society",
+              "text": "Honour integrity publicly; community leaders speak against regressive custom."
+            },
+            {
+              "label": "State",
+              "text": "Constitutional literacy; campaigns that pair law with persuasion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Block Education Officer finds that a school's 'moral science' period is used for extra maths, while bullying of first-generation learners goes unchecked. How should values be inculcated here? (15 marks)",
+          "steps": [
+            "Intro: values are caught through practice, not taught through periods alone.",
+            "Diagnosis: the school treats values as a subject; the hidden curriculum (bullying tolerated) teaches the opposite.",
+            "School: mixed seating and group work, student council, teachers trained to intervene, community service as NEP 2020 suggests.",
+            "Family and society: parent meetings; School Management Committee under the RTE Act, 2009 to monitor.",
+            "Officer's role: review by observation, not paperwork; recognise schools with inclusive practice.",
+            "Conclusion: family, school and society must reinforce the same values for them to hold.",
+            "For 10 marks: merge family and officer's role."
+          ],
+          "answer": "Values take root when the child sees them practised at home, at school and in the community."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: role of family, society and educational institutions in inculcating values; wants each with examples and limits."
+            },
+            {
+              "angle": "Explain: difference between values, ethics and morals; wants crisp definitions."
+            },
+            {
+              "angle": "Examine: decline of values in public life; wants causes and remedies."
+            },
+            {
+              "angle": "Comment on a quotation: for instance Kalam on father, mother and teacher; wants the three agents linked to integrity."
+            },
+            {
+              "angle": "Case study: school, hostel or training academy where conduct and stated values diverge."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

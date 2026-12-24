@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-psv-conscience-vs-conformity",
+  "title": "Conscience versus conformity: the crisis of conscience",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Public/Civil Service Values and Ethics in Public Administration",
+    "topic_id": "bf56c652-4e0a-4155-9637-3f918cf444a6",
+    "microtopic_id": "1eb641d0-a6b8-42e8-9f46-1a3505cbcb04",
+    "microtopic_name": "Conscience vs conformity"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "All India Services (Conduct) Rules, 1968 (as amended 2014), Rule 3(3)",
+    "T.S.R. Subramanian v. Union of India (Supreme Court, 2013)",
+    "Principles of International Law Recognised in the Charter of the Nürnberg Tribunal (International Law Commission, 1950), Principle IV",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)"
+  ],
+  "one_line": "Conformity to lawful orders keeps administration coherent; conscience keeps it moral. When they collide the officer first voices dissent on record through proper channels, and refuses only an order that is illegal or gravely unjust.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "crisis",
+      "prompt": "What is a crisis of conscience?",
+      "answer": "A situation where what one is required to do conflicts with one's moral conviction, so that every course carries a moral cost.",
+      "section_key": "core"
+    },
+    {
+      "key": "rule3",
+      "prompt": "What does Rule 3(3) of the AIS conduct rules say?",
+      "answer": "An officer acts on his best judgement except when under direction of a superior; such direction should be in writing, or confirmed in writing soon after.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nuremberg",
+      "prompt": "What is Nuremberg Principle IV?",
+      "answer": "Acting under superior orders does not relieve a person of responsibility if a moral choice was in fact possible.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "milgram",
+      "prompt": "What did Milgram's experiments (1961 to 1963) show?",
+      "answer": "Ordinary people will inflict apparent harm when an authority instructs them: obedience can override conscience.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "asch",
+      "prompt": "What did Asch (1951) show?",
+      "answer": "Many people deny the evidence of their eyes to agree with a unanimous group.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "arendt",
+      "prompt": "What is the 'banality of evil'?",
+      "answer": "Hannah Arendt's phrase (1963) for great wrongs done by unthinking functionaries following orders.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ladder",
+      "prompt": "What is the ladder of dissent?",
+      "answer": "Advise; record dissent in writing; seek written orders; escalate to the next authority; refuse an illegal order; as last resorts seek transfer, disclose under whistle-blower law, or resign.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Conscience",
+              "definition": "Inner judgement of the rightness of one's own act."
+            },
+            {
+              "term": "Conformity",
+              "definition": "Changing behaviour to match group norms or expectations."
+            },
+            {
+              "term": "Obedience",
+              "definition": "Compliance with the direct command of an authority."
+            },
+            {
+              "term": "Crisis of conscience",
+              "definition": "Acute conflict between duty to obey and moral conviction."
+            },
+            {
+              "term": "Conscientious objection",
+              "definition": "Open refusal, on moral grounds, to take part in an act, accepting the consequences."
+            },
+            {
+              "term": "Groupthink",
+              "definition": "A cohesive group's drive for agreement suppressing doubt (Janis, 1972)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "The two pulls",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Consideration",
+            "For conformity",
+            "For conscience",
+            "In administration"
+          ],
+          "rows": [
+            [
+              "Order",
+              "Hierarchy and unity of command make government work",
+              "Illegal orders bind no one",
+              "Supreme Court: record oral instructions (2013)"
+            ],
+            [
+              "Democracy",
+              "Elected executive decides policy; official implements",
+              "Constitution stands above any government",
+              "Advice before decision, loyalty after, within law"
+            ],
+            [
+              "Fallibility",
+              "Individual conscience can be mistaken or self-serving",
+              "Groups and superiors also err",
+              "Test conscience against law and reasoned ethics"
+            ],
+            [
+              "Accountability",
+              "Responsibility lies with whoever ordered",
+              "'Superior orders' is no defence for wrongdoing",
+              "Officer who signs is answerable"
+            ],
+            [
+              "Consequences",
+              "Dissent may cost career and achieve nothing",
+              "Silence makes one complicit",
+              "Graduated response, not all-or-nothing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Socrates in the Apology and Crito",
+              "399 BCE",
+              "Obeyed conscience, yet accepted the law's penalty"
+            ],
+            [
+              "Thoreau, Civil Disobedience",
+              "1849",
+              "Conscience above unjust law"
+            ],
+            [
+              "Gandhi, statement at Champaran",
+              "1917",
+              "Disobeyed the order 'in obedience to the higher law of our being, the voice of conscience'"
+            ],
+            [
+              "Asch conformity experiments",
+              "1951",
+              "Group pressure"
+            ],
+            [
+              "Milgram obedience experiments",
+              "1961 to 1963",
+              "Authority pressure"
+            ],
+            [
+              "Arendt, Eichmann in Jerusalem",
+              "1963",
+              "Thoughtless obedience"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3(3)",
+              "1968",
+              "Written directions"
+            ],
+            [
+              "T.S.R. Subramanian v. Union of India",
+              "2013",
+              "Record oral instructions; fixed tenure"
+            ],
+            [
+              "Whistle Blowers Protection Act",
+              "2014",
+              "Lawful channel for disclosure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Culture of compliance",
+              "text": "'Yes Minister' attitude rewarded; dissent punished by transfer."
+            },
+            {
+              "label": "Diffusion of responsibility",
+              "text": "Each official assumes someone else approved it."
+            },
+            {
+              "label": "False conscience",
+              "text": "Personal preference or ideology dressed as moral conviction."
+            },
+            {
+              "label": "Career cost",
+              "text": "Honest dissent rarely protected in practice."
+            },
+            {
+              "label": "Oral orders",
+              "text": "Leave the subordinate holding responsibility without proof."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Resolving a crisis of conscience",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "First",
+              "text": "Check facts and law; a clear rule often settles it."
+            },
+            {
+              "label": "Voice",
+              "text": "Frank advice and a written note of dissent."
+            },
+            {
+              "label": "Record",
+              "text": "Ask for the instruction in writing (Rule 3(3); 2013 judgment)."
+            },
+            {
+              "label": "Escalate or refuse",
+              "text": "Next superior, vigilance, or refusal if the order is illegal."
+            },
+            {
+              "label": "System",
+              "text": "Civil Services Boards, whistle-blower protection, and a culture where seniors invite disagreement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Chief Engineer is told at a review meeting, with all colleagues nodding, to certify a bridge as fit for opening before an important visit, though load tests are incomplete. Analyse the conflict between conscience and conformity and advise. (15 marks)",
+          "steps": [
+            "Intro: define the two; public safety is at stake.",
+            "Pressures to conform: authority of the chair, unanimity of peers (Asch, Milgram), fear of being the lone objector.",
+            "Conscience and law agree: a false certificate breaches conduct rules and endangers life; responsibility would be his.",
+            "Graduated response: state the facts at the meeting; offer a date by which tests can finish; if overruled, ask for written orders and record a note.",
+            "If still pressed: decline to certify; inform the next authority; propose restricted opening for light traffic if technically safe.",
+            "Conclusion: loyalty to the organisation includes saving it from a wrong.",
+            "For 10 marks: merge the two response heads."
+          ],
+          "answer": "Conform in matters of policy, follow conscience where law or grave harm is at stake, and always dissent on record through proper channels."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: crisis of conscience with an example; wants definition and how it was resolved."
+            },
+            {
+              "angle": "Discuss: conscience as a source of ethical guidance versus laws and rules; wants worth and limits."
+            },
+            {
+              "angle": "Examine: should a civil servant ever disobey; wants the illegal-order line and the ladder of dissent."
+            },
+            {
+              "angle": "Comment: on Milgram or Arendt for public administration; wants safeguards against blind obedience."
+            },
+            {
+              "angle": "Case study: pressure to certify, sign or stay silent."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

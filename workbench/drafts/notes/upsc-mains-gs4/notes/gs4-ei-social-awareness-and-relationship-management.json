@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ei-social-awareness-and-relationship-management",
+  "title": "Social awareness and relationship management",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Emotional Intelligence",
+    "topic_id": "df035ec2-fb7c-4b6f-aa3b-26436d846111",
+    "microtopic_id": "e1ff3360-7b25-474f-bf75-efe446519d4b",
+    "microtopic_name": "Social awareness and relationship management"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Daniel Goleman, Emotional Intelligence (1995) and Working with Emotional Intelligence (1998)",
+    "NCERT Class XII, Psychology, Chapter 1: Variations in Psychological Attributes (emotional intelligence)",
+    "Second Administrative Reforms Commission, 12th Report: Citizen Centric Administration (2009)",
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV"
+  ],
+  "one_line": "Social awareness is reading other people's emotions, needs and the currents within a group; relationship management is using that reading to communicate, influence, resolve conflict and lead. They are the social half of emotional intelligence.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sa",
+      "prompt": "Three competencies of social awareness (Goleman-Boyatzis)?",
+      "answer": "Empathy, organisational awareness and service orientation.",
+      "section_key": "core"
+    },
+    {
+      "key": "rm",
+      "prompt": "Name competencies of relationship management.",
+      "answer": "Influence, communication, conflict management, inspirational leadership, change catalyst, developing others, teamwork and collaboration.",
+      "section_key": "core"
+    },
+    {
+      "key": "org",
+      "prompt": "What is organisational awareness?",
+      "answer": "Reading a group's power relationships, informal networks and unspoken rules.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "listen",
+      "prompt": "What is active listening?",
+      "answer": "Full attention, no interruption, reflecting back what was said, and responding to the feeling as well as the content.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tk",
+      "prompt": "Name the five conflict-handling modes (Thomas-Kilmann).",
+      "answer": "Competing, collaborating, compromising, avoiding, accommodating.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "follett",
+      "prompt": "What did Mary Parker Follett recommend for conflict?",
+      "answer": "Integration: finding a solution that meets both sides' real interests, rather than domination or compromise.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "manip",
+      "prompt": "What separates influence from manipulation?",
+      "answer": "Honesty of means and concern for the other's interest.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Social awareness",
+              "definition": "Sensing what others feel and need, and understanding group dynamics."
+            },
+            {
+              "term": "Empathy",
+              "definition": "Understanding others' feelings and perspective and taking active interest in their concerns."
+            },
+            {
+              "term": "Service orientation",
+              "definition": "Anticipating and meeting the needs of those one serves."
+            },
+            {
+              "term": "Relationship management",
+              "definition": "Handling interactions to achieve shared goals."
+            },
+            {
+              "term": "Conflict management",
+              "definition": "Bringing disagreement into the open and resolving it fairly."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dependence",
+              "text": "Social competence rests on self-awareness and self-control; an officer swamped by his own feelings cannot read others."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Competencies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Competency",
+            "Meaning",
+            "In administration",
+            "If absent"
+          ],
+          "rows": [
+            [
+              "Empathy",
+              "Reading feelings and viewpoint",
+              "Sensing fear behind a villager's silence at a land hearing",
+              "Decisions deaf to those affected"
+            ],
+            [
+              "Organisational awareness",
+              "Reading power and networks",
+              "Knowing which informal leader can calm a strike",
+              "Reforms blocked by ignored interests"
+            ],
+            [
+              "Service orientation",
+              "Anticipating citizens' needs",
+              "Evening counters for daily-wage workers",
+              "Office hours suited to staff only"
+            ],
+            [
+              "Communication",
+              "Clear, honest, two-way",
+              "Explaining an unpopular eviction order in person",
+              "Rumour fills the gap"
+            ],
+            [
+              "Influence",
+              "Persuading without coercion",
+              "Winning traders' consent for a plastic ban",
+              "Reliance on orders and penalties"
+            ],
+            [
+              "Conflict management",
+              "Surfacing and resolving disputes",
+              "Mediating a water-sharing quarrel between villages",
+              "Disputes harden into violence or litigation"
+            ],
+            [
+              "Teamwork and developing others",
+              "Shared credit; mentoring",
+              "Crediting the block team for a district award",
+              "Demoralised staff"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Goleman, Boyatzis and McKee, Primal Leadership",
+              "2002",
+              "Four domains, eighteen competencies"
+            ],
+            [
+              "Thomas-Kilmann conflict modes",
+              "1974",
+              "Five styles on assertiveness and cooperativeness"
+            ],
+            [
+              "Mary Parker Follett",
+              "1920s",
+              "Integration; 'power with' rather than 'power over'"
+            ],
+            [
+              "Carl Rogers",
+              "1950s",
+              "Active listening; unconditional positive regard"
+            ],
+            [
+              "Gandhi's satyagraha",
+              "—",
+              "Winning over the opponent, not defeating him"
+            ],
+            [
+              "Second ARC, 12th Report",
+              "2009",
+              "Citizen-centric administration; consultation"
+            ],
+            [
+              "Jan Sunwai (public hearing)",
+              "—",
+              "Institutional listening"
+            ],
+            [
+              "Sardar Patel and integration of States",
+              "1947 to 1949",
+              "Persuasion backed by firmness with over 500 princely states"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hierarchy",
+              "text": "Status distance blocks upward communication."
+            },
+            {
+              "label": "Tokenism",
+              "text": "Consultations held for the record."
+            },
+            {
+              "label": "Selective empathy",
+              "text": "Listening to the organised and vocal."
+            },
+            {
+              "label": "Manipulation",
+              "text": "Social skill used to manage impressions or cultivate patrons."
+            },
+            {
+              "label": "Team neglect",
+              "text": "Officers on short tenures invest little in subordinates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Listen first",
+              "text": "Open hearings, field visits, feedback loops."
+            },
+            {
+              "label": "Map stakeholders",
+              "text": "Interests, fears and informal leaders before any reform."
+            },
+            {
+              "label": "Communicate early",
+              "text": "Reasons, timelines, remedies in plain local language."
+            },
+            {
+              "label": "Resolve by integration",
+              "text": "Look for interests behind positions (Follett)."
+            },
+            {
+              "label": "Build the team",
+              "text": "Delegate, credit, mentor; Mission Karmayogi behavioural competencies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A new Municipal Commissioner wants to move street vendors from a congested road to a vending zone. Vendors' unions, shopkeepers and traffic police pull in different directions and the last attempt ended in violence. Apply social awareness and relationship management. (15 marks)",
+          "steps": [
+            "Intro: define the two; the legal frame is the Street Vendors Act, 2014 (Town Vending Committee, survey, no eviction without relocation).",
+            "Social awareness: vendors fear loss of customers; shopkeepers resent blocked frontage; police want flow; identify union leaders and their rivalries.",
+            "Communication: meet each group, then all together in the Town Vending Committee; share the survey and plan.",
+            "Conflict management: integrate interests: vending zone on a footfall route, time-sharing of the road, phased shift, lighting and water at the new site.",
+            "Influence and follow-through: pilot with willing vendors, publicise their earnings, enforce evenly afterwards.",
+            "Conclusion: agreement reached through listening holds longer than an eviction.",
+            "For 10 marks: merge communication and influence."
+          ],
+          "answer": "Reading people accurately and working with their interests achieves compliance that force cannot hold."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: social awareness and relationship management; wants competencies with examples."
+            },
+            {
+              "angle": "Discuss: importance of interpersonal skills for a civil servant; wants citizens, politicians, team."
+            },
+            {
+              "angle": "Examine: conflict resolution through emotional intelligence; wants a method."
+            },
+            {
+              "angle": "Analyse: empathy versus objectivity; wants how both fit."
+            },
+            {
+              "angle": "Case study: multi-stakeholder dispute, strike, or hostile team."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

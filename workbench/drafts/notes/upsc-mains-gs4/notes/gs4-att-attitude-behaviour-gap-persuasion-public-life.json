@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-att-attitude-behaviour-gap-persuasion-public-life",
+  "title": "Attitude-behaviour gap and behaviour change in public life",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Attitude",
+    "topic_id": "9da437d5-e29c-471f-a258-acc184d038b0",
+    "microtopic_id": "5132ae93-41e4-4337-a495-29cc6f00fccc",
+    "microtopic_name": "Attitude-behaviour gap and persuasion in public life"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Psychology, Chapter 6: Attitude and Social Cognition",
+    "Economic Survey 2018-19, Volume 1, Chapter 2: Policy for Homo Sapiens, Not Homo Economicus",
+    "NITI Aayog, Behavioural Insights Unit; Swachh Bharat Mission (Grameen) guidelines, Department of Drinking Water and Sanitation"
+  ],
+  "one_line": "People often do not act on what they say they believe; the gap closes when the attitude is strong and specific, the social norm supports it and the act is easy.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "lapiere",
+      "prompt": "What did LaPiere's 1934 study show?",
+      "answer": "Establishments that served a Chinese couple in person later said in writing they would refuse: stated attitude did not predict behaviour.",
+      "section_key": "core"
+    },
+    {
+      "key": "tpb",
+      "prompt": "What three factors predict intention in the Theory of Planned Behaviour?",
+      "answer": "Attitude towards the act, subjective norm, and perceived behavioural control (Ajzen, 1991).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dissonance",
+      "prompt": "What is cognitive dissonance?",
+      "answer": "Discomfort from holding inconsistent cognitions or acting against one's attitude; relieved by changing attitude, behaviour or justification (Festinger, 1957).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "when",
+      "prompt": "When does attitude predict behaviour well?",
+      "answer": "When the attitude is strong, specific to the act, based on direct experience, and there is little outside pressure.",
+      "section_key": "core"
+    },
+    {
+      "key": "nudge",
+      "prompt": "What is a nudge?",
+      "answer": "A change in how choices are presented that steers behaviour predictably without forbidding options or changing incentives much.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "survey",
+      "prompt": "Which Economic Survey applied behavioural economics to policy?",
+      "answer": "Economic Survey 2018-19, chapter 2.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "self",
+      "prompt": "What does self-perception theory say?",
+      "answer": "People infer their attitudes from their own behaviour (Bem, 1972); change the act and the attitude may follow.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Attitude-behaviour gap",
+              "definition": "The difference between what people say they value and what they do."
+            },
+            {
+              "term": "Subjective norm",
+              "definition": "What a person thinks important others expect of him."
+            },
+            {
+              "term": "Perceived behavioural control",
+              "definition": "Belief that one can actually perform the act."
+            },
+            {
+              "term": "Cognitive dissonance",
+              "definition": "Tension from inconsistency between belief and act."
+            },
+            {
+              "term": "Nudge",
+              "definition": "A design of choices that makes the desired act the easy one."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conditions for consistency",
+              "text": "Strong, specific attitude; direct experience; supportive norm; low cost of acting."
+            },
+            {
+              "label": "Public-life relevance",
+              "text": "Citizens favour cleanliness, honesty and road safety in surveys and breach them daily."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Why the gap exists and how it closes",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Idea",
+            "Core claim",
+            "In public life",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "LaPiere (1934)",
+              "Words do not predict deeds",
+              "Officials endorse transparency, resist RTI replies",
+              "One study; methods questioned"
+            ],
+            [
+              "Theory of Planned Behaviour",
+              "Attitude, norm and control shape intention",
+              "A toilet is used when neighbours use theirs and water is available",
+              "Intention still may not become action"
+            ],
+            [
+              "Cognitive dissonance",
+              "Inconsistency pushes change",
+              "Public pledge against dowry makes taking it uncomfortable",
+              "People may rationalise instead"
+            ],
+            [
+              "Self-perception",
+              "Doing shapes believing",
+              "Compulsory helmet use builds a safety habit",
+              "Works for weak attitudes only"
+            ],
+            [
+              "Social norms",
+              "People copy what most do",
+              "Publishing that most neighbours pay property tax raises payment",
+              "Bad norms spread the same way"
+            ],
+            [
+              "Nudges and defaults",
+              "Make the right act easy",
+              "Auto-enrolment in pension schemes; yellow footprints to dustbins",
+              "Small effects; ethical limits on steering"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "LaPiere study",
+              "1934",
+              "Classic evidence of the gap"
+            ],
+            [
+              "Festinger, A Theory of Cognitive Dissonance",
+              "1957",
+              "Counter-attitudinal action changes attitude"
+            ],
+            [
+              "Ajzen, Theory of Planned Behaviour",
+              "1991",
+              "Three predictors of intention"
+            ],
+            [
+              "Thaler and Sunstein, Nudge",
+              "2008",
+              "Choice architecture"
+            ],
+            [
+              "Swachh Bharat Mission",
+              "2 October 2014",
+              "Community-led triggering, pride and shame, Nigrani Samitis"
+            ],
+            [
+              "Beti Bachao Beti Padhao",
+              "2015",
+              "'Selfie with Daughter': norm change"
+            ],
+            [
+              "'Give It Up' LPG subsidy",
+              "2015",
+              "Voluntary surrender through moral appeal"
+            ],
+            [
+              "Economic Survey 2018-19, chapter 2",
+              "2019",
+              "Behavioural economics for public policy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lip service",
+              "text": "Citizens and officials alike affirm values they do not practise."
+            },
+            {
+              "label": "Structural barriers",
+              "text": "No water, no bins, no helmets in size: the act is hard even when the attitude is right."
+            },
+            {
+              "label": "Norms of non-compliance",
+              "text": "'Nobody stops at this signal'."
+            },
+            {
+              "label": "Coercive shortcuts",
+              "text": "Shaming and denial of benefits used in the name of behaviour change."
+            },
+            {
+              "label": "Sustainability",
+              "text": "Behaviour slips when the campaign ends."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Make it easy",
+              "text": "Infrastructure and defaults before exhortation."
+            },
+            {
+              "label": "Make it social",
+              "text": "Publicise the compliant majority; community commitment."
+            },
+            {
+              "label": "Make it certain",
+              "text": "Small, sure penalties (e-challans) beat large, rare ones."
+            },
+            {
+              "label": "Economic Survey 2018-19",
+              "text": "Behavioural insights unit in policy making."
+            },
+            {
+              "label": "Ethics",
+              "text": "Transparent nudges, no humiliation, right to opt out; persuasion in the open."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A city has built public toilets and run awareness drives, yet surveys show residents 'strongly support cleanliness' while open urination continues near the toilets. Explain the gap and propose measures. (15 marks)",
+          "steps": [
+            "Intro: stated attitude and behaviour diverge (LaPiere); use the Theory of Planned Behaviour.",
+            "Attitude: general ('cleanliness is good'), not specific to using this toilet.",
+            "Norm: others do it openly; no disapproval.",
+            "Control: toilets dirty, unlit, paid or locked at night; act is hard.",
+            "Measures: fix maintenance and lighting, free use; signage and visible cleaning rosters; community monitors; spot fines applied consistently; pledges by shopkeepers.",
+            "Conclusion: close the gap by aligning attitude, norm and ease of action; avoid shaming.",
+            "For 10 marks: merge attitude and norm."
+          ],
+          "answer": "Behaviour follows attitude only when the norm supports it and the act is easy; policy must work on all three."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: why attitude does not always translate into behaviour; wants conditions and theories."
+            },
+            {
+              "angle": "Discuss: behavioural insights in public policy; wants Indian examples and limits."
+            },
+            {
+              "angle": "Examine: ethics of nudging by the State; wants autonomy against welfare."
+            },
+            {
+              "angle": "Analyse: the say-do gap in civil servants; wants dissonance and organisational culture."
+            },
+            {
+              "angle": "Case study: littering, traffic violations, tax compliance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

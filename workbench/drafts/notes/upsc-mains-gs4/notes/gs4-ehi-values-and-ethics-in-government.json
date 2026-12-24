@@ -1,0 +1,325 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ehi-values-and-ethics-in-government",
+  "title": "Values and ethics in government: laws, rules, regulations and conscience",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Ethics and Human Interface",
+    "topic_id": "a0e0b5e8-61dc-4b6b-9635-7e8715cdb81e",
+    "microtopic_id": "ec298078-c865-4ed1-9396-6ee364f61ec8",
+    "microtopic_name": "Values and ethics in government"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "All India Services (Conduct) Rules, 1968 (as amended 2014)",
+    "Central Civil Services (Conduct) Rules, 1964",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Draft Public Services Bill, 2007 (Department of Personnel and Training)"
+  ],
+  "one_line": "A public servant draws ethical guidance from four sources in order: the Constitution and laws, rules and regulations, the stated values of the service, and conscience for what they leave open.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sources",
+      "prompt": "Which sources of ethical guidance does the syllabus name?",
+      "answer": "Laws, rules, regulations and conscience.",
+      "section_key": "core"
+    },
+    {
+      "key": "rule3",
+      "prompt": "What does Rule 3(1) of the AIS (Conduct) Rules require?",
+      "answer": "Absolute integrity, devotion to duty, and nothing unbecoming of a member of the Service.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "law-rule",
+      "prompt": "Law versus rule versus regulation?",
+      "answer": "Law: enacted by legislature. Rule: made by the executive under the Act. Regulation: made by an authority or regulator under the Act for its own field.",
+      "section_key": "core"
+    },
+    {
+      "key": "art309",
+      "prompt": "Which Article lets conduct rules be made?",
+      "answer": "Article 309 (recruitment and conditions of service); protection in Article 311.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "written",
+      "prompt": "What must an officer do on receiving oral instructions?",
+      "answer": "Seek confirmation in writing as early as possible; the superior must confirm (conduct rules; T.S.R. Subramanian, 2013).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bill",
+      "prompt": "What did the draft Public Services Bill, 2007 propose?",
+      "answer": "Statutory public service values and a Public Service Code, with a Central Public Services Authority.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "conscience",
+      "prompt": "When does conscience guide?",
+      "answer": "Where law is silent, ambiguous, or leaves discretion; it does not license breaking a lawful order one merely dislikes.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Law",
+              "definition": "A binding norm enacted by the legislature; breach attracts legal sanction."
+            },
+            {
+              "term": "Rule",
+              "definition": "Subordinate legislation made by the government under an Act to carry it out."
+            },
+            {
+              "term": "Regulation",
+              "definition": "Detailed norms made by a statutory body within its field."
+            },
+            {
+              "term": "Conscience",
+              "definition": "The inner sense that judges one's own act as right or wrong."
+            },
+            {
+              "term": "Public service values",
+              "definition": "Standards a service declares for itself: integrity, neutrality, objectivity, dedication."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Order of resort",
+              "text": "Constitution, statute, rules, executive instructions, service values, then conscience."
+            },
+            {
+              "label": "Why values still matter",
+              "text": "Rules are finite, situations are not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Four sources of guidance",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source",
+            "Strength",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Constitution and laws",
+              "Democratic, uniform, enforceable",
+              "Prevention of Corruption Act, 1988; RTI Act, 2005",
+              "Slow to change; some laws are unjust or outdated"
+            ],
+            [
+              "Rules",
+              "Specific; made under Article 309 or a parent Act",
+              "AIS (Conduct) Rules, 1968; General Financial Rules, 2017",
+              "Can be rigid; followed in letter, not spirit"
+            ],
+            [
+              "Regulations and instructions",
+              "Technical detail",
+              "CVC guidelines on tenders",
+              "Proliferate and conflict"
+            ],
+            [
+              "Service values",
+              "Give purpose to rules",
+              "Rule 3(1A): neutrality, merit, responsiveness to the weak",
+              "Not directly enforceable"
+            ],
+            [
+              "Conscience",
+              "Works when no one is watching",
+              "Refusing to backdate an order",
+              "Subjective; may be mistaken or self-serving"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "AIS (Conduct) Rules",
+              "1968",
+              "Rule 3: integrity and devotion to duty"
+            ],
+            [
+              "CCS (Conduct) Rules",
+              "1964",
+              "Same for central services; gifts, property, political activity"
+            ],
+            [
+              "Rule 3(1A), AIS Rules",
+              "2014",
+              "Values added: ethics, neutrality, accountability, courtesy"
+            ],
+            [
+              "T.S.R. Subramanian v. Union of India",
+              "2013",
+              "Written record of instructions; Civil Services Boards; fixed tenure"
+            ],
+            [
+              "Draft Public Services Bill",
+              "2007",
+              "Statutory values; not enacted"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Code of ethics above code of conduct"
+            ],
+            [
+              "Nolan principles",
+              "1995",
+              "Comparative model"
+            ],
+            [
+              "Gandhi on the 'inner voice'",
+              "—",
+              "Conscience as final court, after discipline and reflection"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues when sources conflict",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Letter over spirit",
+              "text": "Compliance used as a shield for inaction."
+            },
+            {
+              "label": "Illegal or improper orders",
+              "text": "Pressure from above to bend rules."
+            },
+            {
+              "label": "Outdated rules",
+              "text": "Colonial-era secrecy sits beside the RTI Act."
+            },
+            {
+              "label": "Conscience misused",
+              "text": "Personal ideology presented as conscience."
+            },
+            {
+              "label": "No statutory code",
+              "text": "Values remain scattered across rules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "How to resolve; way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Lawful order, bad policy",
+              "text": "Record dissent in writing, then implement."
+            },
+            {
+              "label": "Illegal order",
+              "text": "Refuse, cite the law, ask for written direction, report upward."
+            },
+            {
+              "label": "Silent rule",
+              "text": "Apply the purpose of the law and service values; record reasons."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Enact a civil service law with values and a code of ethics."
+            },
+            {
+              "label": "Training",
+              "text": "Dilemma-based learning so that conscience is informed, not merely felt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A junior officer is told orally by her Secretary to approve a land allotment to a trust; the file shows the trust does not meet the eligibility rule. How should she use laws, rules and conscience? (15 marks)",
+          "steps": [
+            "Intro: guidance flows from law, rules, values, conscience, in that order.",
+            "Law and rules: allotment contrary to the eligibility rule is ultra vires; approving it would breach Rule 3 and may attract the Prevention of Corruption Act.",
+            "Procedure: note the facts and the rule on file; seek the instruction in writing as conduct rules require.",
+            "Conscience: confirms she cannot sign what she knows to be irregular; it does not permit leaking or insubordination.",
+            "If pressed: escalate through the proper channel; keep a record.",
+            "Conclusion: conscience is exercised through the rules, not outside them.",
+            "For 10 marks: merge procedure and escalation."
+          ],
+          "answer": "Law and rules decide most cases; conscience decides how to act when they are misused or silent, through recorded and lawful means."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: laws, rules, regulations and conscience as sources of ethical guidance; wants each with merit and limit."
+            },
+            {
+              "angle": "Examine: 'what is legal may not be ethical'; wants examples and how to act."
+            },
+            {
+              "angle": "Distinguish: law and ethics, or rule and regulation; wants precise contrast."
+            },
+            {
+              "angle": "Comment: conscience as a guide for civil servants; wants its limits as well as its worth."
+            },
+            {
+              "angle": "Case study: oral order, outdated rule or silent rule."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

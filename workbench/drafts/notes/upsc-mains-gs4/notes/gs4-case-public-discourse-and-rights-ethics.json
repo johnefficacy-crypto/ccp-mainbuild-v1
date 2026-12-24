@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-public-discourse-and-rights-ethics",
+  "title": "Public discourse and rights ethics: case studies",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "60628fbc-bf5f-410e-86c8-2857389d9826",
+    "microtopic_name": "Public discourse & rights ethics (case studies)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 19(1)(a), 19(1)(b), 19(2) and 19(3)",
+    "Anuradha Bhasin v. Union of India (Supreme Court, 2020)",
+    "Shreya Singhal v. Union of India (Supreme Court, 2015)",
+    "Tehseen S. Poonawalla v. Union of India (Supreme Court, 2018)"
+  ],
+  "one_line": "Speech and protest cases ask how to protect expression and order together: restrictions must rest on law, serve an Article 19(2) ground and be proportionate; act against the unlawful speaker, not speech at large.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "grounds",
+      "prompt": "List the grounds in Article 19(2).",
+      "answer": "Sovereignty and integrity of India, security of the State, friendly relations with foreign States, public order, decency or morality, contempt of court, defamation, incitement to an offence.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "prop",
+      "prompt": "What is the proportionality test?",
+      "answer": "Legitimate aim, rational connection, least restrictive measure, and balance between the right and the harm.",
+      "section_key": "core"
+    },
+    {
+      "key": "bhasin",
+      "prompt": "What did Anuradha Bhasin (2020) hold on internet shutdowns?",
+      "answer": "Orders must be published, reasoned, proportionate, limited in time and open to review; indefinite suspension is impermissible.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "shreya",
+      "prompt": "What did Shreya Singhal (2015) distinguish?",
+      "answer": "Discussion, advocacy and incitement; only incitement can be restricted.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "lynch",
+      "prompt": "What did Tehseen Poonawalla (2018) direct?",
+      "answer": "Nodal officers in each district, preventive and remedial steps against mob violence, and action on inflammatory messages.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "spark",
+      "prompt": "What standard did S. Rangarajan (1989) set?",
+      "answer": "Expression may be curbed only where danger to public order is proximate, like 'a spark in a powder keg'.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "protest",
+      "prompt": "What did the Court say about protests on public roads (2020)?",
+      "answer": "Right to protest is protected, but public ways cannot be occupied indefinitely (Amit Sahni v. Commissioner of Police).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Hate speech",
+              "definition": "Expression that incites hatred, discrimination or violence against a group for its identity."
+            },
+            {
+              "term": "Heckler's veto",
+              "definition": "Silencing a speaker because others threaten disorder."
+            },
+            {
+              "term": "Proportionality",
+              "definition": "Least restrictive measure that achieves the legitimate aim."
+            },
+            {
+              "term": "Chilling effect",
+              "definition": "Lawful speech deterred by fear of sanction."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Constitutional literacy, calm in a volatile situation, even-handedness among groups, and preference for narrow measures."
+            },
+            {
+              "label": "Settings",
+              "text": "Viral rumours, protests, contested films or books, campus events, festival processions, online abuse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Speech or act at issue",
+              "What was said or planned; by whom; reach",
+              "Separate offensive from unlawful"
+            ],
+            [
+              "2. Risk",
+              "How proximate and how grave is harm",
+              "'Spark in a powder keg' test"
+            ],
+            [
+              "3. Stakeholders",
+              "Speakers, targets, bystanders, vulnerable groups, police",
+              "Those who lose access when services are cut"
+            ],
+            [
+              "4. Law",
+              "Article 19(2) ground; statute; court guidelines",
+              "Name the ground"
+            ],
+            [
+              "5. Options",
+              "Blanket ban or shutdown; inaction; targeted steps",
+              "Merits and demerits"
+            ],
+            [
+              "6. Decision",
+              "Narrow, time-bound, reasoned, reviewable",
+              "Protect the lawful speaker"
+            ],
+            [
+              "7. Counter-speech",
+              "Facts, community leaders, helplines",
+              "More speech before less"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Romesh Thappar v. State of Madras",
+              "1950",
+              "Public order and free speech"
+            ],
+            [
+              "S. Rangarajan v. P. Jagjivan Ram",
+              "1989",
+              "Proximate danger; no heckler's veto"
+            ],
+            [
+              "Pravasi Bhalai Sangathan v. Union of India",
+              "2014",
+              "Hate speech; existing law to be enforced"
+            ],
+            [
+              "Shreya Singhal v. Union of India",
+              "2015",
+              "Advocacy versus incitement"
+            ],
+            [
+              "Tehseen Poonawalla v. Union of India",
+              "2018",
+              "Mob violence guidelines"
+            ],
+            [
+              "Mazdoor Kisan Shakti Sangathan v. Union of India",
+              "2018",
+              "Regulate protest sites, do not ban"
+            ],
+            [
+              "Anuradha Bhasin v. Union of India",
+              "2020",
+              "Proportionality in shutdowns and prohibitory orders"
+            ],
+            [
+              "Amish Devgan v. Union of India",
+              "2020",
+              "Content, context and impact in hate speech"
+            ],
+            [
+              "Bharatiya Nyaya Sanhita, sections 196 and 299",
+              "2023",
+              "Promoting enmity; outraging religious feelings"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shutdown as reflex",
+              "text": "District-wide suspension for a problem in two localities."
+            },
+            {
+              "label": "Punishing the target",
+              "text": "Cancelling a lawful event because others threaten it."
+            },
+            {
+              "label": "One-sided action",
+              "text": "Acting against one group's speakers only."
+            },
+            {
+              "label": "No reasons",
+              "text": "Orders without stated grounds or time limit."
+            },
+            {
+              "label": "Ignoring collateral harm",
+              "text": "Students, traders, patients and payments cut off."
+            },
+            {
+              "label": "Silence",
+              "text": "No official facts to counter the rumour."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Two days before a festival, a doctored video showing desecration of a religious site goes viral in your district; it is fake. Two shops have been stoned. One group demands arrests of 'the other side'; another plans a protest march through a mixed locality. The police chief proposes suspending the internet across the district for five days and prohibiting all gatherings. Board examinations with online admit cards begin tomorrow. You are District Magistrate.",
+          "steps": [
+            "Stakeholders: residents of both communities; shopkeepers; students and others who depend on the internet; marchers; police; the makers and spreaders of the video.",
+            "Issues: public order and life against speech, assembly and access; proportionality; even-handedness; rumour against fact.",
+            "Option 1, district-wide five-day shutdown and blanket ban: simple to enforce; disproportionate, hurts examinees and commerce, hard to defend under Anuradha Bhasin.",
+            "Option 2, wait and watch: preserves rights; risks violence.",
+            "Option 3, targeted and time-bound: identify and arrest originators and key forwarders; ask platforms to take the clip down; official fact-check in local languages through every channel; peace committee with leaders of both groups.",
+            "Assembly: permit the march on an alternate route and time with conditions and videography, or a static protest site; prohibitory orders only in the affected pockets, with reasons.",
+            "Internet: if intelligence shows imminent violence, suspend mobile data in the affected localities for the shortest period, by a published order, reviewed daily; keep broadband and examination services running.",
+            "Values: constitutionalism, impartiality, proportionality, transparency, courage against a blunt demand."
+          ],
+          "answer": "Protect order by acting on the unlawful few with narrow, reasoned, time-bound measures and by putting out the truth, not by silencing everyone."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What are the ethical and legal issues?': wants rights against order, with proportionality named."
+            },
+            {
+              "angle": "'Evaluate the proposal for a shutdown or ban': wants collateral harm and the 2020 ruling."
+            },
+            {
+              "angle": "'How will you maintain impartiality?': wants identical standards for both groups."
+            },
+            {
+              "angle": "'What preventive measures?': wants peace committees, monitoring, counter-speech."
+            },
+            {
+              "angle": "Variants: film or book protest, campus speaker, provocative procession route, online abuse of a woman officer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

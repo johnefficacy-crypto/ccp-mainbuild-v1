@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-apt-essential-aptitude-for-civil-servants",
+  "title": "Aptitude and foundational values for civil service",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Aptitude and Foundational Values for Civil Service",
+    "topic_id": "d29b2716-a21d-4c96-b367-05ab46ef464c",
+    "microtopic_id": "be23d986-564f-4405-80b9-4b16a990ffbc",
+    "microtopic_name": "Essential aptitude for civil servants"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "All India Services (Conduct) Rules, 1968 (as amended 2014)",
+    "Second Administrative Reforms Commission, 10th Report: Refurbishing of Personnel Administration (2008)",
+    "National Programme for Civil Services Capacity Building (Mission Karmayogi), Cabinet decision of 2 September 2020"
+  ],
+  "one_line": "Aptitude is the capacity to acquire a skill, attitude the disposition to use it, and values the direction; the syllabus names integrity, impartiality, non-partisanship, objectivity, dedication, empathy, tolerance and compassion as the civil servant's foundation.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "apt-att",
+      "prompt": "Aptitude versus attitude?",
+      "answer": "Aptitude: natural or acquired capacity to learn and perform a task. Attitude: settled disposition to respond favourably or unfavourably.",
+      "section_key": "core"
+    },
+    {
+      "key": "list",
+      "prompt": "Which foundational values does the syllabus list?",
+      "answer": "Integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker sections.",
+      "section_key": "core"
+    },
+    {
+      "key": "objectivity",
+      "prompt": "Define objectivity.",
+      "answer": "Deciding on evidence and merit, free of personal bias, emotion or outside pressure.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "anon",
+      "prompt": "What is civil service anonymity?",
+      "answer": "The official advises and acts in the minister's name and stays out of public credit or blame.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "karmayogi",
+      "prompt": "What shift does Mission Karmayogi (2020) make?",
+      "answer": "From rule-based to role-based human resource management, with competencies mapped to each post; iGOT Karmayogi platform.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cbc",
+      "prompt": "Which body steers civil service training standards?",
+      "answer": "Capacity Building Commission, set up in 2021.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "patel",
+      "prompt": "Why is 21 April Civil Services Day?",
+      "answer": "Sardar Patel addressed the first batch of probationers at Metcalfe House, Delhi, on 21 April 1947.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Aptitude",
+              "definition": "Potential to learn and perform a kind of work: intellectual, emotional and moral."
+            },
+            {
+              "term": "Attitude",
+              "definition": "Learned tendency to evaluate people, issues or objects in a certain way."
+            },
+            {
+              "term": "Integrity",
+              "definition": "Consistency of thought, word and action with moral principle, when unobserved too."
+            },
+            {
+              "term": "Non-partisanship",
+              "definition": "No political leaning in official work; same service to any elected government."
+            },
+            {
+              "term": "Dedication to public service",
+              "definition": "Commitment to the public good beyond the terms of the job."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Three aptitudes",
+              "text": "Intellectual (analysis, judgement), emotional (empathy, composure), moral (integrity, courage)."
+            },
+            {
+              "label": "Relation",
+              "text": "Aptitude says what one can do; values decide what one will do with it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Foundational values",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Value",
+            "Meaning",
+            "In administration",
+            "Limitation or tension"
+          ],
+          "rows": [
+            [
+              "Integrity",
+              "Honesty plus wholeness of character",
+              "Refusing a favour even when undetectable",
+              "May invite transfers; needs institutional support"
+            ],
+            [
+              "Impartiality",
+              "Merit-based decision between citizens",
+              "Tender awarded on stated criteria",
+              "Formal equality may neglect the weak"
+            ],
+            [
+              "Non-partisanship",
+              "Political neutrality",
+              "Election duties done alike under any government",
+              "Tension with 'committed bureaucracy'"
+            ],
+            [
+              "Objectivity",
+              "Evidence over opinion",
+              "Beneficiary selection by survey data",
+              "Data may hide human context"
+            ],
+            [
+              "Dedication",
+              "Perseverance without reward",
+              "Staying at post through a disaster",
+              "Burnout; family cost"
+            ],
+            [
+              "Anonymity",
+              "Minister takes credit and blame",
+              "Advice on file, not on social media",
+              "Weakens personal accountability"
+            ],
+            [
+              "Courage of conviction",
+              "Stating the unwelcome truth",
+              "Written dissent on an unsound proposal",
+              "Career risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Sardar Patel's address",
+              "21 April 1947",
+              "All-India service; independence of advice"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3",
+              "1968",
+              "Integrity and devotion to duty"
+            ],
+            [
+              "Rule 3(1A)",
+              "2014",
+              "Neutrality, merit, accountability, responsiveness"
+            ],
+            [
+              "Second ARC, 10th Report",
+              "2008",
+              "Civil service values; performance management"
+            ],
+            [
+              "T.S.R. Subramanian v. Union of India",
+              "2013",
+              "Fixed tenure; Civil Services Boards"
+            ],
+            [
+              "Mission Karmayogi",
+              "2020",
+              "Competency framework: behavioural, functional, domain"
+            ],
+            [
+              "Capacity Building Commission",
+              "2021",
+              "Annual capacity building plans"
+            ],
+            [
+              "Weber's ideal bureaucracy",
+              "1922",
+              "Impersonal, rule-bound, merit-based official"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Politicisation",
+              "text": "Postings linked to loyalty, not performance."
+            },
+            {
+              "label": "Generalist gap",
+              "text": "Domain competence lags complexity of policy."
+            },
+            {
+              "label": "Risk aversion",
+              "text": "Fear of inquiry leads to non-decision."
+            },
+            {
+              "label": "Neutrality misread",
+              "text": "Used as an excuse for indifference to outcomes."
+            },
+            {
+              "label": "Values-skills mismatch",
+              "text": "Recruitment tests knowledge more than temperament."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Recruitment",
+              "text": "Ethics paper (since 2013) and interview test values and aptitude."
+            },
+            {
+              "label": "Mission Karmayogi",
+              "text": "Role-based competencies and continuous online learning."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Statutory civil service values; performance agreements."
+            },
+            {
+              "label": "Tenure",
+              "text": "Civil Services Boards to protect neutral officers (2013 judgment)."
+            },
+            {
+              "label": "Culture",
+              "text": "Reward honest dissent; protect bona fide decisions (Prevention of Corruption Act, section 17A, 2018)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "During the model code of conduct a senior minister's office telephones a Returning Officer to 'go slow' on a complaint against the ruling party candidate. Which foundational values apply and how? (15 marks)",
+          "steps": [
+            "Intro: on election duty the officer is under the Election Commission (Article 324); values are tested directly.",
+            "Non-partisanship and impartiality: the complaint is processed exactly as one against any other candidate.",
+            "Integrity and courage: log the call, report it to the Commission's observer.",
+            "Objectivity: decide on evidence (video, expenditure records), with a reasoned order.",
+            "Dedication: accept possible later hostility as a cost of the role.",
+            "Conclusion: neutrality is the condition of public trust in the vote.",
+            "For 10 marks: merge objectivity and dedication."
+          ],
+          "answer": "Aptitude equips a civil servant to act; foundational values decide that the action is fair, honest and for the public."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: each foundational value with an example; wants definitions and illustrations."
+            },
+            {
+              "angle": "Distinguish: aptitude and attitude; wants which matters more and why both."
+            },
+            {
+              "angle": "Discuss: political neutrality versus committed bureaucracy; wants both positions."
+            },
+            {
+              "angle": "Examine: is anonymity still relevant in the age of social media; wants balance."
+            },
+            {
+              "angle": "Case study: political pressure, election duty or a conflict between two values."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

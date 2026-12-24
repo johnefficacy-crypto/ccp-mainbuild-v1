@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-att-moral-and-political-attitude-formation",
+  "title": "Moral and political attitudes",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Attitude",
+    "topic_id": "9da437d5-e29c-471f-a258-acc184d038b0",
+    "microtopic_id": "31bc6bb7-ac08-43d4-a4be-6d7bd49d3d09",
+    "microtopic_name": "Moral and political attitude formation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "NCERT Class XII, Psychology, Chapter 6: Attitude and Social Cognition",
+    "All India Services (Conduct) Rules, 1968 (as amended 2014)",
+    "Central Civil Services (Conduct) Rules, 1964, Rule 5 (taking part in politics and elections)"
+  ],
+  "one_line": "Moral attitudes evaluate right and wrong; political attitudes are orientations to power and policy; both are formed by socialisation, and a civil servant may hold both but must act on constitutional values alone.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "moral",
+      "prompt": "Define moral attitude.",
+      "answer": "A settled evaluation of conduct as right or wrong, carrying emotion (guilt, indignation) and a pull to act.",
+      "section_key": "core"
+    },
+    {
+      "key": "political",
+      "prompt": "Define political attitude.",
+      "answer": "A lasting orientation towards political objects: the State, parties, leaders, policies and one's own role.",
+      "section_key": "core"
+    },
+    {
+      "key": "social",
+      "prompt": "What is political socialisation?",
+      "answer": "The lifelong process by which people acquire political beliefs and values, through family, school, peers, media and events.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kohlberg",
+      "prompt": "Kohlberg's three levels?",
+      "answer": "Pre-conventional, conventional, post-conventional.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gilligan",
+      "prompt": "Gilligan's criticism of Kohlberg?",
+      "answer": "He privileged an ethic of justice; women's moral reasoning often follows an ethic of care (In a Different Voice, 1982).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rule5",
+      "prompt": "What does Rule 5 of the conduct rules bar?",
+      "answer": "Membership of or association with any political party, and taking part in or aiding any political movement or election campaign.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ideology",
+      "prompt": "Name the usual dimensions of political ideology.",
+      "answer": "Economic (state versus market) and social (liberty versus tradition or authority).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Moral attitude",
+              "definition": "Evaluation of an act or person as right or wrong, good or bad."
+            },
+            {
+              "term": "Political attitude",
+              "definition": "Orientation towards political institutions, actors and issues."
+            },
+            {
+              "term": "Political socialisation",
+              "definition": "Learning of political values across life."
+            },
+            {
+              "term": "Ideology",
+              "definition": "A connected set of political beliefs about how society should be ordered."
+            },
+            {
+              "term": "Political neutrality",
+              "definition": "The official's duty to serve any lawful government with equal commitment."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus",
+              "text": "'Moral and political attitudes' under Attitude."
+            },
+            {
+              "label": "Qualities of moral attitude",
+              "text": "Often listed as reverence, faithfulness, veracity, goodness and responsibility."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "How moral and political attitudes form",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Source or theory",
+            "Core idea",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Family and early schooling",
+              "First notions of fairness, authority, loyalty",
+              "Officer's instinctive honesty or deference",
+              "May carry caste and gender bias"
+            ],
+            [
+              "Kohlberg's stages",
+              "Reasoning matures from fear to law to principle",
+              "Obeying rules for their purpose, not from fear of audit",
+              "Stage of reasoning does not ensure action"
+            ],
+            [
+              "Gilligan's ethic of care",
+              "Morality as responsibility in relationships",
+              "Attention to the dependent and the voiceless",
+              "Care can become partiality"
+            ],
+            [
+              "Religion and culture",
+              "Shared ideas of duty and virtue",
+              "Seva, zakat, daan as motives for service",
+              "Can divide when made a test of belonging"
+            ],
+            [
+              "Peer and reference groups",
+              "Norms of the group one identifies with",
+              "Batch and service culture",
+              "Group-think"
+            ],
+            [
+              "Media and events",
+              "Framing; formative shocks",
+              "Emergency (1975 to 1977) shaped a generation's view of liberty",
+              "Polarisation; misinformation"
+            ],
+            [
+              "Ideology",
+              "Lens for policy preference",
+              "Views on subsidy, regulation, privatisation",
+              "Must not decide official files"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kohlberg, stages of moral development",
+              "1958 onwards",
+              "Six stages in three levels"
+            ],
+            [
+              "Gilligan, In a Different Voice",
+              "1982",
+              "Ethic of care"
+            ],
+            [
+              "Almond and Verba, The Civic Culture",
+              "1963",
+              "Parochial, subject and participant political cultures"
+            ],
+            [
+              "CCS (Conduct) Rules, Rule 5",
+              "1964",
+              "No party membership or campaigning"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3(1A)",
+              "2014",
+              "Political neutrality as a stated value"
+            ],
+            [
+              "Article 51A",
+              "1976",
+              "Shared civic and moral commitments"
+            ],
+            [
+              "Article 326",
+              "1950",
+              "Universal adult suffrage: political equality as a moral position"
+            ],
+            [
+              "Sardar Patel's 1947 address",
+              "1947",
+              "Officials to give free, frank advice and stay out of politics"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Politicised bureaucracy",
+              "text": "Officers identified with parties; postings follow."
+            },
+            {
+              "label": "Moral policing",
+              "text": "Officials enforce personal morality in place of law."
+            },
+            {
+              "label": "Polarisation",
+              "text": "Social media hardens political attitudes, including officials'."
+            },
+            {
+              "label": "Moral disengagement",
+              "text": "'I only followed orders' separates act from conscience."
+            },
+            {
+              "label": "Double standards",
+              "text": "Strict moral language in public, lax conduct in private dealings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conduct rules",
+              "text": "Neutrality in action and in public expression, including online."
+            },
+            {
+              "label": "Constitutional morality",
+              "text": "Decide by the Constitution where personal moral or political views differ."
+            },
+            {
+              "label": "Training",
+              "text": "Dilemma discussions to move reasoning to the principled level."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Code of ethics; insulation of postings through Civil Services Boards."
+            },
+            {
+              "label": "Civic education",
+              "text": "Democratic values in school; media literacy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A District Magistrate personally believes that a new State policy he must implement is economically unwise, and his batchmates are criticising it on a messaging group. How should his political and moral attitudes bear on his conduct? (15 marks)",
+          "steps": [
+            "Intro: officials have attitudes; the question is their place in official conduct.",
+            "Political attitude: his view on the policy's wisdom is ideological; an elected government may choose policy within the Constitution.",
+            "Duty: give frank advice through official channels, with evidence; then implement faithfully (neutrality).",
+            "Moral attitude: binds him if implementation requires illegality or grave injustice; then record dissent and refuse the illegal part.",
+            "Conduct: no criticism in public or on groups that may leak (conduct rules); counsel batchmates likewise.",
+            "Conclusion: private conviction, public neutrality, constitutional limit.",
+            "For 10 marks: merge duty and conduct."
+          ],
+          "answer": "A civil servant advises from conviction, implements with neutrality and refuses only what the Constitution and law forbid."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: moral and political attitudes with examples; wants definitions and formation."
+            },
+            {
+              "angle": "Discuss: how political attitudes of civil servants affect governance; wants neutrality and its strains."
+            },
+            {
+              "angle": "Examine: is political neutrality possible; wants committed versus neutral bureaucracy debate with both sides."
+            },
+            {
+              "angle": "Analyse: role of family and society in moral attitude formation; wants agents and limits."
+            },
+            {
+              "angle": "Case study: disagreement with policy, social media expression, moral policing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

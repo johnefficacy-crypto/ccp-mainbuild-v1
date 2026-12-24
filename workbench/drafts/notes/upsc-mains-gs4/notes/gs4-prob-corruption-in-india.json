@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-prob-corruption-in-india",
+  "title": "Corruption: causes, forms and the legal framework",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Probity in Governance",
+    "topic_id": "f391012f-2501-43ff-8f7f-9299ec475a24",
+    "microtopic_id": "fa0f8549-786c-417d-847b-b5391e971c77",
+    "microtopic_name": "Corruption in India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prevention of Corruption Act, 1988 (as amended 2018)",
+    "Lokpal and Lokayuktas Act, 2013",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Committee on Prevention of Corruption (Santhanam Committee), Report (1964)"
+  ],
+  "one_line": "Corruption is the abuse of entrusted power for private gain; it grows where monopoly and discretion meet weak accountability. India's response combines penal law, vigilance and ombudsman bodies, transparency laws and technology that removes discretion.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define corruption.",
+      "answer": "Abuse of entrusted power for private gain; the Second ARC stresses misuse of public office.",
+      "section_key": "core"
+    },
+    {
+      "key": "klitgaard",
+      "prompt": "State Klitgaard's formula.",
+      "answer": "Corruption = Monopoly + Discretion − Accountability (1988).",
+      "section_key": "core"
+    },
+    {
+      "key": "types",
+      "prompt": "Coercive versus collusive corruption?",
+      "answer": "Coercive: the citizen is forced to pay for what is due. Collusive: giver and taker both gain at public cost; harder to detect.",
+      "section_key": "core"
+    },
+    {
+      "key": "y2018",
+      "prompt": "Name three changes made by the 2018 amendment.",
+      "answer": "Giving a bribe made a distinct offence (section 8), with protection for those compelled who report within seven days; prior approval for inquiry (section 17A); trial to be completed within two years.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lokpal",
+      "prompt": "What is the Lokpal's composition?",
+      "answer": "Chairperson and up to eight members, half judicial; half of all members from SC, ST, OBC, minorities and women.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cvc",
+      "prompt": "How did the CVC come about?",
+      "answer": "Set up in 1964 on the Santhanam Committee's recommendation; given statutory status by the CVC Act, 2003 after Vineet Narain (1997).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "uncac",
+      "prompt": "When did India ratify the UN Convention against Corruption?",
+      "answer": "2011 (the Convention dates from 2003).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Corruption",
+              "definition": "Misuse of public office for private gain."
+            },
+            {
+              "term": "Petty and grand corruption",
+              "definition": "Small payments at the counter, as against large gains at policy or contract level."
+            },
+            {
+              "term": "Collusive corruption",
+              "definition": "Bribe-giver and bribe-taker act together against the public interest."
+            },
+            {
+              "term": "State capture",
+              "definition": "Private interests shaping laws and rules to their benefit."
+            },
+            {
+              "term": "Nepotism and patronage",
+              "definition": "Favouring kin or supporters in jobs and contracts."
+            },
+            {
+              "term": "Undue advantage",
+              "definition": "Any gratification other than legal remuneration (2018 amendment)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Provision or body",
+            "What it does",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Penal law",
+              "Prevention of Corruption Act, 1988; 2018 amendment",
+              "Offences of taking and giving bribes; criminal misconduct",
+              "Low conviction; long trials"
+            ],
+            [
+              "Prior approval and sanction",
+              "Sections 17A and 19",
+              "Shield for bona fide decisions",
+              "Seen by critics as shielding the guilty too"
+            ],
+            [
+              "Ombudsman",
+              "Lokpal (Centre); Lokayuktas (States)",
+              "Inquiry into complaints against public servants, including the Prime Minister with safeguards",
+              "First Lokpal appointed only in 2019; uneven Lokayuktas"
+            ],
+            [
+              "Vigilance",
+              "CVC; Chief Vigilance Officers",
+              "Advice, supervision of CBI in corruption cases",
+              "Advisory"
+            ],
+            [
+              "Investigation",
+              "CBI (Delhi Special Police Establishment Act, 1946)",
+              "Investigates central cases",
+              "Needs State consent; autonomy debated"
+            ],
+            [
+              "Money trail",
+              "Prevention of Money Laundering Act, 2002; Benami law, 2016",
+              "Attachment of proceeds",
+              "Pendency"
+            ],
+            [
+              "Transparency",
+              "RTI Act, 2005; social audit",
+              "Citizen detection",
+              "Threats to users"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kautilya, Arthashastra",
+              "—",
+              "Forty ways of embezzlement; fish-in-water analogy"
+            ],
+            [
+              "Santhanam Committee",
+              "1964",
+              "CVC; integrity in public life"
+            ],
+            [
+              "Klitgaard, Controlling Corruption",
+              "1988",
+              "Monopoly, discretion, accountability"
+            ],
+            [
+              "N. N. Vohra Committee",
+              "1993",
+              "Nexus of crime, politics and bureaucracy"
+            ],
+            [
+              "Vineet Narain v. Union of India",
+              "1997",
+              "Independence of CBI and CVC"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Coercive and collusive; zero tolerance; code of ethics"
+            ],
+            [
+              "Subramanian Swamy v. Manmohan Singh",
+              "2012",
+              "Time limit for sanction to prosecute"
+            ],
+            [
+              "Lokpal and Lokayuktas Act",
+              "2013",
+              "In force January 2014"
+            ],
+            [
+              "Association for Democratic Reforms v. Union of India",
+              "2024",
+              "Electoral bond scheme struck down: voters' right to know sources of political funding"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Causes and effects",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Causes, systemic",
+              "text": "Monopoly, wide discretion, complex rules, weak accountability, delays."
+            },
+            {
+              "label": "Causes, political",
+              "text": "Cost of elections; opaque funding; transfers as a tool."
+            },
+            {
+              "label": "Causes, social",
+              "text": "Tolerance of 'speed money'; status of wealth whatever its source."
+            },
+            {
+              "label": "Enforcement",
+              "text": "Slow sanction and trial; few convictions; selective targeting alleged by oppositions of every hue."
+            },
+            {
+              "label": "Effects",
+              "text": "Hurts the poor most, raises project cost, distorts competition, erodes trust."
+            },
+            {
+              "label": "Honest officers",
+              "text": "Fear of inquiry produces inaction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "2018 amendment; Lokpal; Direct Benefit Transfer; Government e-Marketplace (2016); faceless tax assessment."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Treat collusive bribery as a special offence; fix time limits for sanction; confiscate illegally acquired property."
+            },
+            {
+              "label": "Reduce discretion",
+              "text": "Rules-based, online, time-bound services; auctions for natural resources."
+            },
+            {
+              "label": "Political finance",
+              "text": "Transparency of donations and audit of party accounts."
+            },
+            {
+              "label": "Protect and prosecute",
+              "text": "Operationalise the Whistle Blowers Protection Act, 2014; special courts; witness protection."
+            },
+            {
+              "label": "Values",
+              "text": "Ethics training; social audit; family and school."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "In your district, truck drivers pay a fixed 'monthly' at a transport check post; staff say collections go up the chain and anyone who refuses is transferred. As the new District Transport Officer, how will you deal with it? (15 marks)",
+          "steps": [
+            "Intro: coercive, institutionalised corruption; Klitgaard: monopoly and discretion at the barrier, no accountability.",
+            "Stakeholders: drivers, honest staff, superiors who may be involved, road users endangered by overloaded trucks.",
+            "Options: join (abuse of office); look away (complicity); crack down alone (may be transferred, system returns); change the system and report.",
+            "Course, system: weigh-in-motion and e-challan, CCTV, rotation of staff, public display of fees, helpline.",
+            "Course, enforcement: document the pattern, report to vigilance or the anti-corruption bureau, use trap cases; protect staff who cooperate.",
+            "Conclusion: remove discretion and raise the certainty of detection; personal honesty is necessary and not sufficient.",
+            "For 10 marks: merge stakeholders and options."
+          ],
+          "answer": "Corruption falls when discretion is narrowed, transactions are made visible and punishment is certain, backed by leaders who do not take."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: causes and consequences of corruption in India; wants systemic, political, social."
+            },
+            {
+              "angle": "Evaluate: the 2018 amendment or the Lokpal; wants gains and criticisms from both sides."
+            },
+            {
+              "angle": "Distinguish: coercive and collusive corruption; wants remedies for each."
+            },
+            {
+              "angle": "Suggest: measures to curb corruption; wants Second ARC and technology."
+            },
+            {
+              "angle": "Case study: entrenched bribery; an honest officer in a corrupt office."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

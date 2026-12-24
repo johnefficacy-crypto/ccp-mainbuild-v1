@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-att-components-of-attitude",
+  "title": "Attitude: content, structure and the three components",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Attitude",
+    "topic_id": "9da437d5-e29c-471f-a258-acc184d038b0",
+    "microtopic_id": "1dd3c1d9-7447-4d7b-9c57-6f529fa566ec",
+    "microtopic_name": "Components of attitude"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "NCERT Class XII, Psychology, Chapter 6: Attitude and Social Cognition",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)"
+  ],
+  "one_line": "An attitude is a learned, lasting evaluation of a person, object or issue with three components: cognitive (belief), affective (feeling) and behavioural (tendency to act); change is easiest where the three are inconsistent.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "abc",
+      "prompt": "Name the three components of attitude.",
+      "answer": "Cognitive (thought or belief), Affective (emotion), Behavioural or conative (tendency to act): the ABC or CAB model.",
+      "section_key": "core"
+    },
+    {
+      "key": "props",
+      "prompt": "Name four properties of an attitude.",
+      "answer": "Valence (positive or negative), extremeness, simplicity or complexity (multiplexity), and centrality.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "central",
+      "prompt": "What is centrality?",
+      "answer": "The importance of an attitude within the attitude system; central attitudes resist change and shape others.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "belief",
+      "prompt": "Attitude versus belief versus value?",
+      "answer": "Belief: the cognitive part ('X is true'). Value: a belief with an 'ought'. Attitude: evaluation of a specific object with feeling and action tendency.",
+      "section_key": "core"
+    },
+    {
+      "key": "explicit",
+      "prompt": "Explicit versus implicit attitude?",
+      "answer": "Explicit: conscious and reportable. Implicit: automatic, often unacknowledged, shown in quick reactions.",
+      "section_key": "core"
+    },
+    {
+      "key": "learned",
+      "prompt": "Are attitudes inborn?",
+      "answer": "No. They are learned through experience, association, reward and observation.",
+      "section_key": "core"
+    },
+    {
+      "key": "strong",
+      "prompt": "Which component is hardest to change?",
+      "answer": "The affective component, especially when tied to identity; facts alone rarely shift it.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Attitude",
+              "definition": "A learned, relatively enduring tendency to evaluate an object favourably or unfavourably."
+            },
+            {
+              "term": "Cognitive component",
+              "definition": "What one believes or knows about the object."
+            },
+            {
+              "term": "Affective component",
+              "definition": "What one feels towards it."
+            },
+            {
+              "term": "Behavioural component",
+              "definition": "How one is inclined to act towards it."
+            },
+            {
+              "term": "Prejudice",
+              "definition": "A negative attitude towards a group, based on stereotype (cognitive) and dislike (affective); discrimination is its behavioural form."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus",
+              "text": "'Attitude: content, structure, function; its influence and relation with thought and behaviour'."
+            },
+            {
+              "label": "Content and structure",
+              "text": "Content is the three components; structure is how attitudes are linked and ranked."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Structure of an attitude",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "Meaning",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Cognitive",
+              "Belief",
+              "'Tribal claimants do not have documents because records were never made'",
+              "Can be a stereotype"
+            ],
+            [
+              "Affective",
+              "Feeling",
+              "Respect, or irritation, towards petitioners",
+              "Emotion outruns fact"
+            ],
+            [
+              "Behavioural",
+              "Action tendency",
+              "Helping fill the form, or sending the person away",
+              "May not match the other two"
+            ],
+            [
+              "Valence and extremeness",
+              "Direction and strength",
+              "Mild or strong support for women colleagues in field postings",
+              "Strength hard to measure"
+            ],
+            [
+              "Centrality",
+              "Place in the system",
+              "An officer whose honesty is central applies it to every file",
+              "Central wrong attitudes are stubborn"
+            ],
+            [
+              "Consistency",
+              "Fit among the three",
+              "'I believe in equality but avoid eating with staff of another caste' signals inconsistency",
+              "Inconsistency is common"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "ABC model of attitude",
+              "1960 (Rosenberg and Hovland)",
+              "Three-component structure"
+            ],
+            [
+              "NCERT Class XII Psychology, chapter 6",
+              "—",
+              "Properties: valence, extremeness, simplicity, centrality"
+            ],
+            [
+              "Festinger, cognitive dissonance",
+              "1957",
+              "Inconsistent components create discomfort and drive change"
+            ],
+            [
+              "LaPiere study",
+              "1934",
+              "Stated attitude and actual behaviour can differ"
+            ],
+            [
+              "Allport, The Nature of Prejudice",
+              "1954",
+              "Contact under equal status reduces prejudice"
+            ],
+            [
+              "Swachh Bharat Mission",
+              "2014",
+              "Changed belief (health), feeling (dignity, disgust) and practice together"
+            ],
+            [
+              "Beti Bachao Beti Padhao",
+              "2015",
+              "Targets attitude to daughters, not only behaviour"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3(1A)",
+              "2014",
+              "Courtesy and responsiveness: attitudes made into duty"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Bureaucratic attitude",
+              "text": "Status-quoist, rule-centred, treating the citizen as supplicant."
+            },
+            {
+              "label": "Prejudice",
+              "text": "Caste, gender and class stereotypes in policing and service counters."
+            },
+            {
+              "label": "Affective resistance",
+              "text": "Information campaigns fail when feeling and identity are untouched."
+            },
+            {
+              "label": "Say-do gap",
+              "text": "Officials affirm values in training and ignore them at the desk."
+            },
+            {
+              "label": "Negative attitude to change",
+              "text": "Technology and transparency seen as threats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Changing attitudes",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cognitive route",
+              "text": "Facts, exposure visits, evidence of what works."
+            },
+            {
+              "label": "Affective route",
+              "text": "Stories, role models, contact with beneficiaries."
+            },
+            {
+              "label": "Behavioural route",
+              "text": "Change the practice first (rules, incentives, defaults); attitude follows."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Citizen-centric orientation through training and feedback."
+            },
+            {
+              "label": "Leadership",
+              "text": "Seniors display the attitude expected; recognition for courteous service."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Counter staff at a tehsil office are rude to women applicants from a nomadic community, believing they 'only come for freebies'. Analyse the attitude by its components and suggest change. (15 marks)",
+          "steps": [
+            "Intro: define attitude and the three components.",
+            "Cognitive: the stereotype that the community is undeserving; counter with data on eligibility and exclusion.",
+            "Affective: contempt and impatience; counter with direct contact, field visit to the settlement, testimony.",
+            "Behavioural: rudeness, delay; counter with service standards, a help desk, feedback forms, supervision, recognition.",
+            "Use inconsistency: staff see themselves as fair; show the gap between that self-image and conduct.",
+            "Conclusion: work on all three components; behaviour rules give quick relief while belief and feeling shift.",
+            "For 10 marks: merge the last two heads."
+          ],
+          "answer": "An attitude changes durably only when belief, feeling and habit are addressed together."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: content and structure of attitude; wants three components with an example."
+            },
+            {
+              "angle": "Discuss: how attitude influences thought and behaviour; wants the link and its limits."
+            },
+            {
+              "angle": "Analyse: a given prejudice by components; wants cognitive, affective, behavioural breakdown."
+            },
+            {
+              "angle": "Suggest: how to change a negative attitude in the bureaucracy; wants component-wise measures."
+            },
+            {
+              "angle": "Case study: rude or biased front-line staff; resistance to a reform."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

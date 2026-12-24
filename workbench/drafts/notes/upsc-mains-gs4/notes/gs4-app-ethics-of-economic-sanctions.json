@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-ethics-of-economic-sanctions",
+  "title": "Ethics of economic sanctions",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "953eebbf-cbd3-4b58-8bb0-a70f15071d67",
+    "microtopic_name": "Ethics related to economic sanctions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (1945), Articles 39 and 41",
+    "UN Committee on Economic, Social and Cultural Rights, General Comment No. 8 (1997)",
+    "UN Security Council resolutions 661 (1990), 986 (1995) and 2664 (2022)"
+  ],
+  "one_line": "Sanctions are coercion short of war, lawful when imposed by the Security Council under Article 41; their ethical problem is that the burden often falls on ordinary people, not on the rulers targeted.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "art41",
+      "prompt": "Which Article authorises UN sanctions?",
+      "answer": "Article 41: measures not involving armed force, including interruption of economic relations.",
+      "section_key": "core"
+    },
+    {
+      "key": "types",
+      "prompt": "Comprehensive versus targeted sanctions?",
+      "answer": "Comprehensive: on a whole economy. Targeted ('smart'): asset freezes, travel bans and arms embargoes on named persons, firms or sectors.",
+      "section_key": "core"
+    },
+    {
+      "key": "uni",
+      "prompt": "What is a unilateral sanction?",
+      "answer": "One imposed by a State or group without Security Council authority; contested in international law.",
+      "section_key": "core"
+    },
+    {
+      "key": "secondary",
+      "prompt": "What is a secondary sanction?",
+      "answer": "A penalty on third-country firms for dealing with the sanctioned party.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "india",
+      "prompt": "What is India's stated position?",
+      "answer": "It recognises sanctions mandated by the UN Security Council, not unilateral ones.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "res2664",
+      "prompt": "What did resolution 2664 (2022) do?",
+      "answer": "Created a standing humanitarian exemption from asset-freeze measures across UN sanctions regimes.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gc8",
+      "prompt": "What does General Comment 8 (1997) say?",
+      "answer": "Sanctions must not be so severe as to violate the economic, social and cultural rights of the population; those imposing them share responsibility.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Economic sanction",
+              "definition": "Deliberate restriction of trade, finance or travel to change a target's behaviour."
+            },
+            {
+              "term": "Embargo",
+              "definition": "Ban on trade in specified goods, often arms."
+            },
+            {
+              "term": "Targeted sanction",
+              "definition": "Measure aimed at decision-makers and their resources."
+            },
+            {
+              "term": "Humanitarian exemption",
+              "definition": "Carve-out for food, medicine and aid."
+            },
+            {
+              "term": "Over-compliance",
+              "definition": "Banks and firms refusing even permitted dealings for fear of penalty."
+            },
+            {
+              "term": "Collective punishment",
+              "definition": "Penalising a population for acts of its rulers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Ethical tests",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Test (by analogy with just war)",
+            "Question",
+            "Illustration",
+            "Difficulty"
+          ],
+          "rows": [
+            [
+              "Just cause",
+              "Is there a grave breach: aggression, atrocity, proliferation?",
+              "Sanctions against apartheid South Africa; arms embargo (resolution 418, 1977)",
+              "Who decides; selectivity"
+            ],
+            [
+              "Legitimate authority",
+              "Security Council, or one powerful State?",
+              "UN regimes versus unilateral measures",
+              "Veto blocks action; unilateral measures fill the gap"
+            ],
+            [
+              "Right intention",
+              "Change conduct, or punish and weaken?",
+              "Shifting or unstated goals",
+              "Hard to verify"
+            ],
+            [
+              "Proportionality",
+              "Does civilian harm exceed the good sought?",
+              "Iraq in the 1990s: severe humanitarian impact; Oil-for-Food programme (1995)",
+              "Harm is diffuse and delayed"
+            ],
+            [
+              "Discrimination",
+              "Are leaders or the poor hit?",
+              "Asset freezes and travel bans",
+              "Elites evade; the poor cannot"
+            ],
+            [
+              "Prospect of success",
+              "Will it work?",
+              "Mixed record; regimes adapt",
+              "Sanctions may entrench rulers"
+            ],
+            [
+              "Third parties",
+              "Are neighbours and trading partners hurt?",
+              "Secondary sanctions on energy and banking",
+              "Sovereignty of third States"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "League of Nations sanctions on Italy",
+              "1935",
+              "Early failure"
+            ],
+            [
+              "UN arms embargo on South Africa",
+              "1977",
+              "Often cited as contributing to change"
+            ],
+            [
+              "Resolution 661 (Iraq)",
+              "1990",
+              "Comprehensive sanctions"
+            ],
+            [
+              "Oil-for-Food programme",
+              "1995",
+              "Attempt to limit civilian harm"
+            ],
+            [
+              "General Comment 8",
+              "1997",
+              "Rights limits on sanctions"
+            ],
+            [
+              "Sanctions on India after nuclear tests",
+              "1998",
+              "India's own experience of unilateral measures"
+            ],
+            [
+              "UN Human Rights Council mandate on unilateral coercive measures",
+              "2014",
+              "Special Rapporteur"
+            ],
+            [
+              "Resolution 2664",
+              "2022",
+              "Humanitarian carve-out"
+            ],
+            [
+              "Article 51 of the Constitution of India",
+              "1950",
+              "Respect for international law as State policy"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Civilian suffering",
+              "text": "Shortage of medicine, food and fuel; children and the sick worst hit."
+            },
+            {
+              "label": "Double standards",
+              "text": "Similar conduct sanctioned in one State, ignored in another."
+            },
+            {
+              "label": "Extraterritorial reach",
+              "text": "Secondary sanctions constrain uninvolved countries' trade and energy security."
+            },
+            {
+              "label": "Effectiveness",
+              "text": "Leaders shielded; black markets and repression grow."
+            },
+            {
+              "label": "Over-compliance",
+              "text": "Aid blocked despite exemptions."
+            },
+            {
+              "label": "No exit",
+              "text": "Sanctions persist after their purpose fades."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Prefer multilateral",
+              "text": "Security Council authority with clear, limited aims."
+            },
+            {
+              "label": "Target",
+              "text": "Decision-makers, arms and illicit finance, not food and medicine."
+            },
+            {
+              "label": "Exempt",
+              "text": "Standing humanitarian carve-outs with simple licensing (resolution 2664)."
+            },
+            {
+              "label": "Review",
+              "text": "Sunset clauses; periodic assessment of humanitarian impact."
+            },
+            {
+              "label": "Pair with diplomacy",
+              "text": "Clear conditions for lifting."
+            },
+            {
+              "label": "Protect third parties",
+              "text": "Consultation under Article 50 of the Charter for States facing special economic problems."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A country on which India depends for fertiliser inputs is placed under unilateral sanctions by a major power, which warns Indian firms of secondary penalties. Fertiliser prices will rise before the sowing season. As Joint Secretary handling the file, what ethical considerations shape your advice? (15 marks)",
+          "steps": [
+            "Intro: sanctions raise questions of legitimacy, humanitarian impact and third-party rights.",
+            "Legitimacy: India recognises UN-mandated sanctions; this measure is unilateral.",
+            "Duty at home: farmers' livelihood and food security are the State's first responsibility.",
+            "Conduct at issue: assess the underlying wrong on its merits and state India's position on it openly.",
+            "Options: comply fully (cost to farmers; concedes extraterritorial reach); defy openly (penalties on firms and banks); continue essential, lawful trade through compliant channels, seek exemptions, diversify suppliers.",
+            "Course: the third, with a public explanation grounded in food security and the Charter; cushion farmers.",
+            "For 10 marks: merge legitimacy and conduct."
+          ],
+          "answer": "Sanctions are ethical only when authorised, aimed at those responsible, proportionate, and designed to spare the innocent."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in economic sanctions; wants legitimacy, proportionality, civilian impact."
+            },
+            {
+              "angle": "Examine: are sanctions a humane alternative to war; wants cases on both sides."
+            },
+            {
+              "angle": "Analyse: unilateral and secondary sanctions; wants sovereignty and third-party burden."
+            },
+            {
+              "angle": "Comment: 'sanctions punish the people, not the rulers'; wants targeted measures and exemptions."
+            },
+            {
+              "angle": "Case study: official balancing national need against external pressure."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

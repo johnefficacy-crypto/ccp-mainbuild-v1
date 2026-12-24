@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-thk-global-moral-civic-exemplars",
+  "title": "Global moral and civic exemplars as anchors",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Human Values — Contributions of Moral Thinkers and Administrative Thinkers",
+    "topic_id": "f672a317-4a6e-479c-a2ff-ef70a3caa7c1",
+    "microtopic_id": "4e6766bf-c471-47c3-a9f4-9a93b8fdf69d",
+    "microtopic_name": "Global moral/civic exemplars used as case anchors"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (1945), Article 100",
+    "Universal Declaration of Human Rights (UN General Assembly, 1948)",
+    "Promotion of National Unity and Reconciliation Act, 1995 (South Africa)",
+    "Nobel Foundation: Peace Prize citations (1901, 1952, 1964, 1979, 1984, 1993, 2004, 2014)"
+  ],
+  "one_line": "World exemplars supply compact illustrations of values in action: Mandela for reconciliation, King for non-violent justice, Lincoln for magnanimity, Confucius for rule by example, Hammarskjöld for the international civil servant's integrity.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mandela",
+      "prompt": "What makes Mandela an anchor for forgiveness?",
+      "answer": "After 27 years in prison he led a negotiated transition and backed the Truth and Reconciliation Commission instead of retribution.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "trc",
+      "prompt": "Who chaired South Africa's Truth and Reconciliation Commission?",
+      "answer": "Archbishop Desmond Tutu; set up under a 1995 Act.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "king",
+      "prompt": "Which text of Martin Luther King Jr. is most quoted?",
+      "answer": "Letter from Birmingham Jail (1963): 'Injustice anywhere is a threat to justice everywhere.'",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lincoln",
+      "prompt": "Which Lincoln line expresses magnanimity?",
+      "answer": "'With malice toward none, with charity for all' (Second Inaugural Address, 1865).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "confucius",
+      "prompt": "State the Confucian rule of reciprocity.",
+      "answer": "Do not impose on others what you do not wish for yourself (Analects).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dunant",
+      "prompt": "Who founded the Red Cross movement?",
+      "answer": "Henry Dunant, after Solferino (1859); the Committee was formed in 1863; first Nobel Peace Prize, 1901.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art100",
+      "prompt": "What does Article 100 of the UN Charter require?",
+      "answer": "UN staff shall not seek or receive instructions from any government: the standard of an independent international civil service.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Exemplar",
+              "definition": "A person whose conduct shows a value more clearly than a definition can."
+            },
+            {
+              "term": "Reconciliation",
+              "definition": "Restoring relations after injustice through truth, acknowledgement and forgiveness."
+            },
+            {
+              "term": "Civil disobedience",
+              "definition": "Open, non-violent breach of an unjust law, accepting the penalty."
+            },
+            {
+              "term": "Ubuntu",
+              "definition": "Southern African ethic: 'I am because we are'; shared humanity."
+            },
+            {
+              "term": "Ren",
+              "definition": "Confucian virtue of humaneness or benevolence."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Use",
+              "text": "One exemplar, one value, one sentence of fact, then the application."
+            },
+            {
+              "label": "Syllabus",
+              "text": "'Lessons from the lives and teachings of great leaders, reformers and administrators'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Exemplars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Exemplar",
+            "Value shown",
+            "Fact to cite",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Nelson Mandela",
+              "Forgiveness, reconciliation, stepping down from power",
+              "27 years in prison; President 1994 to 1999, one term by choice",
+              "Reconciliation left economic inequality largely intact"
+            ],
+            [
+              "Martin Luther King Jr.",
+              "Non-violent struggle for justice",
+              "Montgomery bus boycott 1955 to 1956; Nobel 1964",
+              "Method needs an opponent open to moral appeal"
+            ],
+            [
+              "Abraham Lincoln",
+              "Magnanimity, moral courage",
+              "Emancipation Proclamation 1863; Second Inaugural 1865",
+              "Wartime suspension of habeas corpus"
+            ],
+            [
+              "Confucius",
+              "Rule by moral example; reciprocity",
+              "Analects: the ruler's virtue is the wind, the people's the grass",
+              "Hierarchical"
+            ],
+            [
+              "Desmond Tutu",
+              "Truth before forgiveness",
+              "Chair of the TRC; Nobel 1984",
+              "Amnesty for confession was contested"
+            ],
+            [
+              "Dag Hammarskjöld",
+              "Integrity and independence of a public servant",
+              "UN Secretary-General 1953 to 1961; posthumous Nobel 1961",
+              "An ideal few offices allow in full"
+            ],
+            [
+              "Florence Nightingale",
+              "Compassion joined to evidence",
+              "Used statistics to reform army hospitals after Crimea (1854 to 1856)",
+              "Reform relied on her personal access to ministers"
+            ],
+            [
+              "Wangari Maathai",
+              "Environmental stewardship through community",
+              "Green Belt Movement 1977; Nobel 2004",
+              "Met State hostility for years"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Henry Dunant, A Memory of Solferino",
+              "1862",
+              "Humanity in war; origin of Geneva Conventions"
+            ],
+            [
+              "Albert Schweitzer",
+              "Nobel 1952",
+              "'Reverence for life'"
+            ],
+            [
+              "Eleanor Roosevelt",
+              "1948",
+              "Chaired the drafting of the UDHR"
+            ],
+            [
+              "Rosa Parks",
+              "1 December 1955",
+              "One act of dignified refusal"
+            ],
+            [
+              "Mother Teresa",
+              "Nobel 1979",
+              "Service to the destitute and dying"
+            ],
+            [
+              "Malala Yousafzai",
+              "Nobel 2014",
+              "Courage for girls' education; shared with Kailash Satyarthi"
+            ],
+            [
+              "Norman Borlaug",
+              "Nobel 1970",
+              "Science in service of the hungry"
+            ],
+            [
+              "Viktor Frankl, Man's Search for Meaning",
+              "1946",
+              "Freedom to choose one's attitude in any circumstance"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Cautions in using exemplars",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hagiography",
+              "text": "Lives cited as flawless; examiners value balance."
+            },
+            {
+              "label": "Decoration",
+              "text": "Name added without the act or the lesson."
+            },
+            {
+              "label": "Context",
+              "text": "Methods that worked in one setting assumed to fit all."
+            },
+            {
+              "label": "Living figures",
+              "text": "Reputations can change; prefer settled records."
+            },
+            {
+              "label": "Imbalance",
+              "text": "Global names crowd out Indian ones, or the reverse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "How to deploy them",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Match value to exemplar",
+              "text": "Forgiveness (Mandela), justice (King), integrity in office (Hammarskjöld)."
+            },
+            {
+              "label": "Cite one fact",
+              "text": "A date, an office, a document."
+            },
+            {
+              "label": "Draw the administrative lesson",
+              "text": "What an officer would do in the same spirit."
+            },
+            {
+              "label": "Pair",
+              "text": "An Indian and a global exemplar for the same value (Gandhi and King on non-violence)."
+            },
+            {
+              "label": "Quote sparingly",
+              "text": "Only lines whose wording is certain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "After caste violence in a village, a new Collector must restore normal life. Arrests have been made on both sides; families refuse to share the well or the school. Draw on global exemplars to frame the approach. (15 marks)",
+          "steps": [
+            "Intro: order needs justice and reconciliation together.",
+            "Justice (King): 'injustice anywhere'; prosecute the guilty under the SC and ST (Prevention of Atrocities) Act, 1989 without regard to influence; compensation and protection to victims.",
+            "Truth and reconciliation (Mandela, Tutu): hearings where victims speak; acknowledgement before any compromise; no pressure to withdraw cases.",
+            "Magnanimity (Lincoln): rebuild common institutions without humiliating a whole community for the acts of some.",
+            "Example (Confucius): officials and elders share the well and a meal first; peace committee with women and youth.",
+            "Conclusion: law first, then healing; reconciliation never substitutes for justice.",
+            "For 10 marks: merge Lincoln and Confucius."
+          ],
+          "answer": "The exemplars agree that lasting peace needs justice done, truth acknowledged and the wrongdoer's community not humiliated."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Comment on a quotation: Lincoln, King, Mandela or Confucius; wants meaning and application."
+            },
+            {
+              "angle": "Discuss: lessons from the life of a great leader for civil servants; wants values with facts."
+            },
+            {
+              "angle": "Compare: Gandhi and King or Mandela; wants shared method and differences."
+            },
+            {
+              "angle": "Examine: forgiveness and justice in public life; wants reconciliation without impunity."
+            },
+            {
+              "angle": "Case study: post-conflict administration; an exemplar to justify the course."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

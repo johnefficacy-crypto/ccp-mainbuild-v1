@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-whistleblowing-disclosure-confidentiality",
+  "title": "Case studies: whistleblowing, disclosure and confidentiality",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "529f8ea2-d455-4c0a-93e3-e7044ad48271",
+    "microtopic_name": "Case studies: whistleblowing, disclosure & confidentiality dilemmas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Whistle Blowers Protection Act, 2014",
+    "Government of India Resolution on Public Interest Disclosure and Protection of Informers (2004)",
+    "Right to Information Act, 2005 (sections 4 and 8(2))",
+    "Official Secrets Act, 1923; All India Services (Conduct) Rules, 1968 (as amended 2014), Rule 9"
+  ],
+  "one_line": "An official who finds concealed wrongdoing owes confidentiality to the office and truth to the public; the path is graduated: verify, raise it inside, use protected channels, go public only as a last resort.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "ladder",
+      "prompt": "What is the ladder of disclosure?",
+      "answer": "Verify facts; report to the superior; then to the head or vigilance; then a protected external authority (CVC, regulator); public disclosure last.",
+      "section_key": "frame"
+    },
+    {
+      "key": "wbp",
+      "prompt": "What does the 2014 Act protect?",
+      "answer": "Persons making public interest disclosures of corruption, wilful misuse of power or criminal offence by public servants; identity concealed; safeguards against victimisation.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "status",
+      "prompt": "Is the 2014 Act in force?",
+      "answer": "It received assent in 2014 but has not been brought into operation; the PIDPI Resolution continues to be the working mechanism.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rule9",
+      "prompt": "What does conduct Rule 9 restrict?",
+      "answer": "Unauthorised communication of official documents or information to anyone not entitled to it.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s82",
+      "prompt": "How does the RTI Act treat secrecy?",
+      "answer": "Section 8(2): information may be disclosed, despite exemptions or the Official Secrets Act, if public interest in disclosure outweighs harm.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "test",
+      "prompt": "What four tests justify blowing the whistle?",
+      "answer": "Serious harm or wrongdoing, good evidence, internal remedies tried or futile, and proportionate disclosure to the right authority.",
+      "section_key": "core"
+    },
+    {
+      "key": "dubey",
+      "prompt": "Whose death led to the PIDPI Resolution?",
+      "answer": "Satyendra Dubey, killed in 2003 after reporting corruption in highway works.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Whistle-blowing",
+              "definition": "Disclosure by an insider of wrongdoing or danger, in the public interest."
+            },
+            {
+              "term": "Confidentiality",
+              "definition": "Duty not to reveal information received in an official or professional capacity."
+            },
+            {
+              "term": "Public interest disclosure",
+              "definition": "A disclosure the law protects because it serves the community."
+            },
+            {
+              "term": "Victimisation",
+              "definition": "Retaliation by transfer, adverse report, harassment or worse."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Whether you know the channels, weigh harm on both sides, and act with courage without recklessness."
+            },
+            {
+              "label": "Values in tension",
+              "text": "Loyalty against honesty; secrecy against the right to know; personal safety against public safety."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. What is concealed",
+              "Wrongdoing, danger or both; how serious; how soon",
+              "Imminence decides speed"
+            ],
+            [
+              "2. Evidence",
+              "What you know, how; what must be verified",
+              "No allegation without proof"
+            ],
+            [
+              "3. Stakeholders",
+              "Public at risk, organisation, colleagues, yourself and family",
+              "Include those wrongly blamed if you err"
+            ],
+            [
+              "4. Duties",
+              "Confidentiality rules against public interest and law",
+              "Cite Rule 9 and section 8(2)"
+            ],
+            [
+              "5. Options",
+              "Stay silent; internal; protected external; media",
+              "Graduated, each with merits and demerits"
+            ],
+            [
+              "6. Decision",
+              "Step by step, with time limits",
+              "Say when you would escalate"
+            ],
+            [
+              "7. Protection",
+              "Copies, written record, confidentiality request",
+              "Courage with prudence"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Official Secrets Act",
+              "1923",
+              "Penalises wrongful communication of secret information"
+            ],
+            [
+              "Conduct rules on communication of information",
+              "1964; 1968",
+              "Confidentiality of official documents"
+            ],
+            [
+              "PIDPI Resolution",
+              "2004",
+              "CVC as designated agency"
+            ],
+            [
+              "RTI Act, section 8(2)",
+              "2005",
+              "Public interest override"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Law to protect whistle-blowers"
+            ],
+            [
+              "Companies Act, section 177(9)",
+              "2013",
+              "Vigil mechanism in companies"
+            ],
+            [
+              "Whistle Blowers Protection Act",
+              "2014",
+              "Statutory scheme, not yet in operation"
+            ],
+            [
+              "SEBI informant mechanism for insider trading",
+              "2019",
+              "Reward and confidentiality"
+            ],
+            [
+              "Indirect Tax Practitioners Association v. R. K. Jain",
+              "2010",
+              "A whistle-blower acting in public interest is not a contemnor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Leak as first step",
+              "text": "Media or social media before any lawful channel."
+            },
+            {
+              "label": "Silence as loyalty",
+              "text": "Treating concealment of danger as discipline."
+            },
+            {
+              "label": "No verification",
+              "text": "Acting on rumour; harming innocent colleagues."
+            },
+            {
+              "label": "Ignoring imminence",
+              "text": "Slow internal notes while people are being harmed."
+            },
+            {
+              "label": "Self-neglect",
+              "text": "No thought for evidence, record or safety."
+            },
+            {
+              "label": "Mixed motives",
+              "text": "Using disclosure to settle scores."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You are a chemist in a State water supply board. Routine tests show arsenic well above the permissible limit in tube wells serving 40 villages. Your Chief Engineer tells you to hold the report 'until after the elections next month' to avoid panic and says the file is confidential. Earlier results appear to have been altered. Villagers are drinking the water daily; a local journalist has asked you for comment.",
+          "steps": [
+            "Stakeholders: about a lakh villagers, especially children and pregnant women; the board; the Chief Engineer; health department; you and your family.",
+            "Issues: ongoing harm to health; suppression and possible falsification; confidentiality rules; fear of retaliation; public's right to know.",
+            "Option 1, obey and wait: safe for you; a month of poisoning; complicity.",
+            "Option 2, give the report to the journalist now: fast; breaches conduct rules before other routes are tried, may cause panic without remedy in place.",
+            "Option 3, graduated and time-bound: re-test and preserve samples and records; written note to the Chief Engineer stating the health risk and asking for advisories and alternate supply within days.",
+            "Escalate: if no action in that short time, report to the Managing Director and Secretary, and inform the district health authority, which has a duty to act; use the vigilance or protected-disclosure route on the alteration of results.",
+            "Last resort: if authorities still conceal an imminent danger, public disclosure is morally justified and supported by the logic of section 8(2); accept the consequences.",
+            "Values: primacy of life, honesty, courage, prudence, respect for institutional process."
+          ],
+          "answer": "Verify, raise it inside in writing, escalate within days to those with a duty to act, and treat public disclosure as the last resort that imminent harm can justify."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What are your options?': wants the graduated ladder, not a binary."
+            },
+            {
+              "angle": "'Is leaking information justified?': wants conditions: serious harm, evidence, channels exhausted, proportion."
+            },
+            {
+              "angle": "'How will you protect yourself?': wants record, copies, lawful channel, confidentiality."
+            },
+            {
+              "angle": "'What reforms would you suggest?': wants an operational whistle-blower law and open data."
+            },
+            {
+              "angle": "Variants: corporate fraud seen by an auditor, doctor's duty of confidentiality against risk to a third person, defence procurement irregularity."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

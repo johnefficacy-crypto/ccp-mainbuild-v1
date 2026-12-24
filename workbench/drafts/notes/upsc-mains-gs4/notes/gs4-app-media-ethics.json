@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-media-ethics",
+  "title": "Media ethics",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "6667c7fd-f594-438f-b1fe-496b696d838f",
+    "microtopic_name": "Media ethics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 19(1)(a) and 19(2)",
+    "Press Council Act, 1978 and Press Council of India, Norms of Journalistic Conduct",
+    "Cable Television Networks (Regulation) Act, 1995 and Programme Code (Rule 6, Cable Television Networks Rules, 1994)",
+    "Sahara India Real Estate Corporation v. SEBI (Supreme Court, 2012)"
+  ],
+  "one_line": "A free press serves democracy by informing citizens and checking power; its ethics are truthfulness, fairness, independence, privacy and accountability. India relies largely on self-regulation, strained by paid news, trial by media and misinformation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art19",
+      "prompt": "Where does press freedom come from?",
+      "answer": "Article 19(1)(a), freedom of speech and expression; reasonable restrictions under Article 19(2).",
+      "section_key": "core"
+    },
+    {
+      "key": "pci",
+      "prompt": "What can the Press Council do?",
+      "answer": "A statutory body for print media (1978 Act); it can warn, admonish or censure, but cannot fine or enforce.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sahara",
+      "prompt": "What did Sahara v. SEBI (2012) allow?",
+      "answer": "Courts may order temporary postponement of reporting to protect a fair trial, as a preventive measure.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "paid",
+      "prompt": "What is paid news?",
+      "answer": "News or analysis published for payment in cash or kind, presented as independent reporting.",
+      "section_key": "core"
+    },
+    {
+      "key": "trial",
+      "prompt": "What is trial by media?",
+      "answer": "Coverage that pronounces on guilt before the court does, prejudicing fair trial and reputation.",
+      "section_key": "core"
+    },
+    {
+      "key": "it2021",
+      "prompt": "Which rules cover digital news and streaming platforms?",
+      "answer": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021: a three-tier grievance structure; parts are under challenge in courts.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "victim",
+      "prompt": "May the media name a victim of sexual offence or a child in conflict with law?",
+      "answer": "No: section 72, Bharatiya Nyaya Sanhita and section 74, Juvenile Justice Act, 2015; Nipun Saxena v. Union of India (2018).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Media ethics",
+              "definition": "Principles governing how news is gathered and presented."
+            },
+            {
+              "term": "Social responsibility theory",
+              "definition": "Freedom carries a duty to society (Hutchins Commission, 1947)."
+            },
+            {
+              "term": "Paid news",
+              "definition": "Concealed advertising passed off as news."
+            },
+            {
+              "term": "Sensationalism",
+              "definition": "Exaggeration for ratings at the cost of accuracy and dignity."
+            },
+            {
+              "term": "Fake news and deepfake",
+              "definition": "Fabricated content, including synthetic audio and video, presented as real."
+            },
+            {
+              "term": "Self-regulation",
+              "definition": "Standards set and enforced by the industry's own bodies."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Core values",
+              "text": "Accuracy, fairness and right of reply, independence, respect for privacy, minimising harm, accountability."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Ethical issues",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "Ethical concern",
+            "Illustration",
+            "Framework"
+          ],
+          "rows": [
+            [
+              "Trial by media",
+              "Presumption of innocence; fair trial",
+              "Running commentary on investigations",
+              "Sahara v. SEBI (2012); Law Commission, 200th Report (2006)"
+            ],
+            [
+              "Paid news",
+              "Deceives voters and readers",
+              "Election-time coverage for payment",
+              "Press Council report (2010); Election Commission counts it as election expense"
+            ],
+            [
+              "Privacy",
+              "Dignity of victims and the bereaved",
+              "Cameras at funerals; naming survivors",
+              "R. Rajagopal v. State of Tamil Nadu (1994); Puttaswamy (2017)"
+            ],
+            [
+              "Ownership and conflict of interest",
+              "Business and political interests shape news",
+              "Cross-media holdings; advertiser pressure",
+              "Disclosure norms; Competition Act"
+            ],
+            [
+              "Misinformation",
+              "Harm to public order and health",
+              "Rumours leading to lynching; deepfakes",
+              "IT Rules, 2021; platform due diligence"
+            ],
+            [
+              "Hate and incitement",
+              "Communal harmony",
+              "Inflammatory debates",
+              "Programme Code; penal law"
+            ],
+            [
+              "National security reporting",
+              "Operational risk",
+              "Live coverage of anti-terror operations (Mumbai, 2008)",
+              "Amendment to the Programme Code (2015)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Romesh Thappar v. State of Madras",
+              "1950",
+              "Freedom of the press within Article 19(1)(a)"
+            ],
+            [
+              "Hutchins Commission",
+              "1947",
+              "Social responsibility of the press"
+            ],
+            [
+              "Press Council Act",
+              "1978",
+              "Self-regulation with statutory backing"
+            ],
+            [
+              "Indian Express Newspapers v. Union of India",
+              "1985",
+              "Press freedom and its importance to democracy"
+            ],
+            [
+              "R. Rajagopal v. State of Tamil Nadu",
+              "1994",
+              "Right to privacy against the press"
+            ],
+            [
+              "Law Commission, 200th Report",
+              "2006",
+              "Trial by media"
+            ],
+            [
+              "Sahara v. SEBI",
+              "2012",
+              "Postponement orders"
+            ],
+            [
+              "Law Commission, 255th Report",
+              "2015",
+              "Make paid news an electoral offence"
+            ],
+            [
+              "Shreya Singhal v. Union of India",
+              "2015",
+              "Section 66A struck down; limits on restricting online speech"
+            ],
+            [
+              "Gandhi on journalism",
+              "—",
+              "Sole aim of journalism should be service"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ratings race",
+              "text": "Speed and outrage rewarded over verification."
+            },
+            {
+              "label": "Weak self-regulation",
+              "text": "Press Council has no teeth; broadcast bodies bind only members."
+            },
+            {
+              "label": "Pressure",
+              "text": "Advertiser, owner and government influence; safety of journalists."
+            },
+            {
+              "label": "Regulation dilemma",
+              "text": "State control threatens freedom; no control leaves harm unaddressed."
+            },
+            {
+              "label": "Digital flood",
+              "text": "Unverified content spreads faster than correction."
+            },
+            {
+              "label": "Polarisation",
+              "text": "Opinion presented as news."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Strengthen self-regulation",
+              "text": "Independent regulator for all media with power to fine, as the Press Council itself has sought wider powers."
+            },
+            {
+              "label": "Transparency",
+              "text": "Disclose ownership, funding and paid content."
+            },
+            {
+              "label": "Newsroom practice",
+              "text": "Verification, right of reply, prompt correction, ombudsman."
+            },
+            {
+              "label": "Law",
+              "text": "Paid news as an electoral offence (Law Commission, 255th Report)."
+            },
+            {
+              "label": "Citizens",
+              "text": "Media literacy; fact-checking."
+            },
+            {
+              "label": "Protect journalists",
+              "text": "Safety and source protection, so that independence is possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "As District Magistrate, you find a television channel broadcasting the name and house of a minor rape survivor and declaring a detained man guilty; a crowd gathers at his home. What will you do, and what ethical issues are involved? (15 marks)",
+          "steps": [
+            "Intro: press freedom is vital; it does not cover unlawful disclosure or prejudging guilt.",
+            "Issues: survivor's privacy and dignity (statutory bar on disclosure); presumption of innocence; public order; freedom of the press.",
+            "Immediate: protect the survivor's family and the suspect's home; ask the channel in writing to stop the unlawful disclosure; inform the police for action under the relevant provisions.",
+            "Process: complaint to the broadcasters' self-regulatory body and the Ministry under the Programme Code; brief all media with verified facts to displace rumour.",
+            "Avoid: blanket gag or internet shutdown; act only against the unlawful content.",
+            "Conclusion: narrow, lawful action protects the victim and fair trial without chilling the press.",
+            "For 10 marks: merge immediate and process."
+          ],
+          "answer": "Media freedom is held in trust for the public's right to know, and it is kept legitimate by accuracy, fairness and restraint."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in media today; wants paid news, trial by media, privacy, misinformation."
+            },
+            {
+              "angle": "Examine: self-regulation versus statutory regulation; wants both positions."
+            },
+            {
+              "angle": "Analyse: social media and the spread of misinformation; wants platform and user responsibility."
+            },
+            {
+              "angle": "Comment: media as the fourth pillar; wants watchdog role and its failures."
+            },
+            {
+              "angle": "Case study: sensational coverage, a leak, pressure on an editor."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

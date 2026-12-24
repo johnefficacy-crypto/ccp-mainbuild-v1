@@ -1,0 +1,330 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-att-attitude-formation-and-persuasion",
+  "title": "Attitude formation, social influence and persuasion",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Attitude",
+    "topic_id": "9da437d5-e29c-471f-a258-acc184d038b0",
+    "microtopic_id": "ffcd01f2-546b-4661-a94f-c43bf6680f62",
+    "microtopic_name": "Attitude formation and persuasion"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "NCERT Class XII, Psychology, Chapter 6: Attitude and Social Cognition",
+    "Economic Survey 2018-19, Volume 1, Chapter 2: Policy for Homo Sapiens, Not Homo Economicus"
+  ],
+  "one_line": "Attitudes are formed by association, reward, modelling, group norms and direct experience; persuasion changes them when source, message, channel and audience fit, through careful thought (central route) or simple cues (peripheral route).",
+  "est_minutes": 5,
+  "remember": [
+    {
+      "key": "learn",
+      "prompt": "Name four processes of attitude formation.",
+      "answer": "Association (classical conditioning), reward and punishment (instrumental conditioning), modelling (observational learning), and group or cultural norms; also direct information.",
+      "section_key": "core"
+    },
+    {
+      "key": "yale",
+      "prompt": "What are the four elements of persuasion in the Yale approach?",
+      "answer": "Source, message, channel and audience: who says what, by what means, to whom (Hovland, 1953).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "elm",
+      "prompt": "What are the two routes in the Elaboration Likelihood Model?",
+      "answer": "Central route (careful thought about arguments) and peripheral route (cues such as attractiveness or slogans); Petty and Cacioppo, 1986.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cred",
+      "prompt": "What makes a source credible?",
+      "answer": "Expertise and trustworthiness; attractiveness and similarity add to it.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kelman",
+      "prompt": "Kelman's three processes of social influence?",
+      "answer": "Compliance (for reward), identification (to be like someone) and internalisation (because one agrees); 1958.",
+      "section_key": "core"
+    },
+    {
+      "key": "cialdini",
+      "prompt": "Name Cialdini's six principles of influence.",
+      "answer": "Reciprocity, commitment and consistency, social proof, authority, liking, scarcity (1984).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "persuade-manip",
+      "prompt": "Persuasion versus manipulation?",
+      "answer": "Persuasion gives true reasons and leaves the choice free; manipulation deceives or exploits weakness.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Attitude formation",
+              "definition": "The process by which an evaluation of an object is first learned."
+            },
+            {
+              "term": "Social influence",
+              "definition": "Change in belief or behaviour caused by other people, real or imagined."
+            },
+            {
+              "term": "Persuasion",
+              "definition": "Deliberate attempt to change attitude through communication."
+            },
+            {
+              "term": "Compliance, identification, internalisation",
+              "definition": "Kelman's three depths of influence, from surface to lasting."
+            },
+            {
+              "term": "Conformity",
+              "definition": "Yielding to group pressure (Asch, 1951)."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Agents",
+              "text": "Family, school, reference groups, personal experience, media."
+            },
+            {
+              "label": "Syllabus",
+              "text": "'Social influence and persuasion' under Attitude."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Persuasion: what decides success",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Element",
+            "What works",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Source",
+              "Expert, trusted, similar to audience",
+              "ASHA worker or local elder on vaccination, not a distant official",
+              "Credible sources can mislead too"
+            ],
+            [
+              "Message",
+              "Clear, two-sided for informed audiences, moderate fear with a remedy",
+              "Tobacco pack warnings with quit-line number",
+              "Too much fear causes denial"
+            ],
+            [
+              "Channel",
+              "Face-to-face for complex change; mass media for awareness",
+              "Gram Sabha discussion on water budgeting",
+              "Mass media rarely changes strong attitudes"
+            ],
+            [
+              "Audience",
+              "Involvement, prior attitude, self-esteem",
+              "Different message for farmers and for traders",
+              "Segmenting costs time"
+            ],
+            [
+              "Central route",
+              "Strong arguments; durable change",
+              "Showing farmers yield data from soil health cards",
+              "Needs motivation and ability"
+            ],
+            [
+              "Peripheral route",
+              "Celebrities, slogans, social proof",
+              "'Darwaza Band' campaign for toilet use",
+              "Change is shallow and short-lived"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Hovland, Yale communication studies",
+              "1953",
+              "Source, message, channel, audience"
+            ],
+            [
+              "Asch conformity experiments",
+              "1951",
+              "Power of group pressure"
+            ],
+            [
+              "Kelman, three processes",
+              "1958",
+              "Compliance to internalisation"
+            ],
+            [
+              "Bandura, social learning",
+              "1977",
+              "Modelling; role of role models"
+            ],
+            [
+              "Cialdini, Influence",
+              "1984",
+              "Six principles"
+            ],
+            [
+              "Petty and Cacioppo, ELM",
+              "1986",
+              "Two routes to persuasion"
+            ],
+            [
+              "Thaler and Sunstein, Nudge",
+              "2008",
+              "Choice architecture"
+            ],
+            [
+              "Economic Survey 2018-19, chapter 2",
+              "2019",
+              "Behavioural insights for Swachh Bharat and Beti Bachao"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Manipulation",
+              "text": "Fear, misinformation and identity appeals used against the audience's interest."
+            },
+            {
+              "label": "Echo chambers",
+              "text": "Social media feeds reinforce existing attitudes."
+            },
+            {
+              "label": "Reactance",
+              "text": "Heavy-handed campaigns provoke the opposite response."
+            },
+            {
+              "label": "Credibility deficit",
+              "text": "Low trust in official sources."
+            },
+            {
+              "label": "Shallow change",
+              "text": "Slogan-led campaigns fade without follow-up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Ethical persuasion",
+              "text": "Truthful, transparent, respectful of choice."
+            },
+            {
+              "label": "Trusted messengers",
+              "text": "Front-line workers, peers, community and faith leaders."
+            },
+            {
+              "label": "Economic Survey 2018-19",
+              "text": "Use social norms, defaults and commitment devices."
+            },
+            {
+              "label": "Participation",
+              "text": "Let the community set its own targets; public commitment sustains change."
+            },
+            {
+              "label": "Reinforce",
+              "text": "Follow persuasion with services, so the new attitude can be acted on."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "In a district, families of one community refuse measles-rubella vaccination after a rumour that it causes infertility. As District Immunisation Officer, design a persuasion strategy. (15 marks)",
+          "steps": [
+            "Intro: attitudes are learned socially; persuasion needs the right source, message, channel.",
+            "Diagnose: fear-based attitude, spread by peer networks; low trust in outsiders.",
+            "Source: doctors and religious leaders from the community; vaccinated children's parents.",
+            "Message: two-sided, addressing the rumour directly with evidence; respectful tone, no blame.",
+            "Channel: home visits and small meetings; counter-messages on the same messaging groups.",
+            "Ethics: no coercion or denial of other services; informed consent.",
+            "For 10 marks: merge message and channel."
+          ],
+          "answer": "Persuasion succeeds when a trusted source gives honest reasons through a close channel, and it stays ethical when choice is respected."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: how attitudes are formed; wants learning processes and agents."
+            },
+            {
+              "angle": "Discuss: social influence and persuasion as tools of governance; wants examples and ethics."
+            },
+            {
+              "angle": "Examine: persuasion versus coercion in public policy; wants merits of each and limits."
+            },
+            {
+              "angle": "Analyse: role of social media in shaping attitudes; wants echo chambers and counter-measures."
+            },
+            {
+              "angle": "Case study: rumour, vaccine hesitancy or resistance to a scheme."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
