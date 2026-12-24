@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-global-institutions",
+  "title": "Global institutions: structure, mandate and the case for reform",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "974077d9-8ad9-46bb-8d6d-6291436c76c3",
+    "microtopic_name": "Global institutions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (1945): Chapters V, VI, VII and Article 108",
+    "Articles of Agreement of the International Monetary Fund; Marrakesh Agreement Establishing the World Trade Organization (1994)",
+    "Pact for the Future (UN General Assembly resolution 79/1, September 2024)",
+    "Ministry of External Affairs, Annual Report 2024-25"
+  ],
+  "one_line": "The UN, the Bretton Woods twins and the WTO still reflect the power balance of 1945; India backs them while pressing for a larger Security Council, fairer quotas and a working trade dispute system.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "unsc",
+      "prompt": "How is the Security Council composed?",
+      "answer": "Fifteen members: five permanent with veto (China, France, Russia, UK, US) and ten elected for two years; expanded once, in 1965, from eleven.",
+      "section_key": "core"
+    },
+    {
+      "key": "amend",
+      "prompt": "What does amending the UN Charter need?",
+      "answer": "Two-thirds of the General Assembly and ratification by two-thirds of members including all five permanent members (Article 108).",
+      "section_key": "core"
+    },
+    {
+      "key": "g4",
+      "prompt": "Who are the G4 and their opponents?",
+      "answer": "Brazil, Germany, India, Japan support one another for permanent seats; the Uniting for Consensus group (Italy, Pakistan and others) opposes new permanent members.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "imf",
+      "prompt": "What is India's IMF quota share?",
+      "answer": "About 2.75%, eighth largest; an 85% majority for key decisions gives the US a veto.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "wto-ab",
+      "prompt": "Why is the WTO Appellate Body not working?",
+      "answer": "The US has blocked appointments; it has lacked a quorum since December 2019.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "india-unsc",
+      "prompt": "How often has India been a non-permanent member?",
+      "answer": "Eight terms, the latest in 2021-22.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "peace",
+      "prompt": "Which WTO decision protects India's food stockholding?",
+      "answer": "The Bali 'peace clause' of 2013, made open-ended in 2014 until a permanent solution.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Global institutions supply **rules, forums and finance**. India's stated position: they are indispensable but **unrepresentative**, and must reform to stay legitimate."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "UN system",
+              "text": "Six principal organs; specialised agencies (WHO, FAO, ILO, UNESCO); funds and programmes."
+            },
+            {
+              "label": "Bretton Woods (1944)",
+              "text": "IMF for balance-of-payments stability; World Bank for development finance; weighted voting by quota or shares."
+            },
+            {
+              "label": "WTO (1995)",
+              "text": "Successor to GATT; consensus decisions; binding dispute settlement."
+            },
+            {
+              "label": "Others",
+              "text": "ICJ (The Hague), IAEA, FATF, WIPO; newer banks: AIIB (2016), New Development Bank (2015)."
+            },
+            {
+              "label": "India's claims",
+              "text": "Founding UN member; among the largest troop contributors to peacekeeping; large and growing economy."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'United Nations system and principal organs: Charter, organs, agencies and India's role'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "Peacekeeping, development finance, health and climate regimes",
+              "Over 2.9 lakh Indian peacekeepers have served since 1948"
+            ],
+            [
+              "Cooperation",
+              "Coalition-building for the Global South",
+              "G77; L.69 group; African Union in the G20 (2023)"
+            ],
+            [
+              "Friction",
+              "Security Council reform stalled in inter-governmental negotiations",
+              "Since 2009, without a negotiating text"
+            ],
+            [
+              "Friction",
+              "Quota reform at the IMF lags economic weight",
+              "16th review (2023) raised quotas 50% with no realignment"
+            ],
+            [
+              "Friction",
+              "WTO: agriculture subsidies, fisheries, e-commerce moratorium, dispute system",
+              "Ministerial Conferences of 2022 and 2024"
+            ],
+            [
+              "Milestone",
+              "UN at 75 and 80; Pact for the Future",
+              "September 2024"
+            ],
+            [
+              "India's position",
+              "Reformed multilateralism; text-based negotiations; permanent seat with veto parity",
+              "Statements at the General Assembly"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UN Charter",
+              "1945",
+              "Purposes; Chapter VII enforcement"
+            ],
+            [
+              "Bretton Woods Conference",
+              "1944",
+              "IMF and World Bank"
+            ],
+            [
+              "Uniting for Peace resolution",
+              "1950",
+              "Assembly may act when the Council is deadlocked"
+            ],
+            [
+              "Razali Plan",
+              "1997",
+              "Early Council expansion formula"
+            ],
+            [
+              "Inter-Governmental Negotiations",
+              "2009",
+              "Current reform track"
+            ],
+            [
+              "Doha Development Agenda",
+              "2001",
+              "Unfinished trade round"
+            ],
+            [
+              "Bali peace clause",
+              "2013",
+              "Public stockholding"
+            ],
+            [
+              "G20 Expert Group on MDB reform (N. K. Singh and Lawrence Summers)",
+              "2023",
+              "'Bigger, better, bolder' development banks"
+            ],
+            [
+              "Pact for the Future",
+              "2024",
+              "Commitment to reform the Council and financial architecture"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-sg",
+              "claim": "UN Secretary-General",
+              "value": "António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026",
+              "as_of": "2026-12-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-01-31",
+              "institution": "United Nations"
+            },
+            {
+              "key": "p-unsc",
+              "claim": "Members elected to the Security Council for 2027-28",
+              "value": "Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe",
+              "as_of": "2026-06-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "United Nations General Assembly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Veto paralysis",
+              "text": "Council deadlock on Ukraine and Gaza."
+            },
+            {
+              "label": "Representation",
+              "text": "No permanent seat for Africa, Latin America or India; Europe over-represented."
+            },
+            {
+              "label": "Funding",
+              "text": "Arrears and withdrawals by major contributors squeeze budgets; earmarked funding distorts priorities."
+            },
+            {
+              "label": "Weighted voting",
+              "text": "Bretton Woods institutions under-weight emerging economies."
+            },
+            {
+              "label": "Trade system",
+              "text": "No appellate review; rise of unilateral tariffs and plurilateral deals."
+            },
+            {
+              "label": "Competing clubs",
+              "text": "G7, G20, BRICS and regional banks pull work away from universal bodies."
+            },
+            {
+              "label": "Compliance",
+              "text": "Rulings of courts and tribunals ignored by powerful States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "India and the G4",
+              "text": "Expand both permanent and non-permanent categories; begin text-based talks with a time frame."
+            },
+            {
+              "label": "L.69 and African common position",
+              "text": "Permanent seats for Africa (Ezulwini Consensus)."
+            },
+            {
+              "label": "G20 (2023)",
+              "text": "Capital adequacy reforms and more lending by development banks."
+            },
+            {
+              "label": "WTO",
+              "text": "Restore two-tier dispute settlement; permanent solution on public stockholding."
+            },
+            {
+              "label": "Interim idea",
+              "text": "Veto restraint in mass-atrocity cases, proposed by France and Mexico."
+            },
+            {
+              "label": "India's practice",
+              "text": "Use the G20, BRICS and Voice of Global South summits to build reform coalitions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The United Nations Security Council in its present form reflects the world of 1945, not of today.\" Examine the case for reform and the obstacles to it. (15 marks)",
+          "steps": [
+            "Intro: composition; last expanded in 1965.",
+            "Case for reform: representation, legitimacy, effectiveness; changed distribution of power and membership (51 to 193).",
+            "India's claim: population, economy, peacekeeping, democracy.",
+            "Proposals: G4, African position, Uniting for Consensus alternative.",
+            "Obstacles: Article 108 threshold, veto holders' reluctance, regional rivalries, veto question.",
+            "Way forward: text-based negotiation, interim models, veto restraint.",
+            "Conclusion: reform is slow because those who must agree are those who lose.",
+            "For 10 marks: three arguments, three obstacles."
+          ],
+          "answer": "The case for Council reform is widely accepted and its procedure almost prohibitive; India's realistic path is to keep the coalition for expansion alive while widening its role in other forums."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: Security Council reform; wants proposals, India's claim, obstacles."
+            },
+            {
+              "angle": "Discuss: relevance of the WTO; wants dispute crisis, India's interests."
+            },
+            {
+              "angle": "Critically analyse: governance of the IMF and World Bank; wants quotas and reform efforts."
+            },
+            {
+              "angle": "Evaluate: India's contribution to UN peacekeeping; wants scale and its use as a credential."
+            },
+            {
+              "angle": "Comment: 'reformed multilateralism'; wants what India means and how it pursues it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-indian-diaspora",
+  "title": "Indian diaspora: asset, obligation and policy",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "9db64cc9-59df-4af5-b4c2-62d4ce17b119",
+    "microtopic_name": "Indian diaspora"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Report of the High Level Committee on the Indian Diaspora (L. M. Singhvi Committee, 2002)",
+    "Emigration Act, 1983; Citizenship Act, 1955, Sections 7A to 7D (Overseas Citizen of India)",
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "Reserve Bank of India: India's remittances survey and balance of payments data"
+  ],
+  "one_line": "The world's largest diaspora sends record remittances and adds to India's influence; policy has moved from distance to active engagement, with protection of workers and the limits of diaspora politics as live issues.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "terms",
+      "prompt": "Distinguish NRI, PIO and OCI.",
+      "answer": "NRI: Indian citizen living abroad. PIO: foreign citizen of Indian origin. OCI: a registered status for PIOs under the Citizenship Act with lifelong visa and limited rights; PIO card merged into OCI in 2015.",
+      "section_key": "core"
+    },
+    {
+      "key": "singhvi",
+      "prompt": "What did the Singhvi Committee (2002) recommend?",
+      "answer": "Pravasi Bharatiya Divas, Pravasi Bharatiya Samman awards, dual-citizenship-like status (became OCI), a dedicated ministry and welfare fund.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pbd",
+      "prompt": "Why is Pravasi Bharatiya Divas on 9 January?",
+      "answer": "It marks Gandhi's return from South Africa in 1915; held since 2003, every two years since 2015.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "waves",
+      "prompt": "What are the main waves of emigration?",
+      "answer": "Indentured labour (girmitiyas) in the colonial era; post-1947 professionals to the West; Gulf labour migration after the 1970s oil boom; recent students and technology workers.",
+      "section_key": "core"
+    },
+    {
+      "key": "law",
+      "prompt": "Which law governs emigration for work?",
+      "answer": "The Emigration Act, 1983: emigration clearance for specified countries, Protector of Emigrants, licensed recruiting agents; e-Migrate portal since 2014.",
+      "section_key": "core"
+    },
+    {
+      "key": "vote",
+      "prompt": "Can NRIs vote?",
+      "answer": "Yes, since 2010 (Section 20A, RPA 1950), but only in person in their constituency; postal or proxy voting is not yet allowed.",
+      "section_key": "issues"
+    },
+    {
+      "key": "evac",
+      "prompt": "Name four evacuation operations.",
+      "answer": "Rahat (Yemen, 2015), Vande Bharat (pandemic, 2020), Ganga (Ukraine, 2022), Kaveri (Sudan, 2023).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "'Diaspora' covers NRIs and PIOs together. It is an economic resource (remittances, investment, knowledge), a **soft-power bridge**, and a responsibility (welfare, consular protection, evacuation)."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policy evolution",
+              "text": "Nehru's distance ('they are citizens of their countries'); post-1991 courtship of capital and skills; since 2014 high-visibility outreach."
+            },
+            {
+              "label": "Institutions",
+              "text": "Ministry of Overseas Indian Affairs (2004), merged with the Ministry of External Affairs in 2016; Indian Community Welfare Fund (2009)."
+            },
+            {
+              "label": "Programmes",
+              "text": "Know India Programme; scholarships for diaspora children; Bharat Ko Janiye quiz."
+            },
+            {
+              "label": "Geography",
+              "text": "Largest communities in the United States, UAE, Saudi Arabia, Malaysia, UK, Canada, South Africa."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Diaspora, consular and migration policy: NRI and OCI status, emigration law, remittances and evacuations'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "Remittances support the balance of payments",
+              "India is the top recipient globally"
+            ],
+            [
+              "Cooperation",
+              "Lobbying and bridge-building",
+              "Indian-American role in the 2008 civil nuclear deal"
+            ],
+            [
+              "Cooperation",
+              "Knowledge and investment",
+              "Technology entrepreneurs; philanthropy"
+            ],
+            [
+              "Cooperation",
+              "Protection and evacuation",
+              "Operations in Yemen, Ukraine, Sudan, Israel"
+            ],
+            [
+              "Friction",
+              "Gulf workers: sponsorship system, wage theft, recruitment fraud",
+              "Emigration clearance for 18 countries"
+            ],
+            [
+              "Friction",
+              "Host-country politics: visa curbs, racism, and extremism among fringe groups",
+              "Strains with Canada since 2023"
+            ],
+            [
+              "Friction",
+              "Dual loyalties and interference concerns",
+              "Host governments wary of diaspora mobilisation"
+            ],
+            [
+              "India's position",
+              "Diaspora are 'rashtradoots'; no dual citizenship; extremism abroad is a bilateral concern",
+              "OCI as the middle path"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Emigration Act",
+              "1983",
+              "Regulates labour migration"
+            ],
+            [
+              "Singhvi Committee",
+              "2002",
+              "Blueprint for engagement"
+            ],
+            [
+              "Pravasi Bharatiya Divas",
+              "2003",
+              "Annual, then biennial, convention"
+            ],
+            [
+              "OCI scheme",
+              "2005",
+              "Lifelong visa status"
+            ],
+            [
+              "Indian Community Welfare Fund",
+              "2009",
+              "Emergency help through missions"
+            ],
+            [
+              "e-Migrate",
+              "2014",
+              "Online clearance and employer registration"
+            ],
+            [
+              "Merger of PIO and OCI cards",
+              "2015",
+              "Single category"
+            ],
+            [
+              "Migration and mobility agreements",
+              "2018 onward",
+              "France, UK, Germany, Italy, Australia and others"
+            ],
+            [
+              "Vande Bharat Mission",
+              "2020",
+              "Largest repatriation exercise"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-size",
+              "claim": "Overseas Indians",
+              "value": "About 35.4 million: roughly 15.9 million NRIs and 19.6 million persons of Indian origin",
+              "as_of": "2025-01-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "p-remit",
+              "claim": "Remittances to India, 2024-25",
+              "value": "About USD 135 billion (gross private transfers), a record",
+              "as_of": "2025-06-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Reserve Bank of India"
+            },
+            {
+              "key": "p-bill",
+              "claim": "Overseas Mobility (Facilitation and Welfare) Bill",
+              "value": "Draft published October 2025 to replace the Emigration Act, 1983; passage not reported",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Worker protection",
+              "text": "Low-skilled migrants face abuse; women domestic workers are most at risk."
+            },
+            {
+              "label": "Outdated law",
+              "text": "The 1983 Act predates digital recruitment and student migration; a replacement Bill is awaited."
+            },
+            {
+              "label": "Brain drain or gain",
+              "text": "Loss of doctors and engineers against remittances, networks and return."
+            },
+            {
+              "label": "OCI limits",
+              "text": "2021 rules class OCIs as foreign nationals for several purposes; cancellations for 'anti-India' activity are contested."
+            },
+            {
+              "label": "Voting",
+              "text": "No remote voting for NRIs."
+            },
+            {
+              "label": "Host politics",
+              "text": "Immigration restrictions in the West; nationalisation of jobs in the Gulf."
+            },
+            {
+              "label": "Over-reliance",
+              "text": "Diaspora cannot substitute for State-to-State diplomacy and may complicate it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Madad portal; Pravasi Bharatiya Bima Yojana; pre-departure orientation; labour agreements with Gulf States; mobility partnerships."
+            },
+            {
+              "label": "Singhvi Committee",
+              "text": "Welfare of Gulf workers and a single window for diaspora investors."
+            },
+            {
+              "label": "Parliamentary Standing Committee on External Affairs",
+              "text": "Enact a modern emigration law covering students and recruiters."
+            },
+            {
+              "label": "Election Commission proposal",
+              "text": "Electronically transmitted postal ballot for overseas electors."
+            },
+            {
+              "label": "Skills",
+              "text": "Certification aligned to destination standards; social-security agreements to avoid double contribution."
+            },
+            {
+              "label": "Return",
+              "text": "Schemes to use returning talent (VAJRA faculty scheme, 2017)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Indian diaspora is a strategic asset, but engaging it carries responsibilities and risks.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: scale; NRI and PIO; policy shift from distance to engagement.",
+            "Asset: remittances, investment and knowledge, political influence, soft power.",
+            "Responsibilities: Gulf workers' welfare, consular protection, evacuations, modern emigration law.",
+            "Risks: host-country sensitivities, extremism in fringe groups, expectations India cannot meet, brain drain.",
+            "Policy: OCI, PBD, mobility agreements, welfare fund.",
+            "Way forward: new emigration law, remote voting, skills and social-security pacts.",
+            "Conclusion: engage as partners, protect as citizens.",
+            "For 10 marks: two points per head."
+          ],
+          "answer": "The diaspora multiplies India's economic and diplomatic reach, and the State's credibility with it depends on protecting the most vulnerable migrants, not only celebrating the most successful."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: role of the diaspora in India's development and diplomacy; wants remittances, lobbying, soft power."
+            },
+            {
+              "angle": "Examine: problems of Indian workers in the Gulf; wants sponsorship system and safeguards."
+            },
+            {
+              "angle": "Critically analyse: brain drain versus brain gain; wants evidence both ways."
+            },
+            {
+              "angle": "Evaluate: OCI scheme against the demand for dual citizenship; wants rights and limits."
+            },
+            {
+              "angle": "Comment: voting rights for overseas Indians; wants law and proposals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

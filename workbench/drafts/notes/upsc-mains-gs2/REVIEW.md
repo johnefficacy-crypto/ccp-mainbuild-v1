@@ -1,6 +1,6 @@
 # REVIEW: UPSC Mains GS2 revision notes (run MAINS-GS2)
 
-Built 2026-12-24. 60 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
+Built 2026-12-24. 70 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
 
 ## Notes
 
@@ -64,14 +64,24 @@ Built 2026-12-24. 60 of 84 units written. No web access in this run: every fact 
 | `gs2-sj-inclusive-growth` | Inclusive growth | 800 | 6 | 0 |
 | `gs2-sj-performance-of-major-welfare-programmes` | Performance of major welfare programmes | 820 | 6 | 0 |
 | `gs2-sj-poverty-and-hunger` | Poverty and hunger | 861 | 6 | 0 |
-| `gs2-sj-the-scheduled-and-tribal-areas` | The Scheduled and Tribal Areas | 967 | 7 | 0 |
+| `gs2-sj-the-scheduled-and-tribal-areas` | The Scheduled and Tribal Areas | 963 | 7 | 0 |
 | `gs2-sj-welfare-schemes-by-constitutional-arrangement` | Welfare schemes by constitutional arrangement | 888 | 6 | 0 |
+| `gs2-ir-evolution-and-principles-of-foreign-policy` | Evolution and key principles of Indian foreign policy | 810 | 6 | 0 |
+| `gs2-ir-global-institutions` | Global institutions | 918 | 7 | 0 |
+| `gs2-ir-important-key-concepts` | Important key concepts | 888 | 6 | 0 |
+| `gs2-ir-india-and-asian-nations` | India and Asian nations | 896 | 6 | 1 requested |
+| `gs2-ir-india-and-neighbours` | India and neighbours | 939 | 7 | 1 requested |
+| `gs2-ir-india-and-other-regions` | India and other regions | 867 | 6 | 0 |
+| `gs2-ir-indian-diaspora` | Indian diaspora | 940 | 7 | 0 |
+| `gs2-ir-major-powers` | Major powers | 930 | 7 | 0 |
+| `gs2-ir-multilateral-relations` | Multilateral relations | 906 | 7 | 0 |
+| `gs2-ir-security-challenges-indian-ocean-region` | Security challenges in the Indian Ocean Region | 936 | 7 | 1 requested |
 
 ## Facts to verify
 
 ### A. Figure blocks
 
-64 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
+83 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
 
 | note | claim | value written | as_of | stale_by | check with |
 |---|---|---|---|---|---|
@@ -139,6 +149,25 @@ Built 2026-12-24. 60 of 84 units written. No web access in this run: every fact 
 | `gs2-sj-poverty-and-hunger` | **(P)** India in the Global Hunger Index 2026 | Rank 100 of 122; score 24.1 ('serious') | 2026-10-14 | 2027-06-01 | Concern Worldwide and Welthungerhilfe (non-official) |
 | `gs2-sj-the-scheduled-and-tribal-areas` | **(P)** Autonomous councils under the Sixth Schedule | Ten: three each in Assam, Meghalaya and Mizoram, one in Tripura | 2003-02-10 | 2027-06-01 | Ministry of Home Affairs |
 | `gs2-sj-the-scheduled-and-tribal-areas` | **(P)** Ladakh's demand for Sixth Schedule status or statehood | Not granted; talks with the Union continuing | 2026-10-31 | 2027-03-31 | Ministry of Home Affairs |
+| `gs2-ir-evolution-and-principles-of-foreign-policy` | **(P)** MAHASAGAR vision | Announced at Port Louis, March 2025: Mutual and Holistic Advancement for Security and Growth Across Regions | 2025-03-12 | 2027-06-01 | Ministry of External Affairs |
+| `gs2-ir-global-institutions` | **(P)** UN Secretary-General | António Guterres's term ends 31 December 2026; successor not appointed as of early December 2026 | 2026-12-04 | 2027-01-31 | United Nations |
+| `gs2-ir-global-institutions` | **(P)** Members elected to the Security Council for 2027-28 | Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, Zimbabwe | 2026-06-03 | 2027-06-01 | United Nations General Assembly |
+| `gs2-ir-india-and-asian-nations` | **(P)** US sanctions waiver for Chabahar | Revoked September 2025; a temporary waiver ran to April 2026; later position to be checked | 2026-04-26 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-india-and-neighbours` | **(P)** Indus Waters Treaty | Held 'in abeyance' by India since 23 April 2025 | 2026-08-31 | 2027-03-31 | Ministry of External Affairs; Ministry of Jal Shakti |
+| `gs2-ir-india-and-neighbours` | **(P)** Ganga Water Treaty of 1996 | Thirty-year term ended 12 December 2026; no successor reported | 2026-12-12 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-india-and-neighbours` | **(P)** Government of Bangladesh | BNP government under Prime Minister Tarique Rahman since 17 February 2026 | 2026-02-17 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-india-and-other-regions` | **(P)** India-EU Free Trade Agreement | Negotiations concluded 27 January 2026; signature and entry into force to be confirmed | 2026-12-01 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-india-and-other-regions` | **(P)** India-UK Comprehensive Economic and Trade Agreement | Signed 24 July 2025; in force from July 2026 | 2026-07-15 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-indian-diaspora` | **(P)** Overseas Indians | About 35.4 million: roughly 15.9 million NRIs and 19.6 million persons of Indian origin | 2025-01-01 | 2027-06-01 | Ministry of External Affairs |
+| `gs2-ir-indian-diaspora` | **(P)** Remittances to India, 2024-25 | About USD 135 billion (gross private transfers), a record | 2025-06-30 | 2027-06-01 | Reserve Bank of India |
+| `gs2-ir-indian-diaspora` | **(P)** Overseas Mobility (Facilitation and Welfare) Bill | Draft published October 2025 to replace the Emigration Act, 1983; passage not reported | 2026-11-30 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-major-powers` | **(P)** India-US trade arrangement | Interim framework announced February 2026, US tariff cut to 18%; later changes to be checked | 2026-02-20 | 2027-03-31 | Ministry of Commerce and Industry |
+| `gs2-ir-major-powers` | **(P)** India-Russia annual summit | 23rd summit, New Delhi, 4-5 December 2025; trade target USD 100 billion by 2030 | 2025-12-05 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-major-powers` | **(P)** India-China leader-level contact in 2026 | President Xi Jinping attended the BRICS summit in New Delhi, September 2026 | 2026-09-13 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-multilateral-relations` | **(P)** 18th BRICS summit | New Delhi, 12-13 September 2026, under India's chairship; no new members announced | 2026-09-13 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-ir-multilateral-relations` | **(P)** G20 presidency for 2026 | United States; summit scheduled at Miami, 14-15 December 2026; outcome to be checked | 2026-12-13 | 2027-03-31 | G20; Ministry of External Affairs |
+| `gs2-ir-multilateral-relations` | **(P)** IORA chair | India, 2025-27 | 2025-11-01 | 2027-06-01 | Indian Ocean Rim Association |
+| `gs2-ir-security-challenges-indian-ocean-region` | **(P)** UK-Mauritius treaty on the Chagos Archipelago | Signed 22 May 2025 with a 99-year lease of Diego Garcia; ratification stalled in 2026 | 2026-06-30 | 2027-03-31 | Ministry of External Affairs |
 
 
 
@@ -172,6 +201,9 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-sj-inclusive-growth` | Whether inequality has risen or fallen; trickle-down versus redistribution. |
 | `gs2-sj-poverty-and-hunger` | Poverty and hunger measurement; Global Hunger Index. |
 | `gs2-sj-the-scheduled-and-tribal-areas` | Autonomy and statehood demands (Ladakh and the North-East); mining in Scheduled Areas. |
+| `gs2-ir-evolution-and-principles-of-foreign-policy` | Assessment of current foreign policy; positions on Ukraine and West Asia. |
+| `gs2-ir-india-and-neighbours` | Pakistan and China policy; developments in Bangladesh; Katchatheevu. |
+| `gs2-ir-major-powers` | India-US trade dispute; Russia policy; China policy. |
 
 ## Overlaps
 
@@ -216,6 +248,14 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-sj-citizens-charter-and-rti-act` | `pre-pol-governance-transparency-and-accountability` | RTI as an instrument for claiming entitlements; the Prelims note holds provisions; charters are in 'gs2-gov-citizens-charters'. |
 | `gs2-sj-flagship-schemes-sc-st-welfare` | `pre-pol-reservation-of-seats-and-representation` | Welfare schemes and reservation debates; the Prelims note covers reserved seats in legislatures. |
 | `gs2-sj-the-scheduled-and-tribal-areas` | `pre-pol-special-provisions-for-states-and-areas` | Working and reform of the two Schedules; the Prelims note holds the provisions and Article 371 series. |
+| `gs2-ir-global-institutions` | `pre-sci-ir-united-nations-system-and-principal-organs` | Reform debate and India's position; the Prelims note holds organs, agencies and membership facts. |
+| `gs2-ir-india-and-asian-nations` | `pre-sci-ir-connectivity-and-development-partnerships` | Sub-regional strategy and constraints; the Prelims note holds corridor routes and port facts. |
+| `gs2-ir-india-and-neighbours` | `pre-sci-ir-relations-with-neighbouring-countries` | Policy assessment; the Prelims note holds borders, treaties and rivers country by country. |
+| `gs2-ir-indian-diaspora` | `pre-sci-ir-diaspora-consular-and-migration-policy` | Policy debates; the Prelims note holds definitions, law and operations. |
+| `gs2-ir-major-powers` | `pre-sci-ir-india-and-major-powers` | Assessment of each relationship; the Prelims note holds agreements, designations and trade figures. |
+| `gs2-ir-multilateral-relations` | `pre-sci-ir-plurilateral-and-strategic-groupings` | India's strategy across groups; the Prelims notes hold membership, founding dates and summits. |
+| `gs2-ir-multilateral-relations` | `pre-sci-ir-regional-groupings-and-economic-blocs` | India's strategy across groups; the Prelims notes hold membership, founding dates and summits. |
+| `gs2-ir-security-challenges-indian-ocean-region` | `pre-sci-ir-international-maritime-and-polar-governance` | Threats and India's maritime strategy; the Prelims note holds UNCLOS zones and governance bodies. |
 
 ## Catalogue defects handled (guide 9.7)
 
@@ -224,26 +264,17 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-inst-constitutional-bodies-ec-upsc-fc` | Catalogue has two units with the same name; this one (a2c93b38) covers the Election Commission, UPSC and State PSCs, and the Finance Commission. |
 | `gs2-inst-constitutional-bodies-cag-ag-commissions` | Second of the two same-named units (e957f7b7): CAG, Attorney General and Advocate-General, National Commissions for SCs, STs and Backward Classes, GST Council. |
 | `gs2-inst-various-constitutional-dimensions` | Unit name is open-ended; written on emergency, ordinances, privileges, office of profit and review as the cross-cutting constitutional dimensions of the three organs. |
+| `gs2-ir-important-key-concepts` | Unit name is generic; written as a glossary of IR concepts with Indian illustrations. |
 
 ## Not written
 
 - Recent developments: delivery mechanisms & sectoral missions (b44a1adf-7f6e-4bf6-829b-4c25b6ab9cc5): not reached in this run.
 - Recent developments: digital governance & information regimes (f0eca3c5-d9c3-4667-b9ee-05f9b2b4333e): not reached in this run.
 - Recent developments: governance indices & accountability (dcd328bc-5dab-41b3-887d-74e4b6e878fa): not reached in this run.
-- Evolution and key principles of Indian foreign policy (c5596c08-4ed2-4fc7-9809-3749d1d42e1d): not reached in this run.
-- Global institutions (974077d9-8ad9-46bb-8d6d-6291436c76c3): not reached in this run.
-- Important key concepts (7601505e-390d-45cb-af61-3fb992d2b7be): not reached in this run.
-- India and Asian nations (fe28f5e5-99c3-4c9d-829c-4c38a0b6ffe3): not reached in this run.
-- India and neighbours (7036549d-c1aa-4248-84c6-45ae201bba10): not reached in this run.
-- India and other regions (d292c4db-02c2-4fe3-a392-d9ff1f83d612): not reached in this run.
-- Indian diaspora (9db64cc9-59df-4af5-b4c2-62d4ce17b119): not reached in this run.
-- Major powers (46decb7a-a9bb-4819-b8d9-0f2ec973bd38): not reached in this run.
-- Multilateral relations (e32b2fcf-7fb1-46d1-acaa-c7c7ef6cfc5b): not reached in this run.
 - Recent developments: connectivity, security & new-frontier diplomacy (c84a04cf-d06b-44cf-a39b-2d1d233835da): not reached in this run.
 - Recent developments: global governance & multilateral institutions (7fe26c02-6058-4722-96df-1d695713e41d): not reached in this run.
 - Recent developments: india's neighbourhood & regional diplomacy (eb9512da-20be-4f9a-ba53-22b93a6f176d): not reached in this run.
 - Recent developments: strategic partnerships & major-power relations (086fcfd4-93cf-4440-967d-5af19b5cdad4): not reached in this run.
-- Security challenges in the Indian Ocean Region (7f4f03e7-1290-42be-b31f-075d0dcfef49): not reached in this run.
 - Recent developments: digital-economy & platform regulation (77b22ac6-87d4-4d8b-a8f9-2d35cbc80206): not reached in this run.
 - Recent developments: governance, infrastructure & consumer welfare (2872c823-a067-4f07-98a6-2cafca7bc16c): not reached in this run.
 - Recent developments: health & nutrition welfare (c7fe32a5-b647-47a2-bfd6-b35571412589): not reached in this run.

@@ -577,7 +577,7 @@ p-ghi | India in the Global Hunger Index 2026 | Rank 100 of 122; score 24.1 ('se
 
     n.append(N("sj", "the-scheduled-and-tribal-areas", "The Scheduled and Tribal Areas",
         "Scheduled and Tribal Areas: Fifth and Sixth Schedules and PESA",
-        "The Fifth Schedule protects tribal areas in ten States through the Governor and Tribes Advisory Councils; the Sixth gives four north-eastern States autonomous councils with law-making power. Both are weakened by under-use and poor implementation of PESA.",
+        "The Fifth Schedule protects tribal areas in ten States through the Governor and advisory councils; the Sixth gives four north-eastern States autonomous councils with law-making power. Under-use and weak PESA implementation blunt both.",
         [CONST + ": Article 244; Fifth and Sixth Schedules; Article 275(1); Article 339", "Panchayats (Extension to Scheduled Areas) Act, 1996", "Samatha v. State of Andhra Pradesh (1997); Orissa Mining Corporation v. Ministry of Environment and Forests (2013)", "Report of the High Level Committee on Socio-Economic, Health and Educational Status of Tribal Communities (Xaxa Committee, 2014)"],
         R="""
 art244 | What does Article 244 provide? | 244(1): Fifth Schedule for Scheduled Areas and Scheduled Tribes in States other than Assam, Meghalaya, Tripura and Mizoram. 244(2): Sixth Schedule for tribal areas in those four. | core

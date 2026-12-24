@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-india-and-asian-nations",
+  "title": "India and Asia beyond the neighbourhood: East, South-East, West and Central Asia",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "fe28f5e5-99c3-4c9d-829c-4c38a0b6ffe3",
+    "microtopic_name": "India and Asian nations"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of External Affairs, Annual Report 2024-25",
+    "ASEAN-India Joint Statement on Comprehensive Strategic Partnership (November 2022)",
+    "India-UAE Comprehensive Economic Partnership Agreement (February 2022)",
+    "Memorandum of Understanding on the India-Middle East-Europe Economic Corridor (New Delhi, 9 September 2023)"
+  ],
+  "one_line": "Act East, Link West and Connect Central Asia extend India's reach across Asia for trade, energy, connectivity and maritime security; delivery of projects and trade imbalances are the recurring constraints.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "asean",
+      "prompt": "What are the milestones of India-ASEAN ties?",
+      "answer": "Sectoral dialogue partner 1992; summit partner 2002; strategic partnership 2012; comprehensive strategic partnership 2022.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rcep",
+      "prompt": "Why did India stay out of RCEP?",
+      "answer": "In November 2019 it cited unresolved concerns on trade deficits, import surges, rules of origin and services access.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "japan",
+      "prompt": "What is the status of India-Japan ties?",
+      "answer": "'Special Strategic and Global Partnership' since 2014; CEPA in force 2011; annual summits and 2+2 dialogue.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "uae",
+      "prompt": "What did the India-UAE CEPA do?",
+      "answer": "In force from 1 May 2022: tariff cuts on most goods, aiming at $100 billion non-oil trade by 2030.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "imec",
+      "prompt": "What is IMEC?",
+      "answer": "India-Middle East-Europe Economic Corridor, announced at the G20 in September 2023: ship-rail links through the Gulf to Europe, with energy and data cables.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "chabahar",
+      "prompt": "What was signed on Chabahar in 2024?",
+      "answer": "A ten-year contract (May 2024) for India Ports Global to equip and operate the Shahid Beheshti terminal.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "central",
+      "prompt": "What frames ties with Central Asia?",
+      "answer": "Connect Central Asia policy (2012); first India-Central Asia Summit (January 2022); INSTC and Chabahar for access.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three sub-regions, three logics. **East and South-East Asia**: trade, supply chains and a free and open Indo-Pacific. **West Asia**: energy, about nine million Indian workers, remittances and now investment and technology. **Central Asia**: energy, counter-terrorism and overland access."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Policies",
+              "text": "Look East (1992) to Act East (2014); Link West or Think West; Connect Central Asia (2012)."
+            },
+            {
+              "label": "Principle",
+              "text": "ASEAN centrality in the Indo-Pacific; Indo-Pacific Oceans Initiative (2019)."
+            },
+            {
+              "label": "Balance in West Asia",
+              "text": "Parallel ties with Israel, the Gulf Arab States and Iran."
+            },
+            {
+              "label": "Instruments",
+              "text": "Comprehensive partnerships, trade pacts, defence exports, connectivity projects."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Connectivity and development partnerships: corridors, ports and India's development assistance'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Head",
+            "Point",
+            "Date or fact"
+          ],
+          "rows": [
+            [
+              "Cooperation",
+              "ASEAN: trade pact in goods (2010), maritime exercises, connectivity to the North-East",
+              "First ASEAN-India maritime exercise, 2023"
+            ],
+            [
+              "Cooperation",
+              "Japan and Korea: investment, technology, infrastructure",
+              "Mumbai-Ahmedabad high-speed rail; Korea CEPA 2010"
+            ],
+            [
+              "Cooperation",
+              "Gulf: energy, investment, food and health security, diaspora",
+              "I2U2 (2022); Saudi Strategic Partnership Council (2019)"
+            ],
+            [
+              "Cooperation",
+              "Defence exports and security",
+              "BrahMos sale to the Philippines (contract 2022)"
+            ],
+            [
+              "Friction",
+              "Trade deficit with ASEAN; review of the goods agreement drags on",
+              "Review agreed in 2022"
+            ],
+            [
+              "Friction",
+              "Connectivity delays; conflict in Myanmar and West Asia",
+              "Trilateral Highway and Kaladan unfinished; Red Sea disruption"
+            ],
+            [
+              "Friction",
+              "Sanctions on Iran complicate Chabahar and INSTC",
+              "US waiver uncertainty"
+            ],
+            [
+              "India's position",
+              "ASEAN centrality; two-State solution for Palestine; dialogue on Iran",
+              "Stated at summits and the UN"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Look East Policy",
+              "1992",
+              "Economic opening to South-East Asia"
+            ],
+            [
+              "Full diplomatic relations with Israel",
+              "1992",
+              "Start of the West Asia balance"
+            ],
+            [
+              "INSTC agreement",
+              "2000",
+              "India, Iran, Russia: multimodal route to Eurasia"
+            ],
+            [
+              "India-ASEAN Trade in Goods Agreement",
+              "2010",
+              "Largest regional trade pact India has"
+            ],
+            [
+              "Act East Policy",
+              "2014",
+              "Strategic and connectivity upgrade"
+            ],
+            [
+              "India-UAE CEPA",
+              "2022",
+              "First full trade pact with a Gulf State"
+            ],
+            [
+              "India-Central Asia Summit",
+              "2022",
+              "Leaders' level every two years"
+            ],
+            [
+              "IMEC",
+              "2023",
+              "Corridor through the Gulf"
+            ],
+            [
+              "India-Singapore and India-Vietnam partnerships",
+              "2024; 2016",
+              "Comprehensive strategic partnerships"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-chabahar",
+              "claim": "US sanctions waiver for Chabahar",
+              "value": "Revoked September 2025; a temporary waiver ran to April 2026; later position to be checked",
+              "as_of": "2026-04-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of External Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trade imbalance",
+              "text": "Deficits with ASEAN, Korea, Japan and China-linked supply chains fuel caution on new pacts."
+            },
+            {
+              "label": "Delivery deficit",
+              "text": "Projects announced faster than completed; China's financing is quicker."
+            },
+            {
+              "label": "China factor",
+              "text": "ASEAN States hedge; South China Sea tensions affect India's shipping and energy interests."
+            },
+            {
+              "label": "West Asian volatility",
+              "text": "Gaza war, Iran-Israel hostilities and Red Sea attacks threaten energy, diaspora and IMEC."
+            },
+            {
+              "label": "Access to Central Asia",
+              "text": "No direct land route; dependence on Iran and on the situation in Afghanistan."
+            },
+            {
+              "label": "Labour welfare",
+              "text": "Recruitment abuse and sponsorship systems in the Gulf."
+            },
+            {
+              "label": "Myanmar",
+              "text": "Conflict blocks the land bridge to South-East Asia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Upgraded partnerships; rupee and local-currency trade arrangements with the UAE; defence export breakthroughs; mobility agreements."
+            },
+            {
+              "label": "Trade",
+              "text": "Conclude the ASEAN goods-agreement review; pursue Gulf Cooperation Council and bilateral pacts."
+            },
+            {
+              "label": "Connectivity",
+              "text": "Finish the Trilateral Highway and Kaladan; operationalise Chabahar-INSTC; take IMEC forward as conditions allow."
+            },
+            {
+              "label": "Security",
+              "text": "Maritime domain awareness and capacity-building with ASEAN partners."
+            },
+            {
+              "label": "Diaspora",
+              "text": "Labour agreements, skill certification and e-Migrate safeguards."
+            },
+            {
+              "label": "Balance",
+              "text": "Keep parallel ties across West Asian rivalries."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Act East has given India strategic depth in South-East Asia, but its economic leg remains weak.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: Look East 1992 to Act East 2014; three Cs: commerce, connectivity, culture.",
+            "Strategic gains: comprehensive partnership with ASEAN, defence ties with Vietnam, Philippines, Indonesia, Indo-Pacific convergence.",
+            "Economic weakness: deficit under the goods agreement, RCEP exit, slow connectivity.",
+            "External constraints: Myanmar conflict, China's economic weight.",
+            "Way forward: trade-pact review, supply-chain integration, North-East infrastructure, digital and energy links.",
+            "Conclusion: security and economics must move together.",
+            "For 10 marks: two gains, two weaknesses, two measures."
+          ],
+          "answer": "India is a welcome security partner in South-East Asia and an under-performing economic one; trade integration and finished corridors would close that gap."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: Act East Policy; wants strategic and economic record."
+            },
+            {
+              "angle": "Discuss: India's balancing act in West Asia; wants Israel, Gulf, Iran."
+            },
+            {
+              "angle": "Evaluate: IMEC's prospects; wants design, partners, obstacles."
+            },
+            {
+              "angle": "Analyse: significance of Chabahar and INSTC; wants access logic and sanctions risk."
+            },
+            {
+              "angle": "Comment: India's decision to stay out of RCEP; wants reasons and costs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

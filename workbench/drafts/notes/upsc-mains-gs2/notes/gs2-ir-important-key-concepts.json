@@ -1,0 +1,343 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-ir-important-key-concepts",
+  "title": "Key concepts in international relations: a working glossary for answers",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "International Relations",
+    "topic_id": "e39578ed-7ff2-4e3b-b45e-e2a031237f40",
+    "microtopic_id": "7601505e-390d-45cb-af61-3fb992d2b7be",
+    "microtopic_name": "Important key concepts"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (1945): Articles 2(1), 2(4), 2(7) and 51",
+    "2005 World Summit Outcome (UN General Assembly resolution 60/1), paragraphs 138 and 139: responsibility to protect",
+    "India's nuclear doctrine: Cabinet Committee on Security press release, 4 January 2003",
+    "NCERT Class XII, Contemporary World Politics"
+  ],
+  "one_line": "A foreign-policy answer is stronger when it uses concepts precisely: national interest, balance of power, strategic autonomy, soft power, deterrence, multipolarity and the Global South, each tied to an Indian example.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sovereignty",
+      "prompt": "Which Charter provisions state sovereignty and non-intervention?",
+      "answer": "Article 2(1) (sovereign equality), 2(4) (no threat or use of force), 2(7) (no intervention in domestic jurisdiction); Article 51 preserves self-defence.",
+      "section_key": "core"
+    },
+    {
+      "key": "bop",
+      "prompt": "What is balance of power?",
+      "answer": "A distribution in which no State dominates because others align to offset it; 'internal balancing' builds one's own strength, 'external balancing' uses partners.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "soft",
+      "prompt": "Who coined 'soft power' and what does it mean?",
+      "answer": "Joseph Nye (1990): getting others to want what you want through attraction (culture, values, policies) and not coercion or payment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "deterrence",
+      "prompt": "What is deterrence?",
+      "answer": "Preventing an attack by threatening unacceptable cost; India's version is credible minimum deterrence with no first use.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "r2p",
+      "prompt": "What is the responsibility to protect?",
+      "answer": "The 2005 principle that States must protect populations from genocide, war crimes, ethnic cleansing and crimes against humanity, with collective action through the Security Council if they fail.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "south",
+      "prompt": "What is the 'Global South'?",
+      "answer": "A political term for developing countries of Asia, Africa, Latin America and Oceania with shared concerns on debt, development, climate and voice.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dilemma",
+      "prompt": "What is the security dilemma?",
+      "answer": "One State's defensive build-up makes others feel less secure and respond in kind, leaving all worse off.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three lenses organise most concepts. **Realism**: States pursue power and security in an anarchic system. **Liberalism**: institutions, trade and democracy make cooperation possible. **Constructivism**: identities and norms shape interests."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "National interest",
+              "text": "Security, prosperity, status and values a State seeks to protect; core and secondary interests differ."
+            },
+            {
+              "label": "Power",
+              "text": "Hard (military, economic coercion), soft (attraction), smart (the mix)."
+            },
+            {
+              "label": "Polarity",
+              "text": "Unipolar, bipolar, multipolar; India advocates a multipolar world and a multipolar Asia."
+            },
+            {
+              "label": "Order",
+              "text": "'Rules-based international order' rests on the UN Charter, UNCLOS and trade rules."
+            },
+            {
+              "label": "Use in answers",
+              "text": "Define in one line, then give the Indian instance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Concept",
+            "Meaning in one line",
+            "Indian illustration"
+          ],
+          "rows": [
+            [
+              "Strategic autonomy",
+              "Freedom to choose partners issue by issue",
+              "Buying Russian oil while deepening US defence ties"
+            ],
+            [
+              "Multi-alignment",
+              "Simultaneous partnerships with rival groups",
+              "Quad and BRICS membership"
+            ],
+            [
+              "Balance of power",
+              "Offsetting a stronger neighbour",
+              "Indo-Pacific partnerships in response to China's rise"
+            ],
+            [
+              "Soft power",
+              "Attraction through culture and help",
+              "Yoga Day (2015), diaspora, Vaccine Maitri (2021)"
+            ],
+            [
+              "Deterrence",
+              "Cost imposition to prevent attack",
+              "Nuclear triad; no first use"
+            ],
+            [
+              "Net security provider and first responder",
+              "Supplying security and relief to the region",
+              "Evacuations; Operation Brahma in Myanmar (2025)"
+            ],
+            [
+              "Minilateralism",
+              "Small, flexible groups for specific tasks",
+              "Quad, I2U2, India-France-Australia trilateral"
+            ],
+            [
+              "Economic statecraft",
+              "Trade, finance and technology as instruments",
+              "De-risking, friend-shoring, export controls"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kautilya, Arthashastra",
+              "c. 300 BCE",
+              "Mandala theory: neighbour as natural rival, neighbour's neighbour as ally"
+            ],
+            [
+              "Treaty of Westphalia",
+              "1648",
+              "Origin of the sovereign State system"
+            ],
+            [
+              "Hans Morgenthau",
+              "1948",
+              "Classical realism: interest defined as power"
+            ],
+            [
+              "Kenneth Waltz",
+              "1979",
+              "Structural realism; balance of power"
+            ],
+            [
+              "Joseph Nye",
+              "1990",
+              "Soft power"
+            ],
+            [
+              "Robert Keohane and Joseph Nye",
+              "1977",
+              "Complex interdependence"
+            ],
+            [
+              "Alexander Wendt",
+              "1992",
+              "'Anarchy is what states make of it'"
+            ],
+            [
+              "Graham Allison",
+              "2017",
+              "'Thucydides trap': rising and ruling power"
+            ],
+            [
+              "World Summit Outcome",
+              "2005",
+              "Responsibility to protect"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sovereignty versus intervention",
+              "text": "Humanitarian action can mask regime change; India supports the principle of protection but is wary of force (Libya, 2011)."
+            },
+            {
+              "label": "Autonomy versus alignment",
+              "text": "Partners expect reciprocity; too much hedging may reduce trust."
+            },
+            {
+              "label": "Rules-based order",
+              "text": "Selective observance by major powers weakens the norm India invokes."
+            },
+            {
+              "label": "Soft power limits",
+              "text": "Attraction does not substitute for delivery capacity or economic weight."
+            },
+            {
+              "label": "Weaponised interdependence",
+              "text": "Sanctions, chip controls and supply-chain chokepoints turn trade into leverage."
+            },
+            {
+              "label": "Global South",
+              "text": "A diverse group; leadership claims by India and China compete."
+            },
+            {
+              "label": "Concept inflation",
+              "text": "Labels such as 'Indo-Pacific' carry different meanings for different States."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "In answers",
+              "text": "Pair every concept with a dated Indian example and the official phrase India uses."
+            },
+            {
+              "label": "India's stated preference",
+              "text": "Multipolarity, reformed multilateralism, dialogue and diplomacy."
+            },
+            {
+              "label": "Balance",
+              "text": "Internal balancing (defence indigenisation, economic growth) with external partnerships."
+            },
+            {
+              "label": "Norm-shaping",
+              "text": "Contribute to rules on technology, oceans and development finance, as with the G20's work on digital public infrastructure."
+            },
+            {
+              "label": "Soft power",
+              "text": "Back culture with scholarships, development projects and reliable delivery."
+            },
+            {
+              "label": "Caution",
+              "text": "Use theory to explain, not to label countries or leaders."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Strategic autonomy is not neutrality but the capacity to choose.\" Explain the concept and assess its practice in India's relations with the major powers. (15 marks)",
+          "steps": [
+            "Intro: define strategic autonomy; distinguish from non-alignment and from neutrality.",
+            "Conceptual base: national interest, balance of power, multi-alignment.",
+            "Practice with the United States: defence and technology partnership without alliance.",
+            "Practice with Russia: energy and arms ties despite sanctions pressure.",
+            "Practice with China: competition, border management, trade dependence.",
+            "Constraints: capability gaps, coercive economics, expectations of partners.",
+            "Conclusion: autonomy grows with economic and military capacity.",
+            "For 10 marks: definition, two relationships, two constraints."
+          ],
+          "answer": "Strategic autonomy is the ability to make independent choices; India sustains it by spreading its partnerships and will keep it only by building its own capabilities."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: strategic autonomy and multi-alignment; wants definitions with current examples."
+            },
+            {
+              "angle": "Discuss: soft power in India's foreign policy; wants instruments and limits."
+            },
+            {
+              "angle": "Analyse: balance of power in the Indo-Pacific; wants actors and India's role."
+            },
+            {
+              "angle": "Critically examine: responsibility to protect; wants the 2005 text and India's caution."
+            },
+            {
+              "angle": "Comment: India as a voice of the Global South; wants initiatives and competing claims."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
