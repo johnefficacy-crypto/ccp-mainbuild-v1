@@ -1,6 +1,6 @@
 # REVIEW: UPSC Mains GS2 revision notes (run MAINS-GS2)
 
-Built 2026-12-24. 42 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
+Built 2026-12-24. 51 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
 
 ## Notes
 
@@ -48,12 +48,21 @@ Built 2026-12-24. 42 of 84 units written. No web access in this run: every fact 
 | `gs2-gov-pressure-groups` | Pressure groups and formal/informal associations | 769 | 6 | 0 |
 | `gs2-gov-role-of-civil-services-in-a-democracy` | Role of civil services in a democracy | 853 | 6 | 0 |
 | `gs2-gov-vulnerable-sections-governance` | Vulnerable-sections governance | 866 | 6 | 0 |
+| `gs2-sj-health-for-all-vs-infrastructure-gaps` | 'Health for All' target vs structural health-infrastructure gaps | 919 | 7 | 0 |
+| `gs2-sj-citizens-charter-and-rti-act` | Citizen's Charter and RTI Act | 944 | 7 | 0 |
+| `gs2-sj-commissions-for-vulnerable-groups` | Commissions for vulnerable groups | 808 | 6 | 0 |
+| `gs2-sj-flagship-schemes-disability-welfare` | Flagship schemes: disability welfare | 859 | 6 | 0 |
+| `gs2-sj-flagship-schemes-education` | Flagship schemes: education | 888 | 6 | 0 |
+| `gs2-sj-flagship-schemes-health` | Flagship schemes: health | 840 | 6 | 0 |
+| `gs2-sj-flagship-schemes-minorities-welfare` | Flagship schemes: minorities welfare | 893 | 6 | 0 |
+| `gs2-sj-flagship-schemes-rural-urban-development` | Flagship schemes: rural/urban development | 873 | 6 | 0 |
+| `gs2-sj-flagship-schemes-sc-st-welfare` | Flagship schemes: SC/ST welfare | 910 | 7 | 0 |
 
 ## Facts to verify
 
 ### A. Figure blocks
 
-43 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
+55 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
 
 | note | claim | value written | as_of | stale_by | check with |
 |---|---|---|---|---|---|
@@ -100,6 +109,18 @@ Built 2026-12-24. 42 of 84 units written. No web access in this run: every fact 
 | `gs2-gov-political-parties-in-india` | **(P)** Recognised national parties | Six: BJP, Indian National Congress, CPI(M), Bahujan Samaj Party, National People's Party, Aam Aadmi Party | 2023-04-10 | 2027-06-01 | Election Commission of India |
 | `gs2-gov-poverty-hunger-and-health-governance` | Out-of-pocket share of total health expenditure (National Health Accounts 2021-22) | 39.4%; government health expenditure 1.84% of GDP | 2024-09-25 | 2027-06-01 | National Health Systems Resource Centre, Ministry of Health and Family Welfare |
 | `gs2-gov-poverty-hunger-and-health-governance` | **(P)** India in the Global Hunger Index 2026 | Rank 100 of 122; score 24.1 ('serious'); the Government disputes the method | 2026-10-14 | 2027-06-01 | Concern Worldwide and Welthungerhilfe (non-official) |
+| `gs2-sj-health-for-all-vs-infrastructure-gaps` | Health financing (National Health Accounts 2021-22) | Government health expenditure 1.84% of GDP; out-of-pocket 39.4% of total health expenditure | 2024-09-25 | 2027-06-01 | National Health Systems Resource Centre |
+| `gs2-sj-health-for-all-vs-infrastructure-gaps` | Maternal mortality ratio (Sample Registration System, 2018-20) | 97 per lakh live births | 2022-11-30 | 2027-06-01 | Office of the Registrar General of India |
+| `gs2-sj-citizens-charter-and-rti-act` | **(P)** Chief Information Commissioner | Raj Kumar Goyal, sworn in on 15 December 2025 | 2025-12-15 | 2027-06-01 | Central Information Commission |
+| `gs2-sj-citizens-charter-and-rti-act` | **(P)** Amendment of Section 8(1)(j) by the DPDP Act, 2023 | In force with the Rules notified in November 2025 | 2025-11-14 | 2027-06-01 | Ministry of Electronics and Information Technology |
+| `gs2-sj-flagship-schemes-disability-welfare` | Persons with disabilities in India (Census 2011) | 2.68 crore; 2.21% of the population; next count in Census 2027 | 2011-03-01 | 2027-06-01 | Registrar General and Census Commissioner |
+| `gs2-sj-flagship-schemes-education` | Gross enrolment ratio in higher education (AISHE 2021-22) | 28.4%; NEP target 50% by 2035 | 2024-01-25 | 2027-06-01 | Ministry of Education (All India Survey on Higher Education) |
+| `gs2-sj-flagship-schemes-education` | Literacy rate (Census 2011) | 74.04%: male 82.14%, female 65.46% | 2011-03-01 | 2027-06-01 | Registrar General and Census Commissioner |
+| `gs2-sj-flagship-schemes-health` | Ayushman Arogya Mandirs operational | More than 1.7 lakh | 2024-12-31 | 2027-04-30 | Ministry of Health and Family Welfare |
+| `gs2-sj-flagship-schemes-health` | TB incidence trend in India | Down about 18% between 2015 and 2023, to roughly 195 per lakh population | 2024-10-29 | 2027-03-31 | WHO Global Tuberculosis Report; Central TB Division |
+| `gs2-sj-flagship-schemes-minorities-welfare` | Waqf (Amendment) Act, 2025 | In force from April 2025; Supreme Court interim order of September 2025 stayed some provisions | 2025-09-15 | 2027-03-31 | Ministry of Minority Affairs; Supreme Court of India |
+| `gs2-sj-flagship-schemes-rural-urban-development` | **(P)** Rural employment guarantee now in force | VB-G RAM G Act, 2025: 125 days; replaced MGNREGA from 1 July 2026 | 2026-07-01 | 2027-06-01 | Ministry of Rural Development |
+| `gs2-sj-flagship-schemes-rural-urban-development` | Rural households with tap water under Jal Jeevan Mission | About 15.6 crore of 19.4 crore (around 80%); mission period extended to 2028 | 2025-03-31 | 2027-03-31 | Ministry of Jal Shakti (JJM dashboard) |
 
 
 
@@ -126,6 +147,9 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-gov-political-parties-in-india` | Political finance; dynastic leadership; RTI and parties. |
 | `gs2-gov-pressure-groups` | Farm-law agitation; caste-based quota agitations; lobbying. |
 | `gs2-gov-vulnerable-sections-governance` | Alleged misuse of protective laws; adequacy of the 2019 transgender law. |
+| `gs2-sj-flagship-schemes-education` | Three-language formula; conditions on central education funds; common entrance tests. |
+| `gs2-sj-flagship-schemes-minorities-welfare` | Targeted welfare for religious minorities; Waqf (Amendment) Act, 2025; scheme closures; Scheduled Caste status for converts. |
+| `gs2-sj-flagship-schemes-sc-st-welfare` | Sub-classification and creamy layer for SCs and STs; reservation policy. |
 
 ## Overlaps
 
@@ -167,6 +191,8 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-gov-governance-transparency-accountability` | `pre-pol-governance-transparency-and-accountability` | Concepts and gaps; the Prelims note holds the provisions of RTI and service rules. |
 | `gs2-gov-political-parties-in-india` | `pre-pol-political-parties-and-anti-defection` | Regulation and finance of parties; the Prelims note holds recognition criteria and the Tenth Schedule. |
 | `gs2-gov-role-of-civil-services-in-a-democracy` | `pre-pol-governance-transparency-and-accountability` | Neutrality and reform of the services; the Prelims note holds service rules and RTI provisions. |
+| `gs2-sj-citizens-charter-and-rti-act` | `pre-pol-governance-transparency-and-accountability` | RTI as an instrument for claiming entitlements; the Prelims note holds provisions; charters are in 'gs2-gov-citizens-charters'. |
+| `gs2-sj-flagship-schemes-sc-st-welfare` | `pre-pol-reservation-of-seats-and-representation` | Welfare schemes and reservation debates; the Prelims note covers reserved seats in legislatures. |
 
 ## Catalogue defects handled (guide 9.7)
 
@@ -195,15 +221,6 @@ Notes that need John's neutrality read (guide 9.6).
 - Recent developments: india's neighbourhood & regional diplomacy (eb9512da-20be-4f9a-ba53-22b93a6f176d): not reached in this run.
 - Recent developments: strategic partnerships & major-power relations (086fcfd4-93cf-4440-967d-5af19b5cdad4): not reached in this run.
 - Security challenges in the Indian Ocean Region (7f4f03e7-1290-42be-b31f-075d0dcfef49): not reached in this run.
-- 'Health for All' target vs structural health-infrastructure gaps (e586510e-b291-4d77-8981-c9f92a1ab815): not reached in this run.
-- Citizen's Charter and RTI Act (0e370af1-44dc-430b-a830-9c549d036623): not reached in this run.
-- Commissions for vulnerable groups (5edc03f7-4c97-489f-84e6-1addba136647): not reached in this run.
-- Flagship schemes: disability welfare (afea4001-492a-4401-a2a7-b11008c4df59): not reached in this run.
-- Flagship schemes: education (64459010-b436-49e6-bee3-342a383da25b): not reached in this run.
-- Flagship schemes: health (7b153952-ed72-4146-8333-aa43bfb23c27): not reached in this run.
-- Flagship schemes: minorities welfare (3d48b2dc-cfc4-4db4-907d-e2e2ff001153): not reached in this run.
-- Flagship schemes: rural/urban development (2fd16a17-baff-495d-996a-77652c3d864b): not reached in this run.
-- Flagship schemes: SC/ST welfare (3e380cef-5f2b-408a-81a8-6f44e030ab6f): not reached in this run.
 - Flagship schemes: social security (dbf9a16f-478a-44da-b964-e0263038a356): not reached in this run.
 - Flagship schemes: start-up & skill development (9cb31537-3a8c-4f8c-91b4-ad2aa5857e68): not reached in this run.
 - Flagship schemes: women-and-child welfare (0c96b38b-4e87-4438-ac6f-2ec755dcdf36): not reached in this run.

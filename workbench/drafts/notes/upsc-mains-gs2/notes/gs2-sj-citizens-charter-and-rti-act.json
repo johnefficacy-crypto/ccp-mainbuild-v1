@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-citizens-charter-and-rti-act",
+  "title": "RTI Act and Citizens' Charters as tools of social justice",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "0e370af1-44dc-430b-a830-9c549d036623",
+    "microtopic_name": "Citizen's Charter and RTI Act"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right to Information Act, 2005 (Sections 2, 4, 6, 7, 8, 19, 20, 24)",
+    "Right to Information (Amendment) Act, 2019; Digital Personal Data Protection Act, 2023, Section 44(3)",
+    "Central Public Information Officer, Supreme Court v. Subhash Chandra Agarwal (2019)",
+    "Second Administrative Reforms Commission, 1st Report: Right to Information, Master Key to Good Governance (2006)"
+  ],
+  "one_line": "The RTI Act gives every citizen an enforceable right to government information within 30 days; with charters and social audit it lets the poor claim entitlements, though vacancies and widened exemptions have blunted it.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "time",
+      "prompt": "What are the time limits under Section 7?",
+      "answer": "30 days ordinarily; 48 hours where life or liberty is involved; 35 days if routed through an Assistant PIO; 40 days where third-party interests are involved.",
+      "section_key": "core"
+    },
+    {
+      "key": "reason",
+      "prompt": "Must an applicant give reasons?",
+      "answer": "No. Section 6(2): no reason or personal detail beyond contact particulars may be demanded.",
+      "section_key": "core"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty on a defaulting PIO?",
+      "answer": "₹250 a day up to ₹25,000 under Section 20, imposed by the Information Commission.",
+      "section_key": "core"
+    },
+    {
+      "key": "override",
+      "prompt": "What does Section 8(2) do?",
+      "answer": "Allows disclosure of exempt information where public interest outweighs the harm to protected interests; Section 22 overrides the Official Secrets Act.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s24",
+      "prompt": "Are intelligence agencies covered?",
+      "answer": "Second Schedule bodies are exempt under Section 24, except for allegations of corruption and human-rights violations.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cji",
+      "prompt": "Is the Chief Justice of India's office under RTI?",
+      "answer": "Yes: a public authority, subject to judicial independence and privacy balancing (2019, five judges).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "am2019",
+      "prompt": "What did the 2019 amendment change?",
+      "answer": "Term and salaries of Information Commissioners are prescribed by the Central Government; earlier a fixed five-year term and parity with Election Commissioners.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The RTI Act turns the **right to know under Article 19(1)(a)** into a procedure: ask any public authority, get a reply within a deadline, appeal twice, with penalty for default. Citizens' Charters state service standards but are not enforceable; the Governance sheet 'Citizens' Charters' covers them in full."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Public authority",
+              "text": "Bodies set up by the Constitution or law, or substantially financed by government (Section 2(h))."
+            },
+            {
+              "label": "Proactive disclosure",
+              "text": "Section 4(1)(b), seventeen categories."
+            },
+            {
+              "label": "Appeals",
+              "text": "First to a senior officer, second to the Central or State Information Commission (Section 19)."
+            },
+            {
+              "label": "Fee",
+              "text": "₹10; free for persons below the poverty line."
+            },
+            {
+              "label": "Origin",
+              "text": "Sweden, 1766; in India, the MKSS campaign and State Acts from 1997."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Governance, transparency and accountability: RTI, charters and the civil service'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Social justice",
+              "The poor use RTI to trace rations, pensions, wages and housing lists",
+              "MKSS public hearings; ration-card cases in Delhi"
+            ],
+            [
+              "Anti-corruption",
+              "Exposed irregularities in allotments and contracts",
+              "Adarsh housing society disclosures"
+            ],
+            [
+              "Charter linkage",
+              "A charter sets the standard; RTI reveals whether it was met",
+              "Sevottam (2006)"
+            ],
+            [
+              "Limits by law",
+              "Ten exemptions in Section 8; cabinet papers, privacy, security",
+              "Section 8(1)(j) widened in 2023"
+            ],
+            [
+              "Institutional",
+              "Commissions decide appeals but cannot enforce beyond penalty",
+              "Vacancies and backlog"
+            ],
+            [
+              "Judicial reading",
+              "Balance of transparency with fiduciary duty and privacy",
+              "CBSE v. Aditya Bandopadhyay (2011)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "State of Uttar Pradesh v. Raj Narain",
+              "1975",
+              "Right to know"
+            ],
+            [
+              "Tamil Nadu and Goa RTI Acts",
+              "1997",
+              "First State laws"
+            ],
+            [
+              "Freedom of Information Act",
+              "2002",
+              "Central precursor; never notified"
+            ],
+            [
+              "RTI Act",
+              "2005",
+              "In force 12 October 2005"
+            ],
+            [
+              "Second ARC, 1st Report",
+              "2006",
+              "Repeal the Official Secrets Act; strengthen Section 4"
+            ],
+            [
+              "CBSE v. Aditya Bandopadhyay",
+              "2011",
+              "Evaluated answer sheets are information; warned against indiscriminate demands"
+            ],
+            [
+              "Thalappalam Service Cooperative Bank v. State of Kerala",
+              "2013",
+              "Cooperatives are not public authorities unless substantially financed"
+            ],
+            [
+              "Anjali Bhardwaj v. Union of India",
+              "2019",
+              "Fill Commission vacancies transparently and in time"
+            ],
+            [
+              "Subhash Chandra Agarwal case",
+              "2019",
+              "Office of the CJI covered"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-cic",
+              "claim": "Chief Information Commissioner",
+              "value": "Raj Kumar Goyal, sworn in on 15 December 2025",
+              "as_of": "2025-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Central Information Commission"
+            },
+            {
+              "key": "p-dpdp-rti",
+              "claim": "Amendment of Section 8(1)(j) by the DPDP Act, 2023",
+              "value": "In force with the Rules notified in November 2025",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Vacancies and pendency",
+              "text": "Several Commissions have worked without a chief or at reduced strength; appeals wait for a year or more."
+            },
+            {
+              "label": "Autonomy",
+              "text": "Critics say the 2019 amendment makes Commissioners dependent on the executive; the Government says a statutory body need not equal a constitutional one."
+            },
+            {
+              "label": "Privacy exemption",
+              "text": "After the 2023 change, personal information is exempt without the earlier public-interest proviso in that clause; Section 8(2) remains."
+            },
+            {
+              "label": "Poor proactive disclosure",
+              "text": "Section 4 compliance is weak, forcing applications."
+            },
+            {
+              "label": "Threats",
+              "text": "Attacks on information seekers; whistle-blower law not in force."
+            },
+            {
+              "label": "Penalties rare",
+              "text": "Commissions seldom fine defaulting officers."
+            },
+            {
+              "label": "Excluded bodies",
+              "text": "Political parties and many PPPs remain outside in practice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "RTI online portal; hybrid hearings; State service-guarantee Acts with penalties."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Single-window agencies at district level; indexing of records; public-records offices."
+            },
+            {
+              "label": "Supreme Court (2019)",
+              "text": "Advertise vacancies early; publish selection criteria."
+            },
+            {
+              "label": "DoPT guidelines",
+              "text": "Third-party audit of proactive disclosure."
+            },
+            {
+              "label": "Proposal",
+              "text": "Operationalise whistle-blower protection; statutory time limit for appeals."
+            },
+            {
+              "label": "Charters",
+              "text": "Give them statutory force with RTI-linked monitoring of service standards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The RTI Act has empowered citizens, but recent changes and institutional neglect have weakened it.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: Article 19(1)(a); Act of 2005.",
+            "Empowerment: entitlement tracking, exposure of corruption, culture of questioning; one example each.",
+            "Design strengths: deadlines, penalty, override clause, independent appeal.",
+            "Weakening: 2019 amendment, 2023 privacy change, vacancies, weak Section 4, threats.",
+            "Government's position on each change.",
+            "Way forward: appointments, proactive disclosure, whistle-blower law.",
+            "Conclusion: the law is intact; its institutions need repair.",
+            "For 10 marks: two gains, three weaknesses, two fixes."
+          ],
+          "answer": "RTI changed the citizen from supplicant to auditor; keeping that requires independent, fully staffed Commissions and disclosure as the default."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: working of the RTI Act; wants gains and erosion with provisions."
+            },
+            {
+              "angle": "Discuss: RTI as a tool for the poor; wants entitlement examples and social audit."
+            },
+            {
+              "angle": "Analyse: transparency versus privacy after the data protection law; wants Section 8(1)(j) and 8(2)."
+            },
+            {
+              "angle": "Evaluate: independence of Information Commissions; wants the 2019 amendment and court directions."
+            },
+            {
+              "angle": "Compare: Citizens' Charter and RTI; wants enforceability and how they complement."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

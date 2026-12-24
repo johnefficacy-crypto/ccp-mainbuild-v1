@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-flagship-schemes-education",
+  "title": "Education: RTE, NEP 2020 and the flagship schemes",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "64459010-b436-49e6-bee3-342a383da25b",
+    "microtopic_name": "Flagship schemes: education"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right of Children to Free and Compulsory Education Act, 2009; Constitution of India: Articles 21A, 45, 51A(k)",
+    "National Education Policy, 2020 (Ministry of Education)",
+    "Samagra Shiksha and PM POSHAN scheme guidelines; UDISE+ and All India Survey on Higher Education reports",
+    "Society for Unaided Private Schools of Rajasthan v. Union of India (2012)"
+  ],
+  "one_line": "India has near-universal enrolment under the RTE Act and Samagra Shiksha; the NEP 2020 shifts the goal to foundational learning, a flexible 5+3+3+4 structure and 50% higher-education enrolment by 2035.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rte",
+      "prompt": "What does the RTE Act guarantee?",
+      "answer": "Free and compulsory education for ages 6 to 14 in a neighbourhood school; norms for teachers and infrastructure; 25% seats in private unaided schools for disadvantaged children (Section 12(1)(c)).",
+      "section_key": "core"
+    },
+    {
+      "key": "structure",
+      "prompt": "What structure does NEP 2020 propose?",
+      "answer": "5+3+3+4: foundational (ages 3 to 8), preparatory (8 to 11), middle (11 to 14), secondary (14 to 18).",
+      "section_key": "core"
+    },
+    {
+      "key": "targets",
+      "prompt": "What are the NEP's enrolment and spending targets?",
+      "answer": "100% gross enrolment in school by 2030; 50% in higher education by 2035; public spending of 6% of GDP.",
+      "section_key": "core"
+    },
+    {
+      "key": "nipun",
+      "prompt": "What is NIPUN Bharat?",
+      "answer": "The 2021 mission for foundational literacy and numeracy by Grade 3, with a 2026-27 target.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "samagra",
+      "prompt": "What did Samagra Shiksha merge?",
+      "answer": "Sarva Shiksha Abhiyan, Rashtriya Madhyamik Shiksha Abhiyan and Teacher Education, in 2018; pre-school to Class 12.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "detention",
+      "prompt": "What happened to the no-detention policy?",
+      "answer": "The 2019 amendment let States hold examinations in Classes 5 and 8 and detain after a re-test.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "kothari",
+      "prompt": "Who first recommended 6% of national income for education?",
+      "answer": "The Kothari Commission (1964-66).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Education is in the **Concurrent List** since the 42nd Amendment (1976). **Article 21A** (86th Amendment, 2002) made elementary education a Fundamental Right; the RTE Act, in force from 1 April 2010, gives it content."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "School schemes",
+              "text": "Samagra Shiksha, PM POSHAN (school meals), PM SHRI model schools, Kasturba Gandhi Balika Vidyalayas."
+            },
+            {
+              "label": "Higher education",
+              "text": "PM-USHA (earlier RUSA), National Research Foundation (2023 Act), scholarships and PM Vidyalaxmi loans (2024)."
+            },
+            {
+              "label": "Digital",
+              "text": "DIKSHA, SWAYAM, PM e-Vidya."
+            },
+            {
+              "label": "Assessment",
+              "text": "National Achievement Survey; PARAKH as the standard-setting body."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "What it provides",
+            "Fact to quote"
+          ],
+          "rows": [
+            [
+              "Samagra Shiksha",
+              "Integrated funding for school education; infrastructure, teachers, inclusion",
+              "Centre-State sharing 60:40 for most States"
+            ],
+            [
+              "PM POSHAN",
+              "Hot cooked meal for pre-primary to Class 8 in government and aided schools",
+              "Renamed from Mid-Day Meal in 2021"
+            ],
+            [
+              "NIPUN Bharat",
+              "Foundational literacy and numeracy",
+              "Target year 2026-27"
+            ],
+            [
+              "PM SHRI",
+              "Upgrading about 14,500 schools as NEP exemplars",
+              "Launched 2022"
+            ],
+            [
+              "PM-USHA",
+              "Funds State universities and colleges for quality and equity",
+              "Successor to RUSA (2013)"
+            ],
+            [
+              "Beti Bachao Beti Padhao; KGBVs",
+              "Girls' enrolment and retention",
+              "Residential schools in educationally backward blocks"
+            ],
+            [
+              "National Means-cum-Merit and post-matric scholarships",
+              "Financial support to stay in school and college",
+              "Direct transfer"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kothari Commission",
+              "1964-66",
+              "Common school system; 6% of national income"
+            ],
+            [
+              "National Policy on Education",
+              "1986 (revised 1992)",
+              "Operation Blackboard; Navodaya schools"
+            ],
+            [
+              "Unni Krishnan v. State of Andhra Pradesh",
+              "1993",
+              "Education up to 14 as part of Article 21"
+            ],
+            [
+              "RTE Act",
+              "2009",
+              "Rights-based elementary education"
+            ],
+            [
+              "Society for Unaided Private Schools v. Union of India",
+              "2012",
+              "25% quota upheld; unaided minority schools exempt"
+            ],
+            [
+              "Pramati Educational and Cultural Trust v. Union of India",
+              "2014",
+              "RTE does not apply to minority institutions"
+            ],
+            [
+              "T. S. R. Subramanian Committee; Kasturirangan Committee",
+              "2016; 2019",
+              "Reports behind the NEP"
+            ],
+            [
+              "NEP",
+              "2020",
+              "Structure, multilingualism, multidisciplinary higher education"
+            ],
+            [
+              "National Research Foundation Act",
+              "2023",
+              "Research funding body (Anusandhan)"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ger-he",
+              "claim": "Gross enrolment ratio in higher education (AISHE 2021-22)",
+              "value": "28.4%; NEP target 50% by 2035",
+              "as_of": "2024-01-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Education (All India Survey on Higher Education)"
+            },
+            {
+              "key": "literacy",
+              "claim": "Literacy rate (Census 2011)",
+              "value": "74.04%: male 82.14%, female 65.46%",
+              "as_of": "2011-03-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Registrar General and Census Commissioner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Learning crisis",
+              "text": "Enrolment is high but many children in Class 5 cannot read a Class 2 text; surveys show recovery after the pandemic but low levels."
+            },
+            {
+              "label": "Teachers",
+              "text": "Vacancies, single-teacher schools, non-teaching duties, weak training."
+            },
+            {
+              "label": "Spending",
+              "text": "Combined public expenditure remains well short of 6% of GDP."
+            },
+            {
+              "label": "Equity",
+              "text": "Dropout at secondary level, especially among girls, SC, ST and Muslim children; digital divide."
+            },
+            {
+              "label": "Federal friction",
+              "text": "Disputes over the three-language formula and conditions attached to scheme funds."
+            },
+            {
+              "label": "Private growth",
+              "text": "Low-fee private schools of uncertain quality; the 25% quota unevenly applied."
+            },
+            {
+              "label": "Higher education",
+              "text": "Many small colleges, faculty shortages, thin research output."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "NIPUN Bharat; National Curriculum Framework 2023; Academic Bank of Credits; four-year undergraduate option; Vidya Samiksha Kendras."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Early childhood education for all; school complexes; teacher career ladders; board exam reform."
+            },
+            {
+              "label": "NEP 2020",
+              "text": "Single higher-education regulator with separate verticals for regulation, accreditation, funding and standards."
+            },
+            {
+              "label": "Kothari and NEP",
+              "text": "Raise public spending to 6% of GDP."
+            },
+            {
+              "label": "Proposal",
+              "text": "Extend RTE to ages 3 to 18."
+            },
+            {
+              "label": "Assessment",
+              "text": "Regular, comparable learning data at school level, shared with parents."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Right to Education Act secured schooling but not learning.\" In this context, examine how the National Education Policy 2020 seeks to address the gap. (15 marks)",
+          "steps": [
+            "Intro: Article 21A; RTE's input norms; near-universal enrolment.",
+            "The gap: learning levels, teacher issues, dropout after Class 8.",
+            "NEP response: foundational literacy mission, 5+3+3+4 with early childhood, assessment reform, teacher development, multilingual teaching.",
+            "Schemes carrying it: Samagra Shiksha, NIPUN Bharat, PM SHRI.",
+            "Constraints: finance, federal consensus, capacity of States.",
+            "Conclusion: from access to outcomes, if funded and co-owned by States.",
+            "For 10 marks: three NEP measures, two constraints."
+          ],
+          "answer": "RTE built schools and filled them; the NEP's test is whether funding, teachers and assessment can turn attendance into learning."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: RTE Act's achievements and shortcomings; wants enrolment, norms, learning."
+            },
+            {
+              "angle": "Discuss: key features of NEP 2020; wants structure, language, higher education."
+            },
+            {
+              "angle": "Critically analyse: the three-language formula; wants policy text and States' objections."
+            },
+            {
+              "angle": "Evaluate: foundational literacy and numeracy mission; wants target and evidence."
+            },
+            {
+              "angle": "Comment: public spending on education; wants the 6% norm and actuals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

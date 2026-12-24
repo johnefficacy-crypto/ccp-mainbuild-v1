@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-sj-flagship-schemes-rural-urban-development",
+  "title": "Rural and urban development: the flagship missions",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Social Justice: Welfare, Health, Education and Poverty",
+    "topic_id": "86b1ca12-453f-4328-b55d-4f64a3cc7fc2",
+    "microtopic_id": "2fd16a17-baff-495d-996a-77652c3d864b",
+    "microtopic_name": "Flagship schemes: rural/urban development"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Mahatma Gandhi National Rural Employment Guarantee Act, 2005 and the Viksit Bharat-Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025",
+    "Ministry of Rural Development: PMAY-G, PMGSY and DAY-NRLM guidelines",
+    "Ministry of Housing and Urban Affairs: Smart Cities Mission, AMRUT 2.0, PMAY-U 2.0 and SBM-U 2.0 guidelines",
+    "Jal Jeevan Mission operational guidelines (Ministry of Jal Shakti, 2019)"
+  ],
+  "one_line": "Rural schemes guarantee work, housing, roads, water and sanitation; urban missions fund housing, basic services and city infrastructure. The common tests are saturation, quality of assets and the role given to local bodies.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "mgnrega",
+      "prompt": "What did MGNREGA guarantee?",
+      "answer": "100 days of unskilled wage work a year to every rural household on demand, within 15 days, or an unemployment allowance; one-third of workers to be women.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pmayg",
+      "prompt": "What does PMAY-G provide?",
+      "answer": "Assistance of ₹1.2 lakh (plains) or ₹1.3 lakh (hilly and difficult areas) for a pucca house with basic amenities; launched 2016.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "pmgsy",
+      "prompt": "What is PMGSY?",
+      "answer": "Pradhan Mantri Gram Sadak Yojana (2000): all-weather road connectivity to unconnected habitations; later phases upgrade through routes.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jjm",
+      "prompt": "What is the Jal Jeevan Mission's aim?",
+      "answer": "A functional household tap connection to every rural home at 55 litres per person a day; launched 15 August 2019.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sbm",
+      "prompt": "What did Swachh Bharat Mission achieve by 2019?",
+      "answer": "Rural India declared open-defecation free on 2 October 2019; Phase II aims at 'ODF Plus' with solid and liquid waste management.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "smart",
+      "prompt": "What was the Smart Cities Mission?",
+      "answer": "2015 mission for 100 cities: area-based development and pan-city solutions through special purpose vehicles.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "svanidhi",
+      "prompt": "What does PM SVANidhi give?",
+      "answer": "Collateral-free working-capital loans to street vendors in rising tranches, with interest subsidy and digital-payment rewards; launched 2020.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Rural development is largely a **State subject** delivered through panchayats; urban development works through municipalities and State agencies. Union ministries set norms and share costs."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rural pillars",
+              "text": "Wage employment, housing, roads, livelihoods (DAY-NRLM), water and sanitation, social assistance."
+            },
+            {
+              "label": "Urban pillars",
+              "text": "Housing (PMAY-U), basic services (AMRUT), sanitation (SBM-U), mobility (metro, PM-eBus Sewa), livelihoods (DAY-NULM, PM SVANidhi)."
+            },
+            {
+              "label": "Approach",
+              "text": "'Saturation': reach every eligible household."
+            },
+            {
+              "label": "Settlement pattern",
+              "text": "68.8% rural and 31.2% urban in Census 2011."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Scheme",
+            "What it provides",
+            "Fact to quote"
+          ],
+          "rows": [
+            [
+              "Rural employment guarantee",
+              "Demand-driven wage work creating durable assets",
+              "MGNREGA 2005; replaced by the 2025 Act with 125 days"
+            ],
+            [
+              "PMAY-G",
+              "Pucca house with toilet, power, gas through convergence",
+              "Beneficiaries from SECC 2011 and Awaas+ lists"
+            ],
+            [
+              "PMGSY",
+              "Rural roads",
+              "Since 25 December 2000"
+            ],
+            [
+              "Jal Jeevan Mission",
+              "Household tap water; village water committees",
+              "Coverage rose from about 17% in 2019"
+            ],
+            [
+              "Swachh Bharat Mission",
+              "Toilets, behaviour change, waste management",
+              "Rural and urban arms"
+            ],
+            [
+              "AMRUT and AMRUT 2.0",
+              "Water supply, sewerage, green spaces; water-secure cities",
+              "2015; 2021"
+            ],
+            [
+              "PMAY-Urban",
+              "Housing for the urban poor and middle class through four verticals",
+              "2015; version 2.0 in 2024"
+            ],
+            [
+              "Smart Cities and PM SVANidhi",
+              "City projects through SPVs; credit to vendors",
+              "100 cities; vendors under the 2014 Act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Jawaharlal Nehru National Urban Renewal Mission",
+              "2005",
+              "Reform-linked urban funding"
+            ],
+            [
+              "MGNREGA",
+              "2005",
+              "Rights-based employment"
+            ],
+            [
+              "Socio-Economic and Caste Census",
+              "2011",
+              "Beneficiary base for rural housing"
+            ],
+            [
+              "Swachh Bharat Mission",
+              "2014",
+              "Sanitation as a mass movement"
+            ],
+            [
+              "Street Vendors Act",
+              "2014",
+              "Legal base for vending rights"
+            ],
+            [
+              "Shyama Prasad Mukherji Rurban Mission",
+              "2016",
+              "Urban amenities in rural clusters"
+            ],
+            [
+              "Jal Jeevan Mission",
+              "2019",
+              "Tap water"
+            ],
+            [
+              "NITI Aayog and CAG evaluations",
+              "various",
+              "Evidence on asset quality and delays"
+            ],
+            [
+              "Rural employment law of 2025",
+              "2025",
+              "New funding pattern and 125-day guarantee"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-vbgramg",
+              "claim": "Rural employment guarantee now in force",
+              "value": "VB-G RAM G Act, 2025: 125 days; replaced MGNREGA from 1 July 2026",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Rural Development"
+            },
+            {
+              "key": "jjm-cov",
+              "claim": "Rural households with tap water under Jal Jeevan Mission",
+              "value": "About 15.6 crore of 19.4 crore (around 80%); mission period extended to 2028",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Jal Shakti (JJM dashboard)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wage delays and budgets",
+              "text": "Payments late; allocations run out mid-year; technology-linked attendance and payment exclusions."
+            },
+            {
+              "label": "Asset quality",
+              "text": "Toilets, houses and pipelines built but not always used or functional."
+            },
+            {
+              "label": "Beneficiary lists",
+              "text": "Based on 2011 data; exclusion of newly poor and migrants."
+            },
+            {
+              "label": "Urban governance",
+              "text": "Mission SPVs bypass elected councils; projects concentrated in small areas of cities."
+            },
+            {
+              "label": "Water sustainability",
+              "text": "Taps without reliable source or quality testing."
+            },
+            {
+              "label": "State share",
+              "text": "Higher matching burden strains poorer States; disputes over release of funds."
+            },
+            {
+              "label": "Rural-urban continuum",
+              "text": "Census towns and peri-urban areas fall between schemes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Geo-tagging of assets; direct wage transfer; social audit units; Swachh Survekshan rankings; Awaas+ survey."
+            },
+            {
+              "label": "Parliamentary Standing Committee on Rural Development",
+              "text": "Timely wages, revision of wage rates, adequate budget."
+            },
+            {
+              "label": "CAG",
+              "text": "Source sustainability and functionality tests for water schemes."
+            },
+            {
+              "label": "Second ARC and Finance Commissions",
+              "text": "Route urban missions through empowered municipalities."
+            },
+            {
+              "label": "Proposal",
+              "text": "An urban employment programme, piloted by several States."
+            },
+            {
+              "label": "Convergence",
+              "text": "Plan housing, water, sanitation and roads together at gram panchayat and ward level."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's rural and urban development missions have improved access to assets, but sustainability and local ownership remain weak.\" Discuss. (15 marks)",
+          "steps": [
+            "Intro: mission mode and saturation since 2014.",
+            "Access gains: toilets, houses, taps, roads, vendor credit, with one figure each.",
+            "Sustainability: functionality, source of water, maintenance funds, usage.",
+            "Local ownership: panchayats as implementers of central designs; SPVs in cities.",
+            "Reforms: untied funds, social audit, source sustainability, empowered local bodies.",
+            "Conclusion: assets need institutions to last.",
+            "For 10 marks: three gains, three weaknesses."
+          ],
+          "answer": "The missions have closed much of the asset gap; keeping those assets working is a governance task that belongs to funded and accountable local bodies."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: performance of rural employment guarantee; wants entitlements, results, problems."
+            },
+            {
+              "angle": "Evaluate: Jal Jeevan Mission; wants coverage and sustainability."
+            },
+            {
+              "angle": "Critically examine: Smart Cities Mission; wants area-based model and governance critique."
+            },
+            {
+              "angle": "Analyse: housing for all; wants PMAY rural and urban design and gaps."
+            },
+            {
+              "angle": "Comment: Swachh Bharat's shift from ODF to ODF Plus; wants behaviour and waste management."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
