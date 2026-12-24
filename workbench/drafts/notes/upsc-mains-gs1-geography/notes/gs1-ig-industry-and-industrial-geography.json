@@ -1,0 +1,341 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-industry-and-industrial-geography",
+  "title": "Industry in India: industrial regions, major industries and regional imbalance",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "da722bcf-2ab7-4f91-869e-d4658ba32b6a",
+    "microtopic_name": "Industry and industrial geography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 8 (Manufacturing Industries)",
+    "Industrial Policy Resolution, 1956; Statement on Industrial Policy, 1991",
+    "National Manufacturing Policy, 2011; National Steel Policy, 2017",
+    "Ministry of Statistics and Programme Implementation, Annual Survey of Industries"
+  ],
+  "one_line": "Indian industry is clustered in eight regions shaped by ports, minerals and policy; manufacturing has stayed near one-sixth of output, and its spread across States remains uneven.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "regions",
+      "prompt": "Name the eight major industrial regions.",
+      "answer": "Mumbai-Pune, Hugli, Bengaluru-Tamil Nadu, Gujarat, Chotanagpur, Visakhapatnam-Guntur, Gurugram-Delhi-Meerut and Kollam-Thiruvananthapuram.",
+      "section_key": "core"
+    },
+    {
+      "key": "tisco",
+      "prompt": "Where and when was India's first modern steel plant set up?",
+      "answer": "TISCO at Jamshedpur, 1907, near Jharia coal, Noamundi and Gurumahisani ore and the Subarnarekha.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "plan2",
+      "prompt": "Which public steel plants came up in the Second Plan?",
+      "answer": "Bhilai (Soviet aid), Rourkela (German) and Durgapur (British); Bokaro followed with Soviet aid.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cotton",
+      "prompt": "Where did the cotton mill industry begin?",
+      "answer": "Mumbai, 1854; port, humid climate, Parsi capital and cotton from the Deccan hinterland.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "jute",
+      "prompt": "Why is jute concentrated on the Hugli?",
+      "answer": "Raw jute from the delta, cheap water transport, Kolkata port, and labour from Bihar and Odisha.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "share",
+      "prompt": "What is manufacturing's share in gross value added?",
+      "answer": "About 17 per cent, against the 25 per cent target of the National Manufacturing Policy, 2011.",
+      "section_key": "issues"
+    },
+    {
+      "key": "msme",
+      "prompt": "Why do MSMEs matter?",
+      "answer": "They contribute about 30 per cent of GDP and about 45 per cent of exports, and are the largest employer after agriculture.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Classification",
+              "text": "By raw material (agro-based, mineral-based), by ownership (public, private, joint, cooperative), by size (large, MSME)."
+            },
+            {
+              "label": "Policy phases",
+              "text": "**1956** Resolution, public sector on the commanding heights; **1991**, de-licensing and liberalisation; since 2014, Make in India and incentive schemes."
+            },
+            {
+              "label": "Industrial regions",
+              "text": "**Eight major regions**, plus minor regions and districts, identified by workers, power use and output."
+            },
+            {
+              "label": "Location logic",
+              "text": "Colonial ports (Mumbai, Kolkata, Chennai), then mineral belt steel, then market and skill-led clusters."
+            },
+            {
+              "label": "Present structure",
+              "text": "Services lead output; manufacturing is about **17 per cent** of gross value added."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Manufacturing industries: location factors, steel plants and industrial regions\" holds plant locations and region lists; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Industry",
+            "Location factors",
+            "Centres",
+            "Note"
+          ],
+          "rows": [
+            [
+              "Iron and steel",
+              "Coal-ore-limestone triangle; now ports",
+              "Jamshedpur, Bhilai, Rourkela, Bokaro; Visakhapatnam, Hazira",
+              "Second-largest producer of crude steel"
+            ],
+            [
+              "Cotton textile",
+              "Raw cotton, port, market; mills and powerlooms dispersed",
+              "Mumbai, Ahmedabad, Coimbatore, Bhiwandi",
+              "Largest industrial employer"
+            ],
+            [
+              "Jute",
+              "Delta raw material; Hugli banks",
+              "Kolkata belt",
+              "Competes with synthetics; Jute Packaging Materials Act, 1987"
+            ],
+            [
+              "Sugar",
+              "Cane loses weight and sucrose quickly",
+              "Uttar Pradesh, Maharashtra, Karnataka",
+              "Shift to the south; ethanol blending"
+            ],
+            [
+              "Petrochemicals and pharma",
+              "Refineries at ports; skill clusters",
+              "Jamnagar, Vadodara; Hyderabad, Baddi",
+              "'Pharmacy of the world' for generics"
+            ],
+            [
+              "Automobiles and electronics",
+              "Market, suppliers, ports",
+              "Chennai, Pune, Gurugram-Manesar; Noida, Sriperumbudur",
+              "Mobile phone assembly under PLI"
+            ],
+            [
+              "Information technology",
+              "Skilled labour, institutes, policy",
+              "Bengaluru, Hyderabad, Pune, NCR",
+              "Footloose; export-led"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "TISCO, Jamshedpur",
+              "1907",
+              "Private enterprise in the mineral belt"
+            ],
+            [
+              "Industrial Policy Resolution",
+              "1956",
+              "Public-sector steel towns; regional dispersal aim"
+            ],
+            [
+              "Freight Equalisation Policy",
+              "1952 to 1993",
+              "Removed the east's cost advantage"
+            ],
+            [
+              "New Industrial Policy",
+              "1991",
+              "End of licensing for most industries"
+            ],
+            [
+              "Special Economic Zones Act",
+              "2005",
+              "Export enclaves"
+            ],
+            [
+              "National Manufacturing Policy",
+              "2011",
+              "25 per cent share and 100 million jobs"
+            ],
+            [
+              "Make in India",
+              "2014",
+              "Investment facilitation in 25 sectors"
+            ],
+            [
+              "Production Linked Incentive",
+              "2020",
+              "14 sectors; electronics and pharma lead"
+            ],
+            [
+              "National Manufacturing Mission",
+              "2025",
+              "Announced in the Union Budget 2025-26"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Regional concentration",
+              "text": "Maharashtra, Gujarat, Tamil Nadu and Karnataka dominate factory output; the east and North-East lag."
+            },
+            {
+              "label": "Stagnant share",
+              "text": "Manufacturing's share of output has stayed in the mid-teens for three decades."
+            },
+            {
+              "label": "Small scale",
+              "text": "Most units are tiny and informal; they lack credit, technology and scale."
+            },
+            {
+              "label": "Input costs",
+              "text": "Power, logistics and land cost more than in competing Asian economies."
+            },
+            {
+              "label": "Sick traditional industries",
+              "text": "Jute and old textile mills face obsolete machinery and substitution."
+            },
+            {
+              "label": "Environment",
+              "text": "Clusters such as Vapi, Ankleshwar and Singrauli have figured among critically polluted areas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Industrial corridors and twelve new industrial smart cities (2024); PM MITRA textile parks; PLI; GST (2017)."
+            },
+            {
+              "label": "Done",
+              "text": "Insolvency and Bankruptcy Code, 2016; MSME definition by investment and turnover (2020); Udyam registration."
+            },
+            {
+              "label": "National Manufacturing Policy (2011)",
+              "text": "National Investment and Manufacturing Zones with simpler land and labour compliance."
+            },
+            {
+              "label": "National Steel Policy (2017)",
+              "text": "300 million tonnes of capacity by 2030-31; coastal and green steel."
+            },
+            {
+              "label": "Balanced growth",
+              "text": "Incentives for the North-East (UNNATI, 2024) and for clusters in tier-2 cities."
+            },
+            {
+              "label": "Cleaner production",
+              "text": "Zero liquid discharge, common effluent plants and a move from linear to circular use of materials."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the factors behind the concentration of industries in a few regions of India. What steps have been taken to spread industrial growth? (15 marks)",
+          "steps": [
+            "Intro: eight major regions; a handful of States hold most factory output.",
+            "Historical factors: colonial ports and railways (Mumbai, Kolkata, Chennai); mineral belt steel after 1907 and 1956.",
+            "Economic factors: agglomeration, markets, skilled labour, finance, power and logistics.",
+            "Policy factors: freight equalisation hurt the east; liberalisation favoured coastal and metropolitan States.",
+            "Consequences: migration, congestion, pollution in clusters; job scarcity in lagging States.",
+            "Steps: corridors, industrial smart cities, PLI, PM MITRA, North-East schemes, Gati Shakti.",
+            "Conclusion: infrastructure and governance in lagging regions, not incentives alone, will spread industry. For 10 marks: factors in four bullets, steps in three."
+          ],
+          "answer": "History, agglomeration and policy concentrated Indian industry in a few port and metropolitan regions; corridors and incentive schemes aim to widen the base, and their success depends on infrastructure in lagging States."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: causes of industrial concentration and regional imbalance; wants historical, economic and policy factors."
+            },
+            {
+              "angle": "Account for: location of a named industry (steel, cotton, jute, sugar); wants raw material, market, transport."
+            },
+            {
+              "angle": "Discuss: problems of traditional industries such as jute or sugar; wants causes and remedies."
+            },
+            {
+              "angle": "Evaluate: industrial corridors or PLI as tools for manufacturing growth; wants aims and evidence so far."
+            },
+            {
+              "angle": "Analyse: why manufacturing's share has stagnated; wants scale, costs, skills, trade."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

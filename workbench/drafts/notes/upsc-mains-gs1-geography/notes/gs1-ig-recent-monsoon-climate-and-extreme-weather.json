@@ -1,0 +1,354 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-recent-monsoon-climate-and-extreme-weather",
+  "title": "Recent developments: monsoon, climate and extreme-weather geography",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "f9271b6e-5473-4f13-a825-414b1e7381cf",
+    "microtopic_name": "Recent developments: monsoon, climate & extreme-weather geography"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "India Meteorological Department, End of Season Reports on the Southwest Monsoon (2023, 2024, 2025); Statement on Climate of India 2024",
+    "Ministry of Earth Sciences, Assessment of Climate Change over the Indian Region (2020); Mission Mausam (2024)",
+    "National Disaster Management Authority, Guidelines for Preparation of Action Plan: Prevention and Management of Heat Wave (2019)",
+    "IPCC Sixth Assessment Report, Working Group I (2021), Regional Fact Sheet: Asia"
+  ],
+  "one_line": "Recent monsoons have been near or above normal in total but more uneven in space and time, with record heat, cloudbursts and landslides; forecasting capacity is being scaled up in response.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "lpa",
+      "prompt": "What is 'normal' monsoon rainfall?",
+      "answer": "96 to 104 per cent of the long period average of 87 cm (1971 to 2020).",
+      "section_key": "core"
+    },
+    {
+      "key": "y2023",
+      "prompt": "How did the 2023 monsoon end?",
+      "answer": "At 94 per cent of the average, below normal, in an El Niño year.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y2024",
+      "prompt": "How did the 2024 monsoon end?",
+      "answer": "At 108 per cent of the average, above normal.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "onset25",
+      "prompt": "What was notable about the 2025 onset?",
+      "answer": "The monsoon reached Kerala on 24 May, the earliest since 2009, and covered the country well before 8 July.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mausam",
+      "prompt": "What is Mission Mausam?",
+      "answer": "A ₹2,000 crore programme approved in September 2024 to expand radars, profilers, supercomputing and weather-management research.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "bfs",
+      "prompt": "What is the Bharat Forecast System?",
+      "answer": "A global model run by IMD at about 6 km resolution, launched in May 2025, for finer rainfall forecasts.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standing background",
+              "text": "About **75 per cent** of India's rain comes in June to September; its total is modulated by ENSO and the Indian Ocean Dipole, its distribution by the monsoon trough, lows and orography."
+            },
+            {
+              "label": "Observed trend (MoES, 2020)",
+              "text": "Warming of about **0.7°C** since 1901; fewer moderate rain days; more very heavy rain events; more frequent and longer heatwaves."
+            },
+            {
+              "label": "Geography of extremes",
+              "text": "Heat in the north-west, centre and east coast; cloudbursts in the Himalaya; floods in the Brahmaputra and Ganga plains and in cities; drought in the peninsular interior."
+            },
+            {
+              "label": "Terms",
+              "text": "Long period average, break and active spells, heatwave, cloudburst, urban flood, flash drought."
+            },
+            {
+              "label": "Framework",
+              "text": "IMD forecasts and warnings; NDMA guidelines; State and district disaster authorities."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Climate of India: monsoon mechanism, seasons and rainfall\" holds the mechanism, seasons and IMD terms; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Seasonal total",
+              "Two above-normal years after an El Niño deficit",
+              "2023: 94; 2024: 108; 2025: 108 per cent of average"
+            ],
+            [
+              "Spatial skew",
+              "Excess in the west and centre, deficit in parts of the east and North-East",
+              "Rajasthan and Gujarat wetter; Bihar and Assam-Meghalaya drier in recent seasons"
+            ],
+            [
+              "Intensity",
+              "Short, extreme spells",
+              "Wayanad, 30 July 2024: landslides after very heavy rain"
+            ],
+            [
+              "Heat",
+              "Record warmth and long heatwaves",
+              "2024 the warmest year in IMD's record; long spells in April to June 2024"
+            ],
+            [
+              "Himalayan cloudbursts",
+              "Monsoon surges meeting westerly troughs",
+              "Himachal Pradesh 2023; Uttarakhand and Jammu and Kashmir 2025"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "m2023",
+              "claim": "South-west monsoon 2023",
+              "value": "94 per cent of the long period average (below normal)",
+              "as_of": "2023-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "m2024",
+              "claim": "South-west monsoon 2024",
+              "value": "108 per cent of the long period average (above normal)",
+              "as_of": "2024-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "m2025",
+              "claim": "South-west monsoon 2025",
+              "value": "Onset over Kerala on 24 May; season ended at 108 per cent of the long period average",
+              "as_of": "2025-09-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "warm2024",
+              "claim": "Annual mean temperature of India, 2024",
+              "value": "Warmest year since 1901, about 0.65°C above the 1991 to 2020 average",
+              "as_of": "2025-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "India Meteorological Department"
+            },
+            {
+              "key": "wayanad",
+              "claim": "Wayanad landslides, Kerala",
+              "value": "30 July 2024 at Mundakkai and Chooralmala; more than 250 deaths",
+              "as_of": "2024-07-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Disaster Management Authority; Government of Kerala"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "National Monsoon Mission",
+              "2012",
+              "Dynamical forecasting"
+            ],
+            [
+              "NDMA heat-wave guidelines",
+              "2019",
+              "Heat Action Plans"
+            ],
+            [
+              "MoES climate assessment",
+              "2020",
+              "Observed and projected change for India"
+            ],
+            [
+              "IPCC AR6",
+              "2021",
+              "South Asian monsoon rain projected to increase, with more variability"
+            ],
+            [
+              "Revised long period average",
+              "2022",
+              "87 cm on 1971 to 2020"
+            ],
+            [
+              "Mission Mausam",
+              "2024",
+              "'Weather-ready, climate-smart' goal"
+            ],
+            [
+              "Bharat Forecast System",
+              "2025",
+              "6 km global model"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2021 to 2026",
+              "Mitigation funds; States may notify local disasters such as heatwave"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Averages mislead",
+              "text": "A 'normal' season can hide district droughts and floods; planning needs sub-seasonal and local information."
+            },
+            {
+              "label": "Heat as a disaster",
+              "text": "Heatwave is not on the national list of notified disasters; States use a limited share of their funds for it."
+            },
+            {
+              "label": "Compound events",
+              "text": "Heat with humidity; flood after drought; landslide with flood."
+            },
+            {
+              "label": "Farm risk",
+              "text": "Unseasonal rain and heat at grain-filling, as with wheat in 2022, cut yields."
+            },
+            {
+              "label": "Warning to action",
+              "text": "Forecasts are improving faster than the capacity of local bodies to act on them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Mission Mausam; Bharat Forecast System; more Doppler radars; impact-based and colour-coded warnings; mobile alerts through the Common Alerting Protocol."
+            },
+            {
+              "label": "Done",
+              "text": "Heat Action Plans in most heat-prone States; district agro-met advisories."
+            },
+            {
+              "label": "NDMA (2019)",
+              "text": "Local temperature thresholds, cooling shelters, changed work hours, long-term cool-roof and greening measures."
+            },
+            {
+              "label": "MoES assessment (2020)",
+              "text": "Build climate projections into water, agriculture and infrastructure planning."
+            },
+            {
+              "label": "NDMA urban flood guidelines (2010)",
+              "text": "Stormwater master plans, protection of water bodies, urban flood cells."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Indian monsoon is becoming less a question of how much and more of where and when.\" Discuss with reference to recent seasons. (15 marks)",
+          "steps": [
+            "Intro: 75 per cent of rain in four months; average 87 cm; recent totals of 94, 108 and 108 per cent.",
+            "Where: regional skew, wetter west, drier east and North-East; rain shadow persists.",
+            "When: early or delayed onset (24 May 2025), long breaks, extreme spells (Wayanad 2024, Himalayan cloudbursts).",
+            "Why: warmer air and seas, ENSO and dipole phases, changes in lows and troughs (MoES 2020; IPCC AR6).",
+            "Effects: kharif sowing, reservoir filling, urban floods, landslides; heat before the rains.",
+            "Response: Mission Mausam, 6 km forecasts, Heat Action Plans, urban drainage, contingency crop plans.",
+            "Conclusion: manage distribution, not just the seasonal figure. For 10 marks: where, when, response."
+          ],
+          "answer": "Seasonal totals have stayed near normal, but rainfall is arriving in fewer, heavier spells and unevenly across regions, so forecasting and planning must work at district and weekly scale."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: changing pattern of monsoon rainfall; wants data on totals, distribution, extremes."
+            },
+            {
+              "angle": "Examine: rising heatwaves and their management; wants IMD criteria, Heat Action Plans, the notified-disaster question."
+            },
+            {
+              "angle": "Explain: cloudbursts and landslides in a recent season; wants meteorology and terrain."
+            },
+            {
+              "angle": "Evaluate: India's weather forecasting upgrades; wants Mission Mausam and model resolution, with limits."
+            },
+            {
+              "angle": "Analyse: effect of extreme weather on agriculture or cities; wants specific events and adaptation."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

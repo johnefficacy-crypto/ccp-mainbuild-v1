@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-jet-streams",
+  "title": "Jet streams: types, causes and influence on weather and the monsoon",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "21e1e052-dcc9-480c-b873-238fa34b1749",
+    "microtopic_name": "Jet streams"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 9 (Atmospheric Circulation and Weather Systems)",
+    "NCERT Class XI, India: Physical Environment, Chapter 4 (Climate)",
+    "World Meteorological Organization, International Meteorological Vocabulary (jet stream)",
+    "India Meteorological Department, Monsoon FAQ and Western Disturbances terminology"
+  ],
+  "one_line": "Jet streams are fast upper-air westerlies born of temperature contrast; their position steers mid-latitude storms and, over India, times the western disturbances and the monsoon burst.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "What is a jet stream?",
+      "answer": "A narrow, meandering band of very fast winds near the tropopause, generally westerly, with core speeds above about 120 km per hour.",
+      "section_key": "core"
+    },
+    {
+      "key": "cause",
+      "prompt": "What causes jet streams?",
+      "answer": "Sharp horizontal temperature contrast (thermal wind) plus the Coriolis force acting on poleward-moving air.",
+      "section_key": "core"
+    },
+    {
+      "key": "two",
+      "prompt": "Name the two permanent jets of each hemisphere.",
+      "answer": "The polar front jet (about 40 to 60°) and the subtropical westerly jet (about 25 to 35°).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tej",
+      "prompt": "Which jet appears only in the northern summer over India and Africa?",
+      "answer": "The Tropical Easterly Jet, at about 14 to 16 km, from the heated Tibetan Plateau.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "somali",
+      "prompt": "What is the Somali jet?",
+      "answer": "A low-level cross-equatorial jet off East Africa at about 1.5 km that feeds moisture to the south-west monsoon.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "wd",
+      "prompt": "Which jet steers western disturbances into India?",
+      "answer": "The southern branch of the subtropical westerly jet, south of the Himalaya in winter.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rossby",
+      "prompt": "What are Rossby waves?",
+      "answer": "Large meanders of the polar front jet; ridges bring warm, settled weather and troughs bring cold, stormy weather.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Narrow bands of strong, mostly **westerly** wind in the upper troposphere, thousands of km long, a few hundred km wide, a few km deep."
+            },
+            {
+              "label": "Cause",
+              "text": "**Temperature gradient** between air masses creates a pressure gradient aloft; **Coriolis** turns the flow eastward."
+            },
+            {
+              "label": "Seasonality",
+              "text": "Stronger and nearer the equator in **winter**, when the pole-equator contrast is greatest."
+            },
+            {
+              "label": "Path",
+              "text": "They meander as **Rossby waves**; the index cycle runs from a straight zonal flow to deep loops and cut-off lows."
+            },
+            {
+              "label": "History",
+              "text": "Observed by Wasaburo Oishi over Japan in the 1920s and by high-altitude bomber crews in the Second World War."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Weather systems: air masses, fronts, cyclones, jet streams and ENSO\" holds heights, latitudes and definitions; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "jets",
+          "svg": "<svg viewBox=\"0 0 580 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Jet streams in cross-section\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><line x1=\"40\" y1=\"170\" x2=\"545\" y2=\"170\" stroke=\"#555\" stroke-width=\"2\"/><path d=\"M40,40 L200,40 M215,70 L370,70 M385,105 L545,105\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"2\" opacity=\"1\"/><circle cx=\"207\" cy=\"55\" r=\"11\" fill=\"#fbeadf\" stroke=\"#c05621\"/><circle cx=\"377\" cy=\"88\" r=\"11\" fill=\"#fbeadf\" stroke=\"#c05621\"/><text x=\"207\" y=\"86\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Subtropical jet</text><text x=\"377\" y=\"60\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">Polar front jet</text><text x=\"120\" y=\"32\" font-size=\"10\" text-anchor=\"middle\" fill=\"#2b6cb0\">Tropopause, about 16 km</text><text x=\"470\" y=\"99\" font-size=\"10\" text-anchor=\"middle\" fill=\"#2b6cb0\">about 9 km</text><line x1=\"377\" y1=\"100\" x2=\"420\" y2=\"170\" stroke=\"#555\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"385\" y=\"160\" font-size=\"10\" text-anchor=\"end\" fill=\"#555\">polar front</text><text x=\"120\" y=\"120\" font-size=\"11\" text-anchor=\"middle\" fill=\"#c05621\">Warm tropical air</text><text x=\"490\" y=\"140\" font-size=\"11\" text-anchor=\"middle\" fill=\"#2b6cb0\">Cold polar air</text><text x=\"40\" y=\"188\" font-size=\"10\" text-anchor=\"start\" fill=\"#222\">Equator</text><text x=\"207\" y=\"188\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">30°</text><text x=\"377\" y=\"188\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">60°</text><text x=\"545\" y=\"188\" font-size=\"10\" text-anchor=\"end\" fill=\"#222\">Pole</text></svg>",
+          "alt": "Section from equator to pole showing the tropopause stepping down and the subtropical and polar front jets at the two breaks.",
+          "caption": "Jets sit at tropopause breaks where the temperature contrast is sharpest; both blow from the west, into the page."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Polar front jet",
+              "At the polar front, 9 to 12 km; most variable",
+              "Steers temperate cyclones across North America and Europe"
+            ],
+            [
+              "Subtropical westerly jet",
+              "Poleward edge of the Hadley cell, 10 to 16 km; steadier",
+              "Winter rain in north-west India through western disturbances"
+            ],
+            [
+              "Tropical Easterly Jet",
+              "June to September, Tibet to Africa",
+              "Strong jet goes with an active monsoon over India"
+            ],
+            [
+              "Somali low-level jet",
+              "Cross-equatorial flow along East Africa",
+              "Moisture supply to the Arabian Sea branch"
+            ],
+            [
+              "Polar night jet",
+              "Stratospheric, in the winter hemisphere",
+              "Encloses the polar vortex; sudden warming sends cold outbreaks"
+            ],
+            [
+              "Rossby waves",
+              "Ridges and troughs; blocking when they stall",
+              "Heat domes, cold waves, prolonged rain"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Oishi's pilot-balloon observations",
+              "1920s",
+              "First record of the jet over Japan"
+            ],
+            [
+              "Rossby, long waves in the westerlies",
+              "1939",
+              "Theory of jet meanders"
+            ],
+            [
+              "Koteswaram, Tropical Easterly Jet",
+              "1958",
+              "Tibetan heating and the Indian monsoon"
+            ],
+            [
+              "Flohn, thermal role of Tibet",
+              "1950s to 1960s",
+              "Elevated heat source; shift of the westerly jet north of the plateau"
+            ],
+            [
+              "Findlater, Somali jet",
+              "1969",
+              "Low-level jet and monsoon rainfall over western India"
+            ],
+            [
+              "Russia heatwave and Pakistan floods",
+              "2010",
+              "One stalled Rossby wave, two disasters"
+            ],
+            [
+              "Pacific North-West heat dome",
+              "2021",
+              "Blocking ridge; Lytton, Canada, reached 49.6°C"
+            ],
+            [
+              "IPCC AR6, Working Group I",
+              "2021",
+              "Low confidence that Arctic warming is already changing mid-latitude jets"
+            ],
+            [
+              "Western disturbances and 2013 Kedarnath",
+              "2013",
+              "Trough in the westerlies met the monsoon current"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wavier jet debate",
+              "text": "Some studies link Arctic amplification to slower, wavier jets and longer extremes; IPCC AR6 rates confidence as low."
+            },
+            {
+              "label": "Blocking events",
+              "text": "Stalled ridges and troughs cause multi-week heatwaves and floods that forecasts catch late."
+            },
+            {
+              "label": "Monsoon timing",
+              "text": "Delayed northward shift of the subtropical jet delays the onset over north India."
+            },
+            {
+              "label": "Changing western disturbances",
+              "text": "Fewer strong winter systems cut snowfall and rabi-season rain; summer incursions raise flood risk."
+            },
+            {
+              "label": "Aviation",
+              "text": "Clear-air turbulence near jets is projected to increase; routes and fuel use depend on jet position."
+            },
+            {
+              "label": "Data gaps",
+              "text": "Upper-air soundings over oceans and the Tibetan Plateau are sparse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IMD's radiosonde network, wind profilers and INSAT-3D/3DR soundings track upper-air flow."
+            },
+            {
+              "label": "Done",
+              "text": "Extended-range forecasts (two to four weeks) from the National Monsoon Mission models."
+            },
+            {
+              "label": "Mission Mausam (2024)",
+              "text": "More radars, profilers and radiometers to observe the upper troposphere."
+            },
+            {
+              "label": "WMO",
+              "text": "Shared global observing system and aircraft-based observations to fill ocean gaps."
+            },
+            {
+              "label": "Sector use",
+              "text": "Impact-based forecasts for heatwave and cold wave; aviation turbulence advisories."
+            },
+            {
+              "label": "Research",
+              "text": "Joint work on the Tibetan Plateau and Arctic links to the Indian monsoon under the Ministry of Earth Sciences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "What are jet streams? Discuss their role in the Indian monsoon and in the winter weather of north India. (15 marks)",
+          "steps": [
+            "Intro: define; temperature contrast plus Coriolis; draw the cross-section with two jets.",
+            "Winter: subtropical westerly jet splits around Tibet; southern branch along about 25°N brings western disturbances, snow and rabi rain.",
+            "Onset: in June the jet shifts north of Tibet; the monsoon trough and south-westerlies advance, the 'burst'.",
+            "Monsoon season: Tropical Easterly Jet from Tibetan heating; Somali low-level jet feeds moisture.",
+            "Breaks and extremes: jet troughs meeting monsoon air (Kedarnath 2013); blocking and heatwaves.",
+            "Conclusion: upper-air flow is the control behind surface seasons; observing it improves forecasts.",
+            "For 10 marks: three heads only, winter, onset, monsoon season."
+          ],
+          "answer": "The seasonal migration of the subtropical westerly jet and the rise of the easterly jet frame India's year: western disturbances in winter, the monsoon in summer."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: origin and characteristics of jet streams; wants thermal wind, tropopause breaks, a sketch."
+            },
+            {
+              "angle": "Discuss: jet streams and the mechanism of the Indian monsoon; wants westerly jet shift, easterly jet, Somali jet."
+            },
+            {
+              "angle": "Examine: jet stream behaviour and extreme weather; wants Rossby waves, blocking, the confidence caveat."
+            },
+            {
+              "angle": "Account for: winter rainfall in north-west India; wants western disturbances steered by the subtropical jet."
+            },
+            {
+              "angle": "Comment: significance for aviation; wants tailwinds, turbulence, route planning."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

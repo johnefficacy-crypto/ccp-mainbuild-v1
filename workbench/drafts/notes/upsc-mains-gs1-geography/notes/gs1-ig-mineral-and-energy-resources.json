@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-mineral-and-energy-resources",
+  "title": "Mineral and energy resources of India: distribution, issues and transition",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "607ade39-fb4a-48ed-ae8a-59a83804666a",
+    "microtopic_name": "Mineral and energy resources"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 7 (Mineral and Energy Resources)",
+    "Mines and Minerals (Development and Regulation) Act, 1957, as amended in 2015, 2021 and 2023",
+    "Indian Bureau of Mines, Indian Minerals Yearbook; Ministry of Coal and Central Electricity Authority statistics",
+    "National Mineral Policy, 2019; Ministry of Mines, Critical Minerals for India (2023)"
+  ],
+  "one_line": "India's minerals and coal are concentrated in the forested, tribal plateau of the east, while oil and gas are largely imported; energy security now rests on domestic coal, fast renewable growth and critical minerals.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "belts",
+      "prompt": "Name the three main mineral belts.",
+      "answer": "North-eastern plateau (Chotanagpur-Odisha-Chhattisgarh), south-western plateau (Karnataka-Goa-Tamil Nadu), and north-western belt (Rajasthan-Gujarat).",
+      "section_key": "core"
+    },
+    {
+      "key": "coal",
+      "prompt": "Where is most of India's coal?",
+      "answer": "In Gondwana fields of Jharkhand, Odisha, Chhattisgarh, West Bengal and Madhya Pradesh; Tertiary coal in the North-East; lignite at Neyveli.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "oil",
+      "prompt": "Name the main oil-producing areas.",
+      "answer": "Mumbai High offshore, Gujarat (Ankleshwar), Assam (Digboi, Naharkatiya), Rajasthan (Barmer) and the Krishna-Godavari basin.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nuclear",
+      "prompt": "Where are uranium and thorium found?",
+      "answer": "Uranium at Jaduguda (Jharkhand) and Tummalapalle (Andhra Pradesh); thorium in monazite sands of Kerala, Tamil Nadu and Odisha.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dmf",
+      "prompt": "What is the District Mineral Foundation?",
+      "answer": "A trust in each mining district, funded by a share of royalty under the 2015 amendment, for the benefit of affected people and areas.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "royalty",
+      "prompt": "What did the Supreme Court hold on mineral royalty in 2024?",
+      "answer": "Royalty is not a tax; States have power to tax mineral rights and mineral-bearing land (Mineral Area Development Authority v. SAIL, nine judges).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "target",
+      "prompt": "What are India's 2030 energy pledges?",
+      "answer": "500 GW of non-fossil capacity and 50 per cent of installed power capacity from non-fossil sources.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Geological rule",
+              "text": "Metallic minerals in old crystalline (Dharwar) rocks; coal in **Gondwana** basins; petroleum in **Tertiary** sedimentary basins."
+            },
+            {
+              "label": "Ownership",
+              "text": "Minerals vest in the States on land; the Union regulates through the **MMDR Act, 1957** (List I, Entry 54); offshore minerals are with the Union."
+            },
+            {
+              "label": "Allocation",
+              "text": "**Auction** of mineral blocks since the 2015 amendment; commercial coal mining opened in 2020."
+            },
+            {
+              "label": "Energy mix",
+              "text": "Coal supplies about three-quarters of electricity generated, though non-fossil sources are now about half of installed capacity."
+            },
+            {
+              "label": "Classification",
+              "text": "Conventional (coal, oil, gas, nuclear) and non-conventional (solar, wind, hydro, biomass, tidal, geothermal)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Mineral and energy resources of India: belts, mines and fuels\" holds mine-by-mine and field-by-field lists; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nonfossil",
+              "claim": "Non-fossil share of installed power capacity",
+              "value": "300.5 GW of about 552 GW on 31 July 2026 (over 54 per cent); 50 per cent was crossed in June 2025",
+              "as_of": "2026-07-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Central Electricity Authority; Ministry of New and Renewable Energy"
+            },
+            {
+              "key": "coal",
+              "claim": "Annual coal production",
+              "value": "Crossed 1 billion tonnes for the first time in 2024-25",
+              "as_of": "2025-03-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Coal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Resource",
+            "Occurrence",
+            "Main areas"
+          ],
+          "rows": [
+            [
+              "Iron ore",
+              "Hematite in the plateau shields",
+              "Odisha, Chhattisgarh, Karnataka, Jharkhand, Goa"
+            ],
+            [
+              "Bauxite and manganese",
+              "Lateritic cappings; Dharwar rocks",
+              "Odisha (Koraput, Kalahandi); Madhya Pradesh, Maharashtra"
+            ],
+            [
+              "Copper, lead, zinc",
+              "Aravalli belt and Singhbhum",
+              "Khetri, Zawar (Rajasthan); Malanjkhand (Madhya Pradesh)"
+            ],
+            [
+              "Coal",
+              "Damodar, Son, Mahanadi, Godavari valleys",
+              "Jharia, Raniganj, Korba, Talcher, Singareni"
+            ],
+            [
+              "Oil and gas",
+              "Offshore and marginal basins",
+              "Mumbai High, Cambay, Upper Assam, Barmer, Krishna-Godavari"
+            ],
+            [
+              "Nuclear minerals",
+              "Uranium mines; beach sands for thorium",
+              "Three-stage programme designed around thorium"
+            ],
+            [
+              "Renewables",
+              "Sun in the west and south; wind on coasts and plateaus",
+              "Rajasthan and Gujarat solar parks; Tamil Nadu wind"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "MMDR Act",
+              "1957",
+              "Central law for mining leases"
+            ],
+            [
+              "Samatha judgment",
+              "1997",
+              "Limits on leasing tribal land in Scheduled Areas to private miners"
+            ],
+            [
+              "MMDR Amendment",
+              "2015",
+              "Auctions; District Mineral Foundation; exploration trust"
+            ],
+            [
+              "National Mineral Policy",
+              "2019",
+              "Inter-generational equity; exclusive mining zones"
+            ],
+            [
+              "Commercial coal mining",
+              "2020",
+              "End of captive-use restriction"
+            ],
+            [
+              "MMDR Amendment",
+              "2023",
+              "Exploration licence; Union auctions critical-mineral blocks"
+            ],
+            [
+              "Critical minerals list",
+              "2023",
+              "Thirty minerals"
+            ],
+            [
+              "Royalty judgment",
+              "2024",
+              "States may tax mineral rights"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "2025",
+              "Exploration, overseas assets, recycling"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Overlap with forests and tribes",
+              "text": "The richest belts are Fifth Schedule areas with dense forest; displacement and consent are recurring disputes."
+            },
+            {
+              "label": "Import dependence",
+              "text": "Most crude oil, half of natural gas, coking coal and nearly all lithium and cobalt are imported."
+            },
+            {
+              "label": "Coal lock-in",
+              "text": "Power demand keeps coal central even as its emissions and local pollution rise."
+            },
+            {
+              "label": "Under-exploration",
+              "text": "Deep-seated and critical minerals are barely surveyed."
+            },
+            {
+              "label": "Illegal mining",
+              "text": "Loss of revenue and ecological damage, recorded by the Shah Commission in Odisha and Goa."
+            },
+            {
+              "label": "Renewable siting",
+              "text": "Sun and wind are far from demand centres; transmission, storage and land are constraints."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Auctions and DMF with PM Khanij Kshetra Kalyan Yojana; star rating of mines; coal gasification targets."
+            },
+            {
+              "label": "Done",
+              "text": "Rapid solar and wind additions; green hydrogen mission (2023); nuclear target of 100 GW by 2047."
+            },
+            {
+              "label": "National Mineral Policy (2019)",
+              "text": "Mine with a long-term view; mining tenement registry; sustainable development framework."
+            },
+            {
+              "label": "Critical minerals committee (2023)",
+              "text": "Domestic exploration, overseas acquisition through KABIL, and recycling."
+            },
+            {
+              "label": "PESA and Forest Rights Act",
+              "text": "Gram sabha consent and recognition of rights before diversion of land."
+            },
+            {
+              "label": "Just transition",
+              "text": "Plan for workers and revenues of coal districts as older mines close (NITI Aayog task force)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's mineral wealth lies beneath its forests and its tribal population.\" Discuss the distribution of mineral resources and the challenges of exploiting them. (15 marks)",
+          "steps": [
+            "Intro: minerals tied to old peninsular rocks; three belts; the Union regulates, States own.",
+            "Distribution: iron ore, bauxite, coal in Odisha, Jharkhand, Chhattisgarh; south-western and north-western belts; oil at the margins.",
+            "The overlap: Fifth Schedule areas, dense forest, river catchments; Niyamgiri and Hasdeo Arand as cases.",
+            "Challenges: displacement and consent, forest loss, pollution, illegal mining, low local benefit.",
+            "Legal frame: MMDR Act amendments, DMF, PESA 1996, Forest Rights Act 2006, Samatha 1997.",
+            "Way forward: fair benefit-sharing, exploration of new areas, recycling, just transition.",
+            "Conclusion: mining with consent and restoration. For 10 marks: distribution in one table, three challenges, two remedies."
+          ],
+          "answer": "Geology has placed India's minerals in its forested tribal plateau; using them requires consent, benefit-sharing and restoration, alongside a shift to renewables and critical minerals."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: distribution of a mineral or energy resource; wants belts, States and geological reason."
+            },
+            {
+              "angle": "Examine: mining and tribal rights; wants statutes, judgments and cases, with both development and rights arguments."
+            },
+            {
+              "angle": "Analyse: India's energy security; wants import dependence, coal, renewables, nuclear."
+            },
+            {
+              "angle": "Evaluate: potential and limits of solar and wind energy; wants regions, storage, transmission."
+            },
+            {
+              "angle": "Comment: critical minerals as a new priority; wants the 2023 list and the 2025 mission."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

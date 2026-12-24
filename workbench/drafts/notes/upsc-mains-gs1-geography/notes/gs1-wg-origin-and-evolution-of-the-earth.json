@@ -1,0 +1,322 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-origin-and-evolution-of-the-earth",
+  "title": "Origin and evolution of the earth: theories, layers, atmosphere and life",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "1823db67-3acb-4979-97eb-10255ee7517e",
+    "microtopic_name": "Origin and evolution of the Earth"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 2 (The Origin and Evolution of the Earth)",
+    "NCERT Class XI, Physics Part I and Class XII Biology, Chapter 6 (Evolution), for the Big Bang and origin of life",
+    "Indian Space Research Organisation: Chandrayaan-3 and Aditya-L1 mission pages",
+    "NASA, Solar System Exploration: Earth and Moon formation overview"
+  ],
+  "one_line": "The earth formed about 4.6 billion years ago by accretion in a solar nebula, then differentiated into layers and built its atmosphere and oceans by degassing and photosynthesis.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "nebular",
+      "prompt": "Who proposed the nebular hypothesis?",
+      "answer": "Immanuel Kant (1755), revised by Laplace (1796): planets formed from a rotating cloud around a young sun.",
+      "section_key": "core"
+    },
+    {
+      "key": "bigbang",
+      "prompt": "What is the evidence for an expanding universe?",
+      "answer": "Hubble (1929): galaxies are moving apart, with speed rising with distance; the cosmic microwave background (1965) supports the Big Bang.",
+      "section_key": "core"
+    },
+    {
+      "key": "age",
+      "prompt": "How old are the universe and the earth?",
+      "answer": "The universe about 13.8 billion years; the earth about 4.6 billion years.",
+      "section_key": "core"
+    },
+    {
+      "key": "moon",
+      "prompt": "How did the moon form?",
+      "answer": "Giant impact or 'big splat': a Mars-sized body struck the early earth about 4.4 billion years ago and the debris gathered into the moon.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "differentiation",
+      "prompt": "What is differentiation?",
+      "answer": "Heavier material (iron) sank to the centre and lighter material rose while the young earth was molten, giving crust, mantle and core.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "atmos",
+      "prompt": "What were the three stages of the atmosphere?",
+      "answer": "Loss of primordial hydrogen and helium to the solar wind; degassing from the interior; change of composition by photosynthesis.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "life",
+      "prompt": "When did life begin, and where?",
+      "answer": "About 3.8 billion years ago, in the oceans; photosynthesis later oxygenated the sea and then the air.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Early theories",
+              "text": "Nebular hypothesis (**Kant, 1755; Laplace, 1796**); planetesimal hypothesis (Chamberlin and Moulton, 1900); tidal theory (Jeans and Jeffreys)."
+            },
+            {
+              "label": "Revised nebular view",
+              "text": "Otto Schmidt and Carl Weizsäcker: a solar nebula of hydrogen, helium and dust; **accretion** of planetesimals into planets."
+            },
+            {
+              "label": "Universe",
+              "text": "**Big Bang**, about **13.8 billion** years ago; expansion shown by Hubble (1929); Hoyle's steady-state idea is not supported by evidence."
+            },
+            {
+              "label": "Planets",
+              "text": "Inner (terrestrial) planets are rocky and dense, outer (Jovian) ones gaseous; the solar wind stripped gas near the sun."
+            },
+            {
+              "label": "Earth",
+              "text": "Formed about **4.6 billion** years ago; hot and molten at first, then layered by density."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Motions of the earth: rotation, revolution, seasons and time\" holds the earth's place in the solar system and its motions; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "timeline",
+          "svg": "<svg viewBox=\"0 0 580 100\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Timeline of the earth\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><line x1=\"30\" y1=\"60\" x2=\"550\" y2=\"60\" stroke=\"#555\" stroke-width=\"2\"/><line x1=\"40\" y1=\"52\" x2=\"40\" y2=\"68\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"40\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">13.8</text><text x=\"40\" y=\"86\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Big Bang</text><line x1=\"150\" y1=\"52\" x2=\"150\" y2=\"68\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"150\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">4.6</text><text x=\"150\" y=\"86\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Sun and planets</text><line x1=\"235\" y1=\"52\" x2=\"235\" y2=\"68\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"235\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">4.4</text><text x=\"235\" y=\"86\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Moon forms</text><line x1=\"320\" y1=\"52\" x2=\"320\" y2=\"68\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"320\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">4.0</text><text x=\"320\" y=\"86\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Oceans</text><line x1=\"400\" y1=\"52\" x2=\"400\" y2=\"68\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"400\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">3.8</text><text x=\"400\" y=\"86\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">First life</text><line x1=\"480\" y1=\"52\" x2=\"480\" y2=\"68\" stroke=\"#555\" stroke-width=\"1.5\"/><text x=\"480\" y=\"44\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">2.4</text><text x=\"480\" y=\"86\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">Oxygen rises</text></svg>",
+          "alt": "A time line with six ticks from the Big Bang 13.8 billion years ago to the rise of oxygen 2.4 billion years ago.",
+          "caption": "Dates in billion years ago, not to scale. Six of them give an answer its spine: universe, solar system, moon, oceans, life, oxygen."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Accretion",
+              "Dust to planetesimals to planet",
+              "Heat from impacts and radioactivity kept the early earth molten"
+            ],
+            [
+              "Moon",
+              "Giant impact about 4.4 billion years ago",
+              "Lunar samples resemble the earth's mantle"
+            ],
+            [
+              "Lithosphere",
+              "Differentiation by density during the molten phase",
+              "Crust, mantle, outer and inner core"
+            ],
+            [
+              "Atmosphere",
+              "Solar wind loss, then degassing of water vapour, nitrogen, carbon dioxide, methane, ammonia",
+              "Volcanoes still emit the same gases"
+            ],
+            [
+              "Hydrosphere",
+              "Cooling let water vapour condense; rain filled the basins",
+              "Oceans in place by about 4 billion years ago"
+            ],
+            [
+              "Biosphere",
+              "Life about 3.8 billion years ago; photosynthesis from 2.5 to 3 billion years ago",
+              "Oxygen saturated the oceans, then flooded the air by about 2 billion years ago"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kant and Laplace",
+              "1755, 1796",
+              "Nebular hypothesis"
+            ],
+            [
+              "Hubble",
+              "1929",
+              "Expanding universe"
+            ],
+            [
+              "Miller-Urey experiment",
+              "1953",
+              "Organic molecules from a simulated early atmosphere"
+            ],
+            [
+              "Cosmic microwave background",
+              "1965",
+              "Relic radiation of the Big Bang (Penzias and Wilson)"
+            ],
+            [
+              "Apollo lunar samples",
+              "1969 to 1972",
+              "Dating; giant-impact model"
+            ],
+            [
+              "James Webb Space Telescope",
+              "2021",
+              "Early galaxies and planet-forming discs observed in infrared"
+            ],
+            [
+              "Chandrayaan-3",
+              "2023",
+              "Landing near the lunar south pole on 23 August; in-situ sulphur detection and a seismometer"
+            ],
+            [
+              "Aditya-L1",
+              "2023",
+              "India's solar observatory at Lagrange point 1; studies the solar wind"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No direct record",
+              "text": "The first 500 million years left almost no rocks on earth; the story is read from meteorites and the moon."
+            },
+            {
+              "label": "Competing models",
+              "text": "Details of planet migration and of how water arrived (degassing or icy bodies) are still debated."
+            },
+            {
+              "label": "Origin of life",
+              "text": "The step from organic molecules to living cells is unexplained; vents and shallow pools are both proposed."
+            },
+            {
+              "label": "Uniqueness",
+              "text": "Liquid water, plate tectonics and a magnetic field make the earth habitable; none is guaranteed elsewhere."
+            },
+            {
+              "label": "Reversal risk",
+              "text": "Humans are now changing atmospheric composition in centuries, against natural change over millions of years."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Chandrayaan-1 (2008) found water molecules on the moon; Chandrayaan-3 (2023) measured the south polar surface."
+            },
+            {
+              "label": "Done",
+              "text": "Aditya-L1 (2023) and AstroSat (2015) give India its own solar and space observatories."
+            },
+            {
+              "label": "Planned by ISRO",
+              "text": "Chandrayaan-4 lunar sample return and a Venus orbiter, both approved in 2024."
+            },
+            {
+              "label": "International",
+              "text": "Sample-return missions and the Webb telescope test models of accretion."
+            },
+            {
+              "label": "Cooperation",
+              "text": "Artemis Accords, signed by India in 2023, for shared lunar and planetary exploration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Trace the evolution of the earth's atmosphere and hydrosphere, and explain how life altered the composition of the atmosphere. (15 marks)",
+          "steps": [
+            "Intro: earth formed about 4.6 billion years ago, molten, with a thin hydrogen-helium envelope; draw the time line.",
+            "Stage 1: primordial atmosphere stripped by the solar wind.",
+            "Stage 2: degassing during differentiation and volcanism released water vapour, nitrogen, carbon dioxide, methane, ammonia.",
+            "Hydrosphere: cooling, condensation, prolonged rain; oceans by about 4 billion years ago; carbon dioxide dissolved in them.",
+            "Stage 3: life about 3.8 billion years ago; photosynthesis oxygenated oceans, then air, by about 2 billion years ago; ozone followed.",
+            "Conclusion: the present nitrogen-oxygen air is a product of geology and biology; human emissions are the newest stage.",
+            "For 10 marks: three stages in three bullets and one line on oceans."
+          ],
+          "answer": "The atmosphere evolved from a lost hydrogen envelope through volcanic degassing to an oxygen-rich mix made by photosynthesis, with oceans forming as the planet cooled."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Trace: evolution of the atmosphere, lithosphere or life; wants stages in order with dates."
+            },
+            {
+              "angle": "Discuss: modern theories of the origin of the earth; wants nebular accretion and the Big Bang, not only early theories."
+            },
+            {
+              "angle": "Explain: differentiation and the layered structure; wants density sorting during the molten phase."
+            },
+            {
+              "angle": "Differentiate: terrestrial and Jovian planets; wants cause (distance, solar wind, gravity)."
+            },
+            {
+              "angle": "Comment: how lunar and solar missions add to this knowledge; wants Chandrayaan-3, Aditya-L1."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

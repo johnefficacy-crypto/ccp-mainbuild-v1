@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-weathering",
+  "title": "Weathering: types, controls and significance",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "28d9692e-d3f7-4ae6-bb4b-8ad15a42eeb5",
+    "microtopic_name": "Weathering"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 6 (Geomorphic Processes: weathering)",
+    "Indian Council of Agricultural Research, National Bureau of Soil Survey and Land Use Planning: Soils of India",
+    "M. C. Mehta v. Union of India (Taj Trapezium case), Supreme Court, 1996",
+    "Archaeological Survey of India, Science Branch: conservation of monuments"
+  ],
+  "one_line": "Weathering breaks rock where it stands, by physical, chemical and biological means set by climate and rock type; it makes soil and ore, and pollution now speeds it on monuments.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "define",
+      "prompt": "How does weathering differ from erosion?",
+      "answer": "Weathering is in-situ breakdown with little or no movement of material; erosion involves removal by a mobile agent.",
+      "section_key": "core"
+    },
+    {
+      "key": "physical",
+      "prompt": "Name four physical weathering processes.",
+      "answer": "Unloading and exfoliation, thermal expansion and contraction, frost wedging (freeze-thaw), and salt crystal growth.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "chemical",
+      "prompt": "Name the main chemical weathering processes.",
+      "answer": "Solution, carbonation, hydration, hydrolysis, oxidation and reduction.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "climate",
+      "prompt": "Which climate favours which type?",
+      "answer": "Hot, wet climates favour deep chemical weathering; cold and dry climates favour physical weathering.",
+      "section_key": "core"
+    },
+    {
+      "key": "laterite",
+      "prompt": "How does laterite form?",
+      "answer": "Intense leaching under alternate wet and dry tropical conditions removes silica and bases, leaving iron and aluminium oxides.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "enrich",
+      "prompt": "What is enrichment by weathering?",
+      "answer": "Leaching removes some material and concentrates the valuable residue, as in bauxite and iron and manganese ores.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "taj",
+      "prompt": "Which case dealt with weathering of the Taj Mahal?",
+      "answer": "M. C. Mehta v. Union of India (1996): industries in the Taj Trapezium Zone to shift to cleaner fuel or relocate.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "Mechanical disintegration and chemical decomposition of rock **in situ** through the action of weather and climate."
+            },
+            {
+              "label": "Three groups",
+              "text": "**Physical** (no chemical change), **chemical** (new minerals form), **biological** (plants, animals, microbes, humans)."
+            },
+            {
+              "label": "Controls",
+              "text": "Climate first; then rock composition and structure (joints, bedding), slope, vegetation and time."
+            },
+            {
+              "label": "Product",
+              "text": "**Regolith**, the weathered mantle that becomes soil; depth is greatest in the humid tropics."
+            },
+            {
+              "label": "Place in denudation",
+              "text": "Weathering prepares material; mass wasting and erosion remove it."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Geomorphic processes and landforms: agents, erosional and depositional features\" holds process definitions; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Exfoliation and unloading",
+              "Outer shells peel as pressure is released or as the surface heats and cools",
+              "Granite domes and tors of the Deccan; Hampi boulders"
+            ],
+            [
+              "Frost wedging",
+              "Water freezes in cracks and expands about 9 per cent",
+              "Scree slopes of the Himalaya and Ladakh"
+            ],
+            [
+              "Salt weathering",
+              "Crystals grow in pores",
+              "Honeycombed rock on coasts; Konark Sun Temple"
+            ],
+            [
+              "Carbonation and solution",
+              "Carbonic acid dissolves limestone",
+              "Karst caves of Meghalaya and Borra"
+            ],
+            [
+              "Oxidation and hydration",
+              "Iron minerals rust and swell",
+              "Red soils on peninsular crystalline rock"
+            ],
+            [
+              "Leaching (tropical)",
+              "Silica and bases removed; oxides remain",
+              "Laterite of Kerala and the Western Ghats; bauxite of Odisha"
+            ],
+            [
+              "Biological",
+              "Roots pry, organic acids dissolve",
+              "Lichens on bare rock; quarrying and acid rain by humans"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Peltier's weathering regions",
+              "1950",
+              "Type and intensity from temperature and rainfall"
+            ],
+            [
+              "Laterite named by Buchanan",
+              "1807",
+              "From Malabar; cut as brick, hardens in air"
+            ],
+            [
+              "Taj Trapezium Zone",
+              "1996",
+              "About 10,400 sq km around Agra with emission curbs"
+            ],
+            [
+              "Mud-pack treatment (ASI)",
+              "since 1994",
+              "Fuller's earth poultice to remove yellowing of Taj marble"
+            ],
+            [
+              "Soil formation rate",
+              "standing",
+              "Centuries to form a few centimetres; loss is far quicker"
+            ],
+            [
+              "Supergene enrichment",
+              "standing",
+              "Secondary concentration of copper and iron ores near the surface"
+            ],
+            [
+              "National Clean Air Programme",
+              "2019",
+              "Cuts in particulates and sulphur and nitrogen oxides that corrode stone"
+            ],
+            [
+              "Enhanced rock weathering",
+              "recent research",
+              "Crushed basalt on fields to draw down carbon dioxide"
+            ],
+            [
+              "Silicate weathering thermostat",
+              "long-term",
+              "Removes carbon dioxide over millions of years"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Accelerated decay",
+              "text": "Sulphur and nitrogen oxides form acids that attack marble and limestone monuments."
+            },
+            {
+              "label": "Coastal heritage",
+              "text": "Salt spray and rising humidity damage Konark, Mahabalipuram and Elephanta."
+            },
+            {
+              "label": "Soil loss",
+              "text": "Erosion strips in decades what weathering took centuries to make."
+            },
+            {
+              "label": "Slope failure",
+              "text": "Deeply weathered mantle on Western Ghats slopes fails in extreme rain."
+            },
+            {
+              "label": "Climate shift",
+              "text": "Warmer, wetter conditions change weathering rates in the Himalaya and permafrost zones."
+            },
+            {
+              "label": "Leached soils",
+              "text": "Lateritic soils are acidic and poor in nutrients; they need liming and organic matter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Taj Trapezium Zone curbs after the 1996 judgment; ASI chemical conservation and mud-pack cleaning."
+            },
+            {
+              "label": "Done",
+              "text": "Soil Health Card scheme (2015) to correct acidity and nutrient loss in weathered soils."
+            },
+            {
+              "label": "Supreme Court (1996)",
+              "text": "Polluter pays and precautionary principles applied to protect heritage."
+            },
+            {
+              "label": "ASI Science Branch",
+              "text": "Monitor air quality and salts at coastal monuments; use breathable water repellents."
+            },
+            {
+              "label": "Soil conservation",
+              "text": "Contour bunding, cover crops and watershed development to hold the regolith."
+            },
+            {
+              "label": "Hazard mapping",
+              "text": "Record weathering depth in landslide zonation of the Western Ghats and Himalaya."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Distinguish between physical and chemical weathering and explain how climate controls them. Why is weathering significant for humans? (15 marks)",
+          "steps": [
+            "Intro: weathering is in-situ breakdown; the first step of denudation.",
+            "Physical: exfoliation, frost wedging, salt growth; rock breaks without change of composition; deserts and high mountains.",
+            "Chemical: carbonation, hydrolysis, oxidation; new minerals; humid tropics; karst and laterite.",
+            "Climate control: temperature and moisture set type and depth (Peltier); rock type and joints modify.",
+            "Significance: soil, bauxite and ore enrichment, landforms, building stone; carbon dioxide drawdown.",
+            "Concerns: monument decay (Taj, Konark), soil loss, slope failure.",
+            "Conclusion: a slow natural process that underlies farming and mining. For 10 marks: a comparison table and three points of significance."
+          ],
+          "answer": "Climate decides whether rocks shatter or rot; either way weathering yields the soil, ores and landforms on which settlement depends, and pollution has made it a heritage concern."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Distinguish: physical and chemical weathering; wants processes, climates, landforms in a table."
+            },
+            {
+              "angle": "Explain: role of climate in weathering; wants humid tropics against arid and cold regions."
+            },
+            {
+              "angle": "Discuss: economic significance of weathering; wants soil, bauxite, laterite, enrichment."
+            },
+            {
+              "angle": "Examine: weathering of monuments; wants acid deposition, salts, the Taj Trapezium judgment."
+            },
+            {
+              "angle": "Account for: formation of laterite or karst; wants conditions and Indian locations."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

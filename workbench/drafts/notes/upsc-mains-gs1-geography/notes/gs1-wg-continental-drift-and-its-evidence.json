@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-continental-drift-and-its-evidence",
+  "title": "Continental drift: Wegener's theory, evidence and limits",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "eda9628d-27c4-44c3-88f7-0477d52b41fd",
+    "microtopic_name": "Continental drift and its evidence"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 4 (Distribution of Oceans and Continents)",
+    "Alfred Wegener, The Origin of Continents and Oceans (1915; English edition 1924)",
+    "United States Geological Survey, This Dynamic Earth: The Story of Plate Tectonics",
+    "Geological Survey of India, Gondwana Supergroup publications"
+  ],
+  "one_line": "Wegener (1912) showed from fit, rocks, fossils and old climates that continents were once joined as Pangaea; he could not explain the force, which plate tectonics later supplied.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "year",
+      "prompt": "When did Wegener put forward continental drift?",
+      "answer": "In 1912; the book The Origin of Continents and Oceans followed in 1915.",
+      "section_key": "core"
+    },
+    {
+      "key": "pangaea",
+      "prompt": "Name the supercontinent and the ocean around it.",
+      "answer": "Pangaea, surrounded by Panthalassa; it split into Laurasia (north) and Gondwanaland (south) with the Tethys between.",
+      "section_key": "core"
+    },
+    {
+      "key": "fit",
+      "prompt": "Who tested the jigsaw fit by computer, and at what depth?",
+      "answer": "Bullard (1964), fitting the Atlantic margins at the 1,000-fathom line.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "tillite",
+      "prompt": "What does Gondwana tillite prove?",
+      "answer": "Glacial deposits at the base of Gondwana sediments in India match those of six southern landmasses: one ice sheet, one landmass.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "fossils",
+      "prompt": "Which fossils are cited as evidence?",
+      "answer": "Mesosaurus (South Africa and Brazil), Glossopteris flora across Gondwana, and lemurs in India, Madagascar and Africa.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "forces",
+      "prompt": "Which two forces did Wegener propose?",
+      "answer": "Pole-fleeing force (from rotation) and tidal force (sun and moon); both far too weak.",
+      "section_key": "issues"
+    },
+    {
+      "key": "holmes",
+      "prompt": "Who suggested mantle convection as the driver?",
+      "answer": "Arthur Holmes, in the 1930s.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Statement",
+              "text": "All continents formed one landmass, **Pangaea**, in one ocean, **Panthalassa**; it began to split about **200 million years ago**."
+            },
+            {
+              "label": "Split",
+              "text": "First into **Laurasia** and **Gondwanaland** across the Tethys Sea, then into the present continents."
+            },
+            {
+              "label": "Proposer",
+              "text": "Alfred Wegener, German meteorologist, **1912**; earlier hints from Abraham Ortelius (1596) and Antonio Pellegrini (1858)."
+            },
+            {
+              "label": "Mechanism claimed",
+              "text": "Continents (sial) plough through the ocean floor (sima), driven by pole-fleeing and tidal forces."
+            },
+            {
+              "label": "Status today",
+              "text": "The drift is accepted; the mechanism is replaced by sea-floor spreading and plate tectonics."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Plate tectonics: drift, sea-floor spreading and plate boundaries\" holds the plates, boundary types and rates; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Jigsaw fit",
+              "Coasts of Africa and South America match",
+              "Best fit at the 1,000-fathom line (Bullard, 1964)"
+            ],
+            [
+              "Rocks of same age",
+              "Ancient belts continue across the Atlantic",
+              "A 2,000-million-year belt in Brazil matches West Africa"
+            ],
+            [
+              "Tillite",
+              "Glacial deposits show a shared ice age",
+              "Gondwana sediments in India, Africa, Falklands, Madagascar, Antarctica, Australia"
+            ],
+            [
+              "Placer deposits",
+              "Ore found far from any source rock",
+              "Ghana's gold placers; the gold-bearing veins lie in Brazil"
+            ],
+            [
+              "Fossils",
+              "Identical land and freshwater species on separate continents",
+              "Mesosaurus in South Africa and Brazil; Glossopteris; Lystrosaurus"
+            ],
+            [
+              "Palaeoclimate",
+              "Coal in polar lands, ice marks in the tropics",
+              "Coal seams in Antarctica; glacial striations in peninsular India"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ortelius",
+              "1596",
+              "First noted the matching Atlantic coasts"
+            ],
+            [
+              "Wegener",
+              "1912",
+              "Continental drift; Pangaea and Panthalassa"
+            ],
+            [
+              "Holmes, convection currents",
+              "1930s",
+              "A workable driving force in the mantle"
+            ],
+            [
+              "Mapping of the ocean floor",
+              "1950s",
+              "Mid-ocean ridges and trenches found after the Second World War"
+            ],
+            [
+              "Hess, sea-floor spreading",
+              "1961",
+              "New crust forms at ridges and is consumed at trenches"
+            ],
+            [
+              "Vine and Matthews",
+              "1963",
+              "Symmetric magnetic stripes on either side of ridges"
+            ],
+            [
+              "Bullard fit",
+              "1964",
+              "Computer test of the jigsaw fit"
+            ],
+            [
+              "McKenzie, Parker, Morgan",
+              "1967",
+              "Plate tectonics: lithospheric plates, not continents, move"
+            ],
+            [
+              "India's drift",
+              "140 to 40 million years ago",
+              "From about 50°S to collision with Asia; Deccan Traps erupted about 60 million years ago"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Weak forces",
+              "text": "Pole-fleeing and tidal forces are too small to move continents; a tide that strong would stop the earth's rotation."
+            },
+            {
+              "label": "Wrong mechanics",
+              "text": "Rigid sial cannot plough through rigid sima without breaking up."
+            },
+            {
+              "label": "Imperfect fit",
+              "text": "Coastlines change with erosion and deposition; the fit is exact only at the continental slope."
+            },
+            {
+              "label": "Time gap",
+              "text": "The theory deals only with drift after Pangaea and is silent on earlier movement."
+            },
+            {
+              "label": "Oceans ignored",
+              "text": "It explained continents but not ocean-floor relief, which was unmapped in 1912."
+            },
+            {
+              "label": "Mountain building",
+              "text": "Fold mountains as 'wrinkles' at the leading edge does not explain the Himalaya's position."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Convection (Holmes)",
+              "text": "Radioactive heat drives slow mantle currents that carry the crust; this removed the main objection."
+            },
+            {
+              "label": "Sea-floor spreading (Hess, 1961)",
+              "text": "Ridges create crust and trenches destroy it, so the ocean floor itself moves."
+            },
+            {
+              "label": "Palaeomagnetism",
+              "text": "Magnetic stripes (1963) and polar-wandering curves give dates and rates of movement."
+            },
+            {
+              "label": "Plate tectonics (1967)",
+              "text": "The unit of motion is the plate, carrying both continent and ocean floor."
+            },
+            {
+              "label": "Direct measurement",
+              "text": "Satellite geodesy now records plate motion; the Indian plate moves north-east at about 5 cm a year."
+            },
+            {
+              "label": "Use in India",
+              "text": "Gondwana correlation guides coal exploration; drift history explains the Himalaya, the Deccan Traps and seismicity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the evidence in support of continental drift. Why was the theory rejected in its time, and what revived it? (15 marks)",
+          "steps": [
+            "Intro: Wegener, 1912; Pangaea, Panthalassa, Laurasia and Gondwanaland.",
+            "Evidence 1, shape and rocks: jigsaw fit at 1,000 fathoms; matching 2,000-million-year belts; Ghana placers.",
+            "Evidence 2, life and climate: Mesosaurus, Glossopteris; Gondwana tillite; coal in Antarctica.",
+            "Rejection: forces too weak; sial through sima impossible; no account of the ocean floor.",
+            "Revival: Holmes' convection, Hess (1961), magnetic stripes (1963), plate tectonics (1967).",
+            "Conclusion: the observation was right and the mechanism wrong; plate tectonics kept the first and replaced the second.",
+            "For 10 marks: give four evidences in a table and two lines each on rejection and revival."
+          ],
+          "answer": "Wegener's evidence for drift was sound, his driving forces were not; sea-floor spreading and plate tectonics supplied the mechanism and confirmed the movement."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: evidence for drift; wants each evidence with a named example, not a list of headings."
+            },
+            {
+              "angle": "Critically examine: Wegener's theory; wants strengths, then the force and mechanism objections."
+            },
+            {
+              "angle": "Compare: continental drift with plate tectonics; wants unit of motion, force, role of ocean floor."
+            },
+            {
+              "angle": "Explain: how India's drift shaped its geology; wants Gondwana coal, Deccan Traps, Himalaya."
+            },
+            {
+              "angle": "Trace: from drift to plate tectonics; wants Holmes, Hess, Vine and Matthews in order."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-earths-motions-time-and-the-date-line",
+  "title": "The earth's motions, time and the International Date Line",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "b0c64809-2ed5-4558-9b6c-c077c037681a",
+    "microtopic_name": "The earth's motions, time and the date line"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class VI, The Earth: Our Habitat, Chapters 2 and 3 (Latitudes and Longitudes; Motions of the Earth)",
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 8 (Solar Radiation, Heat Balance and Temperature)",
+    "CSIR-National Physical Laboratory, study on two time zones for India (Current Science, 2018)",
+    "International Meridian Conference, Washington (1884), Final Act"
+  ],
+  "one_line": "Rotation gives day, night and time; revolution on a tilted axis gives seasons; India's single meridian of 82°30'E is a policy choice that is periodically questioned for the North-East.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rotation",
+      "prompt": "How long is one rotation, and in which direction?",
+      "answer": "23 hours 56 minutes 4 seconds (sidereal day), from west to east.",
+      "section_key": "core"
+    },
+    {
+      "key": "tilt",
+      "prompt": "What is the tilt of the earth's axis?",
+      "answer": "23.5° from the perpendicular to the orbital plane, that is 66.5° to the plane.",
+      "section_key": "core"
+    },
+    {
+      "key": "dates",
+      "prompt": "Give the dates of the solstices and equinoxes.",
+      "answer": "21 June and 22 December (solstices); 21 March and 23 September (equinoxes).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hour",
+      "prompt": "How much longitude equals one hour?",
+      "answer": "15°; one degree equals four minutes. Places to the east are ahead.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ist",
+      "prompt": "What is India's standard meridian?",
+      "answer": "82°30'E, passing near Mirzapur; Indian Standard Time is UTC + 5:30.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "idl",
+      "prompt": "What happens on crossing the International Date Line?",
+      "answer": "Travelling west (America to Asia) a day is added; travelling east a day is repeated. The line follows about 180° with deviations.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "npl",
+      "prompt": "What did CSIR-NPL propose in 2018?",
+      "answer": "Two zones: IST-I (UTC + 5:30) and IST-II (UTC + 6:30) for the North-East and the islands, divided at about 89°52'E.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Rotation",
+              "text": "West to east on an axis tilted **23.5°**; causes day and night, the Coriolis force, tides twice a day and the flattening at the poles."
+            },
+            {
+              "label": "Revolution",
+              "text": "**365 days 5 hours 48 minutes 46 seconds** on an elliptical orbit; with the tilt, causes seasons and changing day length."
+            },
+            {
+              "label": "Time",
+              "text": "Local time from the sun's meridian passage; standard time from a chosen meridian; Prime Meridian fixed at Greenwich in **1884**."
+            },
+            {
+              "label": "Date line",
+              "text": "At about **180°**, bent around Bering Strait, Fiji, Tonga and Kiribati to keep island groups on one date."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Motions of the earth: rotation, revolution, seasons and time\" holds the dates, speeds and time calculations; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "seasons",
+          "svg": "<svg viewBox=\"0 0 560 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Revolution and seasons\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><ellipse cx=\"280\" cy=\"105\" rx=\"200\" ry=\"70\" fill=\"none\" stroke=\"#555\" stroke-dasharray=\"4 3\"/><circle cx=\"280\" cy=\"105\" r=\"16\" fill=\"#c05621\" stroke=\"#555\"/><circle cx=\"80\" cy=\"105\" r=\"9\" fill=\"#e6eef7\" stroke=\"#2b6cb0\"/><line x1=\"75\" y1=\"118\" x2=\"85\" y2=\"92\" stroke=\"#222\" stroke-width=\"1.5\"/><circle cx=\"480\" cy=\"105\" r=\"9\" fill=\"#e6eef7\" stroke=\"#2b6cb0\"/><line x1=\"475\" y1=\"118\" x2=\"485\" y2=\"92\" stroke=\"#222\" stroke-width=\"1.5\"/><circle cx=\"280\" cy=\"35\" r=\"9\" fill=\"#e6eef7\" stroke=\"#2b6cb0\"/><line x1=\"275\" y1=\"48\" x2=\"285\" y2=\"22\" stroke=\"#222\" stroke-width=\"1.5\"/><circle cx=\"280\" cy=\"175\" r=\"9\" fill=\"#e6eef7\" stroke=\"#2b6cb0\"/><line x1=\"275\" y1=\"188\" x2=\"285\" y2=\"162\" stroke=\"#222\" stroke-width=\"1.5\"/><text x=\"280\" y=\"109\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Sun</text><text x=\"80\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">21 June</text><text x=\"80\" y=\"149\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">summer solstice</text><text x=\"480\" y=\"135\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">22 December</text><text x=\"480\" y=\"149\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">winter solstice</text><text x=\"280\" y=\"16\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">23 September equinox</text><text x=\"280\" y=\"200\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\">21 March equinox</text><text x=\"400\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">perihelion, 3 January</text><text x=\"160\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">aphelion, 4 July</text><text x=\"30\" y=\"20\" font-size=\"11\" text-anchor=\"start\" fill=\"#222\" font-weight=\"bold\">Axis tilted 23.5°</text></svg>",
+          "alt": "The earth at four positions on its orbit around the sun with a tilted axis, marking the two solstices and two equinoxes.",
+          "caption": "Seasons come from the constant tilt of the axis, not from distance: the earth is nearest the sun in January."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Day and night",
+              "Circle of illumination divides the globe; tilt makes day length vary",
+              "Six months of day at the poles; equal day and night at the equinoxes"
+            ],
+            [
+              "Seasons",
+              "Vertical sun moves between the tropics",
+              "21 June overhead at the Tropic of Cancer; summer in the north"
+            ],
+            [
+              "Longitude and time",
+              "15° per hour; east is ahead",
+              "India spans about 30° of longitude, a sunrise gap of about two hours"
+            ],
+            [
+              "Standard time",
+              "One meridian for the country",
+              "IST adopted in 1906; 82°30'E; one zone since Independence"
+            ],
+            [
+              "Date line",
+              "Date changes by one day",
+              "Kiribati moved the line east in 1995; Samoa shifted west of it in 2011"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "International Meridian Conference",
+              "1884",
+              "Greenwich as Prime Meridian; 24 time zones"
+            ],
+            [
+              "Indian Standard Time",
+              "1906",
+              "Replaced Madras time; Calcutta and Bombay times lingered for decades"
+            ],
+            [
+              "Tea garden time ('Chai Bagaan time')",
+              "colonial practice",
+              "Assam estates run an hour ahead of IST"
+            ],
+            [
+              "High-level committee, Department of Science and Technology",
+              "2002",
+              "Recommended against two time zones"
+            ],
+            [
+              "Planning Commission energy report",
+              "2006",
+              "Suggested multiple zones could save energy"
+            ],
+            [
+              "Gauhati High Court",
+              "2017",
+              "Dismissed a petition seeking a separate time zone for the North-East"
+            ],
+            [
+              "CSIR-NPL study",
+              "2018",
+              "Technical feasibility of IST-I and IST-II"
+            ],
+            [
+              "Milankovitch cycles",
+              "1920s",
+              "Orbital changes pace the ice ages"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Daylight loss",
+              "text": "In the North-East the sun rises as early as 4 a.m. in summer and sets by 4 to 5 p.m. in winter; offices open late in solar terms."
+            },
+            {
+              "label": "Energy and productivity",
+              "text": "Proponents of a second zone, including the NPL study, estimate savings in evening lighting demand."
+            },
+            {
+              "label": "Safety and coordination",
+              "text": "The official objection: risk of railway accidents at the zone boundary and confusion in banking and aviation schedules."
+            },
+            {
+              "label": "Western edge",
+              "text": "Gujarat sees late sunrises; one meridian suits the centre best."
+            },
+            {
+              "label": "Integration concern",
+              "text": "A separate clock for one region is viewed by some as symbolically divisive; others call that argument irrelevant to welfare."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "One standard time retained; States may set earlier office and school hours under existing laws, as Assam has considered."
+            },
+            {
+              "label": "CSIR-NPL (2018)",
+              "text": "Two zones split near the West Bengal-Assam border, where few trains cross, to limit rail risk."
+            },
+            {
+              "label": "Alternative view",
+              "text": "Advance IST by half an hour for the whole country, as some researchers have proposed."
+            },
+            {
+              "label": "Government position (Parliament replies)",
+              "text": "No second time zone, citing strategic and operational reasons."
+            },
+            {
+              "label": "Middle path",
+              "text": "Seasonal shift of working hours in the North-East without changing the clock."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Should India have more than one time zone? Examine the geographical basis of the demand and the arguments on both sides. (15 marks)",
+          "steps": [
+            "Intro: 15° per hour; India spans about 30° (68°E to 97°E); one meridian at 82°30'E since 1906.",
+            "Basis of demand: two-hour sunrise gap; early sunset in the North-East; tea garden time as precedent.",
+            "For: daylight use, energy saving, health and productivity (NPL 2018; Planning Commission 2006).",
+            "Against: railway safety, scheduling across a boundary, administrative unity (2002 committee; government replies).",
+            "Options: two zones at 89°52'E; half-hour advance nationally; shifted working hours.",
+            "Conclusion: a technical question of costs and benefits; any change needs rail signalling and legal-time readiness first.",
+            "For 10 marks: basis in two lines, a for-and-against table, one option."
+          ],
+          "answer": "India's longitudinal spread gives a real daylight mismatch in the North-East; a second zone would save daylight but adds coordination risk, so the choice turns on evidence and readiness."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: demand for two time zones; wants both sides with sources, no verdict without reasons."
+            },
+            {
+              "angle": "Explain: how rotation and revolution cause day, night and seasons; wants the tilt, with a diagram."
+            },
+            {
+              "angle": "Calculate-and-explain: time difference between two longitudes; wants 4 minutes per degree and east-ahead rule."
+            },
+            {
+              "angle": "Discuss: significance of the International Date Line and why it is not straight; wants island examples."
+            },
+            {
+              "angle": "Comment: effects of the earth's tilt on climate zones; wants tropics, polar circles, day length."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

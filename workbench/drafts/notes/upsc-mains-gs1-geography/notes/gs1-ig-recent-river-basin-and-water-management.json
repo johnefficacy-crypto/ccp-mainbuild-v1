@@ -1,0 +1,345 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-recent-river-basin-and-water-management",
+  "title": "Recent developments: river-basin and water-resource management",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "d2d2fda1-58c9-4693-becc-f9d1aa3e9420",
+    "microtopic_name": "Recent developments: river-basin & water-resource management"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indus Waters Treaty, 1960; Ganga Water Sharing Treaty, 1996",
+    "Constitution of India, Article 262 and Seventh Schedule entries; Inter-State River Water Disputes Act, 1956; Dam Safety Act, 2021",
+    "National Water Development Agency, Ken-Betwa Link Project documents",
+    "Central Ground Water Board, Dynamic Ground Water Resources of India (2024)"
+  ],
+  "one_line": "River management in India is moving on three fronts at once: inter-basin links at home, strained treaties with neighbours, and groundwater regulation; each tests the basin as the unit of planning.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "iwt",
+      "prompt": "How does the Indus Waters Treaty divide the rivers?",
+      "answer": "Eastern rivers (Ravi, Beas, Sutlej) to India; western rivers (Indus, Jhelum, Chenab) to Pakistan, with limited Indian use for run-of-river power, navigation and specified irrigation.",
+      "section_key": "core"
+    },
+    {
+      "key": "abeyance",
+      "prompt": "What is the present status of the Indus Waters Treaty?",
+      "answer": "India has held it 'in abeyance' since 23 April 2025.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ganga",
+      "prompt": "What did the 1996 Ganga Treaty provide?",
+      "answer": "Sharing of lean-season flow at Farakka (January to May) for thirty years, by a formula based on availability.",
+      "section_key": "core"
+    },
+    {
+      "key": "ken",
+      "prompt": "What is the Ken-Betwa Link?",
+      "answer": "The first link under the National Perspective Plan: surplus from the Ken (Daudhan dam, in Panna) to the Betwa, for Bundelkhand in Madhya Pradesh and Uttar Pradesh.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "medog",
+      "prompt": "What is China building on the Yarlung Tsangpo?",
+      "answer": "A very large hydropower project at the Great Bend in Medog county, close to Arunachal Pradesh; work began in 2025.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "basin",
+      "prompt": "What does 'integrated river-basin management' mean?",
+      "answer": "Planning surface water, groundwater, land use and ecology together for the whole basin, across State and national boundaries.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standing background",
+              "text": "Water is a State subject; inter-State rivers fall under Union List Entry 56 and **Article 262**; no river-basin organisation has been set up under the River Boards Act, 1956."
+            },
+            {
+              "label": "Transboundary frame",
+              "text": "**Indus Waters Treaty (1960)** with Pakistan; **Ganga Treaty (1996)** with Bangladesh; expert-level data arrangements with China; none on the Teesta."
+            },
+            {
+              "label": "India's position",
+              "text": "Upper riparian on the Indus system and the Ganga; lower riparian on the Brahmaputra and Sutlej."
+            },
+            {
+              "label": "Domestic agenda",
+              "text": "Interlinking under the National Perspective Plan (1980), dam safety, river cleaning, groundwater regulation, drinking water coverage."
+            },
+            {
+              "label": "Idea to carry",
+              "text": "The **basin**, not the State or project, as the unit of management."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Drainage system of India: Himalayan and peninsular rivers\" holds the rivers and basins themselves; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Indus system",
+              "Treaty in abeyance since April 2025; India accelerating projects on western rivers",
+              "Kishanganga, Ratle, Tulbul; Pakistan disputes the step; India does not accept the arbitral court's jurisdiction"
+            ],
+            [
+              "Ganga",
+              "Thirty-year treaty term ended in December 2026",
+              "Lean-season sharing at Farakka; West Bengal and Bihar seek a say"
+            ],
+            [
+              "Brahmaputra",
+              "Chinese mega-dam upstream",
+              "Concerns over flow, sediment and safety in a seismic gorge; India plans the Upper Siang project"
+            ],
+            [
+              "Inter-basin links",
+              "First links move to construction",
+              "Ken-Betwa; modified Parbati-Kalisindh-Chambal"
+            ],
+            [
+              "Inter-State disputes",
+              "Tribunals and courts continue",
+              "Cauvery and Mekedatu; Krishna; Mahadayi; Polavaram backwater"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "iwt",
+              "claim": "Indus Waters Treaty",
+              "value": "Held 'in abeyance' by India since 23 April 2025; an arbitral award of August 2026 is not accepted by India",
+              "as_of": "2026-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of External Affairs; Ministry of Jal Shakti"
+            },
+            {
+              "key": "ganga",
+              "claim": "Ganga Water Sharing Treaty",
+              "value": "Thirty-year term ended on 12 December 2026; no successor agreement announced",
+              "as_of": "2026-12-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of External Affairs; Ministry of Jal Shakti"
+            },
+            {
+              "key": "kenbetwa",
+              "claim": "Ken-Betwa Link Project",
+              "value": "Foundation stone laid on 25 December 2024; approved cost about ₹44,605 crore",
+              "as_of": "2024-12-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Jal Shakti; National Water Development Agency"
+            },
+            {
+              "key": "medog",
+              "claim": "Hydropower project on the lower Yarlung Tsangpo",
+              "value": "Approved by China in December 2024; construction began in July 2025",
+              "as_of": "2025-07-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of External Affairs (statements on the project)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Indus Waters Treaty",
+              "1960",
+              "World Bank-brokered; survived three wars"
+            ],
+            [
+              "National Perspective Plan",
+              "1980",
+              "Thirty links"
+            ],
+            [
+              "Ganga Treaty",
+              "1996",
+              "Farakka sharing formula"
+            ],
+            [
+              "Mihir Shah Committee",
+              "2016",
+              "Basin-level governance"
+            ],
+            [
+              "Inter-State River Water Disputes (Amendment) Bill",
+              "2019",
+              "Single tribunal; not enacted"
+            ],
+            [
+              "Dam Safety Act",
+              "2021",
+              "Statutory safety regime"
+            ],
+            [
+              "Ken-Betwa foundation stone",
+              "2024",
+              "Construction phase begins"
+            ],
+            [
+              "India's notices to modify the Indus Treaty",
+              "2023, 2024",
+              "Sought review citing changed circumstances"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Treaty uncertainty",
+              "text": "Suspension or lapse leaves data sharing and dispute settlement without an agreed frame."
+            },
+            {
+              "label": "Upstream control",
+              "text": "Dams above India on the Brahmaputra and Sutlej raise flood, flow and sediment concerns; hydrological data sharing is intermittent."
+            },
+            {
+              "label": "Federal strain",
+              "text": "States contest links, tribunal awards and dam operations; consent is slow."
+            },
+            {
+              "label": "Ecology",
+              "text": "Forest submergence in Panna; reduced freshwater to deltas and the Sundarbans."
+            },
+            {
+              "label": "Climate",
+              "text": "Glacier retreat and erratic monsoon change the 'surplus' and 'deficit' on which links were planned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Ken-Betwa under construction; Dam Safety Act and Dam Rehabilitation and Improvement Project; national aquifer mapping."
+            },
+            {
+              "label": "Done",
+              "text": "Jal Jeevan Mission extended to 2028; Atal Bhujal Yojana in seven States."
+            },
+            {
+              "label": "Government position on the Indus",
+              "text": "Use India's full entitlement; treaty to stay in abeyance until Pakistan credibly ends support for cross-border terrorism. Pakistan's position: the treaty has no provision for unilateral suspension."
+            },
+            {
+              "label": "Mihir Shah Committee (2016)",
+              "text": "River-basin organisations with States as partners."
+            },
+            {
+              "label": "Draft River Basin Management Bill (2018)",
+              "text": "Basin master plans; pending."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Examine the recent developments in India's transboundary and inter-State river management. Do they strengthen the case for basin-level planning? (15 marks)",
+          "steps": [
+            "Intro: India is both upper and lower riparian; water is a State subject with Union power over inter-State rivers.",
+            "Transboundary: Indus Treaty in abeyance (2025); Ganga Treaty term over (2026); Chinese project on the Yarlung Tsangpo.",
+            "Domestic: Ken-Betwa and Parbati-Kalisindh-Chambal links; continuing Cauvery, Krishna and Mahadayi disputes.",
+            "What they show: project-by-project and State-by-State decisions; contested data; ecology and climate left out.",
+            "Case for basin planning: joint data, agreed flows, shared benefits (Mihir Shah 2016; draft 2018 Bill).",
+            "Limits: federal consent, sovereignty in transboundary basins.",
+            "Conclusion: basin institutions with States and, where possible, neighbours. For 10 marks: two transboundary, two domestic, the basin argument."
+          ],
+          "answer": "Treaty strain abroad and disputes over links at home both stem from managing rivers by project and boundary; basin-level institutions with shared data offer a steadier frame."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: recent developments in river-water sharing with neighbours; wants treaty terms and each side's stated position."
+            },
+            {
+              "angle": "Discuss: interlinking after Ken-Betwa; wants benefits claimed, objections, safeguards."
+            },
+            {
+              "angle": "Analyse: implications of upstream dams on the Brahmaputra; wants hydrology, sediment, seismic risk, response."
+            },
+            {
+              "angle": "Evaluate: Dam Safety Act or the tribunal system; wants design and gaps."
+            },
+            {
+              "angle": "Suggest: an institutional design for river-basin management; wants committee and draft-law proposals."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

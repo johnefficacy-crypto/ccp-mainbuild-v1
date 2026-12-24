@@ -1,0 +1,342 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-world-physiographic-divisions-and-wetlands",
+  "title": "World physiographic divisions and the great wetlands",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "c1d515a2-1da3-4810-8167-9a1ac96d38b5",
+    "microtopic_name": "World physiographic divisions and wetlands"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Convention on Wetlands of International Importance (Ramsar, 1971), Articles 1 to 3",
+    "Ramsar Convention Secretariat, Global Wetland Outlook (2018; special edition 2021)",
+    "Wetlands (Conservation and Management) Rules, 2017",
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 4; NCERT Class VIII, Resources and Development (continents and landforms)"
+  ],
+  "one_line": "Each continent repeats a pattern of young mountains, old shields and lowland basins; the lowlands hold the great wetlands, which buffer floods and store carbon but are vanishing fast.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "pattern",
+      "prompt": "What three structural elements recur in every continent?",
+      "answer": "Young fold mountains on one margin, an old stable shield or plateau, and lowland plains or basins between or beside them.",
+      "section_key": "core"
+    },
+    {
+      "key": "ramsar",
+      "prompt": "When and where was the Ramsar Convention signed?",
+      "answer": "On 2 February 1971 at Ramsar, Iran; in force from 1975. 2 February is World Wetlands Day.",
+      "section_key": "core"
+    },
+    {
+      "key": "define",
+      "prompt": "How does Ramsar define a wetland?",
+      "answer": "Marsh, fen, peatland or water, natural or artificial, static or flowing, fresh to salt, including marine water not deeper than six metres at low tide.",
+      "section_key": "core"
+    },
+    {
+      "key": "pantanal",
+      "prompt": "Which is the largest tropical wetland?",
+      "answer": "The Pantanal, in Brazil, Bolivia and Paraguay, on the upper Paraguay River.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "okavango",
+      "prompt": "What is unusual about the Okavango?",
+      "answer": "It is an inland delta in Botswana: the river ends in the Kalahari and never reaches the sea.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "loss",
+      "prompt": "How fast are wetlands being lost?",
+      "answer": "About 35 per cent of natural wetlands were lost between 1970 and 2015, three times the rate of forest loss (Global Wetland Outlook, 2018).",
+      "section_key": "issues"
+    },
+    {
+      "key": "montreux",
+      "prompt": "What is the Montreux Record?",
+      "answer": "The register of Ramsar sites whose ecological character is changing; India's entries are Keoladeo and Loktak.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Physiographic pattern",
+              "text": "**Fold-mountain belt, shield or plateau, lowland basin** in each continent; coasts and island arcs complete it."
+            },
+            {
+              "label": "Wetland",
+              "text": "Land saturated or flooded long enough to develop hydric soil and water-loving vegetation; transitional between land and water."
+            },
+            {
+              "label": "Legal anchor",
+              "text": "**Ramsar Convention, 1971**; 'wise use' of all wetlands; three pillars: wise use, listing of sites, international cooperation."
+            },
+            {
+              "label": "India",
+              "text": "Party since **1982**; Wetlands (Conservation and Management) Rules, **2017**, with State wetland authorities."
+            },
+            {
+              "label": "Why linked",
+              "text": "Wetlands form where relief is low and drainage slow, that is in the lowland divisions, deltas and rift floors."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Wetlands and Ramsar sites\" holds the Indian site list and the Rules in detail; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Continent",
+            "Physiographic divisions",
+            "Major wetlands"
+          ],
+          "rows": [
+            [
+              "North America",
+              "Western Cordillera, Canadian Shield and Appalachians, Central Lowlands",
+              "Everglades; Mississippi delta; Hudson Bay Lowland peat"
+            ],
+            [
+              "South America",
+              "Andes, Guiana and Brazilian Highlands, Orinoco-Amazon-Parana basins",
+              "Pantanal; Amazon varzea; Llanos"
+            ],
+            [
+              "Africa",
+              "Atlas, plateau continent with the Great Rift, Congo and Chad basins",
+              "Okavango Delta; the Sudd on the White Nile; Lake Chad"
+            ],
+            [
+              "Europe",
+              "Alpine system, Scandinavian and central uplands, North European Plain",
+              "Danube Delta; Camargue; Wadden Sea"
+            ],
+            [
+              "Asia",
+              "Himalayan and central mountain knot, Deccan and Arabian plateaus, Siberian and river plains",
+              "West Siberian peatlands; Sundarbans; Tonle Sap; Mesopotamian Marshes"
+            ],
+            [
+              "Australia",
+              "Eastern Highlands, Western Plateau, Central Lowlands",
+              "Kakadu; Lake Eyre basin; Murray-Darling wetlands"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ramsar Convention",
+              "1971",
+              "Only global treaty for a single ecosystem"
+            ],
+            [
+              "Montreux Record",
+              "1990",
+              "Sites under threat; Chilika was removed in 2002 after restoration"
+            ],
+            [
+              "Sundarbans",
+              "1987, 1997",
+              "UNESCO World Heritage in India and Bangladesh; largest mangrove forest"
+            ],
+            [
+              "Okavango Delta",
+              "2014",
+              "Thousandth UNESCO World Heritage site"
+            ],
+            [
+              "National Wetland Inventory and Assessment (ISRO)",
+              "2011",
+              "About 15.26 million hectares, 4.6 per cent of India's area"
+            ],
+            [
+              "Wetlands Rules",
+              "2017",
+              "Prohibited activities; State authorities notify wetlands"
+            ],
+            [
+              "Global Wetland Outlook",
+              "2018",
+              "35 per cent loss since 1970"
+            ],
+            [
+              "Amrit Dharohar",
+              "2023",
+              "Budget scheme for community-led care of Ramsar sites"
+            ],
+            [
+              "Wetland City Accreditation",
+              "2025",
+              "Indore and Udaipur, the first Indian cities listed"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "ramsar-count",
+              "claim": "Ramsar sites in India",
+              "value": "100 by mid-2026 (26 in 2014); the largest number in Asia",
+              "as_of": "2026-07-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Environment, Forest and Climate Change; Ramsar Sites Information Service"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conversion",
+              "text": "Drainage for farms, cities and aquaculture is the largest cause of loss; urban lakes are filled or encroached."
+            },
+            {
+              "label": "Altered flow",
+              "text": "Dams and diversions starve floodplains and deltas, as in the Mesopotamian Marshes and the Indus delta."
+            },
+            {
+              "label": "Pollution",
+              "text": "Sewage and farm run-off cause eutrophication; Loktak and many urban lakes are affected."
+            },
+            {
+              "label": "Climate",
+              "text": "Peat dries and burns, releasing carbon; sea-level rise squeezes mangroves against embankments."
+            },
+            {
+              "label": "Weak notification",
+              "text": "Few of India's inventoried wetlands are legally notified under the 2017 Rules."
+            },
+            {
+              "label": "Valuation gap",
+              "text": "Flood storage, recharge and fisheries do not enter land-use decisions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Plan for Conservation of Aquatic Ecosystems (2013); Amrit Dharohar and MISHTI (2023); wetland health cards."
+            },
+            {
+              "label": "Done",
+              "text": "Chilika restoration by opening a new mouth in 2000, cited by Ramsar as a model."
+            },
+            {
+              "label": "Supreme Court (M. K. Balakrishnan v. Union of India, 2017)",
+              "text": "Protect the wetlands mapped in the national inventory."
+            },
+            {
+              "label": "Wetlands Rules, 2017",
+              "text": "Notify wetlands with zone of influence; integrated management plans by State authorities."
+            },
+            {
+              "label": "Ramsar wise use",
+              "text": "Manage at river-basin scale, with environmental flows for floodplains and deltas."
+            },
+            {
+              "label": "Kunming-Montreal Framework (2022)",
+              "text": "Restore 30 per cent of degraded inland waters by 2030."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Wetlands are among the most productive yet most threatened ecosystems. Discuss their distribution in relation to physiography and the measures for their wise use. (15 marks)",
+          "steps": [
+            "Intro: Ramsar definition; 35 per cent lost since 1970.",
+            "Distribution and physiography: interior basins (Pantanal, Sudd, Okavango), deltas (Sundarbans, Danube), glaciated lowlands and peat (Siberia, Hudson Bay), coasts.",
+            "Functions: flood buffer, recharge, water purification, carbon store, fisheries, bird flyways.",
+            "Threats: drainage, dams, pollution, climate change; Mesopotamian Marshes, Loktak.",
+            "Measures: Ramsar wise use and Montreux Record; India's 2017 Rules, Amrit Dharohar, Chilika model.",
+            "Gaps: notification, basin-scale planning, valuation.",
+            "Conclusion: treat wetlands as infrastructure, not wasteland. For 10 marks: drop the gaps head."
+          ],
+          "answer": "Wetlands occupy the low, slow-draining parts of every continent and provide flood control, water and carbon storage; wise use requires legal notification and basin-scale water management."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: distribution and importance of wetlands; wants named world wetlands tied to relief."
+            },
+            {
+              "angle": "Describe: physiographic divisions of a continent; wants three or four units with one feature each."
+            },
+            {
+              "angle": "Examine: causes of wetland loss; wants conversion, flow change, pollution, climate."
+            },
+            {
+              "angle": "Evaluate: the Ramsar approach and India's Wetlands Rules; wants achievements and limits."
+            },
+            {
+              "angle": "Comment: wetlands as natural infrastructure for cities; wants floods of Chennai, Bengaluru, Srinagar."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

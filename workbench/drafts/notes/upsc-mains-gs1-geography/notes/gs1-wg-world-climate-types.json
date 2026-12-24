@@ -1,0 +1,326 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-world-climate-types",
+  "title": "World climate types: Koeppen's scheme and the natural regions",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "f717d1c6-0106-4630-a3c6-7af659b90e15",
+    "microtopic_name": "World climate types"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 11 (World Climate and Climate Change)",
+    "NCERT Class XII, Fundamentals of Human Geography, Chapters 4 and 5 (Primary Activities)",
+    "IPCC Sixth Assessment Report, Working Group I (2021), Chapter 12 and Atlas",
+    "India Meteorological Department, Climate of India (Koeppen classification of Indian stations)"
+  ],
+  "one_line": "Koeppen sorts climates by temperature and rainfall into five groups that match vegetation; each natural region supports a typical economy, and the zones are shifting with warming.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "groups",
+      "prompt": "Name Koeppen's five main groups.",
+      "answer": "A tropical humid, B dry, C warm temperate, D cold snow-forest, E polar; H is added for highlands.",
+      "section_key": "core"
+    },
+    {
+      "key": "basis",
+      "prompt": "On what did Koeppen base his scheme?",
+      "answer": "Mean monthly and annual temperature and rainfall, with boundaries chosen to match vegetation limits (empirical).",
+      "section_key": "core"
+    },
+    {
+      "key": "a18",
+      "prompt": "What temperature defines the A group?",
+      "answer": "Mean temperature of the coldest month is 18°C or higher.",
+      "section_key": "core"
+    },
+    {
+      "key": "med",
+      "prompt": "Where is Mediterranean climate found and what marks it?",
+      "answer": "Western margins at 30° to 40°; dry summer under the subtropical high, wet winter from the westerlies.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "monsoon",
+      "prompt": "How is monsoon climate coded?",
+      "answer": "Am: a short dry season with heavy seasonal rain; Cwa or Cwg on the Ganga plain.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "thorn",
+      "prompt": "How does Thornthwaite's scheme differ?",
+      "answer": "It uses potential evapotranspiration and a moisture index (1948), so it suits water-balance and crop studies.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "taiga",
+      "prompt": "Which climate carries the world's largest forest belt?",
+      "answer": "Subarctic or taiga (Dfc), across Canada and Siberia, with softwood lumbering.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Schemes",
+              "text": "**Empirical** (Koeppen, 1918, from observed data), **genetic** (by cause, such as air masses), **applied** (Thornthwaite, 1948, water balance)."
+            },
+            {
+              "label": "Koeppen groups",
+              "text": "**A** coldest month at or above 18°C; **B** evaporation exceeds rainfall; **C** coldest month between minus 3°C and 18°C; **D** coldest month below minus 3°C; **E** all months below 10°C."
+            },
+            {
+              "label": "Second and third letters",
+              "text": "Rainfall season (f no dry season, m monsoon, w winter dry, s summer dry) and heat (h hot, k cold; a to d for summer warmth)."
+            },
+            {
+              "label": "Natural region",
+              "text": "A climate type with its vegetation, soil and characteristic way of life."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"World climate: Koeppen's types, natural regions and climate change\" holds the code table and region list; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Natural region",
+            "Climate",
+            "Where",
+            "Vegetation and economy"
+          ],
+          "rows": [
+            [
+              "Equatorial (Af)",
+              "Hot, wet all year; convectional rain",
+              "Amazon, Congo, Indonesia",
+              "Rainforest; plantations of rubber, oil palm"
+            ],
+            [
+              "Monsoon and savanna (Am, Aw)",
+              "Seasonal rain; dry winter",
+              "South Asia; Sudan, Llanos, Campos",
+              "Rice; tall grass, cattle"
+            ],
+            [
+              "Hot desert and steppe (BW, BS)",
+              "Under 25 cm to 50 cm rain",
+              "Sahara, Thar, Atacama; Prairie margins, Central Asia",
+              "Oasis farming; ranching, dry wheat"
+            ],
+            [
+              "Mediterranean (Cs)",
+              "Dry summer, wet winter",
+              "California, central Chile, Cape, south-west Australia",
+              "Citrus, olives, vineyards"
+            ],
+            [
+              "China and British types (Cfa, Cfb)",
+              "Rain all year; hot or cool summer",
+              "South-east China, south-east USA; north-west Europe",
+              "Rice and cotton; dairy and mixed farming"
+            ],
+            [
+              "Taiga and tundra (Df, ET)",
+              "Long severe winter; permafrost in the north",
+              "Siberia, Canada; Arctic coast",
+              "Lumbering, furs; reindeer herding"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Koeppen",
+              "1918",
+              "Five groups; revised with Geiger, 1936"
+            ],
+            [
+              "Thornthwaite",
+              "1948",
+              "Potential evapotranspiration; moisture index"
+            ],
+            [
+              "Trewartha",
+              "1968",
+              "Modified Koeppen with a separate subtropical group"
+            ],
+            [
+              "India on Koeppen's map",
+              "standing",
+              "Amw west coast, Aw peninsula, As Coromandel, BWhw Thar, BShw rain shadow, Cwg Ganga plain, Dfc Arunachal, E high Himalaya"
+            ],
+            [
+              "UN Convention to Combat Desertification",
+              "1994",
+              "Drylands (B climates) cover about 40 per cent of land"
+            ],
+            [
+              "IPCC AR6",
+              "2021",
+              "Climate zones shifting poleward and upslope; Arctic warming fastest"
+            ],
+            [
+              "Sahel drought",
+              "1968 to 1980s",
+              "Southward shift of rain belts; famine and migration"
+            ],
+            [
+              "Paris Agreement",
+              "2015",
+              "Temperature goal that bounds future zone shifts"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Shifting zones",
+              "text": "Warming moves boundaries poleward; tundra shrinks and drylands expand at their margins."
+            },
+            {
+              "label": "Fixed thresholds",
+              "text": "Koeppen's limits are arbitrary and ignore causes such as air masses and pressure systems."
+            },
+            {
+              "label": "Averages hide extremes",
+              "text": "Two places with the same means can differ in rainfall intensity and variability."
+            },
+            {
+              "label": "Highlands",
+              "text": "Mountain climates change over short distances and fit no single class."
+            },
+            {
+              "label": "Livelihood stress",
+              "text": "Mediterranean regions face fire and drought; monsoon regions face erratic onset."
+            },
+            {
+              "label": "Data",
+              "text": "Sparse stations in deserts, oceans and polar areas weaken the maps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "IMD and ICAR use agro-climatic and agro-ecological zoning, built on Thornthwaite-type water balance, for crop planning."
+            },
+            {
+              "label": "Done",
+              "text": "National Mission for Sustainable Agriculture (2014) under the NAPCC for dryland and rain-fed regions."
+            },
+            {
+              "label": "IPCC AR6",
+              "text": "Adaptation by region: heat-tolerant crops, water storage, fire management."
+            },
+            {
+              "label": "UNCCD",
+              "text": "Land degradation neutrality by 2030; India has pledged to restore 26 million hectares."
+            },
+            {
+              "label": "Updating maps",
+              "text": "Reclassify climate normals every decade (WMO) so plans track the moving zones."
+            },
+            {
+              "label": "Planning use",
+              "text": "Match cropping, building codes and disease surveillance to the projected, not the past, climate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Describe the main features of Koeppen's classification of climate. How do the natural regions it identifies shape economic activity? (15 marks)",
+          "steps": [
+            "Intro: empirical scheme of 1918 based on temperature and rainfall; boundaries tied to vegetation.",
+            "Scheme: five groups A to E, plus H; second and third letters; give three codes with meaning.",
+            "Regions and economy (table): equatorial plantations, savanna ranching, Mediterranean orchards, temperate grassland wheat, taiga lumbering.",
+            "India: Amw, Aw, BWhw, Cwg on one map; monsoon as the dominant type.",
+            "Merits and limits: simple and measurable; ignores causes, arbitrary limits, weak for highlands.",
+            "Change: zones are moving poleward (IPCC AR6); economies built on them must adapt.",
+            "Conclusion: a still-useful first map of the world's climates. For 10 marks: scheme plus a four-row region table."
+          ],
+          "answer": "Koeppen's temperature and rainfall classes map onto vegetation and farming systems, which is why each natural region has a typical economy; warming is redrawing the boundaries."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Describe: Koeppen's scheme; wants groups, criteria, letter codes, merits and limits."
+            },
+            {
+              "angle": "Discuss: characteristics and economy of a natural region (Mediterranean, savanna, taiga); wants climate, vegetation, activity."
+            },
+            {
+              "angle": "Account for: Mediterranean regions lying on western margins; wants shifting pressure belts."
+            },
+            {
+              "angle": "Compare: Koeppen with Thornthwaite; wants basis and use."
+            },
+            {
+              "angle": "Examine: evidence of shifting climate zones; wants AR6 findings and consequences."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

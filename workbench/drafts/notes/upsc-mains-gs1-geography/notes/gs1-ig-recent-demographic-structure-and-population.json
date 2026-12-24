@@ -1,0 +1,378 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-recent-demographic-structure-and-population",
+  "title": "Recent developments: demographic structure and population dynamics",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "a2940973-ef25-4c58-9165-041c3bc4fa12",
+    "microtopic_name": "Recent developments: demographic structure & population dynamics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "United Nations, World Population Prospects 2024",
+    "Office of the Registrar General, Sample Registration System Statistical Report 2023",
+    "International Institute for Population Sciences, National Family Health Survey 5 (2019-21)",
+    "Ministry of Home Affairs, Gazette notification of 16 June 2025 (Census 2027); Constitution of India, Articles 81, 82 and 170"
+  ],
+  "one_line": "India became the most populous country in 2023 just as its fertility fell below replacement; the live questions are the dividend, ageing, regional divergence and what Census 2027 will show.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "overtake",
+      "prompt": "When did India become the most populous country?",
+      "answer": "In April 2023, on United Nations estimates, overtaking China.",
+      "section_key": "core"
+    },
+    {
+      "key": "peak",
+      "prompt": "When is India's population projected to peak?",
+      "answer": "In the early 2060s at about 1.7 billion, then decline slowly (World Population Prospects 2024).",
+      "section_key": "core"
+    },
+    {
+      "key": "tfr",
+      "prompt": "What is India's current total fertility rate?",
+      "answer": "1.9 in SRS 2023, below the replacement level of 2.1; 2.0 in NFHS-5.",
+      "section_key": "core"
+    },
+    {
+      "key": "momentum",
+      "prompt": "Why does population still grow with fertility below replacement?",
+      "answer": "Population momentum: a large cohort is in the reproductive ages because of past high fertility.",
+      "section_key": "core"
+    },
+    {
+      "key": "freeze",
+      "prompt": "What froze the inter-State allocation of Lok Sabha seats?",
+      "answer": "The 42nd Amendment (1976) fixed it on the 1971 census; the 84th Amendment (2001) extended the freeze until the first census after 2026.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "caste",
+      "prompt": "What is new in Census 2027?",
+      "answer": "It is digital, allows self-enumeration and will record caste for the first time since 1931 for all groups.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "old",
+      "prompt": "What is the old-age dependency ratio?",
+      "answer": "People aged 60 and above per 100 persons of working age (15 to 59).",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standing background",
+              "text": "India is late in Stage 3 of the demographic transition; fertility has fallen in every State, at different speeds."
+            },
+            {
+              "label": "Structure",
+              "text": "A broad working-age band (15 to 59), a narrowing child base, and a rising elderly share."
+            },
+            {
+              "label": "Divergence",
+              "text": "Southern and western States are below replacement and ageing; Bihar and Uttar Pradesh are still above replacement."
+            },
+            {
+              "label": "Data sources",
+              "text": "Census (decennial), **Sample Registration System** (annual), **NFHS** (periodic), UN projections."
+            },
+            {
+              "label": "Constitutional links",
+              "text": "Seat allocation (**Articles 81, 82, 170**), Finance Commission weights, and reservation depend on census counts."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Population: Census facts, vital rates and demographic transition\" holds indicator definitions and values; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Size",
+              "Largest population; growth slowing",
+              "Overtook China in 2023; peak projected in the early 2060s"
+            ],
+            [
+              "Fertility",
+              "Below replacement nationally",
+              "SRS 2023: 1.9; rural about 2.1, urban about 1.5"
+            ],
+            [
+              "Age structure",
+              "Working-age share near its peak",
+              "Dividend window to about mid-century"
+            ],
+            [
+              "Ageing",
+              "Elderly share rising fastest in the south",
+              "Kerala and Tamil Nadu lead; pension and care demand"
+            ],
+            [
+              "Regional divergence",
+              "Population shares shifting northward",
+              "Debate on delimitation and devolution formulas"
+            ],
+            [
+              "Sex ratio",
+              "Improving but uneven",
+              "NFHS-5: 929 at birth"
+            ],
+            [
+              "Data",
+              "Sixteen years since the last census",
+              "Census 2027 with caste enumeration"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "overtake",
+              "claim": "India becomes the most populous country",
+              "value": "April 2023, at about 1.426 billion (UN estimate)",
+              "as_of": "2023-04-24",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United Nations Department of Economic and Social Affairs"
+            },
+            {
+              "key": "wpp",
+              "claim": "India's population and projected peak",
+              "value": "About 1.45 billion in 2024; peak of about 1.7 billion in the early 2060s",
+              "as_of": "2024-07-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "United Nations, World Population Prospects 2024"
+            },
+            {
+              "key": "srs",
+              "claim": "Sample Registration System 2023",
+              "value": "TFR 1.9; crude birth rate 18.4; crude death rate 6.4; infant mortality rate 25",
+              "as_of": "2025-09-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Office of the Registrar General of India"
+            },
+            {
+              "key": "census",
+              "claim": "Census 2027 schedule and features",
+              "value": "House-listing April to September 2026; enumeration February 2027; digital, with caste enumeration",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Office of the Registrar General and Census Commissioner"
+            },
+            {
+              "key": "nfhs6",
+              "claim": "NFHS-6 (2023-24)",
+              "value": "Fact sheets released on 29 May 2026",
+              "as_of": "2026-05-29",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Health and Family Welfare; International Institute for Population Sciences"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "42nd and 84th Amendments",
+              "1976, 2001",
+              "Freeze on seat allocation by population"
+            ],
+            [
+              "National Population Policy",
+              "2000",
+              "Stable population by 2045"
+            ],
+            [
+              "NFHS-5",
+              "2019-21",
+              "First national TFR below replacement"
+            ],
+            [
+              "India Ageing Report (UNFPA, IIPS)",
+              "2023",
+              "Elderly about one-fifth by 2050"
+            ],
+            [
+              "UN estimate",
+              "2023",
+              "India the most populous country"
+            ],
+            [
+              "106th Amendment",
+              "2023",
+              "Women's reservation tied to census and delimitation"
+            ],
+            [
+              "World Population Prospects",
+              "2024",
+              "Peak in the early 2060s"
+            ],
+            [
+              "Census notification",
+              "2025",
+              "Reference date 1 March 2027"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Dividend at risk",
+              "text": "Job creation and female work participation must keep pace with the working-age bulge."
+            },
+            {
+              "label": "Ageing unevenly",
+              "text": "States that aged first carry higher health and pension costs with a slower-growing workforce."
+            },
+            {
+              "label": "Delimitation",
+              "text": "States with lower fertility fear losing relative representation; others stress equal population per seat. Both rely on constitutional principles."
+            },
+            {
+              "label": "Pro-natalist turn",
+              "text": "Some southern leaders have urged larger families and removed two-child norms for local elections; demographers note fertility rarely rebounds through exhortation."
+            },
+            {
+              "label": "Migration",
+              "text": "Movement from young to ageing States fills labour gaps but raises questions of integration and portability."
+            },
+            {
+              "label": "Stale data",
+              "text": "Projections stand in for counts until the census is complete."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Census 2027 notified; SRS and NFHS continue; civil registration strengthened by the 2023 amendment."
+            },
+            {
+              "label": "Done",
+              "text": "Skill, health and education missions aimed at the working-age cohort."
+            },
+            {
+              "label": "National Population Policy (2000)",
+              "text": "Voluntary and rights-based; focus on unmet need and women's education."
+            },
+            {
+              "label": "India Ageing Report (2023)",
+              "text": "Geriatric care, social pension, 'silver economy' and ageing in place."
+            },
+            {
+              "label": "Finance Commissions",
+              "text": "The Fifteenth used the 2011 population with a weight for demographic performance."
+            },
+            {
+              "label": "Delimitation options discussed",
+              "text": "Extending the freeze, expanding the House, or weighted formulas; the decision lies with Parliament."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"India's demographic challenge is shifting from numbers to structure.\" Discuss in the light of recent data. (15 marks)",
+          "steps": [
+            "Intro: most populous country since 2023, yet TFR 1.9 (SRS 2023); momentum, not fertility, drives growth.",
+            "Structure: working-age bulge now; ageing ahead; peak population in the early 2060s.",
+            "Regional divergence: south and west ageing, north still young; migration links them.",
+            "Consequences: jobs and skills; elder care; fiscal transfers; delimitation after the census (both views).",
+            "Data: Census 2027 and its new features.",
+            "Policy: human capital, women's work, social security, rights-based family welfare.",
+            "Conclusion: manage composition and distribution, not headcount. For 10 marks: three structural shifts and their policy needs."
+          ],
+          "answer": "With fertility below replacement, India's population questions now concern age structure and regional balance: jobs for the young, care for the old and fair representation across States."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: shift from population size to structure; wants fertility, age bands, projections."
+            },
+            {
+              "angle": "Examine: implications of regional demographic divergence; wants fiscal and political representation, both sides."
+            },
+            {
+              "angle": "Analyse: prospects of the demographic dividend; wants conditions and risks."
+            },
+            {
+              "angle": "Comment: significance of Census 2027; wants new features and uses."
+            },
+            {
+              "angle": "Critically examine: calls to raise fertility in low-fertility States; wants demographic evidence and policy alternatives."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-recent-settlement-geography-and-disaster-risk",
+  "title": "Recent developments: settlement geography and disaster vulnerability",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "409dc207-cf36-423c-85a2-a2c4346b4731",
+    "microtopic_name": "Recent developments: settlement geography & disaster vulnerability"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Disaster Management Act, 2005 and Disaster Management (Amendment) Act, 2025",
+    "National Disaster Management Authority, Guidelines on Management of Urban Flooding (2010)",
+    "Sendai Framework for Disaster Risk Reduction 2015-2030",
+    "Fifteenth Finance Commission, Report for 2021-26, Chapter 8 (Disaster Risk Management)"
+  ],
+  "one_line": "Disaster risk is the product of hazard, exposure and vulnerability; recent urban floods, hill-town subsidence and coastal erosion show settlements expanding into hazard zones faster than regulation.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "risk",
+      "prompt": "How is disaster risk expressed?",
+      "answer": "Risk is a function of hazard, exposure and vulnerability, reduced by capacity.",
+      "section_key": "core"
+    },
+    {
+      "key": "site",
+      "prompt": "What is the difference between site and situation of a settlement?",
+      "answer": "Site is the actual ground it occupies (slope, floodplain, terrace); situation is its position relative to surrounding areas and routes.",
+      "section_key": "core"
+    },
+    {
+      "key": "udma",
+      "prompt": "What urban body did the 2025 amendment create?",
+      "answer": "Urban Disaster Management Authorities for State capitals and cities with municipal corporations, other than Delhi and Chandigarh.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "ffc",
+      "prompt": "What did the Fifteenth Finance Commission provide for urban floods?",
+      "answer": "₹2,500 crore for flood management in seven large cities, within the national mitigation fund.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "yamuna",
+      "prompt": "What record did the Yamuna set in Delhi in July 2023?",
+      "answer": "A level of 208.66 m at the Old Railway Bridge, above the 1978 record; low-lying colonies on the floodplain were flooded.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sendai",
+      "prompt": "What is priority four of the Sendai Framework?",
+      "answer": "Enhancing preparedness for response and to 'build back better' in recovery, rehabilitation and reconstruction.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "cdri",
+      "prompt": "What is the CDRI?",
+      "answer": "The Coalition for Disaster Resilient Infrastructure, launched by India in 2019, with its secretariat in New Delhi.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Frame",
+              "text": "**Risk = hazard x exposure x vulnerability**; settlement geography decides the last two through **site**, density, building quality and services."
+            },
+            {
+              "label": "Where settlements are exposed",
+              "text": "Floodplains and lake beds in cities; old landslide debris and river terraces in the hills; low deltas and eroding coasts; seismic zones IV and V."
+            },
+            {
+              "label": "Who is vulnerable",
+              "text": "Informal settlements on marginal land; census towns and peri-urban areas outside planning control."
+            },
+            {
+              "label": "Legal frame",
+              "text": "**Disaster Management Act, 2005** (NDMA, State and district authorities, NDRF), amended in 2025."
+            },
+            {
+              "label": "Global frame",
+              "text": "**Sendai Framework (2015 to 2030)**: understand risk, strengthen governance, invest in resilience, build back better."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Population: Census facts, vital rates and demographic transition\" holds definitions of urban settlements; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Urban floods",
+              "Drains and wetlands built over; intense rain",
+              "Chennai (2015, 2023), Bengaluru (2022), Delhi (2023), Vijayawada (2024)"
+            ],
+            [
+              "Hill towns",
+              "Building on debris slopes beyond carrying capacity",
+              "Joshimath subsidence, 2023; Shimla and Mussoorie under study"
+            ],
+            [
+              "Landslide-prone villages",
+              "Settlements below unstable slopes and plantations",
+              "Wayanad, 2024"
+            ],
+            [
+              "Coasts and deltas",
+              "Erosion and surge on low shores",
+              "Satabhaya villages relocated in Odisha; Sundarbans islands"
+            ],
+            [
+              "Heat",
+              "Dense, low-green neighbourhoods are hottest",
+              "Urban heat islands in Delhi and Ahmedabad"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dm2025",
+              "claim": "Disaster Management (Amendment) Act, 2025",
+              "value": "Passed by Parliament in March 2025; creates Urban Disaster Management Authorities and disaster databases",
+              "as_of": "2025-03-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Home Affairs; Gazette of India"
+            },
+            {
+              "key": "yamuna",
+              "claim": "Yamuna level at Delhi",
+              "value": "Record 208.66 m on 13 July 2023 (earlier record 207.49 m in 1978)",
+              "as_of": "2023-07-13",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Central Water Commission"
+            },
+            {
+              "key": "joshimath",
+              "claim": "Joshimath subsidence",
+              "value": "About 5.4 cm in twelve days to 8 January 2023; hundreds of buildings cracked",
+              "as_of": "2023-01-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Remote Sensing Centre, ISRO; National Disaster Management Authority"
+            },
+            {
+              "key": "wayanad",
+              "claim": "Wayanad landslides",
+              "value": "30 July 2024; Mundakkai and Chooralmala settlements destroyed; more than 250 deaths",
+              "as_of": "2024-07-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "National Disaster Management Authority; Government of Kerala"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Disaster Management Act",
+              "2005",
+              "Institutional structure"
+            ],
+            [
+              "NDMA urban flooding guidelines",
+              "2010",
+              "Urban flooding as a distinct hazard from riverine floods"
+            ],
+            [
+              "Sendai Framework",
+              "2015",
+              "Four priorities, seven targets"
+            ],
+            [
+              "Prime Minister's ten-point agenda on disaster risk reduction",
+              "2016",
+              "Risk mapping; women's leadership; local capacity"
+            ],
+            [
+              "Coalition for Disaster Resilient Infrastructure",
+              "2019",
+              "Global partnership led by India"
+            ],
+            [
+              "Fifteenth Finance Commission",
+              "2021",
+              "Mitigation funds at national and State level"
+            ],
+            [
+              "Supreme Court on carrying capacity",
+              "2023",
+              "Hill-station studies"
+            ],
+            [
+              "Disaster Management (Amendment) Act",
+              "2025",
+              "Urban authorities; national and State disaster databases"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Planning blind spots",
+              "text": "Master plans seldom carry hazard zoning; where they do, enforcement is weak."
+            },
+            {
+              "label": "Encroached drainage",
+              "text": "Lakes, tanks and natural channels are converted to real estate; floods follow the old water lines."
+            },
+            {
+              "label": "Informality",
+              "text": "The poor settle on the cheapest and riskiest land and lack tenure, so they are missed by mitigation and relief."
+            },
+            {
+              "label": "Hill carrying capacity",
+              "text": "Tourist and pilgrim towns exceed safe building loads and water supply."
+            },
+            {
+              "label": "Relocation",
+              "text": "Moving coastal and slide-prone villages raises livelihood and consent issues; no national policy has been finalised."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Disaster Management (Amendment) Act, 2025; urban flood projects in seven cities; early-warning systems for city floods (Mumbai, Chennai)."
+            },
+            {
+              "label": "Done",
+              "text": "National Landslide Risk Mitigation and GLOF programmes; Amrit Sarovar and lake rejuvenation under AMRUT 2.0."
+            },
+            {
+              "label": "NDMA (2010)",
+              "text": "Stormwater drainage master plans; protect water bodies; integrate flood risk in land-use plans."
+            },
+            {
+              "label": "Fifteenth Finance Commission",
+              "text": "Mitigation funds, with windows for urban floods, erosion-displaced people and resilient reconstruction."
+            },
+            {
+              "label": "Sendai Framework",
+              "text": "Risk-informed development; disaggregated loss data."
+            },
+            {
+              "label": "Settlement planning",
+              "text": "Hazard zoning in master plans, building by-laws by seismic and slope zone, tenure security and in-situ upgrading of informal settlements."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Disasters in Indian cities and hill towns are increasingly a failure of settlement planning.\" Examine with recent examples. (15 marks)",
+          "steps": [
+            "Intro: risk as hazard, exposure and vulnerability; site of settlement decides exposure.",
+            "Cities: lost lakes and drains; Chennai 2015 and 2023, Bengaluru 2022, Delhi's Yamuna record 2023.",
+            "Hills: debris slopes and overloaded towns; Joshimath 2023; Wayanad 2024 for slope settlements.",
+            "Coasts: erosion and surge; relocation of Satabhaya.",
+            "Why planning fails: no hazard zoning, informality, fragmented agencies, weak municipalities.",
+            "Response: 2025 amendment and urban authorities, Finance Commission funds, NDMA guidelines, Sendai priorities.",
+            "Conclusion: the hazard is natural, the exposure is planned or unplanned. For 10 marks: one city, one hill, one coast example with causes and two measures."
+          ],
+          "answer": "Recent floods, subsidence and erosion disasters trace back to where and how settlements were built; hazard zoning, empowered urban disaster bodies and secure tenure reduce risk at source."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: urban flooding as a planning failure; wants land use, drainage, governance, examples."
+            },
+            {
+              "angle": "Discuss: vulnerability of hill settlements; wants carrying capacity, geology, regulation."
+            },
+            {
+              "angle": "Analyse: disaster vulnerability of informal settlements; wants site, tenure, services."
+            },
+            {
+              "angle": "Evaluate: the Disaster Management (Amendment) Act, 2025; wants new bodies and criticisms of centralisation."
+            },
+            {
+              "angle": "Suggest measures: risk-informed settlement planning; wants zoning, by-laws, finance."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

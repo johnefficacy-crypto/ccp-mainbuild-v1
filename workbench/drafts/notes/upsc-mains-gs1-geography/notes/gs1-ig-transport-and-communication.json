@@ -1,0 +1,356 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-transport-and-communication",
+  "title": "Transport and communication in India: networks, modal mix and logistics",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "ca01391b-a07b-4e8a-afb3-96a2e2d29a5f",
+    "microtopic_name": "Transport and communication"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, India: People and Economy, Chapter 10 (Transport and Communication)",
+    "PM Gati Shakti National Master Plan (2021); National Logistics Policy (2022)",
+    "Ministry of Railways, National Rail Plan (2020)",
+    "National Waterways Act, 2016; Ministry of Road Transport and Highways, Annual Report"
+  ],
+  "one_line": "India moves most of its freight by road though rail and water are cheaper and cleaner; relief and history shaped the networks, and policy now aims at multimodal integration and lower logistics cost.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "gq",
+      "prompt": "What is the Golden Quadrilateral?",
+      "answer": "The 5,846 km highway network linking Delhi, Mumbai, Chennai and Kolkata, begun in 1999 under the National Highways Development Project.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nh",
+      "prompt": "What share of roads and traffic do National Highways carry?",
+      "answer": "About 2 per cent of road length and about 40 per cent of road traffic.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "first",
+      "prompt": "When did the first train run in India?",
+      "answer": "In 1853, from Bombay to Thane.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dfc",
+      "prompt": "Name the two dedicated freight corridors.",
+      "answer": "Eastern, Ludhiana to Sonnagar; Western, Dadri to Jawaharlal Nehru Port.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nw1",
+      "prompt": "Which is National Waterway 1?",
+      "answer": "The Ganga-Bhagirathi-Hugli from Prayagraj to Haldia, 1,620 km.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "share",
+      "prompt": "What modal shift does the National Rail Plan seek?",
+      "answer": "To raise rail's share of freight to 45 per cent by 2030, from about a quarter.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "sea",
+      "prompt": "What share of India's foreign trade moves by sea?",
+      "answer": "About 95 per cent by volume and about 70 per cent by value.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Role",
+              "text": "Transport and communication are the arteries of the space economy; they integrate markets, regions and the nation."
+            },
+            {
+              "label": "Modes",
+              "text": "Land (road, rail, pipeline), water (inland, coastal, ocean), air; communication (personal and mass; now digital)."
+            },
+            {
+              "label": "Controls",
+              "text": "Relief (dense in the plains, sparse in the Himalaya and North-East), economic activity, and colonial port-oriented alignment."
+            },
+            {
+              "label": "Constitutional division",
+              "text": "Railways, national highways, major ports, airways and national waterways on the Union List; other roads with the States."
+            },
+            {
+              "label": "Present policy",
+              "text": "**PM Gati Shakti (2021)** for integrated planning; **National Logistics Policy (2022)**."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Transport and communication: roads, railways, pipelines and world routes\" holds route, zone and waterway lists; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Mode",
+            "Strength",
+            "Programmes"
+          ],
+          "rows": [
+            [
+              "Roads",
+              "Second-largest network in the world; door-to-door; carries most freight and passengers",
+              "Golden Quadrilateral; Bharatmala (2017); PM Gram Sadak Yojana (2000)"
+            ],
+            [
+              "Railways",
+              "Bulk and long-distance; energy-efficient",
+              "Dedicated freight corridors; near-complete broad-gauge electrification; Kavach"
+            ],
+            [
+              "Inland water",
+              "Cheapest per tonne-km; needs depth and terminals",
+              "111 national waterways; Jal Marg Vikas on National Waterway 1"
+            ],
+            [
+              "Ports and shipping",
+              "Gateway for foreign trade",
+              "12 major ports; Sagarmala (2015); coastal shipping"
+            ],
+            [
+              "Air",
+              "Speed for high-value cargo and remote areas",
+              "UDAN regional connectivity (2016)"
+            ],
+            [
+              "Pipelines",
+              "Oil and gas over long distances",
+              "Hazira-Vijaipur-Jagdishpur; Urja Ganga to the east"
+            ],
+            [
+              "Digital",
+              "Telecom and broadband as the new network",
+              "BharatNet; 5G launch in 2022; Telecommunications Act, 2023"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "First railway",
+              "1853",
+              "Colonial network oriented to ports"
+            ],
+            [
+              "Nagpur Plan",
+              "1943",
+              "First long-term road plan"
+            ],
+            [
+              "National Highways Development Project",
+              "1999",
+              "Golden Quadrilateral and corridors"
+            ],
+            [
+              "PM Gram Sadak Yojana",
+              "2000",
+              "All-weather rural roads"
+            ],
+            [
+              "National Waterways Act",
+              "2016",
+              "111 waterways"
+            ],
+            [
+              "Bharatmala Pariyojana",
+              "2017",
+              "Economic corridors, border and coastal roads"
+            ],
+            [
+              "National Rail Plan",
+              "2020",
+              "45 per cent freight share by 2030"
+            ],
+            [
+              "PM Gati Shakti",
+              "2021",
+              "GIS-based master plan across ministries"
+            ],
+            [
+              "National Logistics Policy",
+              "2022",
+              "Unified logistics interface; cost reduction"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Modal imbalance",
+              "text": "Roads carry roughly two-thirds of freight; costlier, more polluting and congested."
+            },
+            {
+              "label": "Logistics cost",
+              "text": "Higher than in peer economies; multiple handling, slow freight trains, port dwell time."
+            },
+            {
+              "label": "Safety",
+              "text": "About 1.7 lakh road deaths a year, among the highest in the world."
+            },
+            {
+              "label": "Regional gaps",
+              "text": "The North-East, Himalaya, central tribal belt and islands are thinly connected; terrain and cost limit works."
+            },
+            {
+              "label": "Waterway limits",
+              "text": "Seasonal depth, siltation and few terminals keep the inland water share at about 2 per cent."
+            },
+            {
+              "label": "Environment",
+              "text": "Hill highways and tunnels trigger slope failure; transport is a growing source of emissions."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "nh",
+              "claim": "Length of National Highways",
+              "value": "About 1.46 lakh km",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Road Transport and Highways"
+            },
+            {
+              "key": "deaths",
+              "claim": "Road accident deaths in 2023",
+              "value": "About 1.73 lakh",
+              "as_of": "2025-08-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Road Transport and Highways, Road Accidents in India 2023"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Dedicated freight corridors; Bharatmala and Sagarmala; UDAN; FASTag; multimodal logistics parks."
+            },
+            {
+              "label": "Done",
+              "text": "Motor Vehicles (Amendment) Act, 2019 for road safety; Kavach train protection."
+            },
+            {
+              "label": "National Rail Plan",
+              "text": "Capacity ahead of demand; freight share of 45 per cent."
+            },
+            {
+              "label": "National Logistics Policy",
+              "text": "Bring cost toward global benchmarks; digital integration of modes."
+            },
+            {
+              "label": "Rakesh Mohan Committee (2014)",
+              "text": "Integrated transport policy; pricing that reflects social cost."
+            },
+            {
+              "label": "Frontier connectivity",
+              "text": "Roads, rail and air links for border and island areas; ropeways under Parvatmala (2022)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"An efficient transport system requires the right modal mix.\" Examine India's dependence on road transport and the steps taken to correct it. (15 marks)",
+          "steps": [
+            "Intro: transport as integrator; roads dominate freight though rail and water cost less per tonne-km.",
+            "Why roads dominate: door-to-door reach, flexible, heavy highway investment; rail capacity shared with passengers; waterways undeveloped.",
+            "Costs of imbalance: logistics cost, fuel imports, emissions, accidents (about 1.7 lakh deaths a year).",
+            "Correctives: dedicated freight corridors, National Rail Plan (45 per cent), 111 waterways, coastal shipping under Sagarmala.",
+            "Integration: PM Gati Shakti, National Logistics Policy, multimodal parks.",
+            "Limits: terrain, siltation, first and last mile.",
+            "Conclusion: each mode where it is most efficient, linked seamlessly. For 10 marks: causes, costs and three correctives."
+          ],
+          "answer": "Road dominance raises India's logistics cost, emissions and accidents; freight corridors, waterways and integrated planning aim to shift bulk traffic to rail and water."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: modal imbalance in freight; wants shares, reasons, policy targets."
+            },
+            {
+              "angle": "Discuss: role of transport in regional development and national integration; wants corridors and frontier areas."
+            },
+            {
+              "angle": "Evaluate: potential and constraints of inland waterways; wants cost advantage against depth and terminals."
+            },
+            {
+              "angle": "Analyse: PM Gati Shakti or the National Logistics Policy; wants aims and what they change."
+            },
+            {
+              "angle": "Account for: sparse networks in the Himalaya and North-East; wants relief, cost, strategic response."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

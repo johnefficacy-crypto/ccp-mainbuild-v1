@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-global-physical-geography-case-studies",
+  "title": "Changing geographical features: world and Indian case studies",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "a236b22c-e2f7-454f-bc41-b681e7b27c6b",
+    "microtopic_name": "Global physical-geography case studies"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services Mains syllabus, General Studies I: changes in critical geographical features (including water bodies and ice-caps) and in flora and fauna and the effects of such changes",
+    "IPCC Sixth Assessment Report (2021-23) and Special Report on the Ocean and Cryosphere (2019)",
+    "International Centre for Integrated Mountain Development, Water, Ice, Society and Ecosystems in the Hindu Kush Himalaya (2023)",
+    "United Nations Environment Programme, The Future of the Aral Sea Lies in Transboundary Co-operation (2014)"
+  ],
+  "one_line": "Water bodies, ice caps, coasts and forests are changing within a lifetime; each case shows a driver, a measurable change and effects on people, which is how the GS1 syllabus asks it.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "aral",
+      "prompt": "Why did the Aral Sea shrink?",
+      "answer": "From the 1960s the Amu Darya and Syr Darya were diverted to irrigate cotton; the lake lost about 90 per cent of its volume.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "chad",
+      "prompt": "What has happened to Lake Chad?",
+      "answer": "Its area fell by about 90 per cent from the 1960s through drought and irrigation withdrawals; four countries share it.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "arctic",
+      "prompt": "How fast is Arctic summer sea ice declining?",
+      "answer": "September extent has fallen by about 13 per cent per decade against the 1981 to 2010 average.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "hkh",
+      "prompt": "What did ICIMOD report in 2023 on Himalayan glaciers?",
+      "answer": "Ice loss in 2011 to 2020 was 65 per cent faster than in the previous decade; up to 80 per cent of volume could go by 2100 under high warming.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sea",
+      "prompt": "How much has global mean sea level risen?",
+      "answer": "About 0.20 m between 1901 and 2018; the rate has more than doubled, to 3.7 mm a year in 2006 to 2018 (IPCC AR6).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "wall",
+      "prompt": "What is the Great Green Wall?",
+      "answer": "An African Union initiative (2007) to restore a belt of degraded land across the Sahel from Senegal to Djibouti.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "kokaral",
+      "prompt": "Which measure revived the North Aral Sea?",
+      "answer": "The Kok-Aral dam in Kazakhstan (2005), which raised the level and brought back fisheries.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus line",
+              "text": "'Changes in critical geographical features (including water bodies and ice-caps) and in flora and fauna and the effects of such changes.'"
+            },
+            {
+              "label": "Two kinds of driver",
+              "text": "**Direct human action** (diversion, drainage, deforestation, mining) and **climate change**; most cases combine both."
+            },
+            {
+              "label": "How to write a case",
+              "text": "Location, driver, measured change, effects (ecological, economic, social), response."
+            },
+            {
+              "label": "Scale",
+              "text": "Local change can have regional effects (dust, migration, conflict) and global ones (sea level, carbon release)."
+            },
+            {
+              "label": "Indian cases to pair",
+              "text": "Himalayan glaciers, Sundarbans islands, Loktak and Wular lakes, Chilika, Majuli."
+            }
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "frame",
+          "svg": "<svg viewBox=\"0 0 564 120\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Case-study frame\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><rect x=\"10\" y=\"24\" width=\"124\" height=\"46\" rx=\"5\" fill=\"#e6eef7\" stroke=\"#555\"/><text x=\"72.0\" y=\"45.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Driver</text><text x=\"72.0\" y=\"60.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">diversion, warming</text><rect x=\"150\" y=\"24\" width=\"124\" height=\"46\" rx=\"5\" fill=\"#fbeadf\" stroke=\"#555\"/><text x=\"212.0\" y=\"45.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Change in feature</text><text x=\"212.0\" y=\"60.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">area, volume, timing</text><line x1=\"134\" y1=\"47\" x2=\"148\" y2=\"47\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"290\" y=\"24\" width=\"124\" height=\"46\" rx=\"5\" fill=\"#e6eef7\" stroke=\"#555\"/><text x=\"352.0\" y=\"45.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Effects</text><text x=\"352.0\" y=\"60.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">ecology, livelihoods</text><line x1=\"274\" y1=\"47\" x2=\"288\" y2=\"47\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><rect x=\"430\" y=\"24\" width=\"124\" height=\"46\" rx=\"5\" fill=\"#fbeadf\" stroke=\"#555\"/><text x=\"492.0\" y=\"45.0\" font-size=\"12\" text-anchor=\"middle\" fill=\"#222\">Response</text><text x=\"492.0\" y=\"60.0\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">law, restoration</text><line x1=\"414\" y1=\"47\" x2=\"428\" y2=\"47\" stroke=\"#555\" stroke-width=\"1.5\" marker-end=\"url(#a)\"/><path d=\"M492.0,72 L492.0,98 L72.0,98 L72.0,74\" fill=\"none\" stroke=\"#555\" stroke-width=\"1.5\" opacity=\"1\" stroke-dasharray=\"4 3\" marker-end=\"url(#a)\"/><text x=\"282.0\" y=\"114\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">response must act on the driver</text></svg>",
+          "alt": "Four boxes in sequence: driver, change in the feature, effects and response, with a feedback arrow from response to driver.",
+          "caption": "Use the same four heads for every case study; the response should act on the driver."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Feature",
+            "Driver",
+            "Effects"
+          ],
+          "rows": [
+            [
+              "Aral Sea, Central Asia",
+              "River diversion for cotton since the 1960s",
+              "Salt and dust storms, lost fishery, harsher local climate"
+            ],
+            [
+              "Lake Chad, Sahel",
+              "Drought and irrigation",
+              "Livelihood loss, displacement and conflict in the basin"
+            ],
+            [
+              "Arctic sea ice and Greenland",
+              "Warming two to four times the global rate",
+              "New sea routes; sea-level rise; less reflected sunlight"
+            ],
+            [
+              "Hindu Kush Himalaya glaciers",
+              "Warming; black carbon",
+              "More glacial lakes, then falling dry-season flow for major rivers"
+            ],
+            [
+              "Great Barrier Reef",
+              "Marine heatwaves",
+              "Mass bleaching in 2016, 2017, 2020, 2022 and 2024"
+            ],
+            [
+              "Amazon forest",
+              "Clearing for cattle and soy; drought and fire",
+              "Lower rainfall recycling; risk of dieback to savanna"
+            ],
+            [
+              "Sundarbans and atoll States",
+              "Sea-level rise, subsidence, cyclones",
+              "Ghoramara shrinking, Lohachara submerged; Maldives and Tuvalu at risk"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Aral Sea diversion",
+              "1960s",
+              "Textbook case of a human-made ecological disaster"
+            ],
+            [
+              "UN Convention to Combat Desertification",
+              "1994",
+              "Legal frame for Sahel-type degradation"
+            ],
+            [
+              "Kok-Aral dam",
+              "2005",
+              "Partial recovery is possible with targeted works"
+            ],
+            [
+              "Great Green Wall",
+              "2007",
+              "Restoration across eleven Sahel countries"
+            ],
+            [
+              "IPCC ocean and cryosphere report",
+              "2019",
+              "Glaciers, ice sheets and sea level"
+            ],
+            [
+              "IPCC AR6",
+              "2021",
+              "Sea level up 0.20 m since 1901; some changes irreversible for centuries"
+            ],
+            [
+              "ICIMOD assessment",
+              "2023",
+              "Hindu Kush Himalaya ice loss accelerating"
+            ],
+            [
+              "Chilika Lake",
+              "2000",
+              "New mouth cut; removed from the Montreux Record in 2002"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Irreversibility",
+              "text": "Ice sheets, coral reefs and extinct species do not return on human time scales."
+            },
+            {
+              "label": "Transboundary cause and effect",
+              "text": "Those who divert or emit are often not those who suffer; cooperation is weak."
+            },
+            {
+              "label": "Livelihood collapse",
+              "text": "Fishing, herding and delta farming communities lose their base and migrate."
+            },
+            {
+              "label": "Feedbacks",
+              "text": "Less ice and forest means more warming, which speeds the change."
+            },
+            {
+              "label": "Displacement without status",
+              "text": "People displaced by environmental change have no protection under the 1951 Refugee Convention."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Mission for Sustaining the Himalayan Ecosystem (2010); glacier monitoring by ISRO and the Geological Survey of India."
+            },
+            {
+              "label": "Done",
+              "text": "Chilika restoration; MISHTI mangrove programme (2023); India's pledge to restore 26 million hectares of degraded land by 2030."
+            },
+            {
+              "label": "Kok-Aral model",
+              "text": "Targeted engineering plus basin water-sharing can recover part of a lost water body."
+            },
+            {
+              "label": "Paris Agreement (2015)",
+              "text": "Limit warming to slow ice and reef loss; loss and damage fund agreed in 2022."
+            },
+            {
+              "label": "UNCCD",
+              "text": "Land degradation neutrality by 2030; the Great Green Wall as a regional effort."
+            },
+            {
+              "label": "Basin institutions",
+              "text": "Joint commissions for shared lakes and rivers, with agreed minimum flows."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Changes in critical geographical features are increasingly driven by human action.\" Illustrate with examples of water bodies and ice caps, and discuss their effects. (15 marks)",
+          "steps": [
+            "Intro: quote the syllabus line; features now change within decades; give the four-head frame.",
+            "Water bodies: Aral Sea (diversion), Lake Chad (drought and withdrawal); Indian parallel in Loktak or Wular.",
+            "Ice: Arctic sea ice, Greenland, Hindu Kush Himalaya glaciers (ICIMOD 2023).",
+            "Effects: local climate and dust, sea level (0.20 m since 1901), river flow, fisheries, migration and conflict.",
+            "Flora and fauna: coral bleaching, range shifts, Amazon dieback risk.",
+            "Response: Kok-Aral, Chilika, Great Green Wall, Paris Agreement; limits of restoration.",
+            "Conclusion: act on drivers, not only symptoms. For 10 marks: two water bodies, one ice case, three effects."
+          ],
+          "answer": "From the Aral Sea to Himalayan glaciers, diversion and warming are altering geographical features within decades, with effects on water, livelihoods and security that only action on the drivers can limit."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Illustrate: human-induced change in a geographical feature; wants named case, driver, effect."
+            },
+            {
+              "angle": "Discuss: effects of melting ice caps and glaciers; wants sea level, rivers, routes, feedbacks."
+            },
+            {
+              "angle": "Examine: shrinking of inland water bodies; wants Aral, Chad and an Indian lake compared."
+            },
+            {
+              "angle": "Analyse: effects of such changes on flora and fauna; wants coral, polar and mountain species."
+            },
+            {
+              "angle": "Suggest measures: restoring degraded features; wants cases where recovery worked and why."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

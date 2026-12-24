@@ -1,0 +1,338 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-resource-geopolitics",
+  "title": "Resource geopolitics: uneven distribution of oil, minerals and water",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "7fce5b51-7cc6-42a9-bfdc-52e9dafe946d",
+    "microtopic_name": "Resource geopolitics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XII, Fundamentals of Human Geography, Chapters on Primary Activities and International Trade",
+    "NCERT Class XII, India: People and Economy, Chapter 7 (Mineral and Energy Resources)",
+    "Ministry of Mines, Critical Minerals for India: Report of the Committee on Identification of Critical Minerals (June 2023)",
+    "International Energy Agency, Global Critical Minerals Outlook 2024; United Nations Convention on the Law of the Sea (1982)"
+  ],
+  "one_line": "Key resources are concentrated in a few regions and move through a few chokepoints; that geography gives producers leverage and pushes importers such as India to diversify and stockpile.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "opec",
+      "prompt": "When was OPEC formed, and what is OPEC+?",
+      "answer": "OPEC in 1960 at Baghdad; OPEC+ (2016) adds Russia and other non-member producers for joint output decisions.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "hormuz",
+      "prompt": "Why does the Strait of Hormuz matter?",
+      "answer": "About one-fifth of the world's oil consumption passes through it, from the Persian Gulf to the Arabian Sea.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "triangle",
+      "prompt": "What is the lithium triangle?",
+      "answer": "The salt-flat region shared by Chile, Argentina and Bolivia, holding a large share of the world's lithium resources.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cobalt",
+      "prompt": "Which country dominates cobalt mining?",
+      "answer": "The Democratic Republic of the Congo, with about 70 per cent of mine output.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "china",
+      "prompt": "Where is China's leverage in critical minerals?",
+      "answer": "In processing: it refines the majority of the world's rare earths, lithium, cobalt and graphite, whatever the country of mining.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "list",
+      "prompt": "How many critical minerals has India identified?",
+      "answer": "Thirty, in the Ministry of Mines list of June 2023.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "curse",
+      "prompt": "What is the resource curse?",
+      "answer": "The tendency of resource-rich countries to show slower growth, weaker institutions and more conflict than resource-poor ones.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Idea",
+              "text": "Resource geopolitics is the use of control over the location, supply and transit of natural resources to gain political or economic leverage."
+            },
+            {
+              "label": "Basis in geography",
+              "text": "Geology places resources unevenly; demand centres lie elsewhere; trade must cross narrow sea lanes."
+            },
+            {
+              "label": "Legal anchors",
+              "text": "Permanent sovereignty over natural resources (UN General Assembly resolution 1803 of **1962**); **UNCLOS, 1982** for the seabed."
+            },
+            {
+              "label": "Shift under way",
+              "text": "From fossil fuels (oil, gas) to the minerals of the energy transition (lithium, cobalt, nickel, copper, rare earths)."
+            },
+            {
+              "label": "India's position",
+              "text": "A large importer of crude oil, gas, coking coal and most critical minerals; an exporter of iron ore and refined products."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"World agricultural and mineral producers: leading countries and regions\" holds the producer rankings; this sheet keeps only what an answer needs."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Oil and gas",
+              "Reserves concentrated around the Persian Gulf, Russia and the Americas",
+              "OPEC members hold the bulk of proved crude reserves; oil shocks of 1973 and 1979"
+            ],
+            [
+              "Critical minerals",
+              "Mining is concentrated, processing more so",
+              "Congo for cobalt, Indonesia for nickel, Australia and Chile for lithium, China for refining"
+            ],
+            [
+              "Chokepoints",
+              "Narrow straits carry most seaborne energy",
+              "Hormuz, Malacca, Bab-el-Mandeb, Suez; Red Sea diversions from late 2023"
+            ],
+            [
+              "Water",
+              "Shared rivers give upstream States leverage",
+              "Nile and the Grand Ethiopian Renaissance Dam; Mekong; Indus; Brahmaputra"
+            ],
+            [
+              "Polar and seabed",
+              "Melting ice and deep-sea mining open new claims",
+              "Arctic Council (1996); International Seabed Authority contracts"
+            ],
+            [
+              "Food and fertiliser",
+              "Few exporters of wheat, potash and phosphate",
+              "Black Sea grain disruption in 2022; Morocco's phosphate"
+            ],
+            [
+              "South Asia",
+              "Complementary endowments, limited trade",
+              "Nepal and Bhutan hydropower; Bangladesh gas; Afghanistan's untapped minerals"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UN resolution 1803",
+              "1962",
+              "Sovereignty of States over their natural resources"
+            ],
+            [
+              "OPEC",
+              "1960",
+              "Producer cartel; oil embargo of 1973"
+            ],
+            [
+              "UNCLOS",
+              "1982",
+              "EEZ rights; seabed as common heritage"
+            ],
+            [
+              "Indian Strategic Petroleum Reserves",
+              "2005 onward",
+              "5.33 million tonnes at Visakhapatnam, Mangaluru and Padur"
+            ],
+            [
+              "KABIL (Khanij Bidesh India Ltd)",
+              "2019",
+              "Joint venture of three public-sector firms to acquire mineral assets abroad"
+            ],
+            [
+              "India's Arctic Policy",
+              "2022",
+              "Six pillars, including science, resources and connectivity"
+            ],
+            [
+              "Minerals Security Partnership",
+              "2023",
+              "India joined the group of consumer countries securing supply chains"
+            ],
+            [
+              "National Critical Mineral Mission",
+              "2025",
+              "Exploration, overseas acquisition, recycling and stockpiling"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Import dependence",
+              "text": "India imports most of its crude oil and nearly all its lithium, cobalt and nickel."
+            },
+            {
+              "label": "Concentration risk",
+              "text": "A single country's export control or a blocked strait can interrupt supply; chokepoints cannot be bypassed cheaply."
+            },
+            {
+              "label": "Resource curse",
+              "text": "Rent-seeking, conflict and 'Dutch disease' in producer States; Niger Delta and eastern Congo."
+            },
+            {
+              "label": "Resource nationalism",
+              "text": "Export bans and nationalisation (Indonesia's nickel ore ban, 2020) raise prices for importers."
+            },
+            {
+              "label": "Environmental and social cost",
+              "text": "Mining in water-scarce salt flats and conflict zones; child labour in artisanal cobalt."
+            }
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "crude-dep",
+              "claim": "India's import dependence for crude oil (on consumption basis)",
+              "value": "About 88 per cent in 2024-25",
+              "as_of": "2025-03-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Petroleum Planning and Analysis Cell, Ministry of Petroleum and Natural Gas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Diversified crude sourcing across West Asia, Russia, Africa and the Americas; strategic reserves; International Solar Alliance (2015)."
+            },
+            {
+              "label": "Done",
+              "text": "MMDR Amendment Act, 2023 (auction of critical-mineral blocks); KABIL's lithium exploration agreement in Argentina (2024)."
+            },
+            {
+              "label": "Committee on critical minerals (2023)",
+              "text": "A centre of excellence, periodic review of the list, and recycling."
+            },
+            {
+              "label": "National Critical Mineral Mission (2025)",
+              "text": "Domestic exploration by GSI, overseas assets, processing parks and a stockpile."
+            },
+            {
+              "label": "Partnerships",
+              "text": "Minerals Security Partnership, Quad and bilateral arrangements with Australia for supply-chain resilience."
+            },
+            {
+              "label": "Demand side",
+              "text": "Ethanol blending, electric mobility, renewables and urban mining reduce exposure to imports."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The geography of energy transition is replacing one set of resource dependencies with another.\" Discuss with reference to the world distribution of critical minerals. (15 marks)",
+          "steps": [
+            "Intro: fossil-fuel geopolitics centred on the Persian Gulf and chokepoints; transition shifts demand to minerals.",
+            "Distribution: lithium (Australia, lithium triangle), cobalt (Congo), nickel (Indonesia), rare earths (China); processing concentrated in China.",
+            "New dependencies: concentration higher than oil; export controls; long mine lead times.",
+            "What differs: minerals are stock, not flow; recycling and substitution can loosen the hold.",
+            "India: thirty critical minerals (2023); KABIL, auctions, National Critical Mineral Mission, partnerships.",
+            "Conclusion: security lies in diversification, processing capacity and circularity, not in self-sufficiency alone.",
+            "For 10 marks: distribution in a table, two risks, two responses."
+          ],
+          "answer": "Critical minerals are more concentrated than oil, especially in processing, so the energy transition demands diversified sourcing, domestic exploration and recycling."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: uneven distribution of a key resource and its consequences; wants regions, trade routes, leverage."
+            },
+            {
+              "angle": "Examine: resource-rich regions that remain poor or conflict-prone; wants the resource-curse argument and counter-examples such as Botswana and Norway."
+            },
+            {
+              "angle": "Analyse: India's vulnerabilities in energy and mineral supply; wants numbers, chokepoints, policy response."
+            },
+            {
+              "angle": "Comment: Arctic or seabed resources as a new frontier; wants law (UNCLOS), environment and India's stake."
+            },
+            {
+              "angle": "Evaluate: water as a geopolitical resource in South Asia; wants treaties and each side's stated position."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

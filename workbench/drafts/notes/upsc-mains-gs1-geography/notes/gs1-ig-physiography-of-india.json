@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-ig-physiography-of-india",
+  "title": "Physiography of India: six divisions and their significance",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Physical Geography of India, Human Geography, and Economic Geography",
+    "topic_id": "8be4831e-7647-4927-bc24-11040d38e4df",
+    "microtopic_id": "8200f61d-5986-4b57-bb7b-38337bef8000",
+    "microtopic_name": "Physiography of India"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, India: Physical Environment, Chapter 2 (Structure and Physiography)",
+    "NCERT Class IX, Contemporary India I, Chapter 2 (Physical Features of India)",
+    "Geological Survey of India, Seismotectonic Atlas of India and its Environs",
+    "Survey of India and National Hydrographic Office (coastline measurement)"
+  ],
+  "one_line": "India joins a young fold mountain arc, an alluvial trough and an ancient plateau; each division offers a distinct resource base and a distinct hazard, which is why regional planning must differ.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "six",
+      "prompt": "Name the six physiographic divisions.",
+      "answer": "Northern and north-eastern mountains, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains and the Islands.",
+      "section_key": "core"
+    },
+    {
+      "key": "ranges",
+      "prompt": "Name the three parallel ranges of the Himalaya.",
+      "answer": "Greater Himalaya (Himadri), Lesser Himalaya (Himachal) and the Shiwalik; the Trans-Himalaya (Karakoram, Ladakh, Zaskar) lies to the north.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "plain",
+      "prompt": "What are bhabar, terai, bhangar and khadar?",
+      "answer": "Pebble belt at the foothills; marshy belt where streams re-emerge; old alluvium above flood level; new alluvium of the floodplain.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ghats",
+      "prompt": "How do the Western and Eastern Ghats differ?",
+      "answer": "Western: continuous, higher (900 to 1,600 m), source of peninsular rivers. Eastern: broken by rivers, lower; they meet at the Nilgiris.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "coasts",
+      "prompt": "How do the two coasts differ?",
+      "answer": "West: narrow, submergent in parts, estuaries and backwaters. East: broad, emergent, with large deltas.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "islands",
+      "prompt": "What is the origin of the two island groups?",
+      "answer": "Andaman and Nicobar: summits of a submerged fold range with volcanoes. Lakshadweep: coral atolls.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "peak",
+      "prompt": "Which are the highest peaks of the peninsula?",
+      "answer": "Anamudi (2,695 m) in the Western Ghats; Mahendragiri and Jindhagada in the Eastern Ghats.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Three geological units",
+              "text": "Peninsular block (old, stable), Himalaya (young, weak, flexible), Indo-Ganga-Brahmaputra plain (alluvial fill of a foredeep)."
+            },
+            {
+              "label": "Six divisions",
+              "text": "Mountains, plains, plateau, desert, coasts, islands."
+            },
+            {
+              "label": "Himalaya",
+              "text": "About **2,400 km** long arc from the Indus gorge to the Brahmaputra bend; three parallel ranges plus the Trans-Himalaya; Purvanchal hills in the east."
+            },
+            {
+              "label": "Plateau",
+              "text": "Central Highlands (Malwa, Bundelkhand, Chotanagpur) and the Deccan, tilted east; rift valleys of the Narmada and Tapi."
+            },
+            {
+              "label": "Islands and coast",
+              "text": "Two island groups; a long coastline that gives India a large exclusive economic zone."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Physiography of India: mountains, plains, plateau, coasts and islands\" holds ranges, passes, peaks and sub-divisions; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "himalaya",
+          "svg": "<svg viewBox=\"0 0 600 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"South to north section across the Himalaya\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><path d=\"M20,160 L130,160 L165,138 L200,150 L260,105 L300,120 L370,35 L410,70 L450,85 L580,80 L580,175 L20,175 Z\" fill=\"#fbeadf\" stroke=\"#555\" stroke-width=\"1.5\" opacity=\"1\"/><line x1=\"135\" y1=\"172\" x2=\"163\" y2=\"120\" stroke=\"#c05621\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"137\" y=\"186\" font-size=\"10\" text-anchor=\"middle\" fill=\"#c05621\">HFT</text><line x1=\"215\" y1=\"172\" x2=\"243\" y2=\"120\" stroke=\"#c05621\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"217\" y=\"186\" font-size=\"10\" text-anchor=\"middle\" fill=\"#c05621\">MBT</text><line x1=\"320\" y1=\"172\" x2=\"348\" y2=\"120\" stroke=\"#c05621\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"322\" y=\"186\" font-size=\"10\" text-anchor=\"middle\" fill=\"#c05621\">MCT</text><line x1=\"455\" y1=\"172\" x2=\"483\" y2=\"96\" stroke=\"#c05621\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"457\" y=\"186\" font-size=\"10\" text-anchor=\"middle\" fill=\"#c05621\">ITSZ</text><text x=\"70\" y=\"150\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Northern Plains</text><text x=\"165\" y=\"128\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Shiwalik</text><text x=\"255\" y=\"95\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Lesser Himalaya</text><text x=\"370\" y=\"26\" font-size=\"11\" text-anchor=\"middle\" fill=\"#222\" font-weight=\"bold\">Greater Himalaya</text><text x=\"520\" y=\"70\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Trans-Himalaya, Tibet</text><text x=\"25\" y=\"20\" font-size=\"11\" text-anchor=\"start\" fill=\"#555\">South</text><text x=\"575\" y=\"20\" font-size=\"11\" text-anchor=\"end\" fill=\"#555\">North</text></svg>",
+          "alt": "Profile rising from the Northern Plains through the Shiwalik, Lesser and Greater Himalaya to the Trans-Himalaya, with four thrust zones marked between them.",
+          "caption": "Three parallel ranges separated by thrusts: Himalayan Frontal, Main Boundary and Main Central; the Indus-Tsangpo Suture marks the plate junction."
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "coast",
+              "claim": "Length of India's coastline, mainland and islands",
+              "value": "11,098.81 km on the revised measurement; earlier figure 7,516.6 km",
+              "as_of": "2024-12-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-20",
+              "institution": "Ministry of Home Affairs Annual Report; National Hydrographic Office"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Division",
+            "Resource base",
+            "Hazard and constraint"
+          ],
+          "rows": [
+            [
+              "Northern mountains",
+              "Climatic barrier; source of perennial rivers; forests, hydropower",
+              "Earthquakes, landslides, glacial lake floods; fragile slopes"
+            ],
+            [
+              "Northern Plains",
+              "Deep alluvium, flat land, groundwater; densest settlement",
+              "Floods in the east, waterlogging and salinity in the west"
+            ],
+            [
+              "Peninsular Plateau",
+              "Minerals, black soil, hydropower sites",
+              "Hard-rock aquifers, drought in the rain shadow"
+            ],
+            [
+              "Indian Desert",
+              "Solar and wind potential; Indira Gandhi Canal farming",
+              "Aridity, dune movement, salinity"
+            ],
+            [
+              "Coastal Plains",
+              "Ports, fisheries, deltas, backwaters",
+              "Cyclones on the east coast; erosion and sea-level rise"
+            ],
+            [
+              "Islands",
+              "Strategic location near the Malacca Strait and sea lanes; coral reefs",
+              "Tsunami, limited fresh water, ecological sensitivity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Burrard's regional division of the Himalaya",
+              "1907",
+              "Punjab, Kumaon, Nepal and Assam Himalaya by river gorges"
+            ],
+            [
+              "Indian plate collision",
+              "40 to 50 million years ago",
+              "Origin of the Himalaya; continuing uplift"
+            ],
+            [
+              "Western Ghats",
+              "2012",
+              "UNESCO World Heritage (39 sites)"
+            ],
+            [
+              "Gadgil and Kasturirangan reports",
+              "2011, 2013",
+              "Ecologically sensitive areas in the Western Ghats"
+            ],
+            [
+              "Sagarmala",
+              "2015",
+              "Port-led use of the coastline"
+            ],
+            [
+              "NITI Aayog island development",
+              "2017 onward",
+              "Holistic development of selected islands"
+            ],
+            [
+              "Great Nicobar project",
+              "2022",
+              "Environmental clearance for a port, airport and township; challenged before the National Green Tribunal"
+            ],
+            [
+              "Majuli",
+              "2016",
+              "River island made a district; erosion by the Brahmaputra"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Himalayan fragility",
+              "text": "Road widening, tunnels and hydropower on young, sheared rock; Joshimath subsidence in 2023."
+            },
+            {
+              "label": "Plains under stress",
+              "text": "Falling water tables in the west, floods and arsenic in the east, loss of farmland to cities."
+            },
+            {
+              "label": "Plateau degradation",
+              "text": "Mining, deforestation and soil erosion in Chotanagpur and the Western Ghats."
+            },
+            {
+              "label": "Coastal squeeze",
+              "text": "About a third of the coastline is eroding; ports and seawalls shift erosion."
+            },
+            {
+              "label": "Island trade-off",
+              "text": "Strategic and economic projects against forest, coral and tribal protection; the Great Nicobar project is supported on strategic grounds and opposed on ecological and tribal-rights grounds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National Mission for Sustaining the Himalayan Ecosystem (2010); Coastal Regulation Zone and Island Protection Zone notifications (2019)."
+            },
+            {
+              "label": "Done",
+              "text": "Desert Development Programme and Indira Gandhi Canal; Green Wall proposal along the Aravalli."
+            },
+            {
+              "label": "Gadgil and Kasturirangan panels",
+              "text": "Graded regulation of the Western Ghats."
+            },
+            {
+              "label": "NDMA and Supreme Court (2023)",
+              "text": "Carrying-capacity assessment of Himalayan towns."
+            },
+            {
+              "label": "Regional planning",
+              "text": "Hill-area, desert, coastal and island plans with separate norms, as the Planning Commission's area programmes did."
+            },
+            {
+              "label": "Integrated coastal zone management",
+              "text": "Shoreline management plans based on sediment cells (National Centre for Coastal Research)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Bring out the significance of the physiographic divisions of India for its economy and for its exposure to natural hazards. (15 marks)",
+          "steps": [
+            "Intro: three geological units, six divisions; draw the Himalayan section or a sketch map.",
+            "Mountains: rivers, climate barrier, hydropower, tourism; earthquakes and landslides.",
+            "Plains: agriculture, groundwater, dense networks; floods and waterlogging.",
+            "Plateau and desert: minerals, black soil, solar; drought and hard-rock water scarcity.",
+            "Coasts and islands: ports, fisheries, EEZ, strategic reach; cyclones, erosion, tsunami.",
+            "Interdependence: Himalayan silt builds the plains; plateau minerals feed coastal industry.",
+            "Conclusion: region-specific planning that respects carrying capacity. For 10 marks: a three-column table (division, resource, hazard)."
+          ],
+          "answer": "Each physiographic division pairs a resource with a hazard, mountains with water and landslides, plains with soil and floods, coasts with ports and cyclones, so development norms must be region-specific."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: significance of the Himalaya or the Northern Plains; wants climatic, economic and strategic roles."
+            },
+            {
+              "angle": "Compare: Western and Eastern Ghats, or the two coastal plains; wants a table with consequences."
+            },
+            {
+              "angle": "Examine: ecological fragility of the Himalaya or Western Ghats; wants geology, development pressure, panel views."
+            },
+            {
+              "angle": "Analyse: strategic and ecological significance of the island territories; wants both, without verdict."
+            },
+            {
+              "angle": "Account for: mineral wealth of the plateau or fertility of the plains; wants geological origin."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

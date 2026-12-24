@@ -1,0 +1,335 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs1-wg-tsunami",
+  "title": "Tsunami: causes, behaviour and India's warning system",
+  "subject": "upsc-cse-mains-gs1",
+  "topic_ref": {
+    "topic_name": "Geography (World Physical Geography)",
+    "topic_id": "1036fb9f-4bd6-4dd4-90a5-f1ac61902896",
+    "microtopic_id": "e2e59dbf-8916-47fa-8c5c-c6702699ddea",
+    "microtopic_name": "Tsunami"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "NCERT Class XI, Fundamentals of Physical Geography, Chapter 3 (Interior of the Earth)",
+    "National Disaster Management Authority, Guidelines on Management of Tsunamis (2010)",
+    "Indian National Centre for Ocean Information Services, Indian Tsunami Early Warning Centre",
+    "UNESCO Intergovernmental Oceanographic Commission, Indian Ocean Tsunami Warning and Mitigation System"
+  ],
+  "one_line": "A tsunami is a train of long waves set off by sudden displacement of the sea floor; warning within minutes and evacuation to high ground are the only effective defence.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "word",
+      "prompt": "What does 'tsunami' mean?",
+      "answer": "'Harbour wave' in Japanese; a series of long-period waves, not a tidal wave.",
+      "section_key": "core"
+    },
+    {
+      "key": "cause",
+      "prompt": "What causes most tsunamis?",
+      "answer": "Shallow undersea thrust earthquakes at subduction zones; also submarine landslides, volcanic eruptions and, rarely, impacts.",
+      "section_key": "core"
+    },
+    {
+      "key": "speed",
+      "prompt": "How fast does a tsunami travel in the deep ocean?",
+      "answer": "About 700 to 800 km per hour in 4,000 m of water; speed equals the square root of gravity times depth.",
+      "section_key": "core"
+    },
+    {
+      "key": "y2004",
+      "prompt": "What happened on 26 December 2004?",
+      "answer": "A magnitude 9.1 earthquake off Sumatra sent a tsunami across the Indian Ocean; about 2,30,000 died in 14 countries.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "itewc",
+      "prompt": "Where is India's tsunami warning centre?",
+      "answer": "At INCOIS, Hyderabad; the Indian Tsunami Early Warning Centre has operated since October 2007.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "zones",
+      "prompt": "Which two subduction zones threaten India?",
+      "answer": "Andaman-Sumatra in the east and Makran, off Pakistan and Iran, in the west (tsunami of 1945).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ready",
+      "prompt": "Which Indian villages were first recognised as 'Tsunami Ready'?",
+      "answer": "Venkatraipur and Noliasahi in Odisha, by UNESCO-IOC in 2020.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "A series of ocean waves of very long wavelength caused by sudden vertical displacement of a large volume of water."
+            },
+            {
+              "label": "Causes",
+              "text": "Undersea **thrust earthquakes** (usually magnitude 7.5 or more, shallow focus), submarine landslides, volcanic collapse, meteorite impact."
+            },
+            {
+              "label": "Behaviour",
+              "text": "In deep water, low (**under 1 m**) and fast (**700 to 800 km per hour**); on the shelf it slows and its height rises (shoaling)."
+            },
+            {
+              "label": "Warning sign",
+              "text": "The sea may first withdraw far from the shore (drawback) before the crest arrives; several waves follow over hours."
+            },
+            {
+              "label": "Belt",
+              "text": "About four-fifths occur around the Pacific 'Ring of Fire'."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims link: the Prelims note \"Movements of ocean water: waves, tides and currents\" holds wave terminology and tide types; this sheet keeps only what an answer needs."
+        },
+        {
+          "type": "svg_figure",
+          "key": "shoaling",
+          "svg": "<svg viewBox=\"0 0 580 190\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tsunami shoaling\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker><marker id=\"b\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#2b6cb0\"/></marker><marker id=\"c\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#c05621\"/></marker></defs><path d=\"M20,60 Q60,52 100,60 T180,60 T260,60 Q330,58 380,52 Q430,30 470,20 Q500,40 510,86 L250,150 L20,150 Z\" fill=\"#e6eef7\" stroke=\"none\" stroke-width=\"1.5\" opacity=\"1\"/><path d=\"M20,150 L250,150 L560,70 L560,186 L20,186 Z\" fill=\"#fbeadf\" stroke=\"#555\" stroke-width=\"1.5\" opacity=\"1\"/><path d=\"M20,60 Q60,52 100,60 T180,60 T260,60 Q330,58 380,52 Q430,30 470,20 Q500,40 510,86\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"2.5\" opacity=\"1\"/><line x1=\"110\" y1=\"150\" x2=\"150\" y2=\"136\" stroke=\"#c05621\" stroke-width=\"2\"/><line x1=\"130\" y1=\"138\" x2=\"130\" y2=\"108\" stroke=\"#c05621\" stroke-width=\"2\" marker-end=\"url(#c)\"/><text x=\"135\" y=\"174\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Sea bed displaced by thrust fault</text><text x=\"140\" y=\"30\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Open sea: under 1 m high,</text><text x=\"140\" y=\"44\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">700 to 800 km per hour</text><text x=\"440\" y=\"160\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">Shelf slows the wave</text><text x=\"400\" y=\"14\" font-size=\"11\" text-anchor=\"end\" fill=\"#222\">Coast: wave piles up</text><line x1=\"200\" y1=\"100\" x2=\"330\" y2=\"100\" stroke=\"#2b6cb0\" stroke-width=\"1.5\" marker-end=\"url(#b)\"/><text x=\"265\" y=\"92\" font-size=\"10\" text-anchor=\"middle\" fill=\"#222\">long wavelength, 100 to 200 km</text></svg>",
+          "alt": "A sea-floor fault lifts the water column; the wave is low and fast in deep water and rises steeply as the sea bed shallows near the coast.",
+          "caption": "Speed depends on depth: as the wave slows on the shelf its height multiplies."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Subduction earthquake",
+              "Sea floor lifted along a long rupture",
+              "Sumatra-Andaman, 2004 (9.1); Tohoku, 2011 (9.0)"
+            ],
+            [
+              "Volcanic",
+              "Eruption, caldera collapse or flank slide",
+              "Krakatoa, 1883; Anak Krakatau, 2018; Hunga Tonga, 2022"
+            ],
+            [
+              "Landslide",
+              "Local but extremely high waves",
+              "Lituya Bay, Alaska, 1958"
+            ],
+            [
+              "India, east",
+              "Andaman-Sumatra zone; minutes to the islands, about two hours to the mainland",
+              "2004: Nicobar, Nagapattinam, Kerala coast"
+            ],
+            [
+              "India, west",
+              "Makran zone",
+              "1945 tsunami reached the Gujarat and Mumbai coasts"
+            ],
+            [
+              "Cascading risk",
+              "Coastal industry and nuclear plants",
+              "Fukushima Daiichi, 2011; Kalpakkam was shut safely in 2004"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Krakatoa",
+              "1883",
+              "Volcanic tsunami; about 36,000 deaths"
+            ],
+            [
+              "Makran earthquake",
+              "1945",
+              "Proof that the Arabian Sea coast is exposed"
+            ],
+            [
+              "Indian Ocean tsunami",
+              "2004",
+              "Over 10,000 deaths in India; no warning system existed in the ocean"
+            ],
+            [
+              "Disaster Management Act",
+              "2005",
+              "Passed in the following year; NDMA and NDRF"
+            ],
+            [
+              "Indian Tsunami Early Warning Centre",
+              "2007",
+              "Bulletins within about ten minutes of an earthquake"
+            ],
+            [
+              "NDMA tsunami guidelines",
+              "2010",
+              "Risk assessment, coastal land use, awareness"
+            ],
+            [
+              "Tohoku, Japan",
+              "2011",
+              "Sea walls overtopped; nuclear accident"
+            ],
+            [
+              "World Tsunami Awareness Day",
+              "2015",
+              "5 November, by UN General Assembly resolution"
+            ],
+            [
+              "Pichavaram and Muthupet mangroves",
+              "2004",
+              "Villages behind mangroves suffered less (M. S. Swaminathan Research Foundation study)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Short lead time",
+              "text": "The Andaman and Nicobar Islands lie minutes from the source; warning must reach people almost instantly."
+            },
+            {
+              "label": "Rare event",
+              "text": "Long gaps between tsunamis erode awareness and drills."
+            },
+            {
+              "label": "Coastal build-up",
+              "text": "Ports, tourism and housing crowd the low shore; natural buffers of dunes and mangroves are removed."
+            },
+            {
+              "label": "Non-seismic sources",
+              "text": "Volcanic and landslide tsunamis give little or no seismic warning, as in 2018 and 2022."
+            },
+            {
+              "label": "Last mile",
+              "text": "Fishers at sea, tourists and remote hamlets may not receive or understand alerts."
+            },
+            {
+              "label": "Instrument upkeep",
+              "text": "Deep-ocean buoys and tide gauges are costly to maintain and prone to damage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "ITEWC with seismic stations, bottom-pressure recorders and tide gauges; it is a Tsunami Service Provider for 25 Indian Ocean countries."
+            },
+            {
+              "label": "Done",
+              "text": "Regular IOWave mock drills; 'Tsunami Ready' recognition for Odisha villages (2020)."
+            },
+            {
+              "label": "NDMA (2010)",
+              "text": "Vulnerability maps, vertical evacuation shelters, and tsunami-safe siting of lifeline buildings."
+            },
+            {
+              "label": "Coastal Regulation Zone, 2019",
+              "text": "Protect mangroves, dunes and the no-development zone as bio-shields."
+            },
+            {
+              "label": "Swaminathan Committee (2005)",
+              "text": "Coastal zone management based on vulnerability, with mangrove and shelterbelt restoration."
+            },
+            {
+              "label": "Community",
+              "text": "Signage, sirens, school drills and the rule 'strong shaking or receding sea, move uphill'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the causes and characteristics of tsunamis. How far has India's preparedness improved since 2004? (15 marks)",
+          "steps": [
+            "Intro: define; long waves from sudden displacement of water; 26 December 2004.",
+            "Causes: subduction earthquakes, volcanic collapse, landslides; Andaman-Sumatra and Makran zones for India.",
+            "Characteristics: speed and wavelength in deep water, shoaling and drawback at the coast; draw the profile.",
+            "Impact in 2004: over 10,000 deaths in India; Nicobar and Tamil Nadu; saline farmland, lost boats.",
+            "Since then: Disaster Management Act 2005, ITEWC 2007, NDMA 2010 guidelines, drills, 'Tsunami Ready'.",
+            "Gaps: minutes of lead time in the islands, non-seismic sources, coastal construction.",
+            "Conclusion: detection is solved; dissemination and land use are the unfinished part. For 10 marks: merge impact into the intro."
+          ],
+          "answer": "India moved from no warning in 2004 to a regional warning provider; the remaining risk lies in last-mile communication and construction on exposed coasts."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: causes and effects of tsunamis; wants mechanism, wave behaviour, examples."
+            },
+            {
+              "angle": "Explain: why tsunami waves grow near the coast; wants depth-speed relation and shoaling."
+            },
+            {
+              "angle": "Evaluate: India's tsunami early warning system; wants ITEWC, service-provider role, gaps."
+            },
+            {
+              "angle": "Examine: role of mangroves and coastal regulation in mitigation; wants evidence and limits."
+            },
+            {
+              "angle": "Compare: tsunami and storm surge; wants cause, warning time, area affected."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
