@@ -1,6 +1,6 @@
 # REVIEW: UPSC Mains GS2 revision notes (run MAINS-GS2)
 
-Built 2026-12-24. 70 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
+Built 2026-12-24. 76 of 84 units written. No web access in this run: every fact is from memory or carried from the Prelims neighbour notes, as marked below.
 
 ## Notes
 
@@ -76,12 +76,18 @@ Built 2026-12-24. 70 of 84 units written. No web access in this run: every fact 
 | `gs2-ir-major-powers` | Major powers | 930 | 7 | 0 |
 | `gs2-ir-multilateral-relations` | Multilateral relations | 906 | 7 | 0 |
 | `gs2-ir-security-challenges-indian-ocean-region` | Security challenges in the Indian Ocean Region | 936 | 7 | 1 requested |
+| `gs2-inst-recent-electoral-political-process-reform` | Recent developments: electoral & political-process reform | 965 | 7 | 0 |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | Recent developments: federalism, reservation & constitutional status | 955 | 7 | 0 |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | Recent developments: judiciary, rights & rule of law | 960 | 7 | 0 |
+| `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | Recent developments: delivery mechanisms & sectoral missions | 848 | 6 | 0 |
+| `gs2-gov-recent-digital-governance-information-regimes` | Recent developments: digital governance & information regimes | 946 | 7 | 0 |
+| `gs2-gov-recent-governance-indices-accountability` | Recent developments: governance indices & accountability | 861 | 6 | 0 |
 
 ## Facts to verify
 
 ### A. Figure blocks
 
-83 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
+122 entries, each with `as_of` and `stale_by`. Rows marked **(P)** repeat a value already asserted in a Prelims neighbour note and need the same check; they were not independently confirmed here.
 
 | note | claim | value written | as_of | stale_by | check with |
 |---|---|---|---|---|---|
@@ -168,6 +174,45 @@ Built 2026-12-24. 70 of 84 units written. No web access in this run: every fact 
 | `gs2-ir-multilateral-relations` | **(P)** G20 presidency for 2026 | United States; summit scheduled at Miami, 14-15 December 2026; outcome to be checked | 2026-12-13 | 2027-03-31 | G20; Ministry of External Affairs |
 | `gs2-ir-multilateral-relations` | **(P)** IORA chair | India, 2025-27 | 2025-11-01 | 2027-06-01 | Indian Ocean Rim Association |
 | `gs2-ir-security-challenges-indian-ocean-region` | **(P)** UK-Mauritius treaty on the Chagos Archipelago | Signed 22 May 2025 with a 99-year lease of Diego Garcia; ratification stalled in 2026 | 2026-06-30 | 2027-03-31 | Ministry of External Affairs |
+| `gs2-inst-recent-electoral-political-process-reform` | Special Intensive Revision of electoral rolls | Begun in Bihar in June 2025; extended to 12 States and Union Territories from November 2025 | 2025-11-04 | 2027-03-31 | Election Commission of India |
+| `gs2-inst-recent-electoral-political-process-reform` | Supreme Court on the Bihar revision | Interim orders: publish deleted names with reasons; accept Aadhaar as a twelfth document | 2025-09-08 | 2027-03-31 | Supreme Court of India |
+| `gs2-inst-recent-electoral-political-process-reform` | **(P)** Constitution (129th Amendment) Bill, 2024 on simultaneous elections | Before a Joint Parliamentary Committee; not passed | 2026-07-11 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-inst-recent-electoral-political-process-reform` | **(P)** Constitution (130th Amendment) Bill, 2025 (ministers in custody for 30 days lose office) | Before a Joint Parliamentary Committee; not passed | 2026-07-17 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-inst-recent-electoral-political-process-reform` | **(P)** Constitution (132nd Amendment) Bill, 2026 (Lok Sabha up to 850 seats; delimitation; women's reservation) | Passed by both Houses in December 2026; State ratification and assent awaited | 2026-12-03 | 2027-03-31 | Ministry of Law and Justice |
+| `gs2-inst-recent-electoral-political-process-reform` | **(P)** Chief Election Commissioner | Gyanesh Kumar, since 19 February 2025 | 2025-02-19 | 2027-03-31 | Election Commission of India |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | **(P)** Special Reference No. 1 of 2025 (advisory opinion) | 20 November 2025: no judicially fixed timelines and no deemed assent under Articles 200 and 201 | 2025-11-20 | 2027-03-31 | Supreme Court of India |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | **(P)** Sixteenth Finance Commission (2026-27 to 2030-31) | States' share kept at 41%; income distance 42.5%; new 10% weight for contribution to GDP | 2026-02-01 | 2027-03-31 | Ministry of Finance |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | **(P)** Constitution (132nd Amendment) Bill, 2026 | Passed by both Houses in December 2026: Lok Sabha up to 850 seats, each State's seats up 50%; ratification awaited | 2026-12-03 | 2027-03-31 | Ministry of Law and Justice |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | **(P)** Constitution (131st Amendment) Bill, 2026 | Defeated in the Lok Sabha on 17 April 2026 for want of a two-thirds majority | 2026-04-17 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | **(P)** Census 2027 | Reference date 1 March 2027; digital; caste to be enumerated in the population phase | 2026-01-07 | 2027-03-31 | Office of the Registrar General of India |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | **(P)** Jammu and Kashmir | Union Territory with a legislature; statehood not restored | 2026-10-31 | 2027-03-31 | Ministry of Home Affairs |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | **(P)** President's Rule in Manipur | Imposed 13 February 2025; revoked 4 February 2026 | 2026-02-04 | 2027-03-31 | Ministry of Home Affairs |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | **(P)** Chief Justice of India | Justice Surya Kant, 53rd Chief Justice, since 24 November 2025 | 2025-11-24 | 2027-02-15 | Supreme Court of India |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | **(P)** Sanctioned strength of the Supreme Court | 38 including the Chief Justice, raised from 34 by a 2026 amendment Act | 2026-10-01 | 2027-03-31 | Ministry of Law and Justice |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | **(P)** Removal proceedings against Justice Yashwant Varma | Motion admitted in the Lok Sabha and inquiry committee formed in August 2025; outcome to be checked | 2025-08-12 | 2027-03-31 | Lok Sabha Secretariat |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | Waqf (Amendment) Act, 2025 | In force April 2025; Supreme Court interim order of 15 September 2025 stayed some provisions | 2025-09-15 | 2027-03-31 | Supreme Court of India |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | Tribunals Reforms Act, 2021 | Key tenure and appointment provisions struck down in November 2025 | 2025-11-19 | 2027-03-31 | Supreme Court of India |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | Pending cases in all courts | More than 5 crore, of which about 4.6 crore in district courts | 2025-12-31 | 2027-03-31 | National Judicial Data Grid |
+| `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | **(P)** Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 | Replaced MGNREGA from 1 July 2026; 125 days a household; 60:40 cost sharing | 2026-07-01 | 2027-03-31 | Ministry of Rural Development |
+| `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | Jal Jeevan Mission | Extended to 2028; about 15.7 crore rural households (about 81%) with tap connections | 2025-12-31 | 2027-03-31 | Ministry of Jal Shakti |
+| `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | PM Dhan-Dhaanya Krishi Yojana | Approved July 2025 for 100 low-productivity districts, converging 36 schemes; ₹24,000 crore a year for six years | 2025-07-16 | 2027-03-31 | Ministry of Agriculture and Farmers Welfare |
+| `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | PM Viksit Bharat Rozgar Yojana (employment-linked incentive) | From 1 August 2025; outlay about ₹1 lakh crore; aims at 3.5 crore jobs in two years | 2025-08-01 | 2027-03-31 | Ministry of Labour and Employment |
+| `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | **(P)** Four labour codes | In force from 21 November 2025; central rules finalised 8 May 2026 | 2026-05-08 | 2027-03-31 | Ministry of Labour and Employment |
+| `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | **(P)** GST rate structure | Mainly 5% and 18%, with 40% on sin and luxury goods, from 22 September 2025 | 2025-09-22 | 2027-03-31 | GST Council |
+| `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Digital Personal Data Protection Rules, 2025 | Notified 14 November 2025; phased over 18 months, full compliance due about May 2027 | 2025-11-14 | 2027-03-31 | Ministry of Electronics and Information Technology |
+| `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Data Protection Board of India | Established by notification; chairperson and members not reported as appointed by November 2026 | 2026-11-01 | 2027-03-31 | Ministry of Electronics and Information Technology |
+| `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Section 8(1)(j) of the RTI Act | Substituted text brought into force with the Rules in November 2025 | 2025-11-14 | 2027-03-31 | Department of Personnel and Training |
+| `gs2-gov-recent-digital-governance-information-regimes` | **(P)** India AI Impact Summit | New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies | 2026-02-21 | 2027-03-31 | Ministry of Electronics and Information Technology |
+| `gs2-gov-recent-digital-governance-information-regimes` | IT Rules amendment on synthetically generated information | Notified February 2026: mandatory labelling of AI-generated content and shorter takedown time | 2026-02-10 | 2027-03-31 | Ministry of Electronics and Information Technology |
+| `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Chief Information Commissioner | Raj Kumar Goyal, sworn in 15 December 2025 | 2025-12-15 | 2027-03-31 | Central Information Commission |
+| `gs2-gov-recent-digital-governance-information-regimes` | **(P)** Telecommunications Act, 2023 | In force in phases from 26 June 2024; authorisation provisions notified in 2026 | 2026-08-21 | 2027-03-31 | Department of Telecommunications |
+| `gs2-gov-recent-governance-indices-accountability` | **(P)** Corruption Perceptions Index 2025 | India 91 of 182, score 39 | 2026-02-10 | 2027-03-31 | Transparency International (non-official) |
+| `gs2-gov-recent-governance-indices-accountability` | **(P)** World Press Freedom Index 2026 | India 157 of 180 (151 in 2025) | 2026-04-30 | 2027-03-31 | Reporters Without Borders (non-official) |
+| `gs2-gov-recent-governance-indices-accountability` | **(P)** Human Development Report 2026 | India 127 of 193; HDI 0.700, 'high' category for the first time | 2026-12-01 | 2027-06-01 | United Nations Development Programme |
+| `gs2-gov-recent-governance-indices-accountability` | **(P)** Global Hunger Index 2026 | India 100 of 122, score 24.1 | 2026-10-14 | 2027-03-31 | Concern Worldwide and Welthungerhilfe (non-official) |
+| `gs2-gov-recent-governance-indices-accountability` | **(P)** Global Innovation Index 2025; Global Gender Gap Index 2025 | 38 of 139; 131 of 148 | 2025-09-16 | 2027-03-31 | WIPO; World Economic Forum (non-official) |
+| `gs2-gov-recent-governance-indices-accountability` | Sustainable Development Report 2025 | India 99 of 167, its first entry into the top 100 | 2025-06-24 | 2027-03-31 | UN Sustainable Development Solutions Network (non-official) |
+| `gs2-gov-recent-governance-indices-accountability` | **(P)** Chairperson of the Lokpal | Justice A. M. Khanwilkar, since 10 March 2024 | 2024-03-10 | 2027-03-31 | Lokpal of India |
 
 
 
@@ -204,6 +249,12 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-ir-evolution-and-principles-of-foreign-policy` | Assessment of current foreign policy; positions on Ukraine and West Asia. |
 | `gs2-ir-india-and-neighbours` | Pakistan and China policy; developments in Bangladesh; Katchatheevu. |
 | `gs2-ir-major-powers` | India-US trade dispute; Russia policy; China policy. |
+| `gs2-inst-recent-electoral-political-process-reform` | Special Intensive Revision; 2023 appointments Act; simultaneous elections; 130th Amendment Bill. |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | Governors and assent; delimitation; caste enumeration; reservation ceiling; Jammu and Kashmir and Ladakh. |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | New criminal codes; Waqf (Amendment) Act, 2025; Places of Worship Act; collegium; judicial removal proceedings. |
+| `gs2-gov-recent-delivery-mechanisms-sectoral-missions` | VB-G RAM G Act replacing MGNREGA. |
+| `gs2-gov-recent-digital-governance-information-regimes` | RTI amendment through the DPDP Act; takedown regime and synthetic-media rules. |
+| `gs2-gov-recent-governance-indices-accountability` | Global perception indices (press freedom, democracy, hunger, corruption). |
 
 ## Overlaps
 
@@ -256,6 +307,11 @@ Notes that need John's neutrality read (guide 9.6).
 | `gs2-ir-multilateral-relations` | `pre-sci-ir-plurilateral-and-strategic-groupings` | India's strategy across groups; the Prelims notes hold membership, founding dates and summits. |
 | `gs2-ir-multilateral-relations` | `pre-sci-ir-regional-groupings-and-economic-blocs` | India's strategy across groups; the Prelims notes hold membership, founding dates and summits. |
 | `gs2-ir-security-challenges-indian-ocean-region` | `pre-sci-ir-international-maritime-and-polar-governance` | Threats and India's maritime strategy; the Prelims note holds UNCLOS zones and governance bodies. |
+| `gs2-inst-recent-electoral-political-process-reform` | `pre-pol-election-and-representation` | Reform debates of 2023-26; the Prelims note holds composition and powers. |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | `pre-pol-centre-state-relations` | Developments of 2023-26 in federal practice; Prelims notes hold the articles. |
+| `gs2-inst-recent-federalism-reservation-constitutional-status` | `pre-pol-special-provisions-for-states-and-areas` | Developments of 2023-26 in federal practice; Prelims notes hold the articles. |
+| `gs2-inst-recent-judiciary-rights-rule-of-law` | `pre-pol-supreme-court-jurisdiction-and-composition` | Developments since 2023; the Prelims note holds jurisdiction and appointments. |
+| `gs2-gov-recent-digital-governance-information-regimes` | `pre-sci-data-protection-and-digital-governance` | Developments since 2023 and the RTI-privacy debate; the Prelims note holds the DPDP provisions. |
 
 ## Catalogue defects handled (guide 9.7)
 
@@ -268,9 +324,6 @@ Notes that need John's neutrality read (guide 9.6).
 
 ## Not written
 
-- Recent developments: delivery mechanisms & sectoral missions (b44a1adf-7f6e-4bf6-829b-4c25b6ab9cc5): not reached in this run.
-- Recent developments: digital governance & information regimes (f0eca3c5-d9c3-4667-b9ee-05f9b2b4333e): not reached in this run.
-- Recent developments: governance indices & accountability (dcd328bc-5dab-41b3-887d-74e4b6e878fa): not reached in this run.
 - Recent developments: connectivity, security & new-frontier diplomacy (c84a04cf-d06b-44cf-a39b-2d1d233835da): not reached in this run.
 - Recent developments: global governance & multilateral institutions (7fe26c02-6058-4722-96df-1d695713e41d): not reached in this run.
 - Recent developments: india's neighbourhood & regional diplomacy (eb9512da-20be-4f9a-ba53-22b93a6f176d): not reached in this run.
@@ -279,6 +332,3 @@ Notes that need John's neutrality read (guide 9.6).
 - Recent developments: governance, infrastructure & consumer welfare (2872c823-a067-4f07-98a6-2cafca7bc16c): not reached in this run.
 - Recent developments: health & nutrition welfare (c7fe32a5-b647-47a2-bfd6-b35571412589): not reached in this run.
 - Recent developments: marginalised-community & rights-based welfare (ef75955e-b8c2-4243-929e-22d91c8568f7): not reached in this run.
-- Recent developments: electoral & political-process reform (8741ea6c-6ddd-4cf5-8ea2-931a4915b1ea): not reached in this run.
-- Recent developments: federalism, reservation & constitutional status (4c1a049f-93d8-44e1-ad99-ea91ebbd6fce): not reached in this run.
-- Recent developments: judiciary, rights & rule of law (83499214-66c6-447c-81dc-24f619b81279): not reached in this run.

@@ -1,0 +1,387 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-gov-recent-digital-governance-information-regimes",
+  "title": "Recent developments: digital governance and information regimes",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Governance, Government Policies and Development Processes",
+    "topic_id": "15d17127-122d-4580-9728-8e53e91438d1",
+    "microtopic_id": "f0eca3c5-d9c3-4667-b9ee-05f9b2b4333e",
+    "microtopic_name": "Recent developments: digital governance & information regimes"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Digital Personal Data Protection Act, 2023 and Digital Personal Data Protection Rules, 2025",
+    "Right to Information Act, 2005, Section 8(1)(j)",
+    "Information Technology Act, 2000 and Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021",
+    "Justice K. S. Puttaswamy v. Union of India (2017)"
+  ],
+  "one_line": "India now has a data protection law in force, tighter platform rules and an AI framework beside a twenty-year-old right to information; the open question is how privacy, transparency and speech fit together.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "dpdp",
+      "prompt": "What are the core ideas of the DPDP Act?",
+      "answer": "Consent-based processing by 'data fiduciaries', rights of 'data principals', duties, a Data Protection Board, and penalties up to ₹250 crore.",
+      "section_key": "core"
+    },
+    {
+      "key": "exempt",
+      "prompt": "What exemptions does the DPDP Act allow the State?",
+      "answer": "Section 17: notified State instrumentalities may be exempted for sovereignty, security and public order; processing for research and statistics is also exempt.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "rti",
+      "prompt": "How did the DPDP Act change the RTI Act?",
+      "answer": "Section 44(3) replaced Section 8(1)(j): personal information is exempt without the earlier 'larger public interest' test in that clause; Section 8(2) remains.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "shreya",
+      "prompt": "What did Shreya Singhal (2015) decide?",
+      "answer": "Struck down Section 66A; read down Section 79 so that intermediaries act on court or government orders.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "test",
+      "prompt": "What is the Puttaswamy test for restricting privacy?",
+      "answer": "Legality, legitimate aim, proportionality and procedural safeguards.",
+      "section_key": "core"
+    },
+    {
+      "key": "fcu",
+      "prompt": "What happened to the government Fact Check Unit rule?",
+      "answer": "The 2023 amendment was struck down by the Bombay High Court in September 2024 (Kunal Kamra v. Union of India).",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Two regimes meet here. The **information regime** (RTI Act 2005, proactive disclosure, open data) makes the State transparent to citizens. The **data regime** (DPDP Act, IT Act, Aadhaar Act, Telecommunications Act 2023) governs how citizens' data and online speech are handled."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional anchors",
+              "text": "Article 19(1)(a) for information and speech; Article 21 for privacy."
+            },
+            {
+              "label": "Institutions",
+              "text": "Central and State Information Commissions; Data Protection Board; MeitY; CERT-In; TRAI."
+            },
+            {
+              "label": "Digital public infrastructure",
+              "text": "Aadhaar, UPI, DigiLocker, account aggregator; consent-based data sharing (DEPA)."
+            },
+            {
+              "label": "AI",
+              "text": "IndiaAI Mission (March 2024); a guidelines-based approach, not a standalone AI law."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims note 'Data protection and digital governance: the DPDP Act, privacy and India's digital public infrastructure'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Data protection",
+              "Consent, purpose limitation, breach notice, children's data safeguards",
+              "DPDP Act, 2023"
+            ],
+            [
+              "State access",
+              "Broad exemptions; interception under telecom and IT law",
+              "DPDP Act, Section 17; Telecommunications Act, 2023"
+            ],
+            [
+              "Transparency",
+              "RTI with privacy exemption widened",
+              "RTI Act, Section 8(1)(j) as substituted"
+            ],
+            [
+              "Platforms",
+              "Due diligence, grievance officers, traceability on order",
+              "IT Rules, 2021"
+            ],
+            [
+              "Blocking",
+              "Orders under Section 69A; notices under Section 79(3)(b) through a portal",
+              "Shreya Singhal (2015)"
+            ],
+            [
+              "Synthetic media",
+              "Labelling and faster takedown duties for AI-generated content",
+              "IT Rules amendments"
+            ],
+            [
+              "AI governance",
+              "Principles and sectoral regulators",
+              "India AI Governance Guidelines (2025)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Right to Information Act",
+              "2005",
+              "Twenty years in 2025"
+            ],
+            [
+              "K. S. Puttaswamy v. Union of India",
+              "2017",
+              "Privacy a fundamental right"
+            ],
+            [
+              "Justice B. N. Srikrishna Committee",
+              "2018",
+              "Draft data protection law"
+            ],
+            [
+              "Aadhaar judgment",
+              "2018",
+              "Proportionality applied"
+            ],
+            [
+              "Anuradha Bhasin v. Union of India",
+              "2020",
+              "Internet shutdowns must be published and proportionate"
+            ],
+            [
+              "IT Rules",
+              "2021",
+              "Intermediary due diligence"
+            ],
+            [
+              "DPDP Act",
+              "2023",
+              "First data protection statute"
+            ],
+            [
+              "Telecommunications Act",
+              "2023",
+              "Replaced the 1885 Telegraph Act"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-rules",
+              "claim": "Digital Personal Data Protection Rules, 2025",
+              "value": "Notified 14 November 2025; phased over 18 months, full compliance due about May 2027",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "p-board",
+              "claim": "Data Protection Board of India",
+              "value": "Established by notification; chairperson and members not reported as appointed by November 2026",
+              "as_of": "2026-11-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "p-rti",
+              "claim": "Section 8(1)(j) of the RTI Act",
+              "value": "Substituted text brought into force with the Rules in November 2025",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Personnel and Training"
+            },
+            {
+              "key": "p-ai",
+              "claim": "India AI Impact Summit",
+              "value": "New Delhi, 16-20 February 2026; declaration endorsed by about 88 countries and bodies",
+              "as_of": "2026-02-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "sgi",
+              "claim": "IT Rules amendment on synthetically generated information",
+              "value": "Notified February 2026: mandatory labelling of AI-generated content and shorter takedown time",
+              "as_of": "2026-02-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Electronics and Information Technology"
+            },
+            {
+              "key": "p-cic",
+              "claim": "Chief Information Commissioner",
+              "value": "Raj Kumar Goyal, sworn in 15 December 2025",
+              "as_of": "2025-12-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Central Information Commission"
+            },
+            {
+              "key": "p-telecom",
+              "claim": "Telecommunications Act, 2023",
+              "value": "In force in phases from 26 June 2024; authorisation provisions notified in 2026",
+              "as_of": "2026-08-21",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Department of Telecommunications"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "RTI and privacy",
+              "text": "The Government says the amendment aligns RTI with the privacy right; transparency campaigners and several former Commissioners say officials can now refuse names, assets and records that expose wrongdoing."
+            },
+            {
+              "label": "Board's independence",
+              "text": "Members are appointed by the Union, which is also the largest data fiduciary."
+            },
+            {
+              "label": "Exemptions",
+              "text": "Wide State carve-outs without independent oversight of surveillance."
+            },
+            {
+              "label": "Speech",
+              "text": "Takedown portals and shorter deadlines are defended as needed against deepfakes and fraud; platforms and civil-liberty groups see risks of over-removal."
+            },
+            {
+              "label": "Commissions",
+              "text": "Vacancies and backlogs in Information Commissions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Srikrishna Committee",
+              "text": "An independent regulator and judicial oversight of State access."
+            },
+            {
+              "label": "Supreme Court (Puttaswamy)",
+              "text": "Every intrusion to meet proportionality."
+            },
+            {
+              "label": "RTI",
+              "text": "Use Section 8(2) public-interest override; proactive disclosure under Section 4."
+            },
+            {
+              "label": "Platforms",
+              "text": "Reasoned, published blocking orders with review."
+            },
+            {
+              "label": "AI",
+              "text": "Risk-based obligations, incident reporting, and liability clarity through existing laws."
+            },
+            {
+              "label": "Capacity",
+              "text": "Fill Commission vacancies; build the Board's technical staff; digital literacy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"The Digital Personal Data Protection Act protects privacy but may weaken the right to information.\" Critically examine. (15 marks)",
+          "steps": [
+            "Intro: Puttaswamy; RTI Act as part of Article 19(1)(a).",
+            "What the DPDP Act and Rules do: consent, rights, Board, penalties.",
+            "The RTI amendment: old and new Section 8(1)(j).",
+            "Case for: privacy as a fundamental right; misuse of personal data.",
+            "Case against: loss of public-interest test; accountability of officials; exemptions for the State.",
+            "Reconciliation: Section 8(2), proportionality, independent oversight.",
+            "Conclusion: privacy for persons, transparency for power.",
+            "For 10 marks: provision, two arguments each way, one reconciliation."
+          ],
+          "answer": "Privacy and transparency serve the same end, limiting arbitrary power; the law should shield private lives without shielding public acts."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: DPDP Act and Rules; wants features, exemptions, Board."
+            },
+            {
+              "angle": "Discuss: RTI at twenty; wants achievements, amendments, vacancies."
+            },
+            {
+              "angle": "Analyse: regulation of online platforms and deepfakes; wants IT Rules and speech concerns."
+            },
+            {
+              "angle": "Evaluate: India's approach to AI governance; wants mission, guidelines, gaps."
+            },
+            {
+              "angle": "Comment: surveillance and the proportionality test; wants law and safeguards."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

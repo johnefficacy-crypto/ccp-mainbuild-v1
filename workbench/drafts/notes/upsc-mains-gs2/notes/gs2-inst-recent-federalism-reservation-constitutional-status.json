@@ -1,0 +1,373 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs2-inst-recent-federalism-reservation-constitutional-status",
+  "title": "Recent developments: federalism, reservation and constitutional status",
+  "subject": "upsc-cse-mains-gs2",
+  "topic_ref": {
+    "topic_name": "Union and State Executive, Legislature and Judiciary",
+    "topic_id": "1df24f52-5774-44bf-b961-c53c030176b3",
+    "microtopic_id": "4c1a049f-93d8-44e1-ad99-ea91ebbd6fce",
+    "microtopic_name": "Recent developments: federalism, reservation & constitutional status"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 200, 201, 143, 280, 82, 15(4), 16(4), 334A, 356",
+    "State of Tamil Nadu v. Governor of Tamil Nadu (2025); Special Reference No. 1 of 2025",
+    "State of Punjab v. Davinder Singh (2024); In re Article 370 of the Constitution (2023)",
+    "Report of the Sixteenth Finance Commission (2025)"
+  ],
+  "one_line": "Recent federal debates centre on Governors and assent, fiscal sharing, delimitation and women's reservation, sub-classification and caste enumeration, and the status of Jammu and Kashmir, Ladakh and Manipur.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "art200",
+      "prompt": "What options does Article 200 give a Governor on a Bill?",
+      "answer": "Assent, withhold assent, return it (if not a Money Bill) for reconsideration, or reserve it for the President.",
+      "section_key": "core"
+    },
+    {
+      "key": "tn",
+      "prompt": "What did the April 2025 Tamil Nadu judgment hold?",
+      "answer": "A Governor cannot sit on Bills indefinitely; the two-judge Bench set timelines and treated ten re-passed Bills as assented using Article 142.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ref",
+      "prompt": "What did the Court say in the Presidential Reference?",
+      "answer": "Courts cannot prescribe fixed timelines or 'deemed assent' for Governors or the President, though prolonged, unexplained inaction is open to limited judicial review.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "davinder",
+      "prompt": "What did Davinder Singh (2024) decide?",
+      "answer": "By 6:1, States may sub-classify Scheduled Castes for reservation on quantifiable data; E. V. Chinnaiah (2004) overruled.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "art370",
+      "prompt": "What did the 2023 Article 370 judgment direct?",
+      "answer": "Upheld abrogation; statehood for Jammu and Kashmir 'at the earliest'; Assembly elections by September 2024.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "indra",
+      "prompt": "What ceiling did Indra Sawhney (1992) set?",
+      "answer": "Reservations should not exceed 50% save in extraordinary situations; creamy layer excluded among OBCs.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Three strands run through this unit. **Federalism**: the Union-State balance in assent to Bills, finance and representation. **Reservation**: who qualifies, on what data and within what ceiling. **Constitutional status**: special arrangements for particular territories."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Governor",
+              "text": "Constitutional head bound by ministerial advice except where the Constitution gives discretion (Shamsher Singh, 1974; Nabam Rebia, 2016)."
+            },
+            {
+              "label": "Representation",
+              "text": "Seats frozen on the 1971 census until the first census after 2026 (84th Amendment)."
+            },
+            {
+              "label": "Prelims link",
+              "text": "Provisions and lists are in the Prelims notes 'Centre-State relations: legislative, administrative and financial' and 'Special provisions: Articles 371 to 371J and the Fifth and Sixth Schedules'; this sheet is for answer writing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Background",
+            "Standing position",
+            "Source"
+          ],
+          "rows": [
+            [
+              "Governors and Bills",
+              "Assent powers have no time limit in the text",
+              "Articles 200 and 201; Punchhi Commission suggested six months"
+            ],
+            [
+              "Fiscal federalism",
+              "Vertical share of States and horizontal formula set every five years",
+              "Article 280"
+            ],
+            [
+              "Delimitation",
+              "Seat readjustment after each census, frozen since 1976",
+              "Articles 82 and 170; 84th Amendment"
+            ],
+            [
+              "Women's reservation",
+              "One-third of seats, tied to a delimitation",
+              "106th Amendment, Article 334A"
+            ],
+            [
+              "Sub-classification",
+              "Permitted within Scheduled Castes",
+              "Davinder Singh (2024)"
+            ],
+            [
+              "Territorial status",
+              "Jammu and Kashmir reorganised into two Union Territories in 2019",
+              "Article 370 judgment (2023)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Limits on Article 356; federalism as basic structure"
+            ],
+            [
+              "Indra Sawhney v. Union of India",
+              "1992",
+              "50% ceiling; creamy layer"
+            ],
+            [
+              "Janhit Abhiyan v. Union of India",
+              "2022",
+              "EWS quota upheld 3:2"
+            ],
+            [
+              "In re Article 370",
+              "2023",
+              "Abrogation upheld"
+            ],
+            [
+              "State of Punjab v. Davinder Singh",
+              "2024",
+              "Sub-classification"
+            ],
+            [
+              "Sarkaria Commission",
+              "1988",
+              "Governor's role"
+            ],
+            [
+              "Punchhi Commission",
+              "2010",
+              "Time limit for assent; fixed tenure for Governors"
+            ],
+            [
+              "106th Amendment",
+              "2023",
+              "Women's reservation"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "p-ref",
+              "claim": "Special Reference No. 1 of 2025 (advisory opinion)",
+              "value": "20 November 2025: no judicially fixed timelines and no deemed assent under Articles 200 and 201",
+              "as_of": "2025-11-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "p-fc",
+              "claim": "Sixteenth Finance Commission (2026-27 to 2030-31)",
+              "value": "States' share kept at 41%; income distance 42.5%; new 10% weight for contribution to GDP",
+              "as_of": "2026-02-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Finance"
+            },
+            {
+              "key": "p-132",
+              "claim": "Constitution (132nd Amendment) Bill, 2026",
+              "value": "Passed by both Houses in December 2026: Lok Sabha up to 850 seats, each State's seats up 50%; ratification awaited",
+              "as_of": "2026-12-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Law and Justice"
+            },
+            {
+              "key": "p-131",
+              "claim": "Constitution (131st Amendment) Bill, 2026",
+              "value": "Defeated in the Lok Sabha on 17 April 2026 for want of a two-thirds majority",
+              "as_of": "2026-04-17",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Lok Sabha Secretariat"
+            },
+            {
+              "key": "p-census",
+              "claim": "Census 2027",
+              "value": "Reference date 1 March 2027; digital; caste to be enumerated in the population phase",
+              "as_of": "2026-01-07",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Office of the Registrar General of India"
+            },
+            {
+              "key": "p-jk",
+              "claim": "Jammu and Kashmir",
+              "value": "Union Territory with a legislature; statehood not restored",
+              "as_of": "2026-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "p-manipur",
+              "claim": "President's Rule in Manipur",
+              "value": "Imposed 13 February 2025; revoked 4 February 2026",
+              "as_of": "2026-02-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-03-31",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assent after the Reference",
+              "text": "States governed by opposition parties see the advisory opinion as leaving them without a timely remedy; the Union's position is that courts cannot rewrite Articles 200 and 201."
+            },
+            {
+              "label": "Delimitation",
+              "text": "Population-based readjustment rewards States with higher growth; southern and some other States seek protection of their share. The Union has said no State will lose seats."
+            },
+            {
+              "label": "Fiscal space",
+              "text": "Cesses and surcharges stay outside the divisible pool."
+            },
+            {
+              "label": "Reservation ceiling",
+              "text": "State laws crossing 50% are repeatedly struck down; demands for Ninth Schedule protection continue."
+            },
+            {
+              "label": "Caste enumeration",
+              "text": "Supporters see evidence for policy; critics fear hardened identities and new quota demands."
+            },
+            {
+              "label": "Statehood",
+              "text": "Jammu and Kashmir awaits restoration; Ladakh seeks constitutional safeguards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Punchhi Commission",
+              "text": "Six-month limit for decisions on Bills; Governors with fixed tenure and impeachment-like removal."
+            },
+            {
+              "label": "Supreme Court (2025 opinion)",
+              "text": "Constitutional authorities to act within a reasonable time; dialogue over deadlock."
+            },
+            {
+              "label": "Finance Commission",
+              "text": "Limit reliance on cesses; predictable transfers."
+            },
+            {
+              "label": "Delimitation",
+              "text": "A formula that balances population with a floor for every State, settled by consultation in the Inter-State Council."
+            },
+            {
+              "label": "Statehood",
+              "text": "A time-bound roadmap, as the Court's 2023 direction contemplates."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "\"Recent disputes over assent to Bills, delimitation and fiscal transfers show that Indian federalism is being renegotiated.\" Examine. (15 marks)",
+          "steps": [
+            "Intro: federalism as basic structure (Bommai); 'indestructible Union of destructible States'.",
+            "Assent: Tamil Nadu judgment, then the Reference opinion; what remains open.",
+            "Representation: frozen seats, the 132nd Amendment Bill, concerns of slow-growing States.",
+            "Finance: Sixteenth Finance Commission, GST changes, cesses.",
+            "Assessment: cooperative institutions under-used; litigation fills the gap.",
+            "Way forward: Punchhi, Inter-State Council, consensus formula.",
+            "For 10 marks: three disputes, two reforms."
+          ],
+          "answer": "The text of the Constitution has changed little; what is being renegotiated is practice, and it will hold only if settled through federal consultation instead of litigation alone."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: Governor's role in assent to Bills after 2025; wants judgment and Reference."
+            },
+            {
+              "angle": "Discuss: delimitation and federal balance; wants freeze, Bill, concerns."
+            },
+            {
+              "angle": "Critically analyse: sub-classification of Scheduled Castes; wants Davinder Singh and creamy-layer debate."
+            },
+            {
+              "angle": "Evaluate: caste enumeration in the census; wants arguments both ways."
+            },
+            {
+              "angle": "Comment: restoration of statehood to Jammu and Kashmir; wants 2023 direction and status."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
