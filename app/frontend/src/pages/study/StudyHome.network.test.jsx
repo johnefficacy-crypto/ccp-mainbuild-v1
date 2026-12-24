@@ -16,7 +16,6 @@ jest.mock("../../lib/api", () => ({
 // this test observes only StudyHome's own calls.
 jest.mock("../../features/study/components/ExamCycleTimeline", () => () => null);
 jest.mock("../../features/study/components/ExamJourneyCard", () => () => null);
-jest.mock("../../features/study/components/PlanChangeLogCard", () => () => null);
 jest.mock("../../shared/components/HowItWorksHeaderButton", () => () => null);
 
 // eslint-disable-next-line global-require
@@ -88,4 +87,23 @@ test("renders the plan + focus cards from mission-control data", async () => {
   // ActivePlanCard renders once MC resolves.
   await findByTestId("study-home-plan");
   await findByTestId("study-home-focus");
+});
+
+// PLANLOG-1: the plan change log is internal state (event types, planner
+// versions) and is not a learner surface. The real card is no longer mocked
+// in this file, so if it came back it would render and fetch here.
+test("does not render the plan change log or fetch its endpoint", async () => {
+  const { findByTestId, queryByTestId, queryByText } = renderPage();
+  await findByTestId("study-home-plan");
+  await waitFor(() =>
+    expect(mockGet.mock.calls.some((c) => c[0].startsWith("/api/study/report-card"))).toBe(true),
+  );
+
+  expect(queryByTestId("study-home-changelog")).toBeNull();
+  expect(queryByTestId("plan-changelog")).toBeNull();
+  expect(queryByText(/recent plan changes/i)).toBeNull();
+  expect(queryByText(/what the engine changed lately/i)).toBeNull();
+  expect(queryByText(/what the planner has done recently/i)).toBeNull();
+  expect(queryByText(/planner v1/i)).toBeNull();
+  expect(mockGet.mock.calls.map((c) => c[0])).not.toContain("/api/study/plan/changelog");
 });

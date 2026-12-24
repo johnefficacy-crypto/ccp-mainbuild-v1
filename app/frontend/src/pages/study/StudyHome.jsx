@@ -4,7 +4,6 @@ import { Flame, Play, X, Bell } from "lucide-react";
 import { api } from "../../lib/api";
 import ExamCycleTimeline from "../../features/study/components/ExamCycleTimeline";
 import ExamJourneyCard from "../../features/study/components/ExamJourneyCard";
-import PlanChangeLogCard from "../../features/study/components/PlanChangeLogCard";
 import { ExamNotReadyGate } from "../../features/study/components/ExamNotReady";
 import HowItWorksHeaderButton from "../../shared/components/HowItWorksHeaderButton";
 import LaunchWritingPracticeButton from "../../features/study/english-practice/LaunchWritingPracticeButton";
@@ -636,13 +635,6 @@ export default function StudyHome() {
         error={report.error}
         onRetry={() => setReloadKey((k) => k + 1)}
       />
-      <CardShell
-        testId="study-home-changelog"
-        eyebrow="Recent plan changes"
-        title="What the engine changed lately"
-      >
-        <PlanChangeLogCard />
-      </CardShell>
     </div>
   );
 }
