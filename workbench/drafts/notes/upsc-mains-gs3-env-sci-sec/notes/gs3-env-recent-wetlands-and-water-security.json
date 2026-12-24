@@ -91,7 +91,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Prelims companion: 'Wetlands and Ramsar sites' and 'Degradation of lakes and inland water bodies' holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+          "text": "Prelims companion: 'Wetlands and Ramsar sites' and 'Degradation of lakes and inland water bodies' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
         }
       ]
     },
@@ -110,7 +110,7 @@
             [
               "Ramsar network",
               "Rapid growth in designated sites",
-              "100 sites reported by mid-2026"
+              "100 sites by mid-2026"
             ],
             [
               "Urban wetlands",
@@ -201,7 +201,7 @@
             {
               "key": "ramsar",
               "claim": "Ramsar sites in India",
-              "value": "100 reported by mid-2026 (26 in 2014); most in Asia",
+              "value": "100 by mid-2026 (26 in 2014); most in Asia",
               "as_of": "2026-07-01",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
@@ -228,7 +228,7 @@
             {
               "key": "iwt",
               "claim": "Indus Waters Treaty",
-              "value": "Held in abeyance by India from 23 April 2025; later status to be checked",
+              "value": "Held in abeyance by India from 23 April 2025",
               "as_of": "2025-04-23",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
@@ -237,7 +237,7 @@
             {
               "key": "ganga",
               "claim": "Ganga Waters Treaty with Bangladesh",
-              "value": "Thirty-year term from 12 December 1996; renewal outcome to be checked",
+              "value": "Thirty-year term from 12 December 1996, ending December 2026",
               "as_of": "2026-12-12",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",

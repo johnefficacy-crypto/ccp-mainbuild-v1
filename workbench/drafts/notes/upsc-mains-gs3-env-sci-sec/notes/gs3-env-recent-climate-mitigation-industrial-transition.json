@@ -210,7 +210,7 @@
             {
               "key": "ccts",
               "claim": "First CCTS emission-intensity targets",
-              "value": "Notified in 2025 for aluminium, cement, chlor-alkali, pulp and paper; start of trading to be checked",
+              "value": "Notified in 2025 for aluminium, cement, chlor-alkali, pulp and paper",
               "as_of": "2025-10-08",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
@@ -228,20 +228,11 @@
             {
               "key": "cop31",
               "claim": "COP31, Antalya, November 2026",
-              "value": "Ran 9-22 November; cover decision reported as not adopted for want of consensus",
+              "value": "Ran 9-22 November; closed without a consensus cover decision",
               "as_of": "2026-11-22",
               "revised_at": "2026-12-13T10:00:00+05:30",
               "stale_by": "2027-05-31",
               "institution": "UNFCCC"
-            },
-            {
-              "key": "ndc35",
-              "claim": "India's NDC for 2031-2035",
-              "value": "Reported as submitted April 2026: emission intensity 47% below 2005 by 2035; confirm",
-              "as_of": "2026-04-24",
-              "revised_at": "2026-12-13T10:00:00+05:30",
-              "stale_by": "2027-05-31",
-              "institution": "UNFCCC NDC registry; MoEFCC"
             }
           ]
         }

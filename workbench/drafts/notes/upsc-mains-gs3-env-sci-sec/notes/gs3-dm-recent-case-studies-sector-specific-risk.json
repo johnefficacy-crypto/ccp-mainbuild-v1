@@ -1,0 +1,363 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-dm-recent-case-studies-sector-specific-risk",
+  "title": "Recent developments: case studies and sector-specific disaster risk",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Disaster Management",
+    "topic_id": "91d9414b-72dc-4d2a-9848-0687e9eec7f6",
+    "microtopic_id": "135082bc-d1b2-46fd-b73b-99a2ce1eb321",
+    "microtopic_name": "Recent developments: case studies & sector-specific disaster risk"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "National Disaster Management Authority guidelines: Glacial Lake Outburst Floods (2020), Landslides and Snow Avalanches (2009), Heat Wave (2019), Managing Crowd at Events and Venues of Mass Gathering (2014)",
+    "National Disaster Management Plan, 2019",
+    "Sendai Framework for Disaster Risk Reduction 2015-2030",
+    "Ministry of Home Affairs, Annual Report 2024-25, Chapter on Disaster Management"
+  ],
+  "one_line": "Recent disasters in India are compound and sector-specific: glacial-lake floods hitting hydropower, landslides on slopes cut for settlement, tunnel collapses, heat and crowd crushes; each carries a usable lesson.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "glof",
+      "prompt": "What caused the October 2023 Sikkim disaster?",
+      "answer": "A glacial lake outburst flood from South Lhonak Lake, which destroyed the Teesta III dam at Chungthang.",
+      "section_key": "core"
+    },
+    {
+      "key": "wayanad",
+      "prompt": "When and where were the Wayanad landslides?",
+      "answer": "30 July 2024 at Mundakkai and Chooralmala in Kerala, after extreme rain; over 250 people died.",
+      "section_key": "core"
+    },
+    {
+      "key": "silk",
+      "prompt": "What did the Silkyara rescue show?",
+      "answer": "41 workers trapped for 17 days in November 2023 were saved by multi-agency effort and rat-hole miners; the tunnel lacked escape passages.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "joshi",
+      "prompt": "What does Joshimath illustrate?",
+      "answer": "Land subsidence in a town built on old landslide debris, worsened by unplanned construction and poor drainage; evident in January 2023.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "heat",
+      "prompt": "Is a heat wave a notified disaster for SDRF?",
+      "answer": "Not in the national list; States may use up to 10% of SDRF for disasters they notify locally, and several have notified heat waves.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cascade",
+      "prompt": "What is a cascading disaster?",
+      "answer": "One hazard triggers others in sequence, such as cloudburst, landslide, river blockage and flood, multiplying losses across sectors.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Mains answers on disasters are scored on **case studies**. The pattern in recent events: hazards are **compound** (rain plus landslide plus dam failure), **sector-specific** (hydropower, roads and tunnels, tourism, urban services) and concentrated in the **Himalaya, Western Ghats and coasts**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Mountain sector",
+              "text": "Glacial-lake floods, cloudbursts, subsidence; hydropower and highway projects add exposure."
+            },
+            {
+              "label": "Urban sector",
+              "text": "Flooding from lost drainage and lakes; fires; heat stress."
+            },
+            {
+              "label": "Coastal sector",
+              "text": "Cyclone deaths have fallen sharply with warning and evacuation; asset losses have not."
+            },
+            {
+              "label": "Human-induced",
+              "text": "Stampedes, industrial and mine accidents, building and bridge collapses."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Hydropower and dams",
+              "Warning systems and design floods ignored glacial-lake risk",
+              "Teesta III, Sikkim, 2023"
+            ],
+            [
+              "Slope settlements",
+              "Habitation and plantations in high-hazard zones",
+              "Wayanad, 2024"
+            ],
+            [
+              "Roads and tunnels",
+              "Safety design and geological study short-cut",
+              "Silkyara, 2023; SLBC tunnel, Telangana, 2025"
+            ],
+            [
+              "Pilgrimage and tourism",
+              "Carrying capacity exceeded in fragile valleys; crowd risk",
+              "Dharali flash flood, 2025; Hathras stampede, 2024"
+            ],
+            [
+              "Cities",
+              "Extreme rain on paved catchments",
+              "Chennai (Cyclone Michaung), 2023; Bengaluru and Delhi floods"
+            ],
+            [
+              "Heat",
+              "Longest spells on record; outdoor workers most exposed",
+              "Summer of 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Odisha super cyclone and Cyclone Phailin",
+              "1999; 2013",
+              "About 10,000 deaths against under 50: value of warning and evacuation"
+            ],
+            [
+              "Kedarnath floods",
+              "2013",
+              "Cloudburst, glacial lake breach and pilgrim exposure"
+            ],
+            [
+              "Kerala floods",
+              "2018",
+              "Dam operation and floodplain occupation"
+            ],
+            [
+              "Chamoli rock-ice avalanche",
+              "2021",
+              "Hydropower projects in para-glacial zones"
+            ],
+            [
+              "Morbi bridge collapse",
+              "2022",
+              "Maintenance and certification failure"
+            ],
+            [
+              "Joshimath subsidence",
+              "2023",
+              "Carrying capacity of hill towns"
+            ],
+            [
+              "Sikkim GLOF; Silkyara",
+              "2023",
+              "Early-warning gap; tunnel safety"
+            ],
+            [
+              "Wayanad landslides",
+              "2024",
+              "Ecologically sensitive area zoning undecided"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "glofp",
+              "claim": "National GLOF Risk Mitigation Programme",
+              "value": "Approved July 2024, Rs 150 crore, for Arunachal Pradesh, Himachal Pradesh, Sikkim and Uttarakhand",
+              "as_of": "2024-07-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs; NDMA"
+            },
+            {
+              "key": "wayanad",
+              "claim": "Wayanad landslides",
+              "value": "Declared a disaster of 'severe nature' by an inter-ministerial team in December 2024",
+              "as_of": "2024-12-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Home Affairs"
+            },
+            {
+              "key": "dharali",
+              "claim": "Dharali flash flood",
+              "value": "5 August 2025, Uttarkashi district, Uttarakhand; cause under study (cloudburst or glacial origin)",
+              "as_of": "2025-08-05",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NDMA; Uttarakhand SDMA"
+            },
+            {
+              "key": "slbc",
+              "claim": "SLBC tunnel collapse",
+              "value": "22 February 2025, Nagarkurnool, Telangana; eight workers trapped",
+              "as_of": "2025-02-22",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "NDRF; Government of Telangana"
+            },
+            {
+              "key": "crowd",
+              "claim": "Crowd-crush incidents, 2025",
+              "value": "Prayagraj Maha Kumbh (29 January), New Delhi railway station (15 February), Bengaluru stadium (4 June)",
+              "as_of": "2025-06-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "State government inquiry reports; Ministry of Railways"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Known risk, weak regulation",
+              "text": "Hazard maps exist but do not bind land use or project clearance."
+            },
+            {
+              "label": "Fragmented assessment",
+              "text": "Projects are appraised singly; cumulative basin impact is missed."
+            },
+            {
+              "label": "Relief classification",
+              "text": "No statutory category of 'national disaster'; Centre-State disputes over aid recur."
+            },
+            {
+              "label": "Last-mile warning",
+              "text": "Alerts do not always reach or move people at night."
+            },
+            {
+              "label": "Rehabilitation delays",
+              "text": "Land, livelihood and trauma support lag relief."
+            },
+            {
+              "label": "Insurance gap",
+              "text": "Most household and small-business losses are uninsured."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "National GLOF Risk Mitigation Programme (2024); landslide forecasting pilots; heat action plans in over 20 States."
+            },
+            {
+              "label": "Done",
+              "text": "Wayanad declared a disaster of 'severe nature' for extra assistance; township rehabilitation begun by Kerala."
+            },
+            {
+              "label": "NDMA GLOF guidelines 2020",
+              "text": "Lake monitoring, controlled drainage and downstream warning."
+            },
+            {
+              "label": "Gadgil and Kasturirangan reports",
+              "text": "Zoned regulation of the Western Ghats; final notification pending."
+            },
+            {
+              "label": "Supreme Court 2023",
+              "text": "Carrying-capacity studies for Himalayan States and towns."
+            },
+            {
+              "label": "Sendai Priority 4",
+              "text": "Build back better: relocate from high-hazard sites; resilient infrastructure codes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "'Recent disasters in India are less natural than they appear.' Examine with suitable case studies. (15 marks)",
+          "steps": [
+            "Intro: hazard becomes disaster through exposure and vulnerability; Sendai framing.",
+            "Mountain cases: Sikkim GLOF 2023 (dam, no warning), Joshimath, Wayanad 2024 (settlement on hazard slopes).",
+            "Infrastructure cases: Silkyara, Morbi; urban floods from lost drainage.",
+            "Human-induced: stampedes and crowd management failures.",
+            "Common causes: unenforced zoning, project-wise clearance, warning gaps.",
+            "Way forward: binding hazard zonation, cumulative assessment, carrying capacity, early warning, build back better.",
+            "For 10 marks: use three cases, one line each."
+          ],
+          "answer": "The trigger is natural; the scale of loss is set by where and how we build. Case studies point to land-use regulation and warning as the cheapest remedies."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Examine: disasters as outcomes of development choices; wants cases and causes."
+            },
+            {
+              "angle": "Discuss: GLOF risk in the Himalaya; wants Sikkim 2023 and mitigation."
+            },
+            {
+              "angle": "Analyse: lessons from Wayanad or Joshimath; wants zoning and carrying capacity."
+            },
+            {
+              "angle": "Comment: crowd disasters; wants NDMA guidelines and accountability."
+            },
+            {
+              "angle": "Suggest measures: urban flood or heat resilience; wants sector-specific steps."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

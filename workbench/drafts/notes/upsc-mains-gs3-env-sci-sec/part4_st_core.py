@@ -185,7 +185,7 @@ def build():
       "Analyse: safety and regulation after Fukushima; wants AERB question."],
      figs=[F("cap", "Installed nuclear capacity", "8,780 MW from 24 operating reactors", "2026-11-30", "Nuclear Power Corporation of India; DAE", pre=True),
            F("pfbr", "Prototype Fast Breeder Reactor, Kalpakkam", "First criticality on 6 April 2026; commercial operation to follow", "2026-04-06", "Department of Atomic Energy; BHAVINI", pre=True),
-           F("shanti", "SHANTI Act, 2025", "Assent 20 December 2025; commencement of all provisions to be confirmed", "2025-12-20", "Gazette of India; Department of Atomic Energy", pre=True)],
+           F("shanti", "SHANTI Act, 2025", "Assent 20 December 2025; provisions commence on dates the Government notifies", "2025-12-20", "Gazette of India; Department of Atomic Energy", pre=True)],
      draw=SVG("stages", flow(["Stage 1: PHWR", "Stage 2: FBR", "Stage 3: Thorium"], ["natural uranium", "plutonium fuel", "uranium-233"], w=400),
               "Three boxes joined by arrows: pressurised heavy water reactors on natural uranium, fast breeder reactors on plutonium, thorium reactors on uranium-233.",
               "Each stage makes the fuel for the next; India is at the threshold of stage two."),

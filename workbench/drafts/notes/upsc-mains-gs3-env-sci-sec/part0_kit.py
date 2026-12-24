@@ -59,7 +59,7 @@ def N(code, title, idp, one, src, rem, core, dims, va, issues, wf, q, steps, the
     pres = [pre] if isinstance(pre, str) else (pre or [])
     if pres:
         names = ' and '.join(f"'{PRE[p]}'" for p in pres)
-        cb.append(P(f"Prelims companion: {names} holds the lists and provisions; this sheet keeps to issues, evidence and answer structure."))
+        cb.append(P(f"Prelims companion: {names} {'hold' if len(pres) > 1 else 'holds'} the lists and provisions; this sheet keeps to issues, evidence and answer structure."))
     vb = [T(["Item", "Year", "Use it for"], va)]
     if figs:
         for f in figs:

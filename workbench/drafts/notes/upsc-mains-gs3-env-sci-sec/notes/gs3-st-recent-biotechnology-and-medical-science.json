@@ -1,0 +1,376 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-recent-biotechnology-and-medical-science",
+  "title": "Recent developments: biotechnology and medical science",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "8d27db6a-20ce-444a-b49d-234ca301a5e3",
+    "microtopic_name": "Recent developments: biotechnology & medical science"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "BioE3 Policy (Department of Biotechnology, 2024)",
+    "WHO Pandemic Agreement (World Health Assembly resolution WHA78.1, May 2025)",
+    "Office Memorandum on exemption of SDN-1 and SDN-2 genome-edited plants (MoEFCC, 30 March 2022)",
+    "National Guidelines for Gene Therapy Product Development and Clinical Trials (ICMR, 2019)"
+  ],
+  "one_line": "Gene and cell therapies, genome editing of crops and a national genome database have reached India, alongside a new biomanufacturing policy and a global pandemic agreement.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "cart",
+      "prompt": "What is CAR-T cell therapy?",
+      "answer": "A patient's T-cells are engineered to carry a chimeric antigen receptor that targets cancer cells, then infused back.",
+      "section_key": "core"
+    },
+    {
+      "key": "nex",
+      "prompt": "Which was India's first approved CAR-T therapy?",
+      "answer": "NexCAR19 (actalycabtagene autoleucel), developed by ImmunoACT with IIT Bombay and Tata Memorial; approved by CDSCO in October 2023.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "crispr",
+      "prompt": "How does genome editing differ from transgenic modification?",
+      "answer": "Editing changes the organism's own DNA at a chosen site; transgenics insert a gene from another species.",
+      "section_key": "core"
+    },
+    {
+      "key": "bioe3",
+      "prompt": "What does BioE3 stand for?",
+      "answer": "Biotechnology for Economy, Environment and Employment; a 2024 policy to promote high-performance biomanufacturing.",
+      "section_key": "core"
+    },
+    {
+      "key": "mrna",
+      "prompt": "Who won the 2023 Nobel Prize in Medicine and for what?",
+      "answer": "Katalin Kariko and Drew Weissman, for nucleoside base modifications that enabled mRNA vaccines.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "pabs",
+      "prompt": "What system does the WHO Pandemic Agreement create?",
+      "answer": "A Pathogen Access and Benefit-Sharing system, with its annex still to be negotiated before the treaty opens for signature.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Modern medical biotechnology rests on recombinant DNA, monoclonal antibodies, mRNA platforms, **CRISPR** genome editing and cell therapy. India regulates products through **CDSCO**, research through **ICMR and DBT** guidelines, and GM organisms through **GEAC**."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Therapies",
+              "text": "CAR-T for blood cancers; gene therapy for sickle cell disease and haemophilia; biosimilars."
+            },
+            {
+              "label": "Genomics",
+              "text": "GenomeIndia database; newborn and tribal screening; pathogen surveillance (INSACOG)."
+            },
+            {
+              "label": "Agriculture",
+              "text": "Genome-edited crops exempted from GM rules (2022); GM mustard pending."
+            },
+            {
+              "label": "Policy",
+              "text": "**BioE3 (2024)**; Bio-RIDE funding scheme; National One Health Mission."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Biotechnology and its applications' and 'Immunity and vaccines' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Affordable innovation",
+              "Indigenous CAR-T at a fraction of global prices",
+              "NexCAR19, 2023"
+            ],
+            [
+              "Genome editing in crops",
+              "First edited rice varieties announced",
+              "DRR Dhan 100 and Pusa DST Rice 1, 2025"
+            ],
+            [
+              "Population genomics",
+              "Reference data for Indian genetic diversity",
+              "GenomeIndia: about 10,000 genomes"
+            ],
+            [
+              "Sickle cell",
+              "Screening mission plus gene-therapy research",
+              "National mission 2023; indigenous CRISPR candidate announced 2025"
+            ],
+            [
+              "Public health",
+              "New vaccines and campaigns",
+              "HPV vaccination campaign launched 2026"
+            ],
+            [
+              "Global health law",
+              "Equity in pandemic response",
+              "WHO Pandemic Agreement 2025; amended International Health Regulations 2024"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Human Genome Project completed",
+              "2003",
+              "Baseline for genomics"
+            ],
+            [
+              "CRISPR-Cas9; Nobel in Chemistry",
+              "2012; 2020",
+              "Charpentier and Doudna"
+            ],
+            [
+              "Genome-edited plant exemption",
+              "2022",
+              "Regulatory path for edited crops"
+            ],
+            [
+              "Nobel in Medicine: mRNA",
+              "2023",
+              "Platform behind COVID-19 vaccines"
+            ],
+            [
+              "NexCAR19 approval",
+              "2023",
+              "First indigenous CAR-T"
+            ],
+            [
+              "First CRISPR therapy approved abroad (Casgevy)",
+              "2023",
+              "Sickle cell disease and beta-thalassaemia"
+            ],
+            [
+              "BioE3 Policy",
+              "2024",
+              "Biomanufacturing strategy"
+            ],
+            [
+              "WHO Pandemic Agreement",
+              "2025",
+              "Prevention, preparedness, equity"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gi",
+              "claim": "GenomeIndia project",
+              "value": "About 10,000 genomes from 83 population groups; data opened to researchers in January 2025",
+              "as_of": "2025-01-09",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Biotechnology"
+            },
+            {
+              "key": "rice",
+              "claim": "Genome-edited rice varieties",
+              "value": "Two announced on 4 May 2025: DRR Dhan 100 (Kamala) and Pusa DST Rice 1",
+              "as_of": "2025-05-04",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ICAR; Ministry of Agriculture"
+            },
+            {
+              "key": "birsa",
+              "claim": "BIRSA 101",
+              "value": "First indigenous CRISPR gene-therapy candidate for sickle cell disease; announced November 2025; early trials",
+              "as_of": "2025-11-19",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "CSIR-IGIB; Ministry of Science and Technology"
+            },
+            {
+              "key": "hpv",
+              "claim": "Nationwide HPV vaccination campaign",
+              "value": "Launched 28 February 2026; single dose for 14-year-old girls",
+              "as_of": "2026-02-28",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Health and Family Welfare"
+            },
+            {
+              "key": "pa",
+              "claim": "WHO Pandemic Agreement",
+              "value": "Adopted 20 May 2025; opens for signature after the pathogen access and benefit-sharing annex is agreed",
+              "as_of": "2025-05-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "World Health Organization"
+            },
+            {
+              "key": "dmh",
+              "claim": "GM mustard DMH-11",
+              "value": "Supreme Court split verdict of 23 July 2024; no final ruling reported",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Cost and access",
+              "text": "Advanced therapies remain out of reach without public financing."
+            },
+            {
+              "label": "Regulatory capacity",
+              "text": "Reviewing gene and cell therapies needs new expertise at CDSCO."
+            },
+            {
+              "label": "Ethics",
+              "text": "Germline editing, genetic privacy, consent for genome data."
+            },
+            {
+              "label": "GM policy vacuum",
+              "text": "No national policy yet after the 2024 split verdict."
+            },
+            {
+              "label": "Biosafety and biosecurity",
+              "text": "Dual-use research and laboratory safety."
+            },
+            {
+              "label": "Manufacturing depth",
+              "text": "Dependence on imported reagents, vectors and equipment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "BioE3 and Bio-RIDE; GenomeIndia data access; indigenous CAR-T; genome-edited rice."
+            },
+            {
+              "label": "Done",
+              "text": "Sickle cell mission; HPV vaccination roll-out; BSL-3 and BSL-4 laboratory network under PM-ABHIM."
+            },
+            {
+              "label": "ICMR guidelines",
+              "text": "Ban on germline editing; ethics-committee oversight for somatic therapies."
+            },
+            {
+              "label": "Supreme Court 2024",
+              "text": "National policy on GM crops after consultation."
+            },
+            {
+              "label": "Standing Committee on Health",
+              "text": "Price regulation and public funding for rare-disease therapies."
+            },
+            {
+              "label": "WHO agreement",
+              "text": "Operationalise pathogen access and benefit sharing and regional manufacturing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss recent advances in biotechnology and medical science in India and the regulatory and ethical questions they raise. (15 marks)",
+          "steps": [
+            "Intro: platforms: CRISPR, mRNA, cell therapy; BioE3 2024.",
+            "Advances in health: NexCAR19, sickle-cell gene-therapy work, GenomeIndia, new vaccines.",
+            "Advances in agriculture: genome-edited rice; GM mustard still pending.",
+            "Questions: cost and access, regulatory capacity, genetic privacy, germline limits, biosafety.",
+            "Way forward: public financing, specialised regulators, data-protection for genomic data, national GM policy.",
+            "Conclusion: frugal innovation must be matched by trustworthy oversight.",
+            "For 10 marks: merge the two 'advances' heads."
+          ],
+          "answer": "India is producing affordable frontier therapies and edited crops; access, ethics and regulatory capacity now decide their public value."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: recent biotech advances; wants Indian examples in health and agriculture."
+            },
+            {
+              "angle": "Explain: CAR-T or CRISPR therapy; wants mechanism, use, limits."
+            },
+            {
+              "angle": "Examine: genome-edited crops and their regulation; wants difference from GM."
+            },
+            {
+              "angle": "Analyse: WHO Pandemic Agreement; wants provisions and equity debate."
+            },
+            {
+              "angle": "Comment: ethical issues in genomic medicine; wants privacy, consent, germline."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

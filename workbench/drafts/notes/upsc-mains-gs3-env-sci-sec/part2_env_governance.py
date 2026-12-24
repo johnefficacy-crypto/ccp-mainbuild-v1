@@ -248,7 +248,7 @@ def build():
       "Critically examine: Green Credit Programme; wants intent and ecological concerns.",
       "Explain: extended producer responsibility; wants mechanism across waste streams.",
       "Comment: ESG and sustainability disclosure; wants BRSR and greenwashing."],
-     figs=[F("ccts", "First emission-intensity targets under the Carbon Credit Trading Scheme", "Notified in 2025 for sectors including aluminium, cement, chlor-alkali, pulp and paper; start of trading to be checked", "2025-10-08", "Bureau of Energy Efficiency; MoEFCC", pre=True)],
+     figs=[F("ccts", "First emission-intensity targets under the Carbon Credit Trading Scheme", "Notified in 2025 for sectors including aluminium, cement, chlor-alkali, pulp and paper", "2025-10-08", "Bureau of Energy Efficiency; MoEFCC", pre=True)],
      pre="pre-geo-env-carbon-markets-and-climate-metrics",
      angle="Instrument choice and design across all tools; the Prelims note keeps carbon-market terms and metrics.",
      contested="Green Credit Programme: official intent and ecological objections are both stated."))
@@ -309,7 +309,7 @@ def build():
       "Discuss: role of the CAQM; wants airshed logic and limits.",
       "Examine: NAPCC missions; wants achievements and relevance after updated NDC.",
       "Suggest measures: strengthening environmental institutions; wants committee recommendations."],
-     figs=[F("ncap", "NCAP coverage and target", "131 cities; up to 40% PM10 reduction by 2025-26 on 2017-18; final-year results to be checked", "2024-12-31", "MoEFCC; CPCB PRANA portal", pre=True)],
+     figs=[F("ncap", "NCAP coverage and target", "131 cities; up to 40% PM10 reduction by 2025-26 on 2017-18", "2024-12-31", "MoEFCC; CPCB PRANA portal", pre=True)],
      pre="pre-geo-env-environment-protection-act-pollution-bodies",
      angle="Performance and capacity of institutions and schemes; the Prelims note keeps the Act and body details."))
 

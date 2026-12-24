@@ -1,0 +1,367 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-sec-recent-maritime-and-space-security",
+  "title": "Recent developments: maritime and space security",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Internal Security",
+    "topic_id": "a0066022-5184-4ae9-b0b8-05edfc283e8c",
+    "microtopic_id": "5988fe67-d79a-4c02-8588-232fbf3619b9",
+    "microtopic_name": "Recent developments: maritime & space security"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ministry of Defence, Annual Report 2024-25 (Indian Navy; Defence Space Agency)",
+    "UN Convention on the Law of the Sea (1982); Maritime Anti-Piracy Act, 2022",
+    "Prime Minister's statement on Vision MAHASAGAR (Port Louis, March 2025)",
+    "Outer Space Treaty (1967); ISRO System for Safe and Sustainable Space Operations Management (IS4OM)"
+  ],
+  "one_line": "Attacks on shipping in the Red Sea, undersea-cable risks and crowded orbits have pushed India to act as a first responder at sea and to build military space surveillance.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sagar",
+      "prompt": "What are SAGAR and MAHASAGAR?",
+      "answer": "SAGAR (2015): Security and Growth for All in the Region. MAHASAGAR (2025): its extension to the Global South.",
+      "section_key": "core"
+    },
+    {
+      "key": "ifc",
+      "prompt": "What is the IFC-IOR?",
+      "answer": "The Information Fusion Centre-Indian Ocean Region at Gurugram (2018), sharing white-shipping and maritime-security data with partner countries.",
+      "section_key": "core"
+    },
+    {
+      "key": "piracy",
+      "prompt": "What does the Maritime Anti-Piracy Act 2022 do?",
+      "answer": "Gives effect to UNCLOS on piracy: Indian courts can try piracy on the high seas, with penalties up to life imprisonment.",
+      "section_key": "core"
+    },
+    {
+      "key": "shakti",
+      "prompt": "What was Mission Shakti?",
+      "answer": "India's anti-satellite missile test of 27 March 2019 against a satellite in low Earth orbit.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sbs",
+      "prompt": "What is SBS-III?",
+      "answer": "The third phase of the Space Based Surveillance programme: 52 surveillance satellites, approved in October 2024.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dfsm",
+      "prompt": "What is the Debris Free Space Missions goal?",
+      "answer": "India's declared aim, announced in 2024, of debris-free space missions by all Indian actors by 2030.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** About 95% of India's trade by volume moves by sea. Coastal security was rebuilt after **26/11** in three layers: Navy, Coast Guard and Marine Police. In space, India has civil assets, a **Defence Space Agency (2019)** and a demonstrated anti-satellite capability."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Doctrine",
+              "text": "SAGAR (**2015**); net security provider and 'first responder'; Indo-Pacific Oceans Initiative (2019)."
+            },
+            {
+              "label": "Awareness",
+              "text": "Coastal radar chain; IMAC and IFC-IOR at Gurugram; white-shipping agreements."
+            },
+            {
+              "label": "Law",
+              "text": "UNCLOS **1982**; Maritime Anti-Piracy Act **2022**; Outer Space Treaty **1967**."
+            },
+            {
+              "label": "Space",
+              "text": "NavIC; surveillance and communication satellites; Project NETRA for space situational awareness."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'International maritime and polar governance' and 'Satellites and navigation' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Shipping security",
+              "Missile, drone and piracy attacks rerouted trade round the Cape",
+              "Red Sea crisis since November 2023"
+            ],
+            [
+              "Navy as first responder",
+              "Anti-piracy and escort operations far from home",
+              "Rescue of MV Ruen, March 2024"
+            ],
+            [
+              "Extra-regional presence",
+              "Research and survey vessels and bases of other powers in the Indian Ocean",
+              "Dockings in Sri Lanka and the Maldives"
+            ],
+            [
+              "Undersea domain",
+              "Cables and pipelines are vulnerable",
+              "Red Sea cable cuts, 2024"
+            ],
+            [
+              "Force levels",
+              "Indigenous ships and nuclear submarines join the fleet",
+              "Three warships commissioned together in January 2025"
+            ],
+            [
+              "Space as a military domain",
+              "Surveillance constellations, jamming, anti-satellite weapons, debris",
+              "SBS-III; satellite support during Operation Sindoor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UNCLOS",
+              "1982",
+              "Zones; piracy; freedom of navigation"
+            ],
+            [
+              "Mumbai attacks",
+              "2008",
+              "Coastal security overhaul"
+            ],
+            [
+              "SAGAR",
+              "2015",
+              "Indian Ocean vision"
+            ],
+            [
+              "IFC-IOR",
+              "2018",
+              "Regional information hub"
+            ],
+            [
+              "Mission Shakti; Defence Space Agency",
+              "2019",
+              "Counter-space capability and organisation"
+            ],
+            [
+              "Maritime Anti-Piracy Act",
+              "2022",
+              "Domestic piracy law"
+            ],
+            [
+              "SBS-III approval",
+              "2024",
+              "52 satellites, with private industry building a share"
+            ],
+            [
+              "MAHASAGAR",
+              "2025",
+              "Wider maritime vision"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mahasagar",
+              "claim": "Vision MAHASAGAR",
+              "value": "Announced in Mauritius on 12 March 2025: Mutual and Holistic Advancement for Security and Growth Across Regions",
+              "as_of": "2025-03-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of External Affairs"
+            },
+            {
+              "key": "sbs",
+              "claim": "Space Based Surveillance Phase III",
+              "value": "Approved October 2024: 52 satellites, about Rs 27,000 crore",
+              "as_of": "2024-10-11",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Cabinet Committee on Security; Defence Space Agency"
+            },
+            {
+              "key": "ships",
+              "claim": "Warships commissioned on 15 January 2025",
+              "value": "INS Surat (destroyer), INS Nilgiri (frigate) and INS Vagsheer (submarine)",
+              "as_of": "2025-01-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Indian Navy; Ministry of Defence"
+            },
+            {
+              "key": "ssbn",
+              "claim": "INS Aridhaman",
+              "value": "Third Arihant-class SSBN; commissioned 3 April 2026",
+              "as_of": "2026-04-03",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Defence"
+            },
+            {
+              "key": "milan",
+              "claim": "MILAN 2026 and International Fleet Review",
+              "value": "Visakhapatnam, 15-25 February 2026",
+              "as_of": "2026-02-25",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Indian Navy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Coastal coordination",
+              "text": "Many agencies; the proposed National Maritime Authority and coastal security law are pending."
+            },
+            {
+              "label": "Fleet gaps",
+              "text": "Submarine numbers and mine-countermeasure vessels are short."
+            },
+            {
+              "label": "Grey-zone activity",
+              "text": "Dual-use research vessels, fishing militias and port access by rivals."
+            },
+            {
+              "label": "Space dependence",
+              "text": "Few military satellites; reliance on foreign commercial imagery and navigation."
+            },
+            {
+              "label": "No space security doctrine",
+              "text": "Declared policy on military space is limited."
+            },
+            {
+              "label": "Norms",
+              "text": "No binding rules against debris-creating tests or on-orbit interference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Operation Sankalp deployments; anti-piracy law; more ships and aircraft; National Maritime Security Coordinator (2022)."
+            },
+            {
+              "label": "Done",
+              "text": "SBS-III; Project NETRA; Defence Space Agency exercises; IS4OM for collision avoidance."
+            },
+            {
+              "label": "GoM 2001 and post-26/11 reviews",
+              "text": "Single-point coordination for maritime security."
+            },
+            {
+              "label": "Standing Committee on Defence",
+              "text": "Faster shipbuilding and submarine programmes."
+            },
+            {
+              "label": "Space",
+              "text": "Debris Free Space Missions by 2030; a space-security policy and dedicated defence satellites."
+            },
+            {
+              "label": "Diplomacy",
+              "text": "Quad's maritime domain awareness initiative; IORA and IONS; UN work on responsible behaviour in space."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Discuss the emerging challenges to India's maritime and space security and the steps taken to address them. (15 marks)",
+          "steps": [
+            "Intro: sea-borne trade; post-26/11 layers; space assets and Defence Space Agency.",
+            "Maritime challenges: Red Sea attacks, piracy revival, extra-regional presence, undersea infrastructure.",
+            "Response at sea: deployments and rescues, IFC-IOR, anti-piracy law, fleet additions, MAHASAGAR.",
+            "Space challenges: militarisation, debris, dependence; response: SBS-III, NETRA, ASAT deterrent, debris-free pledge.",
+            "Gaps and way forward: maritime authority, submarines, space doctrine, norms.",
+            "Conclusion: awareness and presence at sea and in orbit protect the economy.",
+            "For 10 marks: treat space in one line under each head."
+          ],
+          "answer": "India has taken on a first-responder role at sea and begun military space surveillance; coordination law and dedicated assets are the next needs."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: maritime security challenges; wants Red Sea, piracy, presence of rivals."
+            },
+            {
+              "angle": "Evaluate: coastal security since 26/11; wants layers and gaps."
+            },
+            {
+              "angle": "Examine: India as net security provider; wants SAGAR, MAHASAGAR, capacity."
+            },
+            {
+              "angle": "Analyse: space as a security domain; wants ASAT, surveillance, debris, norms."
+            },
+            {
+              "angle": "Comment: undersea cables and critical maritime infrastructure; wants vulnerability and protection."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-dm-recent-early-warning-technology",
+  "title": "Recent developments: early-warning and technology in disaster management",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Disaster Management",
+    "topic_id": "91d9414b-72dc-4d2a-9848-0687e9eec7f6",
+    "microtopic_id": "246b3d92-845d-4cce-ac10-ccecb0d4da7d",
+    "microtopic_name": "Recent developments: early-warning & technology in disaster management"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Cabinet approval of Mission Mausam (September 2024), Ministry of Earth Sciences",
+    "NDMA, Common Alerting Protocol based Integrated Alert System (SACHET)",
+    "UN Secretary-General's Early Warnings for All Executive Action Plan 2023-2027",
+    "India Meteorological Department, Standard Operating Procedure for Weather Forecasting and Warning (2021)"
+  ],
+  "one_line": "India's warning chain now runs from satellites and Doppler radars to cell-broadcast alerts on phones; the weak links are hyper-local hazards such as cloudbursts, landslides and glacial-lake floods.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "four",
+      "prompt": "What are the four elements of an early-warning system?",
+      "answer": "Risk knowledge; monitoring and warning; dissemination and communication; response capability.",
+      "section_key": "core"
+    },
+    {
+      "key": "cap",
+      "prompt": "What is the Common Alerting Protocol?",
+      "answer": "An international standard format (ITU X.1303) letting one alert go out over SMS, cell broadcast, TV, radio and apps at once.",
+      "section_key": "core"
+    },
+    {
+      "key": "cb",
+      "prompt": "How does cell broadcast differ from SMS?",
+      "answer": "It pushes an alert to every handset in a tower's area at once, without phone numbers and without network congestion.",
+      "section_key": "core"
+    },
+    {
+      "key": "mausam",
+      "prompt": "What is Mission Mausam?",
+      "answer": "A Rs 2,000 crore programme (2024-26) to add radars, wind profilers, supercomputing and AI models for a 'weather-ready, climate-smart' India.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ew4all",
+      "prompt": "What is the Early Warnings for All target?",
+      "answer": "Everyone on Earth protected by early-warning systems by the end of 2027; launched by the UN Secretary-General in 2022.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "incois",
+      "prompt": "Who issues tsunami warnings for India?",
+      "answer": "The Indian Tsunami Early Warning Centre at INCOIS, Hyderabad, operational since 2007.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** Warning agencies are hazard-specific: **IMD** (cyclone, rain, heat, cold), **CWC** (floods), **INCOIS** (tsunami, storm surge), **GSI** (landslides), **DGRE** (avalanches), **NCS** (earthquakes). **NDMA** integrates dissemination through the CAP-based **SACHET** platform."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Observation",
+              "text": "INSAT-3DR and 3DS, Doppler radars, ocean buoys, automatic weather stations, seismometers."
+            },
+            {
+              "label": "Modelling",
+              "text": "Ensemble forecasts on supercomputers; impact-based and colour-coded warnings."
+            },
+            {
+              "label": "Dissemination",
+              "text": "SMS and cell broadcast, apps (Mausam, Damini, Sachet), sirens, community radio."
+            },
+            {
+              "label": "Response tech",
+              "text": "Drones, satellite imagery (NRSC; International Charter), GIS, emergency number 112."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Cyclones",
+              "Track and landfall forecasts accurate days ahead; deaths now in tens",
+              "Cyclone Biparjoy, 2023: about a lakh evacuated in Gujarat"
+            ],
+            [
+              "Rain and floods",
+              "Finer-grid models; urban flood systems in few cities",
+              "Bharat Forecast System at 6 km; IFLOWS-Mumbai"
+            ],
+            [
+              "Lightning",
+              "Largest weather killer; app and location-based alerts",
+              "Damini app"
+            ],
+            [
+              "Landslides and GLOF",
+              "Forecasting at pilot stage; lake sensors installed at high-risk lakes",
+              "GSI regional bulletins; Sikkim lake monitoring"
+            ],
+            [
+              "Earthquakes",
+              "No prediction; seconds of warning possible from first waves",
+              "Uttarakhand's Bhudev app; Android alerts"
+            ],
+            [
+              "Satellites and AI",
+              "Radar imaging through cloud; machine-learning nowcasts",
+              "NISAR; Mission Mausam"
+            ]
+          ]
+        },
+        {
+          "type": "svg_figure",
+          "key": "warning",
+          "svg": "<svg viewBox=\"0 0 490 84\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"flow diagram\"><defs><marker id=\"a\" markerWidth=\"8\" markerHeight=\"8\" refX=\"7\" refY=\"4\" orient=\"auto\"><path d=\"M0,0 L8,4 L0,8 z\" fill=\"#555\"/></marker></defs><rect x=\"10\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"62\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Risk knowledge</text><text x=\"62\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">hazard, exposure maps</text><line x1=\"114\" y1=\"46\" x2=\"130\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"132\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"184\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Monitoring, forecast</text><text x=\"184\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">IMD, CWC, INCOIS</text><line x1=\"236\" y1=\"46\" x2=\"252\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"254\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"306\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Dissemination</text><text x=\"306\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">SACHET, sirens</text><line x1=\"358\" y1=\"46\" x2=\"374\" y2=\"46\" stroke=\"#555\" marker-end=\"url(#a)\"/><rect x=\"376\" y=\"24\" width=\"104\" height=\"44\" rx=\"6\" fill=\"#eef3f8\" stroke=\"#555\"/><text x=\"428\" y=\"43\" font-size=\"11\" text-anchor=\"middle\">Response</text><text x=\"428\" y=\"59\" font-size=\"10\" text-anchor=\"middle\" fill=\"#555\">plans, shelters, drills</text></svg>",
+          "alt": "Four boxes in a row: risk knowledge, monitoring and forecast, dissemination, response capability.",
+          "caption": "The early-warning chain; a failure in any one link defeats the rest."
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Indian Ocean tsunami",
+              "2004",
+              "Led to INCOIS warning centre (2007)"
+            ],
+            [
+              "Cyclone Phailin",
+              "2013",
+              "Benchmark for evacuation on forecast"
+            ],
+            [
+              "Emergency Response Support System (112)",
+              "2019",
+              "Single emergency number"
+            ],
+            [
+              "Impact-based forecasting by IMD",
+              "2020-21",
+              "Warnings state expected damage and action"
+            ],
+            [
+              "Early Warnings for All",
+              "2022",
+              "UN initiative to 2027"
+            ],
+            [
+              "INSAT-3DS launch",
+              "2024",
+              "Meteorological imager and sounder"
+            ],
+            [
+              "Mission Mausam",
+              "2024",
+              "Observation and modelling upgrade"
+            ],
+            [
+              "IMD at 150 years",
+              "2025",
+              "Vision 2047 document for weather services"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "mausam",
+              "claim": "Mission Mausam",
+              "value": "Approved September 2024; Rs 2,000 crore over 2024-26; launched 14 January 2025 on IMD's 150th year",
+              "as_of": "2025-01-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Earth Sciences"
+            },
+            {
+              "key": "bfs",
+              "claim": "Bharat Forecast System",
+              "value": "6 km global model, operational from May 2025",
+              "as_of": "2025-05-26",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Ministry of Earth Sciences; IITM Pune"
+            },
+            {
+              "key": "cb",
+              "claim": "Cell-broadcast alert system",
+              "value": "Indigenous system developed by C-DOT with NDMA; nationwide testing in 2025",
+              "as_of": "2025-10-31",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "Department of Telecommunications; NDMA"
+            },
+            {
+              "key": "nisar",
+              "claim": "NISAR",
+              "value": "Launched 30 July 2025; all-weather radar imaging for floods, landslides and ground deformation",
+              "as_of": "2025-07-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ISRO; NASA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hyper-local hazards",
+              "text": "Cloudbursts, flash floods and landslides develop faster than present systems resolve."
+            },
+            {
+              "label": "Radar gaps",
+              "text": "Himalayan and North-Eastern coverage is thin."
+            },
+            {
+              "label": "Last mile",
+              "text": "Language, literacy, phone access and night-time delivery; fishers at sea."
+            },
+            {
+              "label": "Warning to action",
+              "text": "Alerts without local plans, shelters or trust do not move people."
+            },
+            {
+              "label": "Alert fatigue",
+              "text": "Too many broad alerts reduce response."
+            },
+            {
+              "label": "Data sharing",
+              "text": "Dam releases and transboundary river data are not always shared in time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "SACHET alerts in regional languages; indigenous cell-broadcast system; more Doppler radars; lightning and heat alerts."
+            },
+            {
+              "label": "Done",
+              "text": "Mission Mausam; high-resolution Bharat Forecast System; GLOF lake monitoring."
+            },
+            {
+              "label": "Sendai target (g)",
+              "text": "Multi-hazard early-warning access for all by 2030."
+            },
+            {
+              "label": "NDMA",
+              "text": "Impact-based warnings linked to district response plans and mock drills."
+            },
+            {
+              "label": "Standing Committee on Home Affairs",
+              "text": "Dense sensor networks and warning systems for Himalayan States."
+            },
+            {
+              "label": "Community",
+              "text": "Aapda Mitra volunteers, panchayat-level protocols and traditional knowledge."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Technology has sharply reduced cyclone deaths in India but has been less successful against other hazards. Explain, and suggest how early-warning systems can be strengthened. (15 marks)",
+          "steps": [
+            "Intro: four elements of early warning; Sendai target (g).",
+            "Cyclone success: satellites, radars, models, evacuation; 1999 against 2013 and after.",
+            "Recent upgrades: CAP-based SACHET, cell broadcast, Mission Mausam, finer models, NISAR.",
+            "Where it falls short: cloudbursts, landslides, GLOF, lightning, earthquakes; last-mile and response gaps.",
+            "Strengthening: sensors and radars in mountains, impact-based local warnings, community drills, data sharing.",
+            "Conclusion: a warning counts only when it reaches people who know what to do.",
+            "For 10 marks: merge upgrades into cyclone success."
+          ],
+          "answer": "India's warning chain is strong for slow, large hazards and weak for fast, local ones; the fix is dense observation plus prepared communities."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: why cyclone warnings work better than others; wants science and institutions."
+            },
+            {
+              "angle": "Discuss: role of technology in disaster management; wants observation, dissemination, response."
+            },
+            {
+              "angle": "Evaluate: Mission Mausam or SACHET; wants aims and gaps."
+            },
+            {
+              "angle": "Examine: early warning for Himalayan hazards; wants GLOF, landslide, cloudburst limits."
+            },
+            {
+              "angle": "Comment: last-mile connectivity of warnings; wants social and technical barriers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

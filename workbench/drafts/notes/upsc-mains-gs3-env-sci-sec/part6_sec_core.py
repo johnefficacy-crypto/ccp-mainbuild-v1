@@ -126,7 +126,7 @@ def build():
       "Evaluate: Government strategy against LWE; wants components and results.",
       "Examine: role of PESA and FRA in addressing extremism; wants provisions and implementation.",
       "Comment: why extremism also obstructs development; wants the reverse link."],
-     figs=[F("lwe", "Left Wing Extremism status", "Government announced its 31 March 2026 deadline as met; official count of affected districts reported as nil", "2026-03-31", "Ministry of Home Affairs", pre=True),
+     figs=[F("lwe", "Left Wing Extremism status", "Government announced its 31 March 2026 deadline as met", "2026-03-31", "Ministry of Home Affairs", pre=True),
            F("lwe24", "LWE-affected districts before the final phase", "126 in 2018 reduced to 38 in April 2024 (MHA)", "2024-04-30", "Ministry of Home Affairs, LWE Division")],
      pre="pre-sci-internal-security-forces-and-paramilitary",
      angle="Causation debate and policy mix; the Prelims note keeps forces and current status.",

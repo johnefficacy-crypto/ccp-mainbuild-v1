@@ -1,0 +1,376 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs3-st-recent-space-missions-and-policy",
+  "title": "Recent developments: space missions and policy",
+  "subject": "upsc-cse-mains-gs3",
+  "topic_ref": {
+    "topic_name": "Science and Technology",
+    "topic_id": "bb495f93-9499-42c5-8b00-991c9fdee127",
+    "microtopic_id": "5f764b03-ef7f-40e1-9b42-26bc3ef4b01f",
+    "microtopic_name": "Recent developments: space missions & policy"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Indian Space Policy, 2023",
+    "Press Note 1 (2024 Series), DPIIT: FDI in the space sector",
+    "Cabinet approvals of September 2024: Chandrayaan-4, Venus Orbiter Mission, Bharatiya Antariksh Station first module, Next Generation Launch Vehicle",
+    "ISRO mission pages: Chandrayaan-3, Aditya-L1, SpaDeX, NISAR"
+  ],
+  "one_line": "Since 2023 India has landed on the Moon, docked spacecraft, flown an astronaut to the ISS and opened the sector to private capital; the human-spaceflight timeline and launch reliability are the watch points.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "ch3",
+      "prompt": "Where did Chandrayaan-3 land and what is the site called?",
+      "answer": "Near the lunar south pole on 23 August 2023; the landing site is named Shiv Shakti Point.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "aditya",
+      "prompt": "Where is Aditya-L1 placed?",
+      "answer": "In a halo orbit around the Sun-Earth Lagrange point L1, about 1.5 million km from Earth, since January 2024.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "spadex",
+      "prompt": "What did SpaDeX demonstrate?",
+      "answer": "Autonomous rendezvous and docking of two satellites in orbit, in January 2025; needed for a station and sample return.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nisar",
+      "prompt": "What is NISAR?",
+      "answer": "A NASA-ISRO dual-frequency (L and S band) synthetic aperture radar satellite, launched July 2025, mapping land and ice change.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "vision",
+      "prompt": "What are the Space Vision 2047 milestones?",
+      "answer": "Bharatiya Antariksh Station by 2035 and an Indian landing on the Moon by 2040.",
+      "section_key": "core"
+    },
+    {
+      "key": "inspace",
+      "prompt": "What does IN-SPACe do?",
+      "answer": "It authorises, promotes and supervises space activities of non-government entities; set up in 2020.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "**Standing background.** ISRO's programme has three strands: **applications** (communication, remote sensing, navigation), **exploration** (Moon, Mars, Sun) and **human spaceflight** (Gaganyaan, approved 2018). The **Indian Space Policy 2023** separates roles: ISRO for R&D, NSIL for commerce, IN-SPACe as authoriser."
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Launchers",
+              "text": "PSLV, GSLV, LVM3, SSLV; Next Generation Launch Vehicle approved 2024."
+            },
+            {
+              "label": "Approved pipeline",
+              "text": "Chandrayaan-4 sample return, Venus Orbiter, first station module, more Gaganyaan flights."
+            },
+            {
+              "label": "Private sector",
+              "text": "FDI liberalised in 2024; venture fund of Rs 1,000 crore; private launch pads and rockets."
+            },
+            {
+              "label": "Partnerships",
+              "text": "NISAR with NASA; Artemis Accords (2023); Axiom-4 flight; Chandrayaan-5 (LUPEX) with Japan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prelims companion: 'Space missions' and 'Space technology and launch vehicles' hold the lists and provisions; this sheet keeps to issues, evidence and answer structure."
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "Point",
+            "Support"
+          ],
+          "rows": [
+            [
+              "Exploration",
+              "Lunar landing and solar observatory raise scientific standing",
+              "Chandrayaan-3; Aditya-L1"
+            ],
+            [
+              "Human spaceflight",
+              "Astronaut experience gained abroad while Gaganyaan is delayed",
+              "Shubhanshu Shukla on Axiom-4 to the ISS, 2025"
+            ],
+            [
+              "Technology",
+              "Docking, cryogenic and semi-cryogenic stages, reusable-vehicle tests",
+              "SpaDeX; RLV landing experiments"
+            ],
+            [
+              "Reliability",
+              "Launch failures and an under-performing navigation satellite",
+              "PSLV failures of 2025 and 2026; NVS-02"
+            ],
+            [
+              "Commercial",
+              "Private rockets and satellites; heavy commercial launches on LVM3",
+              "Skyroot, Agnikul; NSIL contracts"
+            ],
+            [
+              "Policy",
+              "Policy without statute; liability and insurance unsettled",
+              "Space Activities Bill pending"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Gaganyaan approved",
+              "2018",
+              "Human spaceflight programme"
+            ],
+            [
+              "IN-SPACe",
+              "2020",
+              "Private-sector gateway"
+            ],
+            [
+              "Indian Space Policy; Artemis Accords",
+              "2023",
+              "Role clarity; lunar cooperation norms"
+            ],
+            [
+              "Chandrayaan-3; Aditya-L1",
+              "2023",
+              "South-pole landing; solar mission"
+            ],
+            [
+              "FDI liberalisation",
+              "2024",
+              "74% satellites, 49% launch vehicles, 100% components (automatic route)"
+            ],
+            [
+              "Cabinet approvals",
+              "2024",
+              "Chandrayaan-4, Venus Orbiter, station module, NGLV"
+            ],
+            [
+              "SpaDeX docking",
+              "2025",
+              "Fourth country to dock"
+            ],
+            [
+              "NISAR launch; Axiom-4",
+              "2025",
+              "Radar earth observation; Indian astronaut on the ISS"
+            ]
+          ]
+        },
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "gag",
+              "claim": "Gaganyaan first uncrewed orbital flight (G1)",
+              "value": "Not flown as of mid-December 2026; first crewed flight targeted for 2027",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ISRO"
+            },
+            {
+              "key": "bas",
+              "claim": "Bharatiya Antariksh Station",
+              "value": "First module targeted for 2028; full station by 2035; Moon landing by 2040",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ISRO; Department of Space"
+            },
+            {
+              "key": "l26",
+              "claim": "ISRO orbital launches in 2026",
+              "value": "Three: PSLV-C62 (12 January, failed); GSLV-F17/EOS-05 (4 September); GSLV-F18/NVS-03 (30 October)",
+              "as_of": "2026-12-10",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ISRO"
+            },
+            {
+              "key": "ax4",
+              "claim": "Axiom-4 mission",
+              "value": "Group Captain Shubhanshu Shukla flew to the ISS, 25 June to 15 July 2025",
+              "as_of": "2025-07-15",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ISRO; Axiom Space; NASA"
+            },
+            {
+              "key": "nisar",
+              "claim": "NISAR",
+              "value": "Launched 30 July 2025 on GSLV-F16 from Sriharikota",
+              "as_of": "2025-07-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ISRO; NASA"
+            },
+            {
+              "key": "targets",
+              "claim": "Approved mission targets",
+              "value": "Venus Orbiter March 2028; Chandrayaan-4 about 2027-28; Chandrayaan-5 2028-29",
+              "as_of": "2026-11-30",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-05-31",
+              "institution": "ISRO"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Schedule slips",
+              "text": "Gaganyaan's uncrewed and crewed flights have moved several times."
+            },
+            {
+              "label": "Launch cadence and reliability",
+              "text": "Few launches a year; recent failures dent commercial confidence."
+            },
+            {
+              "label": "NavIC constellation",
+              "text": "Ageing satellites and atomic-clock problems reduce service."
+            },
+            {
+              "label": "No space law",
+              "text": "Private operators lack statutory certainty on liability."
+            },
+            {
+              "label": "Funding",
+              "text": "Ambitious pipeline against a modest budget."
+            },
+            {
+              "label": "Debris",
+              "text": "More launches and constellations raise collision risk."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Space Policy 2023; FDI rules; venture fund; third launch pad and Kulasekarapattinam spaceport approved."
+            },
+            {
+              "label": "Done",
+              "text": "Failure analysis committees; Debris Free Space Missions goal for 2030."
+            },
+            {
+              "label": "Space Policy 2023",
+              "text": "Transfer operational launchers and satellites to industry; ISRO to focus on new technology."
+            },
+            {
+              "label": "Standing Committee on Science and Technology",
+              "text": "Higher allocation and early passage of a space activities law."
+            },
+            {
+              "label": "Space Vision 2047",
+              "text": "Sequenced path: Gaganyaan, station module, lunar sample return, crewed lunar landing."
+            },
+            {
+              "label": "Partnerships",
+              "text": "Use Artemis and bilateral projects for training, deep-space tracking and science."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "India's space programme has entered a new phase of exploration and commercialisation. Discuss recent achievements and the challenges ahead. (15 marks)",
+          "steps": [
+            "Intro: Space Policy 2023; Space Vision 2047.",
+            "Achievements: Chandrayaan-3, Aditya-L1, SpaDeX, NISAR, Axiom-4; private launches; FDI reform.",
+            "Why they matter: technology for station and sample return, climate and disaster data, market share.",
+            "Challenges: Gaganyaan delay, launch failures, NavIC gaps, no statute, funding.",
+            "Way forward: space law, industry-built launchers, reliability focus, phased human-spaceflight plan.",
+            "Conclusion: sustained cadence and credible timelines will convert prestige into capability.",
+            "For 10 marks: merge 'why they matter' into achievements."
+          ],
+          "answer": "The 2023-25 missions proved key technologies; turning them into a reliable, commercial and human-rated programme is the next test."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: recent space achievements; wants missions and significance."
+            },
+            {
+              "angle": "Examine: Gaganyaan and the space-station plan; wants status and hurdles."
+            },
+            {
+              "angle": "Evaluate: Indian Space Policy 2023 and FDI reform; wants effect on private sector."
+            },
+            {
+              "angle": "Analyse: launch failures and reliability; wants implications for commerce and security."
+            },
+            {
+              "angle": "Comment: international partnerships (NISAR, Artemis, Axiom); wants gains and dependence."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
