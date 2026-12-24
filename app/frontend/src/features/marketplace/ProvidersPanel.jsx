@@ -13,6 +13,18 @@ import { EmptyState, LoadingSkeleton } from "../../shared/ui/core";
 import { isHttpsUrl } from "./ListingForm";
 
 const input = "rounded-md border border-border bg-white px-2 py-1.5 text-sm";
+const TOPICS_MAX = 12;
+const TOPIC_MAX_LEN = 40;
+
+/** "Polity, essay ,polity" → ["Polity", "essay"] */
+export function parseTopics(text) {
+  const seen = new Set();
+  return String(text || "").split(",").map((t) => t.trim().replace(/\s+/g, " ")).filter((t) => {
+    if (!t || seen.has(t.toLowerCase())) return false;
+    seen.add(t.toLowerCase());
+    return true;
+  });
+}
 
 export function AddMentorDialog({ person, onSaved, onCancel }) {
   const [query, setQuery] = useState("");
@@ -20,6 +32,7 @@ export function AddMentorDialog({ person, onSaved, onCancel }) {
   const [name, setName] = useState(person?.full_name || "");
   const [bio, setBio] = useState(person?.instructor_bio || "");
   const [avatar, setAvatar] = useState(person?.avatar_url || "");
+  const [topics, setTopics] = useState((person?.instructor_topics || []).join(", "));
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -36,6 +49,7 @@ export function AddMentorDialog({ person, onSaved, onCancel }) {
       setName(res.user.full_name || "");
       setBio(res.user.instructor_bio || "");
       setAvatar(res.user.avatar_url || "");
+      setTopics((res.user.instructor_topics || []).join(", "));
     } catch (e) {
       setFound(null);
       setError(getApiErrorMessage(e) || "No user has that email or phone");
@@ -45,7 +59,11 @@ export function AddMentorDialog({ person, onSaved, onCancel }) {
   };
 
   const avatarBad = avatar.trim() !== "" && !isHttpsUrl(avatar.trim());
-  const canSave = Boolean(found) && name.trim().length >= 2 && !avatarBad && !busy;
+  const topicList = parseTopics(topics);
+  const topicsError = topicList.length > TOPICS_MAX
+    ? `Add at most ${TOPICS_MAX} topics.`
+    : topicList.some((t) => t.length > TOPIC_MAX_LEN) ? `Keep each topic to ${TOPIC_MAX_LEN} characters or fewer.` : "";
+  const canSave = Boolean(found) && name.trim().length >= 2 && !avatarBad && !topicsError && !busy;
 
   const save = async (event) => {
     event.preventDefault();
@@ -54,9 +72,9 @@ export function AddMentorDialog({ person, onSaved, onCancel }) {
     setError("");
     try {
       const res = await api.put(`/api/admin/marketplace/providers/${found.id}`, {
-        full_name: name.trim(), instructor_bio: bio.trim(), avatar_url: avatar.trim(), is_instructor: true,
+        full_name: name.trim(), instructor_bio: bio.trim(), avatar_url: avatar.trim(), is_instructor: true, instructor_topics: topicList,
       });
-      onSaved(res?.provider || { ...found, full_name: name.trim(), instructor_bio: bio.trim(), avatar_url: avatar.trim(), is_instructor: true });
+      onSaved(res?.provider || { ...found, full_name: name.trim(), instructor_bio: bio.trim(), avatar_url: avatar.trim(), is_instructor: true, instructor_topics: topicList });
     } catch (e) {
       setError(getApiErrorMessage(e) || "Could not save");
     } finally {
@@ -90,7 +108,13 @@ export function AddMentorDialog({ person, onSaved, onCancel }) {
           <div className="grid gap-1">
             <label htmlFor="am-bio" className="text-xs font-semibold">Bio</label>
             <textarea id="am-bio" value={bio} onChange={(e) => setBio(e.target.value)} rows={3} maxLength={4000} className={input} data-testid="am-bio" />
-            <span className="text-xs text-muted-foreground">Say what they teach. Their exams come from the listings you link to them.</span>
+          </div>
+          <div className="grid gap-1">
+            <label htmlFor="am-topics" className="text-xs font-semibold">Topics they teach</label>
+            <input id="am-topics" type="text" value={topics} onChange={(e) => setTopics(e.target.value)} placeholder="Polity, Essay, CSAT" aria-invalid={Boolean(topicsError) || undefined} aria-describedby="am-topics-hint" className={input} data-testid="am-topics" />
+            {topicsError
+              ? <span id="am-topics-hint" role="alert" className="text-xs text-rose-700" data-testid="am-topics-error">{topicsError}</span>
+              : <span id="am-topics-hint" className="text-xs text-muted-foreground">Separate topics with commas. Up to {TOPICS_MAX}.</span>}
           </div>
           <div className="grid gap-1">
             <label htmlFor="am-avatar" className="text-xs font-semibold">Photo link</label>
@@ -119,6 +143,7 @@ AddMentorDialog.propTypes = {
     email: PropTypes.string,
     instructor_bio: PropTypes.string,
     avatar_url: PropTypes.string,
+    instructor_topics: PropTypes.arrayOf(PropTypes.string),
   }),
   onSaved: PropTypes.func.isRequired,
   onCancel: PropTypes.func.isRequired,
@@ -191,6 +216,11 @@ export default function ProvidersPanel() {
               <div className="font-semibold">{p.full_name || "Unnamed"}</div>
               {p.email ? <div className="text-xs text-muted-foreground">{p.email}</div> : null}
               <div className="text-xs text-muted-foreground">{p.instructor_bio?.slice(0, 200) || "No bio yet"}</div>
+              {(p.instructor_topics || []).length ? (
+                <ul className="mt-1 flex flex-wrap gap-1" data-testid={`provider-topics-${p.id}`}>
+                  {p.instructor_topics.map((t) => <li key={t} className="rounded-full border border-[#D9C7A7] bg-white px-2 py-0.5 text-[11px]">{t}</li>)}
+                </ul>
+              ) : null}
             </div>
             <div className="flex gap-2">
               <button type="button" className="btn btn-ghost text-xs" onClick={() => { setNotice(""); setDialog(p); }} data-testid={`provider-edit-${p.id}`}>Edit</button>

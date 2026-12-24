@@ -71,6 +71,8 @@ def _fetch_partner(sb, partner_id: str) -> dict | None:
     return rows[0] if rows else None
 
 
+TOPICS_MAX = 12
+TOPIC_MAX_LEN = 40
 _HTTPS_URL_RE = re.compile(r"^https://\S+$")
 _URL_MAX = 2048
 # Web links an admin can put on a listing. Each must be a plain https:// URL,
@@ -559,13 +561,44 @@ class ProviderIn(BaseModel):
     instructor_bio: str | None = Field(default=None, max_length=4000)
     avatar_url: str | None = Field(default=None, max_length=_URL_MAX)
     is_instructor: bool = True
+    # Migration 367. Omitted = leave as is; [] = clear.
+    instructor_topics: list[str] | None = Field(default=None, max_length=TOPICS_MAX)
 
 
 _PROVIDER_COLUMNS = "id, full_name, email, instructor_bio, avatar_url, is_instructor"
+_PROVIDER_FIELDS = ("id", "full_name", "email", "instructor_bio", "avatar_url", "is_instructor")
+
+
+def _provider_rows(build) -> list[dict[str, Any]]:
+    """Run ``build(columns)``; retry without instructor_topics.
+
+    Until the operator applies migration 367 the column does not exist and
+    PostgREST rejects the select; the mentor list must keep working.
+    """
+    try:
+        return build(f"{_PROVIDER_COLUMNS}, instructor_topics").execute().data or []
+    except Exception:  # noqa: BLE001 - column missing before migration 367
+        return build(_PROVIDER_COLUMNS).execute().data or []
+
+
+def _clean_topics(raw: list[str]) -> list[str]:
+    out: list[str] = []
+    for item in raw:
+        topic = " ".join(str(item).split())
+        if not topic:
+            continue
+        if len(topic) > TOPIC_MAX_LEN:
+            raise HTTPException(
+                status_code=422,
+                detail={"code": "invalid_topic", "message": f"A topic must be {TOPIC_MAX_LEN} characters or fewer"},
+            )
+        if topic.lower() not in {t.lower() for t in out}:
+            out.append(topic)
+    return out
 
 
 def _provider_view(row: dict[str, Any]) -> dict[str, Any]:
-    return {k: row.get(k) for k in ("id", "full_name", "email", "instructor_bio", "avatar_url", "is_instructor")}
+    return {**{k: row.get(k) for k in _PROVIDER_FIELDS}, "instructor_topics": list(row.get("instructor_topics") or [])}
 
 
 _PHONE_RE = re.compile(r"^\+?[0-9]{7,15}$")
@@ -574,15 +607,7 @@ _PHONE_RE = re.compile(r"^\+?[0-9]{7,15}$")
 @router.get("/providers")
 def list_providers(_admin: dict = Depends(require_admin), limit: int = Query(default=100, ge=1, le=500)):
     sb = get_supabase_admin()
-    rows = (
-        sb.table("profiles")
-        .select(_PROVIDER_COLUMNS)
-        .eq("is_instructor", True)
-        .limit(limit)
-        .execute()
-        .data
-        or []
-    )
+    rows = _provider_rows(lambda cols: sb.table("profiles").select(cols).eq("is_instructor", True).limit(limit))
     return {"items": [_provider_view(r) for r in rows]}
 
 
@@ -605,9 +630,12 @@ def lookup_provider_candidate(
     if phone and not _PHONE_RE.match(phone):
         raise HTTPException(status_code=422, detail={"code": "invalid_phone", "message": "Enter the full phone number"})
     sb = get_supabase_admin()
-    query = sb.table("profiles").select(_PROVIDER_COLUMNS)
-    query = query.eq("email", email) if email else query.eq("phone", phone)
-    rows = query.limit(2).execute().data or []
+    def build(cols: str):
+        query = sb.table("profiles").select(cols)
+        query = query.eq("email", email) if email else query.eq("phone", phone)
+        return query.limit(2)
+
+    rows = _provider_rows(build)
     if not rows:
         raise HTTPException(status_code=404, detail={"code": "user_not_found", "message": "No user has that email or phone"})
     if len(rows) > 1:
@@ -624,7 +652,18 @@ def update_provider(provider_id: str, payload: ProviderIn, admin: dict = Depends
     for key in ("instructor_bio", "avatar_url"):
         if update.get(key) == "":
             update[key] = None
-    rows = sb.table("profiles").update(update).eq("id", provider_id).execute().data or []
+    if "instructor_topics" in update:
+        update["instructor_topics"] = _clean_topics(update["instructor_topics"])
+    try:
+        rows = sb.table("profiles").update(update).eq("id", provider_id).execute().data or []
+    except Exception as exc:  # noqa: BLE001
+        if "instructor_topics" not in update:
+            raise
+        logger.warning("marketplace.provider.update: topics write failed (migration 367 applied?): %s", exc)
+        raise HTTPException(
+            status_code=503,
+            detail={"code": "topics_unavailable", "message": "Topics cannot be saved yet. Apply migration 367, or save without topics."},
+        ) from exc
     if not rows:
         raise HTTPException(status_code=404, detail="Provider not found")
     _audit(sb, actor=admin, action="marketplace.provider.update", entity_type="profile", entity_id=provider_id, new_value=update)

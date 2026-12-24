@@ -155,6 +155,9 @@ export default function Marketplace() {
               <div className="num-mono text-[10.5px] text-clay-700 mt-1">
                 {p.type} · {p.courses} resources
               </div>
+              {(p.topics || []).length ? (
+                <div className="mt-2 text-[12px] text-clay-800" data-testid={`provider-topics-${p.id}`}>{p.topics.join(" · ")}</div>
+              ) : null}
               <div className="mt-3 num-mono text-[11px] text-clay-700 inline-flex items-center gap-1">
                 <Star className="h-3.5 w-3.5 text-amber-500" fill="currentColor" aria-hidden="true" />
                 {p.rating}

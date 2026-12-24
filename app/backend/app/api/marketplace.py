@@ -223,15 +223,21 @@ async def resource_detail(course_id: str):
 @router.get("/providers", dependencies=[Depends(limit_ip("public.read.marketplace"))])
 async def providers():
     sb = get_supabase_admin()
-    rows = _safe(
-        lambda: sb.table("profiles")
-        .select("id, full_name, courses!instructor_id ( id, exam_tags, avg_rating, status )")
-        .eq("is_instructor", True)
-        .limit(40)
-        .execute()
-        .data,
-        default=[],
-    ) or []
+    def read(columns: str):
+        return (
+            sb.table("profiles")
+            .select(f"{columns}, courses!instructor_id ( id, exam_tags, avg_rating, status )")
+            .eq("is_instructor", True)
+            .limit(40)
+            .execute()
+            .data
+        )
+
+    # instructor_topics arrives with migration 367; read without it until then.
+    rows = _safe(lambda: read("id, full_name, instructor_topics"), default=None)
+    if rows is None:
+        rows = _safe(lambda: read("id, full_name"), default=[])
+    rows = rows or []
     items = []
     for p in rows:
         courses = [c for c in (p.get("courses") or []) if c.get("status") == "published"]
@@ -246,6 +252,7 @@ async def providers():
                 "courses": len(courses),
                 "rating": round(sum(ratings) / len(ratings), 2) if ratings else None,
                 "exams": sorted({t for c in courses for t in (c.get("exam_tags") or [])}),
+                "topics": list(p.get("instructor_topics") or []),
             }
         )
     return {"items": items}

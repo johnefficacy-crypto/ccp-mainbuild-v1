@@ -251,7 +251,8 @@ def test_lookup_finds_one_user_by_exact_email_or_phone():
     assert by_email.status_code == 200 and by_email.json()["user"]["id"] == "user-b"
     by_phone = admin.get(f"{BASE}/providers/lookup", params={"phone": "+91 98000-00002"})
     assert by_phone.status_code == 200 and by_phone.json()["user"]["id"] == "user-b"
-    assert set(by_email.json()["user"]) == {"id", "full_name", "email", "instructor_bio", "avatar_url", "is_instructor"}
+    assert set(by_email.json()["user"]) == {
+        "id", "full_name", "email", "instructor_bio", "avatar_url", "is_instructor", "instructor_topics"}
 
 
 @pytest.mark.parametrize("params,status", [
@@ -308,3 +309,41 @@ def test_remove_mentor_is_soft_and_unlinks_their_listings():
     audit = sb.db["admin_audit_logs"][-1]
     assert audit["action"] == "marketplace.provider.remove" and audit["new_value"]["listings_unlinked"] == [cid]
     assert admin.post(f"{BASE}/providers/ghost/remove").status_code == 404
+
+
+# ── topics (migration 367) ────────────────────────────────────────────────────
+
+
+def test_topics_are_cleaned_saved_and_shown_to_learners():
+    sb = _sb()
+    admin = client(sb, user=ADMIN)
+    res = admin.put(f"{BASE}/providers/mentor-1", json={
+        "full_name": "Meera", "instructor_topics": [" Polity ", "polity", "", "Essay   writing"]})
+    assert res.status_code == 200, res.text
+    assert res.json()["provider"]["instructor_topics"] == ["Polity", "Essay writing"]
+    assert sb.db["profiles"][0]["instructor_topics"] == ["Polity", "Essay writing"]
+    assert sb.db["admin_audit_logs"][-1]["new_value"]["instructor_topics"] == ["Polity", "Essay writing"]
+    listed = admin.get(f"{BASE}/providers").json()["items"][0]
+    assert listed["instructor_topics"] == ["Polity", "Essay writing"]
+
+    cid = admin.post(f"{BASE}/courses", json={**KINDS["notes"], "instructor_id": "mentor-1"}).json()["course"]["id"]
+    admin.post(f"{BASE}/courses/{cid}/publish")
+    sb.db["profiles"][0]["courses"] = [c for c in sb.db["courses"] if c["id"] == cid]
+    public = client(sb).get("/api/marketplace/providers").json()["items"]
+    assert public[0]["topics"] == ["Polity", "Essay writing"]
+
+
+def test_omitting_topics_leaves_them_and_an_empty_list_clears_them():
+    sb = _sb()
+    sb.db["profiles"][0]["instructor_topics"] = ["Polity"]
+    admin = client(sb, user=ADMIN)
+    admin.put(f"{BASE}/providers/mentor-1", json={"full_name": "Meera"})
+    assert sb.db["profiles"][0]["instructor_topics"] == ["Polity"]
+    admin.put(f"{BASE}/providers/mentor-1", json={"full_name": "Meera", "instructor_topics": []})
+    assert sb.db["profiles"][0]["instructor_topics"] == []
+
+
+@pytest.mark.parametrize("topics", [["x" * 41], [f"t{i}" for i in range(13)]])
+def test_too_long_or_too_many_topics_are_rejected(topics):
+    res = client(_sb(), user=ADMIN).put(f"{BASE}/providers/mentor-1", json={"full_name": "Meera", "instructor_topics": topics})
+    assert res.status_code == 422

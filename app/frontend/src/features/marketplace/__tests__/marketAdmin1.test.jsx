@@ -309,6 +309,7 @@ describe("admin: mentors and sellers", () => {
 
     set("am-name", "Nikhil Verma");
     set("am-bio", "CSAT mentor");
+    set("am-topics", "CSAT, Quant , csat");
     set("am-avatar", "http://cdn.example.com/n.png");
     expect(screen.getByTestId("am-avatar-error")).toBeTruthy();
     expect(screen.getByTestId("am-save").disabled).toBe(true);
@@ -318,10 +319,27 @@ describe("admin: mentors and sellers", () => {
 
     await waitFor(() => expect(api.put).toHaveBeenCalledWith("/api/admin/marketplace/providers/u2", {
       full_name: "Nikhil Verma", instructor_bio: "CSAT mentor", avatar_url: "https://cdn.example.com/n.png", is_instructor: true,
+      instructor_topics: ["CSAT", "Quant"],
     }));
     expect(await screen.findByTestId("provider-u2")).toBeTruthy();
     expect(screen.getByTestId("providers-notice").textContent).toMatch(/Nikhil Verma is a mentor/);
     expect(screen.queryByTestId("add-mentor-dialog")).toBeNull();
+  });
+
+  test("topics are listed, prefilled on edit, and limited", async () => {
+    providers = [{ ...PROVIDERS[0], instructor_topics: ["Polity", "Essay"] }];
+    await openProviders();
+    expect(screen.getByTestId("provider-topics-m1").textContent).toBe("PolityEssay");
+    fireEvent.click(screen.getByTestId("provider-edit-m1"));
+    expect(screen.getByTestId("am-topics").value).toBe("Polity, Essay");
+    set("am-topics", Array.from({ length: 13 }, (_, i) => `t${i}`).join(","));
+    expect(screen.getByTestId("am-topics-error").textContent).toMatch(/at most 12/);
+    expect(screen.getByTestId("am-save").disabled).toBe(true);
+    set("am-topics", "x".repeat(41));
+    expect(screen.getByTestId("am-topics-error").textContent).toMatch(/40 characters/);
+    set("am-topics", "");
+    fireEvent.click(screen.getByTestId("am-save"));
+    await waitFor(() => expect(api.put.mock.calls[0][1].instructor_topics).toEqual([]));
   });
 
   test("a phone number is looked up as a phone, and an unknown person shows an error and no form", async () => {
