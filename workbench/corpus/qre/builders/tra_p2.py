@@ -166,9 +166,9 @@ def add_all(k):
         "The Charvaka school rejects inference because the universal relation on which it rests cannot be perceived. It therefore accepts pratyaksha alone.", basis="Charvaka theory of knowledge")
     k.m("How many pramanas are accepted by the Nyaya school?", "Four", ["Two :: are accepted by the Buddhist and Vaisheshika schools", "Three :: are accepted by Samkhya and Yoga", "Six :: are accepted by the Bhatta Mimamsa and Advaita Vedanta schools"],
         "Nyaya accepts perception, inference, comparison and verbal testimony. These are pratyaksha, anumana, upamana and shabda.", basis="Nyaya Sutra (four pramanas)")
-    k.h("Which pramanas do both the Bhatta Mimamsa and the Advaita Vedanta schools accept but the Nyaya school does not count as separate means?", "Arthapatti, anupalabdhi", ["Upamana, shabda :: are accepted by Nyaya as separate means", "Pratyaksha, anumana :: are accepted by Nyaya as separate means", "Anumana, upamana :: are accepted by Nyaya as separate means"],
-        "Bhatta Mimamsa and Advaita accept six pramanas: the four of Nyaya, along with arthapatti (postulation) and anupalabdhi (non-apprehension). Nyaya explains these two through the means it already accepts.",
-        basis="Bhatta Mimamsa and Advaita theory of knowledge", doubt=(1, "Transliteration varies: anupalabdhi / anupalabddhi"))
+    k.h("Which two pramanas does the Bhatta Mimamsa school accept as separate means but the Nyaya school does not?", "Arthapatti, anupalabdhi", ["Upamana, shabda :: are accepted by Nyaya as separate means", "Pratyaksha, anumana :: are accepted by Nyaya as separate means", "Anumana, upamana :: are accepted by Nyaya as separate means"],
+        "Mimamsa treats arthapatti (presumption) as an independent source, and Bhatta Mimamsa adds anupalabdhi (non-cognition) for knowing absences. Nyaya reduces the first to inference and explains absences by perception or inference.",
+        basis="Stanford Encyclopedia of Philosophy, Epistemology in Classical Indian Philosophy, 7.2–7.3", doubt=(1, "Transliteration varies: anupalabdhi / anupalabddhi"))
 
     k.mt("tra-pramanas")
     k.e("Knowledge gained through direct contact of the senses with an object is called:", "Pratyaksha", ["Anumana :: is knowledge by inference", "Upamana :: is knowledge by comparison", "Shabda :: is knowledge from reliable testimony"],
@@ -177,8 +177,8 @@ def add_all(k):
         "Upamana is knowledge of the link between a name and the thing named, gained through likeness. The gavaya is the standard Nyaya example.", basis="Nyaya theory of upamana")
     k.m("Devadatta is stout but does not eat by day, so it is supposed that he eats at night. Which pramana does this classical example illustrate?", "Arthapatti", ["Anupalabdhi :: is knowledge of absence through non-apprehension", "Upamana :: is knowledge through likeness", "Pratyaksha :: is direct perception, and no one has seen him eat at night"],
         "Arthapatti, or postulation, supposes a fact without which a known fact cannot be explained. Stoutness together with fasting by day is explained only by eating at night.", basis="Mimamsa theory of arthapatti")
-    k.m("A person looks at a table and comes to know that there is no jar on it. In Advaita Vedanta, this knowledge of absence is gained through:", "Anupalabdhi", ["Shabda :: no one has told the person about the jar", "Upamana :: no likeness is involved", "Arthapatti :: no unexplained fact is being accounted for"],
-        "Anupalabdhi means non-apprehension. A thing that would have been perceived if it were present is known to be absent because it is not perceived.", basis="Advaita and Bhatta theory of anupalabdhi")
+    k.m("A person looks at a table and comes to know that there is no jar on it. In Bhatta Mimamsa, this knowledge of absence is gained through:", "Anupalabdhi", ["Shabda :: no one has told the person about the jar", "Upamana :: no likeness is involved", "Arthapatti :: no unexplained fact is being accounted for"],
+        "Anupalabdhi means non-apprehension. A thing that would have been perceived if it were present is known to be absent because it is not perceived.", basis="Stanford Encyclopedia of Philosophy, Epistemology in Classical Indian Philosophy, 7.3")
 
     k.mt("tra-structure-and-kinds")
     k.e("In the inference 'The hill has fire because it has smoke', what is the hetu?", "Smoke", ["The hill :: is the paksha, the subject of the inference", "Fire :: is the sadhya, that which is to be proved", "The kitchen :: is a common example (udaharana), not the reason"],
@@ -187,12 +187,12 @@ def add_all(k):
         "Vyapti is the universal relation, such as 'wherever there is smoke, there is fire'. Without it the hetu cannot prove the sadhya.", basis="Nyaya theory of anumana")
     k.h("What is the correct order of the five members of the Nyaya syllogism?", "Pratijna, hetu, udaharana, upanaya, nigamana", ["Hetu, pratijna, upanaya, udaharana, nigamana :: puts the reason before the thesis", "Pratijna, udaharana, hetu, nigamana, upanaya :: places the conclusion before the application", "Udaharana, hetu, pratijna, upanaya, nigamana :: begins with the example"],
         "The order is thesis, reason, example with the universal rule, application to the case, and conclusion. The five members are used in inference for others (pararthanumana).", basis="Nyaya Sutra (five members of a syllogism)")
-    k.h("'Sound is eternal, because it is produced.' In Nyaya logic this reason proves the very opposite of the thesis. Which hetvabhasa is this?", "Viruddha", ["Asiddha :: is a reason that is itself unproved in the subject", "Savyabhichara :: is a reason found both with and without the sadhya", "Badhita :: is a reason set aside by a stronger means of knowledge"],
-        "Whatever is produced is non-eternal, so the reason establishes the contradictory of what was to be proved. A hetu of this kind is viruddha, or contradictory.", basis="Nyaya theory of hetvabhasa",
-        doubt=(2, "Classical example; confirm the name and spelling against a standard Indian logic text"))
-    k.h("Inferring past rain from a river that is swollen and muddy is a case of which kind of anumana in the Nyaya Sutra tradition?", "Sheshavat", ["Purvavat :: infers an unseen effect from a seen cause, as rain from dark clouds", "Samanyatodrishta :: rests on general likeness and not on a causal link", "Kevalanvayi :: belongs to a different classification, based on the kind of vyapti"],
-        "In sheshavat an unperceived cause is inferred from a perceived effect. Purvavat works in the other direction, from cause to effect.", basis="Nyaya Sutra 1.1.5 and commentary",
-        doubt=(3, "Commentators give more than one reading of purvavat and sheshavat; the key follows the cause/effect reading used in textbooks"))
+    k.h("'Jones was not a kind man, since he gave his life for others.' Among the Nyaya pseudo-provers (hetvabhasa), this argument shows a fallacy of:", "Contradiction", ["Deviation :: arises when the sign is not reliably tied to what is to be proved", "Unestablishment :: arises when the sign is not actually present in the subject", "Counterbalance :: arises when an equally strong argument supports the opposite"],
+        "Giving one's life for others is a mark of kindness, so the reason establishes a conclusion opposed to the thesis. Nyaya calls such a pseudo-prover a fallacy of contradiction.", basis="Internet Encyclopedia of Philosophy, Nyaya, 1.b (inferential fallacies)",
+        doubt=(2, "Key uses the English names given by the Internet Encyclopedia of Philosophy"))
+    k.h("Inferring past rain from a river that is swollen and muddy is which of the three kinds of inference listed in Nyaya-sutra 1.1.5?", "From effect to cause", ["From cause to effect :: would infer coming rain from dark clouds", "From what is commonly seen :: rests on a correlation that is not causal", "From reliable testimony :: is shabda, a separate means of knowledge"],
+        "Nyaya-sutra 1.1.5 calls inference threefold: from cause to effect, from effect to cause, and from what is commonly seen. A swollen river is an effect, and past rain is its cause.", basis="Internet Encyclopedia of Philosophy, Nyaya, 1.b.i (Nyaya-sutra 1.1.5)",
+        doubt=(3, "Sanskrit names of the three kinds dropped: commentators read them differently"))
 
     # ───────── Data Interpretation (6/8/6) ─────────
     k.mt("tra-sources")

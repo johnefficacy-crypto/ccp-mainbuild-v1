@@ -8,7 +8,7 @@ def add_all(k):
     # ───────────────── Teaching Aptitude (6/8/6) ─────────────────
     k.mt("tra-teaching-concept")
     k.e("At which level of teaching is the learner mainly expected to recall facts and reproduce them?", "Memory level",
-        ["Understanding level :: expects the learner to see relationships and apply generalisations", "Reflective level :: expects the learner to examine problems critically", "Autonomous level :: is not one of the three standard levels"],
+        ["Understanding level :: expects the learner to see relationships and apply generalisations", "Reflective level :: expects the learner to examine problems critically", "Sensorimotor level :: is a stage in Piaget's theory, not a level of teaching"],
         "Memory-level teaching stresses the presentation and retention of facts. Understanding-level teaching adds meaning and relationships, and reflective-level teaching is centred on problems.",
         basis="UGC NET Paper 1 syllabus, Unit I (levels of teaching)")
     k.m("A teacher gives a class an open problem with no single answer and asks learners to frame and test their own hypotheses. Which level of teaching is this?", "Reflective level",
@@ -19,8 +19,8 @@ def add_all(k):
         ["1 only :: misses that interaction is central to teaching", "2 and 3 only :: teaching also takes place informally, for example at home", "1, 2 and 3 :: wrongly accepts statement 2"],
         "Teaching is intentional and interactive, so statements 1 and 3 are correct. It may be formal, informal or non-formal, so statement 2 is wrong.")
     k.h("In the revised version of Bloom's taxonomy (2001), which cognitive process is placed at the highest level?", "Create",
-        ["Evaluate :: is placed just below the highest level", "Analyse :: is placed two levels below the highest", "Synthesis :: is a category of the original version, not of the revised one"],
-        "The revised order is remember, understand, apply, analyse, evaluate and create. In the original taxonomy evaluation was the highest and synthesis came just below it.",
+        ["Evaluate :: is placed just below the highest level", "Analyse :: is placed two levels below the highest", "Understand :: is placed four levels below the highest"],
+        "The revised levels run from remembering, understanding and applying to analysing, evaluating and creating. Creating is the most complex and is placed highest.",
         basis="Anderson and Krathwohl, revised Bloom's taxonomy (2001)")
 
     k.mt("tra-learner-s")
@@ -30,7 +30,7 @@ def add_all(k):
         basis="Piaget's theory of cognitive development")
     k.m("Which feature best distinguishes adult learners from children, according to Knowles's idea of andragogy?", "They want to know how learning will be useful to them",
         ["They depend fully on the teacher for direction :: describes pedagogy, not andragogy", "They bring little experience to the learning situation :: adults bring rich experience", "They are motivated mainly by marks and external rewards :: andragogy stresses internal motives"],
-        "Knowles held that adults are self-directed, bring experience and are ready to learn what they need for real tasks. They want to know why something should be learnt.",
+        "Knowles held that adults are self-directed and bring rich experience. They want to apply what they learn at once, for example to solve a problem they face, and their motivation is mainly internal.",
         basis="Knowles's theory of andragogy")
     k.h("A learner can solve a problem with a teacher's hints but not alone. In Vygotsky's terms, the problem lies in the learner's:", "Zone of proximal development",
         ["Zone of actual development :: covers what the learner can already do alone", "Stage of cognitive equilibrium :: is Piaget's idea of balance between schemas and experience", "Level of learned helplessness :: is Seligman's idea of giving up after repeated failure"],
@@ -53,17 +53,10 @@ def add_all(k):
     k.m("Consider the following statements:\n1. In a flipped classroom, learners study the content before class and use class time for discussion and problem solving.\n2. In team teaching, two or more teachers share responsibility for planning and teaching the same group.\n3. A MOOC limits enrolment to the students of one institution.\n" + ST, "1 and 2 only",
         ["1 only :: misses that statement 2 describes team teaching correctly", "2 and 3 only :: a MOOC is open to large numbers from anywhere", "1, 2 and 3 :: wrongly accepts statement 3"],
         "Statements 1 and 2 describe the flipped classroom and team teaching correctly. The first O in MOOC stands for 'open', so enrolment is not limited to one institution.")
-    k.h("Which sequence shows the four quadrants of a SWAYAM course?", "e-tutorial, e-content, discussion forum, self-assessment",
-        ["Lecture, seminar, practical, term paper :: lists traditional teaching activities", "e-tutorial, viva voce, field work, proctored examination :: mixes in activities that are not quadrants", "e-content, webinar, internship, peer review :: only e-content is one of the quadrants"],
-        "SWAYAM courses follow a four-quadrant approach: video tutorials, reading material, a discussion forum for doubts, and self-assessment tests and assignments.",
-        basis="SWAYAM four-quadrant approach (Ministry of Education / UGC)", doubt=(1, "Quadrant names are worded slightly differently in different official notes (for example 'web resources')"))
 
     k.mt("tra-teaching-support")
     k.e("Which of the following is a non-projected teaching aid?", "Wall chart", ["Film strip :: needs a projector", "Slide shown through a multimedia projector :: is projected", "Transparency on an overhead projector :: is projected"],
         "A wall chart is seen directly. The other three need light to be thrown on a screen.")
-    k.m("In Edgar Dale's Cone of Experience, which kind of experience lies at the base of the cone?", "Direct experience", ["Verbal symbols :: lie at the top, as the most abstract", "Visual symbols :: lie just below the top", "Motion pictures :: lie in the middle of the cone"],
-        "The cone runs from the most concrete experience at the base to the most abstract at the top. Direct, purposeful experience is the most concrete.",
-        basis="Dale's Cone of Experience")
     k.h("Which use of ICT in teaching is synchronous?", "Live discussion by video conference", ["A recorded lecture watched at home :: learners watch at different times", "Comments posted on a course forum over a week :: replies come after a delay", "An assignment submitted by e-mail :: there is no interaction in real time"],
         "Synchronous communication needs the participants to be present at the same time. The other three can be done at a time chosen by each learner.")
 
@@ -87,9 +80,6 @@ def add_all(k):
         "Fundamental research is also called basic or pure research. Its aim is to build or test theory, although uses may follow later.")
     k.m("A school teacher studies why her students make spelling errors and changes her own classroom practice on the basis of the findings. This is an example of:", "Action research", ["Fundamental research :: aims to build general theory", "Historical research :: studies past events through sources", "Ex post facto research :: studies causes after the event without changing anything"],
         "Action research is carried out by practitioners to solve an immediate problem in their own setting. Its findings are applied there and then reviewed.")
-    k.h("Which statement is most consistent with the post-positivist approach to research?", "Reality exists, but it can be known only imperfectly", ["Reality can be known fully through objective observation :: is the positivist position", "There is no reality apart from individual constructions :: is a constructivist position", "Only quantities that can be measured are worth studying :: is closer to a narrow positivist view"],
-        "Post-positivists keep the idea of an external reality but accept that observation is fallible and laden with theory. They therefore test claims critically and use more than one method.",
-        basis="UGC NET Paper 1 syllabus, Unit II (positivism and post-positivism)")
     k.ar("m", "Research is said to be a systematic process.", "Research always begins with a hypothesis.", (1, 0, 0),
          "Research follows planned, ordered steps, so A is true. Many exploratory, historical and qualitative studies start with questions and not with a hypothesis, so R is false.")
 
@@ -113,9 +103,6 @@ def add_all(k):
     k.mt("tra-thesis")
     k.e("Where are the full details of all the sources cited in a thesis usually listed?", "In the references", ["In the abstract :: gives a short summary of the study", "In the appendix :: holds supporting material such as questionnaires", "In the acknowledgements :: thanks those who helped"],
         "The references give the author, year, title and publication details of each cited source. This lets readers trace the sources.")
-    k.m("Which in-text citation follows the APA style for a direct reference to a work by Sharma published in 2015?", "(Sharma, 2015)", ["[1] :: is the numbered form used in IEEE style", "(Sharma 45) :: is the author and page form used in MLA style", "Sharma¹ :: is a footnote number, as in the notes form of Chicago style"],
-        "APA uses the author–date system with a comma between the name and the year. A page number is added for a direct quotation.",
-        basis="APA Publication Manual (author–date citation)")
     k.h("An article is organised in the IMRaD format. In which section would the reader expect the findings to be interpreted and compared with earlier studies?", "Discussion", ["Results :: reports the findings without much interpretation", "Methods :: explains how the study was done", "Introduction :: gives the background and the research question"],
         "IMRaD stands for Introduction, Methods, Results and Discussion. The discussion explains what the results mean and how they relate to other work.")
 
@@ -164,9 +151,6 @@ def add_all(k):
     k.m("A teacher wants to find out quickly whether a class has understood a point. Which step is the most effective?", "Asking learners to explain it in their own words", ["Asking 'Have you all understood?' :: learners often say yes without having understood", "Repeating the point more loudly :: does not show whether it was understood", "Moving on and testing it at the end of term :: the feedback comes too late"],
         "Explaining in one's own words shows real understanding and gives immediate feedback. A yes-or-no question rarely does so.",
         doubt=(1, "Judgement-type item; the key rests on accepted classroom practice"))
-    k.m("In Hall's terms, members of a 'high-context' culture tend to:", "Rely on shared understanding and unspoken cues", ["State every detail explicitly in words :: describes a low-context culture", "Avoid all non-verbal communication :: high-context communication depends on it", "Use written contracts for every agreement :: is typical of low-context settings"],
-        "In high-context cultures much of the meaning lies in the relationship, the setting and non-verbal cues. In low-context cultures the words themselves carry most of the meaning.",
-        basis="Hall's theory of high- and low-context cultures")
     k.h("Which response best shows empathetic listening to a student who says, 'I am going to fail this paper'?", "You sound worried. What is troubling you about it?", ["Do not be silly, you always do well. :: dismisses the feeling", "You should have started to study earlier. :: judges the student", "Everyone feels like that before an examination. :: turns attention away from this student"],
         "Empathetic listening reflects the speaker's feeling and invites the speaker to say more. It avoids judging, dismissing or generalising.",
         doubt=(2, "Judgement-type item; the distractors are also things a kind teacher might say"))
