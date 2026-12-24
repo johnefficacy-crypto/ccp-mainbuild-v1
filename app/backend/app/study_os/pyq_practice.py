@@ -1570,30 +1570,12 @@ def select_subject_practice_rows(
     ready. The set then takes one unit (a row, or a whole stimulus / case
     set) from each topic in turn; a unit that would cross ``limit`` is
     skipped, never split. One pool read for every topic, no read per row."""
-    _require_uuid(exam_id, "exam_id")
-    _validate_band(band)
-    ids = [str(t) for t in dict.fromkeys(topic_ids) if t]
-    for tid in ids:
-        _require_uuid(tid, "topic_id")
-    if not ids:
-        return []
-    pool = _target_set_pool(sb, exam_id=exam_id, target_ids=ids, include_other_tier=include_other_tier)
-    if band is not None:
-        pool = [r for r in pool if _row_band(r) == band]
-    if not pool:
-        return []
-    anchors = _pyq_set_anchors(sb, pool)
-    by_topic: dict[str, list[dict]] = {}
-    for r in pool:
-        by_topic.setdefault(str(_row_level_id(r)), []).append(r)
-    queues: list[list[list[dict]]] = []
-    for tid in ids:
-        rows = by_topic.get(tid)
-        if not rows:
-            continue
-        rounds = _authored_rounds(rows)
-        rows.sort(key=lambda r, rk=rounds: _topic_order_key(r, anchors, rk))
-        queues.append(_topic_units(_cap_topic_rows(rows, topic_cap, anchors), anchors))
+    queues = [
+        q for q in topic_unit_queues(
+            sb, exam_id=exam_id, topic_ids=topic_ids, include_other_tier=include_other_tier,
+            band=band, topic_cap=topic_cap,
+        ).values() if q
+    ]
     out: list[dict] = []
     while len(out) < limit and any(queues):
         for q in queues:
@@ -1602,6 +1584,43 @@ def select_subject_practice_rows(
             unit = q.pop(0)
             if not out or len(out) + len(unit) <= limit:
                 out.extend(unit)
+    return out
+
+
+def topic_unit_queues(
+    sb, *, exam_id: str, topic_ids: list[str], include_other_tier: bool = False,
+    band: str | None = None, topic_cap: int = _DEFAULT_LIMIT,
+) -> dict[str, list[list[dict]]]:
+    """Per topic, in the caller's order: the units a topic launch would serve
+    (a row, or a whole stimulus / case set), ordered and capped at
+    ``topic_cap`` exactly as :func:`select_subject_practice_rows` takes them.
+    Topics with nothing to serve are absent. One pool read for every topic,
+    no read per row; shared by the whole-section set, the ENG-HUB-1 topic
+    sets and the English Daily mix."""
+    _require_uuid(exam_id, "exam_id")
+    _validate_band(band)
+    ids = [str(t) for t in dict.fromkeys(topic_ids) if t]
+    for tid in ids:
+        _require_uuid(tid, "topic_id")
+    if not ids:
+        return {}
+    pool = _target_set_pool(sb, exam_id=exam_id, target_ids=ids, include_other_tier=include_other_tier)
+    if band is not None:
+        pool = [r for r in pool if _row_band(r) == band]
+    if not pool:
+        return {}
+    anchors = _pyq_set_anchors(sb, pool)
+    by_topic: dict[str, list[dict]] = {}
+    for r in pool:
+        by_topic.setdefault(str(_row_level_id(r)), []).append(r)
+    out: dict[str, list[list[dict]]] = {}
+    for tid in ids:
+        rows = by_topic.get(tid)
+        if not rows:
+            continue
+        rounds = _authored_rounds(rows)
+        rows.sort(key=lambda r, rk=rounds: _topic_order_key(r, anchors, rk))
+        out[tid] = _topic_units(_cap_topic_rows(rows, topic_cap, anchors), anchors)
     return out
 
 

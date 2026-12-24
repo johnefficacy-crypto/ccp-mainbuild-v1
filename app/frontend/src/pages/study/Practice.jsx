@@ -8,7 +8,10 @@
  *   section "Practise the whole section" → the setup sheet, scope = subject
  *   tree    topics and microtopics; Practise → the setup sheet (?topic=<id>
  *           opens it on arrival); "Suggested" marks up to three weakest
- *   tools   the subject's launchers, Daily mix (English), Improvement Lab
+ *   tools   the subject's launchers, Improvement Lab
+ *   English (ENG-HUB-1) the tree is grouped (englishTopicGroups.js) with the
+ *           parajumble alias as one row, a Daily mix button sits beside the
+ *           section button, and a Writing section follows the tree
  *
  * Nothing starts without the setup sheet. Data: features/study/practice-hub.
  */
@@ -24,6 +27,12 @@ import useTargetExam, { examIntelligenceHref } from "../../features/study/hooks/
 import PracticeTopicTree from "../../features/study/practice-hub/PracticeTopicTree";
 import PracticeSetupSheet from "../../features/study/practice-hub/PracticeSetupSheet";
 import PracticeTools from "../../features/study/practice-hub/PracticeTools";
+import {
+  DailyMixCard,
+  englishTreeModel,
+  WritingSection,
+} from "../../features/study/practice-hub/EnglishPractice";
+import { ENGLISH_SUBJECT_ID } from "../../features/study/practice-hub/englishSubject";
 import {
   NO_SET_COPY,
   startBody,
@@ -50,7 +59,12 @@ function SubjectPanel({ subject, targetExamSlug, topicParam, onTopicHandled }) {
   const location = useLocation();
   const subjectId = subject.subject_id;
   const isCurrentAffairs = subject.kind === "current_affairs";
+  const isEnglish = subjectId === ENGLISH_SUBJECT_ID;
   const { status, tree, ready, refresh } = usePracticeTopics(isCurrentAffairs ? null : subjectId);
+  const english = useMemo(
+    () => (isEnglish && status === "ready" ? englishTreeModel(tree, ready) : null),
+    [isEnglish, status, tree, ready],
+  );
   const { post, busy } = usePracticeStart(subjectId);
   const [target, setTarget] = useState(null);
   const [note, setNote] = useState("");
@@ -84,7 +98,9 @@ function SubjectPanel({ subject, targetExamSlug, topicParam, onTopicHandled }) {
 
   const start = async (choice) => {
     setNote("");
-    const out = await post(startBody({ topicId: target.topicId, scope: target.scope, ...choice }));
+    const out = await post(
+      startBody({ topicId: target.topicId, topicIds: target.topicIds, scope: target.scope, ...choice }),
+    );
     if (out.failed) return;
     if (out.noSet || !out.route) {
       setNote(NO_SET_COPY);
@@ -145,23 +161,34 @@ function SubjectPanel({ subject, targetExamSlug, topicParam, onTopicHandled }) {
       ) : (
         <>
           {section?.practicable ? (
-            <button
-              type="button"
-              onClick={() => openSheet({ scope: "subject", bands: section.bands || [] })}
-              className="btn btn-primary min-h-[44px]"
-              data-testid={`practice-section-${subjectId}`}
-            >
-              Practise the whole section
-            </button>
+            <div className="flex flex-wrap items-start gap-3">
+              <button
+                type="button"
+                onClick={() => openSheet({ scope: "subject", bands: section.bands || [] })}
+                className="btn btn-primary min-h-[44px]"
+                data-testid={`practice-section-${subjectId}`}
+              >
+                Practise the whole section
+              </button>
+              {english ? <DailyMixCard subjectId={subjectId} /> : null}
+            </div>
           ) : null}
           <PracticeTopicTree
             key={subjectId}
             subjectName={subject.subject}
-            tree={tree}
-            ready={ready}
+            tree={english ? english.tree : tree}
+            ready={english ? english.ready : ready}
             focusTopicId={topicParam}
-            onPractise={(t) => openSheet({ scope: "topic", topicId: t.topic_id, topicName: t.name, bands: t.bands })}
+            onPractise={(t) => {
+              const to = english?.targets[t.topic_id];
+              if (to && to.scope === "topics") {
+                openSheet({ scope: "topics", topicId: t.topic_id, topicIds: to.topicIds, topicName: to.name, bands: t.bands });
+                return;
+              }
+              openSheet({ scope: "topic", topicId: t.topic_id, topicName: t.name, bands: t.bands });
+            }}
           />
+          {english ? <WritingSection subject={subject} answerWriting={Boolean(ready?.answer_writing)} /> : null}
         </>
       )}
 

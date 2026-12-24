@@ -3,11 +3,13 @@
  *
  *   /app/study/subjects        → /app/study/practice, query kept (?subject=…&topic=…)
  *   /app/study/english-drills  → Practice's English tab
+ *   /app/study/practice/drills → Practice's English tab (ENG-HUB-1: the drill
+ *                                page is retired; Daily mix lives in the tab)
  */
 import React from "react";
 import { Navigate, useLocation } from "react-router-dom";
 
-import { ENGLISH_TAB_ROUTE } from "../features/study/english-drills/englishSubject";
+import { ENGLISH_TAB_ROUTE } from "../features/study/practice-hub/englishSubject";
 
 export const PRACTICE_ROUTE = "/app/study/practice";
 

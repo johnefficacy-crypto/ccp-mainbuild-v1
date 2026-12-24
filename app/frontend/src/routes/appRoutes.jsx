@@ -26,7 +26,6 @@ const StudyPlan = lazy(() => import("../pages/StudyPlan"));
 const Focus = lazy(() => import("../pages/study/Focus"));
 const Mocks = lazy(() => import("../pages/study/Mocks"));
 const EnglishPracticeShell = lazy(() => import("../pages/study/EnglishPracticeShell"));
-const EnglishDrills = lazy(() => import("../pages/study/EnglishDrills"));
 const CurrentAffairsAttemptShell = lazy(() => import("../pages/study/CurrentAffairsAttemptShell"));
 const CalculationGymShell = lazy(() => import("../pages/study/CalculationGymShell"));
 const ImprovementLab = lazy(() => import("../pages/study/ImprovementLab"));
@@ -148,11 +147,10 @@ export const appRouteElements = (
             no-new-surface rule. Entered from the Learning hub, beside Mocks,
             the same pattern as Improvement Lab / Essay canvas. */}
         <Route path="answer-writing" element={<AnswerWriting />} />
-        {/* English verbal drills, unchanged: PRACTICE-1 mounts them as the
-            English tab's "Daily mix" tool at practice/drills (under StudyShell,
-            inside RouteErrorBoundary, absent from the sidebar). The old route
-            redirects to Practice's English tab. */}
-        <Route path="practice/drills" element={<EnglishDrills />} />
+        {/* ENG-HUB-1: the old drill page is retired. Daily mix is a set on the
+            practice engine, started from Practice's English tab; both old drill
+            routes redirect there. */}
+        <Route path="practice/drills" element={<EnglishDrillsToPractice />} />
         <Route path="english-drills" element={<EnglishDrillsToPractice />} />
         {/* Topic page (NOTES-3, N4-a): one topic's state, practice launch and
             Learn view. Mounted UNDER StudyShell and inside RouteErrorBoundary,

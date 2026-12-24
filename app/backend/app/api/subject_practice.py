@@ -10,7 +10,10 @@ choosing a prompt_id or a question set:
   * interactive_practice -> the topic_pyq assembly, with a validated
     presentation_mode (learn | practise | timed) frozen into the attempt.
     PRACTICE-1: optional question_count (10/20/40) and band, and
-    scope="subject" (topic_id null) for a whole-section set.
+    scope="subject" (topic_id null) for a whole-section set. ENG-HUB-1:
+    scope="topics" (topic_ids) for a set across several topics — an English
+    group or alias row — and scope="daily_mix" (English only) for the Daily
+    mix recipe.
   * calculation_gym -> create a deterministic frozen Quant fluency session with
     server-owned limits and seed.
 Exam context is ALWAYS resolved server-side from the caller's target exam — a
@@ -34,6 +37,8 @@ from app.db.supabase_client import get_supabase_admin
 from app.exam_intelligence.lookup import InactiveExamError
 from app.payments import plan_limits
 from app.study_os.calc_gym import create_session as create_calc_gym_session
+from app.study_os.descriptive import has_verified_english_descriptive
+from app.study_os.english_daily_mix import build_daily_mix, daily_seed, learner_day
 from app.study_os.planner import _resolve_target_exam
 from app.study_os.pyq_practice import (
     DEFAULT_PRESENTATION_MODE,
@@ -43,8 +48,10 @@ from app.study_os.pyq_practice import (
     select_subject_practice_rows,
     start_practice_from_rows,
     start_pyq_practice,
+    topic_unit_queues,
 )
 from app.study_os.subject_runtime_policy import (
+    FAMILY_ENGLISH,
     MODE_CALCULATION_GYM,
     MODE_ENGLISH_WRITING,
     MODE_INTERACTIVE_PRACTICE,
@@ -83,7 +90,10 @@ _CALC_GYM_DURATION_SEC = 180
 # the request names none. A topic set with no count keeps _PRACTICE_LIMIT.
 QUESTION_COUNTS = (10, 20, 40)
 _SECTION_DEFAULT_COUNT = 20
-SCOPES = ("topic", "subject")
+SCOPES = ("topic", "subject", "topics", "daily_mix")
+# ENG-HUB-1: the most topic ids one multi-topic set may name (an English group
+# holds at most 12; the cap only bounds a hostile request).
+_MAX_SET_TOPICS = 60
 
 
 class StartSubjectPracticeRequest(BaseModel):
@@ -99,10 +109,13 @@ class StartSubjectPracticeRequest(BaseModel):
     # question_count: 10 | 20 | 40; None keeps today's cap (_PRACTICE_LIMIT).
     # band: foundation | officer | stretch; None is mixed (today's selection).
     # scope: "topic" (default; topic_id required) | "subject" (topic_id null:
-    # a set across the subject's practicable topics).
+    # a set across the subject's practicable topics) | "topics" (topic_ids:
+    # a set across those topics, ENG-HUB-1) | "daily_mix" (English only; no
+    # topic, count or band: the server owns the recipe).
     question_count: int | None = None
     band: str | None = None
     scope: str | None = None
+    topic_ids: list[UUID] | None = None
 
 
 @router.post("/{subject_id}/practice/start", dependencies=[Depends(limit_user("mock.start"))])
@@ -163,6 +176,8 @@ def start_subject_practice(
             status_code=422,
             detail=f"practice mode {body.mode!r} is not available for this subject",
         )
+    if body.scope == "daily_mix" and family != FAMILY_ENGLISH:
+        raise HTTPException(status_code=422, detail="the daily mix is for English only")
     # PLAN-GATE-1: the objective practice modes need practice quota left to
     # start (questions count when checked or submitted). Writing, current
     # affairs and the calculation gym are not counted.
@@ -174,6 +189,7 @@ def start_subject_practice(
         extra["question_count"] = body.question_count
         extra["band"] = body.band
         extra["scope"] = body.scope or "topic"
+        extra["topic_ids"] = [str(t) for t in body.topic_ids] if body.topic_ids else None
     outcome = handler(
         supabase, user_id=user_id, subject_id=str(subject_id),
         topic_id=str(body.topic_id) if body.topic_id else None, exam_id=exam_id, **extra,
@@ -219,11 +235,14 @@ def _validate_set_options(body: StartSubjectPracticeRequest, *, interactive: boo
     """PRACTICE-1: question_count / band / scope belong to interactive_practice
     alone and take only their listed values; topic scope needs a topic, subject
     scope takes none. Every refusal is a 422 before any read."""
-    sent = body.question_count is not None or body.band is not None or body.scope is not None
+    sent = (
+        body.question_count is not None or body.band is not None
+        or body.scope is not None or body.topic_ids is not None
+    )
     if sent and not interactive:
         raise HTTPException(
             status_code=422,
-            detail="question_count, band and scope apply only to interactive_practice",
+            detail="question_count, band, scope and topic_ids apply only to interactive_practice",
         )
     if body.question_count is not None and body.question_count not in QUESTION_COUNTS:
         raise HTTPException(status_code=422, detail=f"unknown question_count: {body.question_count!r}")
@@ -233,11 +252,27 @@ def _validate_set_options(body: StartSubjectPracticeRequest, *, interactive: boo
         raise HTTPException(status_code=422, detail=f"unknown scope: {body.scope!r}")
     if body.scope == "subject" and body.topic_id is not None:
         raise HTTPException(status_code=422, detail="a whole-section set takes no topic_id")
+    if body.topic_ids is not None and body.scope != "topics":
+        raise HTTPException(status_code=422, detail="topic_ids apply only to scope 'topics'")
+    if body.scope == "topics":
+        if body.topic_id is not None:
+            raise HTTPException(status_code=422, detail="a multi-topic set takes topic_ids, not topic_id")
+        if not body.topic_ids or len(body.topic_ids) > _MAX_SET_TOPICS:
+            raise HTTPException(
+                status_code=422, detail=f"a multi-topic set takes 1 to {_MAX_SET_TOPICS} topic_ids",
+            )
+    if body.scope == "daily_mix" and (
+        body.topic_id is not None or body.question_count is not None or body.band is not None
+    ):
+        raise HTTPException(
+            status_code=422, detail="the daily mix takes no topic, question_count or band",
+        )
 
 
 def _handle_interactive_practice(
     supabase, *, user_id, subject_id, topic_id, exam_id, include_other_tier=False,
     presentation_mode=DEFAULT_PRESENTATION_MODE, question_count=None, band=None, scope="topic",
+    topic_ids=None,
 ) -> dict:
     # IPL-1: the topic_pyq assembly and scope gate, unchanged; the attempt also
     # freezes the runtime marker, the presentation mode and per-question
@@ -245,11 +280,19 @@ def _handle_interactive_practice(
     # only records the value here. PRACTICE-1: question_count caps the set
     # (None keeps _PRACTICE_LIMIT), band filters it (None = mixed), and
     # scope="subject" assembles a whole-section set instead of a topic one.
-    if scope == "subject":
+    if scope == "daily_mix":
+        # E4: the Daily mix is always presented in Practise.
+        presentation_mode = DEFAULT_PRESENTATION_MODE
+        attempt_id = _launch_daily_mix(
+            supabase, user_id=user_id, subject_id=subject_id, exam_id=exam_id,
+            include_other_tier=include_other_tier,
+        )
+    elif scope in ("subject", "topics"):
         attempt_id = _launch_subject_set(
             supabase, user_id=user_id, subject_id=subject_id, exam_id=exam_id,
             include_other_tier=include_other_tier, presentation_mode=presentation_mode,
             question_count=question_count, band=band,
+            topic_ids=topic_ids if scope == "topics" else None,
         )
     else:
         attempt_id = _launch_topic_pyq(
@@ -384,30 +427,45 @@ def _launch_topic_pyq(supabase, *, user_id, subject_id, topic_id, exam_id, secon
 
 
 def _launch_subject_set(supabase, *, user_id, subject_id, exam_id, include_other_tier,
-                        presentation_mode, question_count, band):
+                        presentation_mode, question_count, band, topic_ids=None):
     """A whole-section set (PRACTICE-1): rows spread across the subject's
     practicable topics, weakest first, from the slices the readiness probe
     judged (for a band, only topics that can serve it). Frozen as an
     interactive attempt through the TRAP-1 explicit-rows path, labelled
-    ``subject`` with the subject as its target."""
+    ``subject`` with the subject as its target.
+
+    ENG-HUB-1: with ``topic_ids`` (scope "topics") the set is narrowed to
+    those topics — an English group or alias row. Every id must be in the
+    subject's locked coverage (else 422); the ones that are not practicable
+    are dropped, exactly as the section set drops them. Labelled
+    ``topic_set``."""
     if not exam_id:
         raise HTTPException(status_code=409, detail="no target exam resolved for topic practice")
     avail = subject_practice_availability(supabase, user_id, exam_id, subject_id)
     if not avail:
         raise HTTPException(status_code=422, detail="subject not found in your exam's practice scope")
+    wanted = None
+    if topic_ids is not None:
+        locked = {t["topic_id"] for t in avail["topics"]}
+        if any(t not in locked for t in topic_ids):
+            raise HTTPException(status_code=422, detail="topic_ids do not all belong to this subject")
+        wanted = set(topic_ids)
     banded = {t["topic_id"] for t in avail["topics"] if band in t["bands"]} if band else None
-    topic_ids = [t for t in avail["order"] if banded is None or t in banded]
-    if not topic_ids:
+    chosen = [
+        t for t in avail["order"]
+        if (banded is None or t in banded) and (wanted is None or t in wanted)
+    ]
+    if not chosen:
         raise HTTPException(status_code=409, detail="No verified practice set yet for this section.")
     try:
         rows = select_subject_practice_rows(
-            supabase, exam_id=exam_id, topic_ids=topic_ids,
+            supabase, exam_id=exam_id, topic_ids=chosen,
             limit=question_count or _SECTION_DEFAULT_COUNT,
             include_other_tier=include_other_tier, band=band,
         )
         result = start_practice_from_rows(
             supabase, user_id=user_id, rows=rows, exam_id=exam_id,
-            practice_mode="subject", target_id=subject_id,
+            practice_mode="subject" if wanted is None else "topic_set", target_id=subject_id,
             presentation_mode=presentation_mode,
         )
     except PracticeInputError as exc:
@@ -420,6 +478,42 @@ def _launch_subject_set(supabase, *, user_id, subject_id, exam_id, include_other
     return result.get("attempt_id")
 
 
+def _launch_daily_mix(supabase, *, user_id, subject_id, exam_id, include_other_tier):
+    """The English Daily mix (ENG-HUB-1 E4): ten questions in the recipe of
+    :mod:`app.study_os.english_daily_mix`, over the subject's practicable
+    topics (PRACTICE-1 availability), seeded by the user and the learner's
+    day. Frozen as an interactive Practise attempt labelled ``daily_mix``."""
+    if not exam_id:
+        raise HTTPException(status_code=409, detail="no target exam resolved for topic practice")
+    avail = subject_practice_availability(supabase, user_id, exam_id, subject_id)
+    if not avail:
+        raise HTTPException(status_code=422, detail="subject not found in your exam's practice scope")
+    if not avail["order"]:
+        raise HTTPException(status_code=409, detail="No verified practice set yet for the daily mix.")
+    try:
+        mix = build_daily_mix(
+            order=avail["order"],
+            load_units=lambda ids: topic_unit_queues(
+                supabase, exam_id=exam_id, topic_ids=ids, include_other_tier=include_other_tier,
+            ),
+            seed=daily_seed(str(user_id), learner_day()),
+        )
+        result = start_practice_from_rows(
+            supabase, user_id=user_id, rows=mix["rows"], exam_id=exam_id,
+            practice_mode="daily_mix", target_id=subject_id,
+            presentation_mode=DEFAULT_PRESENTATION_MODE,
+        )
+    except PracticeInputError as exc:
+        raise HTTPException(status_code=422, detail=str(exc))
+    except RuntimeError:
+        logger.exception("daily mix failed user=%s subject=%s", user_id, subject_id)
+        raise HTTPException(status_code=500, detail="Could not create practice attempt.")
+    if result.get("outcome") == "empty_pool":
+        raise HTTPException(status_code=409, detail="No verified practice set yet for the daily mix.")
+    logger.info("daily mix user=%s slices=%s", user_id, mix["slices"])
+    return result.get("attempt_id")
+
+
 @router.get("/{subject_id}/practice/topics")
 def subject_practice_topics(
     subject_id: UUID,
@@ -429,7 +523,9 @@ def subject_practice_topics(
     bands (PRACTICE-1 L4). Batched over the subject's topics in one readiness
     probe (PERF-SUBJ-1 cache); never question counts. ``suggested``: up to
     three practicable topics, weakest first. 404 for a subject outside the
-    caller's scoped coverage, 422 for an inactive target exam."""
+    caller's scoped coverage, 422 for an inactive target exam. For an English
+    subject, ``answer_writing`` says whether the exam has verified descriptive
+    English questions (ENG-HUB-1; a presence flag, never a count)."""
     user_id = user.get("id")
     supabase = get_supabase_admin()
     try:
@@ -440,9 +536,16 @@ def subject_practice_topics(
     avail = subject_practice_availability(supabase, user_id, exam_id, str(subject_id))
     if avail is None:
         raise HTTPException(status_code=404, detail="Subject not found in your practice scope.")
-    return {
+    out = {
         "subject_id": str(subject_id),
         "topics": avail["topics"],
         "section": avail["section"],
         "suggested": avail["suggested"],
     }
+    # ENG-HUB-1 (E5): the English tab's Writing section shows Answer writing
+    # only when the exam has verified descriptive English questions — a cached
+    # presence check, never a count. Other subjects carry no such key.
+    family, _ = resolve_subject_family(supabase, user_id, exam_id, str(subject_id))
+    if family == FAMILY_ENGLISH:
+        out["answer_writing"] = has_verified_english_descriptive(supabase, exam_id)
+    return out

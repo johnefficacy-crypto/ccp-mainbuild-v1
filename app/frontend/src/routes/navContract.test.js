@@ -261,6 +261,9 @@ describe("PRACTICE-1 Practice slot", () => {
     const routes = read("./appRoutes.jsx");
     expect(routes).toMatch(/path="\/app\/study\/subjects" element=\{<SubjectsToPractice \/>\}/);
     expect(routes).toMatch(/path="english-drills" element=\{<EnglishDrillsToPractice \/>\}/);
+    // ENG-HUB-1: the drill page is retired; its route redirects too.
+    expect(routes).toMatch(/path="practice\/drills" element=\{<EnglishDrillsToPractice \/>\}/);
+    expect(routes).not.toMatch(/pages\/study\/EnglishDrills/);
     expect(routes).toMatch(/path="\/app\/study\/practice" element=\{<Practice \/>\}/);
   });
 });
