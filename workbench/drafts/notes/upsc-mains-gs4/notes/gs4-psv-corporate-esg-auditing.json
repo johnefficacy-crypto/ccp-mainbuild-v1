@@ -1,0 +1,361 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-psv-corporate-esg-auditing",
+  "title": "ESG reporting and assurance: holding companies to account",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Public/Civil Service Values and Ethics in Public Administration",
+    "topic_id": "bf56c652-4e0a-4155-9637-3f918cf444a6",
+    "microtopic_id": "f19fed2d-a346-4845-9e64-f728d3d0e32a",
+    "microtopic_name": "Corporate ESG auditing"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "SEBI circular on Business Responsibility and Sustainability Reporting by listed entities (10 May 2021) and on BRSR Core (12 July 2023)",
+    "Ministry of Corporate Affairs, National Guidelines on Responsible Business Conduct (2019)",
+    "Companies Act, 2013, sections 135 and 166",
+    "Central Consumer Protection Authority, Guidelines for Prevention and Regulation of Greenwashing or Misleading Environmental Claims (2024)"
+  ],
+  "one_line": "ESG disclosure asks companies to report environmental, social and governance performance; India mandates it through SEBI's BRSR for the top 1,000 listed companies, and independent assurance is what turns the report from publicity into accountability.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "esg",
+      "prompt": "Expand ESG and give one indicator each.",
+      "answer": "Environmental (emissions, water), Social (safety, diversity, community), Governance (board independence, anti-corruption).",
+      "section_key": "core"
+    },
+    {
+      "key": "brsr",
+      "prompt": "What is BRSR and whom does it bind?",
+      "answer": "Business Responsibility and Sustainability Report: mandatory for the top 1,000 listed companies by market capitalisation from 2022-23.",
+      "section_key": "core"
+    },
+    {
+      "key": "ngrbc",
+      "prompt": "On what is the BRSR based?",
+      "answer": "The nine principles of the National Guidelines on Responsible Business Conduct (2019).",
+      "section_key": "core"
+    },
+    {
+      "key": "core",
+      "prompt": "What is BRSR Core?",
+      "answer": "A sub-set of key indicators under nine ESG attributes that must be independently assured, phased in from 2023-24 starting with the top 150 companies.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "greenwash",
+      "prompt": "Define greenwashing.",
+      "answer": "Presenting a product or company as more environmentally sound than it is, through vague, false or unverifiable claims.",
+      "section_key": "core"
+    },
+    {
+      "key": "assure",
+      "prompt": "Reasonable versus limited assurance?",
+      "answer": "Reasonable: positive opinion after extensive testing, as in a financial audit. Limited: negative-form conclusion after lighter procedures.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "csr",
+      "prompt": "How does ESG differ from CSR?",
+      "answer": "CSR is spending on social projects (section 135); ESG measures how the business itself is run.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "ESG",
+              "definition": "Environmental, social and governance factors used to judge a company's conduct and long-term risk."
+            },
+            {
+              "term": "BRSR",
+              "definition": "SEBI's mandatory sustainability report, filed with the annual report."
+            },
+            {
+              "term": "ESG assurance (audit)",
+              "definition": "Independent verification of reported ESG data."
+            },
+            {
+              "term": "Greenwashing",
+              "definition": "Misleading environmental claims."
+            },
+            {
+              "term": "Double materiality",
+              "definition": "Reporting both how sustainability affects the firm and how the firm affects society and environment."
+            },
+            {
+              "term": "Triple bottom line",
+              "definition": "People, planet, profit (Elkington, 1994)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Ethical dimensions",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Dimension",
+            "The point",
+            "Illustration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Accountability",
+              "Private power also affects the public; disclosure makes it answerable",
+              "Emissions and waste data open to investors and communities",
+              "Self-reported"
+            ],
+            [
+              "Truthfulness",
+              "Assurance checks claims",
+              "BRSR Core indicators assured by an independent provider",
+              "Assurer paid by the company"
+            ],
+            [
+              "Stakeholder duty",
+              "Directors owe duties beyond shareholders",
+              "Section 166(2), Companies Act, 2013",
+              "Hard to enforce"
+            ],
+            [
+              "Environmental ethics",
+              "Costs to nature are counted",
+              "Water withdrawal, scope 1 and 2 emissions",
+              "Scope 3 and value chain data are weak"
+            ],
+            [
+              "Social justice",
+              "Workers and communities in the frame",
+              "Median wages, safety incidents, complaints of sexual harassment",
+              "Contract labour under-reported"
+            ],
+            [
+              "Governance",
+              "Clean boardrooms",
+              "Anti-bribery policy, fines paid, related-party dealings",
+              "Box-ticking"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Elkington, triple bottom line",
+              "1994",
+              "People, planet, profit"
+            ],
+            [
+              "National Voluntary Guidelines (MCA)",
+              "2011",
+              "Forerunner; nine principles"
+            ],
+            [
+              "Business Responsibility Report (SEBI)",
+              "2012",
+              "First mandated for top 100 listed companies"
+            ],
+            [
+              "Companies Act, section 135",
+              "2013",
+              "CSR spending"
+            ],
+            [
+              "Volkswagen emissions case",
+              "2015",
+              "Greenwashing and its cost"
+            ],
+            [
+              "National Guidelines on Responsible Business Conduct",
+              "2019",
+              "Basis of BRSR"
+            ],
+            [
+              "BRSR (SEBI)",
+              "2021",
+              "Mandatory from 2022-23 for top 1,000"
+            ],
+            [
+              "SEBI regulation of ESG rating providers",
+              "2023",
+              "Under the Credit Rating Agencies Regulations"
+            ],
+            [
+              "ISSB standards IFRS S1 and S2",
+              "2023",
+              "Global baseline for sustainability disclosure"
+            ],
+            [
+              "CCPA greenwashing guidelines",
+              "2024",
+              "Claims must be substantiated"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "brsr-core",
+              "claim": "BRSR Core assurance glide path",
+              "value": "Top 150 listed companies from 2023-24, widening each year to the top 1,000 by 2026-27",
+              "as_of": "2023-07-12",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "SEBI"
+            },
+            {
+              "key": "brsr-relax",
+              "claim": "Later relaxation of BRSR Core by SEBI",
+              "value": "'Assessment or assurance' permitted; value-chain disclosures deferred by one year",
+              "as_of": "2024-12-18",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "SEBI"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Greenwashing",
+              "text": "Selective metrics and glossy narratives."
+            },
+            {
+              "label": "Assurer independence",
+              "text": "Fee dependence; consulting and assurance by the same firm."
+            },
+            {
+              "label": "Ratings divergence",
+              "text": "ESG rating providers score the same firm very differently."
+            },
+            {
+              "label": "Compliance cost",
+              "text": "Burden on smaller firms and suppliers in the value chain."
+            },
+            {
+              "label": "Tokenism",
+              "text": "Disclosure without change in conduct; governance failures in highly rated firms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "BRSR and BRSR Core; ESG rating providers regulated; CCPA guidelines on green claims."
+            },
+            {
+              "label": "Assurance standards",
+              "text": "Common standards for sustainability assurance, with assurer independence rules."
+            },
+            {
+              "label": "Board ownership",
+              "text": "ESG oversight by a board committee; link to executive pay."
+            },
+            {
+              "label": "Capacity",
+              "text": "Simplified formats and help for MSME suppliers."
+            },
+            {
+              "label": "Enforcement",
+              "text": "Penalties for false statements; whistle-blower channels for ESG fraud."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "As an independent director on the audit committee of a listed cement company, you find that the draft BRSR reports a fall in emissions achieved mainly by leaving out a newly acquired plant. The CEO says the report is 'technically correct' and due tomorrow. What do you do? (15 marks)",
+          "steps": [
+            "Intro: ESG reports are public representations; accuracy is an ethical and legal duty.",
+            "Stakeholders: investors, local communities, employees, regulator, the company's reputation.",
+            "Issues: misleading by omission (greenwashing); director's duty under section 166 and Schedule IV; pressure of deadline.",
+            "Options: sign (complicity); resign (abdication); insist on correction or clear disclosure of the boundary and restated figures.",
+            "Course: record objection, seek restatement with a note on the acquisition, ask the assurance provider to review, inform the board; if refused, dissent in minutes and report as regulations require.",
+            "Conclusion: disclosure must be true, complete and comparable, not merely defensible.",
+            "For 10 marks: merge stakeholders and issues."
+          ],
+          "answer": "ESG reporting serves ethics only when numbers are complete, independently assured and owned by the board."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: ESG and its relevance to corporate ethics; wants the three pillars with Indian framework."
+            },
+            {
+              "angle": "Distinguish: CSR and ESG; wants spending versus conduct."
+            },
+            {
+              "angle": "Examine: greenwashing as an ethical issue; wants causes and regulation."
+            },
+            {
+              "angle": "Discuss: role of independent assurance and independent directors; wants accountability logic."
+            },
+            {
+              "angle": "Case study: pressure to sign a misleading sustainability report."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

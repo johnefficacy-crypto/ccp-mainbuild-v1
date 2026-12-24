@@ -1,0 +1,300 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-crisis-and-resource-allocation",
+  "title": "Case studies: crisis and resource-allocation dilemmas",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "f9a1a286-8d52-4e4a-90b9-1787bc9a221b",
+    "microtopic_name": "Case studies: crisis & resource-allocation dilemmas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Disaster Management Act, 2005 (sections 30, 34, 50 and 65)",
+    "National Disaster Management Authority, National Disaster Management Plan (2019)",
+    "Sendai Framework for Disaster Risk Reduction 2015-2030",
+    "Constitution of India: Articles 14 and 21"
+  ],
+  "one_line": "In a crisis the officer must ration scarce help quickly: the defensible rule is to save the most lives, most vulnerable first, by a criterion announced in advance and applied to all, with reasons recorded.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "rule",
+      "prompt": "What is the default rule for allocating rescue or medical resources?",
+      "answer": "Greatest need and greatest benefit first: those in immediate danger of death who can be saved; never by status, payment or influence.",
+      "section_key": "core"
+    },
+    {
+      "key": "s34",
+      "prompt": "Which section empowers the District Authority in a disaster?",
+      "answer": "Section 34, Disaster Management Act, 2005: direct release of resources, control movement, requisition, procure.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s50",
+      "prompt": "What does section 50 allow?",
+      "answer": "Emergency procurement without the usual tender procedure, on the authority's certificate of necessity.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s65",
+      "prompt": "What does section 65 allow?",
+      "answer": "Requisition of resources, premises or vehicles for rescue operations.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "triage",
+      "prompt": "What is triage?",
+      "answer": "Sorting people by urgency and likely benefit so that limited resources save the most lives.",
+      "section_key": "core"
+    },
+    {
+      "key": "record",
+      "prompt": "Why record reasons during a crisis?",
+      "answer": "It disciplines the decision, protects the officer in later audit and lets others see the rule applied was fair.",
+      "section_key": "frame"
+    },
+    {
+      "key": "after",
+      "prompt": "What must follow the emergency?",
+      "answer": "Regularise emergency actions, account for funds, review what failed, and fix the system.",
+      "section_key": "frame"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Triage",
+              "definition": "Priority by urgency and prospect of benefit."
+            },
+            {
+              "term": "Distributive justice",
+              "definition": "Fair sharing of scarce benefits and burdens."
+            },
+            {
+              "term": "Duty of care",
+              "definition": "The State's special obligation to those who cannot save themselves."
+            },
+            {
+              "term": "Proportionality",
+              "definition": "Coercive steps (evacuation, requisition) no wider than the danger requires."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Speed with fairness; resisting influence; using emergency powers without abusing them; care for staff."
+            },
+            {
+              "label": "Values in tension",
+              "text": "Utility (most lives) against equality (each life equal) and against special duties (the weakest first)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Facts and constraint",
+              "State the scarce resource, numbers and time in one line",
+              "Do not re-tell the case"
+            ],
+            [
+              "2. Stakeholders",
+              "Those at risk by group; staff; later claimants",
+              "Name the most vulnerable first"
+            ],
+            [
+              "3. Ethical issues",
+              "Life against life; influence; rule of law in emergency",
+              "Label the dilemma"
+            ],
+            [
+              "4. Criterion",
+              "Announce the rule: urgency, vulnerability, benefit",
+              "One rule for all, stated publicly"
+            ],
+            [
+              "5. Options",
+              "Two or three with merits and demerits",
+              "Include the tempting wrong option"
+            ],
+            [
+              "6. Decision and action",
+              "Who does what, in sequence; augment supply",
+              "Cite the emergency power used"
+            ],
+            [
+              "7. Safeguards and after",
+              "Record, communicate, review, regularise",
+              "Shows probity under pressure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Disaster Management Act, section 34",
+              "2005",
+              "Powers of the District Authority"
+            ],
+            [
+              "Disaster Management Act, section 50",
+              "2005",
+              "Emergency procurement"
+            ],
+            [
+              "Disaster Management Act, section 65",
+              "2005",
+              "Requisition"
+            ],
+            [
+              "National Disaster Management Plan",
+              "2019",
+              "Roles; vulnerable groups"
+            ],
+            [
+              "Sendai Framework",
+              "2015",
+              "'Build back better'; inclusion"
+            ],
+            [
+              "Epidemic Diseases Act",
+              "1897",
+              "Powers in outbreaks; amended 2020 to protect health workers"
+            ],
+            [
+              "Article 21",
+              "1950",
+              "State's duty to protect life"
+            ],
+            [
+              "Gandhi's talisman",
+              "1948",
+              "Tie-breaker: the weakest person"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Status-based priority",
+              "text": "Rescuing the influential colony first."
+            },
+            {
+              "label": "Paralysis",
+              "text": "Waiting for orders or perfect information while people die."
+            },
+            {
+              "label": "Lawless heroics",
+              "text": "Ignoring accounts and records because 'it was an emergency'."
+            },
+            {
+              "label": "Forgetting staff",
+              "text": "Sending rescuers without safety gear or relief."
+            },
+            {
+              "label": "No communication",
+              "text": "Silence breeds rumour and panic."
+            },
+            {
+              "label": "Ending at rescue",
+              "text": "No mention of relief, rehabilitation and lessons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Flood water is rising in a district. The Collector has six boats and one helicopter sortie before dark. Three places need rescue: (a) a low-lying hamlet of 300, mostly landless families, water at roof level; (b) a residential colony of 500 including officials' families, water at first-floor level, where a legislator insists on priority; (c) a home for 40 elderly and disabled residents, single storey, water at waist level. What should she do?",
+          "steps": [
+            "Stakeholders: residents of the three sites; rescue staff; the legislator; later, auditors and the public.",
+            "Issues: life against life; equality against influence; special duty to those who cannot move; safety of rescuers.",
+            "Criterion: imminence of death and inability to self-rescue. (c) cannot climb or wade; (a) are at roof level with nowhere higher; (b) have upper floors for some hours.",
+            "Option 1, colony first: pleases the powerful, saves fewest at risk; violates Article 14; reject.",
+            "Option 2, split boats equally: looks fair, ignores urgency.",
+            "Option 3, by need: helicopter and two boats to (c); four boats shuttle (a), children and aged first; (b) told to move to upper floors and roofs, with supplies and a firm time for boats.",
+            "Augment: requisition private boats and tractors (section 65); ask for NDRF and neighbouring districts; open relief camps.",
+            "Communicate and record: tell all three sites the plan and reason; log decisions; brief the legislator courteously, do not yield.",
+            "After: account for emergency spending, review warning and evacuation failures."
+          ],
+          "answer": "Rescue by need and vulnerability under an announced rule: the helpless first, the worst-placed next, the safer last; influence gets no weight."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What are the options available to you?': wants at least three, with merits and demerits, before your choice."
+            },
+            {
+              "angle": "'Which values will guide you?': wants named values tied to actions, not a list."
+            },
+            {
+              "angle": "'How will you respond to the pressure?': wants firmness with courtesy and a record."
+            },
+            {
+              "angle": "'Critically evaluate each option': wants the tempting option examined honestly."
+            },
+            {
+              "angle": "Variants: oxygen or ventilators in an epidemic; relief material shortfall; evacuation against people's will."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

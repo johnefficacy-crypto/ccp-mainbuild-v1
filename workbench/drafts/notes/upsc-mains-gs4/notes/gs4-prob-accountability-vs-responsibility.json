@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-prob-accountability-vs-responsibility",
+  "title": "Accountability versus responsibility",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Probity in Governance",
+    "topic_id": "f391012f-2501-43ff-8f7f-9299ec475a24",
+    "microtopic_id": "6d5d61fa-6f33-480f-b9ce-dc13825b8dc4",
+    "microtopic_name": "Accountability vs Responsibility"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 75(3), 148 to 151 and 311",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Mahatma Gandhi National Rural Employment Guarantee Act, 2005, section 17 (social audit)",
+    "Right to Information Act, 2005 (as amended 2019)"
+  ],
+  "one_line": "Responsibility is the duty to do a task well; accountability is the obligation to answer for the outcome to someone who can impose consequences. Responsibility can be delegated; accountability cannot.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "diff",
+      "prompt": "State the difference in one line.",
+      "answer": "Responsibility: obligation to perform. Accountability: obligation to answer for performance and face consequences.",
+      "section_key": "core"
+    },
+    {
+      "key": "delegate",
+      "prompt": "Which of the two can be delegated?",
+      "answer": "Responsibility. Accountability remains with the delegator.",
+      "section_key": "core"
+    },
+    {
+      "key": "two",
+      "prompt": "What are the two elements of accountability?",
+      "answer": "Answerability (duty to inform and explain) and enforceability (sanctions for failure).",
+      "section_key": "core"
+    },
+    {
+      "key": "art75",
+      "prompt": "Which Article states collective responsibility?",
+      "answer": "Article 75(3): the Council of Ministers is collectively responsible to the Lok Sabha (Article 164(2) for States).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "vh",
+      "prompt": "Vertical versus horizontal accountability?",
+      "answer": "Vertical: to citizens (elections, media, social audit). Horizontal: between State institutions (legislature, courts, CAG, CVC).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s17",
+      "prompt": "What does section 17 of MGNREGA provide?",
+      "answer": "Gram Sabha conducts regular social audits of all projects under the scheme.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "moral",
+      "prompt": "What is moral responsibility?",
+      "answer": "Owning the consequences of what happens in one's charge, even without legal liability; for example Shastri's resignation in 1956.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Responsibility",
+              "definition": "Duty attached to a role or task; forward-looking ('what I must do')."
+            },
+            {
+              "term": "Accountability",
+              "definition": "Liability to explain and be judged; backward-looking ('what I must answer for')."
+            },
+            {
+              "term": "Answerability",
+              "definition": "Obligation to give information and reasons."
+            },
+            {
+              "term": "Enforceability",
+              "definition": "Power of the overseeing body to sanction."
+            },
+            {
+              "term": "Social accountability",
+              "definition": "Citizens and communities directly holding officials to account."
+            },
+            {
+              "term": "Liability",
+              "definition": "Legal exposure to penalty or damages."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "The two compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Responsibility",
+            "Accountability"
+          ],
+          "rows": [
+            [
+              "Nature",
+              "Duty to act",
+              "Duty to answer"
+            ],
+            [
+              "Timing",
+              "Before and during the task",
+              "After the task or event"
+            ],
+            [
+              "Source",
+              "Role, assignment, conscience",
+              "Law, hierarchy, contract, public mandate"
+            ],
+            [
+              "Delegation",
+              "Can be delegated and shared",
+              "Cannot be delegated"
+            ],
+            [
+              "Standard",
+              "Effort and care",
+              "Results and compliance"
+            ],
+            [
+              "Consequence",
+              "Guilt or praise; moral",
+              "Reward or sanction; formal"
+            ],
+            [
+              "Example",
+              "Engineer supervises a bridge",
+              "Department head answers to the legislature when it fails"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Type of accountability",
+            "To whom",
+            "Instrument"
+          ],
+          "rows": [
+            [
+              "Political",
+              "Legislature, voters",
+              "Question Hour, no-confidence motion, elections"
+            ],
+            [
+              "Administrative",
+              "Superiors",
+              "Hierarchy, appraisal, disciplinary rules"
+            ],
+            [
+              "Legal",
+              "Courts",
+              "Judicial review, writs, criminal law"
+            ],
+            [
+              "Financial",
+              "Parliament through audit",
+              "CAG reports; Public Accounts Committee"
+            ],
+            [
+              "Social",
+              "Citizens",
+              "RTI, social audit, citizen charters, media"
+            ],
+            [
+              "Professional",
+              "Peers",
+              "Codes of professional bodies"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Article 75(3)",
+              "1950",
+              "Collective responsibility"
+            ],
+            [
+              "Articles 148 to 151",
+              "1950",
+              "CAG; audit reports laid before legislatures"
+            ],
+            [
+              "Lal Bahadur Shastri's resignation",
+              "1956",
+              "Moral responsibility"
+            ],
+            [
+              "Friedrich-Finer debate",
+              "1940 to 1941",
+              "Inner responsibility versus external accountability"
+            ],
+            [
+              "RTI Act",
+              "2005",
+              "Answerability to citizens"
+            ],
+            [
+              "MGNREGA, section 17",
+              "2005",
+              "Social audit"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Accountability at each level; time-bound sanction"
+            ],
+            [
+              "Meghalaya Community Participation and Public Services Social Audit Act",
+              "2017",
+              "First State social audit law"
+            ],
+            [
+              "State right-to-services Acts (Madhya Pradesh first)",
+              "2010",
+              "Named officer, time limit, penalty"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Diffused accountability",
+              "text": "'Many hands' on a file; no one answers for delay."
+            },
+            {
+              "label": "Accountability without authority",
+              "text": "Field officers blamed for outcomes they do not control."
+            },
+            {
+              "label": "Process over outcome",
+              "text": "Audits check procedure, not results."
+            },
+            {
+              "label": "Excess of accountability",
+              "text": "Fear of CAG, CVC, CBI and courts causes decision paralysis."
+            },
+            {
+              "label": "Upward only",
+              "text": "Officials answer to superiors, seldom to citizens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Clarity",
+              "text": "Fix one accountable officer per service with a time limit."
+            },
+            {
+              "label": "Match",
+              "text": "Authority, resources and accountability at the same level."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Outcome budgeting; performance agreements; social audit across schemes."
+            },
+            {
+              "label": "Protect bona fide action",
+              "text": "Section 17A, Prevention of Corruption Act (2018)."
+            },
+            {
+              "label": "Culture",
+              "text": "Leaders own failures publicly and share credit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A foot overbridge at a railway station collapses, killing several people. The inspection had been delegated to a junior engineer who skipped it; the maintenance budget had been cut; the divisional head had flagged neither. Distinguish responsibility and accountability and fix both. (15 marks)",
+          "steps": [
+            "Intro: define the two terms.",
+            "Responsibility: junior engineer (inspection), section engineer (supervision), finance (budget cut) each failed a duty.",
+            "Accountability: the divisional head answers for safety in the division; delegation did not transfer it. Politically, the ministry answers to Parliament.",
+            "Action: independent inquiry; disciplinary and criminal liability by role and evidence; compensation; no scapegoating of the lowest rank alone.",
+            "System: safety audit of all bridges, protected maintenance budget, digital inspection logs, named accountable officer.",
+            "Conclusion: responsibility explains who failed; accountability ensures someone answers and the system changes.",
+            "For 10 marks: merge action and system."
+          ],
+          "answer": "Responsibility is distributed with the work; accountability is concentrated with authority, and good governance aligns the two."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Distinguish: accountability and responsibility; wants a table-like contrast and example."
+            },
+            {
+              "angle": "Discuss: forms of accountability in Indian administration; wants political, legal, financial, social."
+            },
+            {
+              "angle": "Examine: 'excessive accountability kills initiative'; wants balance with protection of bona fide decisions."
+            },
+            {
+              "angle": "Explain: social accountability and social audit; wants MGNREGA and State examples."
+            },
+            {
+              "angle": "Case study: disaster or scheme failure where blame is being pushed downward."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-psv-judicial-independence-and-overreach",
+  "title": "Judicial independence, accountability and restraint",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Public/Civil Service Values and Ethics in Public Administration",
+    "topic_id": "bf56c652-4e0a-4155-9637-3f918cf444a6",
+    "microtopic_id": "52e40a23-e68e-41c3-a134-e7454e10e7b2",
+    "microtopic_name": "Judicial independence and overreach"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 50, 121, 124, 141, 142, 211 and 217",
+    "Restatement of Values of Judicial Life (Supreme Court, Full Court, 7 May 1997); Bangalore Principles of Judicial Conduct (2002)",
+    "Supreme Court Advocates-on-Record Association v. Union of India (2015)",
+    "Divisional Manager, Aravali Golf Club v. Chander Hass (Supreme Court, 2007)"
+  ],
+  "one_line": "Judicial independence lets judges decide without fear or favour; its ethical counterpart is accountability and self-restraint. Whether a given order is activism or overreach is contested, and both views rest on the Constitution.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "art50",
+      "prompt": "Which Article directs separation of judiciary from executive?",
+      "answer": "Article 50 (Directive Principle).",
+      "section_key": "core"
+    },
+    {
+      "key": "restatement",
+      "prompt": "What is the Restatement of Values of Judicial Life?",
+      "answer": "A 16-point code of judicial ethics adopted by the Supreme Court in Full Court on 7 May 1997.",
+      "section_key": "core"
+    },
+    {
+      "key": "bangalore",
+      "prompt": "Name the six Bangalore Principles (2002).",
+      "answer": "Independence, impartiality, integrity, propriety, equality, competence and diligence.",
+      "section_key": "core"
+    },
+    {
+      "key": "njac",
+      "prompt": "What happened to the NJAC?",
+      "answer": "The 99th Amendment and NJAC Act, 2014 were struck down in 2015 (Fourth Judges case) as violating judicial independence, a basic feature.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "aravali",
+      "prompt": "What did the Aravali Golf Club case (2007) say?",
+      "answer": "Judges must know their limits and not try to run the government; judicial restraint respects separation of powers.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "removal",
+      "prompt": "How is a Supreme Court judge removed?",
+      "answer": "By the President on an address of each House passed by a majority of total membership and two-thirds of members present and voting, for proved misbehaviour or incapacity (Article 124(4)).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "terms",
+      "prompt": "Activism versus overreach?",
+      "answer": "Activism: assertive use of judicial power to enforce rights or law. Overreach: critics' term for courts taking over legislative or executive functions.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Judicial independence",
+              "definition": "Freedom of judges to decide according to law without pressure from executive, legislature, litigants or peers."
+            },
+            {
+              "term": "Judicial accountability",
+              "definition": "Answerability of judges for conduct and performance, without control over decisions."
+            },
+            {
+              "term": "Judicial review",
+              "definition": "Power to test laws and executive action against the Constitution."
+            },
+            {
+              "term": "Judicial activism",
+              "definition": "Expansive use of that power, often through public interest litigation."
+            },
+            {
+              "term": "Judicial restraint",
+              "definition": "Deference to the elected branches in matters of policy."
+            },
+            {
+              "term": "Recusal",
+              "definition": "A judge stepping aside where impartiality may reasonably be doubted."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Safeguards",
+              "text": "Security of tenure, salaries charged on the Consolidated Fund, bar on discussing judges' conduct in legislatures (Articles 121, 211)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "The debates, both sides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Question",
+            "One view",
+            "Other view",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Appointments",
+              "Collegium keeps the executive out and protects independence",
+              "Opaque; judges choosing judges lacks accountability",
+              "Second Judges case (1993); NJAC judgment (2015)"
+            ],
+            [
+              "Policy-like directions",
+              "Courts fill a vacuum when rights go unprotected",
+              "Unelected judges lack mandate and expertise",
+              "Vishaka (1997); Aravali Golf Club (2007)"
+            ],
+            [
+              "Article 142",
+              "'Complete justice' needs flexible power",
+              "Risks rule by discretion",
+              "Limits stated in Supreme Court Bar Association v. Union of India (1998)"
+            ],
+            [
+              "Post-retirement posts",
+              "Tribunals need judicial experience",
+              "Prospect of office may sway sitting judges",
+              "Law Commission, 14th Report (1958)"
+            ],
+            [
+              "Discipline",
+              "In-house procedure preserves independence",
+              "Not transparent; impeachment rarely succeeds",
+              "Judges (Inquiry) Act, 1968"
+            ],
+            [
+              "Transparency",
+              "Office of the Chief Justice is under RTI, with safeguards",
+              "Disclosure may chill candid consultation",
+              "CPIO, Supreme Court v. Subhash Chandra Agarwal (2019)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kesavananda Bharati v. State of Kerala",
+              "1973",
+              "Judicial review as basic structure"
+            ],
+            [
+              "S. P. Gupta v. Union of India",
+              "1981",
+              "Relaxed standing; public interest litigation"
+            ],
+            [
+              "Second Judges case",
+              "1993",
+              "Collegium; primacy of judiciary in appointments"
+            ],
+            [
+              "Restatement of Values of Judicial Life",
+              "1997",
+              "Judicial ethics"
+            ],
+            [
+              "Vineet Narain v. Union of India",
+              "1997",
+              "Continuing mandamus; cited by supporters of activism"
+            ],
+            [
+              "Bangalore Principles",
+              "2002",
+              "International standard"
+            ],
+            [
+              "Aravali Golf Club v. Chander Hass",
+              "2007",
+              "Restraint"
+            ],
+            [
+              "Fourth Judges (NJAC) case",
+              "2015",
+              "Independence in appointments"
+            ],
+            [
+              "Subhash Chandra Agarwal case",
+              "2019",
+              "Transparency with independence"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "assent-april",
+              "claim": "State of Tamil Nadu v. Governor of Tamil Nadu (two-judge Bench)",
+              "value": "Set timelines for Governors and the President to act on Bills",
+              "as_of": "2025-04-08",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Supreme Court of India"
+            },
+            {
+              "key": "assent-reference",
+              "claim": "Constitution Bench opinion on the Presidential Reference on assent to Bills",
+              "value": "Courts cannot prescribe fixed timelines or deemed assent",
+              "as_of": "2025-11-20",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Pendency",
+              "text": "Delay itself denies justice and invites criticism of priorities."
+            },
+            {
+              "label": "Opacity",
+              "text": "Reasons for appointments and transfers not fully public."
+            },
+            {
+              "label": "Boundary disputes",
+              "text": "Friction over directions on policy and on timelines for constitutional authorities."
+            },
+            {
+              "label": "Recusal",
+              "text": "No codified rule; left to the judge."
+            },
+            {
+              "label": "Public confidence",
+              "text": "Affected by allegations against individual judges and by post-retirement appointments."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "In-house procedure (1999); collegium resolutions published; assets of judges placed online."
+            },
+            {
+              "label": "Proposed",
+              "text": "A statutory judicial standards and accountability law (Bill of 2010 lapsed)."
+            },
+            {
+              "label": "Appointments",
+              "text": "Finalise the Memorandum of Procedure with transparent criteria."
+            },
+            {
+              "label": "Self-restraint",
+              "text": "Reasoned orders that state why intervention was needed and its limits."
+            },
+            {
+              "label": "Cooling-off",
+              "text": "Debate on a gap before post-retirement office."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "'Judicial independence without accountability is as dangerous as accountability without independence.' Discuss from the standpoint of judicial ethics. (15 marks)",
+          "steps": [
+            "Intro: independence is a means to impartial justice, not a privilege of judges.",
+            "Why independence: judicial review is basic structure; safeguards in Articles 124, 121, 211; NJAC judgment.",
+            "Why accountability: public power; 1997 Restatement; Bangalore Principles; concerns on opacity and discipline.",
+            "Restraint: the two views on activism and overreach, with Vishaka and Aravali Golf Club; neither view is settled law for all cases.",
+            "Reconciling: transparency in appointments, a standards law with a judicial-led complaints body, reasoned restraint.",
+            "Conclusion: accountability to law and reason strengthens independence.",
+            "For 10 marks: merge restraint and reconciling."
+          ],
+          "answer": "Independence and accountability are complements: judges free from pressure, yet answerable through reasons, ethics and transparent process."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: judicial ethics and accountability; wants the 1997 Restatement and mechanisms."
+            },
+            {
+              "angle": "Critically examine: judicial activism versus overreach; wants both positions with cases, no verdict on persons."
+            },
+            {
+              "angle": "Analyse: independence of judiciary and the appointments process; wants collegium and NJAC arguments."
+            },
+            {
+              "angle": "Comment: on post-retirement appointments; wants conflict-of-interest reasoning."
+            },
+            {
+              "angle": "GS2 crossover: separation of powers; here stress values: impartiality, integrity, propriety."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

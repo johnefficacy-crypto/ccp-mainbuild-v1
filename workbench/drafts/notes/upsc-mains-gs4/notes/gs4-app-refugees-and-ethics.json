@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-refugees-and-ethics",
+  "title": "Refugees and ethics",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "56092445-1d54-4e1f-a7c6-18e8311fefe5",
+    "microtopic_name": "Refugees and ethics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Convention relating to the Status of Refugees (1951), Articles 1 and 33, and Protocol (1967)",
+    "Constitution of India: Articles 14, 21 and 51",
+    "National Human Rights Commission v. State of Arunachal Pradesh (Supreme Court, 1996)",
+    "Global Compact on Refugees (UN General Assembly, 2018)"
+  ],
+  "one_line": "Refugee ethics weighs the duty to protect people fleeing persecution against a State's right to control its borders and its duty to its own citizens; non-refoulement is the minimum the first duty demands.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Who is a refugee under the 1951 Convention?",
+      "answer": "A person outside his country owing to well-founded fear of persecution for race, religion, nationality, membership of a particular social group or political opinion.",
+      "section_key": "core"
+    },
+    {
+      "key": "nonref",
+      "prompt": "What is non-refoulement?",
+      "answer": "No return of a refugee to a territory where life or freedom would be threatened (Article 33).",
+      "section_key": "core"
+    },
+    {
+      "key": "india",
+      "prompt": "Is India party to the 1951 Convention?",
+      "answer": "No, nor to the 1967 Protocol; it has no dedicated refugee law and deals with groups case by case under the law on foreigners.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nhrc",
+      "prompt": "What did NHRC v. State of Arunachal Pradesh (1996) hold?",
+      "answer": "Articles 14 and 21 protect all persons, including Chakma refugees; the State must protect their life and liberty.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "terms",
+      "prompt": "Refugee, asylum seeker, migrant, internally displaced?",
+      "answer": "Refugee: recognised as fleeing persecution. Asylum seeker: claim pending. Migrant: moves mainly for work or better life. Internally displaced: has not crossed a border.",
+      "section_key": "core"
+    },
+    {
+      "key": "salim",
+      "prompt": "What did Mohammad Salimullah (2021) say?",
+      "answer": "At an interim stage the Court declined to stop deportation of Rohingya detainees but required that the procedure prescribed by law be followed.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gcr",
+      "prompt": "What does the Global Compact on Refugees (2018) seek?",
+      "answer": "Fairer sharing of burden and responsibility; it is not legally binding.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Refugee",
+              "definition": "Person forced to flee across a border by persecution."
+            },
+            {
+              "term": "Non-refoulement",
+              "definition": "Prohibition on returning a person to danger; widely regarded as customary law."
+            },
+            {
+              "term": "Asylum",
+              "definition": "Protection granted by a State to a foreign national."
+            },
+            {
+              "term": "Statelessness",
+              "definition": "Not being recognised as a national by any State."
+            },
+            {
+              "term": "Burden-sharing",
+              "definition": "Distribution of the costs of protection among States."
+            },
+            {
+              "term": "Cosmopolitanism and communitarianism",
+              "definition": "Duties to all humans, as against the special claims of one's own political community."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Debates, both sides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "One view",
+            "Other view",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Admission",
+              "Humanity and the duty of rescue require shelter (Singer, Carens)",
+              "Political communities may decide their membership (Walzer); capacity is finite",
+              "1951 Convention; sovereignty"
+            ],
+            [
+              "Security",
+              "Refugees are victims, not threats; screening is possible",
+              "Open borders can be exploited; internal security is the State's first duty",
+              "Law on foreigners; Article 21"
+            ],
+            [
+              "Resources",
+              "Rich and neighbouring States must share the burden",
+              "Poor host communities bear the costs of land, jobs and services",
+              "Global Compact (2018)"
+            ],
+            [
+              "Legal framework for India",
+              "A uniform asylum law would end ad hoc treatment",
+              "Flexibility lets India respond to each situation; Convention reflects another era",
+              "No ratification; policy by executive decision"
+            ],
+            [
+              "Selection by group",
+              "Protection should follow need alone",
+              "States may prioritise persecuted groups with historical or cultural ties",
+              "Citizenship (Amendment) Act, 2019, under challenge in the Supreme Court"
+            ],
+            [
+              "Return",
+              "Only voluntary, safe and dignified return",
+              "Prolonged stay becomes permanent settlement",
+              "UNHCR standards"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Universal Declaration of Human Rights, Article 14",
+              "1948",
+              "Right to seek asylum"
+            ],
+            [
+              "Refugee Convention",
+              "1951",
+              "Definition; non-refoulement"
+            ],
+            [
+              "East Pakistan crisis",
+              "1971",
+              "India hosted about ten million refugees"
+            ],
+            [
+              "Tibetan refugees",
+              "1959 onwards",
+              "Long-term hosting; Tibetan Rehabilitation Policy (2014)"
+            ],
+            [
+              "Sri Lankan Tamil refugees",
+              "1983 onwards",
+              "Camps in Tamil Nadu"
+            ],
+            [
+              "NHRC v. State of Arunachal Pradesh",
+              "1996",
+              "Article 21 for non-citizens"
+            ],
+            [
+              "Global Compact on Refugees",
+              "2018",
+              "Responsibility-sharing"
+            ],
+            [
+              "'Vasudhaiva Kutumbakam'; 'Atithi devo bhava'",
+              "—",
+              "Civilisational ethic of hospitality"
+            ],
+            [
+              "Kant, Perpetual Peace",
+              "1795",
+              "Right of hospitality: not to be treated as an enemy on arrival"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "foreigners-law",
+              "claim": "Law governing entry and stay of foreigners in India",
+              "value": "Immigration and Foreigners Act, 2025, replacing the Foreigners Act, 1946 and three other laws",
+              "as_of": "2025-09-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Home Affairs"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No statutory status",
+              "text": "Refugees treated as foreigners; protection varies by group and time."
+            },
+            {
+              "label": "Host-community strain",
+              "text": "Jobs, land and identity anxieties in border States."
+            },
+            {
+              "label": "Security screening",
+              "text": "Hard without documents; risk of profiling."
+            },
+            {
+              "label": "Detention and deportation",
+              "text": "Conditions and due process."
+            },
+            {
+              "label": "Children",
+              "text": "Education, health and risk of statelessness."
+            },
+            {
+              "label": "Global free-riding",
+              "text": "Wealthy States restrict entry; neighbours carry the load."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Minimum standard",
+              "text": "Non-refoulement, due process, humane conditions for all persons under Article 21."
+            },
+            {
+              "label": "Procedure",
+              "text": "Clear, published process to determine status, with documentation."
+            },
+            {
+              "label": "Share costs",
+              "text": "Central support to host States; international assistance."
+            },
+            {
+              "label": "Security with dignity",
+              "text": "Individual screening, not group suspicion."
+            },
+            {
+              "label": "Durable solutions",
+              "text": "Voluntary return when safe, resettlement or local integration."
+            },
+            {
+              "label": "Diplomacy",
+              "text": "Address causes in the country of origin; regional cooperation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Several hundred people fleeing violence in a neighbouring country cross into your border district; they include women, children and some men of fighting age. Villagers are divided: some shelter them, others protest. Orders from the State and the Centre differ in tone. As Deputy Commissioner, what do you do? (15 marks)",
+          "steps": [
+            "Intro: a clash of humanitarian duty, security and local concerns, to be handled within the law.",
+            "Stakeholders: the displaced, local residents, security agencies, State and Central governments.",
+            "Immediate duty: life and dignity under Article 21: food, shelter, medical care, separation of unaccompanied children; no push-back into danger while instructions are sought.",
+            "Security and law: register and screen each person with the agencies; disarm; hold separately those suspected of crimes; report facts upward and seek clear written orders.",
+            "Community: transparent communication, involve village councils and aid organisations, prevent clashes, ensure locals do not bear the cost alone.",
+            "Conclusion: humane treatment and lawful process together; policy on status rests with the Centre.",
+            "For 10 marks: merge security and community."
+          ],
+          "answer": "A State may regulate who stays, but it may not return people to persecution or deny them basic dignity while it decides."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in the treatment of refugees; wants humanitarian duty against sovereignty."
+            },
+            {
+              "angle": "Examine: should India enact a refugee law or sign the 1951 Convention; wants both positions."
+            },
+            {
+              "angle": "Analyse: non-refoulement and national security; wants reconciliation through procedure."
+            },
+            {
+              "angle": "Comment: 'Vasudhaiva Kutumbakam' in refugee policy; wants ideal and constraints."
+            },
+            {
+              "angle": "Case study: sudden influx; deportation order for long-settled families."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

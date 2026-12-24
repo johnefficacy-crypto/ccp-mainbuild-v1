@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-ethics-of-war",
+  "title": "Ethics of war",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "0a1d6c4c-e422-43ac-bf11-26bd980cf5de",
+    "microtopic_name": "Ethics of war"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Charter of the United Nations (1945), Articles 2(4), 42 and 51",
+    "Geneva Conventions (1949) and Additional Protocols (1977)",
+    "Rome Statute of the International Criminal Court (1998)",
+    "International Court of Justice, Legality of the Threat or Use of Nuclear Weapons, Advisory Opinion (1996)"
+  ],
+  "one_line": "Just war theory permits war only within limits on why it is begun, how it is fought and how it ends; the UN Charter and Geneva Conventions turn these limits into law.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "Name the three positions on the morality of war.",
+      "answer": "Realism (morality does not apply), pacifism (war is never justified) and just war theory (justified only under conditions).",
+      "section_key": "core"
+    },
+    {
+      "key": "adbellum",
+      "prompt": "List the jus ad bellum criteria.",
+      "answer": "Just cause, legitimate authority, right intention, last resort, proportionality, reasonable prospect of success.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "inbello",
+      "prompt": "List the jus in bello principles.",
+      "answer": "Distinction between combatants and civilians, proportionality, military necessity, humane treatment of prisoners and the wounded.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "charter",
+      "prompt": "What does the UN Charter permit?",
+      "answer": "Force only in self-defence (Article 51) or when authorised by the Security Council (Chapter VII); Article 2(4) bans it otherwise.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "geneva",
+      "prompt": "How many Geneva Conventions were adopted in 1949?",
+      "answer": "Four: wounded on land; wounded at sea; prisoners of war; civilians.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nfu",
+      "prompt": "What is India's nuclear posture?",
+      "answer": "No first use, with credible minimum deterrence (doctrine made public in January 2003).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "postbellum",
+      "prompt": "What is jus post bellum?",
+      "answer": "Justice after war: fair peace terms, reconstruction, accountability for war crimes.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Just war theory",
+              "definition": "Tradition setting moral conditions for going to war and fighting it (Augustine, Aquinas, Grotius)."
+            },
+            {
+              "term": "Jus ad bellum",
+              "definition": "Justice of resorting to war."
+            },
+            {
+              "term": "Jus in bello",
+              "definition": "Justice in the conduct of war."
+            },
+            {
+              "term": "Non-combatant immunity",
+              "definition": "Civilians may never be deliberately targeted."
+            },
+            {
+              "term": "Pacifism",
+              "definition": "Rejection of war as a means; absolute or conditional."
+            },
+            {
+              "term": "International humanitarian law",
+              "definition": "The law of armed conflict protecting those not fighting."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indian anchors",
+              "text": "Rules of dharma-yuddha in the Mahabharata (no attack on the unarmed or retreating); Ashoka after Kalinga; Gandhi's non-violence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Framework",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stage",
+            "Principle",
+            "Legal form",
+            "Hard case"
+          ],
+          "rows": [
+            [
+              "Before: ad bellum",
+              "Just cause; last resort",
+              "UN Charter, Articles 2(4) and 51",
+              "Pre-emptive strikes; humanitarian intervention without mandate"
+            ],
+            [
+              "Before: ad bellum",
+              "Legitimate authority",
+              "Security Council; national constitutional process",
+              "Non-State armed groups"
+            ],
+            [
+              "During: in bello",
+              "Distinction",
+              "Geneva Conventions; Additional Protocol I",
+              "Fighters among civilians; urban warfare"
+            ],
+            [
+              "During: in bello",
+              "Proportionality",
+              "Customary law",
+              "Civilian harm from strikes on dual-use targets"
+            ],
+            [
+              "During: in bello",
+              "Prohibited means",
+              "Chemical Weapons Convention (1993); Biological Weapons Convention (1972)",
+              "Nuclear weapons: ICJ (1996) found use generally contrary to humanitarian law, undecided in extreme self-defence"
+            ],
+            [
+              "After: post bellum",
+              "Accountability and repair",
+              "Rome Statute (1998); war crimes tribunals",
+              "Victor's justice; amnesty for peace"
+            ],
+            [
+              "New technology",
+              "Human control and responsibility",
+              "Talks under the Convention on Certain Conventional Weapons",
+              "Autonomous weapons, drones, cyber attacks"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Augustine and Aquinas",
+              "5th and 13th c.",
+              "Just cause, right intention, authority"
+            ],
+            [
+              "Grotius, On the Law of War and Peace",
+              "1625",
+              "War bound by law"
+            ],
+            [
+              "Hague Conventions",
+              "1899, 1907",
+              "Means and methods of warfare"
+            ],
+            [
+              "Kellogg-Briand Pact",
+              "1928",
+              "Renunciation of war as policy"
+            ],
+            [
+              "Nuremberg trials",
+              "1945 to 1946",
+              "Individual responsibility; superior orders no defence"
+            ],
+            [
+              "Geneva Conventions",
+              "1949",
+              "Protection of victims of war"
+            ],
+            [
+              "Walzer, Just and Unjust Wars",
+              "1977",
+              "Modern statement of the theory"
+            ],
+            [
+              "Responsibility to Protect",
+              "2005",
+              "Force as last resort against mass atrocity"
+            ],
+            [
+              "Geneva Conventions Act (India)",
+              "1960",
+              "Domestic implementation"
+            ],
+            [
+              "Gandhi",
+              "—",
+              "Non-violence as the weapon of the strong"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Selective application",
+              "text": "Powerful States interpret 'self-defence' broadly."
+            },
+            {
+              "label": "Civilian toll",
+              "text": "Sieges, air strikes and blockades in populated areas."
+            },
+            {
+              "label": "Asymmetric war",
+              "text": "Terror groups ignore the rules; States tempted to follow."
+            },
+            {
+              "label": "Remote killing",
+              "text": "Drones and autonomous systems lower the threshold for force."
+            },
+            {
+              "label": "Nuclear deterrence",
+              "text": "Peace kept by threatening what would be immoral to do."
+            },
+            {
+              "label": "Impunity",
+              "text": "Veto power and non-membership limit the International Criminal Court."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Exhaust alternatives",
+              "text": "Diplomacy, mediation, sanctions before force."
+            },
+            {
+              "label": "Law",
+              "text": "Universal adherence to humanitarian law; national training of forces in it."
+            },
+            {
+              "label": "Accountability",
+              "text": "Credible investigation of violations by one's own forces."
+            },
+            {
+              "label": "New weapons",
+              "text": "Meaningful human control over lethal decisions."
+            },
+            {
+              "label": "Disarmament",
+              "text": "Steps towards eliminating weapons of mass destruction; no first use as a norm."
+            },
+            {
+              "label": "Humanitarian access",
+              "text": "Corridors and protection for aid workers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Brigade Commander in a counter-insurgency area learns that armed militants have taken shelter in a village school at night; villagers, possibly held as shields, are inside. An immediate strike would kill the militants; waiting risks their escape. Apply the ethics of war. (15 marks)",
+          "steps": [
+            "Intro: in bello principles bind even against an adversary who ignores them.",
+            "Distinction: militants are lawful targets; villagers are not, even if their presence is forced.",
+            "Proportionality and necessity: expected civilian harm must not be excessive against the military gain; is there a less harmful way?",
+            "Options: strike now (likely civilian deaths; legal and moral breach; alienates the population); withdraw (militants escape); cordon, negotiate, wait for daylight, use precise means.",
+            "Course: cordon and call for surrender, evacuate civilians through elders, use force only when civilians are clear or under imminent threat; record decisions; follow rules of engagement.",
+            "Conclusion: restraint is both lawful and strategically wise.",
+            "For 10 marks: merge distinction and proportionality."
+          ],
+          "answer": "Force is ethical only for a just cause, as a last resort, and with restraint that protects those who are not fighting."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: just war theory; wants the three sets of criteria."
+            },
+            {
+              "angle": "Discuss: can war ever be ethical; wants realism, pacifism, just war."
+            },
+            {
+              "angle": "Examine: ethics of nuclear deterrence or autonomous weapons; wants both positions."
+            },
+            {
+              "angle": "Comment: on Gandhi or Ashoka on violence; wants relevance to State policy."
+            },
+            {
+              "angle": "Case study: commander's choice involving civilians; humanitarian intervention."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

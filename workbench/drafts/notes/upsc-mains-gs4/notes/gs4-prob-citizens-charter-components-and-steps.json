@@ -1,0 +1,373 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-prob-citizens-charter-components-and-steps",
+  "title": "Citizen's Charter: components and steps in formulation",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Probity in Governance",
+    "topic_id": "f391012f-2501-43ff-8f7f-9299ec475a24",
+    "microtopic_id": "186b4138-a368-4b50-a566-2febb1d463e2",
+    "microtopic_name": "Components of a Citizen's Charter and steps in its formulation"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Department of Administrative Reforms and Public Grievances: Citizen's Charters, A Handbook",
+    "Second Administrative Reforms Commission, 12th Report: Citizen Centric Administration (2009)",
+    "Bureau of Indian Standards: IS 15700:2005, Service Quality by Public Service Organisations",
+    "Sevottam framework (Department of Administrative Reforms and Public Grievances, 2006)"
+  ],
+  "one_line": "A Citizen's Charter has six components, from vision to expectations from clients; a task force drafts it through consultation with users and staff, the Minister approves it and a nodal officer implements it.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "six",
+      "prompt": "Name the six components of a charter (DARPG).",
+      "answer": "Vision and mission statement; details of business transacted; details of clients; details of services to each client group; grievance redress mechanism and how to access it; expectations from clients.",
+      "section_key": "core"
+    },
+    {
+      "key": "first",
+      "prompt": "What is the first step in formulation?",
+      "answer": "Setting up a task force in the organisation.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "consult",
+      "prompt": "Who must be consulted?",
+      "answer": "Clients, stakeholders and staff, especially at the cutting-edge level, and their representative associations.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "approve",
+      "prompt": "Who approves the charter?",
+      "answer": "The Minister in charge, after the Core Group on Citizens' Charters has considered the draft.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nodal",
+      "prompt": "What follows the release of a charter?",
+      "answer": "Appointment of a nodal officer to see that it is implemented; copies to people's representatives and stakeholders; posting on the website.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "arc7",
+      "prompt": "Name the seven steps of the Second ARC model.",
+      "answer": "Define services; set standards; develop capability; perform; monitor; evaluate; improve continuously.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sevottam",
+      "prompt": "What are Sevottam's three modules?",
+      "answer": "Citizen's Charter, public grievance redress, and service delivery capability.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Citizen's Charter",
+              "definition": "A public statement of the services an agency offers, their standards and time limits, and the remedy for failure."
+            },
+            {
+              "term": "Service standard",
+              "definition": "A measurable promise, for example 'income certificate in seven working days'."
+            },
+            {
+              "term": "Grievance redress mechanism",
+              "definition": "The named officer and route by which a complaint is made and answered."
+            },
+            {
+              "term": "Nodal officer",
+              "definition": "The official responsible for the charter's implementation and review."
+            },
+            {
+              "term": "Core Group",
+              "definition": "The inter-ministerial group that examines draft charters of central organisations."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Scope of this note",
+              "text": "What goes into a charter and how it is made. The GS2 note on Citizens' Charters covers origin, evaluation and the debate on statutory backing."
+            },
+            {
+              "label": "Status",
+              "text": "A voluntary commitment, not enforceable in court."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Steps and components",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What is done",
+            "Why it matters"
+          ],
+          "rows": [
+            [
+              "1. Task force",
+              "Set up within the organisation, with field staff on it",
+              "Ownership inside the office"
+            ],
+            [
+              "2. Identify stakeholders and services",
+              "List every client group and major service",
+              "No user left out"
+            ],
+            [
+              "3. Consultation",
+              "Clients, staff at the cutting edge, associations",
+              "Promises that users want and staff can keep"
+            ],
+            [
+              "4. Draft and circulate",
+              "Prepare the draft; invite comments; modify",
+              "Corrects blind spots"
+            ],
+            [
+              "5. Core Group",
+              "Draft considered; suggestions incorporated",
+              "Quality check"
+            ],
+            [
+              "6. Approval",
+              "By the Minister in charge; copy to DARPG",
+              "Political commitment"
+            ],
+            [
+              "7. Release",
+              "Formal issue; website; copies to people's representatives and stakeholders",
+              "Awareness"
+            ],
+            [
+              "8. Nodal officer and review",
+              "Implementation, monitoring, periodic revision",
+              "Keeps it alive"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Component",
+            "A good charter says",
+            "A weak charter says"
+          ],
+          "rows": [
+            [
+              "Vision and mission",
+              "What the office exists to do for the citizen",
+              "A slogan"
+            ],
+            [
+              "Services and standards",
+              "'Mutation of land record within 30 days'",
+              "'Prompt service'"
+            ],
+            [
+              "Clients",
+              "Each group and its entitlements",
+              "'General public'"
+            ],
+            [
+              "Grievance redress",
+              "Named officer, contact, time limit, appeal",
+              "'Contact the office'"
+            ],
+            [
+              "Expectations from clients",
+              "Documents and fees, stated simply",
+              "Nothing, or a long list of warnings"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "UK Citizen's Charter",
+              "1991",
+              "Origin"
+            ],
+            [
+              "Conference of Chief Ministers",
+              "24 May 1997",
+              "Adoption in India"
+            ],
+            [
+              "IS 15700",
+              "2005",
+              "Standard for service quality"
+            ],
+            [
+              "Sevottam",
+              "2006",
+              "Assessment and improvement framework"
+            ],
+            [
+              "IIPA evaluation of charters",
+              "2008",
+              "Poor drafting; no consultation; low awareness"
+            ],
+            [
+              "Second ARC, 12th Report",
+              "2009",
+              "Seven-step model; one size does not fit all"
+            ],
+            [
+              "Madhya Pradesh Public Services Guarantee Act",
+              "2010",
+              "Statutory time limits and penalties"
+            ],
+            [
+              "CPGRAMS",
+              "2007",
+              "Online grievance portal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Drafted at the top",
+              "text": "No consultation; field staff unaware of the promises."
+            },
+            {
+              "label": "Unmeasurable standards",
+              "text": "Vague words cannot be monitored."
+            },
+            {
+              "label": "No remedy",
+              "text": "Failure carries no compensation or consequence."
+            },
+            {
+              "label": "Low awareness",
+              "text": "Not displayed, not in local language."
+            },
+            {
+              "label": "No review",
+              "text": "Charters unchanged for years."
+            },
+            {
+              "label": "Capacity ignored",
+              "text": "Promises made without process change, staff or funds."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Second ARC",
+              "text": "Restructure processes before writing the charter."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Each office writes its own charter within broad guidelines."
+            },
+            {
+              "label": "Firm commitments",
+              "text": "Numbers and dates, with a stated remedy for default."
+            },
+            {
+              "label": "Consult and evaluate",
+              "text": "User surveys; periodic external review; report performance against the charter."
+            },
+            {
+              "label": "Legal backing",
+              "text": "State right-to-services Acts supply the enforcement charters lack."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You are posted as Commissioner of a municipal corporation whose charter, written ten years ago, promises 'efficient and courteous service'. Complaints about birth certificates and property mutation are rising. How will you redraft the charter? (15 marks)",
+          "steps": [
+            "Intro: a charter is a promise of specific standards; the present one is a slogan.",
+            "Process: task force with counter staff; list services and client groups; consult residents' associations, ward committees and staff.",
+            "Before promising: map each process, cut steps, move online, train staff (capability first).",
+            "Content: six components; measurable limits (birth certificate in a fixed number of days), fees, documents, named grievance officer, appeal, compensation where State law allows.",
+            "After release: display in local language, nodal officer, monthly publication of performance, annual review.",
+            "Conclusion: consultation, measurability and review separate a working charter from a poster.",
+            "For 10 marks: merge process and 'before promising'."
+          ],
+          "answer": "A charter works when users and staff help write it, its promises are measurable, and someone is named to keep and review them."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: components of a Citizen's Charter; wants the six, with an example."
+            },
+            {
+              "angle": "Describe: steps in formulating a charter; wants the DARPG sequence."
+            },
+            {
+              "angle": "Examine: why charters have been ineffective; wants drafting and enforcement faults."
+            },
+            {
+              "angle": "Suggest: features of a model charter for a given office (police station, hospital); wants concrete standards."
+            },
+            {
+              "angle": "Case study: redraft a failing office's charter."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

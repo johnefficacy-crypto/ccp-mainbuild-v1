@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-business-ethics",
+  "title": "Business ethics",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "ac81dfb8-4c24-4d78-b286-d1c143e5c919",
+    "microtopic_name": "Business ethics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Companies Act, 2013 (sections 135, 166 and 177)",
+    "Ministry of Corporate Affairs, National Guidelines on Responsible Business Conduct (2019)",
+    "Consumer Protection Act, 2019",
+    "UN Guiding Principles on Business and Human Rights (2011)"
+  ],
+  "one_line": "Business ethics applies honesty, fairness and responsibility to the pursuit of profit; the firm owes duties to customers, employees, investors, competitors, community and environment, and law now codifies many of them.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define business ethics.",
+      "answer": "Moral principles guiding conduct in commerce: how profit is made, not only how much.",
+      "section_key": "core"
+    },
+    {
+      "key": "carroll",
+      "prompt": "Name the four layers of Carroll's CSR pyramid (1991).",
+      "answer": "Economic, legal, ethical and philanthropic responsibilities.",
+      "section_key": "core"
+    },
+    {
+      "key": "friedman",
+      "prompt": "What is the shareholder view?",
+      "answer": "Friedman (1970): the responsibility of business is to increase profit within law and ethical custom.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "freeman",
+      "prompt": "What is the stakeholder view?",
+      "answer": "Freeman (1984): managers must balance the interests of all who affect or are affected by the firm.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s135",
+      "prompt": "Which companies must spend on CSR?",
+      "answer": "Those with net worth of ₹500 crore, turnover of ₹1,000 crore or net profit of ₹5 crore: 2% of average net profit of three preceding years.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ungp",
+      "prompt": "What are the three pillars of the UN Guiding Principles (2011)?",
+      "answer": "State duty to protect, corporate responsibility to respect, access to remedy.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "tylenol",
+      "prompt": "Which case shows ethics as good business?",
+      "answer": "Johnson and Johnson's 1982 recall of Tylenol capsules nationwide after tampering deaths, at heavy cost, which restored trust.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Business ethics",
+              "definition": "Standards of right and wrong applied to business decisions."
+            },
+            {
+              "term": "Corporate social responsibility",
+              "definition": "A company's obligation to society beyond profit and legal compliance."
+            },
+            {
+              "term": "Stakeholder",
+              "definition": "Any group affecting or affected by the firm."
+            },
+            {
+              "term": "Whistle-blowing",
+              "definition": "An insider's disclosure of wrongdoing."
+            },
+            {
+              "term": "Trusteeship",
+              "definition": "Gandhi's idea that owners hold wealth in trust for society."
+            },
+            {
+              "term": "Externality",
+              "definition": "A cost or benefit of business borne by outsiders."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Neighbour",
+              "text": "The management and GS4 notes on corporate governance cover boards and audit; this note covers conduct towards each stakeholder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Duties by stakeholder",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Stakeholder",
+            "Duty",
+            "Typical breach",
+            "Indian safeguard"
+          ],
+          "rows": [
+            [
+              "Consumers",
+              "Safe product, honest claims, fair price",
+              "Misleading advertisements; unsafe goods",
+              "Consumer Protection Act, 2019: product liability; Central Consumer Protection Authority"
+            ],
+            [
+              "Employees",
+              "Fair wages, safety, dignity, no discrimination",
+              "Wage theft; unsafe sites; harassment",
+              "Labour codes; Sexual Harassment of Women at Workplace Act, 2013"
+            ],
+            [
+              "Investors and lenders",
+              "True accounts; no self-dealing",
+              "Fraud; insider trading",
+              "SEBI regulations; Companies Act"
+            ],
+            [
+              "Competitors",
+              "Fair rivalry",
+              "Cartels; predatory pricing",
+              "Competition Act, 2002"
+            ],
+            [
+              "Community and environment",
+              "No harm; share benefit",
+              "Pollution; displacement",
+              "Environment (Protection) Act, 1986; section 135"
+            ],
+            [
+              "Government",
+              "Pay taxes; no bribery",
+              "Evasion; lobbying by corruption",
+              "Prevention of Corruption Act, section 9 (commercial organisations)"
+            ],
+            [
+              "Suppliers",
+              "Prompt payment; no exploitation",
+              "Delayed dues to small firms",
+              "MSMED Act, 2006"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Friedman, essay in The New York Times Magazine",
+              "1970",
+              "Shareholder primacy"
+            ],
+            [
+              "Johnson and Johnson, Tylenol recall",
+              "1982",
+              "Customer safety over short-term profit"
+            ],
+            [
+              "Bhopal gas disaster",
+              "1984",
+              "Corporate negligence; liability"
+            ],
+            [
+              "Freeman, Strategic Management",
+              "1984",
+              "Stakeholder theory"
+            ],
+            [
+              "Carroll's pyramid",
+              "1991",
+              "Four responsibilities"
+            ],
+            [
+              "UN Global Compact",
+              "2000",
+              "Ten principles: human rights, labour, environment, anti-corruption"
+            ],
+            [
+              "Satyam",
+              "2009",
+              "Accounting fraud"
+            ],
+            [
+              "UN Guiding Principles",
+              "2011",
+              "Protect, respect, remedy"
+            ],
+            [
+              "Companies Act, section 135",
+              "2013",
+              "Mandatory CSR"
+            ],
+            [
+              "National Guidelines on Responsible Business Conduct",
+              "2019",
+              "Nine principles"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Profit pressure",
+              "text": "Targets and incentives reward mis-selling and short cuts."
+            },
+            {
+              "label": "Compliance mindset",
+              "text": "Legal minimum treated as the ethical maximum."
+            },
+            {
+              "label": "CSR as publicity",
+              "text": "Spending unrelated to the harm the business causes."
+            },
+            {
+              "label": "Supply chains",
+              "text": "Child labour and unsafe work hidden in lower tiers."
+            },
+            {
+              "label": "Digital economy",
+              "text": "Data misuse, dark patterns, gig workers without security."
+            },
+            {
+              "label": "Corruption",
+              "text": "Bribery as a cost of doing business."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tone at the top",
+              "text": "Board-approved code of ethics applied to seniors first."
+            },
+            {
+              "label": "Systems",
+              "text": "Vigil mechanism (section 177), ethics committee, training."
+            },
+            {
+              "label": "Disclosure",
+              "text": "Business Responsibility and Sustainability Report for top listed companies."
+            },
+            {
+              "label": "Due diligence",
+              "text": "Human-rights and environmental checks across the supply chain (UN Guiding Principles)."
+            },
+            {
+              "label": "State",
+              "text": "Predictable rules, swift enforcement, protection for whistle-blowers."
+            },
+            {
+              "label": "Consumers and investors",
+              "text": "Reward responsible firms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You are quality head of a food company. A batch of baby food already in shops has shown, in a late internal test, a contaminant slightly above the legal limit. A recall will cost ₹20 crore and the managing director says the risk is 'statistically negligible'. Decide. (15 marks)",
+          "steps": [
+            "Intro: business ethics is tested when safety and profit diverge.",
+            "Stakeholders: infants and parents, employees, shareholders, regulator, the brand.",
+            "Issues: safety of the most vulnerable consumers; legal duty under the Food Safety and Standards Act, 2006 to recall unsafe food; honesty; pressure from the top.",
+            "Options: stay silent (illegal, grave harm if wrong); quiet withdrawal without notice (deceptive); voluntary recall with notice to the regulator.",
+            "Course: advise recall in writing, inform the food safety authority, public advisory, trace the cause, compensate; escalate to the board or regulator if overruled.",
+            "Conclusion: the Tylenol precedent: trust is the firm's largest asset.",
+            "For 10 marks: merge stakeholders and issues."
+          ],
+          "answer": "A business earns legitimacy by making profit without deceiving or harming those who depend on it."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: is the sole responsibility of business to make profit; wants Friedman against stakeholder and trusteeship views."
+            },
+            {
+              "angle": "Explain: CSR and its ethical basis; wants section 135 and Carroll."
+            },
+            {
+              "angle": "Examine: ethical issues in marketing or the gig economy; wants duties to consumers and workers."
+            },
+            {
+              "angle": "Analyse: why companies with codes of ethics still fail; wants incentives and culture."
+            },
+            {
+              "angle": "Case study: product safety, bribe demand, layoffs."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

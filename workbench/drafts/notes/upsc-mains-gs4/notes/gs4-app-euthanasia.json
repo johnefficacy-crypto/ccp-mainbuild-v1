@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-euthanasia",
+  "title": "Euthanasia and the right to die with dignity",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "be8a3680-f539-4704-a9ec-02ad1e832476",
+    "microtopic_name": "Euthanasia"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Common Cause v. Union of India (Supreme Court, Constitution Bench, 2018; guidelines modified 2023)",
+    "Aruna Ramachandra Shanbaug v. Union of India (Supreme Court, 2011)",
+    "Gian Kaur v. State of Punjab (Supreme Court, 1996)",
+    "Law Commission of India, 196th Report (2006) and 241st Report (2012)"
+  ],
+  "one_line": "Indian law permits passive euthanasia and advance directives under the Article 21 right to die with dignity; active euthanasia remains unlawful. The debate sets autonomy against sanctity of life and risk of abuse.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "types",
+      "prompt": "Active versus passive euthanasia?",
+      "answer": "Active: a positive act to end life, such as a lethal injection. Passive: withholding or withdrawing life-sustaining treatment so that death follows from the illness.",
+      "section_key": "core"
+    },
+    {
+      "key": "vol",
+      "prompt": "Voluntary, non-voluntary, involuntary?",
+      "answer": "Voluntary: at the patient's request. Non-voluntary: patient cannot decide (coma). Involuntary: against the patient's wishes; never permissible.",
+      "section_key": "core"
+    },
+    {
+      "key": "aruna",
+      "prompt": "What did Aruna Shanbaug (2011) decide?",
+      "answer": "Passive euthanasia is permissible with High Court approval on the advice of a medical board.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cc",
+      "prompt": "What did Common Cause (2018) decide?",
+      "answer": "Right to die with dignity is part of Article 21; passive euthanasia and advance medical directives (living wills) are valid, subject to safeguards.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y2023",
+      "prompt": "How were the guidelines eased in 2023?",
+      "answer": "Attestation before a notary or gazetted officer instead of a magistrate; primary and secondary medical boards with shorter timelines.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gian",
+      "prompt": "What did Gian Kaur (1996) hold?",
+      "answer": "Right to life does not include a right to die; but it includes the right to a dignified life up to the point of death.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "mhca",
+      "prompt": "How does law now treat attempted suicide?",
+      "answer": "Section 115, Mental Healthcare Act, 2017 presumes severe stress and bars punishment; the Bharatiya Nyaya Sanhita, 2023 has no general offence of attempt to commit suicide.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Euthanasia",
+              "definition": "Intentionally ending a life to relieve incurable suffering."
+            },
+            {
+              "term": "Passive euthanasia",
+              "definition": "Withdrawing or withholding treatment that only prolongs dying."
+            },
+            {
+              "term": "Advance medical directive (living will)",
+              "definition": "Written instruction on treatment, made while competent, for a time when one cannot decide."
+            },
+            {
+              "term": "Physician-assisted suicide",
+              "definition": "The doctor provides the means; the patient performs the act."
+            },
+            {
+              "term": "Palliative care",
+              "definition": "Relief of pain and distress in serious illness, without hastening or postponing death."
+            },
+            {
+              "term": "Persistent vegetative state",
+              "definition": "Wakefulness without awareness, with no realistic prospect of recovery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Debates, both sides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "One view",
+            "Other view",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Autonomy",
+              "A competent adult may refuse treatment and choose a dignified death",
+              "Choice may be shaped by depression, cost or family pressure",
+              "Common Cause (2018)"
+            ],
+            [
+              "Sanctity of life",
+              "Life has intrinsic worth; only its natural end is acceptable",
+              "Biological existence without awareness is not the 'life' Article 21 protects",
+              "Gian Kaur (1996)"
+            ],
+            [
+              "Doctor's duty",
+              "'Do no harm' forbids causing death",
+              "Prolonging futile suffering is itself harm",
+              "Medical ethics regulations; doctrine of double effect"
+            ],
+            [
+              "Slippery slope",
+              "Passive will slide to active, voluntary to non-voluntary; the old, poor and disabled at risk",
+              "Strict safeguards and medical boards prevent abuse",
+              "Law Commission, 241st Report"
+            ],
+            [
+              "Resources",
+              "Ventilators used on the dying deny others",
+              "Economic reasoning must never decide who lives",
+              "Triage ethics"
+            ],
+            [
+              "Religion and culture",
+              "Many traditions oppose hastening death",
+              "Others accept voluntary fasting to death (Santhara; matter before the Supreme Court since 2015)",
+              "Article 25"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Gian Kaur v. State of Punjab",
+              "1996",
+              "No right to die; dignity in dying"
+            ],
+            [
+              "Netherlands and Belgium",
+              "2002",
+              "First countries to legalise active euthanasia under conditions"
+            ],
+            [
+              "Law Commission, 196th Report",
+              "2006",
+              "Protect patients and doctors in withdrawal of treatment"
+            ],
+            [
+              "Aruna Shanbaug",
+              "2011",
+              "Passive euthanasia; 'best interests' test"
+            ],
+            [
+              "Law Commission, 241st Report",
+              "2012",
+              "Passive euthanasia: a relook"
+            ],
+            [
+              "National Programme for Palliative Care",
+              "2012",
+              "The alternative that must exist"
+            ],
+            [
+              "Mental Healthcare Act, section 115",
+              "2017",
+              "Attempted suicide: care, not punishment"
+            ],
+            [
+              "Common Cause",
+              "2018",
+              "Living wills; Article 21"
+            ],
+            [
+              "Modification of guidelines",
+              "2023",
+              "Simpler procedure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Low awareness",
+              "text": "Few people make advance directives; hospitals unsure of procedure."
+            },
+            {
+              "label": "No statute",
+              "text": "Field governed by court guidelines; draft law never enacted."
+            },
+            {
+              "label": "Palliative gap",
+              "text": "Pain relief and hospice care unavailable to most."
+            },
+            {
+              "label": "Family and finance",
+              "text": "Decisions may reflect cost of care, not the patient's wish."
+            },
+            {
+              "label": "Doctors' fear",
+              "text": "Criminal and civil liability deters lawful withdrawal."
+            },
+            {
+              "label": "Vulnerable groups",
+              "text": "Disabled and elderly persons fear being seen as burdens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legislate",
+              "text": "Enact the framework the Court laid down, with registries of directives."
+            },
+            {
+              "label": "Hospitals",
+              "text": "Standing medical boards and clear protocols."
+            },
+            {
+              "label": "Palliative care",
+              "text": "Expand services and access to essential pain medicines."
+            },
+            {
+              "label": "Safeguards",
+              "text": "Independent second board; cooling period; documentation; no role for anyone with a financial interest."
+            },
+            {
+              "label": "Counselling",
+              "text": "Psychiatric and social-work support to patient and family."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A 68-year-old man with terminal cancer, conscious and in great pain, asks the district hospital to stop all treatment; he signed a living will two years ago. His son, who would inherit, agrees; his daughter objects on religious grounds. As Medical Superintendent, how will you proceed? (15 marks)",
+          "steps": [
+            "Intro: Article 21 includes dignity in dying; passive euthanasia is lawful with safeguards.",
+            "Stakeholders: patient, son, daughter, treating doctors, hospital.",
+            "Issues: autonomy of a competent patient; possible conflict of interest of the son; daughter's sincere objection; doctors' duty.",
+            "Law: a competent adult may refuse treatment; the directive is followed through primary and secondary medical boards as per the 2018 and 2023 guidelines.",
+            "Course: confirm competence and voluntariness privately; palliative and psychiatric consult; convene the boards; counsel the family together; document; continue comfort care.",
+            "Conclusion: the patient's informed wish governs, verified by independent doctors.",
+            "For 10 marks: merge stakeholders and issues."
+          ],
+          "answer": "The law's answer is dignity with safeguards: the patient's choice to refuse futile treatment is honoured after independent medical verification."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: ethical issues in euthanasia; wants autonomy, sanctity, safeguards."
+            },
+            {
+              "angle": "Examine: right to die with dignity under Article 21; wants the three judgments."
+            },
+            {
+              "angle": "Distinguish: active and passive euthanasia; wants legal status in India."
+            },
+            {
+              "angle": "Comment: should active euthanasia be legalised; wants both positions."
+            },
+            {
+              "angle": "Case study: living will contested by family; doctor asked to withdraw support."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

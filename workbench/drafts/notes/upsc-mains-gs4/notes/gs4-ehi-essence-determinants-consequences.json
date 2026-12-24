@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ehi-essence-determinants-consequences",
+  "title": "Ethics in human actions: essence, determinants and consequences",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Ethics and Human Interface",
+    "topic_id": "a0e0b5e8-61dc-4b6b-9635-7e8715cdb81e",
+    "microtopic_id": "60dbf376-d7e5-4833-92de-a0bb8f24568d",
+    "microtopic_name": "Essence, determinants and consequences of ethics in human actions"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Aristotle, Nicomachean Ethics; Thomas Aquinas, Summa Theologiae (I-II, q.18) on object, end and circumstances",
+    "Committee on Standards in Public Life (Nolan Committee, UK), First Report (1995)"
+  ],
+  "one_line": "Ethics judges voluntary human action as right or wrong; its quality depends on the act, the intention and the circumstances, and its consequences fall on the person, the institution and society.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "scope",
+      "prompt": "Which actions does ethics judge?",
+      "answer": "Only voluntary human acts done with knowledge and free will; reflexes and acts under real compulsion are outside moral judgement.",
+      "section_key": "core"
+    },
+    {
+      "key": "three",
+      "prompt": "What are the three classical determinants of the morality of an act?",
+      "answer": "The object (the act itself), the end (intention) and the circumstances.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ethics-morals",
+      "prompt": "How do ethics and morals differ?",
+      "answer": "Morals are personal beliefs of right and wrong; ethics is the systematic, shared standard a society or profession applies.",
+      "section_key": "core"
+    },
+    {
+      "key": "law",
+      "prompt": "Why is law not enough?",
+      "answer": "Law sets a minimum and reaches only what can be proved; ethics covers motive, discretion and the gaps law leaves.",
+      "section_key": "core"
+    },
+    {
+      "key": "arc",
+      "prompt": "Which report treats ethics as the base of governance reform?",
+      "answer": "Second ARC, 4th Report, Ethics in Governance (2007).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "conseq",
+      "prompt": "At what three levels are the consequences of ethics felt?",
+      "answer": "Individual (character, credibility), organisational (trust, work culture) and societal (social capital, rule of law).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nolan",
+      "prompt": "Name the seven Nolan principles.",
+      "answer": "Selflessness, integrity, objectivity, accountability, openness, honesty, leadership.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Ethics",
+              "definition": "Systematic study and standard of right conduct, applied to voluntary human action."
+            },
+            {
+              "term": "Morals",
+              "definition": "A person's own beliefs about right and wrong, shaped by family, faith and culture."
+            },
+            {
+              "term": "Values",
+              "definition": "Enduring preferences (honesty, compassion) that guide choice; ethics ranks them when they clash."
+            },
+            {
+              "term": "Human act",
+              "definition": "An act done knowingly and freely; only this is morally accountable."
+            },
+            {
+              "term": "Conscience",
+              "definition": "The inner judgement that applies moral knowledge to a particular act."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Essence",
+              "text": "Ethics is normative (what ought to be), universal in claim, and concerned with means as well as ends."
+            },
+            {
+              "label": "Branches",
+              "text": "Meta-ethics (meaning of 'good'), normative ethics (rules of right action), applied ethics (specific fields)."
+            },
+            {
+              "label": "Beyond law",
+              "text": "Law is the floor; ethics governs the use of discretion above it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "In administration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Determinant",
+            "Meaning",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Object (the act)",
+              "What is done; some acts are wrong in themselves",
+              "Fabricating a muster roll is wrong whatever the motive",
+              "Ignores hard cases where rules collide"
+            ],
+            [
+              "End (intention)",
+              "Why it is done",
+              "Relaxing a document rule to admit a destitute widow to a pension",
+              "Good motives cannot be verified from outside"
+            ],
+            [
+              "Circumstances",
+              "Who, where, when, with what means",
+              "Firing on a mob differs if warning was given and escape allowed",
+              "Can be stretched to excuse anything"
+            ],
+            [
+              "Individual factors",
+              "Conscience, upbringing, education, role models",
+              "An officer raised to value honesty refuses 'speed money'",
+              "Varies between persons"
+            ],
+            [
+              "Social factors",
+              "Culture, religion, peer and organisational norms, law",
+              "An office where gifts are routine normalises small corruption",
+              "Custom may itself be unjust (untouchability)"
+            ],
+            [
+              "Leadership and institutions",
+              "Tone from the top, incentives, enforcement",
+              "Honest postings rewarded; transfers used as punishment do the reverse",
+              "Depends on political will"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Level",
+            "Consequence of ethical action",
+            "Consequence of unethical action"
+          ],
+          "rows": [
+            [
+              "Individual",
+              "Self-respect, credibility, peace of mind",
+              "Guilt, loss of reputation, penalty"
+            ],
+            [
+              "Organisation",
+              "Trust, morale, lower cost of supervision",
+              "Cynicism, leakages, capture by vested interests"
+            ],
+            [
+              "Society",
+              "Social capital, rule of law, inclusive growth",
+              "Inequality, distrust of the State, exclusion of the poor"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Aristotle, Nicomachean Ethics",
+              "4th c. BCE",
+              "Virtue is a habit; character formed by repeated acts"
+            ],
+            [
+              "Aquinas: object, end, circumstances",
+              "13th c.",
+              "Three-part test of any act"
+            ],
+            [
+              "Kant, Groundwork",
+              "1785",
+              "Good will; motive of duty decides moral worth"
+            ],
+            [
+              "Mill, Utilitarianism",
+              "1863",
+              "Consequences as the measure"
+            ],
+            [
+              "Gandhi: purity of means",
+              "1909 onwards",
+              "Ends do not justify means"
+            ],
+            [
+              "Nolan Committee",
+              "1995",
+              "Seven principles of public life"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Ethics as the foundation of governance reform"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3",
+              "1968",
+              "'Absolute integrity and devotion to duty'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Relativism",
+              "text": "What counts as ethical differs across cultures and times, which is used to excuse wrong."
+            },
+            {
+              "label": "Ends over means",
+              "text": "Targets and outcomes crowd out fair process."
+            },
+            {
+              "label": "Legalism",
+              "text": "'It is not illegal' is treated as 'it is right'."
+            },
+            {
+              "label": "Rationalisation",
+              "text": "'Everyone does it' weakens conscience step by step."
+            },
+            {
+              "label": "Weak sanctions",
+              "text": "Low probability of detection makes wrongdoing a rational bet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Family and school",
+              "text": "Value education early, by example more than instruction."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Code of ethics for ministers, legislators and civil servants beyond conduct rules."
+            },
+            {
+              "label": "Training",
+              "text": "Case-based ethics modules at induction and mid-career (Mission Karmayogi, 2020)."
+            },
+            {
+              "label": "Institutions",
+              "text": "Transparent rules, reduced discretion, swift and certain penalties."
+            },
+            {
+              "label": "Leadership",
+              "text": "Seniors model the conduct they demand; reward honest dissent."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A District Collector learns that flood relief can reach marooned villages two days sooner if she buys boats from a single local supplier without tender. Using the determinants of ethics, decide. (15 marks)",
+          "steps": [
+            "Intro: an act is judged by object, intention and circumstances together.",
+            "Object: emergency purchase is permitted by the General Financial Rules in an emergency; the act is not wrong in itself.",
+            "Intention: saving life, not favouring a supplier; test by asking whether she would do the same if it were made public.",
+            "Circumstances: urgency is real, so record reasons in writing, take three quick quotations if possible, fix a fair price, inform the superior.",
+            "Consequences: lives saved, trust in administration; risk of audit objection handled by documentation.",
+            "Conclusion: buy the boats, with a written record; a right end is pursued through defensible means.",
+            "For 10 marks: merge object and intention into one head."
+          ],
+          "answer": "An act is ethical when what is done, why it is done and how it is done can all be defended in public."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: essence of ethics with examples; wants definition, features and one illustration each."
+            },
+            {
+              "angle": "Discuss: determinants of ethics in human action; wants individual, social and institutional factors."
+            },
+            {
+              "angle": "Differentiate: ethics and morality, or law and ethics; wants a clear contrast with examples."
+            },
+            {
+              "angle": "Examine: consequences of unethical conduct in public life; wants three levels with illustrations."
+            },
+            {
+              "angle": "Comment: 'ends justify means'; wants Gandhi and Kant against a narrow outcome view."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

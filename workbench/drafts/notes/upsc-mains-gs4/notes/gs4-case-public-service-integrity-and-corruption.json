@@ -1,0 +1,305 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-public-service-integrity-and-corruption",
+  "title": "Case studies: public-service integrity and corruption dilemmas",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "62304d51-cb8d-475b-b0c4-2951d56d8505",
+    "microtopic_name": "Case studies: public-service integrity & corruption dilemmas"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Prevention of Corruption Act, 1988 (as amended 2018)",
+    "All India Services (Conduct) Rules, 1968 (as amended 2014)",
+    "Government of India Resolution on Public Interest Disclosure and Protection of Informers (2004)",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)"
+  ],
+  "one_line": "Integrity cases ask how to act when corruption is the office's routine, your senior is part of it and honesty has a price; the answer joins personal refusal, systemic change and lawful reporting.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "What three things must an integrity answer contain?",
+      "answer": "Personal refusal, a systemic fix that removes the opportunity, and reporting through a lawful channel.",
+      "section_key": "core"
+    },
+    {
+      "key": "pidpi",
+      "prompt": "What is the PIDPI Resolution (2004)?",
+      "answer": "It designates the CVC to receive complaints of corruption from whistle-blowers in central bodies and to keep their identity secret.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "trap",
+      "prompt": "What is a trap case?",
+      "answer": "An anti-corruption bureau operation catching the demand and acceptance of a bribe with marked currency.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s7",
+      "prompt": "Which section punishes a public servant taking undue advantage?",
+      "answer": "Section 7, Prevention of Corruption Act: three to seven years' imprisonment and fine.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s8",
+      "prompt": "Is giving a bribe an offence?",
+      "answer": "Yes, under section 8 (2018), except where compelled and reported within seven days.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "gift",
+      "prompt": "What should be done with an unsolicited gift from someone with official dealings?",
+      "answer": "Return it, report it in writing, and record the fact.",
+      "section_key": "frame"
+    },
+    {
+      "key": "collusive",
+      "prompt": "Why is collusive corruption harder?",
+      "answer": "Both sides gain and neither complains; detection needs audit, data and insiders.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Integrity",
+              "definition": "Conduct consistent with principle when unobserved and when costly."
+            },
+            {
+              "term": "Collusive corruption",
+              "definition": "Giver and taker both benefit at public cost."
+            },
+            {
+              "term": "Institutionalised corruption",
+              "definition": "Fixed shares passed up a chain as routine."
+            },
+            {
+              "term": "Vigilance",
+              "definition": "Internal machinery to prevent and detect misconduct."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Refusal without self-righteousness; prudence in gathering proof; protecting honest juniors; staying effective."
+            },
+            {
+              "label": "Values in tension",
+              "text": "Loyalty to seniors and team against honesty; career and family security against duty; fast delivery against clean process."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Nature of wrong",
+              "Coercive or collusive; isolated or systemic; who gains",
+              "Shows diagnosis"
+            ],
+            [
+              "2. Stakeholders",
+              "Public, honest staff, wrongdoers, yourself and family",
+              "Include those harmed downstream"
+            ],
+            [
+              "3. Issues",
+              "Integrity, loyalty, fear, proof, fairness to the accused",
+              "Presumption of innocence"
+            ],
+            [
+              "4. Options",
+              "Join; look away; confront alone; document and report; change the system",
+              "At least four"
+            ],
+            [
+              "5. Decision",
+              "Refuse, document, report, reform",
+              "Sequence matters"
+            ],
+            [
+              "6. Safeguards",
+              "Evidence, written record, proper channel, protection for informants",
+              "No media leaks first"
+            ],
+            [
+              "7. Long term",
+              "Technology, rotation, transparency, training",
+              "Ends on prevention"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Prevention of Corruption Act, sections 7 and 8",
+              "1988; 2018",
+              "Taking and giving bribes"
+            ],
+            [
+              "Section 13(1)(b)",
+              "2018",
+              "Illicit enrichment"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3",
+              "1968",
+              "Absolute integrity"
+            ],
+            [
+              "Conduct rules on gifts",
+              "1964; 1968",
+              "Limits and reporting"
+            ],
+            [
+              "CVC Act",
+              "2003",
+              "Vigilance supervision; complaints"
+            ],
+            [
+              "PIDPI Resolution",
+              "2004",
+              "Protected disclosure"
+            ],
+            [
+              "Lokpal and Lokayuktas Act",
+              "2013",
+              "Ombudsman"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Reduce discretion; protect the honest"
+            ],
+            [
+              "Whistle Blowers Protection Act",
+              "2014",
+              "Statutory protection, not yet fully operational"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Sermon answers",
+              "text": "'I will never compromise' with no plan."
+            },
+            {
+              "label": "Lone crusader",
+              "text": "Raids and suspensions on day one without evidence; system closes ranks."
+            },
+            {
+              "label": "Leak first",
+              "text": "Going to the press before any lawful channel."
+            },
+            {
+              "label": "Punishing the lowest",
+              "text": "Acting against the peon, sparing the engineer."
+            },
+            {
+              "label": "Ignoring due process",
+              "text": "Accused denied a hearing."
+            },
+            {
+              "label": "Silence on self",
+              "text": "No mention of how you guard your own conduct and family's dealings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You join as Executive Engineer of a public works division. Within a week you learn that contractors' bills move only after a fixed 'percentage' is paid, shared from clerk to Superintending Engineer, your immediate superior. A contractor leaves an envelope at your residence 'as per custom'. An upright junior engineer privately shows you measurement books with inflated entries and says he was sidelined for objecting. Work on a flood-protection wall is behind schedule.",
+          "steps": [
+            "Stakeholders: villagers who need the wall; taxpayers; contractors, honest and otherwise; the junior engineer; staff in the chain; your superior; your family.",
+            "Issues: personal integrity; systemic, collusive corruption; a compromised superior; protection of an honest subordinate; public safety from inflated or substandard work.",
+            "Option 1, accept: easy; criminal, and you become a link in the chain.",
+            "Option 2, refuse quietly and carry on: keeps your hands clean; the public still loses and the junior stays exposed.",
+            "Option 3, confront at once with suspensions: looks strong; little proof yet, work stops, retaliation likely.",
+            "Option 4, refuse, document, reform and report: return the envelope with a written note and inform vigilance; verify the junior's records by test checks and third-party quality audit; move bills to online first-in-first-out processing with stated timelines; rotate staff on sensitive desks.",
+            "Reporting: send a factual report with documents to the Chief Engineer and the vigilance or anti-corruption wing, bypassing the implicated superior as rules allow; shield the junior's identity.",
+            "Work: finish the wall on quality; honest contractors paid on time see the benefit.",
+            "Values: integrity, courage with prudence, fairness, accountability, leadership by example."
+          ],
+          "answer": "Refuse personally, prove patiently, report through the lawful channel and redesign the process so that the next officer faces less temptation."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What are the options before you?': wants the full range including the dishonest ones, each evaluated."
+            },
+            {
+              "angle": "'How will you respond to your senior?': wants respect in manner, firmness in substance, written record."
+            },
+            {
+              "angle": "'How will you protect the honest subordinate?': wants confidentiality and a fair posting."
+            },
+            {
+              "angle": "'What systemic changes will you make?': wants technology, rotation, transparency."
+            },
+            {
+              "angle": "Variants: recruitment scam, favour sought by a relative, colleague's misconduct, gift at a festival."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

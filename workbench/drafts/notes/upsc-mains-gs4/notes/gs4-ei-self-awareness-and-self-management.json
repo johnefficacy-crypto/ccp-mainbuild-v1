@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ei-self-awareness-and-self-management",
+  "title": "Self-awareness and self-management",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Emotional Intelligence",
+    "topic_id": "df035ec2-fb7c-4b6f-aa3b-26436d846111",
+    "microtopic_id": "07f29e66-b0bd-419d-913d-12cf735fbd4a",
+    "microtopic_name": "Self-awareness and self-management"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Daniel Goleman, Emotional Intelligence (1995) and Working with Emotional Intelligence (1998)",
+    "NCERT Class XII, Psychology, Chapter 1: Variations in Psychological Attributes (emotional intelligence)",
+    "Bhagavad Gita, chapter 2, verses 54 to 72 (sthitaprajna)",
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV"
+  ],
+  "one_line": "Self-awareness is knowing one's emotions, strengths, limits and values as they operate; self-management is directing them: staying composed, honest, adaptable and persistent under pressure. Together they are the personal half of emotional intelligence.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sa",
+      "prompt": "Three parts of self-awareness (Goleman)?",
+      "answer": "Emotional awareness, accurate self-assessment and self-confidence.",
+      "section_key": "core"
+    },
+    {
+      "key": "sm",
+      "prompt": "Name the competencies of self-management.",
+      "answer": "Emotional self-control, trustworthiness and transparency, adaptability, achievement drive, initiative and optimism.",
+      "section_key": "core"
+    },
+    {
+      "key": "hijack",
+      "prompt": "What is an amygdala hijack?",
+      "answer": "Goleman's term for a sudden, intense emotional reaction that overrides reasoned thought.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "johari",
+      "prompt": "What are the four panes of the Johari window?",
+      "answer": "Open, blind, hidden and unknown areas of the self (Luft and Ingham, 1955).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "sthita",
+      "prompt": "What is a sthitaprajna?",
+      "answer": "The person of steady wisdom in the Gita: undisturbed in sorrow, without craving in pleasure, free of attachment, fear and anger.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "suppress",
+      "prompt": "Regulation versus suppression?",
+      "answer": "Regulation acknowledges the emotion and chooses the response; suppression denies it and it returns as stress or outburst.",
+      "section_key": "core"
+    },
+    {
+      "key": "reappraise",
+      "prompt": "What is cognitive reappraisal?",
+      "answer": "Changing how one interprets a situation so that its emotional impact changes.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Self-awareness",
+              "definition": "Recognising one's emotions and their effects, and knowing one's strengths, limits and values."
+            },
+            {
+              "term": "Self-management (self-regulation)",
+              "definition": "Keeping disruptive emotions and impulses in check and directing them to purpose."
+            },
+            {
+              "term": "Trigger",
+              "definition": "An event that reliably sets off a strong emotional reaction."
+            },
+            {
+              "term": "Emotional self-control",
+              "definition": "Remaining composed and clear-headed under provocation."
+            },
+            {
+              "term": "Intrinsic motivation",
+              "definition": "Drive to achieve for the sake of the work, beyond money or status."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Order",
+              "text": "Self-awareness comes first; one cannot manage what one has not noticed."
+            },
+            {
+              "label": "Not suppression",
+              "text": "The aim is a chosen response, not absence of feeling."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Competencies",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Competency",
+            "Meaning",
+            "In administration",
+            "If absent"
+          ],
+          "rows": [
+            [
+              "Emotional awareness",
+              "Naming what one feels and why",
+              "Noticing irritation before a public hearing",
+              "Mood leaks into decisions"
+            ],
+            [
+              "Accurate self-assessment",
+              "Knowing strengths and limits",
+              "Seeking an expert's view on a technical file",
+              "Overconfidence; avoidable error"
+            ],
+            [
+              "Self-confidence",
+              "Sound sense of worth",
+              "Giving unwelcome advice to a minister",
+              "Timidity or bluster"
+            ],
+            [
+              "Self-control",
+              "Managing impulses",
+              "Calm reply to an abusive petitioner or a provocative question in the press",
+              "Outbursts; excess force"
+            ],
+            [
+              "Trustworthiness",
+              "Honesty with self and others",
+              "Admitting a mistake in a review meeting",
+              "Cover-ups"
+            ],
+            [
+              "Adaptability",
+              "Flexibility with change",
+              "Moving a district to online services",
+              "Resistance to reform"
+            ],
+            [
+              "Achievement drive and optimism",
+              "Persisting despite setbacks",
+              "Continuing a nutrition drive after early failure",
+              "Cynicism, burnout"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Goleman, Emotional Intelligence",
+              "1995",
+              "Self-awareness as keystone; amygdala hijack"
+            ],
+            [
+              "Johari window (Luft and Ingham)",
+              "1955",
+              "Feedback reduces the blind area"
+            ],
+            [
+              "Socrates: 'Know thyself'",
+              "5th c. BCE",
+              "Self-knowledge as start of wisdom"
+            ],
+            [
+              "Bhagavad Gita 2.54 to 2.72",
+              "—",
+              "Sthitaprajna: equanimity"
+            ],
+            [
+              "Gita 2.62 to 2.63",
+              "—",
+              "Chain from attachment to anger to loss of judgement"
+            ],
+            [
+              "Gandhi's experiments with truth",
+              "1927",
+              "Daily self-examination; fasting and silence as self-discipline"
+            ],
+            [
+              "Stoics (Epictetus, Marcus Aurelius)",
+              "1st to 2nd c.",
+              "Control response, not events"
+            ],
+            [
+              "Vipassana and yoga in training academies",
+              "—",
+              "Institutional practice for self-regulation"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Power blunts self-awareness",
+              "text": "Subordinates stop giving honest feedback to seniors."
+            },
+            {
+              "label": "Stress",
+              "text": "Long hours, hostile publics and transfers wear down control."
+            },
+            {
+              "label": "Ego",
+              "text": "Criticism read as insult; decisions made to save face."
+            },
+            {
+              "label": "Suppression culture",
+              "text": "Showing strain seen as weakness; leads to burnout."
+            },
+            {
+              "label": "Bias blind spot",
+              "text": "Seeing prejudice in others, not in oneself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "How to build them",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Reflect",
+              "text": "Daily review, journal, note triggers and patterns."
+            },
+            {
+              "label": "Feedback",
+              "text": "Mentors, 360-degree appraisal (Second ARC, 10th Report)."
+            },
+            {
+              "label": "Pause",
+              "text": "Delay response when angry; put it in writing next day."
+            },
+            {
+              "label": "Reappraise",
+              "text": "Read the petitioner's anger as distress, not disrespect."
+            },
+            {
+              "label": "Sustain",
+              "text": "Exercise, sleep, meditation, interests outside work; counselling without stigma."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "At a televised review, a Chief Minister publicly blames a Collector for a delay that was caused by a late release of funds from the State. The Collector feels humiliated and angry. How should self-awareness and self-management guide her? (15 marks)",
+          "steps": [
+            "Intro: define the two competencies.",
+            "Self-awareness: recognise anger and hurt pride; note that the urge is to retort and that the cameras raise the stakes.",
+            "Self-management in the moment: steady tone, state facts briefly ('funds were received on this date; work will finish by this date'), no blame.",
+            "After the meeting: place the record on file, brief the Chief Secretary, do not vent to staff or media.",
+            "Use the energy: speed up the work; fix what was within her control.",
+            "Conclusion: composure protected her credibility and the working relationship.",
+            "For 10 marks: merge the last two heads."
+          ],
+          "answer": "Knowing what one feels and choosing the response keeps an officer's judgement and credibility intact under provocation."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: self-awareness and self-regulation as components of EI; wants competencies with examples."
+            },
+            {
+              "angle": "Discuss: how a civil servant can manage anger and stress; wants methods."
+            },
+            {
+              "angle": "Comment on a quotation: Aristotle on anger or the Gita on equanimity; wants application to office."
+            },
+            {
+              "angle": "Examine: is suppression of emotion the same as emotional intelligence; wants the distinction."
+            },
+            {
+              "angle": "Case study: public humiliation, provocation, personal crisis during duty."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

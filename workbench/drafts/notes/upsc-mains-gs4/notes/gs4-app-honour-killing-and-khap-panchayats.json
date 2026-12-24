@@ -1,0 +1,349 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-honour-killing-and-khap-panchayats",
+  "title": "Honour killing: why it is unethical and the role of khap panchayats",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "7e32ac15-3c56-4e09-a75d-4dc3c9458868",
+    "microtopic_name": "Honour killing (why it is unethical, role of khap panchayats)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Shakti Vahini v. Union of India (Supreme Court, 2018)",
+    "Lata Singh v. State of Uttar Pradesh (Supreme Court, 2006)",
+    "Law Commission of India, 242nd Report: Prevention of Interference with the Freedom of Matrimonial Alliances (2012)",
+    "Constitution of India: Articles 14, 15, 19 and 21"
+  ],
+  "one_line": "Honour killing is murder to punish a person's choice of partner in the name of family or community honour; the Supreme Court has held that no assembly may interfere with consenting adults' marriage.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define honour killing.",
+      "answer": "Killing of a family member, usually a young woman or the couple, for marrying or associating against caste, religion, gotra or family wishes.",
+      "section_key": "core"
+    },
+    {
+      "key": "lata",
+      "prompt": "What did Lata Singh (2006) hold?",
+      "answer": "An adult is free to marry a person of his or her choice; inter-caste marriages serve the national interest; police must protect such couples.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "shakti",
+      "prompt": "What did Shakti Vahini (2018) direct?",
+      "answer": "Preventive, remedial and punitive measures: identify vulnerable districts, safe houses, special cells, fast-track trials, action against officials who fail.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "khap",
+      "prompt": "What is a khap panchayat?",
+      "answer": "A caste or clan council, mainly in parts of north India, with no statutory status; distinct from elected panchayats under Part IX.",
+      "section_key": "core"
+    },
+    {
+      "key": "arumugam",
+      "prompt": "What did Arumugam Servai (2011) say of khaps' diktats?",
+      "answer": "They are wholly illegal and must be stamped out; officials who fail to prevent them should face action.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "lc242",
+      "prompt": "What did the Law Commission's 242nd Report propose?",
+      "answer": "A law against unlawful assemblies that interfere with matrimonial alliances; it did not favour a separate offence of honour killing since murder is already punishable.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "law",
+      "prompt": "Is there a separate offence of honour killing?",
+      "answer": "No. It is prosecuted as murder; courts treat 'honour' as no mitigation.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Honour killing",
+              "definition": "Murder to restore a family's or community's supposed honour."
+            },
+            {
+              "term": "Khap panchayat",
+              "definition": "Non-statutory clan council claiming authority over marriages and custom."
+            },
+            {
+              "term": "Endogamy",
+              "definition": "Rule of marrying within the caste; exogamy bars marriage within the gotra or village."
+            },
+            {
+              "term": "Patriarchy",
+              "definition": "Social order in which men control women's choices, including marriage."
+            },
+            {
+              "term": "Constitutional morality",
+              "definition": "Constitutional rights prevail over community custom."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why it is unethical",
+              "text": "Takes innocent life; treats a person as family property; punishes a lawful choice; enforces caste and gender hierarchy; done by those who owe the victim care."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Ethical analysis; khap panchayats, both views",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Lens",
+            "Why honour killing is wrong",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Right to life and choice",
+              "Choice of partner is part of liberty and dignity",
+              "Article 21; Shafin Jahan v. Asokan K. M. (2018)"
+            ],
+            [
+              "Equality",
+              "Enforces caste and controls women's sexuality",
+              "Articles 14, 15, 17"
+            ],
+            [
+              "Kant",
+              "Uses a person as a means to the group's reputation",
+              "Dignity of persons"
+            ],
+            [
+              "Rule of law",
+              "A private body cannot try and punish",
+              "Arumugam Servai (2011)"
+            ],
+            [
+              "Honour properly understood",
+              "Honour lies in conduct, not in control over daughters",
+              "Ambedkar on fraternity; inter-caste marriage as the solvent of caste"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "columns": [
+            "Khap panchayats",
+            "What their defenders say",
+            "What the courts and critics say"
+          ],
+          "rows": [
+            [
+              "Status",
+              "Old institutions of community self-governance and dispute settlement",
+              "No legal authority; cannot override statute"
+            ],
+            [
+              "Marriage norms",
+              "Uphold custom against same-gotra and same-village marriage; seek amendment of the Hindu Marriage Act",
+              "Adults' choice is protected; custom cannot defeat Article 21"
+            ],
+            [
+              "Social role",
+              "Campaigns against dowry, female foeticide and lavish weddings",
+              "Diktats, boycotts and fines create the climate for violence"
+            ],
+            [
+              "Violence",
+              "Killings are acts of families, not of the khap",
+              "Assemblies that condemn couples share responsibility (Shakti Vahini)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Lata Singh v. State of Uttar Pradesh",
+              "2006",
+              "Right to marry by choice"
+            ],
+            [
+              "Arumugam Servai v. State of Tamil Nadu",
+              "2011",
+              "Khap diktats illegal"
+            ],
+            [
+              "Bhagwan Dass v. State (NCT of Delhi)",
+              "2011",
+              "Honour killing can fall in 'rarest of rare'"
+            ],
+            [
+              "Law Commission, 242nd Report",
+              "2012",
+              "Draft law on unlawful assemblies"
+            ],
+            [
+              "Vikas Yadav v. State of Uttar Pradesh",
+              "2016",
+              "'Honour' is no mitigating factor"
+            ],
+            [
+              "Shakti Vahini v. Union of India",
+              "2018",
+              "Guidelines to States"
+            ],
+            [
+              "Special Marriage Act",
+              "1954",
+              "Civil marriage across religion and caste"
+            ],
+            [
+              "NCRB, Crime in India",
+              "2014 onwards",
+              "Records honour as a motive for murder; under-reporting noted"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Social sanction",
+              "text": "Families and neighbours approve or stay silent; witnesses turn hostile."
+            },
+            {
+              "label": "Police attitude",
+              "text": "Local officers share community views or yield to pressure."
+            },
+            {
+              "label": "Under-reporting",
+              "text": "Deaths passed off as suicide or accident."
+            },
+            {
+              "label": "Notice requirement",
+              "text": "Thirty-day public notice under the Special Marriage Act exposes couples."
+            },
+            {
+              "label": "No specific law",
+              "text": "Preventive framework rests on court guidelines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Implement Shakti Vahini",
+              "text": "Safe houses, special cells, helplines, accountability of district officers."
+            },
+            {
+              "label": "Law Commission",
+              "text": "Enact the law on unlawful assemblies interfering with marriages."
+            },
+            {
+              "label": "Protect couples",
+              "text": "Simplify civil marriage; confidentiality; police protection on request."
+            },
+            {
+              "label": "Engage communities",
+              "text": "Work with elders and khaps on reform; use their reach against violence."
+            },
+            {
+              "label": "Empower",
+              "text": "Girls' education and economic independence; incentive schemes for inter-caste marriage."
+            },
+            {
+              "label": "Prosecute",
+              "text": "Fast-track trials; witness protection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "An inter-caste couple, both adults, seek protection at your office as Superintendent of Police; a clan council has announced a social boycott of both families and the woman's relatives are searching for them. The local legislator asks you to 'send the girl home and settle it'. What will you do? (15 marks)",
+          "steps": [
+            "Intro: the couple's choice is a constitutional right; the threat is to life.",
+            "Stakeholders: the couple, both families, the council, the wider community, the police force.",
+            "Law: Lata Singh and Shakti Vahini bind the police to protect; no assembly may punish; sending her back against her will would be illegal.",
+            "Immediate: record their statements, safe house, security, preventive action and bonds against those threatening; register offences for the boycott and threats.",
+            "Community: talk to elders of both sides, explain the law firmly, enlist respected voices; brief the legislator on the court's directions in writing if needed.",
+            "Conclusion: protect first, persuade next, prosecute where required.",
+            "For 10 marks: merge immediate and community steps."
+          ],
+          "answer": "No notion of honour can justify killing; the State's duty is to protect the couple's choice and hold both killers and instigators to account."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: why honour killing is unethical; wants rights, dignity, equality arguments."
+            },
+            {
+              "angle": "Discuss: role of khap panchayats; wants their claimed functions and the courts' position, without labels."
+            },
+            {
+              "angle": "Examine: need for a separate law; wants Law Commission view and the counter-view."
+            },
+            {
+              "angle": "Analyse: honour killing as a conflict between tradition and constitutional morality; wants Article 21."
+            },
+            {
+              "angle": "Case study: couple seeking protection; police under local pressure."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

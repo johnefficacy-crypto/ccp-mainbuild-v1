@@ -1,0 +1,346 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-prob-public-service-and-basis-of-probity",
+  "title": "Public service and the philosophical basis of probity",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Probity in Governance",
+    "topic_id": "f391012f-2501-43ff-8f7f-9299ec475a24",
+    "microtopic_id": "005dd8c0-5f5e-4a74-8a48-49cf9de62a02",
+    "microtopic_name": "Public service and the basis of probity"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Committee on Standards in Public Life (Nolan Committee, UK), First Report (1995)",
+    "General Financial Rules, 2017 (Ministry of Finance), Rule 21: standards of financial propriety"
+  ],
+  "one_line": "Probity is integrity that can be shown: uprightness in the use of public power and money. It rests on office being a trust held for citizens, made into duties by the Constitution and rules.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define probity.",
+      "answer": "Proven integrity: strict adherence to honesty, uprightness and procedure in public dealings, beyond mere absence of corruption.",
+      "section_key": "core"
+    },
+    {
+      "key": "trust",
+      "prompt": "What is the philosophical basis of probity?",
+      "answer": "Public office is a trust: power and funds belong to the people and are held by officials as trustees (social contract; public trust doctrine).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "gfr",
+      "prompt": "What does GFR Rule 21 require?",
+      "answer": "An officer must spend public money with the same vigilance as a person of ordinary prudence spends his own, and never for his own advantage.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nolan",
+      "prompt": "Name the seven principles of public life.",
+      "answer": "Selflessness, integrity, objectivity, accountability, openness, honesty, leadership.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "arc",
+      "prompt": "Which report is the Indian reference on probity?",
+      "answer": "Second ARC, 4th Report, Ethics in Governance (January 2007).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art14",
+      "prompt": "Which Article is the constitutional root of non-arbitrariness?",
+      "answer": "Article 14: State action must be fair, reasoned and non-arbitrary (E. P. Royappa, 1974; Maneka Gandhi, 1978).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "integrity",
+      "prompt": "Integrity versus probity?",
+      "answer": "Integrity is the inner quality; probity is its outward, verifiable form in procedure and record.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Public service",
+              "definition": "Work done for the community by those holding public office or funds; also the motive of serving the public good."
+            },
+            {
+              "term": "Probity",
+              "definition": "Demonstrable integrity and uprightness in public dealings."
+            },
+            {
+              "term": "Public trust doctrine",
+              "definition": "The State holds power and resources as trustee for the people."
+            },
+            {
+              "term": "Financial propriety",
+              "definition": "Spending public money lawfully, economically and for the stated purpose."
+            },
+            {
+              "term": "Public interest",
+              "definition": "The welfare of the community as a whole, as against private or sectional gain."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus",
+              "text": "'Concept of public service; philosophical basis of governance and probity'."
+            },
+            {
+              "label": "Scope",
+              "text": "Honesty, impartial process, transparency, value for money, and accountability for results."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Why probity: the bases",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Basis",
+            "Idea",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Social contract (Locke)",
+              "Government holds power on trust; breach forfeits legitimacy",
+              "Oath of office; elections; recall of mandate",
+              "Trust is hard to measure"
+            ],
+            [
+              "Indian tradition",
+              "Raj dharma; Kautilya: king's happiness in subjects' happiness",
+              "Welfare as the test of rule",
+              "Depends on the ruler's virtue"
+            ],
+            [
+              "Gandhi's trusteeship",
+              "Power and wealth held for others",
+              "Simple living by office-holders",
+              "Voluntary"
+            ],
+            [
+              "Constitution",
+              "Article 14 non-arbitrariness; Articles 309 to 311 on services",
+              "Reasoned orders; fair procedure",
+              "Courts act after the event"
+            ],
+            [
+              "Public trust doctrine",
+              "Natural resources and public assets held in trust",
+              "Auction or transparent allocation of spectrum and coal",
+              "Allocation method remains a policy choice"
+            ],
+            [
+              "Financial propriety",
+              "Public money is not the officer's own",
+              "GFR Rule 21; tendering; audit by the CAG (Articles 148 to 151)",
+              "Procedure can delay"
+            ],
+            [
+              "Kant and Weber",
+              "Duty; impersonal, rule-bound office",
+              "Same rule for every applicant",
+              "Rigidity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kautilya, Arthashastra",
+              "—",
+              "Welfare of subjects; controls on officials"
+            ],
+            [
+              "Santhanam Committee",
+              "1964",
+              "Integrity in administration; led to the CVC"
+            ],
+            [
+              "E. P. Royappa v. State of Tamil Nadu",
+              "1974",
+              "Arbitrariness violates Article 14"
+            ],
+            [
+              "Nolan Committee",
+              "1995",
+              "Seven principles"
+            ],
+            [
+              "M. C. Mehta v. Kamal Nath",
+              "1997",
+              "Public trust doctrine in Indian law"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Ethics in Governance"
+            ],
+            [
+              "Centre for Public Interest Litigation v. Union of India (2G)",
+              "2012",
+              "Natural resources to be allocated by fair, transparent process"
+            ],
+            [
+              "General Financial Rules",
+              "2017",
+              "Standards of financial propriety"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3",
+              "1968",
+              "Absolute integrity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Corruption and leakage",
+              "text": "Coercive and collusive."
+            },
+            {
+              "label": "Arbitrary discretion",
+              "text": "Unreasoned decisions in allocation and postings."
+            },
+            {
+              "label": "Opacity",
+              "text": "Information withheld; weak proactive disclosure."
+            },
+            {
+              "label": "Poor use of public funds",
+              "text": "March rush, cost overruns, idle assets."
+            },
+            {
+              "label": "Weak consequences",
+              "text": "Slow inquiries; few convictions."
+            },
+            {
+              "label": "Work culture",
+              "text": "Delay and indifference treated as normal."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal",
+              "text": "Prevention of Corruption Act, 1988 (as amended 2018); Lokpal and Lokayuktas Act, 2013; RTI Act, 2005."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Code of ethics; reduce discretion; protect whistle-blowers; time limits for sanction."
+            },
+            {
+              "label": "Procedural",
+              "text": "E-procurement, GeM, Direct Benefit Transfer, social audit."
+            },
+            {
+              "label": "Institutional",
+              "text": "CVC, CAG, independent vigilance; Civil Services Boards."
+            },
+            {
+              "label": "Cultural",
+              "text": "Leadership by example; recognition of honest work; citizen charters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "At the end of March a department head finds ₹4 crore unspent. Subordinates propose buying furniture and equipment not immediately needed, 'so the budget is not cut next year'. Using the concept of probity, decide. (15 marks)",
+          "steps": [
+            "Intro: probity covers how public money is used, not only whether it is stolen.",
+            "Basis: funds are held in trust; GFR Rule 21 requires the prudence one applies to one's own money.",
+            "Issues: wasteful spending, false urgency, splitting of purchases; against that, real unmet needs and fear of a lower allocation.",
+            "Options: spend anyway (improper); surrender all (proper, may hurt genuine needs); spend only on documented needs through proper procedure and surrender the rest with reasons.",
+            "Course: the third; record why funds lapsed; plan procurement earlier next year.",
+            "Conclusion: probity is value for money plus an honest record.",
+            "For 10 marks: merge basis and issues."
+          ],
+          "answer": "Probity means treating public power and money as a trust and being able to show, on record, that it was so treated."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: probity in governance and its philosophical basis; wants trust, Constitution, tradition."
+            },
+            {
+              "angle": "Discuss: concept of public service; wants service motive and duties."
+            },
+            {
+              "angle": "Examine: effective utilisation of public funds as an ethical issue; wants propriety, audit, outcomes."
+            },
+            {
+              "angle": "Suggest: measures to strengthen probity; wants Second ARC and institutional steps."
+            },
+            {
+              "angle": "Case study: year-end spending, allocation of a scarce resource, discretionary quota."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

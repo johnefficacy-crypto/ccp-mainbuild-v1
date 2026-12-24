@@ -1,0 +1,327 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ehi-role-of-ethical-values-in-governance-society",
+  "title": "Role of ethical values in governance and society",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Ethics and Human Interface",
+    "topic_id": "a0e0b5e8-61dc-4b6b-9635-7e8715cdb81e",
+    "microtopic_id": "b8f41a2a-2b1b-4331-8251-02c6b6b949f1",
+    "microtopic_name": "Role of ethical values in governance and society"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "UN ESCAP, What is Good Governance? (2009)",
+    "Tenth Five Year Plan (2002-07), chapter on Governance and Implementation, Planning Commission",
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV"
+  ],
+  "one_line": "Ethical values lower the cost of governing: where officials are trusted and citizens cooperate, law needs less force, public money goes further and the poor are reached; without them rules multiply and still fail.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "trust",
+      "prompt": "Why does trust matter for governance?",
+      "answer": "It reduces the cost of compliance and monitoring; people obey law they believe is fairly made and applied.",
+      "section_key": "core"
+    },
+    {
+      "key": "escap",
+      "prompt": "Name the eight characteristics of good governance (UN ESCAP).",
+      "answer": "Participation, rule of law, transparency, responsiveness, consensus orientation, equity and inclusiveness, effectiveness and efficiency, accountability.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "social-capital",
+      "prompt": "What is social capital?",
+      "answer": "Networks, norms and trust that enable people to act together (Putnam, 1993).",
+      "section_key": "core"
+    },
+    {
+      "key": "kautilya",
+      "prompt": "What did Kautilya say of the king's happiness?",
+      "answer": "In the happiness of his subjects lies the king's happiness; in their welfare his welfare.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "arc",
+      "prompt": "What does the Second ARC call the bedrock of good governance?",
+      "answer": "Ethics: its 4th Report (2007) treats integrity in public life as the base of all reform.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ggi",
+      "prompt": "What is Good Governance Day?",
+      "answer": "25 December, observed since 2014.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "legit",
+      "prompt": "What gives a government legitimacy beyond elections?",
+      "answer": "Fair process, honest use of power and visible concern for the weak.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Governance",
+              "definition": "The process by which decisions are made and carried out, by the State with market and civil society."
+            },
+            {
+              "term": "Good governance",
+              "definition": "Governance that is participatory, lawful, transparent, responsive, equitable, effective and accountable."
+            },
+            {
+              "term": "Social capital",
+              "definition": "Shared trust and norms of cooperation in a community."
+            },
+            {
+              "term": "Legitimacy",
+              "definition": "The belief of the governed that power is rightly held and rightly used."
+            },
+            {
+              "term": "Probity",
+              "definition": "Proven integrity; adherence to the highest standards of honesty in public dealings."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Link",
+              "text": "Ethics supplies the motive that laws and audits cannot; institutions only raise the cost of wrongdoing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "What each value does",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Value",
+            "Role in governance",
+            "Role in society",
+            "Illustration"
+          ],
+          "rows": [
+            [
+              "Integrity",
+              "Stops leakage; decisions on merit",
+              "Honest dealing lowers transaction cost",
+              "Direct Benefit Transfer works when lists are honestly made"
+            ],
+            [
+              "Transparency",
+              "Enables scrutiny; deters arbitrary action",
+              "Informed citizens",
+              "RTI Act, 2005 used for ration and pension records"
+            ],
+            [
+              "Accountability",
+              "Power answers for its use",
+              "Citizens learn to demand, not plead",
+              "Social audit under MGNREGA, section 17"
+            ],
+            [
+              "Empathy and compassion",
+              "Policy designed around the weakest user",
+              "Solidarity; less conflict",
+              "Doorstep delivery of pensions to the aged"
+            ],
+            [
+              "Justice and fairness",
+              "Equal treatment; rule of law",
+              "Peaceful settlement of disputes",
+              "Time-bound service guarantee Acts"
+            ],
+            [
+              "Responsibility and self-restraint",
+              "Limits abuse of discretion",
+              "Civic sense, tax compliance, public hygiene",
+              "Voluntary surrender of LPG subsidy under 'Give It Up' (2015)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Kautilya, Arthashastra",
+              "c. 4th to 3rd c. BCE",
+              "Ruler's welfare lies in subjects' welfare"
+            ],
+            [
+              "Gandhi: Ram Rajya, Sarvodaya",
+              "—",
+              "Moral basis of the State; welfare of all"
+            ],
+            [
+              "UN ESCAP good governance features",
+              "2009",
+              "Eight-point checklist"
+            ],
+            [
+              "Putnam, Making Democracy Work",
+              "1993",
+              "Social capital explains institutional performance"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Ethics as foundation; code of ethics"
+            ],
+            [
+              "Second ARC, 12th Report",
+              "2009",
+              "Citizen-centric administration"
+            ],
+            [
+              "Good Governance Index (DARPG)",
+              "2019",
+              "States ranked on sectors of governance"
+            ],
+            [
+              "Good Governance Day",
+              "2014",
+              "25 December; public commitment to accountability"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Trust deficit",
+              "text": "Citizens expect delay and bribery, so they seek brokers."
+            },
+            {
+              "label": "Rule overload",
+              "text": "Distrust breeds more rules, which breed more discretion and delay."
+            },
+            {
+              "label": "Criminalisation of politics",
+              "text": "Weakens the example set from the top."
+            },
+            {
+              "label": "Social acceptance of corruption",
+              "text": "Wealth respected whatever its source."
+            },
+            {
+              "label": "Erosion of civic values",
+              "text": "Littering, tax evasion, vandalism raise the cost of public goods."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Second ARC",
+              "text": "Codes of ethics for ministers, legislators, judges and civil servants."
+            },
+            {
+              "label": "Transparency by default",
+              "text": "Proactive disclosure, open data, e-governance."
+            },
+            {
+              "label": "Citizen participation",
+              "text": "Social audit, Gram Sabha, citizen report cards."
+            },
+            {
+              "label": "Civil service reform",
+              "text": "Merit in postings, stable tenure, values in training (Mission Karmayogi)."
+            },
+            {
+              "label": "Society",
+              "text": "Value education and public honour for integrity; family as first school."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A new Collector finds that a district with the same budget and rules as its neighbour delivers far worse on nutrition. Staff attendance is poor and villagers do not complain because 'nothing changes'. Show how ethical values explain and can repair this. (15 marks)",
+          "steps": [
+            "Intro: rules and funds are equal; the difference is trust and work ethic.",
+            "Diagnosis: absent integrity (ghost beneficiaries), accountability (no review) and empathy; citizens' low expectation.",
+            "Repair inside: lead by example, field visits, honest data, recognise good workers, act on the worst cases.",
+            "Repair outside: publish entitlements, social audit, mothers' committees; rebuild trust by small visible wins.",
+            "Result: values turn the same budget into outcomes; trust makes citizens partners.",
+            "Conclusion: ethics is not an addition to governance but its working capital.",
+            "For 10 marks: merge the two repair heads."
+          ],
+          "answer": "Ethical values convert rules and money into results by making officials trustworthy and citizens willing to cooperate."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: role of ethics in good governance; wants values mapped to governance features."
+            },
+            {
+              "angle": "Examine: 'laws alone cannot ensure good governance'; wants limits of law and role of values."
+            },
+            {
+              "angle": "Explain: how ethical values strengthen society; wants social capital and civic sense."
+            },
+            {
+              "angle": "Comment: on Kautilya or Gandhi on the ruler's duty; wants modern application."
+            },
+            {
+              "angle": "Case study: a failing district or department with enough rules and funds."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

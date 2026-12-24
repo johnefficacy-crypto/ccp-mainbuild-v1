@@ -1,0 +1,355 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-thk-indian-administrative-integrity-role-models",
+  "title": "Indian administrators as integrity role models",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Human Values — Contributions of Moral Thinkers and Administrative Thinkers",
+    "topic_id": "f672a317-4a6e-479c-a2ff-ef70a3caa7c1",
+    "microtopic_id": "796985d8-5f30-4a94-b9b1-f58b147fa5a2",
+    "microtopic_name": "Indian administrative-integrity role models used as case anchors"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Sardar Vallabhbhai Patel, address to IAS probationers, Metcalfe House, 21 April 1947, and Constituent Assembly Debates, 10 October 1949",
+    "Article 324, Constitution of India",
+    "Whistle Blowers Protection Act, 2014",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)"
+  ],
+  "one_line": "Administrators' lives give GS4 its proof: Patel on a fearless neutral service, Seshan on using the law fully, Sreedharan and Kurien on clean delivery, Shastri on responsibility, Dubey and Manjunath on the cost of honesty.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "patel",
+      "prompt": "What did Patel tell the first probationers?",
+      "answer": "To maintain the utmost impartiality and incorruptibility of administration; in 1949 he told the Constituent Assembly that a united India needs an all-India service free to speak its mind.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "csd",
+      "prompt": "Why is 21 April Civil Services Day?",
+      "answer": "It marks Patel's 1947 address at Metcalfe House.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "seshan",
+      "prompt": "What is T. N. Seshan remembered for?",
+      "answer": "As Chief Election Commissioner (1990 to 1996) he enforced the model code and voter identity cards using existing powers under Article 324.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sreedharan",
+      "prompt": "What is E. Sreedharan's record?",
+      "answer": "Konkan Railway and Delhi Metro delivered on time and within budget, with transparent procurement and punctuality as culture.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "shastri",
+      "prompt": "Which act of Lal Bahadur Shastri illustrates moral responsibility?",
+      "answer": "He resigned as Railway Minister in 1956 after the Ariyalur train accident.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "dubey",
+      "prompt": "Who was Satyendra Dubey?",
+      "answer": "An engineer with the National Highways Authority who reported corruption in the Golden Quadrilateral project and was murdered in 2003.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kurien",
+      "prompt": "What did Verghese Kurien build?",
+      "answer": "The Anand cooperative model (Amul) and Operation Flood (1970), which put the producer, not the middleman, in control.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Role model",
+              "definition": "A person whose conduct others use as a standard for their own."
+            },
+            {
+              "term": "Steel frame",
+              "definition": "Lloyd George's 1922 phrase for the ICS, now used for the all-India services that hold administration together across changes of government."
+            },
+            {
+              "term": "Moral responsibility",
+              "definition": "Answering for failures in one's charge even without personal fault."
+            },
+            {
+              "term": "Whistle-blower",
+              "definition": "One who discloses wrongdoing in the public interest at personal risk."
+            },
+            {
+              "term": "Institutional integrity",
+              "definition": "Building systems that stay honest after the founder leaves."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus",
+              "text": "'Lessons from the lives and teachings of great leaders, reformers and administrators'."
+            },
+            {
+              "label": "Use",
+              "text": "Name, office, the act, the value; then what you would do."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Role models",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Person",
+            "Role",
+            "Value shown",
+            "Fact to cite"
+          ],
+          "rows": [
+            [
+              "Sardar Patel",
+              "Home Minister; architect of the all-India services",
+              "Neutrality, fearless advice",
+              "Told the Constituent Assembly (1949) that officers must be free to speak their minds"
+            ],
+            [
+              "V. P. Menon",
+              "Secretary, States Ministry",
+              "Diligence, persuasion",
+              "Worked with Patel on accession of the princely states"
+            ],
+            [
+              "Sukumar Sen",
+              "First Chief Election Commissioner (1950 to 1958)",
+              "Impartial institution building",
+              "Conducted the first general election, 1951 to 1952"
+            ],
+            [
+              "T. N. Seshan",
+              "Chief Election Commissioner",
+              "Courage; full use of lawful authority",
+              "Ramon Magsaysay Award, 1996"
+            ],
+            [
+              "M. Visvesvaraya",
+              "Engineer; Diwan of Mysore (1912 to 1918)",
+              "Excellence, punctuality, honesty",
+              "Bharat Ratna 1955; Engineers' Day, 15 September"
+            ],
+            [
+              "E. Sreedharan",
+              "Konkan Railway; Delhi Metro",
+              "Probity in procurement; time discipline",
+              "Managing Director, Delhi Metro, 1995 to 2011"
+            ],
+            [
+              "Verghese Kurien",
+              "Chairman, National Dairy Development Board",
+              "Empowering producers",
+              "Operation Flood, 1970"
+            ],
+            [
+              "Lal Bahadur Shastri",
+              "Railway Minister; Prime Minister",
+              "Accountability, simplicity",
+              "Resignation, 1956"
+            ],
+            [
+              "Satyendra Dubey; S. Manjunath",
+              "NHAI engineer; Indian Oil officer",
+              "Integrity at the cost of life",
+              "Killed 2003 and 2005; spurred the whistle-blower law"
+            ],
+            [
+              "A. P. J. Abdul Kalam",
+              "Scientist; President (2002 to 2007)",
+              "Owning failure, sharing credit",
+              "Recalled his chief taking blame for the 1979 SLV-3 failure"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Patel's address",
+              "21 April 1947",
+              "Neutrality and incorruptibility"
+            ],
+            [
+              "Article 324",
+              "1950",
+              "Source of the Election Commission's plenary powers"
+            ],
+            [
+              "Public Interest Disclosure Resolution (PIDPI)",
+              "2004",
+              "CVC as designated agency after the Dubey case"
+            ],
+            [
+              "Whistle Blowers Protection Act",
+              "2014",
+              "Statutory protection; not yet brought fully into operation"
+            ],
+            [
+              "Anna Rajam Malhotra",
+              "1951",
+              "First woman IAS officer: integrity against prejudice"
+            ],
+            [
+              "S. R. Sankaran (IAS)",
+              "—",
+              "Life devoted to bonded labourers and Dalits; simple living"
+            ],
+            [
+              "Armstrong Pame (IAS)",
+              "2012",
+              "'People's Road' in Manipur built with community funds"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Protect whistle-blowers; reward integrity"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues these lives expose",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Hero dependence",
+              "text": "Institutions slide when the individual leaves."
+            },
+            {
+              "label": "Price of honesty",
+              "text": "Transfers, isolation, and in some cases death."
+            },
+            {
+              "label": "Weak protection",
+              "text": "Whistle-blower law passed in 2014 but not fully operational."
+            },
+            {
+              "label": "Selective celebration",
+              "text": "Honest officers praised after retirement, sidelined in service."
+            },
+            {
+              "label": "Living figures",
+              "text": "Avoid resting an answer on those whose record is still contested."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Lessons and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Institutionalise",
+              "text": "Convert a leader's practice into rules (Delhi Metro's procurement norms)."
+            },
+            {
+              "label": "Protect",
+              "text": "Operationalise the 2014 Act; confidentiality and anti-victimisation."
+            },
+            {
+              "label": "Tenure",
+              "text": "Civil Services Boards and fixed tenure (T.S.R. Subramanian, 2013)."
+            },
+            {
+              "label": "Recognise",
+              "text": "Prime Minister's Awards for Excellence in Public Administration, given on Civil Services Day."
+            },
+            {
+              "label": "Teach",
+              "text": "Case studies of these careers in training academies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A project engineer finds that a contractor on a national highway is using sub-standard material with the knowledge of his superiors. An earlier complainant was transferred. Using role models from Indian administration, advise him. (15 marks)",
+          "steps": [
+            "Intro: integrity in public works is a matter of public safety and public money.",
+            "Dubey's lesson: report, but protect identity; use the PIDPI route to the CVC rather than an open letter.",
+            "Sreedharan's lesson: rely on records: test reports, measurement books, photographs; insist on third-party quality audit.",
+            "Seshan's lesson: use powers already held: reject the work, withhold certification of bills.",
+            "Shastri's lesson: accept responsibility for his stretch; do not sign what is false.",
+            "Conclusion: act through documents and institutions; courage with prudence.",
+            "For 10 marks: merge Seshan and Shastri."
+          ],
+          "answer": "These lives show that integrity is practical: it works through records, lawful powers and institutions, and it needs protection."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: lessons from the life of an administrator you admire; wants acts and values, not biography."
+            },
+            {
+              "angle": "Comment: Patel's vision of the civil service today; wants neutrality and its strains."
+            },
+            {
+              "angle": "Examine: why honest officers suffer and how to protect them; wants systemic reform."
+            },
+            {
+              "angle": "Explain: with examples, how one individual can reform an institution; wants Seshan, Kurien, Sreedharan."
+            },
+            {
+              "angle": "Case study: whistle-blowing or pressure in a public works or procurement setting."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

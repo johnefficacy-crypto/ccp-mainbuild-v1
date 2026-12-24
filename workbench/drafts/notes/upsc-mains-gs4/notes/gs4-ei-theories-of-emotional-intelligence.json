@@ -1,0 +1,331 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ei-theories-of-emotional-intelligence",
+  "title": "Emotional intelligence: concepts and models",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Emotional Intelligence",
+    "topic_id": "df035ec2-fb7c-4b6f-aa3b-26436d846111",
+    "microtopic_id": "6f7337e0-7a23-49c0-b631-a5eaa334baa2",
+    "microtopic_name": "Theories of emotional intelligence"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Peter Salovey and John D. Mayer, 'Emotional Intelligence', Imagination, Cognition and Personality (1990)",
+    "Daniel Goleman, Emotional Intelligence (1995) and Working with Emotional Intelligence (1998)",
+    "NCERT Class XII, Psychology, Chapter 1: Variations in Psychological Attributes (emotional intelligence)",
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV"
+  ],
+  "one_line": "Emotional intelligence is the ability to perceive, understand, use and manage emotions in oneself and others; Salovey and Mayer framed it as an ability (1990), Goleman as workplace competencies (1995), Bar-On as emotional-social traits.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "coined",
+      "prompt": "Who first framed emotional intelligence as a scientific concept?",
+      "answer": "Peter Salovey and John Mayer, 1990.",
+      "section_key": "core"
+    },
+    {
+      "key": "four-branch",
+      "prompt": "Name the four branches of the Mayer-Salovey ability model.",
+      "answer": "Perceiving emotions, using emotions to facilitate thought, understanding emotions, managing emotions (1997).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "goleman5",
+      "prompt": "Name Goleman's five components (1995, 1998).",
+      "answer": "Self-awareness, self-regulation, motivation, empathy, social skills.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "goleman4",
+      "prompt": "Name the four domains of the later Goleman-Boyatzis model.",
+      "answer": "Self-awareness, self-management, social awareness, relationship management.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "baron",
+      "prompt": "What is Bar-On's model?",
+      "answer": "A mixed model of emotional-social intelligence: intrapersonal, interpersonal, stress management, adaptability and general mood; measured by the EQ-i.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "roots",
+      "prompt": "Which earlier ideas does EI build on?",
+      "answer": "Thorndike's social intelligence (1920) and Gardner's interpersonal and intrapersonal intelligences (1983).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "eq-iq",
+      "prompt": "EQ versus IQ?",
+      "answer": "IQ measures cognitive ability and is fairly stable; EQ concerns handling emotions and can be developed through practice.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Emotion",
+              "definition": "A short, intense feeling state with physiological arousal and an action tendency."
+            },
+            {
+              "term": "Emotional intelligence",
+              "definition": "Ability to monitor one's own and others' emotions, discriminate among them and use this to guide thinking and action (Salovey and Mayer)."
+            },
+            {
+              "term": "Ability model",
+              "definition": "EI as a set of mental abilities, tested by performance."
+            },
+            {
+              "term": "Mixed model",
+              "definition": "EI as abilities plus personality traits and competencies, usually self-reported."
+            },
+            {
+              "term": "Emotional quotient (EQ)",
+              "definition": "A score expressing emotional intelligence, by analogy with IQ."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus",
+              "text": "'Emotional intelligence: concepts, and their utilities and application in administration and governance'."
+            },
+            {
+              "label": "Neighbour",
+              "text": "The management note on Goleman's leadership styles shows the six styles built on these competencies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Models compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Model",
+            "Core idea",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Mayer-Salovey four-branch (ability)",
+              "Perceive, use, understand, manage emotions",
+              "Reading a tense crowd and choosing words that calm it",
+              "Tested by MSCEIT; narrow, hard to apply in selection"
+            ],
+            [
+              "Goleman five components",
+              "Self-awareness, self-regulation, motivation, empathy, social skills",
+              "Officer who stays composed under political pressure and carries the team",
+              "Criticised as too broad; overlaps with personality"
+            ],
+            [
+              "Goleman-Boyatzis four domains",
+              "Self and social; awareness and management",
+              "Framework for competency training of officers",
+              "Self-report inflates scores"
+            ],
+            [
+              "Bar-On emotional-social intelligence",
+              "Five scales including stress management and adaptability",
+              "Resilience in disaster postings",
+              "Measures traits more than ability"
+            ],
+            [
+              "Trait EI (Petrides)",
+              "EI as self-perceived emotional dispositions",
+              "Self-assessment in mentoring",
+              "Not an intelligence in the strict sense"
+            ],
+            [
+              "Indian thought: sthitaprajna (Gita, chapter 2)",
+              "Steady wisdom; equanimity in gain and loss",
+              "Composure in praise and blame",
+              "A moral ideal, not a measured construct"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Thorndike, social intelligence",
+              "1920",
+              "Root idea: ability to understand and manage people"
+            ],
+            [
+              "Gardner, Frames of Mind",
+              "1983",
+              "Interpersonal and intrapersonal intelligence"
+            ],
+            [
+              "Salovey and Mayer",
+              "1990",
+              "First formal definition"
+            ],
+            [
+              "Goleman, Emotional Intelligence",
+              "1995",
+              "Popularised EI; 'amygdala hijack'"
+            ],
+            [
+              "Mayer and Salovey, four-branch model",
+              "1997",
+              "Ability model"
+            ],
+            [
+              "Bar-On, EQ-i",
+              "1997",
+              "Mixed model and inventory"
+            ],
+            [
+              "Aristotle, Nicomachean Ethics",
+              "4th c. BCE",
+              "Being angry with the right person, to the right degree, at the right time, is not easy"
+            ],
+            [
+              "Mission Karmayogi",
+              "2020",
+              "Behavioural competencies in civil service training"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Definition",
+              "text": "No agreed boundary between EI, personality and social skill."
+            },
+            {
+              "label": "Measurement",
+              "text": "Self-report tests can be faked; ability tests are narrow."
+            },
+            {
+              "label": "Overclaim",
+              "text": "Popular claims that EQ matters more than IQ exceed the evidence."
+            },
+            {
+              "label": "Dark side",
+              "text": "High EI can serve manipulation."
+            },
+            {
+              "label": "Cultural bias",
+              "text": "Display rules for emotion differ across cultures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Using the models; way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Use the models together",
+              "text": "Ability model for understanding, Goleman for training."
+            },
+            {
+              "label": "Selection",
+              "text": "Personality test and case studies probe composure and empathy."
+            },
+            {
+              "label": "Training",
+              "text": "Reflection, feedback, mentoring, mindfulness; field exposure for empathy."
+            },
+            {
+              "label": "Anchor in values",
+              "text": "EI serves integrity and compassion; skill without values is manipulation."
+            },
+            {
+              "label": "Institutional",
+              "text": "Supportive work culture; counselling for high-stress posts."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Superintendent of Police faces an angry crowd outside a hospital after a patient's death; a junior officer wants a lathi charge. Using a model of emotional intelligence, show how the SP should act. (15 marks)",
+          "steps": [
+            "Intro: define EI; apply the four-branch model.",
+            "Perceive: read the crowd's grief and anger, and his own rising irritation and the junior's fear.",
+            "Use: let concern, not anger, set his priorities; slow the pace.",
+            "Understand: grief turns to rage when people feel unheard; a show of force will escalate.",
+            "Manage: steady voice, speak to the family first, promise and order an inquiry, separate instigators, keep force in reserve.",
+            "Conclusion: EI achieved order with less force and kept trust.",
+            "For 10 marks: merge perceive and use."
+          ],
+          "answer": "Emotional intelligence lets an officer read a charged situation and choose the response that restores order with the least harm."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Define and explain: emotional intelligence and its components; wants a model named and applied."
+            },
+            {
+              "angle": "Compare: ability and mixed models; wants authors and one limitation each."
+            },
+            {
+              "angle": "Discuss: can EI be learned; wants evidence and methods."
+            },
+            {
+              "angle": "Examine: EQ versus IQ in administration; wants complementarity, not a contest."
+            },
+            {
+              "angle": "Case study: crowd, angry subordinate, or pressure from a superior."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

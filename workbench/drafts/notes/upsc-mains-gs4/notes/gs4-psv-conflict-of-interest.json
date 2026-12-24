@@ -1,0 +1,328 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-psv-conflict-of-interest",
+  "title": "Conflict of interest in public office",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Public/Civil Service Values and Ethics in Public Administration",
+    "topic_id": "bf56c652-4e0a-4155-9637-3f918cf444a6",
+    "microtopic_id": "cdb9967e-50a6-44eb-a6a9-8b14cc892378",
+    "microtopic_name": "Conflict of interest"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "OECD, Managing Conflict of Interest in the Public Service: Guidelines (2003)",
+    "Central Civil Services (Conduct) Rules, 1964, Rules 4, 13 and 15; All India Services (Conduct) Rules, 1968 (as amended 2014)",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "A. K. Kraipak v. Union of India (Supreme Court, 1969)"
+  ],
+  "one_line": "A conflict of interest arises when a public official's private interest could improperly influence, or appear to influence, an official duty; it is managed by disclosure, recusal, divestment and cooling-off, not by good intentions.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "def",
+      "prompt": "Define conflict of interest.",
+      "answer": "A conflict between the public duty and private interests of an official, in which the private interest could improperly influence the performance of official duties (OECD, 2003).",
+      "section_key": "core"
+    },
+    {
+      "key": "three",
+      "prompt": "Name the three kinds.",
+      "answer": "Actual (exists now), potential (may arise) and apparent or perceived (looks like one to a reasonable observer).",
+      "section_key": "core"
+    },
+    {
+      "key": "nemo",
+      "prompt": "Which rule of natural justice applies?",
+      "answer": "Nemo judex in causa sua: no one shall be a judge in his own cause.",
+      "section_key": "core"
+    },
+    {
+      "key": "kraipak",
+      "prompt": "What did A. K. Kraipak (1969) decide?",
+      "answer": "A selection was vitiated because a candidate sat on the selection board; a real likelihood of bias is enough.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rule4",
+      "prompt": "What does Rule 4 of the conduct rules cover?",
+      "answer": "No use of official position to secure employment for family in a company; no dealing with a matter in which a family member's firm is interested without reporting.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "cooling",
+      "prompt": "What is the cooling-off rule for all-India service pensioners?",
+      "answer": "Government sanction is needed to take up commercial employment within one year of retirement.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "corruption",
+      "prompt": "Is a conflict of interest the same as corruption?",
+      "answer": "No. It is a situation, not an act; it becomes misconduct when hidden or acted upon.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Conflict of interest",
+              "definition": "Clash between official duty and a private interest that could affect its discharge."
+            },
+            {
+              "term": "Private interest",
+              "definition": "Financial stake, family or friendship tie, future job, gift, or membership."
+            },
+            {
+              "term": "Recusal",
+              "definition": "Withdrawing from a decision in which one has an interest."
+            },
+            {
+              "term": "Cooling-off period",
+              "definition": "A bar on taking related private employment for a time after leaving office."
+            },
+            {
+              "term": "Revolving door",
+              "definition": "Movement of people between a regulator or ministry and the industry it oversees."
+            },
+            {
+              "term": "Blind trust",
+              "definition": "Assets managed by an independent trustee without the owner's knowledge of holdings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Typical situations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Situation",
+            "Example",
+            "How it is managed",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Financial interest",
+              "Officer holds shares in a bidder",
+              "Disclose; recuse; divest",
+              "Indirect holdings hard to trace"
+            ],
+            [
+              "Family and friends",
+              "Relative's firm applies for a licence",
+              "Report to superior; file goes to another officer",
+              "Close-knit cadres and small towns"
+            ],
+            [
+              "Gifts and hospitality",
+              "Contractor pays for a holiday",
+              "Gift limits and reporting under Rule 13",
+              "Favours in kind go unrecorded"
+            ],
+            [
+              "Outside activity",
+              "Paid lectures, consultancy, directorships",
+              "Prior sanction (Rule 15)",
+              "Grey areas in honorary roles"
+            ],
+            [
+              "Post-retirement job",
+              "Regulator joins a regulated firm",
+              "Cooling-off; sanction",
+              "One year is short; advisory roles escape"
+            ],
+            [
+              "Dual roles",
+              "Same person frames policy and runs the public enterprise it affects",
+              "Separate functions",
+              "Capacity limits in small departments"
+            ],
+            [
+              "Political office",
+              "Legislator on a committee that examines his business sector",
+              "Register of members' interests; declaration before speaking",
+              "Enforcement left to the House"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "A. K. Kraipak v. Union of India",
+              "1969",
+              "Bias; own cause"
+            ],
+            [
+              "Article 102(1)(a) and 191(1)(a)",
+              "1950",
+              "Office of profit disqualification"
+            ],
+            [
+              "Jaya Bachchan v. Union of India",
+              "2006",
+              "Office of profit: whether the office is capable of yielding profit"
+            ],
+            [
+              "OECD Guidelines",
+              "2003",
+              "Definition; actual, potential, apparent"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Code of ethics; registers of interests"
+            ],
+            [
+              "Companies Act, sections 184 and 188",
+              "2013",
+              "Directors disclose interest; related-party transactions"
+            ],
+            [
+              "Justice R. M. Lodha Committee (cricket)",
+              "2016",
+              "'One person, one post'; conflict rules in sports bodies"
+            ],
+            [
+              "Rajya Sabha Committee on Ethics",
+              "1997",
+              "Register of Members' Interests"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No single law",
+              "text": "Rules scattered across conduct rules, company law and House procedures."
+            },
+            {
+              "label": "Revolving door",
+              "text": "Short cooling-off; weak scrutiny of post-retirement posts."
+            },
+            {
+              "label": "Appearance ignored",
+              "text": "Officials defend themselves by saying no favour was shown."
+            },
+            {
+              "label": "Self-policing",
+              "text": "Disclosure depends on the person conflicted."
+            },
+            {
+              "label": "Regulatory capture",
+              "text": "Regulators drawn from, and returning to, industry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Disclose",
+              "text": "Written declaration of interests on joining and when a matter arises."
+            },
+            {
+              "label": "Recuse or divest",
+              "text": "Step aside; sell the holding; reassign the file."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Statutory code of ethics with conflict rules for ministers and legislators."
+            },
+            {
+              "label": "Cooling-off",
+              "text": "Longer, uniform period for regulators and senior officials, with public reasons for waivers."
+            },
+            {
+              "label": "Independent oversight",
+              "text": "Ethics officers; published registers; scrutiny by vigilance and audit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You head a State drug-licensing authority. Your spouse has just joined, as a salaried manager, a pharmaceutical firm whose licence renewal is pending before you. No one in office knows. What should you do? (15 marks)",
+          "steps": [
+            "Intro: define conflict of interest; here it is actual and would also appear so.",
+            "Stakeholders: applicant firm, competitors, patients, the authority's credibility, your family.",
+            "Issues: impartiality, public trust, spouse's right to a career, temptation to stay silent since 'I will decide fairly anyway'.",
+            "Options: decide the file quietly (breach of trust); ask the spouse to resign (disproportionate); disclose and recuse (preserves both).",
+            "Course: written disclosure to the Secretary; all files of that firm go to another competent officer; entry in the register; no informal influence.",
+            "Conclusion: fairness must be seen; disclosure converts a risk into a managed fact.",
+            "For 10 marks: merge stakeholders and issues."
+          ],
+          "answer": "A conflict of interest is no fault in itself; concealing it or deciding despite it is."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Define and illustrate: conflict of interest with examples from public service; wants the three kinds."
+            },
+            {
+              "angle": "Distinguish: actual and potential conflict; wants examples."
+            },
+            {
+              "angle": "Discuss: post-retirement appointments of officials and judges; wants the cooling-off debate with both sides."
+            },
+            {
+              "angle": "Suggest: how conflicts should be resolved; wants disclose, recuse, divest, oversight."
+            },
+            {
+              "angle": "Case study: relative as bidder, gift from a vendor, future employer before you."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

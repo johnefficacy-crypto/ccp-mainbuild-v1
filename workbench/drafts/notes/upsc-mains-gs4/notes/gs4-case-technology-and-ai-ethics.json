@@ -1,0 +1,319 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-technology-and-ai-ethics",
+  "title": "Technology and AI ethics: case studies",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "fd32212d-1290-49c5-a12c-e750d0345354",
+    "microtopic_name": "Technology & AI ethics (case studies)"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Digital Personal Data Protection Act, 2023",
+    "Justice K. S. Puttaswamy v. Union of India (Supreme Court, 2017)",
+    "NITI Aayog, Responsible AI for All: Approach Document for India, Part 1 (2021)",
+    "UNESCO, Recommendation on the Ethics of Artificial Intelligence (2021)"
+  ],
+  "one_line": "Technology cases ask who answers when a system decides about people: the rule is that automation may assist but a human remains accountable, with notice, explanation, appeal and data protection.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "test",
+      "prompt": "What three-part test must a State intrusion on privacy meet (Puttaswamy, 2017)?",
+      "answer": "Legality (a law), legitimate aim, and proportionality.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "niti",
+      "prompt": "Name the Responsible AI principles in NITI Aayog's 2021 document.",
+      "answer": "Safety and reliability; equality; inclusivity and non-discrimination; privacy and security; transparency; accountability; protection and reinforcement of positive human values.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "dpdp",
+      "prompt": "What are the main duties of a data fiduciary under the 2023 Act?",
+      "answer": "Process for a lawful purpose with consent or a legitimate use, keep data accurate and secure, report breaches, erase when the purpose ends, and offer grievance redress.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "bias",
+      "prompt": "What is algorithmic bias?",
+      "answer": "Systematic unfair outcomes for a group, usually because training data or design reflect past discrimination or leave the group out.",
+      "section_key": "core"
+    },
+    {
+      "key": "loop",
+      "prompt": "What does 'human in the loop' mean?",
+      "answer": "A responsible person reviews and can override the system before a consequential decision takes effect.",
+      "section_key": "core"
+    },
+    {
+      "key": "natural",
+      "prompt": "Which principle of natural justice applies to automated denial of a benefit?",
+      "answer": "Audi alteram partem: notice and a chance to be heard before an adverse decision.",
+      "section_key": "frame"
+    },
+    {
+      "key": "fp",
+      "prompt": "False positive versus false negative?",
+      "answer": "False positive: a genuine person wrongly flagged. False negative: a fraud missed. Which matters more depends on the harm of each.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Algorithmic accountability",
+              "definition": "A named authority answers for what an automated system does."
+            },
+            {
+              "term": "Explainability",
+              "definition": "Ability to state, in terms the affected person can follow, why the system reached a result."
+            },
+            {
+              "term": "Purpose limitation",
+              "definition": "Data used only for the purpose for which it was collected."
+            },
+            {
+              "term": "Digital divide",
+              "definition": "Unequal access to devices, connectivity and skills."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Enthusiasm for efficiency tempered by due process; attention to error rates and to who bears the errors; data protection."
+            },
+            {
+              "label": "Settings",
+              "text": "Welfare fraud detection, facial recognition, predictive policing, health data, deepfakes, online examinations, automated hiring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. What the system decides",
+              "Decision, data used, accuracy claimed, who built it",
+              "Ask for the error rate"
+            ],
+            [
+              "2. Stakeholders",
+              "Those wrongly flagged, taxpayers, vendor, department, the excluded offline",
+              "Errors fall on the weakest"
+            ],
+            [
+              "3. Issues",
+              "Efficiency against fairness; privacy; opacity; accountability",
+              "Name due process"
+            ],
+            [
+              "4. Law",
+              "Puttaswamy test; data protection law; natural justice",
+              "Cite one"
+            ],
+            [
+              "5. Options",
+              "Full automation; no technology; assistive use with safeguards",
+              "Merits and demerits"
+            ],
+            [
+              "6. Decision",
+              "Pilot, human review, notice and appeal, audit",
+              "Flag, do not auto-cancel"
+            ],
+            [
+              "7. Governance",
+              "Independent audit, public reporting, vendor contract terms, sunset review",
+              "Accountability stays with the State"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Information Technology Act",
+              "2000",
+              "Base law for digital transactions and offences"
+            ],
+            [
+              "Puttaswamy v. Union of India",
+              "2017",
+              "Privacy as a fundamental right; three-part test"
+            ],
+            [
+              "Aadhaar judgment",
+              "2018",
+              "Proportionate use upheld for welfare; no denial for authentication failure"
+            ],
+            [
+              "NITI Aayog, Responsible AI for All",
+              "2021",
+              "Seven principles"
+            ],
+            [
+              "UNESCO Recommendation on the Ethics of AI",
+              "2021",
+              "Global standard: human oversight, proportionality"
+            ],
+            [
+              "Digital Personal Data Protection Act",
+              "2023",
+              "Consent, purpose limitation, Data Protection Board"
+            ],
+            [
+              "EU Artificial Intelligence Act",
+              "2024",
+              "Risk-based regulation; some uses prohibited"
+            ],
+            [
+              "IndiaAI Mission",
+              "2024",
+              "Public investment in compute, data and safe AI"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dpdp-rules",
+              "claim": "Digital Personal Data Protection Rules",
+              "value": "Notified in November 2025, with phased commencement of the Act's obligations",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Techno-optimism",
+              "text": "'AI will remove corruption' with no word on errors."
+            },
+            {
+              "label": "Techno-fear",
+              "text": "Rejecting useful tools outright."
+            },
+            {
+              "label": "Vendor as authority",
+              "text": "Accepting a black box because the firm says it works."
+            },
+            {
+              "label": "Burden reversed",
+              "text": "Making the poor prove they are alive or genuine."
+            },
+            {
+              "label": "Data creep",
+              "text": "Using welfare data for unrelated surveillance."
+            },
+            {
+              "label": "No offline route",
+              "text": "Forgetting those without phones or connectivity."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Your State's social-security department wants to deploy an AI system that scans pension, land, vehicle and electricity records to flag 'ineligible or dead' pensioners and automatically stop payment. A pilot flagged 9% of 12 lakh pensioners; a sample check found that about one in five flags was wrong, mostly elderly widows with name mismatches. The vendor will not disclose the model. The Finance Department wants the savings booked this quarter. You are Director of Social Security.",
+          "steps": [
+            "Stakeholders: genuine pensioners wrongly flagged (about 20,000 if the sample holds); taxpayers; the vendor; field staff; departments whose data is pooled.",
+            "Issues: saving public money against wrongful denial of subsistence; due process; opacity of the model; data sharing beyond purpose; pressure for quick savings.",
+            "Weighing errors: a missed fraud costs money; a wrongly stopped pension costs food and medicine to an old person. The second is graver.",
+            "Option 1, automatic stoppage: fast savings; mass wrongful exclusion; unlawful without notice and hearing.",
+            "Option 2, drop the system: avoids harm; leaves real leakage untouched.",
+            "Option 3, assistive use: flags go to field verification; no stoppage without notice, a visit and a simple way to respond; payment continues meanwhile; doorstep life-certificate for the infirm.",
+            "Governance: contract terms requiring access to the model's logic and an independent audit of accuracy and bias; data-sharing limited to the stated purpose under the data protection law; publish error rates; grievance officer and appeal.",
+            "Tell the Finance Department: savings will be booked after verification, with reasons. Values: fairness, compassion, accountability, transparency, prudence with public funds."
+          ],
+          "answer": "Let the machine flag and the human decide: no adverse action without notice, verification and appeal, and the department, not the vendor, stays accountable."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'What are the ethical concerns?': wants bias, error, opacity, privacy, accountability."
+            },
+            {
+              "angle": "'Evaluate the options': wants error costs compared, not only efficiency."
+            },
+            {
+              "angle": "'What safeguards will you build?': wants human review, notice, audit, data limits."
+            },
+            {
+              "angle": "'How will you balance innovation and rights?': wants pilots and risk-based use."
+            },
+            {
+              "angle": "Variants: facial recognition at a protest, predictive policing, deepfake of a candidate, health-data sharing with insurers."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

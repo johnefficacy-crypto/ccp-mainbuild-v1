@@ -1,0 +1,350 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-thk-indian-moral-spiritual-exemplars",
+  "title": "Indian moral and spiritual exemplars as anchors",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Human Values — Contributions of Moral Thinkers and Administrative Thinkers",
+    "topic_id": "f672a317-4a6e-479c-a2ff-ef70a3caa7c1",
+    "microtopic_id": "3eb08a5b-0910-493b-bf1d-07f0b7468836",
+    "microtopic_name": "Indian moral/spiritual exemplars used as case anchors"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Ashokan Major Rock Edicts VI, XII and XIII (Archaeological Survey of India, Corpus Inscriptionum Indicarum, vol. 1)",
+    "Kautilya, Arthashastra (Books 1 and 2)",
+    "M. K. Gandhi, Hind Swaraj (1909) and Young India, 22 October 1925",
+    "B. R. Ambedkar, Constituent Assembly Debates, 4 November 1948 and 25 November 1949"
+  ],
+  "one_line": "From the Buddha and Ashoka to Gandhi and Ambedkar, Indian thought offers ready anchors: compassion, non-violence, tolerance, duty without attachment, the ruler's welfare in the people's welfare, purity of means and constitutional morality.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "buddha",
+      "prompt": "What does the Buddha contribute to an ethics answer?",
+      "answer": "Middle path, the Eightfold Path (right speech, action, livelihood among them) and karuna (compassion).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ashoka",
+      "prompt": "Which edicts carry Ashoka's remorse and his tolerance?",
+      "answer": "Rock Edict XIII (Kalinga, conquest by dhamma) and Rock Edict XII (honour all sects).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kautilya",
+      "prompt": "What did Kautilya say about officials and public money?",
+      "answer": "As one cannot tell when a fish in water drinks, one cannot tell when officials take money; hence audit, transfers and spies (Arthashastra, Book 2).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sins",
+      "prompt": "List Gandhi's seven social sins.",
+      "answer": "Wealth without work, pleasure without conscience, knowledge without character, commerce without morality, science without humanity, worship without sacrifice, politics without principle (1925).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "nishkama",
+      "prompt": "What is nishkama karma?",
+      "answer": "Action done as duty without attachment to its fruit (Bhagavad Gita 2.47).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ambedkar",
+      "prompt": "What were Ambedkar's three warnings on 25 November 1949?",
+      "answer": "Hold to constitutional methods; avoid hero-worship in politics; make political democracy a social democracy.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "kural",
+      "prompt": "What is the Tirukkural's structure?",
+      "answer": "1,330 couplets in three books: aram (virtue), porul (polity and wealth), inbam (love); by Thiruvalluvar.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Dharma",
+              "definition": "Right conduct appropriate to one's role; in public office, raj dharma."
+            },
+            {
+              "term": "Ahimsa",
+              "definition": "Non-injury in thought, word and deed."
+            },
+            {
+              "term": "Karuna",
+              "definition": "Compassion; active concern for the suffering."
+            },
+            {
+              "term": "Anekantavada",
+              "definition": "Jain doctrine that truth has many sides; a basis for tolerance."
+            },
+            {
+              "term": "Sarvodaya",
+              "definition": "Welfare of all; Gandhi's ideal, with antyodaya, the rise of the last person."
+            },
+            {
+              "term": "Trusteeship",
+              "definition": "Holding wealth and power in trust for society."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Exemplars",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Exemplar",
+            "Core idea",
+            "Use it in an answer on",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Buddha",
+              "Middle path; right livelihood; compassion",
+              "Balance, empathy, non-violent enforcement",
+              "Renunciation ideal sits uneasily with exercising power"
+            ],
+            [
+              "Mahavira",
+              "Ahimsa, aparigraha (non-possession), anekantavada",
+              "Tolerance, simple living, hearing all sides",
+              "Absolute non-violence impractical for the State"
+            ],
+            [
+              "Ashoka",
+              "Dhamma; welfare; officials (dhamma-mahamattas) to care for all sects",
+              "Tolerance, ruler's remorse, welfare State",
+              "Paternalist"
+            ],
+            [
+              "Kautilya",
+              "King's happiness in subjects' happiness; controls on corruption",
+              "Probity, audit, duty of the ruler",
+              "Ends-oriented statecraft"
+            ],
+            [
+              "Thiruvalluvar",
+              "Virtue, just rule, gratitude, truthfulness",
+              "Ethical kingship, compassion",
+              "General maxims"
+            ],
+            [
+              "Kabir, Guru Nanak, Basava",
+              "Equality, honest labour, sharing (kirat karo, vand chhako; kayaka, dasoha)",
+              "Dignity of labour, anti-discrimination",
+              "Devotional frame"
+            ],
+            [
+              "Vivekananda",
+              "Service of man as service of God; strength and character",
+              "Dedication to public service, youth",
+              "Idealistic"
+            ],
+            [
+              "Gandhi",
+              "Truth, non-violence, purity of means, trusteeship, talisman",
+              "Means and ends, the poorest, self-discipline",
+              "Trusteeship relies on voluntary change of heart"
+            ],
+            [
+              "Ambedkar",
+              "Liberty, equality, fraternity; constitutional morality",
+              "Social justice, rule of law",
+              "Needs institutions and social reform to take hold"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Ashoka, Rock Edict VI",
+              "3rd c. BCE",
+              "Ruler available for public business at all times"
+            ],
+            [
+              "Ashoka, Rock Edict XII",
+              "3rd c. BCE",
+              "Honouring others' sects honours one's own"
+            ],
+            [
+              "Arthashastra 1.19",
+              "c. 4th to 3rd c. BCE",
+              "King's happiness in subjects' happiness"
+            ],
+            [
+              "Bhagavad Gita 2.47, 2.50",
+              "—",
+              "Duty without attachment; 'yogah karmasu kaushalam' (excellence in action)"
+            ],
+            [
+              "Tirukkural",
+              "—",
+              "Couplets on just rule and gratitude"
+            ],
+            [
+              "Gandhi, seven social sins",
+              "1925",
+              "Diagnosis of public immorality"
+            ],
+            [
+              "Gandhi's talisman",
+              "1948",
+              "Test of the poorest"
+            ],
+            [
+              "Tagore, Gitanjali",
+              "1910",
+              "'Where the mind is without fear'"
+            ],
+            [
+              "Ambedkar, 25 November 1949",
+              "1949",
+              "'Grammar of anarchy'; social democracy"
+            ],
+            [
+              "Vinoba Bhave, Bhoodan",
+              "1951",
+              "Voluntary land gift: change by persuasion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Cautions in using exemplars",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Selective quoting",
+              "text": "Tradition cited to defend hierarchy or exclusion."
+            },
+            {
+              "label": "Reverence without practice",
+              "text": "Portraits on office walls, conduct unchanged."
+            },
+            {
+              "label": "Idealism gap",
+              "text": "Ideals stated without a workable administrative step."
+            },
+            {
+              "label": "Partisan appropriation",
+              "text": "Exemplars claimed by rival camps; use ideas, not labels."
+            },
+            {
+              "label": "Uneven representation",
+              "text": "Women and Dalit reformers (Savitribai Phule, Narayana Guru) left out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "How to deploy them",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Idea, then act",
+              "text": "State the teaching in a clause, then what the officer does."
+            },
+            {
+              "label": "Match the value",
+              "text": "Compassion (Buddha), probity (Kautilya), means (Gandhi), justice (Ambedkar)."
+            },
+            {
+              "label": "Use the Constitution",
+              "text": "Fraternity and dignity in the Preamble carry these ideas into law."
+            },
+            {
+              "label": "Balance",
+              "text": "Pair an Indian anchor with a Western one where both fit."
+            },
+            {
+              "label": "Accuracy",
+              "text": "Paraphrase when unsure of exact words."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Tahsildar discovers that a temple trust, a mosque committee and a contractor have each encroached on a village tank that the poor depend on. Local leaders advise him to act only against the contractor. Use Indian moral thinkers to guide him. (15 marks)",
+          "steps": [
+            "Intro: raj dharma is impartial protection of the common good.",
+            "Kautilya and the Kural: the ruler's duty is the subjects' welfare; the tank is the poor's lifeline.",
+            "Ashoka, Rock Edict XII: equal regard for all sects means equal application of law to all.",
+            "Gandhi: talisman (who suffers? the landless who need the tank); pure means: notice, hearing, no selective demolition.",
+            "Ambedkar: constitutional methods; act under the land revenue law with reasons recorded.",
+            "Course: survey, notices to all three on the same day, dialogue with both religious bodies, restore the tank.",
+            "For 10 marks: merge Kautilya and Ashoka."
+          ],
+          "answer": "Indian ethical thought asks the officer to be impartial among sects, partial only to the weakest, and clean in method."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Comment on a quotation: Gandhi, Vivekananda, Buddha, Tirukkural; wants meaning and present application."
+            },
+            {
+              "angle": "Discuss: Gandhi's seven sins in today's public life; wants one current illustration each."
+            },
+            {
+              "angle": "Examine: relevance of Kautilya or Ashoka to modern administration; wants specific ideas."
+            },
+            {
+              "angle": "Explain: lessons from the lives and teachings of great leaders and reformers; wants two or three with values."
+            },
+            {
+              "angle": "Case study: use an Indian thinker to justify the chosen course."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-att-functions-of-attitude",
+  "title": "Functions of attitude (Katz) and their use in changing attitudes",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Attitude",
+    "topic_id": "9da437d5-e29c-471f-a258-acc184d038b0",
+    "microtopic_id": "94faeb18-89b5-4f8a-bb9d-93a311eecf41",
+    "microtopic_name": "Functions of attitude"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "NCERT Class XII, Psychology, Chapter 6: Attitude and Social Cognition",
+    "Daniel Katz, 'The Functional Approach to the Study of Attitudes', Public Opinion Quarterly (1960)"
+  ],
+  "one_line": "Daniel Katz (1960) held that people keep attitudes because they serve four functions: utilitarian, knowledge, ego-defensive and value-expressive; persuasion works only when it addresses the function the attitude serves.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "katz",
+      "prompt": "Who gave the functional theory of attitudes and when?",
+      "answer": "Daniel Katz, 1960.",
+      "section_key": "core"
+    },
+    {
+      "key": "four",
+      "prompt": "Name Katz's four functions.",
+      "answer": "Utilitarian (adjustive), knowledge, ego-defensive and value-expressive.",
+      "section_key": "core"
+    },
+    {
+      "key": "util",
+      "prompt": "What is the utilitarian function?",
+      "answer": "Holding attitudes that bring rewards and avoid punishment.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ego",
+      "prompt": "What is the ego-defensive function?",
+      "answer": "Protecting self-esteem from unpleasant truths, for example blaming the poor for poverty.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "value",
+      "prompt": "What is the value-expressive function?",
+      "answer": "Expressing one's core values and identity, for example a vegetarian's attitude to animal slaughter.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "know",
+      "prompt": "What is the knowledge function?",
+      "answer": "Giving order and predictability to a complex world through ready categories.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "match",
+      "prompt": "What is the matching principle in persuasion?",
+      "answer": "A message changes an attitude only if it speaks to the function that attitude serves.",
+      "section_key": "way-forward"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Functional approach",
+              "definition": "Attitudes are held because they meet psychological needs of the holder."
+            },
+            {
+              "term": "Utilitarian (instrumental, adjustive)",
+              "definition": "Gains reward or approval, avoids cost."
+            },
+            {
+              "term": "Knowledge",
+              "definition": "Organises information; a mental short cut."
+            },
+            {
+              "term": "Ego-defensive",
+              "definition": "Shields the self from threat or guilt."
+            },
+            {
+              "term": "Value-expressive",
+              "definition": "Displays who one is and what one stands for."
+            },
+            {
+              "term": "Social-adjustive",
+              "definition": "Added by later writers: fitting in with a group one wants to belong to."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Four functions and how each is changed",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Function",
+            "Need served",
+            "In administration",
+            "How to change",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Utilitarian",
+              "Reward, convenience",
+              "Clerk favours brokers because they tip",
+              "Change incentives: detection, reward for clean work",
+              "Ends when the incentive ends"
+            ],
+            [
+              "Knowledge",
+              "Order, simplicity",
+              "'Applicants from that village always forge papers'",
+              "Give better information and direct experience",
+              "Short cuts return under workload"
+            ],
+            [
+              "Ego-defensive",
+              "Self-esteem",
+              "Officer blames 'lazy villagers' for a failed scheme he ran badly",
+              "Non-threatening feedback; let the person save face",
+              "Hard to reach; direct attack backfires"
+            ],
+            [
+              "Value-expressive",
+              "Identity",
+              "Officer proud of the service's tradition of neutrality",
+              "Appeal to the value itself: 'a fair officer would…'",
+              "Fails if the value is itself narrow"
+            ],
+            [
+              "Social-adjustive",
+              "Belonging",
+              "New recruit copies the office's cynicism",
+              "Change group norms; visible role models",
+              "Depends on the group"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Katz, functional approach",
+              "1960",
+              "Four functions"
+            ],
+            [
+              "Smith, Bruner and White, Opinions and Personality",
+              "1956",
+              "Earlier functional view: object appraisal, social adjustment, externalisation"
+            ],
+            [
+              "Festinger, cognitive dissonance",
+              "1957",
+              "Explains ego-defensive rationalisation"
+            ],
+            [
+              "Swachh Bharat Mission",
+              "2014",
+              "Utilitarian (subsidy), value-expressive (dignity of women), social (community pride)"
+            ],
+            [
+              "'Give It Up' LPG campaign",
+              "2015",
+              "Value-expressive appeal to better-off households"
+            ],
+            [
+              "Economic Survey 2018-19, chapter 2",
+              "2019",
+              "Social norms and identity in policy design"
+            ],
+            [
+              "Motor Vehicles (Amendment) Act",
+              "2019",
+              "Higher penalties: utilitarian route to helmet and seat-belt use"
+            ],
+            [
+              "Gandhi's constructive programme",
+              "1941",
+              "Spinning and sanitation as expression of values, not only utility"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Wrong diagnosis",
+              "text": "Information campaigns aimed at attitudes that are ego-defensive or identity-based."
+            },
+            {
+              "label": "Incentive dependence",
+              "text": "Behaviour reverts when subsidy or penalty is withdrawn."
+            },
+            {
+              "label": "Defensive bureaucracy",
+              "text": "Criticism met with denial rather than learning."
+            },
+            {
+              "label": "Group cynicism",
+              "text": "'Nothing can change' as a badge of belonging."
+            },
+            {
+              "label": "Manipulation risk",
+              "text": "Appeals to identity can be used to divide as well as to reform."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Matching the message to the function",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Diagnose first",
+              "text": "Ask what the attitude does for its holder before designing the message."
+            },
+            {
+              "label": "Utilitarian",
+              "text": "Certain, proportionate rewards and penalties."
+            },
+            {
+              "label": "Knowledge",
+              "text": "Clear data, exposure visits, myth-busting by trusted messengers."
+            },
+            {
+              "label": "Ego-defensive",
+              "text": "Private counselling, self-affirmation, face-saving exits."
+            },
+            {
+              "label": "Value-expressive and social",
+              "text": "Link the new behaviour to values and groups people are proud of."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Despite awareness camps, households in a block continue to prefer sons and neglect daughters' schooling. Using the functions of attitude, explain why camps failed and what to do. (15 marks)",
+          "steps": [
+            "Intro: Katz's four functions; a message must match the function.",
+            "Why camps failed: they addressed knowledge, but the attitude is mainly utilitarian (old-age support, dowry cost) and value-expressive (family honour, lineage).",
+            "Utilitarian response: conditional transfers, girls' scholarships, property and pension security for parents of daughters.",
+            "Value-expressive and social response: honour families of achieving girls; engage elders and religious leaders; women role models from the same block.",
+            "Ego-defensive response: avoid shaming; frame change as pride, not past fault.",
+            "Conclusion: attitudes yield when the needs they serve are met another way.",
+            "For 10 marks: drop the ego-defensive head."
+          ],
+          "answer": "To change an attitude, find the function it serves and meet that need differently."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: functions of attitude with examples; wants all four, one administrative example each."
+            },
+            {
+              "angle": "Discuss: why awareness alone does not change behaviour; wants functions other than knowledge."
+            },
+            {
+              "angle": "Apply: functions to a social evil (dowry, open defecation, caste bias); wants function-wise diagnosis."
+            },
+            {
+              "angle": "Examine: role of attitude in shaping a civil servant's conduct; wants positive and negative functions."
+            },
+            {
+              "angle": "Case study: a failed campaign to be redesigned."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

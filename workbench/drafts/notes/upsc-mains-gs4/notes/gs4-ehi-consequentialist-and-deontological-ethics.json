@@ -1,0 +1,318 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ehi-consequentialist-and-deontological-ethics",
+  "title": "Consequentialism and deontology in administrative decisions",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Ethics and Human Interface",
+    "topic_id": "a0e0b5e8-61dc-4b6b-9635-7e8715cdb81e",
+    "microtopic_id": "637fbe68-a66c-4746-a9ef-f172c4ec6dfa",
+    "microtopic_name": "Consequentialist and deontological ethics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Jeremy Bentham, An Introduction to the Principles of Morals and Legislation (1789)",
+    "J. S. Mill, Utilitarianism (1863)",
+    "Immanuel Kant, Groundwork of the Metaphysics of Morals (1785)",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)"
+  ],
+  "one_line": "Consequentialism judges an act by its results, deontology by duty and rule; a civil servant needs both, with virtue ethics for character, because results without rights and rules without outcomes both fail.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "conseq",
+      "prompt": "What decides rightness in consequentialism?",
+      "answer": "Outcomes alone: the act that produces the best overall result is right.",
+      "section_key": "core"
+    },
+    {
+      "key": "util",
+      "prompt": "State the utilitarian principle and its authors.",
+      "answer": "Greatest happiness of the greatest number; Bentham (quantity of pleasure) and Mill (quality of pleasure).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ci1",
+      "prompt": "State Kant's formula of universal law.",
+      "answer": "Act only on that maxim which you can at the same time will to become a universal law.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ci2",
+      "prompt": "State Kant's formula of humanity.",
+      "answer": "Treat humanity, in yourself and others, always as an end and never merely as a means.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "act-rule",
+      "prompt": "Act versus rule utilitarianism?",
+      "answer": "Act: judge each act by its results. Rule: follow the rule whose general observance gives the best results.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "ross",
+      "prompt": "Who proposed prima facie duties?",
+      "answer": "W. D. Ross, The Right and the Good (1930): duties such as fidelity, justice and non-maleficence bind unless a stronger duty overrides.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "virtue",
+      "prompt": "What does virtue ethics ask?",
+      "answer": "Not 'what should I do?' but 'what kind of person should I be?' (Aristotle).",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Consequentialism (teleology)",
+              "definition": "The moral worth of an act lies in its results."
+            },
+            {
+              "term": "Utilitarianism",
+              "definition": "The consequentialist theory that counts everyone's welfare equally and maximises the total."
+            },
+            {
+              "term": "Deontology",
+              "definition": "Some acts are duties or prohibitions regardless of results; rightness is prior to goodness."
+            },
+            {
+              "term": "Categorical imperative",
+              "definition": "Kant's test of duty: universalisability and respect for persons as ends."
+            },
+            {
+              "term": "Virtue ethics",
+              "definition": "Rightness flows from character traits such as courage, justice and temperance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Theories compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Theory",
+            "Core idea",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Act utilitarianism (Bentham)",
+              "Maximise net happiness in each decision",
+              "Cost-benefit analysis of a dam or highway",
+              "Can sacrifice a minority; hard to measure welfare"
+            ],
+            [
+              "Rule utilitarianism (Mill)",
+              "Follow rules that maximise welfare in general",
+              "Tendering rules followed even when a shortcut looks cheaper",
+              "Collapses into act-thinking in emergencies"
+            ],
+            [
+              "Kantian deontology",
+              "Duty; universal law; persons as ends",
+              "No custodial torture even to extract vital information",
+              "Rigid; gives no guide when duties conflict"
+            ],
+            [
+              "Rights-based (Locke, Rawls)",
+              "Individual rights limit what majorities may do",
+              "Consent of Gram Sabha before land diversion",
+              "Rights themselves conflict"
+            ],
+            [
+              "Prima facie duties (Ross)",
+              "Several duties weighed in context",
+              "Weigh confidentiality against preventing harm",
+              "No fixed ranking; relies on judgement"
+            ],
+            [
+              "Virtue ethics (Aristotle)",
+              "Act as a person of practical wisdom would",
+              "Officer's habitual fairness in everyday files",
+              "Gives little direct guidance on a specific act"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Bentham, Principles of Morals and Legislation",
+              "1789",
+              "Hedonic calculus; utility as measure of law"
+            ],
+            [
+              "Mill, Utilitarianism",
+              "1863",
+              "Higher and lower pleasures; harm principle (On Liberty, 1859)"
+            ],
+            [
+              "Kant, Groundwork",
+              "1785",
+              "Categorical imperative; dignity of persons"
+            ],
+            [
+              "Rawls, A Theory of Justice",
+              "1971",
+              "Critique of utilitarianism; rights of the worst-off"
+            ],
+            [
+              "Trolley problem (Philippa Foot)",
+              "1967",
+              "Shows the clash between saving more and not using a person as a means"
+            ],
+            [
+              "Bhagavad Gita, nishkama karma",
+              "—",
+              "Duty without attachment to fruit: an Indian deontological anchor"
+            ],
+            [
+              "Gandhi's talisman",
+              "1948",
+              "Test a decision by its effect on the poorest: outcome with a moral weight"
+            ],
+            [
+              "Article 21; D.K. Basu v. State of West Bengal",
+              "1997",
+              "Dignity as a limit on State action whatever the aim"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Majoritarian risk",
+              "text": "Pure utility can justify displacing a few for the benefit of many."
+            },
+            {
+              "label": "Rule worship",
+              "text": "Pure deontology can deny a benefit because one paper is missing."
+            },
+            {
+              "label": "Measurement",
+              "text": "Welfare, dignity and future harms resist numbers."
+            },
+            {
+              "label": "Conflicting duties",
+              "text": "Truth-telling versus confidentiality; obedience versus conscience."
+            },
+            {
+              "label": "Motive opacity",
+              "text": "Good consequences may hide bad intentions and the reverse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Reconciling the two",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Constitutional floor",
+              "text": "Fundamental Rights and Article 21 act as deontological limits no cost-benefit sum may cross."
+            },
+            {
+              "label": "Within the floor",
+              "text": "Choose the option with the best outcome for the most people, weighted to the worst-off (Rawls, Gandhi)."
+            },
+            {
+              "label": "Process",
+              "text": "Record reasons; apply the publicity test (could the decision be defended openly?)."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Public interest to be defined by constitutional values, not by convenience."
+            },
+            {
+              "label": "Character",
+              "text": "Train for practical wisdom so that rules are applied with judgement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A municipal commissioner must clear a 40-year-old slum on a stormwater drain before the monsoon; flooding last year killed twelve people downstream. Evaluate using consequentialist and deontological reasoning. (15 marks)",
+          "steps": [
+            "Intro: define both approaches in one line each.",
+            "Consequentialist view: clearing prevents deaths and disease for lakhs; cost falls on about 800 families; net benefit favours clearance.",
+            "Deontological view: families have a right to shelter and due process under Article 21 (Olga Tellis, 1985); they may not be treated merely as an obstacle.",
+            "Synthesis: clear the drain, but only after notice, a hearing, and rehabilitation within reach of livelihoods; phase the work, vulnerable households first.",
+            "Virtue lens: compassion and fairness in how staff carry it out.",
+            "Conclusion: outcome sets the goal, duty sets the limits.",
+            "For 10 marks: drop the virtue lens."
+          ],
+          "answer": "Good administration pursues the best outcome inside limits set by rights and duty."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Differentiate: teleological and deontological ethics; wants thinkers, test and one example each."
+            },
+            {
+              "angle": "Critically examine: utilitarianism as a guide to public policy; wants minority-rights objection and the constitutional answer."
+            },
+            {
+              "angle": "Illustrate: Kant's categorical imperative in public service; wants dignity-based examples."
+            },
+            {
+              "angle": "Discuss: 'means are as important as ends'; wants Gandhi, Kant and an administrative case."
+            },
+            {
+              "angle": "Case study: choose between options and name the ethical theory behind each."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

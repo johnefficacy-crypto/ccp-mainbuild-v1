@@ -1,0 +1,344 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-food-adulteration-and-ethics",
+  "title": "Food adulteration as an ethical issue",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "e25a52c5-99df-4943-a50b-f9a1e95d71e2",
+    "microtopic_name": "Food adulteration and ethics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Food Safety and Standards Act, 2006 (sections 3, 50 to 59 and 65)",
+    "Bharatiya Nyaya Sanhita, 2023, sections 274 and 275",
+    "Swami Achyutanand Tirth v. Union of India (Supreme Court, 2016)",
+    "Law Commission of India, 264th Report (2017)"
+  ],
+  "one_line": "Adulterating food trades the health of unknowing consumers for profit; it violates the right to safe food under Article 21, and the 2006 Act punishes unsafe food with up to life imprisonment.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "act",
+      "prompt": "Which law governs food safety?",
+      "answer": "Food Safety and Standards Act, 2006, which replaced the Prevention of Food Adulteration Act, 1954; FSSAI was set up under it in 2008.",
+      "section_key": "core"
+    },
+    {
+      "key": "three",
+      "prompt": "Name three categories of offending food under the Act.",
+      "answer": "Sub-standard, misbranded and unsafe.",
+      "section_key": "core"
+    },
+    {
+      "key": "s59",
+      "prompt": "What is the maximum punishment for unsafe food causing death?",
+      "answer": "Imprisonment for not less than seven years, extendable to life, and fine of not less than ₹10 lakh (section 59).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "bns",
+      "prompt": "Which penal provisions cover adulteration?",
+      "answer": "Sections 274 and 275, Bharatiya Nyaya Sanhita (formerly sections 272 and 273 IPC).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sat",
+      "prompt": "What did the Supreme Court say in Swami Achyutanand Tirth (2016)?",
+      "answer": "Milk adulteration needs stringent law and enforcement; it urged amendment to provide stricter punishment.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "art21",
+      "prompt": "How is safe food a constitutional right?",
+      "answer": "Article 21 read with Article 47: the State must raise nutrition and public health (Centre for Public Interest Litigation v. Union of India, 2013).",
+      "section_key": "core"
+    },
+    {
+      "key": "s65",
+      "prompt": "What compensation does section 65 provide on death?",
+      "answer": "Not less than ₹5 lakh, payable by the manufacturer or seller.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Adulteration",
+              "definition": "Adding, substituting or removing a substance so that the food's quality or safety is lowered."
+            },
+            {
+              "term": "Unsafe food",
+              "definition": "Food whose nature or quality makes it injurious to health."
+            },
+            {
+              "term": "Misbranded food",
+              "definition": "Food sold with false, misleading or deceptive claims or labels."
+            },
+            {
+              "term": "Adulterant",
+              "definition": "Material used to make food unsafe, sub-standard or misbranded."
+            },
+            {
+              "term": "Information asymmetry",
+              "definition": "The seller knows what the buyer cannot detect."
+            },
+            {
+              "term": "Duty of care",
+              "definition": "Obligation not to expose others to foreseeable harm."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why it is unethical",
+              "text": "Deception, harm to the innocent, breach of trust, profit from others' ignorance; worst for children and the poor."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Ethical analysis",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Lens",
+            "What it says",
+            "Illustration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Deontology (Kant)",
+              "Treats the consumer merely as a means; cannot be universalised",
+              "Synthetic milk sold as milk",
+              "Says little about degrees of harm"
+            ],
+            [
+              "Utilitarian",
+              "Small gain to few, wide harm to many",
+              "Argemone-contaminated mustard oil: dropsy outbreak in Delhi, 1998",
+              "Harm is delayed and hard to trace"
+            ],
+            [
+              "Rights",
+              "Violates right to health and to informed choice",
+              "False 'pure' or 'natural' labels",
+              "Poor consumers buy loose, unlabelled food"
+            ],
+            [
+              "Justice",
+              "Burden falls on those who cannot afford branded food",
+              "Coloured spices and pulses in weekly markets",
+              "Small vendors may themselves be victims of suppliers"
+            ],
+            [
+              "Virtue and trusteeship",
+              "Honest trade is a duty to the community",
+              "Gandhi: 'commerce without morality' as social sin",
+              "Relies on character"
+            ],
+            [
+              "Governance",
+              "Regulator's duty to protect",
+              "Inspection, sampling, prosecution",
+              "Few inspectors and laboratories; collusion"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Prevention of Food Adulteration Act",
+              "1954",
+              "Earlier law"
+            ],
+            [
+              "Food Safety and Standards Act",
+              "2006",
+              "Single law; science-based standards"
+            ],
+            [
+              "FSSAI",
+              "2008",
+              "Regulator under the Ministry of Health and Family Welfare"
+            ],
+            [
+              "Centre for Public Interest Litigation v. Union of India",
+              "2013",
+              "Safe food under Article 21"
+            ],
+            [
+              "Swami Achyutanand Tirth v. Union of India",
+              "2016",
+              "Milk adulteration"
+            ],
+            [
+              "Law Commission, 264th Report",
+              "2017",
+              "Life imprisonment for adulteration causing death"
+            ],
+            [
+              "Eat Right India; State Food Safety Index",
+              "2018 onwards",
+              "Awareness and ranking of States"
+            ],
+            [
+              "Consumer Protection Act, sections 90 and 91",
+              "2019",
+              "Punishment for adulterated and spurious goods"
+            ],
+            [
+              "Kautilya, Arthashastra",
+              "—",
+              "Fines for adulteration of grain, oil and salt"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Enforcement capacity",
+              "text": "Too few food safety officers and accredited laboratories."
+            },
+            {
+              "label": "Low conviction",
+              "text": "Samples fail procedure; cases drag on."
+            },
+            {
+              "label": "Unorganised sector",
+              "text": "Loose sale, street food and small units outside effective regulation."
+            },
+            {
+              "label": "Collusion",
+              "text": "Bribes for clearance; tip-offs before raids."
+            },
+            {
+              "label": "Festive spikes",
+              "text": "Demand for milk products and sweets outruns supply."
+            },
+            {
+              "label": "Consumer ignorance",
+              "text": "Price preferred over quality; no means to test."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Law",
+              "text": "Uniform stricter punishment as the Law Commission and the Supreme Court advised."
+            },
+            {
+              "label": "Capacity",
+              "text": "More officers, mobile laboratories, rapid test kits; time-bound adjudication."
+            },
+            {
+              "label": "Traceability",
+              "text": "Licensing, batch records and recall systems for all food businesses."
+            },
+            {
+              "label": "Consumers",
+              "text": "Simple home tests (FSSAI's DART booklet), helpline, labelling awareness."
+            },
+            {
+              "label": "Trade ethics",
+              "text": "Associations to self-regulate; training and hygiene rating for vendors."
+            },
+            {
+              "label": "Integrity",
+              "text": "Rotation and surprise checks to prevent collusion."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "Before a major festival, a Food Safety Officer's raid finds that a popular sweet-maker, employing 200 people and patronised by local leaders, uses synthetic khoya. A legislator calls to say 'let it pass till the festival'. What should the officer do? (15 marks)",
+          "steps": [
+            "Intro: adulteration is deception that endangers health; the officer is the consumer's only protection.",
+            "Stakeholders: consumers (children especially), workers, owner, honest competitors, the department.",
+            "Issues: public health against jobs and pressure; integrity; rule of law.",
+            "Options: delay action (harm, complicity); seal the whole unit at once (lawful, workers hit); seize and destroy the unsafe stock, stop its sale, prosecute, allow compliant lines to run.",
+            "Course: the third; samples sent as the Act requires; record the call and inform the superior; public advisory; trace the khoya supplier.",
+            "Conclusion: health of unknown consumers outranks commercial and political convenience.",
+            "For 10 marks: merge stakeholders and issues."
+          ],
+          "answer": "Food adulteration is profit by deceit at the cost of health, and firm enforcement is an ethical duty owed to the unseen consumer."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: food adulteration as an ethical issue; wants deception, harm, justice."
+            },
+            {
+              "angle": "Examine: why adulteration persists despite law; wants enforcement and social causes."
+            },
+            {
+              "angle": "Suggest: measures to curb it; wants law, capacity, consumer action."
+            },
+            {
+              "angle": "Analyse: responsibilities of business, State and consumer; wants each one's duty."
+            },
+            {
+              "angle": "Case study: raid before a festival; whistle-blower in a food factory."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

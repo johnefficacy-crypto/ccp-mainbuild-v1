@@ -1,0 +1,366 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-prob-transparency-and-right-to-information",
+  "title": "Information sharing, transparency and the Right to Information",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Probity in Governance",
+    "topic_id": "f391012f-2501-43ff-8f7f-9299ec475a24",
+    "microtopic_id": "3946ee7a-d620-4c96-9062-9b7513c72042",
+    "microtopic_name": "Information sharing, transparency and Right to Information"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right to Information Act, 2005 (as amended 2019)",
+    "Second Administrative Reforms Commission, 1st Report: Right to Information, Master Key to Good Governance (2006)",
+    "State of Uttar Pradesh v. Raj Narain (Supreme Court, 1975); S. P. Gupta v. Union of India (1981)",
+    "Digital Personal Data Protection Act, 2023, section 44(3)"
+  ],
+  "one_line": "Transparency makes power visible and therefore answerable; the RTI Act, 2005 turned the citizen's right to know under Article 19(1)(a) into a time-bound procedure, weakened by vacancies, pendency and wide exemptions.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "root",
+      "prompt": "What is the constitutional root of the right to information?",
+      "answer": "Article 19(1)(a), as read in Raj Narain (1975) and S. P. Gupta (1981).",
+      "section_key": "core"
+    },
+    {
+      "key": "s4",
+      "prompt": "What does section 4 require?",
+      "answer": "Proactive (suo motu) disclosure by every public authority: section 4(1)(b) lists seventeen categories.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "time",
+      "prompt": "What are the time limits under section 7?",
+      "answer": "30 days; 48 hours where life or liberty is concerned.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s8",
+      "prompt": "What do sections 8 and 8(2) provide?",
+      "answer": "Section 8(1) lists exemptions (sovereignty, security, cabinet papers, personal information and others); section 8(2) allows disclosure if public interest outweighs the harm.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s22",
+      "prompt": "What does section 22 say?",
+      "answer": "The Act overrides the Official Secrets Act, 1923 and any other law to the extent of inconsistency.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "penalty",
+      "prompt": "What is the penalty under section 20?",
+      "answer": "₹250 a day, up to ₹25,000, on the Public Information Officer for unreasonable refusal or delay.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "y2019",
+      "prompt": "What did the 2019 amendment change?",
+      "answer": "Term, salary and conditions of Information Commissioners are now prescribed by the Central Government instead of being fixed in the Act.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Transparency",
+              "definition": "Openness of decisions, reasons and records to those affected."
+            },
+            {
+              "term": "Information sharing",
+              "definition": "Government giving out information on its own, before it is asked."
+            },
+            {
+              "term": "Right to information",
+              "definition": "The citizen's legal right to obtain information held by public authorities."
+            },
+            {
+              "term": "Public authority",
+              "definition": "Body set up by the Constitution or law, or owned, controlled or substantially financed by government (section 2(h))."
+            },
+            {
+              "term": "Proactive disclosure",
+              "definition": "Publishing key information suo motu under section 4."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus",
+              "text": "'Information sharing and transparency in government, Right to Information'."
+            },
+            {
+              "label": "Ethical basis",
+              "text": "Citizens are the principals; officials their agents; secrecy needs justification, openness does not."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "RTI Act: provisions and values",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Provision",
+            "Section",
+            "Ethical value served",
+            "Limitation in practice"
+          ],
+          "rows": [
+            [
+              "Proactive disclosure",
+              "4",
+              "Openness without being asked",
+              "Poorly complied with; outdated websites"
+            ],
+            [
+              "Request and reply in 30 days",
+              "6, 7",
+              "Responsiveness",
+              "Delays; vague replies"
+            ],
+            [
+              "Exemptions with public-interest override",
+              "8, 8(2)",
+              "Balance with security and privacy",
+              "Over-used to refuse"
+            ],
+            [
+              "Appeals to Information Commissions",
+              "19",
+              "Independent remedy",
+              "Vacancies and pendency"
+            ],
+            [
+              "Penalty on the officer",
+              "20",
+              "Personal accountability",
+              "Rarely imposed"
+            ],
+            [
+              "Override of secrecy laws",
+              "22",
+              "Openness as the rule",
+              "Official Secrets Act, 1923 still on the books"
+            ],
+            [
+              "Excluded organisations",
+              "24, Second Schedule",
+              "National security",
+              "Corruption and human-rights matters still covered"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Sweden, Freedom of the Press Act",
+              "1766",
+              "First access-to-information law"
+            ],
+            [
+              "State of Uttar Pradesh v. Raj Narain",
+              "1975",
+              "People have a right to know every public act"
+            ],
+            [
+              "S. P. Gupta v. Union of India",
+              "1981",
+              "Open government flows from Article 19(1)(a)"
+            ],
+            [
+              "Mazdoor Kisan Shakti Sangathan, Rajasthan",
+              "1990s",
+              "Jan sunwai; roots of the RTI movement"
+            ],
+            [
+              "Tamil Nadu",
+              "1997",
+              "First State RTI law"
+            ],
+            [
+              "Second ARC, 1st Report",
+              "2006",
+              "Repeal the Official Secrets Act; strengthen records"
+            ],
+            [
+              "CBSE v. Aditya Bandopadhyay",
+              "2011",
+              "Evaluated answer sheets accessible; caution against indiscriminate demands"
+            ],
+            [
+              "CPIO, Supreme Court v. Subhash Chandra Agarwal",
+              "2019",
+              "Office of the Chief Justice of India is a public authority"
+            ],
+            [
+              "Anjali Bhardwaj v. Union of India",
+              "2019",
+              "Fill vacancies in Commissions in time, transparently"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "dpdp-rti",
+              "claim": "Section 8(1)(j) after the Digital Personal Data Protection Act, 2023",
+              "value": "Exempts personal information without the earlier public-interest proviso; section 8(2) remains",
+              "as_of": "2025-11-14",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Ministry of Electronics and Information Technology"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Commissions",
+              "text": "Vacancies and long pendency; independence debated after the 2019 amendment."
+            },
+            {
+              "label": "Personal-information exemption",
+              "text": "Section 44(3) of the 2023 data protection law widens it; critics fear refusal of information on officials, supporters cite privacy (Puttaswamy, 2017)."
+            },
+            {
+              "label": "Safety",
+              "text": "Attacks on information seekers; Whistle Blowers Protection Act, 2014 not fully operational."
+            },
+            {
+              "label": "Record keeping",
+              "text": "Poor indexing and digitisation defeat disclosure."
+            },
+            {
+              "label": "Coverage",
+              "text": "Political parties contest the 2013 order of the Central Information Commission treating them as public authorities."
+            },
+            {
+              "label": "Misuse",
+              "text": "Frivolous or vexatious requests burden small offices."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Proactive disclosure",
+              "text": "Make section 4 the main channel; open data; third-party audit of disclosure."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Repeal the Official Secrets Act and place its security provisions in another law; a records office in each authority."
+            },
+            {
+              "label": "Commissions",
+              "text": "Timely, transparent appointments (2019 judgment); time limits for appeals."
+            },
+            {
+              "label": "Balance with privacy",
+              "text": "Apply section 8(2): disclose where public interest is larger."
+            },
+            {
+              "label": "Culture",
+              "text": "Train officers to treat information as held in trust; protect requesters."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A citizen seeks, under RTI, the list of beneficiaries of a housing scheme in a block, with amounts paid. The Block Development Officer wants to refuse, citing 'personal information' and the workload. As the appellate authority, decide. (15 marks)",
+          "steps": [
+            "Intro: transparency is the rule, exemption the exception; RTI serves accountability in welfare spending.",
+            "Law: beneficiary lists are public spending records, which section 4 expects to be published; the personal-information exemption protects private details, and section 8(2) allows disclosure in larger public interest.",
+            "Balance: give names, village, amount and instalment status; redact bank account and identity numbers.",
+            "Workload: no ground for refusal; publish the list on the notice board and website so that future requests are unnecessary.",
+            "Ethics: openness deters ghost beneficiaries; privacy respected through redaction.",
+            "Conclusion: disclose with redaction and move to proactive disclosure.",
+            "For 10 marks: merge balance and workload."
+          ],
+          "answer": "Information held by government belongs to citizens; disclosure is the default, exemptions are narrow, and proactive publication is the best compliance."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: RTI as a tool of transparency and accountability; wants provisions, successes, gaps."
+            },
+            {
+              "angle": "Critically examine: recent amendments and the personal-information exemption; wants both privacy and accountability arguments."
+            },
+            {
+              "angle": "Examine: Official Secrets Act against RTI; wants Second ARC view."
+            },
+            {
+              "angle": "Suggest: how to strengthen information sharing; wants proactive disclosure and records."
+            },
+            {
+              "angle": "Case study: an RTI request that is inconvenient, sensitive or apparently vexatious."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

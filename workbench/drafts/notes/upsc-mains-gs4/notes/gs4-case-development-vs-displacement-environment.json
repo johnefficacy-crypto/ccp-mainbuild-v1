@@ -1,0 +1,304 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-case-development-vs-displacement-environment",
+  "title": "Case studies: development versus displacement and environment",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "4ae26f49-1b68-4366-b3a3-becbe93c9abb",
+    "microtopic_name": "Case studies: development vs displacement/environment trade-offs"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Right to Fair Compensation and Transparency in Land Acquisition, Rehabilitation and Resettlement Act, 2013",
+    "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006",
+    "Panchayats (Extension to the Scheduled Areas) Act, 1996",
+    "Orissa Mining Corporation v. Ministry of Environment and Forests (Supreme Court, 2013)"
+  ],
+  "one_line": "Projects that displace people or damage ecology are decided by a sequence: need, alternatives, consent and consultation, fair compensation and rehabilitation before possession, then mitigation and monitoring; skipping a step is the ethical failure.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "sia",
+      "prompt": "What must precede acquisition under the 2013 Act?",
+      "answer": "Social Impact Assessment with public hearing, examined by an expert group.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "consent",
+      "prompt": "What consent does the 2013 Act require?",
+      "answer": "70% of affected families for public-private partnership projects and 80% for private companies; none for purely government projects.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "comp",
+      "prompt": "What is the compensation multiplier?",
+      "answer": "Market value multiplied by up to two in rural areas, plus 100% solatium; in effect up to four times in rural and twice in urban areas.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "niyamgiri",
+      "prompt": "What did the Niyamgiri judgment (2013) decide?",
+      "answer": "Gram Sabhas must decide whether mining affects their religious and cultural rights under the Forest Rights Act.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "order",
+      "prompt": "What is the mitigation hierarchy?",
+      "answer": "Avoid, minimise, restore, compensate.",
+      "section_key": "frame"
+    },
+    {
+      "key": "olga",
+      "prompt": "What did Olga Tellis (1985) hold?",
+      "answer": "Right to livelihood is part of Article 21; eviction needs fair procedure.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "rr",
+      "prompt": "When may possession be taken?",
+      "answer": "Only after compensation is paid and rehabilitation and resettlement entitlements are provided.",
+      "section_key": "frame"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Displacement",
+              "definition": "Loss of home, land or livelihood due to a project."
+            },
+            {
+              "term": "Rehabilitation and resettlement",
+              "definition": "Restoring livelihoods and community, not only paying cash."
+            },
+            {
+              "term": "Free, prior and informed consent",
+              "definition": "Agreement of affected communities before a decision, with full information."
+            },
+            {
+              "term": "Mitigation hierarchy",
+              "definition": "Avoid, minimise, restore, compensate."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "What these cases test",
+              "text": "Whether you treat the displaced as rights-holders, weigh irreversible loss properly, and still deliver development."
+            },
+            {
+              "label": "Values in tension",
+              "text": "Aggregate welfare against rights of a minority; present growth against future generations; national need against local voice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "frame",
+      "title": "Reusable answer frame",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Step",
+            "What to write",
+            "Tip"
+          ],
+          "rows": [
+            [
+              "1. Need",
+              "Is the project necessary; who benefits, who pays?",
+              "Accept development as legitimate"
+            ],
+            [
+              "2. Alternatives",
+              "Site, design, scale that displace or damage less",
+              "Avoid before compensate"
+            ],
+            [
+              "3. Stakeholders",
+              "Displaced families (landless too), tribal communities, project proponent, wider public, ecology, future generations",
+              "Include non-title-holders and women"
+            ],
+            [
+              "4. Law and consent",
+              "SIA, Gram Sabha, forest and environmental clearance",
+              "Name the statute"
+            ],
+            [
+              "5. Options",
+              "Proceed as is; cancel; modify with safeguards",
+              "Merits and demerits of each"
+            ],
+            [
+              "6. Decision",
+              "Usually modify: fair process, rehabilitation first, benefit-sharing",
+              "State conditions precisely"
+            ],
+            [
+              "7. Monitoring",
+              "Independent oversight; grievance cell; post-project audit",
+              "Shows follow-through"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Law, rule or ruling",
+            "Year",
+            "Cite it for"
+          ],
+          "rows": [
+            [
+              "Olga Tellis v. Bombay Municipal Corporation",
+              "1985",
+              "Livelihood in Article 21"
+            ],
+            [
+              "PESA",
+              "1996",
+              "Gram Sabha consultation in Scheduled Areas"
+            ],
+            [
+              "Samatha v. State of Andhra Pradesh",
+              "1997",
+              "Tribal land in Scheduled Areas not for private mining"
+            ],
+            [
+              "Narmada Bachao Andolan v. Union of India",
+              "2000",
+              "Dam allowed; rehabilitation to proceed pari passu"
+            ],
+            [
+              "Forest Rights Act",
+              "2006",
+              "Individual and community forest rights"
+            ],
+            [
+              "EIA Notification",
+              "2006",
+              "Environmental clearance; public hearing"
+            ],
+            [
+              "Land Acquisition Act (RFCTLARR)",
+              "2013",
+              "SIA, consent, compensation, rehabilitation"
+            ],
+            [
+              "Niyamgiri judgment",
+              "2013",
+              "Gram Sabha's decision"
+            ],
+            [
+              "Article 48A and 51A(g)",
+              "1976",
+              "Duty to protect environment"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Traps examiners penalise",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "One-sided answers",
+              "text": "Pure 'development first' or pure 'stop the project'."
+            },
+            {
+              "label": "Cash as cure",
+              "text": "Compensation without livelihood, housing, school and community."
+            },
+            {
+              "label": "Ignoring the landless",
+              "text": "Labourers, tenants and artisans lose work but hold no title."
+            },
+            {
+              "label": "Fake consent",
+              "text": "Hearings held without information or under pressure."
+            },
+            {
+              "label": "Using force early",
+              "text": "Police action before dialogue."
+            },
+            {
+              "label": "Forgetting ecology",
+              "text": "Displacement solved, forest or river ignored."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Worked case",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A State proposes a 600 MW hydropower dam that will give power to three districts and irrigate 40,000 hectares. It will submerge 11 villages (about 4,000 people, 70% tribal), a community forest and a sacred grove. Gram Sabhas of six villages have resolved against it; youth groups want jobs and are in favour. The company wants possession before the monsoon and the Chief Secretary wants 'no delay'. You are the Collector.",
+          "steps": [
+            "Stakeholders: displaced tribal and non-tribal families, landless and women; youth; downstream farmers and power consumers; company; State; forest and river.",
+            "Issues: public benefit against community rights and culture; consent; irreversibility; pressure of time; your duty under law.",
+            "Legal position: SIA and consent thresholds under the 2013 Act; Gram Sabha's role under PESA and the Forest Rights Act; forest and environmental clearance; possession only after rehabilitation.",
+            "Option 1, acquire now with police: fast; illegal without process, invites conflict and litigation; destroys trust.",
+            "Option 2, report that the project be dropped: respects resolutions; forgoes large public benefit; exceeds the Collector's role.",
+            "Option 3, lawful sequence with redesign: fresh, informed Gram Sabhas; examine lower dam height or alternate site to spare the grove and some villages; land-for-land, jobs and a share of revenue; rehabilitation completed before impoundment.",
+            "Choice: option 3; report honestly to the government that the monsoon deadline cannot lawfully be met and why.",
+            "Values: rule of law, empathy, intergenerational equity, courage of conviction, transparency."
+          ],
+          "answer": "Development is legitimate when alternatives are examined, affected communities are heard and consent taken as law requires, and rehabilitation is completed before anyone is moved."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "'Identify the ethical issues': wants rights, consent, equity, environment, not a narrative."
+            },
+            {
+              "angle": "'What options are available to you as Collector?': wants options within your authority."
+            },
+            {
+              "angle": "'How will you balance development and environment?': wants a decision rule and conditions."
+            },
+            {
+              "angle": "'How will you handle the protest?': wants dialogue first, force last, grievance redress."
+            },
+            {
+              "angle": "Variants: mining lease, highway through a forest, slum clearance for a metro, industrial corridor on farm land."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

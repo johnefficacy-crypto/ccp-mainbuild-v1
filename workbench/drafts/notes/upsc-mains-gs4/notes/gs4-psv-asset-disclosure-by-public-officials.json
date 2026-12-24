@@ -1,0 +1,360 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-psv-asset-disclosure-by-public-officials",
+  "title": "Asset disclosure by public officials",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Public/Civil Service Values and Ethics in Public Administration",
+    "topic_id": "bf56c652-4e0a-4155-9637-3f918cf444a6",
+    "microtopic_id": "b2545f36-e1f2-4ec0-88cc-7d741dcc44d7",
+    "microtopic_name": "Asset disclosure by public officials"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "All India Services (Conduct) Rules, 1968 (as amended 2014), Rule 16; Central Civil Services (Conduct) Rules, 1964, Rule 18",
+    "Lokpal and Lokayuktas Act, 2013, section 44 (as amended 2016)",
+    "Union of India v. Association for Democratic Reforms (Supreme Court, 2002); Lok Prahari v. Union of India (2018)",
+    "Representation of the People Act, 1951, sections 33A, 75A and 125A"
+  ],
+  "one_line": "Declaring assets and liabilities lets the public and the vigilance system detect unexplained wealth and conflicts of interest; India requires it of civil servants, candidates, legislators and ministers, with uneven public access and weak verification.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "rule16",
+      "prompt": "Which rule requires all-India service officers to declare property?",
+      "answer": "Rule 16, AIS (Conduct) Rules, 1968: return on first appointment, annual immovable property return, and report of transactions above set limits.",
+      "section_key": "core"
+    },
+    {
+      "key": "s44",
+      "prompt": "What does section 44 of the Lokpal Act require?",
+      "answer": "Every public servant declares assets and liabilities in the manner prescribed; the 2016 amendment left form and manner to the Central Government.",
+      "section_key": "core"
+    },
+    {
+      "key": "adr",
+      "prompt": "Which judgment made candidates disclose assets?",
+      "answer": "Union of India v. ADR (2002), affirmed in PUCL v. Union of India (2003): voters' right to know under Article 19(1)(a).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "lokprahari",
+      "prompt": "What did Lok Prahari (2018) add?",
+      "answer": "Candidates must disclose sources of income of self, spouse and dependants.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s75a",
+      "prompt": "What does section 75A of the RP Act, 1951 require?",
+      "answer": "Elected members declare assets and liabilities to the Speaker or Chairman within 90 days of taking their seat.",
+      "section_key": "core"
+    },
+    {
+      "key": "da",
+      "prompt": "Which offence does unexplained wealth point to?",
+      "answer": "Criminal misconduct by illicit enrichment: section 13(1)(b), Prevention of Corruption Act, 1988 (as amended 2018).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "uncac",
+      "prompt": "Which treaty recommends asset declaration?",
+      "answer": "UN Convention against Corruption (2003), Articles 8(5) and 52(5); India ratified in 2011.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Asset disclosure",
+              "definition": "A periodic statement by an office-holder of assets, liabilities and often income and interests."
+            },
+            {
+              "term": "Disproportionate assets",
+              "definition": "Wealth beyond known lawful sources of income; evidence of illicit enrichment."
+            },
+            {
+              "term": "Public disclosure",
+              "definition": "Declaration open to citizens, as with candidates' affidavits."
+            },
+            {
+              "term": "Confidential disclosure",
+              "definition": "Declaration filed with the employer or an oversight body only."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Civil servants",
+              "text": "AIS Rule 16 and CCS Rule 18; annual immovable property return due by 31 January."
+            },
+            {
+              "label": "Candidates",
+              "text": "Form 26 affidavit; false statement punishable under section 125A, RP Act."
+            },
+            {
+              "label": "Legislators and ministers",
+              "text": "Section 75A; Code of Conduct for Ministers (declaration to the Prime Minister or Chief Minister)."
+            },
+            {
+              "label": "Judges",
+              "text": "Declaration to the Chief Justice under a 1997 Full Court resolution; public posting voluntary since 2009."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Why disclose",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Purpose",
+            "How disclosure serves it",
+            "In administration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Deterrence",
+              "Wealth must be explained",
+              "Annual return compared year on year",
+              "Benami holdings escape"
+            ],
+            [
+              "Detection",
+              "Baseline for disproportionate-assets cases",
+              "CBI and vigilance use returns as evidence",
+              "Returns rarely verified"
+            ],
+            [
+              "Conflict of interest",
+              "Shows shareholdings and business links",
+              "Officer recused from a file on a firm he holds shares in",
+              "Interests of relatives not always covered"
+            ],
+            [
+              "Informed voting",
+              "Voter knows the candidate's wealth and liabilities",
+              "Affidavits published by the Election Commission",
+              "No routine check of truthfulness"
+            ],
+            [
+              "Public trust",
+              "Openness signals nothing to hide",
+              "Property returns of IAS officers placed online by DoPT",
+              "Privacy and security concerns"
+            ],
+            [
+              "Accountability over time",
+              "Growth of assets during tenure visible",
+              "Comparison of successive affidavits by civil society",
+              "No statutory body to act on it"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "AIS (Conduct) Rules, Rule 16",
+              "1968",
+              "Civil servants' returns"
+            ],
+            [
+              "Union of India v. ADR",
+              "2002",
+              "Voter's right to know"
+            ],
+            [
+              "PUCL v. Union of India",
+              "2003",
+              "Struck down section 33B, RP Act"
+            ],
+            [
+              "UN Convention against Corruption",
+              "2003",
+              "International standard"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Ethical framework for ministers and legislators; disclosure of interests"
+            ],
+            [
+              "Lokpal and Lokayuktas Act, section 44",
+              "2013",
+              "Statutory duty; amended 2016"
+            ],
+            [
+              "Benami Transactions (Prohibition) Amendment Act",
+              "2016",
+              "Confiscation of benami property"
+            ],
+            [
+              "Lok Prahari v. Union of India",
+              "2018",
+              "Sources of income"
+            ],
+            [
+              "Karikho Kri v. Nuney Tayang",
+              "2024",
+              "Candidate need not list every movable item unless of high value: privacy has a place"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "status",
+      "title": "Dated position",
+      "blocks": [
+        {
+          "type": "figures",
+          "items": [
+            {
+              "key": "judges-assets",
+              "claim": "Supreme Court judges' assets on the Court's website",
+              "value": "Full Court resolved on 1 April 2025 that judges' asset statements be placed in the public domain",
+              "as_of": "2025-04-01",
+              "revised_at": "2026-12-13T10:00:00+05:30",
+              "stale_by": "2027-06-01",
+              "institution": "Supreme Court of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "No verification",
+              "text": "Returns are filed, seldom scrutinised."
+            },
+            {
+              "label": "Benami and family holdings",
+              "text": "Assets parked with relatives or shell entities."
+            },
+            {
+              "label": "Privacy versus transparency",
+              "text": "Officials cite security and Puttaswamy (2017); courts weigh public interest."
+            },
+            {
+              "label": "Uneven coverage",
+              "text": "Candidates disclose publicly; civil servants mostly to the employer."
+            },
+            {
+              "label": "Weak sanction",
+              "text": "Delay or false return rarely penalised."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Done",
+              "text": "Online filing of property returns; affidavits on the Election Commission site."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Register of interests for legislators; Ethics Commissioner for each House."
+            },
+            {
+              "label": "Verify",
+              "text": "Random audit of returns matched with income tax, land and company records."
+            },
+            {
+              "label": "Extend",
+              "text": "Declarations of interests, not only assets; cover spouse and dependants with safeguards."
+            },
+            {
+              "label": "Sanction",
+              "text": "Time-bound penalty for non-filing; a false return treated as misconduct."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "While scrutinising property returns, a vigilance officer notices that a senior engineer's declared assets are modest, but his wife's brother has bought four flats in three years. The engineer says a relative's assets are not his concern. Examine the ethical issues and the course of action. (15 marks)",
+          "steps": [
+            "Intro: disclosure exists to detect illicit enrichment and conflicts; its letter can be evaded.",
+            "Issues: possible benami holding; integrity of the return; presumption of innocence; privacy of a third party.",
+            "Law: Rule 16 or 18; Prevention of Corruption Act, section 13(1)(b); Benami Act, 2016.",
+            "Options: accept the return (formal compliance, purpose defeated); open a discreet verification with tax and registration records (proportionate); raid (premature).",
+            "Course: preliminary verification with approval, record reasons, refer to the competent authority if sources are unexplained; fairness to the officer throughout.",
+            "Conclusion: disclosure without verification is ritual.",
+            "For 10 marks: drop the options step."
+          ],
+          "answer": "Asset disclosure builds trust only when declarations are verified and unexplained wealth has consequences."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: asset disclosure as a tool of probity; wants purposes, legal frame and gaps."
+            },
+            {
+              "angle": "Examine: right to privacy of public officials against the public's right to know; wants both, with case law."
+            },
+            {
+              "angle": "Critically analyse: effectiveness of candidates' affidavits; wants verification and sanction gaps."
+            },
+            {
+              "angle": "Suggest: reforms to make declarations meaningful; wants Second ARC and verification."
+            },
+            {
+              "angle": "Case study: unexplained wealth of an official or relative."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

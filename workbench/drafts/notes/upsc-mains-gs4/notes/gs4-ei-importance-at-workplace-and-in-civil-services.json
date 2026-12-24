@@ -1,0 +1,337 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ei-importance-at-workplace-and-in-civil-services",
+  "title": "Emotional intelligence in administration and governance",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Emotional Intelligence",
+    "topic_id": "df035ec2-fb7c-4b6f-aa3b-26436d846111",
+    "microtopic_id": "df4beaae-e368-4121-ae6b-7f3081679cb5",
+    "microtopic_name": "Importance of EI at the workplace and in civil services"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "Daniel Goleman, Emotional Intelligence (1995) and Working with Emotional Intelligence (1998)",
+    "Second Administrative Reforms Commission, 10th Report: Refurbishing of Personnel Administration (2008)",
+    "National Programme for Civil Services Capacity Building (Mission Karmayogi), 2020"
+  ],
+  "one_line": "Civil servants work under pressure, with distressed citizens, political executives and large teams; emotional intelligence improves decisions, public dealing, crisis handling and leadership, provided it is tied to integrity.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "why",
+      "prompt": "Give three reasons EI matters more in public service than in most jobs.",
+      "answer": "Decisions affect vulnerable people; the officer faces conflicting pressures; authority must be exercised without alienating the public.",
+      "section_key": "core"
+    },
+    {
+      "key": "utilities",
+      "prompt": "List five uses of EI in administration.",
+      "answer": "Better decisions under stress, citizen-centric service, conflict and crowd management, team leadership and motivation, and handling political pressure with composure.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "burnout",
+      "prompt": "What is burnout?",
+      "answer": "Emotional exhaustion, detachment and reduced sense of achievement from prolonged work stress.",
+      "section_key": "issues"
+    },
+    {
+      "key": "labour",
+      "prompt": "What is emotional labour?",
+      "answer": "Managing one's displayed emotions as part of the job (Hochschild, 1983), as nurses, police and counter staff must.",
+      "section_key": "core"
+    },
+    {
+      "key": "learn",
+      "prompt": "Can EI be developed?",
+      "answer": "Yes, through feedback, reflection, mentoring and practice; it tends to rise with experience.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "limit",
+      "prompt": "What is the main caution about EI?",
+      "answer": "It is morally neutral: without integrity it becomes manipulation or impression management.",
+      "section_key": "issues"
+    },
+    {
+      "key": "karmayogi",
+      "prompt": "Which programme includes behavioural competencies for officials?",
+      "answer": "Mission Karmayogi (2020), through the iGOT Karmayogi platform.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Emotional intelligence",
+              "definition": "Ability to perceive, understand and manage emotions in self and others."
+            },
+            {
+              "term": "Emotional labour",
+              "definition": "Effort of displaying the emotion the role requires."
+            },
+            {
+              "term": "Resilience",
+              "definition": "Capacity to recover from setback and keep functioning."
+            },
+            {
+              "term": "Burnout",
+              "definition": "Exhaustion, cynicism and inefficacy from chronic stress."
+            },
+            {
+              "term": "Emotional contagion",
+              "definition": "The spread of a leader's mood through a team."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus",
+              "text": "'utilities and application in administration and governance'."
+            },
+            {
+              "label": "See also",
+              "text": "The notes on models of EI, on self-awareness and self-management, and on social awareness."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Utilities in administration",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Area",
+            "How EI helps",
+            "Illustration",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Decision making",
+              "Keeps fear, anger and ego out of judgement",
+              "Not signing a punitive order in anger",
+              "Does not replace knowledge of rules"
+            ],
+            [
+              "Public dealing",
+              "Empathy and patience with the distressed",
+              "Hearing out a bereaved family before explaining procedure",
+              "Time pressure at counters"
+            ],
+            [
+              "Crisis and law and order",
+              "Reading and calming collective emotion",
+              "Negotiating with agitators before using force",
+              "Some situations still need force"
+            ],
+            [
+              "Team leadership",
+              "Motivating, giving feedback, sharing credit",
+              "Debrief without blame after a failed operation",
+              "Short tenures"
+            ],
+            [
+              "Political interface",
+              "Firm and respectful 'no'",
+              "Explaining to a legislator why a request is against rules, and what can be done",
+              "May still invite transfer"
+            ],
+            [
+              "Personal well-being",
+              "Managing stress; work-life balance",
+              "Seeking help early",
+              "Stigma around counselling"
+            ],
+            [
+              "Negotiation and coordination",
+              "Understanding the other side's interests",
+              "Inter-departmental convergence for a mission",
+              "Institutional turf remains"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Goleman, Working with Emotional Intelligence",
+              "1998",
+              "EI competencies and job performance"
+            ],
+            [
+              "Hochschild, The Managed Heart",
+              "1983",
+              "Emotional labour"
+            ],
+            [
+              "Second ARC, 10th Report",
+              "2008",
+              "Training and performance appraisal reform"
+            ],
+            [
+              "Mission Karmayogi",
+              "2020",
+              "Behavioural competencies"
+            ],
+            [
+              "Sardar Patel",
+              "1947 to 1949",
+              "Integration of States through persuasion and firmness"
+            ],
+            [
+              "Gandhi at Noakhali",
+              "1946 to 1947",
+              "Calming communal passions by presence and listening"
+            ],
+            [
+              "E. Sreedharan",
+              "—",
+              "Team morale and punctuality as leadership tools"
+            ],
+            [
+              "Aristotle on anger",
+              "4th c. BCE",
+              "Right degree, time, purpose"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Stressful conditions",
+              "text": "Long hours, hostile publics, frequent transfers."
+            },
+            {
+              "label": "Hierarchy and insensitivity",
+              "text": "Rank used to silence; rude dealing with citizens."
+            },
+            {
+              "label": "Not assessed",
+              "text": "Recruitment and appraisal weigh knowledge and output more than temperament."
+            },
+            {
+              "label": "Manipulative use",
+              "text": "Charm to please superiors or deflect accountability."
+            },
+            {
+              "label": "Burnout",
+              "text": "Police and health staff especially; affects conduct towards citizens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Selection",
+              "text": "Case studies and interview probe composure and empathy."
+            },
+            {
+              "label": "Training",
+              "text": "Role play, reflective practice, mentoring; modules at LBSNAA and State academies."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Multi-source feedback in appraisal."
+            },
+            {
+              "label": "Work conditions",
+              "text": "Leave, counselling, reasonable hours for police and field staff."
+            },
+            {
+              "label": "Values first",
+              "text": "EI taught with ethics, so that skill serves public interest."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A young Sub-Divisional Officer is efficient but short-tempered: staff avoid giving her bad news, a clerk has sought transfer, and a delegation of farmers walked out of her office. As her Collector, explain why emotional intelligence matters and how she can build it. (15 marks)",
+          "steps": [
+            "Intro: define EI; competence without it is under-used.",
+            "Costs seen: information blocked (staff hide problems), morale down, citizens alienated, risk of a law-and-order flare-up.",
+            "Why it matters in administration: decisions, public dealing, team, crisis.",
+            "Mentoring: honest feedback in private; identify triggers; pause before responding; listening practice; meet the farmers again.",
+            "Systems: weekly open house, anonymous staff feedback, recognise her strengths.",
+            "Conclusion: EI turns her ability into results through people.",
+            "For 10 marks: merge mentoring and systems."
+          ],
+          "answer": "Emotional intelligence converts a civil servant's knowledge and authority into cooperation from citizens, colleagues and political masters."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: utility of EI in administration and governance; wants areas with examples."
+            },
+            {
+              "angle": "Explain: how EI helps in resolving ethical dilemmas; wants composure, empathy, perspective."
+            },
+            {
+              "angle": "Examine: 'EI is more important than IQ for an administrator'; wants balance."
+            },
+            {
+              "angle": "Suggest: how EI can be developed in civil servants; wants selection, training, culture."
+            },
+            {
+              "angle": "Case study: a capable but abrasive officer; stress and burnout in a team."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

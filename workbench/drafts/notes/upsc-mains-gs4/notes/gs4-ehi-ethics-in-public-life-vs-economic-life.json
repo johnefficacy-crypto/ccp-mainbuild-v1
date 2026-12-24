@@ -1,0 +1,333 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-ehi-ethics-in-public-life-vs-economic-life",
+  "title": "Ethics in public life and in economic life",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Ethics and Human Interface",
+    "topic_id": "a0e0b5e8-61dc-4b6b-9635-7e8715cdb81e",
+    "microtopic_id": "86e91925-ade1-46a6-9f3f-ee232619cec4",
+    "microtopic_name": "Ethics in public life vs economic life"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "Committee on Standards in Public Life (Nolan Committee, UK), First Report (1995)",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Companies Act, 2013 (sections 135 and 166)"
+  ],
+  "one_line": "Public life rests on trust held for others and demands accountability and impartiality; economic life rests on voluntary exchange and demands fair dealing; trouble starts when market logic enters office or power enters markets.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "trust",
+      "prompt": "What is the basis of ethics in public life?",
+      "answer": "Public office is a trust: power is held on behalf of citizens and must be used only in the public interest.",
+      "section_key": "core"
+    },
+    {
+      "key": "market",
+      "prompt": "What is the basis of ethics in economic life?",
+      "answer": "Voluntary exchange for mutual gain, bounded by honesty, promise-keeping, fair competition and no harm to third parties.",
+      "section_key": "core"
+    },
+    {
+      "key": "nolan",
+      "prompt": "Which report lists seven principles of public life?",
+      "answer": "Nolan Committee, UK, 1995.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "s166",
+      "prompt": "Which provision sets directors' duties in India?",
+      "answer": "Section 166, Companies Act, 2013: act in good faith for members, employees, community and environment.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "csr",
+      "prompt": "What does section 135 require?",
+      "answer": "Qualifying companies spend at least 2% of average net profit of the three preceding years on CSR.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "friedman",
+      "prompt": "What was Friedman's position on business responsibility?",
+      "answer": "In 1970 he argued that the social responsibility of business is to increase profits within the rules of the game.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "trusteeship",
+      "prompt": "What is Gandhi's trusteeship?",
+      "answer": "The wealthy hold surplus wealth as trustees for society, not as absolute owners.",
+      "section_key": "dimensions"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Public life",
+              "definition": "Conduct of those who hold public office or spend public money, and of citizens in civic roles."
+            },
+            {
+              "term": "Economic life",
+              "definition": "Conduct in production, exchange, employment and consumption."
+            },
+            {
+              "term": "Private relationships",
+              "definition": "Family and friendship, governed by affection, loyalty and confidentiality."
+            },
+            {
+              "term": "Fiduciary duty",
+              "definition": "The duty to act for another's benefit and not one's own."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Syllabus anchor",
+              "text": "'Ethics in private and public relationships' under Ethics and Human Interface."
+            },
+            {
+              "label": "Key difference",
+              "text": "Public office owes impartiality to all; a market actor may prefer its own interest but not deceive or coerce."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Two spheres compared",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Aspect",
+            "Public life",
+            "Economic life"
+          ],
+          "rows": [
+            [
+              "Guiding end",
+              "Public interest",
+              "Legitimate private gain with social responsibility"
+            ],
+            [
+              "Core values",
+              "Integrity, impartiality, accountability, openness",
+              "Honesty, fair price, promise-keeping, quality"
+            ],
+            [
+              "Accountable to",
+              "Legislature, courts, audit, citizens",
+              "Shareholders, regulators, consumers, employees"
+            ],
+            [
+              "Typical failure",
+              "Corruption, nepotism, abuse of discretion",
+              "Fraud, cartels, adulteration, exploitation of labour"
+            ],
+            [
+              "Rule source",
+              "Constitution, conduct rules, RTI Act",
+              "Contract and company law, consumer and competition law"
+            ],
+            [
+              "Thinker",
+              "Weber: impersonal, rule-bound official",
+              "Friedman (1970) versus stakeholder view and Gandhi's trusteeship"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Where they meet",
+              "text": "Procurement, regulation, licensing, public-private partnerships and post-retirement jobs."
+            },
+            {
+              "label": "Private relationships",
+              "text": "Loyalty to family is a virtue at home and nepotism in office; keep the two apart."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Nolan Committee principles",
+              "1995",
+              "Standard list for public life"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 4",
+              "1968",
+              "No use of position to secure jobs for family"
+            ],
+            [
+              "Companies Act, section 166",
+              "2013",
+              "Directors' duty to stakeholders"
+            ],
+            [
+              "Companies Act, section 135",
+              "2013",
+              "Statutory CSR: 2% of average net profit"
+            ],
+            [
+              "Competition Act",
+              "2002",
+              "Cartels and abuse of dominance as market wrongs"
+            ],
+            [
+              "Consumer Protection Act",
+              "2019",
+              "Unfair trade practice; misleading advertisement"
+            ],
+            [
+              "Gandhi: seven social sins",
+              "1925",
+              "'Commerce without morality', 'politics without principle'"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Collusive corruption links business and office"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Crony capitalism",
+              "text": "Business gains through access to power, not competition."
+            },
+            {
+              "label": "Revolving door",
+              "text": "Officials join firms they regulated; regulators recruited from industry."
+            },
+            {
+              "label": "Marketisation of office",
+              "text": "Postings, licences and information treated as tradeable goods."
+            },
+            {
+              "label": "Private virtue, public vice",
+              "text": "Loyalty to kin and caste carried into official decisions."
+            },
+            {
+              "label": "Externalities",
+              "text": "Pollution and unsafe products pass costs to those outside the transaction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Conduct rules",
+              "text": "Declare interests, recuse, observe the cooling-off period before commercial employment."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Treat collusive bribery as a special offence with a reversed burden of proof."
+            },
+            {
+              "label": "Transparency",
+              "text": "E-procurement, open contracts, RTI section 4 disclosure."
+            },
+            {
+              "label": "Business side",
+              "text": "Independent directors, whistle-blower mechanism (section 177), responsible business conduct guidelines (2019)."
+            },
+            {
+              "label": "Citizen side",
+              "text": "Ethical consumption and investor pressure reward clean firms."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A Secretary to Government is offered, six months before retirement, a board seat in a firm whose licence application is on her desk. Analyse using the distinction between ethics in public life and in economic life. (15 marks)",
+          "steps": [
+            "Intro: public office is a trust; the market rewards self-interest; the two logics must not mix.",
+            "Issue: conflict of interest, real and apparent; the offer could be a deferred reward.",
+            "Public-life standard: Nolan integrity and objectivity; conduct rules require disclosure and recusal; cooling-off rules restrict post-retirement commercial employment.",
+            "Economic-life standard: the firm may recruit talent, but not while a decision is pending.",
+            "Course: decline or defer, report the offer in writing, recuse from the file, let a colleague decide on merits.",
+            "Conclusion: what is ordinary in business is improper in office when a decision is pending.",
+            "For 10 marks: merge the two standards into one head."
+          ],
+          "answer": "The same offer is a fair bargain between private parties and a breach of trust when one party holds public power."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Distinguish: ethics in private and public relationships; wants values of each and where they conflict."
+            },
+            {
+              "angle": "Discuss: can public servants keep private and public life separate; wants examples of spill-over."
+            },
+            {
+              "angle": "Examine: crony capitalism as an ethical failure; wants both the office-holder's and the firm's duty."
+            },
+            {
+              "angle": "Comment: 'business of business is business'; wants Friedman against trusteeship and section 135."
+            },
+            {
+              "angle": "Case study: post-retirement job, gift from a contractor, or relative as a bidder."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

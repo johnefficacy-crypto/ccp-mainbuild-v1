@@ -1,0 +1,336 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-prob-constitutional-morality",
+  "title": "Constitutional morality",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Probity in Governance",
+    "topic_id": "f391012f-2501-43ff-8f7f-9299ec475a24",
+    "microtopic_id": "cabfe4d1-1f6d-4164-8209-16b3d6c15e57",
+    "microtopic_name": "'Constitutional morality'"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constituent Assembly Debates, 4 November 1948 (B. R. Ambedkar, quoting George Grote)",
+    "Navtej Singh Johar v. Union of India (Supreme Court, 2018)",
+    "Government of NCT of Delhi v. Union of India (2018)",
+    "Indian Young Lawyers Association v. State of Kerala (2018)"
+  ],
+  "one_line": "Constitutional morality is fidelity to the Constitution's values and procedures over popular feeling or convenience. Ambedkar meant self-restraint and respect for forms; courts since 2009 test laws and customs against it.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "grote",
+      "prompt": "Who coined 'constitutional morality'?",
+      "answer": "George Grote, the historian of Greece; Ambedkar quoted him in the Constituent Assembly on 4 November 1948.",
+      "section_key": "core"
+    },
+    {
+      "key": "ambedkar",
+      "prompt": "What did Ambedkar say of it?",
+      "answer": "It is not a natural sentiment and has to be cultivated; democracy in India is 'only a top-dressing' on soil that is essentially undemocratic.",
+      "section_key": "core"
+    },
+    {
+      "key": "naz",
+      "prompt": "Which judgment first used it against popular morality?",
+      "answer": "Naz Foundation v. Government of NCT of Delhi (Delhi High Court, 2009).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "navtej",
+      "prompt": "What did Navtej Johar (2018) hold?",
+      "answer": "Section 377 IPC was read down for consenting adults; constitutional morality, not social morality, guides the Court.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "nct",
+      "prompt": "How was it used in the NCT of Delhi case (2018)?",
+      "answer": "As a duty of constitutional functionaries to act with restraint and in a spirit of collaboration.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "sabarimala",
+      "prompt": "What is the status of the Sabarimala ruling?",
+      "answer": "The 2018 majority allowed entry of women of all ages; in 2019 a review Bench referred wider questions on religious freedom to a larger Bench.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "critic",
+      "prompt": "What is the main criticism?",
+      "answer": "The term is undefined and can let judges substitute their own morality; the then Attorney General called it dangerous in 2018.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Constitutional morality",
+              "definition": "Adherence to the core principles and procedures of the Constitution in letter and spirit."
+            },
+            {
+              "term": "Social (popular) morality",
+              "definition": "Prevailing views of the majority on right and wrong."
+            },
+            {
+              "term": "Transformative constitutionalism",
+              "definition": "The Constitution as an instrument to change an unequal society."
+            },
+            {
+              "term": "Self-restraint",
+              "definition": "Holders of power not using it to its legal limit."
+            },
+            {
+              "term": "Constitutional convention",
+              "definition": "Unwritten practice treated as binding by those who operate the Constitution."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Two senses",
+              "text": "Procedural (Ambedkar): respect for forms, criticism and opposition. Substantive (courts): Preamble values prevail over custom."
+            },
+            {
+              "label": "Anchors",
+              "text": "Preamble; Articles 14, 15, 19, 21, 25."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "How it has been used",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Use",
+            "Case or source",
+            "Point",
+            "Limitation or counter-view"
+          ],
+          "rows": [
+            [
+              "Limits on majority feeling",
+              "Naz Foundation (2009); Navtej Johar (2018)",
+              "Rights of a minority do not depend on public approval",
+              "Courts ahead of society may lack acceptance"
+            ],
+            [
+              "Gender equality",
+              "Joseph Shine v. Union of India (2018)",
+              "Adultery offence struck down",
+              "Not re-enacted in the Bharatiya Nyaya Sanhita, 2023"
+            ],
+            [
+              "Religion and equality",
+              "Indian Young Lawyers Association (2018)",
+              "Exclusion of women tested against dignity",
+              "Dissent of Justice Indu Malhotra: courts should not judge the rationality of faith; reference pending"
+            ],
+            [
+              "Conduct of constitutional offices",
+              "NCT of Delhi (2018)",
+              "Restraint and collaboration between Lieutenant Governor and elected government",
+              "Does not settle specific disputes"
+            ],
+            [
+              "Integrity in politics",
+              "Manoj Narula v. Union of India (2014)",
+              "Prime Minister expected not to choose ministers facing serious criminal charges",
+              "Advice, not a bar"
+            ],
+            [
+              "For the civil servant",
+              "Oath; conduct rules",
+              "Constitution above custom, party or personal belief",
+              "Needs courage and institutional backing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Grote, History of Greece",
+              "19th c.",
+              "Origin: reverence for the forms of the constitution"
+            ],
+            [
+              "Ambedkar, 4 November 1948",
+              "1948",
+              "Must be cultivated"
+            ],
+            [
+              "Ambedkar, 25 November 1949",
+              "1949",
+              "Abandon the 'grammar of anarchy'; avoid hero-worship"
+            ],
+            [
+              "Kesavananda Bharati v. State of Kerala",
+              "1973",
+              "Basic structure: limits on power"
+            ],
+            [
+              "S. R. Bommai v. Union of India",
+              "1994",
+              "Secularism; limits on Article 356"
+            ],
+            [
+              "Naz Foundation (Delhi High Court)",
+              "2009",
+              "First modern use"
+            ],
+            [
+              "Manoj Narula v. Union of India",
+              "2014",
+              "Constitutional trust"
+            ],
+            [
+              "Navtej Singh Johar v. Union of India",
+              "2018",
+              "Constitutional over social morality"
+            ],
+            [
+              "Kantaru Rajeevaru v. Indian Young Lawyers Association",
+              "2019",
+              "Reference to a larger Bench"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Debates and concerns",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Vagueness",
+              "text": "No settled definition; content varies by Bench."
+            },
+            {
+              "label": "Counter-majoritarian worry",
+              "text": "Unelected judges overriding legislatures and community practice."
+            },
+            {
+              "label": "Faith and equality",
+              "text": "Essential religious practices against individual dignity; reasonable people differ."
+            },
+            {
+              "label": "Selective invocation",
+              "text": "Political actors cite it against opponents and ignore it in office."
+            },
+            {
+              "label": "Weak conventions",
+              "text": "Defections, delayed decisions by constitutional authorities, ordinance route."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Tie it to text",
+              "text": "Preamble, Fundamental Rights and basic structure as its content."
+            },
+            {
+              "label": "Judicial discipline",
+              "text": "Larger Benches to settle its scope; reasoned use."
+            },
+            {
+              "label": "Institutions",
+              "text": "Conventions for Governors, Speakers and others codified or followed."
+            },
+            {
+              "label": "Civic education",
+              "text": "Constitutional literacy in schools and training academies."
+            },
+            {
+              "label": "For officials",
+              "text": "Decide by constitutional values where custom or pressure points elsewhere; record reasons."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A village panchayat resolves that an inter-caste couple must leave the village; most residents support the resolution. As Sub-Divisional Magistrate, how does constitutional morality guide you? (15 marks)",
+          "steps": [
+            "Intro: define constitutional morality; contrast with social morality.",
+            "Constitutional position: adults' right to choose a partner is part of Article 21 (Lata Singh, 2006; Shakti Vahini, 2018); the resolution has no legal force.",
+            "Why not majority feeling: rights do not depend on local approval (Navtej Johar reasoning); Ambedkar on cultivating constitutional morality.",
+            "Action: protect the couple, warn and bind over those threatening, register cases if force is used, follow the preventive measures in Shakti Vahini.",
+            "Persuasion: meet elders, explain the law, use respected local voices; avoid humiliating the community.",
+            "Conclusion: the officer's oath is to the Constitution; persuasion accompanies enforcement.",
+            "For 10 marks: merge action and persuasion."
+          ],
+          "answer": "Constitutional morality asks every holder of public power to prefer the Constitution's values and procedures to popular feeling and personal convenience."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Explain: constitutional morality with judgments; wants Ambedkar's sense and the courts' sense."
+            },
+            {
+              "angle": "Critically examine: constitutional versus social morality; wants the counter-majoritarian objection too."
+            },
+            {
+              "angle": "Discuss: how constitutional morality can be upheld by public functionaries; wants restraint and conventions."
+            },
+            {
+              "angle": "Comment: on Ambedkar's 1948 statement; wants present relevance."
+            },
+            {
+              "angle": "Case study: custom or majority sentiment against an individual's rights."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-environmental-ethics",
+  "title": "Environmental ethics",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "31fb942c-7c86-4953-a7a9-f8621792076a",
+    "microtopic_name": "Environmental ethics"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Constitution of India: Articles 21, 48A and 51A(g)",
+    "Vellore Citizens' Welfare Forum v. Union of India (Supreme Court, 1996)",
+    "Rio Declaration on Environment and Development (1992)",
+    "World Commission on Environment and Development, Our Common Future (1987)"
+  ],
+  "one_line": "Environmental ethics extends moral concern to nature and to future generations; Indian courts have built it into Article 21 through the polluter-pays, precautionary and public-trust principles, and the hard cases set development against ecology.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "three",
+      "prompt": "Name the three positions in environmental ethics.",
+      "answer": "Anthropocentrism (nature for humans), biocentrism (all living beings have value), ecocentrism (ecosystems as wholes have value).",
+      "section_key": "core"
+    },
+    {
+      "key": "sd",
+      "prompt": "Define sustainable development.",
+      "answer": "Development that meets the needs of the present without compromising the ability of future generations to meet their own needs (Brundtland, 1987).",
+      "section_key": "core"
+    },
+    {
+      "key": "vellore",
+      "prompt": "What did Vellore Citizens (1996) hold?",
+      "answer": "Precautionary and polluter-pays principles are part of Indian environmental law.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "trust",
+      "prompt": "Which case brought the public trust doctrine?",
+      "answer": "M. C. Mehta v. Kamal Nath (1997).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "leopold",
+      "prompt": "State Leopold's land ethic.",
+      "answer": "A thing is right when it tends to preserve the integrity, stability and beauty of the biotic community; wrong when it tends otherwise (1949).",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "climate-right",
+      "prompt": "What did M. K. Ranjitsinh v. Union of India (2024) recognise?",
+      "answer": "A right to be free from the adverse effects of climate change, under Articles 14 and 21.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "ige",
+      "prompt": "What is intergenerational equity?",
+      "answer": "Each generation holds the earth in trust and must pass it on in no worse condition.",
+      "section_key": "core"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Anthropocentrism",
+              "definition": "Only humans have intrinsic value; nature has instrumental value."
+            },
+            {
+              "term": "Biocentrism",
+              "definition": "Every living being has value in itself."
+            },
+            {
+              "term": "Ecocentrism",
+              "definition": "Species, ecosystems and the biosphere have value; deep ecology (Naess, 1973)."
+            },
+            {
+              "term": "Sustainable development",
+              "definition": "Growth within ecological limits, fair to future generations."
+            },
+            {
+              "term": "Environmental justice",
+              "definition": "Fair sharing of environmental harms and benefits across class, caste, region."
+            },
+            {
+              "term": "Stewardship",
+              "definition": "Humans as caretakers, not owners, of nature."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Indian roots",
+              "text": "Isha Upanishad on taking only one's share; Bishnoi protection of trees; Chipko (1973)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Working principles",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Principle",
+            "Meaning",
+            "Indian anchor",
+            "Limitation"
+          ],
+          "rows": [
+            [
+              "Polluter pays",
+              "Polluter bears cost of harm and restoration",
+              "Indian Council for Enviro-Legal Action v. Union of India (1996)",
+              "Valuing damage is hard; cost passed to consumers"
+            ],
+            [
+              "Precautionary",
+              "Act against serious risk even without full proof",
+              "Vellore Citizens (1996)",
+              "Can block useful projects"
+            ],
+            [
+              "Public trust",
+              "State holds natural resources for the public",
+              "M. C. Mehta v. Kamal Nath (1997)",
+              "Does not say how to use them"
+            ],
+            [
+              "Absolute liability",
+              "Hazardous enterprise liable without exceptions",
+              "M. C. Mehta v. Union of India (Oleum gas, 1987)",
+              "Enforcement and insolvency"
+            ],
+            [
+              "Intergenerational equity",
+              "Rights of the unborn",
+              "State of Himachal Pradesh v. Ganesh Wood Products (1995)",
+              "Present poor also have claims"
+            ],
+            [
+              "Common but differentiated responsibilities",
+              "Rich countries bear more for climate",
+              "Rio Principle 7; Paris Agreement (2015)",
+              "Large emerging emitters contest their share"
+            ],
+            [
+              "Consent of affected communities",
+              "Those who live with the resource decide",
+              "Orissa Mining Corporation v. Ministry of Environment and Forests (Niyamgiri, 2013)",
+              "Slows national projects"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Leopold, A Sand County Almanac",
+              "1949",
+              "Land ethic"
+            ],
+            [
+              "Carson, Silent Spring",
+              "1962",
+              "Pesticides; birth of modern environmentalism"
+            ],
+            [
+              "Stockholm Conference",
+              "1972",
+              "First UN conference on human environment"
+            ],
+            [
+              "Chipko movement",
+              "1973",
+              "Community defence of forests"
+            ],
+            [
+              "Brundtland Report",
+              "1987",
+              "Sustainable development"
+            ],
+            [
+              "Rio Declaration",
+              "1992",
+              "Precaution, polluter pays, CBDR"
+            ],
+            [
+              "Paris Agreement",
+              "2015",
+              "Limit warming to well below 2°C; pursue 1.5°C"
+            ],
+            [
+              "Mission LiFE",
+              "2022",
+              "Lifestyle for Environment: individual behaviour"
+            ],
+            [
+              "M. K. Ranjitsinh v. Union of India",
+              "2024",
+              "Climate change and fundamental rights"
+            ],
+            [
+              "Gandhi (attributed)",
+              "—",
+              "Enough for everyone's need, not for everyone's greed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Development versus ecology",
+              "text": "Dams, mines and roads in forest and tribal areas."
+            },
+            {
+              "label": "Unequal burden",
+              "text": "The poor lose commons and breathe the worst air; they consume least."
+            },
+            {
+              "label": "Future discounting",
+              "text": "Present gains valued over later harms."
+            },
+            {
+              "label": "Global free-riding",
+              "text": "Each country gains by letting others cut emissions."
+            },
+            {
+              "label": "Weak compliance",
+              "text": "Impact assessments treated as formalities; post-clearance monitoring thin."
+            },
+            {
+              "label": "Consumerism",
+              "text": "Rising demand outpaces efficiency gains."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Legal",
+              "text": "Environment (Protection) Act, 1986; National Green Tribunal Act, 2010; Forest Rights Act, 2006."
+            },
+            {
+              "label": "Decision rule",
+              "text": "Avoid, minimise, restore, compensate, in that order; real public hearings."
+            },
+            {
+              "label": "Economic",
+              "text": "Price pollution; green accounting; payment for ecosystem services."
+            },
+            {
+              "label": "Equity",
+              "text": "Share benefits with affected communities; just transition for coal regions."
+            },
+            {
+              "label": "Individual",
+              "text": "Mission LiFE; reduce, reuse, recycle; officials leading by example."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "A proposed highway will cut travel time between two cities by half but passes through a tiger corridor. Re-routing adds ₹900 crore and two years. As Member-Secretary of the appraisal committee, what do you recommend? (15 marks)",
+          "steps": [
+            "Intro: development and environment both flow from Article 21; the question is how, not whether.",
+            "Values: public welfare from connectivity; intrinsic and ecological value of the corridor; intergenerational equity; public trust.",
+            "Principles: precaution (fragmentation may be irreversible); avoid before mitigate.",
+            "Options: clear as proposed (cheapest, irreversible harm); reject (loses welfare gain); re-route; elevated stretches and underpasses with independent monitoring.",
+            "Course: prefer re-routing or engineered crossings on scientific advice from the wildlife authority; cost is the price of an irreplaceable asset; record reasons; consult local communities.",
+            "Conclusion: irreversible ecological loss weighs more than recoverable cost and time.",
+            "For 10 marks: merge values and principles."
+          ],
+          "answer": "Environmental ethics asks that development count nature and future generations among its stakeholders."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Discuss: environmental ethics and its importance; wants positions and principles."
+            },
+            {
+              "angle": "Examine: development versus environment as an ethical dilemma; wants a decision rule."
+            },
+            {
+              "angle": "Comment: on a quotation about need and greed; wants consumption and equity."
+            },
+            {
+              "angle": "Analyse: climate justice between nations and generations; wants CBDR and intergenerational equity."
+            },
+            {
+              "angle": "Case study: clearance of a project, pollution by a major employer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-app-treating-juveniles-as-adults",
+  "title": "Treating juveniles as adults for heinous offences",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Applied Ethics and Case Studies",
+    "topic_id": "cbc75289-b379-474d-9db6-182778d9bed8",
+    "microtopic_id": "17f64329-2b4b-495c-8858-7644cb384bcc",
+    "microtopic_name": "Treating juveniles as adults"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "Juvenile Justice (Care and Protection of Children) Act, 2015 (sections 2(33), 15, 18(3), 19 to 21)",
+    "UN Convention on the Rights of the Child (1989), Articles 37 and 40",
+    "Barun Chandra Thakur v. Master Bholu (Supreme Court, 2022)",
+    "Committee on Amendments to Criminal Law (Justice J. S. Verma Committee), Report (2013)"
+  ],
+  "one_line": "Since 2015 a child of 16 to 18 accused of a heinous offence may be tried as an adult after a preliminary assessment; the debate sets accountability against the reformative basis of juvenile justice.",
+  "est_minutes": 7,
+  "remember": [
+    {
+      "key": "heinous",
+      "prompt": "What is a heinous offence under the Act?",
+      "answer": "An offence with minimum punishment of seven years or more (section 2(33)).",
+      "section_key": "core"
+    },
+    {
+      "key": "s15",
+      "prompt": "What does the Board assess under section 15?",
+      "answer": "The child's mental and physical capacity to commit the offence, ability to understand consequences, and the circumstances; with help from psychologists or other experts.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "court",
+      "prompt": "Who tries the child as an adult?",
+      "answer": "The Children's Court (a Sessions Court), which may itself decide that trial as an adult is not needed (section 19).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "s21",
+      "prompt": "What sentences are barred?",
+      "answer": "Death, and life imprisonment without possibility of release (section 21).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "safety",
+      "prompt": "Where is the child kept if tried as an adult?",
+      "answer": "In a place of safety till 21; then evaluated, and released or moved to jail for the rest of the term (sections 19 and 20).",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "verma",
+      "prompt": "What did the Verma Committee say (2013)?",
+      "answer": "It did not recommend lowering the age of juvenility from 18.",
+      "section_key": "value-adds"
+    },
+    {
+      "key": "shilpa",
+      "prompt": "What did Shilpa Mittal (2020) clarify?",
+      "answer": "An offence with maximum above seven years but no minimum of seven years is not 'heinous'; it is treated as 'serious'.",
+      "section_key": "value-adds"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Child in conflict with law",
+              "definition": "A person under 18 alleged or found to have committed an offence."
+            },
+            {
+              "term": "Preliminary assessment",
+              "definition": "The Board's inquiry into capacity and understanding; not a trial."
+            },
+            {
+              "term": "Doli incapax",
+              "definition": "Presumption that a child cannot form criminal intent; absolute below 7 (section 20, Bharatiya Nyaya Sanhita)."
+            },
+            {
+              "term": "Reformative justice",
+              "definition": "Aim of reintegrating the offender; restorative justice adds repair of harm to the victim."
+            },
+            {
+              "term": "Retributive justice",
+              "definition": "Punishment proportionate to the wrong."
+            },
+            {
+              "term": "Parens patriae",
+              "definition": "The State as guardian of those who cannot protect themselves."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Three categories",
+              "text": "Petty (up to 3 years), serious (3 to 7 years), heinous (minimum 7 years or more)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "Debates, both sides",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Issue",
+            "One view",
+            "Other view",
+            "Anchor"
+          ],
+          "rows": [
+            [
+              "Accountability",
+              "A 17-year-old who plans a brutal crime knows what he does; victims deserve justice",
+              "Punishment should fit the offender's maturity, not only the act",
+              "Section 15; demand after the December 2012 case"
+            ],
+            [
+              "Brain development",
+              "Maturity varies; individual assessment answers this",
+              "Adolescents are impulsive and open to reform; science gives no test to measure past mental state",
+              "Barun Chandra Thakur (2022): assessment is a delicate task; guidelines needed"
+            ],
+            [
+              "Deterrence",
+              "Fear of adult trial deters and stops adults using juveniles",
+              "Little evidence that harsher law deters adolescents; adult prisons harden them",
+              "Parliamentary Standing Committee (2015) advised against transfer"
+            ],
+            [
+              "International law",
+              "Act keeps safeguards: no death or life without release",
+              "CRC Committee opposes trying under-18s as adults",
+              "CRC Articles 37, 40; General Comment 24 (2019)"
+            ],
+            [
+              "Equality",
+              "Reasonable classification by age and gravity",
+              "Arbitrary: depends on a subjective assessment; affects poor children most",
+              "Article 14, 15(3)"
+            ],
+            [
+              "Victims",
+              "Law must not seem to shield grave offenders",
+              "Victims are served by rehabilitation that prevents re-offending",
+              "Restorative justice"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Convention on the Rights of the Child",
+              "1989",
+              "India acceded in 1992; child means under 18"
+            ],
+            [
+              "Juvenile Justice Act",
+              "2000",
+              "Uniform age of 18 for boys and girls"
+            ],
+            [
+              "Salil Bali v. Union of India",
+              "2013",
+              "Upheld 18 as the age"
+            ],
+            [
+              "Verma Committee",
+              "2013",
+              "Against lowering the age"
+            ],
+            [
+              "Subramanian Swamy v. Raju",
+              "2014",
+              "2000 Act could not be read down for grave offences"
+            ],
+            [
+              "Juvenile Justice Act",
+              "2015",
+              "Transfer system; in force 15 January 2016"
+            ],
+            [
+              "Shilpa Mittal v. State (NCT of Delhi)",
+              "2020",
+              "Meaning of 'heinous'"
+            ],
+            [
+              "Barun Chandra Thakur v. Master Bholu",
+              "2022",
+              "Standards for preliminary assessment"
+            ],
+            [
+              "NCPCR guidelines for preliminary assessment",
+              "2023",
+              "Procedure for Boards"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Assessment quality",
+              "text": "Few trained psychologists; reports vary between Boards."
+            },
+            {
+              "label": "Subjectivity",
+              "text": "'Ability to understand consequences' has no agreed measure."
+            },
+            {
+              "label": "Infrastructure",
+              "text": "Places of safety scarce; children end up near adult prisoners."
+            },
+            {
+              "label": "Root causes",
+              "text": "Poverty, neglect, school drop-out, exposure to violence."
+            },
+            {
+              "label": "Stigma",
+              "text": "Record of conviction survives for those tried as adults (section 24)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Standardise",
+              "text": "Follow the 2022 judgment and NCPCR guidelines; trained multi-disciplinary panels."
+            },
+            {
+              "label": "Presume in favour of the child",
+              "text": "Transfer only in clear cases; reasons recorded."
+            },
+            {
+              "label": "Reform inside",
+              "text": "Education, skills and counselling in places of safety; individual care plans."
+            },
+            {
+              "label": "Victims",
+              "text": "Support, compensation and voice in the process."
+            },
+            {
+              "label": "Prevention",
+              "text": "Child protection services, schooling, mental health, family support."
+            },
+            {
+              "label": "Review",
+              "text": "Collect data on outcomes of transferred cases."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You are Principal Magistrate of a Juvenile Justice Board. A boy aged 17 years 2 months is alleged, with two adults, to have committed murder during a robbery. He is a school drop-out from an abusive home with no prior record; the victim's family and local opinion demand that he be 'tried as a man'. How will you proceed? (15 marks)",
+          "steps": [
+            "Intro: the Act requires an individual assessment, not a response to public anger.",
+            "Stakeholders: the child, the victim's family, society, the co-accused adults.",
+            "Law: section 15 assessment of capacity, understanding and circumstances with experts; this is not a finding of guilt.",
+            "Factors: his role and planning; influence of the adults; mental health and background; social investigation report.",
+            "Options: transfer on gravity alone (contrary to the 2022 judgment); refuse on sympathy alone; reasoned decision on evidence. Either way: legal aid, victim's family heard and supported.",
+            "Conclusion: accountability and reform are both served by a reasoned, child-specific order.",
+            "For 10 marks: merge stakeholders and law."
+          ],
+          "answer": "The 2015 law keeps 18 as the age of childhood but lets gravity and maturity, assessed case by case, decide the forum; its fairness depends on the quality of that assessment."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Critically examine: trying 16 to 18 year olds as adults; wants both positions, law and safeguards."
+            },
+            {
+              "angle": "Discuss: reformative versus retributive justice for juveniles; wants theory and evidence."
+            },
+            {
+              "angle": "Analyse: preliminary assessment under section 15; wants difficulties and the 2022 ruling."
+            },
+            {
+              "angle": "Comment: age versus maturity as the test of responsibility; wants science and equality."
+            },
+            {
+              "angle": "Case study: Board member or police officer under public pressure."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

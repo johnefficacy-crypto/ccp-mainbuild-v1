@@ -1,0 +1,332 @@
+{
+  "schema": "ccp.topic_note/v1",
+  "card_code": "gs4-apt-integrity-versus-competence",
+  "title": "Integrity versus competence",
+  "subject": "upsc-cse-mains-gs4",
+  "topic_ref": {
+    "topic_name": "Aptitude and Foundational Values for Civil Service",
+    "topic_id": "d29b2716-a21d-4c96-b367-05ab46ef464c",
+    "microtopic_id": "668f065b-3b15-48ea-b637-e6a9da32bf2f",
+    "microtopic_name": "Integrity versus competence"
+  },
+  "exams": [
+    "upsc-cse"
+  ],
+  "provenance": "ai_drafted_reviewed",
+  "source_refs": [
+    "UPSC Civil Services (Main) Examination syllabus, General Studies Paper IV",
+    "Second Administrative Reforms Commission, 4th Report: Ethics in Governance (2007)",
+    "Second Administrative Reforms Commission, 10th Report: Refurbishing of Personnel Administration (2008)",
+    "Prevention of Corruption Act, 1988 (as amended 2018), section 17A"
+  ],
+  "one_line": "Integrity without competence is ineffective and competence without integrity is dangerous; public service needs both, but competence can be trained while integrity must be selected for and protected.",
+  "est_minutes": 6,
+  "remember": [
+    {
+      "key": "johnson",
+      "prompt": "What did Samuel Johnson say of integrity and knowledge?",
+      "answer": "'Integrity without knowledge is weak and useless, and knowledge without integrity is dangerous and dreadful.' (Rasselas, 1759)",
+      "section_key": "core"
+    },
+    {
+      "key": "three",
+      "prompt": "Name three levels of integrity.",
+      "answer": "Personal (honesty in private dealings), professional (standards of one's role) and institutional (systems that make honesty the norm).",
+      "section_key": "core"
+    },
+    {
+      "key": "comp",
+      "prompt": "What does competence include?",
+      "answer": "Knowledge, skill and judgement to achieve the purpose of the role efficiently.",
+      "section_key": "core"
+    },
+    {
+      "key": "s-17a",
+      "prompt": "What does section 17A of the Prevention of Corruption Act do?",
+      "answer": "Requires prior approval before inquiry into a decision taken in discharge of official duty (inserted 2018) to protect bona fide decisions.",
+      "section_key": "way-forward"
+    },
+    {
+      "key": "probity",
+      "prompt": "Integrity versus probity?",
+      "answer": "Integrity is the personal quality; probity is integrity shown and verifiable through procedure.",
+      "section_key": "core"
+    },
+    {
+      "key": "which",
+      "prompt": "If one must choose, which first?",
+      "answer": "Integrity: skill gaps can be filled by training or advice, but a clever dishonest officer turns skill against the public.",
+      "section_key": "dimensions"
+    },
+    {
+      "key": "honest-inaction",
+      "prompt": "What is the vice of the 'honest but ineffective' officer?",
+      "answer": "Avoiding decisions to stay safe; delay also harms the public.",
+      "section_key": "issues"
+    }
+  ],
+  "sections": [
+    {
+      "key": "core",
+      "title": "Core",
+      "blocks": [
+        {
+          "type": "key_terms",
+          "items": [
+            {
+              "term": "Integrity",
+              "definition": "Adherence to moral principle; one's conduct is the same seen or unseen."
+            },
+            {
+              "term": "Intellectual integrity",
+              "definition": "Honesty in reasoning: not bending facts to a wished-for conclusion."
+            },
+            {
+              "term": "Competence",
+              "definition": "The ability to do the job to the required standard."
+            },
+            {
+              "term": "Probity",
+              "definition": "Integrity demonstrated through transparent, verifiable conduct."
+            },
+            {
+              "term": "Efficiency versus effectiveness",
+              "definition": "Doing things right versus doing the right things."
+            }
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Johnson's line",
+              "text": "Integrity without knowledge is weak; knowledge without integrity is dangerous (Rasselas, 1759)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dimensions",
+      "title": "The four combinations",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Type of officer",
+            "Integrity",
+            "Competence",
+            "Result for the public"
+          ],
+          "rows": [
+            [
+              "Honest and able",
+              "High",
+              "High",
+              "Trust and delivery; the standard to aim for"
+            ],
+            [
+              "Honest but ineffective",
+              "High",
+              "Low",
+              "No theft, but delay, lapsed funds, poor service"
+            ],
+            [
+              "Able but dishonest",
+              "Low",
+              "High",
+              "Sophisticated corruption, hard to detect; most harmful"
+            ],
+            [
+              "Neither",
+              "Low",
+              "Low",
+              "Petty corruption and failure; easiest to catch"
+            ]
+          ]
+        },
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Why integrity first",
+              "text": "Dishonest skill scales harm; honest gaps can be covered by team, training and technology."
+            },
+            {
+              "label": "Why competence is also ethical",
+              "text": "Wasting public money through ignorance fails the duty of care."
+            },
+            {
+              "label": "Mutual support",
+              "text": "Competence gives the confidence to refuse improper demands; integrity gives competence its direction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "value-adds",
+      "title": "Value-adds for answers",
+      "blocks": [
+        {
+          "type": "table",
+          "columns": [
+            "Item",
+            "Year",
+            "Use it for"
+          ],
+          "rows": [
+            [
+              "Samuel Johnson, Rasselas",
+              "1759",
+              "Integrity and knowledge quotation"
+            ],
+            [
+              "AIS (Conduct) Rules, Rule 3",
+              "1968",
+              "Integrity and devotion to duty together"
+            ],
+            [
+              "Second ARC, 4th Report",
+              "2007",
+              "Integrity as base of governance"
+            ],
+            [
+              "Second ARC, 10th Report",
+              "2008",
+              "Competence: training, appraisal, lateral entry"
+            ],
+            [
+              "E. Sreedharan (Delhi Metro)",
+              "1995 to 2011",
+              "Projects on time and within cost, with clean procurement"
+            ],
+            [
+              "T. N. Seshan (CEC)",
+              "1990 to 1996",
+              "Knowledge of the law used to enforce the model code"
+            ],
+            [
+              "Mission Karmayogi",
+              "2020",
+              "Competency building"
+            ],
+            [
+              "Prevention of Corruption Act, section 17A",
+              "2018",
+              "Protection for bona fide decisions"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "key": "issues",
+      "title": "Issues and challenges",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Honest inaction",
+              "text": "Fear of vigilance, audit and courts produces file-pushing."
+            },
+            {
+              "label": "Competent collusion",
+              "text": "Technical skill used to design tenders for a favoured bidder."
+            },
+            {
+              "label": "Appraisal",
+              "text": "Annual reports grade almost everyone 'outstanding'; neither quality is measured well."
+            },
+            {
+              "label": "Postings",
+              "text": "The inconvenient honest officer is sidelined."
+            },
+            {
+              "label": "Complexity",
+              "text": "Regulation of finance, data and climate needs domain skill generalists may lack."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "way-forward",
+      "title": "Measures and way forward",
+      "blocks": [
+        {
+          "type": "bullets",
+          "items": [
+            {
+              "label": "Selection",
+              "text": "Test both: ethics paper, case studies, personality test."
+            },
+            {
+              "label": "Protection",
+              "text": "Section 17A (2018) and fixed tenure so that honest officers decide without fear."
+            },
+            {
+              "label": "Second ARC",
+              "text": "Performance management with 360-degree inputs; weed out at 20 years of service."
+            },
+            {
+              "label": "Capacity",
+              "text": "Role-based training under Mission Karmayogi; specialist lateral entry."
+            },
+            {
+              "label": "Systems",
+              "text": "E-procurement and audit trails make integrity verifiable and reduce the load on character alone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "answer",
+      "title": "Answer skeleton",
+      "blocks": [
+        {
+          "type": "worked_example",
+          "prompt": "You must recommend one of two officers to head a ₹2,000 crore irrigation project: A, technically outstanding but with two unproven vigilance complaints; B, of spotless record but with no engineering exposure. Decide. (15 marks)",
+          "steps": [
+            "Intro: Johnson's line; the post needs both qualities.",
+            "Assess A: complaints are unproven; presumption of innocence, but large procurement raises the stakes; check the status and substance of the complaints.",
+            "Assess B: integrity proven; competence gap is real but can be met by a strong technical team and training.",
+            "Options: A with strict oversight; B with technical deputy; defer until vigilance clears A.",
+            "Choice: if the complaints have substance, B with a technical adviser; if cleared, A with e-procurement and third-party audit.",
+            "Conclusion: never trade away integrity; build competence around it.",
+            "For 10 marks: drop the list of options."
+          ],
+          "answer": "Where both cannot be had, choose integrity and supply competence through team, training and systems."
+        }
+      ]
+    },
+    {
+      "key": "how-asked",
+      "title": "How it is asked",
+      "blocks": [
+        {
+          "type": "mcq_angles",
+          "items": [
+            {
+              "angle": "Comment on a quotation: Johnson, or Buffett's view that without integrity, intelligence and energy work against you; wants meaning and examples."
+            },
+            {
+              "angle": "Discuss: which matters more for a civil servant; wants a reasoned priority, not a slogan."
+            },
+            {
+              "angle": "Examine: 'honest but inefficient' officers; wants inaction as an ethical failure."
+            },
+            {
+              "angle": "Suggest: how to promote both in the civil service; wants selection, training, protection."
+            },
+            {
+              "angle": "Case study: choice of officer, or a competent subordinate found to be corrupt."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
